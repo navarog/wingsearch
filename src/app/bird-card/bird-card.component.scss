@@ -393,13 +393,14 @@
     }
 }
 
-// The beak mark on a card of the list (`.card-tile` is the list's tile). A card there is a third
-// to a half as tall as the card of a bird's page, so its mark is a share of the card: 2.7cqh, the
-// share the page's mark has of the page's card at 1280x800 (a picture of 16px on a card 592.8px
-// high). Its line is the line of one more row of eggs, so its icons stand on that row's own
-// baseline whatever text size the list hands the card, half a hundredth of the card closer to
-// the eggs: 1.6cqh under them, as on the page (9.6px of 592.8px). The icons are one box on that
-// line, with no space of the text between two of them.
+// The beak mark on a card of the list (`.card-tile` is the list's tile). A card there is in most
+// windows about half as tall as the card of a bird's page, so its mark is a share of the card:
+// 2.7cqh, the share the page's mark had of the page's card at 1280x800 when the size was settled
+// (a picture of 16px on a card 592.8px high; that card is 624px high since). Its line is the line
+// of one more row of eggs, so its icons stand on that row's own baseline whatever text size the
+// list hands the card, half a hundredth of the card closer to the eggs: 1.6cqh under them, as on
+// that page (9.6px of 592.8px). The icons are one box on that line, with no space of the text
+// between two of them.
 :host-context(.card-tile) .beak {
     align-self: flex-start;
     margin-top: -0.5cqh;
@@ -432,7 +433,7 @@
 }
 
 // Three rows of eggs fill the column of a card of the list: under them the mark would reach into
-// the power band (by 3.5px at 1280px wide, and at every step of the grid but the one of a single
+// the power band (by 4.3px at 1280px wide, and at every step of the grid but the one of a single
 // column, whose cards are over 400px high and have the room). So on a card with five or six eggs
 // the mark stands beside the last row of eggs, on that row's own line, right of the column: in
 // the strip under the picture, which every plate leaves free (a plate is laid out inside one box
@@ -447,13 +448,14 @@
 }
 
 // The card of a bird's page (`.card-page` is the page's scroller) draws the mark at the page's
-// text size, 16px, however high the card is, and the card is 395 to 593px high. Under three rows
+// text size, 16px, however high the card is, and the card is 395 to 624px high. Under three rows
 // of eggs the mark ends at or above the power band, to half a pixel, only on a card over 480px
 // high (0.57px above it at 480.2px, 1.18px on the 491px card of a phone 390px wide, and inside
-// the band by 0.33px at 464px and by 4px at 395px: a window under 382px wide, or one of 761 to
-// 970px). So on a lower card the mark of a bird with five or six eggs stands beside the last row
-// of eggs, as on a card of the list: one row of eggs higher, which puts its icons on that row's
-// own line, and right of the column. A link's preview picture copies a card of 570px.
+// the band by 0.28px at 464.7px and by 4px at 395px). The page's card is that low in a window
+// under 382px wide and in one of 860 to 925px, where it stands beside what the card says. So on
+// a lower card the mark of a bird with five or six eggs stands beside the last row of eggs, as
+// on a card of the list: one row of eggs higher, which puts its icons on that row's own line,
+// and right of the column. A link's preview picture copies a card of 570px.
 @container (max-height: 480px) {
     :host-context(.card-page) .beak.beside {
         position: relative;

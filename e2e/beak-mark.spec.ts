@@ -37,7 +37,8 @@ const facesRight = (card: Card) => ['R', 'LR'].includes(card['Beak direction'])
 const facesNeither = (card: Card) => card['Beak direction'] === 'N'
 
 // The share of a card's height that the mark's picture has on a card of the list: 2.7%, which is
-// what the page's mark, a picture of 16px, has of the page's card at 1280x800 (592.8px high).
+// what the page's mark, a picture of 16px, had of the page's card at 1280x800 when the size was
+// settled (592.8px high). The page's card is 624px high there since, of which 16px are 2.56%.
 const SHARE = 0.027
 
 /** A visitor with what the browser keeps of their choices: nothing, which is a first visit too, or a display they chose. */
@@ -500,17 +501,18 @@ async function shown(page: Page, card: Card) {
 }
 
 // What the page's card of a bird that shows a silhouette drew before a card of the list had a mark
-// of this kind, measured on that build at 1280x800 and at 390x844 with the silhouettes chosen:
-//   - the mark's picture is 16px by 16px at both sizes (the page's text size), on a card 592.8px high
-//     at 1280x800 where the bird has no historical plate (514.8px where it has one) and 491.4px
-//     high at 390x844;
-//   - its left edge is the left column's (26.59px from the card's edge on a card 380px wide,
-//     23.09px on one 330px wide, 22.05px at 390x844);
+// of this kind, measured on that build at 1280x800 and at 390x844 with the silhouettes chosen, on
+// the page as it is since a card's page is a bar, a head and its containers:
+//   - the mark's picture is 16px by 16px at both sizes (the page's text size), on a card 400px wide
+//     and 624px high at 1280x800, with a historical plate on the page or without, and 315.0px wide
+//     and 491.4px high at 390x844;
+//   - its left edge is the left column's (28.00px from the card's edge at 1280x800, 22.05px at
+//     390x844);
 //   - its top is 9.60px under the lowest egg at 1280x800 (9.59 to 9.60px over the birds measured),
 //     and at 390x844 8.42px on the phone of these tests (a mobile browser with three device pixels
 //     to a CSS pixel) and 9.39px in a desktop browser's window of that size; on a bird without an
-//     egg it is 2.59px under the foot of the points;
-//   - two icons (a bird that faces both ways) stand 4.46px apart, 36.46px in all.
+//     egg it is 2.59px under the foot of the points at 1280x800 and 1.59px on the phone;
+//   - two icons (a bird that faces both ways) stand 4.45px apart, 36.45px in all.
 // The mark of such a card stays there: these are the numbers the test holds it to, to half a pixel.
 const ON_THE_PAGE = { size: 16, underTheEggs: { desktop: 9.6, phone: 8.42 }, bothWide: 36.46 }
 
@@ -618,18 +620,23 @@ for (const [who, kept] of VISITORS) {
   })
 }
 
-// The page's card is 395 to 593px high, by the window's width, and its mark is 16px on every one
+// The page's card is 395 to 624px high, by the window's width, and its mark is 16px on every one
 // of them. Under three rows of eggs the mark has its room above the power band only on a card over
 // 480px high, so on a lower card the mark of a bird with five or six eggs stands beside the last
-// row of eggs, as on a card of the list; at the two sizes of the tests the cards are 491 to 593px
+// row of eggs, as on a card of the list; at the two sizes of the tests the cards are 491 and 624px
 // high and the mark stands under the eggs, where the test above holds it. And the two icons of a
 // bird that faces both ways are wider than the left column of a card under 281px wide: they stay
-// on one line. The windows here are a small phone's, a phone 360px wide, the two on either side
-// of the height at which the place changes (cards of 478 and 485px), the narrowest window with
-// two columns, a tablet's, and the two on either side of that height there (474 and 485px). Which
-// place a mark must have is asked of the card's own height.
+// on one line. The page's card is low in a window up to 381px wide, where it is 88% of what the
+// container "Card" holds, and in one of 860 to 925px, where it stands beside what the card says
+// in a column of 38%. The windows here are a small phone's, a phone 360px wide, the two on either
+// side of the height at which the place changes (cards of 478 and 485px), a window in which the
+// card is as large as it gets and stands alone (624px), the narrowest window with the card beside
+// its words (441px), and the two on either side of that height there (477 and 486px). Which place
+// a mark must have is asked of the card's own height.
 const LOW_CARD = 480
-const PAGE_WINDOWS = [[320, 568], [360, 740], [380, 800], [385, 800], [761, 800], [800, 800], [960, 800], [980, 800]]
+const PAGE_WINDOWS = [[320, 568], [360, 740], [380, 800], [385, 800], [761, 800], [860, 800], [920, 800], [935, 800]]
+/** The windows of those whose card is over that height. */
+const HIGH_CARDS = [385, 761, 935]
 
 for (const [width, height] of PAGE_WINDOWS) {
   for (const [who, kept] of VISITORS) {
@@ -693,7 +700,7 @@ for (const [width, height] of PAGE_WINDOWS) {
       // whose card grew does not pass with nothing tried beside the eggs.
       const low = await pageCard(page).evaluate(root => root.querySelector('.content-wrapper').getBoundingClientRect().height) <= LOW_CARD
       expect(beside, 'marks that stood beside the eggs').toBe(low ? birds.filter(bird => bird['Egg limit'] > 4).length : 0)
-      expect(low, `a window ${width}px wide has a low card`).toBe(![385, 980].includes(width))
+      expect(low, `a window ${width}px wide has a low card`).toBe(!HIGH_CARDS.includes(width))
     })
   }
 }
@@ -768,13 +775,20 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       }))
       expect(missed, 'marks whose middle is not the card\'s to press').toEqual([])
 
-      // No mark, and nothing in one, is a stop of the keyboard: after a card comes the next card.
+      // No mark, and nothing in one, is a stop of the keyboard: after a card comes the next card,
+      // or first the card's own sign that asks for hand-made art, a link that follows the card in
+      // its tile where the bird has no plate (see art-wanted.spec.ts).
       expect(await listCards(page).evaluateAll(cards => cards.flatMap(card =>
         [...card.querySelectorAll('.beak, .beak *')].filter(el => (el as HTMLElement).tabIndex >= 0).map(() => card.getAttribute('aria-label')))),
       'cards whose mark takes the keyboard').toEqual([])
       const names = await listCards(page).evaluateAll(cards => cards.slice(0, 2).map(card => card.getAttribute('aria-label')))
       await listCards(page).first().focus()
       await page.keyboard.press('Tab')
+      const sign = page.locator('.card-tile').filter({ has: page.locator('app-bird-card, app-hummingbird-card') }).first().locator('app-art-wanted a')
+      if (await sign.count()) {
+        await expect(sign).toBeFocused()
+        await page.keyboard.press('Tab')
+      }
       await expect(listCards(page).nth(1)).toBeFocused()
 
       // A press on the first card's mark opens that card's page.
@@ -788,6 +802,71 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await expect(page.getByRole('dialog').locator('app-bird-card .beak')).toHaveCount(1)
     })
 }
+
+// ---- 8. The sign that asks for hand-made art ----
+
+// A bird for which no free painted plate was found carries a sign on its silhouette, for a visitor
+// whose display is the historical plates (see art-wanted.spec.ts): a link of its own, laid over the
+// card in a room between the card's name and the card's middle. The beak mark stands under that
+// room, under the eggs or beside their last row. Here on the bird with the most eggs that carries
+// the sign and faces left or right, by the list of those birds and the card data, so that no bird
+// is named: in the list with a beak filter on, on the bird's page in the project's window, and on
+// that page in a window whose card is low.
+const ASKED_FOR: number[] = JSON.parse(readFileSync(join(__dirname, '..', 'src', 'app', 'art-wanted', 'art-wanted.json'), 'utf8')).ids
+const WITH_SIGN = BIRDS.filter(card => ASKED_FOR.includes(card.id) && !WITH_PLATE[card.id] && !facesNeither(card))
+  .reduce<Card | undefined>((most, card) => !most || card['Egg limit'] > most['Egg limit'] ? card : most, undefined)
+
+/** The sign and the beak mark of one card lie clear of each other, and a press at the mark's middle is the card's. */
+async function clearOfTheSign(card: Locator, sign: Locator, where: string) {
+  await card.scrollIntoViewIfNeeded()
+  const link = await sign.boundingBox()
+  const icons = await card.locator('.beak img').evaluateAll(pictures => pictures.map(picture => {
+    const { left, right, top, bottom } = picture.getBoundingClientRect()
+    return { left, right, top, bottom }
+  }))
+  expect(icons.length, `${where}: the icons of the mark`).toBeGreaterThan(0)
+  const mark = around(icons)
+  // With the ring the keyboard draws round the sign: 3px wide, 2px from it.
+  const ring = { left: link.x - 5, right: link.x + link.width + 5, top: link.y - 5, bottom: link.y + link.height + 5 }
+  expect(touch(mark, ring), `${where}: the sign, with its ring, lies on the beak mark`).toBe(false)
+  expect(mark.top, `${where}: the mark stands under the sign`).toBeGreaterThan(ring.bottom)
+  const own = await card.evaluate((root, [x, y]) => root.contains(document.elementFromPoint(x, y)),
+    [(mark.left + mark.right) / 2, (mark.top + mark.bottom) / 2])
+  expect(own, `${where}: a press at the mark's middle is the card's`).toBe(true)
+}
+
+test('a card that asks for hand-made art has its sign clear of its beak mark, in the list with a beak filter on and on the bird\'s page, '
+  + 'in a window whose page card is low too', async ({ page, context, baseURL, isMobile }) => {
+  expect(WITH_SIGN, 'a bird that carries the sign and faces left or right').toBeTruthy()
+  const icons = SHOWN[WITH_SIGN['Beak direction']].length
+  await returning(context, baseURL)
+
+  // In the list, with the beak filter that lists the bird.
+  await page.goto(`./?beak=${facesLeft(WITH_SIGN) ? 'left' : 'right'}&find=${encodeURIComponent(WITH_SIGN['Scientific name'])}`)
+  const tile = page.locator('.card-tile').filter({ has: listCard(page, WITH_SIGN) })
+  await expect(tile, `the tile of the ${WITH_SIGN['Common name']}`).toHaveCount(1)
+  await expect(tile.locator('.beak img')).toHaveCount(icons)
+  await expect(tile.locator('app-art-wanted a'), 'the sign in the tile').toHaveCount(1)
+  await page.evaluate(() => document.fonts.ready)
+  await passed(page)
+  await clearOfTheSign(tile.locator('app-bird-card'), tile.locator('app-art-wanted a'), 'in the list')
+
+  // On the bird's page, where the mark is always drawn.
+  await page.goto(`card/${WITH_SIGN.id}`)
+  await shown(page, WITH_SIGN)
+  const sign = page.getByRole('dialog').locator('.card-content app-art-wanted a')
+  await expect(sign, 'the sign on the page\'s card').toHaveCount(1)
+  await expect(pageCard(page).locator('.beak img')).toHaveCount(icons)
+  await clearOfTheSign(pageCard(page), sign, 'on the page')
+
+  // And in a window whose page card is low, where the mark of a bird with three rows of eggs stands beside them.
+  await page.setViewportSize(isMobile ? { width: 320, height: 568 } : { width: 860, height: 800 })
+  await expect.poll(async () => (await places(pageCard(page))).card.bottom, 'the height of the page\'s card in the smaller window').toBeLessThanOrEqual(LOW_CARD)
+  await passed(page)
+  const at = await places(pageCard(page))
+  if (WITH_SIGN['Egg limit'] > 4) expect(around(at.icons).left, 'the mark stands right of the left column on a low card').toBeGreaterThanOrEqual(at.column.right)
+  await clearOfTheSign(pageCard(page), sign, 'on the page, on a low card')
+})
 
 // ---- The screens: nothing is cut off and no card grows ----
 
@@ -807,7 +886,8 @@ for (const [width, height] of [[320, 568], [390, 844], [1280, 800]]) {
       await page.evaluate(() => document.fonts.ready)
       const withMarks = await sizes()
       const cut = await listCards(page).evaluateAll(cards => cards.slice(0, 18).flatMap(card => {
-        const tile = card.getBoundingClientRect()
+        // The card itself: under 660px its tile also holds the card's name, under the card.
+        const tile = card.querySelector('app-bird-card, app-hummingbird-card').getBoundingClientRect()
         return [...card.querySelectorAll('.beak img')].filter(icon => {
           const box = icon.getBoundingClientRect()
           return box.left < tile.left || box.right > tile.right || box.top < tile.top || box.bottom > tile.bottom || !box.width || !box.height
