@@ -1,7 +1,7 @@
 import { birdCards } from '../store/card-data'
-import { answerOf, gameOf, guessable, withGiveUp, withGuess, withHint, withSent, wasSent, HINT_AFTER } from './daily-game'
+import { answerOf, gameOf, guessable, withGiveUp, withGuess, withHint, HINT_AFTER } from './daily-game'
 import {
-  Progress, SENT, STORAGE_KEY, emptyProgress, guessMark, hasPlayed, openProgressStore, parseProgress, serializeProgress, statsOf,
+  Progress, STORAGE_KEY, emptyProgress, guessMark, hasPlayed, openProgressStore, parseProgress, serializeProgress, statsOf,
 } from './daily-progress'
 import { scheduleKey } from './daily-schedule'
 
@@ -85,15 +85,13 @@ describe('daily game', () => {
     expect(gameOf(progress, 5, birdCards).guesses).toEqual([])
   })
 
-  it('remembers which events a puzzle has sent, each by itself', () => {
-    let progress = withSent(emptyProgress(), 3, SENT.view)
-    expect(wasSent(progress, 3, SENT.view)).toBe(true)
-    expect(wasSent(progress, 3, SENT.start)).toBe(false)
-    expect(wasSent(progress, 4, SENT.view)).toBe(false)
-    progress = withSent(withSent(progress, 3, SENT.solved), 3, SENT.solved)
-    expect(progress.days[3].e).toBe(SENT.view | SENT.solved)
-    expect(hasPlayed(progress)).toBe(false)
-    expect(hasPlayed(play(progress, 3, 1, false))).toBe(true)
+  it('counts as played once a guess was made, and not for a day that was only opened', () => {
+    // A day that holds nothing, which is what a record from before December 2026 leaves of a day
+    // whose puzzle was opened and not played (it held only the mark of what had been sent).
+    const opened = parseProgress('{"v":1,"days":{"3":{"e":1}}}')
+    expect(opened).toEqual({ v: 1, days: { 3: {} } })
+    expect(hasPlayed(opened)).toBe(false)
+    expect(hasPlayed(play(opened, 3, 1, false))).toBe(true)
   })
 })
 
@@ -137,7 +135,7 @@ describe('daily results and streak', () => {
 describe('daily storage', () => {
   it('is one readable entry, and the day\'s bird is not in it as a name or an id', () => {
     const answer = answerOf(birdCards, 30)
-    const text = serializeProgress(withSent(play(emptyProgress(), 30, 2, true), 30, SENT.view), 30)
+    const text = serializeProgress(play(emptyProgress(), 30, 2, true), 30)
     const stored = JSON.parse(text)
     expect(Object.keys(stored)).toEqual(['v', 'days'])
     expect(stored.days[30].r).toBe('won')
@@ -157,6 +155,23 @@ describe('daily storage', () => {
     const game = gameOf(parseProgress(serializeProgress(progress, 30)), 30, birdCards)
     expect(game.guesses.length).toBe(3)
     expect(game.hints).toBe(1)
+  })
+
+  // Until December 2026 a day could hold `e`, the events of its puzzle that Google Analytics had
+  // been sent. The field is read past, so an entry that has it is written without it at its next save.
+  it('reads a record that still says what a puzzle once sent, and writes it without', () => {
+    const old = '{"v":1,"days":{"28":{"c":3,"r":"won","e":47},"30":{"g":[5,6],"h":1,"e":7}}}'
+    const progress = parseProgress(old)
+    expect(progress).toEqual({ v: 1, days: { 28: { c: 3, r: 'won' }, 30: { g: [5, 6], h: 1 } } })
+    const text = serializeProgress(play(progress, 30, 0, true), 30)
+    expect(text).not.toContain('"e"')
+    const stored = JSON.parse(text)
+    expect(stored.days[28]).toEqual({ c: 3, r: 'won' })
+    expect(stored.days[30].g.length).toBe(3)
+    expect(stored.days[30].h).toBe(1)
+    expect(stored.days[30].r).toBe('won')
+    for (const day of Object.values<object>(stored.days))
+      expect(Object.keys(day).filter(key => !['g', 'c', 'r', 'h'].includes(key))).toEqual([])
   })
 
   it('keeps only the count of the guesses of days gone by', () => {

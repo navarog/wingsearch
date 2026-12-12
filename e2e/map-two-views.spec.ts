@@ -733,7 +733,7 @@ test('a bird without the part “The bird” ends with the map of sightings alon
 
 // ---- a first visit ----
 
-test('on a first visit, with the cookie question unanswered, every control of the frame takes its own press, and no cookie is written', async ({
+test('on a first visit every control of the frame takes its own press, and no cookie is written', async ({
   page, context, isMobile,
 }) => {
   const bird = BOTH[0]
@@ -743,11 +743,11 @@ test('on a first visit, with the cookie question unanswered, every control of th
     await page.setViewportSize({ width, height: page.viewportSize().height })
     await open(page, bird.id)
     await toFrame(page)
-    expect(await context.cookies(), 'the question is unanswered').toEqual([])
+    expect(await context.cookies(), 'cookies of a first visit').toEqual([])
     const stored = () => page.evaluate(() => JSON.stringify([Object.entries(localStorage), Object.entries(sessionStorage), document.cookie]))
     const before = await stored()
 
-    // Each control is what lies at its own middle, as it stands and at the foot of the window, where a question that floats would lie.
+    // Each control is what lies at its own middle, as it stands and at the foot of the window.
     const under = await frame(page).evaluate(the => {
       const missed: string[] = []
       for (const button of Array.from(the.querySelectorAll('button')).filter(b => b.checkVisibility())) {
@@ -784,11 +784,10 @@ test('on a first visit, with the cookie question unanswered, every control of th
 
 // ---- kept nowhere, told to nobody ----
 
-test('a switch is kept nowhere and told to nobody: no cookie, nothing stored, nothing in the address, no request, no word to analytics', async ({
-  page, context, baseURL, guard, isMobile,
+test('a switch is kept nowhere and told to nobody: no cookie, nothing stored, nothing in the address, no request', async ({
+  page, context, guard, isMobile,
 }) => {
   const [bird, next] = BOTH
-  await context.addCookies([{ name: 'consent', value: 'granted', url: baseURL }])
   await serveMadeUp(context)
   await open(page, bird.id)
   await toFrame(page)
@@ -798,12 +797,10 @@ test('a switch is kept nowhere and told to nobody: no cookie, nothing stored, no
     cookies: (await context.cookies()).map(cookie => `${cookie.name}=${cookie.value}`).sort(),
     ...await page.evaluate(() => ({
       stored: JSON.stringify([Object.entries(localStorage), Object.entries(sessionStorage)]), address: location.href, steps: history.length,
-      said: ((window as unknown as { dataLayer?: unknown[] }).dataLayer ?? []).length,
     })),
     requests: guard.requests.length,
   })
   const before = await kept()
-  expect(before.said, 'the visitor accepted, so the tag is started').toBeGreaterThan(0)
 
   await chip(page, 'Range (books)').click()
   await landsArrive(page, RANGE_MAP)

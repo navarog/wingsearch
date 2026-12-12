@@ -234,7 +234,6 @@ test(WHOLE, async ({ page, context, guard, baseURL }) => {
   await page.reload()
   await expectWholeFirstScreen(page, lost)
   expect(birds.filter(bird => !answered.has(bird)), 'bird pictures of the first screen that the worker did not have').toEqual([])
-  expect(guard.blockedAnalytics).toEqual([])
 })
 
 const BY_ITSELF = 'what the worker fetches by itself draws every symbol, and holds no bird picture, preview or page'
@@ -282,7 +281,6 @@ test(BY_ITSELF, async ({ page, context, guard, baseURL }) => {
   expect(painted.filter(file => /birds-plates/.test(file)).length, 'cards that asked for a historical plate').toBeGreaterThan(0)
   await expect.poll(() => painted.filter(file => !birds.includes(file)), 'bird pictures that were asked for and are not known to have failed')
     .toEqual([])
-  expect(guard.blockedAnalytics).toEqual([])
 })
 
 // ---- the page of a bird that has a historical plate ----
@@ -425,7 +423,6 @@ test(NO_FILE_KEPT, async ({ page, context, guard, baseURL, isMobile }) => {
   expect(asked.sort(), 'what the page asked for of the plates\' two files and their larger pictures')
     .toEqual(['assets/data/plate-boxes.json', 'assets/data/plates.json'])
   expect(lost, 'requests that failed besides those').toEqual([])
-  expect(guard.blockedAnalytics).toEqual([])
 })
 
 const ONE_PAGE_READ = 'after a visit that read a bird\'s page down to its plate, that page is whole without a connection, '
@@ -512,7 +509,6 @@ for (const silhouettes of [false, true]) test(ONE_PAGE_READ + (silhouettes
     const [frame, caption] = [await plate(page).locator('.frame').boundingBox(), await plate(page).locator('figcaption').boundingBox()]
     expect(caption.y, 'the credit begins under the frame').toBeGreaterThanOrEqual(frame.y + frame.height - 0.5)
     expect(lost, 'requests that failed besides those').toEqual([])
-    expect(guard.blockedAnalytics).toEqual([])
     return
   }
   await expect.poll(() => missed.evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth === 0), 'the picture has failed').toBe(true)
@@ -535,7 +531,6 @@ for (const silhouettes of [false, true]) test(ONE_PAGE_READ + (silhouettes
   expect(caption.y, 'the credit begins under the frame').toBeGreaterThanOrEqual(frame.y + frame.height - 0.5)
   for (const line of await plate(page).locator('figcaption > span').all()) await expect(line).toBeVisible()
   expect(lost, 'requests that failed besides those').toEqual([])
-  expect(guard.blockedAnalytics).toEqual([])
 })
 
 // Birdle, the daily puzzle, is a page of its own and its code is not in the first load: the worker
@@ -594,6 +589,5 @@ test.describe('the daily puzzle', () => {
     const box = await card.boundingBox()
     expect(box.height / box.width, 'the shape of the card without its bird').toBeCloseTo(43 / 28, 2)
     expect(lost, 'requests that failed without a connection').toEqual([])
-    expect(guard.blockedAnalytics).toEqual([])
   })
 })

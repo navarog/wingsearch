@@ -13,8 +13,7 @@
 @use 'sass:map';
 @use 'sass:meta';
 
-// `mat-core()` split in two: elevation classes (`.mat-elevation-z20` is used by the consent
-// card) and the app background.
+// `mat-core()` split in two: elevation classes and the app background.
 @include mat.elevation-classes();
 @include mat.app-background();
 

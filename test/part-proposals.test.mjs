@@ -174,7 +174,7 @@ test('a press on the link is told to the count as a press on a way to the correc
   // The guide's table of the names says that the frame hands this one over too.
   const row = read('CLAUDE.md').split('\n').find(line => line.startsWith('| `bird-page-form` |'))
   assert.ok(row?.includes('`src/app/bird-side/bird-side.component.ts`'), 'the guide’s row of bird-page-form does not name the frame')
-  // The method that draws the link tells the count nothing, and the link carries no analytics event.
+  // The method that draws the link tells the count nothing, and names no analytics.
   assert.doesNotMatch(/private proposals\(nodes: ParentNode\) \{[\s\S]*?\n {2}\}\n/.exec(frame)[0], /count|used\(|analytics/i)
 })
 

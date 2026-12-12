@@ -1,7 +1,6 @@
 import { Locator, Page, Request } from '@playwright/test'
 import { test, expect, expectPath, searchBox, tiles } from './fixtures'
 import { type Frame, holdBack, watchThePage } from './page-watch'
-import { QUESTION as COOKIE_QUESTION } from './count-lines'
 
 // The page of a bird or a hummingbird card. It is the card's dialog at the size of the window:
 // a bar that stays at the top, and under it a sheet with the card, its name, what the card says
@@ -317,8 +316,7 @@ test('what the card says is under one line, which opens and closes from the keyb
   await expect(power).toBeHidden()
 })
 
-// On a first visit the cookie question is part of the list and waits there while a card is opened
-// from a tile. The page lies over it. The fold's line is a control at every width now (from 761px
+// On a first visit a card is opened from a tile. The fold's line is a control at every width now (from 761px
 // the tiles stood open and there was no line to press), so at each size it has to take a press of
 // its own, at its middle and just inside both ends, and that press has to open it.
 // Under the fold's line the page of this bird has the line about the beak of its Fan Art Pack card,
@@ -328,7 +326,6 @@ test('what the card says is under one line, which opens and closes from the keyb
 async function expectFoldTakesItsPress(page: Page) {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
-  await expect(page.getByRole('region', { name: COOKIE_QUESTION })).toBeInViewport({ ratio: 1 })
   await tiles(page).first().locator('mat-card').click()
   await shown(page, BOOBY)
 
@@ -382,8 +379,6 @@ async function expectFoldTakesItsPress(page: Page) {
   const vulture = await missedInPage(page)
   expect(vulture.checked, `links, buttons and fold lines of ${VULTURE.name}'s page`).toBeGreaterThan(booby.checked)
   expect(vulture.missed, `a press ${VULTURE.name}'s page would miss`).toEqual([])
-  // The cookie question is still there to answer, behind the page.
-  await expect(page.locator('app-consent button')).toHaveCount(2)
 }
 
 /**
@@ -409,7 +404,7 @@ function missedInPage(page: Page): Promise<{ checked: number, missed: string[] }
   })
 }
 
-test('with the cookie question unanswered, the line over what the card says takes its own press', async ({ page }) => {
+test('on a first visit the line over what the card says takes its own press', async ({ page }) => {
   await expectFoldTakesItsPress(page)
 })
 
@@ -417,7 +412,7 @@ test.describe('the fold at 1000px wide', () => {
   test.use({ viewport: { width: 1000, height: 800 } })
   test.skip(({ isMobile }) => isMobile, 'a window\'s width, which the desktop has: the phone would only run the same again')
 
-  test('with the cookie question unanswered, the line over what the card says takes its own press', async ({ page }) => {
+  test('on a first visit the line over what the card says takes its own press', async ({ page }) => {
     await expectFoldTakesItsPress(page)
   })
 })
@@ -1091,15 +1086,11 @@ function misses(page: Page, selector: string): Promise<{ checked: number, misses
   }, selector)
 }
 
-// On a first visit the cookie question is part of the list, under the search panel, and waits there
-// while the visitor opens a card. The card's page lies over all of it, so the cross must take its
-// own press, at the middle and at both ends, and a press there leaves the card with the question
-// still to answer.
+// On a first visit the visitor opens a card from the list. The cross must take its own press, at
+// the middle and at both ends, and a press there leaves the card for the list, with nothing kept.
 async function expectCrossTakesItsPresses(page: Page, isMobile: boolean) {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
-  const question = page.getByRole('region', { name: COOKIE_QUESTION })
-  await expect(question).toBeInViewport({ ratio: 1 })
   await tiles(page).first().locator('mat-card').click()
   await expect(dialog(page)).toHaveCount(1)
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
@@ -1107,8 +1098,6 @@ async function expectCrossTakesItsPresses(page: Page, isMobile: boolean) {
   const pressed = await misses(page, '.card-page app-card-page-bar button')
   expect(pressed.checked, 'the controls of the bar').toBe(1)
   expect(pressed.misses, 'presses on the cross that would miss it').toEqual([])
-  // The cookie question is still there to answer, behind the page.
-  await expect(page.locator('app-consent button')).toHaveCount(2)
 
   const at = await box(cross(page))
   const middle = { x: at.x + at.width / 2, y: at.y + at.height / 2 }
@@ -1116,18 +1105,17 @@ async function expectCrossTakesItsPresses(page: Page, isMobile: boolean) {
   else await page.mouse.click(middle.x, middle.y)
   await expect(dialog(page)).toHaveCount(0)
   await expectPath(page, '')
-  await expect(question).toBeInViewport({ ratio: 1 })
-  await expect(page.locator('app-consent button')).toHaveCount(2)
+  expect(await page.context().cookies(), 'cookies written on a first visit').toEqual([])
 }
 
-test('with the cookie question unanswered, the cross takes its own press and leaves the card', async ({ page, isMobile }) => {
+test('on a first visit the cross takes its own press and leaves the card', async ({ page, isMobile }) => {
   await expectCrossTakesItsPresses(page, isMobile)
 })
 
 test.describe('at 1000px wide', () => {
   test.use({ viewport: { width: 1000, height: 800 } })
 
-  test('with the cookie question unanswered, the cross takes its own press and leaves the card', async ({ page, isMobile }) => {
+  test('on a first visit the cross takes its own press and leaves the card', async ({ page, isMobile }) => {
     test.skip(isMobile, 'a window between the two layouts is a desktop\'s')
     await expectCrossTakesItsPresses(page, isMobile)
   })
