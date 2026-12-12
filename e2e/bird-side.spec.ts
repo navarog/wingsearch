@@ -569,6 +569,9 @@ async function sideBySide(browser: Browser, page: Page, slug: string, id: number
   await other.evaluate(() => document.fonts.ready)
   await open(page, id)
   await allArrives(page)
+  // The way to propose a part that is not written is the frame's own line under the page's, and no element of the
+  // passed page: it is taken out for this comparison, and e2e/part-proposals.spec.ts holds it where it stands.
+  await page.evaluate(() => document.querySelectorAll('app-bird-side .part-proposal').forEach(line => line.remove()))
   return {
     other,
     at: async (width: number) => {
