@@ -16,7 +16,7 @@ const WORD = 'zzyzxq'
 // The families of names the count without cookies can be told: each family's members are read
 // from where the site keeps them, and a name is made of a member only if the list has it.
 describe('the families of the count without cookies', () => {
-  it('are thirty, each with the members the site\'s own data has for it, in '
+  it('are thirty-one, each with the members the site\'s own data has for it, in '
     + 'the data\'s order, or the fixed words the code has for it', () => {
     const query = defaultQuery()
     const members = (family: string) => familyNames(family as never).map(name => name.slice(family.length + 1))
@@ -35,6 +35,7 @@ describe('the families of the count without cookies', () => {
     expect(members('bird-part-jump')).toEqual(JUMP_SECTIONS)
     expect(members('bird-part-box')).toEqual([...PART_SECTIONS])
     expect(members('bird-map-switched')).toEqual([...MAP_VIEWS])
+    expect(members('card-page-jump')).toEqual(['card', 'bird'])
     expect(members('search-typed')).toEqual([...SEARCH_KINDS])
     expect(members('view-card-bird')).toEqual(birdCards.map(card => String(card.id)))
     expect(members('view-card-hummingbird')).toEqual(HummingbirdCards.map(card => String(card.id)))
@@ -59,7 +60,7 @@ describe('the families of the count without cookies', () => {
     expect(members('view-bird-maps')).toEqual(['both', 'range', 'sightings', 'none'])
     expect(members('error-file')).toEqual([...FILE_KINDS])
     expect([...MET]).toEqual(['first-visit-line', 'view-bird-maps', 'error-file'])
-    expect(FAMILIES.length).toBe(30)
+    expect(FAMILIES.length).toBe(31)
   })
 
   it('have a kind of card for each chip of the stats bar that switches one, which the query has as a switch', () => {

@@ -1,7 +1,7 @@
 # scripts/readme
 
 The front [README](../../README.md) shows two pictures of the site, files of [docs/readme](../../docs/readme):
-the top of a bird's page (its card, and the bird's plate with its credit) and, further down the same page, the map of recorded sightings.
+the top of a bird's page (its head, its card, painted with the bird's plate, and what the card says) and, further down the same page, the map of recorded sightings.
 [pictures.mjs](pictures.mjs) makes both from a build of the site.
 
 ```bash

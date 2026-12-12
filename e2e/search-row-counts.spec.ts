@@ -1,5 +1,5 @@
 import { Page } from '@playwright/test'
-import { test, expect, tiles, openFilters, birdCount } from './fixtures'
+import { test, expect, tiles, firstPage, openFilters, birdCount } from './fixtures'
 import { faults, header, row, start, widen, widestNumbers } from './search-row'
 import { STATS_IN_THE_ROW } from '../src/app/search/stats-in-the-row'
 
@@ -150,7 +150,7 @@ test.describe('for a visitor who has answered the cookie question', () => {
       }
       await expect.poll(states).toEqual(before)
     }
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
   })
 })
 

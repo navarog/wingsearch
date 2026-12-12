@@ -4,7 +4,7 @@ What the plates of old bird books on Wingsearch are, where they come from and wh
 
 ## What a visitor sees
 
-A bird's page shows a plate from an old bird book where the site has one for the bird: the plate whole, with its credit under it, beside the card on a wide screen and after everything the card says on a narrower one.
+A bird's page shows a plate from an old bird book where the site has one for the bird: the plate whole, with its credit under it, after everything the card says, in the part of the page that is about the bird.
 The cards themselves are painted with the plates as well: a card whose bird has a plate shows it, cut to the card, and every other card keeps its silhouette.
 That is the display "Historical plates", which a visitor has until they choose another in the "Bird display" list at the foot of the filter panel.
 
@@ -12,7 +12,7 @@ Most plates are by John James Audubon, by John Gerrard Keulemans, or from the bo
 
 ## How many, and which are held back
 
-The 575 plates are in the public domain; the scans of 38 of them are also under a Creative Commons licence (CC BY 2.0), and the credit of each names that licence, with a link to its text, and the library it asks to be named. A further 15 plates have a record and are held back, because the file was changed after the scan was made, because it carries a copyright notice, because its page states a licence that its record does not credit yet, because its page says that the plate shows another bird, because cutting the plate to the card loses a pale bird with the paper, because the bird cannot be taken out of its painted scene whole, because the cut that leaves its painted scene out is not in the pack yet, or because the plate is to be looked at again.
+The 573 plates are in the public domain; the scans of 38 of them are also under a Creative Commons licence (CC BY 2.0), and the credit of each names that licence, with a link to its text, and the library it asks to be named. A further 17 plates have a record and are held back, because the file was changed after the scan was made, because it carries a copyright notice, because its page states a licence that its record does not credit yet, because its page says that the plate shows another bird, because cutting the plate to the card loses a pale bird with the paper, because the bird cannot be taken out of its painted scene whole, because the cut that leaves its painted scene out is not in the pack yet, or because the plate is to be looked at again.
 
 ## Every plate, from a scan to a card
 

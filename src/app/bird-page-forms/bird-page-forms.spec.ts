@@ -343,32 +343,40 @@ describe('a card\'s page', () => {
     fixture.detectChanges()
     return fixture.nativeElement
   }
-  // The parts of the sheet in the order they stand in: the element or the class each is drawn with.
-  const parts = (el: HTMLElement) => Array.from(el.querySelector('.sheet').children)
-    .map(part => part.tagName.startsWith('APP-') ? part.tagName.toLowerCase() : part.className.split(' ')[0])
+  // What the sheet holds, in order: the head, the container of what the card says and the container of the bird.
+  const sheet = (el: HTMLElement) => Array.from(el.querySelector('.sheet').children).map(part => part.id || part.localName)
+  const SHEET = ['app-card-page-head', 'page-card', 'page-bird']
+  // The parts of the container "Bird" in the order they stand in, under the container's title: the
+  // element each is drawn with. Both places are parts of it, after everything the card says.
+  const parts = (el: HTMLElement) => Array.from(el.querySelector('.sheet > #page-bird').children)
+    .filter(part => !part.matches('h2.box-title')).map(part => part.localName)
   const none = (request: { url: string }) => /bird-side/.test(request.url)
 
   it('of a bird without the part has the block after what the card says and before the fan art, and no line', () => {
     const el = open(BOOBY)
 
-    expect(parts(el).slice(-2)).toEqual(['app-propose-page', 'app-fan-art'])
+    // What the card says is the container before: the block begins the container of the bird.
+    expect(sheet(el)).toEqual(SHEET)
+    expect(parts(el)).toEqual(['app-propose-page', 'app-fan-art'])
+    expect(el.querySelector('#page-card app-propose-page, #page-card app-fan-art')).toBeNull()
     expect(el.querySelector('app-propose-page a').getAttribute('href')).toBe(proposePageUrl('Abbott\'s Booby', 263))
     expect(el.querySelector('app-correct-page')).toBeNull()
     expect(el.querySelector('app-bird-side')).toBeNull()
     // The block is known from the list in the bundle: nothing of the part is asked for.
     http.expectNone(none)
-    // The page's headings go on with the block's, and the fan art's after it.
-    expect(Array.from(el.querySelectorAll('h2')).map(text).slice(-2)).toEqual(['The bird', 'Fan art'])
+    // The page's headings go on with the container's title, the block's, and the fan art's after it.
+    expect(Array.from(el.querySelectorAll('h2')).map(text).slice(-3)).toEqual(['Bird', 'The bird', 'Fan art'])
 
     // A bird with a plate: the fan art and the plate come after the block, and each can move what stands under it.
     fixture.destroy()
-    expect(parts(open(KERERU)).slice(-3)).toEqual(['app-propose-page', 'app-fan-art', 'app-page-plate'])
+    expect(parts(open(KERERU))).toEqual(['app-propose-page', 'app-fan-art', 'app-page-plate'])
   })
 
   it('of a hummingbird has the block too', () => {
     const el = open(WOODSTAR)
 
-    expect(parts(el)).toEqual(['rail', 'head', 'app-propose-page', 'app-fan-art', 'app-page-plate'])
+    expect(sheet(el)).toEqual(SHEET)
+    expect(parts(el)).toEqual(['app-propose-page', 'app-fan-art', 'app-page-plate'])
     expect(el.querySelector('app-propose-page a').getAttribute('href')).toBe(proposePageUrl('Amethyst Woodstar', 2000))
     expect(el.querySelector('app-correct-page')).toBeNull()
   })
@@ -383,7 +391,8 @@ describe('a card\'s page', () => {
     fixture.detectChanges()
 
     expect(el.querySelector('app-propose-page')).toBeNull()
-    expect(parts(el).slice(-2)).toEqual(['app-page-plate', 'app-bird-side'])
+    expect(sheet(el)).toEqual(SHEET)
+    expect(parts(el)).toEqual(['app-fan-art', 'app-page-plate', 'app-bird-side'])
     const side = el.querySelector('app-bird-side')
     // The part as its file has it, its boxes, and then the line: no part of the part's markup.
     expect(Array.from(side.children).map(part => part.localName)).toEqual(['main', 'div', 'app-correct-page'])
@@ -443,7 +452,7 @@ describe('a card\'s page', () => {
     }
     const el = open(BOOBY)
 
-    expect(parts(el).slice(-3)).toEqual(['app-propose-page', 'app-fan-art', 'app-bird-side'])
+    expect(parts(el)).toEqual(['app-propose-page', 'app-fan-art', 'app-bird-side'])
     expect(el.querySelector('app-bird-side').children.length).toBeGreaterThan(0)
     expect(el.querySelector('app-correct-page')).toBeNull()
   })

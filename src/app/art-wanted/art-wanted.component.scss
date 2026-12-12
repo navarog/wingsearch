@@ -1,0 +1,117 @@
+// The sign that asks for hand-made art, on a card's silhouette. It is set as the site's own
+// controls are and not as the card is: the site's text face and its link colour, on white, inside a
+// dashed line. Nothing of a card looks so, and that is the point: the sign is not part of the
+// printed card.
+$link: #33627a;
+
+// The element is the room the sign has on a card: the upper part of the card's picture, between the
+// card's name and the card's middle, which none of the card's marks reach, on a bird card and on a
+// hummingbird card alike. Whoever draws the sign puts it into a box that is the card's (the card's
+// tile in the list, the card's place on a bird's page), and the room is laid out in shares of that
+// box.
+//
+// The room ends above the card's middle. A card of the list is one control, and a control takes a
+// press at its middle: with the sign over the middle, a press there opened the form and not the
+// bird's page. The sign is never taller than the room, so the middle stays the card's whatever the
+// words are.
+//
+// Measured on every card of the list, in the list and on its page, at windows from 320 to 1280px
+// wide: a bird card's left column (points, nest, eggs, beak) ends at 19.2% of the card's width; its
+// name box ends at 22.4% of the height at the most and a hummingbird card's at 27.3%. The room is
+// inside all of them, with a margin on every side for the ring the keyboard draws round the sign:
+// 5px, which on the smallest card the list draws (151.7px wide) is 3.3% of its width and 2.1% of its
+// height. e2e/art-wanted.spec.ts holds the sign, with that ring, to lying on none of a card's marks
+// and off the card's middle.
+//
+// The room takes no press: a press beside the sign is the card's.
+:host {
+    position: absolute;
+    left: 25%;
+    right: 5%;
+    top: 26%;
+    bottom: 51%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    // The sign's letters follow the card's size (`cqh` below): the room is a share of the card.
+    container-type: size;
+    pointer-events: none;
+}
+
+// The sign stands at the top of the room, under the card's name, and is as wide as its words. It is
+// never wider or taller than the room.
+.art-wanted {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 100%;
+    max-height: 100%;
+    // A mouse's size at the least. A finger's is below.
+    min-width: 44px;
+    min-height: 24px;
+    padding: 0.3em 0.6em;
+    overflow: hidden;
+    border: 1.5px dashed $link;
+    border-radius: 8px;
+    background-color: #ffffff;
+    box-shadow: 0 1px 4px rgba(40, 30, 20, 0.25);
+    color: $link;
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
+    // 4.2% of the card's height (the room is 23% of it), and never under 11px: where a card is
+    // small the words go onto more lines, and the sign keeps its size for a mouse or a finger.
+    font-size: clamp(11px, 18.26cqh, 16px);
+    font-weight: 500;
+    line-height: 1.25;
+    letter-spacing: normal;
+    text-align: center;
+    text-decoration: none;
+    text-wrap: balance;
+    pointer-events: auto;
+
+    &:hover .words,
+    &:focus-visible .words {
+        text-decoration: underline;
+    }
+
+    // Where the keyboard is: a ring in the link's colour with white inside it, so that it shows on
+    // the card's paper and on the grey of a silhouette alike.
+    &:focus-visible {
+        outline: 3px solid $link;
+        outline-offset: 2px;
+        box-shadow: 0 0 0 2px #ffffff;
+    }
+}
+
+// The words: on as many lines as the room's width asks for, up to three, which is what the room
+// holds on the smallest card. A translation that is longer than that ends in dots: the words give
+// way, the sign's size does not.
+.words {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+}
+
+// On a hummingbird card the sign begins 4% of the card's height further down (17.4% of the room's),
+// under that card's taller name box, and the room that is left holds two lines.
+:host(.hummingbird) {
+    .art-wanted {
+        margin-top: 17.4cqh;
+        max-height: calc(100% - 17.4cqh);
+    }
+
+    .words {
+        -webkit-line-clamp: 2;
+        line-clamp: 2;
+    }
+}
+
+// Tall and wide enough for a finger.
+@media (max-width: 599px), (pointer: coarse) {
+    .art-wanted {
+        min-height: 44px;
+    }
+}

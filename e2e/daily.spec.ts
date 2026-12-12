@@ -12,7 +12,7 @@ import {
   CONTROLS, TODAY, ZONE, answerOf, at, atRest, birdNamed, drawn, expectFigures, guess, guessBox, helpSheet, openDaily, reveal, rows,
   stored, tabTo, taps, wrongGuessThat, wrongGuesses,
 } from './daily'
-import { test, expect, expectPath, openFilters, searchBox, tiles } from './fixtures'
+import { test, expect, expectPath, openFilters, searchBox, tiles, firstPage } from './fixtures'
 import { BIRDLE, SAYS } from './count-lines'
 
 // Birdle, the daily puzzle at /birdle: played through the way a visitor plays it, at
@@ -902,7 +902,7 @@ test.describe('on a first visit', () => {
       await page.setViewportSize({ width, height })
       await page.clock.install({ time: at() })
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await page.evaluate(() => document.fonts.ready)
       const BOTH = '.list-links a'
       const all = { looked: [...(RULES_PAGE ? ['a.finder-link'] : []), 'a.daily-link'], missed: [] }
@@ -948,11 +948,11 @@ test.describe('on a first visit', () => {
       const rows = phone ? (RULES_PAGE ? 96 : 48) : 0
 
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await page.evaluate(() => document.fonts.ready)
       const first = await places()
       await page.reload()
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await page.evaluate(() => document.fonts.ready)
       const later = await places()
 
@@ -1023,12 +1023,14 @@ test.describe('on a first visit', () => {
       await everyTap('the solved page', ON_THE_PAGE, [...HEAD, 'div.card', 'button.share', 'button.results',
         ...ROW, ...ROW, ...ROW, ...ROW])
 
-      // A bird's card over the puzzle: the one control of its bar, the cross, and then the puzzle as it was.
+      // A bird's card over the puzzle: the controls of its bar, "Back" and the pair, with the link to the list before
+      // them in a window that has the room, and then the puzzle as it was.
       await rows(page).last().locator('button.open').click()
-      await expect(page.locator('.card-page-panel app-card-page-bar .close .cross')).toHaveText('×')
+      await expect(page.locator('.card-page-panel app-card-page-bar button.back')).toHaveText('Back')
       await expect(page.locator('.mat-mdc-dialog-surface')).toHaveCSS('transform', 'none')
-      await everyTap('a card over the puzzle', `.card-page-panel app-card-page-bar :is(${CONTROLS})`, ['button.mdc-icon-button'])
-      await page.locator('.card-page-panel app-card-page-bar .close').click()
+      await everyTap('a card over the puzzle', `.card-page-panel app-card-page-bar :is(${CONTROLS})`,
+        [...(phone ? [] : ['a.home']), 'button.back', 'button.to-card', 'button.to-bird'])
+      await page.locator('.card-page-panel app-card-page-bar .back').click()
       await expect(page.locator('.card-page-panel')).toHaveCount(0)
 
       await reveal(page).locator('button.results').click()

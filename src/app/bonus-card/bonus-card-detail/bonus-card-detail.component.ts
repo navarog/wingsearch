@@ -1,5 +1,4 @@
-import { DOCUMENT } from '@angular/common'
-import { ChangeDetectorRef, Component, ElementRef, OnInit, ViewChild, inject, signal } from '@angular/core'
+import { AfterViewChecked, ChangeDetectorRef, Component, ElementRef, OnDestroy, OnInit, ViewChild, inject, signal } from '@angular/core'
 import { MAT_DIALOG_DATA } from '@angular/material/dialog'
 import { select, Store } from '@ngrx/store'
 import { Observable } from 'rxjs'
@@ -7,18 +6,25 @@ import { first, flatMap, tap } from 'rxjs/operators'
 import { AppState, BirdCard, BonusCard, englishOnly, notPrinted } from '../../store/app.interfaces'
 import { withEnglish } from '../../store/english-card'
 import { compatibleBirdIdsFor, RelatedBonusCard, relatedBonusCards } from '../../store/carousel-bonuses'
-import { enterPressesOnce } from '../../held-enter'
+import { headingWatcher, scrollKeysTo } from '../../bird-card/card-page-dialog'
 import { RulingTexts } from '../../ruling-texts.service'
 import { Fill, TranslatePipe } from '../../translate.pipe'
 import { WayBackService } from '../../way-back.service'
 
+/**
+ * The page of a bonus card, laid out over the whole window as a bird's page is: a bar, a head with
+ * the card's name, and one container, "Card", with the card, its appendix entry, its rulings and the
+ * bonus cards that go well with it. `DisplayComponent` opens it as a dialog the size of the window.
+ * The page does not close itself: "Back" in its bar, Escape and a click beside the page leave the
+ * card for where the visitor came from (WayBackService), and the address they end at closes it.
+ */
 @Component({
   standalone: false,
   selector: 'app-bonus-card-detail',
   templateUrl: './bonus-card-detail.component.html',
-  styleUrls: ['./bonus-card-detail.component.scss']
+  styleUrls: ['../../bird-card/card-page-frame.scss', './bonus-card-detail.component.scss']
 })
-export class BonusCardDetailComponent implements OnInit {
+export class BonusCardDetailComponent implements OnInit, AfterViewChecked, OnDestroy {
   data = inject<{
     card: BonusCard;
 }>(MAT_DIALOG_DATA)
@@ -27,7 +33,6 @@ export class BonusCardDetailComponent implements OnInit {
 }>>(Store)
   private changeDetector = inject(ChangeDetectorRef)
   private wayBack = inject(WayBackService)
-  private document = inject(DOCUMENT)
   private translate = inject(TranslatePipe)
   /** A ruling's text and heading in the site's language, where the language has them. */
   protected readonly rulingTexts = inject(RulingTexts)
@@ -35,15 +40,20 @@ export class BonusCardDetailComponent implements OnInit {
   /** Whether a text of a card is the English one, because the language's file has none for it. */
   readonly englishOnly = englishOnly
 
-  @ViewChild('cardWrapper', { read: ElementRef })
-  cardWrapper: ElementRef
-  @ViewChild('carousel', { read: ElementRef })
-  carousel: ElementRef
-  // What scrolls on a phone, where the card and its rulings are one column.
+  // The whole page: it is what scrolls, at every width.
   @ViewChild('content', { read: ElementRef })
-  content: ElementRef
+  content: ElementRef<HTMLElement>
 
-  layout: 'desktop' | 'mobile'
+  /** Whether the bar names the card: only while the page's own heading is out of view. */
+  readonly nameInBar = signal(false)
+
+  private heading: Element | null = null
+  private headingWatch: IntersectionObserver | null = null
+  private keys: { from: HTMLElement, listener: (event: KeyboardEvent) => void } | null = null
+  // Whether the press and the release that a click is made of were on the page's own ground.
+  private pressedOnGround = false
+  private releasedOnGround = false
+
   bonusCards$: Observable<RelatedBonusCard[]>
   birds: BirdCard[]
   // The template divides each carousel card's shared-bird count by this, so it has to stay on the
@@ -51,8 +61,32 @@ export class BonusCardDetailComponent implements OnInit {
   compatibleBirdIds: number[]
 
   ngOnInit(): void {
-    this.layout = this.calculateLayout(window.innerWidth)
     this.initBonuses()
+  }
+
+  ngAfterViewChecked(): void {
+    this.watchHeading()
+    // The page opens with the focus on the dialog itself, and the keys that scroll are handed on
+    // from there to the page.
+    const from = this.content?.nativeElement.closest<HTMLElement>('mat-dialog-container')
+    if (from && !this.keys)
+      this.keys = scrollKeysTo(() => this.content.nativeElement, from)
+  }
+
+  ngOnDestroy(): void {
+    this.headingWatch?.disconnect()
+    this.keys?.from.removeEventListener('keydown', this.keys.listener)
+  }
+
+  // The heading whose leaving the screen puts the card's name into the bar: the page's own, in its head.
+  private watchHeading() {
+    const page = this.content?.nativeElement
+    const heading = page?.querySelector('h1') ?? null
+    if (heading === this.heading)
+      return
+    this.heading = heading
+    this.headingWatch?.disconnect()
+    this.headingWatch = heading ? headingWatcher(page, heading, out => this.nameInBar.set(out)) : null
   }
 
   // How `DisplayComponent` moves an open dialog to another card of the same kind. The component is
@@ -68,15 +102,28 @@ export class BonusCardDetailComponent implements OnInit {
     this.changeDetector.markForCheck()
   }
 
-  // Back to where the visitor came from, which closes the dialog: see WayBackService.
+  // Back to where the visitor came from, which closes the page: see WayBackService.
   leave(press: MouseEvent) {
     this.wayBack.leave(press)
   }
 
-  // A key on the cross. An Enter that pressed it presses nothing else while it is held, as on the
-  // cross of a card's page: the keyboard is on the cross of the card before by the time it repeats.
-  onKey(key: KeyboardEvent) {
-    enterPressesOnce(key, this.document.defaultView)
+  // Beside the page the ground shows, and a click there leaves the card, as a click beside the card
+  // always did. The button has to be pressed there and let go there as well: a click on the page is
+  // also what a browser reports when a selection of text is dragged out of the page and let go
+  // beside it, and when one is begun beside the page and let go on the text.
+  onPress(event: MouseEvent) {
+    this.pressedOnGround = event.target === event.currentTarget
+    this.releasedOnGround = false
+  }
+
+  onRelease(event: MouseEvent) {
+    this.releasedOnGround = event.target === event.currentTarget
+  }
+
+  onClick(event: MouseEvent) {
+    if (this.pressedOnGround && this.releasedOnGround && event.target === event.currentTarget)
+      this.leave(event)
+    this.pressedOnGround = this.releasedOnGround = false
   }
 
   initBonuses() {
@@ -90,8 +137,6 @@ export class BonusCardDetailComponent implements OnInit {
       flatMap(() => this.store.select(({ app }) =>
         relatedBonusCards(app.bonusCards, this.birds, app.expansion, this.data.card)))
     )
-    this.cardWrapper?.nativeElement.scroll(0, 0)
-    this.carousel?.nativeElement.scroll(0, 0)
     this.content?.nativeElement.scroll(0, 0)
   }
 
@@ -102,7 +147,7 @@ export class BonusCardDetailComponent implements OnInit {
    */
   private own: BonusCard | null = null
 
-  /** The texts the open note names, which are tinted while it is open (`data-names` on the card's wrapper). */
+  /** The texts the open note names, which are tinted while it is open (`data-names` on the page's sheet). */
   readonly names = signal('')
 
   /** The card the note on its texts is about: the language's own, whatever the dialog shows. */
@@ -135,19 +180,5 @@ export class BonusCardDetailComponent implements OnInit {
   /** Whether such a text is shown in English inside another language. */
   english(text: string): boolean {
     return this.translate.inEnglish(text)
-  }
-
-  // The card and carousel sizes are pure CSS now; only the layout switch is left, and it has to
-  // stay in TypeScript because the template branches on it (the stats strip moves inside the card
-  // on mobile, and the close-target column disappears).
-  onResize(event) {
-    this.layout = this.calculateLayout(event.target.innerWidth)
-  }
-
-  calculateLayout(width): 'desktop' | 'mobile' {
-    if (width < 600)
-      return 'mobile'
-    else
-      return 'desktop'
   }
 }

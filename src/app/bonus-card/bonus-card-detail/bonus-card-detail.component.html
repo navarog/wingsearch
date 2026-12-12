@@ -1,119 +1,133 @@
-<!-- The dialog's name (DisplayComponent opens it with aria-labelledby on this id). The card art
-     already shows the name, so it is only for screen readers. -->
-<h2 id="bonus-dialog-title" class="visually-hidden"
-  [appEnglish]="englishOnly(data.card, 'Bonus card')">{{data.card['Bonus card']}}</h2>
-<div #content matDialogContent class="detail-container" [ngClass]="layout" (window:resize)="onResize($event)">
-  <div class="flex-content">
-    <mat-card #cardWrapper class="card-wrapper" [attr.data-names]="names() || null">
-      <div class="card-content">
-        <app-bonus-card [card]="data.card"></app-bonus-card>
-      </div>
-      @if (data.card.Note) {
-        <div class="note">
-          <h2 appWords="Appendix entry"></h2>
-          <div [innerHTML]="data.card.Note | iconize | safe" appLinkWatcher [appEnglish]="englishOnly(data.card, 'Note')"></div>
+<!-- The page of a bonus card. The whole of it scrolls: the bar stays at the top, and beside the page
+     the ground shows, where a click leaves the card. -->
+<div #content matDialogContent class="detail-container card-page" (mousedown)="onPress($event)"
+  (mouseup)="onRelease($event)" (click)="onClick($event)">
+  <!-- The bar: "Back", and the card's name while the page's own heading is out of view. A bonus card
+       has one container, so its bar has no pair. -->
+  <app-card-page-bar class="page-bar" [name]="data.card['Bonus card']" [named]="nameInBar()"
+    [english]="englishOnly(data.card, 'Bonus card')" (left)="leave($event)"></app-card-page-bar>
+
+  <article class="sheet" [attr.data-names]="names() || null">
+    <!-- The head: the kind of card and its set, and the name, which is also the dialog's name
+         (DisplayComponent opens it with aria-labelledby on this id). -->
+    <app-card-page-head class="head" [card]="data.card" titleId="bonus-dialog-title"></app-card-page-head>
+
+    <section id="page-card" class="box card-box" aria-labelledby="page-card-title">
+      <!-- In `{{ }}` and not with appWords, like the names below: this part is also drawn where the
+           site's directives are not at hand. -->
+      <h2 id="page-card-title" class="box-title" [appEnglish]="english('Card')">{{ words('Card') }}</h2>
+      <div class="cols">
+        <div class="rail">
+          <mat-card class="card-wrapper">
+            <div class="card-content">
+              <app-bonus-card [card]="data.card"></app-bonus-card>
+            </div>
+          </mat-card>
         </div>
-      }
-      <!-- Under the card's texts and before its rulings: the note on the texts that are not a printed
-           edition's. It is handed the card as the language has it, also while the dialog shows those
-           texts in English. A card that is printed throughout has no such line. -->
-      @if (hasNote) {
-        <app-translation-note class="about" [class.alone]="!data.card.Note" [card]="noted" [english]="showsEnglish"
-          (englishChange)="showEnglish($event)" (names)="names.set($event)"></app-translation-note>
-      }
-      @if (data.card.rulings.length) {
-        <div class="rulings" [ngClass]="{'negative-margin': !data.card.Note && !hasNote}">
-          @if (data.card.rulings.length) {
-            <!-- In `{{ }}` and not with appWords, like the two names below: this part is also drawn
-                 where the site's directives are not at hand. -->
-            <h2 [appEnglish]="english('Official rulings')">{{ words('Official rulings') }}</h2>
+        <div class="rest">
+          @if (data.card.Note || hasNote) {
+            <div class="how">
+              @if (data.card.Note) {
+                <div class="note">
+                  <h3 appWords="Appendix entry"></h3>
+                  <div [innerHTML]="data.card.Note | iconize | safe" appLinkWatcher [appEnglish]="englishOnly(data.card, 'Note')"></div>
+                </div>
+              }
+              <!-- Under the card's texts and before its rulings: the note on the texts that are not a
+                   printed edition's. It is handed the card as the language has it, also while the page
+                   shows those texts in English. A card that is printed throughout has no such line. -->
+              @if (hasNote) {
+                <app-translation-note class="about" [card]="noted" [english]="showsEnglish"
+                  (englishChange)="showEnglish($event)" (names)="names.set($event)"></app-translation-note>
+              }
+            </div>
           }
-          <div>
-            @for (ruling of data.card.rulings; track ruling) {
-              <div class="ruling">
-                <span [appEnglish]="rulingTexts.inEnglish(ruling.text)" [innerHTML]="rulingTexts.text(ruling.text) | iconize | safe" appLinkWatcher></span>
-                <!-- The source's icon and the mark of the note keep to one line: the mark is what the text is,
-                     and its source once more. -->
-                <span class="marks">
-                  @if (ruling.source.startsWith('http')) {
-                    <a [href]="ruling.source" target="_blank" rel="noopener noreferrer" appCount="link-source" countOf="ruling"
-                      [attr.aria-label]="words('Ruling source: {source}', { source: ruling.source | rulingSource })"
-                      [appEnglish]="english('Ruling source: {source}')">
-                      <mat-icon svgIcon="externalLink"></mat-icon>
-                    </a>
-                  }
-                  @if (!ruling.source.startsWith('http')) {
-                    <a [matTooltip]="ruling.source" matTooltipClass="words-in-english" role="img"
-                      [attr.aria-label]="words('Ruling source: {source}', { source: ruling.source | rulingSource })"
-                      [appEnglish]="english('Ruling source: {source}')">
-                      <mat-icon svgIcon="externalLink"></mat-icon>
-                    </a>
-                  }
-                  <app-ruling-note [ruling]="ruling"></app-ruling-note>
-                </span>
-                <!-- Under a ruling that is shown in translation: the way to the English text, which is the official one. -->
-                @if (!rulingTexts.inEnglish(ruling.text)) {
-                  <app-ruling-original [text]="ruling.text"></app-ruling-original>
+          @if (data.card.rulings.length) {
+            <div class="rulings">
+              <h3 [appEnglish]="english('Official rulings')">{{ words('Official rulings') }}</h3>
+              <div>
+                @for (ruling of data.card.rulings; track ruling) {
+                  <div class="ruling">
+                    <span [appEnglish]="rulingTexts.inEnglish(ruling.text)" [innerHTML]="rulingTexts.text(ruling.text) | iconize | safe" appLinkWatcher></span>
+                    <!-- The source's icon and the mark of the note keep to one line: the mark is what the text is,
+                         and its source once more. -->
+                    <span class="marks">
+                      @if (ruling.source.startsWith('http')) {
+                        <a [href]="ruling.source" target="_blank" rel="noopener noreferrer" appCount="link-source" countOf="ruling"
+                          [attr.aria-label]="words('Ruling source: {source}', { source: ruling.source | rulingSource })"
+                          [appEnglish]="english('Ruling source: {source}')">
+                          <mat-icon svgIcon="externalLink"></mat-icon>
+                        </a>
+                      }
+                      @if (!ruling.source.startsWith('http')) {
+                        <a [matTooltip]="ruling.source" matTooltipClass="words-in-english" role="img"
+                          [attr.aria-label]="words('Ruling source: {source}', { source: ruling.source | rulingSource })"
+                          [appEnglish]="english('Ruling source: {source}')">
+                          <mat-icon svgIcon="externalLink"></mat-icon>
+                        </a>
+                      }
+                      <app-ruling-note [ruling]="ruling"></app-ruling-note>
+                    </span>
+                    <!-- Under a ruling that is shown in translation: the way to the English text, which is the official one. -->
+                    @if (!rulingTexts.inEnglish(ruling.text)) {
+                      <app-ruling-original [text]="ruling.text"></app-ruling-original>
+                    }
+                  </div>
                 }
               </div>
-            }
-          </div>
-          <!-- FIXME no additional rulings for bonus cards yet
-          <h2 *ngIf="data.card.additionalRulings.length">{{data.card.rulings.length ? "Additional related rulings"
-          : "Related rulings"}}</h2>
-          <div>
-            <div class="ruling" *ngFor="let ruling of data.card.additionalRulings">
-              <span [innerHTML]="ruling.text | iconize"></span>
-              <a [href]="ruling.source" target="_blank" rel="noopener noreferrer"
-                *ngIf="ruling.source.startsWith('http')">
-                <mat-icon svgIcon="externalLink"></mat-icon>
-              </a>
-              <a [matTooltip]="ruling.source" *ngIf="!ruling.source.startsWith('http')">
-                <mat-icon svgIcon="externalLink"></mat-icon>
-              </a>
+              <!-- FIXME no additional rulings for bonus cards yet
+              <h3 *ngIf="data.card.additionalRulings.length">{{data.card.rulings.length ? "Additional related rulings"
+              : "Related rulings"}}</h3>
+              <div>
+                <div class="ruling" *ngFor="let ruling of data.card.additionalRulings">
+                  <span [innerHTML]="ruling.text | iconize"></span>
+                  <a [href]="ruling.source" target="_blank" rel="noopener noreferrer"
+                    *ngIf="ruling.source.startsWith('http')">
+                    <mat-icon svgIcon="externalLink"></mat-icon>
+                  </a>
+                  <a [matTooltip]="ruling.source" *ngIf="!ruling.source.startsWith('http')">
+                    <mat-icon svgIcon="externalLink"></mat-icon>
+                  </a>
+                </div>
+              </div> -->
             </div>
-          </div> -->
+          }
         </div>
-      }
-    </mat-card>
-  </div>
-  <div class="flex-content right">
-    @if (layout !== 'mobile') {
-      <div class="carousel-info" (click)="leave($event)"></div>
-    }
-    <div class="carousel-wrapper">
-      <div class="carousel-title"><span appWords="Compatible bonus cards"></span>
-        <div class="subtitle" appWords="(That go well together)"></div>
       </div>
-      <div #carousel class="carousel">
-        @for (bonus of bonusCards$ | async; track bonus; let i = $index) {
-          <div class="bonus-card-wrapper" [style.z-index]="i">
-            <app-bonus-card [card]="bonus"></app-bonus-card>
-            <div class="bonus-card-stats">
-              @if (layout !== 'mobile') {
-                <div class="bonus-card-title" [appEnglish]="englishOnly(bonus, 'Bonus card')">{{bonus['Bonus card']}}</div>
+
+      <!-- The bonus cards that go well with this one: each as the app draws it, with its name and
+           what it shares with this card under it. -->
+      @if (bonusCards$ | async; as bonusCards) {
+        @if (bonusCards.length) {
+          <div class="together">
+            <h3 id="together-title"><span appWords="Compatible bonus cards" after=" "></span><span class="subtitle"
+              appWords="(That go well together)"></span></h3>
+            <ul class="carousel" aria-labelledby="together-title">
+              @for (bonus of bonusCards; track bonus.id) {
+                <li>
+                  <div class="bonus-card-wrapper">
+                    <app-bonus-card [card]="bonus"></app-bonus-card>
+                  </div>
+                  <div class="bonus-card-stats">
+                    <div class="bonus-card-title" [appEnglish]="englishOnly(bonus, 'Bonus card')">{{bonus['Bonus card']}}</div>
+                    <!-- One sentence, so that a translation can put the share, the points and the symbol
+                         where its own grammar wants them. -->
+                    <div class="bonus-card-vp-average" appSentence="{share} of the same birds with {points} {point} on average"
+                      [fill]="{ share: (bonus.birdIds.length / compatibleBirdIds.length) | percent, points: bonus['VP Average'] }">
+                      <ng-template appPart="point">
+                        <picture class="icon-picture">
+                          <img class="icon-image" src="assets/icons/png/point.webp" appAlt="point"
+                            aria-hidden="true" appLabel="{name} icon" [fill]="{ name: words('point') }">
+                        </picture>
+                      </ng-template>
+                    </div>
+                  </div>
+                </li>
               }
-              <!-- One sentence, so that a translation can put the share, the points and the symbol
-                   where its own grammar wants them. -->
-              <div class="bonus-card-vp-average" appSentence="{share} of the same birds with {points} {point} on average"
-                [fill]="{ share: (bonus.birdIds.length / compatibleBirdIds.length) | percent, points: bonus['VP Average'] }">
-                <ng-template appPart="point">
-                  <picture class="icon-picture">
-                    <img class="icon-image" src="assets/icons/png/point.webp" appAlt="point"
-                      aria-hidden="true" appLabel="{name} icon" [fill]="{ name: words('point') }">
-                  </picture>
-                </ng-template>
-              </div>
-            </div>
+            </ul>
           </div>
         }
-      </div>
-    </div>
-  </div>
+      }
+    </section>
+  </article>
 </div>
-
-<!-- The dialog does not close itself: its cross asks to leave the card, as Escape and a click beside
-     the card do, and the address that ends at closes it (WayBackService). -->
-<button mat-icon-button type="button" class="close" appLabel="Close" (keydown)="onKey($event)" (click)="leave($event)">
-  <mat-icon>close</mat-icon>
-</button>
