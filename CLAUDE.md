@@ -1647,7 +1647,8 @@ the checks that need the pinned sources,
 and is skipped without `BIRD_SIDE_SOURCES`:
 the workflow has no pinned source and never runs it.
 `test/bird-side-books.test.mjs` holds the old books the part quotes to the two texts that name them:
-every book that a served page names in its Sources is in the front README's list,
+every book that a served page names in its Sources is in the list of `docs/credits.md`,
+the page of credits that the front README links to,
 with its writer,
 its title,
 and its own town and years in the bracket that follows its title,
@@ -6745,7 +6746,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   it is found by that text,
   and it is changed in the language's pages memory (see "The part's texts in a language").
   [scripts/bird-side/README.md](scripts/bird-side/README.md) has the files, the tools and the licences.
-  **A batch whose pages quote a book that no page quoted before brings that book into the front README's list**,
+  **A batch whose pages quote a book that no page quoted before brings that book into the list of the old books in `docs/credits.md`**,
   which is written by hand and which a take-in does not write:
   `test/bird-side-books.test.mjs` fails until the list names the book as the pages' Sources give it.
 - **Every statement has its record, and that is the rule of the part.**
