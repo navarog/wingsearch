@@ -1006,8 +1006,10 @@ def read_problems(record):
     if record.get('ground') == DIED_BY_1955 and not found:
         # Both years of this ground are read on a fetched page, and the record says on which: a field of
         # the plate's own page, another fetched page ("in": its address), or the plate itself ("on").
+        # A record that says "year not known" quotes no year: it has no "read.date" to look through here, and the
+        # notes' check names the ground, which rests on the year.
         for name in ('died', 'date'):
-            if not all(text(entry.get('field')) or text(entry.get('in')) or entry.get('on') == 'plate' for entry in read[name]):
+            if not all(text(entry.get('field')) or text(entry.get('in')) or entry.get('on') == 'plate' for entry in read.get(name) or []):
                 found.append(f'"read.{name}": where each year was read: the field of the plate\'s own page ("field"), the '
                              f'address of another fetched page ("in"), or the plate itself ("on": "plate")')
     if record.get('ground') in DIED_BY and not found:

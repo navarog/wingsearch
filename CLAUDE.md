@@ -12481,7 +12481,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `cut-plate.py --check` scales the scan itself the same way and requires every pixel of the card that is kept whole to have exactly the scan's colour (`kept_as_scanned()`).
   A pixel at an edge of what was kept is a mix of kept and left-out pixels by its nature and is not compared.
   For the 13 such plates of the pack, 324,765 of the 583,148 pixels the cards draw are kept whole (55.7%; from 19.1% to 73.7% a plate), and none of them differs.
-  For two of them the card draws an edit of that cut (the Plains-Wanderer's, card 325, and the Purple Heron's, card 415):
+  For three of them the card draws an edit of that cut (the Plains-Wanderer's, card 325, the Purple Heron's, card 415, and the California Scrub-Jay's, card 583):
   the measure is of the cutter's own cut,
   which the record pins under `picture`,
   as it was before the edit.
@@ -13040,9 +13040,15 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the note names what was read,
   and the plate stands on a ground that does not rest on its year (`artist` or `cc0`) or on a licence alone.
   A credit names the one the plate prints as its maker:
-  where a record quotes a line of the print that says who made it,
+  where a record quotes a line of the print that says who made it with a word such as del.,
+  pinx.,
+  lith.,
+  sc. or fec.,
   the import refuses a credit that names somebody else,
   the author of the plate's book for one.
+  The import knows such a line by those Latin words and their forms alone:
+  a line in other words ("Drawn from Nature by …", "On Stone by …", "Dessiné et gravé par …") is not seen by it,
+  and whether its credit names the one it letters is for whoever writes the record and for whoever reads the lettering after them.
   A sheet with a second figure is taken where the sheet's own caption names the card's figure or the file's page names the figures in its own words, quoted under `read.also`, and refused with neither.
   The import refuses a kind it does not know, a note without what its kind rests on and anything else in a note; `check-fetched.py` finds the words a note quotes on their fetched page.
   The notes' sentences are rows of the translators' sheets that no language has translated, so every other language shows them in English and says so.
@@ -13137,11 +13143,12 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and one told under "The plate that was edited on 12 December 2026" in the folder's README,
   the Peaceful Dove's,
   which had no painted scene either,
-  and two of the first import that were held back until the answers of 11 December 2026,
-  the Princess Stephanie's Astrapia's and the Savannah Sparrow's,
-  each of which had a painted scene,
-  and one whose picture was made on 12 December 2026,
-  the Black-Crowned Night-Heron's,
+  and two that were held back until the answers of 11 December 2026,
+  the Princess Stephanie's Astrapia's,
+  a file found by the bird's name,
+  which had a painted scene,
+  and the Savannah Sparrow's,
+  a file of the first import,
   which had no painted scene either;
   six of the eighty-two others had no painted scene,
   the Red-Crowned Crane's,

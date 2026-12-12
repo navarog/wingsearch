@@ -3771,6 +3771,11 @@ test('a credit names the one the plate prints as its maker, or says that the pri
         // A print can spell a name in its own letters: the marks over a letter do not make it another name.
         const spelt = await tried(plate => { plate.read.artist = [{ on: 'plate', words: 'A. Exämple del. et lith.' }, { field: 'creator', words: 'Example, Ann, 1815-1890' }] })
         assert.equal(spelt.code, 0, spelt.stderr)
+        // The rule's limit, pinned: the import knows a maker's line by the print's Latin words alone (del., pinx., lith.,
+        // sc., fec. and their forms). A line in other words is not seen by it, so the same author in the maker's place
+        // passes. Whoever writes such a record holds it to its lettering; widening the words changes this line on purpose.
+        const inOtherWords = await tried(plate => { author(plate); plate.read.artist[0].words = 'Drawn from Nature & on Stone by Ann Example' })
+        assert.equal(inOtherWords.code, 0, inOtherWords.stderr)
     })
     // On the pack's own records the rule holds: the import passes them (above). Card 303's plate stays held back.
     assert.ok('303' in held, 'card 303\'s plate is shown once more before it enters: its line under "held" stays')
@@ -3967,6 +3972,9 @@ test('a made-up plate whose painter died by 1955 and that was published before 1
             // The year of publication.
             ['the year of publication is missing', plate => { delete plate.date; delete plate.read.date }, /"date": the year the plate was published, which the ground died-by-1955 rests on/],
             ['published in 1929', plate => published(plate, '1929', 1929), /"evidence\.latest": published in 1929, not before 1929/],
+            // A year that is not known: this ground rests on the year, so the record is refused by name, with its note too.
+            ['the year is not known, with the note that says so', plate => { plate.date = 'year not known'; delete plate.read.date; plate.notes = [structuredClone(MADE_UP_NOTES['year-not-known'])] },
+                /"ground": the ground died-by-1955 rests on the year of the plate, and the record says that the year is not known; such a plate stands on a ground that does not \(artist, cc0\) or on a licence alone/],
             ['"c. 1910"', plate => published(plate, 'c. 1910', 1910),
                 /"date": 'c\. 1910' is not a year, or a span of years, of publication that was read: the ground died-by-1955 takes no "c\.", no year in brackets and no "before"/],
             ['a year in brackets', plate => published(plate, '[1910]', 1910), /"date": '\[1910\]' is not a year, or a span of years, of publication that was read/],
