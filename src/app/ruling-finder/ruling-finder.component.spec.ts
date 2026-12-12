@@ -212,8 +212,8 @@ describe('RulingFinderComponent', () => {
 
   // A ruling's text is the site's summary of an answer, and the note beside it says so
   // (ruling-note.component.spec.ts has what it says, and of which ruling). Here: that no ruling
-  // is shown without it, among the results and on the page of a named card alike, that each note
-  // is handed the ruling it stands beside, and that its link is counted as the source's is.
+  // is shown without it, among the results and on the page of a named card alike, and that each
+  // note is handed the ruling it stands beside.
   it('puts the note in the heading of every ruling it shows, after the source', () => {
     const questions = [...Fixture.answered, ...Fixture.unanswered, ...Fixture.limits].map(item => item.question)
     let shown = 0
@@ -228,14 +228,13 @@ describe('RulingFinderComponent', () => {
       expect(el.querySelectorAll('.ruling').length).withContext(question).toBe(entries.length)
       drawn.forEach((ruling, index) => {
         const row = Array.from(ruling.querySelectorAll('.ruling-header > *'))
-        const note = row[2] as unknown as HTMLElement & { ruling: unknown, counted: unknown }
+        const note = row[2] as unknown as HTMLElement & { ruling: unknown }
 
         expect(row.map(part => part.tagName === 'H3' ? 'H3' : part.className)).withContext(question)
           .toEqual(['H3', 'source', 'in-row'])
         expect(note.tagName).withContext(question).toBe('APP-RULING-NOTE')
         expect(ruling.querySelectorAll('app-ruling-note').length).withContext(question).toBe(1)
         expect(note.ruling).withContext(question).toBe(entries[index])
-        expect(note.counted).withContext(question).toBe(true)
       })
       shown += rulings(el).length
       onPages += pageRulings(el).length

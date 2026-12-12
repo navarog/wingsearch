@@ -1,15 +1,9 @@
 import { BrowserPlatformLocation, LocationChangeEvent, LocationChangeListener } from '@angular/common'
 import { Injectable } from '@angular/core'
 
-// The browser's own two functions, taken when this file is first run: before any script the page
-// loads later (the Analytics tag, after Accept) could have put its own in their place. A tag can
-// count a change of the address as a page view. The browser sends no event for `pushState` and
-// `replaceState`, so a script that wants to hear of them wraps the two on `history`; after a
-// wrapped call it reads the address bar, and it names the address it knew before as the page the
-// visitor came from. Since the view (search text, filters) is kept in the address, either of those
-// can hold it. So everything this site writes to the address, the view and the router's
-// `/card/<id>` alike, goes through these two and through nothing else, and such a script is never
-// called.
+// The browser's own two functions, taken when this file is first run. Everything this site writes
+// to the address, the view and the router's `/card/<id>` alike, goes through these two and through
+// nothing else: that is where an entry gets its mark (below).
 const pushState = history.pushState
 const replaceState = history.replaceState
 
@@ -60,41 +54,29 @@ export function hearFirst(target: EventTarget, name: string, listener: (event: E
 }
 
 /**
- * Calls `listener` when the visitor has gone Back or Forward, and ends the event there: no listener
- * added after this one hears it. A tag that counts changes of the address listens for it as well,
- * and reads the address bar, with the view in it, when it is called. The router has heard the event
- * by then, because its listener was added before (SitePlatformLocation). A change of the fragment
- * ends here in the same way.
+ * Calls `listener` when the visitor has gone Back or Forward. The router has heard the event by
+ * then, because its listener was added before (SitePlatformLocation).
  */
 export function onBackOrForward(target: EventTarget, listener: () => void) {
-  hearFirst(target, 'popstate', event => {
-    try {
-      listener()
-    } finally {
-      event.stopImmediatePropagation()
-    }
-  })
-  hearFirst(target, 'hashchange', event => event.stopImmediatePropagation())
+  hearFirst(target, 'popstate', () => listener())
 }
 
 /**
- * Calls `listener` when the browser shows the page again as the visitor left it (they followed a
- * link away and pressed Back, and the browser had kept the page), before any other script hears of
- * it. The event goes on to the others when the listener answers true, and ends here when it
- * answers false.
+ * Calls `listener` when the browser shows the page again as the visitor left it: they followed a
+ * link away and pressed Back, and the browser had kept the page.
  */
-export function onShownAgain(target: EventTarget, listener: () => boolean) {
-  hearFirst(target, 'pageshow', event => {
-    if ((event as PageTransitionEvent).persisted && !listener())
-      event.stopImmediatePropagation()
+export function onShownAgain(target: EventTarget, listener: () => void) {
+  target.addEventListener('pageshow', event => {
+    if ((event as PageTransitionEvent).persisted)
+      listener()
   })
 }
 
 /**
- * The router's way to the browser's history. Angular's own, but for two things: it writes with the
- * browser's own functions (above), and it listens for Back and Forward the way ViewAddressService
- * does (hearFirst), so that the two are called in the order they were added, the router first, in
- * every browser, and the event can end at the site once both have had it.
+ * The router's way to the browser's history. Angular's own, but for two things: it writes through
+ * `ownHistory` (above), and it listens for Back and Forward the way ViewAddressService does
+ * (hearFirst), so that the two are called in the order they were added, the router first, in
+ * every browser.
  */
 @Injectable()
 export class SitePlatformLocation extends BrowserPlatformLocation {

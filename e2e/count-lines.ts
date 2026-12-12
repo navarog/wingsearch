@@ -10,9 +10,8 @@ import { Drawn, metBy } from './count-names'
 // and says nothing of a count, and the second switches the page views by kind on. With the first
 // set the site counts a visit, Birdle's own line, what is told of a game of Birdle, the controls a
 // visitor uses, the screens that are drawn and the language the site is shown in. The browser
-// tests follow the lines as they follow the flag of the Fan Art Pack filter: every test that finds
-// the cookie question by its heading, or that looks at what the build itself sends or says, asks
-// here. So no test changes when a line does, and a build with either line changed is held to its
+// tests follow the lines as they follow the flag of the Fan Art Pack filter: every test that looks
+// at what the build itself sends or says asks here. So no test changes when a line does, and a build with either line changed is held to its
 // own state by the same tests.
 //
 // This is the one place of the tests that reads the lines. Nothing here says which state ships:
@@ -42,9 +41,6 @@ export const LINES_AS_BUILT = [
   LINES.views ? `<meta name="count-views" content="${LINES.views}">` : '<meta name="count-views" content>',
 ]
 
-/** The one line of the cookie question while visits are counted without cookies, and the one it always had. */
-export const HEADING = 'May Google Analytics count your visit?'
-export const OLD_HEADING = 'May we count your visit?'
 /** The footer's one line about the count, wherever visits are counted, and the words of the link after it. */
 export const FOOTER = 'Visits are counted with GoatCounter, no cookies.'
 export const WHAT = 'What is counted'
@@ -54,8 +50,6 @@ export const WHAT_ADDRESS = 'https://github.com/navarog/wingsearch#what-is-count
 export const BIRDLE = 'Counted without cookies: a guess\'s number and result, how a game ended. No bird, nothing typed.'
 
 export interface Said {
-  /** The question's one line, which is also the name it is found by. */
-  heading: string
   /** The footer's line about the count, with the words of its link. Empty where no page speaks of a count. */
   line: string
   /** Birdle's two sheets have their sentence about the count. */
@@ -67,15 +61,12 @@ export interface Said {
  * it: what is counted there is said in the README's part, which the footer's link leads to.
  */
 export function says(visits: boolean): Said {
-  if (!visits) return { heading: OLD_HEADING, line: '', games: false }
-  return { heading: HEADING, line: `${FOOTER} ${WHAT}`, games: true }
+  if (!visits) return { line: '', games: false }
+  return { line: `${FOOTER} ${WHAT}`, games: true }
 }
 
 /** What this build says. */
 export const SAYS = says(COUNTS.visits)
-
-/** The name of the cookie question on this build, in English: every test that looks for the question finds it by this. */
-export const QUESTION = SAYS.heading
 
 /** This build's state in a few words, for the title of a test that holds the build to it. */
 export const STATE = !COUNTS.visits ? 'no visits address: nothing is counted'

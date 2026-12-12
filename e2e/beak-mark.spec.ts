@@ -3,7 +3,6 @@ import { join } from 'node:path'
 import { BrowserContext, Locator, Page } from '@playwright/test'
 import { ZONE, TODAY, answerOf, at, guess, openDaily, reveal } from './daily'
 import { test, expect, drawsCard, expectPath, openFilters, searchBox } from './fixtures'
-import { QUESTION } from './count-lines'
 
 // The beak mark of a bird's and a hummingbird's card: the printed card's direction, which is what
 // the beak filter reads, whatever picture the card is painted with.
@@ -41,10 +40,10 @@ const facesNeither = (card: Card) => card['Beak direction'] === 'N'
 // what the page's mark, a picture of 16px, has of the page's card at 1280x800 (592.8px high).
 const SHARE = 0.027
 
-/** A visitor who has answered the cookie question, with what the browser keeps of their choices. */
+/** A visitor with what the browser keeps of their choices: nothing, which is a first visit too, or a display they chose. */
 async function returning(context: BrowserContext, baseURL: string, kept: Record<string, string> = {}) {
   const { hostname } = new URL(baseURL)
-  await context.addCookies(Object.entries({ consent: 'denied', ...kept })
+  await context.addCookies(Object.entries(kept)
     .map(([name, value]) => ({ name, value, domain: hostname, path: '/wingsearch' })))
 }
 /** Such a visitor, by what they chose for "Bird display": nothing, which is the plates, or the silhouettes. */
@@ -661,8 +660,8 @@ test.describe('the daily puzzle', () => {
 
 // ---- 7. A press, and the keyboard ----
 
-// A first visit, with the cookie question still on the page: the mark is part of the card, so a
-// press on it is the card's, and it is no stop of the keyboard.
+// A first visit, at three sizes of the window: the mark is part of the card, so a press on it is
+// the card's, and it is no stop of the keyboard.
 for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
   test(`on a first visit a press on a card's beak mark is the card's and opens its page, and Tab does not stop on a mark, at ${width}x${height}`,
     async ({ page, isMobile }) => {
@@ -670,7 +669,6 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await page.setViewportSize({ width, height })
       await page.goto('./?beak=left')
       await everyMark(page, 'marks with the left beak on')
-      await expect(page.getByRole('region', { name: QUESTION })).toBeVisible()
       await page.evaluate(() => document.fonts.ready)
 
       // Every mark of the first cards, at its middle, where the card stands once it is brought into view.

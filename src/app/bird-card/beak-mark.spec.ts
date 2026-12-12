@@ -3,7 +3,6 @@ import { ComponentFixture, TestBed } from '@angular/core/testing'
 import { MatDialog } from '@angular/material/dialog'
 import { RouterTestingModule } from '@angular/router/testing'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
-import { AnalyticsService } from '../analytics.service'
 import { DisplayComponent } from '../display/display.component'
 import { HummingbirdCardComponent } from '../hummingbird-card/hummingbird-card.component'
 import { IconizePipe } from '../iconize.pipe'
@@ -280,7 +279,6 @@ describe('a card\'s beak mark', () => {
         providers: [
           TranslatePipe,
           provideMockStore({ initialState: { app: initialState } }),
-          { provide: AnalyticsService, useValue: jasmine.createSpyObj('AnalyticsService', ['sendEvent']) },
           { provide: MatDialog, useValue: jasmine.createSpyObj('MatDialog', ['open', 'closeAll', 'getDialogById']) },
         ],
         schemas: [NO_ERRORS_SCHEMA],

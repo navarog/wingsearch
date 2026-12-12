@@ -2,7 +2,6 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
-import { events, heard, leave, visitor } from './analytics-stand-in'
 import { test, expect, tiles, birdTile, languageButton, languageName, openFilters, pickLanguage, pressesMissed } from './fixtures'
 import { manyLanguages, withLanguages } from './made-up-languages'
 
@@ -10,8 +9,8 @@ import { manyLanguages, withLanguages } from './made-up-languages'
 // language that has shipped with a printed edition or a reader behind it is shown by itself, with
 // one line that says so and the way to English; any other shipped language is offered in one line
 // while the page stays English; a language that is only listed is neither. And what is remembered:
-// a choice, English like any other, in the `language` cookie once the cookie question has an
-// answer, and in the address until then.
+// a choice, English like any other, in the `language` cookie from the moment it is made. Nothing
+// is asked first, and a language that an address only names is shown and not kept.
 //
 // Of the site's own languages none but English has shipped, so these tests show the build with a
 // list of their own (made-up-languages.ts): German shipped, which has an edition behind it; Arabic
@@ -34,9 +33,6 @@ const GERMAN_BROWSER = ['de-DE', 'de', 'en']
 const FIRST_IN_GERMAN = 'Abbott-Tölpel'
 const FIRST_IN_ENGLISH = 'Abbott\'s Booby'
 
-// The cookie question, and its two answers by their place: on a German page its words are German.
-const banner = (page: Page) => page.locator('app-consent mat-card')
-const answer = (page: Page, which: 'Accept' | 'Decline') => page.locator('app-consent button.choice').nth(which === 'Accept' ? 0 : 1).click()
 const line = (page: Page) => page.locator('app-first-visit .first-visit')
 const way = (page: Page, name: string) => line(page).getByRole('button', { name, exact: true })
 const html = (page: Page) => page.locator('html')
@@ -81,8 +77,8 @@ test.describe('a browser whose language the site shows by itself', () => {
       expect((await button.boundingBox()).height, 'a finger\'s size').toBeGreaterThanOrEqual(44)
     // The picker's button names the language too.
     await expect(languageName(page)).toHaveText('Deutsch')
-    // The question is still there to answer, nothing is kept and the address says nothing.
-    await expect(banner(page)).toBeVisible()
+    // Nothing is asked, nothing is kept and the address says nothing.
+    await expect(page.locator('app-consent')).toHaveCount(0)
     expect(await kept(context)).toEqual({})
     expect(address(page)).toBe('')
     // The tab's title is the one every language has.
@@ -102,58 +98,20 @@ test.describe('a browser whose language the site shows by itself', () => {
     expect(await page.title()).toBe(TITLE)
   })
 
-  // The design's table of what is remembered, row by row. Rows one to three are "tap English,
-  // reload, still English" in the three states of the cookie question: unanswered, answered after
-  // the tap, answered before it.
+  // What is remembered: a pick is kept in its cookie at once, and the address stays plain.
   test.describe('and taps "English"', () => {
-    test('with the question unanswered: nothing is kept, the address carries the pick, and a reload is still English', async ({ page, context }) => {
+    test('the pick is kept at once, the address stays plain, and a link in another language changes nothing kept', async ({ page, context }) => {
       await arrive(page, GERMAN_BROWSER)
-      await inGerman(page)
-      await way(page, 'English').click()
-      await inEnglish(page)
-      await expect(line(page)).toHaveCount(0)
-      await expect.poll(() => address(page)).toBe('?lang=en')
-      expect(await kept(context)).toEqual({})
-
-      await page.reload()
-      await inEnglish(page)
-      await expect(line(page)).toHaveCount(0)
-      expect(address(page)).toBe('?lang=en')
-      await expect(banner(page)).toBeVisible()
-      expect(await kept(context)).toEqual({})
-    })
-
-    for (const [which, consent] of [['Decline', 'denied'], ['Accept', 'granted']] as const) {
-      test(`then answers the question with ${which} in the same page view: the pick is kept and the address goes plain`, async ({ page, context }) => {
-        await arrive(page, GERMAN_BROWSER)
-        await way(page, 'English').click()
-        await expect.poll(() => address(page)).toBe('?lang=en')
-        await answer(page, which)
-        await expect.poll(() => address(page)).toBe('')
-        expect(await kept(context)).toEqual({ consent, language: 'en' })
-        await inEnglish(page)
-
-        await page.reload()
-        await inEnglish(page)
-        await expect(line(page)).toHaveCount(0)
-        expect(address(page)).toBe('')
-        expect(await kept(context)).toEqual({ consent, language: 'en' })
-      })
-    }
-
-    test('after answering the question: the pick is kept at once, the address stays plain, and a link in another language changes nothing kept', async ({ page, context }) => {
-      await arrive(page, GERMAN_BROWSER)
-      await answer(page, 'Decline')
-      // An answer is no choice of a language: the page is still German, with its line.
+      // The page is German, with its line, and nothing is kept.
       await inGerman(page)
       await expect(line(page)).toBeVisible()
-      expect(await kept(context)).toEqual({ consent: 'denied' })
+      expect(await kept(context)).toEqual({})
 
       await way(page, 'English').click()
       await inEnglish(page)
       await expect(line(page)).toHaveCount(0)
       expect(address(page)).toBe('')
-      expect(await kept(context)).toEqual({ consent: 'denied', language: 'en' })
+      expect(await kept(context)).toEqual({ language: 'en' })
 
       await page.reload()
       await inEnglish(page)
@@ -164,54 +122,27 @@ test.describe('a browser whose language the site shows by itself', () => {
       await page.goto('./?lang=fr')
       await expect(html(page)).toHaveAttribute('lang', 'fr')
       await expect(line(page)).toHaveCount(0)
-      expect(await kept(context)).toEqual({ consent: 'denied', language: 'en' })
+      expect(await kept(context)).toEqual({ language: 'en' })
       await page.goto('./')
       await inEnglish(page)
-    })
-
-    test('reloads, never answers and comes back by the plain address: the browser\'s language and the line again', async ({ page, context }) => {
-      await arrive(page, GERMAN_BROWSER)
-      await way(page, 'English').click()
-      await expect.poll(() => address(page)).toBe('?lang=en')
-      await page.reload()
-      await inEnglish(page)
-
-      await page.goto('./')
-      await inGerman(page)
-      await expect(line(page)).toBeVisible()
-      await expect(way(page, 'English')).toBeVisible()
-      expect(await kept(context)).toEqual({})
+      await expect(line(page)).toHaveCount(0)
     })
   })
 
   test.describe('and taps "Keep German"', () => {
-    test('with the question unanswered: the address says it, and the line is gone after a reload too', async ({ page, context }) => {
+    test('German is kept as a choice, the address stays plain, and the line is gone after a reload too', async ({ page, context }) => {
       await arrive(page, GERMAN_BROWSER)
       await inGerman(page)
-      await way(page, 'Keep German').click()
-      await expect(line(page)).toHaveCount(0)
-      await expect.poll(() => address(page)).toBe('?lang=de')
-      await inGerman(page)
-      expect(await kept(context)).toEqual({})
-
-      await page.reload()
-      await inGerman(page)
-      await expect(line(page)).toHaveCount(0)
-      expect(address(page)).toBe('?lang=de')
-      expect(await kept(context)).toEqual({})
-    })
-
-    test('after answering the question: German is kept as a choice, and the address stays plain', async ({ page, context }) => {
-      await arrive(page, GERMAN_BROWSER)
-      await answer(page, 'Decline')
       await way(page, 'Keep German').click()
       await expect(line(page)).toHaveCount(0)
       expect(address(page)).toBe('')
-      expect(await kept(context)).toEqual({ consent: 'denied', language: 'de' })
+      expect(await kept(context)).toEqual({ language: 'de' })
 
       await page.reload()
       await inGerman(page)
       await expect(line(page)).toHaveCount(0)
+      expect(address(page)).toBe('')
+      expect(await kept(context)).toEqual({ language: 'de' })
     })
   })
 
@@ -221,8 +152,8 @@ test.describe('a browser whose language the site shows by itself', () => {
     await pickLanguage(page, 'Français')
     await expect(html(page)).toHaveAttribute('lang', 'fr')
     await expect(line(page)).toHaveCount(0)
-    await expect.poll(() => address(page)).toBe('?lang=fr')
-    expect(await kept(context)).toEqual({})
+    expect(address(page)).toBe('')
+    await expect.poll(() => kept(context)).toEqual({ language: 'fr' })
   })
 
   test('opens a link with a search text and no language: the link is read in English, and nothing is said of German', async ({ page }) => {
@@ -242,10 +173,16 @@ test.describe('a browser whose language the site shows by itself', () => {
     expect(address(page)).toBe('?nest=platform')
   })
 
-  test('opens a link that names a language: that language, and no line', async ({ page }) => {
+  test('opens a link that names a language: that language, no line, and nothing kept', async ({ page, context }) => {
     await arrive(page, GERMAN_BROWSER, './?lang=fr')
     await expect(html(page)).toHaveAttribute('lang', 'fr')
     await expect(line(page)).toHaveCount(0)
+    expect(await kept(context)).toEqual({})
+    // Back by the plain address: the browser's language, with its line.
+    await page.goto('./')
+    await inGerman(page)
+    await expect(line(page)).toBeVisible()
+    expect(await kept(context)).toEqual({})
   })
 })
 
@@ -263,7 +200,6 @@ test.describe('a browser whose language has shipped as a machine translation', (
     await expect(line(page).getByRole('button')).toHaveText(['العربية'])
     await expect(way(page, 'العربية')).toHaveAttribute('lang', 'ar')
     expect((await way(page, 'العربية').boundingBox()).height).toBeGreaterThanOrEqual(44)
-    await expect(banner(page)).toBeVisible()
     expect(await kept(context)).toEqual({})
     expect(address(page)).toBe('')
 
@@ -272,8 +208,8 @@ test.describe('a browser whose language has shipped as a machine translation', (
     await expect(html(page)).toHaveAttribute('lang', 'ar')
     await expect(html(page)).toHaveAttribute('dir', 'rtl')
     await expect(line(page)).toHaveCount(0)
-    await expect.poll(() => address(page)).toBe('?lang=ar')
-    expect(await kept(context)).toEqual({})
+    expect(address(page)).toBe('')
+    await expect.poll(() => kept(context)).toEqual({ language: 'ar' })
     expect(await page.title()).toBe(TITLE)
   })
 
@@ -319,8 +255,7 @@ test.describe('no line is shown', () => {
   })
 })
 
-// The line stands in the row under the search panel: beside the cookie question on a wide window,
-// before it on a phone, and never under it.
+// The line stands in the row under the search panel, above the cards.
 const SIZES: [number, number][] = [[1280, 800], [1000, 800], [390, 844]]
 const KINDS: [string, string[], string][] = [
   ['the line of a language shown by itself', GERMAN_BROWSER, 'de'],
@@ -328,128 +263,53 @@ const KINDS: [string, string[], string][] = [
 ]
 for (const [width, height] of SIZES) {
   for (const [kind, wanted, shown] of KINDS) {
-    test(`with the question unanswered, ${kind} and everything beside it take their own presses at ${width}x${height}`, async ({ page, isMobile }) => {
+    test(`${kind} and everything beside it take their own presses at ${width}x${height}`, async ({ page, isMobile }) => {
       test.skip(isMobile !== (width < 600), 'a phone\'s size in the phone project, the desktop\'s in the desktop project')
       await page.setViewportSize({ width, height })
       await arrive(page, wanted)
       await expect(html(page)).toHaveAttribute('lang', shown)
       await expect(line(page)).toBeVisible()
-      await expect(banner(page)).toBeVisible()
       await page.evaluate(() => document.fonts.ready)
 
       // (The language picker's button is not beside the line: it stands in the filters, and
-      // language-picker.spec.ts presses it there with the question unanswered.)
-      const presses = await pressesMissed(page, 'app-first-visit .way, app-consent button, .list-links a')
-      // The least there is beside a line, each pressed at three points: one way of the line, the
-      // question's two buttons and the links of the row under the form, which are the puzzle's and,
-      // while the site has that page, the rules question page's before it.
-      expect(presses.tried).toBeGreaterThanOrEqual(3 * (RULES_PAGE ? 5 : 4))
+      // language-picker.spec.ts presses it there on a first visit.)
+      const presses = await pressesMissed(page, 'app-first-visit .way, .list-links a')
+      // The least there is beside a line, each pressed at three points: one way of the line and
+      // the links of the row under the form, which are the puzzle's and, while the site has that
+      // page, the rules question page's before it.
+      expect(presses.tried).toBeGreaterThanOrEqual(3 * (RULES_PAGE ? 3 : 2))
       expect(presses.missed).toEqual([])
 
-      // The line and the question share no room, the line is whole inside the window, and the page
-      // does not scroll sideways for it.
+      // The line is whole inside the window, and the page does not scroll sideways for it.
       const boxes = await page.evaluate(() => {
         const box = (selector: string) => { const b = document.querySelector(selector).getBoundingClientRect(); return { left: b.left, right: b.right, top: b.top, bottom: b.bottom } }
         return {
           line: box('app-first-visit .first-visit'),
-          question: box('app-consent mat-card'),
           cards: box('.card-grid'),
           wide: document.documentElement.clientWidth,
           overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
         }
       })
-      const apart = boxes.line.right <= boxes.question.left || boxes.line.bottom <= boxes.question.top
-        || boxes.question.right <= boxes.line.left || boxes.question.bottom <= boxes.line.top
-      expect(apart, 'the line and the question lie apart').toBe(true)
       expect(boxes.line.left).toBeGreaterThanOrEqual(0)
       expect(boxes.line.right).toBeLessThanOrEqual(boxes.wide)
       expect(boxes.line.bottom, 'the line ends above the cards').toBeLessThanOrEqual(boxes.cards.top)
       expect(boxes.overflow).toBe(0)
-      await expect(banner(page)).toHaveCount(1)
+      await expect(page.locator('app-consent')).toHaveCount(0)
     })
   }
 }
 
 // From 850px the line stands in the room the panel keeps under it, so the list does not move when
 // the line goes.
-for (const answered of [false, true]) {
-  test(`the list stays where it is when the line goes, with the question ${answered ? 'answered' : 'unanswered'}`, async ({ page, context, baseURL, isMobile }) => {
-    test.skip(isMobile, 'on a phone the line is in the flow, and the list follows it')
-    if (answered) await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
-    await arrive(page, GERMAN_BROWSER)
-    await inGerman(page)
-    await expect(line(page)).toBeVisible()
-    await page.evaluate(() => document.fonts.ready)
-    const top = () => page.locator('.card-grid').evaluate(grid => grid.getBoundingClientRect().top)
-    const before = await top()
-    await way(page, 'Keep German').click()
-    await expect(line(page)).toHaveCount(0)
-    expect(await top()).toBeCloseTo(before, 0)
-  })
-}
-
-// Nothing new reaches Analytics: nothing at all before an answer and after Decline, and after
-// Accept no address with a language in it, no change of the address heard, and one title.
-test.describe('what Analytics is told of a first visit\'s language', () => {
-  /** A visitor of the stand-in's own browser, with the made-up list and a German browser. */
-  async function german(browser: Parameters<typeof visitor>[0], baseURL: string, consent?: 'granted' | 'denied') {
-    const told = await visitor(browser, baseURL, consent)
-    await told.context.addInitScript(languages => Object.defineProperty(navigator, 'languages', { get: () => languages }), GERMAN_BROWSER)
-    await withLanguages(told.context, LIST)
-    return told
-  }
-
-  test('is nothing at all before an answer and after Decline: the line, its buttons, the picker, a reload', async ({ browser, baseURL }) => {
-    const told = await german(browser, baseURL)
-    const page = told.page
-    await page.goto('./')
-    await inGerman(page)
-    await way(page, 'English').click()
-    await inEnglish(page)
-    await pickLanguage(page, 'Deutsch')
-    await inGerman(page)
-    await page.reload()
-    await inGerman(page)
-    await page.waitForLoadState('networkidle')
-    expect(told.attempts).toEqual([])
-
-    await answer(page, 'Decline')
-    await pickLanguage(page, 'English')
-    await inEnglish(page)
-    await page.reload()
-    await inEnglish(page)
-    await page.waitForLoadState('networkidle')
-    expect(told.attempts).toEqual([])
-    await leave(told)
-  })
-
-  test('after Accept has no address with a language in it, hears of no change of the address, and has one title', async ({ browser, baseURL }) => {
-    const told = await german(browser, baseURL)
-    const page = told.page
-    await page.goto('./')
-    await inGerman(page)
-    // A pick before the answer rides in the address.
-    await way(page, 'Keep German').click()
-    await expect.poll(() => address(page)).toBe('?lang=de')
-    await answer(page, 'Accept')
-    await expect.poll(() => events(told)).toEqual(['page_view'])
-    await expect.poll(() => address(page)).toBe('')
-    await pickLanguage(page, 'English')
-    await inEnglish(page)
-    await page.goto('./?lang=fr')
-    await expect(html(page)).toHaveAttribute('lang', 'fr')
-    await expect.poll(() => events(told).filter(name => name === 'page_view').length).toBe(2)
-    await page.waitForLoadState('networkidle')
-
-    expect(heard(told.hits), 'changes of the address the stand-in heard of').toEqual([])
-    for (const url of told.attempts)
-      expect(decodeURIComponent(url), 'a request to an analytics host').not.toMatch(/[?&]lang=/)
-    for (const referrer of told.referrers)
-      expect(referrer, 'the Referer header of a request to an analytics host').not.toContain('?')
-    for (const hit of told.hits)
-      expect(hit.get('dl'), `the address of ${hit.get('en')}`).not.toContain('?')
-    // The title does not follow the language: German, English and French pages have the one.
-    expect([...new Set(told.hits.map(hit => hit.get('dt')))]).toEqual([TITLE])
-    await leave(told)
-  })
+test('the list stays where it is when the line goes', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'on a phone the line is in the flow, and the list follows it')
+  await arrive(page, GERMAN_BROWSER)
+  await inGerman(page)
+  await expect(line(page)).toBeVisible()
+  await page.evaluate(() => document.fonts.ready)
+  const top = () => page.locator('.card-grid').evaluate(grid => grid.getBoundingClientRect().top)
+  const before = await top()
+  await way(page, 'Keep German').click()
+  await expect(line(page)).toHaveCount(0)
+  expect(await top()).toBeCloseTo(before, 0)
 })

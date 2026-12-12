@@ -2,7 +2,6 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { Download, Locator, Page } from '@playwright/test'
 import { test, expect, tiles, drawsCard, pressesMissed, openFilters, languageButton } from './fixtures'
-import { STAND_IN, TAG, events, heard, leave, visitor } from './analytics-stand-in'
 import { languageFile, manyLanguages, withLanguages, SITE_LANGUAGES } from './made-up-languages'
 
 // "All texts in this language as a spreadsheet": a button that fetches the workbook of the language
@@ -364,10 +363,9 @@ test.describe('in a bonus card\'s dialog', () => {
   }
 })
 
-// A first visit: the cookie question is unanswered and lies in the page. Every one of the three
-// buttons takes a press at its middle and just inside each end, the press fetches the file, and
-// nothing is kept of it: no cookie is written.
-test.describe('a first visit, with the cookie question unanswered', () => {
+// A first visit. Every one of the three buttons takes a press at its middle and just inside each
+// end, the press fetches the file, and nothing is kept of it: no cookie is written.
+test.describe('a first visit', () => {
   const sizes: [string, { width: number, height: number } | undefined][] =
     [['at the project\'s size', undefined], ['at 1000x800', { width: 1000, height: 800 }]]
   for (const [name, viewport] of sizes) {
@@ -380,7 +378,6 @@ test.describe('a first visit, with the cookie question unanswered', () => {
         test.skip(!!viewport && isMobile, 'the size between the two is a desktop\'s')
         await context.clearCookies()
         await openList(page)
-        await expect(page.locator('app-consent mat-card')).toBeVisible()
         await page.waitForLoadState('networkidle')
 
         await underTheList(page).scrollIntoViewIfNeeded()
@@ -392,7 +389,6 @@ test.describe('a first visit, with the cookie question unanswered', () => {
         await page.keyboard.press('Escape')
         await expect(panel(page)).toBeHidden()
         await isTheBuilt(await saved(page, underTheList(page)))
-        await expect(page.locator('app-consent mat-card')).toBeVisible()
 
         await page.goto(here(page, `card/${CARD}`))
         await expect(page.locator('html')).toHaveAttribute('lang', LANGUAGE.code)
@@ -475,86 +471,3 @@ test.describe('with the service worker', () => {
     await context.setOffline(false)
   })
 })
-
-// What Analytics is told of a press: nothing. The stand-in for Google's tag is the one of
-// view-address.spec.ts with one thing more, which the tag of a property that counts file downloads
-// does: it listens for clicks on links, and reports one to a file by the file's address. A button
-// is no link, and the link the file is saved through is in no document, so no click on it is heard.
-// The last press of each visit is on a link that the test puts into the page, to the same file:
-// that one the stand-in has to report, or it would not have heard the others either.
-const HEARS_LINKS = `(() => {
-  const heard = event => {
-    const link = event.target instanceof Element && event.target.closest('a[href]')
-    if (!link) return
-    const hit = new URLSearchParams({ v: '2', tid: 'G-STANDIN000', en: /\\.xlsx$/.test(link.pathname) ? 'file_download' : 'click',
-      dl: location.href, 'ep.link_url': link.href })
-    fetch('https://www.google-analytics.com/g/collect?' + hit, { method: 'POST', mode: 'no-cors', keepalive: true }).catch(() => {})
-  }
-  document.addEventListener('click', heard, true)
-})()`
-
-for (const consent of [undefined, 'denied', 'granted'] as const) {
-  test(`Analytics is told nothing of a press on any of the three buttons: ${consent ?? 'unanswered'}`, async ({ browser, baseURL }) => {
-    const told = await visitor(browser, baseURL, consent)
-    await told.context.route(TAG, route => {
-      told.attempts.push(route.request().url())
-      return route.fulfill({ contentType: 'text/javascript', body: `${STAND_IN};${HEARS_LINKS}` })
-    })
-    const { page } = told
-    const address = `${baseURL}${FOLDER}/${LANGUAGE.code}.xlsx`
-    const asked: string[] = []
-    told.context.on('request', request => { if (request.url() === address) asked.push(request.url()) })
-
-    await openList(page)
-    // A list that still has cards to take tells Analytics that it was scrolled: the footer is brought into sight
-    // before the count begins, so that such an event is not taken for a press's.
-    await underTheList(page).scrollIntoViewIfNeeded()
-    await page.waitForLoadState('networkidle')
-    await page.waitForTimeout(500)
-    let before = { attempts: told.attempts.length, events: events(told) }
-    if (consent === 'granted') expect(before.events[0]).toBe('page_view')
-    else expect(told.attempts, 'nothing reaches an analytics host without a yes').toEqual([])
-
-    await isTheBuilt(await saved(page, underTheList(page)))
-    await openPicker(page)
-    await isTheBuilt(await saved(page, inThePicker(page)))
-    await page.keyboard.press('Escape')
-    await page.waitForTimeout(300)
-    expect(asked.length).toBe(2)
-    expect(told.attempts.length, 'requests to an analytics host because of a press, on the list').toBe(before.attempts)
-    expect(events(told)).toEqual(before.events)
-
-    await page.goto(here(page, `card/${CARD}`))
-    await expect(page.locator('html')).toHaveAttribute('lang', LANGUAGE.code)
-    await drawsCard(page, CARD)
-    await expect(page.getByRole('dialog').locator('.card-page.arriving')).toHaveCount(0)
-    await page.waitForLoadState('networkidle')
-    before = { attempts: told.attempts.length, events: events(told) }
-    await isTheBuilt(await saved(page, onTheLine(page)))
-    await page.waitForTimeout(300)
-    expect(asked.length).toBe(3)
-    expect(told.attempts.length, 'requests to an analytics host because of a press, on a card\'s page').toBe(before.attempts)
-    expect(events(told)).toEqual(before.events)
-    expect(heard(told.hits), 'changes of the address the tag heard of').toEqual([])
-    expect(told.attempts.filter(url => /xlsx|translations/.test(decodeURIComponent(url))), 'a request to an analytics host that names the file').toEqual([])
-
-    // The control: a link to the same file, in the page, pressed. With a yes the stand-in reports it.
-    await page.evaluate(href => {
-      const link = Object.assign(document.createElement('a'), { href, textContent: 'a link of the test', id: 'planted' })
-      link.addEventListener('click', event => event.preventDefault())
-      document.body.append(link)
-    }, address)
-    // The card's page lies over everything else in the page, so the press is the link's own `click()`,
-    // which goes up through the document like any press.
-    await expect(page.locator('#planted')).toHaveCount(1)
-    await page.locator('#planted').evaluate((link: HTMLElement) => link.click())
-    await page.waitForTimeout(300)
-    if (consent === 'granted') {
-      expect(events(told)).toEqual([...before.events, 'file_download'])
-      expect(told.hits.at(-1).get('ep.link_url')).toBe(address)
-    } else {
-      expect(told.attempts, 'nothing reaches an analytics host without a yes').toEqual([])
-    }
-    await leave(told)
-  })
-}

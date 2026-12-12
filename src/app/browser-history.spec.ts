@@ -1,10 +1,9 @@
 import { TestBed } from '@angular/core/testing'
 import { SitePlatformLocation, hearFirst, onBackOrForward, onShownAgain, ownHistory } from './browser-history'
 
-// What a script that follows the address could learn from the site, and does not: a tag can wrap
-// the history functions, listen for Back and Forward, and listen for a page shown again from the
-// back/forward cache. The browser tests (e2e/view-address.spec.ts) play such a script against the
-// built site; these hold the pieces.
+// How the site writes to the browser's history and hears of Back and Forward: through the
+// browser's own two functions, where an entry gets its mark, and with the router called before
+// the site's own listener in every browser.
 describe('the browser\'s history, as the site uses it', () => {
   /** This page's address as it is: written again, it changes nothing. */
   const here = () => location.pathname + location.search + location.hash
@@ -117,25 +116,18 @@ describe('the browser\'s history, as the site uses it', () => {
       heard = []
     })
 
-    it('reach the router, then the site, and end there: a script that listens from later on hears nothing', () => {
+    it('reach the router and then the site, each time, ahead of a listener that is added later', () => {
       hearFirst(page, 'popstate', hears('the router'))
       onBackOrForward(page, hears('the site'))
       laterScript('popstate')
 
       page.dispatchEvent(new PopStateEvent('popstate'))
+      expect(heard.slice(0, 2)).toEqual(['the router', 'the site'])
+      expect(heard.slice(2).sort()).toEqual(['a later script', 'a later script, capturing'])
+
+      heard.length = 0
       page.dispatchEvent(new PopStateEvent('popstate'))
-
-      expect(heard).toEqual(['the router', 'the site', 'the router', 'the site'])
-    })
-
-    it('end at the site for a change of the fragment too, once the router has heard it', () => {
-      hearFirst(page, 'hashchange', hears('the router'))
-      onBackOrForward(page, hears('the site'))
-      laterScript('hashchange')
-
-      page.dispatchEvent(new HashChangeEvent('hashchange'))
-
-      expect(heard).toEqual(['the router'])
+      expect(heard.slice(0, 2)).toEqual(['the router', 'the site'])
     })
 
     it('are no longer heard by a listener that was taken off', () => {
@@ -173,46 +165,19 @@ describe('the browser\'s history, as the site uses it', () => {
   })
 
   describe('a page shown again as it was left', () => {
-    let page: EventTarget
-    let heard: string[]
-    const shown = (persisted: boolean) => page.dispatchEvent(new PageTransitionEvent('pageshow', { persisted }))
-    /** A script that comes to the page later and listens both ways a script can. */
-    const laterScript = () => {
-      page.addEventListener('pageshow', () => heard.push('a later script'))
-      page.addEventListener('pageshow', () => heard.push('a later script, capturing'), true)
-    }
+    const shown = (page: EventTarget, persisted: boolean) => page.dispatchEvent(new PageTransitionEvent('pageshow', { persisted }))
 
-    beforeEach(() => {
-      page = new EventTarget()
-      heard = []
-    })
+    it('is told to the site when the browser had kept the page, and not when the page was loaded', () => {
+      const page = new EventTarget()
+      const heard: string[] = []
+      onShownAgain(page, () => heard.push('the site'))
+      page.addEventListener('pageshow', () => heard.push('another listener'))
 
-    it('is told to the site first, and to the others when the site lets it go on', () => {
-      onShownAgain(page, () => heard.push('the site') > 0)
-      laterScript()
+      shown(page, false)
+      expect(heard).toEqual(['another listener'])
 
-      shown(true)
-
-      expect(heard[0]).toBe('the site')
-      expect(heard.slice(1).sort()).toEqual(['a later script', 'a later script, capturing'])
-    })
-
-    it('ends at the site when the site says so', () => {
-      onShownAgain(page, () => heard.push('the site') < 0)
-      laterScript()
-
-      shown(true)
-
-      expect(heard).toEqual(['the site'])
-    })
-
-    it('is none of the site\'s business when the page was loaded, not kept', () => {
-      onShownAgain(page, () => heard.push('the site') < 0)
-      laterScript()
-
-      shown(false)
-
-      expect(heard.sort()).toEqual(['a later script', 'a later script, capturing'])
+      shown(page, true)
+      expect(heard).toEqual(['another listener', 'the site', 'another listener'])
     })
   })
 })

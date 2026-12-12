@@ -4,7 +4,6 @@ import { Router } from '@angular/router'
 import { MAT_DIALOG_DATA, MatDialog } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { NEVER } from 'rxjs'
-import { AnalyticsService } from '../analytics.service'
 import { CookiesService } from '../cookies.service'
 import { AssetPackDialogComponent } from '../search/asset-pack-dialog/asset-pack-dialog.component'
 import { SearchComponent } from '../search/search.component'
@@ -29,15 +28,13 @@ describe('picture packs', () => {
 
     /** The search form, as a page builds it for a visitor who has these cookies. */
     function openForm(): SearchComponent {
-        cookies = jasmine.createSpyObj('CookiesService', ['getCookie', 'setCookie', 'deleteCookie', 'hasConsent'])
+        cookies = jasmine.createSpyObj('CookiesService', ['getCookie', 'setCookie', 'deleteCookie'])
         cookies.getCookie.and.callFake((name: string) => cookieJar[name] || '')
-        cookies.hasConsent.and.callFake(() => !!cookieJar.consent)
         TestBed.configureTestingModule({
             providers: [
                 provideMockStore({ initialState: { app: initialState } }),
                 { provide: CookiesService, useValue: cookies },
                 { provide: MatDialog, useValue: {} },
-                { provide: AnalyticsService, useValue: jasmine.createSpyObj('AnalyticsService', ['pageAddress', 'setLanguage']) },
                 { provide: ADDRESS_BAR, useValue: new FakeAddressBar() },
                 { provide: Router, useValue: { events: NEVER } },
                 { provide: ChangeDetectorRef, useValue: jasmine.createSpyObj('ChangeDetectorRef', ['markForCheck']) },
@@ -140,21 +137,20 @@ describe('picture packs', () => {
             })
 
             it('takes the stored choice away, where the select wrote it and on the base path', () => {
-                expect(cookies.deleteCookie).toHaveBeenCalledOnceWith('assetPack', true)
+                expect(cookies.deleteCookie).toHaveBeenCalledOnceWith('assetPack')
                 // The specs' page is at the root of its server, so that is the base path here.
-                expect(cookies.setCookie).toHaveBeenCalledOnceWith('assetPack', '', -1, true, '/')
+                expect(cookies.setCookie).toHaveBeenCalledOnceWith('assetPack', '', -1, '/')
             })
         })
 
-        // An answer to the cookie question can run out before the choice does. Storing needs an
-        // answer; taking a stored value away does not.
-        it('takes that stored choice away without an answer to the cookie question too', () => {
+        // The same for a visitor whose browser holds that choice and nothing else.
+        it('takes that stored choice away where nothing else is stored, too', () => {
             cookieJar = { assetPack: 'diffusion' }
             const form = openForm()
 
             expect(form.assetPack).toBe('plates')
-            expect(cookies.deleteCookie).toHaveBeenCalledOnceWith('assetPack', true)
-            expect(cookies.setCookie).toHaveBeenCalledOnceWith('assetPack', '', -1, true, '/')
+            expect(cookies.deleteCookie).toHaveBeenCalledOnceWith('assetPack')
+            expect(cookies.setCookie).toHaveBeenCalledOnceWith('assetPack', '', -1, '/')
         })
 
         it('keeps a stored choice of a pack it has', () => {

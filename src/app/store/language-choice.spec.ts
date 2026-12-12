@@ -25,8 +25,8 @@ describe('the language a visitor is shown', () => {
         language('uk', 'українська', 'Ukrainian', { edition: 'Igromag/Tower Rex' }),
     ]
 
-    const visitor = (browser: string[], stored: string | null = null, answered = !!stored) =>
-        visitorOf({ list: LIST, browser, answered, stored })
+    const visitor = (browser: string[], stored: string | null = null) =>
+        visitorOf({ list: LIST, browser, stored })
 
     describe('what a browser asks for', () => {
         it('is matched by the whole tag, then by its first part, in the browser\'s order', () => {
@@ -95,12 +95,8 @@ describe('the language a visitor is shown', () => {
             expect(visitor(['en'], 'pl').own).toBe('pl')
         })
 
-        it('is not read before the cookie question has an answer', () => {
-            expect(visitor(['de'], 'en', false)).toEqual({ chosen: null, followed: 'de', offered: null, own: 'de' })
-        })
-
         it('of a language the site does not have is no choice', () => {
-            expect(visitor(['de'], 'xx', true).chosen).toBeNull()
+            expect(visitor(['de'], 'xx').chosen).toBeNull()
         })
     })
 
@@ -169,11 +165,6 @@ describe('the language a visitor is shown', () => {
             }
         })
 
-        it('holds a language back while a kept choice may not be read: the cookie question has no answer', () => {
-            for (const page of OFF_THE_LIST)
-                expect(heldBack({ visitor: visitor(['de'], 'en', false), page, said: false })).withContext(page).toBe('de')
-        })
-
         it('holds nothing back where the address names a language, on any kind of page', () => {
             for (const page of PAGES)
                 expect(held(page, ['de'], { said: true })).withContext(page).toBeNull()
@@ -226,7 +217,7 @@ describe('the language a visitor is shown', () => {
     describe('the site\'s own list', () => {
         it('shows no language by itself and offers none: every language but English is only listed', () => {
             for (const one of LANGUAGES) {
-                const known = visitorOf({ list: LANGUAGES, browser: [one.code], answered: false, stored: null })
+                const known = visitorOf({ list: LANGUAGES, browser: [one.code], stored: null })
 
                 expect(known).withContext(one.code).toEqual({ chosen: null, followed: null, offered: null, own: 'en' })
                 expect(partly(one)).withContext(one.code).toBe(one.code !== 'en')
