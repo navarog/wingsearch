@@ -98,8 +98,8 @@ async function listedBirds(page: Page): Promise<string[]> {
 
 /**
  * The filters have come to rest. Where they are shown in the list's place, the sliders learn their
- * width only then, and their upper handles slide to their places: nothing is measured before every
- * handle has stood still for ten frames.
+ * width only then, and put their upper handles in their places a frame or two after the filters are
+ * drawn: nothing is measured before every handle has stood still for ten frames.
  */
 const atRest = (page: Page) => page.evaluate(() => new Promise<void>((done, fail) => {
   const where = () => Array.from(document.querySelectorAll('app-search aside.filters .ngx-slider-pointer'))
