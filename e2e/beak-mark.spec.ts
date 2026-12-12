@@ -1,0 +1,737 @@
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { BrowserContext, Locator, Page } from '@playwright/test'
+import { ZONE, TODAY, answerOf, at, guess, openDaily, reveal } from './daily'
+import { test, expect, drawsCard, expectPath, openFilters, searchBox } from './fixtures'
+import { QUESTION } from './count-lines'
+
+// The beak mark of a bird's and a hummingbird's card: the printed card's direction, which is what
+// the beak filter reads, whatever picture the card is painted with.
+//
+//   - One mark, the same element wherever a card draws one: the last thing of the card's left
+//     column, directly under the eggs, small. (A hummingbird's card has no eggs: its mark stands
+//     in the card's bottom margin.)
+//   - The card of a bird's page always draws it. A card of the list draws it only while a beak
+//     filter is on: the row of the two beaks is not at "both", however it came to be so, or the
+//     search was read as a sentence that set a beak. The card the daily puzzle reveals never does.
+//   - A bird that faces neither way has both icons, faint, under a stroke.
+//
+// No test here rests on a named bird having no historical plate: a card that shows a silhouette
+// is had by a visitor who chose the silhouettes, and which cards have a plate is read from the
+// index the site reads. The cards of the list are found by what a visitor finds them by, a button
+// named after the card, and the filter's buttons by their names.
+
+interface Card { id: number, 'Common name': string, 'Scientific name': string, 'Beak direction': string, 'Egg limit'?: number }
+const data = (file: string) => JSON.parse(readFileSync(join(__dirname, '..', 'src', 'assets', 'data', file), 'utf8'))
+const BIRDS: Card[] = data('master.json')
+const HUMMINGBIRDS: Card[] = data('hummingbirds.json')
+/** The cards that have a historical plate, from the index the site reads. */
+const WITH_PLATE: Record<string, boolean> = data('extra-assets.json').plates
+const BY_SCIENTIFIC = new Map([...BIRDS, ...HUMMINGBIRDS].map(card => [card['Scientific name'], card]))
+
+const LEFT = 'beak_pointing_left'
+const RIGHT = 'beak_pointing_right'
+/** What a card's mark shows, by the mark of the printed card's direction in the card data. */
+const SHOWN: Record<string, string[]> = { L: [LEFT], LL: [LEFT], LR: [LEFT, RIGHT], N: [LEFT, RIGHT], R: [RIGHT] }
+const facesLeft = (card: Card) => ['L', 'LL', 'LR'].includes(card['Beak direction'])
+const facesRight = (card: Card) => ['R', 'LR'].includes(card['Beak direction'])
+const facesNeither = (card: Card) => card['Beak direction'] === 'N'
+
+// The share of a card's height that the mark's picture has on a card of the list: 2.7%, which is
+// what the page's mark, a picture of 16px, has of the page's card at 1280x800 (592.8px high).
+const SHARE = 0.027
+
+/** A visitor who has answered the cookie question, with what the browser keeps of their choices. */
+async function returning(context: BrowserContext, baseURL: string, kept: Record<string, string> = {}) {
+  const { hostname } = new URL(baseURL)
+  await context.addCookies(Object.entries({ consent: 'denied', ...kept })
+    .map(([name, value]) => ({ name, value, domain: hostname, path: '/wingsearch' })))
+}
+/** Such a visitor, by what they chose for "Bird display": nothing, which is the plates, or the silhouettes. */
+const VISITORS = [['who chose nothing', {}], ['who chose the silhouettes', { assetPack: 'silhouette' }]] as const
+
+/**
+ * The bird and hummingbird cards of the list: each is a button named after its card. By the
+ * attributes and not by what a screen reader is told, so that the list behind an open page is found too.
+ */
+const listCards = (page: Page) => page.locator('[role="button"][aria-label]').filter({ has: page.locator('app-bird-card, app-hummingbird-card') })
+/** The card of the list with this name. */
+const listCard = (page: Page, card: Card) => page.locator(`[role="button"][aria-label="${card['Common name'].replace(/["\\]/g, '\\$&')}"]`)
+  .filter({ has: page.locator('app-bird-card, app-hummingbird-card') })
+/** A button of the filter panel by the name a screen reader gives it. */
+const button = (page: Page, name: string) => page.getByRole('button', { name, exact: true })
+/** The chip of a phrase that a search read as a sentence. */
+const chip = (page: Page, label: string) => page.getByRole('button', { name: `Filter understood: ${label}. Remove.`, exact: true })
+/** The card of the page that is open. */
+const pageCard = (page: Page) => page.getByRole('dialog').locator('app-bird-card, app-hummingbird-card')
+
+interface Seen { name: string, scientific: string, picture: string | null, marks: number, shows: string[], neither: boolean, title: string | null }
+/**
+ * Every bird and hummingbird card of the list, in the list's order: the picture it is painted with,
+ * if it is painted yet, and what it draws of a beak mark.
+ */
+const seen = (page: Page): Promise<Seen[]> => listCards(page).evaluateAll(cards => cards.map(card => {
+  const marks = [...card.querySelectorAll('.beak')]
+  return {
+    name: card.getAttribute('aria-label'),
+    scientific: card.querySelector('.scientific').textContent.trim(),
+    picture: /assets\/cards\/(birds[^/]*)\//.exec(card.querySelector<HTMLElement>('.content-wrapper').style.backgroundImage)?.[1] ?? null,
+    marks: marks.length,
+    shows: marks.flatMap(mark => [...mark.querySelectorAll('img')].map(img => img.getAttribute('alt'))),
+    neither: marks.some(mark => mark.classList.contains('neither')),
+    title: marks[0]?.getAttribute('title') ?? null,
+  }
+}))
+
+/** The cards of the list that do not draw exactly the mark of their printed direction, each with what it draws. */
+const wrong = (cards: Seen[]) => cards
+  .filter(card => {
+    const printed = BY_SCIENTIFIC.get(card.scientific)
+    return card.marks !== 1 || card.shows.join() !== SHOWN[printed['Beak direction']].join()
+      || card.neither !== facesNeither(printed) || card.title !== 'Beak direction'
+  })
+  .map(card => `${card.name}: ${card.marks} mark(s) showing [${card.shows}]${card.neither ? ', struck through' : ''}, title ${card.title}`)
+
+/** The list has drawn `count` cards and more: waited for, because a list is drawn a pass after what changed it. */
+const drawn = (page: Page, count = 18) => expect.poll(() => listCards(page).count(), 'bird and hummingbird cards in the list')
+  .toBeGreaterThanOrEqual(count)
+
+/** Scrolls to the list's end, which brings its next cards, and waits for them. */
+async function grow(page: Page) {
+  const before = await listCards(page).count()
+  await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight))
+  await expect.poll(() => listCards(page).count(), 'cards in the list after a scroll to its end').toBeGreaterThan(before)
+}
+
+/** The page's pass has been: for a press that must change nothing in the list. */
+const passed = (page: Page) => page.evaluate(() => new Promise<void>(done => requestAnimationFrame(() => requestAnimationFrame(() => done()))))
+
+// ---- 1. No filter: no card of the list has a mark ----
+
+for (const [who, kept] of VISITORS) {
+  test(`with no beak filter no card of the list draws a beak mark, for a visitor ${who}`, async ({ page, context, baseURL }) => {
+    await returning(context, baseURL, kept)
+    await page.goto('./')
+    await drawn(page)
+    let cards = await seen(page)
+    // Each card is looked at where it is painted, so that a card with a plate is known as one.
+    for (const card of await listCards(page).all()) {
+      await card.scrollIntoViewIfNeeded()
+      await expect(card.locator('.content-wrapper')).toHaveAttribute('style', /assets\/cards\/birds/)
+    }
+    cards = await seen(page)
+    const plates = cards.filter(card => card.picture === 'birds-plates').length
+    if ('assetPack' in kept) expect(plates, 'cards painted with a plate for a visitor who chose the silhouettes').toBe(0)
+    else expect(plates, 'cards of the first screen that are painted with a plate').toBeGreaterThan(3)
+    expect(cards.filter(card => card.marks).map(card => card.name), 'cards that draw a beak mark with no filter on').toEqual([])
+
+    // The cards a scroll brings have none either.
+    await grow(page)
+    await grow(page)
+    cards = await seen(page)
+    expect(cards.length).toBeGreaterThan(36)
+    expect(cards.filter(card => card.marks).map(card => card.name), 'cards that draw a beak mark after the list grew').toEqual([])
+
+    // And no hummingbird's card.
+    await page.goto('./?kind=hummingbird')
+    await drawn(page)
+    cards = await seen(page)
+    expect(cards.every(card => BY_SCIENTIFIC.get(card.scientific).id >= 2000), 'a list of hummingbirds').toBe(true)
+    expect(cards.filter(card => card.marks).map(card => card.name), 'hummingbird cards that draw a beak mark with no filter on').toEqual([])
+  })
+}
+
+// ---- 2. A beak filter on: every card has its mark ----
+
+/** The ways a beak filter comes to be on, each with the cards it lists. */
+const WAYS: { way: string, on: (page: Page) => Promise<void>, lists: (card: Card) => boolean }[] = [
+  {
+    way: 'the left beak alone, by its button',
+    on: async page => { await page.goto('./'); await drawn(page); await openFilters(page); await button(page, 'beak pointing left').click() },
+    lists: facesLeft,
+  },
+  {
+    way: 'the right beak alone, by its button',
+    on: async page => { await page.goto('./'); await drawn(page); await openFilters(page); await button(page, 'beak pointing right').click() },
+    lists: facesRight,
+  },
+  {
+    way: 'neither beak, by the same button twice',
+    on: async page => {
+      await page.goto('./')
+      await drawn(page)
+      await openFilters(page)
+      await button(page, 'beak pointing left').click()
+      await expect(button(page, 'beak pointing left')).toHaveAttribute('aria-pressed', 'true')
+      await button(page, 'beak pointing left').click()
+    },
+    lists: facesNeither,
+  },
+  { way: 'the address of a view with the left beak', on: page => page.goto('./?beak=left').then(() => {}), lists: facesLeft },
+  { way: 'the address of a view with the right beak', on: page => page.goto('./?beak=right').then(() => {}), lists: facesRight },
+  { way: 'the address of a view with neither beak', on: page => page.goto('./?beak=').then(() => {}), lists: facesNeither },
+  {
+    way: 'a search that is read as a sentence',
+    on: async page => {
+      await page.goto('./')
+      await drawn(page)
+      await searchBox(page).fill('birds facing left')
+      await expect(chip(page, 'beak facing left')).toBeVisible()
+    },
+    lists: facesLeft,
+  },
+]
+
+for (const { way, on, lists } of WAYS) {
+  for (const [who, kept] of VISITORS) {
+    test(`with a beak filter on (${way}) every card of the list draws the mark of its printed direction, `
+      + `for a visitor ${who}`, async ({ page, context, baseURL }) => {
+      await returning(context, baseURL, kept)
+      await on(page)
+      // The list of the filter: its first card is the first bird the filter lists (the card data is in the list's order).
+      await expect(listCards(page).first()).toHaveAttribute('aria-label', BIRDS.filter(lists)[0]['Common name'])
+      await drawn(page, Math.min(18, BIRDS.filter(lists).length))
+      let cards = await seen(page)
+      expect(cards.filter(card => !lists(BY_SCIENTIFIC.get(card.scientific))).map(card => card.name), 'cards the filter does not list').toEqual([])
+      expect(wrong(cards), 'cards of the list without the mark of their printed direction').toEqual([])
+
+      // The cards a scroll brings draw it too, painted or not.
+      if (BIRDS.filter(lists).length > 18) {
+        await grow(page)
+        cards = await seen(page)
+        expect(cards.length).toBeGreaterThan(18)
+        expect(wrong(cards), 'cards of the grown list without the mark of their printed direction').toEqual([])
+      }
+      // With a plate and with a silhouette alike: which of the two a card is painted with is read from the card.
+      for (const card of (await listCards(page).all()).slice(0, 12)) {
+        await card.scrollIntoViewIfNeeded()
+        await expect(card.locator('.content-wrapper')).toHaveAttribute('style', /assets\/cards\/birds/)
+      }
+      cards = (await seen(page)).filter(card => card.picture)
+      const [plates, silhouettes] = [cards.filter(card => card.picture === 'birds-plates'), cards.filter(card => card.picture === 'birds')]
+      if ('assetPack' in kept) expect(plates.length, 'cards painted with a plate for a visitor who chose the silhouettes').toBe(0)
+      else expect(plates.length, 'cards that are painted with a plate').toBeGreaterThan(0)
+      expect(plates.length + silhouettes.length).toBe(cards.length)
+      expect(wrong(cards), 'painted cards without the mark of their printed direction').toEqual([])
+    })
+  }
+}
+
+// A card of the list asks for its bird's picture when it comes near the screen (near-screen.ts), and
+// until then it is whole but for its bird: its mark does not wait for the picture.
+test('a card of the list that waits for its picture draws its beak mark all the same', async ({ page, context, baseURL, isMobile }) => {
+  await returning(context, baseURL)
+  // A window in which some of the first eighteen cards are far from the screen.
+  if (!isMobile) await page.setViewportSize({ width: 1280, height: 450 })
+  await page.goto('./?beak=left')
+  await drawn(page)
+  await everyMark(page, 'marks with the left beak on')
+  await page.waitForLoadState('networkidle')
+  const cards = await seen(page)
+  const waiting = cards.filter(card => !card.picture)
+  expect(cards.filter(card => card.picture).length, 'cards that are painted').toBeGreaterThan(0)
+  expect(waiting.length, 'cards that wait for their picture').toBeGreaterThan(2)
+  expect(wrong(waiting), 'cards that wait for their picture without the mark of their printed direction').toEqual([])
+})
+
+test('a hummingbird\'s card of the list draws its mark while a beak filter is on, with a plate and with a silhouette',
+  async ({ page, context, baseURL }) => {
+    for (const [who, kept] of VISITORS) {
+      await context.clearCookies()
+      await returning(context, baseURL, kept)
+      for (const [side, lists] of [['left', facesLeft], ['right', facesRight]] as const) {
+        await page.goto(`./?kind=hummingbird&beak=${side}`)
+        const listed = HUMMINGBIRDS.filter(lists)
+        await expect(listCards(page)).toHaveCount(Math.min(18, listed.length))
+        for (const card of await listCards(page).all()) {
+          await card.scrollIntoViewIfNeeded()
+          await expect(card.locator('.content-wrapper')).toHaveAttribute('style', /assets\/cards\/birds/)
+        }
+        const cards = await seen(page)
+        expect(wrong(cards), `hummingbird cards that face ${side} without their mark, for a visitor ${who}`).toEqual([])
+        const plates = cards.filter(card => card.picture === 'birds-plates').length
+        if ('assetPack' in kept) expect(plates).toBe(0)
+        else if (listed.slice(0, 18).some(card => WITH_PLATE[card.id])) expect(plates).toBeGreaterThan(0)
+      }
+    }
+  })
+
+test('a card with two birds that face left shows one beak, a card that faces both ways both, '
+  + 'and a card that faces neither way both, faint, under a stroke that can be seen', async ({ page, context, baseURL }) => {
+  await returning(context, baseURL, { assetPack: 'silhouette' })
+  const twice = BIRDS.find(card => card['Beak direction'] === 'LL')
+  const both = BIRDS.find(card => card['Beak direction'] === 'LR')
+  const neither = BIRDS.find(facesNeither)
+  for (const [card, beak] of [[twice, 'left'], [both, 'left'], [both, 'right'], [neither, '']] as const) {
+    await page.goto(`./?find=${encodeURIComponent(card['Scientific name'])}&beak=${beak}`)
+    const mark = listCard(page, card).locator('.beak')
+    await expect(mark).toHaveCount(1)
+    await expect(mark.locator('img')).toHaveCount(SHOWN[card['Beak direction']].length)
+    expect(await mark.locator('img').evaluateAll(icons => icons.map(icon => icon.getAttribute('alt')))).toEqual(SHOWN[card['Beak direction']])
+    if (card !== neither) {
+      await expect(mark).not.toHaveClass(/neither/)
+      expect(await mark.locator('img').first().evaluate(icon => Number(getComputedStyle(icon).opacity)), 'an icon that is not faded').toBe(1)
+      continue
+    }
+    await expect(mark).toHaveClass(/neither/)
+    const look = await mark.evaluate(el => {
+      const icons = el.querySelector('.icons')
+      const stroke = getComputedStyle(icons, '::after')
+      const box = icons.getBoundingClientRect()
+      const pictures = [...el.querySelectorAll('img')].map(icon => icon.getBoundingClientRect())
+      return {
+        mark: Number(getComputedStyle(el).opacity) * Number(getComputedStyle(icons).opacity),
+        icons: [...el.querySelectorAll('img')].map(icon => Number(getComputedStyle(icon).opacity)),
+        stroke: parseFloat(stroke.borderTopWidth),
+        strokeStyle: stroke.borderTopStyle,
+        // Where the stroke's middle is from the top of the icons, as a share of their height.
+        strokeAt: (parseFloat(stroke.top) + parseFloat(stroke.marginTop) + parseFloat(stroke.borderTopWidth) / 2) / box.height,
+        iconsTop: Math.min(...pictures.map(picture => picture.top)) - box.top,
+        iconsBottom: Math.max(...pictures.map(picture => picture.bottom)) - box.bottom,
+      }
+    })
+    expect(look.strokeStyle).toBe('solid')
+    expect(look.stroke, 'the stroke through the icons, in px').toBeGreaterThanOrEqual(2)
+    expect(look.mark, 'the stroke is not faded with the icons').toBe(1)
+    for (const icon of look.icons) expect(icon, 'an icon is faded').toBeLessThan(0.6)
+    // The stroke goes through the middle of the icons: the box it is laid out in is the icons' own.
+    expect(Math.abs(look.iconsTop), 'the icons\' top from the top of their box').toBeLessThan(0.5)
+    expect(Math.abs(look.iconsBottom), 'the icons\' bottom from the bottom of their box').toBeLessThan(0.5)
+    expect(look.strokeAt, 'the middle of the stroke, as a share of the icons\' height').toBeCloseTo(0.5, 1)
+  }
+})
+
+// ---- 3. The filter cleared: the marks are gone, with no reload ----
+
+/** No card of the list draws a mark. */
+const noMarks = (page: Page, why: string) => expect.poll(async () => (await seen(page)).filter(card => card.marks).map(card => card.name), why).toEqual([])
+/** Every card of the list draws its mark. */
+const everyMark = (page: Page, why: string) => expect.poll(async () => {
+  const cards = await seen(page)
+  return cards.length ? wrong(cards) : ['no card']
+}, why).toEqual([])
+
+test('the marks go when the filter is cleared and come back when it is pressed on again, with no reload: '
+  + 'by the row\'s button and by "Reset"', async ({ page, context, baseURL }) => {
+  await returning(context, baseURL)
+  await page.goto('./')
+  await drawn(page)
+  // A mark on the page itself: a reload would take it away.
+  await page.evaluate(() => { (window as unknown as { sameVisit: boolean }).sameVisit = true })
+  await openFilters(page)
+  await noMarks(page, 'marks before a filter is on')
+
+  await button(page, 'beak pointing left').click()
+  await everyMark(page, 'marks with the left beak on')
+  await grow(page)
+  await everyMark(page, 'marks with the left beak on, on a list that has grown')
+  await button(page, 'Show all beak directions').click()
+  await noMarks(page, 'marks after the row\'s button put the row back')
+  expect((await seen(page)).length).toBeGreaterThanOrEqual(18)
+
+  await button(page, 'beak pointing right').click()
+  await everyMark(page, 'marks with the right beak on')
+  await button(page, 'Reset all filters').click()
+  await noMarks(page, 'marks after Reset')
+
+  // Neither beak, and then the other beak pressed on beside it: both are on again, which is no filter.
+  await button(page, 'beak pointing left').click()
+  await button(page, 'beak pointing left').click()
+  await expect(listCards(page).first()).toHaveAttribute('aria-label', BIRDS.filter(facesNeither)[0]['Common name'])
+  await everyMark(page, 'marks with neither beak on')
+  await button(page, 'Show all beak directions').click()
+  await noMarks(page, 'marks after the row was put back from neither')
+  expect(await page.evaluate(() => (window as unknown as { sameVisit: boolean }).sameVisit), 'the page was not loaded again').toBe(true)
+})
+
+test('the marks go when the chip of a sentence\'s beak is removed and when "Back" leads to a view without the filter, with no reload',
+  async ({ page, context, baseURL }) => {
+    await returning(context, baseURL)
+    await page.goto('./')
+    await drawn(page)
+    await page.evaluate(() => { (window as unknown as { sameVisit: boolean }).sameVisit = true })
+
+    // A sentence: the panel's own row stays at "both", and the chip says what was read.
+    await searchBox(page).fill('wetland birds facing right')
+    await expect(chip(page, 'beak facing right')).toBeVisible()
+    await everyMark(page, 'marks with a sentence that sets a beak')
+    expect(new URL(page.url()).searchParams.has('beak'), 'the sentence sets no control of the panel').toBe(false)
+    await chip(page, 'beak facing right').click()
+    await expect(chip(page, 'beak facing right')).toHaveCount(0)
+    await noMarks(page, 'marks after the chip of the beak was removed')
+    // A sentence without a beak draws none.
+    await searchBox(page).fill('cheap wetland birds that tuck cards')
+    await expect(chip(page, 'Wetland')).toBeVisible()
+    await drawn(page, 1)
+    await noMarks(page, 'marks with a sentence that sets no beak')
+    await searchBox(page).fill('')
+    await drawn(page)
+
+    // The row, and "Back" to the view before it; "Forward" brings the filter and the marks again.
+    await openFilters(page)
+    await button(page, 'beak pointing left').click()
+    await everyMark(page, 'marks with the left beak on')
+    await expect.poll(() => new URL(page.url()).searchParams.get('beak')).toBe('left')
+    await page.goBack()
+    await expect.poll(() => new URL(page.url()).searchParams.has('beak')).toBe(false)
+    await noMarks(page, 'marks after Back to the view without the filter')
+    await page.goForward()
+    await expect.poll(() => new URL(page.url()).searchParams.get('beak')).toBe('left')
+    await everyMark(page, 'marks after Forward to the view with the filter')
+    expect(await page.evaluate(() => (window as unknown as { sameVisit: boolean }).sameVisit), 'the page was not loaded again').toBe(true)
+  })
+
+// ---- 4. Place and size in the list ----
+
+interface Box { left: number, right: number, top: number, bottom: number }
+interface Places {
+  card: Box, column: Box, power: Box, wingspan: Box[], nest: Box | null, eggs: Box[], icons: Box[], marks: number, last: boolean, beside: boolean
+}
+/** Where a card's mark and what stands round it are, from the card's own top left corner. */
+const places = (card: Locator): Promise<Places> => card.evaluate(root => {
+  const wrapper = root.querySelector('.content-wrapper').getBoundingClientRect()
+  const box = (el: Element): Box => {
+    const { left, right, top, bottom } = el.getBoundingClientRect()
+    return { left: left - wrapper.left, right: right - wrapper.left, top: top - wrapper.top, bottom: bottom - wrapper.top }
+  }
+  const all = (selector: string) => [...root.querySelectorAll(selector)].map(box)
+  const column = root.querySelector('.left-column')
+  const mark = root.querySelector('.beak')
+  return {
+    card: box(root.querySelector('.content-wrapper')),
+    column: box(column),
+    power: box(root.querySelector('.power-row')),
+    wingspan: all('.wingspan-value, .wingspan-icon'),
+    nest: root.querySelector('picture.nest img') ? box(root.querySelector('picture.nest img')) : null,
+    eggs: all('.egg img'),
+    icons: all('.beak img'),
+    marks: root.querySelectorAll('.beak').length,
+    last: !!mark && column.lastElementChild === mark,
+    beside: !!mark && mark.classList.contains('beside'),
+  }
+})
+const around = (boxes: Box[]): Box => ({
+  left: Math.min(...boxes.map(box => box.left)), right: Math.max(...boxes.map(box => box.right)),
+  top: Math.min(...boxes.map(box => box.top)), bottom: Math.max(...boxes.map(box => box.bottom)),
+})
+const touch = (a: Box, b: Box) => a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom
+
+/** A bird with this many eggs that faces left or right, with a plate. */
+const withEggs = (eggs: number) => BIRDS.find(card => card['Egg limit'] === eggs && ['L', 'R'].includes(card['Beak direction']) && WITH_PLATE[card.id])
+
+for (const eggs of [0, 1, 2, 3, 4, 5, 6]) {
+  test(`a card of the list with ${eggs} egg(s) draws its mark ${eggs > 4 ? 'beside the last row of eggs' : eggs ? 'under the eggs' : 'under its points'}, `
+    + 'small, clear of everything else on the card, and in the same place with a plate and with a silhouette',
+  async ({ page, context, baseURL }) => {
+    const bird = withEggs(eggs)
+    expect(bird, `a bird with ${eggs} egg(s) that has a plate`).toBeTruthy()
+    const found: Places[] = []
+    for (const [who, kept] of VISITORS) {
+      await context.clearCookies()
+      await returning(context, baseURL, kept)
+      await page.goto(`./?find=${encodeURIComponent(bird['Scientific name'])}&beak=${facesLeft(bird) ? 'left' : 'right'}`)
+      const card = listCard(page, bird)
+      await expect(card.locator('.content-wrapper')).toHaveAttribute('style',
+        new RegExp(`assets/cards/${'assetPack' in kept ? 'birds' : 'birds-plates'}/${bird.id}\\.webp`))
+      await expect(card.locator('.beak img')).toHaveCount(1)
+      await page.evaluate(() => document.fonts.ready)
+      const at = await places(card)
+      found.push(at)
+      const [icons, height] = [around(at.icons), at.card.bottom - at.card.top]
+      const where = `the mark on the card of the ${bird['Common name']}, for a visitor ${who}`
+
+      expect(at.marks, `${where}: marks`).toBe(1)
+      expect(at.last, `${where} is the last thing of the left column`).toBe(true)
+      expect(at.eggs.length).toBe(eggs)
+      // Small: the share of the card's height that the page's mark has of the page's card.
+      expect(Math.abs(icons.bottom - icons.top - SHARE * height), `${where}: its height against ${SHARE * 100}% of the card's`).toBeLessThan(0.5)
+      expect(icons.right - icons.left, `${where}: its width`).toBeCloseTo(icons.bottom - icons.top, 1)
+      // Clear of the eggs, the nest, the wingspan and the power band.
+      for (const egg of at.eggs) expect(touch(icons, egg), `${where} sits on an egg`).toBe(false)
+      if (at.nest) expect(touch(icons, at.nest), `${where} sits on the nest`).toBe(false)
+      for (const part of at.wingspan) expect(touch(icons, part), `${where} sits on the wingspan`).toBe(false)
+      expect(icons.bottom, `${where} reaches into the power band`).toBeLessThanOrEqual(at.power.top + 0.5)
+      expect(icons.top, `${where} stands above the middle row`).toBeGreaterThan(at.column.top)
+
+      if (eggs > 4) {
+        // Three rows of eggs fill the column: the mark stands right of it, level with the last row.
+        const row = around(at.eggs.slice(-(eggs - 4)))
+        expect(at.beside, `${where} is marked as standing beside the eggs`).toBe(true)
+        expect(icons.left, `${where} stands right of the left column`).toBeGreaterThanOrEqual(at.column.right)
+        expect(icons.left - at.column.right, `${where}: how far right of the column, as a share of the card's width`)
+          .toBeLessThan(0.05 * (at.card.right - at.card.left))
+        expect(icons.bottom, `${where} stands on the line of the last row of eggs`).toBeCloseTo(row.bottom, 0)
+        expect(icons.top, `${where} stands level with the last row of eggs`).toBeGreaterThanOrEqual(row.top - 0.5)
+      } else {
+        // In the column, under the last row of eggs (under the points on a bird without an egg), and close to it.
+        expect(icons.left, `${where} begins in the left column`).toBeGreaterThanOrEqual(at.column.left - 0.5)
+        expect(icons.right, `${where} ends in the left column`).toBeLessThanOrEqual(at.column.right + 0.5)
+        if (eggs) {
+          const lowest = Math.max(...at.eggs.map(egg => egg.bottom))
+          expect(icons.top, `${where} stands under the eggs`).toBeGreaterThan(lowest)
+          expect(icons.top - lowest, `${where}: how far under the eggs, as a share of the card's height`).toBeLessThan(0.03 * height)
+        }
+      }
+    }
+    // The same box with a plate and with a silhouette.
+    const [plate, silhouette] = found.map(at => around(at.icons))
+    for (const edge of ['left', 'right', 'top', 'bottom'] as const)
+      expect(Math.abs(plate[edge] - silhouette[edge]), `the mark's ${edge} edge with a plate and with a silhouette`).toBeLessThan(0.5)
+  })
+}
+
+// ---- 5. A bird's page ----
+
+/** The page of the card is open, whole and standing still. */
+async function shown(page: Page, card: Card) {
+  await expectPath(page, `card/${card.id}`)
+  await drawsCard(page, card.id)
+  await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+  await expect(page.locator('.rail.links-pending')).toHaveCount(0)
+  await page.evaluate(() => document.fonts.ready)
+}
+
+// What the page's card of a bird that shows a silhouette drew before a card of the list had a mark
+// of this kind, measured on that build at 1280x800 and at 390x844 with the silhouettes chosen:
+//   - the mark's picture is 16px by 16px at both sizes (the page's text size), on a card 592.8px high
+//     at 1280x800 where the bird has no historical plate (514.8px where it has one) and 491.4px
+//     high at 390x844;
+//   - its left edge is the left column's (26.59px from the card's edge on a card 380px wide,
+//     23.09px on one 330px wide, 22.05px at 390x844);
+//   - its top is 9.60px under the lowest egg at 1280x800 (9.59 to 9.60px over the birds measured)
+//     and 9.39px at 390x844, and 2.59px under the foot of the points on a bird without an egg;
+//   - two icons (a bird that faces both ways) stand 4.46px apart, 36.46px in all.
+// The mark of such a card stays there: these are the numbers the test holds it to, to half a pixel.
+const ON_THE_PAGE = { size: 16, underTheEggs: { desktop: 9.6, phone: 9.39 }, bothWide: 36.46 }
+
+for (const [who, kept] of VISITORS) {
+  test(`the card of a bird's page keeps its small mark under the eggs, where it was, for a visitor ${who}`,
+    async ({ page, context, baseURL, isMobile }) => {
+      await returning(context, baseURL, kept)
+      const plates = !('assetPack' in kept)
+      // A bird that faces left, one that faces right and one that faces both ways, each with eggs and a plate.
+      const birds = ['L', 'R', 'LR'].map(way => BIRDS.find(card => card['Beak direction'] === way && card['Egg limit'] > 0 && WITH_PLATE[card.id]))
+      // And a bird with six eggs, whose mark stands under three rows of them on its page.
+      birds.push(BIRDS.find(card => card['Egg limit'] === 6 && ['L', 'R'].includes(card['Beak direction']) && WITH_PLATE[card.id]))
+      for (const bird of birds) {
+        expect(bird, 'a bird of each kind that has a plate').toBeTruthy()
+        await page.goto(`card/${bird.id}`)
+        await shown(page, bird)
+        const card = pageCard(page)
+        await expect(card.locator('.content-wrapper')).toHaveAttribute('style',
+          new RegExp(`assets/cards/${plates ? 'birds-plates' : 'birds'}/${bird.id}\\.webp`))
+        const at = await places(card)
+        const icons = around(at.icons)
+        const where = `the mark on the page's card of the ${bird['Common name']}`
+        expect(at.marks, `${where}: marks`).toBe(1)
+        expect(at.last, `${where} is the last thing of the left column`).toBe(true)
+        expect(await card.locator('.beak img').evaluateAll(pictures => pictures.map(picture => picture.getAttribute('alt'))))
+          .toEqual(SHOWN[bird['Beak direction']])
+        await expect(card.locator('.beak')).toHaveAttribute('title', 'Beak direction')
+        // Where the page's card of a silhouette had it, and as large: the numbers above.
+        expect(Math.abs(icons.bottom - icons.top - ON_THE_PAGE.size), `${where}: its height against 16px`).toBeLessThan(0.5)
+        const wide = bird['Beak direction'] === 'LR' ? ON_THE_PAGE.bothWide : ON_THE_PAGE.size
+        expect(Math.abs(icons.right - icons.left - wide), `${where}: its width against ${wide}px`).toBeLessThan(0.5)
+        expect(Math.abs(icons.left - at.column.left), `${where}: its left edge against the left column's`).toBeLessThan(0.5)
+        const under = ON_THE_PAGE.underTheEggs[isMobile ? 'phone' : 'desktop']
+        expect(Math.abs(icons.top - Math.max(...at.eggs.map(egg => egg.bottom)) - under), `${where}: how far under the eggs, against ${under}px`)
+          .toBeLessThan(0.5)
+        // No mark beside the eggs, with a plate either, and none in the power band.
+        expect(icons.right, `${where} ends in the left column`).toBeLessThanOrEqual(at.column.right + 0.5)
+        expect(icons.bottom, `${where} reaches into the power band`).toBeLessThanOrEqual(at.power.top + 0.5)
+        for (const egg of at.eggs) expect(touch(icons, egg), `${where} sits on an egg`).toBe(false)
+      }
+    })
+}
+
+test('the page of a bird that faces neither way draws both icons, faint, under a stroke, with a plate and with a silhouette; '
+  + 'a hummingbird\'s page draws its mark with either; and a filter behind the page changes nothing', async ({ page, context, baseURL }) => {
+  const owl = BIRDS.find(card => facesNeither(card) && WITH_PLATE[card.id])
+  const hummingbirds = [HUMMINGBIRDS.find(card => WITH_PLATE[card.id]), HUMMINGBIRDS.find(card => !WITH_PLATE[card.id]) ?? HUMMINGBIRDS[0]]
+  const left = BIRDS.find(card => card['Beak direction'] === 'L' && WITH_PLATE[card.id])
+  for (const [who, kept] of VISITORS) {
+    await context.clearCookies()
+    await returning(context, baseURL, kept)
+    // Neither way: where a bird that faces one way has its icon, in the left column, under the eggs.
+    await page.goto(`card/${owl.id}`)
+    await shown(page, owl)
+    const mark = pageCard(page).locator('.beak')
+    await expect(mark, `the page's card of the ${owl['Common name']}, for a visitor ${who}`).toHaveCount(1)
+    await expect(mark).toHaveClass(/neither/)
+    expect(await mark.locator('img').evaluateAll(icons => icons.map(icon => icon.getAttribute('alt')))).toEqual([LEFT, RIGHT])
+    const look = await mark.evaluate(el => ({
+      icons: [...el.querySelectorAll('img')].map(icon => Number(getComputedStyle(icon).opacity)),
+      stroke: parseFloat(getComputedStyle(el.querySelector('.icons'), '::after').borderTopWidth),
+    }))
+    for (const icon of look.icons) expect(icon, 'an icon is faded').toBeLessThan(0.6)
+    expect(look.stroke, 'the stroke through the icons, in px').toBeGreaterThanOrEqual(2)
+    const at = await places(pageCard(page))
+    const icons = around(at.icons)
+    expect(Math.abs(icons.bottom - icons.top - ON_THE_PAGE.size), 'the height of the icons against 16px').toBeLessThan(0.5)
+    expect(Math.abs(icons.right - icons.left - ON_THE_PAGE.bothWide), 'the icons\' width against two icons side by side').toBeLessThan(0.75)
+    expect(Math.abs(icons.left - at.column.left), 'the icons\' left edge against the left column\'s').toBeLessThan(0.5)
+    expect(icons.top, 'the icons stand under the eggs').toBeGreaterThan(Math.max(...at.eggs.map(egg => egg.bottom)))
+    expect(icons.bottom, 'the icons reach into the power band').toBeLessThanOrEqual(at.power.top + 0.5)
+
+    // A hummingbird's page: one mark, the printed direction, in the card's bottom margin under the benefit box.
+    for (const hummingbird of hummingbirds) {
+      await page.goto(`card/${hummingbird.id}`)
+      await shown(page, hummingbird)
+      const card = pageCard(page)
+      await expect(card.locator('.content-wrapper')).toHaveAttribute('style',
+        new RegExp(`assets/cards/${!('assetPack' in kept) && WITH_PLATE[hummingbird.id] ? 'birds-plates' : 'birds'}/${hummingbird.id}\\.webp`))
+      await expect(card.locator('.beak'), `the page's card of the ${hummingbird['Common name']}, for a visitor ${who}`).toHaveCount(1)
+      expect(await card.locator('.beak img').evaluateAll(icons => icons.map(icon => icon.getAttribute('alt'))))
+        .toEqual(SHOWN[hummingbird['Beak direction']])
+      const under = await card.evaluate(root => {
+        const [icon, benefit, wrapper] = [root.querySelector('.beak img'), root.querySelector('.benefit-square'), root.querySelector('.content-wrapper')]
+          .map(el => el.getBoundingClientRect())
+        return { top: icon.top - benefit.bottom, bottom: wrapper.bottom - icon.bottom, left: icon.left - wrapper.left }
+      })
+      expect(under.top, 'the mark stands under the benefit box').toBeGreaterThanOrEqual(-0.5)
+      expect(under.bottom, 'the mark stands inside the card').toBeGreaterThan(0)
+      expect(under.left, 'the mark stands inside the card').toBeGreaterThan(0)
+    }
+
+    // A filter that would not list the card is on behind the page: the page's card has its mark all the same.
+    await page.goto(`card/${left.id}?beak=right`)
+    await shown(page, left)
+    await expect(pageCard(page).locator('.beak img')).toHaveAttribute('alt', LEFT)
+    // And no filter at all: the same.
+    await page.goto(`card/${left.id}`)
+    await shown(page, left)
+    await expect(pageCard(page).locator('.beak img')).toHaveAttribute('alt', LEFT)
+    // The list behind the page draws no mark without a filter.
+    expect((await seen(page)).filter(card => card.marks).map(card => card.name), 'marks in the list behind the page').toEqual([])
+  }
+})
+
+// ---- 6. The daily puzzle's reveal ----
+
+test.describe('the daily puzzle', () => {
+  test.use(ZONE)
+
+  test('the card the puzzle reveals draws no beak mark, with a beak filter on in the list the visitor came from, '
+    + 'and the page it opens draws one', async ({ page, context, baseURL }) => {
+    await returning(context, baseURL)
+    const bird = answerOf(TODAY) as unknown as Card
+    // From a list with a beak filter on to the puzzle, inside the same page view: the filter is still the form's.
+    await page.clock.install({ time: at(TODAY) })
+    await page.goto('./?beak=left')
+    await everyMark(page, 'marks in the list with the filter on')
+    const toPuzzle = page.getByRole('link', { name: 'Birdle Guess today\'s bird Play', exact: true })
+    await expect(toPuzzle).toHaveCount(1)
+    await toPuzzle.click()
+    await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
+    const help = page.locator('app-daily-help dialog')
+    if (await help.evaluate((sheet: HTMLDialogElement) => sheet.open)) await help.getByRole('button', { name: 'Start guessing' }).click()
+    await guess(page, bird['Common name'])
+    const card = reveal(page).locator('.card app-bird-card')
+    await expect(card.locator('.title')).toHaveText(bird['Common name'])
+    await expect(card.locator('.content-wrapper')).toHaveAttribute('style', /assets\/cards\/birds/)
+    await expect(card.locator('.beak'), 'beak marks on the card the puzzle reveals').toHaveCount(0)
+
+    // The page that a press on that card opens draws the mark, as every bird's page does.
+    await reveal(page).getByRole('button', { name: `Open the card of ${bird['Common name']}` }).click()
+    const sheet = page.getByRole('dialog')
+    await expect(sheet.locator('app-bird-card .title')).toHaveText(bird['Common name'])
+    await expect(sheet.locator('app-bird-card .beak')).toHaveCount(1)
+    expect(await sheet.locator('app-bird-card .beak img').evaluateAll(icons => icons.map(icon => icon.getAttribute('alt'))))
+      .toEqual(SHOWN[bird['Beak direction']])
+    // Behind the page the reveal's card still has none.
+    await expect(card.locator('.beak')).toHaveCount(0)
+  })
+
+  test('the card the puzzle reveals draws no beak mark on a visit that begins at the puzzle', async ({ page, context, baseURL }) => {
+    await returning(context, baseURL)
+    const bird = answerOf(TODAY) as unknown as Card
+    await openDaily(page, at(TODAY))
+    await guess(page, bird['Common name'])
+    const card = reveal(page).locator('.card app-bird-card')
+    await expect(card.locator('.title')).toHaveText(bird['Common name'])
+    await expect(card.locator('.beak')).toHaveCount(0)
+  })
+})
+
+// ---- 7. A press, and the keyboard ----
+
+// A first visit, with the cookie question still on the page: the mark is part of the card, so a
+// press on it is the card's, and it is no stop of the keyboard.
+for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
+  test(`on a first visit a press on a card's beak mark is the card's and opens its page, and Tab does not stop on a mark, at ${width}x${height}`,
+    async ({ page, isMobile }) => {
+      test.skip(isMobile !== (width < 600), 'a phone\'s size in the phone project, the desktop\'s in the desktop project')
+      await page.setViewportSize({ width, height })
+      await page.goto('./?beak=left')
+      await everyMark(page, 'marks with the left beak on')
+      await expect(page.getByRole('region', { name: QUESTION })).toBeVisible()
+      await page.evaluate(() => document.fonts.ready)
+
+      // Every mark of the first cards, at its middle, where the card stands once it is brought into view.
+      const missed = await listCards(page).evaluateAll(cards => cards.slice(0, 18).flatMap(card => {
+        const mark = card.querySelector('.beak img')
+        card.scrollIntoView({ block: 'nearest', behavior: 'instant' })
+        const box = mark.getBoundingClientRect()
+        const hit = document.elementFromPoint(box.left + box.width / 2, box.top + box.height / 2)
+        return hit && card.contains(hit) ? [] : [`${card.getAttribute('aria-label')}: a press on its mark would hit ${hit ? hit.tagName + '.' + hit.className : 'nothing'}`]
+      }))
+      expect(missed, 'marks whose middle is not the card\'s to press').toEqual([])
+
+      // No mark, and nothing in one, is a stop of the keyboard: after a card comes the next card.
+      expect(await listCards(page).evaluateAll(cards => cards.flatMap(card =>
+        [...card.querySelectorAll('.beak, .beak *')].filter(el => (el as HTMLElement).tabIndex >= 0).map(() => card.getAttribute('aria-label')))),
+      'cards whose mark takes the keyboard').toEqual([])
+      const names = await listCards(page).evaluateAll(cards => cards.slice(0, 2).map(card => card.getAttribute('aria-label')))
+      await listCards(page).first().focus()
+      await page.keyboard.press('Tab')
+      await expect(listCards(page).nth(1)).toBeFocused()
+
+      // A press on the first card's mark opens that card's page.
+      await page.evaluate(() => window.scrollTo(0, 0))
+      const first = listCards(page).first()
+      await first.scrollIntoViewIfNeeded()
+      const box = await first.locator('.beak img').boundingBox()
+      if (isMobile) await page.touchscreen.tap(box.x + box.width / 2, box.y + box.height / 2)
+      else await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2)
+      await expect(page.getByRole('dialog').locator('app-bird-card .title')).toHaveText(names[0])
+      await expect(page.getByRole('dialog').locator('app-bird-card .beak')).toHaveCount(1)
+    })
+}
+
+// ---- The screens: nothing is cut off and no card grows ----
+
+for (const [width, height] of [[320, 568], [390, 844], [1280, 800]]) {
+  test(`with a beak filter on no card of the list is another size, no mark is cut off and the page is no wider than its window, at ${width}x${height}`,
+    async ({ page, context, baseURL, isMobile }) => {
+      test.skip(isMobile !== (width < 600), 'a phone\'s sizes in the phone project, the desktop\'s in the desktop project')
+      await returning(context, baseURL)
+      await page.setViewportSize({ width, height })
+      const sizes = () => listCards(page).evaluateAll(cards => cards.slice(0, 18).map(card => {
+        const { width: wide, height: high } = card.getBoundingClientRect()
+        return `${card.getAttribute('aria-label')}: ${Math.round(wide * 10) / 10}x${Math.round(high * 10) / 10}`
+      }))
+      await page.goto('./?beak=left')
+      await everyMark(page, 'marks with the left beak on')
+      await drawn(page)
+      await page.evaluate(() => document.fonts.ready)
+      const withMarks = await sizes()
+      const cut = await listCards(page).evaluateAll(cards => cards.slice(0, 18).flatMap(card => {
+        const tile = card.getBoundingClientRect()
+        return [...card.querySelectorAll('.beak img')].filter(icon => {
+          const box = icon.getBoundingClientRect()
+          return box.left < tile.left || box.right > tile.right || box.top < tile.top || box.bottom > tile.bottom || !box.width || !box.height
+        }).map(() => card.getAttribute('aria-label'))
+      }))
+      expect(cut, 'cards whose mark reaches out of the card').toEqual([])
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), 'the page scrolls sideways').toBe(0)
+
+      // Every card of a list is one size: the cards of the list without a filter are that size too.
+      await page.goto('./')
+      await drawn(page)
+      await page.evaluate(() => document.fonts.ready)
+      const without = await sizes()
+      expect(new Set(withMarks.map(size => size.split(': ')[1])).size, 'sizes of the cards with the filter on').toBe(1)
+      expect(new Set(without.map(size => size.split(': ')[1])), 'the size of a card without the filter and with it')
+        .toEqual(new Set(withMarks.map(size => size.split(': ')[1])))
+    })
+}
