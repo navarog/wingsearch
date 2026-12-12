@@ -818,6 +818,9 @@ export interface Narrowed {
     impossible: boolean
 }
 
+/** Whether a phrase of the sentence sets a beak direction (`facing left`): the list then draws its cards' beak marks. */
+export const setsBeak = (phrases: Phrase[]): boolean => phrases.some(({ filter }) => !!filter.beak)
+
 /**
  * Applies the phrases on top of the form's state without widening it: a card has to pass both. `text` is
  * what is left for the text search. The form's own query is never changed -- the caller keeps it.

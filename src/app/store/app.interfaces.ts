@@ -48,7 +48,18 @@ export interface Understood {
     either: boolean
     // Leftover words that no card has, so the result does not depend on them.
     unused: string
+    // The sentence set a beak direction (`facing left`), which the form's own row then does not show.
+    beak?: boolean
 }
+
+/**
+ * Whether a beak filter is on: the form's row of the two beaks is not at "both" (one beak alone, or
+ * neither, which lists the birds that face neither way), however it came to be so, or the search
+ * was read as a sentence that set a beak. While it is, the list draws the beak mark of its cards
+ * (DisplayComponent hands this to them); a card's page always draws it.
+ */
+export const beakFilterOn = ({ query, understood }: Pick<AppState, 'query' | 'understood'>): boolean =>
+    (!!query?.beak && !(query.beak.left && query.beak.right)) || !!understood?.beak
 
 export interface BirdCard {
     id: number

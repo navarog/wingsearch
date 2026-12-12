@@ -23,7 +23,7 @@ import HummingbirdCards from '../../assets/data/hummingbirds.json'
 import Parameters from '../../assets/data/parameters.json'
 import { birdCardsSearch, bonusCardsSearch } from './cards-search'
 import { nameSuggester, Suggestion } from './name-suggest'
-import { narrowQuery, sentenceReader, stem, SYNONYMS, tokenize } from './sentence-search'
+import { narrowQuery, sentenceReader, setsBeak, stem, SYNONYMS, tokenize } from './sentence-search'
 import { restrictRuling, rulingCorpus } from './rulings'
 import { bonusSearchMap, dynamicPercentage } from './bonus-search-map'
 import { hasFanArtCard } from './fan-art'
@@ -348,7 +348,10 @@ const searchSentence = (
     // and so is a lone character that was neither searched nor understood.
     const found = (
         cards: (BirdCard | BonusCard | RulingCard)[], text: string, unused: string[], suggestionsFor: string = null, either = false
-    ) => ({ cards, suggestionsFor, understood: { chips, text, either, unused: [...unused, ...refused, ...dropped].join(' ') } })
+    ) => ({
+        cards, suggestionsFor,
+        understood: { chips, text, either, unused: [...unused, ...refused, ...dropped].join(' '), beak: setsBeak(phrases) },
+    })
     const search = (text: string) =>
         narrowResults(state, { ...narrowed, main: text }, text ? birdTextMatches(state, text) : [], false, keep).cards
 
