@@ -2863,7 +2863,9 @@ and a page on its way to paper painting every card that still waits.
 the page on a plain ground in the page's ink and on no picture;
 a card's name and the line after the last card standing on the ground itself,
 read from the pixels a browser paints behind them,
-where the bird's picture behind the page's head reaches down behind the list (under the first rows at 640x900 and 560x900, and in a list of one card at 600x960, 560x900 and 1024x1366);
+where the bird's picture behind the page's head reached down behind the list until the page had its band (under the first rows at 640x900 and 560x900,
+and in a list of one card at 600x960,
+560x900 and 1024x1366);
 a card with its edge on that ground and a tile with no fill and no shadow of its own;
 a tile's name,
 its ring for the keyboard,
@@ -4527,7 +4529,7 @@ because a phone opens its keyboard for a focused text box,
 over the result the tap was made to see.
 A click from the keyboard or a screen reader has no press before it and gets the focus move.
 
-The chips stand above the list and across its width, under the row with the count of cards (see "The band, the search row and the filters' frame").
+The chips stand above the list and across its column, under the row with the count of cards (see "The band, the search row and the filters' frame").
 The form draws them in the box that holds everything above the list (`.below-panel`, the first thing of the form's `section.results`), and the list follows that box in the flow.
 So the first row of cards starts lower by what the chips take, however many lines that is, and goes up again when the sentence is deleted.
 Until December 2026 the chips stood in the room that the filter panel kept free under itself,
@@ -6006,7 +6008,7 @@ the browser's languages and the choice;
   and Norwegian Bokmål and `no` are one.
   The site goes by the first of the browser's languages that it has whole, and English is one of those: a browser that asks for English before German is shown English and no line.
 - **The line is a line of the page and not a banner** ([src/app/first-visit/](src/app/first-visit/)).
-  It stands in the row's box above the list, above the chips (the form hands it to `app-understood` as content), across the list's width (see "The band, the search row and the filters' frame").
+  It stands in the row's box above the list, above the chips (the form hands it to `app-understood` as content), across the list's column (see "The band, the search row and the filters' frame").
   Its buttons are 44px high on every screen.
   It goes by the language whose words are on screen, so "Shown in German" is there once the page is, and not while the German file is on its way or when it could not be fetched.
   It is gone once the visitor has said which language they want (`ViewAddressService.saidLanguage`):
@@ -8661,17 +8663,31 @@ Birdle's page has no band and is as it was.
   - **The list says on its own element whether the filters stand beside it**:
     `app-display` has the class `beside-filters` exactly while the filters are open in a window from 1080px (`beside()` of the form, which the shell binds),
     and never while they are closed or stand in the list's place.
-    The list then has less of the window's width, and its own stylesheet can set fewer cards across by that class.
-    Nothing reads the class yet: beside the filters the list has the columns the window's width gives it.
-    Those are six across from 990px, so beside the filters a tile is 103px wide at 1080px, 137px at 1280px and 177px at 1920px, where a tile of the list across the page is 144px wide or more.
-    On tiles that small one bonus card's explanation lies on its share of cards (card 1007, in seven languages, at 1280px),
-    and no browser test holds the bonus cards' tiles beside the filters:
-    `e2e/room-on-a-bonus-card.spec.ts` hides the filters and reads the list across the page.
-  - **The list stands inside the page's frame**, which keeps 12px at the window's sides, 8px in a window narrower than 360px and 20px from 700px.
-    The list used to stand 5px from the window's sides.
-    So with the filters closed a tile is 3 to 7.5px narrower than it was in a window narrower than 1440px (175px where it was 182px at 390px, 193px where it was 198px at 1280px),
-    and as wide as it was from 1440px,
-    where the list is 1400px wide.
+    The list then has less of the window's width, and its own stylesheet sets fewer cards across by that class: four, and five in a window from 1400px (see "The list on the page's ground").
+    Beside the filters a tile is 165.5px wide at 1080px,
+    215.5px at 1280px,
+    245.3px at 1399px,
+    193.2px at 1400px and 217.2px at 1920px:
+    never narrower than the narrowest tile of the list across the page,
+    which is 151.66px wide,
+    at 990px.
+    The list's first page is 20 cards there, and with the filters hidden, where six stand in a row again, the list makes its 20 up to 24.
+    No browser test reads the bonus cards' tiles beside the filters: `e2e/room-on-a-bonus-card.spec.ts` hides the filters and reads the list across the page.
+  - **The frame keeps 12px at the window's sides, 8px in a window narrower than 360px and 20px from 700px, and the list keeps its own sides.**
+    The two rows and what stands above the list stand inside the frame's sides.
+    The list reaches out of them by what the frame keeps free (`--frame-side` in `filters-frame.scss`), to the 5px from the window's sides that its own stylesheet gives it.
+    So across the page a card is as wide as the list's rules make it at every width of window:
+    185px at 390px,
+    152px at 660px,
+    153.3px at 1000px and 200px at 1280px,
+    each measured beside a build without the frame.
+    Inside the frame's sides a card was up to 12px narrower (173px at 390px, 146px at 660px, 146.7px at 1000px).
+    That is too narrow in some windows for the sign that asks for hand-made art:
+    under a finger the sign is 44px tall,
+    and on a hummingbird's card 147px wide,
+    in a window 330px wide,
+    its foot lay 0.6px under its room.
+    Beside the filters the list's left side is the room after the sidebar, and its right side is 5px from the window's as everywhere.
 - **Inside the frame is the form as it was**, with the six counts of the list in one row at its head (`.counts-row`): the three kinds of card side by side and the three habitats one under the other.
   The counts stood in the panel's header where it had room for them,
   from 706px of window,
@@ -8698,7 +8714,7 @@ Birdle's page has no band and is as it was.
   "808 cards" and Reset were 2px wider than the page at 320px,
   and a row that took a second line for the whole list gave it up when a filter made the count shorter,
   which moved every control of the open filters up by 52px under a finger.
-- **What stands above the list stands under the row with the count, across the list's width, at every width.**
+- **What stands above the list stands under the row with the count, across the list's column, at every width.**
   The form lays it out in one box above the list (`.below-panel`): the line of a first visit about its language, and the chips of a search read as a sentence.
   They are in the flow: what one of them takes, the list starts lower by, and the list goes up by it when it leaves.
   The room that the panel kept free under itself, into which the row of links was laid, is gone with the panel.
@@ -9569,11 +9585,13 @@ Those requests are the whole count: no script of the counter's is loaded.
   The scrolling of the list is not counted either: no press makes it.
   **A phone and a desk are not told apart**: no name says how the page was laid out.
   The same control has the same name at every width.
-  Three names are sent from windows of some widths only:
+  Four names are sent from windows of some widths only:
   `related-rulings-fold`,
   whose fold is drawn up to 760px,
   `filters-show-cards`,
   whose button is drawn below 1080px,
+  `list-link`,
+  whose link is drawn from 860px,
   and `home-link`,
   whose link is drawn from 1024px.
   And `filters-opened` is sent less from a wide window, where the filters stand open when the page opens and a press that shows them follows one that hid them.
@@ -11534,6 +11552,7 @@ Two things keep the pictures now, the same two as for the fonts:
   the two card backs the filter panel shows,
   the footer's picture in both sizes,
   the installed app's icon that the bar of a card's page shows the logo's bird from,
+  the one that the band draws its bird from,
   and the stylesheets' pictures in `media/` (the footer's background and the five power colours, and the page's background while a stylesheet drew it):
   115 files,
   769 kB,
@@ -11655,14 +11674,14 @@ So:
   and it is there to be noticed:
   the list was 768,777 bytes when it was written,
   which left room for one more expansion's two symbols at the Americas' sizes (28 kB) and not for two.
-  It is 763,905 bytes now.
+  It is 786,344 bytes now.
   The cards' symbols are drawn exactly,
   all but the five nests,
   which made the list 21,118 bytes larger;
-  it holds the icon that the bar of a card's page shows the logo's bird from (10,688 bytes);
+  it holds the icon that the bar of a card's page shows the logo's bird from (10,688 bytes) and the one that the band draws its bird from (22,439 bytes);
   and it no longer holds the page's background picture (36,678 bytes),
   which no stylesheet draws.
-  That leaves 36,095 bytes: room for one more expansion's two symbols at those sizes, and not for two.
+  That leaves 13,656 bytes: no room for one more expansion's two symbols at those sizes.
   A symbol that is drawn cannot be left out of the list, so past the cap either raise it on purpose or move a large picture that is not a symbol (the footer's) to `LEFT_TO_THE_VISIT`.
 - **A picture anywhere else** (a new background in a stylesheet, an `<img>` in a template) fails the test until it has a line in the group, or an entry in the test's `LEFT_TO_THE_VISIT` with the reason.
   The list's size is capped because the worker of every visitor fetches the whole list: what the page has just loaded is answered by the browser's cache, and the rest is a download.
@@ -12212,7 +12231,9 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   five from 825px and six from 990px,
   in a list 1400px wide at the most.
   Between two rows are 12px and between two cards of a row 10px in a window under 660px, and 16px and 14px from 660px; they were 16px everywhere.
-  The narrowest card is 151.66px wide, at 990px, and the first card starts where it started (616px down the page at 1280×800, 152px at 390×844).
+  The narrowest card is 151.66px wide, at 990px.
+  When the list came onto the ground the first card started where it had started, 616px down the page at 1280×800 and 152px at 390×844.
+  Under the band and its two rows it starts 268.8px down the page at 1280×800 and 248.9px at 390×844.
   **With the class `beside-filters` on the list's element, `app-display`, four cards stand in a row** with 18px and 16px between them, and five in a window from 1400px.
   It is for a list that is narrower than its window because the filters stand beside it.
   The search form sets the class, through the shell, exactly while the filters stand open beside the list, which is from 1080px of window (see "The band, the search row and the filters' frame").

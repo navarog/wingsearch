@@ -985,7 +985,9 @@ The first card and the count are read by their boxes after a wait of the page's 
 It reads each colour from the page: a rule of the list names a token of `src/_tokens.scss`, and a test asks the browser what that token comes to, so no colour is written in the tests a second time.
 The page must stand on that ground and on no picture;
 a card's name and the line after the last card must stand on the ground itself:
-the bird's picture behind the page's head is drawn as large as the window lets it and reaches down behind the list,
+until the list's page had its band it drew a bird's picture behind its head,
+as large as the window let it,
+which reached down behind the list,
 so the test makes the letters clear,
 takes the pixels a browser paints inside the boxes of their lines,
 and fails on a pixel that the text's colour is under 4.5 to 1 on,
@@ -994,7 +996,9 @@ under the first rows at 640x900 and 560x900 and in a list of one card at 600x960
 a card must have its edge and its tile no fill and no shadow;
 the cards in a row must be what the window's width says,
 at sixteen widths,
-and four or five with the class `beside-filters` set by the test on the list's element;
+with the filters hidden where a window opens them beside the list,
+and four or five beside the filters,
+where the list carries the class `beside-filters`;
 under 660px every tile must have its name under its card,
 the name its button says,
 hidden from a screen reader and inside what a press opens,
@@ -1007,6 +1011,9 @@ the line over the window's foot must say how many of the cards are shown,
 and the line after the last card that every card is;
 and while cards are still to come the last row must be whole,
 after each of two scrolls at six sizes of window and after a change of the window's width.
+At a desk the page opens with the filters beside the list and 20 cards:
+what a test says of the list across the page it says there with the filters hidden,
+where six cards stand in a row and the list makes its 20 up to 24.
 **A test that waits for the list's first page waits for `firstPage(page)` cards** ([fixtures.ts](fixtures.ts)):
 18,
 and 20 where four or five cards stand in a row and the list makes its page up to a whole row:
