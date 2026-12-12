@@ -51,7 +51,7 @@ const PAGE = (phone: boolean) => ['card-page-jump', 'link-species', ...(phone ? 
   ...(phone ? [] : ['list-link'])]
 const PART = ['bird-part-jump', 'bird-part-box', 'link-source', 'link-species']
 const BIRDLE = ['birdle-link', 'birdle-sheet', 'birdle-hint', 'birdle-share']
-/** A name no walk sends: no bird of the build has the map of sightings yet, and the test of it makes its own. */
+/** A name no walk sends: the walks do not turn the frame of a bird's two maps, and the test of it makes a map of its own. */
 const MAP = 'bird-map-switched'
 /** The other: the button to a language's spreadsheet is drawn on a page that is not English, and the walks are English. Its test picks a language. */
 const SHEET = 'language-spreadsheet'
@@ -447,8 +447,8 @@ test('each button of the pair "Card" and "Bird" says the pair\'s name after a lo
 })
 
 // The map of recorded sightings shares a frame with the range map, and a visitor turns the frame
-// with its chips, its arrows or a finger. No bird of the build has such a map yet, so the page is
-// answered with a made-up one (made-up-sightings.ts).
+// with its chips, its arrows or a finger. Which birds of the build have such a map follows the
+// downloads, so the page is answered with a made-up one (made-up-sightings.ts).
 test('the two maps of a bird: a chip, an arrow or a finger that turns the frame says so, once, and the frame as the page draws it says nothing', async ({ browser, baseURL, isMobile }) => {
   const told = await counted(browser, baseURL)
   const { page, context } = told

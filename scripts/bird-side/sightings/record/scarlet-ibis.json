@@ -1,0 +1,454 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Scarlet Ibis",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  20,
+  11,
+  3,
+  8,
+  1
+ ],
+ "card": 674,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -3,
+   -9,
+   1
+  ],
+  [
+   -1,
+   -9,
+   43
+  ],
+  [
+   -4,
+   -8,
+   18
+  ],
+  [
+   -2,
+   -8,
+   2257
+  ],
+  [
+   0,
+   -8,
+   7
+  ],
+  [
+   -3,
+   -7,
+   9
+  ],
+  [
+   -1,
+   -7,
+   38
+  ],
+  [
+   1,
+   -7,
+   14
+  ],
+  [
+   -6,
+   -6,
+   1
+  ],
+  [
+   -4,
+   -6,
+   90
+  ],
+  [
+   -2,
+   -6,
+   1
+  ],
+  [
+   -23,
+   -5,
+   1
+  ],
+  [
+   -24,
+   -4,
+   24
+  ],
+  [
+   -22,
+   -4,
+   2
+  ],
+  [
+   10,
+   -4,
+   1
+  ],
+  [
+   12,
+   -4,
+   19
+  ],
+  [
+   -19,
+   -3,
+   340
+  ],
+  [
+   11,
+   -3,
+   1
+  ],
+  [
+   25,
+   -3,
+   2
+  ],
+  [
+   -22,
+   -2,
+   110
+  ],
+  [
+   -20,
+   -2,
+   1815
+  ],
+  [
+   -18,
+   -2,
+   3349
+  ],
+  [
+   22,
+   -2,
+   2
+  ],
+  [
+   24,
+   -2,
+   1
+  ],
+  [
+   -21,
+   -1,
+   10973
+  ],
+  [
+   -19,
+   -1,
+   1332
+  ],
+  [
+   -17,
+   -1,
+   2956
+  ],
+  [
+   -15,
+   -1,
+   980
+  ],
+  [
+   23,
+   -1,
+   3
+  ],
+  [
+   -22,
+   0,
+   1182
+  ],
+  [
+   -20,
+   0,
+   21
+  ],
+  [
+   -18,
+   0,
+   3
+  ],
+  [
+   -16,
+   0,
+   54
+  ],
+  [
+   -14,
+   0,
+   1118
+  ],
+  [
+   -12,
+   0,
+   2
+  ],
+  [
+   24,
+   0,
+   2
+  ],
+  [
+   -21,
+   1,
+   9
+  ],
+  [
+   -13,
+   1,
+   65
+  ],
+  [
+   -12,
+   2,
+   15
+  ],
+  [
+   -15,
+   3,
+   4
+  ],
+  [
+   -13,
+   3,
+   2
+  ],
+  [
+   -16,
+   4,
+   2
+  ],
+  [
+   -14,
+   4,
+   3725
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 43,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 3,
+ "keys": [
+  "3C2DL"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Eudocimus ruber"
+ ],
+ "records": 30594,
+ "records_beyond": 0,
+ "records_left_out": 3,
+ "scientific": "Eudocimus ruber",
+ "slug": "scarlet-ibis",
+ "where": {
+  "countries": [
+   [
+    "Colombia",
+    10823
+   ],
+   [
+    "Brazil",
+    3875
+   ],
+   [
+    "Trinidad (main part)",
+    3128
+   ],
+   [
+    "Venezuela",
+    2261
+   ],
+   [
+    "Belgium",
+    1371
+   ],
+   [
+    "Guyana",
+    1187
+   ],
+   [
+    "Suriname",
+    1078
+   ],
+   [
+    "French Guiana",
+    973
+   ],
+   [
+    "Netherlands (main part)",
+    612
+   ],
+   [
+    "Ecuador (main part)",
+    224
+   ],
+   [
+    "Puerto Rico",
+    186
+   ],
+   [
+    "France (main part)",
+    145
+   ],
+   [
+    "Portugal (main part)",
+    80
+   ],
+   [
+    "United Kingdom",
+    78
+   ],
+   [
+    "Italy (main part)",
+    32
+   ],
+   [
+    "United States of America",
+    24
+   ],
+   [
+    "Germany",
+    17
+   ],
+   [
+    "Spain (main part)",
+    11
+   ],
+   [
+    "United States Virgin Islands",
+    10
+   ],
+   [
+    "Peru",
+    8
+   ],
+   [
+    "People's Republic of China",
+    2
+   ],
+   [
+    "Malaysia",
+    1
+   ],
+   [
+    "Qatar",
+    1
+   ],
+   [
+    "Slovenia",
+    1
+   ],
+   [
+    "Switzerland",
+    1
+   ],
+   [
+    "United Arab Emirates",
+    1
+   ]
+  ],
+  "records": 30594,
+  "sea": 4464,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 43 hexagons hold 30,594 records. Most records lie in Colombia (35%), Brazil (13%) and Trinidad (main part) (10%). 15% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 3 records in 3 hexagons. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 3 records in 3 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 3 records in 3 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Colombia (35%), Brazil (13%) and Trinidad (main part) (10%). 15% lie at sea or on small islands the map does not name."
+ }
+}

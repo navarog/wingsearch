@@ -1,0 +1,658 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Yellow Bittern",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  12,
+  21,
+  22,
+  21,
+  2
+ ],
+ "card": 446,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   25,
+   -7,
+   2
+  ],
+  [
+   27,
+   -7,
+   12
+  ],
+  [
+   29,
+   -7,
+   117
+  ],
+  [
+   31,
+   -7,
+   4
+  ],
+  [
+   22,
+   -6,
+   3
+  ],
+  [
+   24,
+   -6,
+   27
+  ],
+  [
+   26,
+   -6,
+   2808
+  ],
+  [
+   28,
+   -6,
+   318
+  ],
+  [
+   30,
+   -6,
+   8
+  ],
+  [
+   32,
+   -6,
+   165
+  ],
+  [
+   15,
+   -5,
+   71
+  ],
+  [
+   17,
+   -5,
+   104
+  ],
+  [
+   23,
+   -5,
+   119
+  ],
+  [
+   25,
+   -5,
+   204
+  ],
+  [
+   27,
+   -5,
+   3093
+  ],
+  [
+   29,
+   -5,
+   150
+  ],
+  [
+   31,
+   -5,
+   32
+  ],
+  [
+   33,
+   -5,
+   440
+  ],
+  [
+   6,
+   -4,
+   18
+  ],
+  [
+   12,
+   -4,
+   37
+  ],
+  [
+   14,
+   -4,
+   66
+  ],
+  [
+   16,
+   -4,
+   2217
+  ],
+  [
+   18,
+   -4,
+   968
+  ],
+  [
+   20,
+   -4,
+   2090
+  ],
+  [
+   22,
+   -4,
+   520
+  ],
+  [
+   24,
+   -4,
+   72
+  ],
+  [
+   26,
+   -4,
+   523
+  ],
+  [
+   28,
+   -4,
+   11403
+  ],
+  [
+   30,
+   -4,
+   11
+  ],
+  [
+   32,
+   -4,
+   5
+  ],
+  [
+   7,
+   -3,
+   30
+  ],
+  [
+   11,
+   -3,
+   247
+  ],
+  [
+   15,
+   -3,
+   3644
+  ],
+  [
+   17,
+   -3,
+   2197
+  ],
+  [
+   19,
+   -3,
+   4909
+  ],
+  [
+   21,
+   -3,
+   1080
+  ],
+  [
+   23,
+   -3,
+   3897
+  ],
+  [
+   25,
+   -3,
+   4323
+  ],
+  [
+   27,
+   -3,
+   18353
+  ],
+  [
+   8,
+   -2,
+   2
+  ],
+  [
+   10,
+   -2,
+   3
+  ],
+  [
+   16,
+   -2,
+   4909
+  ],
+  [
+   18,
+   -2,
+   4703
+  ],
+  [
+   20,
+   -2,
+   2741
+  ],
+  [
+   22,
+   -2,
+   9819
+  ],
+  [
+   24,
+   -2,
+   5546
+  ],
+  [
+   28,
+   -2,
+   4071
+  ],
+  [
+   32,
+   -2,
+   59
+  ],
+  [
+   34,
+   -2,
+   2386
+  ],
+  [
+   15,
+   -1,
+   9
+  ],
+  [
+   17,
+   -1,
+   7154
+  ],
+  [
+   21,
+   -1,
+   746
+  ],
+  [
+   23,
+   -1,
+   2465
+  ],
+  [
+   25,
+   -1,
+   129
+  ],
+  [
+   27,
+   -1,
+   1115
+  ],
+  [
+   29,
+   -1,
+   586
+  ],
+  [
+   31,
+   -1,
+   431
+  ],
+  [
+   35,
+   -1,
+   58
+  ],
+  [
+   37,
+   -1,
+   16
+  ],
+  [
+   16,
+   0,
+   10
+  ],
+  [
+   22,
+   0,
+   804
+  ],
+  [
+   24,
+   0,
+   8282
+  ],
+  [
+   26,
+   0,
+   52
+  ],
+  [
+   28,
+   0,
+   136
+  ],
+  [
+   30,
+   0,
+   21
+  ],
+  [
+   32,
+   0,
+   6
+  ],
+  [
+   11,
+   1,
+   160
+  ],
+  [
+   15,
+   1,
+   72
+  ],
+  [
+   23,
+   1,
+   268
+  ],
+  [
+   25,
+   1,
+   290
+  ],
+  [
+   27,
+   1,
+   503
+  ],
+  [
+   29,
+   1,
+   51
+  ],
+  [
+   31,
+   1,
+   1
+  ],
+  [
+   33,
+   1,
+   2
+  ],
+  [
+   22,
+   2,
+   42
+  ],
+  [
+   24,
+   2,
+   23
+  ],
+  [
+   28,
+   2,
+   11
+  ],
+  [
+   27,
+   3,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 78,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 3,
+ "keys": [
+  "CR94N"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  1
+ ],
+ "made_up": false,
+ "names": [
+  "Botaurus sinensis"
+ ],
+ "records": 121970,
+ "records_beyond": 0,
+ "records_left_out": 97,
+ "scientific": "Ixobrychus sinensis",
+ "slug": "yellow-bittern",
+ "where": {
+  "countries": [
+   [
+    "India",
+    24573
+   ],
+   [
+    "Taiwan",
+    19374
+   ],
+   [
+    "Thailand",
+    13910
+   ],
+   [
+    "People's Republic of China",
+    7987
+   ],
+   [
+    "Cambodia",
+    3651
+   ],
+   [
+    "Philippines",
+    3500
+   ],
+   [
+    "Malaysia",
+    2302
+   ],
+   [
+    "Sri Lanka",
+    2208
+   ],
+   [
+    "Vietnam",
+    2079
+   ],
+   [
+    "Indonesia",
+    1199
+   ],
+   [
+    "Bangladesh",
+    1147
+   ],
+   [
+    "Honshu",
+    570
+   ],
+   [
+    "Nepal",
+    473
+   ],
+   [
+    "Myanmar",
+    462
+   ],
+   [
+    "Oman",
+    170
+   ],
+   [
+    "Pakistan",
+    119
+   ],
+   [
+    "South Korea (main part)",
+    82
+   ],
+   [
+    "Laos",
+    62
+   ],
+   [
+    "Saudi Arabia",
+    30
+   ],
+   [
+    "Brunei",
+    23
+   ],
+   [
+    "East Timor (main part)",
+    21
+   ],
+   [
+    "Kyushu",
+    20
+   ],
+   [
+    "Egypt",
+    18
+   ],
+   [
+    "Jammu and Kashmir",
+    12
+   ],
+   [
+    "Arunachal Pradesh",
+    11
+   ],
+   [
+    "Jejudo",
+    10
+   ],
+   [
+    "Bhutan",
+    4
+   ],
+   [
+    "Nanseishoto",
+    4
+   ],
+   [
+    "Papua New Guinea (main part)",
+    2
+   ],
+   [
+    "Australia",
+    1
+   ],
+   [
+    "Russia",
+    1
+   ]
+  ],
+  "records": 121970,
+  "sea": 37945,
+  "states": [
+   [
+    "India (main part)",
+    21995
+   ],
+   [
+    "Andaman and Nicobar",
+    2578
+   ]
+  ],
+  "states_of": "India"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 78 hexagons hold 121,970 records. Most records lie in India (20%), Taiwan (16%) and Thailand (11%). In India most lie in India (main part) and Andaman and Nicobar. 31% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 97 records in 3 hexagons. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.32qqzb. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.32qqzb. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 97 records in 3 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 97 records in 3 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in India (20%), Taiwan (16%) and Thailand (11%). In India most lie in India (main part) and Andaman and Nicobar. 31% lie at sea or on small islands the map does not name."
+ }
+}

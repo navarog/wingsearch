@@ -1,0 +1,337 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Spangled Drongo",
+ "box": [
+  0.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  10,
+  3,
+  6,
+  4,
+  6
+ ],
+ "card": 343,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   18,
+   -4,
+   7
+  ],
+  [
+   20,
+   -4,
+   4
+  ],
+  [
+   27,
+   -1,
+   1
+  ],
+  [
+   29,
+   -1,
+   1
+  ],
+  [
+   30,
+   0,
+   3110
+  ],
+  [
+   32,
+   0,
+   750
+  ],
+  [
+   29,
+   1,
+   359
+  ],
+  [
+   31,
+   1,
+   51
+  ],
+  [
+   33,
+   1,
+   3505
+  ],
+  [
+   35,
+   1,
+   1151
+  ],
+  [
+   37,
+   1,
+   10
+  ],
+  [
+   28,
+   2,
+   437
+  ],
+  [
+   30,
+   2,
+   23702
+  ],
+  [
+   32,
+   2,
+   2202
+  ],
+  [
+   34,
+   2,
+   53208
+  ],
+  [
+   36,
+   2,
+   10
+  ],
+  [
+   38,
+   2,
+   103
+  ],
+  [
+   29,
+   3,
+   1
+  ],
+  [
+   31,
+   3,
+   4
+  ],
+  [
+   33,
+   3,
+   21605
+  ],
+  [
+   35,
+   3,
+   10649
+  ],
+  [
+   34,
+   4,
+   239
+  ],
+  [
+   36,
+   4,
+   103441
+  ],
+  [
+   33,
+   5,
+   4
+  ],
+  [
+   35,
+   5,
+   15656
+  ],
+  [
+   37,
+   5,
+   2
+  ],
+  [
+   32,
+   6,
+   3
+  ],
+  [
+   34,
+   6,
+   306
+  ],
+  [
+   35,
+   7,
+   2
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world-pacific",
+ "hexagon_width": 80,
+ "hexagons": 29,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 5,
+ "keys": [
+  "6CTRQ"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Dicrurus bracteatus"
+ ],
+ "records": 240523,
+ "records_beyond": 0,
+ "records_left_out": 5,
+ "scientific": "Dicrurus bracteatus",
+ "slug": "spangled-drongo",
+ "where": {
+  "countries": [
+   [
+    "Australia",
+    154074
+   ],
+   [
+    "Papua New Guinea (main part)",
+    2925
+   ],
+   [
+    "Indonesia",
+    2556
+   ],
+   [
+    "Solomon Islands",
+    24
+   ],
+   [
+    "India",
+    7
+   ],
+   [
+    "Nepal",
+    4
+   ],
+   [
+    "Philippines",
+    2
+   ]
+  ],
+  "records": 240523,
+  "sea": 80931,
+  "states": [
+   [
+    "Queensland",
+    125147
+   ],
+   [
+    "New South Wales",
+    17150
+   ],
+   [
+    "Northern Territory",
+    11062
+   ],
+   [
+    "Western Australia",
+    401
+   ],
+   [
+    "Victoria",
+    199
+   ],
+   [
+    "Australian Capital Territory",
+    103
+   ],
+   [
+    "Tasmania",
+    12
+   ]
+  ],
+  "states_of": "Australia"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 29 hexagons hold 240,523 records. Most records lie in Australia (64%), Papua New Guinea (main part) (1%) and Indonesia (1%). In Australia most lie in Queensland, New South Wales and the Northern Territory. 34% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 5 records in 5 hexagons. The picture shows: The world, the Pacific in the middle (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 5 records in 5 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 5 records in 5 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Australia (64%), Papua New Guinea (main part) (1%) and Indonesia (1%). In Australia most lie in Queensland, New South Wales and the Northern Territory. 34% lie at sea or on small islands the map does not name."
+ }
+}
