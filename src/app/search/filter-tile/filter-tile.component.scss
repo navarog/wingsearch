@@ -81,6 +81,12 @@
     letter-spacing: .02em;
 }
 
+// A wide picture is as wide as its tile, so the word on its corner ends at the picture's own
+// edge: further out it would lie over the next tile.
+:host(.wide) .tile-badge {
+    right: -2px;
+}
+
 .tile-word {
     max-width: 100%;
     overflow-wrap: break-word;
