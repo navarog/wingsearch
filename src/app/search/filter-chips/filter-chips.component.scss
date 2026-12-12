@@ -5,20 +5,15 @@
     display: contents;
 }
 
-// The chips are a part of the row with the count of cards: under the row's buttons in a narrow
-// window, and after them, in what the row has left, where the filters stand beside the list.
+// The chips stand under the row with the count of cards, at the head of the list's column: as many
+// lines of them as there are, with the list after them.
 .set {
     display: flex;
-    flex: 1 1 100%;
     flex-wrap: wrap;
     align-items: center;
     gap: 6px var(--ws-s2);
     min-width: 0;
-}
-
-// Where the filters stand beside the list (the form says so on this element): in the row's own line.
-:host(.in-row) .set {
-    flex: 1 1 0;
+    margin-bottom: var(--ws-s3);
 }
 
 .tag {

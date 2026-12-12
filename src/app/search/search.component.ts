@@ -464,7 +464,7 @@ export class SearchComponent implements OnInit, AfterViewInit {
     }
     this.onQueryChange('chips')
     afterNextRender(() => {
-      const chips = this.host.nativeElement.querySelectorAll<HTMLElement>('.found .tag')
+      const chips = this.host.nativeElement.querySelectorAll<HTMLElement>('.results app-filter-chips .tag')
       const next = chips[Math.min(index, chips.length - 1)] ?? this.rowToggle?.nativeElement
       next?.focus({ preventScroll: true })
     }, { injector: this.injector })

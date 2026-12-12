@@ -245,9 +245,19 @@
     }
 }
 
-// How many filters are set, on a button that shows the filters.
+// How many filters are set, on a button that shows the filters: on the button's corner, where it
+// takes no room of the row. The button is as wide with a number as without one, so nothing beside
+// it or under it moves when a filter is set.
+.filters-toggle,
+.dockbtn {
+    position: relative;
+}
+
 .badge {
-    display: inline-grid;
+    position: absolute;
+    top: -8px;
+    right: -6px;
+    display: grid;
     place-items: center;
     box-sizing: border-box;
     min-width: 22px;
@@ -257,16 +267,6 @@
     background: var(--ws-accent);
     color: var(--ws-on-accent);
     font: 700 var(--ws-t-fine)/1 var(--ws-f-text);
-}
-
-.dockbtn .badge {
-    margin-left: 6px;
-}
-
-// The chips of what is set are not drawn while the filters stand in the list's place: the groups
-// of the filters say there what each has set.
-.found.in-place app-filter-chips {
-    display: none;
 }
 
 .fieldbtn:focus-visible,

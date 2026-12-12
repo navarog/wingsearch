@@ -858,7 +858,7 @@ describe('SearchComponent template', () => {
     })
 
     it('has a chip while it is on, which switches it off, and is counted on the button that shows the filters', () => {
-      const chips = () => Array.from(fixture.nativeElement.querySelectorAll('.found button.tag')) as HTMLElement[]
+      const chips = () => Array.from(fixture.nativeElement.querySelectorAll('.results app-filter-chips button.tag')) as HTMLElement[]
       expect(chips()).toEqual([])
 
       toggle.click()
@@ -927,7 +927,7 @@ describe('SearchComponent template', () => {
       fixture.componentInstance.onQueryChange()
       fixture.detectChanges()
 
-      expect(form().querySelectorAll('.found button.tag').length).toBe(0)
+      expect(form().querySelectorAll('app-filter-chips button.tag').length).toBe(0)
       expect(form().querySelector('.filters-toggle .badge')).toBeNull()
     })
 
@@ -2076,7 +2076,9 @@ describe('SearchComponent template', () => {
   describe('what is set', () => {
     const component = () => fixture.componentInstance
     const row = () => fixture.nativeElement.querySelector('.found') as HTMLElement
-    const chips = () => Array.from(row().querySelectorAll('button.tag')) as HTMLButtonElement[]
+    /** The list's own column, which begins with the chips. */
+    const results = () => fixture.nativeElement.querySelector('section.results') as HTMLElement
+    const chips = () => Array.from(results().querySelectorAll('app-filter-chips button.tag')) as HTMLButtonElement[]
     /** What each chip says: its symbol where it has no picture, "not" where its birds are left out, and its words. Not its cross. */
     const words = () => chips().map(chip => Array.from(chip.children).filter(part => !part.matches('img, .tag-off'))
       .map(part => part.textContent.trim()).join(' '))
@@ -2107,15 +2109,20 @@ describe('SearchComponent template', () => {
       expect(head('language')).toBeNull()
     })
 
-    it('is a chip for each filter that is set, in a group named "What is set", after Reset in the row with the count', () => {
+    it('is a chip for each filter that is set, in a group named "What is set", under the row with the count '
+      + 'at the head of the list\'s column', () => {
       press('fish', 'ground nest', 'yellow power')
 
       expect(words()).toEqual(['fish', 'ground nest', 'yellow power'])
       const group = chips()[0].parentElement
       expect(group.getAttribute('role')).toBe('group')
       expect(group.getAttribute('aria-label')).toBe('What is set')
-      expect(group.closest('.found')).toBe(row())
-      expect(row().querySelector('.row-reset').compareDocumentPosition(group) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
+      // Under the row, and no part of it: the row is as tall with chips as without, and so the
+      // filters beside the list stand where they stood when a filter is set.
+      expect(group.closest('.found')).toBeNull()
+      expect(row().compareDocumentPosition(group) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
+      expect(results().firstElementChild.tagName.toLowerCase()).toBe('app-filter-chips')
+      expect(group.closest('aside.filters')).toBeNull()
       // They are not the chips of a search read as a sentence, which stand elsewhere under another name.
       expect(group.closest('app-understood')).toBeNull()
       expect(chips().some(chip => chip.classList.contains('understood-chip'))).toBe(false)
@@ -2324,19 +2331,18 @@ describe('SearchComponent template', () => {
       expect(sendEvent).not.toHaveBeenCalled()
     })
 
-    it('is not drawn while the filters stand in the list\'s place, and says so on the row', () => {
+    it('is not drawn while the filters stand in the list\'s place, with the list it stands above', () => {
       const width = windowWidth()
       width.is(false)
       fixture.destroy()
       fixture = TestBed.createComponent(SearchComponent)
       fixture.detectChanges()
       press('fish')
-      expect(row().classList.contains('in-place')).toBe(false)
-      expect(getComputedStyle(chips()[0]).display).not.toBe('none')
+      expect(chips()[0].offsetParent).not.toBeNull()
 
       row().querySelector<HTMLElement>('.filters-toggle').click()
       fixture.detectChanges()
-      expect(row().classList.contains('in-place')).toBe(true)
+      expect(getComputedStyle(results()).display).toBe('none')
       expect(chips()[0].offsetParent).toBeNull()
       // The number stays on the button, which now hides the filters.
       expect(number('.filters-toggle')).toEqual(['1', 'true', '1 set'])
@@ -2344,7 +2350,38 @@ describe('SearchComponent template', () => {
       // Beside the list they are drawn with the filters open.
       width.becomes(true)
       fixture.detectChanges()
-      expect(row().classList.contains('in-place')).toBe(false)
+      expect(chips()[0].offsetParent).not.toBeNull()
+    })
+
+    it('says of a group with nothing kept that it holds none, in one chip that shows everything of the group again', () => {
+      // No power colour at all: an address can say it, and no press on a tile leads there.
+      const colours = component().query.colors
+      const none = Object.fromEntries(Object.keys(colours).map(colour => [colour, false])) as typeof colours
+      component().query = { ...component().query, colors: none }
+      component().onQueryChange()
+      fixture.detectChanges()
+
+      expect(words()).toEqual(['not Power colour'])
+      expect(head('power').textContent.replace(/\s+/g, ' ').trim()).toBe('not any')
+      expect(head('power').classList.contains('is-set')).toBe(true)
+      expect(number('.filters-toggle')).toEqual(['1', 'true', '1 set'])
+      chips()[0].click()
+      fixture.detectChanges()
+      expect(Object.values(component().query.colors).every(on => on)).toBe(true)
+      expect(chips()).toEqual([])
+
+      // Every promo pack switched off, one press a pack: the last press leaves none, and the chip brings all six back.
+      const packs = Array.from(fixture.nativeElement.querySelectorAll('section.packs button.tile')) as HTMLElement[]
+      packs.forEach(pack => {
+        pack.click()
+        fixture.detectChanges()
+      })
+      expect(words()).toEqual(['not Promo packs'])
+      expect(head('packs').textContent.replace(/\s+/g, ' ').trim()).toBe('not any')
+      chips()[0].click()
+      fixture.detectChanges()
+      expect(Object.values(component().query.promoPack).every(on => on)).toBe(true)
+      expect(head('packs').textContent.trim()).toBe('any')
     })
 
     it('says its words in the language where it has them, and that they are English where not', () => {
@@ -3855,9 +3892,8 @@ describe('SearchComponent, the filters\' frame', () => {
     it('stands between the button that shows the filters and Reset, in the row under the search row', () => {
       made(false)
 
-      // After Reset stand the chips of what is set, which hold nothing while nothing is set.
-      expect(Array.from(one('.found').children).map(child => child.className || child.tagName.toLowerCase()))
-        .toEqual(['btn filters-toggle', 'count', 'textbtn row-reset', 'app-filter-chips'])
+      // Three things and no box between them: the chips of what is set stand under the row, above the list.
+      expect(Array.from(one('.found').children).map(child => child.className)).toEqual(['btn filters-toggle', 'count', 'textbtn row-reset'])
       expect(one('.fieldrow').compareDocumentPosition(one('.found')) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
     })
 

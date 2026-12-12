@@ -14,7 +14,9 @@
     }
 }
 
-// A group's head: its name, and at the line's end what the group has set.
+// A group's head: its name, and at the line's end what the group has set. One line, whatever is
+// set: a head that took a second line for a long list would move the group's own tiles under the
+// pointer that had just pressed one of them.
 .fhead {
     display: flex;
     align-items: baseline;
@@ -51,11 +53,14 @@
 }
 
 .now {
+    flex: 0 1 auto;
     min-width: 0;
+    overflow: hidden;
     color: var(--ws-ink-2);
     font: 400 var(--ws-t-fine)/1.2 var(--ws-f-text);
     text-align: right;
-    overflow-wrap: anywhere;
+    text-overflow: ellipsis;
+    white-space: nowrap;
 
     &.is-set {
         color: var(--ws-ink);

@@ -28,25 +28,22 @@
 <div class="hintrow"><p class="hint" id="main-search-hint" appWords="Name, scientific name or power text."></p></div>
 
 <div class="wrap">
-  <!-- How many filters are set, on a button that shows the filters: the number, and for a screen
-       reader the number in words. Not drawn while nothing is set. -->
+  <!-- How many filters are set, on a button that shows the filters: the number, on the button's
+       corner, and for a screen reader the number in words. Not drawn while nothing is set. -->
   <ng-template #howMany>
     @if (set().length; as n) {
       <span class="badge" aria-hidden="true">{{ n }}</span><span class="visually-hidden" [appEnglish]="setEnglish()">{{ setLine() }}</span>
     }
   </ng-template>
   <!-- The row under the search row: the button that shows and hides the filters, how many cards
-       the list holds, as the page's heading, Reset, and a chip for each filter that is set: in the
-       row's own line in a window wide enough for the filters beside the list, and under it in a
-       narrower one. The chips are not drawn while the filters stand in the list's place. -->
-  <div class="found" #foundRow [class.in-place]="filtersOpen() && !wide()">
+       the list holds, as the page's heading, and Reset. -->
+  <div class="found" #foundRow>
     <button #rowToggle type="button" class="btn filters-toggle" aria-controls="site-filters" [attr.aria-expanded]="filtersOpen()"
       (click)="toggleFilters(rowToggle)"><span [appWords]="filtersOpen() ? 'Hide filters' : 'Filters'"></span><ng-container
         [ngTemplateOutlet]="howMany"></ng-container></button>
     <h1 class="count" aria-live="polite" aria-atomic="true" [appEnglish]="foundEnglish()">{{ foundLine() }}</h1>
     <button type="button" class="textbtn row-reset" appAnalyticsEvent="Reset filter" appCount="filter-reset"
       (click)="clearFilter()"><span appWords="Reset"></span><mat-icon>filter_alt</mat-icon></button>
-    <app-filter-chips [class.in-row]="wide()" [set]="set()" (removed)="unset($event.filter, $event.index)"></app-filter-chips>
   </div>
   <!-- For a screen reader, about the buttons of three states: a food, and a habitat among the counts
        (three-states.ts). The three lines describe a food by its state and are not drawn. The status
@@ -340,6 +337,10 @@
       </div>
     </aside>
     <section class="results" [attr.aria-label]="words('Cards')">
+      <!-- A chip for each filter that is set, under the row with the count and above the list: at
+           the head of the list's own column, so that a filter that is set moves the list and never
+           the filters beside it. Not drawn, with the list, while the filters stand in the list's place. -->
+      <app-filter-chips [set]="set()" (removed)="unset($event.filter, $event.index)"></app-filter-chips>
       <div class="below-panel">
         <!-- How a search that found nothing was read as a sentence: a chip for each phrase that became
              a filter. Above the list and across its width, so that it is in view with the filters closed. -->
