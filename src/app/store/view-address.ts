@@ -288,7 +288,8 @@ const steps = (set: Steps) => set.only ? set.only.join(',') : range(set)
 /** A typed range, and after it what the view says of the flightless birds where it says anything. */
 const typedRange = (field: keyof typeof RANGE_ENDS, value: { min: number, max: number, flightless?: 'only' | 'out' }) => {
     const whole = value.min === RANGE_ENDS[field].min && value.max === RANGE_ENDS[field].max
-    const said = value.flightless === 'only' ? FLIGHTLESS : value.flightless === 'out' ? `-${FLIGHTLESS}` : ''
+    // A range whose first number is the higher fits no bird, a flightless one neither: the word would say nothing.
+    const said = value.flightless === 'only' ? FLIGHTLESS : value.flightless === 'out' && value.min <= value.max ? `-${FLIGHTLESS}` : ''
     return [...(whole && said ? [] : [range(value)]), ...(said ? [said] : [])].join(',')
 }
 

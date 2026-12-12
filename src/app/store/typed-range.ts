@@ -93,13 +93,13 @@ export const RANGE_PILLS: { [key in RangeKey]: readonly { min: number, max: numb
         { min: 7, max: 9, label: '7-9' },
     ],
     wingspan: [
-        { min: 0, max: 30, label: 'up to 30', low: true },
+        { min: 0, max: 30, label: 'up-to-30', low: true },
         { min: 31, max: 40, label: '31-40' },
         { min: 41, max: 50, label: '41-50' },
         { min: 51, max: 65, label: '51-65' },
         { min: 66, max: 75, label: '66-75' },
         { min: 76, max: 100, label: '76-100' },
-        { min: 101, max: 500, label: 'over 100', high: true },
+        { min: 101, max: 500, label: 'over-100', high: true },
     ],
 }
 

@@ -36,8 +36,9 @@
     }
   </ng-template>
   <!-- The row under the search row: the button that shows and hides the filters, how many cards
-       the list holds, as the page's heading, Reset, and a chip for each filter that is set. The
-       chips are not drawn while the filters stand in the list's place. -->
+       the list holds, as the page's heading, Reset, and a chip for each filter that is set: in the
+       row's own line in a window wide enough for the filters beside the list, and under it in a
+       narrower one. The chips are not drawn while the filters stand in the list's place. -->
   <div class="found" #foundRow [class.in-place]="filtersOpen() && !wide()">
     <button #rowToggle type="button" class="btn filters-toggle" aria-controls="site-filters" [attr.aria-expanded]="filtersOpen()"
       (click)="toggleFilters(rowToggle)"><span [appWords]="filtersOpen() ? 'Hide filters' : 'Filters'"></span><ng-container
@@ -45,7 +46,7 @@
     <h1 class="count" aria-live="polite" aria-atomic="true" [appEnglish]="foundEnglish()">{{ foundLine() }}</h1>
     <button type="button" class="textbtn row-reset" appAnalyticsEvent="Reset filter" appCount="filter-reset"
       (click)="clearFilter()"><span appWords="Reset"></span><mat-icon>filter_alt</mat-icon></button>
-    <app-filter-chips [set]="set()" (removed)="unset($event.filter, $event.index)"></app-filter-chips>
+    <app-filter-chips [class.in-row]="wide()" [set]="set()" (removed)="unset($event.filter, $event.index)"></app-filter-chips>
   </div>
   <!-- For a screen reader, about the buttons of three states: a food, and a habitat among the counts
        (three-states.ts). The three lines describe a food by its state and are not drawn. The status
@@ -282,14 +283,14 @@
              adds the rulings to the list, the Fan Art Pack's switch, and what the cards are painted with. -->
         <div class="fgroup more">
           <!-- A button that is a switch: on while the rulings are in the list. Its name is its count
-               and "Official rulings", and its tooltip, which says what the next press does, is its
-               description. It says "on" and "off" and not "pressed". -->
+               and "Official rulings", in that order, and its tooltip, which says what the next press
+               does, is its description. It says "on" and "off" and not "pressed". -->
           <button type="button" role="switch" appAnalyticsEvent="Toggle rulings" appCount="filter-rulings" class="switch rulings-toggle"
             [attr.aria-checked]="!!query.stats.rulings" (click)="toggleRulings()" (keydown.enter)="once($event)"
             [appTip]="query.stats.rulings ? 'Hide official rulings' : 'Show official rulings'">
+            <span class="switch-n">{{rulingCards | async}}</span>
             <mat-icon>gavel</mat-icon>
             <span class="switch-word" appWords="Official rulings"></span>
-            <span class="switch-n">{{rulingCards | async}}</span>
           </button>
           <!-- A filter rather than a set: it narrows the birds to those the Fan Art Pack has a card for,
                so Reset clears it and no cookie keeps it. Not drawn while the filter is hidden

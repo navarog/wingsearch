@@ -20,10 +20,9 @@
     }
 }
 
-@media (min-width: 1080px) {
-    .set {
-        flex: 1 1 0;
-    }
+// Where the filters stand beside the list (the form says so on this element): in the row's own line.
+:host(.in-row) .set {
+    flex: 1 1 0;
 }
 
 .tag {

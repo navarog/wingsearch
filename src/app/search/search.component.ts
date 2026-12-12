@@ -333,8 +333,9 @@ export class SearchComponent implements OnInit, AfterViewInit {
   private readonly cards = this.store.selectSignal(({ app }) => app.birdCards)
   readonly held = computed<{ points: Held, wingspan: Held }>(() => {
     const of = (field: 'Victory points' | 'Wingspan'): Held => {
-      const birds = this.cards().filter(isBirdCard).map(card => card[field]).filter(value => typeof value === 'number') as number[]
-      const hummingbird = this.cards().find(isHummingbirdCard)
+      const cards = this.cards() ?? []
+      const birds = cards.filter(isBirdCard).map(card => card[field]).filter(value => typeof value === 'number') as number[]
+      const hummingbird = cards.find(isHummingbirdCard)
       return { lo: Math.min(...birds), hi: Math.max(...birds), hummingbirds: Number(hummingbird?.[field] ?? 0) }
     }
     return { points: of('Victory points'), wingspan: of('Wingspan') }
@@ -404,11 +405,11 @@ export class SearchComponent implements OnInit, AfterViewInit {
   /** How many cards of a kind the list holds, and how many birds of a habitat. */
   kindCount(kind: string): number {
     const stats = this.stats()
-    return kind === 'birds' ? stats.birdCards : kind === 'hummingbirds' ? stats.hummingbirdCards : stats.bonusCards
+    return (kind === 'birds' ? stats.birdCards : kind === 'hummingbirds' ? stats.hummingbirdCards : stats.bonusCards) ?? 0
   }
 
   habitatCount(habitat: string): number {
-    return this.stats().habitat[habitat]
+    return this.stats().habitat?.[habitat] ?? 0
   }
 
   // ---- What is set ----
@@ -425,7 +426,7 @@ export class SearchComponent implements OnInit, AfterViewInit {
       powers: this.offeredPowers().map(tile => tile.value),
       foods: this.offeredFoods().map(tile => tile.value),
       fanArt: this.hasFanArtFilter,
-    }, this.bonusNow())
+    }, this.bonusNow() ?? [])
   })
 
   private readonly byGroup = computed(() => {
