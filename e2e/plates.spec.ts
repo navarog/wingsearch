@@ -1735,9 +1735,10 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
    * What a press on `part` would land on, where the part is now or scrolled to the lower edge of
    * the window: at its middle, 4px inside its left end, its right end and its upper edge, and 8px
    * inside its lower edge. 8px there, because a button of Material's takes presses 6px above and
-   * below its own box: on the two wide screens Reset stands right under the "Bird display" field,
-   * and the lowest 6px of the field's empty hint line are Reset's by that (on the phone the two
-   * share a line while the Fan Art toggle is hidden). A link in running text can be broken over
+   * below its own box: while the filters were a panel, Reset stood right under the "Bird display"
+   * field on the two wide screens, and the lowest 6px of the field's empty hint line were Reset's
+   * by that. Reset stands in the filters' foot now, and the walk still asks 8px inside. A link in
+   * running text can be broken over
    * two lines, and the middle of the box around both is on neither, so such a link is tried line
    * by line, and across each line only: the letters of the lines above and below it reach into a
    * line's own box.

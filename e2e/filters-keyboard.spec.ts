@@ -270,9 +270,10 @@ for (const { name, answered } of VISITS) {
     // stops on is whole in the window, nothing cuts it, a press at its middle is its own, and the
     // search field stands where it stood: a browser moves a row sideways when the keyboard comes
     // to a control that the row cuts off.
-    // No tooltip is hidden for it: one that stayed on a count's middle would be found. The tooltip
-    // of the stop before is on its way out as Tab arrives, and it can lie for a moment on the count
-    // under its own, so each look is taken again until the count rests.
+    // No tooltip is hidden for it. A tooltip of the form takes no press (search.component.ts), so
+    // the tooltip of the stop before, which is on its way out as Tab arrives and can lie for a
+    // moment on the count under its own, is not in the way of a press there. Each look is still
+    // taken again until the count rests.
     for (const width of NARROW_END) {
       test(`at ${width}px of window Tab comes to six counts at the head of the open filters, each whole in the window and taking a press at its middle`,
         async ({ page, baseURL, isMobile }) => {

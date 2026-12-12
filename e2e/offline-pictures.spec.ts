@@ -123,8 +123,8 @@ async function scrollToTile(page: Page, tile: Locator) {
  * The address of a bird's silhouette, when the visit with a connection did not load it
  * (`shown` are the pictures it did load).
  *
- * The list takes its next 18 cards once it has been scrolled 70% of the way down, and on the
- * desktop screen the scroll to the first tile under the open filter panel is that far. Those
+ * The list takes its next 18 cards once it has been scrolled 70% of the way down, and a scroll
+ * to a tile can be that far. Those
  * cards are rows below the screen, made ready ahead of the visitor. No visit has shown them, so
  * the worker cannot have their birds, and such a card is drawn without its bird and with nothing
  * broken in its place: the bird is a background of the card (the second test looks at that). A

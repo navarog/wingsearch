@@ -481,13 +481,14 @@ test('a second tap at the place a button had when the panel opened presses that 
 })
 
 // A hand does not jump from one button to the next: it moves the mouse across the rows between
-// them. A row's tooltip comes up under the middle of what it is on as soon as the mouse is there,
-// stays while the mouse is on the tooltip itself, and takes the clicks where it lies. A click on
-// a button puts the row's tooltip away only once the tooltip has come up all the way, which takes
-// it 150 ms; the click of a quick hand is earlier than that, and so is Playwright's, which sends
-// the move and the press together. So the tooltip is still up when the mouse moves on.
-// While the tooltips were on the groups of buttons they stood under the middle of the buttons, over
-// the buttons of the row below: the mouse arrived on the dark box and the second click did nothing.
+// them. A row's tooltip comes up under the middle of what it is on as soon as the mouse is there.
+// A click on a button puts the row's tooltip away only once the tooltip has come up all the way,
+// which takes it 150 ms; the click of a quick hand is earlier than that, and so is Playwright's,
+// which sends the move and the press together. So the tooltip is still up when the mouse moves on.
+// The form is one column wherever it stands, so the tooltip of a row lies on the buttons of the row
+// below. A tooltip that stays while the mouse is on it and takes the clicks where it lies, as
+// Material's does when left to itself, was what the mouse arrived on: the second click did nothing.
+// No tooltip of the form takes a press (search.component.ts), so the click is the button's under it.
 for (const [first, second, afterFirst, afterBoth, birds] of [
   ['yellow power', 'ground nest', '?power=yellow', '?power=yellow&nest=ground',
     BIRDS.filter(bird => colorOf(bird) === 'yellow' && bird['Nest type'] === 'ground').length],
