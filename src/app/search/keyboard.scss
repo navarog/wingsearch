@@ -2,7 +2,8 @@
 // the cross of a chosen bonus card, and the option the keyboard is on in an open list. The form's
 // own buttons draw the ring in their own rules. One ring for all of them, the new look's: 3px of
 // the focus token, 2px off. Only under `:focus-visible`: a click and a tap draw nothing.
-// (A field of Material's draws a line of its own under itself.) The component lists this file last.
+// (A field of Material's draws a line of its own under itself, and has the ring round it as well:
+// below.) The component lists this file last.
 
 button[mat-icon-button]:focus-visible,
 mat-icon[matChipRemove]:focus-visible {
@@ -25,6 +26,18 @@ mat-icon[matChipRemove]:focus-visible {
     // A chosen bonus card in its field: the keyboard is on a part inside the chip, which this
     // component's styles do not reach.
     mat-chip-row.custom-chip:has(.mat-mdc-chip-action:focus-visible) {
+        outline: 3px solid var(--ws-focus);
+        outline-offset: 2px;
+    }
+
+    // The two fields of Material's, the bonus cards field and the "Bird display" list: a label, a
+    // value and a line under them, with no edge of their own. The ring goes round the box that
+    // holds those three, which is a part inside the field that this component's styles do not
+    // reach. It is not drawn on the input or on the list itself: that box cuts off what is drawn
+    // inside it, and a ring there lost its sides. A text field shows the ring however the focus
+    // came to it, as the fields of a typed range do; the list only while the keyboard is on it.
+    app-search mat-form-field:has(mat-select:focus-visible) .mat-mdc-text-field-wrapper,
+    app-search mat-form-field.long-field:has(input:focus-visible) .mat-mdc-text-field-wrapper {
         outline: 3px solid var(--ws-focus);
         outline-offset: 2px;
     }

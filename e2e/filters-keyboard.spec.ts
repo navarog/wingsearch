@@ -141,8 +141,9 @@ type Control = { name: string, at: Locator, state: State, field?: boolean, withi
  * The button that clears the search field and the cross of a range are not in the list: each is
  * there only while its field holds something, and the tests that type hold each to being the stop
  * after its field. The button that shows the list again is in it where the filters stand in the
- * list's place, which is where it is drawn. `field` is a field of Material's, which shows the
- * keyboard by a line under itself.
+ * list's place, which is where it is drawn. `field` is a field of Material's, whose ring goes
+ * round the field's own box (its label, its value and the line under them) and not round the
+ * input or the list that has the keyboard.
  */
 function controls(page: Page, set: string[] = []): Control[] {
   const inFilters = (all: Omit<Control, 'within'>[]) => all.map(control => ({ ...control, within: FILTERS }))
@@ -1059,9 +1060,10 @@ for (const { name, answered } of VISITS) {
     // without, and the pixels that differ between the two by 3 to 1 or more. What lay there before
     // is what lies around the ring. A control with a ring has such pixels on all four sides of its
     // middle, two or more deep, and enough of them for a line around seven tenths of its box. The
-    // bonus cards field and the "Bird display" list are fields of Material's and keep the line
-    // Material draws under them, which is as wide as the field. The search field and the fields of
-    // a range are no fields of Material's: each has a ring, the search field's inside its edge.
+    // bonus cards field and the "Bird display" list are fields of Material's: each keeps the line
+    // Material draws under it and has the ring round the field's own box, which holds its label,
+    // its value and that line. The search field and the fields of a range are no fields of
+    // Material's: each has a ring, the search field's inside its edge.
     // Three tests, so that none is long: the search field to the power colours, the eggs to the
     // beaks, and the bonus cards field to Reset, which is the last control however many the form has.
     for (const [part, from, to] of [
@@ -1069,7 +1071,7 @@ for (const { name, answered } of VISITS) {
       ['from the eggs to the beaks', EGGS[0], 'the bonus cards field'],
       ['from the bonus cards field to Reset', 'the bonus cards field', null],
     ] as const) {
-      test(`every control ${part} shows where the keyboard is, by a ring or a line that is 3 to 1 against what was there`,
+      test(`every control ${part} shows where the keyboard is, by a ring that is 3 to 1 against what was there`,
         async ({ page, baseURL }) => {
           await visit(page, baseURL, answered)
           await openWithKeys(page)
@@ -1176,31 +1178,45 @@ function ringedOptions(page: Page): Promise<string[]> {
     .map(option => option.textContent.trim().replace(/\s+/g, ' ').split(/(?<=[a-z])(?=[A-Z])/)[0]), RING)
 }
 
+/** The box of a field of Material's that holds its label, its value and its line: where its ring is drawn. */
+const fieldBox = (at: Locator) => at.locator('xpath=ancestor::mat-form-field[1]').locator('.mat-mdc-text-field-wrapper')
+
 /**
  * Holds a control that has the keyboard to showing it: by a ring that is two pixels deep on every
- * side of the control's middle and goes round it, or, for a field of Material's, by a line as wide
- * as the field.
+ * side of the control's middle and goes round it. The ring of a field of Material's goes round the
+ * field's own box, and the line Material draws under the field is as wide as the field beside it.
  */
 async function showsTheKeyboard(page: Page, { name: what, at, field }: Pick<Control, 'name' | 'at' | 'field'>) {
-  const { strong, sides, box } = await ringOf(page, at)
   if (field) {
-    expect(strong, `${what}: a line as wide as the field`).toBeGreaterThanOrEqual(Math.floor(0.9 * box.width))
-  } else {
-    expect(Math.min(sides.left, sides.right, sides.above, sides.below),
-      `${what}: the ring is two pixels deep on every side (${JSON.stringify(sides)})`).toBeGreaterThanOrEqual(2)
-    expect(strong, `${what}: enough of a ring to go round it`).toBeGreaterThanOrEqual(Math.floor(1.4 * (box.width + box.height)))
+    // The ring is the look's, as a stylesheet says it, on the box it goes round.
+    expect(await ringAround(fieldBox(at)), `${what}: the ring round the field's own box`).toEqual(RING)
+    // The suggestions of the bonus cards field are open while the keyboard is in it. They hang from
+    // the field's box and lie over the lower side of its ring, and the suggestion the keyboard is on
+    // has the ring then. Escape puts them away and leaves the keyboard in the field, with its ring whole.
+    if (await at.getAttribute('aria-expanded') === 'true') {
+      await page.keyboard.press('Escape')
+      await expect(at, `${what}: Escape puts the suggestions away`).toHaveAttribute('aria-expanded', 'false')
+      await expect(at, `${what}: and leaves the keyboard in the field`).toBeFocused()
+      expect(await ringAround(fieldBox(at)), `${what}: the ring round the field's own box, with the suggestions away`).toEqual(RING)
+    }
   }
+  const { strong, sides, box } = await ringOf(page, at, field ? fieldBox(at) : at)
+  expect(Math.min(sides.left, sides.right, sides.above, sides.below),
+    `${what}: the ring is two pixels deep on every side (${JSON.stringify(sides)})`).toBeGreaterThanOrEqual(2)
+  // (A field's own line under it is among what differs as well: the ring alone is enough to go round the field.)
+  expect(strong, `${what}: enough of a ring to go round it`).toBeGreaterThanOrEqual(Math.floor(1.4 * (box.width + box.height)))
 }
 
 /**
  * What the keyboard's focus draws on `target`, which has it: the pixels that differ by 3 to 1 or
  * more between a picture with the focus and one without, how many there are, and how deep they
- * stand on each side of the control's middle.
+ * stand on each side of the middle of `around`, the box the ring goes round (the control itself,
+ * or for a field of Material's the field's own box).
  */
-async function ringOf(page: Page, target: Locator) {
+async function ringOf(page: Page, target: Locator, around = target) {
   await target.evaluate(el => el.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'instant' }))
   const screen = page.viewportSize()
-  const box = await target.boundingBox()
+  const box = await around.boundingBox()
   const margin = 6
   const clip = {
     x: Math.max(0, Math.floor(box.x) - margin),
