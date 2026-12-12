@@ -219,11 +219,15 @@ the two buttons that show and hide the filters,
 with what each says of itself and what the count is told,
 which is nothing while the form is drawn,
 the page brought to the row and the keyboard handed to the region where they open in the list's place,
-the page brought to that row when the search or a filter is changed from below it,
+the page brought to that row when something is typed from below it,
+and to where the list begins at the search row's foot,
+and no further,
+when a filter is pressed from below that,
 with the keyboard left where it is,
-and left where it stands at that row or above it,
+and left where it stands at that place or above it,
 while the filters stand in the list's place,
-and for a language or a bird display that is picked,
+and for a chip of a sentence that is removed,
+a language or a bird display that is picked,
 a scroll and a step back,
 the button that shows the cards,
 Escape,
@@ -2820,7 +2824,9 @@ to its last card;
 and at 1280x800 from 2400px down the list and at 390x844 from 6000px down it,
 a name typed,
 a filter pressed and a letter typed with the filters hidden each show the new result from its first card,
-with the count of cards in the window,
+with the count of cards in the window after the typing and after the phone's filter,
+and in the row just above the window's list after a filter pressed beside the list,
+where the pressed button stands where it stood and a second press at the same place takes the filter away again,
 the keyboard still in the search field after the typing,
 the page at the same place a second later and one page of cards more at the most,
 and a search typed at the page's top or 30px down it moves nothing.
@@ -3948,12 +3954,19 @@ Left there, a browser showed the end of the short page: for a result of a few ca
 For a long result it ran the page down the new list by itself.
 A browser that holds a page by a thing in view goes on bringing that thing to where it was, each such step was an arrival at the page's end, and the list took a page of cards at each.
 From 2400px down at 1280x800 a filter left the page at 2400px of the new list, with five pages of cards taken in 0.6 s.
-So when the visitor changes the search text or a filter while the page stands below the row with the count of cards,
-the form brings the page to that row (`fromItsFirstCard()` in `search.component.ts`, which `onQueryChange()` calls),
-as it does when the filters are shown in a narrow window.
+So when the visitor changes the search text or a filter while the page stands below where the list begins,
+the form brings the page up to that place (`fromItsFirstCard()` in `search.component.ts`, which `onQueryChange()` calls).
+**Which place goes by where the change was made, so that what was pressed stays under the pointer.**
+A change in the search row, which stays where it is, brings the page to the row with the count of cards, as showing the filters in a narrow window does.
+A change in the filters brings it to where the list begins at the search row's foot, and no further.
+Beside the list the search row holds the filters from that place on, so the filters stand where they stood.
+Brought to the row with the count, the filters stood 50px lower than a moment before: after "fish" pressed from 2400px down at 1280x800, a second press at the same place was a press on "white power".
+A chip of a search read as a sentence that is removed moves nothing: the chips stand above the list, so the list begins under the chip that was pressed.
 The page is set there in one step, for every visitor, so nothing is animated for one who asks for less motion.
 The keyboard stays where it is: a visitor who types goes on typing, and a filter that a key pressed keeps the keyboard.
-**Nothing moves** where the page stands at that row or above it,
+**The step up is a scroll, so it can bring one page of cards.**
+Where the new result's first page ends near the window's lower edge, the list takes its second page when it hears that scroll, and no more.
+**Nothing moves** where the page stands at that place or above it,
 nothing while the filters stand in the list's place,
 where no list is drawn and a control would leave the finger,
 and nothing for a scroll,
@@ -3961,20 +3974,18 @@ for a card that is opened or closed,
 for a language or a bird display that is picked,
 or for Back and Forward,
 which the browser puts where it kept the entry's page.
-The page is brought to the row before the address is written,
-so the entry a step back leads to has the row as its place:
+The page is brought up before the address is written,
+so the entry a step back leads to has that place as its own:
 after a name typed from 2400px down,
 Back shows the whole list from its first card,
 and Forward the one card again.
-**What it costs**:
-beside the list the filters stand 50px lower while the page is at that row than while the search row holds them,
-so a filter pressed from down the list moves the filters by that much under the pointer,
-once.
+**What it costs**: after a filter pressed beside the list from down it, the count of cards is not in the window.
+It stands in the row just above the list's first card, behind the search row, and is told to a screen reader as at every change.
 **Left as it is**: a language picked from down the list.
 The list begins anew in the language's order when its file arrives,
-the page is not brought to the row,
+the page is not brought up,
 and the browser runs it down the new list as it did after a filter (from 2400px down at 1280x800: 90 cards after two seconds, the page at 2400px).
-`search.component.spec.ts` holds when the page is brought to the row and when not, and `e2e/list-end.spec.ts` types and presses from down the list.
+`search.component.spec.ts` holds when the page is brought up, how far and when not, and `e2e/list-end.spec.ts` types and presses from down the list.
 
 Step 1 goes through a lazy wrapper.
 `birdCardsSearch`/`bonusCardsSearch` in [src/app/store/cards-search.ts](src/app/store/cards-search.ts) no longer return a FlexSearch index — they return an object with a `search` method that builds one on first use,

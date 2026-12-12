@@ -884,9 +884,15 @@ the page stands where it stood.
 "brown power" is pressed,
 beside the list at the desk and by the search row's button on the phone,
 where the filters are closed again:
-the first card of some hundred and the count are whole in the window,
+the first card of some hundred is whole in the window,
 the page stands still for the second,
 and the list has taken one page of cards more at the most.
+On the phone the count is whole in the window with it.
+At the desk the page is brought to where the list begins at the search row's foot and no further,
+so the count ends in the row just above,
+behind the search row,
+the pressed button stands where it stood,
+and a second press at the same place takes the filter away again and moves nothing.
 And a letter is typed with the filters hidden, which finds some hundred cards and is held to the same.
 That test first types "heron" and empties the field with the page at its top and 30px down it, where the row with the count is in the window: the page stands where it stood after each.
 On the build from before the page was brought to the row,
