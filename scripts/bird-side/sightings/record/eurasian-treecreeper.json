@@ -1,0 +1,893 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Eurasian Treecreeper",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  18,
+  21,
+  34,
+  17,
+  16
+ ],
+ "card": 386,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   0,
+   -12,
+   173
+  ],
+  [
+   2,
+   -12,
+   2299
+  ],
+  [
+   4,
+   -12,
+   424
+  ],
+  [
+   6,
+   -12,
+   13
+  ],
+  [
+   -1,
+   -11,
+   10602
+  ],
+  [
+   1,
+   -11,
+   8484
+  ],
+  [
+   3,
+   -11,
+   33961
+  ],
+  [
+   5,
+   -11,
+   4255
+  ],
+  [
+   7,
+   -11,
+   17
+  ],
+  [
+   9,
+   -11,
+   1
+  ],
+  [
+   -4,
+   -10,
+   736
+  ],
+  [
+   -2,
+   -10,
+   13678
+  ],
+  [
+   0,
+   -10,
+   103562
+  ],
+  [
+   2,
+   -10,
+   198453
+  ],
+  [
+   4,
+   -10,
+   75229
+  ],
+  [
+   6,
+   -10,
+   292
+  ],
+  [
+   8,
+   -10,
+   284
+  ],
+  [
+   10,
+   -10,
+   450
+  ],
+  [
+   12,
+   -10,
+   58
+  ],
+  [
+   14,
+   -10,
+   45
+  ],
+  [
+   20,
+   -10,
+   1
+  ],
+  [
+   28,
+   -10,
+   3
+  ],
+  [
+   -5,
+   -9,
+   4454
+  ],
+  [
+   -3,
+   -9,
+   80263
+  ],
+  [
+   -1,
+   -9,
+   46210
+  ],
+  [
+   1,
+   -9,
+   204614
+  ],
+  [
+   3,
+   -9,
+   13978
+  ],
+  [
+   5,
+   -9,
+   2623
+  ],
+  [
+   7,
+   -9,
+   20313
+  ],
+  [
+   9,
+   -9,
+   1429
+  ],
+  [
+   11,
+   -9,
+   1328
+  ],
+  [
+   13,
+   -9,
+   1805
+  ],
+  [
+   15,
+   -9,
+   41
+  ],
+  [
+   17,
+   -9,
+   152
+  ],
+  [
+   19,
+   -9,
+   578
+  ],
+  [
+   21,
+   -9,
+   59
+  ],
+  [
+   23,
+   -9,
+   9
+  ],
+  [
+   25,
+   -9,
+   3
+  ],
+  [
+   29,
+   -9,
+   14
+  ],
+  [
+   -6,
+   -8,
+   612
+  ],
+  [
+   -4,
+   -8,
+   49361
+  ],
+  [
+   -2,
+   -8,
+   68241
+  ],
+  [
+   0,
+   -8,
+   34261
+  ],
+  [
+   2,
+   -8,
+   24443
+  ],
+  [
+   4,
+   -8,
+   5352
+  ],
+  [
+   6,
+   -8,
+   2089
+  ],
+  [
+   8,
+   -8,
+   350
+  ],
+  [
+   10,
+   -8,
+   125
+  ],
+  [
+   12,
+   -8,
+   61
+  ],
+  [
+   14,
+   -8,
+   3
+  ],
+  [
+   16,
+   -8,
+   3
+  ],
+  [
+   18,
+   -8,
+   576
+  ],
+  [
+   20,
+   -8,
+   41
+  ],
+  [
+   22,
+   -8,
+   32
+  ],
+  [
+   24,
+   -8,
+   424
+  ],
+  [
+   26,
+   -8,
+   1
+  ],
+  [
+   28,
+   -8,
+   14
+  ],
+  [
+   30,
+   -8,
+   64
+  ],
+  [
+   32,
+   -8,
+   7
+  ],
+  [
+   34,
+   -8,
+   6
+  ],
+  [
+   -5,
+   -7,
+   231
+  ],
+  [
+   -3,
+   -7,
+   5623
+  ],
+  [
+   -1,
+   -7,
+   73947
+  ],
+  [
+   1,
+   -7,
+   9947
+  ],
+  [
+   3,
+   -7,
+   3665
+  ],
+  [
+   5,
+   -7,
+   866
+  ],
+  [
+   7,
+   -7,
+   1475
+  ],
+  [
+   9,
+   -7,
+   331
+  ],
+  [
+   11,
+   -7,
+   1
+  ],
+  [
+   17,
+   -7,
+   184
+  ],
+  [
+   19,
+   -7,
+   116
+  ],
+  [
+   21,
+   -7,
+   10
+  ],
+  [
+   23,
+   -7,
+   12
+  ],
+  [
+   25,
+   -7,
+   6
+  ],
+  [
+   27,
+   -7,
+   3
+  ],
+  [
+   29,
+   -7,
+   167
+  ],
+  [
+   31,
+   -7,
+   94
+  ],
+  [
+   33,
+   -7,
+   1506
+  ],
+  [
+   35,
+   -7,
+   2
+  ],
+  [
+   -4,
+   -6,
+   205
+  ],
+  [
+   -2,
+   -6,
+   1021
+  ],
+  [
+   0,
+   -6,
+   756
+  ],
+  [
+   2,
+   -6,
+   244
+  ],
+  [
+   4,
+   -6,
+   854
+  ],
+  [
+   6,
+   -6,
+   290
+  ],
+  [
+   8,
+   -6,
+   633
+  ],
+  [
+   10,
+   -6,
+   168
+  ],
+  [
+   12,
+   -6,
+   16
+  ],
+  [
+   14,
+   -6,
+   3
+  ],
+  [
+   16,
+   -6,
+   46
+  ],
+  [
+   18,
+   -6,
+   4
+  ],
+  [
+   22,
+   -6,
+   233
+  ],
+  [
+   24,
+   -6,
+   1
+  ],
+  [
+   26,
+   -6,
+   183
+  ],
+  [
+   28,
+   -6,
+   656
+  ],
+  [
+   30,
+   -6,
+   560
+  ],
+  [
+   32,
+   -6,
+   1063
+  ],
+  [
+   11,
+   -5,
+   101
+  ],
+  [
+   23,
+   -5,
+   221
+  ],
+  [
+   25,
+   -5,
+   36
+  ],
+  [
+   27,
+   -5,
+   20
+  ],
+  [
+   29,
+   -5,
+   227
+  ],
+  [
+   31,
+   -5,
+   376
+  ],
+  [
+   33,
+   -5,
+   10
+  ],
+  [
+   20,
+   -4,
+   15
+  ],
+  [
+   28,
+   -4,
+   3
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 106,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "5XN9F"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Certhia familiaris"
+ ],
+ "records": 1123090,
+ "records_beyond": 0,
+ "records_left_out": 1,
+ "scientific": "Certhia familiaris",
+ "slug": "eurasian-treecreeper",
+ "where": {
+  "countries": [
+   [
+    "Sweden",
+    311638
+   ],
+   [
+    "United Kingdom",
+    164323
+   ],
+   [
+    "Finland",
+    77603
+   ],
+   [
+    "Norway (main part)",
+    73312
+   ],
+   [
+    "Denmark (main part)",
+    54073
+   ],
+   [
+    "Germany",
+    40790
+   ],
+   [
+    "Switzerland",
+    39673
+   ],
+   [
+    "Russia",
+    38100
+   ],
+   [
+    "France (main part)",
+    29070
+   ],
+   [
+    "Poland",
+    17613
+   ],
+   [
+    "Czech Republic",
+    13057
+   ],
+   [
+    "Estonia",
+    12208
+   ],
+   [
+    "Italy (main part)",
+    9460
+   ],
+   [
+    "Austria",
+    7470
+   ],
+   [
+    "Ireland",
+    5926
+   ],
+   [
+    "Ukraine",
+    5573
+   ],
+   [
+    "Belgium",
+    4508
+   ],
+   [
+    "Slovakia",
+    4212
+   ],
+   [
+    "Lithuania",
+    3290
+   ],
+   [
+    "Belarus",
+    3268
+   ],
+   [
+    "Netherlands (main part)",
+    3122
+   ],
+   [
+    "Spain (main part)",
+    3011
+   ],
+   [
+    "Bornholm",
+    2382
+   ],
+   [
+    "Bulgaria",
+    1911
+   ],
+   [
+    "Hungary",
+    1848
+   ],
+   [
+    "Latvia",
+    1719
+   ],
+   [
+    "Romania",
+    1379
+   ],
+   [
+    "Honshu",
+    1377
+   ],
+   [
+    "Hokkaido",
+    1223
+   ],
+   [
+    "Slovenia",
+    1154
+   ],
+   [
+    "People's Republic of China",
+    1142
+   ],
+   [
+    "South Korea (main part)",
+    1040
+   ],
+   [
+    "Croatia",
+    1017
+   ],
+   [
+    "Corsica",
+    889
+   ],
+   [
+    "Åland",
+    729
+   ],
+   [
+    "Luxembourg",
+    699
+   ],
+   [
+    "Turkey",
+    552
+   ],
+   [
+    "Serbia",
+    457
+   ],
+   [
+    "Georgia",
+    332
+   ],
+   [
+    "Greece",
+    299
+   ],
+   [
+    "Moldova",
+    253
+   ],
+   [
+    "Mongolia",
+    234
+   ],
+   [
+    "Iran",
+    190
+   ],
+   [
+    "Armenia",
+    188
+   ],
+   [
+    "Kazakhstan",
+    170
+   ],
+   [
+    "Montenegro",
+    130
+   ],
+   [
+    "Bosnia and Herzegovina",
+    122
+   ],
+   [
+    "Kyrgyzstan",
+    101
+   ],
+   [
+    "Azerbaijan",
+    73
+   ],
+   [
+    "Albania",
+    34
+   ],
+   [
+    "Portugal (main part)",
+    31
+   ],
+   [
+    "North Macedonia",
+    28
+   ],
+   [
+    "Bhutan",
+    14
+   ],
+   [
+    "North Korea",
+    8
+   ],
+   [
+    "Kyushu",
+    7
+   ],
+   [
+    "Shikoku",
+    7
+   ],
+   [
+    "Uzbekistan",
+    4
+   ]
+  ],
+  "records": 1123090,
+  "sea": 180047,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 106 hexagons hold 1,123,090 records. Most records lie in Sweden (28%), the United Kingdom (15%) and Finland (7%). 16% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 1 record in 1 hexagon. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 1 record in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 1 record in 1 hexagon. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Sweden (28%), the United Kingdom (15%) and Finland (7%). 16% lie at sea or on small islands the map does not name."
+ }
+}

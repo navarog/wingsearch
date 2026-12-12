@@ -1,0 +1,293 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Australian Raven",
+ "box": [
+  0.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  6,
+  1,
+  3,
+  7,
+  8
+ ],
+ "card": 269,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   35,
+   -5,
+   2
+  ],
+  [
+   30,
+   2,
+   2
+  ],
+  [
+   32,
+   2,
+   278
+  ],
+  [
+   34,
+   2,
+   68
+  ],
+  [
+   25,
+   3,
+   6
+  ],
+  [
+   27,
+   3,
+   5
+  ],
+  [
+   29,
+   3,
+   3
+  ],
+  [
+   31,
+   3,
+   1469
+  ],
+  [
+   33,
+   3,
+   15541
+  ],
+  [
+   35,
+   3,
+   1189
+  ],
+  [
+   26,
+   4,
+   8223
+  ],
+  [
+   28,
+   4,
+   266
+  ],
+  [
+   30,
+   4,
+   1138
+  ],
+  [
+   32,
+   4,
+   10312
+  ],
+  [
+   34,
+   4,
+   23286
+  ],
+  [
+   36,
+   4,
+   9507
+  ],
+  [
+   25,
+   5,
+   244
+  ],
+  [
+   27,
+   5,
+   174438
+  ],
+  [
+   29,
+   5,
+   6297
+  ],
+  [
+   31,
+   5,
+   19214
+  ],
+  [
+   33,
+   5,
+   100708
+  ],
+  [
+   35,
+   5,
+   515959
+  ],
+  [
+   37,
+   5,
+   2
+  ],
+  [
+   32,
+   6,
+   3575
+  ],
+  [
+   34,
+   6,
+   89592
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world-pacific",
+ "hexagon_width": 80,
+ "hexagons": 25,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 0,
+ "keys": [
+  "YNHK"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Corvus coronoides"
+ ],
+ "records": 981324,
+ "records_beyond": 0,
+ "records_left_out": 0,
+ "scientific": "Corvus coronoides",
+ "slug": "australian-raven",
+ "where": {
+  "countries": [
+   [
+    "Australia",
+    930874
+   ]
+  ],
+  "records": 981324,
+  "sea": 50450,
+  "states": [
+   [
+    "New South Wales",
+    406440
+   ],
+   [
+    "Western Australia",
+    182017
+   ],
+   [
+    "Victoria",
+    132638
+   ],
+   [
+    "Australian Capital Territory",
+    126263
+   ],
+   [
+    "Queensland",
+    42424
+   ],
+   [
+    "South Australia",
+    39712
+   ],
+   [
+    "Northern Territory",
+    1369
+   ],
+   [
+    "Tasmania",
+    11
+   ]
+  ],
+  "states_of": "Australia"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 25 hexagons hold 981,324 records. Most records lie in Australia (95%). In Australia most lie in New South Wales, Western Australia and Victoria. 5% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. The picture shows: The world, the Pacific in the middle (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Australia (95%). In Australia most lie in New South Wales, Western Australia and Victoria. 5% lie at sea or on small islands the map does not name."
+ }
+}

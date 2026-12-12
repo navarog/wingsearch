@@ -1,0 +1,614 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Red Avadavat",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  16,
+  18,
+  12,
+  12,
+  4
+ ],
+ "card": 416,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -2,
+   -8,
+   42
+  ],
+  [
+   -5,
+   -7,
+   7
+  ],
+  [
+   -3,
+   -7,
+   1
+  ],
+  [
+   -1,
+   -7,
+   193
+  ],
+  [
+   1,
+   -7,
+   4
+  ],
+  [
+   -6,
+   -6,
+   9
+  ],
+  [
+   -4,
+   -6,
+   12615
+  ],
+  [
+   -2,
+   -6,
+   35
+  ],
+  [
+   0,
+   -6,
+   11
+  ],
+  [
+   2,
+   -6,
+   9
+  ],
+  [
+   4,
+   -6,
+   6
+  ],
+  [
+   -7,
+   -5,
+   2
+  ],
+  [
+   5,
+   -5,
+   69
+  ],
+  [
+   7,
+   -5,
+   10
+  ],
+  [
+   15,
+   -5,
+   320
+  ],
+  [
+   17,
+   -5,
+   1543
+  ],
+  [
+   -22,
+   -4,
+   1
+  ],
+  [
+   4,
+   -4,
+   51
+  ],
+  [
+   6,
+   -4,
+   289
+  ],
+  [
+   10,
+   -4,
+   45
+  ],
+  [
+   12,
+   -4,
+   111
+  ],
+  [
+   14,
+   -4,
+   21
+  ],
+  [
+   16,
+   -4,
+   9506
+  ],
+  [
+   18,
+   -4,
+   2925
+  ],
+  [
+   20,
+   -4,
+   670
+  ],
+  [
+   22,
+   -4,
+   65
+  ],
+  [
+   28,
+   -4,
+   15
+  ],
+  [
+   30,
+   -4,
+   1
+  ],
+  [
+   -43,
+   -3,
+   3958
+  ],
+  [
+   -41,
+   -3,
+   1026
+  ],
+  [
+   -21,
+   -3,
+   1
+  ],
+  [
+   -19,
+   -3,
+   4
+  ],
+  [
+   5,
+   -3,
+   8
+  ],
+  [
+   9,
+   -3,
+   90
+  ],
+  [
+   11,
+   -3,
+   11
+  ],
+  [
+   13,
+   -3,
+   1
+  ],
+  [
+   15,
+   -3,
+   15413
+  ],
+  [
+   17,
+   -3,
+   15030
+  ],
+  [
+   19,
+   -3,
+   5066
+  ],
+  [
+   21,
+   -3,
+   1241
+  ],
+  [
+   23,
+   -3,
+   1904
+  ],
+  [
+   25,
+   -3,
+   12
+  ],
+  [
+   27,
+   -3,
+   12
+  ],
+  [
+   -18,
+   -2,
+   522
+  ],
+  [
+   16,
+   -2,
+   15143
+  ],
+  [
+   18,
+   -2,
+   1396
+  ],
+  [
+   22,
+   -2,
+   2618
+  ],
+  [
+   24,
+   -2,
+   1332
+  ],
+  [
+   17,
+   -1,
+   325
+  ],
+  [
+   23,
+   -1,
+   18
+  ],
+  [
+   27,
+   -1,
+   73
+  ],
+  [
+   22,
+   0,
+   5
+  ],
+  [
+   24,
+   0,
+   142
+  ],
+  [
+   30,
+   0,
+   1
+  ],
+  [
+   23,
+   1,
+   13
+  ],
+  [
+   25,
+   1,
+   19
+  ],
+  [
+   27,
+   1,
+   223
+  ],
+  [
+   29,
+   1,
+   157
+  ],
+  [
+   28,
+   2,
+   154
+  ],
+  [
+   42,
+   2,
+   194
+  ],
+  [
+   41,
+   3,
+   1375
+  ],
+  [
+   43,
+   3,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 62,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 6,
+ "keys": [
+  "65XNN"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Amandava amandava"
+ ],
+ "records": 96064,
+ "records_beyond": 0,
+ "records_left_out": 15,
+ "scientific": "Amandava amandava",
+ "slug": "red-avadavat",
+ "where": {
+  "countries": [
+   [
+    "India",
+    60588
+   ],
+   [
+    "Spain (main part)",
+    11521
+   ],
+   [
+    "Thailand",
+    5388
+   ],
+   [
+    "Nepal",
+    1489
+   ],
+   [
+    "Cambodia",
+    1193
+   ],
+   [
+    "Portugal (main part)",
+    1098
+   ],
+   [
+    "United States of America",
+    876
+   ],
+   [
+    "Guadeloupe",
+    498
+   ],
+   [
+    "Bangladesh",
+    463
+   ],
+   [
+    "Egypt",
+    406
+   ],
+   [
+    "Indonesia",
+    341
+   ],
+   [
+    "Myanmar",
+    305
+   ],
+   [
+    "Italy (main part)",
+    201
+   ],
+   [
+    "Pakistan",
+    167
+   ],
+   [
+    "Fiji",
+    145
+   ],
+   [
+    "Jammu and Kashmir",
+    128
+   ],
+   [
+    "East Timor (main part)",
+    96
+   ],
+   [
+    "Saudi Arabia",
+    91
+   ],
+   [
+    "Malaysia",
+    84
+   ],
+   [
+    "Laos",
+    61
+   ],
+   [
+    "People's Republic of China",
+    57
+   ],
+   [
+    "Vietnam",
+    57
+   ],
+   [
+    "Belgium",
+    35
+   ],
+   [
+    "Oman",
+    30
+   ],
+   [
+    "Qatar",
+    19
+   ],
+   [
+    "Taiwan",
+    10
+   ],
+   [
+    "West Bank",
+    8
+   ],
+   [
+    "France (main part)",
+    6
+   ],
+   [
+    "Israel",
+    6
+   ],
+   [
+    "Netherlands (main part)",
+    4
+   ],
+   [
+    "Kuwait",
+    3
+   ],
+   [
+    "United Arab Emirates",
+    3
+   ],
+   [
+    "Balearic Islands",
+    2
+   ],
+   [
+    "Bulgaria",
+    2
+   ],
+   [
+    "Madeira",
+    2
+   ],
+   [
+    "Puerto Rico",
+    2
+   ],
+   [
+    "Dominican Republic",
+    1
+   ],
+   [
+    "Jordan",
+    1
+   ],
+   [
+    "Lebanon",
+    1
+   ],
+   [
+    "Nanseishoto",
+    1
+   ],
+   [
+    "Turkey",
+    1
+   ]
+  ],
+  "records": 96064,
+  "sea": 10674,
+  "states": [
+   [
+    "India (main part)",
+    60588
+   ]
+  ],
+  "states_of": "India"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 62 hexagons hold 96,064 records. Most records lie in India (63%), Spain (main part) (12%) and Thailand (6%). 11% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 15 records in 6 hexagons. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 15 records in 6 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 15 records in 6 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in India (63%), Spain (main part) (12%) and Thailand (6%). 11% lie at sea or on small islands the map does not name."
+ }
+}

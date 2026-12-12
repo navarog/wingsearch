@@ -1,0 +1,236 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Snowcap",
+ "box": [
+  -1305.3,
+  -355.2,
+  447.2,
+  298.9
+ ],
+ "by_step": [
+  6,
+  6,
+  1,
+  4,
+  0
+ ],
+ "card": 2021,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -194,
+   -18,
+   2
+  ],
+  [
+   -192,
+   -18,
+   94
+  ],
+  [
+   -193,
+   -17,
+   5
+  ],
+  [
+   -191,
+   -17,
+   14
+  ],
+  [
+   -192,
+   -16,
+   17
+  ],
+  [
+   -193,
+   -15,
+   8
+  ],
+  [
+   -193,
+   -13,
+   20
+  ],
+  [
+   -191,
+   -13,
+   2
+  ],
+  [
+   -192,
+   -12,
+   2451
+  ],
+  [
+   -190,
+   -12,
+   2982
+  ],
+  [
+   -188,
+   -12,
+   1
+  ],
+  [
+   -189,
+   -11,
+   9127
+  ],
+  [
+   -187,
+   -11,
+   80
+  ],
+  [
+   -188,
+   -10,
+   4
+  ],
+  [
+   -186,
+   -10,
+   74
+  ],
+  [
+   -184,
+   -10,
+   127
+  ],
+  [
+   -182,
+   -10,
+   1089
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "sub-central-america",
+ "hexagon_width": 10,
+ "hexagons": 17,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "42T35"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Microchera albocoronata"
+ ],
+ "records": 16097,
+ "records_beyond": 0,
+ "records_left_out": 2,
+ "scientific": "Microchera albocoronata",
+ "slug": "snowcap",
+ "where": {
+  "countries": [
+   [
+    "Costa Rica",
+    14560
+   ],
+   [
+    "Panama",
+    1278
+   ],
+   [
+    "Honduras",
+    103
+   ],
+   [
+    "Nicaragua",
+    59
+   ]
+  ],
+  "records": 16097,
+  "sea": 97,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 17 hexagons hold 16,097 records. Most records lie in Costa Rica (90%), Panama (8%) and Honduras (1%). 1% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 2 records in 1 hexagon. The picture shows: 120° W to 75° W, 34° N to 6° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 2 records in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 100 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 2 records in 1 hexagon. A hexagon is about 100 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Costa Rica (90%), Panama (8%) and Honduras (1%). 1% lie at sea or on small islands the map does not name."
+ }
+}

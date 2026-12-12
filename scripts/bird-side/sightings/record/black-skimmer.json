@@ -1,0 +1,832 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Black Skimmer",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  2466.6
+ ],
+ "by_step": [
+  14,
+  15,
+  23,
+  29,
+  11
+ ],
+ "card": 30,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -20,
+   -8,
+   26
+  ],
+  [
+   -33,
+   -7,
+   1
+  ],
+  [
+   -23,
+   -7,
+   2
+  ],
+  [
+   -21,
+   -7,
+   1100
+  ],
+  [
+   -19,
+   -7,
+   457
+  ],
+  [
+   -34,
+   -6,
+   12654
+  ],
+  [
+   -30,
+   -6,
+   4
+  ],
+  [
+   -28,
+   -6,
+   8
+  ],
+  [
+   -26,
+   -6,
+   6
+  ],
+  [
+   -24,
+   -6,
+   23
+  ],
+  [
+   -22,
+   -6,
+   92015
+  ],
+  [
+   -20,
+   -6,
+   6362
+  ],
+  [
+   -33,
+   -5,
+   39365
+  ],
+  [
+   -31,
+   -5,
+   3386
+  ],
+  [
+   -29,
+   -5,
+   4
+  ],
+  [
+   -27,
+   -5,
+   66
+  ],
+  [
+   -25,
+   -5,
+   18133
+  ],
+  [
+   -23,
+   -5,
+   59084
+  ],
+  [
+   -21,
+   -5,
+   12259
+  ],
+  [
+   -19,
+   -5,
+   13
+  ],
+  [
+   -32,
+   -4,
+   596
+  ],
+  [
+   -30,
+   -4,
+   1684
+  ],
+  [
+   -28,
+   -4,
+   37564
+  ],
+  [
+   -26,
+   -4,
+   35370
+  ],
+  [
+   -24,
+   -4,
+   85677
+  ],
+  [
+   -22,
+   -4,
+   32095
+  ],
+  [
+   -31,
+   -3,
+   2
+  ],
+  [
+   -29,
+   -3,
+   1698
+  ],
+  [
+   -27,
+   -3,
+   1128
+  ],
+  [
+   -25,
+   -3,
+   3725
+  ],
+  [
+   -23,
+   -3,
+   1063
+  ],
+  [
+   -21,
+   -3,
+   65
+  ],
+  [
+   -19,
+   -3,
+   91
+  ],
+  [
+   -28,
+   -2,
+   445
+  ],
+  [
+   -26,
+   -2,
+   2087
+  ],
+  [
+   -24,
+   -2,
+   3378
+  ],
+  [
+   -22,
+   -2,
+   1374
+  ],
+  [
+   -20,
+   -2,
+   1967
+  ],
+  [
+   -18,
+   -2,
+   1374
+  ],
+  [
+   -23,
+   -1,
+   882
+  ],
+  [
+   -21,
+   -1,
+   5263
+  ],
+  [
+   -19,
+   -1,
+   1304
+  ],
+  [
+   -17,
+   -1,
+   1551
+  ],
+  [
+   -15,
+   -1,
+   745
+  ],
+  [
+   -26,
+   0,
+   3
+  ],
+  [
+   -24,
+   0,
+   6
+  ],
+  [
+   -22,
+   0,
+   1071
+  ],
+  [
+   -20,
+   0,
+   691
+  ],
+  [
+   -18,
+   0,
+   787
+  ],
+  [
+   -16,
+   0,
+   209
+  ],
+  [
+   -14,
+   0,
+   346
+  ],
+  [
+   -12,
+   0,
+   17
+  ],
+  [
+   -23,
+   1,
+   528
+  ],
+  [
+   -21,
+   1,
+   1642
+  ],
+  [
+   -19,
+   1,
+   515
+  ],
+  [
+   -17,
+   1,
+   351
+  ],
+  [
+   -15,
+   1,
+   435
+  ],
+  [
+   -13,
+   1,
+   131
+  ],
+  [
+   -11,
+   1,
+   60
+  ],
+  [
+   -22,
+   2,
+   6057
+  ],
+  [
+   -20,
+   2,
+   4772
+  ],
+  [
+   -18,
+   2,
+   322
+  ],
+  [
+   -16,
+   2,
+   280
+  ],
+  [
+   -14,
+   2,
+   78
+  ],
+  [
+   -12,
+   2,
+   16
+  ],
+  [
+   -21,
+   3,
+   2630
+  ],
+  [
+   -19,
+   3,
+   89
+  ],
+  [
+   -17,
+   3,
+   5376
+  ],
+  [
+   -15,
+   3,
+   409
+  ],
+  [
+   -13,
+   3,
+   544
+  ],
+  [
+   1,
+   3,
+   161
+  ],
+  [
+   -20,
+   4,
+   1810
+  ],
+  [
+   -18,
+   4,
+   1711
+  ],
+  [
+   -16,
+   4,
+   485
+  ],
+  [
+   -14,
+   4,
+   2300
+  ],
+  [
+   4,
+   4,
+   2
+  ],
+  [
+   6,
+   4,
+   1
+  ],
+  [
+   -21,
+   5,
+   10103
+  ],
+  [
+   -19,
+   5,
+   468
+  ],
+  [
+   -17,
+   5,
+   5515
+  ],
+  [
+   -15,
+   5,
+   1040
+  ],
+  [
+   1,
+   5,
+   33
+  ],
+  [
+   3,
+   5,
+   7
+  ],
+  [
+   5,
+   5,
+   1
+  ],
+  [
+   -22,
+   6,
+   528
+  ],
+  [
+   -20,
+   6,
+   85
+  ],
+  [
+   -18,
+   6,
+   1466
+  ],
+  [
+   -21,
+   7,
+   2010
+  ],
+  [
+   -19,
+   7,
+   32
+  ],
+  [
+   -20,
+   8,
+   187
+  ],
+  [
+   -21,
+   9,
+   2
+  ],
+  [
+   -19,
+   9,
+   39
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world-antarctica",
+ "hexagon_width": 80,
+ "hexagons": 92,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "78Z8K"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Rynchops niger"
+ ],
+ "records": 521447,
+ "records_beyond": 0,
+ "records_left_out": 2,
+ "scientific": "Rynchops niger",
+ "slug": "black-skimmer",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    209377
+   ],
+   [
+    "Brazil",
+    11285
+   ],
+   [
+    "Peru",
+    11167
+   ],
+   [
+    "Chile (main part)",
+    8104
+   ],
+   [
+    "Mexico",
+    7531
+   ],
+   [
+    "Colombia",
+    6384
+   ],
+   [
+    "Argentina",
+    3804
+   ],
+   [
+    "Uruguay",
+    2687
+   ],
+   [
+    "Costa Rica",
+    1584
+   ],
+   [
+    "Venezuela",
+    1335
+   ],
+   [
+    "Trinidad (main part)",
+    1067
+   ],
+   [
+    "Bolivia",
+    1005
+   ],
+   [
+    "French Guiana",
+    742
+   ],
+   [
+    "Guyana",
+    687
+   ],
+   [
+    "Ecuador (main part)",
+    683
+   ],
+   [
+    "Nicaragua",
+    611
+   ],
+   [
+    "Panama",
+    602
+   ],
+   [
+    "Suriname",
+    596
+   ],
+   [
+    "Cuba",
+    518
+   ],
+   [
+    "Canada",
+    403
+   ],
+   [
+    "Paraguay",
+    359
+   ],
+   [
+    "Honduras",
+    263
+   ],
+   [
+    "El Salvador",
+    155
+   ],
+   [
+    "Guatemala",
+    100
+   ],
+   [
+    "Puerto Rico",
+    48
+   ],
+   [
+    "Namibia",
+    47
+   ],
+   [
+    "Belize",
+    29
+   ],
+   [
+    "South Africa",
+    13
+   ],
+   [
+    "Guadeloupe",
+    4
+   ],
+   [
+    "The Bahamas",
+    3
+   ],
+   [
+    "Dominican Republic",
+    1
+   ]
+  ],
+  "records": 521447,
+  "sea": 250253,
+  "states": [
+   [
+    "Florida",
+    82521
+   ],
+   [
+    "California",
+    38101
+   ],
+   [
+    "New York",
+    19232
+   ],
+   [
+    "South Carolina",
+    16182
+   ],
+   [
+    "Texas",
+    13041
+   ],
+   [
+    "New Jersey",
+    12014
+   ],
+   [
+    "Alabama",
+    5592
+   ],
+   [
+    "Delaware",
+    4535
+   ],
+   [
+    "North Carolina",
+    4127
+   ],
+   [
+    "Maryland",
+    3502
+   ],
+   [
+    "Virginia",
+    3261
+   ],
+   [
+    "Louisiana",
+    2984
+   ],
+   [
+    "Georgia",
+    1601
+   ],
+   [
+    "Connecticut",
+    1421
+   ],
+   [
+    "Massachusetts",
+    489
+   ],
+   [
+    "Mississippi",
+    422
+   ],
+   [
+    "Maine",
+    140
+   ],
+   [
+    "Pennsylvania",
+    74
+   ],
+   [
+    "Arizona",
+    68
+   ],
+   [
+    "Illinois",
+    18
+   ],
+   [
+    "Arkansas",
+    13
+   ],
+   [
+    "Colorado",
+    11
+   ],
+   [
+    "Missouri",
+    7
+   ],
+   [
+    "Tennessee",
+    6
+   ],
+   [
+    "Indiana",
+    5
+   ],
+   [
+    "New Mexico",
+    5
+   ],
+   [
+    "Oregon",
+    3
+   ],
+   [
+    "Vermont",
+    2
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 92 hexagons hold 521,447 records. Most records lie in the United States of America (40%), Brazil (2%) and Peru (2%). In the United States of America most lie in Florida, California and New York. 48% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 2 records in 1 hexagon. The picture shows: The world with Antarctica (all the way round, 84° N to 90° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 2 records in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 890 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 2 records in 1 hexagon. A hexagon is about 890 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (40%), Brazil (2%) and Peru (2%). In the United States of America most lie in Florida, California and New York. 48% lie at sea or on small islands the map does not name."
+ }
+}

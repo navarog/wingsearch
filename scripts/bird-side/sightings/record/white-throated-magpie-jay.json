@@ -1,0 +1,657 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "White-Throated Magpie-Jay",
+ "box": [
+  -1305.3,
+  -355.2,
+  447.2,
+  298.9
+ ],
+ "by_step": [
+  23,
+  21,
+  37,
+  16,
+  1
+ ],
+ "card": 705,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -248,
+   -40,
+   36
+  ],
+  [
+   -255,
+   -39,
+   2
+  ],
+  [
+   -222,
+   -30,
+   3
+  ],
+  [
+   -233,
+   -25,
+   1
+  ],
+  [
+   -234,
+   -24,
+   160
+  ],
+  [
+   -232,
+   -24,
+   188
+  ],
+  [
+   -230,
+   -24,
+   8
+  ],
+  [
+   -228,
+   -24,
+   14
+  ],
+  [
+   -224,
+   -24,
+   2
+  ],
+  [
+   -233,
+   -23,
+   181
+  ],
+  [
+   -231,
+   -23,
+   742
+  ],
+  [
+   -229,
+   -23,
+   462
+  ],
+  [
+   -227,
+   -23,
+   78
+  ],
+  [
+   -225,
+   -23,
+   19
+  ],
+  [
+   -223,
+   -23,
+   13
+  ],
+  [
+   -221,
+   -23,
+   33
+  ],
+  [
+   -219,
+   -23,
+   5
+  ],
+  [
+   -217,
+   -23,
+   1
+  ],
+  [
+   -215,
+   -23,
+   2
+  ],
+  [
+   -230,
+   -22,
+   53
+  ],
+  [
+   -228,
+   -22,
+   8
+  ],
+  [
+   -226,
+   -22,
+   46
+  ],
+  [
+   -224,
+   -22,
+   4
+  ],
+  [
+   -222,
+   -22,
+   44
+  ],
+  [
+   -220,
+   -22,
+   136
+  ],
+  [
+   -218,
+   -22,
+   5
+  ],
+  [
+   -229,
+   -21,
+   33
+  ],
+  [
+   -227,
+   -21,
+   36
+  ],
+  [
+   -225,
+   -21,
+   1236
+  ],
+  [
+   -223,
+   -21,
+   12
+  ],
+  [
+   -221,
+   -21,
+   225
+  ],
+  [
+   -219,
+   -21,
+   45
+  ],
+  [
+   -217,
+   -21,
+   2
+  ],
+  [
+   -215,
+   -21,
+   1
+  ],
+  [
+   -224,
+   -20,
+   41
+  ],
+  [
+   -222,
+   -20,
+   725
+  ],
+  [
+   -220,
+   -20,
+   129
+  ],
+  [
+   -218,
+   -20,
+   110
+  ],
+  [
+   -216,
+   -20,
+   10
+  ],
+  [
+   -214,
+   -20,
+   148
+  ],
+  [
+   -212,
+   -20,
+   1503
+  ],
+  [
+   -210,
+   -20,
+   115
+  ],
+  [
+   -208,
+   -20,
+   1647
+  ],
+  [
+   -219,
+   -19,
+   17
+  ],
+  [
+   -217,
+   -19,
+   128
+  ],
+  [
+   -215,
+   -19,
+   15
+  ],
+  [
+   -213,
+   -19,
+   668
+  ],
+  [
+   -211,
+   -19,
+   255
+  ],
+  [
+   -209,
+   -19,
+   771
+  ],
+  [
+   -207,
+   -19,
+   140
+  ],
+  [
+   -205,
+   -19,
+   4
+  ],
+  [
+   -218,
+   -18,
+   36
+  ],
+  [
+   -216,
+   -18,
+   1195
+  ],
+  [
+   -214,
+   -18,
+   6309
+  ],
+  [
+   -212,
+   -18,
+   2
+  ],
+  [
+   -210,
+   -18,
+   424
+  ],
+  [
+   -208,
+   -18,
+   1286
+  ],
+  [
+   -206,
+   -18,
+   499
+  ],
+  [
+   -202,
+   -18,
+   57
+  ],
+  [
+   -200,
+   -18,
+   22
+  ],
+  [
+   -198,
+   -18,
+   1
+  ],
+  [
+   -194,
+   -18,
+   1
+  ],
+  [
+   -207,
+   -17,
+   564
+  ],
+  [
+   -205,
+   -17,
+   5475
+  ],
+  [
+   -203,
+   -17,
+   884
+  ],
+  [
+   -201,
+   -17,
+   907
+  ],
+  [
+   -199,
+   -17,
+   120
+  ],
+  [
+   -197,
+   -17,
+   1579
+  ],
+  [
+   -195,
+   -17,
+   145
+  ],
+  [
+   -193,
+   -17,
+   1
+  ],
+  [
+   -204,
+   -16,
+   330
+  ],
+  [
+   -202,
+   -16,
+   2049
+  ],
+  [
+   -200,
+   -16,
+   4066
+  ],
+  [
+   -198,
+   -16,
+   356
+  ],
+  [
+   -196,
+   -16,
+   3148
+  ],
+  [
+   -194,
+   -16,
+   107
+  ],
+  [
+   -201,
+   -15,
+   314
+  ],
+  [
+   -199,
+   -15,
+   435
+  ],
+  [
+   -197,
+   -15,
+   751
+  ],
+  [
+   -195,
+   -15,
+   828
+  ],
+  [
+   -193,
+   -15,
+   482
+  ],
+  [
+   -196,
+   -14,
+   813
+  ],
+  [
+   -194,
+   -14,
+   8691
+  ],
+  [
+   -192,
+   -14,
+   130
+  ],
+  [
+   -190,
+   -14,
+   1
+  ],
+  [
+   -195,
+   -13,
+   460
+  ],
+  [
+   -193,
+   -13,
+   3156
+  ],
+  [
+   -191,
+   -13,
+   8
+  ],
+  [
+   -194,
+   -12,
+   9691
+  ],
+  [
+   -192,
+   -12,
+   22590
+  ],
+  [
+   -190,
+   -12,
+   127
+  ],
+  [
+   -188,
+   -12,
+   1
+  ],
+  [
+   -193,
+   -11,
+   5449
+  ],
+  [
+   -191,
+   -11,
+   4260
+  ],
+  [
+   -189,
+   -11,
+   212
+  ],
+  [
+   -187,
+   -11,
+   2
+  ],
+  [
+   -190,
+   -10,
+   2
+  ],
+  [
+   -188,
+   -10,
+   19
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "sub-central-america",
+ "hexagon_width": 10,
+ "hexagons": 98,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 3,
+ "keys": [
+  "NDHR9"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Cyanocorax formosus"
+ ],
+ "records": 98247,
+ "records_beyond": 0,
+ "records_left_out": 4,
+ "scientific": "Cyanocorax formosus",
+ "slug": "white-throated-magpie-jay",
+ "where": {
+  "countries": [
+   [
+    "Costa Rica",
+    31343
+   ],
+   [
+    "Mexico",
+    17399
+   ],
+   [
+    "Nicaragua",
+    14069
+   ],
+   [
+    "Guatemala",
+    7268
+   ],
+   [
+    "El Salvador",
+    6768
+   ],
+   [
+    "Honduras",
+    5185
+   ],
+   [
+    "United States of America",
+    38
+   ],
+   [
+    "Panama",
+    2
+   ]
+  ],
+  "records": 98247,
+  "sea": 16175,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 98 hexagons hold 98,247 records. Most records lie in Costa Rica (32%), Mexico (18%) and Nicaragua (14%). 16% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 4 records in 3 hexagons. The picture shows: 120° W to 75° W, 34° N to 6° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 4 records in 3 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 100 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 4 records in 3 hexagons. A hexagon is about 100 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Costa Rica (32%), Mexico (18%) and Nicaragua (14%). 16% lie at sea or on small islands the map does not name."
+ }
+}

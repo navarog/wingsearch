@@ -1,0 +1,755 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Eastern Meadowlark",
+ "box": [
+  -2015.7,
+  -1244.6,
+  2016.1,
+  2016.1
+ ],
+ "by_step": [
+  6,
+  15,
+  16,
+  14,
+  24
+ ],
+ "card": 584,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -28,
+   -12,
+   13
+  ],
+  [
+   -41,
+   -11,
+   3
+  ],
+  [
+   -37,
+   -11,
+   1
+  ],
+  [
+   -35,
+   -11,
+   28
+  ],
+  [
+   -25,
+   -11,
+   11
+  ],
+  [
+   -40,
+   -10,
+   2
+  ],
+  [
+   -38,
+   -10,
+   28
+  ],
+  [
+   -36,
+   -10,
+   434
+  ],
+  [
+   -34,
+   -10,
+   3777
+  ],
+  [
+   -32,
+   -10,
+   3350
+  ],
+  [
+   -30,
+   -10,
+   1323
+  ],
+  [
+   -28,
+   -10,
+   6269
+  ],
+  [
+   -26,
+   -10,
+   163
+  ],
+  [
+   -24,
+   -10,
+   11
+  ],
+  [
+   -22,
+   -10,
+   19
+  ],
+  [
+   -41,
+   -9,
+   17
+  ],
+  [
+   -39,
+   -9,
+   12
+  ],
+  [
+   -37,
+   -9,
+   1093
+  ],
+  [
+   -35,
+   -9,
+   55071
+  ],
+  [
+   -33,
+   -9,
+   199989
+  ],
+  [
+   -31,
+   -9,
+   124725
+  ],
+  [
+   -29,
+   -9,
+   133749
+  ],
+  [
+   -27,
+   -9,
+   29998
+  ],
+  [
+   -25,
+   -9,
+   116
+  ],
+  [
+   -23,
+   -9,
+   2
+  ],
+  [
+   -40,
+   -8,
+   7
+  ],
+  [
+   -38,
+   -8,
+   606
+  ],
+  [
+   -36,
+   -8,
+   109051
+  ],
+  [
+   -34,
+   -8,
+   101818
+  ],
+  [
+   -32,
+   -8,
+   152790
+  ],
+  [
+   -30,
+   -8,
+   182483
+  ],
+  [
+   -28,
+   -8,
+   63762
+  ],
+  [
+   -41,
+   -7,
+   12
+  ],
+  [
+   -39,
+   -7,
+   16
+  ],
+  [
+   -37,
+   -7,
+   42731
+  ],
+  [
+   -35,
+   -7,
+   92497
+  ],
+  [
+   -33,
+   -7,
+   106449
+  ],
+  [
+   -31,
+   -7,
+   134187
+  ],
+  [
+   -29,
+   -7,
+   61498
+  ],
+  [
+   -40,
+   -6,
+   129
+  ],
+  [
+   -38,
+   -6,
+   977
+  ],
+  [
+   -36,
+   -6,
+   157969
+  ],
+  [
+   -34,
+   -6,
+   40286
+  ],
+  [
+   -32,
+   -6,
+   33150
+  ],
+  [
+   -30,
+   -6,
+   26398
+  ],
+  [
+   -41,
+   -5,
+   6
+  ],
+  [
+   -39,
+   -5,
+   28
+  ],
+  [
+   -37,
+   -5,
+   35789
+  ],
+  [
+   -31,
+   -5,
+   85956
+  ],
+  [
+   -38,
+   -4,
+   28
+  ],
+  [
+   -36,
+   -4,
+   2015
+  ],
+  [
+   -34,
+   -4,
+   1198
+  ],
+  [
+   -32,
+   -4,
+   768
+  ],
+  [
+   -30,
+   -4,
+   2830
+  ],
+  [
+   -28,
+   -4,
+   597
+  ],
+  [
+   -37,
+   -3,
+   56
+  ],
+  [
+   -35,
+   -3,
+   3796
+  ],
+  [
+   -33,
+   -3,
+   21582
+  ],
+  [
+   -31,
+   -3,
+   168
+  ],
+  [
+   -32,
+   -2,
+   20902
+  ],
+  [
+   -30,
+   -2,
+   4186
+  ],
+  [
+   -28,
+   -2,
+   1697
+  ],
+  [
+   -26,
+   -2,
+   889
+  ],
+  [
+   -24,
+   -2,
+   261
+  ],
+  [
+   -31,
+   -1,
+   960
+  ],
+  [
+   -29,
+   -1,
+   24680
+  ],
+  [
+   -27,
+   -1,
+   6796
+  ],
+  [
+   -25,
+   -1,
+   187
+  ],
+  [
+   -23,
+   -1,
+   1239
+  ],
+  [
+   -21,
+   -1,
+   184
+  ],
+  [
+   -30,
+   0,
+   271
+  ],
+  [
+   -28,
+   0,
+   1159
+  ],
+  [
+   -24,
+   0,
+   118
+  ],
+  [
+   -22,
+   0,
+   22
+  ],
+  [
+   -20,
+   0,
+   57
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "un-americas",
+ "hexagon_width": 60,
+ "hexagons": 75,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 3,
+ "keys": [
+  "537YX"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Sturnella magna"
+ ],
+ "records": 2085445,
+ "records_beyond": 0,
+ "records_left_out": 86,
+ "scientific": "Sturnella magna",
+ "slug": "eastern-meadowlark",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    1713071
+   ],
+   [
+    "Canada",
+    147616
+   ],
+   [
+    "Colombia",
+    33181
+   ],
+   [
+    "Costa Rica",
+    13717
+   ],
+   [
+    "Mexico",
+    10451
+   ],
+   [
+    "Guatemala",
+    9922
+   ],
+   [
+    "Belize",
+    6635
+   ],
+   [
+    "Panama",
+    5259
+   ],
+   [
+    "Honduras",
+    4261
+   ],
+   [
+    "Cuba",
+    3882
+   ],
+   [
+    "Venezuela",
+    2501
+   ],
+   [
+    "Nicaragua",
+    1835
+   ],
+   [
+    "Guyana",
+    696
+   ],
+   [
+    "Brazil",
+    512
+   ],
+   [
+    "Suriname",
+    290
+   ],
+   [
+    "French Guiana",
+    181
+   ],
+   [
+    "El Salvador",
+    81
+   ],
+   [
+    "Ecuador (main part)",
+    1
+   ]
+  ],
+  "records": 2085445,
+  "sea": 131353,
+  "states": [
+   [
+    "Texas",
+    173979
+   ],
+   [
+    "Illinois",
+    138013
+   ],
+   [
+    "Florida",
+    119063
+   ],
+   [
+    "Ohio",
+    100925
+   ],
+   [
+    "Virginia",
+    96969
+   ],
+   [
+    "Wisconsin",
+    90912
+   ],
+   [
+    "Kansas",
+    79163
+   ],
+   [
+    "Missouri",
+    78042
+   ],
+   [
+    "Pennsylvania",
+    76588
+   ],
+   [
+    "Tennessee",
+    75640
+   ],
+   [
+    "North Carolina",
+    71416
+   ],
+   [
+    "Michigan",
+    69303
+   ],
+   [
+    "Indiana",
+    59040
+   ],
+   [
+    "New York",
+    56792
+   ],
+   [
+    "Oklahoma",
+    46381
+   ],
+   [
+    "Kentucky",
+    44363
+   ],
+   [
+    "Arkansas",
+    43497
+   ],
+   [
+    "Georgia",
+    43475
+   ],
+   [
+    "Iowa",
+    34449
+   ],
+   [
+    "Louisiana",
+    30667
+   ],
+   [
+    "Alabama",
+    30187
+   ],
+   [
+    "South Carolina",
+    22962
+   ],
+   [
+    "Maryland",
+    20304
+   ],
+   [
+    "Minnesota",
+    19450
+   ],
+   [
+    "Nebraska",
+    18299
+   ],
+   [
+    "New Jersey",
+    16784
+   ],
+   [
+    "West Virginia",
+    12303
+   ],
+   [
+    "Massachusetts",
+    11957
+   ],
+   [
+    "Mississippi",
+    10224
+   ],
+   [
+    "Vermont",
+    6763
+   ],
+   [
+    "Maine",
+    5383
+   ],
+   [
+    "Connecticut",
+    3329
+   ],
+   [
+    "Delaware",
+    3235
+   ],
+   [
+    "New Hampshire",
+    2026
+   ],
+   [
+    "South Dakota",
+    611
+   ],
+   [
+    "Colorado",
+    211
+   ],
+   [
+    "Rhode Island",
+    200
+   ],
+   [
+    "Arizona",
+    74
+   ],
+   [
+    "North Dakota",
+    34
+   ],
+   [
+    "New Mexico",
+    31
+   ],
+   [
+    "Montana",
+    18
+   ],
+   [
+    "Wyoming",
+    8
+   ],
+   [
+    "Utah",
+    1
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 75 hexagons hold 2,085,445 records. Most records lie in the United States of America (82%), Canada (7%) and Colombia (2%). In the United States of America most lie in Texas, Illinois and Florida. 6% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 86 records in 3 hexagons. The picture shows: 169° E to 11° E, 88° N to 65° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 86 records in 3 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 660 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 86 records in 3 hexagons. A hexagon is about 660 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (82%), Canada (7%) and Colombia (2%). In the United States of America most lie in Texas, Illinois and Florida. 6% lie at sea or on small islands the map does not name."
+ }
+}

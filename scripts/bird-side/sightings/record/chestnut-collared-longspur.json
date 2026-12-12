@@ -1,0 +1,733 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Chestnut-Collared Longspur",
+ "box": [
+  -1884.9,
+  -1198.7,
+  1754.6,
+  1159.9
+ ],
+ "by_step": [
+  22,
+  28,
+  25,
+  14,
+  0
+ ],
+ "card": 70,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -65,
+   -17,
+   1
+  ],
+  [
+   -61,
+   -17,
+   11
+  ],
+  [
+   -66,
+   -16,
+   9
+  ],
+  [
+   -64,
+   -16,
+   4
+  ],
+  [
+   -62,
+   -16,
+   2181
+  ],
+  [
+   -60,
+   -16,
+   1727
+  ],
+  [
+   -58,
+   -16,
+   999
+  ],
+  [
+   -56,
+   -16,
+   799
+  ],
+  [
+   -54,
+   -16,
+   1
+  ],
+  [
+   -67,
+   -15,
+   117
+  ],
+  [
+   -63,
+   -15,
+   9
+  ],
+  [
+   -61,
+   -15,
+   3204
+  ],
+  [
+   -59,
+   -15,
+   4679
+  ],
+  [
+   -57,
+   -15,
+   2883
+  ],
+  [
+   -55,
+   -15,
+   2276
+  ],
+  [
+   -53,
+   -15,
+   204
+  ],
+  [
+   -51,
+   -15,
+   37
+  ],
+  [
+   -49,
+   -15,
+   6
+  ],
+  [
+   -68,
+   -14,
+   127
+  ],
+  [
+   -66,
+   -14,
+   66
+  ],
+  [
+   -64,
+   -14,
+   2
+  ],
+  [
+   -60,
+   -14,
+   1185
+  ],
+  [
+   -58,
+   -14,
+   989
+  ],
+  [
+   -56,
+   -14,
+   1404
+  ],
+  [
+   -54,
+   -14,
+   152
+  ],
+  [
+   -52,
+   -14,
+   1
+  ],
+  [
+   -48,
+   -14,
+   31
+  ],
+  [
+   -67,
+   -13,
+   61
+  ],
+  [
+   -65,
+   -13,
+   2
+  ],
+  [
+   -61,
+   -13,
+   54
+  ],
+  [
+   -59,
+   -13,
+   449
+  ],
+  [
+   -57,
+   -13,
+   1055
+  ],
+  [
+   -55,
+   -13,
+   71
+  ],
+  [
+   -53,
+   -13,
+   3
+  ],
+  [
+   -49,
+   -13,
+   23
+  ],
+  [
+   -47,
+   -13,
+   20
+  ],
+  [
+   -45,
+   -13,
+   3
+  ],
+  [
+   -41,
+   -13,
+   407
+  ],
+  [
+   -68,
+   -12,
+   106
+  ],
+  [
+   -66,
+   -12,
+   102
+  ],
+  [
+   -64,
+   -12,
+   30
+  ],
+  [
+   -62,
+   -12,
+   2
+  ],
+  [
+   -60,
+   -12,
+   3
+  ],
+  [
+   -58,
+   -12,
+   3339
+  ],
+  [
+   -56,
+   -12,
+   650
+  ],
+  [
+   -54,
+   -12,
+   56
+  ],
+  [
+   -52,
+   -12,
+   42
+  ],
+  [
+   -50,
+   -12,
+   41
+  ],
+  [
+   -48,
+   -12,
+   1
+  ],
+  [
+   -44,
+   -12,
+   43
+  ],
+  [
+   -42,
+   -12,
+   54
+  ],
+  [
+   -67,
+   -11,
+   335
+  ],
+  [
+   -65,
+   -11,
+   63
+  ],
+  [
+   -63,
+   -11,
+   37
+  ],
+  [
+   -61,
+   -11,
+   302
+  ],
+  [
+   -59,
+   -11,
+   522
+  ],
+  [
+   -57,
+   -11,
+   1749
+  ],
+  [
+   -55,
+   -11,
+   925
+  ],
+  [
+   -53,
+   -11,
+   51
+  ],
+  [
+   -51,
+   -11,
+   8
+  ],
+  [
+   -49,
+   -11,
+   37
+  ],
+  [
+   -47,
+   -11,
+   4
+  ],
+  [
+   -43,
+   -11,
+   11
+  ],
+  [
+   -66,
+   -10,
+   118
+  ],
+  [
+   -64,
+   -10,
+   925
+  ],
+  [
+   -62,
+   -10,
+   375
+  ],
+  [
+   -60,
+   -10,
+   2145
+  ],
+  [
+   -58,
+   -10,
+   1496
+  ],
+  [
+   -56,
+   -10,
+   614
+  ],
+  [
+   -54,
+   -10,
+   469
+  ],
+  [
+   -52,
+   -10,
+   15
+  ],
+  [
+   -50,
+   -10,
+   9
+  ],
+  [
+   -44,
+   -10,
+   13
+  ],
+  [
+   -63,
+   -9,
+   12
+  ],
+  [
+   -61,
+   -9,
+   2365
+  ],
+  [
+   -59,
+   -9,
+   614
+  ],
+  [
+   -57,
+   -9,
+   546
+  ],
+  [
+   -55,
+   -9,
+   695
+  ],
+  [
+   -53,
+   -9,
+   419
+  ],
+  [
+   -51,
+   -9,
+   2
+  ],
+  [
+   -49,
+   -9,
+   2
+  ],
+  [
+   -47,
+   -9,
+   1
+  ],
+  [
+   -62,
+   -8,
+   12
+  ],
+  [
+   -58,
+   -8,
+   95
+  ],
+  [
+   -56,
+   -8,
+   18
+  ],
+  [
+   -54,
+   -8,
+   29
+  ],
+  [
+   -61,
+   -7,
+   3
+  ],
+  [
+   -57,
+   -7,
+   98
+  ],
+  [
+   -56,
+   -6,
+   7
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-caribbean-sub-northern-america",
+ "hexagon_width": 40,
+ "hexagons": 89,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 6,
+ "keys": [
+  "PGVZ"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Calcarius ornatus"
+ ],
+ "records": 44862,
+ "records_beyond": 0,
+ "records_left_out": 12,
+ "scientific": "Calcarius ornatus",
+ "slug": "chestnut-collared-longspur",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    33921
+   ],
+   [
+    "Canada",
+    8442
+   ],
+   [
+    "Mexico",
+    1524
+   ]
+  ],
+  "records": 44862,
+  "sea": 975,
+  "states": [
+   [
+    "Montana",
+    7702
+   ],
+   [
+    "North Dakota",
+    4730
+   ],
+   [
+    "Colorado",
+    4284
+   ],
+   [
+    "Arizona",
+    3640
+   ],
+   [
+    "New Mexico",
+    3315
+   ],
+   [
+    "Texas",
+    3090
+   ],
+   [
+    "South Dakota",
+    1672
+   ],
+   [
+    "California",
+    1043
+   ],
+   [
+    "Wyoming",
+    1029
+   ],
+   [
+    "Oklahoma",
+    847
+   ],
+   [
+    "Kansas",
+    812
+   ],
+   [
+    "Nebraska",
+    477
+   ],
+   [
+    "New Hampshire",
+    327
+   ],
+   [
+    "Minnesota",
+    233
+   ],
+   [
+    "Oregon",
+    158
+   ],
+   [
+    "Missouri",
+    87
+   ],
+   [
+    "Washington",
+    86
+   ],
+   [
+    "Nevada",
+    63
+   ],
+   [
+    "Utah",
+    55
+   ],
+   [
+    "New Jersey",
+    50
+   ],
+   [
+    "Tennessee",
+    44
+   ],
+   [
+    "Pennsylvania",
+    43
+   ],
+   [
+    "Arkansas",
+    41
+   ],
+   [
+    "Illinois",
+    23
+   ],
+   [
+    "Ohio",
+    20
+   ],
+   [
+    "Wisconsin",
+    15
+   ],
+   [
+    "Mississippi",
+    9
+   ],
+   [
+    "Louisiana",
+    7
+   ],
+   [
+    "Michigan",
+    4
+   ],
+   [
+    "South Carolina",
+    4
+   ],
+   [
+    "Idaho",
+    3
+   ],
+   [
+    "Iowa",
+    3
+   ],
+   [
+    "New York",
+    3
+   ],
+   [
+    "Alabama",
+    1
+   ],
+   [
+    "Indiana",
+    1
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 89 hexagons hold 44,862 records. Most records lie in the United States of America (76%), Canada (19%) and Mexico (3%). In the United States of America most lie in Montana, North Dakota and Colorado. 2% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 12 records in 6 hexagons. The picture shows: 177° W to 2° W, 86° N to 4° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 12 records in 6 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 320 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 12 records in 6 hexagons. A hexagon is about 320 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (76%), Canada (19%) and Mexico (3%). In the United States of America most lie in Montana, North Dakota and Colorado. 2% lie at sea or on small islands the map does not name."
+ }
+}

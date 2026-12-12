@@ -1,0 +1,811 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "House Crow",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  23,
+  23,
+  16,
+  12,
+  17
+ ],
+ "card": 401,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -1,
+   -9,
+   1
+  ],
+  [
+   -4,
+   -8,
+   17
+  ],
+  [
+   -2,
+   -8,
+   4195
+  ],
+  [
+   -3,
+   -7,
+   2
+  ],
+  [
+   -4,
+   -6,
+   2
+  ],
+  [
+   -2,
+   -6,
+   5
+  ],
+  [
+   10,
+   -6,
+   1
+  ],
+  [
+   12,
+   -6,
+   18
+  ],
+  [
+   28,
+   -6,
+   2
+  ],
+  [
+   -5,
+   -5,
+   1
+  ],
+  [
+   5,
+   -5,
+   248
+  ],
+  [
+   7,
+   -5,
+   11
+  ],
+  [
+   9,
+   -5,
+   3
+  ],
+  [
+   15,
+   -5,
+   11558
+  ],
+  [
+   17,
+   -5,
+   26355
+  ],
+  [
+   27,
+   -5,
+   27
+  ],
+  [
+   29,
+   -5,
+   17
+  ],
+  [
+   31,
+   -5,
+   3
+  ],
+  [
+   -28,
+   -4,
+   76
+  ],
+  [
+   -26,
+   -4,
+   1
+  ],
+  [
+   -24,
+   -4,
+   338
+  ],
+  [
+   4,
+   -4,
+   12
+  ],
+  [
+   6,
+   -4,
+   17342
+  ],
+  [
+   10,
+   -4,
+   4535
+  ],
+  [
+   12,
+   -4,
+   24579
+  ],
+  [
+   14,
+   -4,
+   4225
+  ],
+  [
+   16,
+   -4,
+   99313
+  ],
+  [
+   18,
+   -4,
+   64320
+  ],
+  [
+   20,
+   -4,
+   38030
+  ],
+  [
+   22,
+   -4,
+   2441
+  ],
+  [
+   28,
+   -4,
+   62
+  ],
+  [
+   -23,
+   -3,
+   6
+  ],
+  [
+   5,
+   -3,
+   8
+  ],
+  [
+   7,
+   -3,
+   911
+  ],
+  [
+   9,
+   -3,
+   1
+  ],
+  [
+   11,
+   -3,
+   10603
+  ],
+  [
+   13,
+   -3,
+   51
+  ],
+  [
+   15,
+   -3,
+   150043
+  ],
+  [
+   17,
+   -3,
+   59071
+  ],
+  [
+   19,
+   -3,
+   58529
+  ],
+  [
+   21,
+   -3,
+   5143
+  ],
+  [
+   25,
+   -3,
+   374
+  ],
+  [
+   27,
+   -3,
+   317
+  ],
+  [
+   6,
+   -2,
+   7
+  ],
+  [
+   8,
+   -2,
+   1419
+  ],
+  [
+   10,
+   -2,
+   19
+  ],
+  [
+   16,
+   -2,
+   417468
+  ],
+  [
+   18,
+   -2,
+   108966
+  ],
+  [
+   20,
+   -2,
+   6955
+  ],
+  [
+   22,
+   -2,
+   260
+  ],
+  [
+   24,
+   -2,
+   4
+  ],
+  [
+   9,
+   -1,
+   114
+  ],
+  [
+   15,
+   -1,
+   1257
+  ],
+  [
+   17,
+   -1,
+   206092
+  ],
+  [
+   21,
+   -1,
+   556
+  ],
+  [
+   23,
+   -1,
+   10327
+  ],
+  [
+   25,
+   -1,
+   26
+  ],
+  [
+   27,
+   -1,
+   894
+  ],
+  [
+   6,
+   0,
+   453
+  ],
+  [
+   8,
+   0,
+   220
+  ],
+  [
+   16,
+   0,
+   294
+  ],
+  [
+   22,
+   0,
+   5874
+  ],
+  [
+   24,
+   0,
+   40405
+  ],
+  [
+   26,
+   0,
+   6
+  ],
+  [
+   5,
+   1,
+   51
+  ],
+  [
+   7,
+   1,
+   18025
+  ],
+  [
+   11,
+   1,
+   12
+  ],
+  [
+   15,
+   1,
+   27
+  ],
+  [
+   23,
+   1,
+   13
+  ],
+  [
+   8,
+   2,
+   91
+  ],
+  [
+   -13,
+   3,
+   5
+  ],
+  [
+   1,
+   3,
+   102
+  ],
+  [
+   5,
+   3,
+   158
+  ],
+  [
+   7,
+   3,
+   13
+  ],
+  [
+   9,
+   3,
+   3
+  ],
+  [
+   11,
+   3,
+   828
+  ],
+  [
+   -14,
+   4,
+   22
+  ],
+  [
+   2,
+   4,
+   11
+  ],
+  [
+   4,
+   4,
+   3
+  ],
+  [
+   6,
+   4,
+   1186
+  ],
+  [
+   8,
+   4,
+   1
+  ],
+  [
+   34,
+   4,
+   2
+  ],
+  [
+   36,
+   4,
+   1
+  ],
+  [
+   -17,
+   5,
+   42
+  ],
+  [
+   -15,
+   5,
+   1
+  ],
+  [
+   1,
+   5,
+   1474
+  ],
+  [
+   3,
+   5,
+   53
+  ],
+  [
+   5,
+   5,
+   1151
+  ],
+  [
+   27,
+   5,
+   45
+  ],
+  [
+   35,
+   5,
+   59
+  ],
+  [
+   34,
+   6,
+   138
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 91,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 7,
+ "keys": [
+  "YNJJ"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Corvus splendens"
+ ],
+ "records": 1407930,
+ "records_beyond": 0,
+ "records_left_out": 18,
+ "scientific": "Corvus splendens",
+ "slug": "house-crow",
+ "where": {
+  "countries": [
+   [
+    "India",
+    947579
+   ],
+   [
+    "Nepal",
+    43574
+   ],
+   [
+    "Bangladesh",
+    16184
+   ],
+   [
+    "Egypt",
+    14909
+   ],
+   [
+    "Sri Lanka",
+    14619
+   ],
+   [
+    "Malaysia",
+    11466
+   ],
+   [
+    "Pakistan",
+    9013
+   ],
+   [
+    "Oman",
+    7560
+   ],
+   [
+    "Kenya",
+    7456
+   ],
+   [
+    "Jammu and Kashmir",
+    4724
+   ],
+   [
+    "Netherlands (main part)",
+    4081
+   ],
+   [
+    "United Arab Emirates",
+    3102
+   ],
+   [
+    "Tanzania (main part)",
+    2434
+   ],
+   [
+    "Myanmar",
+    2221
+   ],
+   [
+    "Zanzibar",
+    1999
+   ],
+   [
+    "Bhutan",
+    1561
+   ],
+   [
+    "Saudi Arabia",
+    1414
+   ],
+   [
+    "South Africa",
+    1041
+   ],
+   [
+    "Iran",
+    682
+   ],
+   [
+    "Mauritius (main part)",
+    618
+   ],
+   [
+    "Jordan",
+    559
+   ],
+   [
+    "United States of America",
+    353
+   ],
+   [
+    "Kuwait",
+    332
+   ],
+   [
+    "Taiwan",
+    290
+   ],
+   [
+    "Mozambique",
+    289
+   ],
+   [
+    "Australia",
+    232
+   ],
+   [
+    "Afghanistan",
+    212
+   ],
+   [
+    "Arunachal Pradesh",
+    147
+   ],
+   [
+    "Somalia",
+    132
+   ],
+   [
+    "People's Republic of China",
+    57
+   ],
+   [
+    "Djibouti",
+    42
+   ],
+   [
+    "Uruguay",
+    30
+   ],
+   [
+    "Brazil",
+    27
+   ],
+   [
+    "Eritrea",
+    27
+   ],
+   [
+    "Qatar",
+    25
+   ],
+   [
+    "Sudan",
+    25
+   ],
+   [
+    "Indonesia",
+    20
+   ],
+   [
+    "Namibia",
+    18
+   ],
+   [
+    "South Korea (main part)",
+    17
+   ],
+   [
+    "Yemen (main part)",
+    16
+   ],
+   [
+    "Thailand",
+    15
+   ],
+   [
+    "Spain (main part)",
+    7
+   ],
+   [
+    "West Bank",
+    6
+   ],
+   [
+    "Belgium",
+    4
+   ],
+   [
+    "Israel",
+    4
+   ],
+   [
+    "Madagascar",
+    4
+   ],
+   [
+    "France (main part)",
+    3
+   ],
+   [
+    "Honshu",
+    3
+   ],
+   [
+    "Réunion",
+    2
+   ],
+   [
+    "Comoros",
+    1
+   ],
+   [
+    "Ethiopia",
+    1
+   ],
+   [
+    "Morocco",
+    1
+   ],
+   [
+    "Vietnam",
+    1
+   ]
+  ],
+  "records": 1407930,
+  "sea": 308791,
+  "states": [
+   [
+    "India (main part)",
+    940841
+   ],
+   [
+    "Andaman and Nicobar",
+    6738
+   ]
+  ],
+  "states_of": "India"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 91 hexagons hold 1,407,930 records. Most records lie in India (67%), Nepal (3%) and Bangladesh (1%). In India most lie in India (main part) and Andaman and Nicobar. 22% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 18 records in 7 hexagons. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 18 records in 7 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 18 records in 7 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in India (67%), Nepal (3%) and Bangladesh (1%). In India most lie in India (main part) and Andaman and Nicobar. 22% lie at sea or on small islands the map does not name."
+ }
+}

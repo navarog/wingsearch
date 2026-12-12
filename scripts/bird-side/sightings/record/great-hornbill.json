@@ -1,0 +1,662 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Great Hornbill",
+ "box": [
+  582.8,
+  -635.8,
+  808.9,
+  783.8
+ ],
+ "by_step": [
+  34,
+  32,
+  22,
+  6,
+  0
+ ],
+ "card": 394,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   66,
+   -18,
+   253
+  ],
+  [
+   68,
+   -18,
+   948
+  ],
+  [
+   67,
+   -17,
+   800
+  ],
+  [
+   69,
+   -17,
+   1335
+  ],
+  [
+   71,
+   -17,
+   119
+  ],
+  [
+   73,
+   -17,
+   389
+  ],
+  [
+   79,
+   -17,
+   8
+  ],
+  [
+   85,
+   -17,
+   344
+  ],
+  [
+   87,
+   -17,
+   1
+  ],
+  [
+   72,
+   -16,
+   2
+  ],
+  [
+   74,
+   -16,
+   128
+  ],
+  [
+   78,
+   -16,
+   2782
+  ],
+  [
+   80,
+   -16,
+   2665
+  ],
+  [
+   82,
+   -16,
+   3452
+  ],
+  [
+   84,
+   -16,
+   52
+  ],
+  [
+   86,
+   -16,
+   267
+  ],
+  [
+   77,
+   -15,
+   2
+  ],
+  [
+   79,
+   -15,
+   16
+  ],
+  [
+   81,
+   -15,
+   38
+  ],
+  [
+   83,
+   -15,
+   6
+  ],
+  [
+   85,
+   -15,
+   50
+  ],
+  [
+   87,
+   -15,
+   26
+  ],
+  [
+   82,
+   -14,
+   9
+  ],
+  [
+   84,
+   -14,
+   22
+  ],
+  [
+   86,
+   -14,
+   271
+  ],
+  [
+   81,
+   -13,
+   10
+  ],
+  [
+   83,
+   -13,
+   24
+  ],
+  [
+   85,
+   -13,
+   1
+  ],
+  [
+   87,
+   -13,
+   1
+  ],
+  [
+   82,
+   -12,
+   1
+  ],
+  [
+   84,
+   -12,
+   3
+  ],
+  [
+   88,
+   -12,
+   11
+  ],
+  [
+   90,
+   -12,
+   1
+  ],
+  [
+   92,
+   -12,
+   2
+  ],
+  [
+   83,
+   -11,
+   10
+  ],
+  [
+   85,
+   -11,
+   35
+  ],
+  [
+   87,
+   -11,
+   4
+  ],
+  [
+   89,
+   -11,
+   1
+  ],
+  [
+   93,
+   -11,
+   2
+  ],
+  [
+   62,
+   -10,
+   10
+  ],
+  [
+   64,
+   -10,
+   1
+  ],
+  [
+   84,
+   -10,
+   13
+  ],
+  [
+   86,
+   -10,
+   6
+  ],
+  [
+   88,
+   -10,
+   112
+  ],
+  [
+   90,
+   -10,
+   13
+  ],
+  [
+   94,
+   -10,
+   2
+  ],
+  [
+   96,
+   -10,
+   30
+  ],
+  [
+   63,
+   -9,
+   39
+  ],
+  [
+   83,
+   -9,
+   2
+  ],
+  [
+   87,
+   -9,
+   87
+  ],
+  [
+   89,
+   -9,
+   63
+  ],
+  [
+   91,
+   -9,
+   15
+  ],
+  [
+   97,
+   -9,
+   1
+  ],
+  [
+   64,
+   -8,
+   8
+  ],
+  [
+   66,
+   -8,
+   1
+  ],
+  [
+   88,
+   -8,
+   38
+  ],
+  [
+   90,
+   -8,
+   3407
+  ],
+  [
+   92,
+   -8,
+   170
+  ],
+  [
+   94,
+   -8,
+   9
+  ],
+  [
+   96,
+   -8,
+   27
+  ],
+  [
+   65,
+   -7,
+   4
+  ],
+  [
+   87,
+   -7,
+   2
+  ],
+  [
+   89,
+   -7,
+   3611
+  ],
+  [
+   91,
+   -7,
+   246
+  ],
+  [
+   93,
+   -7,
+   512
+  ],
+  [
+   95,
+   -7,
+   80
+  ],
+  [
+   97,
+   -7,
+   274
+  ],
+  [
+   66,
+   -6,
+   214
+  ],
+  [
+   68,
+   -6,
+   1
+  ],
+  [
+   88,
+   -6,
+   28
+  ],
+  [
+   92,
+   -6,
+   47
+  ],
+  [
+   94,
+   -6,
+   192
+  ],
+  [
+   96,
+   -6,
+   366
+  ],
+  [
+   67,
+   -5,
+   6
+  ],
+  [
+   87,
+   -5,
+   919
+  ],
+  [
+   89,
+   -5,
+   35
+  ],
+  [
+   88,
+   -4,
+   555
+  ],
+  [
+   90,
+   -4,
+   197
+  ],
+  [
+   85,
+   -3,
+   11
+  ],
+  [
+   89,
+   -3,
+   48
+  ],
+  [
+   91,
+   -3,
+   551
+  ],
+  [
+   93,
+   -3,
+   11
+  ],
+  [
+   86,
+   -2,
+   11
+  ],
+  [
+   88,
+   -2,
+   3
+  ],
+  [
+   90,
+   -2,
+   529
+  ],
+  [
+   92,
+   -2,
+   86
+  ],
+  [
+   91,
+   -1,
+   6
+  ],
+  [
+   93,
+   -1,
+   65
+  ],
+  [
+   90,
+   0,
+   4
+  ],
+  [
+   92,
+   0,
+   30
+  ],
+  [
+   91,
+   1,
+   7
+  ],
+  [
+   93,
+   1,
+   2
+  ],
+  [
+   93,
+   3,
+   4
+  ],
+  [
+   95,
+   3,
+   8
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-eastern-asia-sub-south-eastern-asia",
+ "hexagon_width": 20,
+ "hexagons": 94,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "5WSHC"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Buceros bicornis"
+ ],
+ "records": 26810,
+ "records_beyond": 0,
+ "records_left_out": 2,
+ "scientific": "Buceros bicornis",
+ "slug": "great-hornbill",
+ "where": {
+  "countries": [
+   [
+    "India",
+    11586
+   ],
+   [
+    "Thailand",
+    8200
+   ],
+   [
+    "Malaysia",
+    1339
+   ],
+   [
+    "Bhutan",
+    1188
+   ],
+   [
+    "Cambodia",
+    1007
+   ],
+   [
+    "Vietnam",
+    670
+   ],
+   [
+    "Nepal",
+    668
+   ],
+   [
+    "Myanmar",
+    476
+   ],
+   [
+    "People's Republic of China",
+    291
+   ],
+   [
+    "Arunachal Pradesh",
+    204
+   ],
+   [
+    "Indonesia",
+    76
+   ],
+   [
+    "Laos",
+    12
+   ],
+   [
+    "Bangladesh",
+    6
+   ]
+  ],
+  "records": 26810,
+  "sea": 1087,
+  "states": [
+   [
+    "India (main part)",
+    11586
+   ]
+  ],
+  "states_of": "India"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 94 hexagons hold 26,810 records. Most records lie in India (43%), Thailand (31%) and Malaysia (5%). 4% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 2 records in 2 hexagons. The picture shows: 69° E to 150° E, 57° N to 15° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 2 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 210 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 2 records in 2 hexagons. A hexagon is about 210 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in India (43%), Thailand (31%) and Malaysia (5%). 4% lie at sea or on small islands the map does not name."
+ }
+}
