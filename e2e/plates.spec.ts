@@ -7,7 +7,6 @@ import { test, expect, searchBox, tiles, birdCount, openFilters, languageName, p
 import { MADE_UP_CREDIT, MADE_UP_FACTS_CREDIT, MADE_UP_ID, flatPicture } from './made-up-plate.mjs'
 import { goOnTo, resizeTo, shows } from './open-page'
 import { watchThePage } from './page-watch'
-import { QUESTION } from './count-lines'
 
 // The historical plates in the real build (src/app/plates/, src/app/page-plate/, scripts/plates/):
 // what a visitor who has chosen nothing is shown, and the last option of the "Bird display" select
@@ -377,7 +376,7 @@ async function wordsOf(request: APIRequestContext, language: string) {
   return (string: string): string => other[string]?.Translated || string
 }
 
-/** Shows the site in `language`, which is kept in a cookie and only read once the banner has been answered. */
+/** Shows the site in `language`, which is kept in a cookie. */
 async function setLanguage(context: BrowserContext, baseURL: string, language: string) {
   if (language === 'en') return
   const { hostname } = new URL(baseURL)
@@ -415,8 +414,6 @@ test('with nothing chosen, a bird that has a plate is painted with it and every 
   const withPlate = new Set(Object.keys((await (await request.get('assets/data/plates.json')).json()).plates))
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
-  const question = page.getByRole('region', { name: QUESTION })
-  await expect(question).toBeVisible()
   await expect(page.getByRole('dialog')).toHaveCount(0)
 
   // The first 18 cards, each looked at where it stands: the plate where the bird has one, with the
@@ -484,8 +481,7 @@ test('with nothing chosen, a bird that has a plate is painted with it and every 
   expect(seen.plates.map(url => PLATE.exec(url)[1]), 'a plate was requested for a bird that has none').not.toContain(String(BOOBY.id))
   expect(seen.credits.length, 'the credits file is fetched once, by the page of the bird that has a plate').toBe(1)
   expect(seen.sources).toEqual([])
-  // The question is still there to answer, and nothing was kept.
-  await expect(question).toBeVisible()
+  // Nothing was kept.
   expect(await context.cookies()).toEqual([])
 })
 
@@ -1190,9 +1186,8 @@ test('a plate whose painted scene was left out says that it was edited, on its p
 // American Coot's of the first. Two more plates have a sentence after their ground that no plate of
 // the pack had before them: the Double-Crested Cormorant's, that the book's name for the bird was
 // first given to another bird, and the Orange-Breasted Bunting's, that the source states no rights.
-// A visitor who has not answered the cookie question has the question on the page too, so
-// each of them is tried there: at 1280x800, at a width between 850 and 1100px where the question is
-// pulled up under the closed panel, and at 390x844. Every line of the credit under the plate, its
+// Each of them is tried on a first visit: at 1280x800, at a width between 850 and 1100px,
+// and at 390x844. Every line of the credit under the plate, its
 // link and its button, and the lines of the bird's row in the list are hit at their middle, line by
 // line, and have to be what is there.
 for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
@@ -1202,14 +1197,12 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
     { ...CORMORANT, kind: ', on a plate whose book gives the bird another bird\'s name', scene: [] as string[], after: [] as string[] },
     { ...BUNTING, kind: ', on a plate whose source states no rights', scene: [] as string[], after: [] as string[] },
   ]) {
-    test(`with the cookie question unanswered, every line of a credit from a book takes a tap at its middle, ${width}px wide${bird.kind}`,
+    test(`on a first visit every line of a credit from a book takes a tap at its middle, ${width}px wide${bird.kind}`,
     async ({ page, context, isMobile }) => {
       test.skip(isMobile !== width < 600, 'a phone\'s width on the phone, the others on the desktop')
       await page.setViewportSize({ width, height })
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
-      const question = page.getByRole('region', { name: QUESTION })
-      await expect(question).toBeVisible()
       // A visitor who has chosen nothing is shown the plates.
       const tile = await find(page, bird.scientific)
       await expect(art(tile)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${bird.id}\\.webp`))
@@ -1264,10 +1257,9 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await creditsList(page).getByRole('button', { name: 'Close' }).click()
       await expect(creditsList(page)).toHaveCount(0)
 
-      // The question is still there to answer once the page is closed, and nothing was kept.
+      // Nothing was kept.
       await page.keyboard.press('Escape')
       await expect(dialog).toHaveCount(0)
-      await expect(question).toBeVisible()
       expect(await context.cookies()).toEqual([])
     })
   }
@@ -1579,12 +1571,10 @@ test('a bird that faces neither way shows both beak icons, faded, under a stroke
   expect(look.icon, 'the icons are faded').toBeLessThan(0.6)
 })
 
-// Kept in the `assetPack` cookie, which like every preference is only written once the cookie
-// question has been answered, either way. What is stored is a choice that is not what a visitor
+// Kept in the `assetPack` cookie, from the pick on. What is stored is a choice that is not what a visitor
 // who chose nothing sees: the silhouettes are stored like any other pack, and the plates are not.
 test('the choice is remembered on the device, both ways', async ({ page, context }) => {
   await page.goto('./')
-  await page.getByRole('region', { name: QUESTION }).getByRole('button', { name: 'Decline' }).click()
   await expect(platesInGrid(page).first()).toBeVisible()
   // The silhouettes: no note, no plate left on the page, and the choice is kept.
   await choosePack(page, 'Silhouettes')
@@ -1634,46 +1624,22 @@ for (const [pack, name, folder] of [['plates', PLATES_NAME, 'birds-plates'], ['r
   })
 }
 
-test('before the cookie question is answered, the choice lasts for the visit only', async ({ page, context }) => {
-  await page.goto('./')
-  await expect(page.getByRole('region', { name: QUESTION })).toBeVisible()
-  await expect(platesInGrid(page).first()).toBeVisible()
-  await choosePack(page, 'Silhouettes')
-  await expect(page.getByRole('dialog')).toHaveCount(0)
-  await expect(tiles(page)).toHaveCount(18)
-  await expect(platesInGrid(page)).toHaveCount(0)
-  expect(await context.cookies()).toEqual([])
-
-  // The next visit is a visit of someone who has chosen nothing.
-  await visitAgain(page)
-  await expect(platesInGrid(page).first()).toBeVisible()
-  await openFilters(page)
-  await expect(packField(page)).toHaveText(PLATES_NAME)
-  expect(await context.cookies()).toEqual([])
-})
-
-// On a first visit the cookie question is part of the page: under the search panel, and from 850px
-// in the room the closed panel keeps free under it, above the first row of cards. Whatever it lay
-// over would lose its presses to it, and no other test of this file would notice: they answer the
-// question first, or press where it is not. So this walks, with the question unanswered, the way a
+// This walks, on a first visit, the way a
 // visitor goes through everything the pack adds or moves: the "Bird display" field with Reset beside
 // it (and the Fan Art toggle, while the site has that filter: src/app/store/fan-art-filter.ts), the
 // three options, the note of Robbie's birds, the cards that show a plate with the printed beak
 // direction on them, the page's plate with its credit (the link to the scan's page and, where the
 // scan is under a licence that asks for credit, the link to the licence's text), the list of
-// credits, which the page leads to, with the same links in its rows, and the question's own two
-// buttons, under the open panel and again at the end. (The footer's line about the pictures and its
+// credits, which the page leads to, with the same links in its rows. (The footer's line about the pictures and its
 // button are tried in default-display.spec.ts.) For each it asks the browser what a press would land on, at the part's middle and just
 // inside each of its four edges (two things that overlap by a part can each still own their
-// middle: a question that stood too low would lie over a strip along the upper edge of the first
-// row of cards), as the part stands and again scrolled to the lower edge of the window, which is
+// middle), as the part stands and again scrolled to the lower edge of the window, which is
 // where scrolling down to it, or tabbing to it, leaves it. Then it presses the part there for
 // real, at its middle, with the mouse or with a finger.
 //
 // The page says where each press landed, by a listener that hears a click before anything else
 // does. Some presses would end the walk, so that listener stops them once it has heard them: a
-// link to a scan's page or to a licence's text would open another site in a new tab, and either
-// button of the question would answer it. Every other press goes on to do what it does, and the
+// link to a scan's page or to a licence's text would open another site in a new tab. Every other press goes on to do what it does, and the
 // walk checks that.
 interface Walk {
   describe: (el: Element | null) => string
@@ -1695,8 +1661,7 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   await page.addInitScript(() => {
     const walk: Walk = {
       describe: el => !el ? 'nothing'
-        : `<${el.tagName.toLowerCase()}${typeof el.className === 'string' && el.className ? ` class="${el.className}"` : ''}>`
-          + (el.closest('app-consent') ? ', a part of the cookie question' : ''),
+        : `<${el.tagName.toLowerCase()}${typeof el.className === 'string' && el.className ? ` class="${el.className}"` : ''}>`,
       wanted: null,
       landed: null,
     }
@@ -1807,7 +1772,7 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
     // The mouse goes on, as a visitor's does. Left on Reset, or on the Fan Art toggle, it keeps
     // their tooltip up. With Reset at the lower edge of the window its tooltip has no room under
     // it and is drawn above it, over the "Bird display" field, where it takes the field's presses
-    // (known, and another matter than the question: the tooltip goes when the mouse does).
+    // (known: the tooltip goes when the mouse does).
     if (!hasTouch) await page.mouse.move(0, 0)
     // A tap brings such a tooltip up as well, for a tenth of a second: the browser sends a
     // mouse's events after a tap, and the tests' phone has a desktop's user agent, by which
@@ -1823,8 +1788,6 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
 
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
-  const question = page.getByRole('region', { name: QUESTION })
-  await expect(question).toBeVisible()
   // The plates whose scan is under a licence that asks for credit, by the build's own file of
   // credits (the test asks for it, not the page): their credits have a second link.
   const credits: Record<string, { licence?: unknown }> = (await (await page.request.get('assets/data/plates.json')).json()).plates
@@ -1839,9 +1802,6 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   await openFilters(page)
   await page.evaluate(() => document.fonts.ready)
   await reach(field, 'the "Bird display" field')
-  // The question follows the open panel, right under the field: its buttons are its own there too.
-  const answers = ['Accept', 'Decline'].map(name => ({ name, button: question.getByRole('button', { name }) }))
-  for (const { name, button } of answers) await reach(button, `the cookie question under the open panel: ${name}`)
   await picture('field')
   await expect(fanArt, 'the Fan Art toggle is in the panel').toHaveCount(FAN_ART_FILTER ? 1 : 0)
   if (FAN_ART_FILTER) {
@@ -1940,9 +1900,6 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   if (underLicence.length) await press(licences.first(), 'the list of credits: the first link to a licence\'s text', true)
   await press(list.getByRole('button', { name: 'Close' }), 'the list of credits over the page: Close')
   await expect(list).toHaveCount(0)
-  // Behind the page the question is still there. Not asked for by its role: behind an open dialog
-  // the page is hidden from a screen reader, and the question with it.
-  await expect(page.locator('app-consent button')).toHaveCount(2)
   await page.keyboard.press('Escape')
   await expect(page.getByRole('dialog')).toHaveCount(0)
   // A second page, opened by a press on the card itself: the first of these cards whose scan is
@@ -1961,27 +1918,25 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   await page.keyboard.press('Escape')
   await expect(page.getByRole('dialog')).toHaveCount(0)
 
-  // The question's own two buttons take their presses too, and nothing on the way has answered it.
-  for (const { name, button } of answers) await press(button, `the cookie question: ${name}`, true)
-  await expect(question).toBeVisible()
   expect(context.pages().length, 'tabs: a press on a link to a scan was not followed').toBe(1)
-  expect(await context.cookies(), 'cookies written on the way').toEqual([])
+  // The last pick was the plates, which are stored as nothing.
+  expect(await context.cookies(), 'cookies kept at the end of the way').toEqual([])
   return checked
 }
 
 for (const [width, height] of [[1280, 800], [900, 800], [390, 844]]) {
-  test(`with the cookie question unanswered, everything the plates add takes its own press, at ${width}x${height}`,
-    async ({ page, context, hasTouch, isMobile, guard }) => {
+  test(`on a first visit everything the plates add takes its own press, at ${width}x${height}`,
+    async ({ page, context, hasTouch, isMobile }) => {
       test.skip(isMobile !== width < 600, 'a phone\'s screen on the phone, the two wide ones on the desktop')
       test.setTimeout(120_000)
       await page.setViewportSize({ width, height })
       const checked = await expectEverythingOfThePackTakesItsPress(page, context, hasTouch)
-      expect(guard.blockedAnalytics, 'requests to an analytics host').toEqual([])
       // Enough parts were on screen as they stood for that half of the walk to mean something.
       expect(checked.asItStands, 'parts with a point on screen as they stood').toBeGreaterThanOrEqual(15)
       expect(checked.atTheLowerEdge, 'parts tried at the lower edge of the window').toBeGreaterThanOrEqual(40)
-      // One of the presses is the Fan Art toggle's, while the site has that filter.
-      expect(checked.pressed, 'real presses').toBeGreaterThanOrEqual(FAN_ART_FILTER ? 20 : 19)
+      // One of the presses is the Fan Art toggle's, while the site has that filter. The walk made two
+      // presses more while the site asked a cookie question: the question's two buttons.
+      expect(checked.pressed, 'real presses').toBeGreaterThanOrEqual(FAN_ART_FILTER ? 18 : 17)
     })
 }
 

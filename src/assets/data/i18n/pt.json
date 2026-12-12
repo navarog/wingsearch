@@ -5139,21 +5139,6 @@
     "The beak filter uses the regular card.": {
       "Translated": null
     },
-    "May we count your visit?": {
-      "Translated": "Podemos contar sua visita?"
-    },
-    "If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.": {
-      "Translated": "Se voc\u00ea aceitar, o Google Analytics conta as visitas e quais recursos s\u00e3o usados. Suas configura\u00e7\u00f5es de idioma e expans\u00f5es ficam salvas em cookies neste dispositivo de qualquer forma."
-    },
-    "Accept": {
-      "Translated": "Aceitar"
-    },
-    "Decline": {
-      "Translated": "Recusar"
-    },
-    "Cookie settings": {
-      "Translated": "Configura\u00e7\u00f5es de cookies"
-    },
     "No card matches": {
       "Translated": null
     },
@@ -5530,12 +5515,6 @@
       "Translated": null
     },
     "Guesses per win": {
-      "Translated": null
-    },
-    "Your results and streak are kept in this browser, whatever you answered about cookies.": {
-      "Translated": null
-    },
-    "If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.": {
       "Translated": null
     },
     "This browser does not let the page keep anything, so your results and streak last only until the page is closed.": {
@@ -6849,9 +6828,6 @@
     "The painted birds are plates from old bird books, not the game's art.": {
       "Translated": null
     },
-    "May Google Analytics count your visit?": {
-      "Translated": "O Google Analytics pode contar sua visita?"
-    },
     "Visits are counted with GoatCounter, no cookies.": {
       "Translated": "As visitas s\u00e3o contadas com o GoatCounter, sem cookies."
     },
@@ -6916,6 +6892,9 @@
       "Translated": null
     },
     "Propose this part": {
+      "Translated": null
+    },
+    "Your results and streak are kept in this browser.": {
       "Translated": null
     },
     "The page of this plate says that it shows another bird than this card's: {bird}.": {

@@ -1020,8 +1020,10 @@ def read_problems(record):
     if record.get('ground') == DIED_BY_1955 and not found:
         # Both years of this ground are read on a fetched page, and the record says on which: a field of
         # the plate's own page, another fetched page ("in": its address), or the plate itself ("on").
+        # A record that says "year not known" quotes no year: it has no "read.date" to look through here, and the
+        # notes' check names the ground, which rests on the year.
         for name in ('died', 'date'):
-            if not all(text(entry.get('field')) or text(entry.get('in')) or entry.get('on') == 'plate' for entry in read[name]):
+            if not all(text(entry.get('field')) or text(entry.get('in')) or entry.get('on') == 'plate' for entry in read.get(name) or []):
                 found.append(f'"read.{name}": where each year was read: the field of the plate\'s own page ("field"), the '
                              f'address of another fetched page ("in"), or the plate itself ("on": "plate")')
     if record.get('ground') in DIED_BY and not found:
@@ -1484,6 +1486,11 @@ def note_of(record, kind):
     return next((note for note in notes_of(record) if note.get('kind') == kind), None)
 
 
+# The part of a bird that a scan's edge cuts off, as a credit's sentence gives it: at most twelve plain words in small letters
+# ("the tip of the tail"), so that no sentence of a record's own reaches the credit through it.
+PART_OF_A_BIRD = re.compile(r"[a-z][a-z'’-]*(?:,? [a-z][a-z'’-]*){0,11}")
+
+
 def note_quotes(note):
     """The words a note quotes from a fetched page: the entries that have words and say where they stand."""
     quotes = note.get('quotes')
@@ -1690,6 +1697,10 @@ def notes_problems(record):
                 found.append(f'"notes" ({kind}): "bird", the bird the page says the plate shows, in the page\'s words')
             elif not any(plain(bird) in plain(quote['words']) for quote in note_quotes(note)):
                 found.append(f'"notes" ({kind}): the words quoted do not hold {bird!r}, which the credit gives as the bird the page names')
+            # The credit says "The page of this plate says": the words are that page's, and never another page's.
+            if any(text(quote.get('in')) for quote in note_quotes(note)):
+                found.append(f'"notes" ({kind}): the words quoted are those of the plate\'s own page, each with its "field": the credit '
+                             f'says that the page of this plate names another bird, and a quote of another fetched page ("in") is none of its words')
             if set(note) - {'kind', 'bird', 'quotes'}:
                 found.append(f'"notes" ({kind}): the kind, "bird" and "quotes", and nothing else')
         elif kind == SCAN_CUTS_FIGURE:
@@ -1706,8 +1717,14 @@ def notes_problems(record):
             elif not EDGES[note['edge']](box, size):
                 found.append(f'"notes" ({kind}): the figure\'s box {box} does not touch the {note["edge"]} edge of a scan of '
                              f'{size[0]} by {size[1]}: the note says that the scan ends before the figure does, and the measure does not')
+            elif box == [0, 0, size[0], size[1]]:
+                found.append(f'"notes" ({kind}): the figure\'s box {box} is the whole scan of {size[0]} by {size[1]}: the measure is of the '
+                             f'figure, which ends at the {note["edge"]} edge, and not of the sheet')
             if not text(note.get('part')):
                 found.append(f'"notes" ({kind}): "part", which part of the bird is beyond the scan\'s edge, in plain words')
+            elif not PART_OF_A_BIRD.fullmatch(text(note.get('part'))):
+                found.append(f'"notes" ({kind}): "part" is {note["part"]!r}: the credit sets it into its own sentence, so it is a part of the '
+                             f'bird in at most twelve plain words, small letters, with no full stop, figure or bracket')
             if set(note) - {'kind', 'edge', 'part', 'measure'}:
                 found.append(f'"notes" ({kind}): the kind, "edge", "part" and "measure", and nothing else')
         elif kind == SEX_FROM_PLUMAGE:

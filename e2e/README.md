@@ -10,11 +10,6 @@ npm run test:e2e                 # Playwright, Chromium, desktop 1280x800 and ph
 ```
 
 [smoke.spec.ts](smoke.spec.ts) checks that cards render;
-that a first visit shows the cookie banner,
-with the line that says what is counted of every visit where the build counts visits,
-and sends nothing to an analytics host while it waits;
-that accepting requests the GA4 tag exactly once (and once more on the next visit) and declining requests nothing,
-then or after a reload;
 that a search finds Osprey and clearing it restores the list,
 a click on another power colour removes it and a click on brown brings it back,
 a click opens the detail dialog,
@@ -22,12 +17,8 @@ a `/card/182` deep link opens it too (from the card's own page, status 200),
 an address with no page of its own still opens the app from `404.html`,
 and switching to German translates the cards.
 Through [fixtures.ts](fixtures.ts) every test also fails on an uncaught error, a console error, a failed or 4xx/5xx request for the site's own files, or a request to any other host.
-Every request that leaves the site is refused in every context,
-so no test reaches another server,
-Google's font hosts included;
-the only ones a page may even attempt are the analytics tag's after Accept,
-and the accept test asserts the tag really tried to load,
-so the block is what stopped it.
+Every request that leaves the site is refused in every context, so no test reaches another server, Google's font hosts included.
+A request to a host of Google Analytics fails the test with a sentence of its own (`NO_GOOGLE`): the site does not use it, and no page may ask it for anything.
 The count without cookies is no exception to that:
 the site sends it under its published name alone,
 so a build served here asks the counter for nothing,
@@ -37,7 +28,7 @@ with one sentence that names each such file:
 see "When the tests' own server does not answer" below.
 
 [own-origin.spec.ts](own-origin.spec.ts) is about the fonts, which the site serves itself.
-On a first visit, with the filter panel open and then on a card's page, every request made while the cookie banner waits must be to the site.
+On a first visit, with the filter panel open and then on a card's page, every request must be to the site.
 Its first test shows the build under the published name,
 as count.spec.ts does,
 because there requests do leave the site:
@@ -53,17 +44,13 @@ What the count is follows the build's two count lines: with a views address also
 It reads the two lines of the build's `index.html` (`<meta name="count-visits">` and `<meta name="count-views">`),
 once,
 and says what a build with those lines asks the counter for and what its pages say:
-the one line of the cookie question (`QUESTION`),
 the footer's line about the count with the words of its link,
 whether Birdle's sheets have their sentence,
 and the requests of a page that is loaded,
 a page that is opened,
 a guess of a game of Birdle,
 a game's end and a control that is used (`uses`).
-Each line is a switch of the site,
-and the tests follow the lines as they follow the flag of the Fan Art Pack filter:
-**a test that looks for the cookie question takes its heading from there and never writes it out**,
-and a test of what the build itself sends or says asks there.
+Each line is a switch of the site, and the tests follow the lines as they follow the flag of the Fan Art Pack filter: a test of what the build itself sends or says asks there.
 So no test changes when a line does.
 To try a state the build does not have, change the line in `src/index.html`, build, and run the suite.
 
@@ -74,8 +61,7 @@ of a game of Birdle one for a guess and one for a game that ends unsolved,
 one for a control the first time it is used after a page has loaded (count-controls.spec.ts, below, is about those),
 and one for a screen the first time it is drawn,
 for which one of the site's own things it was and for the language the site is shown in (count-usage.spec.ts, below),
-for every visitor,
-whatever they answered about Google Analytics.
+for every visitor.
 The site counts only under its published name,
 so [count-stand-in.ts](count-stand-in.ts) shows the build under that name:
 the browser asks for `https://navarog.github.io/wingsearch/…`,
@@ -104,10 +90,8 @@ A wait that reads the number to reach once, when it begins, can never be met whe
 The helpers of the count's files waited so and were red once in twelve runs (11 Dec 2026); they wait for the difference of the two lists to be nothing.
 **And a wait for a number of requests is for all of them.**
 A press that says a name is a request more than its page load sent, and it leaves a second and a tenth after the page load's four.
-So a wait for the page load's number is met before the name has left,
-and holds nothing of the press. count.spec.ts waited so after the footer's "Cookie settings",
-and was red once on a busy machine,
-when one look saw three requests and the next five (11 Dec 2026).
+So a wait for the page load's number is met before the name has left, and holds nothing of the press.
+A test of count.spec.ts waited so once, and was red once on a busy machine, when one look saw three requests and the next five (11 Dec 2026).
 It waits for the whole list, lets the count rest and holds the list again.
 What is sent:
 a first visit is one `POST` to the visits address with the path `/` and the mark of an automated browser,
@@ -117,8 +101,7 @@ no `Cookie` and no `Referer` header (a cookie for the counter's host is put into
 and nothing is kept:
 the stand-in's answer tries to set a cookie,
 and a second test shows that the same answer does leave that cookie when a request asks for cookies to be kept.
-A visitor who declines and one who accepts are counted the same, field for field, with only the answer kept, and nothing of the count in what Google's tag is given.
-The answer itself is one request more: a fixed name for each of the two answers, and nothing of what the browser keeps of it.
+A visitor whose browser still holds an answer to the cookie question the site once asked is counted as any other, and the answer is gone from the browser after the load.
 Birdle's own line is the path `/birdle` at the visits address:
 with the visit,
 and with the site the visitor came from,
@@ -173,8 +156,7 @@ the fragment and an unknown path is in no request's address or headers,
 and of a card's address the count is told the card's number alone;
 of typing,
 filters,
-Back and Forward,
-a page shown again and the cookie question's answers the count is told the names of the controls that were used (the search field, the opening of the panel, the row of power colours),
+Back and Forward and a page shown again the count is told the names of the controls that were used (the search field, the opening of the panel, the row of power colours),
 the colour that was pressed and what the search came to,
 and nothing else,
 with no word that was typed in any request;
@@ -197,21 +179,12 @@ The last groups hold the words to what is sent (on the build as it is,
 handed a visits address alone,
 both addresses and none,
 in three of the translated languages and in one that has none of the rows,
-and no link to the counter anywhere) and the question on a first visit at 1280x800,
+and no link to the counter anywhere) and the links under the search panel on a first visit at 1280x800,
 1000x800 and 390x844:
-its buttons and the links under it each take a press at their middle and near both ends,
-the question is inside the window,
-and its three texts,
-the line and the two choices,
-stand out from its plain ground.
+each takes a press at its middle and near both ends.
 The footer's line is held to one row at 1280 and 1000px, and at 720px and on a phone, where it takes two, to rows alike in length, so that it does not end on one word alone.
 The how-to-play sheet of Birdle still shows all it says on the phone, with its sentence about the count on two lines.
-With no visits address the question is the same box with the line it always had,
-at those three sizes:
-one row from 850px and no taller than 120px on the phone,
-its buttons and the links taking their presses,
-its three texts held to its ground,
-and the list where it was once the question is answered.
+With no visits address the footer has no line about a count, and the links under the search panel take their presses at those three sizes.
 
 [count-controls.spec.ts](count-controls.spec.ts) is about what the count is told of the controls:
 the name of a control,
@@ -233,17 +206,16 @@ a bird's page;
 the part about the bird;
 and Birdle,
 from its link on the list to the end of a game.
-Each step of a walk says, before it is made, the name the count has for the control and what Google Analytics hears of the press, so the two lists are written where the control is pressed.
+Each step of a walk says, before it is made, the name the count has for the control, so the list is written where the control is pressed.
 The walk finds a control by what a visitor finds it by (its name, its place) and never by the attribute the count goes by,
 because the same walk has to be the walk of a build from before the count knew a control.
 A link that leaves the site is pressed and kept from opening its tab (`staysHere`),
-since the tests refuse every request to another host. count-controls.spec.ts takes each walk for a visitor who has not answered the cookie question,
-one who declined and one who accepted,
+since the tests refuse every request to another host. count-controls.spec.ts takes each walk without a views address and with one,
 on both screens,
 and requires the names in the order of first use,
 each once after a load,
 nothing else at the visits address but the visit and what a game of Birdle sends,
-nothing at a views address but page views (the visitor who declined is handed one),
+nothing at a views address but page views,
 and no cookie but the site's own.
 The first test holds the walks to the list:
 between them,
@@ -393,8 +365,7 @@ It shows the build under the published name with the counter's stand-in, as coun
 [count-names.ts](count-names.ts) reads each family's members from the data the app reads them from,
 so a card that is added,
 a language or a section is known to the tests without a line of them changing.
-For a visitor who has not answered the cookie question,
-one who declined (with a views address, which is told nothing of it) and one who accepted,
+Without a views address and with one (which is told nothing of it),
 on both screens:
 the screens by a press (the list, two birds' pages and the first again, the rules question page while the site has it, and Birdle, which has no name of a screen);
 the screens by an address,
@@ -413,8 +384,7 @@ no element of the page says `rules-link` and a press on that one link says `bird
 and the page's old address,
 without a question and with one,
 shows the list at the list's own address and is counted as the list (the visit, the language, `view-list`, and with a views address one view of the list),
-with no name that holds `rulings` at either address,
-no word of the question in any request to the counter and none in what Google is told;
+with no name that holds `rulings` at either address and no word of the question in any request to the counter;
 every button of every row of the filter panel,
 every count chip and every set,
 each by the name the search form's query has for it,
@@ -498,14 +468,10 @@ which display,
 which language or which way it was,
 and what a page meets without a press.
 It shows the build under the published name with the counter's stand-in, as count.spec.ts does.
-For a visitor who has not answered the cookie question,
-one who declined and one who accepted,
+Without a views address and with one,
 on both screens:
 every link of the footer by its own word,
-with "Plate credits" and "Cookie settings";
-the cookie question's two answers,
-each a fixed word,
-and nothing of what the browser keeps of an answer;
+with "Plate credits";
 the "Bird display" list by the display that was picked;
 the language picker's field by one name once what is typed finds a language,
 and never by what was typed,
@@ -589,21 +555,6 @@ so the test puts a `matchMedia` of its own into the page that answers `(display-
 so `Promise.reject()` in `page.evaluate` is a refusal outside Angular's zone that no listener of the window hears,
 and the test holds it to being counted by nothing.
 An `async` function that the page is handed as it is written has the browser's own promise, which is how the test refuses a promise that the count hears of.
-[analytics-controls.spec.ts](analytics-controls.spec.ts) takes the same walks at the tests' own address, where nothing is counted, with the stand-in for Google's tag (analytics-stand-in.ts).
-For a visitor who accepted it requires the events of the walk,
-event for event with its label and in its category,
-as the walk writes them down;
-for a visitor who has not answered and for one who declined it requires that no host of Google's is asked for anything.
-The lists are what Analytics was told of these walks before the count knew a control.
-So the file is the same test on a build from before and on one from after,
-and it is how to see that the count took nothing from Analytics and gave it nothing:
-build the commit before,
-and run the file on it with `E2E_SITE`.
-Two things in the lists are not what one would guess,
-and both were so before:
-a press on the label of the empty search field is told twice (a click on the label and one on the box it names),
-so the walk presses the field once it holds a word;
-and the field of the bonus cards is told once for the press on it and once more for the card picked from its list.
 Jost,
 Open Sans,
 Pangolin and Material Icons must each be declared by `@font-face` rules that name the site's own files,
@@ -670,12 +621,11 @@ The file must be in no list that the worker fetches ahead.
 Then drawing, by the browser's own account of the fonts it painted with.
 In Japanese,
 on a tile of the list,
-on a card's page with its folds open and on the open filter panel with the cookie question under it,
+on a card's page with its folds open and on the open filter panel,
 every character of the script must be drawn by the script's family,
 and no other glyph by a font of the device,
 but for the words set in Material's own list of families,
 whose Latin letters no file of the site serves.
-The filter panel's own labels are English in Japanese today, which is why the cookie question is looked at with it.
 The look is tried on a tile whose lists of families are changed to leave Japanese to the device, and has to name the card's name.
 One test types.
 The search field and the rules question box of a page in Japanese are set in the script's family, and so is the note in which the page says back the words of a search that no card has.
@@ -945,8 +895,6 @@ and no more in the second after it.
 It is tried at 390px wide in windows 568,
 667,
 700 and 844px tall and at 1280x800 and 1280x600,
-for a visitor who has not answered the cookie question,
-one who declined and one who accepted,
 each with the footer as it is and with the footer made 120px taller by a style the test adds,
 so that no test hangs on the height the footer has.
 In a window no taller than the footer the list used to go on by itself until every card was in the page:
@@ -957,13 +905,11 @@ The three seconds are the page's own,
 and are not over before the page has drawn thirty frames:
 a list that goes on by itself takes a page of cards every few frames,
 so a machine that stands still for three seconds has shown nothing.
-The last two tests are a search that finds one card and one that finds none,
-for a visitor who accepted,
-with the analytics hosts answered by the stand-in of [analytics-stand-in.ts](analytics-stand-in.ts):
+The last two tests are a search that finds one card and one that finds none:
 scrolls to the end,
-to the top and to the end again must take nothing and tell Analytics nothing,
+to the top and to the end again must take nothing,
 because a list that shows every card it has does not listen for a scroll.
-Then the whole list is brought back and the same scroll must be told as `Scroll cards`, so the stand-in was listening.
+Then the whole list is brought back and the same scroll must bring the next cards, so the scroll was heard.
 
 [card-page.spec.ts](card-page.spec.ts) is about the page a bird's or a hummingbird's card opens as.
 A visitor's first request for `/card/2` must be answered with status 200 and the card's own page,
@@ -987,7 +933,7 @@ with no box of its own,
 on a bird of a fan-designed pack as well,
 and in German the row must say what the German card says.
 On a first visit,
-with the cookie question unanswered and a card opened from the list,
+with a card opened from the list,
 the fold's line must take a press at its middle and just inside each end,
 at 1280,
 1000 and 390px,
@@ -1080,7 +1026,7 @@ The dialog takes the focus a moment after its page is shown, so the test waits f
 The cross must show the keyboard's ring (`:focus-visible`).
 Shift+Tab from it must stay inside the page, on a phone too: the page's last link is one of its "Fan art" part, which every page has and which is never folded.
 A page's boxes are read only once the page has its size: a dialog opens at four fifths of its size and grows for 150 ms, and the file's `shown()` waits until it has.
-With the cookie question unanswered the cross must take its own press,
+On a first visit the cross must take its own press,
 at the middle and just inside each end,
 at 1280,
 1000 and 390px wide,
@@ -1232,13 +1178,7 @@ A made-up picture that is shown by its artist's permission must be credited with
 The link's address is read letter for letter for a name with an apostrophe and for names with a letter outside the plain Latin ones,
 and must be the same in German,
 from a filtered list and with the plates chosen.
-Every link of the part is pressed with the stand-in for the analytics tag listening (the press is kept from opening anything), and the tag must hear of nothing.
-On a first visit,
-with the cookie question unanswered,
-at 1280x800,
-1000x800 and 390x844,
-every link of the part must take a press at the middle of each of its lines,
-and the link to the form must be 44px tall.
+On a first visit, at 1280x800, 1000x800 and 390x844, every link of the part must take a press at the middle of each of its lines, and the link to the form must be 44px tall.
 At 320, 390, 768, 1280 and 1920px nothing of the part may lie on anything else of the page or reach out of the sheet, and the page's parts must stand in their order.
 The Acorn Woodpecker's page goes on with the part about the bird itself, which must come after the fan art, and after the plate where one is shown.
 With the pictures held back until the page is shown, nothing may move when they arrive: no layout shift, every element where it was, and the card's place is written into the report.
@@ -1351,8 +1291,7 @@ and Tab must go on from it to that link,
 and Tab must go from the last control of the part to the line's link;
 each must show the keyboard's place and take Enter,
 which the test keeps from opening anything.
-On a first visit, with the cookie question unanswered, at 1280x800, 1000x800 and 390x844, each link must take a press at its middle and just inside each end, and no cookie may be written.
-Both links are pressed with the stand-in for the analytics tag listening, and the tag must hear of two page views and nothing else.
+On a first visit, at 1280x800, 1000x800 and 390x844, each link must take a press at its middle and just inside each end, and no cookie may be written.
 In a browser that runs no script the address of a card without the part must say the sentence,
 the link and the line before the fan art,
 and the address of a bird with the part and of a bonus card must name no form.
@@ -1485,13 +1424,11 @@ the tab has the list's title,
 the load is one entry of the history,
 and Back leads to the card the test came from and Forward to the list.
 One puts an entry with the old address into the open page's history, as the site wrote one while it had the page, and goes Back onto it: the list, at the list's address, and no way round.
-One answers the analytics tag with the stand-in of [view-address.spec.ts](view-address.spec.ts) for a visitor who accepted,
-opens an old link with a question and fails on a word of the question in anything the tag is told or asks for.
 Three are a first visit at 1280x800,
 900x800 and 390x844:
-the puzzle's link is under the cookie question and above the cards,
+the puzzle's link is under the search panel and above the cards,
 in the middle of the page,
-and the link and the question's two buttons take a press at their middle and just inside each end.
+and takes a press at its middle and just inside each end.
 With the flag set one test runs in their place: the link before the puzzle's, and the page's address showing the page with its question.
 **While the flag is off these are skipped**,
 each with a message that names the flag:
@@ -1505,7 +1442,6 @@ and the test of [chips-and-links.spec.ts](chips-and-links.spec.ts) that puts the
 Other tests go on without the page:
 the walks of [count.spec.ts](count.spec.ts) leave the page out and hold its address to being counted as the list,
 [bonus-card-cross.spec.ts](bonus-card-cross.spec.ts) measures the one other cross,
-the three walks of [translated-rulings.spec.ts](translated-rulings.spec.ts) with the tag's stand-in go through the list's rulings,
 and the tests of the row of links hold the links the site has.
 The skipped tests were run with the flag set, on a build made that way, when the flag was added.
 
@@ -1546,15 +1482,10 @@ Tab stays inside the dialog and Escape returns the focus to the link;
 the card search holds its query and results before,
 during and after;
 in German the card links take the German names while the rulings stay English;
-and on a first visit,
-with the cookie banner unanswered,
-the link starts below the banner and the first card below the link,
-at both sizes and at 900px wide,
-where a link pulled up into the room under the search panel would lie over the banner's buttons;
+and on a first visit the link starts below the search panel and the first card below the link,
+at both sizes and at 900px wide;
 and at the same three widths,
-with the banner still unanswered,
-the point a press would hit at the middle and just inside each end of the link,
-of the banner's two buttons and of every control of the rules question page,
+the point a press would hit at the middle and just inside each end of the link and of every control of the rules question page,
 empty and with a question's rulings,
 belongs to that control (the ends as well, because two things that overlap by a part can each still own their middle),
 and the same for the line above the results,
@@ -1563,7 +1494,7 @@ which is no control but has a place of its own.
 [ruling-note.spec.ts](ruling-note.spec.ts) covers the note beside a ruling,
 the small mark after a ruling's source that says its text is the site's summary,
 in the four places a ruling is shown (a bird's page, a bonus card's dialog, the list's panel and the rules question page),
-each on a first visit with the cookie banner unanswered:
+each on a first visit:
 every ruling has one mark,
 closed and named "About this text",
 and its box says what the text is,
@@ -1601,72 +1532,84 @@ and a press in the corner the two share has to be the link's),
 makes a ruling no taller than whole lines,
 and every box,
 opened in turn,
-is inside the window and clear of its mark with its link taking a press;
-on the list also with the banner answered.
+is inside the window and clear of its mark with its link taking a press.
 At 1000x600 the keyboard walks a bird's page, Tab down and Shift+Tab back up: every mark that takes the keyboard is whole under the page's bar with its box open, and no box is over the bar.
 No link to a source is followed.
 
 [consent-placement.spec.ts](consent-placement.spec.ts) opens the filter panel on a first visit,
-with the cookie banner unanswered,
 at both sizes and at 320px wide,
 and checks that the point a tap at the centre of every control would hit belongs to that control:
 as the panel opens,
 and with each control scrolled to the bottom of the screen.
-It also checks the banner can still be answered,
-that a first visit still shows a card on the first screen,
-and that reopened from the footer at the end of the full list (with cards still loading) it is on screen.
+It also checks that a first visit shows a card on the first screen.
+The file keeps its name from the cookie question, which stood under the panel on a first visit until the site stopped asking it.
 
-[consent-one-line.spec.ts](consent-one-line.spec.ts) holds the cookie banner to one line and two buttons.
-It finds the banner by its place in the search form and not by its words, and reads what the browser has drawn of it on a first visit.
-At 1280x800 the line and both buttons are one row in a box no taller than 72px, in English and, a test a language, in every language of `i18n/languages.json`.
-The same test then makes the window 1100 and 1000px wide,
-where the box stands beside the row of chips and is no wider than half the window and 10px:
-the line is one row there,
-with the buttons beside it in a box no taller than 72px or under it in one no taller than 120px.
-Which languages have their buttons under the line there follows the device's letters,
-because the banner is set in a font of the device,
-so the test names none and writes down which it found (an annotation of the test):
-on the machine it was written on,
-the Japanese banner at 1100px and the German,
-the Japanese,
-the Polish and the Ukrainian one at 1000px.
-At 390x844 the box is no taller than 120px, with the English line on one row and the buttons under it or beside it, and at 320x568 nothing of it is cut off and nothing reaches out of the window.
-At every size the elements of the box that hold words are the line and the two buttons and no other,
-the box holds no picture (no picture element, and no ground that is one) and does not name the counter without cookies,
-the two buttons are one size,
-44px tall or more,
-side by side,
-each on one row,
-and neither the box nor the page is wider than the window.
-A test a language then shows the banner on the phone,
-at 390 and at 320px wide:
-the line is the language's own from the build's language file,
-or the English one marked as English where the language has no row,
-on two rows at the most,
-in a box no taller than 150px,
-and the footer's line is in the same language.
-The footer has one line about the count and after it a link,
-above "Cookie settings":
-the test reads the link's words,
-its address and how it opens,
-and never follows it,
-because it leads to another site.
+[asks-nothing.spec.ts](asks-nothing.spec.ts) holds that the site asks a visitor nothing and uses no analytics tag.
+It opens every kind of page (the list, the list with a search and the filters open, a bird's page, a hummingbird's page, a bonus card's dialog, Birdle and the address the rules question page had),
+on both screens,
+as a first visit and as a visitor who comes back with a stored "granted" and Google's cookies.
+Each page must have no question,
+no "Accept",
+no "Decline" and no "Cookie settings",
+must ask no host of Google for anything,
+must have nothing of a tag on its window,
+and must load no script,
+frame or picture from another host.
+The guard of [fixtures.ts](fixtures.ts) fails every test of the suite on a request to a host of Google Analytics, with a sentence of its own; here the pages are looked at for it one by one.
+
+[returning-visitor.spec.ts](returning-visitor.spec.ts) is a visitor who comes back with what the site left in a browser while it asked a cookie question and used Google Analytics:
+the answer,
+in the cookie `consent`,
+and the cookies Google's tag wrote.
+The build is shown under the site's published name ([count-stand-in.ts](count-stand-in.ts)), because the tag wrote its cookies for the host with a dot before it, which a numbered address has not.
+One load must remove the answer,
+for each of its three values (`granted`, `denied` and the `1` of the banner before the question) and from each folder it can lie on,
+and Google's cookies by their names,
+on the path every site of that host shares.
+A cookie of that path whose name only begins or ends as Google's do must stand.
+What the visitor chose (a language, a set switched off, a display) and Birdle's entry must stand and be shown,
+a second load must write and remove nothing,
+and the page must ask no host of Google for anything.
+Each kind of page is opened that way too, with the answer on each of its folders and with the answer on the folder of the cards alone.
+
+[kept-from-the-pick.spec.ts](kept-from-the-pick.spec.ts) holds a preference to being kept from the moment it is picked, with nothing asked first.
+A language picked on a first visit,
+a set switched off and a display picked are each held to their cookie,
+to its days,
+to an address that stays plain and to the next load of the plain address showing the pick.
+Picks made on a page that was loaded at a card's address must lie on the folder the site is served from, so that the list's own address shows them at its next load.
+A language that an address only names is shown and not kept, and a visit without a pick, through the list, a search, a card and Birdle, writes no cookie.
+
+[kept-on-device.spec.ts](kept-on-device.spec.ts) holds what a visit leaves on a visitor's device, and which hosts it asks, to one list, [kept-on-device.json](kept-on-device.json).
+Each walk of [device-walks.ts](device-walks.ts) is one visitor in a browser of their own that holds nothing ([device.ts](device.ts) gives it the screen of the project the test runs in),
+shown the build under the site's published name with the counter answered by the tests' stand-in.
+After each step that matters the walk takes a look:
+every cookie of every host,
+every key of the page's two storages,
+every database,
+every cache,
+every service worker,
+and every host a request went to since the walk began.
+Each look must be what the list says for it, and nothing a look finds may be something the list does not say the site keeps.
+So a change that stores something new, keeps it elsewhere or for another time, or asks a new host, is red here until the list says so.
+The README's paragraph "Kept on your device" is held to the same list, sentence for sentence, by `test/count.test.mjs`.
+
+**Many tests still put the cookie `consent` into the browser before a load,
+with the value `granted` or `denied`:
+the cookie means nothing any more,
+the site removes it at its start,
+and those lines wait for one sweep.**
+
+[footer-count-line.spec.ts](footer-count-line.spec.ts) holds the footer's line about the count.
+The footer has one line about the count and after it a link: the test reads the link's words, its address and how it opens, and never follows it, because it leads to another site.
 On a build that counts nothing the footer has no such line, and the test says so.
+A test a language then holds the line and the link to the language's own words from the build's language file, or to the English ones marked as English where the language has no row.
 On a first visit,
-with the banner unanswered,
 at 1280x800,
 1000x800 and 390x844,
-the link,
-"Cookie settings" and the banner's two buttons must each take a press at their middle,
+the link must take a press at the middle of each of its rows,
 with a search that finds one card so that the page ends there,
 and no cookie may be written.
-What the answers do is not in this file: smoke.spec.ts, consent-placement.spec.ts, question-leaves.spec.ts and view-address.spec.ts hold it, as before.
-Checked against a build of the commit before the banner became one line:
-every test of the file fails there,
-on the box's 274px,
-on the paragraphs in it,
-on its picture,
-on the counter's name and on the footer's three sentences.
 
 [filter-buttons.spec.ts](filter-buttons.spec.ts) is about the rows of buttons in the filter panel (power colours, foods, nests, beaks, promo packs).
 It makes the clicks of a player who has not seen the panel before and compares the list with the card data of the build under test:
@@ -1702,19 +1645,14 @@ and presses both (yellow and the ground nest, pink and the platform nest, fish a
 a row's tooltip takes the clicks where it lies,
 and must not lie over the buttons the mouse is on its way to.
 It also checks that the way back shows its own tooltip and never the row's beside it.
-The last group is a first visit with the cookie banner unanswered:
+The last group is a first visit:
 at 1280x800,
 1000x800 and 390x844,
 and then at widths from 320px to 1400px,
 the middle of every button and of every way back must belong to it,
 and no way back may lie over the middle of another control.
 
-[filters-keyboard.spec.ts](filters-keyboard.spec.ts) walks the search bar and the filter panel with the keyboard alone,
-as a visitor without a mouse does,
-and makes every walk twice:
-on a first visit,
-with the cookie question unanswered,
-and with the question answered.
+[filters-keyboard.spec.ts](filters-keyboard.spec.ts) walks the search bar and the filter panel with the keyboard alone, as a visitor without a mouse does, and makes every walk on a first visit.
 Nothing in it moves the keyboard by a pointer or a script: `tabTo()` presses Tab, or Shift+Tab, until the keyboard is on a control.
 One test goes from the panel's header to Reset by Tab and holds every control (`controls()`) to its place in the order of the screen,
 to being found by its role and its name,
@@ -1794,7 +1732,7 @@ and the counts are other elements than the ones a test holds.
 The last group is the first visit of the seven buttons that were no buttons,
 the six counts and the rulings switch:
 at the two usual sizes and at 1000px wide,
-with the question unanswered,
+on a first visit,
 each takes a press at its middle and just inside either end,
 the counts in the header with the panel closed as well.
 **A control added to the panel goes into `controls()` at its place in the order of the screen**, and into the test that presses its kind.
@@ -1834,9 +1772,7 @@ adding none (the test adds such entries to the tab's history itself, which the a
 from a reload too;
 `wetland fan art` is read as Wetland and the words;
 Reset and the counts of the panel's header are those of the list without the filter;
-and on a first visit,
-with the cookie banner unanswered,
-every control of the panel's right-hand column and every slider handle takes a press at its middle,
+and on a first visit every control of the panel's right-hand column and every slider handle takes a press at its middle,
 at 1280x800,
 1000x800 and 390x844.
 Shown:
@@ -1894,7 +1830,6 @@ Anatomist has two printings, and the last sentence of the note under its card sa
 The test finds that sentence once,
 at the end of the note,
 and on a first visit,
-with the cookie question unanswered,
 at 1280x800,
 1000x800 and 390x844,
 it requires every line of the sentence to be on screen and a press at the line's middle to land on the note.
@@ -2101,7 +2036,7 @@ and not the list of plate credits,
 which the page of every bird that has a plate opens.
 The bird's page they open is the Osprey's, which has a plate: the lines of the credit under it are read with the page, each on the sheet's paper.
 The reader cannot work out a ground that is a picture, so text on a picture is judged only where a test asks for the pixels under it (a screenshot taken with the letters hidden).
-No test does today: the cookie question stood on a picture until it became one line, and its ground is one plain colour now.
+No test does today.
 On a bird's page the test opens the folds, and the power in words, the last row under "The card in words", is on plain paper and is read like any other text.
 The footer's text is not looked at.
 The reader follows a text's own ancestors,
@@ -2135,7 +2070,7 @@ on a first visit at 1280x800,
 holds the cross to one button named "Close",
 42px or more each way,
 that takes a press at its middle and at the corners of a square about it;
-the press leaves the card and answers nothing of the cookie question.
+the press leaves the card.
 A fifth is about the card under the disc,
 on a phone 320,
 360 and 390px wide:
@@ -2257,7 +2192,7 @@ must have that line and not this one,
 and the American Robin's,
 which was cut from its paper and nothing else,
 must have neither.
-With the cookie question unanswered,
+On a first visit,
 at 1280x800,
 1000x800 and 390x844,
 every line of the Acorn Woodpecker's credit and of the American Coot's,
@@ -2275,10 +2210,9 @@ The test waits until the page is shown before it hits anything: a page holds bac
 
 On the Coal Tit, which has six eggs, the beak marker touches neither the eggs, the wingspan nor the power text.
 On the Barn Owl, which faces neither way, it is both beak icons, faded, under a stroke at least 2px thick.
-A choice of the silhouettes is stored once the cookie question has been answered and is the next visit's display,
+A choice of the silhouettes is stored and is the next visit's display,
 the plates chosen again take the stored choice away,
-a stored choice of the plates or of Robbie's birds is kept and shown,
-and before the question is answered a choice lasts for the visit only;
+and a stored choice of the plates or of Robbie's birds is kept and shown;
 a choice changes no search result and Reset leaves it alone,
 the credits list says where the scans come from,
 what the credit of a scan under a licence holds and why a plate can be held back,
@@ -2290,7 +2224,7 @@ and no row for a plate that is held back,
 `ngsw.json` lists no plate,
 and no test makes a request to a host of Wikimedia or of the Internet Archive.
 
-With the cookie question unanswered,
+On a first visit,
 one test walks everything the pack adds or moves,
 at 1280×800,
 900×800 and 390×844:
@@ -2303,9 +2237,7 @@ the page's plate,
 the link to the scan's page and "Plate credits" under it,
 the list of credits that button opens with the links to the scans' pages in its first two rows,
 its first link to a licence's text and Close,
-the link to the licence's text under the plate of the first of those cards whose scan is under a licence that asks for credit,
-and the question's own two buttons,
-under the open panel and again at the end.
+and the link to the licence's text under the plate of the first of those cards whose scan is under a licence that asks for credit.
 For each part it asks the browser what a press would land on,
 at the part's middle,
 4px inside its left end,
@@ -2315,8 +2247,7 @@ and then presses the part at its middle,
 with the mouse or,
 on the phone,
 with a finger.
-The edges are asked about because two things that overlap by a part can each still own their middle:
-the question laid over a strip along the top of the first row of cards takes the presses there and none at a card's middle.
+The edges are asked about because two things that overlap by a part can each still own their middle.
 8px and not 4px at the lower edge,
 because a button of Material's takes presses 6px above and below its own box:
 at the two wide sizes Reset stands right under the "Bird display" field,
@@ -2324,17 +2255,13 @@ and the lowest 6px of the field's empty hint line are Reset's by that.
 A link in running text is asked about across each of its lines only.
 What the five points do not see is an overlap at a corner, which reaches the middle of no edge, and a strip along an edge that ends before the point there.
 The page itself says where each press landed, by a listener that hears a click before anything else does.
-A press on a link to a scan's page,
-on a link to a licence's text or on one of the question's buttons is stopped once it has been heard,
-because a link would open another site and a button would answer the question;
+A press on a link to a scan's page or on a link to a licence's text is stopped once it has been heard,
+because a link would open another site;
 every other press goes on to do what it does,
 and the test checks that it did.
-At the end no cookie is written, no second tab is open and the question is still there.
+At the end no cookie is written and no second tab is open.
 The two wide sizes run in the desktop project and the phone's size in the phone project.
-The dialogs and the select's list are drawn in the browser's top layer,
-which the question is not in,
-so nothing done to the question's place in the page can lay it over them;
-there the walk guards against whatever is put into that layer after them.
+The dialogs and the select's list are drawn in the browser's top layer: there the walk guards against whatever is put into that layer after them.
 After a press with the mouse the test moves the mouse away:
 left on Reset it keeps Reset's tooltip up,
 and with Reset at the lower edge of the window that tooltip has no room under it,
@@ -2410,13 +2337,7 @@ so with the file of credits held back the pages of the bird and the hummingbird 
 at 1200 and 1424px:
 nothing may move,
 and the credit may not be taller than the room held for it.
-On a first visit,
-with the cookie question unanswered and nothing chosen,
-at 1280,
-1000 and 390px,
-a press at the middle of the licence's link lands on it,
-under the plate and in the list,
-the question is still there and no cookie was written.
+On a first visit, with nothing chosen, at 1280, 1000 and 390px, a press at the middle of the licence's link lands on it, under the plate and in the list, and no cookie was written.
 The same is tried for the made-up edited picture under a ShareAlike licence,
 opened by its card's address on a first visit:
 the link to the source,
@@ -2463,7 +2384,7 @@ on the Acorn Woodpecker's plate.
 
 [display-and-plate.spec.ts](display-and-plate.spec.ts) is about the plate of a bird's page and the "Bird display" list, by who the visitor is.
 The page of a card the site has a plate for shows the plate to every visitor, and the list says how the cards are painted and nothing else.
-A visitor who has not answered the cookie question,
+A visitor who comes for the first time,
 one who chose nothing,
 one who chose the silhouettes,
 one who chose Robbie's birds and one whose stored choice is a pack the site no longer has each open the American Robin's page by its address:
@@ -2479,7 +2400,7 @@ For the two who chose another display the card is the silhouette or Robbie's dra
 of the pack the page must ask for the credits,
 the boxes and that one picture,
 and the list behind it must paint no card with a plate and ask for nothing more.
-Nothing may be kept for a visitor who has not answered, a stored choice of the silhouettes or of Robbie's birds must still be stored, and a stored pack that is gone must be taken away.
+Nothing may be kept for a visitor who comes for the first time, a stored choice of the silhouettes or of Robbie's birds must still be stored, and a stored pack that is gone must be taken away.
 The page of Abbott's Booby and of a hummingbird card without a plate must have no plate,
 two columns at 1280px,
 and no request to the pack for that page,
@@ -2500,7 +2421,7 @@ At 390,
 1200,
 1280,
 1424 and 1920px wide,
-once with the cookie question answered and once on a first visit,
+once for a visitor who chose the silhouettes and once on a first visit,
 six pages are loaded with the file of credits and the file of boxes held back,
 for a visitor who chose the silhouettes and on a first visit (the pages `plates.spec.ts` opens for a visitor whose cards are painted with the plates:
 a short text beside the card,
@@ -2523,7 +2444,6 @@ the credit must fit the room held for it,
 and the plate,
 its credit and the part must stand clear of each other.
 On a first visit,
-with the cookie question unanswered,
 at 1280x800,
 1000x800 and 390x844,
 the Greater Roadrunner's page is opened from the list:
@@ -2566,7 +2486,6 @@ the link and the button must take a press at the middle.
 That is a test a language, with two pages loaded.
 
 [default-display.spec.ts](default-display.spec.ts) is a first visit to the display a visitor starts with,
-with the cookie question unanswered,
 at 1280x800,
 1000x800 and 390x844 (the two wide sizes in the desktop project, the phone's in the phone project).
 The first card must begin on the first screen, cards must be painted with plates, no dialog may have opened and no cookie may be written.
@@ -2577,13 +2496,7 @@ its line about the painted birds must read as one sentence and the button "Plate
 inside the footer's text and the window,
 a press at the middle of each line of the sentence must land on the sentence,
 and a press at the middle of the button and 4px inside either end on the button.
-The button is then pressed,
-with a finger on the phone,
-and must open the list of plate credits,
-the one dialog of the visit;
-closed,
-the question must still be there with its two buttons,
-with no cookie written and nothing sent to an analytics host.
+The button is then pressed, with a finger on the phone, and must open the list of plate credits, the one dialog of the visit; closed, with no cookie written.
 With `E2E_PICTURES=<folder>` each size leaves a picture of the footer as it stands then.
 
 [near-screen.spec.ts](near-screen.spec.ts) is about when a card of the list asks for its bird's picture (`src/app/near-screen.ts`):
@@ -2649,7 +2562,7 @@ and not by the list,
 with the plates chosen either,
 or by the page of a card without a plate;
 a page whose boxes cannot be had has no plate and is whole without it.
-And with the cookie question unanswered,
+And on a first visit,
 on the page of a plate in the lowest frame,
 where everything under the frame has moved the most,
 every line of the credit,
@@ -2726,7 +2639,7 @@ With three device pixels to a CSS pixel the list,
 the card on its page,
 the list of credits and the daily puzzle must ask for the card's pictures only,
 and the list of credits must say "Upscaled for Wingsearch" in exactly the rows of the upscaled plates.
-On a first visit, with the cookie question unanswered, that line and every other line of such a credit take a tap at their middle at 1280x800, 1000x800 and 390x844.
+On a first visit that line and every other line of such a credit take a tap at their middle at 1280x800, 1000x800 and 390x844.
 The room the page holds for a credit must be enough for every credit with that line, in English and for the tallest ones in each other language, in both widths of the plate's column.
 Which plates a language opens is found in English,
 so a language is no test of its own:
@@ -2792,7 +2705,6 @@ and twelve chips under the open filter panel,
 which need 140px where the panel leaves 100px,
 end above the cards instead of on them.
 Two more are the row beside the first link under the form (the link to the rules question page while the site has it, the puzzle's otherwise),
-for a visitor who has answered the banner,
 at the project's size and at 900px wide:
 with the panel closed the link is under the row,
 and from 850px neither it nor the first card moves when chips appear;
@@ -2836,47 +2748,40 @@ the removed one still removed and the same cards,
 at an address that names no bird of the game;
 and a link to the puzzle that carries a sentence opens the puzzle at its plain address,
 with no chip.
-What Analytics is told is in [view-address.spec.ts](view-address.spec.ts): two of its tests type or open a sentence with a removed chip and fail if a word of it reaches the stand-in for the tag.
 
-[chips-first-visit.spec.ts](chips-first-visit.spec.ts) is the chips on a first visit, with the cookie banner unanswered.
-From 850px wide the banner stands in the room under the closed panel, which is where the row of chips is, and it used to lie over the right end of the row.
+[chips-first-visit.spec.ts](chips-first-visit.spec.ts) is the chips on a first visit.
 The file sets its own window sizes (850x800, 900x700, 1024x768, 1280x800, 1366x768, 1440x900 and 390x844) and runs each in both projects.
 It types a sentence of six chips,
 one of five,
 one with a note after the chips and one whose note holds a word too long for any row,
 and asks for each what a click at the middle and at the cross of every chip,
-at the middle of every note and at the middle of the banner's two buttons would hit;
-the row and the banner may share no room,
-and no chip or note may reach out of the row or of the window.
-Then it removes the last of six chips with a real click on its cross and answers the banner.
+and at the middle of every note would hit;
+no chip or note may reach out of the row or of the window.
+Then it removes the last of six chips with a real click on its cross.
 A second test does the same with the filter panel open,
 each point scrolled to the lower edge of the window,
-and a third (from 850px) holds the banner,
-the first link under the form and the first card to where they were before the first chip appeared.
+and a third (from 850px) holds the first link under the form and the first card to where they were before the first chip appeared.
 A fourth is that link,
-which on a first visit follows the form instead of standing in the foot of its room:
+which follows the form while the row shows anything:
 with each of those sentences and one of sixteen chips,
 and then with the panel open,
-it has to start below the row and below the banner,
+it has to start below the row,
 above the list,
 and take a press at its middle and just inside each end.
-The banner has to be whole inside the window as well: its buttons are at its left, and a row that kept its width would push its right half out while the buttons stayed in reach.
 
 [chips-and-links.spec.ts](chips-and-links.spec.ts) is the chips beside the links under the search panel: to the daily puzzle, and before it to the rules question page while the site has it.
 From 850px wide those links are pulled up into the foot of the room under the closed panel, which is where the chips stand; while the chips show anything the links follow the form in the flow instead.
-The file sets its own widths (320, 360, 390, 414, 600 and 760px in the phone project, 849, 850, 1000, 1199, 1280 and 1440px in the desktop one),
-each on a first visit and after the banner was declined.
+The file sets its own widths (320, 360, 390, 414, 600 and 760px in the phone project, 849, 850, 1000, 1199, 1280 and 1440px in the desktop one), each on a first visit.
 With nothing typed,
 one chip,
 six chips,
 a row that holds only notes (one of them "Not used") and sixteen chips,
 no chip,
-note,
-button of the banner or link may share room with another,
-no link with the row or with the banner,
+note or link may share room with another,
+no link with the row,
 and the list and the first card start below them all.
 Every chip is pressed at its middle and at its cross,
-every note and each button of the banner at its middle,
+every note at its middle,
 and each link at thirteen points:
 its middle,
 the middle of each edge,
@@ -2885,44 +2790,16 @@ A link is a pill and a browser's hit test follows the rounding, so at the corner
 While the row shows anything the row of links may have no negative margin.
 A second group (from 850px) holds the links and the first card to where they were with nothing typed,
 for the three sentences whose row fits the room,
-on a first visit and after Decline,
 and then opens the filter panel,
-where for a visitor who has answered one line of chips pushes the links and the list down and lies on neither.
+where one line of chips pushes the links and the list down and lies on neither.
 A last test makes the links stand one under the other at 850 and 1280px, as they do on a phone, and holds the same: the room the chips leave the links does not rest on their row being one line.
 
-[question-leaves.spec.ts](question-leaves.spec.ts) is the moment the banner leaves the search form:
-Accept,
-Decline,
-and the footer's "Cookie settings" before an answer,
-after which it floats in the corner.
-From 850px wide the room under the closed panel is then the 300px every other visitor has, with the row of links in its foot, and the list has to be at its place in one step.
-For one build it slid there: the cards jumped up to the panel and came down again over 225 ms.
-The tests read where the list starts in every frame from the click until it has stood still for thirty frames,
-with nothing typed and with a sentence of six chips,
-at 1280x800,
-1024x768 and 1920x1080 (in the desktop project) and once on the phone.
-Every frame has to show the list where it was or where it rests,
-never above where it was on a wide window,
-with nothing animating on the row of chips;
-at rest it is 300px under the closed panel,
-and where a visitor who has answered finds it after a reload.
-After the footer's link, answering the floating banner must move nothing.
-The room has 200px for the banner, and the banner is one line and two buttons, one row of 56px on a wide window.
-So the first card does not move there (616px at 1280x800, 613.1 at 1024x768, 641.2 at 1920x1080),
-with and without the row of chips,
-and on the phone it goes up in one step,
-to 48px under the panel for each link of the row (96px with both).
-A banner taller than the 200px would put the list lower, and the tests hold the step to exactly what the banner is taller, which for one row is nothing.
-The same is asked on the German site at 1280x800, where the words are a translator's, for the answer and for the footer's link.
-The last wide tests open and close the filters with the banner still in the form,
-at the three wide sizes in English and at 1000x800 on the German site,
-where the banner's buttons stand under its line,
+[panel-slides.spec.ts](panel-slides.spec.ts) is the room under the search panel as the filters open and close, on a first visit.
+From 850px wide the panel keeps 300px under itself while it is closed, with the row of links in its foot, and 100px while it is open, and the room slides with the panel.
+The tests open and close the filters at three wide sizes in English and at 1000x800 on the German site,
 and read where the list starts and where the panel ends in every frame until the list has stood still for thirty.
-The list must never go against the panel,
-the room under the panel must stay between what it was and what it comes to,
-and with a banner of one row it must be within 2px of where the panel's own progress puts it.
-A banner whose buttons stand under its line is 28px taller than the form keeps room for under the open panel, and the room may be smaller by that in the frames of the closing, which is with the panel.
-For one build the closing did not slide: the list stepped 59px down in its first frame and then went up with the panel, and on a build of that commit each of these tests fails and names the step.
+The list must never go against the panel, the room under the panel must stay between what it was and what it comes to, and the list must end where it began, 300px under the closed panel.
+For one build of the time when the site asked a cookie question in that room the closing did not slide: the list stepped 59px down in its first frame and then went up with the panel.
 
 [languages.spec.ts](languages.spec.ts) is about the languages.
 The page says which one it is shown in:
@@ -2930,12 +2807,7 @@ The page says which one it is shown in:
 German's after a switch and English's again,
 and on the English site no element says a language of its own.
 In German a text the language file has is unmarked and one it has not says `lang="en" dir="ltr"`.
-Of the cookie question that is each of its three texts,
-the line and the two choices,
-that the German file has no row for,
-and nothing else:
-the test reads the German file for which those are,
-so it does not change when a translator writes one.
+The test looks at a card's name, which the German file has, and at the label of the search field, which it has not.
 A link from before Japanese took the code `ja` (`?lang=jp`) opens in Japanese, and a cookie from before Danish took `da` (`language=dk`) shows Danish, each from the one file under today's code.
 In Turkish a card's page sets a Turkish name in Turkish capitals (the dotted `İ`) and an English name,
 which says it is English,
@@ -2986,7 +2858,7 @@ the panel above its button where less than 320px are free under it,
 which is where the button stands in the open filters of a window 800px tall,
 and under it in a window 1100px tall;
 and,
-with the cookie question unanswered,
+on a first visit,
 the button,
 the beaks and the Expansions field beside it and every part of the open picker taking a press at their middle at 1280x800,
 1000x800 and 390x844.
@@ -3067,12 +2939,7 @@ and every filter button under them the same place,
 under the whole list,
 a short one and one without a bird;
 [filter-buttons.spec.ts](filter-buttons.spec.ts) holds that from 320 to 599px.
-And on a first visit at 620 and 700px,
-with the cookie question unanswered,
-the arrow opens the filters,
-a press on the first count there switches the bonus cards off,
-the question's two choices take a press at their middle,
-and no cookie is written.
+And on a first visit at 620 and 700px, the arrow opens the filters, a press on the first count there switches the bonus cards off and no cookie is written.
 
 [search-row-scrollbar.spec.ts](search-row-scrollbar.spec.ts) is the same row in a browser that draws its scrollbars as part of the window.
 The site goes by the window's width, and beside a scrollbar the row is narrower than the window, by 15px in the tests' browser.
@@ -3089,22 +2956,14 @@ with the sentence that offers it;
 and Finnish the same without the sentence.
 The test's browser says which languages it asks for (`navigator.languages`, set before the page's scripts run).
 A German browser is shown German with one line that says so, in German where the language has the words.
-"English" and "Keep German" are tried with the cookie question unanswered and after an answer:
-before the answer nothing is kept,
-the address carries the pick and a reload shows the same language;
-after it the pick is kept at once and the address stays plain;
-a visitor who never answers and comes back by the plain address gets the browser's language and the line again.
+"English" and "Keep German" are a pick: the pick is kept at once, in its cookie, and the address stays plain.
 A pick in the picker is a choice too.
 A link with a search text and no language is read in English, a link with filters alone is shown in the browser's language with the line, and a link that names a language is shown in it with no line.
 A browser whose language has shipped without an edition gets the English site and one line that offers the language, in that language where the list has the sentence and in English where not.
 No line is shown to a browser set to English, to one whose language is only listed, and, on the build as it is, to a German browser.
-With the cookie question unanswered each kind of line and everything beside it take their own presses at three sizes, a test a size and kind.
-Beside the line are its own ways, the question's two buttons and the links of the row under the form: the puzzle's, and before it the rules question page's while the site has it.
-From 850px the list stays where it is when the line goes; below, the line is in the flow and the list moves up by it, as it does when the question is answered, and the test is a desktop's.
-Two tests walk a first visit with the stand-in for the tag:
-nothing reaches an analytics host before an answer and after Decline,
-and after Accept no request holds a language,
-the tag hears of no change of the address and the title is the one title.
+On a first visit each kind of line and everything beside it take their own presses at three sizes, a test a size and kind.
+Beside the line are its own ways and the links of the row under the form: the puzzle's, and before it the rules question page's while the site has it.
+From 850px the list stays where it is when the line goes; below, the line is in the flow and the list moves up by it, and the test is a desktop's.
 
 [first-visit-off-list.spec.ts](first-visit-off-list.spec.ts) is about a first visit that does not start on the list.
 The line stands under the list's search panel and the picker among the list's filters, so a page view that opens anywhere else is English until the list is seen in it.
@@ -3127,16 +2986,12 @@ A page loaded again off the list is English again, a card and the puzzle alike, 
 A card's address with filters alone is English and its list German with the filters, and one with a search text is English on both.
 A choice that is kept, German and English, and a language the address names are followed on the puzzle, a bird's page, a bonus card and the rules question page.
 A browser whose language is offered gets English off the list and the offer on it, and on the build as it is a German browser gets English everywhere.
-With the cookie question unanswered the line of a list that is seen after a card and everything beside it take their own presses at three sizes, a test a size.
+On a first visit the line of a list that is seen after a card and everything beside it take their own presses at three sizes, a test a size.
 Each of those tests then opens the filters with `openFilters` and presses the picker's button there.
-A card's address that names a language is also opened with the question answered,
+A card's address that names a language is also opened on a first visit,
 in German and in English:
 the address then says the language only where it is not the visitor's own,
 and a rule that held a named language back would show there.
-Two tests walk such a visit with the stand-in for the tag:
-nothing reaches an analytics host before an answer and after Decline,
-and after Accept the tag is told English until "Keep German" is pressed and German after it,
-with no language in any address.
 
 [view-address.spec.ts](view-address.spec.ts) is about the view kept in the address.
 It filters the list and reloads;
@@ -3151,82 +3006,6 @@ opens `/card/182?…`,
 which is answered with the card's own page as GitHub Pages answers it;
 opens broken and half-right addresses;
 and checks that a link changes nothing the visitor has stored and which language a link opens in.
-The last group is about Google Analytics: each test opens a browser profile of its own in which the analytics hosts are answered by a stand-in for the tag, and looks at every request made to them.
-There must be none before a choice and after Decline,
-and after Accept none may carry a parameter of the view,
-in the hit,
-in the request's address or in its Referer header,
-while the address bar holds one.
-
-The stand-in ([analytics-stand-in.ts](analytics-stand-in.ts), shared with the daily puzzle's tests) learns of the page in each way Google's tag can:
-
-- It uses the page address and the referrer the site gives it, and reads them itself otherwise.
-- As the tag does for a property with "Site search" on,
-  it looks in the address bar itself for `q`,
-  `s`,
-  `search`,
-  `query` and `keyword` and reports what it finds as a search term,
-  and there must be none;
-  that is why the search text is `find` in the address.
-- As the tag does for a property that counts changes of the address as page views,
-  it remembers the address bar when it starts,
-  wraps `history.pushState` and `replaceState`,
-  and listens for `popstate` and `hashchange` in the plain way the tag does.
-  After a wrapped call and on those events it reports a page view of the address bar, with the address it knew before as the page the visitor came from.
-  Of a visitor's own changes of the address (a card opened and closed, Back, Forward, a fragment typed by hand) it must hear none.
-- It reports a page view when the browser shows the page again from its back/forward cache (`pageshow` with `persisted`): the address bar, and the referrer as the browser has it.
-  The tests send that event by hand, because the headless shell they run in never keeps a page in that cache.
-  On a filtered list the stand-in must read the plain address at that moment; in a tab that was opened from a filtered list it must not hear the event at all.
-
-Three more tests walk the rules question page in the same way,
-because its question (`/rulings?ask=…`) is kept in the address by the same code as the view:
-after Accept (the typing,
-a result's card and its leaving,
-by the cross of its bar and by Escape,
-which are each a step back in the history,
-Forward and Back across the card,
-a page shown again,
-a fragment,
-a ruling's source),
-for a visitor who accepted earlier and opens a link with a question,
-and for a result's card opened in a new tab.
-They fail if a request to an analytics host holds `ask=` or a word of the question.
-
-One test opens a ruling's card in a new tab from a filtered list, where the browser hands the new page the list's whole address as the page it came from.
-One tries the stand-in's ears on a page of the same host that is not the site (`robots.txt`), where every one of those ways is heard.
-And every test ends with a control that makes the stand-in speak,
-because a stand-in that stays silent proves nothing:
-an address with `?q=` and a view is opened,
-and the test writes to the history itself through the function the stand-in wrapped.
-
-Two tests are about what a card sends.
-A card tells Analytics of the tile that opened it,
-with the card's name,
-and of nothing else:
-one test opens a bird from a filtered list,
-follows a ruling's link,
-walks Back and Forward,
-leaves the card by Escape,
-by its cross and by Back,
-and opens a hummingbird card,
-and the events must be exactly the tiles'.
-It uses only what a card had before it was a page, so it gives the same list on a build from before.
-The other uses what the page added (the cross of its bar,
-its two folds,
-its row of bonus cards,
-the keys that scroll it,
-the click beside the sheet,
-and a card's own address,
-left by the cross and by Escape,
-which put the list in its place) and must hear nothing more.
-Leaving a card is a step back in the history that the site makes itself,
-or the list written in the card's place:
-in these walks and in the two of a filtered view above the stand-in must hear of neither.
-Both leave out the list's own `Scroll cards`.
-A list that shows every card it has sends none ([list-end.spec.ts](list-end.spec.ts)),
-as the lists of these walks do;
-on a build from before that,
-such a list that was shorter than the window sent one when a card was opened over it.
 
 [daily.spec.ts](daily.spec.ts) plays Birdle, the daily puzzle, at `/birdle`, with the page's clock held at a day so the test knows the bird ([daily.ts](daily.ts) asks the schedule, as the page does).
 The page must be called Birdle where a visitor meets it:
@@ -3320,19 +3099,16 @@ a character that none of the site's fonts holds,
 as a tick is,
 would be drawn by whatever the visitor's device has.
 
-One group is a first visit, with the cookie question on the page and not answered, at 1280×800, 960×800 and 390×844.
+One group is a first visit, at 1280×800, 960×800 and 390×844.
 On the list the links of the row under the search panel (the puzzle's,
-and before it the rules question page's while the site has it) and the question's two buttons are each hit at their middle (the check [consent-placement.spec.ts](consent-placement.spec.ts) makes for the filter panel),
+and before it the rules question page's while the site has it) are each hit at their middle (the check [consent-placement.spec.ts](consent-placement.spec.ts) makes for the filter panel),
 as the page stands,
-scrolled to the screen's lower edge and with the filter panel open,
-and no link may share a part of the screen with the question.
-That is also done at 850×800: from 850px the question lies in the room under the closed panel, where the links go once the question is answered, and 850px is where they are nearest.
+scrolled to the screen's lower edge and with the filter panel open.
+That is also done at 850×800, the narrowest window in which the links are pulled up into the room under the closed panel.
 The row itself is held at 1280×800,
 850×800 and 390×844,
-with the question unanswered,
-once it is answered and on a later visit:
-in a window on a desk the links are one row and the first card starts where it starts with the row taken away,
-before the answer and after it;
+on a first visit and on a later one:
+in a window on a desk the links are one row and the first card starts where it starts with the row taken away;
 on the phone each link is a row of 48px,
 the puzzle's under the rules link while the site has that page,
 and the cards start that much lower than without the row.
@@ -3350,36 +3126,10 @@ and each state's controls must be exactly the ones the test names,
 so a control added to the page fails here until it is named.
 A row's button and the reveal's card are among them, and with a card open over the puzzle the two buttons of its bar are hit as well.
 
-Its last group is about Google Analytics, with the same stand-in, which hands on every parameter of an event (`epn.<name>` for a number, as the tag writes it).
-Nothing may be asked of an analytics host before a choice or after Decline, through a whole game.
-After Accept the hits must be exactly the six events of the puzzle,
-each once,
-each with the puzzle's number and at most one more whole number,
-the page's own address and title,
-and no field that holds a bird's name or anything typed;
-a reload of the solved page adds a page view and nothing else,
-and typing,
-the two sheets,
-a hint and a second share add nothing.
-A game that began before Accept is not counted after it.
-The way from a filtered list to the puzzle, on to the bird's card and Back sends no hit and is not heard by the stand-in as a change of the address.
-A card opened over the puzzle is walked in each way a tag can hear of a page:
-the address the tag is given and the one it reads from the bar when it starts,
-the history entry the card adds and the steps Back and Forward over it,
-a page shown again from the back/forward cache (sent by hand, as in view-address.spec.ts),
-a page loaded again with the card open,
-and the referrer;
-it is opened from a row and from the reveal's card and closed by Escape,
-by the cross of its bar,
-pressed and from the keyboard,
-and by Back.
-Every hit must name the puzzle's plain address and its title, the stand-in must have heard of no change of the address, and no hit may hold a bird's name or the mark of the card's history entry.
-Each of these ends by making the stand-in speak.
 
 The group after it is about the count without cookies, with the counter's stand-in of count.spec.ts.
 Everything of a game goes to the visits address, and the requests are read in the order they left.
-For a visitor who has not answered and for one who declined,
-a game that is won at the fourth guess is Birdle's own line (`/birdle`) with the visit,
+A game that is won at the fourth guess is Birdle's own line (`/birdle`) with the visit,
 `birdle-try-1-unsuccessful` to `birdle-try-3-unsuccessful` and `birdle-try-4-successful`,
 and no other end:
 none for typing,
@@ -3398,11 +3148,7 @@ with the two marks the counter reads,
 and holds no bird,
 no typed letter,
 no puzzle's number and no day;
-the browser keeps the game and,
-where one was given,
-the answer about cookies,
-and the game's record has no mark of anything sent.
-After Accept Google's tag gets its six events as before and the count what it gets without.
+the browser keeps the game and the game's record has no mark of anything sent.
 With a views address too, that address is sent the view of the puzzle's page and nothing of a game.
 With storage refused the game is played and counted,
 and counted again from its first guess once the page is loaded again;
@@ -3590,7 +3336,7 @@ the ruling,
 the first words of its English text and the translation;
 the note of a ruling that is shown in English says nothing of a translation.
 The form is on GitHub and no test goes there: the page's `window.open` is the test's own and writes down what it was asked to open ([correction-form.ts](correction-form.ts)).
-On a first visit, with the cookie question unanswered, the button and the note's button to the form take a press at their middle at the two usual sizes and at 1000px wide.
+On a first visit the button and the note's button to the form take a press at their middle at the two usual sizes and at 1000px wide.
 The open note of a translated ruling lies over none of that ruling,
 a place a test:
 the ruling is put in the middle of the window,
@@ -3637,8 +3383,6 @@ and the cross then leaves the card;
 a test for a ruling that is shown in translation and one for a ruling that is shown in English.
 For these the test gives the page a window's height more at its end, as a longer card's page has, so that every ruling can be scrolled up to the bar.
 On a bird's page the keyboard reaches the button after the ruling's note and opens and closes the English text with the focus staying on it.
-Three tests walk the rules question page with the stand-in for the tag, one for each state of the cookie question: nothing of it reaches an analytics host.
-While the site has no rules question page they walk the list with its rulings, the other place whose rulings tell Analytics of a source that is followed.
 
 [translation-note.spec.ts](translation-note.spec.ts) is about the note on a card's texts that are not a printed edition's.
 No language file of the site says of a text who wrote it,
@@ -3659,8 +3403,7 @@ In both places the keyboard opens the note and reaches its buttons,
 Escape closes the note and not the card,
 the mouse shows the note and may cross to it,
 and a finger's press opens it on a mark that takes 44px.
-On a first visit the mark and every button of its box take a press at their middle at the two usual sizes and at 1000px wide,
-with the cookie question still unanswered at the end and no cookie written.
+On a first visit the mark and every button of its box take a press at their middle at the two usual sizes and at 1000px wide, with no cookie written.
 At 761x800,
 768x1024,
 800x800 and 819x800 a bird's page has two columns and the column beside the card is narrower than the box:
@@ -3697,7 +3440,6 @@ it closes once its mark is under the bar,
 and the cross then leaves the card.
 The footer's sentence is there in a language with a machine's text and not in English, and its button opens the form with the language alone.
 One test lets the browser open the tab itself, in a browser profile of its own where the form's address is answered by the test: the tab is told nothing of the page it came from.
-Three tests hold that Analytics is told nothing of the note, one for each state of the cookie question.
 
 [language-sheet.spec.ts](language-sheet.spec.ts) is about the button "All texts in this language as a spreadsheet",
 which fetches the workbook of every text of the language the page is shown in and hands it to the browser to save.
@@ -3732,7 +3474,6 @@ and a press without a connection,
 each show the line "The spreadsheet could not be fetched." under the button and save nothing;
 with the connection back the next press fetches the file.
 On a first visit,
-with the cookie question unanswered,
 the list,
 the open picker and a card's page ask for no workbook;
 each of the three buttons takes a press at its middle and just inside each end,
@@ -3746,16 +3487,6 @@ the worker fetches no workbook while it installs,
 a press is passed on to the server and answered with 200,
 the worker's stores hold no workbook after it,
 and without a connection the worker answers 504 and the line says that the file could not be fetched.
-Three tests hold what Analytics is told of a press, one for each state of the cookie question.
-The stand-in for Google's tag is the one of `analytics-stand-in.ts` with one thing more,
-which the tag of a property that counts file downloads does:
-it listens for clicks on links and reports one to an `.xlsx` file by the file's address.
-A press on each of the three buttons adds no request to an analytics host and no event.
-The last press of each visit is on a link to the same file that the test puts into the page:
-with a yes the stand-in reports it as `file_download`,
-which shows that it would have heard the buttons too,
-and without a yes nothing reaches an analytics host at all.
-The footer is brought into sight before the count begins, because a list that still has cards to take tells Analytics that it was scrolled, and that event is none of a press's.
 
 [english-in-parts.spec.ts](english-in-parts.spec.ts) is the same question for the parts of the site that say their texts through their component: one view of each, in German.
 Each test answers the request for the German file itself, with the build's file and a few rows set: a text for a row the view is to show in German, nothing for a row the language is to lack.
@@ -3790,10 +3521,9 @@ and then with their two rows emptied,
 where they are English and say so,
 under the plate,
 in the list and in the bird's row of the list;
-and the cookie question's line,
-the footer's line about the count and its link on a first visit,
-first in a German that has the first two and lacks the words of the link,
-and then in a German that lacks all three.
+and the footer's line about the count and its link on a first visit,
+first in a German that has the line and lacks the words of the link,
+and then in a German that lacks both.
 The test of the count is skipped on a build that counts nothing, which says nothing of a count.
 Two views came with the rows of filter buttons and the larger pictures of the plates.
 The open filter panel:
@@ -3928,7 +3658,6 @@ with the focus back on the "i",
 the longest box must be whole inside a low window with its text scrolling,
 and with no box open Escape must be the page's own again.
 On a first visit,
-with the cookie question unanswered,
 every "i",
 every name of the row at the top,
 the map's button and every outward link,
@@ -4035,7 +3764,6 @@ A file with a script, a handler or a `javascript:` link planted in it must be re
 The part must ask for no font file that the same page asks for without it (the page is loaded once with the part's file refused) but the three files of its signs,
 and the browser must have drawn every sign of the part with a font of the site's;
 the test adds a snowman to a statement to see that look find a font of the device.
-With cookies accepted, nothing the part does may add a command for the analytics tag.
 With the historical plates chosen and the file of credits held back until the page is drawn,
 every part of the sheet must begin where it began once the credit is there:
 at the widths of each layout in English,
@@ -4170,12 +3898,11 @@ which is closed with its view,
 so that one Escape leaves the card;
 where the keyboard goes when a finger or an arrow turns the frame away from the view that had it;
 the page of a bird without the part;
-a first visit with the cookie question unanswered at 1280x800,
-1000x800 and 390x844 (every control of the frame takes a press at its middle, the question's two buttons take theirs, and no cookie is written);
+a first visit at 1280x800,
+1000x800 and 390x844 (every control of the frame takes a press at its middle, and no cookie is written);
 that a switch writes no cookie,
 stores nothing,
-changes nothing in the address,
-makes no request and says nothing to the stand-in for the analytics tag,
+changes nothing in the address and makes no request,
 and that the next bird opens with its own first view;
 that the lands are in the page once,
 that no id stands twice with either view on,
@@ -4393,14 +4120,12 @@ shows where it is,
 and presses it with Enter;
 a first visit at 1280x800,
 1000x800 and 390x844,
-with the cookie question unanswered,
 where each link takes a press at its middle and just inside each end and no cookie is written;
 under the published name with the stand-in counter,
 that a press on the link tells the count the one name of a page's ways to a form and after it the correcting form,
 once however often it is pressed,
 with nothing of the form's address or of the bird in any request,
 and that a source of the same part pressed after it is told as a source;
-that Analytics is told nothing;
 a German that has the link's row and one that has not,
 with the same address;
 the page on paper,
@@ -5069,11 +4794,7 @@ A view that still differs is shot again, up to three times, and the closest pair
 Comparing a build with itself reports 0 of 12 views changed.
 
 Like the smoke tests, it refuses every request that leaves the site, so it reaches no other server.
-None of the twelve views accepts cookies,
-and both builds are shown at a local address,
-where the count without cookies is not sent,
-so a page has no reason to ask another host for anything,
-the analytics hosts included.
+None of the twelve views accepts cookies, and both builds are shown at a local address, where the count without cookies is not sent, so a page has no reason to ask another host for anything.
 When a page of either build does,
 the request is named under its view in the report and in `summary.md`,
 and the script ends with an error once the report is written:

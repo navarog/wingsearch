@@ -29,7 +29,8 @@ import assert from 'node:assert/strict'
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 
 const PAGES = 'src/assets/data/bird-side'
-const FRONT = 'README.md'
+// The list stands on the page of credits, which the front README links to.
+const FRONT = 'docs/credits.md'
 const GUIDE = 'scripts/bird-side/README.md'
 const WORKS = 'scripts/bird-side/build/tools/works.json'
 const MORE = 'scripts/bird-side/build/tools/in/works'

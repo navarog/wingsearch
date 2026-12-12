@@ -1,7 +1,6 @@
 import { Page } from '@playwright/test'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { test, expect, tiles, searchBox, openFilters, languageName } from './fixtures'
-import { QUESTION } from './count-lines'
 
 // The Fan Art Pack filter narrows the birds to the 255 that have a card in the publisher's Fan Art
 // Pack. It is hidden behind one flag (src/app/store/fan-art-filter.ts), because the site has no
@@ -349,8 +348,8 @@ test.describe('hidden, the Fan Art Pack filter', () => {
     await expect(searchBox(page)).toHaveValue('')
   })
 
-  // The "Bird display" field and Reset stand where the switch's row was. On a first visit the
-  // cookie question is under the panel: each control of the panel's foot still takes a press at
+  // The "Bird display" field and Reset stand where the switch's row was. On a first visit
+  // each control of the panel's foot takes a press at
   // its middle, at the two usual sizes and at a width between them.
   for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
     const size = `${width}x${height}`
@@ -360,7 +359,6 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       await page.setViewportSize({ width, height })
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
-      await expect(page.getByRole('region', { name: QUESTION })).toBeVisible()
       await openFilters(page)
       await page.evaluate(() => document.fonts.ready)
 
@@ -385,7 +383,6 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       // expansions and is not one of these: e2e/language-picker.spec.ts presses it on a first visit.
       expect(pressed.tried, 'controls pressed').toBeGreaterThanOrEqual(20)
       expect(pressed.missed).toEqual([])
-      await expect(page.getByRole('region', { name: QUESTION })).toHaveCount(1)
     })
   }
 })

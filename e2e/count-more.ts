@@ -8,10 +8,8 @@ import { RULES_PAGE } from '../src/app/store/rules-page'
 
 /** The controls, by the test of count-met.spec.ts that presses each. Together with the walks of count-controls.spec.ts they are the list. */
 export const MORE_CONTROLS = {
-  /** The foot of the list: the footer's links, its button to the list of plate credits, and "Cookie settings". */
-  foot: ['link-footer', 'plate-credits', 'cookie-settings'],
-  /** The cookie question's two answers. */
-  answers: ['consent-accepted', 'consent-declined'],
+  /** The foot of the list: the footer's links and its button to the list of plate credits. */
+  foot: ['link-footer', 'plate-credits'],
   /** The filter panel: the "Bird display" list, and the language picker's field, its way to help with a language and a pick. */
   panel: ['bird-display', 'language-searched', 'language-help', 'link-translations', 'link-mail', 'language-picked'],
   /** A bird's page: the way to propose or to correct the part about the bird. */

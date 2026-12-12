@@ -3559,6 +3559,12 @@ test('a note of a credit has one form for every kind: its kind and what the kind
                 /"notes" \(another-bird\): "quotes", the words of a fetched page the note rests on, each with the field of the plate's own page \("field"\) or the address of the other fetched page \("in"\)/],
             ['another bird, with words and not where they stand', withNote('another-bird', note => delete note.quotes[0].field), /"notes" \(another-bird\): "quotes", the words of a fetched page the note rests on/],
             ['another bird, with words read on the plate', withNote('another-bird', note => { note.quotes = [{ on: 'plate', words: note.quotes[0].words }] }), /"notes" \(another-bird\): "quotes", the words of a fetched page the note rests on/],
+            ['another bird, with words of another fetched page', withNote('another-bird', note => { note.quotes = [{ in: 'https://example.org/another-page', words: note.quotes[0].words }] }),
+                /"notes" \(another-bird\): the words quoted are those of the plate's own page, each with its "field": the credit says that the page of this plate names another bird, and a quote of another fetched page \("in"\) is none of its words/],
+            ['a scan that cuts the figure, with the whole scan as the figure\'s box', withNote('scan-cuts-figure', note => { note.measure.figure = [0, 0, 960, 1200] }),
+                /"notes" \(scan-cuts-figure\): the figure's box \[0, 0, 960, 1200\] is the whole scan of 960 by 1200: the measure is of the figure, which ends at the right edge, and not of the sheet/],
+            ['a scan that cuts the figure, with a sentence as the part', withNote('scan-cuts-figure', note => { note.part = 'The tail. It was never drawn' }),
+                /"notes" \(scan-cuts-figure\): "part" is 'The tail\. It was never drawn': the credit sets it into its own sentence, so it is a part of the bird in at most twelve plain words, small letters, with no full stop, figure or bracket/],
             ['a scan that cuts the figure, with no measure', withNote('scan-cuts-figure', note => delete note.measure),
                 /"notes" \(scan-cuts-figure\): "measure", the size of the scan in pixels and the box of the figure in it: \{"scan": \[width, height\], "figure": \[left, top, right, bottom\]\}/],
             ['the sex read from the plumage, without what the figure shows', withNote('sex-from-plumage', note => delete note.figure),
@@ -4214,6 +4220,11 @@ test('a credit names the one the plate prints as its maker, or says that the pri
         // A print can spell a name in its own letters: the marks over a letter do not make it another name.
         const spelt = await tried(plate => { plate.read.artist = [{ on: 'plate', words: 'A. Exämple del. et lith.' }, { field: 'creator', words: 'Example, Ann, 1815-1890' }] })
         assert.equal(spelt.code, 0, spelt.stderr)
+        // The rule's limit, pinned: the import knows a maker's line by the print's Latin words alone (del., pinx., lith.,
+        // sc., fec. and their forms). A line in other words is not seen by it, so the same author in the maker's place
+        // passes. Whoever writes such a record holds it to its lettering; widening the words changes this line on purpose.
+        const inOtherWords = await tried(plate => { author(plate); plate.read.artist[0].words = 'Drawn from Nature & on Stone by Ann Example' })
+        assert.equal(inOtherWords.code, 0, inOtherWords.stderr)
     })
     // On the pack's own records the rule holds: the import passes them (above). Card 303's plate stays held back.
     assert.ok('303' in held, 'card 303\'s plate is shown once more before it enters: its line under "held" stays')
@@ -4410,6 +4421,9 @@ test('a made-up plate whose painter died by 1955 and that was published before 1
             // The year of publication.
             ['the year of publication is missing', plate => { delete plate.date; delete plate.read.date }, /"date": the year the plate was published, which the ground died-by-1955 rests on/],
             ['published in 1929', plate => published(plate, '1929', 1929), /"evidence\.latest": published in 1929, not before 1929/],
+            // A year that is not known: this ground rests on the year, so the record is refused by name, with its note too.
+            ['the year is not known, with the note that says so', plate => { plate.date = 'year not known'; delete plate.read.date; plate.notes = [structuredClone(MADE_UP_NOTES['year-not-known'])] },
+                /"ground": the ground died-by-1955 rests on the year of the plate, and the record says that the year is not known; such a plate stands on a ground that does not \(artist, cc0\) or on a licence alone/],
             ['"c. 1910"', plate => published(plate, 'c. 1910', 1910),
                 /"date": 'c\. 1910' is not a year, or a span of years, of publication that was read: the ground died-by-1955 takes no "c\.", no year in brackets and no "before"/],
             ['a year in brackets', plate => published(plate, '[1910]', 1910), /"date": '\[1910\]' is not a year, or a span of years, of publication that was read/],
@@ -4922,6 +4936,9 @@ const languages = readdirSync(join(root, 'src/assets/data/i18n')).filter(name =>
 const other = Object.fromEntries(languages.map(language => [language, json(`src/assets/data/i18n/${language}`).other]))
 const platesDir = join(root, 'src/app/plates')
 const read = path => readFileSync(join(root, path), 'utf8')
+// The page that has the whole account of the plates, which the front README links to: the sentences with the
+// pack's numbers and the days of the fetch stand there.
+const PLATES_PAGE = 'docs/plates.md'
 // Where the pack's strings are shown: its own components, the plate on a card's page, and the
 // "Bird display" select with the dialog that opens when a pack is chosen there.
 // The first three are the plates' own; the dialog is every pack's.
@@ -5332,7 +5349,7 @@ test('no text says that nothing else of the site is under a ShareAlike licence: 
 // the pack says that nothing of the bird was changed, or that nothing is faded or blended, and the texts that give
 // the measure give it as a share.
 test('no text says more of a plate whose painted scene was left out than was done and measured', () => {
-    const texts = ['README.md', 'CLAUDE.md', 'scripts/plates/README.md', 'i18n/README.md', 'scripts/plates/cut-plate.py', 'scripts/plates/import-plates.py',
+    const texts = ['README.md', PLATES_PAGE, 'CLAUDE.md', 'scripts/plates/README.md', 'i18n/README.md', 'scripts/plates/cut-plate.py', 'scripts/plates/import-plates.py',
         'scripts/plates/decisions.json', 'src/app/plates/plate-credits-dialog.component.html', 'e2e/plates.spec.ts', 'e2e/README.md']
     const tooMuch = [/nothing of the bird (was|is) changed/i, /no pixel of the bird was changed/i, /(is|are) faded,? (or )?blended/i,
         /by a second reader/i]
@@ -5726,16 +5743,16 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         assert.equal(Number(row[1]), Object.values(plates).filter(plate => plate.ground === ground).length, `scripts/plates/README.md, ${ground}`)
     }
 
-    const front = read('README.md').match(/The (\d+) plates are in the public domain; the scans of (\d+) of them are also under a Creative Commons licence.* A further (\d+) plates have a record and are held back,/)
-    assert.ok(front, 'README.md no longer has the sentences with the pack\'s numbers')
-    assert.deepEqual(front.slice(1).map(Number), [total, licensed.length, Object.keys(held).length], 'README.md')
+    const front = read(PLATES_PAGE).match(/The (\d+) plates are in the public domain; the scans of (\d+) of them are also under a Creative Commons licence.* A further (\d+) plates have a record and are held back,/)
+    assert.ok(front, `${PLATES_PAGE} no longer has the sentences with the pack's numbers`)
+    assert.deepEqual(front.slice(1).map(Number), [total, licensed.length, Object.keys(held).length], PLATES_PAGE)
     // The same paragraph says on which days the files were fetched: the first and the last day of the fetch table.
     // It said "from 4 to 9 December" while the table had rows of 10 December, because nothing held it.
-    const fetchedFrom = read('README.md').match(/were fetched from (\d+) to (\d+) December 2026,/)
-    assert.ok(fetchedFrom, 'README.md no longer says on which days the files were fetched')
+    const fetchedFrom = read(PLATES_PAGE).match(/were fetched from (\d+) to (\d+) December 2026,/)
+    assert.ok(fetchedFrom, `${PLATES_PAGE} no longer says on which days the files were fetched`)
     const fetchedOn = table.map(row => row.log_time_utc.slice(0, 10)).sort()
     assert.deepEqual(fetchedFrom.slice(1).map(day => `2026-12-${day.padStart(2, '0')}`), [fetchedOn[0], fetchedOn.at(-1)],
-        'README.md: the days on which the files were fetched are the first and the last day of scripts/plates/fetched.tsv')
+        `${PLATES_PAGE}: the days on which the files were fetched are the first and the last day of scripts/plates/fetched.tsv`)
 
     const megabytes = (ids.reduce((sum, id) => sum + fileOf(plates[id]).bytes, 0) / 1e6).toFixed(1)
     const notes = read('CLAUDE.md').replace(/\s+/g, ' ')
