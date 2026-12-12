@@ -369,18 +369,6 @@ the number of shards is changed; `e2e/README.md` ("How long a test may take") sa
 about a slow test. The workflow never runs it. `test/slow-browser-tests.test.mjs` holds it to
 a log the test makes up.
 
-## [readme/](readme/) — the front README, its check and its pictures
-
-`check.mjs` holds the front `README.md` and the two pages it links to, `docs/plates.md` and
-`docs/credits.md`, to a short list of HTML and to the files of the repository: a tag or an
-attribute outside the list, a picture that is no file here or comes from another host, a link
-to no file or to no heading, and a heading that stands twice each fail it. Node and nothing
-else; `test/readme.test.mjs` runs it in CI. It cannot say how GitHub draws the three files.
-
-`pictures.mjs` makes the two pictures of the site that the README shows, into `docs/readme/`,
-from a build, in the browser the tests use. It is run by hand when the site's look has
-changed, and by no build and no test. [readme/README.md](readme/README.md) has both commands.
-
 ## [search/](search/) — the typo set
 
 `typo-fixture.mjs` writes `src/app/store/typo-search.fixture.json`, which
