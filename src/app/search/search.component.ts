@@ -67,12 +67,12 @@ export class SearchComponent implements OnInit, AfterViewInit {
   private cookies = inject(CookiesService)
   dialog = inject(MatDialog)
   private analytics = inject(AnalyticsService)
+  private count = inject(CountService)
   private host: ElementRef<HTMLElement> = inject(ElementRef)
   private injector = inject(Injector)
   private address = inject(ViewAddressService)
   private changeDetector = inject(ChangeDetectorRef)
   private translate = inject(TranslatePipe)
-  private count = inject(CountService)
   private destroyed = inject(DestroyRef)
 
   // ---- The filters' frame ----
@@ -535,8 +535,9 @@ export class SearchComponent implements OnInit, AfterViewInit {
   }
 
   /**
-   * The visitor changed the search text or a filter. `from` says where: in the search row, in the
-   * filters (and wherever else the form has a control), or by a chip of a search read as a sentence.
+   * The visitor changed the search text or a filter. `from` says where: in the search field of the
+   * search row (or by the button that clears it), in the filters (and wherever else the form has a
+   * control), or by a chip of a search read as a sentence.
    */
   onQueryChange(from: 'search row' | 'filters' | 'chips' = 'filters') {
     // The list begins anew, and the page is brought up to it. Before the address is written, so that
@@ -865,6 +866,9 @@ export class SearchComponent implements OnInit, AfterViewInit {
     }
 
     this.analytics.setLanguage(language)
+    // The count without cookies is told the pick, by the site's code for the language: a row of the
+    // picker, or a button of a first visit's line, which also says which button it was.
+    this.count.used('language-picked', language)
 
     this.address.show({ query: this.query, language }, false)
   }

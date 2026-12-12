@@ -6,7 +6,7 @@
      element may stand twice in a page (the lands of a map are found by theirs). -->
 <p class="correct-page">
   <span class="correct-ask" [attr.lang]="spoken('Something wrong or missing here?')">{{words('Something wrong or missing here?')}}</span>
-  <a class="correct-link" [href]="correctUrl" target="_blank" rel="noopener noreferrer" [attr.lang]="spoken('Correct or add to this page')"
+  <a class="correct-link" [href]="correctUrl" target="_blank" rel="noopener noreferrer" appCount="bird-page-form" countOf="correct" [attr.lang]="spoken('Correct or add to this page')"
     [attr.aria-label]="words('Correct or add to this page') + ' (' + words('opens GitHub in a new tab') + ')'"
     >{{words('Correct or add to this page')}}</a>
 </p>

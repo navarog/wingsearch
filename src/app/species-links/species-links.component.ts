@@ -1,6 +1,7 @@
 import { AfterViewChecked, Component, ElementRef, Input, OnChanges, OnDestroy, QueryList, ViewChildren, inject } from '@angular/core'
 import { Observable } from 'rxjs'
-import { tap } from 'rxjs/operators'
+import { map, tap } from 'rxjs/operators'
+import { SpeciesSite, speciesSite } from '../count-families'
 import { TranslatePipe } from '../translate.pipe'
 import { SpeciesLink, SpeciesLinksService } from './species-links.service'
 
@@ -47,7 +48,8 @@ export class SpeciesLinksComponent implements OnChanges, AfterViewChecked, OnDes
   @Input()
   scientificName: string
 
-  links$: Observable<SpeciesLink[]>
+  /** The links, each with the count's word for the site it leads to (count-families.ts). */
+  links$: Observable<(SpeciesLink & { site: SpeciesSite | undefined })[]>
 
   @ViewChildren('line')
   private lines: QueryList<ElementRef<HTMLElement>>
@@ -64,7 +66,9 @@ export class SpeciesLinksComponent implements OnChanges, AfterViewChecked, OnDes
   }
 
   ngOnChanges(): void {
-    this.links$ = this.species.linksFor(this.scientificName).pipe(tap(() => this.drawnAnew = true))
+    this.links$ = this.species.linksFor(this.scientificName).pipe(
+      map(links => links.map(link => ({ ...link, site: speciesSite(link.label) }))),
+      tap(() => this.drawnAnew = true))
   }
 
   ngAfterViewChecked(): void {
