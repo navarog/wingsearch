@@ -12318,7 +12318,7 @@ It is shown to a visitor whose display is the historical plates, in the list and
   and 1039px or more at 1280x800.
   At 1920x1080 and at 768x1024 they stand in one window on none of those pages either.
   In a taller window they can.
-  At 2560x1440 a scroll brings the sign and the link into sight together, under the page's bar, on six of the 41 pages, and they are both in sight as the page opens on none.
+  At 2560x1440 a scroll brings the sign and the link into sight together, under the page's bar, on five of the 38 pages, and they are both in sight as the page opens on none.
   At 1920x1200 a scroll brings both into sight on one page.
   Those counts go up as birds of the list get the part "The bird": a page that has the part has no block above its fan art that offers to propose one, and its link is that much nearer to the sign.
 - **Its words are one row of the `Other` sheet**, `Draw this bird for Wingsearch?`, which `scripts/art-wanted/add-strings.py` adds to the template and to every workbook.
