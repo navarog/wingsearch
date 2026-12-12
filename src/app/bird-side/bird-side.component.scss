@@ -54,9 +54,14 @@
     background: none;
     // The faces by the names the site's style sheet gives them. The signs come before Open Sans, which
     // holds two of the eight in another shape: on a handed-over page the small font draws all eight.
-    // The headings' face is the part's own list with the space behind it, and without the site's second
-    // face for headings: nothing of the part is set in that one, and the space cost a visitor its file.
-    --head: CardenioModernBold, 'Bird Side Head Space', sans-serif;
+    // The headings' face is the part's own list with the space behind it, and after the space the site's
+    // second face for headings, which draws what the first has no letters for: a heading in Cyrillic,
+    // where a language has the part's texts. The order matters. The second face is declared for every
+    // character, so before the space it took the space, and that cost every visitor its file. After it,
+    // an English part asks for the files it asked for without it: nothing of an English part is left
+    // for that face (e2e/bird-texts.spec.ts draws every character that any bird's English part sets
+    // in these faces and fails when that face's file is asked for).
+    --head: CardenioModernBold, 'Bird Side Head Space', AmaticSCBold, sans-serif;
     --text: Jost, 'Bird Side Signs', 'Open Sans', sans-serif;
     // A handed-over page's sheet is 1152px at its widest, and the part 1064px. The site's sheet is
     // wider than that where a plate has a column of its own.
