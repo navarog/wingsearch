@@ -15,8 +15,12 @@ has a check that CI runs, in plain Python, to hold a part of some birds' pages t
 [docs/](docs/) is run by a data test as well, on the two guide files, and [ci/](ci/) on the log
 of a run that the test makes up. So is [i18n/](i18n/), which needs Node and nothing else: a data
 test runs its two tools with `--check`, to hold the translation memory to the workbooks and the
-language files to the memory. And [flags/](flags/): a data test runs its check, which needs Node
-and nothing else, to hold the flag pictures to the record of where each is from.
+language files to the memory. Two tools of that folder are the scripts here that a build runs:
+`i18n/sheets.mjs` is the last step of two builds (below), and
+`i18n/pages.mjs` (`npm run i18n:pages`, with which `npm start` and the build scripts begin) makes
+a language's texts of the part about the bird from its pages memory. No language has such a
+memory, and it then writes nothing. And [flags/](flags/): a data test runs its check, which needs
+Node and nothing else, to hold the flag pictures to the record of where each is from.
 
 Python 3.12, dependencies in [requirements.txt](requirements.txt):
 
@@ -83,6 +87,8 @@ node scripts/i18n/build.mjs --check   # write nothing; fail where a file is not 
 | `import.mjs` | reads the workbooks into the memory: a line for every cell that holds a text, and nothing of a line that did not come from a workbook is touched |
 | `build.mjs` | builds the language files from the memory, and beside each text that is not printed says who wrote it (`m`, `c`); `--tm <folder> --out <folder>` builds another folder of memories somewhere else |
 | `rulings.mjs` | a language's translated rulings (`i18n/tm/<code>.rulings.jsonl`) as the file the site asks for when a ruling is first shown (`src/assets/data/rulings/<code>.json`); `build.mjs` writes it |
+| `pages.mjs` | a language's texts of the part "The bird" of a card's page (`i18n/tm/<code>.pages.jsonl`) as a file a bird (`src/assets/data/bird-texts/<code>/<bird>.json`), which the site asks for with the bird's page. The files are **not committed**: `npm run i18n:pages` makes them, and `npm start` and the build scripts begin with it. `--check` writes nothing; `--texts` lists the English texts a line can be written for. It refuses a memory over its cap, a translation without the tags of its English text, and a line for the source's own words, for a fixed word or for a figure. `build.mjs` reads the same memory to name, in the language file, the birds that have a file |
+| `add-page-strings.py` | adds the three sentences of the note on a part that is shown in a machine's translation to the `Other` sheet of every workbook (`src/app/bird-side/bird-texts-words.ts` has them). It only adds, so it can be run again after a merge. Needs the transform group of `requirements.txt` |
 | `memory.mjs` | the memory's format: the header, a line's fields and their order, the order of the lines |
 | `site.mjs` | what a language file holds, and which line of the memory each of its texts is |
 | `workbook.mjs` | reads a workbook's cells with Node alone (a workbook is a zip of XML) |
@@ -94,7 +100,7 @@ three are committed. `test/i18n-files.test.mjs` holds the three to each other in
 directions, so a workbook changed without the tools being run, and a memory or a language file
 changed by hand, each fail `npm run test:data`.
 
-`sheets.mjs` is the one script of this directory that the site's build runs. The workbooks it
+`sheets.mjs` is, with `pages.mjs`, a script of this directory that the site's build runs. The workbooks it
 makes are for readers and are in no commit; nothing reads one back, and `import.mjs` refuses one.
 `test/i18n-sheets.test.mjs` holds its rows to the built language files and to the lines of the
 memory the builder takes. It reads two records of other directories, `count/strings.json` and
@@ -109,8 +115,8 @@ conflict in a workbook, a memory or a language file**, take one side's workbooks
 workbook cannot be merged) with that side's memories and language files, bring the other side's
 rows in with the script that adds them, and run `npm run i18n`.
 
-No language has a line by a machine, a rulings memory or a list of texts that stay English
-(`i18n/tm/<code>.english.jsonl`) yet; [i18n/README.md](../i18n/README.md) says what each is.
+No language has a line by a machine, a rulings memory, a pages memory or a list of texts that stay
+English (`i18n/tm/<code>.english.jsonl`) yet; [i18n/README.md](../i18n/README.md) says what each is.
 
 ## [rulings/](rulings/) — official rulings
 
