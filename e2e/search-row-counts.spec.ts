@@ -144,6 +144,11 @@ test.describe('for a visitor who has answered the cookie question', () => {
       await expect.poll(() => birdCount(page)).toBe(0)
       expect(await room(), 'the counts over a list without a bird').toEqual(height)
       expect(await places(), 'the buttons under a list without a bird').toEqual(before)
+      // The counts are looked at where they stand, at the head of the filters: the presses brought the page down to the tiles.
+      await page.locator('app-search aside.filters').evaluate(filters => {
+        filters.scrollTop = 0
+        scrollTo({ top: 0, behavior: 'instant' })
+      })
       expect(faults(await row(page))).toEqual([])
     })
   }

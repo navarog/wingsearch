@@ -135,7 +135,8 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       const sets = await group(page, 'expansions').evaluate(edges)
       const packs = await page.locator('app-search section.fgroup.packs').evaluate(edges)
       const last = await filters.locator('.fgroup.more').evaluate(edges)
-      const held = await filters.locator('.fgroup.more').evaluate(more => Array.from(more.children).map(el => el.className.split(' ')[0]))
+      const held = await filters.locator('.fgroup.more').evaluate(more => Array.from(more.children).map(el =>
+        ['switch', 'fan-art-wrapper', 'assetPack-wrapper'].find(name => el.classList.contains(name)) ?? el.className))
       const rule = await rulings(page).evaluate(edges)
       const field = await page.locator('.assetPack-wrapper').evaluate(edges)
       const foot = await filters.locator('.dock').evaluate(edges)

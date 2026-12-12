@@ -491,20 +491,20 @@ test.describe('what is set', () => {
     const states: [string, () => Promise<unknown>, string[]][] = [
       ['nothing', async () => {}, []],
       ['a food', () => tile(page, 'fish').click(), ['fish']],
-      ['a food left out', async () => { await tile(page, 'seed').click(); await tile(page, 'seed').click() }, ['fish', 'not seed']],
-      ['a habitat', () => tile(page, 'wetland birds').click(), ['Wetland', 'fish', 'not seed']],
+      ['a food left out', async () => { await tile(page, 'seed').click(); await tile(page, 'seed').click() }, ['not seed', 'fish']],
+      ['a habitat', () => tile(page, 'wetland birds').click(), ['Wetland', 'not seed', 'fish']],
       ['two nests', async () => { await tile(page, 'bowl nest').click(); await tile(page, 'platform nest').click() },
-        ['Wetland', 'fish', 'not seed', 'bowl nest', 'platform nest']],
+        ['Wetland', 'not seed', 'fish', 'bowl nest', 'platform nest']],
       ['a set of steps', async () => { await step(page, 'eggs', 2).click(); await step(page, 'eggs', 4).click() },
-        ['Wetland', 'fish', 'not seed', 'bowl nest', 'platform nest', '2, 4 eggs']],
+        ['Wetland', 'not seed', 'fish', 'bowl nest', 'platform nest', '2, 4 eggs']],
       ['a range, which is one chip', () => pill(page, 'wingspan', '51–65').click(),
-        ['Wetland', 'fish', 'not seed', 'bowl nest', 'platform nest', '2, 4 eggs', 'wingspan 51 to 65 cm, and *']],
+        ['Wetland', 'not seed', 'fish', 'bowl nest', 'platform nest', '2, 4 eggs', 'wingspan 51 to 65 cm, and *']],
       ['the range without the flightless birds, still one chip', () => star(page).click(),
-        ['Wetland', 'fish', 'not seed', 'bowl nest', 'platform nest', '2, 4 eggs', 'wingspan 51 to 65 cm, without *']],
+        ['Wetland', 'not seed', 'fish', 'bowl nest', 'platform nest', '2, 4 eggs', 'wingspan 51 to 65 cm, without *']],
       ['a beak', () => tile(page, 'beak pointing right').click(),
-        ['Wetland', 'fish', 'not seed', 'bowl nest', 'platform nest', '2, 4 eggs', 'wingspan 51 to 65 cm, without *', 'beak facing right']],
+        ['Wetland', 'not seed', 'fish', 'bowl nest', 'platform nest', '2, 4 eggs', 'wingspan 51 to 65 cm, without *', 'beak facing right']],
       ['the rulings', () => page.locator('app-search .rulings-toggle').click(),
-        ['Wetland', 'fish', 'not seed', 'bowl nest', 'platform nest', '2, 4 eggs', 'wingspan 51 to 65 cm, without *', 'beak facing right',
+        ['Wetland', 'not seed', 'fish', 'bowl nest', 'platform nest', '2, 4 eggs', 'wingspan 51 to 65 cm, without *', 'beak facing right',
           'Official rulings']],
     ]
     for (const [state, press, expected] of states) {
@@ -656,30 +656,32 @@ test.describe('what is set', () => {
 
 // An address the site wrote before the filters were tiles opens to the list it opened to. What
 // that list was is reckoned here from the card data: the birds and the hummingbirds that fit.
+// Each address is written as the site wrote it, in the site's own order of parameters and with a
+// range of one number as that number, so the site leaves it as it is.
 test.describe('an address of before', () => {
   const promo = (card: Card) => card.Set.startsWith('promo')
   const ADDRESSES: [string, (card: Card) => boolean][] = [
     ['eggs=2-4', eggsOf(2, 3, 4)],
-    ['eggs=3-3', eggsOf(3)],
+    ['eggs=3', eggsOf(3)],
     ['eggs=0-1', eggsOf(0, 1)],
     ['points=3-5', pointsIn(3, 5)],
-    ['points=0-0', pointsIn(0, 0)],
+    ['points=0', pointsIn(0, 0)],
     ['wingspan=30-75', either(wingspanIn(30, 75), starred)],
     ['wingspan=0-30', either(wingspanIn(0, 30), starred)],
     ['wingspan=100-500', either(wingspanIn(100, 500), starred)],
     ['cost=1-2', costOf(1, 2)],
-    ['cost=3-3', costOf(3)],
+    ['cost=3', costOf(3)],
     ['beak=left', beakLeft],
     ['beak=right', beakRight],
     ['beak=', beakNeither],
     ['nest=bowl,cavity', card => ['bowl', 'cavity'].includes(card['Nest type'])],
     ['power=brown,pink,white,teal', card => colorOf(card) !== 'yellow'],
     ['power=yellow', card => colorOf(card) === 'yellow'],
-    ['habitat=wetland,-forest', card => !!card.Wetland && !card.Forest],
-    ['food=fish,-seed', card => !!card.Fish && !card.Seed],
+    ['habitat=-forest,wetland', card => !!card.Wetland && !card.Forest],
+    ['food=-seed,fish', card => !!card.Fish && !card.Seed],
     ['expansion=base,european', card => ['core', 'european'].includes(card.Set) || promo(card)],
     ['promo=', card => !promo(card)],
-    ['eggs=2-4&wingspan=30-75&habitat=wetland&nest=platform', all(eggsOf(2, 3, 4), either(wingspanIn(30, 75), starred),
+    ['habitat=wetland&nest=platform&eggs=2-4&wingspan=30-75', all(eggsOf(2, 3, 4), either(wingspanIn(30, 75), starred),
       card => !!card.Wetland, card => card['Nest type'] === 'platform')],
   ]
   // Four addresses a test, so that no test takes long.
