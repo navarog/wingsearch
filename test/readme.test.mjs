@@ -19,6 +19,8 @@
 // 6. A count that the page of the plates gives and that no other test holds is the pack's own: how many
 //    plates had their painted scene left out by the cut, and how many of those were edited after it.
 //
+// 7. So is the count of the maps of recorded sightings that the page of credits gives.
+//
 // It reads files of the repository and nothing else: no browser is started and no request is made.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
@@ -179,4 +181,19 @@ test('the page of the plates counts the plates whose painted scene was left out,
   assert.equal(Number(after[2]), scene.length, 'docs/plates.md: the second sentence names the same number of plates')
   assert.equal(WORDS.includes(after[1]) ? WORDS.indexOf(after[1]) : Number(after[1]), both.length,
     `docs/plates.md: ${both.length} of the credits that say a painted scene was removed also say what an edit did`)
+})
+
+// The page of credits says how many cards have a map of recorded sightings and how many have none. The
+// first number is the list the site serves, a bird a line; the cards are the birds and the hummingbirds.
+test('the page of credits counts the maps of recorded sightings as the list the site serves does', () => {
+  const maps = Object.keys(JSON.parse(read('src/assets/data/bird-sightings/index.json')).birds).length
+  const cards = JSON.parse(read('src/assets/data/master.json')).length + JSON.parse(read('src/assets/data/hummingbirds.json')).length
+  const page = read('docs/credits.md')
+  const said = /^(\d+) of the (\d+) bird and hummingbird cards have such a map\b/m.exec(page)
+  assert.ok(said, 'docs/credits.md says how many of the bird and hummingbird cards have a map of recorded sightings, in a line that begins with the number')
+  assert.deepEqual(said.slice(1).map(Number), [maps, cards],
+    `docs/credits.md: src/assets/data/bird-sightings/index.json names ${maps} birds, and the site has ${cards} bird and hummingbird cards`)
+  // Where the page goes on to say how many have none, that is the rest.
+  for (const [, others] of page.matchAll(/^The other (\d+) have none\b/gm))
+    assert.equal(Number(others), cards - maps, `docs/credits.md: ${cards - maps} cards have no map of recorded sightings`)
 })

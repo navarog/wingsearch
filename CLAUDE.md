@@ -850,7 +850,10 @@ and the README and the page of credits name the script's bird;
 the part of the README that `scripts/images/pwa-icons.mjs` names for the sentence about the logo is there and speaks of the logo;
 and the page of the plates counts the plates whose painted scene the cut left out,
 and those of them that were edited after that cut,
-as the credits the site serves have them.
+as the credits the site serves have them;
+and the page of credits counts the cards that have a map of recorded sightings,
+and those that have none,
+as the list of the maps that the site serves has them.
 `test/i18n-files.test.mjs` holds the three copies of a language's texts to each other (see "The translation memory, and the files built from it"):
 the cells of every workbook to the lines of its memory,
 by reading each workbook again with the importer,
@@ -13598,7 +13601,10 @@ and the fonts.
   The logo also stands at the head of the README, and the part says so: it is `src/assets/icons/pwa/192-any-perch.png`, the installed app's opaque icon, which reads on a light and on a dark page.
   An icon that gets a new file name gets it in the README too, and the test fails until it has.
 - **No number stands in the README that no test holds.**
-  The count of the maps of recorded sightings is in `docs/credits.md`, with its sentence, where no test holds it: a change that brings maps changes it there.
+  The count of the maps of recorded sightings is in `docs/credits.md`,
+  with its sentence:
+  a change that brings maps changes it there,
+  and `test/readme.test.mjs` holds its numbers to the list of the maps that the site serves and to the number of the bird and hummingbird cards.
 - **The README shows two pictures of the site,
   files of `docs/readme`**:
   the top of the American Crow's page (the card, and the plate with its credit) and the map of recorded sightings further down that page.
