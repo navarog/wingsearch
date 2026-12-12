@@ -221,6 +221,15 @@ def frame_for(ext, frames, or_none=False):
     box it gives the widest frame of the world, as that rule does, or None when asked to."""
     if ext is None:
         return dict(frames['world'], id='world')
+    # The filled maps' rule asks first whether the whole box lies in one small part of a country that stands apart
+    # from it in the sea (a group of islands). Such a box takes the frame cut for that part together with its
+    # country, so that a reader can place the islands, and that frame is given to no other box. (A list of frames
+    # that names no such part, as the list was before the rule had the step, is read as it was.)
+    for fid in sorted(frames):
+        part = frames[fid].get('the_part_alone')
+        if part and all(part[k] - 0.6 <= ext[k] for k in (0, 1)) and all(ext[k] <= part[k] + 0.6 for k in (2, 3)):
+            return dict(frames[fid], id=fid)
+    frames = {fid: f for fid, f in frames.items() if not f.get('for_a_part_alone')}
     # No frame reaches beyond the widest frame of the world, north or south (84 degrees north, the pole in the
     # south). A hexagon that sticks out there is cut at the frame's edge, and the box is taken as far as that edge.
     wide = frames['world-antarctica']['box']

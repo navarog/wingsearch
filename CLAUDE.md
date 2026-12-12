@@ -7323,6 +7323,14 @@ What is here is the tool that writes the request and draws the maps, the one way
   and neither tool writes a file of the other.
   A piece is drawn on the repository's map base.
   So **when a hand-over of the bird pages changes the base, the check is red until `sightings_take_in.py --again` has made the pieces again from the records**, which do not change.
+  **The frame of a map of sightings is the range maps' own rule**,
+  which the tool writes a second time (`frame_for` in `sightings_rule.py`) and which its tests hold to the build's (`TheFrame` in `test_sightings.py`).
+  So a hand-over of the bird pages that changes that rule turns those tests red until the tool's rule has followed.
+  It followed once:
+  the rule's first step gives a box that lies in one small part of a country,
+  a group of islands that stands apart from it in the sea,
+  the frame cut for that part together with its country,
+  and gives that frame to no other box.
 - **Which bird gets a map is the tool's rule, and the site reads the outcome.**
   A bird has a map when at least eight hexagons are drawn and they hold at least fifty records (`MIN_HEXAGONS` and `MIN_RECORDS` in `sightings_rule.py`, each written once).
   The site knows no number: a bird has the view exactly when the list names it.
