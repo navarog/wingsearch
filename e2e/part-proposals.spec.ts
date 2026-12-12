@@ -1,9 +1,10 @@
 import { readFileSync } from 'node:fs'
 import { BrowserContext, Locator, Page } from '@playwright/test'
 import { CORRECT_TEMPLATE } from '../src/app/bird-page-forms/bird-page-forms'
-import { PART_WORDS, PROPOSE_LINK } from '../src/app/bird-side/part-words'
+import { PART_WORDS, PROPOSE_FORM, PROPOSE_LINK } from '../src/app/bird-side/part-words'
 import { events, leave as leaveAnalytics, visitor } from './analytics-stand-in'
 import { staysHere } from './controls-walk'
+import { isCard, isLanguage, isMember, isMet, member } from './count-names'
 import { CONTROL_NAMES, counted, leave } from './count-stand-in'
 import { test, expect, expectPath, drawsCard, pressesMissed } from './fixtures'
 import { fromOwnServer } from './own-server'
@@ -249,38 +250,47 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
   })
 }
 
-// ---- nothing is counted ----
+// ---- what the count is told, and what Analytics is not ----
 
 // The link stands inside the part's own element, whose one listener tells the count without
-// cookies of a press on a link of the part. It leads to a form, as the line after the part does:
-// it is no source, has no name in the count's list, and a press on it says nothing. Shown under
-// the published name, where alone anything is counted, with the counter answered by a stand-in.
-test('a press on the link tells the count without cookies nothing, and a source of the same part pressed after it is told', async ({
+// cookies of a press on a link of the part. It leads to the form that corrects a page, as the line
+// after the part does: it is no source, and a press on it says what a press on that line's link
+// says, the one name of the page's ways to a form and after it which form. Shown under the
+// published name, where alone anything is counted, with the counter answered by a stand-in.
+test('a press on the link tells the count without cookies the forms\' name and which form, once, and never a source; a source of the same part pressed after it is told as one', async ({
   browser, baseURL,
 }) => {
   test.skip(!ONE, NO_PAGE)
   const told = await counted(browser, baseURL)
   const { page } = told
   await staysHere(told.context)
-  /** The controls' names that were counted since the page was loaded. */
+  /** The names that were sent since the page was loaded. */
   const sinceLoad = () => {
     const all = told.arrived.map(address => new URL(address).searchParams.get('p'))
-    return all.slice(all.lastIndexOf('/') + 1).filter(name => CONTROL_NAMES.includes(name))
+    return all.slice(all.lastIndexOf('/') + 1)
   }
+  /** Of them the controls' names, and the names that say which one of a control's own things it was. */
+  const pressed = () => sinceLoad().filter(name => CONTROL_NAMES.includes(name))
+  const which = () => sinceLoad().filter(name => isMember(name) && !isCard(name) && !isLanguage(name) && !isMet(name))
 
   await page.goto(`./card/${ONE.id}`)
   const link = page.locator(`app-bird-side a.${PROPOSE_LINK}`)
   await expect(link).toBeVisible()
   await link.click()
-  // A control's name leaves at its press, or a second and a tenth later where the page's own names have just left.
-  await page.waitForTimeout(2500)
-  expect(sinceLoad(), 'what the press on the link told').toEqual([])
+  // A control's name leaves at its press, or a second and a tenth later where the page's own names have just left,
+  // and which one it was after that.
+  await expect.poll(pressed, { timeout: 10_000 }).toEqual(['bird-page-form'])
+  await expect.poll(which, { timeout: 10_000 }).toEqual([member('bird-page-form', PROPOSE_FORM)])
+  // A second press says nothing more: a name is sent once for a page load.
+  await link.click()
 
-  // The part's listener still hears the part: a source at its end, pressed after the link, is told.
+  // The part's listener still hears the part: a source at its end, pressed after the link, is told, as a source.
   await page.locator('app-bird-side main a[target="_blank"]:not(nav.sx-links a):visible').last().click()
-  await expect.poll(sinceLoad, { timeout: 10_000 }).toEqual(['link-source'])
-  // Nothing of the form is in anything that was sent.
-  expect(told.arrived.filter(address => /github|issues|bird-page|propos/i.test(address))).toEqual([])
+  await expect.poll(pressed, { timeout: 10_000 }).toEqual(['bird-page-form', 'link-source'])
+  await expect.poll(which, { timeout: 10_000 }).toEqual([member('bird-page-form', PROPOSE_FORM), member('link-source', 'bird-part')])
+  // Nothing of the form's address is in anything that was sent: not its host, not its file, not the bird.
+  const ofTheForm = (address: string) => /github|issues|template|title=|propos|correction/i.test(address) || address.includes(escaped(ONE.name))
+  expect(told.arrived.filter(ofTheForm)).toEqual([])
   expect(told.others).toEqual([])
   await leave(told)
 })

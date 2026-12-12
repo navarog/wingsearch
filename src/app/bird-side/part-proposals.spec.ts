@@ -4,21 +4,22 @@ import { provideHttpClientTesting } from '@angular/common/http/testing'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { of } from 'rxjs'
 import { CORRECT_TEMPLATE, correctPageUrl } from '../bird-page-forms/bird-page-forms'
-import { PART_SOURCE } from '../count-families'
+import { PAGE_FORMS, PART_SOURCE } from '../count-families'
 import { CountService } from '../count.service'
 import { englishText } from '../store/english-card'
 import { TranslatePipe } from '../translate.pipe'
 import { BirdSideComponent } from './bird-side.component'
 import { readPart } from './bird-side-markup'
 import { BirdSide, PART_SHEET_LOADER } from './bird-side.service'
-import { PART_WORDS, PROPOSE_LINK } from './part-words'
+import { PART_WORDS, PROPOSE_FORM, PROPOSE_LINK } from './part-words'
 
 // A part that is not written. Where nothing was found for a part of a bird's page, the page shows the
 // part's heading and one fixed line in the part's place, and no address: the section says which part
 // it is (`data-unwritten`) and names the form's file (`data-propose`). The frame adds the way to the
 // form after the line. These specs hold that link on made-up parts with one, two and no such section:
 // where it stands, where it leads, what a screen reader is told, that its words follow the language,
-// and that a press on it is not counted as a press on a source of the part.
+// and that a press on it is told to the count as a press on a way to the correcting form, which the
+// line after the part is too, and not as a press on a source of the part.
 const LINE = 'Not written yet: no free source was found for this part.'
 const unwritten = (key: string, title: string, form = CORRECT_TEMPLATE, more = '') =>
   `<section class="part sx-part sx-${key} sx-unwritten${more}" id="${key}" data-unwritten="${key}" data-propose="${form}">`
@@ -212,17 +213,26 @@ describe('a part of a bird’s page that is not written', () => {
     expect(link.getAttribute('aria-label')).toBe('Propose this part: Habitat (opens GitHub in a new tab)')
   })
 
-  it('tells the count nothing when it is pressed: it leads to a form and is no source of the part', () => {
+  it('tells the count the forms’ name and the form it leads to when it is pressed, and never a source of the part', () => {
     draw(TWO)
 
-    press(links()[0])
-    press(links()[1])
-    press(host.querySelector('.part-proposal'))
-    expect(used).not.toHaveBeenCalled()
+    // The word is the count's own for the form that corrects a page, which is the form the link opens.
+    expect(PROPOSE_FORM).toBe('correct')
+    expect(PAGE_FORMS).toContain(PROPOSE_FORM)
+    expect(links()[0].getAttribute('href')).toContain(`template=${CORRECT_TEMPLATE}`)
 
-    // A source of the same part is still told, and so is a name of the row.
+    press(links()[0])
+    expect(used.calls.allArgs()).toEqual([['bird-page-form', PROPOSE_FORM]])
+    // Each link says the same: the service is what sends a name once for a page load.
+    press(links()[1])
+    expect(used.calls.allArgs()).toEqual([['bird-page-form', PROPOSE_FORM], ['bird-page-form', PROPOSE_FORM]])
+    // The row that holds a link is no link: a press beside the link says nothing.
+    press(host.querySelector('.part-proposal'))
+    expect(used).toHaveBeenCalledTimes(2)
+
+    // A source of the same part is still told as a source, and so is a name of the row.
     press(host.querySelector('.src a'))
     press(host.querySelector('.sx-jump a'))
-    expect(used.calls.allArgs()).toEqual([['link-source', PART_SOURCE], ['bird-part-jump', 'lead']])
+    expect(used.calls.allArgs().slice(2)).toEqual([['link-source', PART_SOURCE], ['bird-part-jump', 'lead']])
   })
 })

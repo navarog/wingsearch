@@ -4396,8 +4396,10 @@ a first visit at 1280x800,
 with the cookie question unanswered,
 where each link takes a press at its middle and just inside each end and no cookie is written;
 under the published name with the stand-in counter,
-that a press on the link is in no request,
-and that a source of the same part pressed after it is told;
+that a press on the link tells the count the one name of a page's ways to a form and after it the correcting form,
+once however often it is pressed,
+with nothing of the form's address or of the bird in any request,
+and that a source of the same part pressed after it is told as a source;
 that Analytics is told nothing;
 a German that has the link's row and one that has not,
 with the same address;

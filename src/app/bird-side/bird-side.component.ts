@@ -18,7 +18,7 @@ import { BirdTextsRead, PartText, TEXT_MARKS, TranslatedText, fitsText, textsIn 
 import { BirdTextsNoteComponent } from './bird-texts-note.component'
 import { BirdTexts } from './bird-texts.service'
 import { PART_NAME } from './bird-texts-words'
-import { PART_WORDS, PROPOSE_LINK } from './part-words'
+import { PART_WORDS, PROPOSE_FORM, PROPOSE_LINK } from './part-words'
 
 /** A text of the part that can be shown in the site's language, and what it shows now. */
 interface ShownText extends PartText {
@@ -278,8 +278,8 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
    * than the one this site has, and a part that is drawn for no card, get no link: the line is true alone.
    *
    * It stands inside the part and is no control of the part. It leads to a form, as the line after
-   * the part does, which is no source and has no name in the count's list: `pressed` knows the link
-   * by its class and tells the count nothing of a press on it.
+   * the part does, which is no source: `pressed` knows the link by its class, and tells the count
+   * of a press on it what a press on that line's link tells, the forms' name and which form.
    */
   private proposals(nodes: ParentNode) {
     const name = this.card === null ? '' : englishText(this.card, 'Common name')
@@ -653,6 +653,8 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
    * leads to a form, which is no source, and says its own name by its own element. So is the mark
    * of a part that shows a machine's texts, with its box: it stands inside the part and is the
    * site's, and the mark and the buttons of its box each say their own name by their own element.
+   * The frame's own link under the line of a part that is not written has no element of a template
+   * to say a name by: it leads to the same form as the line after the part, and says the same here.
    */
   private pressed(on: Element) {
     // What the page puts after the part is the site's and no control of the part: a press in it tells nothing.
@@ -672,6 +674,8 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
       this.count.used('link-source', PART_SOURCE)
     else if (on.closest?.('button[popovertarget]:not([popovertargetaction="hide"])'))
       this.count.used('bird-part-box', sectionOf(on))
+    else if (on.closest?.(`a.${PROPOSE_LINK}`))
+      this.count.used('bird-page-form', PROPOSE_FORM)
   }
 
   // ---- a box behind a small "i" ----

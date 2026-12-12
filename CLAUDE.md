@@ -555,7 +555,8 @@ nothing added to a page whose parts all stand,
 no link where the section names another form or the part is drawn for no card,
 the link taken away with the part,
 its words in a language that has them,
-and a press that tells the count nothing.
+and a press that tells the count the forms' name and the form the link leads to,
+and never a source of the part.
 `src/app/bird-sightings/bird-sightings.spec.ts` holds the map of recorded sightings and the frame it shares with the range map (see "The map of recorded sightings"):
 that the list of the birds is asked for once in a visit and a bird's file once,
 with the part's style sheet,
@@ -1667,7 +1668,9 @@ which is a file of the repository,
 and holds the page's one line,
 no other element of a page names a form,
 the frame puts its link only into a section that names that form and makes the address as the line after the part does,
-a press on the link is kept from what the frame tells the count of a link,
+a press on the link is told to the count as a press on a way to the correcting form,
+by the word the line after the part says of its own link,
+and never as a source of the part,
 and the link's class and words are the ones the frame's stylesheet and the translation go by;
 it tries its reading on a page as the build makes it and on planted faults.
 `tools/card-pages/bird-side.test.mjs`,
@@ -2518,7 +2521,10 @@ the keyboard,
 a first visit at 1280,
 1000 and 390px,
 where each link takes its own presses and no cookie is written,
-that a press tells the count without cookies and Analytics nothing,
+that a press tells the count without cookies the forms' name and which form,
+once,
+and never a source,
+that a press tells Analytics nothing,
 the link's words in a German that has their row and in one that has not,
 the page on paper,
 which keeps its line and has no link,
@@ -7022,11 +7028,17 @@ The pages come in batches, and nothing here is written for a number of them: a t
   the record's checks read a bird's file,
   where it is not,
   and the browser test that lays the site's part beside the passed page takes the link's line out first.
-  **A press on it tells the count nothing**:
-  the part's one listener leaves it alone,
-  by its class,
-  where it would otherwise take it for a link that leaves the site and count it as a source (see "The count without cookies").
-  Analytics hears nothing of it either.
+  **A press on it is counted as a press on the line after the part is**:
+  by the one name of a page's ways to a form,
+  `bird-page-form`,
+  and after it by the form it leads to,
+  the correcting form (`PROPOSE_FORM` in `part-words.ts`; see "The count without cookies").
+  The link is made in code and has no template to say a name in,
+  so the part's one listener says it,
+  and knows the link by its class,
+  where it would otherwise take it for a link that leaves the site and count it as a source.
+  The count is told nothing of the part or of the bird, and a press on this link and a press on the line after the part are one count.
+  Analytics hears nothing of it.
   Its words are `PART_WORDS` in `src/app/bird-side/part-words.ts`:
   "Propose this part" is a row of the `Other` sheets that `scripts/bird-side/add-labels.py` adds with the pages' fixed words,
   translated in no language,
@@ -8981,7 +8993,9 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   a link to another place of the part,
   a small "i",
   a link to the bird on another site,
-  any other link that leaves the site.
+  any other link that leaves the site,
+  and the frame's own link under the line of a part that is not written,
+  which leads to a form and says the forms' name (`bird-page-form`).
   A press on the line the page puts after the part,
   inside the part's element,
   is not the listener's:
@@ -9035,11 +9049,6 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   the Fan Art Pack's switch,
   which is not drawn and has no name in the list (see "The Fan Art Pack");
   the links of the note of a pack that only a local build has;
-  the link "Propose this part" under the line of a part that is not written,
-  which stands inside the part's element and leads to the form that corrects a page:
-  the part's one listener leaves it alone by its class,
-  where it would otherwise take it for a link that leaves the site and count it as a source,
-  and it has no name in the list;
   the "+N" that shows the rest of the cards a ruling is filed under,
   and its "Show less";
   the buttons of the rules question page but its examples;
@@ -9091,6 +9100,13 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   where the part's one listener would take it for a link that leaves the site and count it as a source,
   so that listener leaves alone what the page puts after the part,
   and the link is counted by its own element.
+  **A third link leads to the second of the two forms**: "Propose this part", which the part's frame puts under the line of a part that is not written (see "The bird side of a bird's page").
+  It is made in code and has no element of a template,
+  so the part's listener says its name itself,
+  the forms' one name and the correcting form,
+  as the line after the part says them:
+  the family's members are the forms and not the links,
+  so the count does not tell the two links apart.
   **The mark of a part that shows a machine's texts stands inside the part's element too**,
   and the part's one listener leaves the mark and its box alone,
   as it leaves the line the page puts after the part:
@@ -9712,7 +9728,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
 | `ruling-original` | "English original" under a ruling that is shown in translation, which no language of the site has today | Wherever a ruling is shown | `src/app/ruling-original/ruling-original.component.html` |
 | `correction-link` | "Suggest a better translation", which opens the form | The note on a card's texts, the box of the mark of a part about the bird that shows a machine's texts, the note beside a translated ruling and the footer's sentence about such texts, none of which the site as it is shows | `src/app/correction/correction.component.html` |
 | `plate-credits` | The button "Plate credits", which opens the list of every plate's credit | Under the plate of a bird's page, in the footer, and in the note of the plates, which nothing shows today | `src/app/app.component.html`, `src/app/page-plate/page-plate.component.html`, `src/app/search/asset-pack-dialog/asset-pack-dialog.component.html` |
-| `bird-page-form` | The link to the form that proposes the part about the bird, or to the form that corrects it | A bird's page | `src/app/bird-page-forms/correct-page.component.html`, `src/app/bird-page-forms/propose-page.component.html` |
+| `bird-page-form` | The link to the form that proposes the part about the bird, or a link to the form that corrects it: the line after the part, and the link under the line of a part that is not written | A bird's page | `src/app/bird-page-forms/correct-page.component.html`, `src/app/bird-page-forms/propose-page.component.html`, `src/app/bird-side/bird-side.component.ts` |
 | `link-footer` | A link of the footer: the author, the card data, a font, or "What is counted" | The footer | `src/app/app.component.html` |
 | `link-translations` | The link to the translators' folder of the repository | The dialog about helping with a language | `src/app/search/language-dialog/language-dialog.component.html` |
 | `link-mail` | The address that writes a letter to the site's owner | The dialog about helping with a language | `src/app/search/language-dialog/language-dialog.component.html` |

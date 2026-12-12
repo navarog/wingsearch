@@ -13,7 +13,8 @@
 // - `data-propose` to standing nowhere else in a page;
 // - the form to being a file of the repository;
 // - the frame to asking the section for that form, to making the address the way the line after the
-//   part makes it, and to keeping a press on the link from the count's ear for a source;
+//   part makes it, and to telling the count of a press on the link what the line after the part tells
+//   of a press on its own link, the forms' name and the correcting form, and never a source;
 // - the frame's stylesheet to the link's class;
 // - the script that adds the part's fixed words to the translators' workbooks to reading the link's words.
 // It tries its reading on a made-up page with one fault each, and on a real page that shows the
@@ -25,7 +26,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { CORRECT_TEMPLATE } from '../src/app/bird-page-forms/bird-page-forms.ts'
-import { PART_WORDS, PROPOSE_LINK } from '../src/app/bird-side/part-words.ts'
+import { PART_WORDS, PROPOSE_FORM, PROPOSE_LINK } from '../src/app/bird-side/part-words.ts'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const read = path => readFileSync(join(root, path), 'utf8')
@@ -146,13 +147,34 @@ test('the frame puts its link only into a section that names this site’s form,
   assert.equal((frame.match(/this\.proposals\(nodes\)/g) ?? []).length, 1, 'the frame draws the links once, where it draws the part')
 })
 
-test('a press on the link is kept from what the frame tells the count of a link', () => {
+// The page's two other ways to a form are counted by one name, `bird-page-form`, and each says which of the two
+// forms it leads to. This link leads to the form that corrects a page, as the line after the part does, so a
+// press on it says what a press on that line's link says. It has no template to say it in: the frame does.
+test('a press on the link is told to the count as a press on a way to the correcting form, and never as a source of the part', () => {
   const pressed = /private pressed\(on: Element\) \{[\s\S]*?\n {2}\}\n/.exec(frame)?.[0]
   assert.ok(pressed, 'the frame has no `pressed`')
-  // The one place where the frame looks for a link under a press leaves this link out, by its class.
+  // The one place where the frame looks for a link under a press leaves this link out, by its class: it is no source.
   const links = pressed.split('\n').filter(line => line.includes('a[href]')).map(line => line.trim())
   assert.deepEqual(links, ['const link = on.closest?.(`a[href]:not(.${PROPOSE_LINK})`)'])
-  // The link carries no name of the count's, and no analytics event.
+  // The link is told once, by its class, with the forms' name and the word of the form it leads to.
+  const told = pressed.split('\n').filter(line => line.includes('PROPOSE_')).map(line => line.trim())
+  assert.deepEqual(told, [
+    'const link = on.closest?.(`a[href]:not(.${PROPOSE_LINK})`)',
+    'else if (on.closest?.(`a.${PROPOSE_LINK}`))',
+    "this.count.used('bird-page-form', PROPOSE_FORM)",
+  ])
+  // The word is a member of the count's family of the forms, and the one the line after the part says of its own
+  // link, which opens the same form by the same function.
+  const forms = /export const PAGE_FORMS = \[([^\]]*)\] as const/.exec(read('src/app/count-families.ts'))?.[1].split(', ')
+  assert.ok(forms, 'the count’s list of the forms was not read')
+  assert.ok(forms.includes(`'${PROPOSE_FORM}'`), `“${PROPOSE_FORM}” is no member of the count’s family of the forms`)
+  assert.match(read('src/app/bird-page-forms/correct-page.component.html'), new RegExp(`appCount="bird-page-form" countOf="${PROPOSE_FORM}"`))
+  assert.match(read('src/app/bird-page-forms/correct-page.component.ts'), /correctPageUrl\(/)
+  assert.match(/private proposals\(nodes: ParentNode\) \{[\s\S]*?\n {2}\}\n/.exec(frame)[0], /correctPageUrl\(name, this\.card\)/)
+  // The guide's table of the names says that the frame hands this one over too.
+  const row = read('CLAUDE.md').split('\n').find(line => line.startsWith('| `bird-page-form` |'))
+  assert.ok(row?.includes('`src/app/bird-side/bird-side.component.ts`'), 'the guide’s row of bird-page-form does not name the frame')
+  // The method that draws the link tells the count nothing, and the link carries no analytics event.
   assert.doesNotMatch(/private proposals\(nodes: ParentNode\) \{[\s\S]*?\n {2}\}\n/.exec(frame)[0], /count|used\(|analytics/i)
 })
 
