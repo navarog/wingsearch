@@ -1755,6 +1755,14 @@ it tries its reading on the list without each of its titles,
 with a book more,
 with the years of two books of one item exchanged,
 on a made-up item of two books and on a line of Sources that it cannot read.
+It also holds the open data set whose figures some pages give to the texts that go through the pages' sources one by one,
+while a served page has a line of it in its Sources:
+the page of credits and the guide's list of licences name it in a sentence with its licence,
+the front README's paragraph on what of the pages is under another licence names it in a sentence with its licence,
+and the front README's sentence on what the page of credits names has its name;
+it tries that reading on each text without the name,
+on a sentence that names the data set beside another sentence with the licence,
+on a README whose paragraph begins another way and on pages without such a line.
 `test/part-proposals.test.mjs` holds a part that is not written to the files beside the app:
 every section that a served page marks as not written names the form this site has,
 which is a file of the repository,
@@ -13595,6 +13603,11 @@ and the fonts.
   and `Some were then edited for the site` (which `test/plate-style.test.mjs` reads after the full stop of the sentence before it, in the same line) are in `docs/plates.md`.
   The share of the cards that have a plate is in the README's "Bird pictures", in the words that test holds for the README and for this file.
   The list of the old books is in `docs/credits.md`, in one line, and `test/bird-side-books.test.mjs` reads it there.
+  The open data set of the birds' pages is named in the README twice,
+  in its sentence on what `docs/credits.md` names and,
+  with its licence,
+  in the paragraph of "License" on the pages about the birds,
+  and the same test holds both while a page has a line of it.
   "What is counted" and "License" are in the README, every word as the tests of the count, of the plates, of the players' pictures and of the flags hold them.
   **So a change that brings plates changes three files**: the numbers in `docs/plates.md`, the share in `README.md`, and this file.
 - **A count on one of the two pages is counted from the repository's data, and never copied from an older text.**
