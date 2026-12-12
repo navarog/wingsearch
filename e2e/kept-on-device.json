@@ -19,17 +19,17 @@
     {
       "kind": "cookie",
       "fits": "^assetPack$",
-      "readme": "The bird display you pick, where it is not the one a first visit is shown: a cookie, `assetPack`, kept for 180 days."
+      "readme": "The bird display you pick, where it is not the one a first visit is shown: a cookie, `assetPack`, kept for 180 days and removed when you pick \"Historical plates\" again."
     },
     {
       "kind": "localStorage",
       "fits": "^wingsearch\\.daily$",
-      "readme": "Your Birdle results and streak: one entry of the browser's storage for the site, `wingsearch.daily`, kept until you clear it with \"Clear my results\"."
+      "readme": "Your Birdle results and streak: one entry of the browser's storage for the site, `wingsearch.daily`, kept until you clear it with \"Clear my results\" on Birdle's results sheet."
     },
     {
       "kind": "service worker",
       "fits": "^https://[^/]+/wingsearch/$",
-      "readme": "The site's own files, so that it opens without a connection: its service worker, and the copies of the site's files that the worker keeps in the browser's caches."
+      "readme": "The site's own files, so that it opens without a connection: its service worker, and copies of the site's files in the browser's caches."
     },
     {
       "kind": "cache",
