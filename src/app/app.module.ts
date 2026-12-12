@@ -48,6 +48,7 @@ import { UnderstoodComponent } from './search/understood/understood.component'
 import { LanguageDialogComponent } from './search/language-dialog/language-dialog.component'
 import { AssetPackDialogComponent } from './search/asset-pack-dialog/asset-pack-dialog.component'
 import { AnalyticsEventDirective } from './analytics-event.directive'
+import { COUNTED_ERRORS, COUNTED_FILES } from './count-errors'
 import { CountShown } from './count-shown'
 import { CountDirective } from './count.directive'
 import { ApplinkDirective } from './applink.directive'
@@ -164,7 +165,8 @@ import { SitePlatformLocation } from './browser-history'
     CookiesService,
     TranslatePipe,
     // HttpClientModule is gone; the effects layer fetches the i18n files with HttpClient.
-    provideHttpClient(),
+    provideHttpClient(COUNTED_FILES),
+    COUNTED_ERRORS,
     // A single-selection option gained a trailing checkmark in v15; v9 marked the selected one by
     // highlighting it alone. The language and asset-pack lists are already keyed by flag and
     // artwork, so the tick only crowded them.

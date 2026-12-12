@@ -93,17 +93,21 @@ test('the service is the one place that sends a count, and its code touches no c
     .replace(/^\s*\/\/.*$/gm, '')
     .replace(/([^:])\/\/ .*$/gm, '$1')
     .replace(/export const COUNT_WORDS = \{[\s\S]*?\n\}/, '')
-    // The names of the controls and of the screens are words that are sent, not things the code touches.
+    // The names of the controls, of the screens and of what a page can meet are words that are sent, not things the code touches.
     .replace(/export const CONTROL_NAMES = \[[\s\S]*?\n\] as const/, '')
     .replace(/export const VIEW_NAMES = \[[\s\S]*?\n\] as const/, '')
+    .replace(/export const STATE_NAMES = \[[\s\S]*?\n\] as const/, '')
   assert.ok(code.includes('fetch(') && code.length > 2000, 'the service\'s code was read')
-  // Where the code names a screen it names one of the list, in so many words.
-  const views = [.../export const VIEW_NAMES = \[([\s\S]*?)\n\] as const/.exec(read('src/app/count.service.ts'))[1].matchAll(/'([^']*)'/g)]
-    .map(([, name]) => name)
+  // Where the code names a screen or what a page met it names one of the two lists, in so many
+  // words, or one of the three families whose members are sent alone (count-families.ts, `MET`).
+  const fixed = ['VIEW_NAMES', 'STATE_NAMES'].flatMap(list =>
+    [...new RegExp(`export const ${list} = \\[([\\s\\S]*?)\\n\\] as const`).exec(read('src/app/count.service.ts'))[1].matchAll(/'([^']*)'/g)]
+      .map(([, name]) => name))
+  const alone = [.../export const MET = \[([^\]]*)\] as const/.exec(read('src/app/count-families.ts'))[1].matchAll(/'([^']*)'/g)].map(([, name]) => name)
   const written = [...code.replace(/'birdle-[a-z-]+'|'no-(cors|store|referrer)'|'count-[a-z]+'/g, '').matchAll(/'([a-z]+(?:-[a-z]+)+)'/g)]
     .map(([, name]) => name)
-  assert.deepEqual(written.filter(name => !views.includes(name)), [],
-    'a name with a hyphen is written in the service outside its lists of controls and of screens and its names of a game')
+  assert.deepEqual(written.filter(name => !fixed.includes(name) && !alone.includes(name)), [],
+    'a name with a hyphen is written in the service outside its lists of controls, of screens and of states and its names of a game')
   // A member's name is made by count-families.ts, from a list: the service puts none together but the kind of a card's page.
   assert.deepEqual([...code.matchAll(/`[^`]*\$\{[^`]*`/g)].map(([text]) => text).filter(text => /-/.test(text) && !/^`\$\{address\}/.test(text)),
     ['`birdle-try-${number}-${solved ? \'successful\' : \'unsuccessful\'}`', '`view-card-${named.kind}`', '`${SITE}-view-${kind}`'])
@@ -119,6 +123,13 @@ test('the service is the one place that sends a count, and its code touches no c
   assert.deepEqual(ofLocation, ['hostname', 'origin'])
   const ofDocument = [...new Set([...code.matchAll(/\bdocument\.(\w+)/g)].map(([, name]) => name))].sort()
   assert.deepEqual(ofDocument, ['addEventListener', 'querySelector', 'referrer', 'removeEventListener', 'visibilityState'])
+  // Of the window it hears three things, and reads nothing of what it is handed with them: that
+  // the site was installed, and an error or a rejected promise that nothing caught. It asks one
+  // media query, whether the page is shown by the installed app, and of the browser two marks.
+  assert.deepEqual([...code.matchAll(/\bwindow\.addEventListener(?:\?\.)?\('(\w+)', (\([^)]*\)) =>/g)].map(([, heard, handed]) => `${heard} ${handed}`),
+    ['appinstalled ()', 'error ()', 'unhandledrejection ()'])
+  assert.deepEqual([...code.matchAll(/\bmatchMedia\('([^']*)'\)/g)].map(([, asked]) => asked), ['(display-mode: standalone)'])
+  assert.deepEqual([...new Set([...code.matchAll(/\bnavigator\.(\w+)/g)].map(([, name]) => name))].sort(), ['standalone', 'webdriver'])
 
   // The request: no cookie either way, and no Referer header.
   for (const option of ['credentials: \'omit\'', 'referrerPolicy: \'no-referrer\'', 'method: \'POST\'', 'mode: \'no-cors\''])
@@ -228,15 +239,19 @@ test('no sentence about the count promises more than that something is counted: 
 
 // Of the use of the site it sends names, each once for a page that is loaded: which control was
 // used, which choice of a filter it was, which screen was drawn, which language the site is shown
-// in and which card's page was drawn. No name says who a visitor is, and nothing typed is in any.
+// in, which card's page was drawn, and what a page met: an error, a visit from the installed app.
+// No name says who a visitor is, and nothing typed is in any.
 // No page says so: the question is one line and the footer has one short line. The part "What is
 // counted" of the README says it, in the last line of its list, and that line is held here word
-// for word. It names buttons, filters, pages, the language and the cards that are opened, says
-// what is never counted, and does not say that every button or each click is. It goes on from the
+// for word. It names buttons, filters, pages, the language, the cards that are opened, errors and
+// visits from the installed app, says what is never counted, and does not say that every button
+// or each click is. (It named the first five until the count was told of an error and of the
+// installed app: a list of what is counted that left those two out was no longer the whole list.) It goes on from the
 // sentence about Birdle before it, whose "are counted too" it shares.
-const USE_LINE = 'So are buttons, filters, pages, language and cards opened, never who you are or what you type.'
-test('the sentence about what is used is the README\'s alone: it names buttons, filters, pages, the language and the cards opened, says what never is counted, and promises no count of every button or each click', () => {
-  for (const counted of ['buttons', 'filters', 'pages', 'language', 'cards opened']) assert.ok(USE_LINE.includes(counted), `the sentence names ${counted}`)
+const USE_LINE = 'So are buttons, filters, pages, language, cards opened, errors and visits from the installed app, never who you are or what you type.'
+test('the sentence about what is used is the README\'s alone: it names buttons, filters, pages, the language, the cards opened, errors and the installed app, says what never is counted, and promises no count of every button or each click', () => {
+  for (const counted of ['buttons', 'filters', 'pages', 'language', 'cards opened', 'errors', 'the installed app'])
+    assert.ok(USE_LINE.includes(counted), `the sentence names ${counted}`)
   assert.match(USE_LINE, /never who you are or what you type/)
   assert.match(USE_LINE, /^So are /)
   assert.match(PUZZLE_LINE, / are counted too\.$/, 'the sentence before it ends with what "So are" goes on from')
@@ -457,9 +472,10 @@ test('the README\'s part "What is counted" says everything the question and the 
 
 // ---- the names ----
 
-// The fixed names are two lists of the service's: `CONTROL_NAMES`, a control a visitor uses, and
-// `VIEW_NAMES`, a screen that is drawn. A template says a control's name with `appCount="…"`, and
-// the code says it with `count.used('…')`. The compiler holds the code to the list's type; it does
+// The fixed names are three lists of the service's: `CONTROL_NAMES`, a control a visitor uses,
+// `VIEW_NAMES`, a screen that is drawn, and `STATE_NAMES`, what a page can meet without a press
+// (an empty list, an error, a plate on a bird's page). A template says a control's name with
+// `appCount="…"`, and the code says it with `count.used('…')`. The compiler holds the code to the list's type; it does
 // not look at a template's attribute while the templates are not checked strictly, and the service
 // sends nothing for a string that is no name. So this reads every template and every file of code,
 // and holds each name that is written to the list and the list to the names that are written.
@@ -473,6 +489,7 @@ const listOf = name => [...new RegExp(`export const ${name} = \\[([\\s\\S]*?)\\n
   .map(([, written]) => written)
 const CONTROLS = listOf('CONTROL_NAMES')
 const VIEW_NAMES = listOf('VIEW_NAMES')
+const STATES = listOf('STATE_NAMES')
 const appFiles = filesUnder('src/app').concat(filesUnder('src/ai-pack'))
 const templates = appFiles.filter(file => file.endsWith('.html'))
 const codeFiles = appFiles.filter(file => file.endsWith('.ts') && !file.endsWith('.spec.ts'))
@@ -516,35 +533,59 @@ const FAMILIES = {
   'bird-map-switched': [[.../export type View = ([^\n]*)/.exec(read('src/app/bird-sightings/map-frame.ts'))[1].matchAll(/'([^']*)'/g)].map(([, view]) => view),
     'the type `View` of `src/app/bird-sightings/map-frame.ts`'],
   'search-typed': [['text', 'names', 'sentence', 'nothing'], '`SEARCH_KINDS` in `src/app/count-families.ts`'],
+  'bird-display': [['SILHOUETTES', 'ROBBIE', 'PLATES'].map(pack => new RegExp(`export const ${pack} = '([a-z]+)'`).exec(read('src/app/store/asset-packs.ts'))[1]),
+    '`SILHOUETTES`, `ROBBIE` and `PLATES` in `src/app/store/asset-packs.ts`, the displays every build\'s list has'],
+  'language-picked': [json('i18n/languages.json').map(language => language.code), '`code` in `i18n/languages.json`'],
+  'first-visit-way': [['english', 'kept', 'taken'], '`FIRST_VISIT_WAYS` in `src/app/count-families.ts`, a word for each button of the line'],
+  'rulings-asked': [['found', 'nothing'], '`QUESTION_OUTCOMES` in `src/app/count-families.ts`'],
+  'bird-page-form': [['propose', 'correct'], '`PAGE_FORMS` in `src/app/count-families.ts`, a word for each of the two forms'],
+  'link-footer': [[...read('src/app/app.component.html').matchAll(/appCount="link-footer" countOf="([^"]*)"/g)].map(([, link]) => link),
+    '`FOOTER_LINKS` in `src/app/count-families.ts`, a word for each link of the footer in `src/app/app.component.html`, in the footer\'s order'],
+  'link-species': [[...read('src/app/species-links/species-links.service.ts').matchAll(/label: '(eBird|All About Birds|Wikipedia)', href/g)]
+    .map(([, site]) => site.toLowerCase().replaceAll(' ', '-')).filter((site, at, all) => all.indexOf(site) === at),
+  '`SPECIES_SITES` in `src/app/count-families.ts`, a word for each site that `src/app/species-links/species-links.service.ts` links a bird on'],
+  'link-source': [['ruling', 'scan', 'licence', 'fan-art', 'bird-part'], '`SOURCE_KINDS` in `src/app/count-families.ts`, a word for each kind of link to a source'],
+  'birdle-share': [['sheet', 'copied', 'failed'], '`SHARE_WAYS` in `src/app/count-families.ts`'],
+  'birdle-sheet': [['how-to-play', 'results', 'your-results'], '`BIRDLE_SHEETS` in `src/app/count-families.ts`, a word for each button that opens a sheet'],
   'view-card-bird': [ids('src/assets/data/master.json'), '`id` in `src/assets/data/master.json`'],
   'view-card-hummingbird': [ids('src/assets/data/hummingbirds.json'), '`id` in `src/assets/data/hummingbirds.json`'],
   'view-card-bonus': [ids('src/assets/data/bonus.json'), '`id` in `src/assets/data/bonus.json`'],
   'language-shown': [json('i18n/languages.json').map(language => language.code), '`code` in `i18n/languages.json`'],
+  'first-visit-line': [[.../kind: ('[a-z]+'(?: \| '[a-z]+')+)\n/.exec(read('src/app/store/language-choice.ts'))[1].matchAll(/'([a-z]+)'/g)].map(([, kind]) => kind),
+    'the two kinds of `FirstVisit` in `src/app/store/language-choice.ts`'],
+  'view-bird-maps': [['both', 'range', 'sightings', 'none'], '`PAGE_MAPS` in `src/app/count-families.ts`'],
+  'error-file': [['language', 'bird-part', 'sightings', 'plates', 'fan-art', 'species', 'rulings', 'birdle'], '`FILE_KINDS` in `src/app/count-families.ts`'],
 }
 const membersOf = family => FAMILIES[family][0].map(said)
-/** The one family whose members are sent without a fixed name before them. */
+/** The one family of what is drawn whose members are sent without a fixed name before them. */
 const SHOWN_IN = 'language-shown'
+/** The families of what a page met without a press, whose members are sent alone too: no fixed name is their total. */
+const MET = ['first-visit-line', 'view-bird-maps', 'error-file']
 /** The families whose member is a card's number. */
 const OF_CARDS = ['bonus-filter', 'view-card-bird', 'view-card-hummingbird', 'view-card-bonus']
 /** Every name the site can send beside the two paths and the names of a game. */
 const EVERY_MEMBER = Object.keys(FAMILIES).flatMap(family => membersOf(family).map(member => `${family}-${member}`))
 
-test('the fixed names are two lists of the service\'s: small letters and hyphens, no digit, no name twice, and fewer than sixty controls', () => {
-  assert.ok(CONTROLS.length > 0 && VIEW_NAMES.length > 0, 'the lists were read')
+test('the fixed names are three lists of the service\'s: small letters and hyphens, no digit, no name twice, and fewer than sixty controls', () => {
+  assert.ok(CONTROLS.length > 0 && VIEW_NAMES.length > 0 && STATES.length > 0, 'the lists were read')
   assert.equal(service.split('CONTROL_NAMES = [').length, 2, 'the service has one list of control names')
   assert.equal(service.split('VIEW_NAMES = [').length, 2, 'the service has one list of the names of screens')
-  for (const name of [...CONTROLS, ...VIEW_NAMES]) assert.match(name, /^[a-z]+(-[a-z]+)+$/, name)
-  assert.equal(new Set([...CONTROLS, ...VIEW_NAMES]).size, CONTROLS.length + VIEW_NAMES.length, 'a name stands twice in the lists')
+  assert.equal(service.split('STATE_NAMES = [').length, 2, 'the service has one list of the names of what a page can meet')
+  for (const name of [...CONTROLS, ...VIEW_NAMES, ...STATES]) assert.match(name, /^[a-z]+(-[a-z]+)+$/, name)
+  assert.equal(new Set([...CONTROLS, ...VIEW_NAMES, ...STATES]).size, CONTROLS.length + VIEW_NAMES.length + STATES.length, 'a name stands twice in the lists')
   assert.ok(CONTROLS.length < 60, `${CONTROLS.length} names of controls: the list is to stay under sixty`)
   for (const name of VIEW_NAMES) assert.match(name, /^view-/, `${name}: a screen's name begins with view-`)
   for (const name of CONTROLS) assert.doesNotMatch(name, /^view-/, `${name}: a control's name does not begin with view-`)
+  // What a page met is written out, as the screens are: eight names, of which the three of a bird's page begin as a screen's does.
+  assert.deepEqual(STATES, ['list-empty', 'address-unknown', 'error-app', 'app-installed', 'visit-installed', 'view-plate', 'view-no-plate', 'view-fan-art'])
+  assert.match(service, /export type StateName = typeof STATE_NAMES\[number\]/)
   // The type a template or a component can hand over is made from the list, and the method takes that type,
   // with a member of the control's own family and of no other.
   assert.match(service, /export type ControlName = typeof CONTROL_NAMES\[number\]/)
   assert.match(service, /export type ViewName = typeof VIEW_NAMES\[number\]/)
   assert.match(service, /\n  used<Control extends ControlName>\(control: Control, member\?: Control extends Family \? Members\[Control\] : never\) \{/)
   // No fixed name is a name the service sends of a game or of a page at the views address.
-  for (const name of [...CONTROLS, ...VIEW_NAMES]) assert.doesNotMatch(name, /^birdle-(try|out-of-tries|gave-up)|^wingsearch-/, name)
+  for (const name of [...CONTROLS, ...VIEW_NAMES, ...STATES]) assert.doesNotMatch(name, /^birdle-(try|out-of-tries|gave-up)|^wingsearch-/, name)
 })
 
 test('every name a template or a component hands over is a name of the list, written out, and every name of the list is handed over by one', () => {
@@ -582,8 +623,11 @@ test('every name a template or a component hands over is a name of the list, wri
 // says which card it was, so a pick is both, and the test picks a card after a load of its own
 // and holds the field's name and, after it, the card's number.
 const SEVERAL_OF_ONE_NAME = [
+  ['src/app/app.component.html', 'link-footer', 9, 'every link of the footer says that a link of the footer was pressed, and after it which link',
+    'e2e/count-met.spec.ts'],
   ['src/app/daily/daily-page.component.html', 'birdle-sheet', 2, 'three buttons that open a sheet each say the sheet'],
   ['src/app/fan-art/fan-art.component.html', 'link-source', 3, 'every link to a source that shares its template with another'],
+  ['src/app/first-visit/first-visit.component.html', 'first-visit-way', 3, 'line says that a button of the line was pressed, and after it which', 'e2e/count-met.spec.ts'],
   ['src/app/page-plate/page-plate.component.html', 'link-source', 4, 'every link to a source that shares its template with another'],
   ['src/app/plates/plate-credits-dialog.component.html', 'link-source', 4, 'every link to a source that shares its template with another'],
   ['src/app/ruling-finder/ruling-finder.component.html', 'card-link', 3, 'every link to a card on the rules question page says the link'],
@@ -603,7 +647,7 @@ test('a template that puts one name on several elements is one of a list, and a 
     assert.ok(read(tests).includes(title), `${tests} has no test "${title} …", which is to press each element of ${file} that says ${name}`)
   // The test of the links tries as many links as those three templates have.
   const links = SEVERAL_OF_ONE_NAME.filter(([, name]) => name === 'link-source').reduce((sum, [, , count]) => sum + count, 0)
-  const kinds = /const kinds: \[string, number, \(\) => Promise<unknown>\]\[\] = \[\n([\s\S]*?)\n {4}\]\n/.exec(spec)
+  const kinds = /const kinds: \[string, number, \(\) => Promise<unknown>, string\]\[\] = \[\n([\s\S]*?)\n {4}\]\n/.exec(spec)
   assert.ok(kinds, 'the test of the links has its list of kinds')
   assert.equal(kinds[1].split('\n').filter(line => /^ {6}\['/.test(line)).length, links, 'the kinds of link the test presses, against the links of the three templates')
 })
@@ -632,6 +676,19 @@ test('a family is a fixed name and the values the site\'s data has for it: the l
   assert.deepEqual(written('MAP_VIEWS'), FAMILIES['bird-map-switched'][0], 'the views of a bird\'s two maps, against the frame\'s own type')
   assert.deepEqual(written('CARD_KINDS'), FAMILIES['filter-card-kinds'][0], 'the kinds of card a count chip switches, against the query\'s switches')
   assert.deepEqual(written('SEARCH_KINDS'), FAMILIES['search-typed'][0])
+  // The fixed words of the code, each list against the same words here; where a file of the site
+  // has the things the words stand for (the footer's links, the sites a bird is linked on, the
+  // kinds of a first visit's line), the words here are read from that file.
+  for (const [list, family] of [['FIRST_VISIT_WAYS', 'first-visit-way'], ['QUESTION_OUTCOMES', 'rulings-asked'], ['PAGE_FORMS', 'bird-page-form'],
+    ['FOOTER_LINKS', 'link-footer'], ['SPECIES_SITES', 'link-species'], ['SOURCE_KINDS', 'link-source'], ['SHARE_WAYS', 'birdle-share'],
+    ['BIRDLE_SHEETS', 'birdle-sheet'], ['FIRST_VISIT_LINES', 'first-visit-line'], ['PAGE_MAPS', 'view-bird-maps'], ['FILE_KINDS', 'error-file']])
+    assert.deepEqual(written(list), FAMILIES[family][0], `${list}, the members of ${family}`)
+  assert.match(families, /export const DISPLAY_PACKS = \[SILHOUETTES, ROBBIE, PLATES\] as const/)
+  assert.equal(FAMILIES['link-footer'][0].length, 9, 'the footer has nine links, and each says which it is')
+  assert.equal(FAMILIES['link-species'][0].length, 3, 'a bird is linked on three sites')
+  // The "Bird display" list of every build is those three displays, in that order, and then the packs only a local build has.
+  assert.match(read('src/app/search/search.component.ts'),
+    /readonly assetPacks = \[\n\s*\{ value: SILHOUETTES, [^\n]*\n\s*\{ value: 'robbie', [^\n]*\n\s*\{ value: PLATES, [^\n]*\n\s*\.\.\.LOCAL_PACKS,/)
   // The others are read from the data where they are used, by these words.
   for (const from of ['Object.keys(query.colors)', 'Object.keys(query.food)', 'Object.keys(query.nest)', 'Object.keys(query.beak)',
     'Object.keys(query.expansion)', 'Object.keys(query.promoPack)', 'Object.keys(query.stats.habitat)', 'numbers(BonusCards)',
@@ -640,9 +697,12 @@ test('a family is a fixed name and the values the site\'s data has for it: the l
   // The families, in the file's order, are the ones this test has the data for.
   const listed = [.../const VALUES: [^\n]*= \{([\s\S]*?)\n\}/.exec(families)[1].matchAll(/^\s*'([a-z-]+)': \(\) =>/gm)].map(([, family]) => family)
   assert.deepEqual(listed, Object.keys(FAMILIES))
-  // Each adds to a fixed name, which is its total. The language's has none: every page load shows one.
+  // Each adds to a fixed name, which is its total. The language's has none: every page load shows
+  // one. Nor have the three of what a page met, which are sent alone as the fixed names of states are.
+  assert.deepEqual([.../export const MET = \[([^\]]*)\] as const/.exec(families)[1].matchAll(/'([^']*)'/g)].map(([, family]) => family), MET)
   for (const family of listed)
-    assert.equal([...CONTROLS, ...VIEW_NAMES].includes(family), family !== SHOWN_IN, `${family}: a family's name is a fixed name of the lists`)
+    assert.equal([...CONTROLS, ...VIEW_NAMES].includes(family), family !== SHOWN_IN && !MET.includes(family), `${family}: a family's name is a fixed name of the lists`)
+  for (const family of MET) assert.ok(!STATES.includes(family), `${family}: a family of what a page met is no fixed name of a state`)
   // What kind of search a typed text came to is read from what the list shows, and of the text only whether there is any.
   const search = read('src/app/count-search.ts').replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '')
   assert.deepEqual([...search.matchAll(/\bquery\b[?.\w]*(\(\))?/g)].map(([text]) => text).filter(text => text !== 'query'), ['query?.main?.trim()'])
@@ -659,7 +719,7 @@ test('a member\'s name is small letters, digits and hyphens after its family\'s 
       assert.match(member, OF_CARDS.includes(family) ? /^[1-9][0-9]{0,3}$/ : family === SHOWN_IN ? /^[a-z]{2}$/ : /^[a-z]+(-[a-z]+)*$/, `${family}-${member}`)
     assert.equal(new Set(membersOf(family)).size, membersOf(family).length, `${family}: two values of the data are said the same way`)
   }
-  const all = [...CONTROLS, ...VIEW_NAMES, ...EVERY_MEMBER]
+  const all = [...CONTROLS, ...VIEW_NAMES, ...STATES, ...EVERY_MEMBER]
   assert.deepEqual(all.filter((name, at) => all.indexOf(name) !== at), [], 'a member\'s name that is also a fixed name, or another member\'s')
 })
 
@@ -682,12 +742,115 @@ test('a template hands a member over on a control that has a family, as a value 
   for (const family of ['filter-card-kinds', 'filter-habitats'])
     assert.deepEqual(handed.filter(({ text, bound }) => !bound && text.includes(`appCount="${family}"`)).map(({ value }) => value).sort(),
       [...FAMILIES[family][0]].sort(), `the chips of ${family}`)
-  // A control that has a family says its member wherever a template hands the control over. Two do not:
-  // the search field, whose member is what the typing came to (count-search.ts), and the list of the
-  // bonus field, whose options say it.
+  // A control that has a family says its member wherever a template hands the control over. Three do not:
+  // the "Share" of Birdle, whose member is how the result went out, which the page says once it has
+  // (daily-page.component.ts), the search field, whose member is what the typing came to
+  // (count-search.ts), and the list of the bonus field, whose options say it.
   const without = inTemplates.filter(([, , name, text]) => FAMILIES[name] && !/\bcountOf\b/.test(text)).map(([file, , name, text]) =>
     `${file} ${name} ${/<([\w-]+)/.exec(text)?.[1] ?? ''}`)
-  assert.deepEqual(without, ['src/app/search/search.component.html search-typed input', 'src/app/search/search.component.html bonus-filter mat-autocomplete'])
+  assert.deepEqual(without, ['src/app/daily/daily-reveal.component.html birdle-share button',
+    'src/app/search/search.component.html search-typed input', 'src/app/search/search.component.html bonus-filter mat-autocomplete'])
+  // A family whose members are fixed words of the code has each word written out by a template,
+  // on the thing the word stands for: no word of such a list is one that nothing says.
+  const writtenOut = family => [...new Set(handed.filter(({ text, bound }) => !bound && text.includes(`appCount="${family}"`)).map(({ value }) => value))].sort()
+  for (const family of ['first-visit-way', 'bird-page-form', 'link-footer', 'birdle-sheet'])
+    assert.deepEqual(writtenOut(family), [...FAMILIES[family][0]].sort(), `the members of ${family} that a template writes out`)
+  // A link to a source says its kind in the template that draws it; the links of the part about
+  // the bird are markup from a file, and its frame says theirs, by the one word the code has for it.
+  assert.deepEqual(writtenOut('link-source'), FAMILIES['link-source'][0].filter(kind => kind !== 'bird-part').sort())
+  assert.match(read('src/app/count-families.ts'), /export const PART_SOURCE = 'bird-part' satisfies SourceKind/)
+  assert.ok(read('src/app/bird-side/bird-side.component.ts').includes("this.count.used('link-source', PART_SOURCE)"))
+  // Every link to a source says a kind: a link added later without one would send the fixed name alone.
+  for (const [file, line, name, text] of inTemplates.filter(([, , name]) => name === 'link-source'))
+    assert.match(text, /\bcountOf="[a-z-]+"/, `${file}:${line} is a link to a source that does not say which kind`)
+  // How a result of Birdle went out is one of three words the page sets, and no other.
+  const page = read('src/app/daily/daily-page.component.ts')
+  assert.deepEqual([...page.matchAll(/\bway(?:: ShareWay)? = '([a-z]+)'/g)].map(([, way]) => way).sort(), [...FAMILIES['birdle-share'][0]].sort())
+  // What a rules question came to is one of two words, by what the page says of it and nothing of the question.
+  assert.ok(read('src/app/ruling-finder/ruling-finder.component.ts').includes("const outcome: QuestionOutcome = page?.close ? 'found' : 'nothing'"))
+})
+
+// What a page met without a press is told by one call each, and each hands over a name written
+// out or a word of the site's own: never an error, a request, an address or a text.
+test('what a page met is told by a few calls, each with a name written out and a value of the site\'s own, and nothing of an error or an address', () => {
+  const calls = method => codeFiles.filter(file => file !== 'src/app/count.service.ts').flatMap(file =>
+    [...read(file).matchAll(new RegExp(`\\.${method}\\((.*?)\\)(?:\\),)?\\s*$`, 'gm'))].map(([, handed]) => `${file}: ${handed}`))
+  assert.deepEqual(calls('met'), [
+    'src/app/app.component.ts: \'address-unknown\'',
+    'src/app/app.component.ts: \'address-unknown\'',
+    'src/app/app.component.ts: \'error-file\', PUZZLE_CODE',
+    'src/app/count-errors.ts: \'error-app\'',
+    'src/app/count-errors.ts: \'error-file\', kind, asked',
+    'src/app/first-visit/first-visit.component.ts: \'first-visit-line\', line.kind',
+  ])
+  // Beside the kind of a file that did not arrive the hearer says whether a card's own number was sent where the file
+  // was asked for, which it reads when it is asked and not when the request ends: a file of a card's page that was asked
+  // for over Birdle says something of a guessed bird, wherever the router is when it fails.
+  const hearer = read('src/app/count-errors.ts')
+  const heard = hearer.slice(hearer.indexOf('export const countMissingFiles'))
+  assert.match(heard, /\n {2}const asked = count\.namesCards\(\)\n {2}const failed = \(\) => count\.met\('error-file', kind, asked\)\n/,
+    'the hearer of failed requests reads where the router is before the request is made')
+  assert.equal([...hearer.matchAll(/namesCards\(\)/g)].length, 1)
+  // The service holds a file of a card's page, a second name of a link of a card's page and a control that only some
+  // cards have to that answer, and the three lists are the ones written here.
+  const families = read('src/app/count-families.ts')
+  assert.match(families, /\nexport const CARD_FILES: readonly FileKind\[\] = \['bird-part', 'sightings', 'plates', 'fan-art', 'species', 'rulings'\]\n/)
+  assert.match(families, /\nexport const CARDS_MEMBERS: readonly Family\[\] = \['link-source', 'link-species', 'bird-page-form'\]\n/)
+  assert.match(families,
+    /\nexport const SOME_CARDS_CONTROLS = \[\n {2}'plate-credits', 'translation-note', 'translation-english', 'ruling-original', 'correction-link',\n\] as const\n/)
+  const service = read('src/app/count.service.ts')
+  assert.match(service, /\n {2}namesCards\(\): boolean \{\n {4}return !this\.fromPuzzle\n {2}\}\n/)
+  assert.match(service, /if \(state === 'error-file' && OF_A_CARD\.files\.has\(member\) && !\(asked === true && this\.namesCards\(\)\)\)\n {6}return\n/)
+  assert.match(service, /\n {4}const ofTheCard = this\.namesCards\(\)\n {4}if \(!ofTheCard && OF_A_CARD\.controls\.has\(control\)\)\n {6}return\n/)
+  assert.match(service, /isFamily\(control\) && \(ofTheCard \|\| !OF_A_CARD\.members\.has\(control\)\) \? memberName\(control, member\) : undefined/)
+  assert.deepEqual(calls('holds'), [
+    'src/app/bird-card/bird-card-detail/bird-card-detail.component.ts: id, \'view-bird-maps\', mapsOf(side, seen)',
+    'src/app/fan-art/fan-art.component.ts: this.card.id, \'view-fan-art\'',
+  ])
+  assert.deepEqual(calls('listShows'), ['src/app/count-list.ts: false', 'src/app/count-list.ts: true'])
+  // A language that the visitor picks is told by its code wherever it is picked: a row of the picker and a button
+  // of a first visit's line reach the form by one road, which tells the count.
+  const form = read('src/app/search/search.component.html')
+  assert.match(form, /<app-language-picker [^>]*\(pick\)="languageChange\(\$event\)"/)
+  assert.match(form, /<app-first-visit \(pick\)="languageChange\(\$event\)"/)
+  assert.match(read('src/app/search/search.component.ts'), /languageChange\(language: string\) \{\n[\s\S]*?\n {4}this\.count\.used\('language-picked', language\)\n/)
+  // Every fixed name of the list is told by one of them or by the service itself, which knows a
+  // card's plate from the pack's list in the bundle, hears the window and asks how the page is shown.
+  const told = new Set([...calls('met'), ...calls('holds')].flatMap(call => [...call.matchAll(/'([a-z-]+)'/g)].map(([, name]) => name)))
+  const byTheService = ['list-empty', 'app-installed', 'visit-installed', 'view-plate', 'view-no-plate']
+  assert.deepEqual(STATES.filter(name => !told.has(name)), byTheService)
+  for (const name of byTheService) assert.ok(service.includes(`'${name}'`), `the service tells ${name} itself`)
+  for (const family of MET) assert.ok(told.has(family), `a call tells a member of ${family}`)
+  assert.match(service, /this\.meets\(named\.plate \? 'view-plate' : 'view-no-plate'\)/)
+  // Every name of what a page met leaves through one function, which holds a page load to four of
+  // them before a control was used on it: no other line of the service sends into that turn.
+  assert.deepEqual([...service.matchAll(/^.*Turn\.Met\).*$/gm)].map(([line]) => line.trim()), ["if (this.once(name, Turn.Met) && !this.pressed)"])
+  assert.match(service, /^export const MOST_UNPRESSED = 4$/m)
+  assert.match(service, /if \(this\.counted\.has\(name\) \|\| !this\.pressed && this\.unpressed >= MOST_UNPRESSED\)\n\s+return\n/)
+  assert.match(read('src/app/count-families.ts'), /plate: hasPlate\(card\.id\)/, 'a card\'s plate is the pack\'s list in the bundle')
+
+  // The handler of errors and the hearer of requests: of an error they read what kind of object
+  // it is and the router's number for an address without a route, and of a request which kind of
+  // file it is for. Neither names a text, a status or an address of either.
+  const errors = read('src/app/count-errors.ts').replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '')
+  assert.deepEqual(['message', 'stack', 'statusText', 'status', 'name', 'headers', 'body', 'toString', 'String', 'JSON', 'console', 'location', 'href']
+    .filter(word => new RegExp(`\\b${word}\\b`).test(errors)), [], 'count-errors.ts names something of an error or a request it has no business with')
+  assert.deepEqual([...errors.matchAll(/\brequest\.(\w+)/g)].map(([, read]) => read), ['url'], 'of a request: its address, to tell the kind of file')
+  assert.ok(errors.includes('const kind = fileKind(request.url)'), 'and the address is handed to fileKind() and to nothing else')
+  assert.match(read('src/app/app.module.ts'), /provideHttpClient\(COUNTED_FILES\),\n\s*COUNTED_ERRORS,/, 'the app\'s module provides both')
+  // A kind of file is told by where the file is asked for: every start of an address in the
+  // table is a folder or a file of the site's data, or one the site will have (a language's rulings).
+  const table = /const FILES: [^\n]*= \[\n([\s\S]*?)\n\]/.exec(read('src/app/count-families.ts'))[1]
+  const starts = [...table.matchAll(/\['([^']+)', '([a-z-]+)'\]/g)].map(([, start, kind]) => [start, kind])
+  assert.ok(starts.length >= 8, 'the table of the files was read')
+  for (const [start, kind] of starts) {
+    assert.ok(FAMILIES['error-file'][0].includes(kind), `${start}: ${kind} is a kind of the list`)
+    assert.ok(start === 'assets/data/rulings/' || fs.existsSync(path.join(root, 'src', start)), `${start} is no folder and no file of the site`)
+    assert.ok(codeFiles.some(file => file !== 'src/app/count-families.ts' && read(file).includes(start.replace(/\/$/, ''))), `no file of the app asks for ${start}`)
+  }
+  // The puzzle's code is the one kind that is no file of the data: the shell says it where the code did not arrive.
+  assert.deepEqual(FAMILIES['error-file'][0].filter(kind => !starts.some(([, of]) => of === kind)), ['birdle'])
+  assert.match(read('src/app/app.component.ts'), /const PUZZLE_CODE: FileKind = 'birdle'/)
 })
 
 test('the app tells the count what is drawn and which language the site is shown in from two places, and nothing of an address but a card\'s number', () => {
@@ -707,9 +870,10 @@ test('the app tells the count what is drawn and which language the site is shown
 
 // ---- the guide's tables ----
 
-// The guide has three tables of the names: the controls (what sends each, on which page, in which
-// file), the screens, and the families with their members. They are what a reader of the counter's
-// numbers goes by, so each is its list, name for name and in the list's order.
+// The guide has four tables of the names: the controls (what sends each, on which page, in which
+// file), the screens, what a page meets without a press, and the families with their members. They
+// are what a reader of the counter's numbers goes by, so each is its list, name for name and in the
+// list's order.
 const guide = read('CLAUDE.md')
 const guideFrom = guide.indexOf('\n### The count without cookies\n')
 const guidePart = guide.slice(guideFrom, guide.indexOf('\n### ', guideFrom + 5))
@@ -750,6 +914,14 @@ test('the guide\'s table of the screens is the list of their names, name for nam
     assert.ok(drawn.length > 10 && reached.length > 10, `the row of ${name} says what is drawn and how it is reached`)
 })
 
+test('the guide\'s table of what a page meets is the list of those names, name for name', () => {
+  const rows = tableOf('State')
+  assert.deepEqual(rows.map(([name]) => plain(name)), STATES)
+  for (const [name, met, when] of rows)
+    assert.ok(met.length > 10 && when.length > 10, `the row of ${name} says what the page met and when it is told`)
+  assert.match(guidePart, new RegExp(`\\b${STATES.length} names of what a page meets\\b`))
+})
+
 // A row of the table of families: the names as a pattern (`filter-food-<food>`), how many members
 // and, where they are few, each written out, where the members come from, and the fixed name that
 // is the family's total. The numbers and the members are the data's.
@@ -764,22 +936,24 @@ test('the guide\'s table of the families has each family\'s members as the data 
     if (values.length <= 12) assert.deepEqual(written, membersOf(family), `${family}: the members the guide writes out, against the data`)
     else assert.deepEqual(written, [], `${family}: its members are too many to write out`)
     assert.equal(from, where.replace(/^./, first => first.toUpperCase()), `${family}: where the members come from`)
-    assert.equal(plain(total).split(/[ ,]/)[0], family === SHOWN_IN ? '/' : family, `${family}: the total of a family is its fixed name`)
+    // A family of what a page met has no fixed name before its members, and so no total: its row says none.
+    assert.equal(plain(total).split(/[ ,]/)[0], family === SHOWN_IN ? '/' : MET.includes(family) ? 'none' : family,
+      `${family}: the total of a family is its fixed name`)
   }
 })
 
-// Every name the site can send for a use, made here from the two lists and from the data, stands
-// in exactly one row of the guide's three tables: a fixed name in its own row, a member's name in
+// Every name the site can send for a use, made here from the three lists and from the data, stands
+// in exactly one row of the guide's four tables: a fixed name in its own row, a member's name in
 // its family's row, where the row writes the member out or says that it is a card's number.
 test('every name the site can send for a use stands in exactly one row of the guide\'s tables', () => {
-  const fixed = [...tableOf('Name'), ...tableOf('Screen')].map(([name]) => plain(name))
+  const fixed = [...tableOf('Name'), ...tableOf('Screen'), ...tableOf('State')].map(([name]) => plain(name))
   const families = tableOf('Names').map(([names, members]) => {
     const family = /^`([a-z-]+)-</.exec(names)[1]
     const written = [...members.matchAll(/`([^`]+)`/g)].map(([, member]) => member)
     // A row that writes its members out holds exactly those; a row of cards holds a number the card data has.
     return written.length ? written.map(member => `${family}-${member}`) : membersOf(family).map(member => `${family}-${member}`)
   })
-  const all = [...CONTROLS, ...VIEW_NAMES, ...EVERY_MEMBER]
+  const all = [...CONTROLS, ...VIEW_NAMES, ...STATES, ...EVERY_MEMBER]
   assert.ok(all.length > 900, `${all.length} names were made`)
   for (const name of all) {
     const rows = fixed.filter(row => row === name).length + families.filter(row => row.includes(name)).length
@@ -804,14 +978,15 @@ test('the front README names what is counted with names the site can send, one o
   const to = front.indexOf('**The two switches.**')
   assert.ok(from > 0 && to > from, 'the front README has its part about the count, up to the paragraph about the two switches')
   const about = front.slice(from, to)
-  const sendable = [...CONTROLS, ...VIEW_NAMES, ...EVERY_MEMBER]
+  const sendable = [...CONTROLS, ...VIEW_NAMES, ...STATES, ...EVERY_MEMBER]
   // The names of use are in the paragraphs from the one about the controls on; the names of a game of Birdle stand before them.
   const used = about.indexOf('**What is used.** Which controls get used is counted too')
   assert.ok(used > 0, 'the front README has its paragraph about the controls')
   assert.ok(about.indexOf('**What is drawn.**') > used, 'and after it its paragraph about what is drawn')
-  const examples = [...about.slice(used).matchAll(/`((?:filter|card|link|view|language|search|bird|bonus|rules|birdle-link|birdle-sheet|birdle-hint|birdle-share)[a-z0-9-]*)`/g)]
-    .map(([, name]) => name)
-  assert.ok(examples.length >= 8, `the front README gives ${examples.length} names as examples`)
+  assert.ok(about.indexOf('**What a page meets.**') > about.indexOf('**What is drawn.**'), 'and after that its paragraph about what a page meets')
+  // From there on every word in backticks that is small letters and hyphens is given as a name.
+  const examples = [...about.slice(used).matchAll(/`([a-z]+(?:-[a-z0-9]+)+)`/g)].map(([, name]) => name)
+  assert.ok(examples.length >= 20, `the front README gives ${examples.length} names as examples`)
   for (const name of examples) assert.ok(sendable.includes(name), `the front README gives \`${name}\` as a name, and the site sends no such name`)
   const kinds = {
     'a control': name => CONTROLS.includes(name),
@@ -819,10 +994,21 @@ test('the front README names what is counted with names the site can send, one o
     'a screen': name => VIEW_NAMES.includes(name),
     'a card by its number': name => /^view-card-[a-z]+-\d+$/.test(name),
     'the language': name => name.startsWith(`${SHOWN_IN}-`),
+    'which kind of link it was': name => EVERY_MEMBER.includes(name) && /^link-(source|species|footer)-/.test(name),
+    'an answer to the question about Google Analytics': name => /^consent-/.test(name) && CONTROLS.includes(name),
+    'how a result of Birdle was shared': name => EVERY_MEMBER.includes(name) && name.startsWith('birdle-share-'),
+    'what a page met': name => STATES.includes(name),
+    'a file that did not arrive': name => EVERY_MEMBER.includes(name) && name.startsWith('error-file-'),
   }
   for (const [kind, is] of Object.entries(kinds)) assert.ok(examples.some(is), `the front README gives no name of ${kind}`)
   for (const untrue of [/\bno card\b/, /not which card/, /not the language that was picked/, /whichever button was pressed/, /which control it was and nothing else/])
     assert.doesNotMatch(about, untrue, 'the front README says of the names what was true before a second name said which one it was')
   // What it still says a name never holds is what the guide says.
   assert.match(about, /No name holds anything that was typed, a ruling, a value a slider was set to or a link's address/)
+  // Of what a page meets it says what is never sent, that a card over Birdle has one name
+  // whichever card it is, and that nothing is sent again or later.
+  assert.match(about, /No such name holds the error's text, the address or the file's name/)
+  assert.match(about, /A card opened over Birdle is `birdle-card`, whichever card it is/)
+  assert.match(about, /never by the language/)
+  assert.match(about, /Nothing that fails is sent again or kept to be sent later/)
 })

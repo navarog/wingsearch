@@ -7,7 +7,7 @@
   <p class="propose-none" [appEnglish]="english('There is no page about this bird yet. Anyone can propose one.')"
     >{{words('There is no page about this bird yet. Anyone can propose one.')}}</p>
   <p class="propose-link">
-    <a [href]="proposeUrl" target="_blank" rel="noopener noreferrer" [appEnglish]="english('Propose a page for this bird')"
+    <a [href]="proposeUrl" target="_blank" rel="noopener noreferrer" appCount="bird-page-form" countOf="propose" [appEnglish]="english('Propose a page for this bird')"
       [attr.aria-label]="words('Propose a page for this bird') + ' (' + words('opens GitHub in a new tab') + ')'"
       >{{words('Propose a page for this bird')}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>
   </p>

@@ -1,4 +1,5 @@
-import { ChangeDetectionStrategy, Component, EventEmitter, Output, computed, inject } from '@angular/core'
+import { ChangeDetectionStrategy, Component, EventEmitter, Output, computed, effect, inject } from '@angular/core'
+import { CountService } from '../count.service'
 import { LANGUAGE_WORDS } from '../language-words'
 import { firstVisit } from '../store/language-choice'
 import { DEFAULT_LANGUAGE, Language } from '../store/languages'
@@ -33,6 +34,7 @@ export class FirstVisitComponent {
   private translate = inject(TranslatePipe)
   private address = inject(ViewAddressService)
   private readonly list = inject(SITE_LANGUAGES)
+  private count = inject(CountService)
 
   /** The code of the language a visitor chose with one of the line's buttons. */
   @Output()
@@ -53,6 +55,16 @@ export class FirstVisitComponent {
     language: this.translate.language(),
     said: this.address.saidLanguage(),
   }))
+
+  constructor() {
+    // The count without cookies is told that the line is drawn, by which of its two kinds it is:
+    // never the language it is about, and nothing of what the browser asks for.
+    effect(() => {
+      const line = this.line()
+      if (line)
+        this.count.met('first-visit-line', line.kind)
+    })
+  }
 
   /**
    * A sentence that names a language: by the language's English name where the sentence is said in

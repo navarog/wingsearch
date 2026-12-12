@@ -82,7 +82,7 @@ as leaving it too. -->
                 <!-- The source as the card's dialog gives it: a link out, or a note where it is a
                 rulebook, with the name the dialog gives it. -->
                 @if (entry.source.startsWith('http')) {
-                  <a class="source" appAnalyticsEvent="Ruling source" [eventLabel]="entry.id" appCount="link-source"
+                  <a class="source" appAnalyticsEvent="Ruling source" [eventLabel]="entry.id" appCount="link-source" countOf="ruling"
                     [href]="entry.source" target="_blank" rel="noopener noreferrer"
                     appLabel="Ruling source: {source}" [fill]="{ source: entry.source | rulingSource }">
                     <mat-icon svgIcon="externalLink"></mat-icon>
@@ -128,7 +128,7 @@ as leaving it too. -->
       <!-- The examples are questions to the rulings, which are English: they are asked as written. -->
       <ul class="examples">
         @for (example of examples; track example) {
-          <li><button type="button" appEnglish (click)="ask(example, box)">{{ example }}</button></li>
+          <li><button type="button" appEnglish appCount="rulings-example" (click)="ask(example, box)">{{ example }}</button></li>
         }
       </ul>
     </div>
