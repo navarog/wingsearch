@@ -952,7 +952,13 @@ after each of two scrolls at six sizes of window and after a change of the windo
 18,
 and 20 in a window 660 to 989px wide,
 where four or five cards stand in a row and the list makes its page up to a whole row.
-In its last tests the footer's "Cookie settings" is pressed by a script: a pointer would first scroll to the footer, where the list takes its next cards and the footer goes further down.
+On a first visit at 1280x800,
+1000x800 and 390x844,
+with the line about the browser's language on the page,
+the line over the window's foot must lie apart from every control above the list and from the footer's,
+a press at that line must find the list's own,
+each card of the first row must take a press at its middle and just inside its four corners wherever the window shows them,
+and no cookie may be written.
 
 [card-page.spec.ts](card-page.spec.ts) is about the page a bird's or a hummingbird's card opens as.
 A visitor's first request for `/card/2` must be answered with status 200 and the card's own page,
@@ -1090,7 +1096,7 @@ On a first visit every control of the bar must take its own press,
 at the middle and just inside each end,
 at 1280,
 1000 and 390px wide,
-and a press at the middle of "Back" must leave the card for the list with the question still there to answer.
+and a press at the middle of "Back" must leave the card for the list with no cookie written.
 A click beside the sheet leaves the card, and a selection dragged across the sheet's edge does not, whether it began on the text or beside the sheet.
 The headings must come in order, the card's name first, then the two containers "Card" and "Bird" with the headings of their parts under them, and a ruling's link must draw the next card anew.
 
@@ -2717,9 +2723,7 @@ The list it writes has one bird more that has a plate, which must carry no sign,
 On a bird's page the sign must follow the card in the card's place, and the one other link to the form on the page must be the "Fan art" part's, to the same address.
 With a made-up player's picture of the bird the page's card must have no sign, the next bird of the list on the same open page must have its own, and the bird's tile in the list must keep its sign.
 With the silhouettes or Robbie's birds stored as the visitor's choice no card may carry a sign, in the list or on a page, and a choice made in the panel must take the sign away and bring it back.
-**The test that presses the sign for real opens a browser profile of its own**,
-in which every address of another host is answered by the test with an empty page,
-and a host of Analytics or of the counter is refused.
+**The test that presses the sign for real opens a browser profile of its own**, in which every address of another host is answered by the test with an empty page, and a host of the counter is refused.
 A press on the sign and Enter on it must each open the form's address in a new tab that cannot reach the page it came from,
 with the list left at its address and no card opened;
 a press on the card as a whole,
@@ -2777,7 +2781,6 @@ in the list and on the page,
 at the sizes of the list's tests but for 320x568 in the place of 330x640;
 its words may then be cut off.
 On a first visit,
-with the cookie question unanswered,
 at 1280x800,
 1000x800 and 390x844,
 every sign among the first cards of the list and the sign of a bird's page must take a press at its middle and 4px inside either end,
@@ -2787,7 +2790,14 @@ The build must hold no file of the list,
 hold the list's ids once in its scripts,
 and neither the names the file has for them nor what the file says of itself,
 and the page written at build time for the bird must not hold the sign.
-With Analytics accepted and answered by the stand-in, a press and Enter on the sign, kept from going anywhere, must send no event and no request to an analytics host.
+Under the published name,
+with the counter answered by the tests' stand-in,
+a press and Enter on the sign,
+kept from going anywhere,
+must tell the count without cookies nothing:
+the card beside the sign is pressed after it,
+and the card's name must be the one name of a control that was sent,
+with nothing of the form's address in any request.
 And in the daily puzzle, on the first day whose bird carries the sign in the list, with another such bird guessed first, no row and no card of the reveal may have a sign or its words.
 **A guessed bird's card that the puzzle opens over itself is another matter**: it is that bird's page, at the puzzle's address, and a bird's page has the sign on its card.
 A second test plays the first day whose bird carries no sign,

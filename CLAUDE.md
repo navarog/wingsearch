@@ -2858,9 +2858,11 @@ made whole when the window's width changes how many cards stand in a row,
 and holding what is left at the list's end;
 and on a first visit at 1280,
 1000 and 390px,
-with the cookie question unanswered and the line about the browser's language on the page,
+with the line about the browser's language on the page,
 the line over the window's foot apart from every control above the list and from the footer's,
-and the question that is asked again from the footer taking its presses over it.
+a press at that line finding the list's own,
+each card of the first row taking a press wherever the window shows it,
+and nothing stored.
 `e2e/art-wanted.spec.ts` holds the sign that asks for hand-made art on the build (see "The sign that asks for hand-made art"),
 on cards it finds by the list and by the files of the build:
 a bird and a hummingbird of the list that have no plate carrying the sign in the list,
@@ -2901,7 +2903,10 @@ on a first visit at 1280x800,
 with no cookie written;
 a first visit asking for the same files with the sign on its first screen as without it,
 and the build holding no file of the list;
-a press on the sign telling Analytics nothing;
+under the published name,
+with the counter answered by a stand-in,
+a press on the sign telling the count without cookies nothing,
+beside a card whose own press is counted;
 the daily puzzle with no sign in a row or on the card of its reveal;
 and a guessed bird's card that the puzzle opens over itself,
 which is that bird's page,
@@ -11851,7 +11856,7 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   The cards do not (next point).
   The site's name above the search panel is in the ink as well: it was the search panel's pale colour, which is 1.1 to 1 on the ground.
 - **A tile paints nothing of its own.**
-  A tile is still the `mat-card` that a press opens, with its `routerLink`, `appPressToOpen`, its name for a screen reader, `appCount` and `appAnalyticsEvent` (see "Routing and card detail").
+  A tile is still the `mat-card` that a press opens, with its `routerLink`, `appPressToOpen`, its name for a screen reader and `appCount` (see "Routing and card detail").
   It has the class `opens`, and Material's fill, shadow and padding are off it, the first two by the two tokens Material reads them from.
   It holds the card's place, `.card-face`, and under that the card's name, `.card-name`.
   **The card's place gives the card what the `mat-card` gave it**:
@@ -11883,7 +11888,7 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   So `app-display` paints `--ws-ground` behind everything it holds, and the bird's picture ends at the top edge of the first row.
   The fill begins 20px under the top of the list's box: the list is an item of the shell's column, so the grid's margin above the first row lies inside its box.
   It is written as a picture of one colour (`linear-gradient`), because a plain colour cannot begin part of the way down a box.
-  The box itself is where it was: `e2e/question-leaves.spec.ts` holds its top to its place under the links.
+  The box itself is where it was: `e2e/panel-slides.spec.ts` holds its top to its place under the closed panel.
   A list that holds nothing paints nothing (`:host:has(.card-grid > *)`).
   **A text that is added to the list stands on that fill.**
   **A text put on the page in another way, outside `app-display`, stands on whatever is painted there**, and is measured by its pixels as these are.
@@ -11923,7 +11928,7 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   `.shown-pill`, "18 of 808 cards", stays 10px over the window's foot, in the middle, while the list's end is further down, and rests under the list's end once that is in view.
   It is `position: sticky` in the list's own box, so it never lies over what stands above the list or under it.
   It lies over the cards and takes no press (`pointer-events: none`): the card under it does.
-  The cookie question that is asked again from the footer floats over it, and takes its own presses.
+  Nothing of the page lies over it.
   It is for the eye alone (`aria-hidden`).
   `.list-end` follows the last card once every card found is on the page: "All 12 cards are shown.", a plain paragraph.
   A list of one card says "The one card is shown." and "1 of 1 card", and a list without a card has neither line.
@@ -11938,7 +11943,6 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   That is 18 where two, three or six cards stand in a row and 20 where four or five do.
   When the window's width changes how many stand in a row, or the list is drawn anew with a last row that is not whole, the list asks for what the row lacks and no more (`rowOnly`).
   It hears of the width from a `ResizeObserver` on the grid.
-  Such a make-up is no page of cards and is not told to Analytics as `Scroll cards`.
   At the list's end the last row holds what is left.
   **A ruling is no card of a row**: it spans the list, and the rulings come before the cards.
   So "whole" is said of the cards: a page that holds the last rulings and the first cards is made up until its cards fill their rows.
@@ -12106,7 +12110,7 @@ It is shown to a visitor whose display is the historical plates, in the list and
   the link's name holds the bird's name in the visitor's language,
   so the mark cannot stand on the link.
   `i18n/README.md` tells translators what the sign is, and to promise nothing in it.
-- **Nothing is counted**: the sign carries no `appAnalyticsEvent` and no `appCount`, stands inside no element that carries one, and sends no event when it is pressed.
+- **Nothing is counted**: the sign carries no `appCount` and stands inside no element that carries one.
   The count without cookies is told nothing of it.
   The card beside it is counted when it is opened, and so is a press on the link of the "Fan art" part, which leads to the same form.
 
