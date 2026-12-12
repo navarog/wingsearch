@@ -8652,6 +8652,8 @@ Two things are new: a number of the eggs or of the food cost is pressed by itsel
   The flightless birds alone are `wingspan=flightless`, and a range without them ends `,-flightless`.
 - **The form's layout goes by the form's own width**, as before (see "The band, the search row and the filters' frame").
   Three tiles stand side by side in the sidebar and in a small phone's window, four or five where the form is from 360px wide; the seven steps of the eggs are four across up to 400px.
+  In a form narrower than the sidebar's, which is a phone under about 340px, a third of the row is narrower than the word "Hummingbirds" under its tile.
+  There a column takes what its tile's words need before the three share what is left, so a word is broken only where the row has no room for its words whole.
   Every control is 44px high or more for a finger.
 - **Every colour, face, type size and corner of a tile, a step, a field, a pill and a chip is a token of the new look** (`src/_tokens.scss`).
   The words of a tile are the look's smallest type and a tile's corners the look's corner of a panel: the look has no smaller of either.

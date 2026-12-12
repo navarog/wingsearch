@@ -611,6 +611,13 @@ test.describe('what is set', () => {
     test.skip(!isMobile, 'a phone\'s width in the phone project')
     await page.setViewportSize({ width: 320, height: 640 })
     await start(page)
+    // A third of the row is narrower than the longest word under a kind of card: each word is whole all the same, on one line.
+    const lines = await group(page, 'kind').locator('button.tile .tile-name').evaluateAll(words => words.map(word => {
+      const range = document.createRange()
+      range.selectNodeContents(word)
+      return new Set(Array.from(range.getClientRects()).map(rect => Math.round(rect.top))).size
+    }))
+    expect(lines, 'the lines of each word under a kind of card').toEqual([1, 1, 1])
     const before = await stands(page)
     await tile(page, 'fish').click()
     await expect.poll(() => setNumber(page)).toBe(1)
