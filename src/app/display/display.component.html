@@ -34,12 +34,12 @@
     }
   }
 </div>
-<!-- The list's end, which tells of a scroll near it. The library that listens there takes a page of
-cards once for each height the list has had, and remembers those heights for as long as its element
-is in the page. A new result that is as tall as the list was when a page was taken (eighteen cards
-again, and nothing above the list that a filter makes taller) then took no cards at any scroll. So
-the element is made anew for every result: the list's counts are made by each search and by nothing
-else, and a page of cards that the list takes leaves them as they are. -->
+<!-- The list's end, which tells of a scroll near it. The library that listens there remembers the
+height the list had when it last took a page of cards, for as long as its element is in the page,
+and takes no page at that height again. A new result that is as tall as the list was then (eighteen
+cards again, and nothing above the list that a search or a filter makes taller) took no cards at
+any scroll. So the element is made anew for every result: the list's counts are made by each search
+and by nothing else, and a page of cards that the list takes leaves them as they are. -->
 @for (result of [result$ | async]; track result) {
   <div class="list-end" infiniteScroll [infiniteScrollDistance]="3" [infiniteScrollThrottle]="50"
     [infiniteScrollDisabled]="scrollDisabled$ | async" (scrolled)="onScroll()"></div>

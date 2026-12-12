@@ -862,10 +862,16 @@ Then the whole list is brought back and the same scroll must be told as `Scroll 
 Three more tests are the walk on which the list stopped taking cards,
 at 1280x800 and 1920x1080 beside the filters and at 390x844 with the filters in the list's place:
 the list takes its second page (at a scroll of 120px beside the filters, at the page's end on the phone),
-a press on "brown power" leaves eighteen cards of some hundred,
+a letter typed into the search field leaves eighteen cards of some hundred,
+and each of two arrivals at the page's end must bring a page of cards;
+with the field emptied again a press on "brown power" leaves eighteen cards of some hundred,
 and each of three arrivals at the page's end must bring a page of cards;
 then "fish" and "platform nest" are pressed and the list is scrolled until it holds as many cards as the page's heading says.
-A press on a filter is waited for by the heading's count, and the arrivals at the end by the count of tiles, never by a single read.
+A letter and a press on a filter are waited for by the heading's count, and the arrivals at the end by the count of tiles, never by a single read.
+On the phone the filters' part of the walk passed before the list's end was made anew,
+and the typed search is the part that did not:
+showing the filters there scrolls the page with the list not drawn,
+after which the library remembered another height.
 
 [card-page.spec.ts](card-page.spec.ts) is about the page a bird's or a hummingbird's card opens as.
 A visitor's first request for `/card/2` must be answered with status 200 and the card's own page,

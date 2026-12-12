@@ -413,10 +413,11 @@ describe('DisplayComponent, a scroll near the list\'s end', () => {
   })
 })
 
-// The library that tells of a scroll near the list's end takes a page of cards once for each height
-// the list has had. A result that is as tall as the list was when a page was taken is then one the
-// library would take nothing for, at any scroll: eighteen cards again after a filter, where nothing
-// above the list is taller for it. The template makes the list's end anew for every result. These
+// The library that tells of a scroll near the list's end remembers the height the list had when it
+// last took a page of cards, and takes no page at that height again. A result that is as tall as
+// the list was then is one the library would take nothing for, at any scroll: eighteen cards again
+// after a filter, where nothing above the list is taller for it. The template makes the list's end
+// anew for every result. These
 // specs draw the template with the library's own directive, on stand-ins for the cards, and scroll
 // the page the specs run in.
 describe('DisplayComponent, a list that begins anew', () => {

@@ -163,8 +163,13 @@ for (const { finds, text, cards } of [
 // again, a list as tall as it was when it took its first page, and nothing above the list is taller
 // for a filter: the filters stand beside the list, or are closed again. Such a list took no more
 // cards at any scroll, the page's end included, whatever was filtered after it. The walk is the
-// ordinary one: scroll a little, press a filter, scroll on. The list's end is made anew for every
-// result (display.component.html).
+// ordinary one: scroll a little, type or press a filter, scroll on. The list's end is made anew for
+// every result (display.component.html).
+//
+// On a phone the filters stand in the list's place while they are open, and showing them brings
+// the page to the row with the count: a scroll with the list not drawn, after which the library no
+// longer remembers the height. So the filters' part of the walk passed there before the list's end
+// was made anew, and the typed search is what did not.
 const heading = (page: Page) => page.getByRole('heading', { level: 1 })
 /** How many cards the page's heading says the list holds. */
 const said = async (page: Page) => Number(/^(\d+) cards?$/.exec((await heading(page).textContent()).trim())?.[1])
@@ -189,7 +194,7 @@ async function pressFilter(page: Page, name: string) {
 }
 
 for (const { width, height } of [{ width: 1280, height: 800 }, { width: 1920, height: 1080 }, { width: 390, height: 844 }]) {
-  test(`${width}x${height}: a filter pressed once the list has taken a page leaves a list that takes its next pages, to its last card`,
+  test(`${width}x${height}: a search or a filter once the list has taken a page leaves a list that takes its next pages, to its last card`,
   async ({ page, context, baseURL, isMobile }) => {
     test.skip(isMobile !== (width < 600), 'a phone\'s widths in the phone project, the desktop\'s in the desktop project')
     test.slow()
@@ -203,6 +208,21 @@ for (const { width, height } of [{ width: 1280, height: 800 }, { width: 1920, he
     if (width >= FILTERS_BESIDE) await page.evaluate(() => window.scrollTo(0, 120))
     else await toTheEnd(page)
     await expect(tiles(page)).toHaveCount(2 * PAGE_OF_CARDS)
+
+    // A letter typed into the search field, which stays at the window's top: eighteen cards again,
+    // of some hundred, with nothing above the list that is taller for it. The list goes on.
+    const all = await said(page)
+    await searchBox(page).fill('a')
+    await expect.poll(() => said(page), 'the count of cards with a letter typed').toBeLessThan(all)
+    expect(await said(page), 'cards with the letter').toBeGreaterThan(5 * PAGE_OF_CARDS)
+    for (const pages of [2, 3]) {
+      await downAgain(page)
+      await expect.poll(() => tiles(page).count(), `cards of the typed search after ${pages - 1} more scrolls to the page's end`)
+        .toBeGreaterThanOrEqual(pages * PAGE_OF_CARDS)
+    }
+    await page.evaluate(() => window.scrollTo(0, 0))
+    await searchBox(page).fill('')
+    await expect.poll(() => said(page), 'the count of cards with the field emptied').toBe(all)
 
     // A filter: eighteen cards again, of a list that holds some hundred.
     await pressFilter(page, 'brown power')

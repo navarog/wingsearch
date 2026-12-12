@@ -2806,7 +2806,7 @@ a scroll takes nothing and tells Analytics nothing,
 with the same scroll over the whole list as the control;
 and at 1280x800,
 1920x1080 and 390x844,
-a filter pressed once the list has taken a page leaves a list that takes its next pages,
+a search or a filter once the list has taken a page leaves a list that takes its next pages,
 to its last card.
 `e2e/translated-rulings.spec.ts` holds a language's translated rulings (see "The translation memory, and the files built from it"),
 with a language that is made up,
@@ -3912,17 +3912,18 @@ With the page at its end, or with part of the list in view, nothing differs, and
 **Whatever the shell's template puts under the list is covered by that rule; a thing put under the list in another way needs the same.**
 `e2e/list-end.spec.ts` holds both points.
 **A list that begins anew takes cards anew.**
-The library remembers the heights at which it took a page for as long as its element is in the page.
-A filter can leave a list as tall as it was when it took a page: eighteen cards again, with nothing above the list that the filter makes taller.
+The library remembers the height the list had when it last took a page, for as long as its element is in the page, and takes no page at that height again.
+A search or a filter can leave a list as tall as it was then: eighteen cards again, with nothing above the list that is taller for it.
 Such a list took no more cards at any scroll, the page's end included, whatever was filtered after it.
 Beside the filters that was the ordinary walk: a small scroll, at which eighteen cards beside the filters take their second page, a press on a filter, and a scroll on.
-With the filters above the list it took a search or a filter that left everything above the list as tall as it was, which a letter typed into the search field does.
+At every width a letter typed into the search field did it, once the list had taken its second page: the field stays at the window's top and nothing above the list changes for a letter.
+On a phone a press on a filter did not: showing the filters brings the page to the row with the count, which is a scroll with the list not drawn, and after it the library remembered another height.
 So the library does not listen at the cards' own element:
 it listens at the list's end,
 a line of no height after the cards (`.list-end` in `display.component.html`),
 and the template makes that line anew for every result.
 The line is drawn from a list of one that is tracked by the counts of the result (`displayedStats`), which each search makes and which a page of cards that the list takes leaves as they are.
-So a page of cards is still taken once for each height of one result, and the first scroll near the end of a new result takes a page whatever was taken before.
+So within one result the library's rule holds as it did, and the first scroll near the end of a new result takes a page whatever was taken before.
 `display.component.spec.ts` holds it with the library's own directive, and `e2e/list-end.spec.ts` walks it.
 
 Step 1 goes through a lazy wrapper.
