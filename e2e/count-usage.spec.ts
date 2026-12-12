@@ -619,6 +619,10 @@ test.describe('Birdle', () => {
   const opened = `${VISITS} p=/birdle`
   const tried = (number: number, solved = false) => `${VISITS} p=birdle-try-${number}-${solved ? 'successful' : 'unsuccessful'} e=true`
   const cardPage = (page: Page) => page.locator('.card-page-panel')
+  /** The page of the card that is open over the puzzle, which the puzzle opens itself: its dialog has an id of its own. */
+  const puzzleCard = (page: Page) => page.locator('.card-page-panel:has(#birdle-card)')
+  /** Every card that is open, a bird's page or a bonus card's dialog, whoever opened it. */
+  const openCards = (page: Page) => page.locator('.card-detail-panel')
   const ANSWER = answerOf()
   const NAME = ANSWER['Common name']
   /** A bird to guess wrong with whose page has a ruling that links to another card. */
@@ -695,14 +699,22 @@ test.describe('Birdle', () => {
       expect(led.number === guessed.id, 'the link leads to the guessed bird itself').toBe(itself)
       await link.click()
       await expect(page).toHaveURL(new RegExp(`/card/${led.number}$`))
+      // The puzzle's card closes while the list's opens, so two cards' pages stand in the page for a moment: the list's is the one that stays.
+      await expect(puzzleCard(page)).toHaveCount(0)
+      await expect(openCards(page)).toHaveCount(1)
       // The card over Birdle said that a card was opened there (`birdle-card`), which is one name for every card.
       const byKind = sorted(['language-shown-en', 'birdle-card', 'card-link', ...pageOf(led).filter(said => said !== own(led))])
       await expect.poll(() => sinceVisit(told), soon).toEqual(byKind)
       // Back: Birdle, with the guessed bird's card open over it again. Forward: the card's address once more. Nothing more.
+      // Each step is waited for by the card's page it ends at, the puzzle's or the list's: the card it leaves is in the page a moment longer,
+      // and where the link led to the guessed bird itself that page has the same name.
       await page.goBack()
-      await expect(cardPage(page).locator('h1')).toHaveText(name)
+      await expect(puzzleCard(page).locator('h1')).toHaveText(name)
+      await expect(openCards(page)).toHaveCount(1)
       await page.goForward()
       await expect(page).toHaveURL(new RegExp(`/card/${led.number}$`))
+      await expect(puzzleCard(page)).toHaveCount(0)
+      await expect(openCards(page)).toHaveCount(1)
       await page.waitForTimeout(1500)
       expect(sinceVisit(told)).toEqual(byKind)
       expect(told.cards()).toEqual([])
@@ -715,8 +727,10 @@ test.describe('Birdle', () => {
 
       // From the list a card is counted by its number again: back to Birdle, on to the list, and a tile.
       await page.goBack()
+      await expect(puzzleCard(page).locator('h1')).toHaveText(name)
+      await expect(openCards(page)).toHaveCount(1)
       await page.goBack()
-      await expect(cardPage(page)).toHaveCount(0)
+      await expect(openCards(page)).toHaveCount(0)
       await page.getByRole('link', { name: 'All cards' }).click()
       await expect(tiles(page)).toHaveCount(18)
       await tiles(page).first().click()

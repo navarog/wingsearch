@@ -455,6 +455,8 @@ a ruling's link in a guessed bird's card,
 once to the guessed bird itself and once to another card,
 which leaves Birdle for a card's address whose page is counted by its kind and never by its number,
 at Back and Forward too,
+each step waited for by the card that it ends at (the puzzle's own or the list's),
+because the card a step leaves stands in the page a moment longer and can have the same name,
 and a card opened from the list after it,
 which is counted by its number again;
 a name of the row of the part about the bird,
