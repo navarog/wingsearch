@@ -889,7 +889,7 @@ test.describe('what Analytics is told', () => {
     const WOODPECKER = { id: 2, name: 'Acorn Woodpecker' }
     const view = '?find=woodpecker&habitat=forest'
     const cardPage = told.page.locator('.card-page')
-    const leave = cardPage.locator('app-card-page-bar').getByRole('button', { name: 'Back', exact: true })
+    const back = cardPage.locator('app-card-page-bar').getByRole('button', { name: 'Back', exact: true })
     await told.page.goto(`./${view}`)
     await expect.poll(() => events(told)).toEqual(['page_view'])
     const tile = birdTile(told.page, WOODPECKER.name).locator('mat-card')
@@ -920,7 +920,7 @@ test.describe('what Analytics is told', () => {
     await row.locator('li').first().click()
     await row.evaluate(el => el.scrollTo({ left: 200 }))
     // "Back" in the bar: a step back to the list the card was opened from.
-    await leave.click()
+    await back.click()
     await settled(told.page, view)
     await expect(dialog(told.page)).toHaveCount(0)
 
@@ -929,7 +929,7 @@ test.describe('what Analytics is told', () => {
     await settled(told.page, `card/${WOODPECKER.id}${view}`)
     const paper = await cardPage.locator('.sheet').boundingBox()
     if (paper.x > 20) await told.page.mouse.click(paper.x / 2, 400)
-    else await leave.click()
+    else await back.click()
     await settled(told.page, view)
     await expect(dialog(told.page)).toHaveCount(0)
 
@@ -937,7 +937,7 @@ test.describe('what Analytics is told', () => {
     // "Back" in the bar puts the list in its place, and Escape does the same.
     await told.page.goto(`card/${WOODPECKER.id}${view}`)
     await settled(told.page, `card/${WOODPECKER.id}${view}`)
-    await leave.click()
+    await back.click()
     await settled(told.page, view)
     await expect(dialog(told.page)).toHaveCount(0)
     await told.page.goto(`card/${WOODPECKER.id}${view}`)
