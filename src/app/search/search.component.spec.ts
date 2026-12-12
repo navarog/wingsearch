@@ -3046,7 +3046,8 @@ describe('SearchComponent template', () => {
       expect(Array.from(below.children).map(el => el.tagName.toLowerCase())).toEqual(['app-understood', 'app-consent'])
       expect(below.querySelector('app-consent').textContent).toBe('May we count your visit?')
       // The list follows the box, as the last thing of the results, which begin with the chips of what is set.
-      expect(Array.from(below.parentElement.children).map(el => el.tagName.toLowerCase())).toEqual(['app-filter-chips', 'div', 'app-display'])
+      expect(Array.from(below.parentElement.children).map(el => el.tagName.toLowerCase()))
+        .toEqual(['app-filter-chips', 'div', 'app-display'])
       expect(page.nativeElement.querySelectorAll('app-consent, app-display').length).toBe(2)
     })
 
