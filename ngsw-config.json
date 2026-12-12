@@ -86,7 +86,7 @@
       ],
       "cacheConfig": {
         "strategy": "freshness",
-        "maxSize": 1000,
+        "maxSize": 1500,
         "maxAge": "180d",
         "timeout": "4s"
       }
