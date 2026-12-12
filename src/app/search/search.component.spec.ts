@@ -1,3 +1,4 @@
+import { CountService } from '../count.service'
 import { ComponentFixture, TestBed } from '@angular/core/testing'
 import { ChangeDetectorRef, Component, ElementRef, NO_ERRORS_SCHEMA } from '@angular/core'
 import { By } from '@angular/platform-browser'
@@ -346,6 +347,21 @@ describe('SearchComponent', () => {
       expect(dispatched(changeLanguage.type).map(action => action.language)).toEqual(['de'])
       expect(analytics.setLanguage).toHaveBeenCalledOnceWith('de')
       expect(bar.entries).toEqual(['', '?find=Fischadler&lang=de'])
+    })
+
+    // The count without cookies is told a language that the visitor picks, by the site's code for it: a row of the
+    // picker and a button of a first visit's line reach the form by one road, and each is a pick.
+    it('picked by the visitor is told to the count as a pick, by its code, at every pick', () => {
+      cookieJar = { consent: 'denied' }
+      open()
+      const used = spyOn(TestBed.inject(CountService), 'used')
+
+      component.languageChange('de')
+      component.languageChange('en')
+      // "Keep German", and a pick of the language in use, are picks that show nothing new.
+      component.languageChange('en')
+
+      expect(used.calls.allArgs()).toEqual([['language-picked', 'de'], ['language-picked', 'en'], ['language-picked', 'en']])
     })
 
     // English used to be stored as no cookie. Since the site can follow the browser's language,

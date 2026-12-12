@@ -92,12 +92,17 @@ const EMPTY_FILE = JSON.stringify({ birds: {}, bonuses: {}, goals: {}, other: {}
  * Call it before the page is loaded. The answer says how often the list was put in: a test asks it
  * once the page is there (`await expect.poll(made.times).toBe(1)`), because a build whose script
  * holds the list in another form would otherwise be tested with its own twelve languages.
+ *
+ * A test that shows the build under another name than the tests' own server's (the published
+ * one, for the count: count-stand-in.ts) says where the build is really served (`served`, an
+ * origin): the script is then asked there, and never at the name the page is shown under.
  */
-export async function withLanguages(context: BrowserContext | Page, list: Language[], files: { [code: string]: string } = {}) {
+export async function withLanguages(context: BrowserContext | Page, list: Language[], files: { [code: string]: string } = {}, served = '') {
   const opening = `[{code:${JSON.stringify(SITE_LANGUAGES[0].code)},name:`
   let times = 0
   await context.route(/\/wingsearch\/[^/?]+\.js(\?|$)/, async route => {
-    const response = await fromOwnServer(route)
+    const asked = new URL(route.request().url())
+    const response = await fromOwnServer(route, served ? { url: served + asked.pathname + asked.search, maxRedirects: 0 } : undefined)
     if (!response) return
     const script = await response.text()
     const start = script.indexOf(opening)

@@ -1,6 +1,6 @@
 <main class="daily">
   <header class="head">
-    <a class="back" routerLink="/" [appEnglish]="w.english(words.allCards)"><span class="back-arrow" aria-hidden="true">←</span> {{ w(words.allCards) }}</a>
+    <a class="back" routerLink="/" appCount="birdle-to-list" [appEnglish]="w.english(words.allCards)"><span class="back-arrow" aria-hidden="true">←</span> {{ w(words.allCards) }}</a>
     <div class="title">
       <h1>{{ name }}</h1>
       <div class="under">
@@ -9,8 +9,8 @@
       </div>
     </div>
     <div class="tools">
-      <button type="button" class="open-help" appCount="birdle-sheet" (click)="openHelp()" [appEnglish]="w.english(words.howToPlay)">{{ w(words.howToPlay) }}</button>
-      <button type="button" class="open-stats" #statsButton appCount="birdle-sheet" (click)="openStats()"
+      <button type="button" class="open-help" appCount="birdle-sheet" countOf="how-to-play" (click)="openHelp()" [appEnglish]="w.english(words.howToPlay)">{{ w(words.howToPlay) }}</button>
+      <button type="button" class="open-stats" #statsButton appCount="birdle-sheet" countOf="results" (click)="openStats()"
         [appEnglish]="w.english(words.resultsShort)">{{ w(words.resultsShort) }}</button>
     </div>
   </header>

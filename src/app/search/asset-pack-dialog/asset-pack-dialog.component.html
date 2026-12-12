@@ -5,7 +5,7 @@
 <div matDialogContent>
   @if (data.assetPack === 'robbie') {
     <p appSentence="This fan art is drawn by Robbie with the help from {name} 👏">
-      <ng-template appPart="name"><a href="https://github.com/nightpool" target="_blank" rel="noopener noreferrer">nightpool</a></ng-template>
+      <ng-template appPart="name"><a href="https://github.com/nightpool" target="_blank" rel="noopener noreferrer" appCount="link-source" countOf="fan-art">nightpool</a></ng-template>
     </p>
   }
   @if (localPack; as pack) {
@@ -22,7 +22,7 @@
       <p class="coverage" [appWords]="coverageWords" [fill]="count"></p>
     }
     <p>
-      <button type="button" class="credits" (click)="openCredits()" appWords="Plate credits"></button>
+      <button type="button" class="credits" appCount="plate-credits" (click)="openCredits()" appWords="Plate credits"></button>
     </p>
   }
 

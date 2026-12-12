@@ -1,10 +1,13 @@
 import { TestBed } from '@angular/core/testing'
 import BonusCards from '../assets/data/bonus.json'
 import HummingbirdCards from '../assets/data/hummingbirds.json'
-import { FAMILIES, Family, SHOWN_IN, cardOf, familyNames, isFamily } from './count-families'
 import {
-  CONTROL_NAMES, COUNT_ADDRESSES, COUNT_WINDOW, COUNT_WORDS, ControlName, CountService, GameEnd, LIVE_HOST, PageKind, VIEW_NAMES,
-  countLines, pageKind,
+  CARDS_MEMBERS, CARD_FILES, FAMILIES, FILE_KINDS, Family, MET, SHOWN_IN, SOME_CARDS_CONTROLS, cardOf, familyNames, isFamily,
+} from './count-families'
+import {
+  CONTROL_NAMES, COUNT_ADDRESSES, COUNT_WINDOW, COUNT_WORDS, ControlName, CountService, GameEnd, LIVE_HOST, MOST_UNPRESSED, PageKind,
+  STATE_NAMES, VIEW_NAMES,
+  countLines, knownAddress, pageKind,
 } from './count.service'
 import { birdCards } from './store/card-data'
 import { LANGUAGE_CODES } from './store/languages'
@@ -43,6 +46,8 @@ interface Visit {
   fails?: 'no' | 'rejects' | 'throws'
   visits?: string
   views?: string
+  /** The page is shown by the installed app: in a window of its own, or as iOS says it. */
+  installed?: boolean | 'ios'
 }
 
 /**
@@ -51,11 +56,20 @@ interface Visit {
  * path or search, the title, a cookie, a storage) and every write is written down in `trespasses`.
  */
 function browse({ host = LIVE_HOST, address = `https://${host}/wingsearch/`, referrer = '', visible = true, webdriver = false,
-  framed = false, fails = 'no', visits = VISITS, views = '' }: Visit = {}) {
+  framed = false, fails = 'no', visits = VISITS, views = '', installed = false }: Visit = {}) {
+  // What a page met without a press (a plate on a bird's page, an empty list, an error) is written
+  // down apart, in `met`, and everything in `all`: `sent` is the rest, which is what a spec read
+  // here before a page said what it met. Such a name leaves after everything else, so the rest
+  // is in the order and at the times it had.
+  const all: Sent[] = []
+  const met: Sent[] = []
   const sent: Sent[] = []
   const trespasses: string[] = []
   const reads = new Set<string>()
   const listeners = new Set<() => void>()
+  /** What the service listens for at the window, by the event's name, and the media queries it asked. */
+  const heard = new Map<string, ((event?: unknown) => void)[]>()
+  const asked: string[] = []
   const timers: { at: number, run: () => void }[] = []
   let now = 1000
   let shown = visible
@@ -90,13 +104,23 @@ function browse({ host = LIVE_HOST, address = `https://${host}/wingsearch/`, ref
         ? listeners.add(listener) : trespasses.push(`listened for ${type}`),
       removeEventListener: (_type: string, listener: () => void) => listeners.delete(listener),
     }),
-    navigator: only('navigator', { webdriver }),
+    navigator: only('navigator', { webdriver, standalone: installed === 'ios' ? true : undefined }),
+    // The window tells the service three things: that the site was installed, and an error or a
+    // rejected promise that nothing caught. A listener for anything else is written down.
+    addEventListener: (type: string, listener: (event?: unknown) => void) => ['appinstalled', 'error', 'unhandledrejection'].includes(type)
+      ? heard.set(type, [...heard.get(type) ?? [], listener]) : trespasses.push(`listened at the window for ${type}`),
+    matchMedia: (query: string) => {
+      asked.push(query)
+      return only('media', { matches: installed === true && query === '(display-mode: standalone)' })
+    },
     get parent() { return framed ? ({} as Window) : window },
     fetch: (url: string, init: RequestInit) => {
       // An address without a host is a request to the page's own, as a browser makes it: it is
       // written down like any other, so that a count sent to an empty address is seen.
       const asked = new URL(url, address)
-      sent.push({ url, to: asked.origin + asked.pathname, fields: Object.fromEntries(asked.searchParams), init, at: now })
+      const request = { url, to: asked.origin + asked.pathname, fields: Object.fromEntries(asked.searchParams), init, at: now }
+      all.push(request);
+      (isMet(request.fields.p) ? met : sent).push(request)
       if (fails === 'throws')
         throw new TypeError('Failed to fetch')
       return fails === 'rejects' ? Promise.reject(new TypeError('Failed to fetch')) : Promise.resolve(new Response(null))
@@ -116,14 +140,27 @@ function browse({ host = LIVE_HOST, address = `https://${host}/wingsearch/`, ref
   const count = TestBed.inject(CountService)
   watching = true
 
+  const line = ({ to, fields }: Sent) => [to, ...Object.entries(fields).map(([name, value]) => `${name}=${value}`)].join(' ')
   return {
     count,
     sent,
+    met,
+    all,
     trespasses,
     reads,
     listeners,
-    /** What was sent, as `address field=value …`, in order. */
-    said: () => sent.map(({ to, fields }) => [to, ...Object.entries(fields).map(([name, value]) => `${name}=${value}`)].join(' ')),
+    heard,
+    asked,
+    /** The window says something happened, and hands every listener an event with a visitor's word in everything it has. */
+    hear(type: string) {
+      const event = only('event', {})
+      for (const listener of heard.get(type) ?? [])
+        listener(event)
+    },
+    /** What was sent but for what a page met, as `address field=value …`, in order. */
+    said: () => sent.map(line),
+    /** Everything that was sent, what a page met among it, the same way. */
+    saidAll: () => all.map(line),
     /** The page comes into sight, or goes out of it, and says so. */
     show(visibly = true) {
       shown = visibly
@@ -177,7 +214,19 @@ const CONTROLS = [
   'bird-part-jump', 'bird-part-box', 'bird-map-switched',
   'link-species', 'link-source', 'fan-art-submit',
   'rules-link', 'birdle-link', 'birdle-sheet', 'birdle-hint', 'birdle-share',
+  'birdle-card', 'birdle-results-cleared', 'birdle-to-list',
+  'bird-display', 'language-picked', 'language-searched', 'language-help', 'first-visit-way',
+  'consent-accepted', 'consent-declined', 'cookie-settings',
+  'rulings-asked', 'rulings-example',
+  'translation-note', 'translation-english', 'ruling-original', 'correction-link',
+  'plate-credits', 'bird-page-form', 'link-footer', 'link-translations', 'link-mail',
 ]
+/** The fixed names of what a page can meet without a press, written out as the controls' are. */
+const STATES = [
+  'list-empty', 'address-unknown', 'error-app', 'app-installed', 'visit-installed', 'view-plate', 'view-no-plate', 'view-fan-art',
+]
+/** Whether a name says what a page met: one of those, or a member of one of the three families that are sent alone as they are. */
+const isMet = (name: string) => STATES.includes(name) || /^(first-visit-line|view-bird-maps|error-file)-[a-z-]+$/.test(name)
 const EVERY_NAME = ['/', '/birdle', ...TRIES, ...ENDS, ...CONTROLS]
 /** What is no name of a control, each handed to the service as if it were one. */
 const NO_CONTROLS = [
@@ -185,6 +234,9 @@ const NO_CONTROLS = [
   'card-opened-bird-182', 'card-opened-182', 'card-opened', 'link-source-20201003', 'language-opened-de', 'search-typed-heron',
   // The service's other names are not a control's to send.
   '/', '/birdle', 'birdle-gave-up', 'birdle-out-of-tries', 'birdle-try-1-successful', 'wingsearch-view-card',
+  // Nor is what a page meets without a press, or a member of a family: a press says a control's name.
+  'list-empty', 'address-unknown', 'error-app', 'app-installed', 'visit-installed', 'view-plate', 'view-no-plate', 'view-fan-art',
+  'error-file-language', 'first-visit-line-shown', 'view-bird-maps-range', 'consent', 'consent-granted', 'link-footer-author',
   // Names every object answers to.
   'constructor', 'toString', 'has', 'size', '__proto__', 'hasOwnProperty',
 ]
@@ -1121,6 +1173,9 @@ describe('CountService', () => {
     hummingbirdWithPart: HummingbirdCards.find(card => cardOf(card.id).part).id,
     hummingbirdWithout: HummingbirdCards.find(card => !cardOf(card.id).part).id,
     bonus: BonusCards[0].id,
+    /** A bird whose page has a historical plate, and one whose page has none, by the pack's list in the bundle. */
+    withPlate: birdCards.find(card => cardOf(card.id).plate).id,
+    withoutPlate: birdCards.find(card => !cardOf(card.id).plate).id,
   }
   /** What is handed over as a member and is none: a visitor's word, a value of another family, a name every object answers to. */
   const NO_MEMBERS = [
@@ -1165,10 +1220,12 @@ describe('CountService', () => {
       ])
     })
 
-    it('has a family for thirteen controls, and says the member in small letters, digits and hyphens', () => {
+    it('has a family for twenty-three controls, and says the member in small letters, digits and hyphens', () => {
       expect(CONTROL_FAMILIES).toEqual([
         'filter-power', 'filter-food', 'filter-nest', 'filter-beak', 'filter-expansions', 'filter-packs', 'filter-card-kinds',
         'filter-habitats', 'bonus-filter', 'bird-part-jump', 'bird-part-box', 'bird-map-switched', 'search-typed',
+        'bird-display', 'language-picked', 'first-visit-way', 'rulings-asked', 'bird-page-form', 'link-footer', 'link-species',
+        'link-source', 'birdle-share', 'birdle-sheet',
       ])
       const { count, sent, pass } = browse()
       count.visit('list')
@@ -1283,12 +1340,13 @@ describe('CountService', () => {
       expect(said().slice(1)).toEqual(CONTROL_NAMES.filter(name => !isFamily(name)).map(told))
     })
 
-    it('says nothing for a family\'s name that is no control: a card\'s page and the language are not a press', () => {
+    it('says nothing for a family\'s name that is no control: a card\'s page, the language and what a page met are not a press', () => {
       const { count, said } = browse()
       count.visit('list')
 
       for (const family of FAMILIES.filter(family => !(CONTROL_NAMES as readonly string[]).includes(family)))
-        (count.used as (control: string, member: unknown) => void)(family, family === SHOWN_IN ? 'de' : A.birdWithPart)
+        for (const member of [family === SHOWN_IN ? 'de' : A.birdWithPart, 'shown', 'range', 'language'])
+          (count.used as (control: string, member: unknown) => void)(family, member)
 
       expect(said()).toEqual([visit])
     })
@@ -1878,7 +1936,7 @@ describe('CountService', () => {
   // from the lists and the site's data. Handing the service everything, in every way, sends
   // these and nothing else.
   describe('every name of use', () => {
-    const FIXED = [...CONTROL_NAMES, ...VIEW_NAMES] as string[]
+    const FIXED = [...CONTROL_NAMES, ...VIEW_NAMES, ...STATE_NAMES] as string[]
     const MEMBERS = FAMILIES.flatMap(family => familyNames(family))
     const query = defaultQuery()
     /** How many members each family has, from the data. */
@@ -1888,28 +1946,37 @@ describe('CountService', () => {
       'filter-expansions': Object.keys(query.expansion).length, 'filter-packs': Object.keys(query.promoPack).length,
       'filter-card-kinds': 3, 'filter-habitats': Object.keys(query.stats.habitat).length,
       'bonus-filter': BonusCards.length, 'bird-part-jump': 10, 'bird-part-box': 11, 'bird-map-switched': 2, 'search-typed': 4,
+      'bird-display': 3, 'language-picked': LANGUAGE_CODES.length, 'first-visit-way': 3, 'rulings-asked': 2, 'bird-page-form': 2,
+      'link-footer': 9, 'link-species': 3, 'link-source': 5, 'birdle-share': 3, 'birdle-sheet': 3,
       'view-card-bird': birdCards.length, 'view-card-hummingbird': HummingbirdCards.length, 'view-card-bonus': BonusCards.length,
       'language-shown': LANGUAGE_CODES.length,
+      'first-visit-line': 2, 'view-bird-maps': 4, 'error-file': 8,
     }
+    /** The families whose members are sent without a fixed name before them: the language, and what a page met. */
+    const ALONE: readonly string[] = [SHOWN_IN, ...MET]
     /** The pattern a member's name has, by its family: a number where the family is of cards, a code where it is of languages. */
     const pattern = (family: Family): RegExp => /^(bonus-filter|view-card-(bird|hummingbird|bonus))$/.test(family)
       ? new RegExp(`^${family}-[1-9][0-9]{0,3}$`)
-      : family === SHOWN_IN ? new RegExp(`^${family}-[a-z]{2}$`) : new RegExp(`^${family}-[a-z]+(-[a-z]+)*$`)
+      : family === SHOWN_IN || family === 'language-picked' ? new RegExp(`^${family}-[a-z]{2}$`)
+        : new RegExp(`^${family}-[a-z]+(-[a-z]+)*$`)
 
-    it('is a fixed name of two lists, or a member\'s name of one of seventeen families, and each stands once', () => {
+    it('is a fixed name of three lists, or a member\'s name of one of thirty families, and each stands once', () => {
       expect(VIEW_NAMES as readonly string[]).toEqual([
         'view-list', 'view-rulings', 'view-card-bird', 'view-card-hummingbird', 'view-card-bonus', 'view-bird-part', 'view-no-bird-part',
       ])
+      expect(STATE_NAMES as readonly string[]).toEqual(STATES)
+      expect(MET as readonly string[]).toEqual(['first-visit-line', 'view-bird-maps', 'error-file'])
       for (const name of FIXED)
         expect(name).toMatch(/^[a-z]+(-[a-z]+)+$/)
-      expect(FAMILIES.length).toBe(17)
+      expect(FAMILIES.length).toBe(30)
       expect(Object.keys(COUNTS)).toEqual(FAMILIES)
       for (const family of FAMILIES) {
         expect(familyNames(family).length).withContext(family).toBe(COUNTS[family])
         for (const name of familyNames(family))
           expect(name).withContext(family).toMatch(pattern(family))
-        // A family adds to a fixed name, so that the fixed name is the family's total. The language has none.
-        expect(FIXED.includes(family)).withContext(family).toBe(family !== SHOWN_IN)
+        // A family adds to a fixed name, so that the fixed name is the family's total. The language
+        // has none, and neither have the three families of what a page met.
+        expect(FIXED.includes(family)).withContext(family).toBe(!ALONE.includes(family))
       }
       const all = [...FIXED, ...MEMBERS]
       expect(new Set(all).size).toBe(all.length)
@@ -1934,7 +2001,9 @@ describe('CountService', () => {
     })
 
     it('is all the service sends, whatever it is handed and however: every fixed name and every member, at the visits address', () => {
-      const { count, sent, pass, trespasses } = browse({ views: VIEWS, referrer: `https://www.example.com/${WORD}`, address: WORDY })
+      const { count, all: sent, pass, trespasses, hear } = browse({
+        views: VIEWS, referrer: `https://www.example.com/${WORD}`, address: WORDY, installed: true,
+      })
       count.visit('list')
       pass(2000)
       const settle = () => pass(2000)
@@ -1945,6 +2014,11 @@ describe('CountService', () => {
         ...Object.keys(query.expansion), ...Object.keys(query.promoPack), ...Object.keys(query.stats.habitat), ...Object.keys(query.stats),
         ...BonusCards.map(card => card.id), 'lead', 'size', 'habitat', 'food', 'nesting', 'behaviour', 'range', 'conservation', 'fun',
         'names', 'sources', 'seen', 'text', 'sentence', 'nothing', ...LANGUAGE_CODES, A.birdWithPart, A.hummingbirdWithout,
+        'silhouette', 'robbie', 'plates', 'english', 'kept', 'taken', 'found', 'propose', 'correct',
+        'author', 'data', 'cardenio-modern', 'jost', 'open-sans', 'pangolin', 'amatic-sc', 'yellowtail', 'what-is-counted',
+        'ebird', 'all-about-birds', 'wikipedia', 'ruling', 'scan', 'licence', 'fan-art', 'bird-part', 'sheet', 'copied', 'failed',
+        'how-to-play', 'results', 'your-results', 'shown', 'offered', 'both', 'sightings', 'none', 'language', 'species', 'rulings',
+        'birdle',
         ...(NO_MEMBERS as (string | number)[]),
       ])]
       for (const control of [...CONTROL_NAMES, ...VIEW_NAMES, ...FAMILIES, ...NO_CONTROLS])
@@ -1962,6 +2036,33 @@ describe('CountService', () => {
         count.shownIn(code)
         settle()
       }
+      // What a page can meet: every state and every family, with every value; an empty list; what
+      // a card's page holds, of every card and of numbers no card has; and what the window says.
+      for (const state of [...STATE_NAMES, ...FAMILIES, ...CONTROL_NAMES, ...NO_CONTROLS])
+        for (const value of [undefined, ...values.filter(value => typeof value !== 'number')]) {
+          (count.met as (state: string, member: unknown) => void)(state, value)
+          settle()
+        }
+      for (const nothing of [true, false, true, WORD, 1] as boolean[]) {
+        count.drawn('list')
+        count.listShows(nothing)
+        settle()
+      }
+      const cards = [
+        A.birdWithPart, A.birdWithout, A.hummingbirdWithPart, A.hummingbirdWithout, A.bonus, A.withPlate, A.withoutPlate, 0, 9999,
+      ]
+      for (const card of cards) {
+        count.drawn('card', card)
+        for (const state of [...STATE_NAMES, ...FAMILIES, WORD])
+          for (const value of [undefined, 'both', 'range', 'sightings', 'none', 'fish', WORD]) {
+            (count.holds as (card: number, state: string, member: unknown) => void)(card, state, value)
+            settle()
+          }
+      }
+      for (const event of ['appinstalled', 'error', 'unhandledrejection', 'appinstalled', 'error']) {
+        hear(event)
+        settle()
+      }
 
       const told = names(sent.filter(({ to }) => to === VISITS))
       expect(new Set(told).size).toBe(told.length)
@@ -1975,8 +2076,9 @@ describe('CountService', () => {
     })
 
     it('is as many names as the lists and the data give', () => {
-      expect(CONTROL_NAMES.length).toBe(37)
+      expect(CONTROL_NAMES.length).toBe(59)
       expect(VIEW_NAMES.length).toBe(7)
+      expect(STATE_NAMES.length).toBe(8)
       expect(MEMBERS.length).toBe(Object.values(COUNTS).reduce((sum, count) => sum + count, 0))
     })
   })
@@ -2035,9 +2137,809 @@ describe('CountService', () => {
     })
   })
 
+  // ---- what a page meets without a press ----
+
+  describe('what a page meets without a press', () => {
+    /** The stand-in browser with everything it sent in `sent` and `said()`, what a page met among it. */
+    const browseAll = (visit?: Visit) => {
+      const browser = browse(visit)
+      return { ...browser, sent: browser.all, said: browser.saidAll }
+    }
+    const met = (count: CountService) => count.met.bind(count) as (state: string, member?: unknown) => void
+    const holds = (count: CountService) => count.holds.bind(count) as (card: number, state: string, member?: unknown) => void
+    /** The names that were sent after the visit, without the screens', the cards' and the language's. */
+    const states = (sent: Sent[]) => names(sent).filter(name => (STATE_NAMES as readonly string[]).includes(name)
+      || (MET as readonly string[]).some(family => name.startsWith(`${family}-`)))
+
+    it('is an address the app has no page for and an error the app did not catch, each by a fixed name with nothing beside it', () => {
+      const { count, sent, said, pass } = browseAll()
+      count.visit('list')
+      count.drawn('list')
+      pass(2000)
+
+      count.met('address-unknown')
+      count.met('error-app')
+      pass(2000)
+
+      expect(said()).toEqual([visit, told('view-list'), told('address-unknown'), told('error-app')])
+      expect(sent[2].url).toBe(`${VISITS}?p=address-unknown&e=true`)
+      expect(sent[2].init).toEqual(sent[0].init)
+    })
+
+    it('is sent once for a page load, however often it is met: a hundred errors are one name', () => {
+      const { count, said, pass, hear } = browseAll()
+      count.visit('list')
+
+      for (let times = 0; times < 100; times++) {
+        count.met('error-app')
+        count.met('address-unknown')
+        count.met('error-file', 'language')
+        hear('error')
+        hear('unhandledrejection')
+        pass(100)
+      }
+      pass(60000)
+
+      expect(said()).toEqual([visit, told('error-app'), told('address-unknown'), told('error-file-language')])
+    })
+
+    it('is at most four names for a page load before a control is used: a fifth is not sent, and is not kept to be sent', () => {
+      expect(MOST_UNPRESSED).toBe(4)
+      const { count, sent, pass, hear } = browseAll({ installed: true })
+      count.visit('card')
+      count.drawn('card', A.withPlate)
+      count.holds(A.withPlate, 'view-fan-art')
+      count.holds(A.withPlate, 'view-bird-maps', 'range')
+      // The page of a bird in the installed app has its four. Whatever fails on it now is a fifth.
+      for (const kind of ['language', 'bird-part', 'sightings', 'plates', 'fan-art', 'species', 'rulings', 'birdle'] as const)
+        count.met('error-file', kind)
+      count.met('error-app')
+      count.met('address-unknown')
+      hear('error')
+      hear('appinstalled')
+      pass(60000)
+      expect(states(sent)).toEqual(['visit-installed', 'view-plate', 'view-fan-art', 'view-bird-maps-range'])
+
+      // Nothing waited: a control that is used brings none of them, and the page says what it meets from then on.
+      count.used('card-words-fold')
+      pass(60000)
+      expect(states(sent)).toEqual(['visit-installed', 'view-plate', 'view-fan-art', 'view-bird-maps-range'])
+      count.met('error-file', 'species')
+      count.met('error-app')
+      pass(60000)
+      expect(states(sent))
+        .toEqual(['visit-installed', 'view-plate', 'view-fan-art', 'view-bird-maps-range', 'error-file-species', 'error-app'])
+    })
+
+    it('tells what a card\'s page holds beyond the four once a control was used and a part of the page says it again', () => {
+      const { count, sent, pass } = browseAll({ installed: true })
+      count.visit('card')
+      count.drawn('card', A.withPlate)
+      count.met('error-file', 'species')
+      count.met('error-file', 'plates')
+      // The page's fifth and sixth: what the card's page holds, which its parts say whenever they are drawn.
+      count.holds(A.withPlate, 'view-fan-art')
+      count.holds(A.withPlate, 'view-bird-maps', 'range')
+      pass(60000)
+      const four = ['visit-installed', 'view-plate', 'error-file-species', 'error-file-plates']
+      expect(states(sent)).toEqual(four)
+
+      // A control is used: nothing was put by, so nothing follows it.
+      count.used('card-words-fold')
+      pass(60000)
+      expect(states(sent)).toEqual(four)
+      // The "Fan art" part is drawn again and says what it said: the page says what it holds from then on.
+      count.holds(A.withPlate, 'view-fan-art')
+      pass(60000)
+      expect(states(sent)).toEqual([...four, 'view-fan-art', 'view-bird-maps-range'])
+    })
+
+    it('counts toward the four only what was sent: a name that is met again, and a string that is no name, take no place', () => {
+      const { count, sent, pass } = browseAll()
+      count.visit('list')
+      for (let times = 0; times < 10; times++) {
+        count.met('error-app')
+        met(count)('error-file', WORD)
+        met(count)(WORD)
+      }
+      count.met('error-file', 'language')
+      count.met('error-file', 'plates')
+      count.met('address-unknown')
+      count.met('error-file', 'species')
+      pass(60000)
+
+      expect(states(sent)).toEqual(['error-app', 'error-file-language', 'error-file-plates', 'address-unknown'])
+    })
+
+    it('is a file that did not arrive by the kind of file, a first visit\'s '
+      + 'line by its kind, and nothing for a word that is neither', () => {
+      const { count, sent, pass, trespasses } = browseAll()
+      count.visit('list')
+      // A control was used: a page load says no more than four such names before that (below).
+      count.used('filters-opened')
+
+      for (const kind of ['language', 'bird-part', 'sightings', 'plates', 'fan-art', 'species', 'rulings', 'birdle'] as const)
+        count.met('error-file', kind)
+      for (const kind of ['shown', 'offered'] as const)
+        count.met('first-visit-line', kind)
+      pass(20000)
+      for (const no of [WORD, '', 'Language', 'assets/data/i18n/de.json',
+        `https://navarog.github.io/wingsearch/assets/data/i18n/${WORD}.json`,
+        'de', 404, 'TypeError', 'Failed to fetch', null, undefined, {}, ['language'], 'constructor', '__proto__'])
+        for (const family of ['error-file', 'first-visit-line'])
+          met(count)(family, no)
+      pass(20000)
+
+      expect(states(sent)).toEqual([
+        'error-file-language', 'error-file-bird-part', 'error-file-sightings', 'error-file-plates', 'error-file-fan-art',
+        'error-file-species', 'error-file-rulings', 'error-file-birdle', 'first-visit-line-shown', 'first-visit-line-offered',
+      ])
+      expect(names(sent).length).toBe(12)
+      expect(trespasses).toEqual([])
+    })
+
+    it('sends no other name of the service\'s, whatever it is handed: not a '
+      + 'control\'s, a screen\'s, a card\'s or a member of another family', () => {
+      const { count, said, pass } = browseAll()
+      count.visit('list')
+
+      for (const state of [...CONTROL_NAMES, ...VIEW_NAMES, ...FAMILIES.filter(family => !(MET as readonly string[]).includes(family)),
+        'list-empty', 'app-installed', 'visit-installed', 'view-plate', 'view-no-plate', 'view-fan-art', 'view-bird-maps',
+        ...NO_CONTROLS.filter(name => name !== 'address-unknown' && name !== 'error-app')])
+        for (const member of [undefined, 'fish', 'de', 'range', 'both', A.birdWithPart, 'language', 'shown', WORD]) {
+          met(count)(state, member)
+          pass(300)
+        }
+
+      expect(said()).toEqual([visit])
+    })
+
+    it('waits behind everything else: a visit, a control, a screen, a card and '
+      + 'the language leave before it, as they left without it', () => {
+      const { count, sent, pass } = browseAll({ views: VIEWS })
+      count.shownIn('en')
+      count.met('address-unknown')
+      count.visit('card')
+      count.drawn('card', A.withPlate)
+      count.used('card-words-fold')
+      pass(0)
+
+      // The first four are what left before a page said what it met; what it met follows, last.
+      expect(names(sent)).toEqual(['/', 'wingsearch-view-card', 'card-words-fold', 'view-card-bird'])
+      pass(10000)
+      expect(names(sent).slice(4)).toEqual([
+        cardOf(A.withPlate).part ? 'view-bird-part' : 'view-no-bird-part', `view-card-bird-${A.withPlate}`, 'language-shown-en',
+        'address-unknown', 'view-plate',
+      ])
+    })
+
+    it('is told when the page is first seen where it was met before that, and never before', () => {
+      const { count, said, show, pass, hear } = browseAll({ visible: false })
+      count.visit('list')
+      count.drawn('list')
+
+      count.met('address-unknown')
+      count.met('error-file', 'plates')
+      count.listShows(true)
+      hear('error')
+      pass(10000)
+      expect(said()).toEqual([])
+
+      show()
+      pass(10000)
+      // The list's own first, with the screen, and then what was met while nobody looked, in the order it was met.
+      expect(said())
+        .toEqual([visit, told('view-list'), told('list-empty'), told('address-unknown'), told('error-file-plates'), told('error-app')])
+    })
+
+    it('is told nothing of before the page has loaded, where no visits are counted, from another host or in a frame', () => {
+      const before = browseAll()
+      before.count.met('error-app')
+      before.count.listShows(true)
+      before.count.holds(A.withPlate, 'view-fan-art')
+      before.pass(10000)
+      expect(before.said()).toEqual([])
+
+      for (const visit of [{ visits: '' }, { host: 'localhost' }, { host: 'example.com' }, { framed: true }] as Visit[]) {
+        const { count, said, pass, hear } = browseAll({ ...visit, installed: true })
+        count.visit('card')
+        count.drawn('card', A.withPlate)
+        count.met('error-app')
+        count.met('address-unknown')
+        count.met('error-file', 'language')
+        count.met('first-visit-line', 'shown')
+        count.holds(A.withPlate, 'view-fan-art')
+        count.holds(A.withPlate, 'view-bird-maps', 'range')
+        count.listShows(true)
+        hear('error')
+        hear('appinstalled')
+        pass(10000)
+        expect(said()).withContext(JSON.stringify(visit)).toEqual([])
+      }
+    })
+
+    it('goes to the visits address with a views address set too, and nothing of it to the views address', () => {
+      const { count, sent, pass, hear } = browseAll({ views: VIEWS, installed: true })
+      count.visit('card')
+      count.drawn('card', A.withPlate)
+      count.used('card-words-fold')
+      count.holds(A.withPlate, 'view-fan-art')
+      count.holds(A.withPlate, 'view-bird-maps', 'both')
+      count.met('error-app')
+      count.met('address-unknown')
+      count.met('error-file', 'bird-part')
+      count.met('first-visit-line', 'offered')
+      hear('appinstalled')
+      count.drawn('list')
+      count.listShows(true)
+      pass(20000)
+
+      expect(names(sent.filter(({ to }) => to === VIEWS))).toEqual(['wingsearch-view-card'])
+      expect(states(sent.filter(({ to }) => to === VISITS)).sort()).toEqual([
+        'address-unknown', 'app-installed', 'error-app', 'error-file-bird-part', 'first-visit-line-offered', 'list-empty',
+        'view-bird-maps-both', 'view-fan-art', 'view-plate', 'visit-installed',
+      ])
+      for (const { fields } of sent.filter(({ fields }) => states([{ fields } as Sent]).length))
+        expect(fields).toEqual({ p: fields.p, e: 'true' })
+    })
+
+    describe('an error', () => {
+      it('is heard at the window, as an error and as a promise nobody waited for, and nothing of it is read', () => {
+        const { count, said, hear, trespasses, pass } = browseAll()
+        count.visit('list')
+
+        hear('unhandledrejection')
+        hear('error')
+        pass(2000)
+
+        expect(said()).toEqual([visit, told('error-app')])
+        // The event was a watched object: no part of it was asked for.
+        expect(trespasses).toEqual([])
+      })
+
+      it('is not listened for where no visits are counted: nothing is heard that could not be told', () => {
+        const { count, heard } = browseAll({ visits: '' })
+        count.visit('list')
+
+        expect(heard.size).toBe(0)
+      })
+    })
+
+    describe('the installed app', () => {
+      it('is a visit from it by one name, where the page is shown in a window of its own or iOS says so, and no name otherwise', () => {
+        for (const [installed, names] of [[true, ['visit-installed']], ['ios', ['visit-installed']], [false, []]] as const) {
+          const { count, sent, pass } = browseAll({ installed })
+          count.visit('list')
+          pass(5000)
+
+          expect(states(sent)).withContext(String(installed)).toEqual(names as unknown as string[])
+        }
+      })
+
+      it('goes with the visit when the page is first seen, once, and after everything else the page load says', () => {
+        const { count, said, show, pass } = browseAll({ installed: true, visible: false })
+        count.shownIn('en')
+        count.visit('list')
+        count.drawn('list')
+        pass(5000)
+        expect(said()).toEqual([])
+
+        show()
+        show()
+        pass(5000)
+        expect(said()).toEqual([visit, told('view-list'), told('language-shown-en'), told('visit-installed')])
+      })
+
+      it('is the installing by a name of its own, once, when the browser says the site was installed', () => {
+        const { count, said, hear, pass } = browseAll()
+        count.visit('list')
+
+        hear('appinstalled')
+        hear('appinstalled')
+        pass(5000)
+
+        expect(said()).toEqual([visit, told('app-installed')])
+      })
+    })
+
+    describe('a list that shows no card', () => {
+      it('is one name, once for a page load, while the list is what the router is at', () => {
+        const { count, said, pass } = browseAll()
+        count.visit('list')
+        count.drawn('list')
+        pass(2000)
+
+        count.listShows(false)
+        pass(2000)
+        expect(said()).toEqual([visit, told('view-list')])
+
+        count.listShows(true)
+        count.listShows(false)
+        count.listShows(true)
+        pass(2000)
+        expect(said()).toEqual([visit, told('view-list'), told('list-empty')])
+      })
+
+      it('is not counted behind a card\'s page, behind the rules question page or '
+        + 'under Birdle, and is when the list is seen empty after them', () => {
+        for (const [kind, card] of [['card', A.withPlate], ['card', A.bonus], ['rulings', undefined], ['birdle', undefined]] as const) {
+          const { count, sent, pass } = browseAll()
+          count.visit(kind)
+          count.drawn(kind, card)
+          count.listShows(true)
+          pass(5000)
+          expect(states(sent)).withContext(kind).not.toContain('list-empty')
+
+          count.drawn('list')
+          pass(5000)
+          expect(states(sent)).withContext(kind).toContain('list-empty')
+        }
+      })
+
+      it('is counted at an address that names no card, which shows the list, and is '
+        + 'not when the list has cards again by the time it is seen', () => {
+        const unknown = browseAll()
+        unknown.count.visit('card')
+        unknown.count.drawn('card', 9999)
+        unknown.count.listShows(true)
+        unknown.pass(2000)
+        expect(states(unknown.sent)).toEqual(['list-empty'])
+
+        const filled = browseAll({ visible: false })
+        filled.count.visit('list')
+        filled.count.drawn('list')
+        filled.count.listShows(true)
+        filled.count.listShows(false)
+        filled.show()
+        filled.pass(2000)
+        expect(states(filled.sent)).toEqual([])
+      })
+    })
+
+    describe('what the page of a bird or a hummingbird holds', () => {
+      it('is a historical plate or none, by the pack\'s list in the bundle, with the card\'s own name and after it', () => {
+        const { count, sent, pass } = browseAll()
+        count.visit('card')
+        count.drawn('card', A.withPlate)
+        pass(5000)
+        count.drawn('card', A.withoutPlate)
+        pass(5000)
+
+        expect(names(sent).slice(1).filter(name => !/^view-(bird-part|no-bird-part)$/.test(name))).toEqual([
+          'view-card-bird', `view-card-bird-${A.withPlate}`, 'view-plate', `view-card-bird-${A.withoutPlate}`, 'view-no-plate',
+        ])
+      })
+
+      it('is the same two names for every card of the pack and every card without one, and none for a bonus card', () => {
+        for (const card of [...birdCards, ...HummingbirdCards].filter((_, at) => at % 37 === 0)) {
+          const { count, sent, pass } = browseAll()
+          count.visit('card')
+          count.drawn('card', card.id)
+          pass(5000)
+          expect(states(sent)).withContext(String(card.id)).toEqual([cardOf(card.id).plate ? 'view-plate' : 'view-no-plate'])
+        }
+        const bonus = browseAll()
+        bonus.count.visit('card')
+        bonus.count.drawn('card', A.bonus)
+        holds(bonus.count)(A.bonus, 'view-fan-art')
+        holds(bonus.count)(A.bonus, 'view-bird-maps', 'none')
+        bonus.pass(5000)
+        expect(states(bonus.sent)).toEqual([])
+      })
+
+      it('is a picture of fan art and the maps the page has, said by the page\'s parts for the card the router is at, once each', () => {
+        const { count, sent, pass } = browseAll()
+        count.visit('card')
+        count.drawn('card', A.withPlate)
+        pass(5000)
+
+        count.holds(A.withPlate, 'view-fan-art')
+        count.holds(A.withPlate, 'view-bird-maps', 'range')
+        count.holds(A.withPlate, 'view-fan-art')
+        count.holds(A.withPlate, 'view-bird-maps', 'range')
+        pass(5000)
+
+        expect(states(sent)).toEqual(['view-plate', 'view-fan-art', 'view-bird-maps-range'])
+      })
+
+      it('says each of the four words for the maps and no other, and nothing for a name that is not a page\'s to hold', () => {
+        for (const maps of ['both', 'range', 'sightings', 'none'] as const) {
+          const { count, sent, pass } = browseAll()
+          count.visit('card')
+          count.drawn('card', A.withoutPlate)
+          count.holds(A.withoutPlate, 'view-bird-maps', maps)
+          pass(5000)
+          expect(states(sent)).toEqual(['view-no-plate', `view-bird-maps-${maps}`])
+        }
+        const { count, sent, pass } = browseAll()
+        count.visit('card')
+        count.drawn('card', A.withoutPlate)
+        for (const state of [...CONTROL_NAMES, ...VIEW_NAMES, ...FAMILIES.filter(family => family !== 'view-bird-maps'),
+          'list-empty', 'error-app', 'address-unknown', 'app-installed', 'visit-installed', 'view-plate', 'view-no-plate', WORD])
+          for (const member of [undefined, 'range', 'language', 'fish', A.withoutPlate, WORD])
+            holds(count)(A.withoutPlate, state, member)
+        for (const member of [undefined, WORD, 'Range', 'seen', 'map', 3, null, {}])
+          holds(count)(A.withoutPlate, 'view-bird-maps', member)
+        pass(20000)
+        expect(states(sent)).toEqual(['view-no-plate'])
+      })
+
+      it('is kept for the card it was said of: a part that speaks before the router '
+        + 'arrives is counted when it does, and never for another card', () => {
+        const { count, sent, pass } = browseAll()
+        count.visit('list')
+        count.drawn('list')
+        count.holds(A.withPlate, 'view-fan-art')
+        count.holds(A.withPlate, 'view-bird-maps', 'both')
+        pass(5000)
+        expect(states(sent)).toEqual([])
+
+        // Another card: what was said of the first is not this card's.
+        count.drawn('card', A.withoutPlate)
+        pass(5000)
+        expect(states(sent)).toEqual(['view-no-plate'])
+
+        count.drawn('card', A.withPlate)
+        pass(5000)
+        expect(states(sent)).toEqual(['view-no-plate', 'view-plate', 'view-fan-art', 'view-bird-maps-both'])
+      })
+
+      it('is not counted over Birdle: a card that is open over the puzzle says nothing of its plate, its fan art or its maps', () => {
+        const { count, said, pass } = browseAll()
+        count.visit('birdle')
+        count.drawn('birdle')
+        pass(2000)
+
+        // The page of a guessed bird is drawn over the puzzle: the router stays at Birdle.
+        count.holds(A.withPlate, 'view-fan-art')
+        count.holds(A.withPlate, 'view-bird-maps', 'range')
+        count.used('birdle-card')
+        pass(5000)
+
+        expect(said()).toEqual([visit, puzzle, told('birdle-card')])
+      })
+
+      it('is not counted for a card that is reached from Birdle, which is '
+        + 'counted by its kind alone, until the list was on the screen', () => {
+        const { count, sent, pass } = browseAll()
+        count.visit('birdle')
+        count.drawn('birdle')
+        count.holds(A.withPlate, 'view-fan-art')
+        // A ruling's link in the card over the puzzle leads to the card's own address.
+        count.used('card-link')
+        count.drawn('card', A.withPlate)
+        count.holds(A.withPlate, 'view-fan-art')
+        count.holds(A.withPlate, 'view-bird-maps', 'range')
+        pass(5000)
+        // And on to another card, and back.
+        count.drawn('card', A.withoutPlate)
+        count.holds(A.withoutPlate, 'view-bird-maps', 'none')
+        count.drawn('card', A.withPlate)
+        pass(5000)
+
+        expect(states(sent)).toEqual([])
+        expect(names(sent).filter(name => /\d/.test(name))).toEqual([])
+
+        // The list, and the same card from there: a card like any other, by what its page says of it then.
+        count.drawn('list')
+        count.drawn('card', A.withPlate)
+        count.holds(A.withPlate, 'view-fan-art')
+        pass(5000)
+        expect(states(sent)).toEqual(['view-plate', 'view-fan-art'])
+      })
+
+      it('is not counted for a card whose page was loaded from Birdle: a link of a card over it, in a tab of its own', () => {
+        const { count, sent, pass } = browseAll({ referrer: `https://${LIVE_HOST}/wingsearch/${DAILY_PATH}` })
+        count.visit('card')
+        count.drawn('card', A.withPlate)
+        count.holds(A.withPlate, 'view-fan-art')
+        count.holds(A.withPlate, 'view-bird-maps', 'range')
+        pass(5000)
+
+        expect(states(sent)).toEqual([])
+        expect(names(sent)).toEqual(['/', 'view-card-bird', cardOf(A.withPlate).part ? 'view-bird-part' : 'view-no-bird-part'])
+      })
+    })
+
+    // The plates' two files are asked for by the page of a bird that has a plate, and a file of
+    // the part about the bird by the page of a bird that has the part. So that such a file did
+    // not arrive says that the card has the thing, which of a card over Birdle is something of a
+    // guessed bird or of the day's: it is told only where the card's own number is.
+    describe('a file of a card\'s page that does not arrive', () => {
+      /** The kinds a card's page asks for, written out: a kind that joins the code's list is looked at here. */
+      const OF_A_CARD = ['bird-part', 'sightings', 'plates', 'fan-art', 'species', 'rulings'] as const
+      /** A language's file and Birdle's own code, which no card's page asks for. */
+      const OF_NO_CARD = ['language', 'birdle'] as const
+      const files = (sent: Sent[]) => names(sent).filter(name => name.startsWith('error-file-'))
+
+      it('is one of six kinds, and the two others are asked for by no card', () => {
+        expect(CARD_FILES).toEqual(OF_A_CARD)
+        expect(FILE_KINDS.filter(kind => !CARD_FILES.includes(kind))).toEqual(OF_NO_CARD)
+      })
+
+      it('is not told over Birdle, whichever kind it is and whatever card is open: a language\'s file and Birdle\'s code are', () => {
+        const { count, sent, said, pass } = browseAll()
+        count.visit('birdle')
+        count.drawn('birdle')
+        count.used('birdle-card')
+        for (const kind of OF_A_CARD)
+          count.met('error-file', kind)
+        pass(20000)
+        expect(said()).toEqual([visit, puzzle, told('birdle-card')])
+
+        for (const kind of OF_NO_CARD)
+          count.met('error-file', kind)
+        pass(5000)
+        expect(files(sent)).toEqual(['error-file-language', 'error-file-birdle'])
+      })
+
+      it('is not told for a card that was reached from Birdle or gone on to '
+        + 'from there, and is told once the list was on the screen', () => {
+        const { count, sent, pass } = browseAll()
+        count.visit('birdle')
+        count.drawn('birdle')
+        count.used('card-link')
+        count.drawn('card', A.withPlate)
+        for (const kind of OF_A_CARD)
+          count.met('error-file', kind)
+        count.drawn('card', A.birdWithPart)
+        for (const kind of OF_A_CARD)
+          count.met('error-file', kind)
+        pass(20000)
+        expect(files(sent)).toEqual([])
+
+        // Nothing was kept of them: the list says none of what failed before it.
+        count.drawn('list')
+        pass(20000)
+        expect(files(sent)).toEqual([])
+
+        // A card from the list is a card like any other, and a file of its page that fails is told.
+        count.drawn('card', A.withPlate)
+        for (const kind of OF_A_CARD)
+          count.met('error-file', kind)
+        pass(20000)
+        expect(files(sent)).toEqual(OF_A_CARD.map(kind => `error-file-${kind}`))
+      })
+
+      it('is not told for a card whose page was loaded from Birdle: a link of a card over it, in a tab of its own', () => {
+        const { count, sent, pass } = browseAll({ referrer: `https://${LIVE_HOST}/wingsearch/${DAILY_PATH}` })
+        // A file can fail before the router has spoken: the page it was loaded from is known from the start.
+        for (const kind of OF_A_CARD)
+          count.met('error-file', kind)
+        count.visit('card')
+        count.drawn('card', A.withPlate)
+        for (const kind of OF_A_CARD)
+          count.met('error-file', kind)
+        pass(20000)
+
+        expect(files(sent)).toEqual([])
+      })
+
+      it('is not told when it was asked for over Birdle and fails once the router is at the list, nor the other way round', () => {
+        const { count, sent, pass } = browseAll()
+        count.visit('list')
+        count.drawn('list')
+        expect(count.namesCards()).toBeTrue()
+        count.drawn('birdle')
+        // What asks for a file reads this when it asks (count-errors.ts).
+        const asked = count.namesCards()
+        expect(asked).toBeFalse()
+        count.drawn('list')
+        for (const kind of OF_A_CARD)
+          count.met('error-file', kind, asked)
+        pass(20000)
+        expect(files(sent)).toEqual([])
+
+        // Asked for on the list, and failed with Birdle on the screen.
+        count.drawn('birdle')
+        for (const kind of OF_A_CARD)
+          count.met('error-file', kind, true)
+        pass(20000)
+        expect(files(sent)).toEqual([])
+
+        // Anything but a plain yes for where it was asked is no yes.
+        count.drawn('list')
+        const met = count.met.bind(count) as (state: string, member: string, asked: unknown) => void
+        for (const no of [false, null, 0, '', 'true', 1, {}])
+          met('error-file', 'plates', no)
+        pass(20000)
+        expect(files(sent)).toEqual([])
+
+        count.met('error-file', 'plates', true)
+        pass(5000)
+        expect(files(sent)).toEqual(['error-file-plates'])
+      })
+
+      it('says where a card\'s own number is sent: not at Birdle, not at a card '
+        + 'reached from it, and again from the list or the rules question page on', () => {
+        const { count } = browseAll()
+        expect(count.namesCards()).toBeTrue()
+        count.visit('list')
+        count.drawn('list')
+        count.drawn('card', A.withPlate)
+        expect(count.namesCards()).toBeTrue()
+        count.drawn('birdle')
+        expect(count.namesCards()).toBeFalse()
+        count.drawn('card', A.withPlate)
+        count.drawn('card', A.bonus)
+        expect(count.namesCards()).toBeFalse()
+        count.drawn('rulings')
+        expect(count.namesCards()).toBeTrue()
+        count.drawn('birdle')
+        // An address that names no card shows the list.
+        count.drawn('card', 99999)
+        expect(count.namesCards()).toBeTrue()
+
+        const tab = browseAll({ referrer: `https://${LIVE_HOST}/wingsearch/${DAILY_PATH}` })
+        expect(tab.count.namesCards()).toBeFalse()
+      })
+    })
+
+    // Since 11 Dec 2026 a press on a card's page can say more of the card than it did: which
+    // kind of source a link leads to (a plate's scan, a picture of fan art), which site a bird
+    // is linked on, which of the two forms the page has, and that the page has a plate's credits.
+    // Over Birdle each would say something of a guessed bird, so a press there says what it
+    // said before, the fixed name of a link, and nothing more.
+    describe('a press on the page of a card whose number is not sent', () => {
+      /** Every member a press on a card's page can hand over beside a link's name, by its family. */
+      const MEMBERS: [ControlName, string][] = [
+        ['link-source', 'ruling'], ['link-source', 'scan'], ['link-source', 'licence'], ['link-source', 'fan-art'],
+        ['link-source', 'bird-part'], ['link-species', 'ebird'], ['link-species', 'all-about-birds'], ['link-species', 'wikipedia'],
+        ['bird-page-form', 'propose'], ['bird-page-form', 'correct'],
+      ]
+      /** The controls that only some cards' pages have, written out. */
+      const CONTROLS = ['plate-credits', 'translation-note', 'translation-english', 'ruling-original', 'correction-link'] as const
+      const press = (count: CountService) => {
+        const used = count.used.bind(count) as (control: string, member?: string) => void
+        for (const [control, member] of MEMBERS)
+          used(control, member)
+        for (const control of CONTROLS)
+          used(control)
+      }
+      const LINKS = ['link-source', 'link-species', 'bird-page-form']
+      const EVERYTHING = [...LINKS, ...MEMBERS.map(([control, member]) => `${control}-${member}`), ...CONTROLS]
+      const pressed = (sent: Sent[]) => names(sent).filter(name => EVERYTHING.includes(name))
+
+      it('is the code\'s two lists', () => {
+        expect(CARDS_MEMBERS).toEqual(LINKS as Family[])
+        expect(SOME_CARDS_CONTROLS).toEqual(CONTROLS)
+        expect(MEMBERS.map(([control, member]) => `${control}-${member}`).sort())
+          .toEqual(LINKS.flatMap(family => familyNames(family as Family)).sort())
+      })
+
+      it('says over Birdle the fixed name of a link, as it did, and not which: no kind of source, no site, no form, and no control '
+        + 'that only some cards have', () => {
+        const { count, sent, pass } = browse()
+        count.visit('birdle')
+        count.drawn('birdle')
+        count.used('birdle-card')
+        press(count)
+        pass(60000)
+
+        expect(names(sent)).toEqual(['/', '/birdle', 'birdle-card', ...LINKS])
+      })
+
+      it('says the same on a card that was reached from Birdle, and everything once the list was on the screen', () => {
+        const { count, sent, pass } = browse()
+        count.visit('birdle')
+        count.drawn('birdle')
+        count.used('card-link')
+        count.drawn('card', A.withPlate)
+        press(count)
+        pass(60000)
+        expect(pressed(sent)).toEqual(LINKS)
+
+        // What was not said is not held against the control: from the list on each is counted.
+        count.drawn('list')
+        count.drawn('card', A.withPlate)
+        press(count)
+        pass(120000)
+        expect(pressed(sent).sort()).toEqual([...EVERYTHING].sort())
+      })
+
+      it('says the same on a card whose page was loaded from Birdle', () => {
+        const { count, sent, pass } = browse({ referrer: `https://${LIVE_HOST}/wingsearch/${DAILY_PATH}` })
+        count.visit('card')
+        count.drawn('card', A.withPlate)
+        press(count)
+        pass(60000)
+
+        expect(pressed(sent)).toEqual(LINKS)
+      })
+
+      it('leaves Birdle\'s own names and the footer\'s as they are: which sheet, how a result went out, which link of the footer', () => {
+        const { count, sent, pass } = browse()
+        count.visit('birdle')
+        count.drawn('birdle')
+        count.used('birdle-sheet', 'how-to-play')
+        count.used('birdle-share', 'copied')
+        count.used('link-footer', 'what-is-counted')
+        count.used('bird-part-jump', 'range')
+        pass(60000)
+
+        expect(names(sent).slice(2)).toEqual([
+          'birdle-sheet', 'birdle-share', 'link-footer', 'bird-part-jump',
+          'birdle-sheet-how-to-play', 'birdle-share-copied', 'link-footer-what-is-counted', 'bird-part-jump-range',
+        ])
+      })
+
+      it('counts such a press as a press all the same: what the page meets after it is no longer held to four', () => {
+        const { count, sent, pass } = browseAll()
+        count.visit('birdle')
+        count.drawn('birdle')
+        count.used('plate-credits')
+        for (const state of ['error-app', 'address-unknown'] as const)
+          count.met(state)
+        for (const kind of ['language', 'birdle'] as const)
+          count.met('error-file', kind)
+        count.met('first-visit-line', 'shown')
+        pass(60000)
+
+        expect(names(sent).slice(2))
+          .toEqual(['error-app', 'address-unknown', 'error-file-language', 'error-file-birdle', 'first-visit-line-shown'])
+      })
+    })
+
+    describe('and the limit', () => {
+      it('never takes a turn from a control, a screen, a card or the language: sixteen of them wait apart, and leave last', () => {
+        const { count, sent, pass } = browseAll()
+        count.visit('list')
+        count.drawn('list')
+        count.shownIn('en')
+        // A control, after which a page load says everything it meets; ten things met in one moment; and then three controls and a card.
+        count.used('filter-reset')
+        for (const kind of ['language', 'bird-part', 'sightings', 'plates', 'fan-art', 'species', 'rulings', 'birdle'] as const)
+          count.met('error-file', kind)
+        count.met('error-app')
+        count.met('address-unknown')
+        for (const control of ['filters-opened', 'filter-rulings', 'language-opened'] as const)
+          count.used(control)
+        count.used('filter-food', 'fish')
+        count.drawn('card', A.withPlate)
+        pass(60000)
+
+        const order = names(sent)
+        const last = (group: string[]) => Math.max(...group.map(name => order.indexOf(name)))
+        const first = (group: string[]) => Math.min(...group.map(name => order.indexOf(name)))
+        const pressed = ['filter-reset', 'filters-opened', 'filter-rulings', 'language-opened', 'filter-food']
+        const drawn = ['view-list', 'view-card-bird', 'filter-food-fish', `view-card-bird-${A.withPlate}`, 'language-shown-en']
+        expect(order.length).toBe(1 + pressed.length + drawn.length + 1 + 10 + 1)
+        expect(last(pressed)).toBeLessThan(first(states(sent)))
+        expect(last(drawn)).toBeLessThan(first(states(sent)))
+        // Never more than four in a second and a tenth.
+        for (const { at } of sent)
+          expect(sent.filter(other => other.at >= at && other.at < at + 1100).length).toBeLessThanOrEqual(4)
+      })
+
+      it('drops what it met where sixteen such names wait, and nothing else for it', () => {
+        const { count, sent, pass } = browseAll()
+        count.visit('list')
+        count.drawn('list')
+        // Four requests have just left; then twenty-one names of what a page can meet arrive at once.
+        for (const control of ['filter-reset', 'filters-opened', 'filter-rulings'] as const)
+          count.used(control)
+        const all = [...familyNames('error-file'), ...familyNames('first-visit-line')]
+        for (const kind of ['language', 'bird-part', 'sightings', 'plates', 'fan-art', 'species', 'rulings', 'birdle'] as const)
+          count.met('error-file', kind)
+        for (const kind of ['shown', 'offered'] as const)
+          count.met('first-visit-line', kind)
+        count.met('error-app')
+        count.met('address-unknown')
+        count.listShows(true)
+        count.used('filter-eggs')
+        pass(60000)
+
+        // All thirteen found room (sixteen can wait), behind the controls and the screen.
+        expect(states(sent).sort()).toEqual([...all, 'address-unknown', 'error-app', 'list-empty'].sort())
+        expect(names(sent).slice(0, 5)).toEqual(['/', 'filter-reset', 'filters-opened', 'filter-rulings', 'filter-eggs'])
+      })
+    })
+  })
+
   describe('what it reads and writes', () => {
-    it('touches nothing of the browser but the host, the origin, the referrer, whether the page is seen and whether it is a robot', () => {
-      const { count, reads, trespasses, pass, show } = browse({
+    it('touches nothing of the browser but the host, the origin, the referrer, whether the '
+      + 'page is seen, whether it is a robot and whether it is the installed app', () => {
+      const { count, reads, trespasses, pass, show, hear, asked, heard } = browse({
         visible: false, views: VIEWS,
         address: WORDY,
         referrer: `https://www.example.com/${WORD}?${WORD}#${WORD}`,
@@ -2057,15 +2959,29 @@ describe('CountService', () => {
         count.used(control as ControlName)
         pass(2000)
       }
+      // What a page meets, and what the window says: an error is handed over as an event whose
+      // every part is watched, and the service reads none of it.
+      count.met('address-unknown')
+      count.met('error-file', 'language')
+      count.drawn('card', A.birdWithPart)
+      count.holds(A.birdWithPart, 'view-bird-maps', 'range')
+      count.listShows(true)
+      for (const event of ['error', 'unhandledrejection', 'appinstalled'])
+        hear(event)
+      pass(10000)
 
       // No cookie, no storage, no title, no path, search or fragment of the address: none was asked for, and nothing was set.
       expect(trespasses).toEqual([])
       expect([...reads].sort()).toEqual([
         'document.addEventListener', 'document.referrer', 'document.removeEventListener', 'document.visibilityState',
-        'location.hostname', 'location.origin', 'navigator.webdriver', 'performance.now',
-        'window.document', 'window.fetch', 'window.location', 'window.navigator', 'window.parent', 'window.performance',
-        'window.setTimeout',
+        'location.hostname', 'location.origin', 'media.matches', 'navigator.standalone', 'navigator.webdriver', 'performance.now',
+        'window.addEventListener', 'window.document', 'window.fetch', 'window.location', 'window.matchMedia', 'window.navigator',
+        'window.parent', 'window.performance', 'window.setTimeout',
       ])
+      // One question about how the page is shown, and three things heard at the window, each once.
+      expect(asked).toEqual(['(display-mode: standalone)'])
+      expect([...heard].map(([type, listeners]) => `${type} ${listeners.length}`))
+        .toEqual(['appinstalled 1', 'error 1', 'unhandledrejection 1'])
     })
 
     it('sends nothing of the page\'s address or of the page the visitor came from but that page\'s host', () => {
@@ -2123,6 +3039,40 @@ describe('pageKind', () => {
   it('answers with one of four words whatever it is handed', () => {
     for (const url of [`/${WORD}`, `/card/${WORD}`, `/birdle/${WORD}`, `/rulings?ask=${WORD}`, null, undefined])
       expect(['list', 'card', 'rulings', 'birdle']).toContain(pageKind(url))
+  })
+})
+
+describe('knownAddress', () => {
+  beforeEach(() => tryRulesPage(true))
+  afterEach(() => tryRulesPage())
+
+  it('knows the list\'s own address, Birdle, the rules question page\'s address and a card the card data has', () => {
+    for (const url of ['', '/', '/index', '/index.html', `/${DAILY_PATH}`, `/${RULINGS_PATH}`, `/card/${birdCards[0].id}`,
+      `/card/${HummingbirdCards[0].id}`, `/card/${BonusCards[0].id}`])
+      expect(knownAddress(url)).withContext(url).toBeTrue()
+  })
+
+  it('is not moved by what follows the path: a search, a question, a fragment', () => {
+    for (const url of [`/?find=${WORD}`, `/#${WORD}`, `/${RULINGS_PATH}?ask=${WORD}`, `/${DAILY_PATH}#${WORD}`,
+      `/card/${birdCards[0].id}?find=${WORD}&lang=de`, `/card/${birdCards[0].id}#range`, `/card/${birdCards[0].id};x=1`])
+      expect(knownAddress(url)).withContext(url).toBeTrue()
+  })
+
+  it('knows no address the app has no page for, and no card\'s address with a number that no card has', () => {
+    for (const url of [`/${WORD}`, '/daily', '/cards', '/card', '/card/', '/card/0', '/card/1', '/card/9999', '/card/017', `/card/${WORD}`,
+      `/card/${birdCards[0].id}/more`, `/${WORD}/card/${birdCards[0].id}`, '/rulings/more', '/404', '/404.html'])
+      expect(knownAddress(url)).withContext(url).toBeFalse()
+  })
+
+  it('knows the address the rules question page had while the site has no such page: the app shows the list there by design', () => {
+    tryRulesPage(false)
+    expect(knownAddress(`/${RULINGS_PATH}`)).toBeTrue()
+    expect(knownAddress(`/${RULINGS_PATH}?ask=${WORD}`)).toBeTrue()
+  })
+
+  it('answers yes or no whatever it is handed', () => {
+    for (const url of [undefined, null, 12, {}, WORD] as string[])
+      expect(typeof knownAddress(typeof url === 'string' ? url : '')).toBe('boolean')
   })
 })
 

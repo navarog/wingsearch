@@ -50,7 +50,7 @@
          about helping with a language, which the mark beside the select used to open. -->
     <p class="about">
       <app-language-sheet class="in-panel"></app-language-sheet>
-      <button type="button" appAnalyticsEvent="Show language support" (click)="about()">
+      <button type="button" appAnalyticsEvent="Show language support" appCount="language-help" (click)="about()">
         <mat-icon aria-hidden="true">help_outline</mat-icon><span [appWords]="WORDS.about"></span>
       </button>
     </p>

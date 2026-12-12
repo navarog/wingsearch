@@ -862,9 +862,9 @@ describe('BirdSideComponent', () => {
       })
 
       // The frame tells the count without cookies of a press on a control of the part, from its one
-      // click listener. The mark stands inside the part and is the site's: of the controls that came
-      // with a language's own texts none has a name in the count's list.
-      it('tells the count without cookies nothing of a press on it or in its box, and a control of the part is told beside it', () => {
+      // click listener. The mark stands inside the part and is the site's: that listener leaves it
+      // alone, and the mark and the buttons of its box say their own names by their own elements.
+      it('tells the count nothing of a press on it or in its box from that listener, and a control of the part is told beside it', () => {
         const used = spyOn(TestBed.inject(CountService), 'used')
         inGerman()
         mark().click()

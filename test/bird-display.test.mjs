@@ -44,7 +44,8 @@ test('the footer says what the painted birds are, in one line that ends with the
   const line = footer.match(/<span class="pictures">([\s\S]*?)<\/span><br>/)
   assert.ok(line, 'the footer has no line of the class "pictures"')
   assert.ok(line[1].includes(`appWords="${LINE}" after=" "`), 'the line\'s sentence is said through the lookup, with the space before its button')
-  assert.match(line[1], /<button\s+type="button" class="plate-credits" \(click\)="showPlateCredits\(\)" appWords="Plate credits"><\/button>$/,
+  // (The button also says its name to the count without cookies, like the same button under a plate.)
+  assert.match(line[1], /<button\s+type="button" class="plate-credits" appCount="plate-credits" \(click\)="showPlateCredits\(\)" appWords="Plate credits"><\/button>$/,
     'the line ends with a button that opens the list of credits')
   assert.equal(footer.split(LINE).length - 1, 1, 'the sentence stands in the footer once')
   // The button opens the list that the credit under a plate opens, by the same function.

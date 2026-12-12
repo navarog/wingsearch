@@ -1,6 +1,6 @@
 <!-- The mark. Its name is what a screen reader says for it, and the box's sentences are its
      description, so that they are read with the button whether the box is drawn or not. -->
-<button #mark type="button" class="texts-mark" [attr.aria-label]="words(NOTE.name)" [appEnglish]="inEnglish(NOTE.name)"
+<button #mark type="button" class="texts-mark" appCount="translation-note" [attr.aria-label]="words(NOTE.name)" [appEnglish]="inEnglish(NOTE.name)"
   [attr.aria-expanded]="open()" [attr.aria-controls]="id" [attr.aria-describedby]="id + '-says'" (click)="press()">
   <mat-icon aria-hidden="true">info_outline</mat-icon>
 </button>
@@ -16,7 +16,7 @@
     <p class="texts-checked" [appWords]="WORDS.checked"></p>
   </div>
   <p class="texts-actions">
-    <button type="button" class="texts-swap" [attr.aria-pressed]="english" [appWords]="english ? NOTE.hideEnglish : NOTE.showEnglish"
+    <button type="button" class="texts-swap" appCount="translation-english" [attr.aria-pressed]="english" [appWords]="english ? NOTE.hideEnglish : NOTE.showEnglish"
       (click)="toggle()"></button>
     <app-correction [form]="form" [about]="id + '-says'"></app-correction>
   </p>

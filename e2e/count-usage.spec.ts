@@ -2,7 +2,8 @@ import { readFileSync } from 'node:fs'
 import { Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
 import { ANATOMIST, HABITATS, KINDS, ROWS, SETS, pickSets } from './controls-walk'
-import { Drawn, FAMILIES, VIEW_NAMES, cardOf, cardsOf, familyOf, isUse, member, membersOf } from './count-names'
+import { FAMILIES_NOT_ON_THE_SITE, MORE_FAMILIES } from './count-more'
+import { Drawn, FAMILIES, VIEW_NAMES, cardOf, cardsOf, familyOf, isMet, isUse, member, membersOf, metBy } from './count-names'
 import { COUNTER, Counted, VIEWS, VISITS, counted, kept, leave } from './count-stand-in'
 import { ZONE, answerOf, birdNamed, guess, openDaily, reveal, rows, wrongGuessThat } from './daily'
 import { test, expect, openFilters, pickLanguage, searchBox, tiles } from './fixtures'
@@ -40,10 +41,15 @@ type Row = { id: number, 'Common name'?: string, 'Bonus card'?: string, 'Scienti
 const BIRDS: Row[] = json('src/assets/data/master.json')
 const BONUS: Row[] = json('src/assets/data/bonus.json')
 
-/** The names of use that were sent since the last page load, sorted: names that leave in one moment can arrive either way round. */
+/**
+ * The names of use that were sent since the last page load, sorted: names that leave in one moment can arrive either way round.
+ * What a page met without a press (a plate on a bird's page, its maps, a file that did not arrive) is a list of its own,
+ * `told.met()`, which count-met.spec.ts holds: these are the controls, the screens, which one it was and the language, as
+ * they were before a page said what it met.
+ */
 const sinceVisit = (told: Counted) => {
   const all = told.arrived.map(address => new URL(address).searchParams.get('p'))
-  return all.slice(all.lastIndexOf('/') + 1).filter(isUse).sort()
+  return all.slice(all.lastIndexOf('/') + 1).filter(name => isUse(name) && !isMet(name)).sort()
 }
 /** The names a card's page says the first time it is drawn: its kind, whether it ends with the part about the bird, and the card's own. */
 const pageOf = (card: Drawn) => [
@@ -58,7 +64,9 @@ const soon = { timeout: 15_000, intervals: [200] }
 /** Every request to the counter is a POST with the fields `p`, `e` and the mark of a test's browser, or a path; and only a view by kind is at the views address. */
 async function expectOnlyNames(told: Counted) {
   // A request is in `arrived` the moment it comes and in `counts` once its headers are read: the newest may be between the two.
-  await expect.poll(() => told.counts.length, { message: 'every request that arrived has been read' }).toBe(told.arrived.length)
+  // Both lists are read at every look: a request can still arrive while this waits, and a number of
+  // requests that was read once when the wait began could then never be met.
+  await expect.poll(() => told.arrived.length - told.counts.length, { message: 'every request that arrived has been read' }).toBe(0)
   for (const count of told.counts) {
     expect(count.method).toBe('POST')
     expect(count.body).toBeNull()
@@ -122,7 +130,8 @@ for (const [consent, who] of WHO) {
         await page.locator('app-daily-help dialog').getByRole('button', { name: 'Start guessing' }).click()
         await page.locator('.daily a.back').click()
         await expect(tiles(page).first()).toBeVisible()
-        expected.push('birdle-link')
+        // The link to Birdle, and the way back from it, which has a name of its own (count-met.spec.ts).
+        expected.push('birdle-link', 'birdle-to-list')
         await expect.poll(() => told.plain().filter(count => count.startsWith(VISITS)), soon).toEqual([visit, `${VISITS} p=/birdle`])
         await page.waitForTimeout(1500)
         expect(sinceVisit(told)).toEqual(sorted(expected))
@@ -177,7 +186,9 @@ for (const [consent, who] of WHO) {
         // No control was pressed and no filter was used: nothing but the screens, the cards and the language.
         expect(told.controls()).toEqual([])
         expect(told.members()).toEqual([])
-        const everything = told.counts.map(count => decodeURIComponent(count.url)).join(' ')
+        // The page of a bird says which maps it has by one of four fixed words, and `range` is one of them: that name is
+        // read past here, where the word stands for the fragment of an address.
+        const everything = told.counts.map(count => decodeURIComponent(count.url)).join(' ').replaceAll('p=view-bird-maps-range&', 'p=&')
         expect(everything).not.toMatch(new RegExp(`${WORD}|heron|fish|bowl|range|cowbird|99999`))
         await expectOnlyNames(told)
         await leave(told)
@@ -441,9 +452,10 @@ for (const [consent, who] of WHO) {
       await page.waitForTimeout(1500)
       expect(told.languages()).toEqual(['language-shown-en', 'language-shown-de', 'language-shown-fr'])
       // The picker stands among the filters, which were opened for each pick, and it was opened four times: each of the two
-      // names once. What was picked in it is told by the language that is then shown.
-      expect(told.controls()).toEqual(['filters-opened', 'language-opened'])
-      expect(told.members()).toEqual([])
+      // names once. What was picked in it is told by the language that is then shown, and since a pick has a name of its
+      // own (count-met.spec.ts) by that name and by which language it was, each language once.
+      expect(told.controls()).toEqual(['filters-opened', 'language-opened', 'language-picked'])
+      expect(told.members()).toEqual(['language-picked-de', 'language-picked-en', 'language-picked-fr'])
 
       // A page loaded again is shown in the language that was picked last, for every visitor: a cookie keeps it for one who
       // has answered, and the address carries it for one who has not. It is told once its words are there, and English is not.
@@ -593,6 +605,8 @@ test.describe('the language', () => {
     await expect(tiles(page)).toHaveCount(18)
     await page.waitForTimeout(2500)
     expect(sinceVisit(told)).toEqual(['view-list'])
+    // What is told is that a file of that kind did not arrive: one fixed name, with nothing of the language or of the file's address.
+    expect(told.met()).toEqual(['error-file-language'])
     // A language the visitor then picks, whose file arrives, is told.
     await pickLanguage(page, 'Polski')
     await expect(page.locator('html')).toHaveAttribute('lang', 'pl')
@@ -609,6 +623,10 @@ test.describe('Birdle', () => {
   const opened = `${VISITS} p=/birdle`
   const tried = (number: number, solved = false) => `${VISITS} p=birdle-try-${number}-${solved ? 'successful' : 'unsuccessful'} e=true`
   const cardPage = (page: Page) => page.locator('.card-page-panel')
+  /** The page of the card that is open over the puzzle, which the puzzle opens itself: its dialog has an id of its own. */
+  const puzzleCard = (page: Page) => page.locator('.card-page-panel:has(#birdle-card)')
+  /** Every card that is open, a bird's page or a bonus card's dialog, whoever opened it. */
+  const openCards = (page: Page) => page.locator('.card-detail-panel')
   const ANSWER = answerOf()
   const NAME = ANSWER['Common name']
   /** A bird to guess wrong with whose page has a ruling that links to another card. */
@@ -647,8 +665,11 @@ test.describe('Birdle', () => {
 
     // Birdle's own line and the two guesses, as before there were names of screens.
     expect(told.plain()).toEqual([visit, opened, tried(1), tried(2, true)])
-    // Of use: the language, and the fold that was pressed. No screen, no card, nothing that says which.
-    expect(told.uses()).toEqual(['language-shown-en', 'card-words-fold'])
+    // Of use: the language, that a card was opened over Birdle, which is one name whichever card it is and is said once
+    // for the two cards, and the fold that was pressed. No screen, no card, nothing that says which.
+    expect(told.uses()).toEqual(['language-shown-en', 'birdle-card', 'card-words-fold'])
+    // And nothing of what a card's page meets: a plate or none, a picture of fan art and the maps are things of the bird.
+    expect(told.met()).toEqual([])
     expect(told.views()).toEqual([])
     expect(told.cards()).toEqual([])
     for (const count of told.counts) {
@@ -682,16 +703,27 @@ test.describe('Birdle', () => {
       expect(led.number === guessed.id, 'the link leads to the guessed bird itself').toBe(itself)
       await link.click()
       await expect(page).toHaveURL(new RegExp(`/card/${led.number}$`))
-      const byKind = sorted(['language-shown-en', 'card-link', ...pageOf(led).filter(said => said !== own(led))])
+      // The puzzle's card closes while the list's opens, so two cards' pages stand in the page for a moment: the list's is the one that stays.
+      await expect(puzzleCard(page)).toHaveCount(0)
+      await expect(openCards(page)).toHaveCount(1)
+      // The card over Birdle said that a card was opened there (`birdle-card`), which is one name for every card.
+      const byKind = sorted(['language-shown-en', 'birdle-card', 'card-link', ...pageOf(led).filter(said => said !== own(led))])
       await expect.poll(() => sinceVisit(told), soon).toEqual(byKind)
       // Back: Birdle, with the guessed bird's card open over it again. Forward: the card's address once more. Nothing more.
+      // Each step is waited for by the card's page it ends at, the puzzle's or the list's: the card it leaves is in the page a moment longer,
+      // and where the link led to the guessed bird itself that page has the same name.
       await page.goBack()
-      await expect(cardPage(page).locator('h1')).toHaveText(name)
+      await expect(puzzleCard(page).locator('h1')).toHaveText(name)
+      await expect(openCards(page)).toHaveCount(1)
       await page.goForward()
       await expect(page).toHaveURL(new RegExp(`/card/${led.number}$`))
+      await expect(puzzleCard(page)).toHaveCount(0)
+      await expect(openCards(page)).toHaveCount(1)
       await page.waitForTimeout(1500)
       expect(sinceVisit(told)).toEqual(byKind)
       expect(told.cards()).toEqual([])
+      // Nothing of what the card's page meets either: whether a bird has a plate, a picture of fan art or a map is a thing of the bird.
+      expect(told.met()).toEqual([])
       for (const count of told.counts) {
         expect(decodeURIComponent(count.url).toLowerCase(), count.url).not.toContain(name.toLowerCase())
         expect(count.fields.p.replace(/^birdle-try-1-/, ''), `${count.fields.p}: a digit but the number of a guess`).not.toMatch(/[0-9]/)
@@ -702,9 +734,10 @@ test.describe('Birdle', () => {
       // the second it is gone. Two steps in a row came before the page had drawn the first: no card was there yet,
       // so the wait for none held nothing, and the press on the link went nowhere or met the card, which opened late.
       await page.goBack()
-      await expect(cardPage(page).locator('h1')).toHaveText(name)
+      await expect(puzzleCard(page).locator('h1')).toHaveText(name)
+      await expect(openCards(page)).toHaveCount(1)
       await page.goBack()
-      await expect(cardPage(page)).toHaveCount(0)
+      await expect(openCards(page)).toHaveCount(0)
       await page.getByRole('link', { name: 'All cards' }).click()
       await expect(tiles(page)).toHaveCount(18)
       await tiles(page).first().click()
@@ -733,7 +766,8 @@ test.describe('Birdle', () => {
     const visits = () => told.arrived.filter(address => new URL(address).searchParams.get('p') === '/').length
     const ofThePress = (said: string) => said === 'bird-part-jump' || familyOf(said) === 'bird-part-jump'
     /** What the tab's last page load has said: the names since the last visit, without the two of the press in Birdle's tab. */
-    const ofTheTab = () => sinceVisit(told).filter(said => !ofThePress(said))
+    // The card over Birdle said that a card was opened there (`birdle-card`), in Birdle's tab: one name for every card.
+    const ofTheTab = () => sinceVisit(told).filter(said => !ofThePress(said) && said !== 'birdle-card')
     await openDaily(page)
     await guess(page, WITH_PART)
     await rows(page).getByRole('button', { name: `Open the card of ${WITH_PART}`, exact: true }).click()
@@ -753,7 +787,7 @@ test.describe('Birdle', () => {
     await expect.poll(ofTheTab, soon).toEqual(byKind)
     // The press on the name is counted in the puzzle's tab, as on any card's page: the row's name and the section, nothing of the bird.
     // The two are waited for before the tab is loaded again, so that they stand before the next visit whichever way round they came.
-    await expect.poll(told.controls, soon).toEqual(['bird-part-jump'])
+    await expect.poll(told.controls, soon).toEqual(['birdle-card', 'bird-part-jump'])
     await expect.poll(() => told.members().map(familyOf), soon).toEqual(['bird-part-jump'])
     expect(told.uses().filter(ofThePress)).toHaveLength(2)
 
@@ -766,6 +800,8 @@ test.describe('Birdle', () => {
     expect(sinceVisit(told)).toEqual(byKind)
     expect(told.uses().filter(ofThePress)).toHaveLength(2)
     expect(told.cards()).toEqual([])
+    // Nothing of what the card's page meets, in either tab and after either load: a plate, a picture of fan art, the maps.
+    expect(told.met()).toEqual([])
     for (const count of told.counts) {
       expect(decodeURIComponent(count.url).toLowerCase(), count.url).not.toContain(WITH_PART.toLowerCase())
       expect(count.fields.p.replace(/^birdle-try-1-/, ''), `${count.fields.p}: a digit but the number of a guess`).not.toMatch(/[0-9]/)
@@ -863,8 +899,13 @@ for (const views of ['', VIEWS])
       expect(left[first + 4].at - left[first].at, `between the request ${first} and the fourth after it`).toBeGreaterThanOrEqual(1000)
     // The fixed names of what was drawn: the kind of card, and the two kinds of page the fifty birds have between them.
     const kinds = [...new Set(birds.map(card => card.part ? 'view-bird-part' : 'view-no-bird-part'))]
-    expect(sorted(left.map(({ name }) => name).filter(name => !/[0-9]/.test(name) && name !== 'wingsearch-view-card')))
+    expect(sorted(left.map(({ name }) => name).filter(name => !/[0-9]/.test(name) && name !== 'wingsearch-view-card' && !isMet(name))))
       .toEqual(sorted(['view-card-bird', ...kinds, 'card-words-fold']))
+    // What the pages met without a press (a plate or none, a picture of fan art, the maps) is a few fixed names more, each
+    // once, which wait behind everything else: none left before the last card's own name that was sent.
+    const met = left.map(({ name }) => name).filter(isMet)
+    expect(new Set(met).size, 'no name of what a page met twice').toBe(met.length)
+    for (const name of met) expect(birds.flatMap(metBy), name).toContain(name)
     // With a views address no name of a screen and no card's own name left before the last view of the hurry had.
     if (views) {
       const names = left.map(({ name }) => name)
@@ -902,6 +943,7 @@ test('the families of this file and of count-controls.spec.ts are the families o
     'language-shown',
   ]
   // The frame of a bird's two maps is count-controls.spec.ts's, with a made-up map: no test of this file turns the frame of a bird of the build.
-  expect(sorted([...here, 'bird-map-switched'])).toEqual(sorted(FAMILIES))
+  // The families that came with the links, the picker, Birdle's buttons and what a page meets are count-met.spec.ts's.
+  expect(sorted([...here, 'bird-map-switched', ...MORE_FAMILIES, ...FAMILIES_NOT_ON_THE_SITE])).toEqual(sorted(FAMILIES))
   expect(ANATOMIST).toBe(BONUS[0].id)
 })
