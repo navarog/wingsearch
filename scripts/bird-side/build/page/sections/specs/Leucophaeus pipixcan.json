@@ -15,6 +15,7 @@
   {
    "part": "lead",
    "title": "A gull of the prairie lakes",
+   "with": ["habitat"],
    "tiles": [
     {
      "line": {
