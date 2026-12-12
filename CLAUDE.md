@@ -9174,7 +9174,9 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   And `filters-opened` is sent less from a wide window, where the filters stand open when the page opens and a press that shows them follows one that hid them.
   **The list of fixed names is to stay short.**
   `count.service.spec.ts` and `test/count.test.mjs` hold the names of controls under seventy and write the names of screens and of what a page meets out.
-  **The list has 59 names, one short of that limit**: the next control that gets a name meets both tests, and the limit is then raised on purpose, in both, or a name is given up.
+  **The list has 64 names.**
+  The limit was sixty while the list had 59, and was raised to seventy, on purpose and in both tests, when the band's two links and the three buttons of the filters' frame got their names.
+  The next time the list meets the limit, the limit is raised on purpose again, in both, or a name is given up.
   The members are as many as the site's data has, and a card that is added brings its name with it.
   **To count another control**:
   add its name to the list,
