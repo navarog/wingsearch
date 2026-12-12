@@ -104,7 +104,7 @@ One entry per plate, by card id:
 | `also` | other species plainly visible on the plate, by scientific name |
 | `cut` | the settings the picture was cut with, where it was not cut with none ("The cut" and "Painted scenes", below) |
 | `scene` | `"removed"` where the plate's painted scene was left out of the cut, and only there. The credit then says "Edited for Wingsearch: painted scene removed." ("Painted scenes", below) |
-| `shows` | `"female"` where the plate shows the female alone and its sheet has no other figure of the bird, with the words that rests on under `read.shows`. The credit then says so, in the sentence about the name the plate prints ("Four answers of 11 December 2026", below) |
+| `shows` | `"female"` where the plate shows the female alone and its sheet has no other figure of the bird, with the words that rests on under `read.shows`. The credit then says so: in the sentence about the name the plate prints where the sheet letters a word for the female, and in a sentence of its own where it letters none ("Four answers of 11 December 2026", below) |
 | `picture` | size and SHA-256 of the picture the cutter makes from the scan. Where the plate has no `edit`, that is `src/assets/cards/birds-plates/<id>.webp` |
 | `edit` | only where the plate was edited after the cut ("The edit", below): the outcome, one sentence on why, the operations, the masks with their hashes, the model the masks were made with and its prompts, the words the credit adds, and under `edit.picture` the size and SHA-256 of the edited picture, which is then the pack's file |
 | `large` | where the plate has a larger picture for a card's page: the size, the bytes and the SHA-256 of `src/assets/cards/birds-plates/large/<id>.webp`, the size of the bird in the scan (`scan`) and, where an upscaler enlarged it, the upscaler under `upscaled` ("The larger picture on a card's page", below). Of a plate with an `edit` it is the larger picture of the edit, which `style/plate_style.py large` writes and pins, and never an upscaler's |
@@ -1225,8 +1225,8 @@ below). What is known of them and kept:
   Rousset"); the barred male is not on it. The Red Avadavat's sheet (416) has two prints, and
   the record is of the large one, by Seligmann after Edwards: a brown bird with a yellow belly
   and white spots, the hen or a young bird, not the red cock. Neither credit says so: a record
-  can say that its plate shows the female alone since 11 December 2026, where the sheet prints
-  the word ("Four answers of 11 December 2026", below), and neither of these sheets does.
+  can say that its plate shows the female alone since 11 December 2026 ("Four answers of 11
+  December 2026", below), and neither of these two records was changed for it.
 
 ## The edit
 
@@ -2119,9 +2119,10 @@ later, for a leaf that the search did not list (`later`).
 
 **A plate may show the female alone where its sheet has no other figure, and its credit says
 so.** The pack takes a plate as its card's bird where it shows the bird as the card names it. A
-sheet that shows the female alone, and says so in its lettering, may be the card's plate. Its
-record says so, quotes the words it rests on, and gives the plate's lettering, with its word for
-the female, as the name the plate prints:
+sheet that shows the female alone may be the card's plate. Its record says so and quotes the
+words it rests on, which have a word for the female, and the credit says it once, in one of two
+ways. Where the sheet says so in its lettering, the record gives the plate's lettering, with its
+word for the female, as the name the plate prints:
 
 ```json
 "shows": "female",
@@ -2130,16 +2131,27 @@ the female, as the name the plate prints:
 ```
 
 The credit then says it in the sentence it has for a plate's printed name, "The plate names this
-bird Botaurus lentiginosus. Female.", under the plate and in the bird's row of the list, so no
-new sentence came into any language. The import refuses `shows` without quoted words, a word
-other than `female`, and a `printedName` that does not hold the sheet's word for the female
-("female", "hen", the word's Latin, French, German or Dutch form, or the sign ♀), because the
-credit would then not say it. A sheet that does not print the word cannot be said this way: it
-would need a sentence of its own in the credit, in every language, which is not built. The two
-plates of the pack that show another plumage than the card's picture brings to mind (the note on
-cards 607 and 416, under "The cut") are as they were and have no such field: the Barred
-Antshrike's sheet shows the female alone and letters no word for her, and the Red Avadavat's
-sheet has two prints.
+bird Botaurus lentiginosus. Female.", under the plate and in the bird's row of the list. Where
+the sheet letters no word for her, the record quotes a fetched page, by the field of the file's
+own page or by the address of another page:
+
+```json
+"shows": "female",
+"read": { "shows": [{ "field": "description", "words": "<the page's words that say that the plate shows the female>" }] }
+```
+
+The import then writes `"shows": "female"` into the plate's credit, and the credit has a sentence
+of its own for it, after everything else it says of the ground and of the bird's name: "The plate
+shows the female." It is a row of the translators' sheets that no language has translated, so
+every other language shows it in English and says so. The import refuses `shows` without quoted
+words, quoted words that have no word for the female ("female", "hen", the word's Latin, French,
+German or Dutch form, or the sign ♀), a word other than `female`, on a sheet that letters the
+word a `printedName` that does not hold it, and on a sheet that letters none a `printedName` that
+has such a word, because the credit would then not say it or would say it of lettering that was
+not read. The two plates of the pack that show another plumage than the card's picture brings to
+mind (the note on cards 607 and 416, under "The cut") are as they were and have no such field: no
+record that was in the pack was changed for this. The Barred Antshrike's sheet shows the female
+alone and letters no word for her, and the Red Avadavat's sheet has two prints.
 
 ## Holding a plate back, and bringing it back
 

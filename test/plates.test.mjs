@@ -180,6 +180,11 @@ const licenceOf = plate => ({
 // The two grounds that rest on a year of death: the line about the ground then names who died last of those who
 // drew the plate, with the year.
 const DIED_BY_A_YEAR = ['artist', 'died-by-1955']
+// The words a sheet letters for the female, as the import compares them (FEMALE_PRINTED there), and whether the words
+// a record quotes for what its plate shows have one that is lettered on the sheet. Where they have, the name the plate
+// prints carries it; where they have not, the credit says in a sentence of its own that the plate shows the female.
+const FEMALE_LETTERED = /\bfemale\b|\bfem\b|\bfemina\b|\bfoemina\b|\bfemelle\b|\bweibchen\b|\bwijfje\b|\bhen\b|♀/
+const letteredFemale = plate => (plate.read?.shows ?? []).some(entry => entry.on === 'plate' && FEMALE_LETTERED.test(entry.words.toLowerCase()))
 const creditOf = plate => ({
     artist: plate.artist,
     ...(plate.work === undefined ? {} : { work: plate.work }),
@@ -194,6 +199,7 @@ const creditOf = plate => ({
     ...(plate.pageSays.copyrightNotice === undefined ? {} : { noticeYear: plate.pageSays.copyrightNotice.year }),
     ...(plate.nameOfAnother === undefined ? {} : { nameOfAnother: plate.nameOfAnother }),
     ...(plate.printedName === undefined ? {} : { printedName: plate.printedName }),
+    ...(plate.shows === undefined || letteredFemale(plate) ? {} : { shows: plate.shows }),
     ...(plate.licence === undefined ? {} : { licence: licenceOf(plate) }),
     ...(plate.also === undefined ? {} : { also: plate.also }),
     ...(plate.scene === undefined ? {} : { scene: plate.scene }),
@@ -749,28 +755,35 @@ test('a file whose page says that it was changed after the scan was made is held
     for (const [id, [, where]] of Object.entries(SAID_TO_BE_CHANGED))
         assert.equal(where === 'file history', (everything[id].pageSays.versions ?? 1) > 1, `${id}: ${where}, and ${everything[id].pageSays.versions ?? 1} version(s)`)
 
-    // And the rule can fail. A held line taken out with nothing quoted: the plate would be shown, and nothing says what was changed.
+    // And the rule can fail. The examples stand on the first plate of the list as it was while it was held back,
+    // whatever it is today: its record without the quote, and a line under "held" with the page's words.
     const [first, second] = Object.keys(SAID_TO_BE_CHANGED)
-    const without = id => Object.fromEntries(Object.entries(held).filter(([key]) => key !== id))
-    assert.match(changedProblems(everything, without(first)).join('\n'),
+    const unquoted = structuredClone(everything)
+    delete unquoted[first].pageSays.changed
+    const asHeld = { bird: everything[first].bird, why: `The file is not the scan as it was made. Its page says "${SAID_TO_BE_CHANGED[first][0]}".`, words: SAID_TO_BE_CHANGED[first][0] }
+    const heldThen = { ...held, [first]: held[first] ?? asHeld }
+    assert.deepEqual(changedProblems(unquoted, heldThen), [])
+    // A held line taken out with nothing quoted: the plate would be shown, and nothing says what was changed.
+    const without = id => Object.fromEntries(Object.entries(heldThen).filter(([key]) => key !== id))
+    assert.match(changedProblems(unquoted, without(first)).join('\n'),
         new RegExp(`^${first} .*is neither held back with those words nor does its record quote them \\("pageSays\\.changed"\\)$`))
     // The same with the words quoted where they stand: it passes, held back or not.
-    const quoting = (id, words, where) => { const records = structuredClone(everything); records[id].pageSays.changed = { words, where }; return records }
+    const quoting = (id, words, where) => { const records = structuredClone(unquoted); records[id].pageSays.changed = { words, where }; return records }
     assert.deepEqual(changedProblems(quoting(first, ...SAID_TO_BE_CHANGED[first]), without(first)), [])
-    assert.deepEqual(changedProblems(quoting(first, ...SAID_TO_BE_CHANGED[first]), held), [])
+    assert.deepEqual(changedProblems(quoting(first, ...SAID_TO_BE_CHANGED[first]), heldThen), [])
     // The words of one card in the record of another, other words than the page's, and the right words in the wrong place.
     assert.match(changedProblems(quoting(first, ...SAID_TO_BE_CHANGED[second]), without(first)).join('\n'), new RegExp(`^${first} .*"pageSays\\.changed" is not what the page says of the change`))
     assert.match(changedProblems(quoting(first, 'sharpened', 'file history'), without(first)).join('\n'), /"pageSays\.changed" is not what the page says of the change/)
     assert.match(changedProblems(quoting('303', SAID_TO_BE_CHANGED[303][0], 'file history'), without('303')).join('\n'), /^303 .*"pageSays\.changed" is not what the page says of the change/)
     // A held line that quotes other words than the page's, and one for another reason, with nothing quoted.
-    assert.match(changedProblems(everything, { ...held, [first]: { ...held[first], words: 'sharpened' } }).join('\n'), /is neither held back with those words nor does its record quote them/)
-    assert.match(changedProblems(everything, { ...without(first), [first]: { bird: everything[first].bird, why: 'The cut loses the bird. For this test.', seen: 'for this test' } }).join('\n'),
+    assert.match(changedProblems(unquoted, { ...heldThen, [first]: { ...heldThen[first], words: 'sharpened' } }).join('\n'), /is neither held back with those words nor does its record quote them/)
+    assert.match(changedProblems(unquoted, { ...without(first), [first]: { bird: everything[first].bird, why: 'The cut loses the bird. For this test.', seen: 'for this test' } }).join('\n'),
         /is neither held back with those words nor does its record quote them/)
     // A plate that is held back for such a file, or whose record quotes a change, and that the list does not have.
     const shown = Object.keys(plates).find(id => !(id in SAID_TO_BE_CHANGED))
     assert.match(changedProblems(everything, { ...held, [shown]: { bird: plates[shown].bird, why: 'The file is not the scan as it was made. For this test: "sharpened".', words: 'sharpened' } }).join('\n'),
         new RegExp(`^${shown}: held back for a file that was changed after the scan was made, and not on the list of such files$`))
-    assert.match(changedProblems(quoting(shown, 'sharpened', 'Other versions'), held).join('\n'),
+    assert.match(changedProblems(quoting(shown, 'sharpened', 'Other versions'), heldThen).join('\n'),
         new RegExp(`^${shown} .*the record quotes a change of the file \\("pageSays\\.changed"\\), and the plate is not on the list of such files$`))
 })
 
@@ -3063,9 +3076,10 @@ test('a plate whose painted scene the cut left out and that was edited after the
 
 // A plate may show the female alone where the sheet has no other figure of the bird, and its credit then says so
 // (answered on 11 December 2026). The record says it ("shows": "female") and quotes the words it rests on
-// ("read.shows"). The credit says it in the words the sheet itself prints: the sentence "The plate names this bird
-// ..." carries "printedName", which then holds the sheet's word for the female. A sheet that does not print the word
-// has no sentence of the credit, and such a record is refused: a new sentence would be a new string of the site.
+// ("read.shows"), which have a word for the female. The credit says it once. Where the sheet itself letters the word,
+// the sentence "The plate names this bird ..." carries "printedName", which then holds the sheet's word for the
+// female. Where the sheet letters none, the words are a fetched page's and the credit has a sentence of its own,
+// "The plate shows the female.", a string of the pack.
 test('a plate that shows the female alone says so in its record, with the words it rests on, and in its credit', needsPython, async () => {
     const pictures = mkdtempSync(join(tmpdir(), 'plates-pictures-'))
     try {
@@ -3083,12 +3097,34 @@ test('a plate that shows the female alone says so in its record, with the words 
         // The site's sentence for it is a string of the pack, with the place the printed words go.
         assert.ok(strings.includes('The plate names this bird {name}.'))
 
+        // A sheet that letters no word for her: the page's words are quoted, the name the plate prints, where there
+        // is one, is the name alone, and the credit says "shows", for which the site has a sentence of its own.
+        const unlettered = plate => {
+            plate.read.shows = [{ field: 'description', words: 'Plate 12. Botaurus lentiginosus, the female' }]
+            delete plate.printedName
+            plate.read.name = structuredClone(MADE_UP_RECORD).read.name
+            if (plate.read.name === undefined) delete plate.read.name
+        }
+        const bySentence = await tried(unlettered)
+        assert.equal(bySentence.code, 0, bySentence.stderr)
+        assert.deepEqual(bySentence.written.credits, { [MADE_UP_ID]: { ...MADE_UP_CREDIT, shows: 'female' } })
+        assert.ok(strings.includes('The plate shows the female.'))
+        assert.match(read('src/app/plates/plates.service.ts'), /export const SHOWS_FEMALE = phrase\('The plate shows the female\.'\)/)
+        const withAName = await tried(plate => { unlettered(plate); plate.printedName = 'Ardea minor'; plate.read.name = [{ on: 'plate', words: 'Ardea minor.' }, { field: 'description', words: 'Plate 12. Botaurus lentiginosus, the female' }] })
+        assert.equal(withAName.code, 0, withAName.stderr)
+        assert.deepEqual(withAName.written.credits, { [MADE_UP_ID]: { ...MADE_UP_CREDIT, printedName: 'Ardea minor', shows: 'female' } })
+
         const refused = [
             ['no words it rests on', plate => delete plate.read.shows, /"read\.shows": the words the record rests on where it says that the plate shows the female alone/],
             ['words without where they stand', plate => { plate.read.shows = [{ words: 'Female.' }] }, /"read\.shows": the words the record rests on where it says that the plate shows the female alone/],
-            ['words of the page alone, on a sheet that does not print the word', plate => { plate.read.shows = [{ field: 'description', words: 'the female' }] },
-                /"read\.shows": the sheet's own word for the female, as it is lettered, marked "on": "plate"\. .* for a sheet that does not print the word the credit has no sentence yet/],
-            ['lettering that has no word for the female', plate => { plate.read.shows = [{ on: 'plate', words: 'Botaurus lentiginosus.' }] }, /"read\.shows": the sheet's own word for the female/],
+            ['a printed name with a word for the female that the quoted lettering does not have', plate => { plate.read.shows = [{ field: 'description', words: 'the female' }] },
+                /"printedName": a word for the female that the sheet's lettering quoted under "read\.shows" does not have/],
+            ['lettering that has no word for the female', plate => { plate.read.shows = [{ on: 'plate', words: 'Botaurus lentiginosus.' }] },
+                /"read\.shows": the words quoted do not say that the plate shows the female/],
+            ['words of the page that say nothing of a female', plate => { unlettered(plate); plate.read.shows = [{ field: 'description', words: 'Plate 12. Botaurus lentiginosus' }] },
+                /"read\.shows": the words quoted do not say that the plate shows the female/],
+            ['words of the page without where they stand', plate => { unlettered(plate); plate.read.shows = [{ words: 'the female' }] },
+                /"read\.shows": the words the record rests on where it says that the plate shows the female alone/],
             ['a credit that does not say it', plate => delete plate.printedName, /"printedName": the credit of a plate that shows the female alone says so/],
             ['a credit that names the bird and not the female', plate => { plate.printedName = 'Botaurus lentiginosus. Fem'; plate.read.name[0].words = 'Botaurus lentiginosus. Fem. Female.' },
                 /"printedName": the credit of a plate that shows the female alone says so/],
@@ -3103,9 +3139,14 @@ test('a plate that shows the female alone says so in its record, with the words 
         // The sheet's own sign or its word in another language is its word.
         const sign = await tried(plate => { plate.printedName = 'Botaurus lentiginosus ♀'; plate.read.name[0].words = 'Botaurus lentiginosus ♀'; plate.read.shows = [{ on: 'plate', words: '♀' }] })
         assert.equal(sign.code, 0, sign.stderr)
-        // No record of the pack says it without the words and the credit: the import runs on the committed records (above).
-        for (const [id, plate] of Object.entries(everything))
-            assert.ok(plate.shows === undefined || (plate.read.shows?.length > 0 && plate.printedName), `${id}: "shows" without its words or its credit`)
+        // No record of the pack says it without the words and the credit: the import runs on the committed records
+        // (above), and the credit the site has says it in one of the two ways.
+        for (const [id, plate] of Object.entries(everything)) {
+            if (plate.shows === undefined) continue
+            assert.ok(plate.read.shows?.length > 0, `${id}: "shows" without its words`)
+            if (letteredFemale(plate)) assert.match(plate.printedName?.toLowerCase() ?? '', FEMALE_LETTERED, `${id}: the sheet letters a word for the female, and the name the plate prints does not have it`)
+            else if (!(id in held)) assert.equal(manifest[id]?.shows, 'female', `${id}: the sheet letters no word for the female, and the credit does not say that the plate shows her`)
+        }
     } finally {
         rmSync(pictures, { recursive: true, force: true })
     }

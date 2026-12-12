@@ -1461,7 +1461,10 @@ which passes on each ground that rests on the plate itself and is refused on a l
 on a plate whose painted scene the cut left out and that was edited after the cut,
 whose credit has to say both,
 and on a plate that shows the female alone,
-which passes with the sheet's word for her in its credit and is refused without quoted words and without that word.
+which passes with the sheet's word for her in its credit,
+and with the credit's own sentence where the sheet letters no word for her,
+and is refused without quoted words,
+with quoted words that say nothing of a female and without the sheet's word where the sheet letters one.
 It runs `scripts/plates/check-fetched.py` on a folder it makes,
 with the record of a made-up book:
 a plate's record that says the source states no rights passes while the fetched record says nothing of rights,
@@ -11173,6 +11176,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     with a `note`;
     a line under `species` in `decisions.json` says what the tie is and what it rests on.
     An English name alone is no tie, and a name that is not confirmed keeps the plate out.
+    **A sixth sentence says what the plate shows**: "The plate shows the female."
+    (`shows` in the credit, `SHOWS_FEMALE`).
+    It is for a plate that shows the female alone on a sheet that letters no word for her ("A plate may show the female alone" below), and it stands last.
+    No plate of the pack has it today.
     The year of a plate is not said again in the ground, but for the ground of the two years: it is in the first line of the credit.
 - **Beak direction.**
   A plate is never flipped: the bird faces as it was drawn, on an edited plate and on one whose painted scene was left out too.
@@ -12068,18 +12075,27 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its line begins "The plate is to be looked at again." and says what is to be looked at, in the reason and under `seen`.
   It is the one reason that the list of all credits has no clause for; the folder's README and this file count it while a plate is held back for it.
   **A plate may show the female alone where its sheet has no other figure, with a credit that says so** (answered on 11 December 2026).
-  Its record says `"shows": "female"`,
-  quotes the words that rests on under `read.shows`,
-  and gives the plate's lettering with its word for the female as the name the plate prints (`printedName`),
+  Its record says `"shows": "female"`, quotes the words that rests on under `read.shows`, which have a word for the female, and its credit says it once.
+  Where the sheet letters the word,
+  the record gives the plate's lettering with its word for the female as the name the plate prints (`printedName`),
   so the credit says it in the sentence it has for a printed name,
   "The plate names this bird Botaurus lentiginosus.
-  Female.", and no language got a new sentence for it.
-  The import refuses the field without quoted words and a printed name without the sheet's word for the female.
-  A sheet that does not print the word would need a sentence of its own in the credit, which is not built.
+  Female."
+  Where the sheet letters no word for her,
+  the quoted words are a fetched page's,
+  the import writes `shows` into the plate's credit,
+  and the credit has a sentence of its own after everything it says of the ground and of the bird's name,
+  "The plate shows the female."
+  (`SHOWS_FEMALE` in `plates.service.ts`, the sixth sentence of `groundFacts()`).
+  That sentence is a row of the translators' sheets that no language has translated, so every other language shows it in English and says so.
+  The import refuses the field without quoted words,
+  with quoted words that have no word for the female,
+  a printed name without the sheet's word for the female where the sheet letters one,
+  and a printed name with such a word where the sheet letters none.
   The two plates of the pack that show another plumage than their card's picture brings to mind,
   the Barred Antshrike's (card 607) and the Red Avadavat's (card 416),
   have no such field:
-  neither sheet prints the word.
+  no record that was in the pack was changed for this.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,
@@ -12377,6 +12393,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the list's last paragraph,
   which was reworded then.
   "Upscaled for Wingsearch" is a row of the sheets like the others and is translated in no language yet.
+  So is "The plate shows the female.", the sentence of a plate that shows the female alone on a sheet that letters no word for her.
   Names of artists, works, libraries, sources and licences are not translated.
   **A sentence that is reworded gets a new key, never a new meaning under the old one**, and the old key has to leave the workbooks.
   One that `master`'s workbooks never had leaves by taking them as `master` has them and running the script again,

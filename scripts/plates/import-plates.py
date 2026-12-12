@@ -66,8 +66,10 @@ file's licence alone and never on a waiver of the file's maker.
 
 A plate can show the female alone where the sheet has no other figure of the bird (answered on
 11 December 2026). The record says so ("shows": "female"), quotes the words it rests on
-("read.shows"), and the credit says it in the words the sheet itself prints: "printedName" then
-holds the sheet's word for the female, so that the credit reads "The plate names this bird ...".
+("read.shows"), and the credit says it once. Where the sheet itself letters a word for the female,
+"printedName" holds that word, so that the credit reads "The plate names this bird ...". Where the
+sheet letters none, the words are a fetched page's, and the credit has a sentence of its own for it
+("shows" in the credit: "The plate shows the female.").
 
 A plate can be held back: it keeps its record, and scripts/plates/decisions.json names it under
 "held" with the reason. A plate that is held back has no picture in the pack, no credit and no
@@ -1313,31 +1315,55 @@ SHOWS = ('female',)
 FEMALE_PRINTED = re.compile(r'\bfemale\b|\bfem\b|\bfemina\b|\bfoemina\b|\bfemelle\b|\bweibchen\b|\bwijfje\b|\bhen\b|♀')
 
 
+def shows_entries(record):
+    """The words a record quotes for what its plate shows ("read.shows"): the entries that have words."""
+    entries = (record.get('read') or {}).get('shows')
+    return [entry for entry in entries if isinstance(entry, dict) and text(entry.get('words'))] if isinstance(entries, list) else []
+
+
+def lettered_female(record):
+    """The sheet's own words for the female among the words a record quotes for what its plate shows."""
+    return [plain(entry['words']) for entry in shows_entries(record)
+            if entry.get('on') == 'plate' and FEMALE_PRINTED.search(plain(entry['words']))]
+
+
+def shows_credit(record):
+    """What the credit says of what the plate shows, in a sentence of its own: the female, where the sheet letters no
+    word for her. Where it letters one, the sentence about the name the plate prints says it, and this is left out."""
+    return record['shows'] if record.get('shows') in SHOWS and not lettered_female(record) else None
+
+
 def shows_problems(record):
     """"shows": that the plate shows the female alone, where the sheet has no other figure of the bird.
 
     Such a plate may be shown with a credit that says so (answered on 11 December 2026). The record quotes the words
     it rests on under "read.shows": the sheet's own lettering ("on": "plate") or words of a fetched page (a field of
-    the file's own page, or another fetched page). The credit says it in the words the sheet prints: the credit's
-    sentence "The plate names this bird ..." carries "printedName", which then holds the sheet's word for the
-    female as the lettering quoted under "read.shows" has it. A sheet that does not print the word has no sentence
-    of the credit yet: such a plate waits for one."""
+    the file's own page, or another fetched page), and among those words is a word for the female. The credit says
+    it once. Where the sheet letters the word, the credit's sentence "The plate names this bird ..." carries
+    "printedName", which then holds the sheet's word for the female as the lettering quoted under "read.shows" has
+    it. Where the sheet letters none, the credit has a sentence of its own ("The plate shows the female."), which
+    credit() writes from "shows"."""
     if 'shows' not in record:
         return ['"read.shows": words for something the record does not say ("shows")'] if 'shows' in (record.get('read') or {}) else []
     if record['shows'] not in SHOWS:
         return [f'"shows": what the plate shows of its bird where that is not what the card brings to mind ({", ".join(SHOWS)}); left out otherwise']
-    entries = (record.get('read') or {}).get('shows')
-    entries = [entry for entry in entries if isinstance(entry, dict) and text(entry.get('words'))] if isinstance(entries, list) else []
+    entries = shows_entries(record)
     if not entries or not all(entry.get('on') == 'plate' or text(entry.get('field')) or text(entry.get('in')) for entry in entries):
         return ['"read.shows": the words the record rests on where it says that the plate shows the female alone: the sheet\'s '
                 'lettering ("on": "plate"), or words of a fetched page with the field of the file\'s own page ("field") or the '
                 'address of the other page ("in")']
-    lettered = [plain(entry['words']) for entry in entries if entry.get('on') == 'plate' and FEMALE_PRINTED.search(plain(entry['words']))]
+    if not any(FEMALE_PRINTED.search(plain(entry['words'])) for entry in entries):
+        return ['"read.shows": the words quoted do not say that the plate shows the female: the sheet\'s own word for her, as it '
+                'is lettered ("on": "plate"), or words of a fetched page that say so']
+    lettered = lettered_female(record)
     name = plain(text(record.get('printedName')))
     if not lettered:
-        return ['"read.shows": the sheet\'s own word for the female, as it is lettered, marked "on": "plate". The credit says that the '
-                'plate shows the female in the words the sheet prints ("printedName"); for a sheet that does not print the word '
-                'the credit has no sentence yet']
+        # The sheet letters no word for her: the credit says it in a sentence of its own, and the name the plate
+        # prints, where the record has one, is about the name alone.
+        if name and FEMALE_PRINTED.search(name):
+            return ['"printedName": a word for the female that the sheet\'s lettering quoted under "read.shows" does not have. '
+                    'Where the sheet letters no such word, the credit says in a sentence of its own that the plate shows the female']
+        return []
     if not (name and FEMALE_PRINTED.search(name) and any(word.group(0) in name for words in lettered for word in FEMALE_PRINTED.finditer(words))):
         return ['"printedName": the credit of a plate that shows the female alone says so: "printedName" holds the name with the '
                 'sheet\'s word for the female, as the lettering quoted under "read.shows" has it ("The plate names this bird ...")']
@@ -1538,6 +1564,8 @@ def credit(record):
         'nameOfAnother': record.get('nameOfAnother'),
         # The name the plate itself prints for its bird, where that is an older name or a race's: the credit says it.
         'printedName': record.get('printedName'),
+        # What the plate shows of its bird where the sheet letters no word for it: the credit has a sentence for it.
+        'shows': shows_credit(record),
         # What the cutter left out of the plate for this site: the credit says that it was edited.
         'scene': record.get('scene'),
         # What this site did to the picture after it was cut, in the words the credit shows.

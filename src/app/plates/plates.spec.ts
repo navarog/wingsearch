@@ -20,6 +20,7 @@ import { PagePlates, Plate } from '../page-plate/page-plates.service'
 import { ABOUT_A_SCENE, ABOUT_THE_PICTURES, PlateCreditsDialogComponent } from './plate-credits-dialog.component'
 import {
   ARTIST_DIED, CUT_TO_THE_CARD, EDITED_LINE, EDITED_WORDS, GROUND_TEXT, LICENCE_LINES, NAME_OF_ANOTHER, OFFERED_UNDER, PRINTED_NAME,
+  SHOWS_FEMALE,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
   licenceInEnglish, licenceKey, licenceName, licenceWords,
@@ -493,6 +494,25 @@ describe('historical plates', () => {
       expect(shownGroundFacts(named, english, false)).toEqual([{ words: sentence, english: false }])
     })
 
+    // A plate may show the female alone where its sheet has no other figure of the bird. Where the
+    // sheet letters no word for her, the credit says it in a sentence of its own, after everything
+    // else; where it letters one, the name the plate prints carries it and the credit has no `shows`.
+    it('says that the plate shows the female, where the credit says so, after everything else', () => {
+      const hen: PlateCredit = { ...published, shows: 'female' }
+      const sentence = 'The plate shows the female.'
+
+      expect(groundFacts(hen, english)).toEqual([sentence])
+      expect(groundFacts({ ...hen, printedName: 'Pipra aureola' }, english)).toEqual(['The plate names this bird Pipra aureola.', sentence])
+      expect(groundFacts({ ...hen, rights: 'none' }, english)).toEqual(['The source states no rights in its record of the book.', sentence])
+      expect(groundFacts({ ...published, shows: undefined }, english)).toEqual([])
+      // In the reader's language where it has the row, and marked as English where it has not.
+      const german = (words: string) => words === SHOWS_FEMALE ? 'Die Tafel zeigt das Weibchen.' : words
+      expect(groundFacts(hen, german)).toEqual(['Die Tafel zeigt das Weibchen.'])
+      expect(shownGroundFacts(hen, english, true)).toEqual([{ words: sentence, english: true }])
+      expect(shownGroundFacts(hen, german, true)).toEqual([{ words: 'Die Tafel zeigt das Weibchen.', english: false }])
+      expect(shownGroundFacts(hen, english, false)).toEqual([{ words: sentence, english: false }])
+    })
+
     it('says that the source states no rights, where the credit says so', () => {
       expect(groundFacts({ ...published, rights: 'none' }, english)).toEqual(['The source states no rights in its record of the book.'])
     })
@@ -618,11 +638,15 @@ describe('historical plates', () => {
 
       expect(withFact.length).toBeGreaterThan(0)
       const diedLately = (id: string) => !['artist', 'died-by-1955'].includes(credits[id].ground) && credits[id].died
-      const saysSo = (id: string) => credits[id].rights || credits[id].nameOfAnother || credits[id].printedName
+      const saysSo = (id: string) => credits[id].rights || credits[id].nameOfAnother || credits[id].printedName || credits[id].shows
       expect(withFact.filter(id => !saysSo(id) && !diedLately(id))).toEqual([])
       expect(Object.keys(credits).filter(id => saysSo(id) && !withFact.includes(id))).toEqual([])
+      // The name the plate prints is the last sentence but for the one about what the plate shows.
       for (const id of Object.keys(credits).filter(key => credits[key].printedName))
-        expect(groundFacts(credits[id], english).pop()).withContext(id).toBe(`The plate names this bird ${credits[id].printedName}.`)
+        expect(groundFacts({ ...credits[id], shows: undefined }, english).pop()).withContext(id)
+          .toBe(`The plate names this bird ${credits[id].printedName}.`)
+      for (const id of Object.keys(credits).filter(key => credits[key].shows))
+        expect(groundFacts(credits[id], english).pop()).withContext(id).toBe('The plate shows the female.')
       const named = Object.keys(credits).filter(id => credits[id].nameOfAnother)
       expect(named.length).toBeGreaterThan(0)
       for (const id of named)
