@@ -64,6 +64,8 @@ const OWN_FILE = /^https?:\/\/(?:www\.)?(?:github\.com\/navarog\/wingsearch\/(?:
 /** The fragment GitHub gives a heading: small letters, a hyphen for each space, nothing for what is neither a letter, a digit nor a hyphen. */
 export const anchor = heading => heading.trim().toLowerCase().replace(/[^\p{L}\p{N} _-]/gu, '').replaceAll(' ', '-')
 
+/** A heading that begins with `#`: at the line's start, at most three spaces in, or as an item of a list or in a quotation, where GitHub gives it an address all the same. */
+const HEADING = /^(?: {0,3}|(?:[ \t]*(?:[-*+>]|\d+[.)]))+[ \t]*)#{1,6}[ \t]+(.*?)[ \t]*#*[ \t]*$/
 /** A line of `=` or `-` makes a heading of the line of words above it; a list's item, a table's row, a quotation and a line of HTML are no such words. */
 const UNDERLINE = /^ {0,3}(?:=+|-+)[ \t]*$/
 const UNDERLINED = /^ {0,3}(?![#|>=<]|[-*+] |\d+[.)] |-+[ \t]*$)\S/
@@ -171,7 +173,7 @@ export function headingsOf(text) {
   const headings = []
   const lines = fencesOf(text).map(({ line, code }) => code ? '' : line)
   lines.forEach((line, index) => {
-    const words = /^#{1,6} +(.*?)\s*#*\s*$/.exec(line)?.[1] ?? /^\s*<h[1-6]\b[^>]*>(.*?)<\/h[1-6]>\s*$/i.exec(line)?.[1]
+    const words = HEADING.exec(line)?.[1] ?? /^\s*<h[1-6]\b[^>]*>(.*?)<\/h[1-6]>\s*$/i.exec(line)?.[1]
       ?? (UNDERLINE.test(lines[index + 1] ?? '') && UNDERLINED.test(line) ? line.trim() : undefined)
     if (words === undefined) return
     const plain = words.replace(/`/g, '').replace(/<[^>]+>/g, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
@@ -302,7 +304,7 @@ export function checkFile(path, text, tree) {
     for (const found of written.matchAll(/\]\(/g))
       if (!closed.has(found.index) && written[opensAt(written, found.index) - 1] !== '!')
         say(line, `a link whose address this check cannot read where it stands (${written.slice(found.index, found.index + 40)}): write the address straight after the bracket, on the same line, without a space in it`)
-    if (/^ {0,3}\[[^\]]+\]:/.test(written)) say(line, `a list of references (${written.trim().slice(0, 40)}): write the address of a link where the link stands, so that this check reads it there`)
+    if (/^(?:\s|[-*+>]|\d+[.)])*\[[^\]]+\]:/.test(written)) say(line, `a list of references (${written.trim().slice(0, 40)}): write the address of a link where the link stands, so that this check reads it there`)
     if (/<!--/.test(written)) say(line, 'an HTML comment: these files hold none')
     for (const [whole, closing, name, rest] of written.matchAll(TAG)) {
       const tag = name.toLowerCase()

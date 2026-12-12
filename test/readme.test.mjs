@@ -125,6 +125,9 @@ test('the check names a fault of each kind it says it finds', () => {
   each(faultsWith(text => after(text, `[![build][badge]][there]\n\n[badge]: ${BADGE}\n[there]: https://example.org/`)), [/a picture written as !\[…\]/, /a list of references \(\[badge\]:/, /a list of references \(\[there\]:/])
   named(faultsWith(text => after(text, '[the plates][]\n\n[the plates]: docs/no-such-page.md')), /a list of references \(\[the plates\]: docs\/no-such-page\.md\)/)
   named(faultsWith(text => after(text, 'Words.[^1]\n\n[^1]: A note.')), /a list of references/)
+  // Such a list counts for the whole file from inside a quotation and from an item of a list too.
+  for (const written of ['> [the plates]: docs/no-such-page.md', '- [the plates]: docs/no-such-page.md', '   [the plates]: docs/no-such-page.md "The plates"'])
+    named(faultsWith(text => after(text, `[the plates][]\n\n${written}`)), /a list of references \((?:[>-] )?\[the plates\]: /)
   // A picture or a link whose words or whose address are on another line.
   each(faultsWith(text => after(text, `![a\nbadge](${BADGE})`)), [/a picture written as !\[…\] whose address this check cannot read where it stands/, /a link or a picture whose words begin on another line/])
   named(faultsWith(text => after(text, `![a badge](\n${BADGE})`)), /a picture written as !\[…\] whose address this check cannot read where it stands/)
@@ -173,6 +176,9 @@ test('the check names a fault of each kind it says it finds', () => {
   assert.ok(heading, 'the README has the part "Thanks"')
   named(faultsWith(text => after(text, '## Thanks')), /the heading "Thanks" stands a second time in this file/)
   named(faultsWith(text => after(text, '<h1 align="center">Wingsearch</h1>')), /the heading "Wingsearch" stands a second time in this file/)
+  // A few spaces in, in a quotation and as an item of a list, where GitHub gives a heading its address all the same.
+  for (const written of ['   ## Thanks', '> ## Thanks', '- ## Thanks', '## Thanks ##'])
+    named(faultsWith(text => after(text, written)), /the heading "Thanks" stands a second time in this file/)
   // And as a line of words with a line of = or - under it.
   for (const under of ['------', '======', '-'])
     named(faultsWith(text => after(text, `Thanks\n${under}`)), /the heading "Thanks" stands a second time in this file/)
@@ -202,6 +208,7 @@ test('the check names a fault of each kind it says it finds', () => {
   assert.equal(anchor('What is counted'), 'what-is-counted')
   assert.equal(anchor('Proposing or correcting a bird\'s page'), 'proposing-or-correcting-a-birds-page')
   assert.deepEqual(headingsOf('# One\n\n## Two words\n\n## Two words\n\n```\n## Not one\n```\n').map(each => each.anchor), ['one', 'two-words', 'two-words-1'])
+  assert.deepEqual(headingsOf('  # One\n\n> ## Two\n\n1. ### Three\n\n    # Not one: this line is code\n\n#Nor this\n').map(each => each.anchor), ['one', 'two', 'three'])
   assert.deepEqual(headingsOf('## The `assets/` folder\n\n~~~\n## Not one\n```\n## Nor this\n~~~\n\n## The last\n').map(each => each.anchor), ['the-assets-folder', 'the-last'])
   assert.deepEqual(headingsOf('One more\n========\n\nWords.\n\n---\n\n- an item\n---\n\n| a |\n|---|\n\nTwo more\n---\n').map(each => each.anchor), ['one-more', 'two-more'])
 })
