@@ -1,0 +1,782 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Black-Chinned Hummingbird",
+ "box": [
+  -1884.9,
+  -1198.7,
+  1754.6,
+  1159.9
+ ],
+ "by_step": [
+  9,
+  22,
+  24,
+  18,
+  21
+ ],
+ "card": 36,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -67,
+   -17,
+   129
+  ],
+  [
+   -65,
+   -17,
+   8
+  ],
+  [
+   -66,
+   -16,
+   2710
+  ],
+  [
+   -64,
+   -16,
+   5555
+  ],
+  [
+   -62,
+   -16,
+   115
+  ],
+  [
+   -67,
+   -15,
+   94
+  ],
+  [
+   -65,
+   -15,
+   13750
+  ],
+  [
+   -63,
+   -15,
+   9386
+  ],
+  [
+   -61,
+   -15,
+   227
+  ],
+  [
+   -59,
+   -15,
+   2
+  ],
+  [
+   -57,
+   -15,
+   22
+  ],
+  [
+   -68,
+   -14,
+   8
+  ],
+  [
+   -66,
+   -14,
+   2471
+  ],
+  [
+   -64,
+   -14,
+   33804
+  ],
+  [
+   -62,
+   -14,
+   1427
+  ],
+  [
+   -60,
+   -14,
+   129
+  ],
+  [
+   -58,
+   -14,
+   38
+  ],
+  [
+   -67,
+   -13,
+   179
+  ],
+  [
+   -65,
+   -13,
+   4195
+  ],
+  [
+   -63,
+   -13,
+   5243
+  ],
+  [
+   -61,
+   -13,
+   11208
+  ],
+  [
+   -59,
+   -13,
+   676
+  ],
+  [
+   -57,
+   -13,
+   204
+  ],
+  [
+   -55,
+   -13,
+   17
+  ],
+  [
+   -49,
+   -13,
+   5
+  ],
+  [
+   -47,
+   -13,
+   8
+  ],
+  [
+   -45,
+   -13,
+   2
+  ],
+  [
+   -43,
+   -13,
+   99
+  ],
+  [
+   -41,
+   -13,
+   21
+  ],
+  [
+   -68,
+   -12,
+   37
+  ],
+  [
+   -66,
+   -12,
+   39091
+  ],
+  [
+   -64,
+   -12,
+   1023
+  ],
+  [
+   -62,
+   -12,
+   37703
+  ],
+  [
+   -60,
+   -12,
+   24507
+  ],
+  [
+   -58,
+   -12,
+   42038
+  ],
+  [
+   -56,
+   -12,
+   31
+  ],
+  [
+   -54,
+   -12,
+   25
+  ],
+  [
+   -50,
+   -12,
+   61
+  ],
+  [
+   -48,
+   -12,
+   268
+  ],
+  [
+   -46,
+   -12,
+   82
+  ],
+  [
+   -44,
+   -12,
+   331
+  ],
+  [
+   -42,
+   -12,
+   590
+  ],
+  [
+   -67,
+   -11,
+   4007
+  ],
+  [
+   -65,
+   -11,
+   15481
+  ],
+  [
+   -63,
+   -11,
+   22939
+  ],
+  [
+   -61,
+   -11,
+   12070
+  ],
+  [
+   -59,
+   -11,
+   108015
+  ],
+  [
+   -57,
+   -11,
+   3920
+  ],
+  [
+   -55,
+   -11,
+   1412
+  ],
+  [
+   -53,
+   -11,
+   52
+  ],
+  [
+   -51,
+   -11,
+   46
+  ],
+  [
+   -49,
+   -11,
+   41
+  ],
+  [
+   -47,
+   -11,
+   130
+  ],
+  [
+   -45,
+   -11,
+   119
+  ],
+  [
+   -43,
+   -11,
+   76
+  ],
+  [
+   -66,
+   -10,
+   3777
+  ],
+  [
+   -64,
+   -10,
+   46262
+  ],
+  [
+   -62,
+   -10,
+   58251
+  ],
+  [
+   -60,
+   -10,
+   60599
+  ],
+  [
+   -58,
+   -10,
+   25704
+  ],
+  [
+   -56,
+   -10,
+   8089
+  ],
+  [
+   -54,
+   -10,
+   27173
+  ],
+  [
+   -52,
+   -10,
+   98
+  ],
+  [
+   -50,
+   -10,
+   83
+  ],
+  [
+   -48,
+   -10,
+   409
+  ],
+  [
+   -46,
+   -10,
+   327
+  ],
+  [
+   -44,
+   -10,
+   96
+  ],
+  [
+   -63,
+   -9,
+   83
+  ],
+  [
+   -61,
+   -9,
+   100020
+  ],
+  [
+   -59,
+   -9,
+   11764
+  ],
+  [
+   -57,
+   -9,
+   24529
+  ],
+  [
+   -55,
+   -9,
+   152525
+  ],
+  [
+   -53,
+   -9,
+   5530
+  ],
+  [
+   -51,
+   -9,
+   5004
+  ],
+  [
+   -49,
+   -9,
+   992
+  ],
+  [
+   -47,
+   -9,
+   1139
+  ],
+  [
+   -62,
+   -8,
+   33
+  ],
+  [
+   -60,
+   -8,
+   169
+  ],
+  [
+   -58,
+   -8,
+   484
+  ],
+  [
+   -56,
+   -8,
+   2980
+  ],
+  [
+   -54,
+   -8,
+   26175
+  ],
+  [
+   -46,
+   -8,
+   399
+  ],
+  [
+   -61,
+   -7,
+   23
+  ],
+  [
+   -59,
+   -7,
+   198
+  ],
+  [
+   -57,
+   -7,
+   422
+  ],
+  [
+   -55,
+   -7,
+   115
+  ],
+  [
+   -58,
+   -6,
+   3710
+  ],
+  [
+   -56,
+   -6,
+   716
+  ],
+  [
+   -54,
+   -6,
+   43
+  ],
+  [
+   -57,
+   -5,
+   218
+  ],
+  [
+   -55,
+   -5,
+   152
+  ],
+  [
+   -53,
+   -5,
+   5
+  ],
+  [
+   -54,
+   -4,
+   1
+  ],
+  [
+   -47,
+   -3,
+   3
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-caribbean-sub-northern-america",
+ "hexagon_width": 40,
+ "hexagons": 94,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 3,
+ "keys": [
+  "G96Y"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Archilochus alexandri"
+ ],
+ "records": 974127,
+ "records_beyond": 0,
+ "records_left_out": 69,
+ "scientific": "Archilochus alexandri",
+ "slug": "black-chinned-hummingbird",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    891564
+   ],
+   [
+    "Mexico",
+    55491
+   ],
+   [
+    "Canada",
+    11571
+   ],
+   [
+    "Costa Rica",
+    3
+   ]
+  ],
+  "records": 974127,
+  "sea": 15498,
+  "states": [
+   [
+    "Texas",
+    240078
+   ],
+   [
+    "Arizona",
+    176713
+   ],
+   [
+    "New Mexico",
+    137207
+   ],
+   [
+    "California",
+    99470
+   ],
+   [
+    "Colorado",
+    67811
+   ],
+   [
+    "Utah",
+    64941
+   ],
+   [
+    "Idaho",
+    37115
+   ],
+   [
+    "Nevada",
+    21957
+   ],
+   [
+    "Washington",
+    18500
+   ],
+   [
+    "Oregon",
+    7860
+   ],
+   [
+    "Montana",
+    6141
+   ],
+   [
+    "Louisiana",
+    4615
+   ],
+   [
+    "Oklahoma",
+    3493
+   ],
+   [
+    "Florida",
+    1273
+   ],
+   [
+    "Wyoming",
+    905
+   ],
+   [
+    "Georgia",
+    732
+   ],
+   [
+    "New York",
+    431
+   ],
+   [
+    "Ohio",
+    270
+   ],
+   [
+    "Kansas",
+    216
+   ],
+   [
+    "Nebraska",
+    204
+   ],
+   [
+    "North Carolina",
+    204
+   ],
+   [
+    "Alabama",
+    201
+   ],
+   [
+    "Tennessee",
+    186
+   ],
+   [
+    "New Jersey",
+    148
+   ],
+   [
+    "Maryland",
+    141
+   ],
+   [
+    "Pennsylvania",
+    118
+   ],
+   [
+    "Arkansas",
+    96
+   ],
+   [
+    "Indiana",
+    89
+   ],
+   [
+    "Missouri",
+    88
+   ],
+   [
+    "South Carolina",
+    87
+   ],
+   [
+    "Mississippi",
+    78
+   ],
+   [
+    "Virginia",
+    52
+   ],
+   [
+    "Connecticut",
+    48
+   ],
+   [
+    "South Dakota",
+    23
+   ],
+   [
+    "North Dakota",
+    22
+   ],
+   [
+    "Kentucky",
+    20
+   ],
+   [
+    "Delaware",
+    14
+   ],
+   [
+    "Michigan",
+    8
+   ],
+   [
+    "Illinois",
+    5
+   ],
+   [
+    "Massachusetts",
+    4
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 94 hexagons hold 974,127 records. Most records lie in the United States of America (92%), Mexico (6%) and Canada (1%). In the United States of America most lie in Texas, Arizona and New Mexico. 2% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 69 records in 3 hexagons. The picture shows: 177° W to 2° W, 86° N to 4° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 69 records in 3 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 320 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 69 records in 3 hexagons. A hexagon is about 320 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (92%), Mexico (6%) and Canada (1%). In the United States of America most lie in Texas, Arizona and New Mexico. 2% lie at sea or on small islands the map does not name."
+ }
+}

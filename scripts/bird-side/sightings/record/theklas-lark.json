@@ -1,0 +1,405 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Thekla's Lark",
+ "box": [
+  -701.9,
+  -1146.3,
+  1594.1,
+  1594.1
+ ],
+ "by_step": [
+  8,
+  9,
+  11,
+  7,
+  7
+ ],
+ "card": 233,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -6,
+   -14,
+   1
+  ],
+  [
+   -4,
+   -14,
+   6
+  ],
+  [
+   -9,
+   -13,
+   8240
+  ],
+  [
+   -7,
+   -13,
+   12291
+  ],
+  [
+   -5,
+   -13,
+   16242
+  ],
+  [
+   -3,
+   -13,
+   1607
+  ],
+  [
+   -10,
+   -12,
+   13759
+  ],
+  [
+   -8,
+   -12,
+   41627
+  ],
+  [
+   -6,
+   -12,
+   13693
+  ],
+  [
+   -4,
+   -12,
+   5593
+  ],
+  [
+   -9,
+   -11,
+   35078
+  ],
+  [
+   -7,
+   -11,
+   16452
+  ],
+  [
+   -5,
+   -11,
+   96
+  ],
+  [
+   -3,
+   -11,
+   376
+  ],
+  [
+   -1,
+   -11,
+   237
+  ],
+  [
+   1,
+   -11,
+   41
+  ],
+  [
+   -10,
+   -10,
+   1305
+  ],
+  [
+   -8,
+   -10,
+   1154
+  ],
+  [
+   -6,
+   -10,
+   78
+  ],
+  [
+   -4,
+   -10,
+   9
+  ],
+  [
+   -2,
+   -10,
+   37
+  ],
+  [
+   0,
+   -10,
+   301
+  ],
+  [
+   2,
+   -10,
+   7
+  ],
+  [
+   -11,
+   -9,
+   2862
+  ],
+  [
+   -9,
+   -9,
+   3579
+  ],
+  [
+   -7,
+   -9,
+   139
+  ],
+  [
+   1,
+   -9,
+   1
+  ],
+  [
+   -12,
+   -8,
+   87
+  ],
+  [
+   -10,
+   -8,
+   69
+  ],
+  [
+   -13,
+   -7,
+   359
+  ],
+  [
+   -14,
+   -6,
+   11
+  ],
+  [
+   14,
+   -4,
+   153
+  ],
+  [
+   13,
+   -3,
+   322
+  ],
+  [
+   15,
+   -3,
+   249
+  ],
+  [
+   17,
+   -3,
+   112
+  ],
+  [
+   19,
+   -3,
+   24
+  ],
+  [
+   12,
+   -2,
+   2
+  ],
+  [
+   14,
+   -2,
+   876
+  ],
+  [
+   16,
+   -2,
+   1
+  ],
+  [
+   13,
+   -1,
+   106
+  ],
+  [
+   17,
+   -1,
+   40
+  ],
+  [
+   16,
+   0,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-con-africa-con-europe",
+ "hexagon_width": 40,
+ "hexagons": 42,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 4,
+ "keys": [
+  "3F4BN"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Galerida theklae"
+ ],
+ "records": 177223,
+ "records_beyond": 0,
+ "records_left_out": 8,
+ "scientific": "Galerida theklae",
+ "slug": "theklas-lark",
+ "where": {
+  "countries": [
+   [
+    "Spain (main part)",
+    106046
+   ],
+   [
+    "Portugal (main part)",
+    40987
+   ],
+   [
+    "Morocco",
+    7782
+   ],
+   [
+    "Balearic Islands",
+    2954
+   ],
+   [
+    "France (main part)",
+    1814
+   ],
+   [
+    "Ethiopia",
+    1572
+   ],
+   [
+    "Algeria",
+    578
+   ],
+   [
+    "Tunisia",
+    519
+   ],
+   [
+    "Western Sahara",
+    389
+   ],
+   [
+    "Somalia",
+    177
+   ],
+   [
+    "Kenya",
+    105
+   ],
+   [
+    "Eritrea",
+    30
+   ],
+   [
+    "Libya",
+    11
+   ],
+   [
+    "Mauritania",
+    4
+   ],
+   [
+    "Ilemi Triangle",
+    2
+   ]
+  ],
+  "records": 177223,
+  "sea": 14253,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 42 hexagons hold 177,223 records. Most records lie in Spain (main part) (60%), Portugal (main part) (23%) and Morocco (4%). 8% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 8 records in 4 hexagons. The picture shows: 59° W to 100° E, 84° N to 42° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 8 records in 4 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 420 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 8 records in 4 hexagons. A hexagon is about 420 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Spain (main part) (60%), Portugal (main part) (23%) and Morocco (4%). 8% lie at sea or on small islands the map does not name."
+ }
+}

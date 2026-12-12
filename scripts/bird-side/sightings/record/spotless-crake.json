@@ -1,0 +1,661 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Spotless Crake",
+ "box": [
+  939.2,
+  -269.6,
+  1541.1,
+  816.6
+ ],
+ "by_step": [
+  29,
+  38,
+  17,
+  8,
+  1
+ ],
+ "card": 345,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   60,
+   0,
+   1
+  ],
+  [
+   62,
+   0,
+   4
+  ],
+  [
+   63,
+   1,
+   22
+  ],
+  [
+   65,
+   1,
+   13
+  ],
+  [
+   58,
+   2,
+   31
+  ],
+  [
+   66,
+   2,
+   14
+  ],
+  [
+   68,
+   2,
+   1
+  ],
+  [
+   55,
+   3,
+   1
+  ],
+  [
+   57,
+   3,
+   11
+  ],
+  [
+   65,
+   3,
+   3
+  ],
+  [
+   69,
+   3,
+   5
+  ],
+  [
+   -90,
+   4,
+   3
+  ],
+  [
+   -80,
+   4,
+   5
+  ],
+  [
+   58,
+   4,
+   2
+  ],
+  [
+   60,
+   4,
+   10
+  ],
+  [
+   88,
+   4,
+   7
+  ],
+  [
+   -81,
+   5,
+   13
+  ],
+  [
+   -77,
+   5,
+   2
+  ],
+  [
+   55,
+   5,
+   70
+  ],
+  [
+   57,
+   5,
+   11
+  ],
+  [
+   59,
+   5,
+   36
+  ],
+  [
+   61,
+   5,
+   1
+  ],
+  [
+   63,
+   5,
+   1
+  ],
+  [
+   65,
+   5,
+   8
+  ],
+  [
+   67,
+   5,
+   243
+  ],
+  [
+   79,
+   5,
+   3
+  ],
+  [
+   87,
+   5,
+   2
+  ],
+  [
+   -90,
+   6,
+   2
+  ],
+  [
+   52,
+   6,
+   8
+  ],
+  [
+   54,
+   6,
+   24
+  ],
+  [
+   56,
+   6,
+   31
+  ],
+  [
+   64,
+   6,
+   7
+  ],
+  [
+   66,
+   6,
+   16
+  ],
+  [
+   68,
+   6,
+   315
+  ],
+  [
+   70,
+   6,
+   6
+  ],
+  [
+   76,
+   6,
+   2
+  ],
+  [
+   78,
+   6,
+   12
+  ],
+  [
+   80,
+   6,
+   5
+  ],
+  [
+   -71,
+   7,
+   3
+  ],
+  [
+   51,
+   7,
+   23
+  ],
+  [
+   53,
+   7,
+   33
+  ],
+  [
+   55,
+   7,
+   29
+  ],
+  [
+   61,
+   7,
+   47
+  ],
+  [
+   65,
+   7,
+   17
+  ],
+  [
+   67,
+   7,
+   4
+  ],
+  [
+   69,
+   7,
+   24
+  ],
+  [
+   71,
+   7,
+   104
+  ],
+  [
+   79,
+   7,
+   1
+  ],
+  [
+   52,
+   8,
+   27
+  ],
+  [
+   60,
+   8,
+   6
+  ],
+  [
+   62,
+   8,
+   15
+  ],
+  [
+   64,
+   8,
+   22
+  ],
+  [
+   66,
+   8,
+   8
+  ],
+  [
+   68,
+   8,
+   16
+  ],
+  [
+   70,
+   8,
+   1573
+  ],
+  [
+   72,
+   8,
+   4387
+  ],
+  [
+   51,
+   9,
+   26
+  ],
+  [
+   53,
+   9,
+   32
+  ],
+  [
+   63,
+   9,
+   88
+  ],
+  [
+   65,
+   9,
+   15
+  ],
+  [
+   67,
+   9,
+   12
+  ],
+  [
+   69,
+   9,
+   69
+  ],
+  [
+   71,
+   9,
+   890
+  ],
+  [
+   85,
+   9,
+   32
+  ],
+  [
+   52,
+   10,
+   2757
+  ],
+  [
+   54,
+   10,
+   164
+  ],
+  [
+   56,
+   10,
+   104
+  ],
+  [
+   64,
+   10,
+   1600
+  ],
+  [
+   66,
+   10,
+   139
+  ],
+  [
+   68,
+   10,
+   1093
+  ],
+  [
+   70,
+   10,
+   2689
+  ],
+  [
+   80,
+   10,
+   1
+  ],
+  [
+   82,
+   10,
+   34
+  ],
+  [
+   53,
+   11,
+   535
+  ],
+  [
+   63,
+   11,
+   347
+  ],
+  [
+   65,
+   11,
+   356
+  ],
+  [
+   67,
+   11,
+   10837
+  ],
+  [
+   69,
+   11,
+   2611
+  ],
+  [
+   81,
+   11,
+   1587
+  ],
+  [
+   83,
+   11,
+   159
+  ],
+  [
+   66,
+   12,
+   971
+  ],
+  [
+   68,
+   12,
+   302
+  ],
+  [
+   80,
+   12,
+   20
+  ],
+  [
+   82,
+   12,
+   815
+  ],
+  [
+   84,
+   12,
+   20
+  ],
+  [
+   67,
+   13,
+   139
+  ],
+  [
+   69,
+   13,
+   300
+  ],
+  [
+   79,
+   13,
+   16
+  ],
+  [
+   81,
+   13,
+   239
+  ],
+  [
+   83,
+   13,
+   66
+  ],
+  [
+   78,
+   14,
+   53
+  ],
+  [
+   80,
+   14,
+   3
+  ],
+  [
+   79,
+   15,
+   23
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "con-oceania",
+ "hexagon_width": 40,
+ "hexagons": 93,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 8,
+ "keys": [
+  "CPPF9"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Zapornia tabuensis"
+ ],
+ "records": 36434,
+ "records_beyond": 0,
+ "records_left_out": 17,
+ "scientific": "Zapornia tabuensis",
+ "slug": "spotless-crake",
+ "where": {
+  "countries": [
+   [
+    "Australia",
+    26484
+   ],
+   [
+    "New Zealand",
+    1483
+   ],
+   [
+    "Indonesia",
+    41
+   ],
+   [
+    "Papua New Guinea (main part)",
+    20
+   ],
+   [
+    "French Polynesia",
+    13
+   ],
+   [
+    "East Timor (main part)",
+    11
+   ],
+   [
+    "New Caledonia",
+    8
+   ]
+  ],
+  "records": 36434,
+  "sea": 8374,
+  "states": [
+   [
+    "Victoria",
+    11616
+   ],
+   [
+    "New South Wales",
+    4518
+   ],
+   [
+    "Western Australia",
+    3347
+   ],
+   [
+    "Queensland",
+    2663
+   ],
+   [
+    "Australian Capital Territory",
+    2060
+   ],
+   [
+    "South Australia",
+    1812
+   ],
+   [
+    "Tasmania",
+    414
+   ],
+   [
+    "Northern Territory",
+    54
+   ]
+  ],
+  "states_of": "Australia"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 93 hexagons hold 36,434 records. Most records lie in Australia (73%) and New Zealand (4%). In Australia most lie in Victoria, New South Wales and Western Australia. 23% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 17 records in 8 hexagons. The picture shows: 105° E to 101° W, 26° N to 50° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 17 records in 8 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 440 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 17 records in 8 hexagons. A hexagon is about 440 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Australia (73%) and New Zealand (4%). In Australia most lie in Victoria, New South Wales and Western Australia. 23% lie at sea or on small islands the map does not name."
+ }
+}

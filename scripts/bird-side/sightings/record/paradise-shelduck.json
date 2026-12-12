@@ -1,0 +1,312 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Paradise Shelduck",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  7,
+  3,
+  1,
+  0,
+  5
+ ],
+ "card": 535,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   0,
+   -10,
+   28
+  ],
+  [
+   -5,
+   -9,
+   2
+  ],
+  [
+   -3,
+   -9,
+   1
+  ],
+  [
+   -1,
+   -9,
+   6
+  ],
+  [
+   1,
+   -9,
+   19
+  ],
+  [
+   -2,
+   -8,
+   64
+  ],
+  [
+   -1,
+   -7,
+   4
+  ],
+  [
+   -14,
+   4,
+   2
+  ],
+  [
+   35,
+   5,
+   103
+  ],
+  [
+   41,
+   5,
+   29823
+  ],
+  [
+   34,
+   6,
+   1
+  ],
+  [
+   40,
+   6,
+   27901
+  ],
+  [
+   42,
+   6,
+   23296
+  ],
+  [
+   39,
+   7,
+   36623
+  ],
+  [
+   41,
+   7,
+   32231
+  ],
+  [
+   38,
+   8,
+   3
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 16,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "54GHX"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Tadorna variegata"
+ ],
+ "records": 150107,
+ "records_beyond": 0,
+ "records_left_out": 3,
+ "scientific": "Tadorna variegata",
+ "slug": "paradise-shelduck",
+ "where": {
+  "countries": [
+   [
+    "New Zealand",
+    99288
+   ],
+   [
+    "Australia",
+    104
+   ],
+   [
+    "Netherlands (main part)",
+    35
+   ],
+   [
+    "Sweden",
+    34
+   ],
+   [
+    "Belgium",
+    19
+   ],
+   [
+    "Germany",
+    14
+   ],
+   [
+    "France (main part)",
+    5
+   ],
+   [
+    "United Kingdom",
+    3
+   ],
+   [
+    "Brazil",
+    2
+   ]
+  ],
+  "records": 150107,
+  "sea": 50603,
+  "states": [
+   [
+    "Canterbury",
+    24283
+   ],
+   [
+    "Otago",
+    12240
+   ],
+   [
+    "Waikato",
+    9990
+   ],
+   [
+    "Manawatu-Wanganui",
+    9253
+   ],
+   [
+    "Wellington",
+    8691
+   ],
+   [
+    "Southland",
+    6483
+   ],
+   [
+    "Marlborough District",
+    6272
+   ],
+   [
+    "Auckland",
+    4349
+   ],
+   [
+    "West Coast",
+    4153
+   ],
+   [
+    "Northland",
+    3504
+   ],
+   [
+    "Taranaki",
+    3195
+   ],
+   [
+    "Tasman District",
+    2847
+   ],
+   [
+    "Hawke's Bay",
+    2081
+   ],
+   [
+    "Bay of Plenty",
+    1123
+   ],
+   [
+    "Gisborne District",
+    824
+   ]
+  ],
+  "states_of": "New Zealand"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 16 hexagons hold 150,107 records. Most records lie in New Zealand (66%). In New Zealand most lie in Canterbury, Otago and Waikato. 34% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 3 records in 2 hexagons. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 3 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 3 records in 2 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in New Zealand (66%). In New Zealand most lie in Canterbury, Otago and Waikato. 34% lie at sea or on small islands the map does not name."
+ }
+}

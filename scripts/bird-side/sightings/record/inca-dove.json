@@ -1,0 +1,655 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Inca Dove",
+ "box": [
+  -1884.9,
+  -1198.7,
+  1754.6,
+  1159.9
+ ],
+ "by_step": [
+  15,
+  15,
+  9,
+  18,
+  18
+ ],
+ "card": 154,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -48,
+   -14,
+   12
+  ],
+  [
+   -55,
+   -13,
+   1
+  ],
+  [
+   -53,
+   -13,
+   5
+  ],
+  [
+   -49,
+   -13,
+   69
+  ],
+  [
+   -45,
+   -13,
+   2
+  ],
+  [
+   -66,
+   -12,
+   2
+  ],
+  [
+   -62,
+   -12,
+   2
+  ],
+  [
+   -60,
+   -12,
+   2
+  ],
+  [
+   -58,
+   -12,
+   60
+  ],
+  [
+   -56,
+   -12,
+   10
+  ],
+  [
+   -54,
+   -12,
+   4
+  ],
+  [
+   -52,
+   -12,
+   44
+  ],
+  [
+   -50,
+   -12,
+   15
+  ],
+  [
+   -46,
+   -12,
+   5
+  ],
+  [
+   -44,
+   -12,
+   6
+  ],
+  [
+   -67,
+   -11,
+   1
+  ],
+  [
+   -65,
+   -11,
+   59
+  ],
+  [
+   -63,
+   -11,
+   2910
+  ],
+  [
+   -61,
+   -11,
+   13
+  ],
+  [
+   -59,
+   -11,
+   632
+  ],
+  [
+   -57,
+   -11,
+   89
+  ],
+  [
+   -55,
+   -11,
+   138
+  ],
+  [
+   -53,
+   -11,
+   214
+  ],
+  [
+   -51,
+   -11,
+   73
+  ],
+  [
+   -49,
+   -11,
+   9
+  ],
+  [
+   -47,
+   -11,
+   54
+  ],
+  [
+   -45,
+   -11,
+   109
+  ],
+  [
+   -66,
+   -10,
+   3
+  ],
+  [
+   -64,
+   -10,
+   3621
+  ],
+  [
+   -62,
+   -10,
+   59247
+  ],
+  [
+   -60,
+   -10,
+   18211
+  ],
+  [
+   -58,
+   -10,
+   2292
+  ],
+  [
+   -56,
+   -10,
+   2452
+  ],
+  [
+   -54,
+   -10,
+   12675
+  ],
+  [
+   -52,
+   -10,
+   3918
+  ],
+  [
+   -50,
+   -10,
+   111
+  ],
+  [
+   -48,
+   -10,
+   63
+  ],
+  [
+   -63,
+   -9,
+   132
+  ],
+  [
+   -61,
+   -9,
+   45185
+  ],
+  [
+   -59,
+   -9,
+   6829
+  ],
+  [
+   -57,
+   -9,
+   5842
+  ],
+  [
+   -55,
+   -9,
+   63728
+  ],
+  [
+   -53,
+   -9,
+   34473
+  ],
+  [
+   -51,
+   -9,
+   14907
+  ],
+  [
+   -49,
+   -9,
+   2826
+  ],
+  [
+   -47,
+   -9,
+   139
+  ],
+  [
+   -62,
+   -8,
+   532
+  ],
+  [
+   -60,
+   -8,
+   4243
+  ],
+  [
+   -58,
+   -8,
+   1860
+  ],
+  [
+   -56,
+   -8,
+   19409
+  ],
+  [
+   -54,
+   -8,
+   122445
+  ],
+  [
+   -61,
+   -7,
+   1
+  ],
+  [
+   -59,
+   -7,
+   3264
+  ],
+  [
+   -57,
+   -7,
+   4150
+  ],
+  [
+   -55,
+   -7,
+   3515
+  ],
+  [
+   -58,
+   -6,
+   44185
+  ],
+  [
+   -56,
+   -6,
+   72965
+  ],
+  [
+   -54,
+   -6,
+   24009
+  ],
+  [
+   -52,
+   -6,
+   60
+  ],
+  [
+   -50,
+   -6,
+   27
+  ],
+  [
+   -57,
+   -5,
+   1790
+  ],
+  [
+   -55,
+   -5,
+   9891
+  ],
+  [
+   -53,
+   -5,
+   31136
+  ],
+  [
+   -51,
+   -5,
+   5086
+  ],
+  [
+   -49,
+   -5,
+   8695
+  ],
+  [
+   -47,
+   -5,
+   1
+  ],
+  [
+   -54,
+   -4,
+   2263
+  ],
+  [
+   -52,
+   -4,
+   11603
+  ],
+  [
+   -50,
+   -4,
+   40810
+  ],
+  [
+   -48,
+   -4,
+   10672
+  ],
+  [
+   -49,
+   -3,
+   32083
+  ],
+  [
+   -47,
+   -3,
+   68442
+  ],
+  [
+   -45,
+   -3,
+   29
+  ],
+  [
+   -48,
+   -2,
+   6
+  ],
+  [
+   -46,
+   -2,
+   134
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-caribbean-sub-northern-america",
+ "hexagon_width": 40,
+ "hexagons": 75,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 5,
+ "keys": [
+  "5ZPZW"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Columbina inca"
+ ],
+ "records": 804500,
+ "records_beyond": 0,
+ "records_left_out": 23,
+ "scientific": "Columbina inca",
+ "slug": "inca-dove",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    348828
+   ],
+   [
+    "Mexico",
+    243989
+   ],
+   [
+    "Costa Rica",
+    69156
+   ],
+   [
+    "Honduras",
+    27877
+   ],
+   [
+    "Guatemala",
+    18454
+   ],
+   [
+    "Nicaragua",
+    13788
+   ],
+   [
+    "El Salvador",
+    7354
+   ],
+   [
+    "Belize",
+    134
+   ],
+   [
+    "Panama",
+    73
+   ],
+   [
+    "Canada",
+    12
+   ]
+  ],
+  "records": 804500,
+  "sea": 74835,
+  "states": [
+   [
+    "Texas",
+    212599
+   ],
+   [
+    "Arizona",
+    106331
+   ],
+   [
+    "Louisiana",
+    13952
+   ],
+   [
+    "California",
+    6263
+   ],
+   [
+    "New Mexico",
+    3718
+   ],
+   [
+    "Nevada",
+    1817
+   ],
+   [
+    "Oklahoma",
+    1209
+   ],
+   [
+    "Mississippi",
+    756
+   ],
+   [
+    "Alabama",
+    652
+   ],
+   [
+    "Arkansas",
+    607
+   ],
+   [
+    "Utah",
+    206
+   ],
+   [
+    "Georgia",
+    171
+   ],
+   [
+    "Virginia",
+    109
+   ],
+   [
+    "Tennessee",
+    92
+   ],
+   [
+    "Missouri",
+    75
+   ],
+   [
+    "Colorado",
+    70
+   ],
+   [
+    "Wisconsin",
+    69
+   ],
+   [
+    "Kansas",
+    68
+   ],
+   [
+    "Florida",
+    31
+   ],
+   [
+    "Kentucky",
+    9
+   ],
+   [
+    "Maryland",
+    6
+   ],
+   [
+    "Illinois",
+    5
+   ],
+   [
+    "Iowa",
+    5
+   ],
+   [
+    "West Virginia",
+    5
+   ],
+   [
+    "New York",
+    2
+   ],
+   [
+    "South Dakota",
+    1
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 75 hexagons hold 804,500 records. Most records lie in the United States of America (43%), Mexico (30%) and Costa Rica (9%). In the United States of America most lie in Texas, Arizona and Louisiana. 9% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 23 records in 5 hexagons. The picture shows: 177° W to 2° W, 86° N to 4° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 23 records in 5 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 320 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 23 records in 5 hexagons. A hexagon is about 320 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (43%), Mexico (30%) and Costa Rica (9%). In the United States of America most lie in Texas, Arizona and Louisiana. 9% lie at sea or on small islands the map does not name."
+ }
+}

@@ -1,0 +1,267 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "South Island Takahē",
+ "box": [
+  1534.0,
+  349.7,
+  162.2,
+  162.2
+ ],
+ "by_step": [
+  8,
+  6,
+  3,
+  2,
+  0
+ ],
+ "card": 540,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   328,
+   44,
+   3154
+  ],
+  [
+   328,
+   46,
+   2
+  ],
+  [
+   330,
+   46,
+   52
+  ],
+  [
+   331,
+   47,
+   6
+  ],
+  [
+   332,
+   48,
+   4
+  ],
+  [
+   322,
+   50,
+   102
+  ],
+  [
+   324,
+   50,
+   1
+  ],
+  [
+   326,
+   50,
+   12
+  ],
+  [
+   328,
+   50,
+   505
+  ],
+  [
+   330,
+   50,
+   18
+  ],
+  [
+   325,
+   51,
+   16
+  ],
+  [
+   327,
+   51,
+   1617
+  ],
+  [
+   329,
+   51,
+   1
+  ],
+  [
+   315,
+   55,
+   22
+  ],
+  [
+   312,
+   56,
+   8
+  ],
+  [
+   314,
+   56,
+   71
+  ],
+  [
+   315,
+   57,
+   2
+  ],
+  [
+   319,
+   57,
+   710
+  ],
+  [
+   314,
+   58,
+   6
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "NZL",
+ "hexagon_width": 10,
+ "hexagons": 19,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "4LZ56"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Porphyrio hochstetteri"
+ ],
+ "records": 6309,
+ "records_beyond": 0,
+ "records_left_out": 1,
+ "scientific": "Porphyrio hochstetteri",
+ "slug": "south-island-takahe",
+ "where": {
+  "countries": [
+   [
+    "New Zealand",
+    2323
+   ]
+  ],
+  "records": 6309,
+  "sea": 3986,
+  "states": [
+   [
+    "Wellington",
+    1636
+   ],
+   [
+    "Auckland",
+    500
+   ],
+   [
+    "Southland",
+    87
+   ],
+   [
+    "Waikato",
+    60
+   ],
+   [
+    "Otago",
+    22
+   ],
+   [
+    "Marlborough District",
+    16
+   ],
+   [
+    "Manawatu-Wanganui",
+    1
+   ],
+   [
+    "Tasman District",
+    1
+   ]
+  ],
+  "states_of": "New Zealand"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 19 hexagons hold 6,309 records. Most records lie in New Zealand (37%). In New Zealand most lie in Wellington, Auckland and Southland. 63% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 1 record in 1 hexagon. The picture shows: 164° E to 179° W, 34° S to 47° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 1 record in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 85 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 1 record in 1 hexagon. A hexagon is about 85 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in New Zealand (37%). In New Zealand most lie in Wellington, Auckland and Southland. 63% lie at sea or on small islands the map does not name."
+ }
+}

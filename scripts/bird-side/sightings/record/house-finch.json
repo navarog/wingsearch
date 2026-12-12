@@ -1,0 +1,741 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "House Finch",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  11,
+  9,
+  5,
+  7,
+  37
+ ],
+ "card": 151,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -39,
+   -11,
+   11
+  ],
+  [
+   -40,
+   -10,
+   62
+  ],
+  [
+   -36,
+   -10,
+   61
+  ],
+  [
+   -34,
+   -10,
+   6
+  ],
+  [
+   -30,
+   -10,
+   3
+  ],
+  [
+   -35,
+   -9,
+   33
+  ],
+  [
+   -33,
+   -9,
+   3587
+  ],
+  [
+   -31,
+   -9,
+   41469
+  ],
+  [
+   -29,
+   -9,
+   129
+  ],
+  [
+   -27,
+   -9,
+   1
+  ],
+  [
+   -1,
+   -9,
+   29
+  ],
+  [
+   -36,
+   -8,
+   2
+  ],
+  [
+   -34,
+   -8,
+   467346
+  ],
+  [
+   -32,
+   -8,
+   265695
+  ],
+  [
+   -30,
+   -8,
+   44510
+  ],
+  [
+   -28,
+   -8,
+   53248
+  ],
+  [
+   -26,
+   -8,
+   1534
+  ],
+  [
+   -24,
+   -8,
+   8
+  ],
+  [
+   -22,
+   -8,
+   3
+  ],
+  [
+   -20,
+   -8,
+   825
+  ],
+  [
+   -18,
+   -8,
+   18
+  ],
+  [
+   -4,
+   -8,
+   18
+  ],
+  [
+   -2,
+   -8,
+   263
+  ],
+  [
+   0,
+   -8,
+   111
+  ],
+  [
+   -33,
+   -7,
+   1017788
+  ],
+  [
+   -31,
+   -7,
+   253908
+  ],
+  [
+   -29,
+   -7,
+   43103
+  ],
+  [
+   -27,
+   -7,
+   254830
+  ],
+  [
+   -25,
+   -7,
+   830411
+  ],
+  [
+   -23,
+   -7,
+   674068
+  ],
+  [
+   -21,
+   -7,
+   1247269
+  ],
+  [
+   -19,
+   -7,
+   13887
+  ],
+  [
+   -17,
+   -7,
+   11
+  ],
+  [
+   -1,
+   -7,
+   1
+  ],
+  [
+   1,
+   -7,
+   1
+  ],
+  [
+   -34,
+   -6,
+   1110743
+  ],
+  [
+   -32,
+   -6,
+   176381
+  ],
+  [
+   -30,
+   -6,
+   737837
+  ],
+  [
+   -28,
+   -6,
+   347072
+  ],
+  [
+   -26,
+   -6,
+   578758
+  ],
+  [
+   -24,
+   -6,
+   1515549
+  ],
+  [
+   -22,
+   -6,
+   2992232
+  ],
+  [
+   -20,
+   -6,
+   305967
+  ],
+  [
+   -6,
+   -6,
+   3
+  ],
+  [
+   -4,
+   -6,
+   1574
+  ],
+  [
+   -2,
+   -6,
+   2
+  ],
+  [
+   4,
+   -6,
+   1965
+  ],
+  [
+   -33,
+   -5,
+   1514130
+  ],
+  [
+   -31,
+   -5,
+   1183690
+  ],
+  [
+   -29,
+   -5,
+   479888
+  ],
+  [
+   -27,
+   -5,
+   469630
+  ],
+  [
+   -25,
+   -5,
+   475120
+  ],
+  [
+   -23,
+   -5,
+   1230617
+  ],
+  [
+   -21,
+   -5,
+   21765
+  ],
+  [
+   -32,
+   -4,
+   4755
+  ],
+  [
+   -30,
+   -4,
+   28923
+  ],
+  [
+   -28,
+   -4,
+   192611
+  ],
+  [
+   -26,
+   -4,
+   118505
+  ],
+  [
+   -24,
+   -4,
+   173302
+  ],
+  [
+   -22,
+   -4,
+   18750
+  ],
+  [
+   -43,
+   -3,
+   34677
+  ],
+  [
+   -41,
+   -3,
+   43630
+  ],
+  [
+   -31,
+   -3,
+   4092
+  ],
+  [
+   -29,
+   -3,
+   35713
+  ],
+  [
+   -27,
+   -3,
+   106206
+  ],
+  [
+   -23,
+   -3,
+   31
+  ],
+  [
+   -28,
+   -2,
+   119
+  ],
+  [
+   -26,
+   -2,
+   1602
+  ],
+  [
+   -24,
+   -2,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 69,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 3,
+ "keys": [
+  "6L8DR"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Haemorhous mexicanus"
+ ],
+ "records": 19120089,
+ "records_beyond": 0,
+ "records_left_out": 3,
+ "scientific": "Haemorhous mexicanus",
+ "slug": "house-finch",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    16047365
+   ],
+   [
+    "Canada",
+    1147618
+   ],
+   [
+    "Mexico",
+    282670
+   ],
+   [
+    "Spain (main part)",
+    1575
+   ],
+   [
+    "Netherlands (main part)",
+    138
+   ],
+   [
+    "Greece",
+    130
+   ],
+   [
+    "Germany",
+    126
+   ],
+   [
+    "Belgium",
+    113
+   ],
+   [
+    "Guatemala",
+    14
+   ],
+   [
+    "United Kingdom",
+    9
+   ],
+   [
+    "Portugal (main part)",
+    3
+   ],
+   [
+    "Austria",
+    1
+   ],
+   [
+    "Costa Rica",
+    1
+   ],
+   [
+    "France (main part)",
+    1
+   ],
+   [
+    "Luxembourg",
+    1
+   ]
+  ],
+  "records": 19120089,
+  "sea": 1640324,
+  "states": [
+   [
+    "California",
+    2470322
+   ],
+   [
+    "Pennsylvania",
+    945691
+   ],
+   [
+    "Arizona",
+    879298
+   ],
+   [
+    "Colorado",
+    765555
+   ],
+   [
+    "New York",
+    723103
+   ],
+   [
+    "Texas",
+    703157
+   ],
+   [
+    "Washington",
+    630037
+   ],
+   [
+    "Ohio",
+    582429
+   ],
+   [
+    "Virginia",
+    570267
+   ],
+   [
+    "Illinois",
+    520999
+   ],
+   [
+    "Wisconsin",
+    518892
+   ],
+   [
+    "Michigan",
+    499880
+   ],
+   [
+    "North Carolina",
+    479337
+   ],
+   [
+    "New Jersey",
+    432984
+   ],
+   [
+    "New Mexico",
+    391656
+   ],
+   [
+    "Oregon",
+    367671
+   ],
+   [
+    "Georgia",
+    364654
+   ],
+   [
+    "Massachusetts",
+    345091
+   ],
+   [
+    "Maryland",
+    322973
+   ],
+   [
+    "Indiana",
+    303359
+   ],
+   [
+    "Tennessee",
+    285582
+   ],
+   [
+    "Utah",
+    228423
+   ],
+   [
+    "Missouri",
+    226548
+   ],
+   [
+    "Minnesota",
+    225002
+   ],
+   [
+    "South Carolina",
+    196201
+   ],
+   [
+    "Florida",
+    180247
+   ],
+   [
+    "Connecticut",
+    152686
+   ],
+   [
+    "Idaho",
+    145179
+   ],
+   [
+    "Kentucky",
+    140305
+   ],
+   [
+    "Alabama",
+    140288
+   ],
+   [
+    "Kansas",
+    137403
+   ],
+   [
+    "Montana",
+    128212
+   ],
+   [
+    "Maine",
+    121016
+   ],
+   [
+    "Nevada",
+    109261
+   ],
+   [
+    "New Hampshire",
+    101986
+   ],
+   [
+    "Iowa",
+    96757
+   ],
+   [
+    "Arkansas",
+    86567
+   ],
+   [
+    "Oklahoma",
+    75494
+   ],
+   [
+    "Nebraska",
+    74503
+   ],
+   [
+    "Louisiana",
+    65244
+   ],
+   [
+    "Wyoming",
+    58766
+   ],
+   [
+    "Vermont",
+    55927
+   ],
+   [
+    "West Virginia",
+    37728
+   ],
+   [
+    "Delaware",
+    36488
+   ],
+   [
+    "North Dakota",
+    31654
+   ],
+   [
+    "Hawaii",
+    28897
+   ],
+   [
+    "Mississippi",
+    28394
+   ],
+   [
+    "South Dakota",
+    26406
+   ],
+   [
+    "Rhode Island",
+    8762
+   ],
+   [
+    "Alaska",
+    84
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 69 hexagons hold 19,120,089 records. Most records lie in the United States of America (84%), Canada (6%) and Mexico (1%). In the United States of America most lie in California, Pennsylvania and Arizona. 9% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 3 records in 3 hexagons. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 3 records in 3 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 3 records in 3 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (84%), Canada (6%) and Mexico (1%). In the United States of America most lie in California, Pennsylvania and Arizona. 9% lie at sea or on small islands the map does not name."
+ }
+}

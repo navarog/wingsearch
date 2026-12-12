@@ -1,0 +1,547 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Baird's Sparrow",
+ "box": [
+  -1579.3,
+  -1176.5,
+  971.8,
+  971.8
+ ],
+ "by_step": [
+  28,
+  19,
+  15,
+  5,
+  0
+ ],
+ "card": 19,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -83,
+   -23,
+   89
+  ],
+  [
+   -81,
+   -23,
+   2
+  ],
+  [
+   -84,
+   -22,
+   30
+  ],
+  [
+   -82,
+   -22,
+   309
+  ],
+  [
+   -80,
+   -22,
+   116
+  ],
+  [
+   -78,
+   -22,
+   231
+  ],
+  [
+   -76,
+   -22,
+   14
+  ],
+  [
+   -83,
+   -21,
+   278
+  ],
+  [
+   -81,
+   -21,
+   1606
+  ],
+  [
+   -79,
+   -21,
+   2020
+  ],
+  [
+   -77,
+   -21,
+   1180
+  ],
+  [
+   -75,
+   -21,
+   451
+  ],
+  [
+   -73,
+   -21,
+   5
+  ],
+  [
+   -82,
+   -20,
+   157
+  ],
+  [
+   -80,
+   -20,
+   804
+  ],
+  [
+   -78,
+   -20,
+   481
+  ],
+  [
+   -76,
+   -20,
+   1362
+  ],
+  [
+   -74,
+   -20,
+   493
+  ],
+  [
+   -72,
+   -20,
+   5
+  ],
+  [
+   -83,
+   -19,
+   2
+  ],
+  [
+   -81,
+   -19,
+   365
+  ],
+  [
+   -79,
+   -19,
+   40
+  ],
+  [
+   -77,
+   -19,
+   386
+  ],
+  [
+   -75,
+   -19,
+   280
+  ],
+  [
+   -73,
+   -19,
+   5
+  ],
+  [
+   -71,
+   -19,
+   2
+  ],
+  [
+   -78,
+   -18,
+   43
+  ],
+  [
+   -76,
+   -18,
+   42
+  ],
+  [
+   -72,
+   -18,
+   2
+  ],
+  [
+   -79,
+   -17,
+   1
+  ],
+  [
+   -77,
+   -17,
+   419
+  ],
+  [
+   -71,
+   -17,
+   1
+  ],
+  [
+   -82,
+   -16,
+   1
+  ],
+  [
+   -78,
+   -16,
+   64
+  ],
+  [
+   -76,
+   -16,
+   10
+  ],
+  [
+   -72,
+   -16,
+   6
+  ],
+  [
+   -89,
+   -15,
+   10
+  ],
+  [
+   -85,
+   -15,
+   3
+  ],
+  [
+   -83,
+   -15,
+   1
+  ],
+  [
+   -77,
+   -15,
+   7
+  ],
+  [
+   -75,
+   -15,
+   9
+  ],
+  [
+   -73,
+   -15,
+   9
+  ],
+  [
+   -71,
+   -15,
+   1
+  ],
+  [
+   -84,
+   -14,
+   1
+  ],
+  [
+   -82,
+   -14,
+   2
+  ],
+  [
+   -78,
+   -14,
+   36
+  ],
+  [
+   -76,
+   -14,
+   11
+  ],
+  [
+   -74,
+   -14,
+   1
+  ],
+  [
+   -81,
+   -13,
+   1053
+  ],
+  [
+   -79,
+   -13,
+   91
+  ],
+  [
+   -77,
+   -13,
+   23
+  ],
+  [
+   -75,
+   -13,
+   1
+  ],
+  [
+   -73,
+   -13,
+   1
+  ],
+  [
+   -82,
+   -12,
+   1
+  ],
+  [
+   -80,
+   -12,
+   115
+  ],
+  [
+   -78,
+   -12,
+   47
+  ],
+  [
+   -76,
+   -12,
+   248
+  ],
+  [
+   -74,
+   -12,
+   12
+  ],
+  [
+   -72,
+   -12,
+   8
+  ],
+  [
+   -70,
+   -12,
+   2
+  ],
+  [
+   -79,
+   -11,
+   6
+  ],
+  [
+   -77,
+   -11,
+   26
+  ],
+  [
+   -75,
+   -11,
+   12
+  ],
+  [
+   -78,
+   -10,
+   94
+  ],
+  [
+   -74,
+   -10,
+   6
+  ],
+  [
+   -77,
+   -9,
+   50
+  ],
+  [
+   -75,
+   -9,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-CAN-su-USB",
+ "hexagon_width": 30,
+ "hexagons": 67,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "9G7J8"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  1
+ ],
+ "made_up": false,
+ "names": [
+  "Centronyx bairdii"
+ ],
+ "records": 13190,
+ "records_beyond": 0,
+ "records_left_out": 80,
+ "scientific": "Ammodramus bairdii",
+ "slug": "bairds-sparrow",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    6611
+   ],
+   [
+    "Canada",
+    5719
+   ],
+   [
+    "Mexico",
+    848
+   ]
+  ],
+  "records": 13190,
+  "sea": 12,
+  "states": [
+   [
+    "Montana",
+    2797
+   ],
+   [
+    "North Dakota",
+    1926
+   ],
+   [
+    "Arizona",
+    579
+   ],
+   [
+    "Colorado",
+    434
+   ],
+   [
+    "South Dakota",
+    293
+   ],
+   [
+    "Texas",
+    273
+   ],
+   [
+    "New Mexico",
+    149
+   ],
+   [
+    "Wyoming",
+    117
+   ],
+   [
+    "Kansas",
+    17
+   ],
+   [
+    "Nebraska",
+    11
+   ],
+   [
+    "Minnesota",
+    6
+   ],
+   [
+    "Nevada",
+    4
+   ],
+   [
+    "Oklahoma",
+    2
+   ],
+   [
+    "California",
+    1
+   ],
+   [
+    "Iowa",
+    1
+   ],
+   [
+    "Utah",
+    1
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 67 hexagons hold 13,190 records. Most records lie in the United States of America (50%), Canada (43%) and Mexico (6%). In the United States of America most lie in Montana, North Dakota and Arizona. The darker a hexagon, the more records it holds. Not drawn: 80 records in 1 hexagon. The picture shows: 147° W to 50° W, 85° N to 20° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.32qqzb. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.32qqzb. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 80 records in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 200 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 80 records in 1 hexagon. A hexagon is about 200 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (50%), Canada (43%) and Mexico (6%). In the United States of America most lie in Montana, North Dakota and Arizona."
+ }
+}

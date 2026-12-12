@@ -1,0 +1,664 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Great Eared Nightjar",
+ "box": [
+  582.8,
+  -635.8,
+  808.9,
+  783.8
+ ],
+ "by_step": [
+  40,
+  42,
+  13,
+  2,
+  0
+ ],
+ "card": 459,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   85,
+   -17,
+   17
+  ],
+  [
+   82,
+   -16,
+   1
+  ],
+  [
+   84,
+   -16,
+   12
+  ],
+  [
+   86,
+   -16,
+   6
+  ],
+  [
+   81,
+   -15,
+   1
+  ],
+  [
+   85,
+   -15,
+   10
+  ],
+  [
+   87,
+   -15,
+   1
+  ],
+  [
+   89,
+   -15,
+   1
+  ],
+  [
+   82,
+   -14,
+   21
+  ],
+  [
+   84,
+   -14,
+   5
+  ],
+  [
+   86,
+   -14,
+   1
+  ],
+  [
+   81,
+   -13,
+   5
+  ],
+  [
+   83,
+   -13,
+   2
+  ],
+  [
+   82,
+   -12,
+   1
+  ],
+  [
+   88,
+   -12,
+   1
+  ],
+  [
+   92,
+   -12,
+   2
+  ],
+  [
+   85,
+   -11,
+   6
+  ],
+  [
+   87,
+   -11,
+   15
+  ],
+  [
+   89,
+   -11,
+   3
+  ],
+  [
+   91,
+   -11,
+   2
+  ],
+  [
+   93,
+   -11,
+   3
+  ],
+  [
+   109,
+   -11,
+   8
+  ],
+  [
+   111,
+   -11,
+   28
+  ],
+  [
+   84,
+   -10,
+   1
+  ],
+  [
+   86,
+   -10,
+   2
+  ],
+  [
+   88,
+   -10,
+   11
+  ],
+  [
+   90,
+   -10,
+   49
+  ],
+  [
+   94,
+   -10,
+   2
+  ],
+  [
+   96,
+   -10,
+   2
+  ],
+  [
+   110,
+   -10,
+   129
+  ],
+  [
+   112,
+   -10,
+   15
+  ],
+  [
+   87,
+   -9,
+   5
+  ],
+  [
+   89,
+   -9,
+   23
+  ],
+  [
+   91,
+   -9,
+   19
+  ],
+  [
+   93,
+   -9,
+   1
+  ],
+  [
+   95,
+   -9,
+   2
+  ],
+  [
+   97,
+   -9,
+   3
+  ],
+  [
+   109,
+   -9,
+   500
+  ],
+  [
+   111,
+   -9,
+   14
+  ],
+  [
+   88,
+   -8,
+   6
+  ],
+  [
+   90,
+   -8,
+   984
+  ],
+  [
+   92,
+   -8,
+   63
+  ],
+  [
+   94,
+   -8,
+   142
+  ],
+  [
+   96,
+   -8,
+   32
+  ],
+  [
+   98,
+   -8,
+   1
+  ],
+  [
+   110,
+   -8,
+   91
+  ],
+  [
+   112,
+   -8,
+   3
+  ],
+  [
+   114,
+   -8,
+   2
+  ],
+  [
+   89,
+   -7,
+   243
+  ],
+  [
+   91,
+   -7,
+   49
+  ],
+  [
+   93,
+   -7,
+   99
+  ],
+  [
+   95,
+   -7,
+   31
+  ],
+  [
+   97,
+   -7,
+   38
+  ],
+  [
+   109,
+   -7,
+   66
+  ],
+  [
+   111,
+   -7,
+   14
+  ],
+  [
+   113,
+   -7,
+   2
+  ],
+  [
+   115,
+   -7,
+   16
+  ],
+  [
+   66,
+   -6,
+   1179
+  ],
+  [
+   88,
+   -6,
+   10
+  ],
+  [
+   92,
+   -6,
+   20
+  ],
+  [
+   94,
+   -6,
+   57
+  ],
+  [
+   96,
+   -6,
+   1237
+  ],
+  [
+   114,
+   -6,
+   134
+  ],
+  [
+   116,
+   -6,
+   1
+  ],
+  [
+   65,
+   -5,
+   50
+  ],
+  [
+   67,
+   -5,
+   222
+  ],
+  [
+   87,
+   -5,
+   112
+  ],
+  [
+   89,
+   -5,
+   3
+  ],
+  [
+   113,
+   -5,
+   320
+  ],
+  [
+   115,
+   -5,
+   427
+  ],
+  [
+   68,
+   -4,
+   1
+  ],
+  [
+   88,
+   -4,
+   59
+  ],
+  [
+   90,
+   -4,
+   62
+  ],
+  [
+   110,
+   -4,
+   7
+  ],
+  [
+   112,
+   -4,
+   22
+  ],
+  [
+   114,
+   -4,
+   35
+  ],
+  [
+   116,
+   -4,
+   42
+  ],
+  [
+   89,
+   -3,
+   97
+  ],
+  [
+   86,
+   -2,
+   24
+  ],
+  [
+   85,
+   -1,
+   23
+  ],
+  [
+   93,
+   -1,
+   3
+  ],
+  [
+   111,
+   -1,
+   24
+  ],
+  [
+   113,
+   -1,
+   305
+  ],
+  [
+   115,
+   -1,
+   364
+  ],
+  [
+   110,
+   0,
+   4
+  ],
+  [
+   112,
+   0,
+   55
+  ],
+  [
+   114,
+   0,
+   1
+  ],
+  [
+   109,
+   1,
+   232
+  ],
+  [
+   111,
+   1,
+   45
+  ],
+  [
+   113,
+   1,
+   37
+  ],
+  [
+   115,
+   1,
+   3
+  ],
+  [
+   108,
+   2,
+   5
+  ],
+  [
+   110,
+   2,
+   10
+  ],
+  [
+   112,
+   2,
+   3
+  ],
+  [
+   109,
+   3,
+   31
+  ],
+  [
+   111,
+   3,
+   37
+  ],
+  [
+   113,
+   3,
+   14
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-eastern-asia-sub-south-eastern-asia",
+ "hexagon_width": 20,
+ "hexagons": 97,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "3WSH6"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Lyncornis macrotis"
+ ],
+ "records": 8129,
+ "records_beyond": 0,
+ "records_left_out": 2,
+ "scientific": "Lyncornis macrotis",
+ "slug": "great-eared-nightjar",
+ "where": {
+  "countries": [
+   [
+    "Thailand",
+    1592
+   ],
+   [
+    "India",
+    1505
+   ],
+   [
+    "Vietnam",
+    1282
+   ],
+   [
+    "Philippines",
+    1270
+   ],
+   [
+    "Indonesia",
+    672
+   ],
+   [
+    "Cambodia",
+    308
+   ],
+   [
+    "Laos",
+    71
+   ],
+   [
+    "Malaysia",
+    56
+   ],
+   [
+    "Myanmar",
+    42
+   ],
+   [
+    "People's Republic of China",
+    3
+   ],
+   [
+    "Bangladesh",
+    2
+   ]
+  ],
+  "records": 8129,
+  "sea": 1326,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 97 hexagons hold 8,129 records. Most records lie in Thailand (20%), India (19%) and Vietnam (16%). 16% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 2 records in 2 hexagons. The picture shows: 69° E to 150° E, 57° N to 15° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 2 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 210 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 2 records in 2 hexagons. A hexagon is about 210 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Thailand (20%), India (19%) and Vietnam (16%). 16% lie at sea or on small islands the map does not name."
+ }
+}

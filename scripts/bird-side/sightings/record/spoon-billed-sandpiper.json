@@ -1,0 +1,350 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Spoon-Billed Sandpiper",
+ "box": [
+  51.9,
+  -1066.0,
+  1839.4,
+  1238.4
+ ],
+ "by_step": [
+  13,
+  10,
+  7,
+  1,
+  0
+ ],
+ "card": 432,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   56,
+   -14,
+   51
+  ],
+  [
+   47,
+   -13,
+   1
+  ],
+  [
+   48,
+   -12,
+   7
+  ],
+  [
+   41,
+   -9,
+   1
+  ],
+  [
+   43,
+   -9,
+   11
+  ],
+  [
+   45,
+   -9,
+   8
+  ],
+  [
+   36,
+   -8,
+   20
+  ],
+  [
+   38,
+   -8,
+   1
+  ],
+  [
+   42,
+   -8,
+   4
+  ],
+  [
+   37,
+   -7,
+   653
+  ],
+  [
+   39,
+   -7,
+   235
+  ],
+  [
+   41,
+   -7,
+   15
+  ],
+  [
+   43,
+   -7,
+   14
+  ],
+  [
+   36,
+   -6,
+   163
+  ],
+  [
+   38,
+   -6,
+   1
+  ],
+  [
+   40,
+   -6,
+   2
+  ],
+  [
+   35,
+   -5,
+   91
+  ],
+  [
+   37,
+   -5,
+   579
+  ],
+  [
+   39,
+   -5,
+   1
+  ],
+  [
+   26,
+   -4,
+   81
+  ],
+  [
+   28,
+   -4,
+   9
+  ],
+  [
+   32,
+   -4,
+   171
+  ],
+  [
+   34,
+   -4,
+   298
+  ],
+  [
+   36,
+   -4,
+   1
+  ],
+  [
+   29,
+   -3,
+   893
+  ],
+  [
+   31,
+   -3,
+   2
+  ],
+  [
+   37,
+   -3,
+   16
+  ],
+  [
+   30,
+   -2,
+   1973
+  ],
+  [
+   32,
+   -2,
+   84
+  ],
+  [
+   29,
+   -1,
+   4
+  ],
+  [
+   30,
+   0,
+   24
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "con-asia",
+ "hexagon_width": 60,
+ "hexagons": 31,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 3,
+ "keys": [
+  "9HHNS"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Calidris pygmaea"
+ ],
+ "records": 5414,
+ "records_beyond": 0,
+ "records_left_out": 6,
+ "scientific": "Calidris pygmaea",
+ "slug": "spoon-billed-sandpiper",
+ "where": {
+  "countries": [
+   [
+    "Thailand",
+    860
+   ],
+   [
+    "People's Republic of China",
+    699
+   ],
+   [
+    "South Korea (main part)",
+    164
+   ],
+   [
+    "Taiwan",
+    148
+   ],
+   [
+    "Myanmar",
+    29
+   ],
+   [
+    "Honshu",
+    26
+   ],
+   [
+    "Kyushu",
+    14
+   ],
+   [
+    "Hokkaido",
+    8
+   ],
+   [
+    "Russia",
+    7
+   ],
+   [
+    "Vietnam",
+    6
+   ],
+   [
+    "India",
+    3
+   ],
+   [
+    "Cambodia",
+    1
+   ],
+   [
+    "Nanseishoto",
+    1
+   ],
+   [
+    "North Korea",
+    1
+   ],
+   [
+    "Shikoku",
+    1
+   ]
+  ],
+  "records": 5414,
+  "sea": 3446,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 31 hexagons hold 5,414 records. Most records lie in Thailand (16%), the People's Republic of China (13%) and South Korea (main part) (3%). 64% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 6 records in 3 hexagons. The picture shows: 16° E to 160° W, 81° N to 17° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 6 records in 3 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 570 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 6 records in 3 hexagons. A hexagon is about 570 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Thailand (16%), the People's Republic of China (13%) and South Korea (main part) (3%). 64% lie at sea or on small islands the map does not name."
+ }
+}

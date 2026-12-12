@@ -1,0 +1,692 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Cactus Wren",
+ "box": [
+  -1391.7,
+  -561.7,
+  646.5,
+  438.7
+ ],
+ "by_step": [
+  16,
+  17,
+  30,
+  34,
+  7
+ ],
+ "card": 582,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -116,
+   -24,
+   1
+  ],
+  [
+   -129,
+   -23,
+   111
+  ],
+  [
+   -127,
+   -23,
+   1
+  ],
+  [
+   -125,
+   -23,
+   1952
+  ],
+  [
+   -115,
+   -23,
+   52
+  ],
+  [
+   -130,
+   -22,
+   32
+  ],
+  [
+   -128,
+   -22,
+   127
+  ],
+  [
+   -126,
+   -22,
+   3723
+  ],
+  [
+   -124,
+   -22,
+   340
+  ],
+  [
+   -120,
+   -22,
+   1
+  ],
+  [
+   -118,
+   -22,
+   8
+  ],
+  [
+   -116,
+   -22,
+   12
+  ],
+  [
+   -114,
+   -22,
+   27
+  ],
+  [
+   -129,
+   -21,
+   17264
+  ],
+  [
+   -127,
+   -21,
+   8916
+  ],
+  [
+   -125,
+   -21,
+   5834
+  ],
+  [
+   -123,
+   -21,
+   2383
+  ],
+  [
+   -119,
+   -21,
+   30
+  ],
+  [
+   -117,
+   -21,
+   3700
+  ],
+  [
+   -115,
+   -21,
+   515
+  ],
+  [
+   -113,
+   -21,
+   35
+  ],
+  [
+   -111,
+   -21,
+   1
+  ],
+  [
+   -130,
+   -20,
+   2103
+  ],
+  [
+   -128,
+   -20,
+   20216
+  ],
+  [
+   -126,
+   -20,
+   5748
+  ],
+  [
+   -124,
+   -20,
+   26924
+  ],
+  [
+   -122,
+   -20,
+   67924
+  ],
+  [
+   -120,
+   -20,
+   1592
+  ],
+  [
+   -118,
+   -20,
+   4234
+  ],
+  [
+   -116,
+   -20,
+   779
+  ],
+  [
+   -114,
+   -20,
+   272
+  ],
+  [
+   -112,
+   -20,
+   42
+  ],
+  [
+   -110,
+   -20,
+   9
+  ],
+  [
+   -108,
+   -20,
+   1
+  ],
+  [
+   -127,
+   -19,
+   651
+  ],
+  [
+   -125,
+   -19,
+   1302
+  ],
+  [
+   -123,
+   -19,
+   61517
+  ],
+  [
+   -121,
+   -19,
+   145814
+  ],
+  [
+   -119,
+   -19,
+   2927
+  ],
+  [
+   -117,
+   -19,
+   8547
+  ],
+  [
+   -115,
+   -19,
+   1611
+  ],
+  [
+   -113,
+   -19,
+   1910
+  ],
+  [
+   -111,
+   -19,
+   2364
+  ],
+  [
+   -109,
+   -19,
+   21
+  ],
+  [
+   -128,
+   -18,
+   100
+  ],
+  [
+   -126,
+   -18,
+   554
+  ],
+  [
+   -124,
+   -18,
+   71
+  ],
+  [
+   -122,
+   -18,
+   347
+  ],
+  [
+   -120,
+   -18,
+   229
+  ],
+  [
+   -118,
+   -18,
+   151
+  ],
+  [
+   -116,
+   -18,
+   1616
+  ],
+  [
+   -114,
+   -18,
+   8345
+  ],
+  [
+   -112,
+   -18,
+   2600
+  ],
+  [
+   -110,
+   -18,
+   890
+  ],
+  [
+   -108,
+   -18,
+   2
+  ],
+  [
+   -125,
+   -17,
+   1686
+  ],
+  [
+   -123,
+   -17,
+   753
+  ],
+  [
+   -121,
+   -17,
+   1353
+  ],
+  [
+   -119,
+   -17,
+   53
+  ],
+  [
+   -117,
+   -17,
+   395
+  ],
+  [
+   -115,
+   -17,
+   14890
+  ],
+  [
+   -113,
+   -17,
+   750
+  ],
+  [
+   -111,
+   -17,
+   5549
+  ],
+  [
+   -109,
+   -17,
+   1365
+  ],
+  [
+   -107,
+   -17,
+   20
+  ],
+  [
+   -126,
+   -16,
+   142
+  ],
+  [
+   -124,
+   -16,
+   699
+  ],
+  [
+   -122,
+   -16,
+   1976
+  ],
+  [
+   -120,
+   -16,
+   461
+  ],
+  [
+   -118,
+   -16,
+   7
+  ],
+  [
+   -116,
+   -16,
+   115
+  ],
+  [
+   -114,
+   -16,
+   68
+  ],
+  [
+   -112,
+   -16,
+   266
+  ],
+  [
+   -110,
+   -16,
+   7048
+  ],
+  [
+   -108,
+   -16,
+   2131
+  ],
+  [
+   -123,
+   -15,
+   1511
+  ],
+  [
+   -121,
+   -15,
+   113
+  ],
+  [
+   -119,
+   -15,
+   80
+  ],
+  [
+   -117,
+   -15,
+   10
+  ],
+  [
+   -115,
+   -15,
+   329
+  ],
+  [
+   -113,
+   -15,
+   528
+  ],
+  [
+   -111,
+   -15,
+   646
+  ],
+  [
+   -109,
+   -15,
+   2197
+  ],
+  [
+   -122,
+   -14,
+   6171
+  ],
+  [
+   -120,
+   -14,
+   6838
+  ],
+  [
+   -118,
+   -14,
+   4
+  ],
+  [
+   -116,
+   -14,
+   855
+  ],
+  [
+   -114,
+   -14,
+   194
+  ],
+  [
+   -112,
+   -14,
+   427
+  ],
+  [
+   -110,
+   -14,
+   56
+  ],
+  [
+   -121,
+   -13,
+   2697
+  ],
+  [
+   -117,
+   -13,
+   1
+  ],
+  [
+   -115,
+   -13,
+   38
+  ],
+  [
+   -113,
+   -13,
+   2068
+  ],
+  [
+   -111,
+   -13,
+   250
+  ],
+  [
+   -109,
+   -13,
+   1
+  ],
+  [
+   -116,
+   -12,
+   3
+  ],
+  [
+   -114,
+   -12,
+   183
+  ],
+  [
+   -112,
+   -12,
+   4704
+  ],
+  [
+   -110,
+   -12,
+   2820
+  ],
+  [
+   -115,
+   -11,
+   3
+  ],
+  [
+   -113,
+   -11,
+   5
+  ],
+  [
+   -111,
+   -11,
+   4
+  ],
+  [
+   -109,
+   -11,
+   32
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-MEX-su-USB",
+ "hexagon_width": 20,
+ "hexagons": 104,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 0,
+ "keys": [
+  "QHS3"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Campylorhynchus brunneicapillus"
+ ],
+ "records": 488973,
+ "records_beyond": 0,
+ "records_left_out": 0,
+ "scientific": "Campylorhynchus brunneicapillus",
+ "slug": "cactus-wren",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    418754
+   ],
+   [
+    "Mexico",
+    57957
+   ]
+  ],
+  "records": 488973,
+  "sea": 12262,
+  "states": [
+   [
+    "Arizona",
+    293372
+   ],
+   [
+    "California",
+    53467
+   ],
+   [
+    "Texas",
+    46402
+   ],
+   [
+    "New Mexico",
+    19120
+   ],
+   [
+    "Nevada",
+    4688
+   ],
+   [
+    "Utah",
+    1640
+   ],
+   [
+    "Colorado",
+    54
+   ],
+   [
+    "Oklahoma",
+    11
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 104 hexagons hold 488,973 records. Most records lie in the United States of America (86%) and Mexico (12%). In the United States of America most lie in Arizona, California and Texas. 3% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. The picture shows: 128° W to 64° W, 51° N to 12° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 190 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. A hexagon is about 190 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (86%) and Mexico (12%). In the United States of America most lie in Arizona, California and Texas. 3% lie at sea or on small islands the map does not name."
+ }
+}

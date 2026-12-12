@@ -1,0 +1,915 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Demoiselle Crane",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  44,
+  31,
+  30,
+  6,
+  0
+ ],
+ "card": 456,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -1,
+   -11,
+   102
+  ],
+  [
+   1,
+   -11,
+   1
+  ],
+  [
+   3,
+   -11,
+   8
+  ],
+  [
+   0,
+   -10,
+   125
+  ],
+  [
+   2,
+   -10,
+   683
+  ],
+  [
+   4,
+   -10,
+   7
+  ],
+  [
+   -3,
+   -9,
+   5
+  ],
+  [
+   -1,
+   -9,
+   30
+  ],
+  [
+   1,
+   -9,
+   150
+  ],
+  [
+   7,
+   -9,
+   2
+  ],
+  [
+   9,
+   -9,
+   1
+  ],
+  [
+   11,
+   -9,
+   2
+  ],
+  [
+   13,
+   -9,
+   37
+  ],
+  [
+   15,
+   -9,
+   47
+  ],
+  [
+   17,
+   -9,
+   102
+  ],
+  [
+   19,
+   -9,
+   104
+  ],
+  [
+   21,
+   -9,
+   9
+  ],
+  [
+   23,
+   -9,
+   20
+  ],
+  [
+   25,
+   -9,
+   3
+  ],
+  [
+   29,
+   -9,
+   1
+  ],
+  [
+   -4,
+   -8,
+   2
+  ],
+  [
+   -2,
+   -8,
+   1524
+  ],
+  [
+   0,
+   -8,
+   10
+  ],
+  [
+   2,
+   -8,
+   20
+  ],
+  [
+   6,
+   -8,
+   3
+  ],
+  [
+   8,
+   -8,
+   80
+  ],
+  [
+   10,
+   -8,
+   30
+  ],
+  [
+   12,
+   -8,
+   153
+  ],
+  [
+   14,
+   -8,
+   533
+  ],
+  [
+   16,
+   -8,
+   159
+  ],
+  [
+   18,
+   -8,
+   382
+  ],
+  [
+   20,
+   -8,
+   1162
+  ],
+  [
+   22,
+   -8,
+   425
+  ],
+  [
+   24,
+   -8,
+   1291
+  ],
+  [
+   26,
+   -8,
+   307
+  ],
+  [
+   28,
+   -8,
+   21
+  ],
+  [
+   -5,
+   -7,
+   11
+  ],
+  [
+   -3,
+   -7,
+   20
+  ],
+  [
+   -1,
+   -7,
+   11
+  ],
+  [
+   1,
+   -7,
+   26
+  ],
+  [
+   3,
+   -7,
+   2
+  ],
+  [
+   5,
+   -7,
+   292
+  ],
+  [
+   7,
+   -7,
+   481
+  ],
+  [
+   9,
+   -7,
+   527
+  ],
+  [
+   11,
+   -7,
+   10
+  ],
+  [
+   15,
+   -7,
+   201
+  ],
+  [
+   17,
+   -7,
+   623
+  ],
+  [
+   19,
+   -7,
+   185
+  ],
+  [
+   21,
+   -7,
+   291
+  ],
+  [
+   23,
+   -7,
+   1399
+  ],
+  [
+   25,
+   -7,
+   782
+  ],
+  [
+   27,
+   -7,
+   199
+  ],
+  [
+   29,
+   -7,
+   1
+  ],
+  [
+   33,
+   -7,
+   1
+  ],
+  [
+   -6,
+   -6,
+   24
+  ],
+  [
+   -4,
+   -6,
+   86
+  ],
+  [
+   -2,
+   -6,
+   1
+  ],
+  [
+   0,
+   -6,
+   19
+  ],
+  [
+   2,
+   -6,
+   1
+  ],
+  [
+   4,
+   -6,
+   162
+  ],
+  [
+   6,
+   -6,
+   141
+  ],
+  [
+   8,
+   -6,
+   239
+  ],
+  [
+   10,
+   -6,
+   9
+  ],
+  [
+   12,
+   -6,
+   3
+  ],
+  [
+   14,
+   -6,
+   91
+  ],
+  [
+   16,
+   -6,
+   36
+  ],
+  [
+   22,
+   -6,
+   32
+  ],
+  [
+   24,
+   -6,
+   76
+  ],
+  [
+   26,
+   -6,
+   32
+  ],
+  [
+   28,
+   -6,
+   5
+  ],
+  [
+   30,
+   -6,
+   2
+  ],
+  [
+   32,
+   -6,
+   12
+  ],
+  [
+   3,
+   -5,
+   1
+  ],
+  [
+   5,
+   -5,
+   195
+  ],
+  [
+   7,
+   -5,
+   136
+  ],
+  [
+   9,
+   -5,
+   9
+  ],
+  [
+   11,
+   -5,
+   1
+  ],
+  [
+   15,
+   -5,
+   36
+  ],
+  [
+   17,
+   -5,
+   48
+  ],
+  [
+   21,
+   -5,
+   2
+  ],
+  [
+   23,
+   -5,
+   6
+  ],
+  [
+   27,
+   -5,
+   6
+  ],
+  [
+   29,
+   -5,
+   101
+  ],
+  [
+   31,
+   -5,
+   2
+  ],
+  [
+   33,
+   -5,
+   4
+  ],
+  [
+   4,
+   -4,
+   1
+  ],
+  [
+   6,
+   -4,
+   22
+  ],
+  [
+   8,
+   -4,
+   2
+  ],
+  [
+   10,
+   -4,
+   9
+  ],
+  [
+   12,
+   -4,
+   2
+  ],
+  [
+   14,
+   -4,
+   208
+  ],
+  [
+   16,
+   -4,
+   2061
+  ],
+  [
+   18,
+   -4,
+   72
+  ],
+  [
+   20,
+   -4,
+   24
+  ],
+  [
+   22,
+   -4,
+   1
+  ],
+  [
+   24,
+   -4,
+   1
+  ],
+  [
+   26,
+   -4,
+   6
+  ],
+  [
+   28,
+   -4,
+   20
+  ],
+  [
+   7,
+   -3,
+   17
+  ],
+  [
+   11,
+   -3,
+   82
+  ],
+  [
+   15,
+   -3,
+   4524
+  ],
+  [
+   17,
+   -3,
+   155
+  ],
+  [
+   19,
+   -3,
+   1
+  ],
+  [
+   23,
+   -3,
+   3
+  ],
+  [
+   27,
+   -3,
+   1
+  ],
+  [
+   6,
+   -2,
+   4
+  ],
+  [
+   8,
+   -2,
+   1
+  ],
+  [
+   16,
+   -2,
+   102
+  ],
+  [
+   18,
+   -2,
+   1
+  ],
+  [
+   24,
+   -2,
+   3
+  ],
+  [
+   17,
+   -1,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 111,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 7,
+ "keys": [
+  "CNWNW"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Grus virgo"
+ ],
+ "records": 21445,
+ "records_beyond": 0,
+ "records_left_out": 45,
+ "scientific": "Grus virgo",
+ "slug": "demoiselle-crane",
+ "where": {
+  "countries": [
+   [
+    "India",
+    6084
+   ],
+   [
+    "Mongolia",
+    4502
+   ],
+   [
+    "Russia",
+    2644
+   ],
+   [
+    "Kazakhstan",
+    1629
+   ],
+   [
+    "Netherlands (main part)",
+    1073
+   ],
+   [
+    "Sweden",
+    692
+   ],
+   [
+    "Ukraine",
+    632
+   ],
+   [
+    "People's Republic of China",
+    458
+   ],
+   [
+    "Norway (main part)",
+    221
+   ],
+   [
+    "Turkey",
+    215
+   ],
+   [
+    "Belgium",
+    205
+   ],
+   [
+    "Israel",
+    149
+   ],
+   [
+    "Denmark (main part)",
+    145
+   ],
+   [
+    "Cyprus",
+    144
+   ],
+   [
+    "Georgia",
+    134
+   ],
+   [
+    "Greece",
+    95
+   ],
+   [
+    "Spain (main part)",
+    93
+   ],
+   [
+    "Kyrgyzstan",
+    66
+   ],
+   [
+    "Uzbekistan",
+    61
+   ],
+   [
+    "Azerbaijan",
+    51
+   ],
+   [
+    "Nepal",
+    51
+   ],
+   [
+    "France (main part)",
+    44
+   ],
+   [
+    "Jammu and Kashmir",
+    37
+   ],
+   [
+    "United Arab Emirates",
+    36
+   ],
+   [
+    "Germany",
+    35
+   ],
+   [
+    "Pakistan",
+    32
+   ],
+   [
+    "Oman",
+    27
+   ],
+   [
+    "South Korea (main part)",
+    27
+   ],
+   [
+    "Austria",
+    24
+   ],
+   [
+    "Armenia",
+    23
+   ],
+   [
+    "Bulgaria",
+    20
+   ],
+   [
+    "Egypt",
+    18
+   ],
+   [
+    "Saudi Arabia",
+    18
+   ],
+   [
+    "Honshu",
+    16
+   ],
+   [
+    "Finland",
+    15
+   ],
+   [
+    "Poland",
+    12
+   ],
+   [
+    "Portugal (main part)",
+    12
+   ],
+   [
+    "Afghanistan",
+    10
+   ],
+   [
+    "Romania",
+    10
+   ],
+   [
+    "Tajikistan",
+    10
+   ],
+   [
+    "Hungary",
+    9
+   ],
+   [
+    "Iran",
+    9
+   ],
+   [
+    "Kuwait",
+    9
+   ],
+   [
+    "United Kingdom",
+    7
+   ],
+   [
+    "Iraq",
+    5
+   ],
+   [
+    "Italy (main part)",
+    5
+   ],
+   [
+    "Sudan",
+    4
+   ],
+   [
+    "Cambodia",
+    3
+   ],
+   [
+    "Jordan",
+    3
+   ],
+   [
+    "Balearic Islands",
+    1
+   ],
+   [
+    "Hokkaido",
+    1
+   ],
+   [
+    "Switzerland",
+    1
+   ],
+   [
+    "Syria",
+    1
+   ],
+   [
+    "Thailand",
+    1
+   ],
+   [
+    "West Bank",
+    1
+   ]
+  ],
+  "records": 21445,
+  "sea": 1615,
+  "states": [
+   [
+    "India (main part)",
+    6084
+   ]
+  ],
+  "states_of": "India"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 111 hexagons hold 21,445 records. Most records lie in India (28%), Mongolia (21%) and Russia (12%). 8% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 45 records in 7 hexagons. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 45 records in 7 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 45 records in 7 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in India (28%), Mongolia (21%) and Russia (12%). 8% lie at sea or on small islands the map does not name."
+ }
+}

@@ -1,0 +1,317 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Spotted Shag",
+ "box": [
+  982.6,
+  79.1,
+  732.0,
+  529.8
+ ],
+ "by_step": [
+  6,
+  5,
+  8,
+  6,
+  0
+ ],
+ "card": 541,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   164,
+   22,
+   371
+  ],
+  [
+   163,
+   23,
+   5
+  ],
+  [
+   165,
+   23,
+   202
+  ],
+  [
+   167,
+   23,
+   3
+  ],
+  [
+   162,
+   24,
+   1
+  ],
+  [
+   164,
+   24,
+   51
+  ],
+  [
+   166,
+   24,
+   76
+  ],
+  [
+   161,
+   25,
+   381
+  ],
+  [
+   163,
+   25,
+   6650
+  ],
+  [
+   165,
+   25,
+   77
+  ],
+  [
+   160,
+   26,
+   682
+  ],
+  [
+   162,
+   26,
+   4918
+  ],
+  [
+   164,
+   26,
+   145
+  ],
+  [
+   157,
+   27,
+   55
+  ],
+  [
+   159,
+   27,
+   130
+  ],
+  [
+   161,
+   27,
+   4016
+  ],
+  [
+   163,
+   27,
+   155
+  ],
+  [
+   156,
+   28,
+   558
+  ],
+  [
+   158,
+   28,
+   4
+  ],
+  [
+   160,
+   28,
+   6001
+  ],
+  [
+   155,
+   29,
+   16
+  ],
+  [
+   157,
+   29,
+   4220
+  ],
+  [
+   159,
+   29,
+   1064
+  ],
+  [
+   156,
+   30,
+   9
+  ],
+  [
+   158,
+   30,
+   2
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "sub-australia-and-new-zealand",
+ "hexagon_width": 20,
+ "hexagons": 25,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "4FQR2"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Phalacrocorax punctatus"
+ ],
+ "records": 29792,
+ "records_beyond": 0,
+ "records_left_out": 3,
+ "scientific": "Phalacrocorax punctatus",
+ "slug": "spotted-shag",
+ "where": {
+  "countries": [
+   [
+    "New Zealand",
+    17320
+   ]
+  ],
+  "records": 29792,
+  "sea": 12472,
+  "states": [
+   [
+    "Canterbury",
+    7441
+   ],
+   [
+    "Marlborough District",
+    3711
+   ],
+   [
+    "Otago",
+    2657
+   ],
+   [
+    "Wellington",
+    1750
+   ],
+   [
+    "Southland",
+    708
+   ],
+   [
+    "Tasman District",
+    369
+   ],
+   [
+    "Waikato",
+    336
+   ],
+   [
+    "West Coast",
+    188
+   ],
+   [
+    "Manawatu-Wanganui",
+    81
+   ],
+   [
+    "Hawke's Bay",
+    55
+   ],
+   [
+    "Taranaki",
+    15
+   ],
+   [
+    "Auckland",
+    8
+   ],
+   [
+    "Bay of Plenty",
+    1
+   ]
+  ],
+  "states_of": "New Zealand"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 25 hexagons hold 29,792 records. Most records lie in New Zealand (58%). In New Zealand most lie in Canterbury, Marlborough District and Otago. 42% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 3 records in 2 hexagons. The picture shows: 109° E to 178° W, 8° S to 55° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 3 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 190 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 3 records in 2 hexagons. A hexagon is about 190 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in New Zealand (58%). In New Zealand most lie in Canterbury, Marlborough District and Otago. 42% lie at sea or on small islands the map does not name."
+ }
+}

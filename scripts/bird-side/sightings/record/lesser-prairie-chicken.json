@@ -1,0 +1,246 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Lesser Prairie-Chicken",
+ "box": [
+  -1195.7,
+  -440.6,
+  354.3,
+  194.3
+ ],
+ "by_step": [
+  12,
+  6,
+  0,
+  0,
+  0
+ ],
+ "card": 587,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -224,
+   -48,
+   1
+  ],
+  [
+   -222,
+   -48,
+   1
+  ],
+  [
+   -225,
+   -47,
+   35
+  ],
+  [
+   -223,
+   -47,
+   43
+  ],
+  [
+   -221,
+   -47,
+   2
+  ],
+  [
+   -228,
+   -46,
+   1
+  ],
+  [
+   -226,
+   -46,
+   21
+  ],
+  [
+   -222,
+   -46,
+   3
+  ],
+  [
+   -220,
+   -46,
+   4
+  ],
+  [
+   -227,
+   -45,
+   7
+  ],
+  [
+   -225,
+   -45,
+   6
+  ],
+  [
+   -221,
+   -45,
+   4
+  ],
+  [
+   -222,
+   -44,
+   15
+  ],
+  [
+   -220,
+   -44,
+   8
+  ],
+  [
+   -223,
+   -43,
+   2
+  ],
+  [
+   -230,
+   -40,
+   34
+  ],
+  [
+   -228,
+   -40,
+   38
+  ],
+  [
+   -226,
+   -40,
+   5
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "US-region-south",
+ "hexagon_width": 10,
+ "hexagons": 18,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 0,
+ "keys": [
+  "7DB5M"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Tympanuchus pallidicinctus"
+ ],
+ "records": 230,
+ "records_beyond": 0,
+ "records_left_out": 0,
+ "scientific": "Tympanuchus pallidicinctus",
+ "slug": "lesser-prairie-chicken",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    230
+   ]
+  ],
+  "records": 230,
+  "sea": 0,
+  "states": [
+   [
+    "Kansas",
+    99
+   ],
+   [
+    "New Mexico",
+    51
+   ],
+   [
+    "Texas",
+    34
+   ],
+   [
+    "Colorado",
+    29
+   ],
+   [
+    "Oklahoma",
+    17
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 18 hexagons hold 230 records. Most records lie in the United States of America (100%). In the United States of America most lie in Kansas, New Mexico and Texas. The darker a hexagon, the more records it holds. The picture shows: 109° W to 73° W, 42° N to 24° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 94 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. A hexagon is about 94 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (100%). In the United States of America most lie in Kansas, New Mexico and Texas."
+ }
+}

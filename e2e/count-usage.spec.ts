@@ -308,10 +308,14 @@ for (const [consent, who] of WHO) {
       }
 
       // A small "i" of each section, the sources among them, each with its box closed again.
+      // It is the first one the page shows. A bird can have a map of recorded sightings, and its
+      // page then opens the frame of the two maps with the sightings: the small "i" of the range
+      // map, which are the first of the Range section, are not drawn until the frame is turned.
+      // This test does not turn it: a turn is told to the count, and count-controls.spec.ts holds it.
       const sections = await part.locator('section[id]').evaluateAll(all => all.map(section => section.id))
       expect(sections.map(section => member('bird-part-box', section))).toEqual(membersOf('bird-part-box'))
       for (const [at, section] of sections.entries()) {
-        const i = part.locator(`section[id="${section}"] button[popovertarget]:not([popovertargetaction="hide"])`).first()
+        const i = part.locator(`section[id="${section}"] button[popovertarget]:not([popovertargetaction="hide"]):visible`).first()
         await i.scrollIntoViewIfNeeded()
         await i.click()
         const box = part.locator(`[id="${await i.getAttribute('popovertarget')}"]`)
@@ -694,7 +698,11 @@ test.describe('Birdle', () => {
       }
 
       // From the list a card is counted by its number again: back to Birdle, on to the list, and a tile.
+      // Each step back is waited for: after the first the guessed bird's card is open over Birdle again, and after
+      // the second it is gone. Two steps in a row came before the page had drawn the first: no card was there yet,
+      // so the wait for none held nothing, and the press on the link went nowhere or met the card, which opened late.
       await page.goBack()
+      await expect(cardPage(page).locator('h1')).toHaveText(name)
       await page.goBack()
       await expect(cardPage(page)).toHaveCount(0)
       await page.getByRole('link', { name: 'All cards' }).click()
@@ -893,7 +901,7 @@ test('the families of this file and of count-controls.spec.ts are the families o
     'bonus-filter', 'bird-part-jump', 'bird-part-box', 'search-typed', 'view-card-bird', 'view-card-hummingbird', 'view-card-bonus',
     'language-shown',
   ]
-  // The frame of a bird's two maps is count-controls.spec.ts's, with a made-up map: no bird of the build has one yet.
+  // The frame of a bird's two maps is count-controls.spec.ts's, with a made-up map: no test of this file turns the frame of a bird of the build.
   expect(sorted([...here, 'bird-map-switched'])).toEqual(sorted(FAMILIES))
   expect(ANATOMIST).toBe(BONUS[0].id)
 })

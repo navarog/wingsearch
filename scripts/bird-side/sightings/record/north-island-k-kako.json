@@ -1,0 +1,258 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "North Island Kōkako",
+ "box": [
+  1576.2,
+  353.4,
+  140.0,
+  93.3
+ ],
+ "by_step": [
+  8,
+  5,
+  4,
+  1,
+  0
+ ],
+ "card": 534,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   326,
+   42,
+   8
+  ],
+  [
+   325,
+   43,
+   14
+  ],
+  [
+   328,
+   44,
+   3320
+  ],
+  [
+   327,
+   45,
+   1
+  ],
+  [
+   329,
+   45,
+   147
+  ],
+  [
+   331,
+   45,
+   1
+  ],
+  [
+   328,
+   46,
+   108
+  ],
+  [
+   330,
+   46,
+   232
+  ],
+  [
+   332,
+   46,
+   78
+  ],
+  [
+   334,
+   46,
+   2
+  ],
+  [
+   327,
+   47,
+   3
+  ],
+  [
+   329,
+   47,
+   83
+  ],
+  [
+   333,
+   47,
+   3
+  ],
+  [
+   328,
+   48,
+   1
+  ],
+  [
+   330,
+   48,
+   4
+  ],
+  [
+   332,
+   48,
+   73
+  ],
+  [
+   328,
+   50,
+   757
+  ],
+  [
+   330,
+   50,
+   55
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "su-NZN",
+ "hexagon_width": 10,
+ "hexagons": 18,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 0,
+ "keys": [
+  "M8V6N"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Callaeas wilsoni"
+ ],
+ "records": 4890,
+ "records_beyond": 0,
+ "records_left_out": 0,
+ "scientific": "Callaeas wilsoni",
+ "slug": "north-island-k-kako",
+ "where": {
+  "countries": [
+   [
+    "New Zealand",
+    753
+   ]
+  ],
+  "records": 4890,
+  "sea": 4137,
+  "states": [
+   [
+    "Waikato",
+    461
+   ],
+   [
+    "Bay of Plenty",
+    94
+   ],
+   [
+    "Hawke's Bay",
+    74
+   ],
+   [
+    "Wellington",
+    55
+   ],
+   [
+    "Manawatu-Wanganui",
+    38
+   ],
+   [
+    "Northland",
+    22
+   ],
+   [
+    "Auckland",
+    5
+   ],
+   [
+    "Taranaki",
+    4
+   ]
+  ],
+  "states_of": "New Zealand"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 18 hexagons hold 4,890 records. Most records lie in New Zealand (15%). In New Zealand most lie in Waikato, Bay of Plenty and Hawke's Bay. 85% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. The picture shows: 169° E to 177° W, 34° S to 42° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 88 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. A hexagon is about 88 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in New Zealand (15%). In New Zealand most lie in Waikato, Bay of Plenty and Hawke's Bay. 85% lie at sea or on small islands the map does not name."
+ }
+}

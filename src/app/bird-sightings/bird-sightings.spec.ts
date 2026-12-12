@@ -331,6 +331,11 @@ describe('the frame of a bird’s two maps', () => {
         // Nothing is told of a page that has just been drawn.
         expect(told()).withContext(side.slug).toBe('')
         expect(host.querySelector('.mf-said').getAttribute('role')).toBe('status')
+        // That line is taken out of the flow by the part's sheet, so it is laid out against the nearest box above
+        // it that is positioned. The frame is that box: with none inside the page it was the dialog around the
+        // page, which then held some thousands of pixels more than it showed and scrolled beside the page.
+        expect(getComputedStyle(frame()).position).withContext(side.slug).toBe('relative')
+        expect(host.querySelector<HTMLElement>('.mf-said').offsetParent).withContext(side.slug).toBe(frame() as HTMLElement)
       }
       expect(said).not.toHaveBeenCalled()
       http.expectNone(() => true)

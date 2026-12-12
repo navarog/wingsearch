@@ -1,0 +1,745 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Steller's Jay",
+ "box": [
+  -1884.9,
+  -1198.7,
+  1754.6,
+  1159.9
+ ],
+ "by_step": [
+  23,
+  8,
+  15,
+  31,
+  24
+ ],
+ "card": 231,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -80,
+   -22,
+   4
+  ],
+  [
+   -81,
+   -21,
+   27
+  ],
+  [
+   -79,
+   -21,
+   8
+  ],
+  [
+   -77,
+   -21,
+   1
+  ],
+  [
+   -82,
+   -20,
+   2780
+  ],
+  [
+   -80,
+   -20,
+   16100
+  ],
+  [
+   -78,
+   -20,
+   2808
+  ],
+  [
+   -76,
+   -20,
+   177
+  ],
+  [
+   -74,
+   -20,
+   454
+  ],
+  [
+   -72,
+   -20,
+   241
+  ],
+  [
+   -70,
+   -20,
+   3
+  ],
+  [
+   -81,
+   -19,
+   689
+  ],
+  [
+   -75,
+   -19,
+   203
+  ],
+  [
+   -73,
+   -19,
+   20326
+  ],
+  [
+   -71,
+   -19,
+   126
+  ],
+  [
+   -69,
+   -19,
+   2
+  ],
+  [
+   -67,
+   -19,
+   7
+  ],
+  [
+   -74,
+   -18,
+   1
+  ],
+  [
+   -72,
+   -18,
+   8900
+  ],
+  [
+   -70,
+   -18,
+   6740
+  ],
+  [
+   -68,
+   -18,
+   315
+  ],
+  [
+   -66,
+   -18,
+   1341
+  ],
+  [
+   -64,
+   -18,
+   7
+  ],
+  [
+   -62,
+   -18,
+   6
+  ],
+  [
+   -71,
+   -17,
+   4106
+  ],
+  [
+   -69,
+   -17,
+   1256
+  ],
+  [
+   -67,
+   -17,
+   1645
+  ],
+  [
+   -65,
+   -17,
+   1084
+  ],
+  [
+   -63,
+   -17,
+   34
+  ],
+  [
+   -61,
+   -17,
+   4
+  ],
+  [
+   -59,
+   -17,
+   1
+  ],
+  [
+   -70,
+   -16,
+   2963
+  ],
+  [
+   -68,
+   -16,
+   46447
+  ],
+  [
+   -66,
+   -16,
+   46628
+  ],
+  [
+   -64,
+   -16,
+   29254
+  ],
+  [
+   -62,
+   -16,
+   1609
+  ],
+  [
+   -58,
+   -16,
+   1
+  ],
+  [
+   -69,
+   -15,
+   4860
+  ],
+  [
+   -67,
+   -15,
+   559999
+  ],
+  [
+   -65,
+   -15,
+   38824
+  ],
+  [
+   -63,
+   -15,
+   19506
+  ],
+  [
+   -61,
+   -15,
+   1607
+  ],
+  [
+   -59,
+   -15,
+   1
+  ],
+  [
+   -68,
+   -14,
+   204549
+  ],
+  [
+   -66,
+   -14,
+   229435
+  ],
+  [
+   -64,
+   -14,
+   26712
+  ],
+  [
+   -62,
+   -14,
+   8649
+  ],
+  [
+   -60,
+   -14,
+   3900
+  ],
+  [
+   -58,
+   -14,
+   2
+  ],
+  [
+   -54,
+   -14,
+   2
+  ],
+  [
+   -67,
+   -13,
+   121222
+  ],
+  [
+   -65,
+   -13,
+   4870
+  ],
+  [
+   -63,
+   -13,
+   1678
+  ],
+  [
+   -61,
+   -13,
+   6854
+  ],
+  [
+   -59,
+   -13,
+   3698
+  ],
+  [
+   -57,
+   -13,
+   133
+  ],
+  [
+   -53,
+   -13,
+   1
+  ],
+  [
+   -68,
+   -12,
+   65689
+  ],
+  [
+   -66,
+   -12,
+   138450
+  ],
+  [
+   -64,
+   -12,
+   39
+  ],
+  [
+   -62,
+   -12,
+   20212
+  ],
+  [
+   -60,
+   -12,
+   14672
+  ],
+  [
+   -58,
+   -12,
+   160932
+  ],
+  [
+   -54,
+   -12,
+   1
+  ],
+  [
+   -67,
+   -11,
+   341446
+  ],
+  [
+   -65,
+   -11,
+   77941
+  ],
+  [
+   -63,
+   -11,
+   4243
+  ],
+  [
+   -61,
+   -11,
+   56519
+  ],
+  [
+   -59,
+   -11,
+   58521
+  ],
+  [
+   -57,
+   -11,
+   1353
+  ],
+  [
+   -55,
+   -11,
+   3
+  ],
+  [
+   -66,
+   -10,
+   9964
+  ],
+  [
+   -64,
+   -10,
+   57365
+  ],
+  [
+   -62,
+   -10,
+   12223
+  ],
+  [
+   -60,
+   -10,
+   51179
+  ],
+  [
+   -58,
+   -10,
+   7961
+  ],
+  [
+   -56,
+   -10,
+   12
+  ],
+  [
+   -54,
+   -10,
+   2
+  ],
+  [
+   -52,
+   -10,
+   1
+  ],
+  [
+   -61,
+   -9,
+   7636
+  ],
+  [
+   -59,
+   -9,
+   1040
+  ],
+  [
+   -57,
+   -9,
+   539
+  ],
+  [
+   -53,
+   -9,
+   2
+  ],
+  [
+   -60,
+   -8,
+   954
+  ],
+  [
+   -58,
+   -8,
+   36
+  ],
+  [
+   -56,
+   -8,
+   38
+  ],
+  [
+   -59,
+   -7,
+   853
+  ],
+  [
+   -57,
+   -7,
+   173
+  ],
+  [
+   -55,
+   -7,
+   102
+  ],
+  [
+   -58,
+   -6,
+   49
+  ],
+  [
+   -56,
+   -6,
+   2243
+  ],
+  [
+   -54,
+   -6,
+   1548
+  ],
+  [
+   -57,
+   -5,
+   1
+  ],
+  [
+   -55,
+   -5,
+   201
+  ],
+  [
+   -53,
+   -5,
+   3799
+  ],
+  [
+   -51,
+   -5,
+   6282
+  ],
+  [
+   -49,
+   -5,
+   56
+  ],
+  [
+   -54,
+   -4,
+   4
+  ],
+  [
+   -52,
+   -4,
+   5753
+  ],
+  [
+   -50,
+   -4,
+   8274
+  ],
+  [
+   -48,
+   -4,
+   158
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-caribbean-sub-northern-america",
+ "hexagon_width": 40,
+ "hexagons": 101,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "32NKJ"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Cyanocitta stelleri"
+ ],
+ "records": 2551269,
+ "records_beyond": 0,
+ "records_left_out": 2,
+ "scientific": "Cyanocitta stelleri",
+ "slug": "stellers-jay",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    1966697
+   ],
+   [
+    "Canada",
+    191440
+   ],
+   [
+    "Mexico",
+    20146
+   ],
+   [
+    "Guatemala",
+    14428
+   ],
+   [
+    "Honduras",
+    1751
+   ],
+   [
+    "El Salvador",
+    132
+   ],
+   [
+    "Nicaragua",
+    112
+   ]
+  ],
+  "records": 2551269,
+  "sea": 356563,
+  "states": [
+   [
+    "California",
+    629614
+   ],
+   [
+    "Washington",
+    443470
+   ],
+   [
+    "Oregon",
+    385319
+   ],
+   [
+    "Colorado",
+    193425
+   ],
+   [
+    "Arizona",
+    108566
+   ],
+   [
+    "New Mexico",
+    55323
+   ],
+   [
+    "Utah",
+    34810
+   ],
+   [
+    "Alaska",
+    34457
+   ],
+   [
+    "Nevada",
+    26714
+   ],
+   [
+    "Montana",
+    23924
+   ],
+   [
+    "Idaho",
+    23140
+   ],
+   [
+    "Wyoming",
+    6321
+   ],
+   [
+    "Texas",
+    1452
+   ],
+   [
+    "Oklahoma",
+    78
+   ],
+   [
+    "Nebraska",
+    56
+   ],
+   [
+    "Kansas",
+    23
+   ],
+   [
+    "Minnesota",
+    2
+   ],
+   [
+    "South Dakota",
+    2
+   ],
+   [
+    "Arkansas",
+    1
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 101 hexagons hold 2,551,269 records. Most records lie in the United States of America (77%), Canada (8%) and Mexico (1%). In the United States of America most lie in California, Washington and Oregon. 14% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 2 records in 2 hexagons. The picture shows: 177° W to 2° W, 86° N to 4° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 2 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 320 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 2 records in 2 hexagons. A hexagon is about 320 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (77%), Canada (8%) and Mexico (1%). In the United States of America most lie in California, Washington and Oregon. 14% lie at sea or on small islands the map does not name."
+ }
+}
