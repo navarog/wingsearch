@@ -70,6 +70,22 @@ const OTHER_LANGUAGES = readdirSync(join(ROOT, 'src/assets/data/i18n')).map(file
  */
 const TEXT_MARKS = ['data-passage', 'data-source', 'data-credit', 'data-whose', 'data-conv', 'data-numlabel', 'data-area', 'data-frame',
   'data-mapnote', 'data-looked', 'data-wd', 'data-wikidata', 'data-licence']
+/**
+ * The fewest statements, other marked texts and boxes that a page has, the pages named in `THIN` left out: a page
+ * with fewer is looked at when it comes. (The fewest are the Paradise Tanager's 26 statements and 26 boxes and
+ * Moltoni's Warbler's 48 texts.)
+ */
+const FEWEST = { statements: 26, texts: 48, boxes: 26 }
+/**
+ * The pages that are much thinner than every other, by name, each with why. Such a page is held to the fewest that
+ * any of them has (the Peruvian Sierra-Finch's 6 statements and 7 boxes, the Grey-Headed Mannikin's 17 texts), and
+ * to being under one of the numbers of `FEWEST`: a page that has grown past all three fails until its name is gone.
+ */
+const THIN: Record<string, string> = {
+  'peruvian-sierra-finch': 'six of its ten parts are not written',
+  'grey-headed-mannikin': 'five of its ten parts are not written, and it has no map',
+}
+const FEWEST_OF_THE_THIN = { statements: 6, texts: 17, boxes: 7 }
 /** The parts of a page, in their order, as every page marks them. */
 const PARTS = ['lead', 'size', 'habitat', 'food', 'nesting', 'behaviour', 'range', 'conservation', 'fun', 'names']
 
@@ -456,17 +472,20 @@ for (const [index, { slug, id, name }] of BIRDS.entries()) {
     expect([...new Set(on.facts)].sort(), `${where}: the statements against the record`)
       .toEqual([...new Set(lines.map(row => `${row.fact}\t${plain(row.shown)}`))].sort())
     // No page is empty. The number is the fewest statements a page has, so a page with fewer is looked at when it
-    // comes: the Peruvian Sierra-Finch's, whose page shows six of its ten parts as not written. The Grey-Headed
-    // Mannikin's, with five such parts, has nine, and every other page has 26 or more.
-    expect(on.facts.length, `${where}: statements`).toBeGreaterThanOrEqual(6)
+    // comes. Two pages are named as thin and held to their own numbers: the Peruvian Sierra-Finch's, which shows six
+    // of its ten parts as not written and has six statements, and the Grey-Headed Mannikin's, with five such parts
+    // and nine.
+    expect(Object.keys(THIN).filter(thin => !BIRDS.some(bird => bird.slug === thin)), 'pages named as thin that are no page of the part').toEqual([])
+    const fewest = THIN[slug] ? FEWEST_OF_THE_THIN : FEWEST
+    expect(on.facts.length, `${where}: statements`).toBeGreaterThanOrEqual(fewest.statements)
     // Every other text that carries a mark of the record is a line of it: a passage and where it stands,
     // a figure behind a number, a picture's lines, what the map says of a place.
     // (A line of the kind `name` is a title or a name of the page, which stands under the mark of the site's own words.)
     const record = table(`scripts/bird-side/record/texts/${slug}.tsv`)
     const texts = record.filter(row => !['name', 'data-card'].includes(row.mark)).map(row => `${row.mark}\t${row.key}\t${plain(row.text)}`)
     expect([...new Set(on.texts)].sort(), `${where}: the other texts against the record`).toEqual([...new Set(texts)].sort())
-    // (The fewest are the Grey-Headed Mannikin's, 17, and the Peruvian Sierra-Finch's, 20; every other page has 48 or more.)
-    expect(on.texts.length, `${where}: texts`).toBeGreaterThanOrEqual(17)
+    // (The two thin pages have 17, the Grey-Headed Mannikin's, and 20; every other page has 48 or more.)
+    expect(on.texts.length, `${where}: texts`).toBeGreaterThanOrEqual(fewest.texts)
     // The two names of the card, which a passed page prints above its part, are the site's own card here.
     const card = (key: string) => record.find(row => row.mark === 'data-card' && row.key === key).text
     await expect(page.locator('.card-page .sheet .card-content .title'), where).toHaveText(card('common'))
@@ -487,8 +506,13 @@ for (const [index, { slug, id, name }] of BIRDS.entries()) {
     expect(on.names.filter(name => !/^Where this is from: \S/.test(name)), `${where}: the names of the “i”`).toEqual([])
     expect(on.named, `${where}: the “i” whose box has its name`).toBe(on.names.length)
     expect(on.boxes, `${where}: boxes`).toBe(on.opened)
-    // (The fewest are the Peruvian Sierra-Finch's, 7, and the Grey-Headed Mannikin's, 9; every other page has 26 or more.)
-    expect(on.boxes).toBeGreaterThanOrEqual(7)
+    // (The two thin pages have 7, the Peruvian Sierra-Finch's, and 9; every other page has 26 or more.)
+    expect(on.boxes, `${where}: boxes`).toBeGreaterThanOrEqual(fewest.boxes)
+    // A page that is named as thin is under one of the others' numbers. When it has grown past all three, its name goes.
+    if (THIN[slug]) {
+      expect(on.facts.length < FEWEST.statements || on.texts.length < FEWEST.texts || on.boxes < FEWEST.boxes,
+        `${where}: the page is named as thin (${THIN[slug]}) and has ${on.facts.length} statements, ${on.texts.length} texts and ${on.boxes} boxes`).toBe(true)
+    }
     // Every "i", and the map's own button, opens its box, whole inside the window, and "Close" closes it.
     const pressed = await boxFaults(page)
     expect(pressed.wrong, `${where}: the boxes, each opened by its button`).toEqual([])
