@@ -499,7 +499,7 @@ test('Tab reaches the card and then its sign, Shift+Tab goes back to the card, a
 // limit is 60 s.
 const HALVES = [CARRYING.slice(0, Math.ceil(CARRYING.length / 2)), CARRYING.slice(Math.ceil(CARRYING.length / 2))]
 // The third size of the phone is a finger in a wide window, where the list draws its smallest
-// cards (150px wide, six in a row) and the sign is a finger's height all the same: the size at
+// cards (151.7px wide, six in a row) and the sign is a finger's height all the same: the size at
 // which the sign comes nearest to its card's middle.
 const LIST_SIZES = { desktop: [[1280, 800], [990, 800]], phone: [[390, 844], [330, 640], [990, 800]] }
 /** A size as a test's title says it: the phone's wide window is the desktop's size with a finger on it. */

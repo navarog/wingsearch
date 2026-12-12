@@ -11856,8 +11856,15 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   The cards do not (next point).
   The site's name above the search panel is in the ink as well: it was the search panel's pale colour, which is 1.1 to 1 on the ground.
 - **A tile paints nothing of its own.**
-  A tile is still the `mat-card` that a press opens, with its `routerLink`, `appPressToOpen`, its name for a screen reader and `appCount` (see "Routing and card detail").
-  It has the class `opens`, and Material's fill, shadow and padding are off it, the first two by the two tokens Material reads them from.
+  A tile,
+  `.card-tile`,
+  holds the control that a press opens,
+  which is still the `mat-card`,
+  with its `routerLink`,
+  `appPressToOpen`,
+  its name for a screen reader and `appCount` (see "Routing and card detail").
+  On a card that hand-made art is asked for the tile holds the sign as well, after the control (see "The sign that asks for hand-made art").
+  The control has the class `opens`, and Material's fill, shadow and padding are off it, the first two by the two tokens Material reads them from.
   It holds the card's place, `.card-face`, and under that the card's name, `.card-name`.
   **The card's place gives the card what the `mat-card` gave it**:
   the card's paper (`--ws-print-paper`),
@@ -11874,8 +11881,8 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   It is 5.5 to 1 on the ground and 6.1 to 1 on the card's paper.
   A browser draws a border in whole pixels of its own: in the tests' browser the edge is 1px wide at one, two and three device pixels to a CSS pixel.
   What a phone's own browser makes of the 1.5px was not looked at.
-  The keyboard's ring is `3px solid var(--ws-focus)`, 2px off the tile, under `:focus-visible` alone.
-  It was drawn inside the card, in a blue of its own, while the tile cut off what reached out of it.
+  The keyboard's ring is `3px solid var(--ws-focus)`, 2px off the control, under `:focus-visible` alone.
+  It was drawn inside the card, in a blue of its own, while the control cut off what reached out of it.
 - **The list has the ground as its own fill, from its first row down.**
   The page draws a bird's picture behind its head, as large as the window lets it (`.flycatcher` in `src/styles.scss`, which is not the list's), and that picture reaches down behind the list.
   A tile has no fill, so without one a card's name and the line after the last card stood on the picture, and could not be read where it is dark.
@@ -11910,13 +11917,13 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   Nothing sets the class today: whatever sets the filters there says so with it.
 - **Under 660px a card's name stands under the card**, in the page's text face at 15px and weight 600, centred, and broken anywhere where a word is wider than the card.
   There a card's own print is small: the name printed on a card 185px wide, on a phone 390px wide, is set at 11.9px in a narrow face.
-  It is the name the tile says to a screen reader (`name()` in the component), so it is hidden from one (`aria-hidden`), and it is inside the `mat-card`, so a press on it opens the card.
+  It is the name the tile's control says to a screen reader (`name()` in the component), so it is hidden from one (`aria-hidden`), and it is inside the `mat-card`, so a press on it opens the card.
   A name the language lacks is the English one and says so (`[appEnglish]`), under the card as on it.
   A row is as tall as its tallest tile: a name of one line makes a tile 24px taller than its card, and one of two lines 42px.
   The longest names of the card data take two lines under a card 185px wide and three under one 155px wide, in English, and no more than two in German and Japanese.
   From 660px the name is not drawn (`display: none`).
   **An Automa card's name is said in words**: `Automa: Autwitcher`, by the text `Automa: {name}`, under the card and to a screen reader.
-  The card data writes `[automa] Autwitcher`, which the card draws as a symbol and which the tile used to say to a screen reader letter for letter.
+  The card data writes `[automa] Autwitcher`, which the card draws as a symbol and which the tile's control used to say to a screen reader letter for letter.
   **A sign on such a card keeps to the card.**
   The sign that asks for hand-made art is drawn in the card's tile and laid out in shares of the tile (see "The sign that asks for hand-made art"),
   and under 660px the tile is taller than its card by the name.

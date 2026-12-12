@@ -12,9 +12,10 @@
         <app-ruling-card [card]="card"></app-ruling-card>
       </div>
     } @else {
-      <!-- A tile is what a press opens: the card in its place and, on a narrow screen, the card's name
-      under it in the page's type. The name is the tile's own name for a screen reader, so it is
-      said once: the one under the card is hidden from it. -->
+      <!-- A tile holds what a press opens, the mat-card: the card in its place and, on a narrow
+      screen, the card's name under it in the page's type. The name is that control's own name for a
+      screen reader, so it is said once: the one under the card is hidden from it. Where hand-made
+      art is asked for the tile also holds the sign, after the control and never inside it. -->
       <div class="card-tile" [class.asks-for-art]="asksForArt(card)">
         @if (isBirdCard(card)) {
           <mat-card appCount="card-opened-bird"

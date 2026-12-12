@@ -193,7 +193,7 @@ test('a card stands on the ground with a fine edge, and its tile has no fill and
   const edge = await colourOf(page, 'var(--ws-ink-3)')
   const paper = await colourOf(page, 'var(--ws-print-paper)')
 
-  // The tile: what a press opens. Nothing of it is painted but what it holds.
+  // The control of a tile, which a press opens: nothing of it is painted but what it holds.
   const tile = '.card-grid .card-tile mat-card'
   expect(numbers(await styleOf(page, tile, 'background-color'))[3], 'how much of the tile\'s own fill shows').toBe(0)
   expect(await styleOf(page, tile, 'box-shadow'), 'the tile\'s shadow').toBe('none')
