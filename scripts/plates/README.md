@@ -2297,6 +2297,11 @@ in, and the line under `held` that it is out for now. Its record goes on saying 
 numbers of this file that count the painted scenes by the state of their rows count it, and the
 numbers that count the plates of the pack do not. No other reason holds such a plate back.
 
+A plate of a bird that the hand review dropped (`again` in `decisions.json`) keeps its line under
+`again` while it is held back this way. That line says "held back for that" of a plate that is
+held back for what the bird's first file was dropped for, and of no other, and a plate that
+waits for a look is not held back for that.
+
 The next run of the import takes its picture out of the pack, and with it the credit and the
 place in the index; the site's count of plates, the list of credits and the note that opens when
 the pack is chosen follow, because they are counted from those. To bring the plate back, take the

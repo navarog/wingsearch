@@ -1439,6 +1439,9 @@ test('no plate the review left out is shipped, and every one left out says why',
     }
 })
 
+/** Whether a plate is held back for the reason the review dropped its bird's first file for: held back, and not to be looked at again. */
+const heldForTheDrop = (id, lines = held) => id in lines && !/^The plate is to be looked at again\./.test(lines[id].why)
+
 test('a bird the review dropped has a record only for another scan, and the hand review says why that one is taken', () => {
     assert.ok(Object.keys(again).length > 0)
     for (const [id, entry] of Object.entries(again)) {
@@ -1456,8 +1459,17 @@ test('a bird the review dropped has a record only for another scan, and the hand
             assert.ok(decisions.drop[id].why.includes(`(${was.kept.file})`), `${id} ${entry.bird}: the line under "drop" does not name the file that was dropped`)
         }
         // "Held back for that" is said of the plates that are, and of no other.
-        assert.equal(/held back for that/.test(entry.why), id in held, `${id} ${entry.bird}: held back, or not`)
+        assert.equal(/held back for that/.test(entry.why), heldForTheDrop(id), `${id} ${entry.bird}: held back, or not`)
     }
+    // A plate of the pack that is held back to be looked at again, by its one line, is not held back for what the
+    // review dropped the bird's first file for: its line under "again" stays as it reads while the plate is in the
+    // pack. A plate that is held back for any other reason has to say so there.
+    const inPack = Object.keys(again).find(id => !(id in held))
+    assert.ok(inPack, 'no bird the review dropped has a plate in the pack')
+    assert.equal(heldForTheDrop(inPack), false)
+    assert.equal(heldForTheDrop(inPack, { ...held, [inPack]: { why: 'The plate is to be looked at again. Its cut at the wing.', seen: 'Its cut at the wing.' } }), false)
+    assert.equal(heldForTheDrop(inPack, { ...held, [inPack]: { why: 'The cut loses the bird.' } }), true)
+    assert.equal(heldForTheDrop(inPack, { ...held, [inPack]: { why: 'It was said once that the plate is to be looked at again.' } }), true)
 })
 
 test('no scan is used for two birds', () => {

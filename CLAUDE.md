@@ -12150,6 +12150,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   with the state `in`:
   the row says that the plate was brought in,
   and the line under `held` that it is out for now.
+  A plate of a bird that the hand review dropped keeps its line under `again` while it is held back this way:
+  that line says "held back for that" of a plate that is held back for what the bird's first file was dropped for,
+  and of no other.
   **A plate may show the female alone where its sheet has no other figure, with a credit that says so** (answered on 11 December 2026).
   Its record says `"shows": "female"`, quotes the words that rests on under `read.shows`, which have a word for the female, and its credit says it once.
   Where the sheet letters the word,
