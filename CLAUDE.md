@@ -1850,6 +1850,7 @@ where a hexagon is held by the half-degree squares of the region's boxes that it
 because a record keeps hexagons and no squares;
 the American Flamingo's map rests on its own name in the Americas alone,
 and the Greater Flamingo's on no line of that name;
+the page of credits says of as many maps as the records say a region that they hold the records of their name in one region alone;
 and no element of a map has a stroke but the coast's.
 Each of those looks is tried first on copies it makes in memory with one fault each, and fails on a fault it does not name.
 The scripts are plain Python with no package and make no request; on a machine without `python3` their tests are skipped and say so, and in the workflow they are never skipped.
@@ -13666,6 +13667,12 @@ and the fonts.
   with its sentence:
   a change that brings maps changes it there,
   and `test/readme.test.mjs` holds its numbers to the list of the maps that the site serves and to the number of the bird and hummingbird cards.
+  The same part of that page says how many maps hold the records of their name in one region alone,
+  in a line that begins with the number;
+  `test/bird-sightings.test.mjs` holds that number to the records that say a region,
+  so a change that joins a name for a region,
+  or frees one,
+  changes the line there.
 - **The README shows two pictures of the site,
   files of `docs/readme`**:
   the top of the American Crow's page (the card, and the plate with its credit) and the map of recorded sightings further down that page.

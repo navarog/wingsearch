@@ -21,8 +21,8 @@
 // records and the served files against each other and the cards; what a record and a served file may say
 // (no key of a download, no name of a file, no path); every hexagon inside its frame with a whole count;
 // the credit; which cards have no map, by the table of names; the legend's line of a name that is joined
-// for a region; every hexagon of such a map in its region, and the two flamingos each from its own name; and
-// no stroke but the coast's.
+// for a region; every hexagon of such a map in its region, how many such maps the page of credits says there
+// are, and the two flamingos each from its own name; and no stroke but the coast's.
 //
 // The scripts are plain Python, with no package to install, and make no request.
 import assert from 'node:assert/strict'
@@ -805,6 +805,53 @@ test('a map of a name that is joined for a region holds no hexagon outside the r
   for (const row of rows.filter(row => row.region))
     if (birds.some(bird => bird.scientific === row.scientific_name && bird.record.names.includes(row.name))) assert.ok(said.has(row.name), row.name)
   t.diagnostic(`${ofARegion.length} of ${birds.length} maps are of a name that is joined for a region: ${ofARegion.map(bird => `${bird.slug} (${bird.record.filed_under.map(of => of.region).join(', ')})`).join('; ')}`)
+})
+
+// The page of credits that the front README links to (docs/credits.md) says how many maps hold the records of
+// their name in one region alone. The number is the number of the records that were taken in and say a region,
+// said at the start of its line, in a word up to twelve or in digits. The page's two other counts of the maps
+// (the cards that have one and the cards that have none) are held to the list by test/readme.test.mjs.
+const COUNT_WORDS = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve']
+const OF_ONE_REGION = /^(\S+) maps? holds? the records of (?:their|its) name in one region alone\b.*$/gm
+/** What is wrong with what a page says of the maps of one region, where so many records say a region. */
+function pageFaults(page, count) {
+  const lines = [...page.matchAll(OF_ONE_REGION)]
+  if (!lines.length) return count ? [`docs/credits.md does not say how many maps hold the records of their name in one region alone, in a line that begins with the number: ${count} of the records that were taken in say a region`] : []
+  const bad = lines.length > 1 ? ['docs/credits.md says twice how many maps hold the records of their name in one region alone'] : []
+  for (const [, said] of lines) {
+    const number = COUNT_WORDS.includes(said) ? COUNT_WORDS.indexOf(said) : /^\d+$/.test(said) ? Number(said) : NaN
+    if (number !== count) bad.push(`docs/credits.md says “${said}” of the maps that hold the records of their name in one region alone, and ${count} of the records that were taken in say a region`)
+  }
+  return bad
+}
+
+test('the page of credits says of as many maps as the records say a region that they hold the records of their name in one region alone', t => {
+  const page = read('docs/credits.md')
+  const count = takenIn().filter(bird => (bird.record.filed_under ?? []).length).length
+  const [line] = page.match(OF_ONE_REGION) ?? []
+  // The faults are planted in a copy of the page that says the records' number, so that a page with another
+  // number is named for what it says and not for a planted fault that went unseen.
+  const first = with_ => line.replace(/^\S+/, with_)
+  const right = line && page.replaceAll(line, first(COUNT_WORDS[count] ?? String(count)))
+  const planted = with_ => right.replace(first(COUNT_WORDS[count] ?? String(count)), with_)
+  if (line) named([
+    ['one map more than the records have', pageFaults(planted(first(COUNT_WORDS[count + 1] ?? String(count + 1))), count), 'of the records that were taken in say a region'],
+    ['one map fewer, in digits', pageFaults(planted(first(String(count - 1))), count), 'of the records that were taken in say a region'],
+    ['a word that is no number', pageFaults(planted(first('Some')), count), 'says “Some” of the maps'],
+    ['the sentence taken out', pageFaults(right.replace(first(COUNT_WORDS[count] ?? String(count)) + '\n', ''), count || 1), 'does not say how many maps'],
+    ['the sentence twice', pageFaults(planted(first(COUNT_WORDS[count] ?? String(count)) + '\n' + first(COUNT_WORDS[count] ?? String(count))), count), 'says twice'],
+    ['a record more that says a region', pageFaults(right, count + 1), 'of the records that were taken in say a region'],
+  ])
+  else t.diagnostic('docs/credits.md has no such line: the faults are planted in made-up pages alone')
+  named([
+    ['a page that says nothing of such maps, where one record says a region', pageFaults('A bird’s page can also show a map of recorded sightings.\n', 1), 'does not say how many maps'],
+    ['a page that speaks of such maps where no record says a region', pageFaults('Two maps hold the records of their name in one region alone.\n', 0), 'says “Two” of the maps'],
+  ])
+  assert.deepEqual(pageFaults('A bird’s page can also show a map of recorded sightings.\n', 0), [], 'a page need not speak of such maps where no record says a region')
+  assert.deepEqual(pageFaults('One map holds the records of its name in one region alone, and its legend says so.\n', 1), [], 'one map is said as one')
+  assert.deepEqual(pageFaults('13 maps hold the records of their name in one region alone.\n', 13), [], 'the number may stand in digits')
+  assert.deepEqual(pageFaults(page, count), [])
+  t.diagnostic(`${count} of the records that were taken in say a region; docs/credits.md: ${line ? `“${line}”` : 'no line about such maps'}`)
 })
 
 // Two cards, two flamingos, and one name under which GBIF files both: Phoenicopterus ruber. The American
