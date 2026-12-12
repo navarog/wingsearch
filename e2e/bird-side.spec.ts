@@ -5,7 +5,7 @@ import { join } from 'node:path'
 import { Browser, BrowserContext, Page, chromium } from '@playwright/test'
 import { PNG } from 'pngjs'
 import { ZONE, answerOf, guess, openDaily, rows } from './daily'
-import { test, expect, expectPath, birdTile, searchBox } from './fixtures'
+import { test, expect, expectPath, birdTile, searchBox, PARTS_OF_A_PAGE } from './fixtures'
 import { fromOwnServer } from './own-server'
 import { goOnTo, resizeTo } from './open-page'
 import { type PaintedText, paintedTexts } from './contrast'
@@ -56,10 +56,12 @@ const PLATES: Record<string, unknown> = JSON.parse(repo('src/assets/data/plates.
 // Every bird that has the part and a historical plate, read from the two files the build ships: a plate that is
 // added to the pack, or held back, changes this list and no line of this file.
 const WITH_PLATE = BIRDS.filter(bird => bird.id in PLATES)
-// The room a page that goes on under its plate holds for the plate's credit below 1200px, as the page's stylesheet
-// writes it: the room of the narrowest column a plate has on a bird's page.
+// The room a page that goes on under its plate holds for the plate's credit below 860px, as the page's stylesheet
+// writes it: the room of the column a plate has on a bird's page from 860px.
 const ROOM_UNDER_A_PLATE = Number(repo('src/app/bird-card/bird-card-detail/bird-card-detail.component.scss')
-  .match(/\.with-plate \.sheet:has\(> \.bird-side\) > \.hero \{\s*--caption-room: (\d+)px;/)[1])
+  .match(/\.with-plate \.bird-box:has\(> \.bird-side\) > \.hero \{\s*--caption-room: (\d+)px;/)[1])
+// The narrowest a plate's credit is on a page: on a screen 320px wide, the narrowest the page is laid out for.
+const NARROWEST_CREDIT = 288
 const OTHER_LANGUAGES = readdirSync(join(ROOT, 'src/assets/data/i18n')).map(file => file.replace(/\.json$/, ''))
 /**
  * The marks of a text that is a line of the record without being a statement: a passage and where it stands,
@@ -337,11 +339,11 @@ const boxFaults = (page: Page) => side(page).evaluate(part => {
 })
 
 /**
- * The ways out of a card's page: each bird's page is left by one of them, in turn. "Close" is the cross of the
- * page's bar, the bar's one control. On a phone the sheet is as wide as the screen, and there is nothing beside
+ * The ways out of a card's page: each bird's page is left by one of them, in turn. "Back" is the button of the
+ * page's bar that leaves the card. On a phone the sheet is as wide as the screen, and there is nothing beside
  * it to click.
  */
-const WAYS_OUT = ['Escape', 'Close', 'a click beside the sheet'] as const
+const WAYS_OUT = ['Escape', 'Back', 'a click beside the sheet'] as const
 type WayOut = typeof WAYS_OUT[number]
 const waysOut = (isMobile: boolean) => WAYS_OUT.slice(0, isMobile ? 2 : 3)
 /** Two birds that follow each other in the list take the same way out, one from each of the two roads to a page (`road`). */
@@ -438,7 +440,8 @@ for (const [index, { slug, id, name }] of BIRDS.entries()) {
         boxes: part.querySelectorAll('[popover]').length,
         opened: new Set(Array.from(part.querySelectorAll('[popovertarget]')).map(button => button.getAttribute('popovertarget'))).size,
         maps: part.querySelectorAll('svg.rangemap:not(.seenmap)').length,
-        last: part.parentElement.lastElementChild === part,
+        // The last thing of the page: the last part of the container "Bird", which is the sheet's last.
+        last: part.parentElement.lastElementChild === part && part.parentElement.matches('.sheet > .bird-box:last-child'),
         language: part.getAttribute('lang'),
       }
     }, TEXT_MARKS)
@@ -616,7 +619,7 @@ for (const { slug, id, name } of THREE) {
       // 20 s for the two pages and the boxes, and 3 s a width. On 7 and 8 Dec 2026 a bird took 8 to 14 s at the
       // desktop's size and 5 to 8 s at the phone's, on a busy machine at four workers.
       // The widths at which the part's layout changes, on both sides of each, and the ends.
-      const widths = isMobile ? [320, 344, 360, 390, 430, 600, 760] : [761, 788, 789, 928, 929, 1000, 1028, 1029, 1199, 1200, 1280, 1423, 1440, 1920]
+      const widths = isMobile ? [320, 344, 360, 390, 430, 600, 760] : [761, 788, 789, 859, 860, 928, 929, 1000, 1028, 1029, 1280, 1440, 1920]
       test.setTimeout(20_000 + widths.length * 3_000)
       await visitor(context, baseURL, plates)
       const two = await sideBySide(browser, page, slug, id, { isMobile })
@@ -1372,7 +1375,8 @@ test('on a device that asks for a dark page the part is as light as the page aro
   const colours = () => page.evaluate(() => {
     const of = (selector: string) => getComputedStyle(document.querySelector(selector))
     return {
-      sheet: of('.card-page .sheet').backgroundColor, text: of('app-bird-side [data-fact]').color,
+      // The paper the part stands on is its container's: the sheet around the containers has no ground of its own.
+      paper: of('.card-page #page-bird').backgroundColor, text: of('app-bird-side [data-fact]').color,
       sea: of('app-bird-side svg.rangemap:not(.seenmap)').backgroundColor, land: of('app-bird-side svg.rangemap:not(.seenmap) .coast path').fill,
     }
   })
@@ -1393,7 +1397,7 @@ test('on a device that asks for a dark page the part is as light as the page aro
   await hideBox(page, boxes[0])
   // Light: the text is darker than the paper it stands on.
   const sum = (css: string) => css.match(/[\d.]+/g).slice(0, 3).reduce((all, n) => all + Number(n), 0)
-  expect(sum(lightColours.sheet)).toBeGreaterThan(600)
+  expect(sum(lightColours.paper)).toBeGreaterThan(600)
   expect(sum(lightColours.text)).toBeLessThan(300)
 })
 
@@ -1618,7 +1622,7 @@ test('a bird without the part and without a map of its sightings has the page it
   await page.waitForLoadState('networkidle')
 
   await expect(side(page)).toHaveCount(0)
-  const parts = await page.locator('.card-page .sheet > *').evaluateAll(parts => parts.map(part => part.localName))
+  const parts = await page.locator('.card-page .sheet > *, .card-page .sheet > .box > *').evaluateAll(parts => parts.map(part => part.localName))
   expect(parts.length).toBeGreaterThan(2)
   expect(parts.filter(name => /bird-side/.test(name))).toEqual([])
   expect(guard.requests.filter(url => /bird-side|map-base|part\.css/.test(url)), 'nothing of the part is asked for').toEqual([])
@@ -1677,14 +1681,14 @@ test('on paper a page with the part runs over as many sheets as it needs, with e
 // ---- under a historical plate ----
 
 // The historical plates are a choice of "Bird display" (e2e/plates.spec.ts holds them). Whatever a
-// visitor has chosen there, a bird's plate is on its page: from 1200px in a column of its own, and below
-// that after everything the card says, where the part then stands under it. The plate's credit
+// visitor has chosen there, a bird's plate is on its page, in the container "Bird": from 860px in a column of its
+// own beside the fan art, and below that after the fan art, where the part then stands under it. The plate's credit
 // is in a file that is fetched with the first plate a visitor is shown, so on a card's own address it
 // arrives after the page is drawn. Where something stands under the plate, the room of the credit
 // has to be there before the credit is, or everything under it moves down as far as the credit is
-// tall. The page holds that room from 1200px for every plate. Below 1200px it holds it on a page that
-// goes on with the part: the room of the narrowest column a plate has (from 1200 to 1423px),
-// which is enough for a credit that is nowhere narrower than in that column. Some of a credit's
+// tall. The page holds that room from 860px for every plate. Below 860px it holds it on a page that
+// goes on with the part: the room of a bird's plate in its column,
+// which is enough for a credit that is nowhere narrower than on a screen 320px wide. Some of a credit's
 // words follow the language and take more lines in one than in another, so the narrowest credit
 // there is, on a screen 320px wide, is also held to its room in every language of the site.
 
@@ -1702,7 +1706,7 @@ async function plateWithLateCredit(page: Page, context: BrowserContext, baseURL:
   })
   const plate = page.locator('.card-page .sheet app-page-plate')
   /** Where every part of the sheet begins, from the sheet's own top, and the plate's credit: its room, its lines, its width. */
-  const sheet = () => page.locator('.card-page .sheet').evaluate(paper => {
+  const sheet = () => page.locator('.card-page .sheet').evaluate((paper, partsOfAPage) => {
     const top = paper.getBoundingClientRect().top
     const tenth = (n: number) => Math.round(n * 10) / 10
     const caption = paper.querySelector('app-page-plate figcaption')
@@ -1710,17 +1714,18 @@ async function plateWithLateCredit(page: Page, context: BrowserContext, baseURL:
     const frame = paper.querySelector('app-page-plate .frame').getBoundingClientRect()
     const part = paper.querySelector('app-bird-side').getBoundingClientRect()
     return {
-      parts: Array.from(paper.children).map(el => `${el.tagName.toLowerCase()} at ${tenth(el.getBoundingClientRect().top - top)}`),
+      // The head, the two containers, and what each container holds.
+      parts: Array.from(paper.querySelectorAll(partsOfAPage)).map(el => `${el.tagName.toLowerCase()} at ${tenth(el.getBoundingClientRect().top - top)}`),
       room: parseFloat(getComputedStyle(caption).minHeight) || 0,
       lines: tenth(Math.max(box.top, ...Array.from(caption.children).map(line => line.getBoundingClientRect().bottom)) - box.top),
       tall: tenth(box.height),
       wide: tenth(box.width),
       // The plate's place, the credit's place and the part, one under the other.
       apart: frame.bottom <= box.top + 0.5 && (box.bottom <= part.top + 0.5 || part.left >= box.right || part.bottom <= frame.top),
-      // The part is no wider than it was made for, also where the sheet has a column more.
+      // The part is no wider than it was made for, also where the sheet is wider.
       partWide: tenth(part.width),
     }
-  })
+  }, PARTS_OF_A_PAGE)
   /** Loads the page of a bird and waits until it is complete but for the credit, which is still to come. */
   const without = async (id: number, width: number, height: number, language = 'en') => {
     await page.setViewportSize({ width, height })
@@ -1765,15 +1770,15 @@ async function plateWithLateCredit(page: Page, context: BrowserContext, baseURL:
 // credit itself arrives once, at one of the widths, which is another from bird to bird, so every
 // width has birds whose credit arrives there.
 const WIDTHS = {
-  desktop: [[761, 800], [900, 800], [1199, 800], [1200, 800], [1280, 800], [1440, 800]],
+  desktop: [[761, 800], [859, 800], [860, 800], [1000, 800], [1280, 800], [1440, 800]],
   phone: [[320, 640], [390, 844], [760, 900]],
 }
 for (const [n, { id, name, hummingbird }] of WITH_PLATE.entries()) {
   const moves = `nothing under the plate of a bird’s page moves when the plate’s credit arrives (${name})`
   test(`with the historical plates chosen, ${moves}`, async ({ page, context, baseURL, isMobile }) => {
     const widths = isMobile ? WIDTHS.phone : WIDTHS.desktop
-    // The plate's narrowest column is at 1200px, which a phone's widths do not have.
-    const looks = isMobile ? [[1200, 800], ...widths] : widths
+    // The plate's own column is there from 860px, which a phone's widths do not have.
+    const looks = isMobile ? [[860, 800], ...widths] : widths
     // 20 s for the one load and the credit's arrival, and a second a look, of which each width has two. On
     // 7 Dec 2026 a bird took 3 to 5 s on a busy machine; a load took 1.5 s there and a window made another size
     // 0.1 s. In the workflow the test of all the birds took 0.9 to 1.6 times what it took on that machine.
@@ -1798,8 +1803,8 @@ for (const [n, { id, name, hummingbird }] of WITH_PLATE.entries()) {
       await resizeTo(page, width, height)
       after.set(width, await sheet())
     }
-    // The plate's narrowest column, at 1200px: the room the page holds there, and how wide the credit is.
-    const column = after.get(1200)
+    // The plate's own column, from 860px: the room the page holds there, and how wide the credit is.
+    const column = after.get(860)
     expect(column.room, `${name}: the room held for the credit in the plate's narrowest column`).toBeGreaterThan(100)
     for (const [width] of widths) {
       const at = `${name} at ${width}px${width === arrivesAt ? ', where the credit arrived' : ''}`
@@ -1809,15 +1814,16 @@ for (const [n, { id, name, hummingbird }] of WITH_PLATE.entries()) {
       expect(after.get(width).lines, `${at}: the credit is no taller than the room held for it`)
         .toBeLessThanOrEqual(after.get(width).room + 0.5)
       expect(after.get(width).partWide, `${at}: the part is no wider than a passed page’s`).toBeLessThanOrEqual(1064)
-      if (width < 1200) {
-        // What makes that room enough for every credit: it is the narrowest column's, and the credit is no narrower here.
-        // A hummingbird's page holds less in that column than a bird's, its credit having no sentence about a beak, and
-        // under 1200px the one rule for a page that goes on under its plate holds the bird's room on it too.
+      if (width < 860) {
+        // What makes that room enough for every credit: the credit is no narrower here than on a screen 320px wide,
+        // where the test of every language holds every credit to this room.
+        // A hummingbird's page holds less in the plate's column than a bird's, its credit having no sentence about a beak, and
+        // under 860px the one rule for a page that goes on under its plate holds the bird's room on it too.
         if (hummingbird) {
           expect(after.get(width).room, `${at}: the room held is the room of the narrowest column of a bird’s plate`).toBe(ROOM_UNDER_A_PLATE)
           expect(column.room, `${at}: which is no less than the room of the plate’s own narrowest column`).toBeLessThanOrEqual(ROOM_UNDER_A_PLATE)
         } else expect(after.get(width).room, `${at}: the room held is the room of the plate's narrowest column`).toBe(column.room)
-        expect(after.get(width).wide, `${at}: the credit is at least as wide as in that column`).toBeGreaterThanOrEqual(column.wide)
+        expect(after.get(width).wide, `${at}: the credit is at least as wide as on the narrowest screen`).toBeGreaterThanOrEqual(NARROWEST_CREDIT)
       }
     }
   })
@@ -1897,7 +1903,7 @@ for (const [n, language] of OTHER_LANGUAGES.entries()) {
 //   links is: how tall the part is, is in the file. It is the last part of the sheet, so nothing
 //   has to move for it. Every element that was drawn before the part came is compared with itself
 //   after: none may be at another place or of another width, and none shorter. What may be taller
-//   is the sheet, which ends later, and under 1200px the plate with its credit, whose room the page
+//   is the sheet with its container "Bird", which end later, and under 860px the plate with its credit, whose room the page
 //   holds once the part is under it (the last rules of bird-card-detail.component.scss): empty
 //   paper under the credit's lines. And the browser may report no layout shift inside the page.
 //
@@ -1986,7 +1992,7 @@ test('while a page is held back for its symbols and its fonts, nothing of the pa
   }
 })
 
-type Place = { element: number, what: string, kind: 'sheet' | 'plate' | 'part' | '', x: number, y: number, width: number, height: number }
+type Place = { element: number, what: string, kind: 'sheet' | 'box' | 'plate' | 'part' | '', x: number, y: number, width: number, height: number }
 
 /** Every element of the open page that is drawn, with its place. An element keeps its number from one call to the next. */
 const places = (page: Page): Promise<Place[]> => page.evaluate(() => {
@@ -1998,6 +2004,7 @@ const places = (page: Page): Promise<Place[]> => page.evaluate(() => {
       if (!numbers.has(el)) numbers.set(el, numbers.size)
       const { x, y, width, height } = el.getBoundingClientRect()
       const kind = el.matches('.card-page > .sheet') ? 'sheet' as const
+        : el.matches('.card-page > .sheet > .bird-box') ? 'box' as const
         : el.matches('app-page-plate, app-page-plate > figure, app-page-plate figcaption') ? 'plate' as const
           : el.closest('app-bird-side') ? 'part' as const : '' as const
       const classes = el.getAttribute('class') ?? ''
@@ -2055,9 +2062,10 @@ test('when the part arrives after its page is shown, nothing that was drawn is a
     const changed = before.filter(was => now.has(was.element)).map(was => ({ was, is: now.get(was.element) }))
     const elsewhere = changed.filter(({ was, is }) => was.x !== is.x || was.y !== is.y || was.width !== is.width || is.height < was.height)
     expect(elsewhere.map(({ was, is }) => say(was, is)), `${at}: what is at another place, or smaller, since the part came`).toEqual([])
-    // What ends later: the sheet, and under 1200px the plate with its credit, for the room held under it.
+    // What ends later: the sheet and its container "Bird", which the part is the last thing of, and under 860px the
+    // plate with its credit, for the room held under it.
     const taller = changed.filter(({ was, is }) => is.height > was.height)
-    const may = (kind: Place['kind']) => kind === 'sheet' || (kind === 'plate' && plate && width < 1200)
+    const may = (kind: Place['kind']) => kind === 'sheet' || kind === 'box' || (kind === 'plate' && plate && width < 860)
     expect(taller.filter(({ was }) => !may(was.kind)).map(({ was, is }) => say(was, is)), `${at}: what is taller since the part came`).toEqual([])
     expect(taller.filter(({ was }) => was.kind === 'sheet'), `${at}: the sheet ends later`).toHaveLength(1)
 

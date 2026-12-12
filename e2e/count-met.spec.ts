@@ -435,7 +435,7 @@ for (const [consent, who] of WHO) {
       await rows(page).getByRole('button', { name: `Open the card of ${wrong}`, exact: true }).click()
       await expect(cardPage(page).locator('h1')).toHaveText(wrong)
       await expect(cardPage(page).locator('.card-page')).not.toHaveClass(/arriving/)
-      await cardPage(page).getByRole('button', { name: 'Close', exact: true }).click()
+      await cardPage(page).getByRole('button', { name: 'Back', exact: true }).click()
       await expect(cardPage(page)).toHaveCount(0)
       await expect.poll(() => pressed(told), soon).toEqual(['birdle-card'])
       // The day's bird's card, which the reveal draws once the game is over: the same name, which was said.
@@ -444,7 +444,7 @@ for (const [consent, who] of WHO) {
       await reveal(page).locator('.card').click()
       await expect(cardPage(page).locator('h1')).toHaveText(answer)
       await expect(cardPage(page).locator('.card-page')).not.toHaveClass(/arriving/)
-      await cardPage(page).getByRole('button', { name: 'Close', exact: true }).click()
+      await cardPage(page).getByRole('button', { name: 'Back', exact: true }).click()
       await expect(cardPage(page)).toHaveCount(0)
       // Share, which in this browser copies the text; "Your results", the results cleared; and the way back to the list.
       await reveal(page).locator('button.share').click()
@@ -716,7 +716,7 @@ test.describe('a card that is open over Birdle says nothing of its bird', () => 
     await expect(cardPage(page).locator('.card-page')).not.toHaveClass(/arriving/)
   }
   const closeCard = async (page: Page) => {
-    await cardPage(page).getByRole('button', { name: 'Close', exact: true }).click()
+    await cardPage(page).getByRole('button', { name: 'Back', exact: true }).click()
     await expect(cardPage(page)).toHaveCount(0)
   }
 
@@ -864,8 +864,9 @@ test('a page that is loaded says no more than four names of what it met before a
 
   // A control is used: its name. No file that failed before it follows: nothing was put by to be sent.
   // What the card's page holds is said again by its parts as they are drawn, and is told from now on.
-  await sheet(page).locator('details.fold > summary').click()
-  await expect.poll(() => pressed(told), soon).toEqual(['card-words-fold'])
+  // The control is "Card" of the pair in the page's bar, which leads to the container the page opens on and asks for no file.
+  await sheet(page).locator('app-card-page-bar .pair button').first().click()
+  await expect.poll(() => pressed(told), soon).toEqual(['card-page-jump'])
   await page.waitForTimeout(2500)
   expect(failed(), 'no failed file was kept to be sent').toEqual(first)
   const later = met(told).slice(4)

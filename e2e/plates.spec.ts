@@ -3,7 +3,7 @@ import { join } from 'node:path'
 import { APIRequestContext, BrowserContext, Locator, Page } from '@playwright/test'
 import { DENSE_SCREEN } from '../src/app/page-plate/plate-frame'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
-import { test, expect, searchBox, tiles, birdCount, openFilters, languageName, pickLanguage, firstPage } from './fixtures'
+import { test, expect, searchBox, tiles, birdCount, openFilters, languageName, pickLanguage, PARTS_OF_A_PAGE, firstPage } from './fixtures'
 import { MADE_UP_CREDIT, MADE_UP_FACTS_CREDIT, MADE_UP_ID, flatPicture } from './made-up-plate.mjs'
 import { goOnTo, resizeTo, shows } from './open-page'
 import { watchThePage } from './page-watch'
@@ -59,8 +59,8 @@ const TOUCAN = { id: 692, scan: 'Scan: Typ 805L.34, Houghton Library, Harvard Un
 const OYSTERCATCHER = { id: 9, credit: 'John Gerrard Keulemans · 1896' }
 // A hummingbird with a plate. Hummingbird cards print no beak direction.
 const WOODSTAR = { id: 2000, name: 'Amethyst Woodstar' }
-// The Coppersmith Barbet: its page is one of the few on which the plate's column is the tallest of
-// the three where that column is 320px wide (in English on 37 of the pack's cards, by the most here).
+// The Coppersmith Barbet: a page that has little beside its plate, so that the plate's column is
+// taller than the parts beside it.
 const BARBET = 376
 // The plates whose credit takes the most lines under the page's plate (measured over every plate
 // in every language, in a column 270px and 320px wide): the long name of a library, a second
@@ -1300,11 +1300,10 @@ test('on a phone the page\'s plate is put in when its place comes into view: the
 
 // The file of credits is fetched when the first plate is shown, so on a card's own address it
 // arrives after the page is drawn. The plate's place is there from the start, and where the plate
-// has a column of its own (from 1200px) the room of its credit is too: that column is often the
-// tallest of the three, and without the room the bonus cards and the rulings under it moved down
-// when the credit came. Below 1200px the plate comes after everything the card says. On most pages
-// nothing is under it there and no room is held; a page that goes on with the bird side holds the
-// room of the 270px column there too (e2e/bird-side.spec.ts).
+// has a column of its own (from 860px, in the page's container "Bird") the room of its credit is
+// too: without the room what stands under the column moved down when the credit came. Below 860px
+// the plate comes after the fan art. On most pages nothing is under it there and no room is held;
+// a page that goes on with the bird side holds the column's room there too (e2e/bird-side.spec.ts).
 for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800], [1424, 900], [1920, 1080]]) {
   test(`nothing in a card's page moves when the credit of its plate arrives after the page is drawn, ${width}px wide`,
     async ({ page, context, baseURL, isMobile }) => {
@@ -1318,20 +1317,19 @@ for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800],
         await route.continue()
       })
       /** Where every part of the sheet begins and how tall the sheet is, from the sheet's own top. */
-      const parts = () => page.locator('.card-page .sheet').evaluate(sheet => {
+      const parts = () => page.locator('.card-page .sheet').evaluate((sheet, partsOfAPage) => {
         const top = sheet.getBoundingClientRect().top
         const at = (el: Element) => Math.round((el.getBoundingClientRect().top - top) * 10) / 10
         return {
-          parts: [...sheet.children].map(part => [part.tagName.toLowerCase() + '.' + part.className, at(part)]),
+          parts: [...sheet.querySelectorAll(partsOfAPage)].map(part => [part.tagName.toLowerCase() + '.' + part.className, at(part)]),
           frame: sheet.querySelector('app-page-plate .frame').getBoundingClientRect().height,
         }
-      })
+      }, PARTS_OF_A_PAGE)
       const twoFrames = () => page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
 
       // A bird with a short text beside its card, a bird with a long credit, the bird with the
       // longest (a plate from a book, with a sentence after its ground), one whose library is named
-      // by a citation, a hummingbird, and the Coppersmith Barbet: from 1424px the plate's column is
-      // wider and seldom the tallest, and on its page it is, by the most.
+      // by a citation, a hummingbird, and the Coppersmith Barbet, whose page has little beside its plate.
       for (const id of [GRACKLE.id, 497, WOODPECKER.id, TOUCAN.id, WOODSTAR.id, BARBET]) {
         await page.goto(`card/${id}`)
         const dialog = page.getByRole('dialog')
@@ -1358,7 +1356,7 @@ for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800],
 
 // The room held for a credit is the height of the longest one, so no credit may be taller: it
 // would push down what is under the column after all. The longest credits, in every language
-// that has words for them, at both widths of the plate's column.
+// that has words for them, in the plate's column, at the least window that has it and at a wide one.
 //
 // A test a language: none is long, and a red one names its language. A language's first card is
 // loaded from its address. The page then goes on to each next card the way Back and Forward do,
@@ -1366,9 +1364,9 @@ for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800],
 // the other size (open-page.ts says why those are the same looks as a load for each). A card is
 // first seen in the window the card before it was left in, so each column is the first for some
 // cards and the second for the others.
-const COLUMNS = [[1200, 800, 270], [1424, 900, 320]]
+const COLUMNS = [[860, 800, 320], [1424, 900, 320]]
 for (const language of WORDED) {
-  test(`the room held for a credit beside the card is enough for the longest credits, in a column 270px and 320px wide (${language})`,
+  test(`the room held for a credit in the plate's column is enough for the longest credits, at 860px and at 1424px of window (${language})`,
     async ({ page, context, baseURL, request, isMobile }) => {
       test.skip(isMobile, 'a wide screen: on a phone the plate is the last part of the page')
       // 10 s for the language's one load and a second a look, which is a card in a column. On 7 Dec 2026
@@ -1404,7 +1402,7 @@ for (const language of WORDED) {
           expect(room.column, `the width of the plate's column on the page of card ${id}`).toBe(column)
           expect(room.held, `the room held for the credit of card ${id} in a column ${column}px wide`).toBeGreaterThan(100)
           if (room.taken > room.held + 0.5 || room.lines > room.held + 0.5)
-            found.push(`card ${id} in ${language}, in a column ${column}px wide: `
+            found.push(`card ${id} in ${language}, in a window ${COLUMNS[window][0]}px wide: `
               + `a credit ${Math.round(room.lines)}px tall in ${room.held}px`)
         }
       }

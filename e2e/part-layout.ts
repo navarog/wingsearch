@@ -11,12 +11,13 @@ export const layoutFaults = (page: Page) => page.evaluate(() => {
   const wrong: string[] = []
   const part = document.querySelector<HTMLElement>('app-bird-side')
   const scroller = document.querySelector('.card-page')
-  const sheet = document.querySelector('.sheet')
-  const pad = parseFloat(getComputedStyle(sheet).paddingLeft)
+  // The part stands in the page's container "Bird": inside the container's edge and the room it keeps at its sides.
+  const sheet = part.closest('.sheet > .box')
+  const pad = parseFloat(getComputedStyle(sheet).paddingLeft) + parseFloat(getComputedStyle(sheet).borderLeftWidth)
   const inside = { left: sheet.getBoundingClientRect().left + pad - 0.5, right: sheet.getBoundingClientRect().right - pad + 0.5 }
   // On a bird that has a map of recorded sightings too, the frame of its two maps has an arrow at either side from
-  // 761px. The arrows stand in the sheet's own margin, so that a view is as wide with them as without: an arrow
-  // and its sign are held to the sheet itself, and everything else to what is inside the sheet's margin.
+  // 761px. The arrows stand in the room the container keeps at its sides, so that a view is as wide with them as
+  // without: an arrow and its sign are held to the container itself, and everything else to what is inside that room.
   const sheetItself = { left: sheet.getBoundingClientRect().left - 0.5, right: sheet.getBoundingClientRect().right + 0.5 }
   const room = (el: Element) => el.closest('.map-frame .mf-arrow') ? sheetItself : inside
   const words = (el: Element) => (el.getAttribute('aria-label') ?? el.textContent).trim().slice(0, 40)

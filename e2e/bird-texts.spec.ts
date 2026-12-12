@@ -137,6 +137,12 @@ const places = (page: Page, within = '.card-page .sheet') => page.evaluate(withi
     return `${element.localName}.${element.getAttribute('class') ?? ''} ${[at.left, at.top + document.querySelector('.card-page').scrollTop, at.width, at.height].map(n => Math.round(n * 2) / 2).join(' ')}`
   }), within)
 
+/**
+ * What of the page is neither the part nor holds it: the head, the container "Card", and in the
+ * container "Bird" what stands before the part. (The container itself grows with the part.)
+ */
+const ABOVE_THE_PART = '.card-page .sheet :not(app-bird-side, app-bird-side *, :has(app-bird-side))'
+
 // ---- the texts ----
 
 for (const { slug, id, name } of THREE) {
@@ -472,7 +478,7 @@ test('a part waits three seconds for its texts and is then drawn in English, and
   const title = await side(page).locator('#lead h2').textContent()
   await page.evaluate(() => document.fonts.ready)
   await twoFrames(page)
-  const above = await places(page, '.card-page .sheet > :not(app-bird-side)')
+  const above = await places(page, ABOVE_THE_PART)
   expect(above.length).toBeGreaterThan(50)
 
   arrive()
@@ -482,7 +488,7 @@ test('a part waits three seconds for its texts and is then drawn in English, and
   await page.evaluate(() => document.fonts.ready)
   await twoFrames(page)
   // Nothing above the part moves for them.
-  expect(await places(page, '.card-page .sheet > :not(app-bird-side)')).toEqual(above)
+  expect(await places(page, ABOVE_THE_PART)).toEqual(above)
   expect(await layoutFaults(page)).toEqual([])
 })
 

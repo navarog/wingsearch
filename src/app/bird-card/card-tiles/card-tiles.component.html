@@ -1,53 +1,71 @@
-<!-- In the card's order: points, habitat, food cost, nest, egg limit, wingspan, beak direction, continents. -->
-<ul class="tiles">
-  <li class="tile">
-    <span class="number">{{card['Victory points']}}</span><span [innerHTML]="'[point]' | iconize"></span>
-  </li>
-  <li class="tile">
-    <span [innerHTML]="habitats | iconize"></span>
-  </li>
-  <li class="tile">
-    <span class="food" [innerHTML]="foodCost | iconize"></span>
-  </li>
-  <li class="tile">
-    <span [innerHTML]="nest | iconize"></span>
-  </li>
-  <li class="tile">
-    <span class="number">{{card['Egg limit']}}</span><span [innerHTML]="'[smallegg]' | iconize"></span>
-  </li>
+<!-- In the card's order: points, habitat, food cost, nest, egg limit, wingspan, beak direction,
+     continents. Each tile is a label, a text of the translators' sheet, and under it the value in
+     the card's own symbols and numbers. -->
+<dl class="tiles">
+  <div class="tile">
+    <dt appWords="Points"></dt>
+    <dd><span class="number">{{card['Victory points']}}</span><span [innerHTML]="'[point]' | iconize"></span></dd>
+  </div>
+  <div class="tile">
+    <dt appWords="Habitat"></dt>
+    <dd><span [innerHTML]="habitats | iconize"></span></dd>
+  </div>
+  <div class="tile">
+    <dt appWords="food cost"></dt>
+    <dd><span class="food" [innerHTML]="foodCost | iconize"></span></dd>
+  </div>
+  <div class="tile">
+    <dt appWords="Nest"></dt>
+    <dd><span [innerHTML]="nest | iconize"></span></dd>
+  </div>
+  <div class="tile">
+    <dt appWords="Egg limit"></dt>
+    <dd><span class="number">{{card['Egg limit']}}</span><span [innerHTML]="'[smallegg]' | iconize"></span></dd>
+  </div>
   <!-- The number over the arrow, as the card prints it. -->
-  <li class="tile wingspan">
-    <span class="number">{{wingspan}}</span><span class="arrow" [innerHTML]="'[wingspan]' | iconize"></span>
-  </li>
-  <li class="tile">
-    @if (beak) {
-      <span [innerHTML]="beak | iconize"></span>
-    } @else {
-      <!-- A beak that faces neither way: both symbols, faint as a filter that is switched off, and said in words. -->
-      <span class="neither" aria-hidden="true" [innerHTML]="'[beak_pointing_left][beak_pointing_right]' | iconize"></span>
-      <span class="visually-hidden"><span appWords="Beak direction" after=": "></span><span appWords="Neither"></span></span>
-    }
-  </li>
-  <li class="tile">
-    <span class="number">{{continents.length}}</span>
-    <!-- The card's map: the grey map with the bird's continents laid over it. -->
-    <span class="map">
-      <img src="assets/icons/png/map.webp" alt="">
-      @for (continent of continents; track continent.icon) {
-        <img src="assets/icons/png/{{continent.icon}}.webp" [appAlt]="continent.name">
+  <div class="tile wingspan">
+    <dt appWords="Wingspan"></dt>
+    <dd><span class="number">{{wingspan}}</span><span class="arrow" [innerHTML]="'[wingspan]' | iconize"></span></dd>
+  </div>
+  <div class="tile">
+    <dt appWords="Beak direction"></dt>
+    <dd>
+      @if (beak) {
+        <span [innerHTML]="beak | iconize"></span>
+      } @else {
+        <!-- A beak that faces neither way: both symbols, faint as a filter that is switched off, and said in a word. -->
+        <span class="neither" aria-hidden="true" [innerHTML]="'[beak_pointing_left][beak_pointing_right]' | iconize"></span>
+        <span class="visually-hidden" appWords="Neither"></span>
       }
-    </span>
-  </li>
-  <!-- Last, across the whole row: the power as the card words it. Its opening words say what kind
-       of power it is, and are the first words a screen reader says of it (after the name of the
-       symbol that stands beside the power on the card, for a power that has one). -->
+    </dd>
+  </div>
+  <div class="tile">
+    <!-- The label says how many continents the card's map colours in. -->
+    <dt appWords="Continents ({n})" [fill]="{ n: continents.length }"></dt>
+    <dd>
+      <!-- The card's map: the grey map with the bird's continents laid over it. -->
+      <span class="map">
+        <img src="assets/icons/png/map.webp" alt="">
+        @for (continent of continents; track continent.icon) {
+          <img src="assets/icons/png/{{continent.icon}}.webp" [appAlt]="continent.name">
+        }
+      </span>
+    </dd>
+  </div>
+  <!-- Last, across the whole row: the power as the card words it, under a label that names its
+       colour. Its opening words say what kind of power it is, and are the first words a screen
+       reader says of it (after the name of the symbol that stands beside the power on the card,
+       for a power that has one). -->
   @if (power) {
-    <li class="power">
-      @if (powerIcons) {
-        <span class="power-icons" [innerHTML]="powerIcons | iconize"></span>
-      }
-      <span class="power-text"><strong class="kind" [appEnglish]="powerTitleEnglish">{{powerTitle}}: </strong><span
-        [innerHTML]="power | iconize" [appEnglish]="englishOnly(card, 'Power text')"></span></span>
-    </li>
+    <div class="tile power">
+      <dt [appWords]="powerLabel"></dt>
+      <dd>
+        @if (powerIcons) {
+          <span class="power-icons" [innerHTML]="powerIcons | iconize"></span>
+        }
+        <span class="power-text"><strong class="kind" [appEnglish]="powerTitleEnglish">{{powerTitle}}: </strong><span
+          [innerHTML]="power | iconize" [appEnglish]="englishOnly(card, 'Power text')"></span></span>
+      </dd>
+    </div>
   }
-</ul>
+</dl>

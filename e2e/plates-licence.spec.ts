@@ -1,5 +1,5 @@
 import { BrowserContext, Locator, Page } from '@playwright/test'
-import { test, expect, searchBox, tiles, ANALYTICS } from './fixtures'
+import { test, expect, searchBox, tiles, ANALYTICS, PARTS_OF_A_PAGE } from './fixtures'
 import { MADE_UP_1955_CREDIT, flatPicture } from './made-up-plate.mjs'
 import {
   ATTRIBUTION_CREDIT, EDITED_CREDIT, LICENSED_CREDIT, LICENSED_ID, OWN_WORK_CREDIT, SPEAKS_AS_HOLDER_CREDIT, WAIVED_CREDIT,
@@ -593,12 +593,12 @@ test('an old plate whose page speaks as the holder: the credit names the library
 })
 
 // A licensed plate's credit is the longest there is: it has a line more than the others. From
-// 1200px the plate has a column of its own and the page holds the credit's room before the file
+// 860px the plate has a column of its own and the page holds the credit's room before the file
 // of credits arrives, so that nothing under the column moves when it does. plates.spec.ts measures
 // that on plates without a licence; these are the bird and the hummingbird whose licensed credits
-// are the tallest, at the two widths of that column.
+// are the tallest, at the least window that has that column and at a wide one.
 const TALLEST = [269, 2017]
-for (const [width, height] of [[1200, 800], [1424, 900]]) {
+for (const [width, height] of [[860, 800], [1424, 900]]) {
   test(`nothing in the page of a licensed plate moves when its credit arrives after the page is drawn, ${width}px wide`,
     async ({ page, context, baseURL, isMobile }) => {
       test.skip(isMobile, 'a wide screen: on a phone the plate is the last part of the page')
@@ -610,14 +610,14 @@ for (const [width, height] of [[1200, 800], [1424, 900]]) {
         await route.continue()
       })
       /** Where every part of the sheet begins, from the sheet's own top, and how tall the sheet is. */
-      const parts = () => page.locator('.card-page .sheet').evaluate(sheet => {
+      const parts = () => page.locator('.card-page .sheet').evaluate((sheet, partsOfAPage) => {
         const top = sheet.getBoundingClientRect().top
         const at = (el: Element) => Math.round((el.getBoundingClientRect().top - top) * 10) / 10
         return {
-          parts: [...sheet.children].map(part => [part.tagName.toLowerCase() + '.' + part.className, at(part)]),
+          parts: [...sheet.querySelectorAll(partsOfAPage)].map(part => [part.tagName.toLowerCase() + '.' + part.className, at(part)]),
           sheet: Math.round(sheet.getBoundingClientRect().height * 10) / 10,
         }
-      })
+      }, PARTS_OF_A_PAGE)
       const twoFrames = () => page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
 
       for (const id of TALLEST) {

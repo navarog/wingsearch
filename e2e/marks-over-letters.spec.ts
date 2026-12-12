@@ -112,27 +112,32 @@ const reported = (() => {
 })()
 
 /**
- * An appendix entry in another language with the mark of the reported line: of the build's
- * languages, the one whose entries of that kind of card hold the most letters with that mark,
- * its first card that has one, and the first such letter of that card's entry.
+ * A text of a card in another language with the mark of the reported line: of the build's
+ * languages, the one whose texts of that field of that kind of card hold the most letters with
+ * that mark, its first card that has one, and the first such letter of that card's text.
  */
-const entryElsewhere = (kind: 'birds' | 'bonuses') => {
+const textElsewhere = (kind: 'birds' | 'bonuses', field: 'Note' | 'Explanatory text') => {
   if (!reported) return null
   const marks = new Set(reported.letters.flatMap(marksOf))
   const sameMark = (text: string) => lettersWithMarks(text).filter(letter => marksOf(letter).some(mark => marks.has(mark)))
   const found = dataFiles('i18n').map(name => {
-    const cards: Record<string, { Note?: string }> = data(`i18n/${name}`)[kind] || {}
-    const entries = Object.entries(cards).map(([id, card]) => ({ id: Number(id), letters: sameMark(card.Note || '') })).filter(({ letters }) => letters.length)
+    const cards: Record<string, Record<string, unknown>> = data(`i18n/${name}`)[kind] || {}
+    const entries = Object.entries(cards).map(([id, card]) => ({ id: Number(id), letters: sameMark(typeof card[field] === 'string' ? card[field] as string : '') }))
+      .filter(({ letters }) => letters.length)
     return { language: name.replace(/\.json$/, ''), entries, count: entries.reduce((n, { letters }) => n + letters.length, 0) }
   }).sort((a, b) => b.count - a.count)[0]
   if (!found?.count) return null
   const first = found.entries.sort((a, b) => a.id - b.id)[0]
   return { language: found.language, id: first.id, letter: first.letters[0] }
 }
-/** A bird's entry, which its page sets upright. */
-const elsewhere = entryElsewhere('birds')
-/** A bonus card's entry, which its dialog sets in italics. */
-const inItalics = entryElsewhere('bonuses')
+/** A bird's appendix entry, which its page sets upright. */
+const elsewhere = textElsewhere('birds', 'Note')
+/**
+ * A bonus card's explanatory text, which the card sets in italics, read on the card of its own page.
+ * (A bonus card's appendix entry was the text in italics while its dialog set it so: its page sets
+ * the entry upright, as a bird's page does.)
+ */
+const inItalics = textElsewhere('bonuses', 'Explanatory text')
 
 /** Waits until nothing is still arriving: the fonts the text on the page needs, then the network. */
 async function settled(page: Page) {
@@ -184,17 +189,17 @@ test('on a page in another language, a letter with the same mark has it over its
 })
 
 test('on a page that sets a text in italics, a letter with the same mark has it over itself', async ({ page, baseURL }) => {
-  expect(inItalics, 'no language of the build has a bonus card whose appendix entry holds a letter with the mark of the reported line: this test needs another text in italics to read').toBeTruthy()
+  expect(inItalics, 'no language of the build has a bonus card whose explanatory text holds a letter with the mark of the reported line: this test needs another text in italics to read').toBeTruthy()
   const { language, id, letter } = inItalics
   await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: language, url: baseURL }])
-  const entry = '.card-detail-panel .note > div'
+  const text = '.card-detail-panel .card-content > app-bonus-card .explanation'
   await page.goto(`card/${id}`)
-  await expect(page.locator(entry)).toContainText(letter)
-  await expect(page.locator(entry)).toBeVisible()
+  await expect(page.locator(text)).toContainText(letter)
+  await expect(page.locator(text)).toBeVisible()
   await settled(page)
-  test.info().annotations.push({ type: 'read', description: `${letter} in the appendix entry of bonus card ${id}, in ${language}` })
-  const place = await placeOnPage(page, entry, letter)
-  expect(place.font, 'a bonus card\'s dialog no longer sets its appendix entry in italics: this test needs another text in italics to read').toContain(' italic ')
+  test.info().annotations.push({ type: 'read', description: `${letter} in the explanatory text of bonus card ${id}, on the card of its page, in ${language}` })
+  const place = await placeOnPage(page, text, letter)
+  expect(place.font, 'a bonus card no longer sets its explanatory text in italics: this test needs another text in italics to read').toContain(' italic ')
   expect(place.state, toldOfPage(letter, place)).toBe('over')
-  expect(await fontsOfTheDevice(page, entry), 'fonts of the device in the entry').toEqual([])
+  expect(await fontsOfTheDevice(page, text), 'fonts of the device in the text').toEqual([])
 })

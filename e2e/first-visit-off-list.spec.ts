@@ -50,8 +50,8 @@ const way = (page: Page, name: string) => line(page).getByRole('button', { name,
 const html = (page: Page) => page.locator('html')
 const firstName = (page: Page) => tiles(page).first().locator('.title')
 const cardName = (page: Page) => page.locator('#bird-dialog-title, #bonus-dialog-title')
-/** The cross of a bird's page, of a bonus card's dialog and of the rules question page. */
-const cross = (page: Page) => page.locator('app-card-page-bar button.close, app-bonus-card-detail button.close, .finder-close')
+/** What leaves a card's page, "Back" in its bar, and the cross of the rules question page. */
+const cross = (page: Page) => page.locator('app-card-page-bar button.back, .finder-close')
 const open = (page: Page) => page.locator('mat-dialog-container, .cdk-dialog-container')
 const rowNames = (page: Page) => rows(page).locator('.name')
 /** The birds the puzzle's box lists for what is typed, each as the list prints it. */
@@ -313,7 +313,7 @@ test.describe('a first visit that opens off the list, in a browser whose languag
     await expect(cardName(page)).toHaveText(FIRST_IN_ENGLISH)
     await expect(html(page)).toHaveAttribute('lang', 'en')
     expect(await kept(context)).toEqual({})
-    // Its cross leads to the list it was opened from, which is seen once more.
+    // "Back" in its bar leads to the list it was opened from, which is seen once more.
     await cross(page).click()
     await listWithItsLine(page)
 

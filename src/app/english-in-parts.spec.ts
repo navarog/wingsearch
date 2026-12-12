@@ -475,20 +475,20 @@ describe('English inside another language, in the parts that say their texts thr
       const sources = () => Array.from(el.querySelectorAll('.rulings .ruling > .marks > a'))
       expect(sources().length).toBeGreaterThan(1)
       expect(sources().every(unmarked)).toBe(true)
-      expect(unmarked(el.querySelector('.rulings h2'))).toBe(true)
+      expect(unmarked(el.querySelector('.rulings h3'))).toBe(true)
 
       store.setState(inGerman({ 'Official rulings': 'Offizielle Regelauslegungen' }))
       fixture.detectChanges()
       expect(sources().map(source => source.getAttribute('aria-label')).every(name => /^Ruling source: \S/.test(name))).toBe(true)
       expect(sources().every(english)).toBe(true)
-      expect(text(el.querySelector('.rulings h2'))).toBe('Offizielle Regelauslegungen')
-      expect(unmarked(el.querySelector('.rulings h2'))).toBe(true)
+      expect(text(el.querySelector('.rulings h3'))).toBe('Offizielle Regelauslegungen')
+      expect(unmarked(el.querySelector('.rulings h3'))).toBe(true)
 
       store.setState(inGerman({ [NAME]: 'Quelle der Regelauslegung: {source}' }))
       fixture.detectChanges()
       expect(sources().map(source => source.getAttribute('aria-label')).every(name => /^Quelle der Regelauslegung: \S/.test(name))).toBe(true)
       expect(sources().every(unmarked)).toBe(true)
-      expect(english(el.querySelector('.rulings h2'))).toBe(true)
+      expect(english(el.querySelector('.rulings h3'))).toBe(true)
     })
 
     it('is marked in the list\'s panel where the language has no words for it', () => {

@@ -221,13 +221,13 @@ test('a card opened from a filtered list keeps the view, and closing it leaves t
   await expect(dialog(page).locator('.card-content .title')).toHaveText(OSPREY.name)
   await settled(page, `card/${OSPREY.id}?find=osprey&food=fish`)
 
-  await dialog(page).getByRole('button', { name: 'Close', exact: true }).click()
+  await dialog(page).getByRole('button', { name: 'Back', exact: true }).click()
   await expect(dialog(page)).toHaveCount(0)
   await settled(page, '?find=osprey&food=fish')
   expect(await list(page)).toEqual(filtered)
   await expect(searchBox(page)).toHaveValue('osprey')
 
-  // The cross was a step back, so the card is the entry Forward leads to. Forward and Back between
+  // "Back" in the bar was a step back, so the card is the entry Forward leads to. Forward and Back between
   // the list and the card, as before the view was in the address.
   await page.goForward()
   await expect(dialog(page).locator('.card-content .title')).toHaveText(OSPREY.name)
@@ -250,7 +250,7 @@ test('a link to a card with a view opens the card over the filtered list', async
   const behind = await figures(page)
   expect(behind).not.toEqual(everything)
 
-  await dialog(page).getByRole('button', { name: 'Close', exact: true }).click()
+  await dialog(page).getByRole('button', { name: 'Back', exact: true }).click()
   await expect(dialog(page)).toHaveCount(0)
   await settled(page, '?habitat=wetland&nest=platform')
   expect(await figures(page)).toEqual(behind)
@@ -270,7 +270,7 @@ test('the card page the build wrote opens the same way with a view after its add
   await expect(page).toHaveTitle(/Osprey/)
   await expect(dialog(page).locator('.card-content .title')).toHaveText(OSPREY.name)
   await settled(page, `card/${OSPREY.id}?habitat=wetland&nest=platform`)
-  await dialog(page).getByRole('button', { name: 'Close', exact: true }).click()
+  await dialog(page).getByRole('button', { name: 'Back', exact: true }).click()
   await settled(page, '?habitat=wetland&nest=platform')
 })
 
@@ -586,8 +586,8 @@ test.describe('what Analytics is told', () => {
       await expect.poll(() => events(told)).toContain('Toggle nest')
       await birdTile(told.page, OSPREY.name).locator('mat-card').click()
       await settled(told.page, `card/${OSPREY.id}?find=osprey&food=fish&nest=platform`)
-      // The cross is a step back in the history, which the site makes itself; Forward and Back cross the card.
-      await dialog(told.page).getByRole('button', { name: 'Close', exact: true }).click()
+      // "Back" in the bar is a step back in the history, which the site makes itself; Forward and Back cross the card.
+      await dialog(told.page).getByRole('button', { name: 'Back', exact: true }).click()
       await settled(told.page, '?find=osprey&food=fish&nest=platform')
       await told.page.goForward()
       await settled(told.page, `card/${OSPREY.id}?find=osprey&food=fish&nest=platform`)
@@ -611,7 +611,7 @@ test.describe('what Analytics is told', () => {
       for (const hit of told.hits) expect(new URL(hit.get('dl')).search, `${hit.get('en')}: the page address`).toBe('')
       // Of all those changes of the address the stand-in heard of one by itself, the page shown
       // again, and read the plain address then. The site's own writes, the router's among them, do
-      // not pass through the functions it wrapped, and Back, Forward, the step back the cross makes
+      // not pass through the functions it wrapped, and Back, Forward, the step back "Back" in the bar makes
       // and the fragment end at the site.
       expect(heard(told.hits)).toEqual([`bfcache ${new URL(baseURL).origin}/wingsearch/`])
       // The address each event was sent from is the one it would have had before: the list's.
@@ -631,9 +631,9 @@ test.describe('what Analytics is told', () => {
     expect(told.hits.find(hit => hit.get('en') === 'page_view').get('dl')).toBe(`${site}card/${OSPREY.id}?utm_source=test`)
 
     // The stand-in started with the view in the address bar. The visit started on the card, so its
-    // cross puts the list in the card's place: a write of the router's that adds no entry.
+    // "Back" in the bar puts the list in the card's place: a write of the router's that adds no entry.
     const entries = await told.page.evaluate(() => history.length)
-    await dialog(told.page).getByRole('button', { name: 'Close', exact: true }).click()
+    await dialog(told.page).getByRole('button', { name: 'Back', exact: true }).click()
     await settled(told.page, '?find=osprey&habitat=wetland')
     await expect(dialog(told.page)).toHaveCount(0)
     expect(await told.page.evaluate(() => history.length), 'entries of the history once the list has the card\'s place').toBe(entries)
@@ -693,7 +693,7 @@ test.describe('what Analytics is told', () => {
       // came from with the page view it sends then, and reads it from the browser, where it is
       // the filtered list: so the scripts of the page do not hear of it at all.
       await shownAgain(tab)
-      await dialog(tab).getByRole('button', { name: 'Close', exact: true }).click()
+      await dialog(tab).getByRole('button', { name: 'Back', exact: true }).click()
       await openFilters(tab)
       await toggle(tab, 'bowl nest')
       await expect.poll(() => events(told)).toContain('Toggle nest')
@@ -806,7 +806,7 @@ test.describe('what Analytics is told', () => {
     await expect(tiles(told.page)).toHaveCount(18)
     await tiles(told.page).first().locator('mat-card').click()
     await expect(dialog(told.page)).toHaveCount(1)
-    await dialog(told.page).getByRole('button', { name: 'Close', exact: true }).click()
+    await dialog(told.page).getByRole('button', { name: 'Back', exact: true }).click()
     await expect(dialog(told.page)).toHaveCount(0)
     await expect.poll(() => events(told)).toContain('page_view')
 
@@ -836,7 +836,7 @@ test.describe('what Analytics is told', () => {
     // Closed by its button.
     await tile.click()
     await settled(told.page, `card/${KINGFISHER.id}${view}`)
-    await dialog(told.page).getByRole('button', { name: 'Close', exact: true }).click()
+    await dialog(told.page).getByRole('button', { name: 'Back', exact: true }).click()
     await settled(told.page, view)
     // Closed by Escape.
     await tile.click()
@@ -861,7 +861,7 @@ test.describe('what Analytics is told', () => {
     await told.page.goto('./?find=woodstar')
     await tiles(told.page).filter({ hasText: 'Amethyst Woodstar' }).locator('mat-card').click()
     await settled(told.page, 'card/2000?find=woodstar')
-    await dialog(told.page).getByRole('button', { name: 'Close', exact: true }).click()
+    await dialog(told.page).getByRole('button', { name: 'Back', exact: true }).click()
     await settled(told.page, '?find=woodstar')
 
     const sent = ['page_view', 'Bird detail', 'Bird detail', 'Bird detail', 'page_view', 'Hummingbird detail']
@@ -876,12 +876,12 @@ test.describe('what Analytics is told', () => {
     await leave(told)
   })
 
-  // What a card's page has and its dialog had not: the cross of its bar, which is a step back in
-  // the history, the card's name coming into the bar, the keys that scroll it, the two folds of a
-  // phone, the row of bonus cards, a click beside the sheet. None of it is an event, none of it is
+  // What a card's page has and its dialog had not: "Back" in its bar, which is a step back in
+  // the history, the pair of its bar, the card's name coming into the bar, the keys that scroll it,
+  // the fold of a phone, the row of bonus cards, a click beside the sheet. None of it is an event, none of it is
   // heard as a change of the address, and a card's own address is reported without the view after
   // it, as before.
-  test('of a card\'s page is nothing more: its cross, its folds, its row of bonus cards and the keys that scroll it send no event', async ({
+  test('of a card\'s page is nothing more: "Back", the pair, its fold, its row of bonus cards and the keys that scroll it send no event', async ({
     browser, baseURL,
   }) => {
     const told = await visitor(browser, baseURL, 'granted')
@@ -889,24 +889,32 @@ test.describe('what Analytics is told', () => {
     const WOODPECKER = { id: 2, name: 'Acorn Woodpecker' }
     const view = '?find=woodpecker&habitat=forest'
     const cardPage = told.page.locator('.card-page')
-    const cross = cardPage.locator('app-card-page-bar').getByRole('button', { name: 'Close', exact: true })
+    const back = cardPage.locator('app-card-page-bar').getByRole('button', { name: 'Back', exact: true })
     await told.page.goto(`./${view}`)
     await expect.poll(() => events(told)).toEqual(['page_view'])
     const tile = birdTile(told.page, WOODPECKER.name).locator('mat-card')
 
     await tile.click()
     await settled(told.page, `card/${WOODPECKER.id}${view}`)
-    // The keys that scroll, which bring the card's name into the bar.
+    // The keys that scroll, which from 560px of window bring the card's name into the bar: a
+    // narrower bar has no room for the name, and the page is held to having moved there.
+    const named = told.page.viewportSize().width >= 560
+    const scrolled = () => cardPage.evaluate(page => page.scrollTop)
     await expect(told.page.locator('mat-dialog-container')).toBeFocused()
     await told.page.keyboard.press('Space')
-    await expect(cardPage.locator('.bar-name')).toBeVisible()
+    await expect.poll(scrolled, 'how far Space moved the page').toBeGreaterThan(0)
+    if (named) await expect(cardPage.locator('.bar-name')).toBeVisible()
     await told.page.keyboard.press('Home')
+    await expect.poll(scrolled, 'how far down the page is after Home').toBe(0)
     await expect(cardPage.locator('.bar-name')).toBeHidden()
-    // The folds: the one over what the card says, and where the page has it (a phone) the one over
-    // the related rulings.
-    await cardPage.locator('details.fold summary').click()
-    await expect(cardPage.locator('.fold .tile').first()).toBeVisible()
-    await expect(cardPage.locator('.fold .power')).toBeVisible()
+    // The pair of the bar, which leads to the page's two containers, the card in words, which stands
+    // open, and where the page has it (a phone) the fold over the related rulings.
+    await cardPage.locator('app-card-page-bar').getByRole('button', { name: 'Bird', exact: true }).click()
+    await expect(cardPage.locator('#page-bird')).toBeFocused()
+    await cardPage.locator('app-card-page-bar').getByRole('button', { name: 'Card', exact: true }).click()
+    await expect(cardPage.locator('#page-card')).toBeFocused()
+    await expect(cardPage.locator('.in-words .tile').first()).toBeVisible()
+    await expect(cardPage.locator('.in-words .power')).toBeVisible()
     const related = cardPage.locator('details.related summary')
     if (await related.count()) {
       await related.click()
@@ -916,8 +924,8 @@ test.describe('what Analytics is told', () => {
     const row = cardPage.locator('app-bonus-strip .strip')
     await row.locator('li').first().click()
     await row.evaluate(el => el.scrollTo({ left: 200 }))
-    // The cross: a step back to the list the card was opened from.
-    await cross.click()
+    // "Back" in the bar: a step back to the list the card was opened from.
+    await back.click()
     await settled(told.page, view)
     await expect(dialog(told.page)).toHaveCount(0)
 
@@ -925,16 +933,16 @@ test.describe('what Analytics is told', () => {
     await tile.click()
     await settled(told.page, `card/${WOODPECKER.id}${view}`)
     const paper = await cardPage.locator('.sheet').boundingBox()
-    if (paper.x > 40) await told.page.mouse.click(paper.x / 2, 400)
-    else await cross.click()
+    if (paper.x > 20) await told.page.mouse.click(paper.x / 2, 400)
+    else await back.click()
     await settled(told.page, view)
     await expect(dialog(told.page)).toHaveCount(0)
 
     // The card's own address with the view after it. Nothing of the site is behind such a card, so
-    // the cross puts the list in its place, and Escape does the same.
+    // "Back" in the bar puts the list in its place, and Escape does the same.
     await told.page.goto(`card/${WOODPECKER.id}${view}`)
     await settled(told.page, `card/${WOODPECKER.id}${view}`)
-    await cross.click()
+    await back.click()
     await settled(told.page, view)
     await expect(dialog(told.page)).toHaveCount(0)
     await told.page.goto(`card/${WOODPECKER.id}${view}`)
@@ -972,8 +980,8 @@ test.describe('what Analytics is told', () => {
     const questionBox = (page: Page) => finder(page).getByRole('textbox', { name: 'Ask a rules question' })
     const found = (page: Page) => finder(page).locator('.finder-results > .ruling')
     const cardDialog = (page: Page) => page.locator('mat-dialog-container')
-    // The cross in the bar of a card's page, which is named "Close".
-    const closeCard = (page: Page) => cardDialog(page).getByRole('button', { name: 'Close', exact: true }).click()
+    // "Back" in the bar of a card's page.
+    const closeCard = (page: Page) => cardDialog(page).getByRole('button', { name: 'Back', exact: true }).click()
     const asks = (question: string) => `ask=${encodeURIComponent(question)}`
 
     /** The page shows what `question` found, and the address says the question, after the parameters of `others`. */
@@ -1033,7 +1041,7 @@ test.describe('what Analytics is told', () => {
         await questionBox(page).click()
         await expect.poll(() => events(told)).toContain('Rules question')
 
-        // A result's card. Its cross is a step back in the history, to the entry that holds the
+        // A result's card. "Back" in its bar is a step back in the history, to the entry that holds the
         // question: the site makes that step itself and writes nothing.
         const card = await resultCard(page)
         await card.link.click()
@@ -1074,7 +1082,7 @@ test.describe('what Analytics is told', () => {
         // Of all those changes of the address the stand-in heard of one by itself, the page shown
         // again, and read the address without the question then.
         expect(heard(told.hits)).toEqual([`bfcache ${new URL(baseURL).origin}/wingsearch/rulings`])
-        // Leaving the card sent no event of its own, by the cross or by Escape: every event of the
+        // Leaving the card sent no event of its own, by "Back" in the bar or by Escape: every event of the
         // walk is one the list or the rules question page sends.
         expect(events(told).filter(name => !['page_view', 'Scroll cards', 'Rules questions', 'Rules question', 'Ruling source'].includes(name)),
           'events that are not the list\'s or the rules question page\'s').toEqual([])
@@ -1097,7 +1105,7 @@ test.describe('what Analytics is told', () => {
       expect(told.hits.find(hit => hit.get('en') === 'page_view').get('dl')).toBe(`${rules}?utm_source=test`)
 
       // The stand-in started with the question in the address bar. Every rest of the typing is a
-      // write to the address; the card's cross is a step back; Forward and Back cross the card.
+      // write to the address; "Back" in the card's bar is a step back; Forward and Back cross the card.
       await questionBox(page).fill('')
       await type(page, 'utm_source=test&')
       const card = await resultCard(page)

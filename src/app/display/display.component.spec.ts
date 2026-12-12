@@ -160,9 +160,21 @@ describe('DisplayComponent, the list behind a card\'s page', () => {
     expect(held()).toBe('')
   })
 
-  it('is left alone by a bonus card\'s dialog', () => {
-    card$.next(anatomist)
+  // A bonus card opens as a page of the window's size too, so the list behind it is held the same way.
+  it('is held at its width while a bonus card\'s page is open as well, and let go when the page has closed', () => {
     expect(held()).toBe('')
+    card$.next(anatomist)
+    expect(held()).toBe(`${document.body.getBoundingClientRect().width}px`)
+    close('1')
+    expect(held()).toBe('')
+  })
+
+  it('stays held from a bird\'s page to a bonus card\'s page, until the last of them has closed', () => {
+    card$.next(osprey)
+    const width = held()
+    card$.next(anatomist)
+    close('0')
+    expect(held()).toBe(width)
     close('1')
     expect(held()).toBe('')
   })

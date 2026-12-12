@@ -13,7 +13,7 @@ import {
   CONTROLS, TODAY, ZONE, answerOf, at, atRest, birdNamed, drawn, expectFigures, guess, guessBox, helpSheet, openDaily, reveal, rows,
   stored, tabTo, taps, wrongGuessThat, wrongGuesses,
 } from './daily'
-import { test, expect, expectPath, openFilters, searchBox, tiles, firstPage } from './fixtures'
+import { test, expect, expectPath, openFilters, searchBox, tabToBack, tiles, firstPage } from './fixtures'
 import { QUESTION } from './count-lines'
 
 // Birdle, the daily puzzle at /birdle: played through the way a visitor plays it, at
@@ -1069,12 +1069,14 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
       await everyTap('the solved page', ON_THE_PAGE, [...HEAD, 'div.card', 'button.share', 'button.results',
         ...ROW, ...ROW, ...ROW, ...ROW, ...ASKED])
 
-      // A bird's card over the puzzle: the one control of its bar, the cross, and then the puzzle as it was.
+      // A bird's card over the puzzle: the controls of its bar, "Back" and the pair, with the link to the list before
+      // them in a window that has the room, and then the puzzle as it was.
       await rows(page).last().locator('button.open').click()
-      await expect(page.locator('.card-page-panel app-card-page-bar .close .cross')).toHaveText('×')
+      await expect(page.locator('.card-page-panel app-card-page-bar button.back')).toHaveText('Back')
       await expect(page.locator('.mat-mdc-dialog-surface')).toHaveCSS('transform', 'none')
-      await everyTap('a card over the puzzle', `.card-page-panel app-card-page-bar :is(${CONTROLS})`, ['button.mdc-icon-button'])
-      await page.locator('.card-page-panel app-card-page-bar .close').click()
+      await everyTap('a card over the puzzle', `.card-page-panel app-card-page-bar :is(${CONTROLS})`,
+        [...(phone ? [] : ['a.home']), 'button.back', 'button.to-card', 'button.to-bird'])
+      await page.locator('.card-page-panel app-card-page-bar .back').click()
       await expect(page.locator('.card-page-panel')).toHaveCount(0)
       await expect(question(page)).toBeVisible()
 
@@ -1363,19 +1365,18 @@ test.describe('what Analytics is told', () => {
       `puzzle_guess puzzle_number=${TODAY} guess_number=1`, `puzzle_guess puzzle_number=${TODAY} guess_number=2`]
     await expect.poll(() => said(told)).toEqual(game)
 
-    // (c) Opened by the row's button, closed by Escape, by the cross of its bar, pressed and from the
+    // (c) Opened by the row's button, closed by Escape, by "Back" in its bar, pressed and from the
     // keyboard; Back and Forward.
     await open(first)
     await page.keyboard.press('Escape')
     await expect(card).toHaveCount(0)
     await open(second)
-    await card.getByRole('button', { name: 'Close', exact: true }).click()
+    await card.getByRole('button', { name: 'Back', exact: true }).click()
     await expect(card).toHaveCount(0)
     await open(first)
-    // The dialog takes the keyboard a moment after it opens; the first Tab from there is the cross.
+    // The dialog takes the keyboard a moment after it opens; Tab goes from there to "Back".
     await expect(page.locator('mat-dialog-container')).toBeFocused()
-    await page.keyboard.press('Tab')
-    await expect(card.getByRole('button', { name: 'Close', exact: true })).toBeFocused()
+    await tabToBack(page)
     await page.keyboard.press('Enter')
     await expect(card).toHaveCount(0)
     await page.goForward()

@@ -416,9 +416,10 @@ test(NO_FILE_KEPT, async ({ page, context, guard, baseURL, isMobile }) => {
   await expect(plate(page)).toHaveCount(0)
   await expect(openPage(page)).not.toHaveClass(/with-plate/)
   if (!isMobile) {
-    const columns = await openPage(page).locator('.sheet')
-      .evaluate(sheet => getComputedStyle(sheet).gridTemplateColumns.trim().split(/\s+/).length)
-    expect(columns, 'columns of the sheet').toBe(2)
+    // No column is kept for a plate: the fan art has the container "Bird" to itself.
+    const columns = await openPage(page).locator('.sheet > .bird-box')
+      .evaluate(box => getComputedStyle(box).gridTemplateColumns.trim().split(/\s+/).length)
+    expect(columns, 'columns of the container "Bird"').toBe(1)
   }
   await openPage(page).evaluate(scroller => scroller.scrollTo(0, scroller.scrollHeight))
   expect(await brokenPictures(page), 'broken pictures on the page').toEqual([])
