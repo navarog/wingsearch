@@ -6411,9 +6411,9 @@ A bonus card keeps its dialog.
   at the end of the page,
   or before the bird side on a page that has one.
   That is some way down:
-  on the 575 pages that have a plate,
+  on the 587 pages that have a plate,
   as they open,
-  the plate's frame begins 1.5 to 3.3 heights of the window down the page at 390×844 (1.8 on the middle one),
+  the plate's frame begins 1.5 to 3.3 heights of the window down the page at 390×844 (1.9 on the middle one),
   0.8 to 3.0 at 768×1024 (1.9) and 1.1 to 3.9 at 1000×800 (2.5),
   measured on 12 Dec 2026.
   - **The answer comes in two steps, so that nothing moves.**
@@ -6562,15 +6562,19 @@ A bonus card keeps its dialog.
     and the credit arrives after the page is drawn,
     so without the room the bonus cards and the rulings under the first rows moved down when it came.
     The room is the height of the longest credit in any language:
-    322px on a bird's page,
+    381px on a bird's page,
     in the 270px column (1200 to 1423px) and in the 320px one alike,
     and 201 and 182px on a hummingbird's page,
     whose credit has no sentence about a beak.
-    The longest of a bird's page is the credit of the Greater Roadrunner's plate, 321.5px in both columns (in the wide one in German and Japanese only).
+    The longest of a bird's page is the credit of the Plain Chachalaca's plate (card 660),
+    380.0px in both columns (in the narrow one in German, Japanese, Dutch and Ukrainian, and in the wide one in German and Japanese only).
     It is one of the eight plates from Cassin's *Illustrations*: the book's title takes three lines, and after the ground comes the sentence about the copyright notice in the source's record of the book.
     And it is one of those of the eight that were edited after the cut, which a credit says in a line more (21px; see "A plate can be edited after the cut" under "The historical plates").
-    The Roadrunner's line names two things that were done, "background removed, edges softened", and takes two lines in either column (19px more).
-    The White-Tipped Dove's credit (card 706) is as tall in the narrow column,
+    Its line names two things that were done, "background removed, edges softened", and takes two lines in either column (19px more).
+    And its book gives the bird a name that was first given to another bird, which is a sentence of two or three lines more.
+    The Greater Roadrunner's credit has all of that but the last sentence and comes to 321.5px in both columns (in the wide one in German and Japanese only),
+    which was the room (322px) until the Plain Chachalaca's plate came.
+    The White-Tipped Dove's credit (card 706) is as tall as the Roadrunner's in the narrow column,
     321.5px,
     and comes to 283.8px in the wide one:
     its scan is under a licence that asks for credit,
@@ -6594,11 +6598,11 @@ A bonus card keeps its dialog.
     Before the plates from books the room of a bird's page was 244 and 223px,
     and it was 264px while their credit said in a shorter sentence that the source states no rights;
     a hummingbird's was 142 and 123px before the plates under a licence.
-    A usual credit is 120 to 155px shorter (on every eighth plate of the pack,
+    A usual credit is 179 to 214px shorter (on every eighth plate of the pack,
     in English and German,
     the middle one left 78px in the narrow column and 96px in the wide one,
     when the plates from books came and the room was 264px,
-    which is 136 and 154px of today's),
+    which is 195 and 213px of today's),
     and that much paper stays empty under it;
     under a hummingbird's credit without the licence's line it is 59px more than before those plates.
     `e2e/plates.spec.ts` holds the longest credits in every language to those numbers and measures that nothing moves; a translation that makes a credit taller fails there, and the number is then raised.

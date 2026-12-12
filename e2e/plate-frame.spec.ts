@@ -26,18 +26,24 @@ const STEP = 1 / 80
 // The plates the tests open. `box` is where the bird is in the picture (left, top, width, height)
 // and `tall` the frame's height in eightieths of its width, as the rule gives it for that box.
 // `faint` is for a plate this site edited so that a cut edge fades to nothing: so many rows of the box at
-// that side are too faint for a screenshot to tell from the frame's white, and by the pixels the bird ends there.
-interface Framed { id: number, name: string, box: number[], tall: number, faint?: { bottom: number } }
+// the bottom, or columns at the right, are too faint for a screenshot to tell from the frame's white, and
+// by the pixels the bird ends there.
+interface Framed { id: number, name: string, box: number[], tall: number, faint?: { bottom?: number, right?: number } }
 // The three widest birds of the pack. All three are wider than the lowest frame, which is twice
-// as wide as tall: each stands in it with more room above and below. The first two are edited plates,
-// and both came later than the third. The first is a dove on a soft patch of ground. The second is a
-// bird that lies along a bank, cut again from its whole scan, with the painted wash behind it taken away.
+// as wide as tall: each stands in it with more room above and below. All three are edited plates:
+// the background was taken away and a soft patch of ground was kept under the bird. The first and
+// the third are leaves of books whose picture lies on its side on the leaf. The second is a dove.
+// The third's patch of a bank fades at the right, past the second of its two birds, and the last
+// four columns of that are too faint to see.
 const WIDEST: Framed[] = [
+  { id: 660, name: 'Plain Chachalaca', box: [73, 206, 355, 129], tall: 40 },
   { id: 706, name: 'White-Tipped Dove', box: [73, 203, 355, 136], tall: 40 },
-  { id: 459, name: 'Great Eared Nightjar', box: [73, 193, 355, 155], tall: 40 },
-  { id: 229, name: 'Sprague\'s Pipit', box: [73, 192, 355, 157], tall: 40 },
+  { id: 609, name: 'Black Rail', box: [73, 198, 355, 145], tall: 40, faint: { right: 4 } },
 ]
-// The fifth widest, and an edited plate too: it was the widest, in the lowest frame too, until its
+// The fifth widest, and the widest that was not edited after the cut.
+// The tests of a credit or of boxes that arrive late open its page.
+const PIPIT: Framed = { id: 229, name: 'Sprague\'s Pipit', box: [73, 192, 355, 157], tall: 40 }
+// The seventh widest, and an edited plate too: it was the widest, in the lowest frame too, until its
 // painted scene was taken away. Its page is the one the tests of the two files open.
 const ROADRUNNER: Framed = { id: 140, name: 'Greater Roadrunner', box: [73, 189, 355, 163], tall: 42 }
 // The three narrowest. All are taller than the tallest frame, which is the last step under the
@@ -57,7 +63,6 @@ const TALLEST: Framed[] = [
 const WOODPECKER: Framed = { id: 2, name: 'Acorn Woodpecker', box: [139, 101, 223, 339], tall: 118, faint: { bottom: 3 } }
 const GRACKLE: Framed = { id: 83, name: 'Common Grackle', box: [73, 141, 355, 258], tall: 61, faint: { bottom: 4 } }
 const WOODSTAR: Framed = { id: 2000, name: 'Amethyst Woodstar', box: [88, 101, 326, 340], tall: 84 }
-const PIPIT = WIDEST[2]
 const SHOWN = [...WIDEST, GRACKLE, WOODSTAR, WOODPECKER, ...TALLEST]
 
 const BOXES = /\/assets\/data\/plate-boxes\.json$/
@@ -218,7 +223,7 @@ test('the box of every plate is the box of what a browser draws of its picture',
   // Every box lies inside the picture, and the plates of this spec are as the spec says.
   for (const [left, top, width, height] of Object.values(boxes))
     expect(left >= 0 && top >= 0 && width > 0 && height > 0 && left + width <= PICTURE.width && top + height <= PICTURE.height).toBe(true)
-  for (const plate of [...SHOWN, ROADRUNNER]) expect(boxes[plate.id], plate.name).toEqual(plate.box)
+  for (const plate of [...SHOWN, PIPIT, ROADRUNNER]) expect(boxes[plate.id], plate.name).toEqual(plate.box)
   // The three widest and the three narrowest birds of the pack are the ones named above.
   const byShape = Object.keys(boxes).sort((a, b) => boxes[b][2] / boxes[b][3] - boxes[a][2] / boxes[a][3]).map(Number)
   expect(byShape.slice(0, 3)).toEqual(WIDEST.map(plate => plate.id))
@@ -308,10 +313,13 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
         })
         const shift = { x: corner.left - Math.floor(corner.left + 1e-3), y: corner.top - Math.floor(corner.top + 1e-3) }
         const border = at.inner.left - at.line.left
-        const faint = (plate.faint?.bottom ?? 0) * at.picture.width / PICTURE.width
+        const faint = {
+          bottom: (plate.faint?.bottom ?? 0) * at.picture.width / PICTURE.width,
+          right: (plate.faint?.right ?? 0) * at.picture.width / PICTURE.width,
+        }
         const expected = {
-          left: border + room.left + shift.x, right: border + at.inner.width - room.right + shift.x,
-          top: border + room.top + shift.y, bottom: border + at.inner.height - room.bottom + shift.y - faint,
+          left: border + room.left + shift.x, right: border + at.inner.width - room.right + shift.x - faint.right,
+          top: border + room.top + shift.y, bottom: border + at.inner.height - room.bottom + shift.y - faint.bottom,
         }
         for (const side of ['left', 'top'] as const) {
           expect(seen[side], `${said}: the ${side} of what is drawn`).toBeGreaterThan(expected[side] - 1.5)

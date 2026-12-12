@@ -2554,7 +2554,7 @@ nothing reaches the scan's host.
 In each of the site's other languages (the test counts eleven in `i18n/languages.json`),
 at both sizes,
 for a visitor who chose the silhouettes,
-the Greater Roadrunner's page (the longest credit of a bird's page, of a plate that was edited after the cut) and the Ruff's (the longest of the plates whose painted scene was left out) are opened:
+the Greater Roadrunner's page (a long credit of a bird's page, of a plate that was edited after the cut) and the Ruff's (the longest of the plates whose painted scene was left out) are opened:
 the credit's lines must read as the language file has them,
 a line the language has no words for must say that it is English and no other line may,
 nothing may be wider than the plate's column,
