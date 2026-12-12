@@ -63,8 +63,8 @@ that were fetched on 9 December and renditions that were fetched on 4 or 10 Dece
 ("The plates cut on 5, 7, 9 and 10 December 2026 that came in on the answers of 11 December 2026", in that section).
 Eight more came with file pages that were fetched on 11 December
 and renditions that were fetched on 4, 5 or 11 December ("The plates that were edited on 11 and 12 December 2026", in that section).
-One more came with file pages that were fetched on 11 December
-and renditions that were fetched on 11 December ("The plate that was edited on 12 December 2026", in that section).
+One more came with a file page that was fetched on 11 December
+and a rendition that was fetched on 11 December ("The plate that was edited on 12 December 2026: card 321", in that section).
 
 **Leaves of books at the Internet Archive.** For each book the table has its record at the Archive
 (`https://archive.org/metadata/<item>`), for each plate the picture of its leaf from the Archive's
@@ -1157,7 +1157,7 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   and came into the pack edited ("The plates that came in after the answers: cards 113, 354, 562 and 649", below), a row of that table too:
   the Eurasian Magpie (113);
   it had a painted scene;
-  whether it was among the 22 was not written down either; and one file told under "The plate that was edited on 12 December 2026", below, a row of that table as well:
+  whether it was among the 22 was not written down either; and one file told under "The plate that was edited on 12 December 2026: card 321", below, a row of that table as well:
   the Peaceful Dove (321), which had no painted scene either and is counted for its credit's words: what
   was taken away there is told in its row of the table; six
   of the eighty-two others
@@ -1172,7 +1172,7 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   seven, and the first three, were among the 22 was not written down; the fourteen found later, the sixteen of
   9 December, the eight of 10 December, the seven more of that day,
   the six told under "The plates that were edited on 11 and 12 December 2026" and
-  the one told under "The plate that was edited on 12 December 2026" were not of that import.
+  the one told under "The plate that was edited on 12 December 2026: card 321" were not of that import.
   Eight plates from books had their scene taken away
   the same way: the Red-Breasted Merganser (199), whose plain cut had kept a bank, reeds and
   water round the two birds, and the Common Goldeneye (82), the Tundra Swan (567), the Great
@@ -2473,7 +2473,7 @@ eight under "The plates that were edited on 11 and 12 December 2026", of which t
 the Little Tinamou's (card 646) under "The plates that were cut on 11 December 2026";
 the Nicobar Pigeon's (card 465) and the Blue-Grey Tanager's (card 612) under "The plates that were cut on 12 December 2026: cards 465, 612 and 708",
 whose third plate is a leaf of a book;
-the Peaceful Dove's (card 321) under "The plate that was edited on 12 December 2026", which ends this section;
+the Peaceful Dove's (card 321) under "The plate that was edited on 12 December 2026: card 321", which ends this section;
 and three whose pictures were cut on 10 December 2026, the White-Breasted Woodswallow's (card 354), the Ruddy Turnstone's (card 562) and the Marsh Seedeater's (card 649),
 under "The plates that came in after the answers: cards 113, 354, 562 and 649", above.
 
@@ -2708,7 +2708,7 @@ the Marsh Seedeater's (card 649),
 the Ruddy Turnstone's (card 562)
 and the White-Breasted Woodswallow's (card 354).
 One more file found by the bird's name is in the pack through an edit after the cut and is told below
-("The plate that was edited on 12 December 2026"):
+("The plate that was edited on 12 December 2026: card 321"):
 the Peaceful Dove's (card 321).
 One file of the twenty that came first has an edit too and was not cut later:
 the Roadside Hawk's (card 667) came into the pack with its plain cut, of 5 December, and its edit
@@ -3236,13 +3236,13 @@ One bird that had no plate has one whose picture was cut on 12 December 2026: it
 |---|---|---|
 | Eurasian Marsh-Harrier (385) | The leaf: [n153](https://archive.org/details/birdsEuropeIGoul/page/n153/mode/1up); the credit is Edward Lear · The Birds of Europe · 1837. The print: under the picture "MARSH HARRIER." and under it "Circus rufus;" with "(Briſs:)", the bracket with a long s; at the foot of the sheet, left, a line that reads "Lear del et lith" after an initial and, right, "Printed by C." before "Hullmandel."; in the picture, on the ground at the lower left, a signature drawn on the stone that begins "E. Lear"; in a corner a number by hand, 32 as far as its second figure can be told. The print's "Circus rufus;" is not the card's name: two other books carry it to the card's Circus aeruginosus, and the plate's line under species quotes them. | edited after the cut: the plain cut kept a painted bank behind the two birds, stubs of grass stems with a wedge of the scan's paper between two of them and strokes of the artist's signature at the rim of the painted ground: both birds are kept by their own outline, with a soft patch of the painted ground under the feet, and the bank, the stems and the signature are taken away, but for a sliver of the bank that lies along the edge of the standing bird's wing tip and reads as that edge |
 
-### The plate that was edited on 12 December 2026
+### The plate that was edited on 12 December 2026: card 321
 
-One more bird that had no plate got one on 11 December and 12 December 2026: from files of Wikimedia Commons that the search by the bird's name had found ("How they were found", above). Each went through the three steps of "The edit", above, before it came in: one was edited after the cut.
+One more bird that had no plate got one on 11 December and 12 December 2026, the Peaceful Dove (card 321): from a file of Wikimedia Commons that the search by the bird's name had found ("How they were found", above). It went through the three steps of "The edit", above, before it came in, and was edited after the cut.
 
-**The files of Wikimedia Commons.** Their renditions are in `fetched.tsv` as they were fetched on 11 December 2026, each once. One of them is 1920 pixels wide, the widest the pack pins, because the bird is a small figure on a mounted sheet (the Peaceful Dove's). Their file pages are in `fetched.tsv` as they were fetched on 11 December 2026, each once: it is that day's page a record quotes, and the licence boxes, the table of the file's embedded data, the categories, the artist, the date and the file history were read on it. Each file has one version, the upload its page lists. Each record quotes under `read.name` the words of its page that give the card's scientific name: the collection's "New Latin name", a line of the page's description, or the category the page files the print under. What the print itself is lettered with was read on the scan, which no script reads: it was read twice, and a piece of lettering stands in quotation marks below only where both readings give it letter for letter. The pictures the records pin were cut on 11 December 2026 by `cut-plate.py` with the settings each record names under `cut`; where a plate was edited after the cut, its picture was made by `plate_style.py` on 12 December 2026.
+**The file of Wikimedia Commons.** Its rendition is in `fetched.tsv` as it was fetched on 11 December 2026, once. It is 1920 pixels wide, the widest the pack pins, because the bird is a small figure on a mounted sheet. Its file page is in `fetched.tsv` as it was fetched on 11 December 2026, once: it is that day's page the record quotes, and the licence boxes, the table of the file's embedded data, the categories, the artist, the date and the file history were read on it. The file has one version, the upload its page lists. The record quotes under `read.name` the words of its page that give the card's scientific name: the collection's "New Latin name" and the category the page files the print under. What the print itself is lettered with was read on the scan, which no script reads: it was read twice, and a piece of lettering stands in quotation marks below only where both readings give it letter for letter. The picture the record pins was cut on 11 December 2026 by `cut-plate.py` with the settings the record names under `cut`; the plate was edited after the cut, and its picture was made by `plate_style.py` on 12 December 2026.
 
-The table of the file's embedded data on the page of each of the one file of this section was read too: none has a row on a copyright or on terms of use.
+The table of the file's embedded data on the file's page was read too: it has no row on a copyright or on terms of use.
 
 | plate | what the page gives and the print is lettered with | what became of the cut |
 |---|---|---|

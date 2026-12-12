@@ -12565,7 +12565,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and on 5 December the Marsh Seedeater's file itself,
   and on 10 December the Ruddy Turnstone's rendition;
   two files on 11 December,
-  of the one plate told under "The plate that was edited on 12 December 2026" in the folder's README),
+  of the one plate told under "The plate that was edited on 12 December 2026: card 321" in the folder's README),
   each once (the pictures of the first 400 were cut on 3 December from an earlier fetch of the same bytes,
   which the folder's README says and each record's hashes hold;
   those of the first 20 files found later were cut on 5 December from the files of the table,
@@ -12582,7 +12582,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and those of the one file that follows on 11 December,
   and those of the two files that follow on 12 December,
   and those of the three files that follow on 10 December,
-  and that of the one plate told under "The plate that was edited on 12 December 2026" on 11 December),
+  and that of the one plate told under "The plate that was edited on 12 December 2026: card 321" on 11 December),
   the leaves and records of the books at the Internet Archive from 4 to 12 December,
   two of them on the 8th (the Archive's page of the volume that the Southern Rough-Winged Swallow's file page links and the text of that volume's scan),
   one on the 10th (the record of the book that the Iberian Magpie's plate is from),
@@ -12776,7 +12776,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and one of the first import that was held back until the answers of 11 December 2026,
   the Eurasian Magpie's,
   which had a painted scene,
-  and one told under "The plate that was edited on 12 December 2026" in the folder's README,
+  and one told under "The plate that was edited on 12 December 2026: card 321" in the folder's README,
   the Peaceful Dove's,
   which had no painted scene either;
   six of the eighty-two others had no painted scene,
