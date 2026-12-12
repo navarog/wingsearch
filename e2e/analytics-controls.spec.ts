@@ -15,8 +15,17 @@ import { test, expect } from './fixtures'
 // and on one from after. Google's hosts are answered by a stand-in (analytics-stand-in.ts); the
 // walk is made at the tests' own address, where nothing is counted.
 
+/**
+ * The list's own event, which no control of a walk sends: the list tells Analytics 'Scroll cards'
+ * for each page of cards it takes. The filters stand beside the list in a wide window, and the
+ * walk brings the page down to a control low in them, which is a scroll that the list hears: its
+ * eighteen cards end near the window's lower edge there, so it takes its next cards and says so.
+ * When the list takes cards and what it tells of it is held by list-end.spec.ts.
+ */
+const LISTS_OWN = 'Scroll cards'
+
 /** A hit as the walk writes an event: its name, its label where it has one, and its numbers. */
-const heard = (told: Told) => told.hits.map(hit => [
+const heard = (told: Told) => told.hits.filter(hit => hit.get('en') !== LISTS_OWN).map(hit => [
   hit.get('en'), ...(hit.get('ep.label') ? [`label=${hit.get('ep.label')}`] : []),
   ...[...hit].filter(([key]) => key.startsWith('epn.')).map(([key, value]) => `${key.slice(4)}=${value}`),
 ].join(' '))

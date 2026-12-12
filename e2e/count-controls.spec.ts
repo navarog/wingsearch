@@ -29,8 +29,8 @@ import { serveMadeUp } from './made-up-sightings'
 // What is held here: every name of the list is sent by its control and by no other, at both
 // sizes and for each of the three answers a visitor can have given; every button of a row says
 // the row's name, and after it which button it was, by the name the site's data has for it; a
-// control that is used again says nothing again; nothing a visitor types, no value a slider is
-// set to and no ruling's id is in any request; the page says nothing of a control by itself; and
+// control that is used again says nothing again; nothing a visitor types, no number a range is
+// typed to and no ruling's id is in any request; the page says nothing of a control by itself; and
 // twenty controls pressed in one moment leave four a second, before which one each was.
 // (What a screen that is drawn and the language say is count-usage.spec.ts's.)
 
