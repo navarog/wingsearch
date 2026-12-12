@@ -81,7 +81,7 @@
             <h3 id="fg-kind" appWords="Card kind"></h3>
             <span class="now" [class.is-set]="of('kind').length"><app-filter-chips [line]="true" [set]="of('kind')"></app-filter-chips></span>
           </div>
-          <div class="tiles cols-3">
+          <div class="tiles cols-3 kinds">
             @for (tile of kindTiles; track tile.value) {
               <button [appFilterTile]="tile" class="stats-entry" [state]="query.stats[tile.value] ? 1 : 0" [count]="kindCount(tile.value)"
                 appCount="filter-card-kinds" [countOf]="tile.value" (click)="toggleKind(tile.value)"></button>
@@ -134,7 +134,7 @@
             <h3 id="fg-power" appWords="Power colour"></h3>
             <span class="now" [class.is-set]="of('power').length"><app-filter-chips [line]="true" [set]="of('power')"></app-filter-chips></span>
           </div>
-          <div class="tiles cols-3">
+          <div class="tiles cols-3 wide-tiles">
             @for (tile of offeredPowers(); track tile.value) {
               <button [appFilterTile]="tile" [wide]="true" [state]="query.colors[tile.value] && powerFilters() ? 1 : 0"
                 appCount="filter-power" [countOf]="tile.value" (click)="togglePower(tile.value)"></button>

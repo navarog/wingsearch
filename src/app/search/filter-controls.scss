@@ -98,19 +98,19 @@
     }
 }
 
-// In a form narrower than the sidebar's, which is a phone under about 340px, a third of the row is
-// narrower than the longest word under a tile ("Hummingbirds", heavy while its tile is on). There
-// a column takes what its tile's words need before the three share what is left, so that a word
-// is broken only where the row has no room for its words whole. A tile stays as wide as its
-// picture with the word on the picture's corner.
-@container filters (max-width: 287px) {
-    .tiles.cols-3,
-    .tiles:not(.cols-3) {
-        grid-template-columns: repeat(3, minmax(0, auto));
+// A wide picture (a power colour) is as wide as its tile, and the word on its corner reaches past
+// it: the tiles of such a group stand further apart, so the word ends before the next tile.
+.tiles.wide-tiles {
+    column-gap: var(--ws-s2);
+}
 
-        > .tile {
-            min-width: 64px;
-        }
+// In a form narrower than the sidebar's, which is a phone under about 340px, a third of the row is
+// narrower than the word "Hummingbirds" under its tile, which is heavy while the tile is on. There
+// the three kinds of card share their row in fixed parts, the middle one the widest, so that the
+// word is whole. The parts are the same whatever is set, so a press moves no tile.
+@container filters (max-width: 287px) {
+    .tiles.kinds {
+        grid-template-columns: minmax(0, 3fr) minmax(0, 5fr) minmax(0, 4fr);
     }
 }
 
