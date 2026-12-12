@@ -217,13 +217,15 @@ test('one generator and one record', () => {
 // It is one rule, with a bird's room. No hummingbird has the part; one that had would get the
 // same rule, so the room has to be enough for a hummingbird's credit too, which is the shorter one.
 // e2e/bird-side.spec.ts measures the page itself.
-test('under a plate the bird side has the room of the plate’s narrowest column held, to the pixel', () => {
+/** The rooms the page's stylesheet holds for a plate's credit under one media query: [selector, pixels]. */
+const captionRooms = media => {
   const sheet = read('src/app/bird-card/bird-card-detail/bird-card-detail.component.scss').replace(/^\s*\/\/.*$/gm, '')
-  const rooms = media => {
-    const block = sheet.split(/^@media /m).map(part => part.trim()).find(part => part.startsWith(media))
-    assert.ok(block, `the page's stylesheet has no rules for ${media}`)
-    return [...block.matchAll(/^\s*([^{}@]+?)\s*\{\s*--caption-room:\s*([\d.]+)px;\s*\}/gm)].map(([, selector, room]) => [selector, Number(room)])
-  }
+  const block = sheet.split(/^@media /m).map(part => part.trim()).find(part => part.startsWith(media))
+  assert.ok(block, `the page's stylesheet has no rules for ${media}`)
+  return [...block.matchAll(/^\s*([^{}@]+?)\s*\{\s*--caption-room:\s*([\d.]+)px;\s*\}/gm)].map(([, selector, room]) => [selector, Number(room)])
+}
+test('under a plate the bird side has the room of the plate’s narrowest column held, to the pixel', () => {
+  const rooms = captionRooms
   const column = Object.fromEntries(rooms('(min-width: 860px)'))
   const under = Object.fromEntries(rooms('(max-width: 859px)'))
   assert.deepEqual(under, {
@@ -232,6 +234,32 @@ test('under a plate the bird side has the room of the plate’s narrowest column
   assert.ok(under['.with-plate .bird-box:has(> .bird-side) > .hero'] > 100)
   assert.ok(column['.with-plate .bird-box > .hero'] >= column['.with-plate .hummingbird .bird-box > .hero'],
     'the room of a bird’s credit is enough for a hummingbird’s, so one rule holds it for either page')
+})
+
+// The notes say that room in pixels, for a bird's page and for a hummingbird's, in more than one place: where they
+// tell the look of a card's page and where they tell the plate of a bird's page. A plate import that raises the
+// room raises the number in the stylesheet, and a place of the notes that kept the old number said a room the page
+// does not hold (one did: 322px, when the room had become 381px). So every place of the notes that says the two
+// rooms is held to the stylesheet's two numbers.
+test('the notes say the room a page holds for a plate’s credit as the stylesheet has it, in every place that says it', () => {
+  const column = Object.fromEntries(captionRooms('(min-width: 860px)'))
+  const [bird, hummingbird] = [column['.with-plate .bird-box > .hero'], column['.with-plate .hummingbird .bird-box > .hero']]
+  assert.ok(bird > 100 && hummingbird > 100, 'the stylesheet holds a room for a bird’s credit and one for a hummingbird’s')
+  const problems = notes => {
+    const said = [...notes.replace(/\s+/g, ' ').matchAll(/(\d+)px on a bird's page and (\d+)px on a hummingbird's/g)]
+    return [
+      ...(said.length >= 2 ? [] : [`CLAUDE.md says the two rooms in ${said.length} places, and it said them in two`]),
+      ...said.filter(([, a, b]) => Number(a) !== bird || Number(b) !== hummingbird)
+        .map(([words]) => `CLAUDE.md says "${words}", and the page holds ${bird}px and ${hummingbird}px`),
+    ]
+  }
+  const notes = read('CLAUDE.md')
+  assert.deepEqual(problems(notes), [])
+  // And the rule can fail: on the notes with the room of an earlier pack in one place, and without one of the places.
+  const first = notes.replace(/\s+/g, ' ').match(/(\d+)px on a bird's page and \d+px on a hummingbird's/)
+  const stale = notes.replace(/\s+/g, ' ').replace(first[0], first[0].replace(first[1], String(bird - 59)))
+  assert.deepEqual(problems(stale), [`CLAUDE.md says "${bird - 59}px on a bird's page and ${hummingbird}px on a hummingbird's", and the page holds ${bird}px and ${hummingbird}px`])
+  assert.match(problems(notes.replace(/\s+/g, ' ').replace(first[0], 'a room')).join('\n'), /says the two rooms in 1 places/)
 })
 
 // ---- the site's frame around the part ----

@@ -1848,6 +1848,10 @@ and the part's browser tests to having no hook for all the tests of their file,
 with which the runner would hand them to its workers and the workflow's shards in a few large pieces.
 It holds the check to writing the passed pages that are asked for and no others, each the page of its SHA-256, and the browser tests to asking for them bird by bird.
 And it holds the room the page keeps for a plate's credit above the part to the room of the plate's narrowest column, to the pixel.
+And it holds every place of this file that says that room in pixels,
+for a bird's page and for a hummingbird's,
+to the two numbers of the page's stylesheet,
+which it tries on this file with an older room in one place.
 For the part's texts in a language (see "The part's texts in a language") it holds every English text that a bird's file of texts can hold to being a text of that bird's record,
 and to standing between quotation marks nowhere on that bird's page,
 with planted texts,
@@ -6455,7 +6459,7 @@ and tries that look on planted faults.
   moves nothing above it or beside it:
   only the fan art has the container's whole width then.
   The room of the plate's credit is held in that column,
-  322px on a bird's page and 182px on a hummingbird's,
+  381px on a bird's page and 182px on a hummingbird's,
   and below 860px,
   where the plate follows the fan art,
   on a page that goes on with the part about the bird.
