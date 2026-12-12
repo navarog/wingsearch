@@ -6790,6 +6790,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   of a card of another kind than a bird card whose nest is none,
   a page says "The game card prints no nest type.",
   which the check takes from the build's page module (`sections.CARD_PRINTS_NO_NEST`) and never writes itself.
+  The build that the repository holds has no such sentence yet, so no page says it, and the check holds every such fact to the card's own word until a hand-over brings the sentence.
   A line that rests on a row of an open data set (the kind `dataset`) is held from the record and the page alone,
   by the build's own module of it:
   which fact stands in which part,
@@ -7002,6 +7003,8 @@ The pages come in batches, and nothing here is written for a number of them: a t
   A page of the build can show a part of which the bird's free sources say nothing as its heading and one fixed line, "Not written yet: no free source was found for this part."
   The section is marked `data-unwritten` with the part's name, names a form in `data-propose`, and has no name in the row at the top: the check holds that row to the parts that stand.
   The line is the page's own, a fixed word of the build's list.
+  **No page of the repository marks a part that way yet**, and the build's list does not hold the line: both come with the hand-over that brings such pages.
+  Until then a part of which a bird's sources say nothing is left out of its page, as before, and the frame's link is tried on a made-up part.
   **The link under it is the site's**: "Propose this part", which the frame puts after the line, inside the section, in the step that draws the part (`proposals()` in `BirdSideComponent`).
   It leads to the form that corrects a page, by the address the line after the part has (`correctPageUrl`): the card's English name and its id, and nothing of the part or of the visitor.
   It opens a tab of its own with `rel="noopener noreferrer"`, and its name for a screen reader names the part and says that it opens GitHub in a new tab.
@@ -7525,6 +7528,7 @@ The look was made by a language model from the run's pictures and tables; no per
   a group of islands that stands apart from it in the sea,
   the frame cut for that part together with its country,
   and gives that frame to no other box.
+  The build that the repository holds has no such step yet and its map base no such frame, so on today's base the step gives no box another frame: it is there for the base of a later hand-over.
 - **Which bird gets a map is the tool's rule, and the site reads the outcome.**
   A bird has a map when at least eight hexagons are drawn and they hold at least fifty records (`MIN_HEXAGONS` and `MIN_RECORDS` in `sightings_rule.py`, each written once).
   The site knows no number: a bird has the view exactly when the list names it.
