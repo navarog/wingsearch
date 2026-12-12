@@ -1774,6 +1774,9 @@ says that some were and gives no number.
 It plants each of those faults in a copy of the pack's state and fails on one that is not found, and runs the import on one edited plate, as it is and broken.
 It holds the number that the folder's README and this file give of plates whose painted scene was taken away to the records:
 the edited plates from Wikimedia Commons from which a background was taken away.
+And it holds the number of plates from books that the two texts say had their scene taken away to the plates each sentence names,
+each a leaf of a book whose edit took a background away,
+and the two texts to naming the same plates.
 With `PLATES_FETCHED=<folder>` and the cutter's three packages it runs `scripts/plates/style/plate_style.py check`,
 which makes every edited picture again from its scan,
 its record and its masks and compares the bytes,
@@ -13699,7 +13702,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   next point):
   each is a row of the table of edited plates in the folder's README whose credit adds "background removed",
   and that table names every plate that was edited.
-  So have twelve plates from books,
+  So have thirteen plates from books,
   the Red-Breasted Merganser's,
   the Common Goldeneye's,
   the Tundra Swan's,
