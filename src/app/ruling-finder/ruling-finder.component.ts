@@ -1,6 +1,8 @@
 import { Component, ElementRef, OnDestroy, afterNextRender, computed, inject, signal } from '@angular/core'
 import { DIALOG_DATA, DialogRef } from '@angular/cdk/dialog'
 import { Store } from '@ngrx/store'
+import { QuestionOutcome } from '../count-families'
+import { CountService } from '../count.service'
 import { BirdCard, BonusCard, englishOnly, isBonusCard } from '../store/app.interfaces'
 import { State } from '../store/router'
 import { CLOSE_LIMIT, NEAREST_LIMIT, RulingEntry, RulingSearchResult, cardName, rulingFinder } from '../store/ruling-finder'
@@ -132,6 +134,7 @@ export const EVERY_LINE: RulingFinderLine[] = [
 export class RulingFinderComponent implements OnDestroy {
   private store = inject<Store<State>>(Store)
   private address = inject(ViewAddressService)
+  private count = inject(CountService)
   private ref = inject<DialogRef<void>>(DialogRef)
   private data = inject<RulingFinderData>(DIALOG_DATA)
   private host: HTMLElement = inject(ElementRef).nativeElement
@@ -274,7 +277,7 @@ export class RulingFinderComponent implements OnDestroy {
 
   ask(question: string, input: HTMLInputElement) {
     this.onInput(question)
-    this.rest()
+    this.rest(false)
     input.focus()
   }
 
@@ -282,13 +285,20 @@ export class RulingFinderComponent implements OnDestroy {
    * The typing has rested, or the reader has left the box: the page says what the question found,
    * and the question goes into the address, in place of the entry already there.
    */
-  rest() {
+  rest(typed = true) {
     clearTimeout(this.timer)
     const q = this.question().trim()
     this.rested.set(q)
     if (q === this.written) return
     this.written = q
     this.address.ask(q)
+    // The count is told that a question was typed and what the page says of it, whether a ruling
+    // is close to it or none is: one of two words, and never the question. An example that was
+    // pressed is told by its button.
+    const page = typed ? this.verdict() : null
+    const outcome: QuestionOutcome = page?.close ? 'found' : 'nothing'
+    if (page)
+      this.count.used('rulings-asked', outcome)
   }
 
   /** The address changed under the open dialog: Back or Forward between two questions. */

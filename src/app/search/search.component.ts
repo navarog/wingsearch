@@ -20,6 +20,7 @@ import { LOCAL_PACKS } from '../store/local-packs'
 import { MatDialog } from '@angular/material/dialog'
 import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.component'
 import { AnalyticsService } from '../analytics.service'
+import { CountService } from '../count.service'
 import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES } from '../store/asset-packs'
 import { fanArtFilter } from '../store/fan-art-filter'
 import { TranslatePipe, phrase } from '../translate.pipe'
@@ -51,6 +52,7 @@ export class SearchComponent implements OnInit {
   private cookies = inject(CookiesService)
   dialog = inject(MatDialog)
   private analytics = inject(AnalyticsService)
+  private count = inject(CountService)
   private host: ElementRef<HTMLElement> = inject(ElementRef)
   private injector = inject(Injector)
   private address = inject(ViewAddressService)
@@ -636,6 +638,9 @@ export class SearchComponent implements OnInit {
     }
 
     this.analytics.setLanguage(language)
+    // The count without cookies is told the pick, by the site's code for the language: a row of the
+    // picker, or a button of a first visit's line, which also says which button it was.
+    this.count.used('language-picked', language)
 
     this.address.show({ query: this.query, language }, false)
   }

@@ -4,6 +4,7 @@ import { Component } from '@angular/core'
 import { ComponentFixture, TestBed } from '@angular/core/testing'
 import { provideMockStore } from '@ngrx/store/testing'
 import { CountDirective } from './count.directive'
+import { isFamily } from './count-families'
 import { CONTROL_NAMES, COUNT_ADDRESSES, COUNT_WINDOW, CountService, LIVE_HOST } from './count.service'
 import { sheetAddress, sheetFileName } from './language-sheet/language-sheet-address'
 import { LanguageSheetComponent, SAVE_FILE } from './language-sheet/language-sheet.component'
@@ -96,7 +97,13 @@ describe('The count, of the button that fetches a language\'s texts as a spreads
 
   it('is a name of the service\'s list, with no family: small letters and hyphens, and no code of a language', () => {
     expect(CONTROL_NAMES).toContain(NAME)
-    expect(CONTROL_NAMES.filter(name => name.startsWith('language-'))).toEqual(['language-opened', NAME])
+    // The picker's own names beside it: that it was opened, a language picked in it, something typed
+    // into its field that found a language, and the way to the page about helping with a language.
+    expect(CONTROL_NAMES.filter(name => name.startsWith('language-'))).toEqual([
+      'language-opened', NAME, 'language-picked', 'language-searched', 'language-help',
+    ])
+    // Of those, the pick alone has a family: the button to the spreadsheet says its one name.
+    expect(isFamily(NAME)).toBeFalse()
   })
 
   it('says its name when it is pressed: one request to the visits address, a POST without a body, with the name and nothing else', () => {
