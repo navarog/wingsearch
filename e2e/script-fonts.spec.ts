@@ -49,13 +49,14 @@ const IN_NO_TEXT = TYPED.filter(letter => !IN_TEXTS.has(letter))
 
 // What an English visit asked for before the site had a font of another script, at both sizes:
 // measured on the build before it. The first is the list with its filters, the second what a card's page adds.
-// The filters are set in the faces of the list's page, so they add no file: the face their counts
-// and labels had, Pangolin, is a bonus card's now, and the list as it opens holds no bonus card.
+// The filters are set in the faces of the list's page, so they add no file. The face their counts
+// and labels had, Pangolin, is the face of a bonus card's name: the list as it opens holds no bonus
+// card, and a bird's page names the bonus cards the bird fits in it.
 const ENGLISH_LIST = [
   'CardenioModern-Bold.otf', 'Yellowtail-Regular.woff2', 'jost-latin-wght-normal.woff2', 'material-icons.woff2',
   'open-sans-latin-wdth75-400-italic.woff2', 'open-sans-latin-wdth75-400-normal.woff2',
 ]
-const ENGLISH_CARD = 'jost-latin-wght-italic.woff2'
+const ENGLISH_CARD = ['jost-latin-wght-italic.woff2', 'pangolin-latin-400-normal.woff2']
 // A bird of the Asia expansion, whose card has a Japanese name, power text and a plate with a credit.
 const CARD = 358
 const NAME = 'キンバト'
@@ -303,7 +304,7 @@ test.describe('loading', () => {
     await expect(page.locator('.card-page h1')).toBeVisible()
     await expect(page.locator('.card-page.arriving')).toHaveCount(0)
     await settled(page)
-    expect(fontFiles(guard), 'the font files of the list and of a card\'s page').toEqual([...ENGLISH_LIST, ENGLISH_CARD].sort())
+    expect(fontFiles(guard), 'the font files of the list and of a card\'s page').toEqual([...ENGLISH_LIST, ...ENGLISH_CARD].sort())
     expect(guard.blockedAnalytics).toEqual([])
   })
 

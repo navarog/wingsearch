@@ -284,10 +284,12 @@ test('beside the list the filters scroll by themselves, and the open panel goes 
   // expansions and the promo packs follow the button, so that is not the filters' end.
   const room = await filtersFrame(page).evaluate(filters => {
     const button = filters.querySelector('app-language-picker .language-button')
-    filters.scrollTop += button.getBoundingClientRect().bottom - (innerHeight - 40)
+    // A control that is brought into view keeps 72px free under itself, for the filters' foot: the
+    // button stands a little higher than that, so that the press on it moves nothing.
+    filters.scrollTop += button.getBoundingClientRect().bottom - (innerHeight - 80)
     return { scrolled: filters.scrollTop, y: scrollY, low: innerHeight - button.getBoundingClientRect().bottom }
   })
-  expect(room.low, 'from the button\'s foot to the window\'s lower edge').toBeCloseTo(40, 0)
+  expect(room.low, 'from the button\'s foot to the window\'s lower edge').toBeCloseTo(80, 0)
   expect(room.scrolled, 'the filters scroll by themselves').toBeGreaterThan(40)
   expect(room.y).toBe(0)
   await languageButton(page).click()

@@ -223,14 +223,9 @@ test.describe('for a visitor who has answered the cookie question', () => {
   test('the row under the search row holds the button that shows and hides the filters, the count of cards as the page\'s one heading, and Reset', async ({ page }) => {
     await open(page)
     await expect(tiles(page)).toHaveCount(18)
-    // Three things, and after them what is set: the chips' own element, which draws nothing while nothing is set.
-    const children = await found(page).evaluate(row => Array.from(row.children, child => `${child.tagName.toLowerCase()}.${child.classList[child.classList.length - 1] ?? ''}`))
-    expect(children.slice(0, 3)).toEqual(['button.filters-toggle', 'h1.count', 'button.row-reset'])
-    expect(children).toHaveLength(4)
-    expect(children[3]).toMatch(/^app-filter-chips\.(in-row)?$/)
-    const chips = found(page).locator('app-filter-chips')
-    expect(await chips.evaluate(place => place.children.length), 'what the chips\' place holds while nothing is set').toBe(0)
-    expect((await chips.boundingBox())?.height ?? 0, 'how tall the chips\' place is while nothing is set').toBe(0)
+    // Three things and no box between them: what is set stands under the row, above the list.
+    expect(await found(page).evaluate(row => Array.from(row.children, child => `${child.tagName.toLowerCase()}.${child.classList[child.classList.length - 1]}`)))
+      .toEqual(['button.filters-toggle', 'h1.count', 'button.row-reset'])
     await expect(heading(page)).toHaveCount(1)
     const everything = await counts(page)
     expect(everything, 'cards in the whole list').toBeGreaterThan(700)

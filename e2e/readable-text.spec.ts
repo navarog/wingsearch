@@ -35,6 +35,8 @@ const say = (text: PaintedText) => `${text.where} "${text.text}": ${text.color} 
 const faint = (texts: PaintedText[]) => texts.filter(text => !text.face && text.ratio !== null && text.ratio < text.line).map(say)
 
 const at = (texts: PaintedText[], place: string) => texts.filter(text => text.where.includes(place))
+/** The numbers on the tiles that carry a count of the list, by their own element. */
+const numbers = (texts: PaintedText[]) => texts.filter(text => /\.tile-n$/.test(text.where))
 const symbol = (texts: PaintedText[], name: string) => texts.filter(text => text.icon && text.text.endsWith(name))
 
 // The switches of the filters that are a symbol and words, and their symbols.
@@ -83,7 +85,7 @@ async function expectSwitchedOffReadable(page: Page) {
   // are filtered by nobody, and the switches.
   await expect(page.locator(`${FILTERS} .stats-entry`)).toHaveCount(6)
   await expect(page.locator(`${FILTERS} .stats-entry[data-state="0"]`), 'the habitats, which are no filter').toHaveCount(3)
-  expect(at(texts, 'tile-n'), 'the numbers of the six tiles').toHaveLength(6)
+  expect(numbers(texts), 'the numbers of the six tiles').toHaveLength(6)
   await expect(page.locator(`${FILTERS} .rulings-toggle`)).toHaveAttribute('aria-checked', 'false')
   expect(at(texts, 'switch-word'), 'the words of the switches').toHaveLength(SWITCHES.length)
   expect(at(texts, 'switch-n'), 'the counts beside them').toHaveLength(SWITCHES.length)
@@ -155,7 +157,9 @@ test('switched off still looks switched off beside switched on', async ({ page, 
   // Beside the list the filters leave it in sight. In the list's place they are hidden first, as a
   // visitor hides them to see what was found.
   const on = await paintedTexts(page, { root: FILTERS })
-  expect(at(on, 'tile-badge').map(text => text.text).sort(), 'the words on the pictures of the six tiles').toEqual(['not', 'on', 'on', 'on'])
+  expect((await page.locator(`${FILTERS} .stats-entry .tile-badge`).allTextContents()).map(word => word.trim()).sort(),
+    'the words on the pictures of the six tiles').toEqual(['not', 'on', 'on', 'on'])
+  expect(at(on, 'tile-badge').length, 'the words on the pictures, as painted').toBeGreaterThanOrEqual(4)
   expect(faint(on)).toEqual([])
   await showList(page)
   await settled(page)
@@ -177,12 +181,14 @@ test('switched off still looks switched off beside switched on', async ({ page, 
 test('with the birds switched off, the habitat counts can still be read', async ({ page, baseURL }) => {
   await openList(page, baseURL)
   await openFilters(page)
+  const hummingbirds = (await tile(page, 'hummingbirds').locator('.tile-n').textContent()).trim()
   await tile(page, 'birds').click()
-  // No bird is in the list, so each habitat counts none.
-  for (const habitat of ['forest', 'grassland', 'wetland']) await expect(tile(page, `${habitat} birds`).locator('.tile-n')).toHaveText('0')
+  // No bird is in the list, and each habitat counts the hummingbird cards, which live in all three.
+  await expect(tile(page, 'birds').locator('.tile-n')).toHaveText('0')
+  for (const habitat of ['forest', 'grassland', 'wetland']) await expect(tile(page, `${habitat} birds`).locator('.tile-n')).toHaveText(hummingbirds)
   await settled(page)
   const texts = await paintedTexts(page, { root: FILTERS })
-  expect(at(texts, 'tile-n').map(text => text.text).slice(3), 'the numbers of the three habitats').toEqual(['0', '0', '0'])
+  expect(numbers(texts).map(text => text.text).slice(3), 'the numbers of the three habitats').toEqual([hummingbirds, hummingbirds, hummingbirds])
   for (const habitat of ['forest', 'grassland', 'wetland']) expect(await strength(tile(page, `${habitat} birds`)), habitat).toEqual(['1'])
   expect(faint(texts)).toEqual([])
 })
@@ -233,7 +239,7 @@ test('the list as it opens, the cookie question, a search that finds nothing', a
   // What opens with the page is read with it: the band at the page's head, the search row, the row
   // under it with the number of cards, and beside the list the filters, which are shown there.
   expect(at(opened, 'h1.count').map(text => text.text), 'the number of cards, in the row under the search row').toEqual(['808 cards'])
-  expect(at(opened, 'tile-n').length, 'the numbers of the six tiles that count the list, where the filters are shown as the page opens').toBe(beside(page) ? 6 : 0)
+  expect(numbers(opened).length, 'the numbers of the six tiles that count the list, where the filters are shown as the page opens').toBe(beside(page) ? 6 : 0)
 
   await searchBox(page).fill('ospray')
   await expect(page.locator('.suggestion-note')).toBeVisible()

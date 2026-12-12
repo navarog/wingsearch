@@ -550,7 +550,7 @@ test('the pages of the bird side use no character that their text’s fonts lack
 // worker fetches these with every version (installMode prefetch). A glob that matches no file
 // is dropped without a word when the worker's manifest is built, hence this check.
 // e2e/offline-fonts.spec.ts checks, in the build, that these are exactly the fonts the first
-// screen, a card opened from it and a bonus card load.
+// screen and a card opened from it load.
 test('the service worker fetches the fonts of the first screen with every version', () => {
   const { assetGroups } = JSON.parse(fs.readFileSync(path.join(root, 'ngsw-config.json'), 'utf8'));
   const at = assetGroups.findIndex(g => g.name === 'first-screen-fonts');
@@ -567,7 +567,7 @@ test('the service worker fetches the fonts of the first screen with every versio
   assert.deepEqual(files_.filter(f => !declared.has(f)), [], 'not a font file that an @font-face of the site names');
   assert.equal(new Set(files_).size, files_.length);
   // One upright Latin file of each text family, and the icons: without these the first screen and
-  // a bonus card fall back to system fonts, and the first screen spells out its icons.
+  // the first card fall back to system fonts, and the first screen spells out its icons.
   for (const needed of ['jost-latin-wght-normal.woff2', 'open-sans-latin-wdth75-400-normal.woff2', 'pangolin-latin-400-normal.woff2', 'material-icons.woff2']) {
     assert.ok(files_.includes(`/media/${needed}`), `${needed} is not in the first-screen-fonts group`);
   }

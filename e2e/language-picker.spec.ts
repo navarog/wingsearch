@@ -509,7 +509,7 @@ for (const size of [{ width: 1280, height: 800 }, { width: 1000, height: 800 }, 
     await page.keyboard.press('Escape')
     await expect(languagePanel(page)).toHaveCount(0)
     await expect(languageButton(page)).toBeFocused()
-    expect(await missed(`${beside}, app-search input.main-field`)).toEqual({ tried: 5, missed: [] })
+    expect(await missed(`${beside}, app-search input.main-field`)).toEqual({ tried: 8, missed: [] })
     await showList(page)
     await expect(question).toBeVisible()
     expect(await missed('app-consent button, app-search input.main-field')).toEqual({ tried: 3, missed: [] })

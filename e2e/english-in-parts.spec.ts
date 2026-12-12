@@ -377,7 +377,7 @@ test('in German the tiles of the filters say which of their words are English', 
   await english(word(await one('ground nest')))
   await english(word(await one('beak pointing left')))
   // A pack's name stands in a sentence the language has, and the pack's own name under its picture is English.
-  await english(word(await one('Promo-Set Birds of Canada')), 'a pack, in a sentence the language has')
+  await english(word(await one('Promo-Set Birds of Canada, on')), 'a pack, in a sentence the language has')
   // A group is named by its heading, which says its language as any text does.
   await own(page.locator('#fg-power'), 'the heading of a group the language has')
   await expect(page.locator('#fg-power')).toHaveText('Farbe der Fähigkeit')
