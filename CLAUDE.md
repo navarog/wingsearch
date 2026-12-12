@@ -12125,6 +12125,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   **A plate that the pack's files hold can be held back to be looked at again.**
   Its line begins "The plate is to be looked at again." and says what is to be looked at, in the reason and under `seen`.
   It is the one reason that the list of all credits has no clause for; the folder's README and this file count it while a plate is held back for it.
+  A plate whose painted scene the cut left out keeps its row of `scenes` while it is held back this way,
+  with the state `in`:
+  the row says that the plate was brought in,
+  and the line under `held` that it is out for now.
   **A plate may show the female alone where its sheet has no other figure, with a credit that says so** (answered on 11 December 2026).
   Its record says `"shows": "female"`, quotes the words that rests on under `read.shows`, which have a word for the female, and its credit says it once.
   Where the sheet letters the word,

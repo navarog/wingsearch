@@ -2203,12 +2203,17 @@ test('without its line a plate that is held back lacks only its picture, or is r
     assert.equal(withWords.length + withLicence.length + withSeen.length, Object.keys(held).length)
     for (const id of withLicence) assert.equal(everything[id].licence, undefined, `${id}: held for its licence, with a licence in its record`)
     const runs = await Promise.all([withWords[0], withLicence[0], withSeen[0]].map(id => runImport({ [id]: everything[id] })))
-    assert.match(runs[0].stderr, new RegExp(`^${withWords[0]} .*: the picture ${withWords[0]}\\.webp is not there\\n1 problem\\(s\\); nothing written\\.\\n$`))
+    // What such a plate lacks is its picture, and its larger picture where its record pins one (a plate that was in the
+    // pack and is held back to be looked at again can have one), and nothing else.
+    const lacksItsPicturesAlone = id => new RegExp(`^${id} .*: the picture ${id}\\.webp is not there\\n`
+        + (everything[id].large === undefined ? '1' : `${id} .*: the larger picture large/${id}\\.webp is not there\\n2`)
+        + ' problem\\(s\\); nothing written\\.\\n$')
+    assert.match(runs[0].stderr, lacksItsPicturesAlone(withWords[0]))
     assert.match(runs[1].stderr, /"pageSays\.licence": the page states CC BY[\w.-]* [\d.]+, a licence that asks for credit, and the record has no "licence"/)
     for (const id of withLicence.slice(1))
         assert.match((await runImport({ [id]: everything[id] })).stderr, new RegExp(`^${id} .*"pageSays\\.licence": the page states CC BY[\\w.-]* [\\d.]+, a licence that asks for credit, and the record has no "licence"`))
     // A plate that is held back for what its cut shows lacks nothing but its picture either.
-    assert.match(runs[2].stderr, new RegExp(`^${withSeen[0]} .*: the picture ${withSeen[0]}\\.webp is not there\\n1 problem\\(s\\); nothing written\\.\\n$`))
+    assert.match(runs[2].stderr, lacksItsPicturesAlone(withSeen[0]))
     // Held back, each passes: its record is whole.
     const all = await runImport(Object.fromEntries(Object.keys(held).map(id => [id, everything[id]])), { heldBack: held })
     assert.equal(all.code, 0, all.stderr)
@@ -2841,6 +2846,10 @@ test('a person\'s own picture under CC BY 4.0 passes without the marks of ShareA
 // and the list to being whole.
 const scenes = decisions.scenes.plates
 const scenesIn = scenes.filter(row => row.state === 'in')
+// A plate that was brought in can be held back to be looked at again, by one line under "held": its row stays as it
+// is, its record goes on saying that its scene was left out, and it is no plate of the pack while the line stands.
+// `scenesShown` are the rows whose plate the pack holds.
+const scenesShown = scenesIn.filter(row => !(String(row.card) in held))
 const scenesWaiting = scenes.filter(row => row.state === 'waits')
 // What the search of the books found: its rows, and the leaves they stand on (one leaf stands for two cards).
 const SEARCH_FOUND = { rows: 90, leaves: 89 }
@@ -2893,13 +2902,14 @@ test('every painted scene of the books has its state, and the ones that were bro
         const id = String(row.card)
         assert.equal(everything[id]?.scan.page, row.leaf, `${id}: the record is not of the leaf that was brought in`)
         assert.equal(everything[id].scene, 'removed', `${id}: the record does not say that the plate's painted scene was left out`)
-        assert.ok(id in plates, `${id}: brought in and held back`)
-        assert.equal(manifest[id].scene, 'removed', `${id}: the credit does not say that the plate's painted scene was left out`)
+        // In the pack; or held back to be looked at again, and for nothing else.
+        if (id in held) assert.match(held[id].why, LOOKED_AT_AGAIN, `${id}: brought in and held back`)
+        else assert.equal(manifest[id].scene, 'removed', `${id}: the credit does not say that the plate's painted scene was left out`)
         assert.equal(everything[id].source.name, ARCHIVE, id)
     }
     const broughtIn = scenesIn.map(row => String(row.card)).sort()
     assert.deepEqual(Object.keys(everything).filter(id => everything[id].scene !== undefined).sort(), broughtIn, 'the records that say "scene"')
-    assert.deepEqual(Object.keys(manifest).filter(id => manifest[id].scene !== undefined).sort(), broughtIn, 'the credits that say "scene"')
+    assert.deepEqual(Object.keys(manifest).filter(id => manifest[id].scene !== undefined).sort(), scenesShown.map(row => String(row.card)).sort(), 'the credits that say "scene"')
     // A setting that leaves a painted wash or a rectangle of the page out is said, whatever else the record says.
     assert.deepEqual(Object.keys(everything).filter(id => (everything[id].cut?.wash || everything[id].cut?.leaveOut) && everything[id].scene !== 'removed'), [])
 
@@ -3929,7 +3939,7 @@ const heldCounts = (clauses, heldBack = held) => {
 // What holds of a plate whose painted scene the cut left out, by whether it was edited after the cut (see the
 // sentence about such plates, in the test below). `rows` are the rows of the list of painted scenes that bring a plate in.
 const isPin = pinned => Number.isInteger(pinned?.bytes) && /^[0-9a-f]{64}$/.test(pinned?.sha256 ?? '')
-const scenePlateProblems = (records, credits, rows = scenesIn) => rows.map(row => String(row.card)).flatMap(id => {
+const scenePlateProblems = (records, credits, rows = scenesShown) => rows.map(row => String(row.card)).flatMap(id => {
     const [plate, credit, found] = [records[id], credits[id], []]
     if (credit?.scene !== 'removed') found.push(`${id}: its credit does not say that its painted scene was left out`)
     if (plate.edit === undefined) {
@@ -4085,11 +4095,11 @@ test('what the list of all credits says about the pack is true of it', () => {
     says('Where a credit says "painted scene removed", the bird stood in a painted scene and the scene around it was left out '
         + 'as the plate was cut to the card.')
     assert.deepEqual(strings.filter(string => /no outline was marked/.test(string)), [], 'a string still says that no outline was marked for such a plate')
-    assert.ok(scenesIn.length > 0 && scenesIn.every(row => manifest[row.card]?.scene === 'removed'))
+    assert.ok(scenesShown.length > 0 && scenesShown.every(row => manifest[row.card]?.scene === 'removed'))
     assert.deepEqual(scenePlateProblems(everything, manifest), [])
     {
         // And the rule can fail, on a plate of the pack whose painted scene was left out, made into each fault.
-        const id = String(scenesIn.find(row => everything[row.card].edit === undefined)?.card ?? scenesIn[0].card)
+        const id = String(scenesShown.find(row => everything[row.card].edit === undefined)?.card ?? scenesShown[0].card)
         const plain = structuredClone(everything[id])
         delete plain.edit
         const faults = (plate, credit) => scenePlateProblems({ ...everything, [id]: plate }, { ...manifest, [id]: credit }, [{ card: Number(id) }]).join('\n')
@@ -4213,7 +4223,7 @@ test('the plates whose painted scene was left out that the README names as kept 
     const number = word => NUMBER[word.toLowerCase()] ?? Number(word)
     const named = [...said[3].matchAll(/\((\d+)\)/g)].map(([, id]) => id)
     assert.equal(number(said[1]), named.length, 'the number of plates the sentence names')
-    assert.equal(number(said[2]), scenesIn.length, 'the number of plates whose painted scene was left out')
+    assert.equal(number(said[2]), scenesShown.length, 'the number of plates whose painted scene was left out')
     assert.deepEqual(named.filter(id => !(plates[id]?.scene)), [], 'named, and not a plate of the pack whose painted scene was left out')
     assert.equal(new Set(named).size, named.length)
 })
@@ -4502,7 +4512,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     const from = source => Object.values(plates).filter(plate => plate.source.name === source).length
     assert.deepEqual([...said.slice(1, 12), said[13]].map(Number), [
         total, total - hummingbirds, hummingbirds, from(COMMONS), from(ARCHIVE),
-        licensed.length, under('CC BY 2.0'), underShareAlike, shareAlikeFiles(plates).length, scenesIn.length, Object.keys(held).length,
+        licensed.length, under('CC BY 2.0'), underShareAlike, shareAlikeFiles(plates).length, scenesShown.length, Object.keys(held).length,
         Object.values(manifest).filter(credit => credit.scan).length,
     ], 'scripts/plates/README.md')
     // Why they are held back: a clause for each reason that holds a plate back today, with its number, and none for a

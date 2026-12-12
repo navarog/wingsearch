@@ -2238,6 +2238,12 @@ is found, and this is a plate that waits for a look. The paragraph of numbers at
 file, the list above and the sentence of `CLAUDE.md` count it while a plate is held back for it,
 and `test/plates.test.mjs` holds them to that as for every reason.
 
+A plate whose painted scene the cut left out keeps its row in the list of painted scenes while it
+is held back this way, with the state `in` and its batch: the row says that the plate was brought
+in, and the line under `held` that it is out for now. Its record goes on saying `scene`; the
+numbers of this file that count the painted scenes by the state of their rows count it, and the
+numbers that count the plates of the pack do not. No other reason holds such a plate back.
+
 The next run of the import takes its picture out of the pack, and with it the credit and the
 place in the index; the site's count of plates, the list of credits and the note that opens when
 the pack is chosen follow, because they are counted from those. To bring the plate back, take the
