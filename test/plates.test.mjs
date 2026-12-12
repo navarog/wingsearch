@@ -180,6 +180,11 @@ const licenceOf = plate => ({
 // The two grounds that rest on a year of death: the line about the ground then names who died last of those who
 // drew the plate, with the year.
 const DIED_BY_A_YEAR = ['artist', 'died-by-1955']
+// The words a sheet letters for the female, as the import compares them (FEMALE_PRINTED there), and whether the words
+// a record quotes for what its plate shows have one that is lettered on the sheet. Where they have, the name the plate
+// prints carries it; where they have not, the credit says in a sentence of its own that the plate shows the female.
+const FEMALE_LETTERED = /\bfemale\b|\bfem\b|\bfemina\b|\bfoemina\b|\bfemelle\b|\bweibchen\b|\bwijfje\b|\bhen\b|♀/
+const letteredFemale = plate => (plate.read?.shows ?? []).some(entry => entry.on === 'plate' && FEMALE_LETTERED.test(entry.words.toLowerCase()))
 const creditOf = plate => ({
     artist: plate.artist,
     ...(plate.work === undefined ? {} : { work: plate.work }),
@@ -194,6 +199,7 @@ const creditOf = plate => ({
     ...(plate.pageSays.copyrightNotice === undefined ? {} : { noticeYear: plate.pageSays.copyrightNotice.year }),
     ...(plate.nameOfAnother === undefined ? {} : { nameOfAnother: plate.nameOfAnother }),
     ...(plate.printedName === undefined ? {} : { printedName: plate.printedName }),
+    ...(plate.shows === undefined || letteredFemale(plate) ? {} : { shows: plate.shows }),
     ...(plate.licence === undefined ? {} : { licence: licenceOf(plate) }),
     ...(plate.also === undefined ? {} : { also: plate.also }),
     ...(plate.scene === undefined ? {} : { scene: plate.scene }),
@@ -471,6 +477,10 @@ const olderNameProblems = (id, plate, ofThePage, line, entries) => {
 const CUT_ON_7_DECEMBER = ['173', '326', '413', '418', '443', '445', '528', '546', '564', '599', '615', '634', '639', '642', '681', '690']
 // And those whose pictures were cut on 9 Dec 2026, the day their plates came into the pack.
 const CUT_ON_9_DECEMBER = ['323', '381', '405', '410', '419', '447', '452', '459', '515', '616', '630', '633', '638', '658', '689', '702']
+// And the files whose pictures were cut on 10 Dec 2026 and whose rows name a fault that stays in the folder's README: they are held with the
+// files found by the bird's name, their file pages are of 9 Dec 2026, and the rows the fetch table has of them are held one by
+// one in the test of the typed numbers.
+const CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT = ['313', '361', '432', '618', '671']
 // The files that came on 10 Dec 2026, with the ground of the two years and with the page that speaks as the holder of
 // its file: their pictures were cut on that day, and what the table has of them that is not of 4 Dec is of 9 and 10 Dec.
 // After them, in the list's second line: nine more files found by the bird's name, whose plain cut could not enter the
@@ -573,26 +583,38 @@ test('the folder\'s README names every file found by the bird\'s name that was c
 // found by the bird's name by hand. So one of them whose file has more than one version ("pageSays.versions",
 // which check-fetched.py counts on the fetched page) is held back, by a line that quotes what the entry of
 // the current version says. Pesquet's Parrot (card 322) is such a plate: "higher resolution, color,
-// brightness". To show a plate of this kind, this rule has to be changed first, on purpose.
+// brightness". To show a plate of this kind, this rule had to be changed first, on purpose.
 //
 // It was changed once, on purpose, for one kind of second version that changes nothing of the picture: a
 // bot's turn of the file by a quarter or a half, which the file history enters in fixed words ("Bot: Image
 // rotated by 90°"). A record may quote the words of every entry after the first ("pageSays.turned", which
 // check-fetched.py reads on the fetched page and the import holds to being such words), and its plate is
-// then shown. Any other words keep the plate held back: "Uncrop" is no turn.
+// then shown. Any other words are no turn: "Uncrop" is none.
+//
+// And it was changed a second time, on purpose (answered on 11 December 2026): a file that was changed after
+// the scan was made may be shown, where the record quotes what the page says was changed. For a file with more
+// than one version those are words of the file history's entry for the current version ("pageSays.changed",
+// with "where": "file history"). check-fetched.py finds them in that entry of the fetched page, and the import
+// holds the entry to its form. A record with more than one version and neither such words nor a bot's turn is
+// refused as before, unless its plate is held back by a line that quotes the entry.
 const TURNED_BY_A_BOT = /^Bot: Image rotated by (?:90|180|270)°$/
+const CHANGED_IN_THE_HISTORY = 'file history'
 const versionProblems = (records, heldBack) => foundByName.flatMap(id => {
     const versions = records[id].pageSays.versions ?? 1
     if (versions === 1) return []
     const turned = records[id].pageSays.turned
     if (Array.isArray(turned) && turned.length === versions - 1 && turned.every(words => TURNED_BY_A_BOT.test(words))) return []
+    const changed = records[id].pageSays.changed
+    if (turned === undefined && changed?.where === CHANGED_IN_THE_HISTORY && typeof changed.words === 'string' && changed.words.trim() !== ''
+        && !TURNED_BY_A_BOT.test(changed.words.trim())) return []
     const line = heldBack[id]
     if (line?.words && /^The file is not the scan as it was made\. The page says so in the file history's entry for the current version/.test(line.why)
         && line.why.includes(`"${line.words}"`)) return []
-    return [`${id} ${records[id].bird}: the file has ${versions} versions, and the plate is not held back with the words of the current version's entry`]
+    return [`${id} ${records[id].bird}: the file has ${versions} versions, and the plate is not held back with the words of the current version's entry, `
+        + 'nor does its record quote what that entry says was changed ("pageSays.changed")']
 })
 
-test('a plate found by the bird\'s name whose file was uploaded again is held back, with the words of the newer version', () => {
+test('a plate found by the bird\'s name whose file was uploaded again quotes what the page says was changed, or is held back with the words of the newer version', () => {
     assert.deepEqual(versionProblems(everything, held), [])
     for (const id of foundByName)
         assert.ok(everything[id].pageSays.versions === undefined || everything[id].pageSays.versions > 1, `${id}: "pageSays.versions" is for more than one`)
@@ -609,6 +631,19 @@ test('a plate found by the bird\'s name whose file was uploaded again is held ba
     assert.match(versionProblems(twice, { ...held, [shown]: { why: 'The page states a licence that the pack cannot credit yet.', licence: 'CC-BY-2.0' } }).join('\n'), /is not held back with the words/)
     assert.match(versionProblems(twice, { ...held, [shown]: { ...line, words: 'another entry' } }).join('\n'), /is not held back with the words/)
     assert.match(versionProblems(twice, { ...held, [shown]: { why: line.why } }).join('\n'), /is not held back with the words/)
+
+    // A record that quotes what the entry of the current version says was changed is shown. The quote has
+    // words and says that they stand in the file history; a bot's turn is no change and is not quoted as one.
+    const quoting = change => { const records = structuredClone(twice); records[shown].pageSays.changed = change; return versionProblems(records, held).join('\n') }
+    assert.equal(quoting({ words: 'colour and contrast', where: 'file history' }), '')
+    for (const change of [{ words: ' ', where: 'file history' }, { words: 'colour and contrast' }, { where: 'file history' },
+        { words: 'colour and contrast', where: 'Other versions' }, { words: 'Bot: Image rotated by 90°', where: 'file history' }, 'colour and contrast'])
+        assert.match(quoting(change), /is not held back with the words of the current version's entry, nor does its record quote/, JSON.stringify(change))
+    // Every such quote of the records is of a file with more than one version.
+    for (const id of foundByName) {
+        const says = everything[id].pageSays
+        assert.ok(says.changed?.where !== 'file history' || says.versions > 1, `${id}: a change quoted from the file history of a file with one version`)
+    }
 
     // A second version that is a bot's turn of the file is no change of the picture, and the record says so
     // by the entry's words; other words, or fewer entries than versions after the first, are none.
@@ -629,6 +664,8 @@ test('a plate found by the bird\'s name whose file was uploaded again is held ba
 // bird and its card. This holds the names to the records, in both directions: the next such plate is named where
 // a reader is told that a turn is taken for no change of the scan, which is a reading and not a ruling.
 const NAMED_AS_TURNED = /A bot turned the files of these plates of the pack: ([^.]+)\./
+const toldAsTheRule = flat => [...flat.matchAll(/[^.]*(?:held back(?:, or quotes what its page says was changed,)? where its file was uploaded again|file has more than one version and that is not held back)[^.]*\./g)]
+    .map(([sentence]) => sentence)
 const turnedProblems = (notes, records = plates) => {
     const flat = notes.replace(/\s+/g, ' ')
     const said = flat.match(NAMED_AS_TURNED)
@@ -640,9 +677,11 @@ const turnedProblems = (notes, records = plates) => {
     ...named.filter(id => !turned.includes(id))
         .map(id => `CLAUDE.md names card ${id} among the plates whose file a bot turned, and the record of that plate quotes no such entry`),
     // Each sentence that says such a file is held back says what a newer version may be.
-    ...[...flat.matchAll(/[^.]*(?:held back where its file was uploaded again|file has more than one version and that is not held back)[^.]*\./g)]
-        .filter(([sentence]) => !/a bot's turn of the file|but for one kind of newer version/.test(sentence))
-        .map(([sentence]) => `CLAUDE.md tells the rule without the bot's turn: ${sentence.trim()}`)]
+    ...toldAsTheRule(flat).filter(sentence => !/a bot's turn of the file|but for one kind of newer version/.test(sentence))
+        .map(sentence => `CLAUDE.md tells the rule without the bot's turn: ${sentence.trim()}`),
+    // And, since 11 December 2026, what else lets such a plate be shown: its record quotes what its page says was changed.
+    ...toldAsTheRule(flat).filter(sentence => !/quotes what its page says was changed|does not quote them in its record/.test(sentence))
+        .map(sentence => `CLAUDE.md tells the rule without the quote of what the page says was changed: ${sentence.trim()}`)]
 }
 
 test('the project notes name every plate of the pack whose file a bot turned, and tell the turn wherever they tell the rule', () => {
@@ -665,10 +704,95 @@ test('the project notes name every plate of the pack whose file a bot turned, an
     const more = structuredClone(plates)
     more[later].pageSays = { ...more[later].pageSays, versions: 2, turned: ['Bot: Image rotated by 90°'] }
     assert.match(turnedProblems(notes, more).join('\n'), new RegExp(`^CLAUDE\\.md does not name the .* \\(card ${later}\\) among the plates whose file a bot turned$`))
-    assert.match(turnedProblems(flat.replace('and is held back where its file was uploaded again and a newer version is anything but a bot\'s turn of the file,',
-        'and is held back where its file was uploaded again,')).join('\n'), /^CLAUDE\.md tells the rule without the bot's turn: .*held back where its file was uploaded again,/)
+    const told = 'and is held back, or quotes what its page says was changed, where its file was uploaded again and a newer version is anything but a bot\'s turn of the file,'
+    assert.ok(flat.includes(told), 'CLAUDE.md no longer tells the rule in the words this test changes')
+    assert.match(turnedProblems(flat.replace(told, 'and is held back, or quotes what its page says was changed, where its file was uploaded again,')).join('\n'),
+        /^CLAUDE\.md tells the rule without the bot's turn: .*held back, or quotes what its page says was changed, where its file was uploaded again,/)
     assert.match(turnedProblems(flat.replace(', but for one kind of newer version.', '.')).join('\n'),
-        /^CLAUDE\.md tells the rule without the bot's turn: .*whose file has more than one version and that is not held back with the words of the current version's entry\.$/)
+        /^CLAUDE\.md tells the rule without the bot's turn: .*whose file has more than one version and that is not held back with the words of the current version's entry and does not quote them in its record\.$/)
+    // The rule as it was told until 11 December 2026, when such a file was held back and nothing else.
+    assert.match(turnedProblems(flat.replace(told, 'and is held back where its file was uploaded again and a newer version is anything but a bot\'s turn of the file,')).join('\n'),
+        /^CLAUDE\.md tells the rule without the quote of what the page says was changed: .*held back where its file was uploaded again and a newer version/)
+    const quoted = ' and does not quote them in its record, but for one kind of newer version.'
+    assert.ok(flat.includes(quoted))
+    assert.match(turnedProblems(flat.replace(quoted, ', but for one kind of newer version.')).join('\n'),
+        /^CLAUDE\.md tells the rule without the quote of what the page says was changed: .*whose file has more than one version and that is not held back with the words of the current version's entry, but for one kind of newer version\.$/)
+})
+
+// The files whose page says that the file was changed after the scan was made, as the hand review of the first
+// import and the look at the files found by the bird's name found them: each with the page's own words and where
+// they stand, in the file history's entry for the current version or in the page's field "Other versions". Until
+// 11 December 2026 such a plate was held back, and its line under "held" quoted the words. It may be shown since
+// the answer of that day, and then its record quotes the same words in the same place ("pageSays.changed"), which
+// check-fetched.py finds there on the fetched page. So each plate of this list is held back with its words or
+// quotes them, a plate that is held back for such a file or quotes such words is on this list, and a line that is
+// taken out without the quote fails here, as does a quote of other words. A file that comes later joins the list.
+// The site changed nothing in such a file beyond what the plate's credit says: the cut, and an edit after it.
+const SAID_TO_BE_CHANGED = {
+    113: ['light levels, colour balance', 'file history'],
+    186: ['clean edges', 'file history'],
+    302: ['I\'ve retouched the image a little.', 'file history'],
+    303: ['Cropped and colour-corrected from BHL original', 'Other versions'],
+    309: ['Vlek verwijderd', 'file history'],
+    318: ['colors and contrasts', 'file history'],
+    322: ['higher resolution, color, brightness', 'file history'],
+    326: ['lightened', 'file history'],
+    374: ['Clean, rectify, crop', 'file history'],
+}
+const HELD_AS_CHANGED = /^The file is not the scan as it was made\./
+const changedProblems = (records, heldBack, said = SAID_TO_BE_CHANGED) => [
+    ...Object.entries(said).flatMap(([id, [words, where]]) => {
+        if (records[id] === undefined) return [`${id}: on the list of the files that were changed after the scan was made, and no record`]
+        const line = heldBack[id], changed = records[id].pageSays.changed
+        const quoted = changed?.words === words && changed?.where === where
+        if (changed !== undefined && !quoted)
+            return [`${id} ${records[id].bird}: "pageSays.changed" is not what the page says of the change, ${JSON.stringify(words)} in its ${where}`]
+        const heldForIt = line !== undefined && HELD_AS_CHANGED.test(line.why ?? '') && line.words === words && line.why.includes(`"${words}"`)
+        return quoted || heldForIt ? [] : [`${id} ${records[id].bird}: the page says that the file was changed after the scan was made (${JSON.stringify(words)}), `
+            + 'and the plate is neither held back with those words nor does its record quote them ("pageSays.changed")']
+    }),
+    ...Object.keys(heldBack).filter(id => HELD_AS_CHANGED.test(heldBack[id].why ?? '') && !(id in said))
+        .map(id => `${id}: held back for a file that was changed after the scan was made, and not on the list of such files`),
+    ...Object.keys(records).filter(id => records[id].pageSays?.changed !== undefined && !(id in said))
+        .map(id => `${id} ${records[id].bird}: the record quotes a change of the file ("pageSays.changed"), and the plate is not on the list of such files`),
+]
+
+test('a file whose page says that it was changed after the scan was made is held back with the page\'s words, or its record quotes them', () => {
+    assert.deepEqual(changedProblems(everything, held), [])
+    // Where the words stand goes with the number of versions: an entry of the file history is of a file with more than one.
+    for (const [id, [, where]] of Object.entries(SAID_TO_BE_CHANGED))
+        assert.equal(where === 'file history', (everything[id].pageSays.versions ?? 1) > 1, `${id}: ${where}, and ${everything[id].pageSays.versions ?? 1} version(s)`)
+
+    // And the rule can fail. The examples stand on the first plate of the list as it was while it was held back,
+    // whatever it is today: its record without the quote, and a line under "held" with the page's words.
+    const [first, second] = Object.keys(SAID_TO_BE_CHANGED)
+    const unquoted = structuredClone(everything)
+    delete unquoted[first].pageSays.changed
+    const asHeld = { bird: everything[first].bird, why: `The file is not the scan as it was made. Its page says "${SAID_TO_BE_CHANGED[first][0]}".`, words: SAID_TO_BE_CHANGED[first][0] }
+    const heldThen = { ...held, [first]: held[first] ?? asHeld }
+    assert.deepEqual(changedProblems(unquoted, heldThen), [])
+    // A held line taken out with nothing quoted: the plate would be shown, and nothing says what was changed.
+    const without = id => Object.fromEntries(Object.entries(heldThen).filter(([key]) => key !== id))
+    assert.match(changedProblems(unquoted, without(first)).join('\n'),
+        new RegExp(`^${first} .*is neither held back with those words nor does its record quote them \\("pageSays\\.changed"\\)$`))
+    // The same with the words quoted where they stand: it passes, held back or not.
+    const quoting = (id, words, where) => { const records = structuredClone(unquoted); records[id].pageSays.changed = { words, where }; return records }
+    assert.deepEqual(changedProblems(quoting(first, ...SAID_TO_BE_CHANGED[first]), without(first)), [])
+    assert.deepEqual(changedProblems(quoting(first, ...SAID_TO_BE_CHANGED[first]), heldThen), [])
+    // The words of one card in the record of another, other words than the page's, and the right words in the wrong place.
+    assert.match(changedProblems(quoting(first, ...SAID_TO_BE_CHANGED[second]), without(first)).join('\n'), new RegExp(`^${first} .*"pageSays\\.changed" is not what the page says of the change`))
+    assert.match(changedProblems(quoting(first, 'sharpened', 'file history'), without(first)).join('\n'), /"pageSays\.changed" is not what the page says of the change/)
+    assert.match(changedProblems(quoting('303', SAID_TO_BE_CHANGED[303][0], 'file history'), without('303')).join('\n'), /^303 .*"pageSays\.changed" is not what the page says of the change/)
+    // A held line that quotes other words than the page's, and one for another reason, with nothing quoted.
+    assert.match(changedProblems(unquoted, { ...heldThen, [first]: { ...heldThen[first], words: 'sharpened' } }).join('\n'), /is neither held back with those words nor does its record quote them/)
+    assert.match(changedProblems(unquoted, { ...without(first), [first]: { bird: everything[first].bird, why: 'The cut loses the bird. For this test.', seen: 'for this test' } }).join('\n'),
+        /is neither held back with those words nor does its record quote them/)
+    // A plate that is held back for such a file, or whose record quotes a change, and that the list does not have.
+    const shown = Object.keys(plates).find(id => !(id in SAID_TO_BE_CHANGED))
+    assert.match(changedProblems(everything, { ...held, [shown]: { bird: plates[shown].bird, why: 'The file is not the scan as it was made. For this test: "sharpened".', words: 'sharpened' } }).join('\n'),
+        new RegExp(`^${shown}: held back for a file that was changed after the scan was made, and not on the list of such files$`))
+    assert.match(changedProblems(quoting(shown, 'sharpened', 'Other versions'), heldThen).join('\n'),
+        new RegExp(`^${shown} .*the record quotes a change of the file \\("pageSays\\.changed"\\), and the plate is not on the list of such files$`))
 })
 
 // ---- The fetch table ------------------------------------------------------------------------------
@@ -1055,7 +1179,10 @@ test('a plate that is held back has a record and a reason, and no picture, credi
         // A plate held for the licence its page states may quote the page for it as well.
         assert.equal([entry.licence ?? entry.words, entry.seen].filter(basis => basis?.trim()).length, 1,
             `${id}: the page's words or its licence, or what was seen on the cut, and not both`)
-        if (entry.seen) assert.ok(entry.why.includes(entry.seen) && fromABook(everything[id]), `${id}: what was seen is not in the reason`)
+        // What was seen stands in the reason. It is a look at a cut, so the plate is from a book, or it is what is to be
+        // looked at again on a plate that the pack's files hold, whatever its source.
+        if (entry.seen) assert.ok(entry.why.includes(entry.seen) && (fromABook(everything[id]) || LOOKED_AT_AGAIN.test(entry.why)), `${id}: what was seen is not in the reason`)
+        if (LOOKED_AT_AGAIN.test(entry.why)) assert.ok(entry.seen?.trim(), `${id}: a plate that is to be looked at again says what is to be looked at ("seen")`)
         if (entry.licence) assert.ok(everything[id].pageSays.licence.split(' | ').includes(entry.licence), `${id}: ${entry.licence} is not a tag of the page`)
     }
     // The pack is what is left: counted, not typed.
@@ -1312,6 +1439,9 @@ test('no plate the review left out is shipped, and every one left out says why',
     }
 })
 
+/** Whether a plate is held back for the reason the review dropped its bird's first file for: held back, and not to be looked at again. */
+const heldForTheDrop = (id, lines = held) => id in lines && !/^The plate is to be looked at again\./.test(lines[id].why)
+
 test('a bird the review dropped has a record only for another scan, and the hand review says why that one is taken', () => {
     assert.ok(Object.keys(again).length > 0)
     for (const [id, entry] of Object.entries(again)) {
@@ -1329,8 +1459,17 @@ test('a bird the review dropped has a record only for another scan, and the hand
             assert.ok(decisions.drop[id].why.includes(`(${was.kept.file})`), `${id} ${entry.bird}: the line under "drop" does not name the file that was dropped`)
         }
         // "Held back for that" is said of the plates that are, and of no other.
-        assert.equal(/held back for that/.test(entry.why), id in held, `${id} ${entry.bird}: held back, or not`)
+        assert.equal(/held back for that/.test(entry.why), heldForTheDrop(id), `${id} ${entry.bird}: held back, or not`)
     }
+    // A plate of the pack that is held back to be looked at again, by its one line, is not held back for what the
+    // review dropped the bird's first file for: its line under "again" stays as it reads while the plate is in the
+    // pack. A plate that is held back for any other reason has to say so there.
+    const inPack = Object.keys(again).find(id => !(id in held))
+    assert.ok(inPack, 'no bird the review dropped has a plate in the pack')
+    assert.equal(heldForTheDrop(inPack), false)
+    assert.equal(heldForTheDrop(inPack, { ...held, [inPack]: { why: 'The plate is to be looked at again. Its cut at the wing.', seen: 'Its cut at the wing.' } }), false)
+    assert.equal(heldForTheDrop(inPack, { ...held, [inPack]: { why: 'The cut loses the bird.' } }), true)
+    assert.equal(heldForTheDrop(inPack, { ...held, [inPack]: { why: 'It was said once that the plate is to be looked at again.' } }), true)
 })
 
 test('no scan is used for two birds', () => {
@@ -1458,6 +1597,13 @@ const withNoRights = change => changed(NOTICE, plate => {
 // whose author died later (the Southern Rough-Winged Swallow's).
 const SWALLOW = '681'
 const TURNED = some(plate => plate.cut?.turn)
+// A file of Wikimedia Commons with one version whose record quotes no row of the file's embedded data, to say of it that
+// the file was changed after the scan was made; and one whose record quotes a row that names a holder of a copyright.
+const ONE_VERSION = some(plate => plate.source.name === COMMONS && plate.pageSays.versions === undefined && plate.pageSays.embedded === undefined
+    && plate.licence === undefined)
+const COPYRIGHT_ROW = /copyright|\(c\)|©|rights reserved|usage terms/i
+const WITH_A_COPYRIGHT_ROW = some(plate => Object.entries(plate.pageSays.embedded ?? {}).some(([name, value]) => COPYRIGHT_ROW.test(name) || COPYRIGHT_ROW.test(value)))
+const twoVersions = change => changed(ONE_VERSION, plate => { plate.pageSays.versions = 2; change(plate.pageSays) })
 const WITH_WORK = some(plate => plate.work !== undefined)
 const WITH_INSTITUTION = some(plate => plate.scan.by !== undefined)
 // A plate whose page states CC BY 2.0 beside its public-domain mark, and that is credited for it.
@@ -1887,6 +2033,34 @@ const REFUSED = [
     ['a page that states an NC licence by its address', changed(ONE, plate => { plate.pageSays.licence += ' | http://creativecommons.org/licenses/by-nc/2.0/' }),
         /"pageSays\.licence": the page states CC BY-NC 2\.0\. A licence that keeps commercial use back/],
 
+    // A file that was changed after the scan was made (answered on 11 December 2026): the record quotes what the
+    // page says was changed, and says where the page says it. (That the words are there is for check-fetched.py.)
+    ['a change of the file, quoted without where the page says it', changed(ONE_VERSION, plate => { plate.pageSays.changed = { words: 'lightened' } }),
+        /"pageSays\.changed": what the page says was changed in the file after the scan was made, in the page's own words, and where the page says it: \{"words": \.\.\., "where": 'file history' or 'Other versions'\}/],
+    ['a change of the file, said and not quoted', changed(ONE_VERSION, plate => { plate.pageSays.changed = { words: ' ', where: 'Other versions' } }),
+        /"pageSays\.changed": what the page says was changed in the file after the scan was made, in the page's own words/],
+    ['a change of the file as plain words', changed(ONE_VERSION, plate => { plate.pageSays.changed = 'lightened' }), /"pageSays\.changed": what the page says was changed/],
+    ['a change of the file with more than the words and their place', changed(ONE_VERSION, plate => { plate.pageSays.changed = { words: 'lightened', where: 'Other versions', by: 'this site' } }),
+        /"pageSays\.changed": what the page says was changed/],
+    ['a change of the file in a place of the page that is not read', changed(ONE_VERSION, plate => { plate.pageSays.changed = { words: 'lightened', where: 'Description' } }),
+        /"pageSays\.changed": what the page says was changed/],
+    ['a change quoted from the file history of a file with one version', changed(ONE_VERSION, plate => { plate.pageSays.changed = { words: 'lightened', where: 'file history' } }),
+        /"pageSays\.changed": the words of the file history's entry for the current version, and the record says of no second version \("pageSays\.versions"\)/],
+    ['a bot\'s turn of the file quoted as a change', twoVersions(says => { says.changed = { words: 'Bot: Image rotated by 90°', where: 'file history' } }),
+        /"pageSays\.changed": a bot's turn of the file is no change of the picture: its words stand under "pageSays\.turned"/],
+    ['a file that is said to be turned by a bot and changed', twoVersions(says => { says.turned = ['Bot: Image rotated by 90°']; says.changed = { words: 'lightened', where: 'file history' } }),
+        /"pageSays\.changed": the record says that every version after the first is a bot's turn \("pageSays\.turned"\) and that the file was changed: one or the other/],
+    ['a change of the file in the record of a leaf of a book', changed(BY_1849, plate => { plate.pageSays.changed = { words: 'lightened', where: 'Other versions' } }),
+        /"pageSays\.changed": for a file of Wikimedia Commons, whose page says what was changed in the file/],
+    ['a second version that is no bot\'s turn, quoted as one', twoVersions(says => { says.turned = ['lightened'] }),
+        /"pageSays\.turned": 'lightened' is not a bot's turn of the file \("Bot: Image rotated by 90°"\)\. A file that was changed in any other way after the scan was made is shown only where its record quotes what the page says was changed \("pageSays\.changed"\)/],
+    // A row of the file's embedded data that names a holder of a copyright (answered on 11 December 2026): it holds no
+    // plate back where the plate stands on a ground of its own. The rows are quoted by their names, each with its value.
+    ['rows of embedded data that are no rows', changed(WITH_A_COPYRIGHT_ROW, plate => { plate.pageSays.embedded = ['Copyright holder'] }),
+        /"pageSays\.embedded": rows of the table of the file's embedded data, each by its name with its value as the page shows it/],
+    ['a row of embedded data without its value', changed(WITH_A_COPYRIGHT_ROW, plate => { plate.pageSays.embedded = { 'Copyright holder': '' } }),
+        /"pageSays\.embedded": rows of the table of the file's embedded data, each by its name with its value as the page shows it/],
+
     // What the first import refused, each as the hand review recorded it (scripts/plates/decisions.json,
     // "credit" and "drop"): the reason those plates stand on another ground, or are left out.
     ['card 58: Audubon died in 1851, but the page names the lithographer Bowen beside him, with no certain year of death',
@@ -1939,6 +2113,86 @@ test('the import takes the credit "artist not named" where the record quotes the
     const run = await runImport(notNamed)
     assert.equal(run.code, 0, run.stderr)
     assert.match(run.stderr, /^1 plates pass: /m)
+})
+
+// A print that is signed names somebody. The Masked Lapwing's sheet (card 313) has one line that does: a small printed
+// signature in the lower border of the print's frame, which the record first left unquoted, beside the credit "artist
+// not named". The record quotes it by itself, as read on the plate, and the credit names the one it names, in the
+// signature's own word: no fetched page says which Martinet he is. The import refuses the record without the quoted
+// signature. No script can read a signature, so this holds the one plate where one was passed over, by name.
+test('the Masked Lapwing\'s credit names the one its print is signed by, and its record quotes the signature', needsPython, async () => {
+    const [id, signed] = ['313', 'Martinet']
+    const plate = everything[id]
+    assert.equal(plate.artist, signed, 'the credit names the one the print is signed by')
+    // The site shows the credit while the plate is in the pack: a plate that is held back has none.
+    if (id in plates) assert.equal(manifest[id].artist, signed, 'and so does the credit the site shows')
+    const signature = plate.read.artist.filter(entry => entry.on === 'plate' && entry.words === `${signed}.`)
+    assert.equal(signature.length, 1, 'the record quotes the signature by itself, as read on the plate')
+    assert.match(signature[0].note, /signature/, 'and says what the quoted word is')
+    // A plate of the pack that is held back has no picture in the pack: the import is then told of its line, and
+    // holds the record to its quotes all the same.
+    const heldBack = id in held ? { [id]: held[id] } : {}
+    const control = await runImport({ [id]: plate }, { heldBack })
+    assert.equal(control.code, 0, control.stderr)
+    const unquoted = changed(id, copy => { copy.read.artist = copy.read.artist.filter(entry => entry.words !== `${signed}.`) })
+    const run = await runImport(unquoted, { heldBack })
+    assert.notEqual(run.code, 0, 'a credit that names him without the quoted signature is refused')
+    assert.match(run.stderr, /"read\.artist": the words quoted do not name Martinet, whom the credit names/)
+})
+
+// The guide's lists of the plates that were looked at with a batch and not taken say what was so then. A plate of
+// such a list that came into the pack since is named in the list's first sentence as one that came in later, and no
+// other plate is: it is in the pack, or it is held back to be looked at again, which only a plate of the pack is.
+const IN_WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve']
+const notTakenProblems = (guide, records = everything, lines = held) => {
+    const cameIn = id => id in records && (!(id in lines) || /^The plate is to be looked at again\./.test(lines[id].why))
+    const lists = [...guide.matchAll(/\*\*What was not taken\.\*\*((?:[^\n]+\n)+)\n((?:- the [^\n]+\n)+)/g)]
+    return lists.flatMap(([, head, list]) => {
+        const later = [...list.matchAll(/^- the ([^(\n]+?) \(card (\d+)\)/gm)].filter(([, , id]) => cameIn(id)).map(([, bird]) => bird).sort()
+        const said = head.replace(/\s+/g, ' ').match(/\((\w+) of them, ([^()]*?), came into the pack later/)
+        const named = said ? [...said[2].matchAll(/the (.+?)'s(?:,| and|$)/g)].map(([, bird]) => bird).sort() : []
+        const start = head.replace(/\s+/g, ' ').trim().slice(0, 50)
+        return [
+            ...difference(later, named).map(bird => `"${start} …": the ${bird}'s plate is in the list and came into the pack later, and the sentence does not say so`),
+            ...difference(named, later).map(bird => `"${start} …": the sentence says that the ${bird}'s plate came into the pack later, and it did not`),
+            ...(said && said[1] !== IN_WORDS[later.length] ? [`"${start} …": "${said[1]} of them" came into the pack later, and ${later.length} did`] : []),
+        ]
+    }).concat(lists.length >= 2 ? [] : [`the guide has ${lists.length} lists of plates that were not taken with their batch, and it had two`])
+}
+test('the guide says of every plate that was not taken with its batch and came in later that it did', () => {
+    const guide = readFileSync(join(root, 'scripts/plates/README.md'), 'utf8')
+    assert.deepEqual(notTakenProblems(guide), [])
+    // The check is tried on the guide as it was: with the sentence that said of all fifteen that they are not in the
+    // pack, with a bird less in a sentence, with a bird that did not come in, and with another count.
+    const stale = guide.replace(/were not taken then \(five of them, [^()]*, came into the pack later, [^()]*\)\. None of them gets a record or a picture with this batch\./,
+        'are not in the pack; none of them gets a record or a picture.')
+    assert.notEqual(stale, guide)
+    assert.equal(notTakenProblems(stale).length, 5)
+    assert.match(notTakenProblems(stale).join('\n'), /the Masked Lapwing's plate is in the list and came into the pack later, and the sentence does not say so/)
+    assert.match(notTakenProblems(guide.replace("the Plains-Wanderer's and the Purple Heron's, came", "the Purple Heron's, came")).join('\n'),
+        /the Plains-Wanderer's plate is in the list and came into the pack later, and the sentence does not say so$/)
+    assert.match(notTakenProblems(guide.replace("the Plains-Wanderer's and the Purple Heron's, came", "the Plains-Wanderer's, the Greylag Goose's and the Purple Heron's, came")).join('\n'),
+        /the sentence says that the Greylag Goose's plate came into the pack later, and it did not/)
+    assert.match(notTakenProblems(guide.replace('(two of them, the Plains-Wanderer', '(three of them, the Plains-Wanderer')).join('\n'), /"three of them" came into the pack later, and 2 did/)
+    // A plate of the pack that is held back to be looked at again came in all the same; one that is held back for
+    // another reason did not.
+    const again = { ...held, 325: { bird: 'Plains-Wanderer', why: 'The plate is to be looked at again. Its ground.' } }
+    assert.deepEqual(notTakenProblems(guide, everything, again), [])
+    const other = { ...held, 325: { bird: 'Plains-Wanderer', why: 'The cut loses the bird. Its ground.' } }
+    assert.match(notTakenProblems(guide, everything, other).join('\n'), /the sentence says that the Plains-Wanderer's plate came into the pack later, and it did not/)
+})
+
+// The notes count the plates that are held back for their painted scene, in the sentence after the one that counts
+// every reason. The count is the held list's, and the sentence names those plates by what holds them back and not by
+// where their clauses stand: a clause can follow them (a plate of the pack that is held back to be looked at again).
+test('the notes count the plates that are held back for their painted scene from the held list', () => {
+    const notes = readFileSync(join(root, 'CLAUDE.md'), 'utf8').replace(/\s+/g, ' ')
+    const forTheScene = Object.values(held).filter(line =>
+        /^The plate is a painted scene, and (?:its bird cannot be taken out of it whole\.|the cut that leaves its scene out)/.test(line.why)).length
+    const said = notes.match(/\. The (\w+) that (?:are|is) held back for (?:their|its) painted scene (?:are plates|is a plate) from books that had a record before the painted scenes were gone through/)
+    assert.ok(said, 'CLAUDE.md says which plates of the held list are plates from books whose record is older than the painted scenes')
+    assert.equal(said[1], IN_WORDS[forTheScene], `${forTheScene} plates are held back for their painted scene`)
+    assert.doesNotMatch(notes, /The last (?:\w+) are plates from books that had a record before the painted scenes/, 'the sentence does not count from the end of the one before it')
 })
 
 // A file of Wikimedia Commons can be offered under several versions of one licence at once, which its
@@ -2045,12 +2299,17 @@ test('without its line a plate that is held back lacks only its picture, or is r
     assert.equal(withWords.length + withLicence.length + withSeen.length, Object.keys(held).length)
     for (const id of withLicence) assert.equal(everything[id].licence, undefined, `${id}: held for its licence, with a licence in its record`)
     const runs = await Promise.all([withWords[0], withLicence[0], withSeen[0]].map(id => runImport({ [id]: everything[id] })))
-    assert.match(runs[0].stderr, new RegExp(`^${withWords[0]} .*: the picture ${withWords[0]}\\.webp is not there\\n1 problem\\(s\\); nothing written\\.\\n$`))
+    // What such a plate lacks is its picture, and its larger picture where its record pins one (a plate that was in the
+    // pack and is held back to be looked at again can have one), and nothing else.
+    const lacksItsPicturesAlone = id => new RegExp(`^${id} .*: the picture ${id}\\.webp is not there\\n`
+        + (everything[id].large === undefined ? '1' : `${id} .*: the larger picture large/${id}\\.webp is not there\\n2`)
+        + ' problem\\(s\\); nothing written\\.\\n$')
+    assert.match(runs[0].stderr, lacksItsPicturesAlone(withWords[0]))
     assert.match(runs[1].stderr, /"pageSays\.licence": the page states CC BY[\w.-]* [\d.]+, a licence that asks for credit, and the record has no "licence"/)
     for (const id of withLicence.slice(1))
         assert.match((await runImport({ [id]: everything[id] })).stderr, new RegExp(`^${id} .*"pageSays\\.licence": the page states CC BY[\\w.-]* [\\d.]+, a licence that asks for credit, and the record has no "licence"`))
     // A plate that is held back for what its cut shows lacks nothing but its picture either.
-    assert.match(runs[2].stderr, new RegExp(`^${withSeen[0]} .*: the picture ${withSeen[0]}\\.webp is not there\\n1 problem\\(s\\); nothing written\\.\\n$`))
+    assert.match(runs[2].stderr, lacksItsPicturesAlone(withSeen[0]))
     // Held back, each passes: its record is whole.
     const all = await runImport(Object.fromEntries(Object.keys(held).map(id => [id, everything[id]])), { heldBack: held })
     assert.equal(all.code, 0, all.stderr)
@@ -2674,13 +2933,24 @@ test('a person\'s own picture under CC BY 4.0 passes without the marks of ShareA
 // painted scene. "scenes" in decisions.json has a row for each, by its leaf, with what became of it: brought in
 // with its scene left out ("in", with the batch it came with), skipped, with the reason, or cut with the scene
 // left out and not in the pack yet ("waits", with what is to be looked at first and the settings of the cut).
+// A plate can join the list later (answered on 11 December 2026): a row for a leaf that the search did not list
+// says so ("later": how the leaf came to the list), is brought in ("in") and is counted apart from the search's
+// rows. So the two numbers of the search are typed here once, and the list's own numbers follow the list.
 // The rows are held to the pack here, in both directions: a plate that was brought in has the record of that
 // leaf, the record says "scene", the plate is in the pack and its credit says "scene"; and no other record
 // and no other credit says so. The import refuses the same on its own; this holds the committed files to it,
 // and the list to being whole.
 const scenes = decisions.scenes.plates
 const scenesIn = scenes.filter(row => row.state === 'in')
+// A plate that was brought in can be held back to be looked at again, by one line under "held": its row stays as it
+// is, its record goes on saying that its scene was left out, and it is no plate of the pack while the line stands.
+// `scenesShown` are the rows whose plate the pack holds.
+const scenesShown = scenesIn.filter(row => !(String(row.card) in held))
 const scenesWaiting = scenes.filter(row => row.state === 'waits')
+// What the search of the books found: its rows, and the leaves they stand on (one leaf stands for two cards).
+const SEARCH_FOUND = { rows: 90, leaves: 89 }
+const scenesOfTheSearch = scenes.filter(row => row.later === undefined)
+const scenesListedLater = scenes.filter(row => row.later !== undefined)
 const NOT_WHOLE = /^The bird cannot be taken out of its painted scene whole[.:]/
 // What a row that waits begins with, and what the line of the held list begins with where such a plate has a record.
 const WAITS = /^Cut with its scene left out, and not in the pack yet\. To be looked at first: \S/
@@ -2688,15 +2958,18 @@ const SCENE_WAITS = /^The plate is a painted scene, and the cut that leaves its 
 // The settings a cut can have (CUT in scripts/plates/import-plates.py).
 const CUT_SETTINGS = ['turn', 'box', 'threshold', 'minArea', 'holeArea', 'wash', 'washTolerance', 'white', 'leaveOut']
 test('every painted scene of the books has its state, and the ones that were brought in say that their scene was left out', () => {
-    assert.equal(scenes.length, 90, 'the painted scenes the search found')
+    assert.equal(scenesOfTheSearch.length, SEARCH_FOUND.rows, 'the painted scenes the search found')
+    assert.equal(scenes.length, SEARCH_FOUND.rows + scenesListedLater.length, 'the rows of the list: the search\'s, and those that were listed later')
     const names = new Map([...json('src/assets/data/master.json'), ...json('src/assets/data/hummingbirds.json')].map(card => [card.id, card['Common name']]))
     for (const row of scenes) {
         const where = `${row.card} ${row.bird}, ${row.leaf}`
         assert.equal(names.get(row.card), row.bird, where)
         assert.match(row.leaf, /^https:\/\/archive\.org\/details\/[\w.-]+\/page\/n\d+\/mode\/1up$/, where)
         if (row.state === 'in') {
-            assert.deepEqual(Object.keys(row), ['card', 'bird', 'leaf', 'state', 'batch'], where)
+            // A row that was listed later says how its leaf came to the list, after its batch.
+            assert.deepEqual(Object.keys(row), ['card', 'bird', 'leaf', 'state', 'batch', ...(row.later === undefined ? [] : ['later'])], where)
             assert.ok(Number.isInteger(row.batch) && row.batch >= 1, where)
+            assert.ok(row.later === undefined || (typeof row.later === 'string' && row.later.trim().length > 20), `${where}: how the leaf came to the list`)
         } else if (row.state === 'waits') {
             assert.deepEqual(Object.keys(row), ['card', 'bird', 'leaf', 'state', 'why', 'cut'], where)
             assert.match(row.why, WAITS, `${where}: what is to be looked at`)
@@ -2710,7 +2983,14 @@ test('every painted scene of the books has its state, and the ones that were bro
     }
     // A leaf stands once for a card. One leaf stands for two cards: a plate with two of the site's birds on it.
     assert.equal(new Set(scenes.map(row => `${row.card} ${row.leaf}`)).size, scenes.length, 'a leaf is listed twice for one card')
-    assert.equal(new Set(scenes.map(row => row.leaf)).size, 89, 'the leaves of the painted scenes')
+    assert.equal(new Set(scenesOfTheSearch.map(row => row.leaf)).size, SEARCH_FOUND.leaves, 'the leaves of the painted scenes the search found')
+    // A row that was listed later is of a leaf that no other row has, and it brings its plate in: a leaf that waits or
+    // is skipped is one the search found.
+    for (const row of scenesListedLater) {
+        assert.equal(row.state, 'in', `${row.card} ${row.bird}: listed later, and not brought in`)
+        assert.equal(scenes.filter(other => other.leaf === row.leaf).length, 1, `${row.card} ${row.bird}: listed later, for a leaf the list has already`)
+    }
+    assert.equal(new Set(scenes.map(row => row.leaf)).size, SEARCH_FOUND.leaves + scenesListedLater.length, 'the leaves of the list')
     assert.equal(new Set(scenesIn.map(row => row.card)).size, scenesIn.length, 'two plates are brought in for one card')
     assert.ok(scenesIn.length > 0, 'no painted scene was brought in')
 
@@ -2718,13 +2998,14 @@ test('every painted scene of the books has its state, and the ones that were bro
         const id = String(row.card)
         assert.equal(everything[id]?.scan.page, row.leaf, `${id}: the record is not of the leaf that was brought in`)
         assert.equal(everything[id].scene, 'removed', `${id}: the record does not say that the plate's painted scene was left out`)
-        assert.ok(id in plates, `${id}: brought in and held back`)
-        assert.equal(manifest[id].scene, 'removed', `${id}: the credit does not say that the plate's painted scene was left out`)
+        // In the pack; or held back to be looked at again, and for nothing else.
+        if (id in held) assert.match(held[id].why, LOOKED_AT_AGAIN, `${id}: brought in and held back`)
+        else assert.equal(manifest[id].scene, 'removed', `${id}: the credit does not say that the plate's painted scene was left out`)
         assert.equal(everything[id].source.name, ARCHIVE, id)
     }
     const broughtIn = scenesIn.map(row => String(row.card)).sort()
     assert.deepEqual(Object.keys(everything).filter(id => everything[id].scene !== undefined).sort(), broughtIn, 'the records that say "scene"')
-    assert.deepEqual(Object.keys(manifest).filter(id => manifest[id].scene !== undefined).sort(), broughtIn, 'the credits that say "scene"')
+    assert.deepEqual(Object.keys(manifest).filter(id => manifest[id].scene !== undefined).sort(), scenesShown.map(row => String(row.card)).sort(), 'the credits that say "scene"')
     // A setting that leaves a painted wash or a rectangle of the page out is said, whatever else the record says.
     assert.deepEqual(Object.keys(everything).filter(id => (everything[id].cut?.wash || everything[id].cut?.leaveOut) && everything[id].scene !== 'removed'), [])
 
@@ -2755,6 +3036,229 @@ test('every painted scene of the books has its state, and the ones that were bro
         const row = scenes.find(row => row.leaf === everything[id].scan.page)
         if (SCENE_WAITS.test(entry.why)) assert.equal(row?.state, 'waits', `${id}: held back until its cut is brought in, and "scenes" has no cut of it that waits`)
         else assert.ok(row?.state === 'skipped' && NOT_WHOLE.test(row.why), `${id}: held back for its painted scene, which "scenes" does not skip for that`)
+    }
+})
+
+// ---- What the pack can take since 11 December 2026 ------------------------------------------------
+//
+// Four things were answered on 11 December 2026, each where the pack's rules said no until then: a file whose page
+// says that it was changed after the scan was made may be shown, and its record quotes what the page says was changed
+// (the tests of "pageSays.changed", further up and here); a row of a file's embedded data that names a photographer
+// of the scan as the holder of a copyright holds no plate back, as a row that names the scanning library holds none,
+// and the plate's own ground decides; a plate whose painted scene the cut left out may be edited after the cut; and a
+// plate may show the female alone where the sheet has no other figure of the bird, with a credit that says so.
+// Each is shown here on records that are made up, or on a plate of the pack with one thing changed.
+
+test('the import takes a record that quotes what its page says was changed in the file, and the plates that are held back for it lack only their pictures', needsPython, async () => {
+    const inTheField = await runImport(changed(ONE_VERSION, plate => { plate.pageSays.changed = { words: 'Cropped and colour-corrected from BHL original', where: 'Other versions' } }))
+    assert.equal(inTheField.code, 0, inTheField.stderr)
+    const inTheHistory = await runImport(twoVersions(says => { says.changed = { words: 'lightened', where: 'file history' } }))
+    assert.equal(inTheHistory.code, 0, inTheHistory.stderr)
+    // The plates that are held back today because their page says that the file was changed, each with the record the
+    // rule asks for, made here from the list above: held back, each passes; shown, each lacks its picture and nothing else.
+    const waiting = Object.fromEntries(Object.entries(SAID_TO_BE_CHANGED).filter(([id]) => id in held && everything[id].pageSays.changed === undefined)
+        .map(([id, [words, where]]) => { const plate = structuredClone(everything[id]); plate.pageSays.changed = { words, where }; return [id, plate] }))
+    if (Object.keys(waiting).length === 0) return
+    const heldBack = await runImport(waiting, { heldBack: Object.fromEntries(Object.keys(waiting).map(id => [id, held[id]])) })
+    assert.equal(heldBack.code, 0, heldBack.stderr)
+    const shown = await runImport(waiting)
+    for (const id of Object.keys(waiting)) assert.match(shown.stderr, new RegExp(`^${id} .*: the picture ${id}\\.webp is not there$`, 'm'))
+    assert.match(shown.stderr, new RegExp(`\\n${Object.keys(waiting).length} problem\\(s\\); nothing written\\.\\n$`))
+})
+
+// The grounds that rest on the plate itself: on the death of who drew it, on the year it was made or published, on
+// its book. A waiver of the file's maker (cc0) and a licence rest on what somebody says of the file.
+const PLATES_OWN_GROUNDS = GROUNDS.filter(ground => ground !== 'cc0')
+const copyrightRows = plate => Object.entries(plate.pageSays.embedded ?? {}).filter(([name, value]) => COPYRIGHT_ROW.test(name) || COPYRIGHT_ROW.test(value))
+
+test('a row of a file\'s embedded data that names a holder of a copyright holds no plate back, where the plate stands on a ground of its own', needsPython, async () => {
+    // The records that quote such a row, in the pack or held back: each stands on a ground that rests on the plate.
+    const withARow = Object.keys(everything).filter(id => copyrightRows(everything[id]).length > 0)
+    assert.ok(withARow.some(id => id in plates), 'no plate of the pack quotes a row of embedded data that speaks of a copyright')
+    assert.deepEqual(withARow.filter(id => !PLATES_OWN_GROUNDS.includes(everything[id].ground)), [], 'a row on a copyright beside a ground that does not rest on the plate')
+    assert.match(read(script), /^PLATES_OWN_GROUNDS = tuple\(ground for ground in GROUNDS if ground != CC0\)$/m)
+
+    const pictures = mkdtempSync(join(tmpdir(), 'plates-pictures-'))
+    try {
+        const picture = flatPicture()
+        writeFileSync(join(pictures, `${LICENSED_ID}.webp`), picture)
+        const pin = { bytes: picture.length, sha256: sha256(picture) }
+        const PHOTOGRAPHER = { 'Copyright holder': '©2012 A Photographer' }
+        const importOf = plate => runImport({ [LICENSED_ID]: plate }, { pictures })
+        const withRows = (record, rows) => { const plate = { ...structuredClone(record), picture: pin }; plate.pageSays.embedded = rows; return plate }
+
+        // A plate of the pack that stands on its artist's death, with a photographer's row quoted: it passes.
+        const onItsOwnGround = await runImport(changed(ONE_VERSION, plate => { plate.pageSays.embedded = PHOTOGRAPHER }))
+        assert.ok(PLATES_OWN_GROUNDS.includes(plates[ONE_VERSION].ground))
+        assert.equal(onItsOwnGround.code, 0, onItsOwnGround.stderr)
+
+        // A made-up plate that rests on a licence alone: it passes as it is, and with a row that speaks of no copyright;
+        // with a photographer's row on a copyright it is refused, because nothing but the file's licence carries it.
+        assert.equal(LICENSED_RECORD.ground, undefined)
+        const alone = await importOf({ ...structuredClone(LICENSED_RECORD), picture: pin })
+        assert.equal(alone.code, 0, alone.stderr)
+        const scanner = await importOf(withRows(LICENSED_RECORD, { Author: 'Zeutschel Omniscan 12' }))
+        assert.equal(scanner.code, 0, scanner.stderr)
+        const refused = await importOf(withRows(LICENSED_RECORD, PHOTOGRAPHER))
+        assert.notEqual(refused.code, 0, 'a row on a copyright beside a licence alone: the import took it')
+        assert.match(refused.stderr, new RegExp('"pageSays\\.embedded": the file\'s embedded data speaks of a copyright \\(Copyright holder: ©2012 A Photographer\\)\\. '
+            + `Such a row holds no plate back where the plate itself stands on a ground \\(${PLATES_OWN_GROUNDS.join(', ')}\\); `
+            + 'this record rests on the file\'s licence alone, and beside such a row it is not clear whose the file is to give'))
+        // The same for the other rows a page can have on a copyright, by their names or by their values.
+        for (const rows of [{ 'Usage terms': 'all rights reserved' }, { 'Copyright status': 'Copyrighted' }, { Credit: '(c) 2012 A Photographer' }, { 'Online copyright statement': 'www.example.org' }])
+            assert.match((await importOf(withRows(LICENSED_RECORD, rows))).stderr, /"pageSays\.embedded": the file's embedded data speaks of a copyright/, JSON.stringify(rows))
+        // And for a picture whose maker gave up their rights in it: that is a word about the file too.
+        const waived = await importOf(withRows(WAIVED_RECORD, PHOTOGRAPHER))
+        assert.match(waived.stderr, /"pageSays\.embedded": the file's embedded data speaks of a copyright .* this record rests on the ground cc0, which is a word about the file/)
+    } finally {
+        rmSync(pictures, { recursive: true, force: true })
+    }
+})
+
+// A plate whose painted scene the cutter left out can be edited after the cut. Its record then says both: "scene",
+// with its row in the list of painted scenes, and "edit", with the bird's mask where a background is taken away or
+// an edge fades. "picture" is the cut with the scene left out, the pack's file is "edit.picture", and the credit the
+// import writes says both, which the site turns into two lines ("Edited for Wingsearch: painted scene removed." and
+// "Edited for Wingsearch: background removed, edges softened").
+test('a plate whose painted scene the cut left out and that was edited after the cut says both, in its record and in its credit', needsPython, async () => {
+    const pictures = mkdtempSync(join(tmpdir(), 'plates-pictures-'))
+    try {
+        const [cut, edited] = [flatPicture(), flatPicture(446, 684, [120, 110, 90, 255])]
+        const pin = data => ({ bytes: data.length, sha256: sha256(data) })
+        assert.notEqual(pin(cut).sha256, pin(edited).sha256)
+        writeFileSync(join(pictures, `${MADE_UP_ID}.webp`), edited)
+        const edit = {
+            outcome: 'remove-background',
+            why: 'The cut leaves the painted sky out and keeps a block of painted reeds behind the bird.',
+            ops: [{ op: 'remove-background', keep: ['bird'] }, { op: 'fade', edge: 'bottom', mask: 'bird' }],
+            masks: { bird: { file: `${MADE_UP_ID}.bird.png`, sha256: '7'.repeat(64) } },
+            credit: 'Edited for Wingsearch: background removed, edges softened',
+            picture: pin(edited),
+        }
+        const both = { ...structuredClone(MADE_UP_RECORD), picture: pin(cut), scene: 'removed', cut: { wash: [[120, 80]] }, edit }
+        const row = { card: Number(MADE_UP_ID), bird: both.bird, leaf: both.scan.page, state: 'in', batch: 1 }
+        const importOf = (plate, rows = [row]) => runImport({ [MADE_UP_ID]: plate }, { pictures, mode: [], scenes: { plates: rows } })
+
+        const said = await importOf(both)
+        assert.equal(said.code, 0, said.stderr)
+        const credit = { ...MADE_UP_CREDIT, scene: 'removed', edited: ['background removed', 'edges softened'] }
+        assert.deepEqual(said.written.credits, { [MADE_UP_ID]: credit })
+        assert.deepEqual(creditOf(both), credit)
+        assert.match(said.stderr, /^1 plates pass: .*; 1 with a painted scene left out; 1 edited; /m)
+        assert.ok(said.written.pictures[`${MADE_UP_ID}.webp`].equals(edited), 'the pack\'s file is the edited picture')
+        // A row that is listed later, for a leaf the search of the books did not list, brings its plate in like any other.
+        const later = await importOf(both, [{ ...row, later: 'Not of the search of the books: for this test.' }])
+        assert.equal(later.code, 0, later.stderr)
+
+        const refused = async (what, plate, rows, message) => {
+            const run = await importOf(plate, rows)
+            assert.notEqual(run.code, 0, `${what}: the import took it`)
+            assert.match(run.stderr, message, what)
+            assert.equal(run.written, undefined, what)
+        }
+        const without = (plate, ...fields) => { const copy = structuredClone(plate); for (const field of fields) delete copy[field]; return copy }
+        // One of the two not said: the record without "scene", and the record with its edit and no row that brings it in.
+        await refused('an edited scene plate whose record does not say that its scene was left out', without(both, 'scene'), [row],
+            /"scene": the plate is a painted scene that was brought in with its scene left out \("scenes" in decisions\.json\), and the record does not say so/)
+        await refused('an edited scene plate that no row brings in', both, [],
+            /"scene": the record says that the plate's painted scene was left out, and "scenes" in decisions\.json does not bring it in/)
+        await refused('an edited scene plate whose row waits', both, [{ ...row, state: 'waits', why: 'for this test', cut: both.cut }],
+            /"scene": the record says that the plate's painted scene was left out, and "scenes" in decisions\.json does not bring it in/)
+        await refused('a row that brings in another leaf than the record\'s', both, [{ ...row, leaf: both.scan.page.replace('n123', 'n124') }],
+            /"scene": "scenes" in decisions\.json brings in another leaf for this card/)
+        // The pack's file is the edited picture: the cut alone under the plate's name is refused.
+        writeFileSync(join(pictures, `${MADE_UP_ID}.webp`), cut)
+        await refused('the cut in the place of the edited picture', both, [row], /"edit\.picture": the size and SHA-256 are not those of the picture file/)
+        writeFileSync(join(pictures, `${MADE_UP_ID}.webp`), edited)
+        // The edit is held as any edit is: a background taken away without the bird's mask, words that are not what was done.
+        const noMask = structuredClone(both)
+        noMask.edit.masks = {}
+        noMask.edit.ops = [{ op: 'remove-background', keep: [] }]
+        noMask.edit.credit = 'Edited for Wingsearch: background removed'
+        await refused('a background taken away without the bird\'s mask', noMask, [row], /"edit\.masks": a fade or a removed background needs the bird's mask/)
+        const otherWords = structuredClone(both)
+        otherWords.edit.credit = 'Edited for Wingsearch: background removed'
+        await refused('an edit whose words leave out what was done', otherWords, [row], /"edit\.credit": "Edited for Wingsearch: background removed, edges softened", which is what the operations did/)
+    } finally {
+        rmSync(pictures, { recursive: true, force: true })
+    }
+})
+
+// A plate may show the female alone where the sheet has no other figure of the bird, and its credit then says so
+// (answered on 11 December 2026). The record says it ("shows": "female") and quotes the words it rests on
+// ("read.shows"), which have a word for the female. The credit says it once. Where the sheet itself letters the word,
+// the sentence "The plate names this bird ..." carries "printedName", which then holds the sheet's word for the
+// female. Where the sheet letters none, the words are a fetched page's and the credit has a sentence of its own,
+// "The plate shows the female.", a string of the pack.
+test('a plate that shows the female alone says so in its record, with the words it rests on, and in its credit', needsPython, async () => {
+    const pictures = mkdtempSync(join(tmpdir(), 'plates-pictures-'))
+    try {
+        const picture = flatPicture()
+        writeFileSync(join(pictures, `${MADE_UP_ID}.webp`), picture)
+        const hen = { ...structuredClone(MADE_UP_RECORD), picture: { bytes: picture.length, sha256: sha256(picture) }, shows: 'female', printedName: 'Botaurus lentiginosus. Female' }
+        hen.read.name = [{ on: 'plate', words: 'Botaurus lentiginosus. Female.' }, { field: 'description', words: 'Plate 12. Botaurus lentiginosus, the female' }]
+        hen.read.shows = [{ on: 'plate', words: 'Female.' }, { field: 'description', words: 'Plate 12. Botaurus lentiginosus, the female' }]
+        const importOf = plate => runImport({ [MADE_UP_ID]: plate }, { pictures, mode: [] })
+        const tried = change => { const plate = structuredClone(hen); change(plate); return importOf(plate) }
+
+        const said = await importOf(hen)
+        assert.equal(said.code, 0, said.stderr)
+        assert.deepEqual(said.written.credits, { [MADE_UP_ID]: { ...MADE_UP_CREDIT, printedName: 'Botaurus lentiginosus. Female' } })
+        // The site's sentence for it is a string of the pack, with the place the printed words go.
+        assert.ok(strings.includes('The plate names this bird {name}.'))
+
+        // A sheet that letters no word for her: the page's words are quoted, the name the plate prints, where there
+        // is one, is the name alone, and the credit says "shows", for which the site has a sentence of its own.
+        const unlettered = plate => {
+            plate.read.shows = [{ field: 'description', words: 'Plate 12. Botaurus lentiginosus, the female' }]
+            delete plate.printedName
+            plate.read.name = structuredClone(MADE_UP_RECORD).read.name
+            if (plate.read.name === undefined) delete plate.read.name
+        }
+        const bySentence = await tried(unlettered)
+        assert.equal(bySentence.code, 0, bySentence.stderr)
+        assert.deepEqual(bySentence.written.credits, { [MADE_UP_ID]: { ...MADE_UP_CREDIT, shows: 'female' } })
+        assert.ok(strings.includes('The plate shows the female.'))
+        assert.match(read('src/app/plates/plates.service.ts'), /export const SHOWS_FEMALE = phrase\('The plate shows the female\.'\)/)
+        const withAName = await tried(plate => { unlettered(plate); plate.printedName = 'Ardea minor'; plate.read.name = [{ on: 'plate', words: 'Ardea minor.' }, { field: 'description', words: 'Plate 12. Botaurus lentiginosus, the female' }] })
+        assert.equal(withAName.code, 0, withAName.stderr)
+        assert.deepEqual(withAName.written.credits, { [MADE_UP_ID]: { ...MADE_UP_CREDIT, printedName: 'Ardea minor', shows: 'female' } })
+
+        const refused = [
+            ['no words it rests on', plate => delete plate.read.shows, /"read\.shows": the words the record rests on where it says that the plate shows the female alone/],
+            ['words without where they stand', plate => { plate.read.shows = [{ words: 'Female.' }] }, /"read\.shows": the words the record rests on where it says that the plate shows the female alone/],
+            ['a printed name with a word for the female that the quoted lettering does not have', plate => { plate.read.shows = [{ field: 'description', words: 'the female' }] },
+                /"printedName": a word for the female that the sheet's lettering quoted under "read\.shows" does not have/],
+            ['lettering that has no word for the female', plate => { plate.read.shows = [{ on: 'plate', words: 'Botaurus lentiginosus.' }] },
+                /"read\.shows": the words quoted do not say that the plate shows the female/],
+            ['words of the page that say nothing of a female', plate => { unlettered(plate); plate.read.shows = [{ field: 'description', words: 'Plate 12. Botaurus lentiginosus' }] },
+                /"read\.shows": the words quoted do not say that the plate shows the female/],
+            ['words of the page without where they stand', plate => { unlettered(plate); plate.read.shows = [{ words: 'the female' }] },
+                /"read\.shows": the words the record rests on where it says that the plate shows the female alone/],
+            ['a credit that does not say it', plate => delete plate.printedName, /"printedName": the credit of a plate that shows the female alone says so/],
+            ['a credit that names the bird and not the female', plate => { plate.printedName = 'Botaurus lentiginosus. Fem'; plate.read.name[0].words = 'Botaurus lentiginosus. Fem. Female.' },
+                /"printedName": the credit of a plate that shows the female alone says so/],
+            ['something the site has no words for', plate => { plate.shows = 'young' }, /"shows": what the plate shows of its bird where that is not what the card brings to mind \(female\)/],
+            ['words for something the record does not say', plate => delete plate.shows, /"read\.shows": words for something the record does not say \("shows"\)/],
+        ]
+        const runs = await Promise.all(refused.map(([, change]) => tried(change)))
+        refused.forEach(([what, , message], at) => {
+            assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
+            assert.match(runs[at].stderr, message, what)
+        })
+        // The sheet's own sign or its word in another language is its word.
+        const sign = await tried(plate => { plate.printedName = 'Botaurus lentiginosus ♀'; plate.read.name[0].words = 'Botaurus lentiginosus ♀'; plate.read.shows = [{ on: 'plate', words: '♀' }] })
+        assert.equal(sign.code, 0, sign.stderr)
+        // No record of the pack says it without the words and the credit: the import runs on the committed records
+        // (above), and the credit the site has says it in one of the two ways.
+        for (const [id, plate] of Object.entries(everything)) {
+            if (plate.shows === undefined) continue
+            assert.ok(plate.read.shows?.length > 0, `${id}: "shows" without its words`)
+            if (letteredFemale(plate)) assert.match(plate.printedName?.toLowerCase() ?? '', FEMALE_LETTERED, `${id}: the sheet letters a word for the female, and the name the plate prints does not have it`)
+            else if (!(id in held)) assert.equal(manifest[id]?.shows, 'female', `${id}: the sheet letters no word for the female, and the credit does not say that the plate shows her`)
+        }
+    } finally {
+        rmSync(pictures, { recursive: true, force: true })
     }
 })
 
@@ -3487,6 +3991,68 @@ test('the translations that came with the strings are in the language files', ()
 // reason for holding a plate back fails until the sentence says so. The sentence about the files named
 // the two days on which they were fetched until files of a later day came; it names no day now, and
 // the table has the time of each.
+// Why a plate is held back: what its line under "held" begins with, and the clause the list of all credits has for
+// that reason (the last paragraph of the list, a string of the pack). Two reasons can stand without a held line,
+// because such a plate need not have a record: a painted scene of the books that was skipped because its bird
+// cannot be taken out whole, and one whose cut with the scene left out waits ("also": what the list of painted
+// scenes says of it).
+const HELD_LEAD = 'A plate is held back, and its bird keeps its silhouette, '
+const NOT_THE_SCAN = /^The file is not the scan as it was made\./
+const COPYRIGHT_NOTICE = /^The file's embedded data names .* copyright/
+const SCENE_KEPT = /^The plate is a painted scene, and its bird cannot be taken out of it whole\./
+const LOOKED_AT_AGAIN = /^The plate is to be looked at again\./
+const REASONS = [
+    { clause: 'where the file was changed after the scan was made', why: NOT_THE_SCAN },
+    { clause: 'where the file carries a recent copyright notice', why: COPYRIGHT_NOTICE },
+    // A licence that the site cannot credit yet: the page does not say clearly whom it asks to be named, or the
+    // record does not hold the credit (a record written while the pack could credit no licence).
+    { clause: 'where its page states a licence that this site cannot credit yet',
+        why: /^The page states a licence (?:without saying clearly whom it asks to be named\.|that asks for credit, and the record does not hold the credit yet:)/ },
+    { clause: 'where its page says that the plate shows another bird', why: /^The plate shows another bird than the card's\./ },
+    { clause: 'where cutting the plate to the card loses a pale bird with the paper', why: /^The cut loses the bird\./ },
+    { clause: 'where a bird cannot be taken out of its painted scene whole', why: SCENE_KEPT,
+        also: rows => rows.some(row => row.state === 'skipped' && NOT_WHOLE.test(row.why)) },
+    { clause: 'where a painted scene is not removed yet', why: SCENE_WAITS, also: rows => rows.some(row => row.state === 'waits') },
+    // A plate that the pack's files hold and that is held back until it is looked at again: its line says what is to be
+    // looked at ("seen"). The sentence a visitor reads has no clause for it; the guide and the notes count it.
+    { clause: null, why: LOOKED_AT_AGAIN },
+]
+/** The reasons for which a plate is held back today, in the sentence's order. */
+const reasonsHeld = (heldBack, rows = scenes) => REASONS.filter(reason => Object.values(heldBack).some(entry => reason.why.test(entry.why)) || reason.also?.(rows))
+/** The sentence the list of all credits has to have for these held plates and painted scenes, or null where nothing holds a plate back. */
+const heldSentence = (heldBack, rows = scenes) => {
+    const clauses = reasonsHeld(heldBack, rows).map(reason => reason.clause).filter(clause => clause !== null)
+    if (clauses.length === 0) return null
+    return `${HELD_LEAD}${clauses.length === 1 ? clauses[0] : `${clauses.slice(0, -1).join(', ')}, or ${clauses.at(-1)}`}.`
+}
+/** "9 whose …, 2 whose …, and 1 whose …": the counts a text gives of the plates that are held back, a clause a reason that holds one. */
+const heldCounts = (clauses, heldBack = held) => {
+    const counted = clauses.map(([reason, words]) => [Object.values(heldBack).filter(entry => reason.test(entry.why)).length, words])
+        .filter(([count]) => count > 0).map(([count, words]) => `${count} ${words}`)
+    return counted.length < 2 ? counted.join('') : `${counted.slice(0, -1).join(', ')}, and ${counted.at(-1)}`
+}
+
+// What holds of a plate whose painted scene the cut left out, by whether it was edited after the cut (see the
+// sentence about such plates, in the test below). `rows` are the rows of the list of painted scenes that bring a plate in.
+const isPin = pinned => Number.isInteger(pinned?.bytes) && /^[0-9a-f]{64}$/.test(pinned?.sha256 ?? '')
+const scenePlateProblems = (records, credits, rows = scenesShown) => rows.map(row => String(row.card)).flatMap(id => {
+    const [plate, credit, found] = [records[id], credits[id], []]
+    if (credit?.scene !== 'removed') found.push(`${id}: its credit does not say that its painted scene was left out`)
+    if (plate.edit === undefined) {
+        if (fileOf(plate) !== plate.picture) found.push(`${id}: its painted scene was left out and it was not edited after the cut, and its picture is not the cutter's own`)
+        if (credit?.edited !== undefined) found.push(`${id}: its painted scene was left out and it was not edited after the cut, and its credit says that it was`)
+        return found
+    }
+    const ops = plate.edit.ops ?? []
+    if (!isPin(plate.picture) || !isPin(plate.edit.picture) || plate.picture.sha256 === plate.edit.picture.sha256)
+        found.push(`${id}: its painted scene was left out and it was edited after the cut, and the cut and the edited picture are not two pinned pictures`)
+    if (ops.some(op => ['remove-background', 'fade'].includes(op.op)) && !plate.edit.masks?.bird)
+        found.push(`${id}: its painted scene was left out and it was edited after the cut, with a background taken away or an edge softened, and its edit has no mask of the bird`)
+    if (editedWords(ops).length === 0 || JSON.stringify(credit?.edited) !== JSON.stringify(editedWords(ops)))
+        found.push(`${id}: its painted scene was left out and it was edited after the cut, and its credit does not say what the edit did`)
+    return found
+})
+
 test('what the list of all credits says about the pack is true of it', () => {
     const says = words => assert.ok(strings.some(string => string.includes(words)), `no string says "${words}"`)
 
@@ -3510,27 +4076,44 @@ test('what the list of all credits says about the pack is true of it', () => {
         .map(row => row.address), [], 'a row without its address, its size or its checksum')
     assert.equal(new Set(table.map(row => row.address)).size, table.length, 'an address is in the table twice')
 
-    says('where the file was changed after the scan was made, where the file carries a recent copyright notice, '
-        + 'where its page states a licence that this site cannot credit yet, '
-        + 'where its page says that the plate shows another bird, '
-        + 'where cutting the plate to the card loses a pale bird with the paper, '
-        + 'where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.')
-    const reasons = [
-        /^The file is not the scan as it was made\./,
-        /^The file's embedded data names .* copyright/,
-        // A licence that the site cannot credit yet: the page does not say clearly whom it asks to be named, or the
-        // record does not hold the credit (a record written while the pack could credit no licence).
-        /^The page states a licence (?:without saying clearly whom it asks to be named\.|that asks for credit, and the record does not hold the credit yet:)/,
-        /^The plate shows another bird than the card's\./,
-        /^The cut loses the bird\./,
-    ]
-    const sceneKept = /^The plate is a painted scene, and its bird cannot be taken out of it whole\./
-    assert.deepEqual(Object.keys(held).filter(id => ![...reasons, sceneKept, SCENE_WAITS].some(reason => reason.test(held[id].why))), [])
-    for (const reason of reasons)
-        assert.ok(Object.values(held).some(entry => reason.test(entry.why)), `no plate is held back for ${reason}`)
-    // "Where a bird cannot be taken out of its painted scene whole": such a plate need not have a record. The list of
-    // painted scenes has it, skipped with that reason.
-    assert.ok(scenes.some(row => row.state === 'skipped' && NOT_WHOLE.test(row.why)), 'no painted scene was skipped because its bird cannot be taken out whole')
+    // The last paragraph of the list says why a plate is held back, a clause a reason (REASONS, above). Every line of
+    // the held list has one of those reasons, and the sentence names a reason if and only if a plate is held back for
+    // it today: the site has exactly the sentence that the held list and the list of painted scenes give
+    // (heldSentence). So a reason that loses its last plate loses its clause in the same change, and a plate that is
+    // held back for a reason the sentence does not name fails here. With no reason left the paragraph is gone.
+    assert.deepEqual(Object.keys(held).filter(id => !REASONS.some(reason => reason.why.test(held[id].why))), [], 'a plate is held back for a reason the list of all credits has no clause for')
+    const sentence = heldSentence(held)
+    assert.deepEqual(strings.filter(string => string.startsWith(HELD_LEAD)), sentence === null ? [] : [sentence],
+        'the list of all credits names a reason for holding a plate back exactly while a plate is held back for it')
+    {
+        // And it can fail, both ways. A reason whose last plate leaves the held list: the sentence the lists give no
+        // longer has its clause, so the site's sentence, which has it, is not that sentence.
+        const HELD_ONLY = REASONS.filter(reason => reason.clause !== null && !reason.also && Object.values(held).some(entry => reason.why.test(entry.why)))
+        for (const reason of HELD_ONLY) {
+            const others = Object.fromEntries(Object.entries(held).filter(([, entry]) => !reason.why.test(entry.why)))
+            assert.ok(sentence.includes(reason.clause) && !(heldSentence(others) ?? '').includes(reason.clause), `"${reason.clause}": the clause goes with the last plate that is held back for it`)
+            assert.notEqual(heldSentence(others), sentence)
+        }
+        // A plate that is held back for a reason whose clause the sentence lost: the lists give the clause again.
+        const [first] = HELD_ONLY
+        if (first) {
+            const [id, line] = Object.entries(held).find(([, entry]) => first.why.test(entry.why))
+            const others = Object.fromEntries(Object.entries(held).filter(([, entry]) => !first.why.test(entry.why)))
+            assert.equal(heldSentence({ ...others, [id]: line }), sentence)
+        }
+        // The two reasons that a painted scene can give without a record: a scene that waits, a scene that was skipped
+        // because its bird cannot be taken out whole.
+        const noneWaits = scenes.filter(row => row.state !== 'waits')
+        const heldForNoScene = Object.fromEntries(Object.entries(held).filter(([, entry]) => !SCENE_WAITS.test(entry.why)))
+        assert.ok(!(heldSentence(heldForNoScene, noneWaits) ?? '').includes('where a painted scene is not removed yet'))
+        assert.ok(!(heldSentence({}, scenes.filter(row => row.state === 'in')) ?? '').includes('where'), 'no reason, and a sentence all the same')
+        assert.equal(heldSentence({}, scenes.filter(row => row.state === 'in')), null)
+        // One reason left, and two: the clauses are joined as the sentence joins them.
+        const one = { 1: { why: 'The cut loses the bird. For this test.' } }
+        assert.equal(heldSentence(one, []), `${HELD_LEAD}where cutting the plate to the card loses a pale bird with the paper.`)
+        assert.equal(heldSentence({ ...one, 2: { why: 'The plate shows another bird than the card\'s. For this test.' } }, []),
+            `${HELD_LEAD}where its page says that the plate shows another bird, or where cutting the plate to the card loses a pale bird with the paper.`)
+    }
 
     // "Each in the public domain or under a free licence that its credit names", in the pack's note and
     // at the head of the list. The two sentences said "all in the public domain" until the pack could
@@ -3575,36 +4158,65 @@ test('what the list of all credits says about the pack is true of it', () => {
     // "A recent copyright notice": the notice a plate is held back for is of a year from which a copyright can
     // still run, and the one notice the pack shows a plate beside is of a year from which none can (the credit
     // of such a plate says so, with the year).
-    for (const [id, entry] of Object.entries(held).filter(([, entry]) => reasons[1].test(entry.why)))
+    for (const [id, entry] of Object.entries(held).filter(([, entry]) => COPYRIGHT_NOTICE.test(entry.why)))
         assert.ok(Number(/\d{4}/.exec(entry.words)?.[0]) >= 1929, `${id}: held back for a notice of ${entry.words}`)
     for (const [id, plate] of Object.entries(plates))
         if (plate.pageSays.copyrightNotice) assert.ok(plate.pageSays.copyrightNotice.year < 1929, `${id}: shown beside a notice of ${plate.pageSays.copyrightNotice.year}`)
     // Every plate that is held back for its scene is from a book at the Internet Archive. The sentence says nothing
     // of the files of Wikimedia Commons, and the pack shows plates of that source whose bird stands in a vignette of
     // ground, water and sky.
-    assert.deepEqual(Object.keys(held).filter(id => sceneKept.test(held[id].why) && everything[id].source.name !== ARCHIVE), [])
-    // "Or where a painted scene is not removed yet": a plate whose cut with the scene left out waits. Its record, where
-    // it has one, is held back; the sentence stands while a painted scene waits, and goes with the last one.
-    assert.equal(scenesWaiting.length > 0, strings.some(string => string.includes('or where a painted scene is not removed yet.')),
+    assert.deepEqual(Object.keys(held).filter(id => SCENE_KEPT.test(held[id].why) && everything[id].source.name !== ARCHIVE), [])
+    // "Where a painted scene is not removed yet": a plate whose cut with the scene left out waits. Its record, where
+    // it has one, is held back; the clause stands while a painted scene waits, and goes with the last one.
+    assert.equal(scenesWaiting.length > 0, strings.some(string => string.startsWith(HELD_LEAD) && string.includes('where a painted scene is not removed yet')),
         'the list says that a painted scene is not removed yet exactly while one waits')
     assert.deepEqual(Object.keys(held).filter(id => SCENE_WAITS.test(held[id].why)),
         scenesWaiting.map(row => String(row.card)).filter(id => id in everything))
 
     // The first paragraph ends with a sentence about the plates whose painted scene was left out: where a credit says
     // "painted scene removed", the bird stood in a painted scene and the scene around it was left out as the plate was
-    // cut to the card, and no outline was marked for it. It speaks of the credit and not of every bird in a scene,
-    // because the pack has plates of Wikimedia Commons whose vignette the plain cut kept. The plates it is true of
-    // are those the list of painted scenes brings in, and the words the site has for them end as the sentence quotes
-    // them. "As the plate was cut to the card": the picture of such a plate is the cutter's own (its record has no
-    // "edit", which is what a picture that was changed after the cut has). "No outline was marked for it": the
-    // sentences before it say that a program marked the bird's outline where a background was taken away, which is
-    // true of the plates that were edited after the cut (test/plate-style.test.mjs holds them to it) and of none of
-    // these: a record's masks are part of its "edit".
+    // cut to the card. It speaks of the credit and not of every bird in a scene, because the pack has plates of
+    // Wikimedia Commons whose vignette the plain cut kept. The plates it is true of are those the list of painted
+    // scenes brings in, and the words the site has for them end as the sentence quotes them. "As the plate was cut
+    // to the card": the cutter left the scene out, with the settings of the record's "cut", and the record's "picture"
+    // is that cut.
+    // Until 11 December 2026 the sentence went on "; no outline was marked for it", and no such plate could have an
+    // "edit". Such a plate may be edited after the cut since the answer of that day, and for an edit that takes a
+    // background away or softens an edge a program marks the bird's outline, as the sentences before this one say of
+    // every edited plate. So the clause is gone, and the records are held to what is left, plate by plate
+    // (scenePlateProblems): one without an "edit" is the cutter's own picture and its credit says nothing of an edit;
+    // one with an "edit" pins the cut and the edited picture, which are two pictures, has the bird's mask where its
+    // edit takes a background away or softens an edge, and has a credit that says what the edit did; and the credit of
+    // either says that the painted scene was left out.
     says('Where a credit says "painted scene removed", the bird stood in a painted scene and the scene around it was left out '
-        + 'as the plate was cut to the card; no outline was marked for it.')
-    assert.ok(scenesIn.length > 0 && scenesIn.every(row => manifest[row.card]?.scene === 'removed'))
-    assert.deepEqual(scenesIn.map(row => String(row.card)).filter(id => everything[id].edit !== undefined || fileOf(everything[id]) !== everything[id].picture), [],
-        'a plate whose painted scene was left out, and whose picture is not the cutter\'s own')
+        + 'as the plate was cut to the card.')
+    assert.deepEqual(strings.filter(string => /no outline was marked/.test(string)), [], 'a string still says that no outline was marked for such a plate')
+    assert.ok(scenesShown.length > 0 && scenesShown.every(row => manifest[row.card]?.scene === 'removed'))
+    assert.deepEqual(scenePlateProblems(everything, manifest), [])
+    {
+        // And the rule can fail, on a plate of the pack whose painted scene was left out, made into each fault.
+        const id = String(scenesShown.find(row => everything[row.card].edit === undefined)?.card ?? scenesShown[0].card)
+        const plain = structuredClone(everything[id])
+        delete plain.edit
+        const faults = (plate, credit) => scenePlateProblems({ ...everything, [id]: plate }, { ...manifest, [id]: credit }, [{ card: Number(id) }]).join('\n')
+        const credit = structuredClone(manifest[id])
+        delete credit.edited
+        assert.equal(faults(plain, credit), '')
+        const pin = fill => ({ bytes: 1000, sha256: fill.repeat(64) })
+        const edit = { ops: [{ op: 'remove-background', keep: ['bird'] }, { op: 'fade', edge: 'bottom', mask: 'bird' }], masks: { bird: { file: `${id}.bird.png`, sha256: '7'.repeat(64) } }, picture: pin('a') }
+        const editedPlate = { ...plain, edit }
+        const editedCredit = { ...credit, edited: ['background removed', 'edges softened'] }
+        assert.equal(faults(editedPlate, editedCredit), '')
+        assert.match(faults(plain, editedCredit), new RegExp(`^${id}: its painted scene was left out and it was not edited after the cut, and its credit says that it was$`))
+        assert.match(faults(editedPlate, credit), new RegExp(`^${id}: its painted scene was left out and it was edited after the cut, and its credit does not say what the edit did$`))
+        assert.match(faults(editedPlate, { ...editedCredit, edited: ['background removed'] }), /its credit does not say what the edit did$/)
+        const { scene, ...withoutScene } = editedCredit
+        assert.equal(scene, 'removed')
+        assert.match(faults(editedPlate, withoutScene), new RegExp(`^${id}: its credit does not say that its painted scene was left out$`))
+        assert.match(faults({ ...plain, edit: { ...edit, masks: {} } }, editedCredit), new RegExp(`^${id}: .*edited after the cut, with a background taken away or an edge softened, and its edit has no mask of the bird$`))
+        assert.match(faults({ ...plain, edit: { ...edit, picture: plain.picture } }, editedCredit), new RegExp(`^${id}: .*the cut and the edited picture are not two pinned pictures$`))
+        assert.match(faults({ ...plain, edit: { ...edit, ops: [] } }, { ...credit, edited: [] }), /its credit does not say what the edit did$/)
+    }
     const sceneText = /removed: '(Edited for Wingsearch: [^']+)'/.exec(read('src/app/plates/plates.service.ts'))?.[1]
     assert.ok(sceneText && strings.includes(sceneText), 'the words the site has for a plate whose painted scene was left out are not a string of the pack')
     assert.ok(sceneText.endsWith(': painted scene removed.'), 'the credit\'s line no longer ends with the words the list quotes')
@@ -3707,7 +4319,7 @@ test('the plates whose painted scene was left out that the README names as kept 
     const number = word => NUMBER[word.toLowerCase()] ?? Number(word)
     const named = [...said[3].matchAll(/\((\d+)\)/g)].map(([, id]) => id)
     assert.equal(number(said[1]), named.length, 'the number of plates the sentence names')
-    assert.equal(number(said[2]), scenesIn.length, 'the number of plates whose painted scene was left out')
+    assert.equal(number(said[2]), scenesShown.length, 'the number of plates whose painted scene was left out')
     assert.deepEqual(named.filter(id => !(plates[id]?.scene)), [], 'named, and not a plate of the pack whose painted scene was left out')
     assert.equal(new Set(named).size, named.length)
 })
@@ -3726,25 +4338,30 @@ test('a record that says nothing of a second version of its file is refused when
         const plate = structuredClone(everything[id])
         // What the record quotes from its own page; a quote from another page has no page here.
         plate.read = Object.fromEntries(Object.entries(plate.read).map(([name, entries]) => [name, entries.filter(entry => !entry.in && !entry.on)]))
+        delete plate.pageSays.embedded
         const quoted = Object.values(plate.read).flat().map(entry => entry.words)
         assert.ok(quoted.length > 0)
         const escaped = words => words.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
         const entry = n => `<tr><td>${n ? '' : 'current'}</td><td class="${n ? '' : 'filehistory-selected'}">12:00, ${9 - n} May 2013</td>`
             + `<td>1,927 × 2,306</td><td>${n ? 'the first upload' : 'higher resolution, color, brightness'}</td></tr>`
-        const filePage = (versions, history = true) => Buffer.from(`<!DOCTYPE html><html><body><p>${quoted.map(escaped).join('</p><p>')}</p>`
+        // The page's field "Other versions", where a page has one, as a file page writes it.
+        const otherVersions = words => `<table><tr><td id="fileinfotpl&#95;ver" class="fileinfo-paramfield" lang="en">Other versions</td>\n<td>\n${escaped(words)}</td>\n</tr></table>`
+        const filePage = (versions, history = true, field = '') => Buffer.from(`<!DOCTYPE html><html><body><p>${quoted.map(escaped).join('</p><p>')}</p>${field}`
             + (history ? '<h2 id="filehistory">File history</h2><table class="wikitable filehistory">'
                 + '<tr><th></th><th>Date/Time</th><th>Dimensions</th><th>Comment</th></tr>'
                 + `${Array.from({ length: versions }, (_, n) => entry(n)).join('\n')}</table>` : '') + '</body></html>')
         const rendition = Buffer.from('the rendition of a file, for this test')
         mkdirSync(join(folder, 'files'))
         writeFileSync(join(folder, 'files/rendition'), rendition)
-        const check = (page, says, heldBack = {}) => {
+        const check = (page, says, heldBack = {}, quotes = undefined, rows = undefined) => {
             writeFileSync(join(folder, 'files/page'), page)
             const changed = structuredClone(plate)
             changed.fetched.page.sha256 = sha256(page)
             changed.fetched.rendition.sha256 = sha256(rendition)
             if (says === undefined) delete changed.pageSays.versions
             else changed.pageSays.versions = says
+            if (quotes !== undefined) changed.pageSays.changed = quotes
+            if (rows !== undefined) changed.pageSays.embedded = rows
             const row = (what, file, data) => [id, what, changed.fetched[file].address, '2026-12-05T00:00:00Z', data.length, sha256(data)].join('\t')
             writeFileSync(join(folder, 'fetched.tsv'), ['card_id\twhat\taddress\tlog_time_utc\tbytes\tsha256',
                 row('rendition', 'rendition', rendition), row('page', 'page', page), ''].join('\n'))
@@ -3770,6 +4387,54 @@ test('a record that says nothing of a second version of its file is refused when
         assert.equal(read.status, 0, read.stderr)
         assert.match(check(filePage(2), 2, { [id]: { bird: plate.bird, why: 'for this test', words: 'colours and contrasts' } }).stderr,
             new RegExp(`^decisions\\.json held ${id}: the page does not say 'colours and contrasts'`))
+
+        // A record that says the file was changed quotes what the page says was changed, and says where the page says
+        // it ("pageSays.changed"): the words are looked for in that place of the fetched page. In the file history
+        // that is the entry of the current version, the newest row.
+        const inTheHistory = words => check(filePage(2), 2, {}, { words, where: 'file history' })
+        const quotedThere = inTheHistory('higher resolution, color, brightness')
+        assert.equal(quotedThere.status, 0, quotedThere.stderr)
+        assert.match(quotedThere.stdout, / 1 pages say what their records quote of a change of the file after the scan was made, where the records say it stands\. /)
+        assert.match(once.stdout, / 0 pages say what their records quote of a change of the file after the scan was made, where the records say it stands\. /)
+        // Words the page does not hold; the words of another file's entry; and the words of the older entry of this one.
+        for (const words of ['colours and contrasts', 'light levels, colour balance', 'the first upload'])
+            assert.match(inTheHistory(words).stderr, new RegExp(`^${id} pageSays\\.changed: the fetched page does not say '${words}' in the file history's entry for the current version `
+                + '.*\\n1 problem\\(s\\)\\.\\n$'), words)
+        // The page's field "Other versions": the words stand in that field, and not merely somewhere on the page.
+        const field = otherVersions('Cropped and colour-corrected from BHL original')
+        const inTheField = (words, page = filePage(1, true, field)) => check(page, undefined, {}, { words, where: 'Other versions' })
+        assert.equal(inTheField('Cropped and colour-corrected from BHL original').status, 0)
+        assert.match(inTheField('Cropped and colour-corrected').stdout, / 1 pages say what their records quote of a change/)
+        assert.match(inTheField('lightened').stderr, new RegExp(`^${id} pageSays\\.changed: the fetched page does not say 'lightened' in its field "Other versions" `))
+        assert.match(inTheField('Cropped and colour-corrected from BHL original', filePage(1)).stderr, /pageSays\.changed: the fetched page does not say .* in its field "Other versions" /)
+        assert.match(inTheField(quoted[0], filePage(1, true, field)).stderr, /pageSays\.changed: the fetched page does not say .* in its field "Other versions" /,
+            'words of the page that stand outside the field')
+        assert.match(check(filePage(2), 2, {}, { words: 'higher resolution, color, brightness', where: 'Description' }).stderr,
+            /pageSays\.changed: the fetched page does not say 'higher resolution, color, brightness' in 'Description', which is no place this reads/)
+
+        // The table of the file's embedded data. A row of it that speaks of a copyright has to be a row the record
+        // quotes, unless the plate is held back: the import holds a record that quotes such a row to a ground of the
+        // plate's own, and it reads no page, so a row that is left out of the record would never be held to that.
+        const table = rows => '<table id="mw&#95;metadata" class="mw&#95;metadata collapsed"><tbody>'
+            + `${rows.map(([name, value]) => `<tr class="exif-x"><th>${escaped(name)}</th><td>${escaped(value)}</td></tr>`).join('\n')}</tbody></table>`
+        const HOLDER = ['Copyright holder', '©2012 A Photographer']
+        const withRows = (rows, quotes, heldBack = {}) => check(filePage(1, true, table(rows)), undefined, heldBack, undefined, quotes)
+        const unquoted = withRows([['Author', 'A Library'], HOLDER], { Author: 'A Library' })
+        assert.notEqual(unquoted.status, 0, 'a row that speaks of a copyright, and the record does not quote it')
+        assert.match(unquoted.stderr, new RegExp(`^${id} pageSays\\.embedded: the table of the file's embedded data on the fetched page has a row that speaks of a copyright, `
+            + 'and the record does not quote it: \'Copyright holder\': \'©2012 A Photographer\'\\. .*\\n1 problem\\(s\\)\\.\\n$'))
+        const quotedRow = withRows([['Author', 'A Library'], HOLDER], { 'Copyright holder': '©2012 A Photographer' })
+        assert.equal(quotedRow.status, 0, quotedRow.stderr)
+        assert.match(quotedRow.stdout, / 1 rows of embedded data that records quote are rows of the tables on their pages; 1 rows of those tables speak of a copyright, and each is quoted by its record or is of a plate that is held back\. /)
+        // Held back, the plate need not quote it: a plate may be held back for what its page says.
+        assert.equal(withRows([HOLDER], undefined, { [id]: { bird: plate.bird, why: 'for this test', words: quoted[0] } }).status, 0)
+        // A row that speaks of no copyright need not be quoted; "all rights reserved" under another name is a row that does.
+        assert.equal(withRows([['Author', 'A Library'], ['Software used', 'A Program']], undefined).status, 0)
+        assert.match(withRows([['Usage terms', 'all rights reserved']], undefined).stderr,
+            /a row that speaks of a copyright, and the record does not quote it: 'Usage terms': 'all rights reserved'/)
+        // A row that the record quotes and the page's table does not have.
+        assert.match(withRows([HOLDER], { 'Copyright holder': '©2012 Another Photographer' }).stderr,
+            /pageSays\.embedded: the table of the file's embedded data on the fetched page has no row 'Copyright holder' that says '©2012 Another Photographer'/)
 
         // Another number than the page's, either way, and a page without the list.
         assert.match(check(filePage(2), 3).stderr, /pageSays\.versions: the file history of the fetched page lists 2 version\(s\) and the record says 3;/)
@@ -3938,22 +4603,64 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     const licensed = Object.values(manifest).filter(credit => credit.licence)
     const under = title => licensed.filter(credit => titleOf(credit.licence) === title).length
     const underShareAlike = licensed.filter(credit => credit.licence.name === 'CC BY-SA').length
-    const said = readme.match(/The pack holds (\d+) plates: (\d+) birds and (\d+) hummingbirds; (\d+) are files of Wikimedia Commons and (\d+) are leaves of books at the Internet Archive\. The scans of (\d+) of them are under a licence that asks for credit, (\d+) under CC BY 2\.0 and (\d+) under a ShareAlike licence, and their credits name it\. (\d+) picture files of the pack are offered under a ShareAlike licence\. (\d+) of the leaves were cut with their painted scene left out, and their credits say that they were edited\. (\d+) more have a record and are held back: (\d+) whose file was changed after the scan was made, (\d+) whose file carries a copyright notice, (\d+) whose page states a licence that its record does not credit yet, (\d+) whose page says that the plate shows another bird, (\d+) whose cut loses a pale bird with the paper, (\d+) whose bird cannot be taken out of its painted scene whole, and (\d+) whose cut with the painted scene left out is not in the pack yet\. (\d+) credits name who the scan comes from\./)
+    const said = readme.match(/The pack holds (\d+) plates: (\d+) birds and (\d+) hummingbirds; (\d+) are files of Wikimedia Commons and (\d+) are leaves of books at the Internet Archive\. The scans of (\d+) of them are under a licence that asks for credit, (\d+) under CC BY 2\.0 and (\d+) under a ShareAlike licence, and their credits name it\. (\d+) picture files of the pack are offered under a ShareAlike licence\. (\d+) of the leaves were cut with their painted scene left out, and their credits say that they were edited\. (\d+) more have a record and are held back: ([^.]*)\. (\d+) credits name who the scan comes from\./)
     assert.ok(said, 'scripts/plates/README.md no longer has the paragraph with the pack\'s numbers')
     const from = source => Object.values(plates).filter(plate => plate.source.name === source).length
-    assert.deepEqual(said.slice(1).map(Number), [
+    assert.deepEqual([...said.slice(1, 12), said[13]].map(Number), [
         total, total - hummingbirds, hummingbirds, from(COMMONS), from(ARCHIVE),
-        licensed.length, under('CC BY 2.0'), underShareAlike, shareAlikeFiles(plates).length, scenesIn.length, Object.keys(held).length,
-        why(/^The file is not the scan as it was made\./), why(/^The file's embedded data names .* copyright/),
-        why(/^The page states a licence that asks for credit, and the record does not hold the credit yet:/), why(/^The plate shows another bird than the card's\./),
-        why(/^The cut loses the bird\./), why(/^The plate is a painted scene, and its bird cannot be taken out of it whole\./), why(SCENE_WAITS),
+        licensed.length, under('CC BY 2.0'), underShareAlike, shareAlikeFiles(plates).length, scenesShown.length, Object.keys(held).length,
         Object.values(manifest).filter(credit => credit.scan).length,
     ], 'scripts/plates/README.md')
+    // Why they are held back: a clause for each reason that holds a plate back today, with its number, and none for a
+    // reason that holds none. The clauses' numbers are every held plate.
+    const README_CLAUSES = [
+        [NOT_THE_SCAN, 'whose file was changed after the scan was made'], [COPYRIGHT_NOTICE, 'whose file carries a copyright notice'],
+        [/^The page states a licence that asks for credit, and the record does not hold the credit yet:/, 'whose page states a licence that its record does not credit yet'],
+        [/^The plate shows another bird than the card's\./, 'whose page says that the plate shows another bird'],
+        [/^The cut loses the bird\./, 'whose cut loses a pale bird with the paper'],
+        [SCENE_KEPT, 'whose bird cannot be taken out of its painted scene whole'],
+        [SCENE_WAITS, 'whose cut with the painted scene left out is not in the pack yet'],
+        [LOOKED_AT_AGAIN, 'held to be looked at again'],
+    ]
+    assert.equal(said[12], heldCounts(README_CLAUSES), 'scripts/plates/README.md, why plates are held back: a clause for each reason that holds a plate back, and for no other')
+    assert.equal(README_CLAUSES.reduce((sum, [reason]) => sum + why(reason), 0), Object.keys(held).length, 'a plate that is held back for a reason the paragraph has no clause for')
+    {
+        // And it can fail, both ways: a reason that lost its last plate keeps no clause, and a plate brings its clause.
+        const [id] = Object.keys(held).filter(key => COPYRIGHT_NOTICE.test(held[key].why))
+        const withoutNotices = Object.fromEntries(Object.entries(held).filter(([, entry]) => !COPYRIGHT_NOTICE.test(entry.why)))
+        assert.ok(!heldCounts(README_CLAUSES, withoutNotices).includes('whose file carries a copyright notice'))
+        if (id) assert.match(heldCounts(README_CLAUSES, { ...withoutNotices, [id]: held[id] }), /(?:^|, (?:and )?)1 whose file carries a copyright notice(?:,|$)/)
+        assert.equal(heldCounts(README_CLAUSES, { 1: { why: 'The cut loses the bird. For this test.' } }), '1 whose cut loses a pale bird with the paper')
+        assert.equal(heldCounts(README_CLAUSES, {}), '')
+    }
     assert.equal(licensed.length, under('CC BY 2.0') + underShareAlike, 'a licence the paragraph does not count')
-    // Both texts name the one plate whose page says it in another field than its file history.
-    const otherVersions = Object.keys(held).filter(id => held[id].why.includes('"Other versions" field'))
-    const named = readme.match(/in its file history or, for card (\d+), in its "Other versions" field/)
-    assert.deepEqual(named?.slice(1), otherVersions, 'scripts/plates/README.md, the plate whose page says it in "Other versions"')
+    // The guide's list of the reasons, between its two marks: an item for each reason that holds a plate back today, in
+    // this order, and none for a reason that holds none. Each item begins with the reason in bold.
+    const GUIDE_REASONS = [
+        [NOT_THE_SCAN, 'The file was changed after the scan was made'], [COPYRIGHT_NOTICE, 'The file carries a copyright notice in its embedded data'],
+        [/^The page states a licence that asks for credit, and the record does not hold the credit yet:/, 'The page states a licence that the record does not credit yet'],
+        [/^The plate shows another bird than the card's\./, 'The page says that the plate shows another bird than the card\'s'],
+        [/^The cut loses the bird\./, 'The cut loses a pale bird with the paper'],
+        [SCENE_KEPT, 'The bird cannot be taken out of its painted scene whole'],
+        [SCENE_WAITS, 'The cut that leaves its painted scene out is not in the pack yet'],
+        [LOOKED_AT_AGAIN, 'The plate is to be looked at again'],
+    ]
+    const guideList = read('scripts/plates/README.md').match(/<!-- held -->\n([^]*?)\n<!-- \/held -->/)?.[1]
+    assert.ok(guideList !== undefined, 'scripts/plates/README.md no longer has the list of the reasons a plate is held back for, between its marks')
+    assert.deepEqual([...guideList.matchAll(/^- \*\*([^*]+)\*\*/gm)].map(([, reason]) => reason), GUIDE_REASONS.filter(([reason]) => why(reason) > 0).map(([, words]) => words),
+        'scripts/plates/README.md, the reasons a plate is held back for today: an item for each that holds a plate back, and for no other')
+    assert.equal(GUIDE_REASONS.reduce((sum, [reason]) => sum + why(reason), 0), Object.keys(held).length)
+    // Both texts say where the page of a file that was changed says so: in its file history, and for one plate in its
+    // field "Other versions". The words follow the plates that are held back for it, and go with the last of them.
+    const changedHeld = Object.keys(held).filter(id => NOT_THE_SCAN.test(held[id].why))
+    const otherVersions = changedHeld.filter(id => held[id].why.includes('"Other versions" field'))
+    assert.ok(otherVersions.length <= 1, 'more than one plate is held back for what its page says in "Other versions": the two texts name one card')
+    const whereItSays = (card = otherVersions[0]) => changedHeld.length === 0 ? null
+        : otherVersions.length === 0 ? 'the page says so, in its file history'
+            : otherVersions.length === changedHeld.length ? `the page says so, for card ${card}, in its "Other versions" field`
+                : `the page says so, in its file history or, for card ${card}, in its "Other versions" field`
+    const saidWhere = readme.match(/\*\*The file was changed after the scan was made\*\* \((the page says so, [^()]*)\)/)?.[1] ?? null
+    assert.equal(saidWhere, whereItSays(), 'scripts/plates/README.md, where the page of a file that was changed says so')
     // The grounds, counted the same way: the README's table of grounds gives a number for each.
     for (const ground of GROUNDS) {
         const row = readme.match(new RegExp(`\\| \`${ground}\` \\|[^|]*\\| (\\d+) \\|`))
@@ -4028,10 +4735,19 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     assert.deepEqual(difference(CUT_ON_7_DECEMBER, forBirdsWithoutAPlate), [], 'a plate cut on 7 December that is no file found by the bird\'s name')
     assert.deepEqual(difference(CUT_ON_9_DECEMBER, forBirdsWithoutAPlate), [], 'a plate cut on 9 December that is no file found by the bird\'s name')
     assert.deepEqual(difference(CUT_ON_10_DECEMBER, forBirdsWithoutAPlate), [], 'a plate cut on 10 December that is no file found by the bird\'s name')
-    const cutOn5December = difference(forBirdsWithoutAPlate, [...CUT_ON_7_DECEMBER, ...CUT_ON_9_DECEMBER, ...CUT_ON_10_DECEMBER])
+    assert.deepEqual(difference(CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT, forBirdsWithoutAPlate), [], 'a plate cut on 10 December whose row names a fault that stays, and that is no file of Wikimedia Commons outside the first import')
+    const cutOn5December = difference(forBirdsWithoutAPlate, [...CUT_ON_7_DECEMBER, ...CUT_ON_9_DECEMBER, ...CUT_ON_10_DECEMBER, ...CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT])
     // The files of Wikimedia Commons, renditions and file pages, that the table has of another day than the first.
     const commonsFiles = table.filter(row => ['rendition', 'page'].includes(row.what) && /^https:\/\/(commons|upload)\.wikimedia\.org\//.test(row.address))
-    const fetchedLater = commonsFiles.filter(row => !row.log_time_utc.startsWith('2026-12-04T'))
+    const fetchedLater = commonsFiles.filter(row => !CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.includes(row.card_id) && (!row.log_time_utc.startsWith('2026-12-04T')))
+    // The files of the plates whose pictures were cut on 10 Dec 2026 and whose rows name a fault that stays are held here, each row with its
+    // day, and are left out of the rows above: their file pages are of 9 Dec 2026, and a rendition is of the day this list gives.
+    const fetchedForThePlatesCutOn10DecemberWithANamedFault = commonsFiles.filter(row => CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.includes(row.card_id))
+    assert.deepEqual(fetchedForThePlatesCutOn10DecemberWithANamedFault.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
+        ['2026-12-04: Baya Weaver, rendition', '2026-12-04: Masked Lapwing, rendition', '2026-12-04: Rufous-Collared Sparrow, rendition', '2026-12-09: Baya Weaver, page',
+            '2026-12-09: Chiloé Wigeon, page', '2026-12-09: Masked Lapwing, page', '2026-12-09: Rufous-Collared Sparrow, page', '2026-12-09: Spoon-Billed Sandpiper, page',
+            '2026-12-10: Chiloé Wigeon, rendition', '2026-12-10: Spoon-Billed Sandpiper, rendition'],
+        'the files of the plates whose pictures were cut on 10 December and whose rows name a fault that stays: these are the rows the fetch table has of them, each with its day')
     // Of 5 December; of the files that came into the pack on 9 December, whose file pages are of that day; and of 9 and
     // 10 December: the third are files of the plates that came on the 10th and of no other.
     const fetchedOn5 = fetchedLater.filter(row => row.log_time_utc.startsWith('2026-12-05T'))
@@ -4045,6 +4761,21 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     const archiveFiles = table.filter(row => /^https:\/\/(?:[a-z0-9]+\.)*archive\.org\//.test(row.address))
     assert.deepEqual(archiveFiles.filter(row => !row.log_time_utc.startsWith('2026-12-')).map(row => row.address), [], 'a file of the Internet Archive of another month')
     const archiveDays = [...new Set(archiveFiles.map(row => Number(row.log_time_utc.slice(8, 10))))].sort((a, b) => a - b)
+    // Why plates are held back, as the notes count it: each reason with what the notes say in brackets after it and the
+    // cards they name there. The words of the first follow where the pages of those plates say it (whereItSays, above).
+    const escaped = words => words.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+    assert.ok(uncredited.length <= 1 && sceneWaits.length <= 1, 'the notes name one card in the brackets of these two reasons')
+    const noteClauses = [
+        [changedHeld.length, `whose file was changed after the scan was made \\(${escaped(whereItSays('CARD') ?? '').replace('CARD', '(\\d+)')}\\)`, otherVersions.map(Number)],
+        [why(COPYRIGHT_NOTICE), 'whose file carries a copyright notice in its embedded data \\([^)]*\\)', []],
+        [uncredited.length, 'whose page states a licence that asks for credit while its record does not hold the credit yet \\([^()]*, card (\\d+), [^()]*\\)', uncredited.map(Number)],
+        [why(/^The plate shows another bird than the card's\./), 'whose page says that the plate shows another bird than the card\'s \\(the Emu\'s, card 286: .*?\\)', []],
+        [why(/^The cut loses the bird\./), 'whose cut loses a pale bird with the paper', []],
+        [why(SCENE_KEPT), 'whose bird cannot be taken out of its painted scene whole', []],
+        [sceneWaits.length, 'whose cut with the painted scene left out is not in the pack yet \\([^()]*, card (\\d+)\\)', sceneWaits.map(Number)],
+        [why(LOOKED_AT_AGAIN), 'held to be looked at again', []],
+    ].filter(([count]) => count > 0)
+    assert.equal(noteClauses.reduce((sum, [count]) => sum + count, 0), Object.keys(held).length, 'a plate that is held back for a reason the notes have no clause for')
     const sentences = [
         ['where the plates come from', /(\d+) are files of Wikimedia Commons and (\d+) are leaves of books at the Internet Archive \(/,
             [from(COMMONS), from(ARCHIVE)]],
@@ -4070,39 +4801,37 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         ['on which day the files of Wikimedia Commons were fetched', new RegExp('were fetched on 4 December 2026 '
             + '\\((\\w+) files on 5 December: the Red Avadavat\'s rendition, the file page and the rendition of the American Bittern\'s wider scan, '
             + 'and of the files found after the first nineteen [^()]*; and on 9 December the file pages of the (\\d+) files that came into the pack that day[^();]*; '
-            + '(\\w+) files on 9 and 10 December, of the (\\w+) plates that came on the 10th\\),'),
-            [fetchedOn5.length, fetchedForThe9th.length, fetchedForThe10th.length, CUT_ON_10_DECEMBER.length]],
+            + '(\\w+) files on 9 and 10 December, of the (\\w+) plates that came on the 10th'
+            + '; (\\w+) file pages? on 9 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 10 December and whose rows? names? a fault that stays[^()]*\\),'),
+            [fetchedOn5.length, fetchedForThe9th.length, fetchedForThe10th.length, CUT_ON_10_DECEMBER.length,
+                fetchedForThePlatesCutOn10DecemberWithANamedFault.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-09T')).length, CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.length]],
         ['when the pictures were cut', new RegExp('\\(the pictures of the first (\\d+) were cut on 3 December [^;]*; '
             + 'those of the first (\\d+) files found later were cut on 5 December [^,]*, the American Bittern\'s, from its wider scan, on 6 December, '
             + 'and those of the files found after these (\\d+), (\\d+) in all, on 7 December, and those of the (\\d+) files that came on 9 December on that day, '
-            + 'and those of the (\\w+) that came on 10 December on that day\\)'),
-            [FIRST_IMPORT.length, cutOn5December.length, cutOn5December.length, CUT_ON_7_DECEMBER.length, CUT_ON_9_DECEMBER.length, CUT_ON_10_DECEMBER.length]],
+            + 'and those of the (\\w+) that came on 10 December on that day'
+            + ', and on 10 December those of the (\\w+) files? whose rows? names? a fault that stays\\)'),
+            [FIRST_IMPORT.length, cutOn5December.length, cutOn5December.length, CUT_ON_7_DECEMBER.length, CUT_ON_9_DECEMBER.length, CUT_ON_10_DECEMBER.length, CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.length]],
         ['how many plates the review left out', /\((\d+) left out for good,/, [Object.keys(decisions.drop).length]],
-        ['why plates are held back', new RegExp('(\\d+) are held back: (\\d+) whose file was changed after the scan was made '
-            + '\\(the page says so, in its file history or, for card (\\d+), in its "Other versions" field\\), '
-            + '(\\d+) whose file carries a copyright notice in its embedded data \\([^)]*\\), '
-            + '(\\d+) whose page states a licence that asks for credit while its record does not hold the credit yet \\([^()]*, card (\\d+), [^()]*\\), '
-            + '(\\d+) whose page says that the plate shows another bird than the card\'s \\(the Emu\'s, card 286: .*?\\), '
-            + '(\\d+) whose cut loses a pale bird with the paper, (\\d+) whose bird cannot be taken out of its painted scene whole, '
-            + 'and (\\d+) whose cut with the painted scene left out is not in the pack yet \\([^()]*, card (\\d+)\\)\\.'), [
-            Object.keys(held).length, why(/^The file is not the scan as it was made\./), ...otherVersions.map(Number),
-            why(/^The file's embedded data names .* copyright/),
-            uncredited.length, ...uncredited.map(Number),
-            why(/^The plate shows another bird than the card's\./), why(/^The cut loses the bird\./),
-            why(/^The plate is a painted scene, and its bird cannot be taken out of it whole\./), sceneWaits.length, ...sceneWaits.map(Number),
-        ]],
+        // A clause for each reason that holds a plate back today, in this order, and none for a reason that holds none:
+        // the sentence is looked for with exactly those clauses, so one that lost its last plate, or one that is missing, fails.
+        ['why plates are held back', new RegExp(`(\\d+) are held back: ${noteClauses.map(([, words], at) =>
+            `${at > 0 && at === noteClauses.length - 1 ? 'and ' : ''}(\\d+) ${words}`).join(', ')}\\.`),
+            [Object.keys(held).length, ...noteClauses.flatMap(([count, , cards]) => [count, ...cards])]],
+        ['how many painted scenes were listed later', /for a leaf that the search did not list: its row says so \(`later`\), and (\w+) such rows? (?:is|are) in the list today\./,
+            [scenesListedLater.length]],
         ['whose scans the plates under a licence are', /The (\d+) plates that came in this way are scans the Biodiversity Heritage Library put on Flickr under CC BY 2\.0,/,
             [fromFlickr.length]],
         ['for how many plates under a licence the records hold no other scan', /For the (\d+) under CC BY 2\.0 the records hold no other scan of the same plate,/, [under('CC BY 2.0')]],
         ['how many plates are under CC BY-SA', /(\w+) plates? of the pack (?:is|are) under CC BY-SA today, and (\w+) plates? (?:is|are) held back for such a licence\./,
             [underShareAlike, shareAlike.length]],
+        // The search's own rows, by what became of each: the rows that were listed later are counted in a sentence of their own (below).
         ['what became of the painted scenes of the books', new RegExp('found (\\d+) such plates, .*? '
             + '(\\d+) are in the pack with the scene left out \\(`in`, with the batch\\), '
             + '(\\d+) were cut with the scene left out and are not in the pack yet \\(`waits`[^()]*\\), '
             + '(\\d+) were not cut because the bird has a plate already, '
             + '(\\d+) because of what was known of the plate before any cutting \\([^()]*\\), '
             + 'and (\\d+) were cut and are `skipped` because the bird cannot be taken out of its painted scene whole,'), [
-            scenes.length, scenesIn.length, scenesWaiting.length, skippedFor(row => HAS_PLATE.test(row.why)),
+            scenesOfTheSearch.length, scenesIn.length - scenesListedLater.length, scenesWaiting.length, skippedFor(row => HAS_PLATE.test(row.why)),
             skippedFor(row => !HAS_PLATE.test(row.why) && !NOT_WHOLE.test(row.why)), skippedFor(row => NOT_WHOLE.test(row.why)),
         ]],
         ['on how many plates the French national library has which name',
