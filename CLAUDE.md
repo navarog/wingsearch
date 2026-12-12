@@ -4624,16 +4624,16 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   Closed by the person, or opened on another question, it starts at the top.
 - **Leaving a card goes back to where it was opened from.**
   A card that was opened from a result is left by a step back in the history (see "Leaving a card"),
-  so its cross,
+  so "Back" in its bar,
   Escape,
   a click beside the sheet and Back all return to the entry of the question,
   with the question in its address and the reader's place as it was,
   and the list is one press further,
   by the question's own Close.
   No entry is added, so Back from the question does not lead to the card that was just left.
-  The bar of the card's page says nothing of where it leads: it has one cross on every card.
-  A card that is loaded anew is still a card that was opened on the site, because the mark that says so is the history entry's own: its cross leads to the question.
-  A card opened from a result in a tab of its own has nothing behind it, and its cross puts the list in its place.
+  The bar of the card's page says nothing of where it leads: it has the one word "Back" on every card.
+  A card that is loaded anew is still a card that was opened on the site, because the mark that says so is the history entry's own: its "Back" leads to the question.
+  A card opened from a result in a tab of its own has nothing behind it, and its "Back" puts the list in its place.
 - **Its words are rows of the translation sheets; the rulings are searched in English.**
   The page's own texts go through the lookup like every text of the site (see "Internationalization"),
   each a whole sentence with its places:
@@ -4885,7 +4885,7 @@ So every ruling, in every place the site shows one, has a small mark after its s
   Only where the window has no room under the button either is the box at its mark, as it is on a ruling that is shown in English.
   A ruling that is shown in English has its note where it always was.
 - **No box stands over the bar of a card's page** (`barOver()` in `note-box.ts`).
-  A box is drawn over everything, the page's bar and its cross too, and over the cross it takes the press that was to leave the card.
+  A box is drawn over everything, the page's bar and what leaves the card too ("Back" in the bar, a cross until the page's new look), and over that it takes the press that was to leave the card.
   So where a bar stays over the page that the mark scrolls in,
   the room for a box begins at the bar's foot and not at the window's top:
   the box of a translated ruling's note stands over what is above its ruling only where that is under the bar.
@@ -5112,7 +5112,11 @@ There is no compile-time locale build.
   On a button that closes a dialog (`matDialogClose`) `appLabel` also hands the name to that directive's own `aria-label` input:
   Material writes the attribute there itself and takes off one that was put on any other way,
   which left both Close buttons without a name until the browser tests said so.
-  Those two, the cross of a card's page and the cross of a bonus card's dialog, no longer close a dialog themselves (see "Leaving a card"), so no button of the site has both today.
+  Those two were the cross of a card's page and the cross of a bonus card's dialog,
+  and neither is there any more:
+  a card's page is left by "Back" in its bar,
+  which closes no dialog itself (see "Leaving a card"),
+  so no button of the site has both today.
   A text kept in a table in code is marked `phrase('…')` ([src/app/phrase.ts](src/app/phrase.ts)),
   which does nothing but name it for the test,
   and the template hands it over with `[appWords]="pack.display"`.
@@ -6826,7 +6830,8 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   and on a card 400px wide a hummingbird's two links stood beside their title and gave 28px up.
   `SpeciesLinksComponent` now sets a line that is longer than the card is wide in smaller letters (`fitLine`, at once and not in a later frame, so the line is never drawn at the larger size first):
   13.5px on a phone 320px wide,
-  14px at 761px,
+  15.5px at 860px,
+  where the card beside the rest is at its narrowest,
   the stylesheet's 15 or 16px wherever the line fits,
   and 11px for the longest line there is (a "Wikipedia (English)" after the other two, in another language, on the narrowest card).
   A card that was drawn before its links were known keeps the place whether or not it turns out to have links (`.rail.links-late`):
@@ -7148,10 +7153,13 @@ The pages come in batches, and nothing here is written for a number of them: a t
   **A part added after the bird side, or the bird side moved up the sheet, would move with its arrival.**
   `e2e/bird-side.spec.ts` holds both orders on three birds, and with the historical plates chosen on the one of them that has a plate.
 - **Under a plate, the room of the plate's credit is held.**
-  A bird's plate stands above the part below 1200px, for every visitor, and its credit arrives after the page is drawn (see "A bird's page").
-  So on a sheet that has the part (`.sheet:has(> .bird-side)`) the page holds the credit's room below 1200px as well: the room of the plate's narrowest column, the 270px one, at every width.
+  A bird's plate stands above the part at every width, for every visitor, and its credit arrives after the page is drawn (see "A bird's page").
+  From 860px the plate has a column of its own in the container "Bird", and that column holds the credit's room on every page.
+  Below 860px the plate follows the fan art,
+  and there a container that goes on with the part (`.with-plate .bird-box:has(> .bird-side) > .hero`) holds the credit's room as well:
+  the room the plate's column has for a bird's page.
   The number is that column's own for a bird's page, written a second time at the end of `bird-card-detail.component.scss`.
-  A hummingbird's page that has the part holds the same room, the bird's, which is more than a hummingbird's credit takes.
+  A hummingbird's page that has the part holds the same room below 860px, the bird's, which is more than a hummingbird's credit takes.
   `test/bird-side.test.mjs` fails when they differ, so **a plate import that raises the column's room raises the room there in the same commit**.
   `e2e/bird-side.spec.ts` holds the credit back,
   lets it go and requires every part of the sheet to begin where it began:
@@ -7786,7 +7794,7 @@ a template or a language file.
   and `e2e/fan-art-section.spec.ts` holds everything outside that part to its place then;
   the block stood after the fan art at first and that test went red,
   the block 352px lower.
-  A plate's credit arrives after the page is drawn, and below 1200px a page that ends with its plate holds no room for it.
+  A plate's credit arrives after the page is drawn, and below 860px a page that ends with its plate holds no room for it.
   Nothing that the page asks for its parts arrives above the block after the page is shown, so in English the block never moves.
   In another language the words above it can change when the language file arrives after the page is shown (see "A bird's page"), and the block then begins somewhere else.
   That was measured with the language file held back until the page was shown, in German, Polish and Japanese, at 1280px and on a phone 390px wide.
@@ -8130,14 +8138,17 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   The puzzle's components are standalone and the card's page is the app module's, so the page is made by its class (`MatDialog.open`) and no template of the puzzle names it.
   The page is handed its way out (`leave` of `CardPageData`),
   and its dialog closes nothing by itself:
-  the cross of its bar,
+  "Back" in its bar,
   a click beside the sheet and Escape each ask the puzzle to leave the card (see "Leaving a card").
   The page has no step to the bird before or after, here as on the list.
   - **The address stays `/birdle`, and the card is a history entry of its own.**
     `showCard()` in `daily-page.component.ts` adds an entry with the same address whose state names the bird (`CARD_MARK`).
     It goes through Angular's `Location`, which ends at the browser's own two functions, and it hears of Back and Forward through `Location` as well (see "View in the address" for why nothing else may).
     Back closes the card, Forward opens it again, and one more Back leaves the puzzle.
-    The cross, Escape and a click beside the sheet go Back (`leaveCard()`), and the entry that step ends at closes the card, so every way out ends on the puzzle's entry and none leaves an entry behind.
+    "Back" in the bar,
+    Escape and a click beside the sheet go Back (`leaveCard()`),
+    and the entry that step ends at closes the card,
+    so every way out ends on the puzzle's entry and none leaves an entry behind.
     In a tab whose history begins on the card's entry there is nothing to go back to: the card closes where it stands and the mark is taken off that entry (`cardClosed()`).
     A page loaded again on the card's entry shows the puzzle with the card open, because a browser keeps an entry's state; the game is in `localStorage` either way.
     The card's own address, `/card/<id>`, is the list's: the puzzle is not on the page there, and a page loaded again on it would show the list.
@@ -10885,7 +10896,7 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   `test/fonts.test.mjs` fails on a list without the property, with the line and what to write.
   Left as they are:
   a list of generic families alone,
-  which asks for a font of the device on purpose (`system-ui, sans-serif`, for the cross of a card's page and the sign of a page that waits),
+  which asks for a font of the device on purpose (`system-ui, sans-serif`, for the sign of a page that waits),
   and the part about the bird,
   which says that it is English and whose style sheet is taken in (`STACKS_LEFT` in the test).
   Not left: the mark of a part whose texts are shown in a language, whose box holds the site's own words and names the property as the site's two other notes do (see "The part's texts in a language").
@@ -11060,11 +11071,11 @@ the plate's frame stands empty over the plate's whole credit:
 the worker answers the picture with 504 (a screen that is given the larger picture asks for that first, gives it up and asks for the card's),
 the `<img>` stays in the frame without a picture,
 and nothing is drawn in its place.
-On a phone 390px wide that is an empty frame of 358 by 545px for the Alpine Swift, and at 1280px one of 270 by 411px.
+On a phone 390px wide that is an empty frame of 358 by 545px for the Alpine Swift, and at 1280px one of 320 by 487px.
 It is left as it is,
 as a place of the "Fan art" part whose picture did not arrive keeps its credit;
 whether the place should be given up then is for the site's owner to rule,
-and giving it up would move the page in sight from 1200px,
+and giving it up would move the page in sight from 860px,
 as a file of credits that fails late does.
 **Which visitor meets the empty frame follows the display.**
 A visitor who has chosen nothing is shown the plates on the cards of the list,
@@ -11224,7 +11235,7 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
   Unlike the sets it is **not** kept in a cookie, because it narrows rather than describing a collection, and Reset clears it.
   `displayedStats.fanArtCards` is the count on its toggle.
 - A bird's page shows both beak directions where they score differently: 39 birds, judged by left/right the way the beak filter reads a card, so the Great Crested Grebe's `LL` → `L` does not count.
-  The line stands with the card's facts, under the fold (see "A bird's page").
+  The line stands with the card's facts, under the tiles of the card in words (see "A bird's page").
   **The page shows nothing else of the pack's card.**
   Until 6 December 2026 its "Fan art" part had a small heading "Fan Art Pack" with the card's flavour text under it,
   which on most cards is the credit of the card's artist,
@@ -11916,7 +11927,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   right or both.
   On the pages of 21 birds that have a plate such a visitor's card then draws no beak icon (counted on 8 Dec 2026: the birds with a plate whose beak faces neither way),
   and the credit's "The beak icon shows the printed direction." speaks of an icon that is not there;
-  the direction is under the fold "The card in words".
+  the direction is one of the tiles of "The card in words".
   The Great Crested Grebe's page is not one of them: its mark, `LL`, counts as facing left and only left (`LeftBeakDirections`), and its card draws the icon that faces left.
   It was a twenty-second until that icon's function, `getBeakDirectionIcon()`, gave what `beakDirectionIcons()` gives everywhere else: it read a table of its own, which had no `LL`.
   The sentence is a row of the translators' sheets and was left as it is: what it should say is for the site's owner to rule.
