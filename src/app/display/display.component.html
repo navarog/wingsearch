@@ -15,7 +15,7 @@
       <!-- A tile is what a press opens: the card in its place and, on a narrow screen, the card's name
       under it in the page's type. The name is the tile's own name for a screen reader, so it is
       said once: the one under the card is hidden from it. -->
-      <div class="card-tile">
+      <div class="card-tile" [class.asks-for-art]="asksForArt(card)">
         @if (isBirdCard(card)) {
           <mat-card appAnalyticsEvent="Bird detail" [eventLabel]="card['Common name']" appCount="card-opened-bird"
             class="opens" routerLink="/card/{{card.id}}" appPressToOpen [attr.aria-label]="name(card)">
@@ -29,6 +29,13 @@
             <div class="card-face"><app-hummingbird-card [card]="card" [artWhenNear]="true"></app-hummingbird-card></div>
             <span class="card-name" aria-hidden="true" [appEnglish]="nameInEnglish(card)">{{ name(card) }}</span>
           </mat-card>
+        }
+        <!-- A bird for which no free painted plate was found: the sign that asks for a hand-made
+        picture of it. It is a link to the form, so it stands here, beside the card's control and
+        never inside it, and lies over the silhouette. After the card, so that Tab comes to the
+        card first. -->
+        @if (asksForArt(card)) {
+          <app-art-wanted [card]="card"></app-art-wanted>
         }
         @if (isBonusCard(card)) {
           <mat-card appAnalyticsEvent="Bonus detail" [eventLabel]="card.CardType" appCount="card-opened-bonus"

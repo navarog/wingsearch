@@ -195,6 +195,14 @@ $above-first-row: 20px;
     pointer-events: none;
 }
 
+// The tile of a card that hand-made art is asked for is the box its sign is laid out in
+// (`app-art-wanted`), over the card. Only such a tile is a positioned box: a browser paints what is
+// in a positioned box in a later pass, and every other tile is laid out and painted as it was
+// before there was a sign.
+.card-tile.asks-for-art {
+    position: relative;
+}
+
 :host {
     display: block;
     padding: 0 5px;

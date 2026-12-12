@@ -7,6 +7,15 @@ $measure: 540px;
 
 // ---- the container "Card" ----
 
+// On the page of a card that hand-made art is asked for, the card's place is the box the sign is
+// laid out in (`app-art-wanted`), and so a positioned one. Only there. A browser paints a positioned
+// box in a later pass than what follows it on the page: with every card's place positioned, the
+// card's shadow lay over the tops of the letters under it (the species links' title), a few pixels
+// a shade off on every bird's page. The page of every other card is painted as it was.
+.card-content.asks-for-art {
+    position: relative;
+}
+
 // The species links are fetched when the first card is opened. They are a title and one line of links,
 // 74px high at every width (their own stylesheet has the two lines). Their place is held at that
 // height until they are known, and stays held for a card that was drawn before they were: neither
