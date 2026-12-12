@@ -1,3 +1,7 @@
+// The room between the top of the list's box and its first row: the grid's margin, and where the
+// list's fill begins.
+$above-first-row: 20px;
+
 // What a press opens: the card and, on a narrow screen, its name under it. The element is a
 // `mat-card` and takes nothing of Material's look: no fill, no shadow and no padding of its own.
 // The card stands on the page's ground.
@@ -64,7 +68,7 @@
     // contents want more room.
     grid-template-columns: repeat(1, minmax(0, 1fr));
     gap: var(--ws-s3) 10px;
-    margin: 0 auto 20px;
+    margin: $above-first-row auto 20px;
     max-width: 1400px;
 }
 
@@ -191,18 +195,19 @@
     pointer-events: none;
 }
 
-// The room above the first row is the list's own margin and not the grid's: the list's box, and so
-// its fill, begins where the first row begins.
 :host {
     display: block;
-    margin-top: 20px;
     padding: 0 5px;
 }
 
-// The list has the page's ground as its own fill. The band above the list draws a picture as large
-// as the window lets it, and that picture reaches down behind the list: without a fill a card's name
-// and the line after the last card stood on the picture, and could not be read where it is dark.
-// A list that holds nothing paints nothing.
+// The list has the page's ground as its own fill, from its first row down. The band above the list
+// draws a picture as large as the window lets it, and that picture reaches down behind the list:
+// without a fill a card's name and the line after the last card stood on the picture, and could not
+// be read where it is dark. The list is an item of the shell's column, so the grid's margin above
+// the first row lies inside the list's box: the fill begins under that margin, and the picture ends
+// at the first row's top edge and not in the open room above it. (The fill is written as a picture
+// of one colour, because a plain colour cannot begin part of the way down a box.) A list that holds
+// nothing paints nothing.
 :host:has(.card-grid > *) {
-    background-color: var(--ws-ground);
+    background: linear-gradient(var(--ws-ground), var(--ws-ground)) 0 $above-first-row no-repeat;
 }

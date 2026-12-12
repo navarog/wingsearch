@@ -10951,7 +10951,9 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   and the darkest of it 1 to 1.
   The line after a short list lay on it there too, and in a tall or a wide window (measured at 900x1200, 1024x1366, 1920x1200 and 2560x1440).
   So `app-display` paints `--ws-ground` behind everything it holds, and the band's picture ends at the top edge of the first row.
-  The 20px above the first row are the list's own margin and not the grid's, so that the list's box begins with the first row: nothing stands at another place for it.
+  The fill begins 20px under the top of the list's box: the list is an item of the shell's column, so the grid's margin above the first row lies inside its box.
+  It is written as a picture of one colour (`linear-gradient`), because a plain colour cannot begin part of the way down a box.
+  The box itself is where it was: `e2e/question-leaves.spec.ts` holds its top to its place under the links.
   A list that holds nothing paints nothing (`:host:has(.card-grid > *)`).
   **A text that is added to the list stands on that fill.**
   **A text put under the band in another way, outside `app-display`, stands on whatever the band paints there**, and is measured by its pixels as these are.
