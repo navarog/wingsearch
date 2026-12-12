@@ -2,9 +2,9 @@
     display: block;
 }
 
-// The row's own box in the room under the search panel. How tall that room is (`--room-below`) and
-// the grid of a first visit are the search form's (search.component.scss); what the row does with
-// them is here, because the form's stylesheet is at the size at which the build warns.
+// The row's own box in the room under the search panel. How tall that room is (`--room-below`) is
+// the search form's (search.component.scss); what the row does with it is here, because the form's
+// stylesheet is at the size at which the build warns.
 @media screen and (min-width: 850px) {
     :host {
         max-width: 700px;
@@ -12,7 +12,6 @@
         // how much that is. While the row is empty the foot is padding, and the links are pulled up
         // into it. The least height is the room less the foot in both cases, so that it does not
         // change when chips appear: a change of it would slide, as it does with the panel.
-        // Nothing when the form holds the question: the links follow the form then.
         min-height: calc(var(--room-below) - var(--room-foot, 0px));
         padding-bottom: var(--room-foot, 0px);
         margin: 0 auto;
@@ -25,20 +24,6 @@
     // needs more than the rest of the room pushes the links and the cards down.
     :host-context(app-search.with-chips) {
         padding-bottom: 0;
-    }
-
-    // A first visit, with the panel closed: the row is a column of the form's grid, beside the
-    // cookie question.
-    :host-context(app-search.with-question .search-area:not(.expanded)) {
-        grid-area: 1 / 2 / 3 / 3;
-        // The keyword, and not 0. The moment the question is answered, or is taken out of the
-        // form by the footer's "Cookie settings", the row has the room's 300px again as its
-        // least height. A transition runs from one length to another and never from a keyword,
-        // so the room is there in one step. From 0 the transition above played: the cards
-        // jumped up to the panel and slid down again. (The form's grid keeps the room's height
-        // meanwhile, and is what slides when the panel opens and closes: search.component.scss.)
-        min-height: auto;
-        margin: 0;
     }
 }
 
@@ -110,9 +95,7 @@
 }
 
 // Nothing in the row is wider than the row: a chip is at most as wide as it, and a long label, or a
-// long word of the search in a note, breaks where it has to. The row is narrow on a phone, and on a
-// first visit to a wide screen it stands beside the cookie question (search.component.scss), where a
-// chip that stuck out of it would be under the question.
+// long word of the search in a note, breaks where it has to. The row is narrow on a phone.
 .understood-chip {
     max-width: 100%;
 }

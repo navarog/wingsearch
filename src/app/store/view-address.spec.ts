@@ -6,7 +6,7 @@ import { LANGUAGE_CODES } from './languages'
 import { tokenize } from './sentence-search'
 import {
     AddressView, Home, QUESTION, RANGE_STEPS, VIEW_PARAMS, changedFields, defaultQuery, fromParams, homeView, languageIn, questionIn,
-    searchWithView, searchWithoutView, serialize, toParams,
+    searchWithView, serialize, toParams,
 } from './view-address'
 
 // A visitor who owns everything and reads English: for them the plain address is the site's defaults.
@@ -367,25 +367,6 @@ describe('the view in the address', () => {
             expect(fromParams('lang=fr', everything())).toEqual(view(() => {}, 'fr'))
         })
 
-        // A visitor who has not answered the cookie question keeps nothing, so a language they picked is
-        // carried by the address: it is said there also where it is what the plain address would show.
-        it('says a language that only the address can hold, their own included', () => {
-            const carrying = (language: string, home = everything()): Home => ({ ...home, language, carried: language })
-
-            expect(address(view(() => {}, 'en'), carrying('en'))).toBe('lang=en')
-            expect(address(view(() => {}, 'de'), carrying('de'))).toBe('lang=de')
-            expect(address(view(query => query.fanArt = true, 'de'), carrying('de'))).toBe('fanart=on&lang=de')
-            expect(address(view(query => query.main = 'osprey', 'en'), carrying('en'))).toBe('find=osprey&lang=en')
-            // The sets are said beside it where they are not all on: such an address is complete in itself.
-            expect(address({ ...homeView(mine()), language: 'de' }, carrying('de', mine())))
-                .toBe('expansion=base,european&promo=asia,ca,europe,nz,uk&lang=de')
-            // A view in another language than the carried one goes by the rules it always had.
-            expect(address(view(() => {}, 'en'), { ...everything(), carried: 'de' })).toBe('')
-            expect(address(view(() => {}, 'fr'), { ...everything(), carried: 'de' })).toBe('lang=fr')
-            // And it reads back as the same view.
-            expect(fromParams('lang=en', carrying('en'))).toEqual(view(() => {}, 'en'))
-        })
-
         it('finds the language an address names', () => {
             expect(languageIn('?find=owl&lang=de')).toBe('de')
             expect(languageIn('lang=JP')).toBe('ja')
@@ -498,7 +479,7 @@ describe('the view in the address', () => {
                 // Written again, it is the same address: it does not change under the visitor.
                 expect(searchWithView(search, toParams(fromParams(search, home), home))).withContext(context).toBe(search)
                 // Nothing in it is left for the router, and the router reads the same values out of it.
-                expect(searchWithoutView(search)).withContext(context).toBe('')
+                expect(searchWithView(search, [])).withContext(context).toBe('')
                 expect(router.parse('/' + search).queryParams).withContext(context)
                     .toEqual(Object.fromEntries(params))
 
@@ -544,7 +525,7 @@ describe('the view in the address', () => {
                 // The address from before: the same view without the filter, and that view's address.
                 expect(fromParams(before, home)).withContext(context).toEqual(without)
                 expect(searchWithView(before, toParams(fromParams(before, home), home))).withContext(context).toBe(search)
-                expect(searchWithoutView(before)).withContext(context).toBe('')
+                expect(searchWithView(before, [])).withContext(context).toBe('')
 
                 if (shown.query.fanArt) {
                     asked++
@@ -563,15 +544,15 @@ describe('the view in the address', () => {
 
     describe('beside the parameters of others', () => {
         it('takes the view out of a query string and leaves the rest as it is written', () => {
-            expect(searchWithoutView('')).toBe('')
-            expect(searchWithoutView('?')).toBe('')
-            expect(searchWithoutView('?find=heron&nest=bowl')).toBe('')
-            expect(searchWithoutView('?utm_source=news+letter&find=heron&utm_medium=e%2Dmail&nest=bowl&x')).toBe(
+            expect(searchWithView('', [])).toBe('')
+            expect(searchWithView('?', [])).toBe('')
+            expect(searchWithView('?find=heron&nest=bowl', [])).toBe('')
+            expect(searchWithView('?utm_source=news+letter&find=heron&utm_medium=e%2Dmail&nest=bowl&x', [])).toBe(
                 '?utm_source=news+letter&utm_medium=e%2Dmail&x')
-            expect(searchWithoutView('?fbclid=AbC&lang=de')).toBe('?fbclid=AbC')
+            expect(searchWithView('?fbclid=AbC&lang=de', [])).toBe('?fbclid=AbC')
             // A name is a name however it is encoded.
-            expect(searchWithoutView('?%66ind=heron&n%65st=bowl&a=1')).toBe('?a=1')
-            expect(searchWithoutView('?%=1&%E0%A4%A=2&find=3')).toBe('?%=1&%E0%A4%A=2')
+            expect(searchWithView('?%66ind=heron&n%65st=bowl&a=1', [])).toBe('?a=1')
+            expect(searchWithView('?%=1&%E0%A4%A=2&find=3', [])).toBe('?%=1&%E0%A4%A=2')
         })
 
         it('puts the view after them', () => {
@@ -592,12 +573,12 @@ describe('the view in the address', () => {
         })
 
         // The question of the rules question page: no part of a view, and one of the site's names all the
-        // same, so that it is taken out of whatever is shown to another script wherever the view is.
+        // same, so that the router never sees it and it is written where the view is.
         it('owns the name of the rules question, which no view writes or reads', () => {
             expect(QUESTION).toBe('ask')
-            expect(searchWithoutView('?ask=Can+I+look+through+the+discard+pile%3F')).toBe('')
-            expect(searchWithoutView('?utm_source=x&ask=pink%20power&find=heron')).toBe('?utm_source=x')
-            expect(searchWithoutView('?%61sk=pink')).toBe('')
+            expect(searchWithView('?ask=Can+I+look+through+the+discard+pile%3F', [])).toBe('')
+            expect(searchWithView('?utm_source=x&ask=pink%20power&find=heron', [])).toBe('?utm_source=x')
+            expect(searchWithView('?%61sk=pink', [])).toBe('')
 
             const asked = fromParams('?ask=heron&nest=bowl', everything())
             expect(asked).toEqual(fromParams('?nest=bowl', everything()))
@@ -614,10 +595,10 @@ describe('the view in the address', () => {
             expect(questionIn('?q=pink+power&query=pink&search=pink')).toBe('')
         })
 
-        // Google's tag, where the Analytics property has "Site search" switched on, looks in the address bar
-        // itself for these five names and sends the value it finds as the visitor's search term, whatever
-        // page address the site gave it. So the view may not use one of them, for the search text or for
-        // anything else; a link that carries one is not read, and the parameter stays as it was written.
+        // A tag that reads the address bar for a site search goes by these five names (Google's does, where
+        // a property has "Site search" switched on) and sends the value it finds as the visitor's search
+        // term. The site loads no such tag. The view uses none of the names all the same, for the search
+        // text or for anything else; a link that carries one is not read, and the parameter stays as it was written.
         const GOOGLE_READS_AS_A_SEARCH = ['q', 's', 'search', 'query', 'keyword']
 
         it('owns no name that Google\'s tag reads from the address bar as a site search', () => {
@@ -642,7 +623,7 @@ describe('the view in the address', () => {
                 const bowlNests = view(query => Object.keys(query.nest).forEach(nest => query.nest[nest] = nest === 'bowl'))
 
                 expect(fromParams(search, everything())).toEqual(bowlNests)
-                expect(searchWithoutView(search)).toBe(`?${name}=heron`)
+                expect(searchWithView(search, [])).toBe(`?${name}=heron`)
                 expect(searchWithView(search, toParams(fromParams(search, everything()), everything()))).toBe(search)
             })
         })
@@ -753,9 +734,9 @@ describe('the view in the address', () => {
             expect(fromParams('fanart=maybe&nest=bowl', everything())).toEqual(fromParams('nest=bowl', everything()))
         })
 
-        it('still owns the name, so that it is taken out of an address and kept from another script', () => {
+        it('still owns the name, so that it is taken out of an address', () => {
             expect([...VIEW_PARAMS]).toContain('fanart')
-            expect(searchWithoutView('?utm_source=x&fanart=on')).toBe('?utm_source=x')
+            expect(searchWithView('?utm_source=x&fanart=on', [])).toBe('?utm_source=x')
             expect(searchWithView('?fanart=on&utm_source=x&find=owl', toParams(fromParams('?fanart=on&utm_source=x&find=owl', everything()),
                 everything()))).toBe('?utm_source=x&find=owl')
         })

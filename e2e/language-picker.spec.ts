@@ -1,7 +1,6 @@
 import { Page } from '@playwright/test'
 import { test, expect, tiles, openFilters, languageButton, languagePanel, languageRow, searchBox } from './fixtures'
 import { manyLanguages, withLanguages } from './made-up-languages'
-import { QUESTION } from './count-lines'
 
 // The language picker: a button among the filters, where the language select stood, and the panel
 // it opens. It is made for sixty languages and more, and the site's own list has twelve, so these
@@ -401,10 +400,10 @@ test('the panel hangs under its button where the window has the room there', asy
   expect(now.focus).toBe(true)
 })
 
-// ---- A first visit: the button and the panel with the cookie question unanswered ----
+// ---- A first visit: the button and the panel ----
 
 for (const size of [{ width: 1280, height: 800 }, { width: 1000, height: 800 }, { width: 390, height: 844 }]) {
-  test(`with the cookie question unanswered at ${size.width}x${size.height}, the button, its neighbours in the filters and every part of the open picker take a press at their middle`, async ({ page, context, isMobile }) => {
+  test(`on a first visit at ${size.width}x${size.height}, the button, its neighbours in the filters and every part of the open picker take a press at their middle`, async ({ page, context, isMobile }) => {
     test.skip(isMobile !== (size.width < 600), 'a phone\'s size in the phone project, the others in the desktop project')
     await context.clearCookies()
     await page.setViewportSize(size)
@@ -412,7 +411,6 @@ for (const size of [{ width: 1280, height: 800 }, { width: 1000, height: 800 }, 
     await page.goto('./')
     await expect(tiles(page)).toHaveCount(18)
     expect(made.times()).toBe(1)
-    await expect(page.getByRole('region', { name: QUESTION })).toBeVisible()
     await openFilters(page)
 
     // What a press at the middle of each such control would hit instead of it. A control outside a
@@ -441,14 +439,13 @@ for (const size of [{ width: 1280, height: 800 }, { width: 1000, height: 800 }, 
     const parts = await missed('app-language-picker .find input, app-language-picker .find button, app-language-picker .row')
     expect(parts.tried).toBeGreaterThan(70)
     expect(parts.missed).toEqual([])
-    // With the panel closed again the button, its neighbours, the question and the search field are
+    // With the panel closed again the button, its neighbours and the search field are
     // where a press finds them.
     await page.keyboard.press('Escape')
     await expect(languagePanel(page)).toHaveCount(0)
-    expect((await missed(`${beside}, app-consent button, mat-panel-title mat-form-field`)).missed).toEqual([])
+    expect((await missed(`${beside}, mat-panel-title mat-form-field`)).missed).toEqual([])
     await expect(searchBox(page)).toBeEditable()
-    await expect(page.getByRole('region', { name: QUESTION })).toBeVisible()
-    // Nothing was stored by looking: the question is still unanswered and no language is kept.
+    // Nothing was stored by looking: no language is kept.
     expect((await context.cookies()).map(cookie => cookie.name)).toEqual([])
   })
 }

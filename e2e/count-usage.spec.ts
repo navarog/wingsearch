@@ -21,8 +21,8 @@ import { test, expect, openFilters, pickLanguage, searchBox, tiles } from './fix
 // test ends with `leave()`, which also fails on a name of use that was sent twice after one page
 // load, with a field beside it, or to another address than the visits address.
 //
-// What is held here: every screen by a press and by an address, for each of the three answers a
-// visitor can have given, at both sizes; every button of every row of the filter panel by its own
+// What is held here: every screen by a press and by an address, without a views address and with
+// one, at both sizes; every button of every row of the filter panel by its own
 // name; a sample of the bonus cards and of the cards of each kind by their numbers (every card's
 // name is made and sent in count.service.spec.ts); every section of the part about the bird;
 // what a typed search came to; every language; that a card opened over Birdle tells nothing, and
@@ -34,7 +34,6 @@ import { test, expect, openFilters, pickLanguage, searchBox, tiles } from './fix
 
 const visit = `${VISITS} p=/`
 const WORD = 'zzyzxq'
-const WHO = [[undefined, 'has not answered'], ['denied', 'declined'], ['granted', 'accepted']] as const
 
 const json = (file: string) => JSON.parse(readFileSync(file, 'utf8'))
 type Row = { id: number, 'Common name'?: string, 'Bonus card'?: string, 'Scientific name'?: string, rulings?: { text: string }[] }
@@ -83,12 +82,11 @@ const closeCard = async (page: Page) => {
   await expect(page.getByRole('dialog')).toHaveCount(0)
 }
 
-for (const [consent, who] of WHO) {
-  // The visitor who declined has a views address set: nothing of all this goes there.
-  const views = consent === 'denied' ? VIEWS : ''
-  const visitor = (browser: Parameters<typeof counted>[0], baseURL: string, more = {}) => counted(browser, baseURL, { consent, views, more })
+// Each of these is tried without a views address and with one set, where nothing of all this goes there.
+for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a views address']]) {
+  const visitor = (browser: Parameters<typeof counted>[0], baseURL: string, more = {}) => counted(browser, baseURL, { views, more })
 
-  test.describe(`a visitor who ${who}`, () => {
+  test.describe(where, () => {
     test(`a screen says its name the first time it is drawn after a page load: the list${RULES_PAGE ? ', a card\'s page and the rules question page' : ' and a card\'s page'}, opened by a press`,
       async ({ browser, baseURL }) => {
         const told = await visitor(browser, baseURL)
@@ -138,10 +136,8 @@ for (const [consent, who] of WHO) {
         expect(told.views().filter(name => !/bird-part$/.test(name))).toEqual(['view-list', 'view-card-bird', ...(RULES_PAGE ? ['view-rulings'] : [])])
         for (const name of told.views()) expect(VIEW_NAMES).toContain(name)
         await expectOnlyNames(told)
-        // Google Analytics is told nothing of it, whatever the visitor answered.
-        for (const hit of told.hits) expect(hit.toString()).not.toMatch(/view-(list|card|rulings|bird-part|no-bird-part)|language-shown|count\.invalid/)
-        expect(told.google.length > 0, 'Google is asked exactly when the visitor accepted').toBe(consent === 'granted')
-        expect((await kept(told)).cookies.filter(cookie => !consent || !/^consent=/.test(cookie)), 'cookies but the site\'s own').toEqual([])
+        // No cookie comes of it.
+        expect((await kept(told)).cookies, 'cookies').toEqual([])
         await leave(told)
       })
 
@@ -245,12 +241,9 @@ for (const [consent, who] of WHO) {
             expect(told.plain()).toEqual(views ? [visit, `${VIEWS} p=wingsearch-view-list e=true`] : [visit])
             expect(names(told)).not.toContain('rules-link')
             expect(names(told).filter(name => /rulings/.test(name)), 'no name of the page, at either address').toEqual([])
-            // No word of the question and nothing of the address is in any request to the counter,
-            // and no word of the question in what Google is told, for the visitor who accepted.
+            // No word of the question and nothing of the address is in any request to the counter.
             const counter = told.counts.map(count => decodeURIComponent(count.url) + ' ' + JSON.stringify(count.headers)).join(' ')
             expect(counter).not.toMatch(new RegExp(`${WORD}|cowbird|ask=|rulings`))
-            const google = [...told.google, ...told.hits.map(String)].map(each => decodeURIComponent(each)).join(' ')
-            expect(google).not.toMatch(new RegExp(`${WORD}|cowbird|ask=`))
             await expectOnlyNames(told)
             await leave(told)
           })
@@ -274,13 +267,13 @@ for (const [consent, who] of WHO) {
             which.push(...names)
             return expect.poll(told.members, { message: `after ${names[0]} and the rest of its row`, ...soon }).toEqual(which)
           }
-          for (const [row, , buttons] of ROWS.filter(([row]) => half.includes(row))) {
+          for (const [row, buttons] of ROWS.filter(([row]) => half.includes(row))) {
             for (const [name] of buttons) await page.getByRole('button', { name, exact: true }).click()
-            await pressed(buttons.map(([, , value]) => member(row, value)))
+            await pressed(buttons.map(([, value]) => member(row, value)))
           }
           if (half.includes('filter-card-kinds')) {
             for (const [alt] of KINDS) await chip(alt).click()
-            await pressed(KINDS.map(([, , value]) => member('filter-card-kinds', value)))
+            await pressed(KINDS.map(([, value]) => member('filter-card-kinds', value)))
             for (const habitat of HABITATS) await chip(`${habitat} birds`).click()
             await pressed(HABITATS.map(habitat => member('filter-habitats', habitat)))
             await pickSets(page, SETS.map(([name]) => name))
@@ -290,7 +283,7 @@ for (const [consent, who] of WHO) {
           // That is every member of these families, as the site's data has them.
           expect(sorted(which)).toEqual(sorted(half.flatMap(membersOf)))
           // A button that is pressed again says nothing again, in either of the states it goes on to.
-          const again = ROWS.find(([row]) => half.includes(row))[2][0][0]
+          const again = ROWS.find(([row]) => half.includes(row))[1][0][0]
           for (const _press of [1, 2]) await page.getByRole('button', { name: again, exact: true }).click()
           await page.waitForTimeout(1500)
           expect(told.members()).toEqual(which)
@@ -457,8 +450,8 @@ for (const [consent, who] of WHO) {
       expect(told.controls()).toEqual(['filters-opened', 'language-opened', 'language-picked'])
       expect(told.members()).toEqual(['language-picked-de', 'language-picked-en', 'language-picked-fr'])
 
-      // A page loaded again is shown in the language that was picked last, for every visitor: a cookie keeps it for one who
-      // has answered, and the address carries it for one who has not. It is told once its words are there, and English is not.
+      // A page loaded again is shown in the language that was picked last: a cookie keeps it.
+      // It is told once its words are there, and English is not.
       await page.reload()
       await expect(tiles(page)).toHaveCount(18)
       await expect(page.locator('html')).toHaveAttribute('lang', 'fr')

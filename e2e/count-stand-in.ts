@@ -1,7 +1,7 @@
 import { Browser, BrowserContext, BrowserContextOptions, Page, Route } from '@playwright/test'
-import { STAND_IN, TAG, device } from './analytics-stand-in'
 import { CONTROL_NAMES, isCard, isControl, isLanguage, isMember, isMet, isUse, isView } from './count-names'
-import { ANALYTICS, COUNTER, expect } from './fixtures'
+import { device } from './device'
+import { COUNTER, GOOGLE, NO_GOOGLE, expect } from './fixtures'
 import { fromOwnServer } from './own-server'
 
 // A stand-in for the counter (GoatCounter), for the tests of the count without cookies.
@@ -74,9 +74,8 @@ export interface Counted {
    * have been read, so two requests that leave in the same moment can stand there either way round.
    */
   arrived: string[]
-  /** Every request to one of Google's hosts, and the hits Google's stand-in tag sent. */
+  /** Every request to a host of Google Analytics. They are refused, and there must be none: `leave()` fails on one. */
   google: string[]
-  hits: URLSearchParams[]
   /** Requests to any other host. They are refused. */
   others: string[]
   /**
@@ -110,7 +109,10 @@ export interface Counted {
 }
 
 export interface Visit {
-  /** The stored answer to the cookie question, if any. */
+  /**
+   * What an answer to the cookie question left in the browser: the site asked one until December
+   * 2026 and reads no answer now, so a visit with one is a visit like any other.
+   */
   consent?: 'granted' | 'denied'
   /** The views address the page is handed. Empty, as the build ships it, unless a test sets it. */
   views?: string
@@ -143,7 +145,7 @@ export function withAddresses(html: string, visits: string, views: string): stri
 
 /**
  * A visitor in a browser of their own that sees the build under the published name (or `shownAt`),
- * with the counter and Google answered here. `local` is the address the build is really served at.
+ * with the counter answered here. `local` is the address the build is really served at.
  */
 export async function counted(browser: Browser, local: string, visit: Visit = {}): Promise<Counted> {
   const { consent, views = '', visits = VISITS, asBuilt = false, shownAt = LIVE, counter = 'answers', pages = {}, worker = false,
@@ -152,7 +154,7 @@ export async function counted(browser: Browser, local: string, visit: Visit = {}
   const served = new URL(local)
   const context = await browser.newContext({ ...device(), serviceWorkers: worker ? 'allow' : 'block', ...more, baseURL: shownAt })
   const told: Counted = {
-    page: null, context, counts: [], arrived: [], google: [], hits: [], others: [], written: [], errors: [], consoleErrors: [],
+    page: null, context, counts: [], arrived: [], google: [], others: [], written: [], errors: [], consoleErrors: [],
     said: () => told.counts.filter(({ fields }) => !isUse(fields.p))
       .map(({ to, fields }) => [to, ...Object.entries(fields).map(([name, value]) => `${name}=${value}`)].join(' ')),
     inOrder: () => told.arrived.map(address => new URL(address)).filter(url => !isUse(url.searchParams.get('p')))
@@ -195,13 +197,8 @@ export async function counted(browser: Browser, local: string, visit: Visit = {}
     if (!/^(https?|wss?):/.test(address)) return route.fallback()
     const url = new URL(address)
     if (COUNTER.test(address)) return count(route)
-    if (ANALYTICS.test(address)) {
+    if (GOOGLE.test(address)) {
       told.google.push(address)
-      if (address === TAG) return route.fulfill({ contentType: 'text/javascript', body: STAND_IN })
-      if (address.startsWith('https://www.google-analytics.com/g/collect?')) {
-        told.hits.push(url.searchParams)
-        return route.fulfill({ status: 204, body: '' })
-      }
       return route.abort('blockedbyclient')
     }
     const made = pages[url.origin + url.pathname]
@@ -253,10 +250,11 @@ export function controlFaults(arrived: string[], visits: string[]): string[] {
   return faults
 }
 
-/** The end of a visit: nothing went wrong in the page, and it asked no host but the site, the counter and Google. */
+/** The end of a visit: nothing went wrong in the page, and it asked no host but the site and the counter. */
 export async function leave(told: Counted) {
   expect(told.errors, 'uncaught errors in the page').toEqual([])
-  expect(told.others, 'requests to a host that is neither the site, the counter nor Google').toEqual([])
+  expect(told.google, NO_GOOGLE).toEqual([])
+  expect(told.others, 'requests to a host that is neither the site nor the counter').toEqual([])
   expect(told.written, 'requests to the site itself that are not a GET').toEqual([])
   expect(controlFaults(told.arrived, [VISITS, SHIPPED_VISITS]), 'the names of use among what was counted').toEqual([])
   // A file of the site can still be on its way through the handler above when the test is done

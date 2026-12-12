@@ -3,7 +3,7 @@ import { Directive, ElementRef, HostListener, inject } from '@angular/core'
 // A card tile is a `mat-card` with a `routerLink`, not a link or a button: on any other element
 // RouterLink makes the host focusable (tabindex 0) but only listens for clicks, so a player who
 // tabbed to a tile could not open it. Enter and Space click the tile, which runs everything a
-// mouse click runs -- the RouterLink navigation and the analytics event -- and nothing else.
+// mouse click runs -- the RouterLink navigation and the count of the press -- and nothing else.
 @Directive({
   standalone: false,
   selector: '[appPressToOpen]',

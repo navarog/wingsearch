@@ -38,8 +38,6 @@ import { ControlName, CountService } from './count.service'
  *     of Enter on a link and of both on a fold's line, and what the site's own key handlers make
  *     of them on a card's tile and on a filter's button.
  *
- * It stands beside `appAnalyticsEvent` and knows nothing of it: what Google Analytics is told is
- * that directive's, with its labels, for a visitor who accepted. This one is for every visitor.
  * It listens outside Angular's zone, because counting draws nothing.
  */
 @Directive({
