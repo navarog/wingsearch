@@ -703,7 +703,9 @@ test.describe('Birdle', () => {
       // the second it is gone. Two steps in a row came before the page had drawn the first: no card was there yet,
       // so the wait for none held nothing, and the press on the link went nowhere or met the card, which opened late.
       await page.goBack()
-      await expect(cardPage(page).locator('h1')).toHaveText(name)
+      // The card that was left is a page too, a bonus card's as well, and is there for a moment yet beside the
+      // guessed bird's card: the page that is waited for is the one with the bird's name as its heading.
+      await expect(cardPage(page).filter({ has: page.locator('h1', { hasText: name }) })).toHaveCount(1)
       await page.goBack()
       await expect(cardPage(page)).toHaveCount(0)
       await page.getByRole('link', { name: 'All cards' }).click()
