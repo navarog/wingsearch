@@ -4501,7 +4501,8 @@ Run it when a shard has become slow, after a pull request that adds a test with 
 
 ### In CI: shards, side by side
 
-In CI the tests run in a job of their own, `browser-tests`, once the build job has passed.
+In CI the tests run in a job of their own, `browser-tests`, once the build job has passed, on every pull request and on a run of the workflow that is started by hand.
+A push to master runs none of them (below).
 The job runs as several copies at the same time,
 the shards (the `shard` list of the job in `.github/workflows/ci.yml` says how many:
 a hundred and forty for the list of 10 Dec 2026 with 568 birds,
@@ -4514,8 +4515,22 @@ npm run test:e2e -- --shard=2/140   # the second of a hundred and forty parts, a
 ```
 
 Playwright cuts the list of tests into parts of about the same number of tests, so every test is in exactly one shard; a shard runs its tests two at a time, as the whole suite did.
-The deploy job needs the build job and every shard, so it cannot start when a browser test fails.
 A red shard does not stop the others, and uploads its report as `playwright-report-shard-<its number>`.
+**The browser tests of a change are those of its pull request.**
+The job has `if: github.event_name != 'push'`,
+so a push to master skips it,
+and the deploy job needs the build job and the job `bird-pages` and no shard:
+a red browser test is red in the checks of its pull request,
+and nothing runs it again after the merge,
+so a pull request that is merged with a red shard,
+or before its shards have ended,
+is deployed all the same.
+A pull request's checks run on its head merged with master,
+and the repository squashes,
+so the tree that lands is the tree the shards ran on when the pull request is merged on a head that holds master as it then stands.
+A push straight to master deploys a tree that no browser test ran on, and so can a pull request that is merged on a head that does not hold master.
+Then run the suite on the tree that landed, as above, or start the workflow by hand on master: such a run has the shards, which run beside its deploy and hold nothing (CLAUDE.md, "Deployment").
+It keeps the run of a push that lands meanwhile, and that push's deploy, waiting until its last shard has ended (not tried).
 
 To see that the shards together are the whole suite, list the tests of each and compare with the list of all (after a build; the lists are made from it):
 
@@ -4648,7 +4663,7 @@ A shard has about a minute's set-up, so a hundred and forty shards take about a 
 With twenty machines at once the last of a hundred and forty would end about 31 minutes after the build job and the last of thirty-eight about 34;
 with a machine for each,
 about 10 and a half minutes after it and about 26.
-Whether GitHub gives the repository that many machines at once was not checked.
+On the two runs of the workflow of 11 Dec 2026 that were read, the checks of a pull request and the push that merged it, which still ran the shards, at most 40 jobs were at work at once.
 The list of 11 Dec 2026 is about a twentieth longer again,
 by a cut of tests of `bird-side.spec.ts` (the maps at the phone's size to a test for every four birds, and the reader's text at 20px and the contrast to a test a bird).
 The maps' tests of both sizes are in the list of each screen, where those of the phone's size are skipped on the desktop and those of the desktop's size on the phone.
@@ -4659,16 +4674,26 @@ a shard of this file's tests on the phone:
 two more shards are over 8 by that most (one more of this file's tests on the phone, with 8.4, and one of `every-card.spec.ts` on the desktop, just over 8),
 and sixty-six are under 3.
 Cut plainly, the same times make the slowest of thirty-eight about 21 minutes by that most, of a hundred 12, of a hundred and twenty 10 and of a hundred and thirty 9.
-No run of the workflow has timed that list either.
+No run of the workflow had timed that list when it was reckoned; the two runs of 11 Dec 2026 below ran it.
 By those times a hundred and forty shards take about 596 minutes of machines by that most and thirty-eight 487;
 with twenty machines at once the last of a hundred and forty would end about 34 minutes after the build job and the last of thirty-eight about 35,
 and with a machine for each about 10 minutes after it and about 22.
+Two runs of the workflow with a hundred and forty shards were read, both of 11 Dec 2026.
+On the checks of a pull request the slowest shard's job took 6 min 33 s,
+and the hundred and forty jobs took 422 min 23 s of machines together:
+262 min 42 s of them their tests,
+and 159 min 41 s everything before and after the tests,
+which is 1 min 52 s and 1 min 8 s a job on average.
+On the push that merged it, which still ran the shards, the slowest shard's job took 7 min 28 s.
+The last shard ended 21 min 38 s after the first job of the pull request's run began, and 21 min 12 s after the push's.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
-`test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out,
-the deploy needs them all,
-and they test the build job's build) and to a red shard staying red:
-nothing in the workflow may let the deploy run after one,
-or let a shard pass without running its tests.
+`test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out, and they test the build job's build),
+to the shards running on every pull request (the job has the one `if` that skips it on a push and no other,
+`pull_request` has no filter beneath it,
+and no job with an `if` of its own stands before the shards),
+and to a red shard staying red:
+nothing in the workflow may let a shard pass without running its tests.
+It holds the deploy to waiting for the build job and the job `bird-pages`, and for no job that has an `if`, which the job of the shards has.
 
 [pages-server.mjs](pages-server.mjs) is the server:
 files under `/wingsearch/` only,
