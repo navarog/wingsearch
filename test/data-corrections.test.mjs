@@ -333,14 +333,16 @@ test('Gould\'s Finch faces right, as the data said until October 2025 and the Wi
 })
 
 // The Inca Tern (card 638, Americas expansion) faces neither way in this data, and that was not
-// read on the printed card: no printed card and no file of the publisher's was read for it.
+// read on the printed card: no printed card and no file of the publisher's that shows this card
+// was read.
 // What it rests on:
 // - a report to this repository (issue 114): it was reported on 12 December 2026 by a visitor,
 //   asked how the printed card shows the bird, that the bird faces straight ahead;
 // - the printed rules of the Oceania expansion (p. 11), by which a bird whose beak points straight
 //   ahead counts neither for the goal of beaks pointing left nor for the goal of beaks pointing
 //   right. The list of such birds that follows there ends with that expansion's birds, and no
-//   printed list of the Americas expansion's was found, so no printed list names this card.
+//   printed list of the Americas expansion's was found, so no printed list that was read names
+//   this card.
 // The row came facing right in commit 96cb6966db (24 January 2026), which brought the Americas
 // expansion's birds, and the data said right until December 2026.
 // So a spreadsheet that is brought in whole can bring the right back, and this test is what says
