@@ -1,0 +1,306 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Crowned Woodnymph",
+ "box": [
+  -1206.1,
+  -329.3,
+  995.1,
+  995.1
+ ],
+ "by_step": [
+  3,
+  4,
+  6,
+  12,
+  2
+ ],
+ "card": 2017,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -67,
+   -7,
+   134
+  ],
+  [
+   -66,
+   -6,
+   3081
+  ],
+  [
+   -64,
+   -6,
+   213
+  ],
+  [
+   -65,
+   -5,
+   405
+  ],
+  [
+   -63,
+   -5,
+   35
+  ],
+  [
+   -64,
+   -4,
+   36916
+  ],
+  [
+   -62,
+   -4,
+   3401
+  ],
+  [
+   -60,
+   -4,
+   4783
+  ],
+  [
+   -58,
+   -4,
+   32
+  ],
+  [
+   -56,
+   -4,
+   8480
+  ],
+  [
+   -54,
+   -4,
+   319
+  ],
+  [
+   -63,
+   -3,
+   9132
+  ],
+  [
+   -61,
+   -3,
+   6453
+  ],
+  [
+   -59,
+   -3,
+   1348
+  ],
+  [
+   -57,
+   -3,
+   1780
+  ],
+  [
+   -55,
+   -3,
+   318
+  ],
+  [
+   -60,
+   -2,
+   17
+  ],
+  [
+   -58,
+   -2,
+   5974
+  ],
+  [
+   -56,
+   -2,
+   3714
+  ],
+  [
+   -61,
+   -1,
+   1
+  ],
+  [
+   -59,
+   -1,
+   9443
+  ],
+  [
+   -57,
+   -1,
+   209
+  ],
+  [
+   -60,
+   0,
+   23733
+  ],
+  [
+   -58,
+   0,
+   1
+  ],
+  [
+   -61,
+   1,
+   1547
+  ],
+  [
+   -59,
+   1,
+   1
+  ],
+  [
+   -60,
+   2,
+   10
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-caribbean-sub-south-america",
+ "hexagon_width": 30,
+ "hexagons": 27,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 0,
+ "keys": [
+  "562WH"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Thalurania colombica"
+ ],
+ "records": 121480,
+ "records_beyond": 0,
+ "records_left_out": 0,
+ "scientific": "Thalurania colombica",
+ "slug": "crowned-woodnymph",
+ "where": {
+  "countries": [
+   [
+    "Costa Rica",
+    39820
+   ],
+   [
+    "Ecuador (main part)",
+    23720
+   ],
+   [
+    "Colombia",
+    23501
+   ],
+   [
+    "Panama",
+    14683
+   ],
+   [
+    "Honduras",
+    2774
+   ],
+   [
+    "Venezuela",
+    613
+   ],
+   [
+    "Nicaragua",
+    505
+   ],
+   [
+    "Guatemala",
+    359
+   ],
+   [
+    "Belize",
+    135
+   ],
+   [
+    "Peru",
+    39
+   ]
+  ],
+  "records": 121480,
+  "sea": 15331,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 27 hexagons hold 121,480 records. Most records lie in Costa Rica (33%), Ecuador (main part) (20%) and Colombia (19%). 13% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. The picture shows: 110° W to 10° W, 32° N to 59° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 320 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. A hexagon is about 320 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Costa Rica (33%), Ecuador (main part) (20%) and Colombia (19%). 13% lie at sea or on small islands the map does not name."
+ }
+}

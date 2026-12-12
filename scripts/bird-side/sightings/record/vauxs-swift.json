@@ -1,0 +1,707 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Vaux's Swift",
+ "box": [
+  -1884.9,
+  -1198.7,
+  1754.6,
+  1159.9
+ ],
+ "by_step": [
+  17,
+  25,
+  15,
+  25,
+  9
+ ],
+ "card": 238,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -74,
+   -20,
+   41
+  ],
+  [
+   -72,
+   -20,
+   1
+  ],
+  [
+   -70,
+   -20,
+   2
+  ],
+  [
+   -73,
+   -19,
+   1208
+  ],
+  [
+   -71,
+   -19,
+   19
+  ],
+  [
+   -69,
+   -19,
+   1
+  ],
+  [
+   -72,
+   -18,
+   301
+  ],
+  [
+   -70,
+   -18,
+   647
+  ],
+  [
+   -68,
+   -18,
+   1
+  ],
+  [
+   -66,
+   -18,
+   8
+  ],
+  [
+   -71,
+   -17,
+   15
+  ],
+  [
+   -69,
+   -17,
+   151
+  ],
+  [
+   -67,
+   -17,
+   460
+  ],
+  [
+   -65,
+   -17,
+   197
+  ],
+  [
+   -70,
+   -16,
+   83
+  ],
+  [
+   -68,
+   -16,
+   2973
+  ],
+  [
+   -66,
+   -16,
+   6139
+  ],
+  [
+   -64,
+   -16,
+   4076
+  ],
+  [
+   -62,
+   -16,
+   59
+  ],
+  [
+   -69,
+   -15,
+   87
+  ],
+  [
+   -67,
+   -15,
+   42502
+  ],
+  [
+   -65,
+   -15,
+   8376
+  ],
+  [
+   -63,
+   -15,
+   10143
+  ],
+  [
+   -61,
+   -15,
+   48
+  ],
+  [
+   -68,
+   -14,
+   34734
+  ],
+  [
+   -66,
+   -14,
+   66389
+  ],
+  [
+   -64,
+   -14,
+   9111
+  ],
+  [
+   -62,
+   -14,
+   579
+  ],
+  [
+   -67,
+   -13,
+   9356
+  ],
+  [
+   -65,
+   -13,
+   1144
+  ],
+  [
+   -63,
+   -13,
+   53
+  ],
+  [
+   -61,
+   -13,
+   24
+  ],
+  [
+   -68,
+   -12,
+   9589
+  ],
+  [
+   -66,
+   -12,
+   6049
+  ],
+  [
+   -64,
+   -12,
+   30
+  ],
+  [
+   -62,
+   -12,
+   53
+  ],
+  [
+   -60,
+   -12,
+   1
+  ],
+  [
+   -58,
+   -12,
+   4
+  ],
+  [
+   -67,
+   -11,
+   14869
+  ],
+  [
+   -65,
+   -11,
+   2733
+  ],
+  [
+   -63,
+   -11,
+   833
+  ],
+  [
+   -61,
+   -11,
+   91
+  ],
+  [
+   -59,
+   -11,
+   14
+  ],
+  [
+   -66,
+   -10,
+   2849
+  ],
+  [
+   -64,
+   -10,
+   16138
+  ],
+  [
+   -62,
+   -10,
+   2696
+  ],
+  [
+   -60,
+   -10,
+   1127
+  ],
+  [
+   -58,
+   -10,
+   17
+  ],
+  [
+   -63,
+   -9,
+   78
+  ],
+  [
+   -61,
+   -9,
+   1650
+  ],
+  [
+   -59,
+   -9,
+   8
+  ],
+  [
+   -53,
+   -9,
+   1
+  ],
+  [
+   -51,
+   -9,
+   172
+  ],
+  [
+   -49,
+   -9,
+   7
+  ],
+  [
+   -47,
+   -9,
+   683
+  ],
+  [
+   -62,
+   -8,
+   14
+  ],
+  [
+   -60,
+   -8,
+   80
+  ],
+  [
+   -58,
+   -8,
+   3
+  ],
+  [
+   -46,
+   -8,
+   41
+  ],
+  [
+   -61,
+   -7,
+   51
+  ],
+  [
+   -59,
+   -7,
+   86
+  ],
+  [
+   -57,
+   -7,
+   17
+  ],
+  [
+   -55,
+   -7,
+   416
+  ],
+  [
+   -49,
+   -7,
+   15
+  ],
+  [
+   -58,
+   -6,
+   1914
+  ],
+  [
+   -56,
+   -6,
+   3228
+  ],
+  [
+   -54,
+   -6,
+   2604
+  ],
+  [
+   -52,
+   -6,
+   2
+  ],
+  [
+   -50,
+   -6,
+   18956
+  ],
+  [
+   -48,
+   -6,
+   5043
+  ],
+  [
+   -57,
+   -5,
+   26
+  ],
+  [
+   -55,
+   -5,
+   739
+  ],
+  [
+   -53,
+   -5,
+   1907
+  ],
+  [
+   -51,
+   -5,
+   6898
+  ],
+  [
+   -49,
+   -5,
+   7723
+  ],
+  [
+   -47,
+   -5,
+   1
+  ],
+  [
+   -54,
+   -4,
+   48
+  ],
+  [
+   -52,
+   -4,
+   3263
+  ],
+  [
+   -50,
+   -4,
+   14196
+  ],
+  [
+   -48,
+   -4,
+   2408
+  ],
+  [
+   -40,
+   -4,
+   1
+  ],
+  [
+   -49,
+   -3,
+   2989
+  ],
+  [
+   -47,
+   -3,
+   23840
+  ],
+  [
+   -45,
+   -3,
+   850
+  ],
+  [
+   -41,
+   -3,
+   207
+  ],
+  [
+   -39,
+   -3,
+   579
+  ],
+  [
+   -37,
+   -3,
+   20
+  ],
+  [
+   -46,
+   -2,
+   599
+  ],
+  [
+   -44,
+   -2,
+   5
+  ],
+  [
+   -42,
+   -2,
+   1
+  ],
+  [
+   -38,
+   -2,
+   2
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-caribbean-sub-northern-america",
+ "hexagon_width": 40,
+ "hexagons": 91,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "TF3B"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Chaetura vauxi"
+ ],
+ "records": 357392,
+ "records_beyond": 0,
+ "records_left_out": 5,
+ "scientific": "Chaetura vauxi",
+ "slug": "vauxs-swift",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    210527
+   ],
+   [
+    "Mexico",
+    30293
+   ],
+   [
+    "Costa Rica",
+    21742
+   ],
+   [
+    "Canada",
+    19431
+   ],
+   [
+    "Guatemala",
+    14058
+   ],
+   [
+    "El Salvador",
+    6836
+   ],
+   [
+    "Belize",
+    4453
+   ],
+   [
+    "Panama",
+    3935
+   ],
+   [
+    "Nicaragua",
+    3565
+   ],
+   [
+    "Honduras",
+    3035
+   ],
+   [
+    "Venezuela",
+    748
+   ],
+   [
+    "Colombia",
+    1
+   ]
+  ],
+  "records": 357392,
+  "sea": 38768,
+  "states": [
+   [
+    "Washington",
+    77082
+   ],
+   [
+    "Oregon",
+    70953
+   ],
+   [
+    "California",
+    43003
+   ],
+   [
+    "Montana",
+    8885
+   ],
+   [
+    "Arizona",
+    4587
+   ],
+   [
+    "Idaho",
+    3193
+   ],
+   [
+    "Nevada",
+    916
+   ],
+   [
+    "Alaska",
+    848
+   ],
+   [
+    "Florida",
+    697
+   ],
+   [
+    "Louisiana",
+    170
+   ],
+   [
+    "Utah",
+    100
+   ],
+   [
+    "New Mexico",
+    51
+   ],
+   [
+    "Georgia",
+    28
+   ],
+   [
+    "Colorado",
+    7
+   ],
+   [
+    "Texas",
+    4
+   ],
+   [
+    "Alabama",
+    2
+   ],
+   [
+    "Wyoming",
+    1
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 91 hexagons hold 357,392 records. Most records lie in the United States of America (59%), Mexico (8%) and Costa Rica (6%). In the United States of America most lie in Washington, Oregon and California. 11% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 5 records in 2 hexagons. The picture shows: 177° W to 2° W, 86° N to 4° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 5 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 320 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 5 records in 2 hexagons. A hexagon is about 320 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (59%), Mexico (8%) and Costa Rica (6%). In the United States of America most lie in Washington, Oregon and California. 11% lie at sea or on small islands the map does not name."
+ }
+}

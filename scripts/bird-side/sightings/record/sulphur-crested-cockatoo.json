@@ -1,0 +1,512 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Sulphur-Crested Cockatoo",
+ "box": [
+  0.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  19,
+  9,
+  12,
+  5,
+  11
+ ],
+ "card": 347,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -3,
+   -9,
+   2
+  ],
+  [
+   -2,
+   -8,
+   7
+  ],
+  [
+   -3,
+   -7,
+   2
+  ],
+  [
+   -1,
+   -7,
+   6
+  ],
+  [
+   -34,
+   -6,
+   1
+  ],
+  [
+   -4,
+   -6,
+   2
+  ],
+  [
+   -2,
+   -6,
+   9
+  ],
+  [
+   -33,
+   -5,
+   4
+  ],
+  [
+   -31,
+   -5,
+   1
+  ],
+  [
+   -24,
+   -4,
+   2
+  ],
+  [
+   -22,
+   -4,
+   68
+  ],
+  [
+   10,
+   -4,
+   3
+  ],
+  [
+   12,
+   -4,
+   8
+  ],
+  [
+   28,
+   -4,
+   59
+  ],
+  [
+   -43,
+   -3,
+   17
+  ],
+  [
+   11,
+   -3,
+   1
+  ],
+  [
+   25,
+   -3,
+   6
+  ],
+  [
+   27,
+   -3,
+   521
+  ],
+  [
+   22,
+   -2,
+   4
+  ],
+  [
+   28,
+   -2,
+   6
+  ],
+  [
+   31,
+   -1,
+   1697
+  ],
+  [
+   24,
+   0,
+   369
+  ],
+  [
+   30,
+   0,
+   184
+  ],
+  [
+   32,
+   0,
+   25
+  ],
+  [
+   23,
+   1,
+   9
+  ],
+  [
+   27,
+   1,
+   4
+  ],
+  [
+   31,
+   1,
+   21
+  ],
+  [
+   33,
+   1,
+   5783
+  ],
+  [
+   35,
+   1,
+   922
+  ],
+  [
+   28,
+   2,
+   1257
+  ],
+  [
+   30,
+   2,
+   32142
+  ],
+  [
+   32,
+   2,
+   4529
+  ],
+  [
+   34,
+   2,
+   63142
+  ],
+  [
+   36,
+   2,
+   24
+  ],
+  [
+   27,
+   3,
+   3
+  ],
+  [
+   29,
+   3,
+   895
+  ],
+  [
+   31,
+   3,
+   844
+  ],
+  [
+   33,
+   3,
+   22269
+  ],
+  [
+   35,
+   3,
+   12732
+  ],
+  [
+   30,
+   4,
+   13
+  ],
+  [
+   32,
+   4,
+   25
+  ],
+  [
+   34,
+   4,
+   13709
+  ],
+  [
+   36,
+   4,
+   151497
+  ],
+  [
+   27,
+   5,
+   516
+  ],
+  [
+   31,
+   5,
+   22497
+  ],
+  [
+   33,
+   5,
+   57519
+  ],
+  [
+   35,
+   5,
+   518256
+  ],
+  [
+   41,
+   5,
+   757
+  ],
+  [
+   32,
+   6,
+   11536
+  ],
+  [
+   34,
+   6,
+   300487
+  ],
+  [
+   40,
+   6,
+   228
+  ],
+  [
+   42,
+   6,
+   274
+  ],
+  [
+   33,
+   7,
+   169
+  ],
+  [
+   35,
+   7,
+   1258
+  ],
+  [
+   39,
+   7,
+   35
+  ],
+  [
+   41,
+   7,
+   299
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world-pacific",
+ "hexagon_width": 80,
+ "hexagons": 56,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 14,
+ "keys": [
+  "P57C"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Cacatua galerita"
+ ],
+ "records": 1226655,
+ "records_beyond": 0,
+ "records_left_out": 21,
+ "scientific": "Cacatua galerita",
+ "slug": "sulphur-crested-cockatoo",
+ "where": {
+  "countries": [
+   [
+    "Australia",
+    1118281
+   ],
+   [
+    "Papua New Guinea (main part)",
+    2708
+   ],
+   [
+    "New Zealand",
+    930
+   ],
+   [
+    "Taiwan",
+    524
+   ],
+   [
+    "Indonesia",
+    126
+   ],
+   [
+    "United States of America",
+    8
+   ],
+   [
+    "France (main part)",
+    5
+   ],
+   [
+    "Netherlands (main part)",
+    5
+   ],
+   [
+    "Philippines",
+    5
+   ],
+   [
+    "Spain (main part)",
+    4
+   ],
+   [
+    "Thailand",
+    4
+   ],
+   [
+    "Belgium",
+    2
+   ],
+   [
+    "United Kingdom",
+    2
+   ],
+   [
+    "Italy (main part)",
+    1
+   ],
+   [
+    "Portugal (main part)",
+    1
+   ],
+   [
+    "Switzerland",
+    1
+   ]
+  ],
+  "records": 1226655,
+  "sea": 104048,
+  "states": [
+   [
+    "New South Wales",
+    364071
+   ],
+   [
+    "Victoria",
+    311733
+   ],
+   [
+    "Queensland",
+    210748
+   ],
+   [
+    "Australian Capital Territory",
+    156848
+   ],
+   [
+    "South Australia",
+    27575
+   ],
+   [
+    "Tasmania",
+    22604
+   ],
+   [
+    "Northern Territory",
+    21182
+   ],
+   [
+    "Western Australia",
+    3520
+   ]
+  ],
+  "states_of": "Australia"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 56 hexagons hold 1,226,655 records. Most records lie in Australia (91%). In Australia most lie in New South Wales, Victoria and Queensland. 8% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 21 records in 14 hexagons. The picture shows: The world, the Pacific in the middle (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 21 records in 14 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 21 records in 14 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Australia (91%). In Australia most lie in New South Wales, Victoria and Queensland. 8% lie at sea or on small islands the map does not name."
+ }
+}

@@ -1,0 +1,505 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Long-Tailed Cuckoo",
+ "box": [
+  939.2,
+  -269.6,
+  1541.1,
+  816.6
+ ],
+ "by_step": [
+  37,
+  9,
+  8,
+  3,
+  0
+ ],
+ "card": 527,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   79,
+   -3,
+   5
+  ],
+  [
+   70,
+   -2,
+   2
+  ],
+  [
+   74,
+   -2,
+   6
+  ],
+  [
+   76,
+   -2,
+   2
+  ],
+  [
+   78,
+   -2,
+   5
+  ],
+  [
+   80,
+   -2,
+   5
+  ],
+  [
+   -76,
+   2,
+   2
+  ],
+  [
+   74,
+   2,
+   6
+  ],
+  [
+   -75,
+   3,
+   5
+  ],
+  [
+   73,
+   3,
+   1
+  ],
+  [
+   75,
+   3,
+   3
+  ],
+  [
+   77,
+   3,
+   2
+  ],
+  [
+   -90,
+   4,
+   32
+  ],
+  [
+   -88,
+   4,
+   2
+  ],
+  [
+   -80,
+   4,
+   6
+  ],
+  [
+   66,
+   4,
+   1
+  ],
+  [
+   86,
+   4,
+   2
+  ],
+  [
+   88,
+   4,
+   26
+  ],
+  [
+   -87,
+   5,
+   2
+  ],
+  [
+   -85,
+   5,
+   16
+  ],
+  [
+   -81,
+   5,
+   117
+  ],
+  [
+   -79,
+   5,
+   10
+  ],
+  [
+   -77,
+   5,
+   6
+  ],
+  [
+   67,
+   5,
+   2
+  ],
+  [
+   83,
+   5,
+   2
+  ],
+  [
+   85,
+   5,
+   7
+  ],
+  [
+   87,
+   5,
+   1
+  ],
+  [
+   -90,
+   6,
+   3
+  ],
+  [
+   -86,
+   6,
+   74
+  ],
+  [
+   -84,
+   6,
+   37
+  ],
+  [
+   -74,
+   6,
+   1
+  ],
+  [
+   84,
+   6,
+   1
+  ],
+  [
+   86,
+   6,
+   3
+  ],
+  [
+   88,
+   6,
+   7
+  ],
+  [
+   -81,
+   7,
+   12
+  ],
+  [
+   -79,
+   7,
+   1
+  ],
+  [
+   -75,
+   7,
+   2
+  ],
+  [
+   -73,
+   7,
+   3
+  ],
+  [
+   -71,
+   7,
+   1
+  ],
+  [
+   -78,
+   8,
+   1
+  ],
+  [
+   78,
+   8,
+   1
+  ],
+  [
+   79,
+   9,
+   30
+  ],
+  [
+   85,
+   9,
+   6
+  ],
+  [
+   80,
+   10,
+   2
+  ],
+  [
+   82,
+   10,
+   3
+  ],
+  [
+   81,
+   11,
+   168
+  ],
+  [
+   83,
+   11,
+   397
+  ],
+  [
+   80,
+   12,
+   64
+  ],
+  [
+   82,
+   12,
+   3209
+  ],
+  [
+   84,
+   12,
+   109
+  ],
+  [
+   79,
+   13,
+   215
+  ],
+  [
+   81,
+   13,
+   1594
+  ],
+  [
+   83,
+   13,
+   411
+  ],
+  [
+   78,
+   14,
+   1348
+  ],
+  [
+   80,
+   14,
+   151
+  ],
+  [
+   77,
+   15,
+   3
+  ],
+  [
+   79,
+   15,
+   304
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "con-oceania",
+ "hexagon_width": 40,
+ "hexagons": 57,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 9,
+ "keys": [
+  "7DSYR"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Urodynamis taitensis"
+ ],
+ "records": 8437,
+ "records_beyond": 0,
+ "records_left_out": 11,
+ "scientific": "Urodynamis taitensis",
+ "slug": "long-tailed-cuckoo",
+ "where": {
+  "countries": [
+   [
+    "New Zealand",
+    6409
+   ],
+   [
+    "French Polynesia",
+    4
+   ],
+   [
+    "Fiji",
+    2
+   ],
+   [
+    "Samoa",
+    2
+   ],
+   [
+    "Solomon Islands",
+    2
+   ],
+   [
+    "Australia",
+    1
+   ]
+  ],
+  "records": 8437,
+  "sea": 2017,
+  "states": [
+   [
+    "Waikato",
+    1200
+   ],
+   [
+    "West Coast",
+    871
+   ],
+   [
+    "Southland",
+    754
+   ],
+   [
+    "Manawatu-Wanganui",
+    660
+   ],
+   [
+    "Wellington",
+    636
+   ],
+   [
+    "Tasman District",
+    605
+   ],
+   [
+    "Hawke's Bay",
+    495
+   ],
+   [
+    "Otago",
+    419
+   ],
+   [
+    "Taranaki",
+    328
+   ],
+   [
+    "Bay of Plenty",
+    151
+   ],
+   [
+    "Canterbury",
+    124
+   ],
+   [
+    "Marlborough District",
+    69
+   ],
+   [
+    "Gisborne District",
+    55
+   ],
+   [
+    "Northland",
+    24
+   ],
+   [
+    "Auckland",
+    18
+   ]
+  ],
+  "states_of": "New Zealand"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 57 hexagons hold 8,437 records. Most records lie in New Zealand (76%). In New Zealand most lie in Waikato, the West Coast and Southland. 24% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 11 records in 9 hexagons. The picture shows: 105° E to 101° W, 26° N to 50° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 11 records in 9 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 440 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 11 records in 9 hexagons. A hexagon is about 440 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in New Zealand (76%). In New Zealand most lie in Waikato, the West Coast and Southland. 24% lie at sea or on small islands the map does not name."
+ }
+}

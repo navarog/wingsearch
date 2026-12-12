@@ -1,0 +1,655 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Small Minivet",
+ "box": [
+  272.0,
+  -451.5,
+  1086.0,
+  589.0
+ ],
+ "by_step": [
+  13,
+  18,
+  30,
+  26,
+  4
+ ],
+ "card": 430,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   42,
+   -14,
+   2
+  ],
+  [
+   41,
+   -13,
+   93
+  ],
+  [
+   43,
+   -13,
+   201
+  ],
+  [
+   40,
+   -12,
+   1
+  ],
+  [
+   42,
+   -12,
+   47
+  ],
+  [
+   44,
+   -12,
+   1884
+  ],
+  [
+   46,
+   -12,
+   637
+  ],
+  [
+   39,
+   -11,
+   2
+  ],
+  [
+   41,
+   -11,
+   18
+  ],
+  [
+   43,
+   -11,
+   2491
+  ],
+  [
+   45,
+   -11,
+   1427
+  ],
+  [
+   47,
+   -11,
+   622
+  ],
+  [
+   49,
+   -11,
+   357
+  ],
+  [
+   51,
+   -11,
+   32
+  ],
+  [
+   53,
+   -11,
+   238
+  ],
+  [
+   55,
+   -11,
+   77
+  ],
+  [
+   38,
+   -10,
+   70
+  ],
+  [
+   40,
+   -10,
+   55
+  ],
+  [
+   42,
+   -10,
+   1534
+  ],
+  [
+   44,
+   -10,
+   1353
+  ],
+  [
+   46,
+   -10,
+   579
+  ],
+  [
+   48,
+   -10,
+   34
+  ],
+  [
+   50,
+   -10,
+   173
+  ],
+  [
+   52,
+   -10,
+   700
+  ],
+  [
+   54,
+   -10,
+   381
+  ],
+  [
+   56,
+   -10,
+   3
+  ],
+  [
+   39,
+   -9,
+   1163
+  ],
+  [
+   41,
+   -9,
+   3528
+  ],
+  [
+   43,
+   -9,
+   886
+  ],
+  [
+   45,
+   -9,
+   2684
+  ],
+  [
+   47,
+   -9,
+   4203
+  ],
+  [
+   49,
+   -9,
+   361
+  ],
+  [
+   51,
+   -9,
+   1843
+  ],
+  [
+   53,
+   -9,
+   1143
+  ],
+  [
+   55,
+   -9,
+   24
+  ],
+  [
+   57,
+   -9,
+   9
+  ],
+  [
+   40,
+   -8,
+   905
+  ],
+  [
+   42,
+   -8,
+   2887
+  ],
+  [
+   44,
+   -8,
+   3486
+  ],
+  [
+   46,
+   -8,
+   2796
+  ],
+  [
+   48,
+   -8,
+   838
+  ],
+  [
+   50,
+   -8,
+   457
+  ],
+  [
+   52,
+   -8,
+   224
+  ],
+  [
+   54,
+   -8,
+   28
+  ],
+  [
+   56,
+   -8,
+   70
+  ],
+  [
+   58,
+   -8,
+   134
+  ],
+  [
+   60,
+   -8,
+   9
+  ],
+  [
+   41,
+   -7,
+   13374
+  ],
+  [
+   43,
+   -7,
+   2518
+  ],
+  [
+   45,
+   -7,
+   5937
+  ],
+  [
+   47,
+   -7,
+   1292
+  ],
+  [
+   49,
+   -7,
+   129
+  ],
+  [
+   57,
+   -7,
+   26
+  ],
+  [
+   59,
+   -7,
+   893
+  ],
+  [
+   61,
+   -7,
+   166
+  ],
+  [
+   63,
+   -7,
+   2
+  ],
+  [
+   42,
+   -6,
+   7624
+  ],
+  [
+   44,
+   -6,
+   1465
+  ],
+  [
+   46,
+   -6,
+   637
+  ],
+  [
+   48,
+   -6,
+   1
+  ],
+  [
+   58,
+   -6,
+   11
+  ],
+  [
+   60,
+   -6,
+   1085
+  ],
+  [
+   62,
+   -6,
+   77
+  ],
+  [
+   64,
+   -6,
+   72
+  ],
+  [
+   43,
+   -5,
+   13808
+  ],
+  [
+   45,
+   -5,
+   15142
+  ],
+  [
+   47,
+   -5,
+   110
+  ],
+  [
+   55,
+   -5,
+   3854
+  ],
+  [
+   59,
+   -5,
+   4827
+  ],
+  [
+   61,
+   -5,
+   162
+  ],
+  [
+   63,
+   -5,
+   2244
+  ],
+  [
+   65,
+   -5,
+   218
+  ],
+  [
+   44,
+   -4,
+   14347
+  ],
+  [
+   46,
+   -4,
+   477
+  ],
+  [
+   54,
+   -4,
+   175
+  ],
+  [
+   58,
+   -4,
+   30
+  ],
+  [
+   60,
+   -4,
+   1
+  ],
+  [
+   62,
+   -4,
+   96
+  ],
+  [
+   64,
+   -4,
+   3
+  ],
+  [
+   43,
+   -3,
+   7
+  ],
+  [
+   45,
+   -3,
+   702
+  ],
+  [
+   47,
+   -3,
+   4670
+  ],
+  [
+   59,
+   -3,
+   2
+  ],
+  [
+   46,
+   -2,
+   2965
+  ],
+  [
+   62,
+   2,
+   1
+  ],
+  [
+   64,
+   2,
+   996
+  ],
+  [
+   66,
+   2,
+   29
+  ],
+  [
+   63,
+   3,
+   108
+  ],
+  [
+   65,
+   3,
+   170
+  ],
+  [
+   67,
+   3,
+   635
+  ],
+  [
+   69,
+   3,
+   1469
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-south-eastern-asia-sub-southern-asia",
+ "hexagon_width": 30,
+ "hexagons": 91,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "6V4M2"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Pericrocotus cinnamomeus"
+ ],
+ "records": 143246,
+ "records_beyond": 0,
+ "records_left_out": 3,
+ "scientific": "Pericrocotus cinnamomeus",
+ "slug": "small-minivet",
+ "where": {
+  "countries": [
+   [
+    "India",
+    114736
+   ],
+   [
+    "Thailand",
+    7166
+   ],
+   [
+    "Sri Lanka",
+    6945
+   ],
+   [
+    "Indonesia",
+    3168
+   ],
+   [
+    "Cambodia",
+    2484
+   ],
+   [
+    "Bangladesh",
+    1825
+   ],
+   [
+    "Nepal",
+    707
+   ],
+   [
+    "Vietnam",
+    209
+   ],
+   [
+    "Myanmar",
+    202
+   ],
+   [
+    "Pakistan",
+    182
+   ],
+   [
+    "Jammu and Kashmir",
+    90
+   ],
+   [
+    "Laos",
+    46
+   ],
+   [
+    "Bhutan",
+    15
+   ],
+   [
+    "Arunachal Pradesh",
+    2
+   ]
+  ],
+  "records": 143246,
+  "sea": 5469,
+  "states": [
+   [
+    "India (main part)",
+    111472
+   ],
+   [
+    "Andaman and Nicobar",
+    3264
+   ]
+  ],
+  "states_of": "India"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 91 hexagons hold 143,246 records. Most records lie in India (80%), Thailand (5%) and Sri Lanka (5%). In India most lie in India (main part) and Andaman and Nicobar. 4% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 3 records in 2 hexagons. The picture shows: 38° E to 147° E, 42° N to 14° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 3 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 320 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 3 records in 2 hexagons. A hexagon is about 320 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in India (80%), Thailand (5%) and Sri Lanka (5%). In India most lie in India (main part) and Andaman and Nicobar. 4% lie at sea or on small islands the map does not name."
+ }
+}

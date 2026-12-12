@@ -1,0 +1,659 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Ibisbill",
+ "box": [
+  543.0,
+  -617.1,
+  733.8,
+  435.0
+ ],
+ "by_step": [
+  48,
+  37,
+  10,
+  1,
+  0
+ ],
+ "card": 402,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   68,
+   -28,
+   40
+  ],
+  [
+   70,
+   -28,
+   1
+  ],
+  [
+   65,
+   -27,
+   288
+  ],
+  [
+   67,
+   -27,
+   16
+  ],
+  [
+   69,
+   -27,
+   9
+  ],
+  [
+   73,
+   -27,
+   2
+  ],
+  [
+   75,
+   -27,
+   33
+  ],
+  [
+   62,
+   -26,
+   2
+  ],
+  [
+   64,
+   -26,
+   80
+  ],
+  [
+   66,
+   -26,
+   46
+  ],
+  [
+   68,
+   -26,
+   144
+  ],
+  [
+   76,
+   -26,
+   4
+  ],
+  [
+   106,
+   -26,
+   1
+  ],
+  [
+   110,
+   -26,
+   1
+  ],
+  [
+   63,
+   -25,
+   1
+  ],
+  [
+   65,
+   -25,
+   8
+  ],
+  [
+   105,
+   -25,
+   34
+  ],
+  [
+   107,
+   -25,
+   25
+  ],
+  [
+   109,
+   -25,
+   19
+  ],
+  [
+   58,
+   -24,
+   4
+  ],
+  [
+   60,
+   -24,
+   5
+  ],
+  [
+   62,
+   -24,
+   2
+  ],
+  [
+   104,
+   -24,
+   1
+  ],
+  [
+   106,
+   -24,
+   5
+  ],
+  [
+   108,
+   -24,
+   13
+  ],
+  [
+   61,
+   -23,
+   2
+  ],
+  [
+   85,
+   -23,
+   1
+  ],
+  [
+   87,
+   -23,
+   1
+  ],
+  [
+   89,
+   -23,
+   1
+  ],
+  [
+   91,
+   -23,
+   65
+  ],
+  [
+   101,
+   -23,
+   2
+  ],
+  [
+   84,
+   -22,
+   1
+  ],
+  [
+   88,
+   -22,
+   1
+  ],
+  [
+   90,
+   -22,
+   60
+  ],
+  [
+   92,
+   -22,
+   1
+  ],
+  [
+   102,
+   -22,
+   33
+  ],
+  [
+   63,
+   -21,
+   9
+  ],
+  [
+   65,
+   -21,
+   10
+  ],
+  [
+   67,
+   -21,
+   783
+  ],
+  [
+   85,
+   -21,
+   1
+  ],
+  [
+   87,
+   -21,
+   10
+  ],
+  [
+   89,
+   -21,
+   1
+  ],
+  [
+   91,
+   -21,
+   9
+  ],
+  [
+   93,
+   -21,
+   9
+  ],
+  [
+   95,
+   -21,
+   5
+  ],
+  [
+   101,
+   -21,
+   7
+  ],
+  [
+   64,
+   -20,
+   364
+  ],
+  [
+   66,
+   -20,
+   26
+  ],
+  [
+   68,
+   -20,
+   6
+  ],
+  [
+   84,
+   -20,
+   30
+  ],
+  [
+   86,
+   -20,
+   181
+  ],
+  [
+   88,
+   -20,
+   5
+  ],
+  [
+   90,
+   -20,
+   10
+  ],
+  [
+   92,
+   -20,
+   21
+  ],
+  [
+   94,
+   -20,
+   2
+  ],
+  [
+   96,
+   -20,
+   40
+  ],
+  [
+   98,
+   -20,
+   4
+  ],
+  [
+   65,
+   -19,
+   2
+  ],
+  [
+   67,
+   -19,
+   81
+  ],
+  [
+   83,
+   -19,
+   1
+  ],
+  [
+   85,
+   -19,
+   98
+  ],
+  [
+   87,
+   -19,
+   3
+  ],
+  [
+   89,
+   -19,
+   2
+  ],
+  [
+   91,
+   -19,
+   2
+  ],
+  [
+   93,
+   -19,
+   29
+  ],
+  [
+   68,
+   -18,
+   88
+  ],
+  [
+   70,
+   -18,
+   7
+  ],
+  [
+   80,
+   -18,
+   19
+  ],
+  [
+   82,
+   -18,
+   1
+  ],
+  [
+   84,
+   -18,
+   18
+  ],
+  [
+   86,
+   -18,
+   1
+  ],
+  [
+   88,
+   -18,
+   2
+  ],
+  [
+   90,
+   -18,
+   15
+  ],
+  [
+   92,
+   -18,
+   19
+  ],
+  [
+   67,
+   -17,
+   3
+  ],
+  [
+   69,
+   -17,
+   684
+  ],
+  [
+   73,
+   -17,
+   45
+  ],
+  [
+   75,
+   -17,
+   75
+  ],
+  [
+   77,
+   -17,
+   18
+  ],
+  [
+   79,
+   -17,
+   420
+  ],
+  [
+   81,
+   -17,
+   17
+  ],
+  [
+   83,
+   -17,
+   3
+  ],
+  [
+   85,
+   -17,
+   38
+  ],
+  [
+   87,
+   -17,
+   3
+  ],
+  [
+   89,
+   -17,
+   6
+  ],
+  [
+   91,
+   -17,
+   1
+  ],
+  [
+   72,
+   -16,
+   12
+  ],
+  [
+   74,
+   -16,
+   195
+  ],
+  [
+   76,
+   -16,
+   15
+  ],
+  [
+   78,
+   -16,
+   1312
+  ],
+  [
+   80,
+   -16,
+   231
+  ],
+  [
+   82,
+   -16,
+   484
+  ],
+  [
+   86,
+   -16,
+   96
+  ],
+  [
+   88,
+   -16,
+   10
+  ],
+  [
+   87,
+   -15,
+   39
+  ],
+  [
+   89,
+   -15,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-CHN-KGZ",
+ "hexagon_width": 20,
+ "hexagons": 96,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 8,
+ "keys": [
+  "3P8BX"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Ibidorhyncha struthersii"
+ ],
+ "records": 6581,
+ "records_beyond": 0,
+ "records_left_out": 8,
+ "scientific": "Ibidorhyncha struthersii",
+ "slug": "ibisbill",
+ "where": {
+  "countries": [
+   [
+    "Bhutan",
+    1798
+   ],
+   [
+    "India",
+    1338
+   ],
+   [
+    "Jammu and Kashmir",
+    1195
+   ],
+   [
+    "People's Republic of China",
+    1018
+   ],
+   [
+    "Kazakhstan",
+    361
+   ],
+   [
+    "Kyrgyzstan",
+    280
+   ],
+   [
+    "Nepal",
+    274
+   ],
+   [
+    "Arunachal Pradesh",
+    222
+   ],
+   [
+    "Myanmar",
+    87
+   ],
+   [
+    "Tajikistan",
+    7
+   ],
+   [
+    "Pakistan",
+    1
+   ]
+  ],
+  "records": 6581,
+  "sea": 0,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 96 hexagons hold 6,581 records. Most records lie in Bhutan (27%), India (20%) and Jammu and Kashmir (18%). The darker a hexagon, the more records it holds. Not drawn: 8 records in 8 hexagons. The picture shows: 65° E to 139° E, 55° N to 18° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 8 records in 8 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 180 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 8 records in 8 hexagons. A hexagon is about 180 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Bhutan (27%), India (20%) and Jammu and Kashmir (18%)."
+ }
+}

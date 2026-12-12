@@ -1,0 +1,310 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Great Curassow",
+ "box": [
+  1619.8,
+  -376.3,
+  1160.3,
+  691.8
+ ],
+ "by_step": [
+  6,
+  7,
+  10,
+  2,
+  2
+ ],
+ "card": 629,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -74,
+   -10,
+   1
+  ],
+  [
+   -73,
+   -9,
+   311
+  ],
+  [
+   -72,
+   -8,
+   2
+  ],
+  [
+   -68,
+   -8,
+   6
+  ],
+  [
+   -66,
+   -8,
+   480
+  ],
+  [
+   -71,
+   -7,
+   385
+  ],
+  [
+   -69,
+   -7,
+   326
+  ],
+  [
+   -67,
+   -7,
+   9237
+  ],
+  [
+   -65,
+   -7,
+   14
+  ],
+  [
+   -70,
+   -6,
+   49
+  ],
+  [
+   -68,
+   -6,
+   236
+  ],
+  [
+   -66,
+   -6,
+   488
+  ],
+  [
+   -64,
+   -6,
+   46
+  ],
+  [
+   -67,
+   -5,
+   64
+  ],
+  [
+   -65,
+   -5,
+   32
+  ],
+  [
+   -63,
+   -5,
+   10
+  ],
+  [
+   -64,
+   -4,
+   33483
+  ],
+  [
+   -62,
+   -4,
+   460
+  ],
+  [
+   -60,
+   -4,
+   324
+  ],
+  [
+   -63,
+   -3,
+   10591
+  ],
+  [
+   -61,
+   -3,
+   41
+  ],
+  [
+   -59,
+   -3,
+   1244
+  ],
+  [
+   -60,
+   -2,
+   2
+  ],
+  [
+   -58,
+   -2,
+   881
+  ],
+  [
+   -56,
+   -2,
+   9
+  ],
+  [
+   -59,
+   -1,
+   336
+  ],
+  [
+   -60,
+   0,
+   5
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-central-america-sub-polynesia",
+ "hexagon_width": 30,
+ "hexagons": 27,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "6BC9P"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Crax rubra"
+ ],
+ "records": 59063,
+ "records_beyond": 0,
+ "records_left_out": 1,
+ "scientific": "Crax rubra",
+ "slug": "great-curassow",
+ "where": {
+  "countries": [
+   [
+    "Costa Rica",
+    35061
+   ],
+   [
+    "Guatemala",
+    6188
+   ],
+   [
+    "Mexico",
+    2385
+   ],
+   [
+    "Belize",
+    2368
+   ],
+   [
+    "Colombia",
+    1710
+   ],
+   [
+    "Panama",
+    918
+   ],
+   [
+    "Nicaragua",
+    166
+   ],
+   [
+    "Honduras",
+    132
+   ],
+   [
+    "El Salvador",
+    62
+   ],
+   [
+    "Ecuador (main part)",
+    5
+   ]
+  ],
+  "records": 59063,
+  "sea": 10068,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 27 hexagons hold 59,063 records. Most records lie in Costa Rica (59%), Guatemala (10%) and Mexico (4%). 17% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 1 record in 1 hexagon. The picture shows: 173° E to 71° W, 36° N to 31° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 1 record in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 330 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 1 record in 1 hexagon. A hexagon is about 330 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Costa Rica (59%), Guatemala (10%) and Mexico (4%). 17% lie at sea or on small islands the map does not name."
+ }
+}

@@ -1,0 +1,450 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Wrybill",
+ "box": [
+  1534.0,
+  349.7,
+  162.2,
+  162.2
+ ],
+ "by_step": [
+  12,
+  21,
+  13,
+  4,
+  0
+ ],
+ "card": 357,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   324,
+   42,
+   50
+  ],
+  [
+   326,
+   42,
+   3
+  ],
+  [
+   327,
+   43,
+   43
+  ],
+  [
+   326,
+   44,
+   514
+  ],
+  [
+   328,
+   44,
+   2279
+  ],
+  [
+   330,
+   44,
+   10
+  ],
+  [
+   327,
+   45,
+   403
+  ],
+  [
+   329,
+   45,
+   3876
+  ],
+  [
+   328,
+   46,
+   16
+  ],
+  [
+   330,
+   46,
+   297
+  ],
+  [
+   332,
+   46,
+   14
+  ],
+  [
+   334,
+   46,
+   2
+  ],
+  [
+   327,
+   47,
+   17
+  ],
+  [
+   333,
+   47,
+   41
+  ],
+  [
+   326,
+   48,
+   12
+  ],
+  [
+   328,
+   48,
+   75
+  ],
+  [
+   332,
+   48,
+   146
+  ],
+  [
+   334,
+   48,
+   7
+  ],
+  [
+   329,
+   49,
+   1274
+  ],
+  [
+   331,
+   49,
+   35
+  ],
+  [
+   324,
+   50,
+   27
+  ],
+  [
+   326,
+   50,
+   1
+  ],
+  [
+   328,
+   50,
+   388
+  ],
+  [
+   330,
+   50,
+   2
+  ],
+  [
+   323,
+   51,
+   3
+  ],
+  [
+   325,
+   51,
+   226
+  ],
+  [
+   327,
+   51,
+   151
+  ],
+  [
+   329,
+   51,
+   11
+  ],
+  [
+   331,
+   51,
+   16
+  ],
+  [
+   320,
+   52,
+   1
+  ],
+  [
+   324,
+   52,
+   1
+  ],
+  [
+   326,
+   52,
+   5
+  ],
+  [
+   319,
+   53,
+   1
+  ],
+  [
+   321,
+   53,
+   31
+  ],
+  [
+   323,
+   53,
+   1204
+  ],
+  [
+   325,
+   53,
+   30
+  ],
+  [
+   318,
+   54,
+   399
+  ],
+  [
+   320,
+   54,
+   114
+  ],
+  [
+   322,
+   54,
+   957
+  ],
+  [
+   324,
+   54,
+   352
+  ],
+  [
+   315,
+   55,
+   22
+  ],
+  [
+   317,
+   55,
+   75
+  ],
+  [
+   319,
+   55,
+   31
+  ],
+  [
+   321,
+   55,
+   147
+  ],
+  [
+   314,
+   56,
+   6
+  ],
+  [
+   313,
+   57,
+   1
+  ],
+  [
+   319,
+   57,
+   36
+  ],
+  [
+   314,
+   58,
+   24
+  ],
+  [
+   316,
+   58,
+   156
+  ],
+  [
+   318,
+   58,
+   22
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "NZL",
+ "hexagon_width": 10,
+ "hexagons": 50,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "9HB9Y"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Anarhynchus frontalis"
+ ],
+ "records": 13554,
+ "records_beyond": 0,
+ "records_left_out": 1,
+ "scientific": "Anarhynchus frontalis",
+ "slug": "wrybill",
+ "where": {
+  "countries": [
+   [
+    "New Zealand",
+    9171
+   ]
+  ],
+  "records": 13554,
+  "sea": 4383,
+  "states": [
+   [
+    "Waikato",
+    4307
+   ],
+   [
+    "Canterbury",
+    2182
+   ],
+   [
+    "Manawatu-Wanganui",
+    1724
+   ],
+   [
+    "Bay of Plenty",
+    298
+   ],
+   [
+    "Hawke's Bay",
+    139
+   ],
+   [
+    "Marlborough District",
+    126
+   ],
+   [
+    "Auckland",
+    121
+   ],
+   [
+    "Otago",
+    100
+   ],
+   [
+    "Northland",
+    43
+   ],
+   [
+    "Gisborne District",
+    42
+   ],
+   [
+    "Wellington",
+    40
+   ],
+   [
+    "Tasman District",
+    24
+   ],
+   [
+    "Southland",
+    17
+   ],
+   [
+    "West Coast",
+    6
+   ],
+   [
+    "Taranaki",
+    2
+   ]
+  ],
+  "states_of": "New Zealand"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 50 hexagons hold 13,554 records. Most records lie in New Zealand (68%). In New Zealand most lie in Waikato, Canterbury and Manawatu-Wanganui. 32% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 1 record in 1 hexagon. The picture shows: 164° E to 179° W, 34° S to 47° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 1 record in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 85 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 1 record in 1 hexagon. A hexagon is about 85 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in New Zealand (68%). In New Zealand most lie in Waikato, Canterbury and Manawatu-Wanganui. 32% lie at sea or on small islands the map does not name."
+ }
+}

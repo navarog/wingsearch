@@ -1,0 +1,696 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Red-Backed Fairywren",
+ "box": [
+  997.5,
+  89.2,
+  452.9,
+  341.6
+ ],
+ "by_step": [
+  30,
+  19,
+  37,
+  18,
+  4
+ ],
+ "card": 330,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   120,
+   6,
+   30
+  ],
+  [
+   122,
+   6,
+   8
+  ],
+  [
+   132,
+   6,
+   115
+  ],
+  [
+   119,
+   7,
+   2413
+  ],
+  [
+   121,
+   7,
+   1594
+  ],
+  [
+   123,
+   7,
+   45
+  ],
+  [
+   125,
+   7,
+   139
+  ],
+  [
+   131,
+   7,
+   362
+  ],
+  [
+   133,
+   7,
+   261
+  ],
+  [
+   114,
+   8,
+   1
+  ],
+  [
+   116,
+   8,
+   232
+  ],
+  [
+   118,
+   8,
+   39
+  ],
+  [
+   120,
+   8,
+   1423
+  ],
+  [
+   122,
+   8,
+   1775
+  ],
+  [
+   124,
+   8,
+   259
+  ],
+  [
+   126,
+   8,
+   129
+  ],
+  [
+   130,
+   8,
+   14
+  ],
+  [
+   132,
+   8,
+   244
+  ],
+  [
+   134,
+   8,
+   7
+  ],
+  [
+   113,
+   9,
+   29
+  ],
+  [
+   115,
+   9,
+   896
+  ],
+  [
+   117,
+   9,
+   1234
+  ],
+  [
+   119,
+   9,
+   1167
+  ],
+  [
+   121,
+   9,
+   1259
+  ],
+  [
+   123,
+   9,
+   275
+  ],
+  [
+   125,
+   9,
+   415
+  ],
+  [
+   127,
+   9,
+   124
+  ],
+  [
+   129,
+   9,
+   1
+  ],
+  [
+   131,
+   9,
+   91
+  ],
+  [
+   133,
+   9,
+   839
+  ],
+  [
+   135,
+   9,
+   94
+  ],
+  [
+   112,
+   10,
+   5519
+  ],
+  [
+   114,
+   10,
+   1631
+  ],
+  [
+   116,
+   10,
+   1492
+  ],
+  [
+   118,
+   10,
+   441
+  ],
+  [
+   120,
+   10,
+   173
+  ],
+  [
+   122,
+   10,
+   198
+  ],
+  [
+   124,
+   10,
+   148
+  ],
+  [
+   126,
+   10,
+   388
+  ],
+  [
+   128,
+   10,
+   108
+  ],
+  [
+   130,
+   10,
+   310
+  ],
+  [
+   132,
+   10,
+   39
+  ],
+  [
+   134,
+   10,
+   10997
+  ],
+  [
+   136,
+   10,
+   57
+  ],
+  [
+   109,
+   11,
+   5
+  ],
+  [
+   111,
+   11,
+   226
+  ],
+  [
+   113,
+   11,
+   32
+  ],
+  [
+   115,
+   11,
+   199
+  ],
+  [
+   117,
+   11,
+   426
+  ],
+  [
+   119,
+   11,
+   40
+  ],
+  [
+   121,
+   11,
+   1
+  ],
+  [
+   123,
+   11,
+   45
+  ],
+  [
+   125,
+   11,
+   37
+  ],
+  [
+   127,
+   11,
+   131
+  ],
+  [
+   129,
+   11,
+   63
+  ],
+  [
+   131,
+   11,
+   61
+  ],
+  [
+   133,
+   11,
+   591
+  ],
+  [
+   135,
+   11,
+   11833
+  ],
+  [
+   137,
+   11,
+   572
+  ],
+  [
+   110,
+   12,
+   8
+  ],
+  [
+   112,
+   12,
+   1
+  ],
+  [
+   116,
+   12,
+   1
+  ],
+  [
+   118,
+   12,
+   1
+  ],
+  [
+   120,
+   12,
+   1
+  ],
+  [
+   124,
+   12,
+   1
+  ],
+  [
+   126,
+   12,
+   3
+  ],
+  [
+   128,
+   12,
+   455
+  ],
+  [
+   130,
+   12,
+   117
+  ],
+  [
+   132,
+   12,
+   1
+  ],
+  [
+   134,
+   12,
+   241
+  ],
+  [
+   136,
+   12,
+   1575
+  ],
+  [
+   138,
+   12,
+   2146
+  ],
+  [
+   125,
+   13,
+   1
+  ],
+  [
+   129,
+   13,
+   4
+  ],
+  [
+   133,
+   13,
+   5
+  ],
+  [
+   135,
+   13,
+   172
+  ],
+  [
+   137,
+   13,
+   837
+  ],
+  [
+   139,
+   13,
+   716
+  ],
+  [
+   134,
+   14,
+   6
+  ],
+  [
+   136,
+   14,
+   199
+  ],
+  [
+   138,
+   14,
+   834
+  ],
+  [
+   140,
+   14,
+   4485
+  ],
+  [
+   142,
+   14,
+   38
+  ],
+  [
+   135,
+   15,
+   16
+  ],
+  [
+   137,
+   15,
+   485
+  ],
+  [
+   139,
+   15,
+   421
+  ],
+  [
+   141,
+   15,
+   7435
+  ],
+  [
+   143,
+   15,
+   768
+  ],
+  [
+   136,
+   16,
+   1
+  ],
+  [
+   138,
+   16,
+   61
+  ],
+  [
+   140,
+   16,
+   1460
+  ],
+  [
+   142,
+   16,
+   75900
+  ],
+  [
+   139,
+   17,
+   1
+  ],
+  [
+   141,
+   17,
+   5829
+  ],
+  [
+   143,
+   17,
+   10722
+  ],
+  [
+   140,
+   18,
+   5
+  ],
+  [
+   142,
+   18,
+   3191
+  ],
+  [
+   135,
+   19,
+   1
+  ],
+  [
+   137,
+   19,
+   1
+  ],
+  [
+   139,
+   19,
+   1
+  ],
+  [
+   141,
+   19,
+   2509
+  ],
+  [
+   143,
+   19,
+   52
+  ],
+  [
+   138,
+   20,
+   1
+  ],
+  [
+   140,
+   20,
+   5
+  ],
+  [
+   142,
+   20,
+   6
+  ],
+  [
+   139,
+   21,
+   2
+  ],
+  [
+   136,
+   22,
+   1
+  ],
+  [
+   138,
+   22,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "AUS",
+ "hexagon_width": 20,
+ "hexagons": 108,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 6,
+ "keys": [
+  "7358Z"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Malurus melanocephalus"
+ ],
+ "records": 172000,
+ "records_beyond": 0,
+ "records_left_out": 9,
+ "scientific": "Malurus melanocephalus",
+ "slug": "red-backed-fairywren",
+ "where": {
+  "countries": [
+   [
+    "Australia",
+    136786
+   ]
+  ],
+  "records": 172000,
+  "sea": 35214,
+  "states": [
+   [
+    "Queensland",
+    107370
+   ],
+   [
+    "Western Australia",
+    11942
+   ],
+   [
+    "Northern Territory",
+    9783
+   ],
+   [
+    "New South Wales",
+    7691
+   ]
+  ],
+  "states_of": "Australia"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 108 hexagons hold 172,000 records. Most records lie in Australia (80%). In Australia most lie in Queensland, Western Australia and the Northern Territory. 20% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 9 records in 6 hexagons. The picture shows: 111° E to 156° E, 9° S to 41° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 9 records in 6 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 200 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 9 records in 6 hexagons. A hexagon is about 200 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Australia (80%). In Australia most lie in Queensland, Western Australia and the Northern Territory. 20% lie at sea or on small islands the map does not name."
+ }
+}

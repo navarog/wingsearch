@@ -1,0 +1,631 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Horsfield's Bushlark",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  17,
+  17,
+  21,
+  12,
+  0
+ ],
+ "card": 297,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   15,
+   -5,
+   14
+  ],
+  [
+   12,
+   -4,
+   1
+  ],
+  [
+   14,
+   -4,
+   2
+  ],
+  [
+   16,
+   -4,
+   917
+  ],
+  [
+   18,
+   -4,
+   6
+  ],
+  [
+   -7,
+   -3,
+   6
+  ],
+  [
+   -5,
+   -3,
+   5
+  ],
+  [
+   11,
+   -3,
+   614
+  ],
+  [
+   15,
+   -3,
+   128
+  ],
+  [
+   17,
+   -3,
+   122
+  ],
+  [
+   21,
+   -3,
+   155
+  ],
+  [
+   23,
+   -3,
+   209
+  ],
+  [
+   27,
+   -3,
+   30
+  ],
+  [
+   -8,
+   -2,
+   44
+  ],
+  [
+   -6,
+   -2,
+   327
+  ],
+  [
+   -4,
+   -2,
+   17
+  ],
+  [
+   -2,
+   -2,
+   27
+  ],
+  [
+   0,
+   -2,
+   57
+  ],
+  [
+   2,
+   -2,
+   30
+  ],
+  [
+   6,
+   -2,
+   2
+  ],
+  [
+   8,
+   -2,
+   116
+  ],
+  [
+   10,
+   -2,
+   7
+  ],
+  [
+   16,
+   -2,
+   282
+  ],
+  [
+   18,
+   -2,
+   15
+  ],
+  [
+   22,
+   -2,
+   602
+  ],
+  [
+   24,
+   -2,
+   759
+  ],
+  [
+   28,
+   -2,
+   123
+  ],
+  [
+   -3,
+   -1,
+   28
+  ],
+  [
+   -1,
+   -1,
+   1
+  ],
+  [
+   1,
+   -1,
+   2
+  ],
+  [
+   7,
+   -1,
+   341
+  ],
+  [
+   9,
+   -1,
+   1
+  ],
+  [
+   17,
+   -1,
+   1
+  ],
+  [
+   23,
+   -1,
+   12
+  ],
+  [
+   29,
+   -1,
+   44
+  ],
+  [
+   6,
+   0,
+   682
+  ],
+  [
+   8,
+   0,
+   1
+  ],
+  [
+   32,
+   0,
+   1
+  ],
+  [
+   5,
+   1,
+   1
+  ],
+  [
+   7,
+   1,
+   216
+  ],
+  [
+   25,
+   1,
+   6
+  ],
+  [
+   27,
+   1,
+   20
+  ],
+  [
+   29,
+   1,
+   146
+  ],
+  [
+   33,
+   1,
+   57
+  ],
+  [
+   35,
+   1,
+   21
+  ],
+  [
+   28,
+   2,
+   3307
+  ],
+  [
+   30,
+   2,
+   2515
+  ],
+  [
+   32,
+   2,
+   204
+  ],
+  [
+   34,
+   2,
+   1145
+  ],
+  [
+   25,
+   3,
+   93
+  ],
+  [
+   27,
+   3,
+   1151
+  ],
+  [
+   29,
+   3,
+   1021
+  ],
+  [
+   31,
+   3,
+   1255
+  ],
+  [
+   33,
+   3,
+   2569
+  ],
+  [
+   35,
+   3,
+   1123
+  ],
+  [
+   26,
+   4,
+   62
+  ],
+  [
+   28,
+   4,
+   4
+  ],
+  [
+   30,
+   4,
+   36
+  ],
+  [
+   32,
+   4,
+   499
+  ],
+  [
+   34,
+   4,
+   842
+  ],
+  [
+   36,
+   4,
+   1623
+  ],
+  [
+   31,
+   5,
+   783
+  ],
+  [
+   33,
+   5,
+   4322
+  ],
+  [
+   35,
+   5,
+   2715
+  ],
+  [
+   37,
+   5,
+   1
+  ],
+  [
+   32,
+   6,
+   285
+  ],
+  [
+   34,
+   6,
+   5150
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 67,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 0,
+ "keys": [
+  "43LMJ"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Mirafra javanica"
+ ],
+ "records": 36903,
+ "records_beyond": 0,
+ "records_left_out": 0,
+ "scientific": "Mirafra javanica",
+ "slug": "horsfields-bushlark",
+ "where": {
+  "countries": [
+   [
+    "Australia",
+    27518
+   ],
+   [
+    "India",
+    1457
+   ],
+   [
+    "Thailand",
+    909
+   ],
+   [
+    "Cambodia",
+    752
+   ],
+   [
+    "Kenya",
+    662
+   ],
+   [
+    "Oman",
+    605
+   ],
+   [
+    "Ethiopia",
+    336
+   ],
+   [
+    "Senegal",
+    324
+   ],
+   [
+    "Tanzania (main part)",
+    206
+   ],
+   [
+    "Philippines",
+    181
+   ],
+   [
+    "Saudi Arabia",
+    108
+   ],
+   [
+    "East Timor (main part)",
+    73
+   ],
+   [
+    "Papua New Guinea (main part)",
+    67
+   ],
+   [
+    "Myanmar",
+    63
+   ],
+   [
+    "Nigeria",
+    61
+   ],
+   [
+    "Mauritania",
+    40
+   ],
+   [
+    "Uganda",
+    37
+   ],
+   [
+    "Chad",
+    30
+   ],
+   [
+    "Ghana",
+    28
+   ],
+   [
+    "The Gambia",
+    23
+   ],
+   [
+    "Indonesia",
+    20
+   ],
+   [
+    "Benin",
+    19
+   ],
+   [
+    "Pakistan",
+    11
+   ],
+   [
+    "Mali",
+    8
+   ],
+   [
+    "Yemen (main part)",
+    7
+   ],
+   [
+    "Nepal",
+    6
+   ],
+   [
+    "Burkina Faso",
+    5
+   ],
+   [
+    "Laos",
+    4
+   ],
+   [
+    "Somalia",
+    3
+   ],
+   [
+    "Cameroon",
+    2
+   ],
+   [
+    "Guinea",
+    2
+   ],
+   [
+    "Eritrea",
+    1
+   ],
+   [
+    "Niger",
+    1
+   ],
+   [
+    "Vietnam",
+    1
+   ]
+  ],
+  "records": 36903,
+  "sea": 3333,
+  "states": [
+   [
+    "Victoria",
+    7210
+   ],
+   [
+    "Queensland",
+    6898
+   ],
+   [
+    "Western Australia",
+    5598
+   ],
+   [
+    "New South Wales",
+    4045
+   ],
+   [
+    "Northern Territory",
+    2516
+   ],
+   [
+    "South Australia",
+    1057
+   ],
+   [
+    "Australian Capital Territory",
+    194
+   ]
+  ],
+  "states_of": "Australia"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 67 hexagons hold 36,903 records. Most records lie in Australia (75%), India (4%) and Thailand (2%). In Australia most lie in Victoria, Queensland and Western Australia. 9% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Australia (75%), India (4%) and Thailand (2%). In Australia most lie in Victoria, Queensland and Western Australia. 9% lie at sea or on small islands the map does not name."
+ }
+}

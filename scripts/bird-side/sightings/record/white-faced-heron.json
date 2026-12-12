@@ -1,0 +1,502 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "White-Faced Heron",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  9,
+  8,
+  11,
+  15,
+  15
+ ],
+ "card": 355,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -2,
+   -8,
+   35
+  ],
+  [
+   30,
+   0,
+   1
+  ],
+  [
+   32,
+   0,
+   1
+  ],
+  [
+   25,
+   1,
+   18
+  ],
+  [
+   27,
+   1,
+   116
+  ],
+  [
+   29,
+   1,
+   132
+  ],
+  [
+   31,
+   1,
+   5
+  ],
+  [
+   33,
+   1,
+   448
+  ],
+  [
+   35,
+   1,
+   16
+  ],
+  [
+   37,
+   1,
+   1
+  ],
+  [
+   22,
+   2,
+   56
+  ],
+  [
+   24,
+   2,
+   198
+  ],
+  [
+   28,
+   2,
+   9202
+  ],
+  [
+   30,
+   2,
+   6520
+  ],
+  [
+   32,
+   2,
+   1921
+  ],
+  [
+   34,
+   2,
+   13291
+  ],
+  [
+   38,
+   2,
+   6
+  ],
+  [
+   40,
+   2,
+   24
+  ],
+  [
+   42,
+   2,
+   567
+  ],
+  [
+   44,
+   2,
+   4
+  ],
+  [
+   25,
+   3,
+   604
+  ],
+  [
+   27,
+   3,
+   1769
+  ],
+  [
+   29,
+   3,
+   1497
+  ],
+  [
+   31,
+   3,
+   4779
+  ],
+  [
+   33,
+   3,
+   13909
+  ],
+  [
+   35,
+   3,
+   7203
+  ],
+  [
+   39,
+   3,
+   1147
+  ],
+  [
+   41,
+   3,
+   2223
+  ],
+  [
+   43,
+   3,
+   146
+  ],
+  [
+   26,
+   4,
+   3071
+  ],
+  [
+   28,
+   4,
+   243
+  ],
+  [
+   30,
+   4,
+   944
+  ],
+  [
+   32,
+   4,
+   2935
+  ],
+  [
+   34,
+   4,
+   11154
+  ],
+  [
+   36,
+   4,
+   106617
+  ],
+  [
+   40,
+   4,
+   1143
+  ],
+  [
+   42,
+   4,
+   1
+  ],
+  [
+   25,
+   5,
+   92
+  ],
+  [
+   27,
+   5,
+   48770
+  ],
+  [
+   29,
+   5,
+   592
+  ],
+  [
+   31,
+   5,
+   31889
+  ],
+  [
+   33,
+   5,
+   48671
+  ],
+  [
+   35,
+   5,
+   217655
+  ],
+  [
+   37,
+   5,
+   1241
+  ],
+  [
+   41,
+   5,
+   34000
+  ],
+  [
+   32,
+   6,
+   22923
+  ],
+  [
+   34,
+   6,
+   234101
+  ],
+  [
+   40,
+   6,
+   14641
+  ],
+  [
+   42,
+   6,
+   20025
+  ],
+  [
+   44,
+   6,
+   1
+  ],
+  [
+   33,
+   7,
+   459
+  ],
+  [
+   35,
+   7,
+   7341
+  ],
+  [
+   39,
+   7,
+   15615
+  ],
+  [
+   41,
+   7,
+   18058
+  ],
+  [
+   43,
+   7,
+   1140
+  ],
+  [
+   38,
+   8,
+   36
+  ],
+  [
+   40,
+   8,
+   29
+  ],
+  [
+   42,
+   8,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 58,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 9,
+ "keys": [
+  "6DZ3D"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Egretta novaehollandiae"
+ ],
+ "records": 909227,
+ "records_beyond": 0,
+ "records_left_out": 9,
+ "scientific": "Egretta novaehollandiae",
+ "slug": "white-faced-heron",
+ "where": {
+  "countries": [
+   [
+    "Australia",
+    649772
+   ],
+   [
+    "New Zealand",
+    62215
+   ],
+   [
+    "New Caledonia",
+    377
+   ],
+   [
+    "Indonesia",
+    151
+   ],
+   [
+    "Fiji",
+    128
+   ],
+   [
+    "East Timor (main part)",
+    75
+   ],
+   [
+    "Papua New Guinea (main part)",
+    53
+   ],
+   [
+    "Belgium",
+    34
+   ],
+   [
+    "Vanuatu",
+    2
+   ],
+   [
+    "Germany",
+    1
+   ],
+   [
+    "Solomon Islands",
+    1
+   ]
+  ],
+  "records": 909227,
+  "sea": 196418,
+  "states": [
+   [
+    "Victoria",
+    208247
+   ],
+   [
+    "New South Wales",
+    199620
+   ],
+   [
+    "Queensland",
+    84226
+   ],
+   [
+    "Western Australia",
+    62808
+   ],
+   [
+    "South Australia",
+    38355
+   ],
+   [
+    "Australian Capital Territory",
+    25400
+   ],
+   [
+    "Tasmania",
+    20595
+   ],
+   [
+    "Northern Territory",
+    10521
+   ]
+  ],
+  "states_of": "Australia"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 58 hexagons hold 909,227 records. Most records lie in Australia (71%) and New Zealand (7%). In Australia most lie in Victoria, New South Wales and Queensland. 22% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 9 records in 9 hexagons. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 9 records in 9 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 9 records in 9 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Australia (71%) and New Zealand (7%). In Australia most lie in Victoria, New South Wales and Queensland. 22% lie at sea or on small islands the map does not name."
+ }
+}

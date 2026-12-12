@@ -1,0 +1,464 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Green Bee-Eater",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  14,
+  4,
+  5,
+  5,
+  12
+ ],
+ "card": 398,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   4,
+   -6,
+   1
+  ],
+  [
+   8,
+   -6,
+   1
+  ],
+  [
+   12,
+   -6,
+   8
+  ],
+  [
+   14,
+   -6,
+   1
+  ],
+  [
+   5,
+   -5,
+   1
+  ],
+  [
+   7,
+   -5,
+   3
+  ],
+  [
+   9,
+   -5,
+   122
+  ],
+  [
+   11,
+   -5,
+   4
+  ],
+  [
+   13,
+   -5,
+   2
+  ],
+  [
+   15,
+   -5,
+   1711
+  ],
+  [
+   17,
+   -5,
+   12384
+  ],
+  [
+   6,
+   -4,
+   14
+  ],
+  [
+   8,
+   -4,
+   2
+  ],
+  [
+   10,
+   -4,
+   651
+  ],
+  [
+   12,
+   -4,
+   1250
+  ],
+  [
+   14,
+   -4,
+   4197
+  ],
+  [
+   16,
+   -4,
+   51240
+  ],
+  [
+   18,
+   -4,
+   18648
+  ],
+  [
+   20,
+   -4,
+   14105
+  ],
+  [
+   22,
+   -4,
+   783
+  ],
+  [
+   9,
+   -3,
+   2
+  ],
+  [
+   11,
+   -3,
+   36
+  ],
+  [
+   15,
+   -3,
+   113227
+  ],
+  [
+   17,
+   -3,
+   104419
+  ],
+  [
+   19,
+   -3,
+   32716
+  ],
+  [
+   21,
+   -3,
+   8074
+  ],
+  [
+   23,
+   -3,
+   9023
+  ],
+  [
+   25,
+   -3,
+   1
+  ],
+  [
+   -2,
+   -2,
+   89
+  ],
+  [
+   0,
+   -2,
+   273
+  ],
+  [
+   8,
+   -2,
+   1
+  ],
+  [
+   16,
+   -2,
+   223136
+  ],
+  [
+   18,
+   -2,
+   23969
+  ],
+  [
+   20,
+   -2,
+   9
+  ],
+  [
+   22,
+   -2,
+   22988
+  ],
+  [
+   24,
+   -2,
+   15467
+  ],
+  [
+   -1,
+   -1,
+   4
+  ],
+  [
+   1,
+   -1,
+   12
+  ],
+  [
+   17,
+   -1,
+   36541
+  ],
+  [
+   23,
+   -1,
+   151
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 40,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 6,
+ "keys": [
+  "3ZW5J"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Merops orientalis"
+ ],
+ "records": 695266,
+ "records_beyond": 0,
+ "records_left_out": 15,
+ "scientific": "Merops orientalis",
+ "slug": "green-bee-eater",
+ "where": {
+  "countries": [
+   [
+    "India",
+    560171
+   ],
+   [
+    "Thailand",
+    38007
+   ],
+   [
+    "Sri Lanka",
+    13310
+   ],
+   [
+    "Cambodia",
+    8235
+   ],
+   [
+    "Nepal",
+    5553
+   ],
+   [
+    "Bangladesh",
+    4141
+   ],
+   [
+    "Myanmar",
+    3196
+   ],
+   [
+    "Pakistan",
+    2406
+   ],
+   [
+    "Vietnam",
+    2109
+   ],
+   [
+    "Iran",
+    1712
+   ],
+   [
+    "Jammu and Kashmir",
+    710
+   ],
+   [
+    "Laos",
+    562
+   ],
+   [
+    "People's Republic of China",
+    480
+   ],
+   [
+    "Nigeria",
+    292
+   ],
+   [
+    "Benin",
+    84
+   ],
+   [
+    "Bhutan",
+    75
+   ],
+   [
+    "Arunachal Pradesh",
+    74
+   ],
+   [
+    "United Arab Emirates",
+    36
+   ],
+   [
+    "Turkmenistan",
+    9
+   ],
+   [
+    "Saudi Arabia",
+    8
+   ],
+   [
+    "Jordan",
+    7
+   ],
+   [
+    "Malaysia",
+    6
+   ],
+   [
+    "Israel",
+    4
+   ],
+   [
+    "Oman",
+    3
+   ],
+   [
+    "Afghanistan",
+    2
+   ],
+   [
+    "Egypt",
+    2
+   ],
+   [
+    "Armenia",
+    1
+   ],
+   [
+    "Burkina Faso",
+    1
+   ],
+   [
+    "Cameroon",
+    1
+   ],
+   [
+    "Eritrea",
+    1
+   ],
+   [
+    "Iraq",
+    1
+   ]
+  ],
+  "records": 695266,
+  "sea": 54067,
+  "states": [
+   [
+    "India (main part)",
+    560171
+   ]
+  ],
+  "states_of": "India"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 40 hexagons hold 695,266 records. Most records lie in India (81%), Thailand (5%) and Sri Lanka (2%). 8% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 15 records in 6 hexagons. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 15 records in 6 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 15 records in 6 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in India (81%), Thailand (5%) and Sri Lanka (2%). 8% lie at sea or on small islands the map does not name."
+ }
+}

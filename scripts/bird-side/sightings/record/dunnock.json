@@ -1,0 +1,843 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Dunnock",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  14,
+  12,
+  18,
+  18,
+  25
+ ],
+ "card": 101,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   2,
+   -14,
+   2
+  ],
+  [
+   3,
+   -13,
+   15
+  ],
+  [
+   5,
+   -13,
+   26
+  ],
+  [
+   0,
+   -12,
+   1440
+  ],
+  [
+   2,
+   -12,
+   6394
+  ],
+  [
+   4,
+   -12,
+   5100
+  ],
+  [
+   6,
+   -12,
+   38
+  ],
+  [
+   -9,
+   -11,
+   7
+  ],
+  [
+   -7,
+   -11,
+   14
+  ],
+  [
+   -1,
+   -11,
+   15410
+  ],
+  [
+   1,
+   -11,
+   23337
+  ],
+  [
+   3,
+   -11,
+   46542
+  ],
+  [
+   5,
+   -11,
+   8029
+  ],
+  [
+   7,
+   -11,
+   12
+  ],
+  [
+   9,
+   -11,
+   5
+  ],
+  [
+   11,
+   -11,
+   1
+  ],
+  [
+   13,
+   -11,
+   3
+  ],
+  [
+   -4,
+   -10,
+   4834
+  ],
+  [
+   -2,
+   -10,
+   27797
+  ],
+  [
+   0,
+   -10,
+   138547
+  ],
+  [
+   2,
+   -10,
+   147240
+  ],
+  [
+   4,
+   -10,
+   142855
+  ],
+  [
+   6,
+   -10,
+   188
+  ],
+  [
+   8,
+   -10,
+   442
+  ],
+  [
+   10,
+   -10,
+   203
+  ],
+  [
+   12,
+   -10,
+   99
+  ],
+  [
+   -5,
+   -9,
+   20218
+  ],
+  [
+   -3,
+   -9,
+   381806
+  ],
+  [
+   -1,
+   -9,
+   188708
+  ],
+  [
+   1,
+   -9,
+   341824
+  ],
+  [
+   3,
+   -9,
+   7139
+  ],
+  [
+   5,
+   -9,
+   376
+  ],
+  [
+   7,
+   -9,
+   3554
+  ],
+  [
+   9,
+   -9,
+   285
+  ],
+  [
+   11,
+   -9,
+   129
+  ],
+  [
+   13,
+   -9,
+   111
+  ],
+  [
+   15,
+   -9,
+   1
+  ],
+  [
+   -6,
+   -8,
+   2239
+  ],
+  [
+   -4,
+   -8,
+   348025
+  ],
+  [
+   -2,
+   -8,
+   1207756
+  ],
+  [
+   0,
+   -8,
+   141000
+  ],
+  [
+   2,
+   -8,
+   16497
+  ],
+  [
+   4,
+   -8,
+   803
+  ],
+  [
+   6,
+   -8,
+   151
+  ],
+  [
+   8,
+   -8,
+   10
+  ],
+  [
+   10,
+   -8,
+   7
+  ],
+  [
+   12,
+   -8,
+   1
+  ],
+  [
+   14,
+   -8,
+   1
+  ],
+  [
+   -5,
+   -7,
+   32588
+  ],
+  [
+   -3,
+   -7,
+   192122
+  ],
+  [
+   -1,
+   -7,
+   211598
+  ],
+  [
+   1,
+   -7,
+   21212
+  ],
+  [
+   3,
+   -7,
+   3348
+  ],
+  [
+   5,
+   -7,
+   749
+  ],
+  [
+   7,
+   -7,
+   1434
+  ],
+  [
+   9,
+   -7,
+   1393
+  ],
+  [
+   11,
+   -7,
+   28
+  ],
+  [
+   -6,
+   -6,
+   971
+  ],
+  [
+   -4,
+   -6,
+   45848
+  ],
+  [
+   -2,
+   -6,
+   30627
+  ],
+  [
+   0,
+   -6,
+   5969
+  ],
+  [
+   2,
+   -6,
+   3475
+  ],
+  [
+   4,
+   -6,
+   3729
+  ],
+  [
+   6,
+   -6,
+   1392
+  ],
+  [
+   8,
+   -6,
+   1788
+  ],
+  [
+   10,
+   -6,
+   857
+  ],
+  [
+   12,
+   -6,
+   3
+  ],
+  [
+   -5,
+   -5,
+   726
+  ],
+  [
+   -3,
+   -5,
+   2
+  ],
+  [
+   -1,
+   -5,
+   4
+  ],
+  [
+   1,
+   -5,
+   631
+  ],
+  [
+   3,
+   -5,
+   78
+  ],
+  [
+   5,
+   -5,
+   254
+  ],
+  [
+   7,
+   -5,
+   616
+  ],
+  [
+   9,
+   -5,
+   18
+  ],
+  [
+   11,
+   -5,
+   186
+  ],
+  [
+   6,
+   -4,
+   10
+  ],
+  [
+   10,
+   -4,
+   3
+  ],
+  [
+   41,
+   5,
+   2728
+  ],
+  [
+   40,
+   6,
+   25920
+  ],
+  [
+   42,
+   6,
+   14903
+  ],
+  [
+   39,
+   7,
+   33002
+  ],
+  [
+   41,
+   7,
+   30037
+  ],
+  [
+   43,
+   7,
+   2330
+  ],
+  [
+   38,
+   8,
+   84
+  ],
+  [
+   40,
+   8,
+   130
+  ],
+  [
+   42,
+   8,
+   9
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 87,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "4N8CC"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Prunella modularis"
+ ],
+ "records": 3900023,
+ "records_beyond": 0,
+ "records_left_out": 3,
+ "scientific": "Prunella modularis",
+ "slug": "dunnock",
+ "where": {
+  "countries": [
+   [
+    "United Kingdom",
+    879648
+   ],
+   [
+    "France (main part)",
+    443857
+   ],
+   [
+    "Netherlands (main part)",
+    366294
+   ],
+   [
+    "Sweden",
+    327656
+   ],
+   [
+    "Belgium",
+    217494
+   ],
+   [
+    "Germany",
+    216011
+   ],
+   [
+    "Finland",
+    178645
+   ],
+   [
+    "Denmark (main part)",
+    119231
+   ],
+   [
+    "Norway (main part)",
+    116036
+   ],
+   [
+    "Spain (main part)",
+    98358
+   ],
+   [
+    "New Zealand",
+    85520
+   ],
+   [
+    "Switzerland",
+    77733
+   ],
+   [
+    "Italy (main part)",
+    44964
+   ],
+   [
+    "Ireland",
+    24053
+   ],
+   [
+    "Luxembourg",
+    21886
+   ],
+   [
+    "Portugal (main part)",
+    14896
+   ],
+   [
+    "Russia",
+    11536
+   ],
+   [
+    "Poland",
+    10712
+   ],
+   [
+    "Czech Republic",
+    9576
+   ],
+   [
+    "Austria",
+    8388
+   ],
+   [
+    "Estonia",
+    8371
+   ],
+   [
+    "Bornholm",
+    3168
+   ],
+   [
+    "Slovakia",
+    2943
+   ],
+   [
+    "Turkey",
+    2266
+   ],
+   [
+    "Bulgaria",
+    1858
+   ],
+   [
+    "Greece",
+    1670
+   ],
+   [
+    "Hungary",
+    1413
+   ],
+   [
+    "Ukraine",
+    1394
+   ],
+   [
+    "Slovenia",
+    1371
+   ],
+   [
+    "Croatia",
+    960
+   ],
+   [
+    "Romania",
+    838
+   ],
+   [
+    "Georgia",
+    819
+   ],
+   [
+    "Serbia",
+    676
+   ],
+   [
+    "Lithuania",
+    644
+   ],
+   [
+    "Iran",
+    606
+   ],
+   [
+    "Armenia",
+    588
+   ],
+   [
+    "Latvia",
+    542
+   ],
+   [
+    "Corsica",
+    409
+   ],
+   [
+    "Balearic Islands",
+    361
+   ],
+   [
+    "Azerbaijan",
+    336
+   ],
+   [
+    "West Bank",
+    318
+   ],
+   [
+    "Belarus",
+    260
+   ],
+   [
+    "Israel",
+    254
+   ],
+   [
+    "Åland",
+    246
+   ],
+   [
+    "Montenegro",
+    148
+   ],
+   [
+    "Sicily",
+    114
+   ],
+   [
+    "Sardinia",
+    91
+   ],
+   [
+    "Lebanon",
+    75
+   ],
+   [
+    "Bosnia and Herzegovina",
+    62
+   ],
+   [
+    "North Macedonia",
+    52
+   ],
+   [
+    "Albania",
+    40
+   ],
+   [
+    "Kazakhstan",
+    29
+   ],
+   [
+    "Moldova",
+    23
+   ],
+   [
+    "Cyprus",
+    14
+   ],
+   [
+    "Syria",
+    13
+   ],
+   [
+    "Iraq",
+    12
+   ],
+   [
+    "Jordan",
+    10
+   ],
+   [
+    "Algeria",
+    6
+   ],
+   [
+    "Faroe Islands",
+    6
+   ],
+   [
+    "Tunisia",
+    5
+   ],
+   [
+    "Egypt",
+    4
+   ],
+   [
+    "Morocco",
+    2
+   ],
+   [
+    "Iceland",
+    1
+   ],
+   [
+    "Kuwait",
+    1
+   ]
+  ],
+  "records": 3900023,
+  "sea": 594510,
+  "states": [
+   [
+    "England",
+    743364
+   ],
+   [
+    "Wales",
+    65536
+   ],
+   [
+    "Scotland",
+    65165
+   ],
+   [
+    "Northern Ireland",
+    5583
+   ]
+  ],
+  "states_of": "United Kingdom"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 87 hexagons hold 3,900,023 records. Most records lie in the United Kingdom (23%), France (main part) (11%) and the Netherlands (main part) (9%). In the United Kingdom most lie in England, Wales and Scotland. 15% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 3 records in 2 hexagons. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 3 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 3 records in 2 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United Kingdom (23%), France (main part) (11%) and the Netherlands (main part) (9%). In the United Kingdom most lie in England, Wales and Scotland. 15% lie at sea or on small islands the map does not name."
+ }
+}

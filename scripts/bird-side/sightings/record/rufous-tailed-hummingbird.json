@@ -1,0 +1,370 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Rufous-Tailed Hummingbird",
+ "box": [
+  -1206.1,
+  -329.3,
+  995.1,
+  995.1
+ ],
+ "by_step": [
+  9,
+  3,
+  5,
+  11,
+  11
+ ],
+ "card": 2020,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -68,
+   -8,
+   70
+  ],
+  [
+   -66,
+   -8,
+   452
+  ],
+  [
+   -73,
+   -7,
+   1
+  ],
+  [
+   -71,
+   -7,
+   1750
+  ],
+  [
+   -69,
+   -7,
+   4186
+  ],
+  [
+   -67,
+   -7,
+   76952
+  ],
+  [
+   -65,
+   -7,
+   157
+  ],
+  [
+   -70,
+   -6,
+   38
+  ],
+  [
+   -68,
+   -6,
+   4560
+  ],
+  [
+   -66,
+   -6,
+   29912
+  ],
+  [
+   -64,
+   -6,
+   971
+  ],
+  [
+   -62,
+   -6,
+   4
+  ],
+  [
+   -65,
+   -5,
+   5249
+  ],
+  [
+   -63,
+   -5,
+   454
+  ],
+  [
+   -55,
+   -5,
+   6
+  ],
+  [
+   -64,
+   -4,
+   237730
+  ],
+  [
+   -62,
+   -4,
+   14468
+  ],
+  [
+   -60,
+   -4,
+   20187
+  ],
+  [
+   -58,
+   -4,
+   4409
+  ],
+  [
+   -56,
+   -4,
+   9412
+  ],
+  [
+   -54,
+   -4,
+   2517
+  ],
+  [
+   -63,
+   -3,
+   63245
+  ],
+  [
+   -61,
+   -3,
+   29041
+  ],
+  [
+   -59,
+   -3,
+   6109
+  ],
+  [
+   -57,
+   -3,
+   8275
+  ],
+  [
+   -55,
+   -3,
+   2329
+  ],
+  [
+   -60,
+   -2,
+   6
+  ],
+  [
+   -58,
+   -2,
+   69915
+  ],
+  [
+   -56,
+   -2,
+   15019
+  ],
+  [
+   -54,
+   -2,
+   1
+  ],
+  [
+   -61,
+   -1,
+   1
+  ],
+  [
+   -59,
+   -1,
+   18277
+  ],
+  [
+   -57,
+   -1,
+   835
+  ],
+  [
+   -62,
+   0,
+   9
+  ],
+  [
+   -60,
+   0,
+   45120
+  ],
+  [
+   -58,
+   0,
+   1
+  ],
+  [
+   -61,
+   1,
+   5009
+  ],
+  [
+   -59,
+   1,
+   36
+  ],
+  [
+   -60,
+   2,
+   9
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-caribbean-sub-south-america",
+ "hexagon_width": 30,
+ "hexagons": 39,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 0,
+ "keys": [
+  "CKDS"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Amazilia tzacatl"
+ ],
+ "records": 676722,
+ "records_beyond": 0,
+ "records_left_out": 0,
+ "scientific": "Amazilia tzacatl",
+ "slug": "rufous-tailed-hummingbird",
+ "where": {
+  "countries": [
+   [
+    "Costa Rica",
+    245317
+   ],
+   [
+    "Colombia",
+    123271
+   ],
+   [
+    "Panama",
+    68979
+   ],
+   [
+    "Ecuador (main part)",
+    49347
+   ],
+   [
+    "Guatemala",
+    45180
+   ],
+   [
+    "Belize",
+    44157
+   ],
+   [
+    "Honduras",
+    11560
+   ],
+   [
+    "Mexico",
+    9096
+   ],
+   [
+    "Nicaragua",
+    7211
+   ],
+   [
+    "Venezuela",
+    4454
+   ],
+   [
+    "Peru",
+    43
+   ]
+  ],
+  "records": 676722,
+  "sea": 68107,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 39 hexagons hold 676,722 records. Most records lie in Costa Rica (36%), Colombia (18%) and Panama (10%). 10% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. The picture shows: 110° W to 10° W, 32° N to 59° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 320 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. A hexagon is about 320 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Costa Rica (36%), Colombia (18%) and Panama (10%). 10% lie at sea or on small islands the map does not name."
+ }
+}

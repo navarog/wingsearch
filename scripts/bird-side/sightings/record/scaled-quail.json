@@ -1,0 +1,547 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Scaled Quail",
+ "box": [
+  -1391.7,
+  -561.7,
+  646.5,
+  438.7
+ ],
+ "by_step": [
+  19,
+  12,
+  24,
+  19,
+  1
+ ],
+ "card": 219,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -115,
+   -25,
+   1
+  ],
+  [
+   -118,
+   -24,
+   1
+  ],
+  [
+   -116,
+   -24,
+   740
+  ],
+  [
+   -114,
+   -24,
+   164
+  ],
+  [
+   -123,
+   -23,
+   2
+  ],
+  [
+   -121,
+   -23,
+   9
+  ],
+  [
+   -119,
+   -23,
+   1
+  ],
+  [
+   -117,
+   -23,
+   673
+  ],
+  [
+   -115,
+   -23,
+   5160
+  ],
+  [
+   -113,
+   -23,
+   2390
+  ],
+  [
+   -111,
+   -23,
+   6
+  ],
+  [
+   -109,
+   -23,
+   1
+  ],
+  [
+   -122,
+   -22,
+   7
+  ],
+  [
+   -120,
+   -22,
+   182
+  ],
+  [
+   -118,
+   -22,
+   133
+  ],
+  [
+   -116,
+   -22,
+   1370
+  ],
+  [
+   -114,
+   -22,
+   1010
+  ],
+  [
+   -112,
+   -22,
+   289
+  ],
+  [
+   -110,
+   -22,
+   4
+  ],
+  [
+   -121,
+   -21,
+   355
+  ],
+  [
+   -119,
+   -21,
+   296
+  ],
+  [
+   -117,
+   -21,
+   6887
+  ],
+  [
+   -115,
+   -21,
+   2493
+  ],
+  [
+   -113,
+   -21,
+   1078
+  ],
+  [
+   -111,
+   -21,
+   54
+  ],
+  [
+   -122,
+   -20,
+   27
+  ],
+  [
+   -120,
+   -20,
+   210
+  ],
+  [
+   -118,
+   -20,
+   1400
+  ],
+  [
+   -116,
+   -20,
+   3655
+  ],
+  [
+   -114,
+   -20,
+   4125
+  ],
+  [
+   -112,
+   -20,
+   837
+  ],
+  [
+   -110,
+   -20,
+   6
+  ],
+  [
+   -108,
+   -20,
+   1
+  ],
+  [
+   -106,
+   -20,
+   1
+  ],
+  [
+   -123,
+   -19,
+   423
+  ],
+  [
+   -121,
+   -19,
+   18516
+  ],
+  [
+   -119,
+   -19,
+   1448
+  ],
+  [
+   -117,
+   -19,
+   3170
+  ],
+  [
+   -115,
+   -19,
+   3130
+  ],
+  [
+   -113,
+   -19,
+   3460
+  ],
+  [
+   -111,
+   -19,
+   410
+  ],
+  [
+   -109,
+   -19,
+   5
+  ],
+  [
+   -122,
+   -18,
+   3
+  ],
+  [
+   -120,
+   -18,
+   152
+  ],
+  [
+   -118,
+   -18,
+   120
+  ],
+  [
+   -116,
+   -18,
+   1414
+  ],
+  [
+   -114,
+   -18,
+   6870
+  ],
+  [
+   -112,
+   -18,
+   1155
+  ],
+  [
+   -110,
+   -18,
+   37
+  ],
+  [
+   -119,
+   -17,
+   1
+  ],
+  [
+   -117,
+   -17,
+   138
+  ],
+  [
+   -115,
+   -17,
+   8050
+  ],
+  [
+   -113,
+   -17,
+   542
+  ],
+  [
+   -111,
+   -17,
+   541
+  ],
+  [
+   -109,
+   -17,
+   139
+  ],
+  [
+   -118,
+   -16,
+   1
+  ],
+  [
+   -116,
+   -16,
+   46
+  ],
+  [
+   -114,
+   -16,
+   86
+  ],
+  [
+   -112,
+   -16,
+   219
+  ],
+  [
+   -110,
+   -16,
+   2066
+  ],
+  [
+   -108,
+   -16,
+   6
+  ],
+  [
+   -117,
+   -15,
+   1
+  ],
+  [
+   -115,
+   -15,
+   180
+  ],
+  [
+   -113,
+   -15,
+   323
+  ],
+  [
+   -111,
+   -15,
+   474
+  ],
+  [
+   -109,
+   -15,
+   152
+  ],
+  [
+   -116,
+   -14,
+   57
+  ],
+  [
+   -114,
+   -14,
+   42
+  ],
+  [
+   -112,
+   -14,
+   253
+  ],
+  [
+   -110,
+   -14,
+   14
+  ],
+  [
+   -108,
+   -14,
+   2
+  ],
+  [
+   -113,
+   -13,
+   78
+  ],
+  [
+   -111,
+   -13,
+   33
+  ],
+  [
+   -112,
+   -12,
+   17
+  ],
+  [
+   -110,
+   -12,
+   37
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-MEX-su-USB",
+ "hexagon_width": 20,
+ "hexagons": 75,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 5,
+ "keys": [
+  "PSBV"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Callipepla squamata"
+ ],
+ "records": 87379,
+ "records_beyond": 0,
+ "records_left_out": 5,
+ "scientific": "Callipepla squamata",
+ "slug": "scaled-quail",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    78617
+   ],
+   [
+    "Mexico",
+    8761
+   ]
+  ],
+  "records": 87379,
+  "sea": 1,
+  "states": [
+   [
+    "Texas",
+    26839
+   ],
+   [
+    "New Mexico",
+    24930
+   ],
+   [
+    "Arizona",
+    16690
+   ],
+   [
+    "Colorado",
+    9033
+   ],
+   [
+    "Oklahoma",
+    755
+   ],
+   [
+    "Kansas",
+    358
+   ],
+   [
+    "Utah",
+    12
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 75 hexagons hold 87,379 records. Most records lie in the United States of America (90%) and Mexico (10%). In the United States of America most lie in Texas, New Mexico and Arizona. The darker a hexagon, the more records it holds. Not drawn: 5 records in 5 hexagons. The picture shows: 128° W to 64° W, 51° N to 12° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 5 records in 5 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 190 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 5 records in 5 hexagons. A hexagon is about 190 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (90%) and Mexico (10%). In the United States of America most lie in Texas, New Mexico and Arizona."
+ }
+}

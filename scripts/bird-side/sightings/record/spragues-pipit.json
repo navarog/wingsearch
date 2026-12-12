@@ -1,0 +1,657 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Sprague's Pipit",
+ "box": [
+  -1884.9,
+  -1198.7,
+  1754.6,
+  1159.9
+ ],
+ "by_step": [
+  23,
+  25,
+  24,
+  9,
+  0
+ ],
+ "card": 229,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -64,
+   -18,
+   1
+  ],
+  [
+   -62,
+   -18,
+   3
+  ],
+  [
+   -63,
+   -17,
+   188
+  ],
+  [
+   -61,
+   -17,
+   583
+  ],
+  [
+   -59,
+   -17,
+   394
+  ],
+  [
+   -57,
+   -17,
+   39
+  ],
+  [
+   -64,
+   -16,
+   1
+  ],
+  [
+   -62,
+   -16,
+   1860
+  ],
+  [
+   -60,
+   -16,
+   1746
+  ],
+  [
+   -58,
+   -16,
+   1447
+  ],
+  [
+   -56,
+   -16,
+   881
+  ],
+  [
+   -54,
+   -16,
+   8
+  ],
+  [
+   -63,
+   -15,
+   4
+  ],
+  [
+   -61,
+   -15,
+   1428
+  ],
+  [
+   -59,
+   -15,
+   2853
+  ],
+  [
+   -57,
+   -15,
+   1375
+  ],
+  [
+   -55,
+   -15,
+   455
+  ],
+  [
+   -53,
+   -15,
+   20
+  ],
+  [
+   -51,
+   -15,
+   1
+  ],
+  [
+   -62,
+   -14,
+   26
+  ],
+  [
+   -60,
+   -14,
+   348
+  ],
+  [
+   -58,
+   -14,
+   82
+  ],
+  [
+   -56,
+   -14,
+   194
+  ],
+  [
+   -54,
+   -14,
+   20
+  ],
+  [
+   -48,
+   -14,
+   34
+  ],
+  [
+   -67,
+   -13,
+   5
+  ],
+  [
+   -61,
+   -13,
+   1
+  ],
+  [
+   -59,
+   -13,
+   5
+  ],
+  [
+   -57,
+   -13,
+   35
+  ],
+  [
+   -55,
+   -13,
+   30
+  ],
+  [
+   -53,
+   -13,
+   27
+  ],
+  [
+   -49,
+   -13,
+   2
+  ],
+  [
+   -62,
+   -12,
+   1
+  ],
+  [
+   -58,
+   -12,
+   72
+  ],
+  [
+   -56,
+   -12,
+   198
+  ],
+  [
+   -54,
+   -12,
+   342
+  ],
+  [
+   -52,
+   -12,
+   69
+  ],
+  [
+   -50,
+   -12,
+   2
+  ],
+  [
+   -67,
+   -11,
+   92
+  ],
+  [
+   -65,
+   -11,
+   7
+  ],
+  [
+   -63,
+   -11,
+   30
+  ],
+  [
+   -61,
+   -11,
+   7
+  ],
+  [
+   -59,
+   -11,
+   15
+  ],
+  [
+   -57,
+   -11,
+   40
+  ],
+  [
+   -55,
+   -11,
+   379
+  ],
+  [
+   -53,
+   -11,
+   166
+  ],
+  [
+   -51,
+   -11,
+   16
+  ],
+  [
+   -49,
+   -11,
+   3
+  ],
+  [
+   -66,
+   -10,
+   7
+  ],
+  [
+   -64,
+   -10,
+   194
+  ],
+  [
+   -62,
+   -10,
+   277
+  ],
+  [
+   -60,
+   -10,
+   208
+  ],
+  [
+   -58,
+   -10,
+   154
+  ],
+  [
+   -56,
+   -10,
+   134
+  ],
+  [
+   -54,
+   -10,
+   659
+  ],
+  [
+   -52,
+   -10,
+   221
+  ],
+  [
+   -50,
+   -10,
+   48
+  ],
+  [
+   -48,
+   -10,
+   24
+  ],
+  [
+   -46,
+   -10,
+   10
+  ],
+  [
+   -63,
+   -9,
+   3
+  ],
+  [
+   -61,
+   -9,
+   303
+  ],
+  [
+   -59,
+   -9,
+   184
+  ],
+  [
+   -57,
+   -9,
+   189
+  ],
+  [
+   -55,
+   -9,
+   2491
+  ],
+  [
+   -53,
+   -9,
+   2434
+  ],
+  [
+   -51,
+   -9,
+   310
+  ],
+  [
+   -49,
+   -9,
+   201
+  ],
+  [
+   -47,
+   -9,
+   30
+  ],
+  [
+   -62,
+   -8,
+   1
+  ],
+  [
+   -60,
+   -8,
+   8
+  ],
+  [
+   -58,
+   -8,
+   80
+  ],
+  [
+   -56,
+   -8,
+   228
+  ],
+  [
+   -54,
+   -8,
+   4396
+  ],
+  [
+   -46,
+   -8,
+   7
+  ],
+  [
+   -59,
+   -7,
+   1
+  ],
+  [
+   -57,
+   -7,
+   70
+  ],
+  [
+   -55,
+   -7,
+   86
+  ],
+  [
+   -58,
+   -6,
+   6
+  ],
+  [
+   -56,
+   -6,
+   46
+  ],
+  [
+   -54,
+   -6,
+   20
+  ],
+  [
+   -53,
+   -5,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-caribbean-sub-northern-america",
+ "hexagon_width": 40,
+ "hexagons": 81,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 4,
+ "keys": [
+  "67KDZ"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Anthus spragueii"
+ ],
+ "records": 28566,
+ "records_beyond": 0,
+ "records_left_out": 45,
+ "scientific": "Anthus spragueii",
+ "slug": "spragues-pipit",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    17354
+   ],
+   [
+    "Canada",
+    9299
+   ],
+   [
+    "Mexico",
+    860
+   ]
+  ],
+  "records": 28566,
+  "sea": 1053,
+  "states": [
+   [
+    "Texas",
+    9243
+   ],
+   [
+    "Montana",
+    3046
+   ],
+   [
+    "North Dakota",
+    1430
+   ],
+   [
+    "Arizona",
+    565
+   ],
+   [
+    "Kansas",
+    550
+   ],
+   [
+    "Louisiana",
+    436
+   ],
+   [
+    "New Mexico",
+    310
+   ],
+   [
+    "California",
+    305
+   ],
+   [
+    "Oklahoma",
+    281
+   ],
+   [
+    "Nebraska",
+    234
+   ],
+   [
+    "South Dakota",
+    210
+   ],
+   [
+    "Colorado",
+    201
+   ],
+   [
+    "Florida",
+    190
+   ],
+   [
+    "Arkansas",
+    111
+   ],
+   [
+    "Missouri",
+    75
+   ],
+   [
+    "Mississippi",
+    48
+   ],
+   [
+    "Georgia",
+    29
+   ],
+   [
+    "Iowa",
+    26
+   ],
+   [
+    "Minnesota",
+    20
+   ],
+   [
+    "Wyoming",
+    15
+   ],
+   [
+    "Tennessee",
+    12
+   ],
+   [
+    "Alabama",
+    7
+   ],
+   [
+    "South Carolina",
+    6
+   ],
+   [
+    "Illinois",
+    2
+   ],
+   [
+    "Utah",
+    1
+   ],
+   [
+    "Wisconsin",
+    1
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 81 hexagons hold 28,566 records. Most records lie in the United States of America (61%), Canada (33%) and Mexico (3%). In the United States of America most lie in Texas, Montana and North Dakota. 4% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 45 records in 4 hexagons. The picture shows: 177° W to 2° W, 86° N to 4° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 45 records in 4 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 320 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 45 records in 4 hexagons. A hexagon is about 320 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (61%), Canada (33%) and Mexico (3%). In the United States of America most lie in Texas, Montana and North Dakota. 4% lie at sea or on small islands the map does not name."
+ }
+}

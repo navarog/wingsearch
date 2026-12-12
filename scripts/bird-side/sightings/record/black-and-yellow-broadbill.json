@@ -1,0 +1,436 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Black-and-Yellow Broadbill",
+ "box": [
+  782.5,
+  -316.9,
+  546.6,
+  446.9
+ ],
+ "by_step": [
+  17,
+  22,
+  12,
+  6,
+  0
+ ],
+ "card": 450,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   88,
+   -8,
+   2
+  ],
+  [
+   89,
+   -7,
+   1150
+  ],
+  [
+   88,
+   -6,
+   44
+  ],
+  [
+   87,
+   -5,
+   385
+  ],
+  [
+   89,
+   -5,
+   707
+  ],
+  [
+   88,
+   -4,
+   381
+  ],
+  [
+   90,
+   -4,
+   1480
+  ],
+  [
+   106,
+   -4,
+   578
+  ],
+  [
+   85,
+   -3,
+   8
+  ],
+  [
+   89,
+   -3,
+   505
+  ],
+  [
+   91,
+   -3,
+   2575
+  ],
+  [
+   93,
+   -3,
+   1
+  ],
+  [
+   103,
+   -3,
+   87
+  ],
+  [
+   105,
+   -3,
+   1062
+  ],
+  [
+   107,
+   -3,
+   8116
+  ],
+  [
+   86,
+   -2,
+   41
+  ],
+  [
+   88,
+   -2,
+   39
+  ],
+  [
+   90,
+   -2,
+   1804
+  ],
+  [
+   92,
+   -2,
+   511
+  ],
+  [
+   102,
+   -2,
+   82
+  ],
+  [
+   104,
+   -2,
+   362
+  ],
+  [
+   106,
+   -2,
+   3
+  ],
+  [
+   87,
+   -1,
+   4
+  ],
+  [
+   89,
+   -1,
+   11
+  ],
+  [
+   91,
+   -1,
+   50
+  ],
+  [
+   93,
+   -1,
+   799
+  ],
+  [
+   99,
+   -1,
+   530
+  ],
+  [
+   101,
+   -1,
+   128
+  ],
+  [
+   103,
+   -1,
+   13
+  ],
+  [
+   105,
+   -1,
+   7
+  ],
+  [
+   107,
+   -1,
+   64
+  ],
+  [
+   88,
+   0,
+   12
+  ],
+  [
+   90,
+   0,
+   22
+  ],
+  [
+   92,
+   0,
+   125
+  ],
+  [
+   98,
+   0,
+   1
+  ],
+  [
+   100,
+   0,
+   10
+  ],
+  [
+   102,
+   0,
+   8
+  ],
+  [
+   104,
+   0,
+   14
+  ],
+  [
+   106,
+   0,
+   22
+  ],
+  [
+   89,
+   1,
+   8
+  ],
+  [
+   91,
+   1,
+   89
+  ],
+  [
+   93,
+   1,
+   20
+  ],
+  [
+   95,
+   1,
+   1
+  ],
+  [
+   99,
+   1,
+   11
+  ],
+  [
+   101,
+   1,
+   1
+  ],
+  [
+   103,
+   1,
+   33
+  ],
+  [
+   105,
+   1,
+   79
+  ],
+  [
+   107,
+   1,
+   1
+  ],
+  [
+   90,
+   2,
+   1
+  ],
+  [
+   92,
+   2,
+   3
+  ],
+  [
+   96,
+   2,
+   2
+  ],
+  [
+   100,
+   2,
+   19
+  ],
+  [
+   102,
+   2,
+   1
+  ],
+  [
+   104,
+   2,
+   26
+  ],
+  [
+   106,
+   2,
+   1
+  ],
+  [
+   93,
+   3,
+   72
+  ],
+  [
+   95,
+   3,
+   177
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "sub-south-eastern-asia",
+ "hexagon_width": 20,
+ "hexagons": 57,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 0,
+ "keys": [
+  "6HGL6"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Eurylaimus ochromalus"
+ ],
+ "records": 22288,
+ "records_beyond": 0,
+ "records_left_out": 0,
+ "scientific": "Eurylaimus ochromalus",
+ "slug": "black-and-yellow-broadbill",
+ "where": {
+  "countries": [
+   [
+    "Malaysia",
+    16741
+   ],
+   [
+    "Thailand",
+    3171
+   ],
+   [
+    "Indonesia",
+    1396
+   ],
+   [
+    "Brunei",
+    123
+   ],
+   [
+    "Myanmar",
+    33
+   ]
+  ],
+  "records": 22288,
+  "sea": 824,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 57 hexagons hold 22,288 records. Most records lie in Malaysia (75%), Thailand (14%) and Indonesia (6%). 4% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. The picture shows: 89° E to 144° E, 31° N to 13° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 220 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. A hexagon is about 220 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Malaysia (75%), Thailand (14%) and Indonesia (6%). 4% lie at sea or on small islands the map does not name."
+ }
+}

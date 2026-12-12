@@ -22,7 +22,8 @@ it is not made with the pages: it has a tool, a way in, a check, a record and ru
 [sightings/](sightings/README.md). Its record keeps the DOI of the download, its date, its licence, the
 SHA-256 of the file of counts and the bird's key at GBIF; the licence to expect is non-commercial, the
 credit under a map says that this site uses the counts for no commercial purpose, and that has to stay
-true ([sightings/RULES.md](sightings/RULES.md)). No bird has such a map yet.
+true ([sightings/RULES.md](sightings/RULES.md)). 724 of the 747 cards have such a map, from the downloads of
+9 and 10 December 2026.
 
 A test fails on a statement without a line of the record, a line without a statement, a changed word,
 a text that is neither, and a line that no second reader has read on the words it has today.

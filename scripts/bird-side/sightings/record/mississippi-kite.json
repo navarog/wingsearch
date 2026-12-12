@@ -1,0 +1,851 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Mississippi Kite",
+ "box": [
+  -2015.7,
+  -1244.6,
+  2016.1,
+  2016.1
+ ],
+ "by_step": [
+  25,
+  24,
+  15,
+  15,
+  12
+ ],
+ "card": 167,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -40,
+   -10,
+   1
+  ],
+  [
+   -38,
+   -10,
+   8
+  ],
+  [
+   -36,
+   -10,
+   81
+  ],
+  [
+   -34,
+   -10,
+   34
+  ],
+  [
+   -32,
+   -10,
+   35
+  ],
+  [
+   -30,
+   -10,
+   30
+  ],
+  [
+   -28,
+   -10,
+   2
+  ],
+  [
+   -26,
+   -10,
+   9
+  ],
+  [
+   -41,
+   -9,
+   1
+  ],
+  [
+   -39,
+   -9,
+   13
+  ],
+  [
+   -37,
+   -9,
+   339
+  ],
+  [
+   -35,
+   -9,
+   646
+  ],
+  [
+   -33,
+   -9,
+   650
+  ],
+  [
+   -31,
+   -9,
+   1050
+  ],
+  [
+   -29,
+   -9,
+   385
+  ],
+  [
+   -27,
+   -9,
+   1903
+  ],
+  [
+   -25,
+   -9,
+   137
+  ],
+  [
+   -23,
+   -9,
+   12
+  ],
+  [
+   -44,
+   -8,
+   16
+  ],
+  [
+   -42,
+   -8,
+   10
+  ],
+  [
+   -40,
+   -8,
+   9
+  ],
+  [
+   -38,
+   -8,
+   11151
+  ],
+  [
+   -36,
+   -8,
+   21986
+  ],
+  [
+   -34,
+   -8,
+   17950
+  ],
+  [
+   -32,
+   -8,
+   5429
+  ],
+  [
+   -30,
+   -8,
+   7335
+  ],
+  [
+   -28,
+   -8,
+   4632
+  ],
+  [
+   -45,
+   -7,
+   1
+  ],
+  [
+   -43,
+   -7,
+   337
+  ],
+  [
+   -41,
+   -7,
+   256
+  ],
+  [
+   -39,
+   -7,
+   5964
+  ],
+  [
+   -37,
+   -7,
+   55255
+  ],
+  [
+   -35,
+   -7,
+   40193
+  ],
+  [
+   -33,
+   -7,
+   26830
+  ],
+  [
+   -31,
+   -7,
+   40871
+  ],
+  [
+   -29,
+   -7,
+   11372
+  ],
+  [
+   -42,
+   -6,
+   2
+  ],
+  [
+   -40,
+   -6,
+   2795
+  ],
+  [
+   -38,
+   -6,
+   4185
+  ],
+  [
+   -36,
+   -6,
+   100811
+  ],
+  [
+   -34,
+   -6,
+   44399
+  ],
+  [
+   -32,
+   -6,
+   40440
+  ],
+  [
+   -30,
+   -6,
+   17716
+  ],
+  [
+   -41,
+   -5,
+   2
+  ],
+  [
+   -39,
+   -5,
+   28
+  ],
+  [
+   -37,
+   -5,
+   4779
+  ],
+  [
+   -31,
+   -5,
+   1146
+  ],
+  [
+   -40,
+   -4,
+   14
+  ],
+  [
+   -38,
+   -4,
+   20
+  ],
+  [
+   -36,
+   -4,
+   4832
+  ],
+  [
+   -34,
+   -4,
+   128
+  ],
+  [
+   -32,
+   -4,
+   117
+  ],
+  [
+   -30,
+   -4,
+   30
+  ],
+  [
+   -28,
+   -4,
+   5
+  ],
+  [
+   -26,
+   -4,
+   3
+  ],
+  [
+   -37,
+   -3,
+   3
+  ],
+  [
+   -35,
+   -3,
+   496
+  ],
+  [
+   -33,
+   -3,
+   2504
+  ],
+  [
+   -31,
+   -3,
+   22
+  ],
+  [
+   -32,
+   -2,
+   3299
+  ],
+  [
+   -30,
+   -2,
+   2802
+  ],
+  [
+   -28,
+   -2,
+   354
+  ],
+  [
+   -31,
+   -1,
+   5
+  ],
+  [
+   -29,
+   -1,
+   1222
+  ],
+  [
+   -27,
+   -1,
+   275
+  ],
+  [
+   -30,
+   0,
+   19
+  ],
+  [
+   -28,
+   0,
+   56
+  ],
+  [
+   -24,
+   0,
+   1
+  ],
+  [
+   -31,
+   1,
+   3
+  ],
+  [
+   -29,
+   1,
+   2
+  ],
+  [
+   -27,
+   1,
+   26
+  ],
+  [
+   -25,
+   1,
+   1
+  ],
+  [
+   -26,
+   2,
+   11
+  ],
+  [
+   -24,
+   2,
+   7
+  ],
+  [
+   -22,
+   2,
+   10
+  ],
+  [
+   -27,
+   3,
+   3
+  ],
+  [
+   -25,
+   3,
+   26
+  ],
+  [
+   -23,
+   3,
+   426
+  ],
+  [
+   -21,
+   3,
+   26
+  ],
+  [
+   -19,
+   3,
+   1
+  ],
+  [
+   -24,
+   4,
+   61
+  ],
+  [
+   -22,
+   4,
+   52
+  ],
+  [
+   -20,
+   4,
+   1
+  ],
+  [
+   -18,
+   4,
+   1
+  ],
+  [
+   -25,
+   5,
+   61
+  ],
+  [
+   -23,
+   5,
+   882
+  ],
+  [
+   -21,
+   5,
+   9
+  ],
+  [
+   -24,
+   6,
+   161
+  ],
+  [
+   -22,
+   6,
+   91
+  ],
+  [
+   -25,
+   7,
+   2
+  ],
+  [
+   -23,
+   7,
+   7
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "un-americas",
+ "hexagon_width": 60,
+ "hexagons": 91,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 4,
+ "keys": [
+  "3PBB7"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Ictinia mississippiensis"
+ ],
+ "records": 489313,
+ "records_beyond": 0,
+ "records_left_out": 8,
+ "scientific": "Ictinia mississippiensis",
+ "slug": "mississippi-kite",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    444942
+   ],
+   [
+    "Mexico",
+    6341
+   ],
+   [
+    "Panama",
+    2383
+   ],
+   [
+    "Colombia",
+    1840
+   ],
+   [
+    "Costa Rica",
+    1688
+   ],
+   [
+    "Argentina",
+    899
+   ],
+   [
+    "Belize",
+    834
+   ],
+   [
+    "Honduras",
+    709
+   ],
+   [
+    "Canada",
+    611
+   ],
+   [
+    "Nicaragua",
+    566
+   ],
+   [
+    "Brazil",
+    539
+   ],
+   [
+    "Guatemala",
+    456
+   ],
+   [
+    "Paraguay",
+    353
+   ],
+   [
+    "El Salvador",
+    108
+   ],
+   [
+    "Venezuela",
+    56
+   ],
+   [
+    "Bolivia",
+    41
+   ],
+   [
+    "Cuba",
+    21
+   ],
+   [
+    "Uruguay",
+    15
+   ],
+   [
+    "Peru",
+    10
+   ],
+   [
+    "Ecuador (main part)",
+    2
+   ],
+   [
+    "Puerto Rico",
+    1
+   ]
+  ],
+  "records": 489313,
+  "sea": 26898,
+  "states": [
+   [
+    "Texas",
+    140779
+   ],
+   [
+    "Oklahoma",
+    37480
+   ],
+   [
+    "Louisiana",
+    35725
+   ],
+   [
+    "Florida",
+    29921
+   ],
+   [
+    "South Carolina",
+    26654
+   ],
+   [
+    "Georgia",
+    24789
+   ],
+   [
+    "Kansas",
+    24608
+   ],
+   [
+    "Arkansas",
+    20658
+   ],
+   [
+    "Missouri",
+    19299
+   ],
+   [
+    "Alabama",
+    10679
+   ],
+   [
+    "North Carolina",
+    10375
+   ],
+   [
+    "Tennessee",
+    9219
+   ],
+   [
+    "Colorado",
+    8310
+   ],
+   [
+    "Illinois",
+    6787
+   ],
+   [
+    "Mississippi",
+    6784
+   ],
+   [
+    "New Mexico",
+    6518
+   ],
+   [
+    "Virginia",
+    5857
+   ],
+   [
+    "Kentucky",
+    3541
+   ],
+   [
+    "Maryland",
+    3069
+   ],
+   [
+    "Indiana",
+    2570
+   ],
+   [
+    "Arizona",
+    2357
+   ],
+   [
+    "Maine",
+    1359
+   ],
+   [
+    "Ohio",
+    1274
+   ],
+   [
+    "New Jersey",
+    1133
+   ],
+   [
+    "Nebraska",
+    1124
+   ],
+   [
+    "Pennsylvania",
+    817
+   ],
+   [
+    "Iowa",
+    647
+   ],
+   [
+    "New York",
+    646
+   ],
+   [
+    "Connecticut",
+    444
+   ],
+   [
+    "Michigan",
+    430
+   ],
+   [
+    "California",
+    191
+   ],
+   [
+    "Massachusetts",
+    190
+   ],
+   [
+    "Minnesota",
+    151
+   ],
+   [
+    "Wyoming",
+    121
+   ],
+   [
+    "Nevada",
+    92
+   ],
+   [
+    "Wisconsin",
+    91
+   ],
+   [
+    "West Virginia",
+    89
+   ],
+   [
+    "South Dakota",
+    72
+   ],
+   [
+    "Rhode Island",
+    39
+   ],
+   [
+    "Delaware",
+    34
+   ],
+   [
+    "Montana",
+    7
+   ],
+   [
+    "New Hampshire",
+    6
+   ],
+   [
+    "North Dakota",
+    4
+   ],
+   [
+    "Utah",
+    2
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 91 hexagons hold 489,313 records. Most records lie in the United States of America (91%) and Mexico (1%). In the United States of America most lie in Texas, Oklahoma and Louisiana. 5% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 8 records in 4 hexagons. The picture shows: 169° E to 11° E, 88° N to 65° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 8 records in 4 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 660 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 8 records in 4 hexagons. A hexagon is about 660 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (91%) and Mexico (1%). In the United States of America most lie in Texas, Oklahoma and Louisiana. 5% lie at sea or on small islands the map does not name."
+ }
+}
