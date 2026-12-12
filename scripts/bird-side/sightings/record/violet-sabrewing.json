@@ -1,0 +1,563 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Violet Sabrewing",
+ "box": [
+  -1305.3,
+  -355.2,
+  447.2,
+  298.9
+ ],
+ "by_step": [
+  24,
+  26,
+  16,
+  11,
+  3
+ ],
+ "card": 2023,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -218,
+   -24,
+   7
+  ],
+  [
+   -217,
+   -23,
+   200
+  ],
+  [
+   -215,
+   -23,
+   365
+  ],
+  [
+   -216,
+   -22,
+   85
+  ],
+  [
+   -214,
+   -22,
+   1
+  ],
+  [
+   -212,
+   -22,
+   193
+  ],
+  [
+   -225,
+   -21,
+   4
+  ],
+  [
+   -221,
+   -21,
+   1
+  ],
+  [
+   -215,
+   -21,
+   85
+  ],
+  [
+   -213,
+   -21,
+   85
+  ],
+  [
+   -211,
+   -21,
+   162
+  ],
+  [
+   -207,
+   -21,
+   16
+  ],
+  [
+   -205,
+   -21,
+   7
+  ],
+  [
+   -222,
+   -20,
+   44
+  ],
+  [
+   -220,
+   -20,
+   1
+  ],
+  [
+   -218,
+   -20,
+   2
+  ],
+  [
+   -216,
+   -20,
+   6
+  ],
+  [
+   -214,
+   -20,
+   17
+  ],
+  [
+   -212,
+   -20,
+   32
+  ],
+  [
+   -210,
+   -20,
+   35
+  ],
+  [
+   -208,
+   -20,
+   174
+  ],
+  [
+   -206,
+   -20,
+   494
+  ],
+  [
+   -204,
+   -20,
+   21
+  ],
+  [
+   -202,
+   -20,
+   1
+  ],
+  [
+   -200,
+   -20,
+   2953
+  ],
+  [
+   -198,
+   -20,
+   457
+  ],
+  [
+   -217,
+   -19,
+   1
+  ],
+  [
+   -215,
+   -19,
+   1
+  ],
+  [
+   -211,
+   -19,
+   1
+  ],
+  [
+   -209,
+   -19,
+   29
+  ],
+  [
+   -205,
+   -19,
+   18
+  ],
+  [
+   -203,
+   -19,
+   3
+  ],
+  [
+   -201,
+   -19,
+   16
+  ],
+  [
+   -199,
+   -19,
+   14
+  ],
+  [
+   -214,
+   -18,
+   17
+  ],
+  [
+   -208,
+   -18,
+   685
+  ],
+  [
+   -206,
+   -18,
+   210
+  ],
+  [
+   -204,
+   -18,
+   22
+  ],
+  [
+   -202,
+   -18,
+   4919
+  ],
+  [
+   -200,
+   -18,
+   190
+  ],
+  [
+   -198,
+   -18,
+   446
+  ],
+  [
+   -196,
+   -18,
+   2193
+  ],
+  [
+   -194,
+   -18,
+   11
+  ],
+  [
+   -192,
+   -18,
+   20
+  ],
+  [
+   -190,
+   -18,
+   1
+  ],
+  [
+   -207,
+   -17,
+   1
+  ],
+  [
+   -205,
+   -17,
+   3040
+  ],
+  [
+   -203,
+   -17,
+   1114
+  ],
+  [
+   -201,
+   -17,
+   220
+  ],
+  [
+   -199,
+   -17,
+   478
+  ],
+  [
+   -197,
+   -17,
+   1297
+  ],
+  [
+   -195,
+   -17,
+   548
+  ],
+  [
+   -193,
+   -17,
+   73
+  ],
+  [
+   -191,
+   -17,
+   4
+  ],
+  [
+   -189,
+   -17,
+   1
+  ],
+  [
+   -202,
+   -16,
+   280
+  ],
+  [
+   -200,
+   -16,
+   541
+  ],
+  [
+   -198,
+   -16,
+   24
+  ],
+  [
+   -196,
+   -16,
+   25
+  ],
+  [
+   -194,
+   -16,
+   75
+  ],
+  [
+   -192,
+   -16,
+   19
+  ],
+  [
+   -201,
+   -15,
+   4
+  ],
+  [
+   -195,
+   -15,
+   1273
+  ],
+  [
+   -193,
+   -15,
+   1240
+  ],
+  [
+   -193,
+   -13,
+   2
+  ],
+  [
+   -191,
+   -13,
+   1
+  ],
+  [
+   -194,
+   -12,
+   5
+  ],
+  [
+   -192,
+   -12,
+   22040
+  ],
+  [
+   -190,
+   -12,
+   11719
+  ],
+  [
+   -188,
+   -12,
+   1
+  ],
+  [
+   -191,
+   -11,
+   1035
+  ],
+  [
+   -189,
+   -11,
+   14921
+  ],
+  [
+   -187,
+   -11,
+   59
+  ],
+  [
+   -190,
+   -10,
+   1
+  ],
+  [
+   -188,
+   -10,
+   4123
+  ],
+  [
+   -186,
+   -10,
+   2558
+  ],
+  [
+   -184,
+   -10,
+   44
+  ],
+  [
+   -182,
+   -10,
+   7
+  ],
+  [
+   -183,
+   -9,
+   12
+  ],
+  [
+   -184,
+   -8,
+   62
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "sub-central-america",
+ "hexagon_width": 10,
+ "hexagons": 80,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 0,
+ "keys": [
+  "QHJR"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Campylopterus hemileucurus"
+ ],
+ "records": 81092,
+ "records_beyond": 0,
+ "records_left_out": 0,
+ "scientific": "Campylopterus hemileucurus",
+ "slug": "violet-sabrewing",
+ "where": {
+  "countries": [
+   [
+    "Costa Rica",
+    49297
+   ],
+   [
+    "Guatemala",
+    9561
+   ],
+   [
+    "Panama",
+    6768
+   ],
+   [
+    "Honduras",
+    4851
+   ],
+   [
+    "Mexico",
+    2791
+   ],
+   [
+    "Belize",
+    2736
+   ],
+   [
+    "Nicaragua",
+    2613
+   ],
+   [
+    "El Salvador",
+    1013
+   ]
+  ],
+  "records": 81092,
+  "sea": 1462,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 80 hexagons hold 81,092 records. Most records lie in Costa Rica (61%), Guatemala (12%) and Panama (8%). 2% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. The picture shows: 120° W to 75° W, 34° N to 6° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 100 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. A hexagon is about 100 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Costa Rica (61%), Guatemala (12%) and Panama (8%). 2% lie at sea or on small islands the map does not name."
+ }
+}

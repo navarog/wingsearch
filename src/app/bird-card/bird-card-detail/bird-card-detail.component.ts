@@ -5,7 +5,9 @@ import {
 import { MAT_DIALOG_DATA } from '@angular/material/dialog'
 import { Store } from '@ngrx/store'
 import { combineLatest, firstValueFrom, forkJoin, Observable, Subscription } from 'rxjs'
-import { map, take } from 'rxjs/operators'
+import { map, take, tap } from 'rxjs/operators'
+import { mapsOf } from '../../count-part'
+import { CountService } from '../../count.service'
 import { AppState, BirdCard, BonusCard, englishOnly, isHummingbirdCard, notPrinted } from '../../store/app.interfaces'
 import { withEnglish } from '../../store/english-card'
 import { compatibleBonusCards } from '../../store/carousel-bonuses'
@@ -61,6 +63,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   private wayBack = inject(WayBackService)
   private birdSides = inject(BirdSideService)
   private birdSightings = inject(BirdSightingsService)
+  private count = inject(CountService)
   private communityArt = inject(CommunityArtService)
   private injector = inject(Injector)
   private zone = inject(NgZone)
@@ -168,8 +171,10 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     this.initBonuses()
     this.plate$ = this.plates.plateOf(this.data.card.id)
     const bird = this.data.card['Scientific name']
+    const id = this.data.card.id
     this.side$ = forkJoin([this.birdSides.sideOf(bird), this.birdSightings.seenOf(bird)])
-      .pipe(map(([side, seen]) => side || seen ? { side, seen } : null))
+      .pipe(tap(([side, seen]) => this.count.holds(id, 'view-bird-maps', mapsOf(side, seen))),
+        map(([side, seen]) => side || seen ? { side, seen } : null))
     this.linksAnswer?.unsubscribe()
     this.links.set('pending')
     // The answer comes while this line runs when the language's file is already here, which is every

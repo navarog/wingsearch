@@ -1,0 +1,826 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Grasshopper Sparrow",
+ "box": [
+  -2015.7,
+  -1244.6,
+  2016.1,
+  2016.1
+ ],
+ "by_step": [
+  8,
+  21,
+  19,
+  24,
+  14
+ ],
+ "card": 130,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -47,
+   -11,
+   1
+  ],
+  [
+   -43,
+   -11,
+   13
+  ],
+  [
+   -41,
+   -11,
+   923
+  ],
+  [
+   -39,
+   -11,
+   442
+  ],
+  [
+   -37,
+   -11,
+   346
+  ],
+  [
+   -35,
+   -11,
+   1
+  ],
+  [
+   -46,
+   -10,
+   66
+  ],
+  [
+   -44,
+   -10,
+   3387
+  ],
+  [
+   -42,
+   -10,
+   2253
+  ],
+  [
+   -40,
+   -10,
+   5706
+  ],
+  [
+   -38,
+   -10,
+   10002
+  ],
+  [
+   -36,
+   -10,
+   5772
+  ],
+  [
+   -34,
+   -10,
+   331
+  ],
+  [
+   -32,
+   -10,
+   384
+  ],
+  [
+   -30,
+   -10,
+   22
+  ],
+  [
+   -28,
+   -10,
+   50
+  ],
+  [
+   -26,
+   -10,
+   22
+  ],
+  [
+   -24,
+   -10,
+   2
+  ],
+  [
+   -22,
+   -10,
+   61
+  ],
+  [
+   -45,
+   -9,
+   1486
+  ],
+  [
+   -43,
+   -9,
+   1114
+  ],
+  [
+   -41,
+   -9,
+   1982
+  ],
+  [
+   -39,
+   -9,
+   3341
+  ],
+  [
+   -37,
+   -9,
+   6994
+  ],
+  [
+   -35,
+   -9,
+   16411
+  ],
+  [
+   -33,
+   -9,
+   32524
+  ],
+  [
+   -31,
+   -9,
+   21004
+  ],
+  [
+   -29,
+   -9,
+   18303
+  ],
+  [
+   -27,
+   -9,
+   10662
+  ],
+  [
+   -25,
+   -9,
+   63
+  ],
+  [
+   -23,
+   -9,
+   15
+  ],
+  [
+   -46,
+   -8,
+   117
+  ],
+  [
+   -44,
+   -8,
+   9449
+  ],
+  [
+   -42,
+   -8,
+   391
+  ],
+  [
+   -40,
+   -8,
+   180
+  ],
+  [
+   -38,
+   -8,
+   17701
+  ],
+  [
+   -36,
+   -8,
+   18063
+  ],
+  [
+   -34,
+   -8,
+   7697
+  ],
+  [
+   -32,
+   -8,
+   15591
+  ],
+  [
+   -30,
+   -8,
+   58185
+  ],
+  [
+   -28,
+   -8,
+   24762
+  ],
+  [
+   -45,
+   -7,
+   2097
+  ],
+  [
+   -43,
+   -7,
+   6076
+  ],
+  [
+   -41,
+   -7,
+   873
+  ],
+  [
+   -39,
+   -7,
+   984
+  ],
+  [
+   -37,
+   -7,
+   12312
+  ],
+  [
+   -35,
+   -7,
+   3886
+  ],
+  [
+   -33,
+   -7,
+   5089
+  ],
+  [
+   -31,
+   -7,
+   20824
+  ],
+  [
+   -29,
+   -7,
+   5674
+  ],
+  [
+   -25,
+   -7,
+   31
+  ],
+  [
+   -44,
+   -6,
+   1
+  ],
+  [
+   -42,
+   -6,
+   52
+  ],
+  [
+   -40,
+   -6,
+   5351
+  ],
+  [
+   -38,
+   -6,
+   1534
+  ],
+  [
+   -36,
+   -6,
+   21772
+  ],
+  [
+   -34,
+   -6,
+   475
+  ],
+  [
+   -32,
+   -6,
+   3729
+  ],
+  [
+   -30,
+   -6,
+   2885
+  ],
+  [
+   -41,
+   -5,
+   66
+  ],
+  [
+   -39,
+   -5,
+   415
+  ],
+  [
+   -37,
+   -5,
+   3835
+  ],
+  [
+   -35,
+   -5,
+   1
+  ],
+  [
+   -31,
+   -5,
+   7443
+  ],
+  [
+   -29,
+   -5,
+   12
+  ],
+  [
+   -40,
+   -4,
+   15
+  ],
+  [
+   -38,
+   -4,
+   883
+  ],
+  [
+   -36,
+   -4,
+   750
+  ],
+  [
+   -34,
+   -4,
+   95
+  ],
+  [
+   -32,
+   -4,
+   41
+  ],
+  [
+   -30,
+   -4,
+   107
+  ],
+  [
+   -28,
+   -4,
+   149
+  ],
+  [
+   -26,
+   -4,
+   2452
+  ],
+  [
+   -37,
+   -3,
+   65
+  ],
+  [
+   -35,
+   -3,
+   691
+  ],
+  [
+   -33,
+   -3,
+   1322
+  ],
+  [
+   -31,
+   -3,
+   34
+  ],
+  [
+   -29,
+   -3,
+   64
+  ],
+  [
+   -27,
+   -3,
+   4
+  ],
+  [
+   -32,
+   -2,
+   633
+  ],
+  [
+   -30,
+   -2,
+   30
+  ],
+  [
+   -26,
+   -2,
+   325
+  ],
+  [
+   -31,
+   -1,
+   1
+  ],
+  [
+   -29,
+   -1,
+   71
+  ],
+  [
+   -27,
+   -1,
+   1
+  ],
+  [
+   -30,
+   0,
+   15
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "un-americas",
+ "hexagon_width": 60,
+ "hexagons": 86,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 0,
+ "keys": [
+  "CTL9"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Ammodramus savannarum"
+ ],
+ "records": 408984,
+ "records_beyond": 0,
+ "records_left_out": 0,
+ "scientific": "Ammodramus savannarum",
+ "slug": "grasshopper-sparrow",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    350992
+   ],
+   [
+    "Canada",
+    27601
+   ],
+   [
+    "Mexico",
+    5307
+   ],
+   [
+    "Puerto Rico",
+    1434
+   ],
+   [
+    "Belize",
+    522
+   ],
+   [
+    "Honduras",
+    429
+   ],
+   [
+    "Costa Rica",
+    408
+   ],
+   [
+    "Guatemala",
+    247
+   ],
+   [
+    "Dominican Republic",
+    173
+   ],
+   [
+    "Nicaragua",
+    116
+   ],
+   [
+    "Colombia",
+    86
+   ],
+   [
+    "Jamaica",
+    49
+   ],
+   [
+    "Cuba",
+    44
+   ],
+   [
+    "Panama",
+    25
+   ],
+   [
+    "El Salvador",
+    20
+   ],
+   [
+    "Haiti",
+    4
+   ],
+   [
+    "The Bahamas",
+    1
+   ],
+   [
+    "Venezuela",
+    1
+   ]
+  ],
+  "records": 408984,
+  "sea": 21525,
+  "states": [
+   [
+    "Texas",
+    30181
+   ],
+   [
+    "Pennsylvania",
+    24498
+   ],
+   [
+    "Virginia",
+    22411
+   ],
+   [
+    "Illinois",
+    17708
+   ],
+   [
+    "Kansas",
+    14998
+   ],
+   [
+    "California",
+    14697
+   ],
+   [
+    "Wisconsin",
+    13871
+   ],
+   [
+    "Michigan",
+    13212
+   ],
+   [
+    "Ohio",
+    12627
+   ],
+   [
+    "Colorado",
+    12419
+   ],
+   [
+    "Nebraska",
+    12130
+   ],
+   [
+    "Florida",
+    11522
+   ],
+   [
+    "Maryland",
+    11484
+   ],
+   [
+    "Minnesota",
+    10754
+   ],
+   [
+    "North Carolina",
+    10457
+   ],
+   [
+    "North Dakota",
+    10400
+   ],
+   [
+    "New York",
+    8485
+   ],
+   [
+    "Indiana",
+    8168
+   ],
+   [
+    "New Jersey",
+    8123
+   ],
+   [
+    "Montana",
+    7787
+   ],
+   [
+    "Georgia",
+    6696
+   ],
+   [
+    "Oklahoma",
+    6608
+   ],
+   [
+    "Massachusetts",
+    6420
+   ],
+   [
+    "South Dakota",
+    5935
+   ],
+   [
+    "Missouri",
+    5822
+   ],
+   [
+    "Iowa",
+    4501
+   ],
+   [
+    "Arizona",
+    4211
+   ],
+   [
+    "South Carolina",
+    3929
+   ],
+   [
+    "Tennessee",
+    3911
+   ],
+   [
+    "Washington",
+    3781
+   ],
+   [
+    "Kentucky",
+    3238
+   ],
+   [
+    "Delaware",
+    2670
+   ],
+   [
+    "Maine",
+    2372
+   ],
+   [
+    "Oregon",
+    2201
+   ],
+   [
+    "Alabama",
+    1831
+   ],
+   [
+    "Wyoming",
+    1613
+   ],
+   [
+    "West Virginia",
+    1591
+   ],
+   [
+    "Idaho",
+    1258
+   ],
+   [
+    "New Mexico",
+    1201
+   ],
+   [
+    "Vermont",
+    1110
+   ],
+   [
+    "Utah",
+    1037
+   ],
+   [
+    "New Hampshire",
+    1023
+   ],
+   [
+    "Connecticut",
+    868
+   ],
+   [
+    "Arkansas",
+    636
+   ],
+   [
+    "Louisiana",
+    313
+   ],
+   [
+    "Mississippi",
+    157
+   ],
+   [
+    "Nevada",
+    97
+   ],
+   [
+    "Rhode Island",
+    30
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 86 hexagons hold 408,984 records. Most records lie in the United States of America (86%), Canada (7%) and Mexico (1%). In the United States of America most lie in Texas, Pennsylvania and Virginia. 5% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. The picture shows: 169° E to 11° E, 88° N to 65° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 660 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. A hexagon is about 660 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (86%), Canada (7%) and Mexico (1%). In the United States of America most lie in Texas, Pennsylvania and Virginia. 5% lie at sea or on small islands the map does not name."
+ }
+}

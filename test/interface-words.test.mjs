@@ -73,6 +73,7 @@ const NOT_WORDS = {
   'Wingsearch - Wingspan cards search': 'the tab\'s title, which is English in every language (HOME_TITLE, the title of index.html)',
   '(pointer: coarse)': 'a media query',
   '(pointer: fine)': 'a media query',
+  '(display-mode: standalone)': 'a media query',
   'at once': 'a state of the species links, never shown',
   'Stonemaier Games': 'the name of a site',
   'eBird': 'the name of a site',

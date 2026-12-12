@@ -46,6 +46,11 @@ of its first file or of a further one, is not taken in, and neither is one that 
 which names its lines came under, or that says another thing of a name's region than the table of names.
 (I, C)
 
+**A record names a download by its DOI and a file of counts by its SHA-256, and by nothing else.** The key
+GBIF gives a download and the names of its two files are in the run's own report, which stays with whoever
+made the run, and in no record, no served file and not in `taken-in.json`. (T) A record that has a field
+beside the ones named here is not taken in. (I, C)
+
 The numbers of `keys.tsv` are not in the record: they are Wikidata's statements, and a download's keys are
 not those numbers.
 
@@ -106,7 +111,8 @@ the check names a made-up piece planted in the data (C), and a build that holds 
   lines are counted apart under the card it is proposed for, and no map is drawn from them. (T)
 - **So is a card's own name that the repository's review of the species says is another bird's today, or
   a part of the card's bird**, where GBIF's list holds another name of the split: the row quotes the
-  review's words, and the card has no map until a person has said yes. (T)
+  review's words, and no square is drawn from the name's lines until a person has said yes. Such a card has
+  a map only from another name of its bird that a person confirmed, and then from that name's lines alone. (T)
 - **So is a name of an old book that Wikispecies alone ties to the card's bird.** Every name of an old
   book says where it is printed (the Internet Archive's item, the leaf and the words read there) and every
   step of its tie with its place; a source without the leaf and its words is refused. (T)

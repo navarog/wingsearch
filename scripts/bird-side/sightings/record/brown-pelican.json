@@ -1,0 +1,781 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Brown Pelican",
+ "box": [
+  0.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  9,
+  13,
+  11,
+  11,
+  25
+ ],
+ "card": 53,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -35,
+   -9,
+   3
+  ],
+  [
+   -36,
+   -8,
+   2
+  ],
+  [
+   -34,
+   -8,
+   6569
+  ],
+  [
+   -32,
+   -8,
+   6
+  ],
+  [
+   -20,
+   -8,
+   12
+  ],
+  [
+   -18,
+   -8,
+   4
+  ],
+  [
+   -35,
+   -7,
+   5
+  ],
+  [
+   -33,
+   -7,
+   65313
+  ],
+  [
+   -31,
+   -7,
+   18
+  ],
+  [
+   -27,
+   -7,
+   54
+  ],
+  [
+   -25,
+   -7,
+   34
+  ],
+  [
+   -23,
+   -7,
+   624
+  ],
+  [
+   -21,
+   -7,
+   276
+  ],
+  [
+   -19,
+   -7,
+   54
+  ],
+  [
+   -17,
+   -7,
+   27
+  ],
+  [
+   -34,
+   -6,
+   221008
+  ],
+  [
+   -32,
+   -6,
+   50
+  ],
+  [
+   -30,
+   -6,
+   371
+  ],
+  [
+   -28,
+   -6,
+   179
+  ],
+  [
+   -26,
+   -6,
+   429
+  ],
+  [
+   -24,
+   -6,
+   808
+  ],
+  [
+   -22,
+   -6,
+   109571
+  ],
+  [
+   -20,
+   -6,
+   629
+  ],
+  [
+   -33,
+   -5,
+   376123
+  ],
+  [
+   -31,
+   -5,
+   21960
+  ],
+  [
+   -29,
+   -5,
+   507
+  ],
+  [
+   -27,
+   -5,
+   2004
+  ],
+  [
+   -25,
+   -5,
+   112409
+  ],
+  [
+   -23,
+   -5,
+   214481
+  ],
+  [
+   -21,
+   -5,
+   58040
+  ],
+  [
+   -19,
+   -5,
+   161
+  ],
+  [
+   -32,
+   -4,
+   6670
+  ],
+  [
+   -30,
+   -4,
+   21521
+  ],
+  [
+   -28,
+   -4,
+   110001
+  ],
+  [
+   -26,
+   -4,
+   184136
+  ],
+  [
+   -24,
+   -4,
+   348770
+  ],
+  [
+   -22,
+   -4,
+   157495
+  ],
+  [
+   -31,
+   -3,
+   4588
+  ],
+  [
+   -29,
+   -3,
+   30595
+  ],
+  [
+   -27,
+   -3,
+   8009
+  ],
+  [
+   -25,
+   -3,
+   64955
+  ],
+  [
+   -23,
+   -3,
+   32707
+  ],
+  [
+   -21,
+   -3,
+   6411
+  ],
+  [
+   -19,
+   -3,
+   48191
+  ],
+  [
+   -28,
+   -2,
+   4026
+  ],
+  [
+   -26,
+   -2,
+   11178
+  ],
+  [
+   -24,
+   -2,
+   48425
+  ],
+  [
+   -22,
+   -2,
+   13647
+  ],
+  [
+   -20,
+   -2,
+   20916
+  ],
+  [
+   -18,
+   -2,
+   21759
+  ],
+  [
+   -25,
+   -1,
+   10
+  ],
+  [
+   -23,
+   -1,
+   54437
+  ],
+  [
+   -21,
+   -1,
+   6390
+  ],
+  [
+   -19,
+   -1,
+   3545
+  ],
+  [
+   -17,
+   -1,
+   677
+  ],
+  [
+   -15,
+   -1,
+   27
+  ],
+  [
+   -26,
+   0,
+   29025
+  ],
+  [
+   -24,
+   0,
+   1425
+  ],
+  [
+   -22,
+   0,
+   11523
+  ],
+  [
+   -18,
+   0,
+   11
+  ],
+  [
+   -16,
+   0,
+   2
+  ],
+  [
+   24,
+   0,
+   4
+  ],
+  [
+   -23,
+   1,
+   2031
+  ],
+  [
+   -21,
+   1,
+   2
+  ],
+  [
+   -22,
+   2,
+   119
+  ],
+  [
+   -21,
+   3,
+   29
+  ],
+  [
+   -20,
+   4,
+   19
+  ],
+  [
+   -21,
+   5,
+   1
+  ],
+  [
+   -22,
+   6,
+   24
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world-pacific",
+ "hexagon_width": 80,
+ "hexagons": 69,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 5,
+ "keys": [
+  "6TZ8G"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Pelecanus occidentalis"
+ ],
+ "records": 2445032,
+ "records_beyond": 0,
+ "records_left_out": 8,
+ "scientific": "Pelecanus occidentalis",
+ "slug": "brown-pelican",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    1009453
+   ],
+   [
+    "Mexico",
+    73622
+   ],
+   [
+    "Costa Rica",
+    20186
+   ],
+   [
+    "Puerto Rico",
+    17848
+   ],
+   [
+    "Panama",
+    12183
+   ],
+   [
+    "Colombia",
+    10464
+   ],
+   [
+    "Belize",
+    9571
+   ],
+   [
+    "Galapagos Islands",
+    6695
+   ],
+   [
+    "Ecuador (main part)",
+    6262
+   ],
+   [
+    "Guadeloupe",
+    4589
+   ],
+   [
+    "Honduras",
+    3746
+   ],
+   [
+    "Cuba",
+    3671
+   ],
+   [
+    "Jamaica",
+    3427
+   ],
+   [
+    "United States Virgin Islands",
+    2674
+   ],
+   [
+    "Guatemala",
+    2492
+   ],
+   [
+    "Nicaragua",
+    2479
+   ],
+   [
+    "Trinidad (main part)",
+    2375
+   ],
+   [
+    "Venezuela",
+    1475
+   ],
+   [
+    "Dominican Republic",
+    1047
+   ],
+   [
+    "El Salvador",
+    1007
+   ],
+   [
+    "Peru",
+    824
+   ],
+   [
+    "Canada",
+    556
+   ],
+   [
+    "Guyana",
+    263
+   ],
+   [
+    "The Bahamas",
+    218
+   ],
+   [
+    "Suriname",
+    207
+   ],
+   [
+    "Haiti",
+    108
+   ],
+   [
+    "Saint Vincent and the Grenadines",
+    104
+   ],
+   [
+    "French Guiana",
+    27
+   ],
+   [
+    "Chile (main part)",
+    23
+   ],
+   [
+    "Brazil",
+    13
+   ]
+  ],
+  "records": 2445032,
+  "sea": 1247423,
+  "states": [
+   [
+    "California",
+    379667
+   ],
+   [
+    "Florida",
+    330068
+   ],
+   [
+    "Texas",
+    66215
+   ],
+   [
+    "South Carolina",
+    49571
+   ],
+   [
+    "Alabama",
+    37440
+   ],
+   [
+    "North Carolina",
+    34758
+   ],
+   [
+    "Oregon",
+    24172
+   ],
+   [
+    "Louisiana",
+    20850
+   ],
+   [
+    "Virginia",
+    16988
+   ],
+   [
+    "Maryland",
+    12200
+   ],
+   [
+    "New Jersey",
+    9226
+   ],
+   [
+    "Delaware",
+    7885
+   ],
+   [
+    "Georgia",
+    7072
+   ],
+   [
+    "Washington",
+    5503
+   ],
+   [
+    "Arizona",
+    3155
+   ],
+   [
+    "New York",
+    1134
+   ],
+   [
+    "Ohio",
+    575
+   ],
+   [
+    "Colorado",
+    369
+   ],
+   [
+    "New Mexico",
+    312
+   ],
+   [
+    "Pennsylvania",
+    256
+   ],
+   [
+    "Oklahoma",
+    239
+   ],
+   [
+    "Missouri",
+    202
+   ],
+   [
+    "Michigan",
+    197
+   ],
+   [
+    "Arkansas",
+    187
+   ],
+   [
+    "Kansas",
+    178
+   ],
+   [
+    "Nevada",
+    156
+   ],
+   [
+    "Utah",
+    112
+   ],
+   [
+    "Tennessee",
+    105
+   ],
+   [
+    "Mississippi",
+    102
+   ],
+   [
+    "Massachusetts",
+    79
+   ],
+   [
+    "Illinois",
+    69
+   ],
+   [
+    "Iowa",
+    59
+   ],
+   [
+    "Kentucky",
+    59
+   ],
+   [
+    "Indiana",
+    54
+   ],
+   [
+    "Maine",
+    51
+   ],
+   [
+    "Nebraska",
+    43
+   ],
+   [
+    "Connecticut",
+    35
+   ],
+   [
+    "West Virginia",
+    30
+   ],
+   [
+    "South Dakota",
+    29
+   ],
+   [
+    "Minnesota",
+    15
+   ],
+   [
+    "Idaho",
+    14
+   ],
+   [
+    "Wisconsin",
+    13
+   ],
+   [
+    "Alaska",
+    3
+   ],
+   [
+    "New Hampshire",
+    3
+   ],
+   [
+    "Vermont",
+    3
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 69 hexagons hold 2,445,032 records. Most records lie in the United States of America (41%), Mexico (3%) and Costa Rica (1%). In the United States of America most lie in California, Florida and Texas. 51% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 8 records in 5 hexagons. The picture shows: The world, the Pacific in the middle (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 8 records in 5 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 8 records in 5 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (41%), Mexico (3%) and Costa Rica (1%). In the United States of America most lie in California, Florida and Texas. 51% lie at sea or on small islands the map does not name."
+ }
+}

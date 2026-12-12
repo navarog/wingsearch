@@ -1,0 +1,345 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Magpie-Lark",
+ "box": [
+  0.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  6,
+  2,
+  1,
+  9,
+  15
+ ],
+ "card": 308,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   34,
+   -6,
+   1
+  ],
+  [
+   35,
+   -5,
+   8
+  ],
+  [
+   36,
+   -4,
+   2
+  ],
+  [
+   35,
+   -3,
+   1
+  ],
+  [
+   29,
+   1,
+   2
+  ],
+  [
+   31,
+   1,
+   2
+  ],
+  [
+   33,
+   1,
+   214
+  ],
+  [
+   28,
+   2,
+   20527
+  ],
+  [
+   30,
+   2,
+   57182
+  ],
+  [
+   32,
+   2,
+   4336
+  ],
+  [
+   34,
+   2,
+   70736
+  ],
+  [
+   25,
+   3,
+   1246
+  ],
+  [
+   27,
+   3,
+   8197
+  ],
+  [
+   29,
+   3,
+   7630
+  ],
+  [
+   31,
+   3,
+   19597
+  ],
+  [
+   33,
+   3,
+   50686
+  ],
+  [
+   35,
+   3,
+   20820
+  ],
+  [
+   26,
+   4,
+   10309
+  ],
+  [
+   28,
+   4,
+   1859
+  ],
+  [
+   30,
+   4,
+   5182
+  ],
+  [
+   32,
+   4,
+   8761
+  ],
+  [
+   34,
+   4,
+   38885
+  ],
+  [
+   36,
+   4,
+   269295
+  ],
+  [
+   25,
+   5,
+   12
+  ],
+  [
+   27,
+   5,
+   80442
+  ],
+  [
+   29,
+   5,
+   1449
+  ],
+  [
+   31,
+   5,
+   62817
+  ],
+  [
+   33,
+   5,
+   102757
+  ],
+  [
+   35,
+   5,
+   540950
+  ],
+  [
+   37,
+   5,
+   2061
+  ],
+  [
+   32,
+   6,
+   20761
+  ],
+  [
+   34,
+   6,
+   430759
+  ],
+  [
+   35,
+   7,
+   15
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world-pacific",
+ "hexagon_width": 80,
+ "hexagons": 33,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "3H5QH"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Grallina cyanoleuca"
+ ],
+ "records": 1837501,
+ "records_beyond": 0,
+ "records_left_out": 2,
+ "scientific": "Grallina cyanoleuca",
+ "slug": "magpie-lark",
+ "where": {
+  "countries": [
+   [
+    "Australia",
+    1594341
+   ],
+   [
+    "Indonesia",
+    4
+   ],
+   [
+    "Papua New Guinea (main part)",
+    2
+   ]
+  ],
+  "records": 1837501,
+  "sea": 243154,
+  "states": [
+   [
+    "Victoria",
+    458037
+   ],
+   [
+    "New South Wales",
+    423375
+   ],
+   [
+    "Queensland",
+    294339
+   ],
+   [
+    "Australian Capital Territory",
+    159913
+   ],
+   [
+    "Western Australia",
+    131558
+   ],
+   [
+    "South Australia",
+    76092
+   ],
+   [
+    "Northern Territory",
+    51006
+   ],
+   [
+    "Tasmania",
+    21
+   ]
+  ],
+  "states_of": "Australia"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 33 hexagons hold 1,837,501 records. Most records lie in Australia (87%). In Australia most lie in Victoria, New South Wales and Queensland. 13% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 2 records in 2 hexagons. The picture shows: The world, the Pacific in the middle (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 2 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 2 records in 2 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Australia (87%). In Australia most lie in Victoria, New South Wales and Queensland. 13% lie at sea or on small islands the map does not name."
+ }
+}

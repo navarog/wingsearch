@@ -1,0 +1,780 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Virginia Rail",
+ "box": [
+  -2015.7,
+  -1244.6,
+  2016.1,
+  2016.1
+ ],
+ "by_step": [
+  10,
+  10,
+  15,
+  36,
+  13
+ ],
+ "card": 595,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -49,
+   -13,
+   61
+  ],
+  [
+   -41,
+   -13,
+   1
+  ],
+  [
+   -48,
+   -12,
+   52
+  ],
+  [
+   -46,
+   -12,
+   105
+  ],
+  [
+   -44,
+   -12,
+   28
+  ],
+  [
+   -42,
+   -12,
+   124
+  ],
+  [
+   -40,
+   -12,
+   115
+  ],
+  [
+   -38,
+   -12,
+   20
+  ],
+  [
+   -36,
+   -12,
+   2
+  ],
+  [
+   -34,
+   -12,
+   3
+  ],
+  [
+   -47,
+   -11,
+   50
+  ],
+  [
+   -45,
+   -11,
+   2704
+  ],
+  [
+   -43,
+   -11,
+   1962
+  ],
+  [
+   -41,
+   -11,
+   385
+  ],
+  [
+   -39,
+   -11,
+   307
+  ],
+  [
+   -37,
+   -11,
+   503
+  ],
+  [
+   -35,
+   -11,
+   104
+  ],
+  [
+   -33,
+   -11,
+   9
+  ],
+  [
+   -31,
+   -11,
+   20
+  ],
+  [
+   -29,
+   -11,
+   10
+  ],
+  [
+   -25,
+   -11,
+   2
+  ],
+  [
+   -46,
+   -10,
+   1952
+  ],
+  [
+   -44,
+   -10,
+   77912
+  ],
+  [
+   -42,
+   -10,
+   5630
+  ],
+  [
+   -40,
+   -10,
+   552
+  ],
+  [
+   -38,
+   -10,
+   1176
+  ],
+  [
+   -36,
+   -10,
+   2904
+  ],
+  [
+   -34,
+   -10,
+   1607
+  ],
+  [
+   -32,
+   -10,
+   1453
+  ],
+  [
+   -30,
+   -10,
+   2114
+  ],
+  [
+   -28,
+   -10,
+   11715
+  ],
+  [
+   -26,
+   -10,
+   1874
+  ],
+  [
+   -24,
+   -10,
+   170
+  ],
+  [
+   -45,
+   -9,
+   34999
+  ],
+  [
+   -43,
+   -9,
+   9505
+  ],
+  [
+   -41,
+   -9,
+   5645
+  ],
+  [
+   -39,
+   -9,
+   393
+  ],
+  [
+   -37,
+   -9,
+   731
+  ],
+  [
+   -35,
+   -9,
+   8573
+  ],
+  [
+   -33,
+   -9,
+   26717
+  ],
+  [
+   -31,
+   -9,
+   38830
+  ],
+  [
+   -29,
+   -9,
+   49003
+  ],
+  [
+   -27,
+   -9,
+   34022
+  ],
+  [
+   -25,
+   -9,
+   1126
+  ],
+  [
+   -23,
+   -9,
+   1
+  ],
+  [
+   -46,
+   -8,
+   7182
+  ],
+  [
+   -44,
+   -8,
+   46723
+  ],
+  [
+   -42,
+   -8,
+   2394
+  ],
+  [
+   -40,
+   -8,
+   8634
+  ],
+  [
+   -38,
+   -8,
+   17225
+  ],
+  [
+   -36,
+   -8,
+   2263
+  ],
+  [
+   -34,
+   -8,
+   1926
+  ],
+  [
+   -32,
+   -8,
+   6071
+  ],
+  [
+   -30,
+   -8,
+   14913
+  ],
+  [
+   -28,
+   -8,
+   27332
+  ],
+  [
+   -45,
+   -7,
+   5342
+  ],
+  [
+   -43,
+   -7,
+   27551
+  ],
+  [
+   -41,
+   -7,
+   11274
+  ],
+  [
+   -39,
+   -7,
+   7149
+  ],
+  [
+   -37,
+   -7,
+   1010
+  ],
+  [
+   -35,
+   -7,
+   1620
+  ],
+  [
+   -33,
+   -7,
+   1617
+  ],
+  [
+   -31,
+   -7,
+   4623
+  ],
+  [
+   -29,
+   -7,
+   5367
+  ],
+  [
+   -25,
+   -7,
+   80
+  ],
+  [
+   -42,
+   -6,
+   1719
+  ],
+  [
+   -40,
+   -6,
+   4925
+  ],
+  [
+   -38,
+   -6,
+   1109
+  ],
+  [
+   -36,
+   -6,
+   7246
+  ],
+  [
+   -34,
+   -6,
+   4246
+  ],
+  [
+   -32,
+   -6,
+   4494
+  ],
+  [
+   -30,
+   -6,
+   3713
+  ],
+  [
+   -41,
+   -5,
+   130
+  ],
+  [
+   -39,
+   -5,
+   28
+  ],
+  [
+   -37,
+   -5,
+   2594
+  ],
+  [
+   -31,
+   -5,
+   2303
+  ],
+  [
+   -29,
+   -5,
+   2
+  ],
+  [
+   -40,
+   -4,
+   50
+  ],
+  [
+   -38,
+   -4,
+   288
+  ],
+  [
+   -36,
+   -4,
+   390
+  ],
+  [
+   -32,
+   -4,
+   1
+  ],
+  [
+   -35,
+   -3,
+   185
+  ],
+  [
+   -29,
+   -1,
+   3
+  ],
+  [
+   -30,
+   0,
+   9
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "un-americas",
+ "hexagon_width": 60,
+ "hexagons": 84,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "4RB9S"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Rallus limicola"
+ ],
+ "records": 558902,
+ "records_beyond": 0,
+ "records_left_out": 1,
+ "scientific": "Rallus limicola",
+ "slug": "virginia-rail",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    396190
+   ],
+   [
+    "Canada",
+    76317
+   ],
+   [
+    "Mexico",
+    3498
+   ],
+   [
+    "Colombia",
+    11
+   ],
+   [
+    "Ecuador (main part)",
+    1
+   ],
+   [
+    "Guatemala",
+    1
+   ],
+   [
+    "The Bahamas",
+    1
+   ]
+  ],
+  "records": 558902,
+  "sea": 82883,
+  "states": [
+   [
+    "California",
+    68810
+   ],
+   [
+    "Washington",
+    47633
+   ],
+   [
+    "Oregon",
+    30719
+   ],
+   [
+    "New York",
+    23806
+   ],
+   [
+    "Colorado",
+    19530
+   ],
+   [
+    "Michigan",
+    18103
+   ],
+   [
+    "Ohio",
+    15313
+   ],
+   [
+    "Wisconsin",
+    15152
+   ],
+   [
+    "Arizona",
+    14432
+   ],
+   [
+    "Massachusetts",
+    12369
+   ],
+   [
+    "Utah",
+    11366
+   ],
+   [
+    "Texas",
+    8569
+   ],
+   [
+    "Pennsylvania",
+    8348
+   ],
+   [
+    "Illinois",
+    8238
+   ],
+   [
+    "Florida",
+    7413
+   ],
+   [
+    "Minnesota",
+    7073
+   ],
+   [
+    "New Mexico",
+    6798
+   ],
+   [
+    "Nevada",
+    6752
+   ],
+   [
+    "Maine",
+    5319
+   ],
+   [
+    "Maryland",
+    5275
+   ],
+   [
+    "Idaho",
+    4977
+   ],
+   [
+    "New Jersey",
+    4926
+   ],
+   [
+    "Vermont",
+    4757
+   ],
+   [
+    "Indiana",
+    3966
+   ],
+   [
+    "New Hampshire",
+    3665
+   ],
+   [
+    "Virginia",
+    3497
+   ],
+   [
+    "Connecticut",
+    3447
+   ],
+   [
+    "Montana",
+    3343
+   ],
+   [
+    "North Carolina",
+    2556
+   ],
+   [
+    "Louisiana",
+    2202
+   ],
+   [
+    "South Carolina",
+    1901
+   ],
+   [
+    "North Dakota",
+    1883
+   ],
+   [
+    "Kansas",
+    1823
+   ],
+   [
+    "Georgia",
+    1474
+   ],
+   [
+    "Nebraska",
+    1163
+   ],
+   [
+    "Tennessee",
+    1157
+   ],
+   [
+    "Missouri",
+    1072
+   ],
+   [
+    "Mississippi",
+    993
+   ],
+   [
+    "Delaware",
+    943
+   ],
+   [
+    "Alabama",
+    913
+   ],
+   [
+    "Oklahoma",
+    909
+   ],
+   [
+    "Iowa",
+    894
+   ],
+   [
+    "South Dakota",
+    716
+   ],
+   [
+    "Wyoming",
+    686
+   ],
+   [
+    "Arkansas",
+    586
+   ],
+   [
+    "Kentucky",
+    330
+   ],
+   [
+    "West Virginia",
+    181
+   ],
+   [
+    "Rhode Island",
+    179
+   ],
+   [
+    "Alaska",
+    33
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 84 hexagons hold 558,902 records. Most records lie in the United States of America (71%), Canada (14%) and Mexico (1%). In the United States of America most lie in California, Washington and Oregon. 15% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 1 record in 1 hexagon. The picture shows: 169° E to 11° E, 88° N to 65° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 1 record in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 660 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 1 record in 1 hexagon. A hexagon is about 660 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (71%), Canada (14%) and Mexico (1%). In the United States of America most lie in California, Washington and Oregon. 15% lie at sea or on small islands the map does not name."
+ }
+}

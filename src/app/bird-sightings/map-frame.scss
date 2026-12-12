@@ -12,7 +12,13 @@
 :host ::ng-deep {
     // In the Range section the lines stand in two columns on a wide screen. The frame goes across both,
     // as the map did whose place it took.
+    //
+    // The frame is a positioned box, for its line for a screen reader (`.mf-said`). The part's sheet takes that
+    // line out of the flow (`.vh`), and what is taken out of the flow is laid out against the nearest box above
+    // it that is positioned. With none inside the page that was the dialog around the page: the line stood some
+    // thousands of pixels down the dialog, which then held more than it showed and scrolled beside the page.
     .map-frame {
+        position: relative;
         column-span: all;
     }
 

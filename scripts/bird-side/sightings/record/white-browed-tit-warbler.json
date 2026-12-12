@@ -1,0 +1,579 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "White-Browed Tit-Warbler",
+ "box": [
+  543.0,
+  -617.1,
+  733.8,
+  435.0
+ ],
+ "by_step": [
+  43,
+  23,
+  9,
+  0,
+  0
+ ],
+ "card": 441,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   65,
+   -27,
+   405
+  ],
+  [
+   67,
+   -27,
+   40
+  ],
+  [
+   69,
+   -27,
+   1
+  ],
+  [
+   73,
+   -27,
+   1
+  ],
+  [
+   75,
+   -27,
+   1
+  ],
+  [
+   77,
+   -27,
+   6
+  ],
+  [
+   60,
+   -26,
+   1
+  ],
+  [
+   62,
+   -26,
+   4
+  ],
+  [
+   64,
+   -26,
+   175
+  ],
+  [
+   66,
+   -26,
+   55
+  ],
+  [
+   68,
+   -26,
+   48
+  ],
+  [
+   70,
+   -26,
+   1
+  ],
+  [
+   76,
+   -26,
+   2
+  ],
+  [
+   59,
+   -25,
+   1
+  ],
+  [
+   67,
+   -25,
+   3
+  ],
+  [
+   69,
+   -25,
+   1
+  ],
+  [
+   75,
+   -25,
+   1
+  ],
+  [
+   58,
+   -24,
+   49
+  ],
+  [
+   60,
+   -24,
+   1
+  ],
+  [
+   62,
+   -24,
+   4
+  ],
+  [
+   64,
+   -24,
+   7
+  ],
+  [
+   88,
+   -24,
+   3
+  ],
+  [
+   90,
+   -24,
+   2
+  ],
+  [
+   65,
+   -23,
+   1
+  ],
+  [
+   87,
+   -23,
+   3
+  ],
+  [
+   89,
+   -23,
+   32
+  ],
+  [
+   91,
+   -23,
+   146
+  ],
+  [
+   62,
+   -22,
+   3
+  ],
+  [
+   64,
+   -22,
+   2
+  ],
+  [
+   66,
+   -22,
+   2
+  ],
+  [
+   84,
+   -22,
+   3
+  ],
+  [
+   86,
+   -22,
+   9
+  ],
+  [
+   88,
+   -22,
+   116
+  ],
+  [
+   90,
+   -22,
+   97
+  ],
+  [
+   92,
+   -22,
+   37
+  ],
+  [
+   63,
+   -21,
+   5
+  ],
+  [
+   65,
+   -21,
+   52
+  ],
+  [
+   67,
+   -21,
+   496
+  ],
+  [
+   87,
+   -21,
+   23
+  ],
+  [
+   89,
+   -21,
+   5
+  ],
+  [
+   91,
+   -21,
+   24
+  ],
+  [
+   93,
+   -21,
+   63
+  ],
+  [
+   66,
+   -20,
+   211
+  ],
+  [
+   68,
+   -20,
+   13
+  ],
+  [
+   84,
+   -20,
+   20
+  ],
+  [
+   86,
+   -20,
+   83
+  ],
+  [
+   88,
+   -20,
+   3
+  ],
+  [
+   90,
+   -20,
+   6
+  ],
+  [
+   92,
+   -20,
+   274
+  ],
+  [
+   94,
+   -20,
+   1
+  ],
+  [
+   67,
+   -19,
+   1
+  ],
+  [
+   85,
+   -19,
+   84
+  ],
+  [
+   87,
+   -19,
+   2
+  ],
+  [
+   89,
+   -19,
+   5
+  ],
+  [
+   91,
+   -19,
+   66
+  ],
+  [
+   93,
+   -19,
+   3
+  ],
+  [
+   80,
+   -18,
+   24
+  ],
+  [
+   82,
+   -18,
+   1
+  ],
+  [
+   84,
+   -18,
+   25
+  ],
+  [
+   88,
+   -18,
+   2
+  ],
+  [
+   90,
+   -18,
+   18
+  ],
+  [
+   92,
+   -18,
+   73
+  ],
+  [
+   73,
+   -17,
+   120
+  ],
+  [
+   75,
+   -17,
+   1
+  ],
+  [
+   77,
+   -17,
+   1
+  ],
+  [
+   79,
+   -17,
+   15
+  ],
+  [
+   81,
+   -17,
+   228
+  ],
+  [
+   85,
+   -17,
+   2
+  ],
+  [
+   87,
+   -17,
+   2
+  ],
+  [
+   89,
+   -17,
+   23
+  ],
+  [
+   91,
+   -17,
+   1
+  ],
+  [
+   76,
+   -16,
+   3
+  ],
+  [
+   78,
+   -16,
+   2
+  ],
+  [
+   80,
+   -16,
+   4
+  ],
+  [
+   82,
+   -16,
+   10
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-CHN-KGZ",
+ "hexagon_width": 20,
+ "hexagons": 75,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "3TTJP"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Leptopoecile sophiae"
+ ],
+ "records": 3258,
+ "records_beyond": 0,
+ "records_left_out": 1,
+ "scientific": "Leptopoecile sophiae",
+ "slug": "white-browed-tit-warbler",
+ "where": {
+  "countries": [
+   [
+    "People's Republic of China",
+    1436
+   ],
+   [
+    "Jammu and Kashmir",
+    774
+   ],
+   [
+    "Kazakhstan",
+    447
+   ],
+   [
+    "Kyrgyzstan",
+    289
+   ],
+   [
+    "Arunachal Pradesh",
+    126
+   ],
+   [
+    "Nepal",
+    115
+   ],
+   [
+    "Uzbekistan",
+    32
+   ],
+   [
+    "Tajikistan",
+    18
+   ],
+   [
+    "Bhutan",
+    14
+   ],
+   [
+    "Pakistan",
+    6
+   ],
+   [
+    "India",
+    1
+   ]
+  ],
+  "records": 3258,
+  "sea": 0,
+  "states": [
+   [
+    "Qinghai",
+    613
+   ],
+   [
+    "Sichuan",
+    452
+   ],
+   [
+    "Xizang",
+    197
+   ],
+   [
+    "Gansu",
+    130
+   ],
+   [
+    "Xinjiang",
+    24
+   ],
+   [
+    "Yunnan",
+    20
+   ]
+  ],
+  "states_of": "People's Republic of China"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 75 hexagons hold 3,258 records. Most records lie in the People's Republic of China (44%), Jammu and Kashmir (24%) and Kazakhstan (14%). In the People's Republic of China most lie in Qinghai, Sichuan and Xizang. The darker a hexagon, the more records it holds. Not drawn: 1 record in 1 hexagon. The picture shows: 65° E to 139° E, 55° N to 18° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 1 record in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 180 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 1 record in 1 hexagon. A hexagon is about 180 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the People's Republic of China (44%), Jammu and Kashmir (24%) and Kazakhstan (14%). In the People's Republic of China most lie in Qinghai, Sichuan and Xizang."
+ }
+}

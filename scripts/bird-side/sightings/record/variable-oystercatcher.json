@@ -1,0 +1,355 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Variable Oystercatcher",
+ "box": [
+  982.6,
+  79.1,
+  732.0,
+  529.8
+ ],
+ "by_step": [
+  4,
+  3,
+  7,
+  15,
+  2
+ ],
+ "card": 544,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   162,
+   20,
+   152
+  ],
+  [
+   161,
+   21,
+   134
+  ],
+  [
+   163,
+   21,
+   4368
+  ],
+  [
+   162,
+   22,
+   71
+  ],
+  [
+   164,
+   22,
+   30102
+  ],
+  [
+   166,
+   22,
+   4
+  ],
+  [
+   163,
+   23,
+   1229
+  ],
+  [
+   165,
+   23,
+   3927
+  ],
+  [
+   167,
+   23,
+   1577
+  ],
+  [
+   162,
+   24,
+   803
+  ],
+  [
+   164,
+   24,
+   2537
+  ],
+  [
+   166,
+   24,
+   2192
+  ],
+  [
+   168,
+   24,
+   8
+  ],
+  [
+   161,
+   25,
+   2697
+  ],
+  [
+   163,
+   25,
+   15573
+  ],
+  [
+   165,
+   25,
+   5020
+  ],
+  [
+   160,
+   26,
+   1668
+  ],
+  [
+   162,
+   26,
+   3422
+  ],
+  [
+   164,
+   26,
+   577
+  ],
+  [
+   157,
+   27,
+   192
+  ],
+  [
+   159,
+   27,
+   983
+  ],
+  [
+   161,
+   27,
+   5178
+  ],
+  [
+   163,
+   27,
+   333
+  ],
+  [
+   156,
+   28,
+   1955
+  ],
+  [
+   158,
+   28,
+   15
+  ],
+  [
+   160,
+   28,
+   7933
+  ],
+  [
+   155,
+   29,
+   99
+  ],
+  [
+   157,
+   29,
+   7620
+  ],
+  [
+   159,
+   29,
+   2187
+  ],
+  [
+   156,
+   30,
+   8
+  ],
+  [
+   158,
+   30,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "sub-australia-and-new-zealand",
+ "hexagon_width": 20,
+ "hexagons": 31,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "3J8XT"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Haematopus unicolor"
+ ],
+ "records": 102565,
+ "records_beyond": 0,
+ "records_left_out": 2,
+ "scientific": "Haematopus unicolor",
+ "slug": "variable-oystercatcher",
+ "where": {
+  "countries": [
+   [
+    "New Zealand",
+    50133
+   ]
+  ],
+  "records": 102565,
+  "sea": 52432,
+  "states": [
+   [
+    "Waikato",
+    7674
+   ],
+   [
+    "Wellington",
+    7036
+   ],
+   [
+    "Canterbury",
+    6554
+   ],
+   [
+    "Manawatu-Wanganui",
+    5716
+   ],
+   [
+    "Auckland",
+    4414
+   ],
+   [
+    "Marlborough District",
+    3448
+   ],
+   [
+    "Otago",
+    2379
+   ],
+   [
+    "Tasman District",
+    2264
+   ],
+   [
+    "Northland",
+    2233
+   ],
+   [
+    "Bay of Plenty",
+    2203
+   ],
+   [
+    "Southland",
+    2006
+   ],
+   [
+    "West Coast",
+    1727
+   ],
+   [
+    "Hawke's Bay",
+    1360
+   ],
+   [
+    "Taranaki",
+    815
+   ],
+   [
+    "Gisborne District",
+    304
+   ]
+  ],
+  "states_of": "New Zealand"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 31 hexagons hold 102,565 records. Most records lie in New Zealand (49%). In New Zealand most lie in Waikato, Wellington and Canterbury. 51% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 2 records in 2 hexagons. The picture shows: 109° E to 178° W, 8° S to 55° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 2 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 190 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 2 records in 2 hexagons. A hexagon is about 190 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in New Zealand (49%). In New Zealand most lie in Waikato, Wellington and Canterbury. 51% lie at sea or on small islands the map does not name."
+ }
+}

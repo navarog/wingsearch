@@ -28,7 +28,7 @@
     <div class="actions" [attr.role]="asking() ? 'group' : null" [attr.aria-labelledby]="asking() ? 'daily-clear-sure' : null">
       @if (asking()) {
         <span class="sure" id="daily-clear-sure" [appEnglish]="w.english(words.clearSure)">{{ w(words.clearSure) }}</span>
-        <button type="button" class="clear-yes" (click)="clear()" [appEnglish]="w.english(words.clearYes)">{{ w(words.clearYes) }}</button>
+        <button type="button" class="clear-yes" appCount="birdle-results-cleared" (click)="clear()" [appEnglish]="w.english(words.clearYes)">{{ w(words.clearYes) }}</button>
         <button type="button" class="clear-no" #keep (click)="keepThem()" [appEnglish]="w.english(words.clearNo)">{{ w(words.clearNo) }}</button>
       } @else {
         <button type="button" class="clear" #clearButton (click)="ask()" [appEnglish]="w.english(words.clear)">{{ w(words.clear) }}</button>

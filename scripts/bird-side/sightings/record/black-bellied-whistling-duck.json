@@ -1,0 +1,972 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Black-Bellied Whistling-Duck",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  21,
+  16,
+  23,
+  27,
+  13
+ ],
+ "card": 34,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -3,
+   -9,
+   38
+  ],
+  [
+   -1,
+   -9,
+   6
+  ],
+  [
+   -20,
+   -8,
+   24
+  ],
+  [
+   -16,
+   -8,
+   1
+  ],
+  [
+   -4,
+   -8,
+   2
+  ],
+  [
+   -2,
+   -8,
+   152
+  ],
+  [
+   0,
+   -8,
+   21
+  ],
+  [
+   -29,
+   -7,
+   2
+  ],
+  [
+   -27,
+   -7,
+   279
+  ],
+  [
+   -25,
+   -7,
+   1365
+  ],
+  [
+   -23,
+   -7,
+   1925
+  ],
+  [
+   -21,
+   -7,
+   1739
+  ],
+  [
+   -19,
+   -7,
+   178
+  ],
+  [
+   -17,
+   -7,
+   21
+  ],
+  [
+   -5,
+   -7,
+   20
+  ],
+  [
+   -3,
+   -7,
+   7
+  ],
+  [
+   -1,
+   -7,
+   168
+  ],
+  [
+   1,
+   -7,
+   6
+  ],
+  [
+   -34,
+   -6,
+   69
+  ],
+  [
+   -32,
+   -6,
+   1
+  ],
+  [
+   -30,
+   -6,
+   95
+  ],
+  [
+   -28,
+   -6,
+   1096
+  ],
+  [
+   -26,
+   -6,
+   3236
+  ],
+  [
+   -24,
+   -6,
+   4410
+  ],
+  [
+   -22,
+   -6,
+   6727
+  ],
+  [
+   -20,
+   -6,
+   319
+  ],
+  [
+   -10,
+   -6,
+   4
+  ],
+  [
+   -2,
+   -6,
+   4
+  ],
+  [
+   0,
+   -6,
+   7
+  ],
+  [
+   -33,
+   -5,
+   28
+  ],
+  [
+   -31,
+   -5,
+   9615
+  ],
+  [
+   -29,
+   -5,
+   517
+  ],
+  [
+   -27,
+   -5,
+   73002
+  ],
+  [
+   -25,
+   -5,
+   40738
+  ],
+  [
+   -23,
+   -5,
+   26679
+  ],
+  [
+   -21,
+   -5,
+   147
+  ],
+  [
+   -19,
+   -5,
+   134
+  ],
+  [
+   -30,
+   -4,
+   3620
+  ],
+  [
+   -28,
+   -4,
+   179214
+  ],
+  [
+   -26,
+   -4,
+   198151
+  ],
+  [
+   -24,
+   -4,
+   180124
+  ],
+  [
+   -22,
+   -4,
+   61882
+  ],
+  [
+   12,
+   -4,
+   1
+  ],
+  [
+   -31,
+   -3,
+   5
+  ],
+  [
+   -29,
+   -3,
+   15452
+  ],
+  [
+   -27,
+   -3,
+   9849
+  ],
+  [
+   -25,
+   -3,
+   23123
+  ],
+  [
+   -23,
+   -3,
+   67
+  ],
+  [
+   -21,
+   -3,
+   8
+  ],
+  [
+   -19,
+   -3,
+   56
+  ],
+  [
+   11,
+   -3,
+   183
+  ],
+  [
+   -28,
+   -2,
+   1089
+  ],
+  [
+   -26,
+   -2,
+   7457
+  ],
+  [
+   -24,
+   -2,
+   44693
+  ],
+  [
+   -22,
+   -2,
+   1993
+  ],
+  [
+   -20,
+   -2,
+   6724
+  ],
+  [
+   -18,
+   -2,
+   3349
+  ],
+  [
+   -23,
+   -1,
+   29386
+  ],
+  [
+   -21,
+   -1,
+   30587
+  ],
+  [
+   -19,
+   -1,
+   1429
+  ],
+  [
+   -17,
+   -1,
+   560
+  ],
+  [
+   -15,
+   -1,
+   98
+  ],
+  [
+   -26,
+   0,
+   4
+  ],
+  [
+   -24,
+   0,
+   3
+  ],
+  [
+   -22,
+   0,
+   13938
+  ],
+  [
+   -20,
+   0,
+   150
+  ],
+  [
+   -18,
+   0,
+   1554
+  ],
+  [
+   -16,
+   0,
+   437
+  ],
+  [
+   -14,
+   0,
+   182
+  ],
+  [
+   -12,
+   0,
+   27
+  ],
+  [
+   -23,
+   1,
+   718
+  ],
+  [
+   -21,
+   1,
+   1481
+  ],
+  [
+   -19,
+   1,
+   388
+  ],
+  [
+   -17,
+   1,
+   308
+  ],
+  [
+   -15,
+   1,
+   443
+  ],
+  [
+   -13,
+   1,
+   224
+  ],
+  [
+   -11,
+   1,
+   113
+  ],
+  [
+   -22,
+   2,
+   30
+  ],
+  [
+   -20,
+   2,
+   1063
+  ],
+  [
+   -18,
+   2,
+   1071
+  ],
+  [
+   -16,
+   2,
+   640
+  ],
+  [
+   -14,
+   2,
+   852
+  ],
+  [
+   -12,
+   2,
+   47
+  ],
+  [
+   -21,
+   3,
+   10
+  ],
+  [
+   -19,
+   3,
+   807
+  ],
+  [
+   -17,
+   3,
+   6910
+  ],
+  [
+   -15,
+   3,
+   6867
+  ],
+  [
+   -13,
+   3,
+   1914
+  ],
+  [
+   -20,
+   4,
+   6
+  ],
+  [
+   -18,
+   4,
+   4015
+  ],
+  [
+   -16,
+   4,
+   1792
+  ],
+  [
+   -14,
+   4,
+   1562
+  ],
+  [
+   4,
+   4,
+   2
+  ],
+  [
+   -21,
+   5,
+   4
+  ],
+  [
+   -19,
+   5,
+   284
+  ],
+  [
+   -17,
+   5,
+   1181
+  ],
+  [
+   -15,
+   5,
+   67
+  ],
+  [
+   -22,
+   6,
+   6
+  ],
+  [
+   -20,
+   6,
+   2
+  ],
+  [
+   -18,
+   6,
+   4
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 100,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 3,
+ "keys": [
+  "34Q2Z"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Dendrocygna autumnalis"
+ ],
+ "records": 1020988,
+ "records_beyond": 0,
+ "records_left_out": 3,
+ "scientific": "Dendrocygna autumnalis",
+ "slug": "black-bellied-whistling-duck",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    648398
+   ],
+   [
+    "Mexico",
+    54703
+   ],
+   [
+    "Colombia",
+    39800
+   ],
+   [
+    "Costa Rica",
+    30699
+   ],
+   [
+    "Brazil",
+    22317
+   ],
+   [
+    "Panama",
+    15753
+   ],
+   [
+    "Belize",
+    9461
+   ],
+   [
+    "Argentina",
+    6030
+   ],
+   [
+    "Honduras",
+    5699
+   ],
+   [
+    "Guatemala",
+    5575
+   ],
+   [
+    "Venezuela",
+    4713
+   ],
+   [
+    "Ecuador (main part)",
+    4706
+   ],
+   [
+    "Nicaragua",
+    4199
+   ],
+   [
+    "Bolivia",
+    2245
+   ],
+   [
+    "Canada",
+    1986
+   ],
+   [
+    "Peru",
+    1982
+   ],
+   [
+    "El Salvador",
+    1791
+   ],
+   [
+    "Paraguay",
+    1314
+   ],
+   [
+    "Trinidad (main part)",
+    1090
+   ],
+   [
+    "Guyana",
+    366
+   ],
+   [
+    "United Arab Emirates",
+    182
+   ],
+   [
+    "Uruguay",
+    129
+   ],
+   [
+    "French Guiana",
+    100
+   ],
+   [
+    "Belgium",
+    82
+   ],
+   [
+    "Suriname",
+    68
+   ],
+   [
+    "Guadeloupe",
+    64
+   ],
+   [
+    "Switzerland",
+    57
+   ],
+   [
+    "Germany",
+    52
+   ],
+   [
+    "Puerto Rico",
+    48
+   ],
+   [
+    "Netherlands (main part)",
+    45
+   ],
+   [
+    "United Kingdom",
+    45
+   ],
+   [
+    "France (main part)",
+    44
+   ],
+   [
+    "Spain (main part)",
+    27
+   ],
+   [
+    "Italy (main part)",
+    25
+   ],
+   [
+    "Chile (main part)",
+    16
+   ],
+   [
+    "Cuba",
+    8
+   ],
+   [
+    "Jamaica",
+    5
+   ],
+   [
+    "United States Virgin Islands",
+    5
+   ],
+   [
+    "Saint Vincent and the Grenadines",
+    4
+   ],
+   [
+    "Austria",
+    2
+   ],
+   [
+    "Balearic Islands",
+    2
+   ],
+   [
+    "South Africa",
+    2
+   ],
+   [
+    "Galapagos Islands",
+    1
+   ],
+   [
+    "Slovenia",
+    1
+   ]
+  ],
+  "records": 1020988,
+  "sea": 157147,
+  "states": [
+   [
+    "Texas",
+    317948
+   ],
+   [
+    "Florida",
+    226814
+   ],
+   [
+    "Louisiana",
+    39938
+   ],
+   [
+    "Georgia",
+    10673
+   ],
+   [
+    "Alabama",
+    8385
+   ],
+   [
+    "Arizona",
+    7082
+   ],
+   [
+    "South Carolina",
+    6786
+   ],
+   [
+    "Arkansas",
+    6618
+   ],
+   [
+    "Mississippi",
+    3315
+   ],
+   [
+    "Oklahoma",
+    1944
+   ],
+   [
+    "Illinois",
+    1871
+   ],
+   [
+    "Ohio",
+    1727
+   ],
+   [
+    "Delaware",
+    1406
+   ],
+   [
+    "Missouri",
+    1353
+   ],
+   [
+    "New York",
+    1299
+   ],
+   [
+    "Kansas",
+    1277
+   ],
+   [
+    "New Jersey",
+    957
+   ],
+   [
+    "Michigan",
+    947
+   ],
+   [
+    "North Carolina",
+    912
+   ],
+   [
+    "Indiana",
+    911
+   ],
+   [
+    "Wisconsin",
+    854
+   ],
+   [
+    "Tennessee",
+    792
+   ],
+   [
+    "Pennsylvania",
+    699
+   ],
+   [
+    "Kentucky",
+    656
+   ],
+   [
+    "Massachusetts",
+    558
+   ],
+   [
+    "Virginia",
+    550
+   ],
+   [
+    "Maryland",
+    529
+   ],
+   [
+    "Nebraska",
+    314
+   ],
+   [
+    "Iowa",
+    277
+   ],
+   [
+    "Minnesota",
+    185
+   ],
+   [
+    "Connecticut",
+    151
+   ],
+   [
+    "Maine",
+    141
+   ],
+   [
+    "Vermont",
+    140
+   ],
+   [
+    "California",
+    103
+   ],
+   [
+    "Colorado",
+    97
+   ],
+   [
+    "New Mexico",
+    72
+   ],
+   [
+    "West Virginia",
+    44
+   ],
+   [
+    "North Dakota",
+    34
+   ],
+   [
+    "South Dakota",
+    20
+   ],
+   [
+    "New Hampshire",
+    19
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 100 hexagons hold 1,020,988 records. Most records lie in the United States of America (64%), Mexico (5%) and Colombia (4%). In the United States of America most lie in Texas, Florida and Louisiana. 15% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 3 records in 3 hexagons. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 3 records in 3 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 3 records in 3 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (64%), Mexico (5%) and Colombia (4%). In the United States of America most lie in Texas, Florida and Louisiana. 15% lie at sea or on small islands the map does not name."
+ }
+}

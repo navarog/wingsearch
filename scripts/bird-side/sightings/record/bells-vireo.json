@@ -1,0 +1,853 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Bell's Vireo",
+ "box": [
+  -1884.9,
+  -1198.7,
+  1754.6,
+  1159.9
+ ],
+ "by_step": [
+  17,
+  20,
+  31,
+  25,
+  8
+ ],
+ "card": 26,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -52,
+   -16,
+   3
+  ],
+  [
+   -55,
+   -15,
+   2
+  ],
+  [
+   -53,
+   -15,
+   1
+  ],
+  [
+   -49,
+   -15,
+   13
+  ],
+  [
+   -37,
+   -15,
+   11
+  ],
+  [
+   -58,
+   -14,
+   18
+  ],
+  [
+   -56,
+   -14,
+   882
+  ],
+  [
+   -54,
+   -14,
+   76
+  ],
+  [
+   -52,
+   -14,
+   1955
+  ],
+  [
+   -50,
+   -14,
+   259
+  ],
+  [
+   -48,
+   -14,
+   6
+  ],
+  [
+   -42,
+   -14,
+   30
+  ],
+  [
+   -40,
+   -14,
+   27
+  ],
+  [
+   -38,
+   -14,
+   73
+  ],
+  [
+   -36,
+   -14,
+   3
+  ],
+  [
+   -67,
+   -13,
+   6
+  ],
+  [
+   -65,
+   -13,
+   1
+  ],
+  [
+   -57,
+   -13,
+   1734
+  ],
+  [
+   -55,
+   -13,
+   4399
+  ],
+  [
+   -53,
+   -13,
+   3141
+  ],
+  [
+   -51,
+   -13,
+   5396
+  ],
+  [
+   -49,
+   -13,
+   5887
+  ],
+  [
+   -47,
+   -13,
+   631
+  ],
+  [
+   -45,
+   -13,
+   56
+  ],
+  [
+   -43,
+   -13,
+   167
+  ],
+  [
+   -41,
+   -13,
+   476
+  ],
+  [
+   -39,
+   -13,
+   1
+  ],
+  [
+   -68,
+   -12,
+   60
+  ],
+  [
+   -66,
+   -12,
+   151
+  ],
+  [
+   -64,
+   -12,
+   1
+  ],
+  [
+   -62,
+   -12,
+   1
+  ],
+  [
+   -60,
+   -12,
+   3
+  ],
+  [
+   -58,
+   -12,
+   153
+  ],
+  [
+   -56,
+   -12,
+   2749
+  ],
+  [
+   -54,
+   -12,
+   12810
+  ],
+  [
+   -52,
+   -12,
+   7963
+  ],
+  [
+   -50,
+   -12,
+   11261
+  ],
+  [
+   -48,
+   -12,
+   3093
+  ],
+  [
+   -46,
+   -12,
+   131
+  ],
+  [
+   -44,
+   -12,
+   103
+  ],
+  [
+   -42,
+   -12,
+   219
+  ],
+  [
+   -67,
+   -11,
+   428
+  ],
+  [
+   -65,
+   -11,
+   302
+  ],
+  [
+   -63,
+   -11,
+   4576
+  ],
+  [
+   -61,
+   -11,
+   136
+  ],
+  [
+   -59,
+   -11,
+   112
+  ],
+  [
+   -57,
+   -11,
+   124
+  ],
+  [
+   -55,
+   -11,
+   4872
+  ],
+  [
+   -53,
+   -11,
+   6497
+  ],
+  [
+   -51,
+   -11,
+   2569
+  ],
+  [
+   -49,
+   -11,
+   3796
+  ],
+  [
+   -47,
+   -11,
+   14
+  ],
+  [
+   -45,
+   -11,
+   40
+  ],
+  [
+   -43,
+   -11,
+   63
+  ],
+  [
+   -66,
+   -10,
+   1348
+  ],
+  [
+   -64,
+   -10,
+   46383
+  ],
+  [
+   -62,
+   -10,
+   38664
+  ],
+  [
+   -60,
+   -10,
+   44507
+  ],
+  [
+   -58,
+   -10,
+   4614
+  ],
+  [
+   -56,
+   -10,
+   2160
+  ],
+  [
+   -54,
+   -10,
+   3534
+  ],
+  [
+   -52,
+   -10,
+   1287
+  ],
+  [
+   -50,
+   -10,
+   24
+  ],
+  [
+   -48,
+   -10,
+   80
+  ],
+  [
+   -46,
+   -10,
+   30
+  ],
+  [
+   -44,
+   -10,
+   10
+  ],
+  [
+   -63,
+   -9,
+   242
+  ],
+  [
+   -61,
+   -9,
+   67419
+  ],
+  [
+   -59,
+   -9,
+   1257
+  ],
+  [
+   -57,
+   -9,
+   18284
+  ],
+  [
+   -55,
+   -9,
+   32119
+  ],
+  [
+   -53,
+   -9,
+   456
+  ],
+  [
+   -51,
+   -9,
+   152
+  ],
+  [
+   -49,
+   -9,
+   301
+  ],
+  [
+   -47,
+   -9,
+   209
+  ],
+  [
+   -62,
+   -8,
+   449
+  ],
+  [
+   -60,
+   -8,
+   1412
+  ],
+  [
+   -58,
+   -8,
+   196
+  ],
+  [
+   -56,
+   -8,
+   1076
+  ],
+  [
+   -54,
+   -8,
+   889
+  ],
+  [
+   -46,
+   -8,
+   1095
+  ],
+  [
+   -44,
+   -8,
+   1
+  ],
+  [
+   -61,
+   -7,
+   851
+  ],
+  [
+   -59,
+   -7,
+   481
+  ],
+  [
+   -57,
+   -7,
+   291
+  ],
+  [
+   -55,
+   -7,
+   83
+  ],
+  [
+   -47,
+   -7,
+   14
+  ],
+  [
+   -45,
+   -7,
+   9
+  ],
+  [
+   -43,
+   -7,
+   1
+  ],
+  [
+   -58,
+   -6,
+   5750
+  ],
+  [
+   -56,
+   -6,
+   287
+  ],
+  [
+   -54,
+   -6,
+   125
+  ],
+  [
+   -57,
+   -5,
+   479
+  ],
+  [
+   -55,
+   -5,
+   304
+  ],
+  [
+   -53,
+   -5,
+   1495
+  ],
+  [
+   -51,
+   -5,
+   5
+  ],
+  [
+   -49,
+   -5,
+   2
+  ],
+  [
+   -54,
+   -4,
+   344
+  ],
+  [
+   -52,
+   -4,
+   90
+  ],
+  [
+   -50,
+   -4,
+   71
+  ],
+  [
+   -48,
+   -4,
+   2
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-caribbean-sub-northern-america",
+ "hexagon_width": 40,
+ "hexagons": 101,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "5BJKF"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Vireo bellii"
+ ],
+ "records": 366363,
+ "records_beyond": 0,
+ "records_left_out": 108,
+ "scientific": "Vireo bellii",
+ "slug": "bells-vireo",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    323003
+   ],
+   [
+    "Mexico",
+    31125
+   ],
+   [
+    "Canada",
+    333
+   ],
+   [
+    "Guatemala",
+    59
+   ],
+   [
+    "Honduras",
+    19
+   ],
+   [
+    "El Salvador",
+    12
+   ],
+   [
+    "Belize",
+    1
+   ],
+   [
+    "Nicaragua",
+    1
+   ]
+  ],
+  "records": 366363,
+  "sea": 11810,
+  "states": [
+   [
+    "Arizona",
+    131939
+   ],
+   [
+    "Texas",
+    53500
+   ],
+   [
+    "California",
+    42835
+   ],
+   [
+    "Kansas",
+    15110
+   ],
+   [
+    "Missouri",
+    11912
+   ],
+   [
+    "Illinois",
+    10630
+   ],
+   [
+    "Nebraska",
+    9561
+   ],
+   [
+    "Indiana",
+    8410
+   ],
+   [
+    "Oklahoma",
+    6909
+   ],
+   [
+    "New Mexico",
+    6839
+   ],
+   [
+    "Iowa",
+    5023
+   ],
+   [
+    "Wisconsin",
+    3416
+   ],
+   [
+    "Ohio",
+    2566
+   ],
+   [
+    "Nevada",
+    2480
+   ],
+   [
+    "Arkansas",
+    2234
+   ],
+   [
+    "South Dakota",
+    2038
+   ],
+   [
+    "Kentucky",
+    1528
+   ],
+   [
+    "Florida",
+    1082
+   ],
+   [
+    "Colorado",
+    1056
+   ],
+   [
+    "Minnesota",
+    952
+   ],
+   [
+    "Utah",
+    902
+   ],
+   [
+    "Michigan",
+    415
+   ],
+   [
+    "Tennessee",
+    280
+   ],
+   [
+    "Alabama",
+    266
+   ],
+   [
+    "Louisiana",
+    244
+   ],
+   [
+    "Georgia",
+    173
+   ],
+   [
+    "North Dakota",
+    120
+   ],
+   [
+    "Massachusetts",
+    108
+   ],
+   [
+    "Connecticut",
+    106
+   ],
+   [
+    "Maine",
+    71
+   ],
+   [
+    "Pennsylvania",
+    43
+   ],
+   [
+    "Virginia",
+    39
+   ],
+   [
+    "Maryland",
+    37
+   ],
+   [
+    "New York",
+    35
+   ],
+   [
+    "New Jersey",
+    31
+   ],
+   [
+    "Vermont",
+    30
+   ],
+   [
+    "Mississippi",
+    25
+   ],
+   [
+    "North Carolina",
+    21
+   ],
+   [
+    "Delaware",
+    17
+   ],
+   [
+    "Oregon",
+    7
+   ],
+   [
+    "South Carolina",
+    7
+   ],
+   [
+    "Montana",
+    2
+   ],
+   [
+    "Wyoming",
+    2
+   ],
+   [
+    "New Hampshire",
+    1
+   ],
+   [
+    "West Virginia",
+    1
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 101 hexagons hold 366,363 records. Most records lie in the United States of America (88%) and Mexico (8%). In the United States of America most lie in Arizona, Texas and California. 3% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 108 records in 2 hexagons. The picture shows: 177° W to 2° W, 86° N to 4° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 108 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 320 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 108 records in 2 hexagons. A hexagon is about 320 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (88%) and Mexico (8%). In the United States of America most lie in Arizona, Texas and California. 3% lie at sea or on small islands the map does not name."
+ }
+}

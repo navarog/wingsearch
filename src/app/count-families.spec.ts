@@ -1,9 +1,10 @@
 import BonusCards from '../assets/data/bonus.json'
 import HummingbirdCards from '../assets/data/hummingbirds.json'
 import Sides from '../assets/data/bird-side/index.json'
+import ExtraAssets from '../assets/data/extra-assets.json'
 import {
-  CARD_KINDS, FAMILIES, JUMP_SECTIONS, MAP_VIEWS, PART_SECTIONS, SEARCH_KINDS, SHOWN_IN, cardNumber, cardOf, familyNames, isFamily,
-  memberName, said, sectionAt, sectionOf,
+  CARD_KINDS, FAMILIES, FILE_KINDS, JUMP_SECTIONS, MAP_VIEWS, MET, PART_SECTIONS, SEARCH_KINDS, SHOWN_IN, cardNumber, cardOf, familyNames,
+  fileKind, isFamily, memberName, pageMaps, said, sectionAt, sectionOf, speciesSite,
 } from './count-families'
 import { birdCards } from './store/card-data'
 import { LANGUAGES } from './store/languages'
@@ -15,7 +16,8 @@ const WORD = 'zzyzxq'
 // The families of names the count without cookies can be told: each family's members are read
 // from where the site keeps them, and a name is made of a member only if the list has it.
 describe('the families of the count without cookies', () => {
-  it('are seventeen, each with the members the site\'s own data has for it, in the data\'s order', () => {
+  it('are thirty, each with the members the site\'s own data has for it, in '
+    + 'the data\'s order, or the fixed words the code has for it', () => {
     const query = defaultQuery()
     const members = (family: string) => familyNames(family as never).map(name => name.slice(family.length + 1))
 
@@ -38,7 +40,26 @@ describe('the families of the count without cookies', () => {
     expect(members('view-card-hummingbird')).toEqual(HummingbirdCards.map(card => String(card.id)))
     expect(members('view-card-bonus')).toEqual(BonusCards.map(card => String(card.id)))
     expect(members(SHOWN_IN)).toEqual(LANGUAGES.map(language => language.code))
-    expect(FAMILIES.length).toBe(17)
+    // What a visitor picks: the display, by the list's own values, and the language, by the site's codes.
+    expect(members('bird-display')).toEqual(['silhouette', 'robbie', 'plates'])
+    expect(members('language-picked')).toEqual(LANGUAGES.map(language => language.code))
+    // Fixed words of the code, each list written out here once more.
+    expect(members('first-visit-way')).toEqual(['english', 'kept', 'taken'])
+    expect(members('rulings-asked')).toEqual(['found', 'nothing'])
+    expect(members('bird-page-form')).toEqual(['propose', 'correct'])
+    expect(members('link-footer')).toEqual([
+      'author', 'data', 'cardenio-modern', 'jost', 'open-sans', 'pangolin', 'amatic-sc', 'yellowtail', 'what-is-counted',
+    ])
+    expect(members('link-species')).toEqual(['ebird', 'all-about-birds', 'wikipedia'])
+    expect(members('link-source')).toEqual(['ruling', 'scan', 'licence', 'fan-art', 'bird-part'])
+    expect(members('birdle-share')).toEqual(['sheet', 'copied', 'failed'])
+    expect(members('birdle-sheet')).toEqual(['how-to-play', 'results', 'your-results'])
+    // What a page met without a press: three families whose members are sent alone.
+    expect(members('first-visit-line')).toEqual(['shown', 'offered'])
+    expect(members('view-bird-maps')).toEqual(['both', 'range', 'sightings', 'none'])
+    expect(members('error-file')).toEqual([...FILE_KINDS])
+    expect([...MET]).toEqual(['first-visit-line', 'view-bird-maps', 'error-file'])
+    expect(FAMILIES.length).toBe(30)
   })
 
   it('have a kind of card for each chip of the stats bar that switches one, which the query has as a switch', () => {
@@ -83,15 +104,23 @@ describe('the families of the count without cookies', () => {
     expect(isFamily('constructor')).toBeFalse()
   })
 
-  it('know every card by its number: its kind, and whether its page ends with the part about the bird', () => {
+  it('know every card by its number: its kind, whether its page ends with the '
+    + 'part about the bird, and whether the pack has a plate for it', () => {
     const withPart = [...birdCards, ...HummingbirdCards].filter(card => Object.hasOwn(Sides.birds, card['Scientific name']))
     expect(withPart.length).toBe(Object.keys(Sides.birds).length)
+    // The plates' list in the bundle, by card id: what a card of the list is painted from.
+    const plate = (id: number) => Object.hasOwn(ExtraAssets.plates, String(id))
     for (const card of birdCards)
-      expect(cardOf(card.id)).toEqual({ kind: 'bird', part: Object.hasOwn(Sides.birds, card['Scientific name']) })
+      expect(cardOf(card.id)).toEqual({ kind: 'bird', part: Object.hasOwn(Sides.birds, card['Scientific name']), plate: plate(card.id) })
     for (const card of HummingbirdCards)
-      expect(cardOf(card.id)).toEqual({ kind: 'hummingbird', part: Object.hasOwn(Sides.birds, card['Scientific name']) })
+      expect(cardOf(card.id))
+        .toEqual({ kind: 'hummingbird', part: Object.hasOwn(Sides.birds, card['Scientific name']), plate: plate(card.id) })
     for (const card of BonusCards)
-      expect(cardOf(card.id)).toEqual({ kind: 'bonus', part: false })
+      expect(cardOf(card.id)).toEqual({ kind: 'bonus', part: false, plate: false })
+    const plates = [...birdCards, ...HummingbirdCards].filter(card => cardOf(card.id).plate)
+    expect(plates.length).toBe(Object.keys(ExtraAssets.plates).length)
+    expect(plates.length).toBeGreaterThan(0)
+    expect(plates.length).toBeLessThan(birdCards.length + HummingbirdCards.length)
     // No number stands for two cards.
     const numbers = [...birdCards, ...HummingbirdCards, ...BonusCards].map(card => card.id)
     expect(new Set(numbers).size).toBe(numbers.length)
@@ -134,5 +163,44 @@ describe('the families of the count without cookies', () => {
     expect(sectionAt(part, WORD)).toBeUndefined()
     expect(sectionAt(part, 'nowhere')).toBeUndefined()
     expect(sectionAt(part, undefined)).toBeUndefined()
+  })
+
+  it('know the site a bird is linked on by the site\'s name as a page writes it, and never by an address', () => {
+    expect(speciesSite('eBird')).toBe('ebird')
+    expect(speciesSite('All About Birds')).toBe('all-about-birds')
+    expect(speciesSite('Wikipedia')).toBe('wikipedia')
+    // The English article on a page in another language.
+    expect(speciesSite('Wikipedia (English)')).toBe('wikipedia')
+    for (const other of ['', ' ', WORD, 'Bird', 'https://ebird.org/species/osprey', 'ebird.org', 'all about', 'wiki', 'About All Birds',
+      null, undefined])
+      expect(speciesSite(other)).withContext(String(other)).toBeUndefined()
+  })
+
+  it('know the kind of a file by where it is asked for, and no kind for any other request', () => {
+    expect(fileKind('assets/data/i18n/de.json')).toBe('language')
+    expect(fileKind('assets/data/bird-side/osprey.json')).toBe('bird-part')
+    expect(fileKind('assets/bird-side/map-base.svg')).toBe('bird-part')
+    expect(fileKind('assets/data/bird-sightings/index.json')).toBe('sightings')
+    expect(fileKind('assets/data/bird-sightings/osprey.json')).toBe('sightings')
+    expect(fileKind('assets/data/plates.json')).toBe('plates')
+    expect(fileKind('assets/data/plate-boxes.json')).toBe('plates')
+    expect(fileKind('assets/data/community-art.json')).toBe('fan-art')
+    expect(fileKind('assets/data/species/en.json')).toBe('species')
+    expect(fileKind('assets/data/rulings/de.json')).toBe('rulings')
+    // The puzzle's code is no file of the data: the shell says that kind itself.
+    expect(new Set([...FILE_KINDS].filter(kind => kind !== 'birdle'))).toEqual(new Set([
+      'language', 'bird-part', 'sightings', 'plates', 'fan-art', 'species', 'rulings',
+    ]))
+    for (const other of ['', WORD, 'translations/de.xlsx', 'assets/cards/birds/2.webp', 'assets/data/master.json',
+      '/assets/data/i18n/de.json',
+      `https://${WORD}.invalid/assets/data/i18n/de.json`, 'assets/data/i18n', 'i18n/de.json', null, undefined, 12, {}])
+      expect(fileKind(other as string)).withContext(String(other)).toBeUndefined()
+  })
+
+  it('say the maps a page has in one of four words', () => {
+    expect(pageMaps(true, true)).toBe('both')
+    expect(pageMaps(true, false)).toBe('range')
+    expect(pageMaps(false, true)).toBe('sightings')
+    expect(pageMaps(false, false)).toBe('none')
   })
 })

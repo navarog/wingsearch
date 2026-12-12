@@ -1,0 +1,814 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Australian Reed Warbler",
+ "box": [
+  756.8,
+  -339.1,
+  1027.0,
+  859.8
+ ],
+ "by_step": [
+  30,
+  36,
+  35,
+  19,
+  6
+ ],
+ "card": 270,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   80,
+   0,
+   25
+  ],
+  [
+   82,
+   0,
+   22
+  ],
+  [
+   87,
+   1,
+   12
+  ],
+  [
+   93,
+   1,
+   12
+  ],
+  [
+   84,
+   2,
+   3
+  ],
+  [
+   86,
+   2,
+   4
+  ],
+  [
+   88,
+   2,
+   2
+  ],
+  [
+   90,
+   2,
+   2
+  ],
+  [
+   92,
+   2,
+   114
+  ],
+  [
+   94,
+   2,
+   7
+  ],
+  [
+   96,
+   2,
+   8
+  ],
+  [
+   77,
+   3,
+   64
+  ],
+  [
+   87,
+   3,
+   51
+  ],
+  [
+   89,
+   3,
+   1
+  ],
+  [
+   91,
+   3,
+   16
+  ],
+  [
+   99,
+   3,
+   2
+  ],
+  [
+   72,
+   4,
+   59
+  ],
+  [
+   74,
+   4,
+   10
+  ],
+  [
+   76,
+   4,
+   108
+  ],
+  [
+   80,
+   4,
+   2
+  ],
+  [
+   88,
+   4,
+   3
+  ],
+  [
+   90,
+   4,
+   16
+  ],
+  [
+   92,
+   4,
+   1
+  ],
+  [
+   100,
+   4,
+   10
+  ],
+  [
+   75,
+   5,
+   3
+  ],
+  [
+   77,
+   5,
+   1
+  ],
+  [
+   79,
+   5,
+   129
+  ],
+  [
+   81,
+   5,
+   488
+  ],
+  [
+   83,
+   5,
+   17
+  ],
+  [
+   87,
+   5,
+   6
+  ],
+  [
+   89,
+   5,
+   6
+  ],
+  [
+   74,
+   6,
+   1
+  ],
+  [
+   76,
+   6,
+   16
+  ],
+  [
+   78,
+   6,
+   1440
+  ],
+  [
+   80,
+   6,
+   43
+  ],
+  [
+   82,
+   6,
+   28
+  ],
+  [
+   84,
+   6,
+   8
+  ],
+  [
+   88,
+   6,
+   6
+  ],
+  [
+   90,
+   6,
+   284
+  ],
+  [
+   75,
+   7,
+   437
+  ],
+  [
+   77,
+   7,
+   157
+  ],
+  [
+   79,
+   7,
+   11
+  ],
+  [
+   81,
+   7,
+   9
+  ],
+  [
+   83,
+   7,
+   9
+  ],
+  [
+   85,
+   7,
+   90
+  ],
+  [
+   87,
+   7,
+   55
+  ],
+  [
+   89,
+   7,
+   1389
+  ],
+  [
+   91,
+   7,
+   717
+  ],
+  [
+   70,
+   8,
+   231
+  ],
+  [
+   72,
+   8,
+   52
+  ],
+  [
+   74,
+   8,
+   63
+  ],
+  [
+   82,
+   8,
+   3
+  ],
+  [
+   84,
+   8,
+   34
+  ],
+  [
+   86,
+   8,
+   388
+  ],
+  [
+   88,
+   8,
+   165
+  ],
+  [
+   90,
+   8,
+   1867
+  ],
+  [
+   92,
+   8,
+   240
+  ],
+  [
+   69,
+   9,
+   10
+  ],
+  [
+   71,
+   9,
+   474
+  ],
+  [
+   73,
+   9,
+   217
+  ],
+  [
+   81,
+   9,
+   3054
+  ],
+  [
+   83,
+   9,
+   11
+  ],
+  [
+   85,
+   9,
+   10
+  ],
+  [
+   87,
+   9,
+   33
+  ],
+  [
+   89,
+   9,
+   768
+  ],
+  [
+   91,
+   9,
+   292
+  ],
+  [
+   93,
+   9,
+   882
+  ],
+  [
+   68,
+   10,
+   234
+  ],
+  [
+   70,
+   10,
+   16
+  ],
+  [
+   72,
+   10,
+   1
+  ],
+  [
+   80,
+   10,
+   14
+  ],
+  [
+   82,
+   10,
+   5
+  ],
+  [
+   84,
+   10,
+   27
+  ],
+  [
+   86,
+   10,
+   329
+  ],
+  [
+   88,
+   10,
+   13
+  ],
+  [
+   90,
+   10,
+   130
+  ],
+  [
+   92,
+   10,
+   578
+  ],
+  [
+   94,
+   10,
+   1572
+  ],
+  [
+   69,
+   11,
+   156
+  ],
+  [
+   71,
+   11,
+   2
+  ],
+  [
+   83,
+   11,
+   14
+  ],
+  [
+   85,
+   11,
+   263
+  ],
+  [
+   87,
+   11,
+   139
+  ],
+  [
+   89,
+   11,
+   491
+  ],
+  [
+   91,
+   11,
+   499
+  ],
+  [
+   93,
+   11,
+   2447
+  ],
+  [
+   95,
+   11,
+   22223
+  ],
+  [
+   70,
+   12,
+   64
+  ],
+  [
+   82,
+   12,
+   4
+  ],
+  [
+   84,
+   12,
+   239
+  ],
+  [
+   86,
+   12,
+   17
+  ],
+  [
+   88,
+   12,
+   47
+  ],
+  [
+   90,
+   12,
+   352
+  ],
+  [
+   92,
+   12,
+   2698
+  ],
+  [
+   94,
+   12,
+   4331
+  ],
+  [
+   69,
+   13,
+   15644
+  ],
+  [
+   71,
+   13,
+   771
+  ],
+  [
+   73,
+   13,
+   6
+  ],
+  [
+   83,
+   13,
+   1
+  ],
+  [
+   85,
+   13,
+   578
+  ],
+  [
+   87,
+   13,
+   348
+  ],
+  [
+   89,
+   13,
+   397
+  ],
+  [
+   91,
+   13,
+   3877
+  ],
+  [
+   93,
+   13,
+   25136
+  ],
+  [
+   95,
+   13,
+   861
+  ],
+  [
+   70,
+   14,
+   373
+  ],
+  [
+   72,
+   14,
+   1012
+  ],
+  [
+   74,
+   14,
+   80
+  ],
+  [
+   82,
+   14,
+   2
+  ],
+  [
+   84,
+   14,
+   1254
+  ],
+  [
+   86,
+   14,
+   15997
+  ],
+  [
+   88,
+   14,
+   5070
+  ],
+  [
+   90,
+   14,
+   7852
+  ],
+  [
+   92,
+   14,
+   33538
+  ],
+  [
+   94,
+   14,
+   5557
+  ],
+  [
+   85,
+   15,
+   17
+  ],
+  [
+   87,
+   15,
+   4322
+  ],
+  [
+   89,
+   15,
+   71328
+  ],
+  [
+   91,
+   15,
+   5706
+  ],
+  [
+   93,
+   15,
+   986
+  ],
+  [
+   88,
+   16,
+   1022
+  ],
+  [
+   90,
+   16,
+   1442
+  ],
+  [
+   89,
+   17,
+   6
+  ],
+  [
+   91,
+   17,
+   1157
+  ],
+  [
+   90,
+   18,
+   18
+  ],
+  [
+   92,
+   18,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-melanesia-sub-south-eastern-asia",
+ "hexagon_width": 30,
+ "hexagons": 126,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 5,
+ "keys": [
+  "9L4B"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Acrocephalus australis"
+ ],
+ "records": 255962,
+ "records_beyond": 0,
+ "records_left_out": 8,
+ "scientific": "Acrocephalus australis",
+ "slug": "australian-reed-warbler",
+ "where": {
+  "countries": [
+   [
+    "Australia",
+    231522
+   ],
+   [
+    "Indonesia",
+    193
+   ],
+   [
+    "Papua New Guinea (main part)",
+    159
+   ],
+   [
+    "East Timor (main part)",
+    39
+   ]
+  ],
+  "records": 255962,
+  "sea": 24049,
+  "states": [
+   [
+    "Victoria",
+    85264
+   ],
+   [
+    "New South Wales",
+    56469
+   ],
+   [
+    "Australian Capital Territory",
+    27657
+   ],
+   [
+    "Western Australia",
+    20420
+   ],
+   [
+    "Queensland",
+    20127
+   ],
+   [
+    "South Australia",
+    16693
+   ],
+   [
+    "Northern Territory",
+    3726
+   ],
+   [
+    "Tasmania",
+    1166
+   ]
+  ],
+  "states_of": "Australia"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 126 hexagons hold 255,962 records. Most records lie in Australia (90%). In Australia most lie in Victoria, New South Wales and the Australian Capital Territory. 9% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 8 records in 5 hexagons. The picture shows: 87° E to 171° W, 33° N to 48° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 8 records in 5 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 330 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 8 records in 5 hexagons. A hexagon is about 330 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Australia (90%). In Australia most lie in Victoria, New South Wales and the Australian Capital Territory. 9% lie at sea or on small islands the map does not name."
+ }
+}
