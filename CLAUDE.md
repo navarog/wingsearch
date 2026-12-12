@@ -6541,7 +6541,7 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   With none inside the page that was the dialog around the page:
   the word stood as far down the dialog as the tile stands down the page,
   and in a window lower than that the dialog held more than it showed and scrolled beside the page.
-  Under the closed fold the word was not laid out at all; the tiles stand open, so on the 29 birds that face neither way it is.
+  Under the closed fold the word was not laid out at all; the tiles stand open, so on the 30 birds that face neither way it is.
   **Whatever else of a card's page is taken out of the flow needs a positioned box of the page above it**: `e2e/look-card-page.spec.ts` fails on a box around the page that holds more than it shows.
   The label of the last of the eight says how many continents the card's map colours in.
   [src/app/store/card-words.ts](src/app/store/card-words.ts) writes the values as text with `[icon]` markers for `IconizePipe`,
