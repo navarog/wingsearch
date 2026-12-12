@@ -76,6 +76,22 @@ describe('what the filters have set', () => {
       expect(whatIsSet(two, OFFERED, BONUS)[0].without(two).nest).toEqual({ ...one.nest, ground: false, platform: true })
     })
 
+    it('is one entry with no value kept, as an address can say it: "not" and the group\'s name, which shows everything again', () => {
+      const none = { ...defaultQuery(), colors: { brown: false, pink: false, white: false, teal: false, yellow: false } }
+      const powers = whatIsSet(none, OFFERED, BONUS)
+
+      expect(says(powers)).toEqual(['not Power colour'])
+      expect(powers.map(filter => [filter.group, filter.id, filter.out, sayIt(filter.short, english)]))
+        .toEqual([['power', 'power:none', true, 'any']])
+      expect(powers[0].without(none).colors).toEqual(defaultQuery().colors)
+      expect(says(set(query => query.nest = { bowl: false, cavity: false, ground: false, none: false, platform: false, wild: false })))
+        .toEqual(['not Nest'])
+      // Judged by the colours that have a tile: with those three off and a colour without a tile on, no bird is left either.
+      const base = { ...OFFERED, powers: ['brown', 'pink', 'white'] }
+      expect(says(set(query => query.colors = { brown: false, pink: false, white: false, teal: true, yellow: false }, base)))
+        .toEqual(['not Power colour'])
+    })
+
     it('judges "everything" by the colours that have a tile, and has no entry for a colour without one', () => {
       const base = { ...OFFERED, powers: ['brown', 'pink', 'white'] }
       // Teal and yellow picked away while they had a tile: no bird of the sets that are left has them.
@@ -97,8 +113,27 @@ describe('what the filters have set', () => {
       expect(says(set(query => query.promoPack = { ...query.promoPack, ...four }))).toEqual(['Birds of New Zealand', 'Birds of U.S.A.'])
     })
 
-    it('has none with every switch off, which is a list without a card and no choice to take off', () => {
-      expect(set(query => query.stats.birds = query.stats.hummingbirds = query.stats.bonuses = false)).toEqual([])
+    it('is one entry with every switch off, which says "not" and the group\'s name and puts every switch on again', () => {
+      const none = { ...defaultQuery(), stats: { ...defaultQuery().stats, birds: false, hummingbirds: false, bonuses: false } }
+      const kinds = whatIsSet(none, OFFERED, BONUS)
+
+      expect(says(kinds)).toEqual(['not Card kind'])
+      expect(kinds.map(filter => [filter.group, filter.id, filter.out, sayIt(filter.short, english)]))
+        .toEqual([['kind', 'kind:none', true, 'any']])
+      const back = kinds[0].without(none)
+      expect([back.stats.birds, back.stats.hummingbirds, back.stats.bonuses]).toEqual([true, true, true])
+      expect(whatIsSet(back, OFFERED, BONUS)).toEqual([])
+
+      // The sets: no expansion, and no promo pack.
+      const off = <Group extends object>(group: Group) =>
+        Object.fromEntries(Object.keys(group).map(each => [each, false])) as unknown as Group
+      const sets = set(query => {
+        query.expansion = off(query.expansion)
+        query.promoPack = off(query.promoPack)
+      })
+      expect(says(sets)).toEqual(['not Expansions', 'not Promo packs'])
+      const without = { ...defaultQuery(), promoPack: off(defaultQuery().promoPack) }
+      expect(whatIsSet(without, OFFERED, BONUS)[0].without(without).promoPack).toEqual(defaultQuery().promoPack)
     })
 
     it('switches the entry\'s switch off when it is taken off, and every switch on again when it was the last', () => {

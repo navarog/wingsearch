@@ -71,9 +71,22 @@ export const whatIsSet = (query: SearchQuery, offered: Offered, bonusCards: Bonu
   const entry = (group: FilterGroup, tile: Tile, without: SetFilter['without'], out = false): SetFilter =>
     ({ group, id: `${group}:${tile.value}`, said: { text: tile.chip }, short: { text: tile.chip }, picture: tile.picture, out, without })
 
+  /**
+   * A group of which nothing is kept: every switch of it off, as a visitor's presses can leave the
+   * kinds of card and the sets, or no value in the list, as an address can say it (`?power=`). The
+   * list has no card of the group then. It is one entry: the chip says "not" and the group's name,
+   * the line at the group's head "not any", and a press on the chip shows everything of the group again.
+   */
+  const noneKept = (group: FilterGroup, heading: string, all: (from: SearchQuery) => SearchQuery) =>
+    set.push({ group, id: `${group}:none`, said: { text: heading }, short: { text: phrase('any') }, out: true, without: all })
+
   // The kinds of card: switches that are on from the start.
   const kinds = KIND_TILES.map(tile => tile.value)
-  if (!showsEverything(query.stats as any, kinds)) {
+  if (!kinds.some(kind => query.stats[kind])) {
+    noneKept('kind', phrase('Card kind'), from => (
+        { ...from, stats: { ...from.stats, ...Object.fromEntries(kinds.map(kind => [kind, true])) } }
+    ))
+  } else if (!showsEverything(query.stats as any, kinds)) {
     KIND_TILES.filter(tile => query.stats[tile.value]).forEach(tile => set.push(entry('kind', tile,
       from => ({ ...from, stats: { ...from.stats, ...switchedOff(from.stats as any, tile.value, kinds) } }))))
   }
@@ -85,11 +98,15 @@ export const whatIsSet = (query: SearchQuery, offered: Offered, bonusCards: Bonu
 
   // Nest and power colour: a bird has one of each. Taking the last kept value away shows every value again.
   const nests = NEST_TILES.map(tile => tile.value)
-  if (!showsEverything(query.nest, nests)) {
+  if (!nests.some(nest => query.nest[nest])) {
+    noneKept('nest', phrase('Nest'), from => ({ ...from, nest: everything(from.nest) }))
+  } else if (!showsEverything(query.nest, nests)) {
     NEST_TILES.filter(tile => query.nest[tile.value]).forEach(tile => set.push(entry('nest', tile,
       from => ({ ...from, nest: switchedOff(from.nest, tile.value, nests) }))))
   }
-  if (!showsEverything(query.colors, offered.powers)) {
+  if (!offered.powers.some(power => query.colors[power])) {
+    noneKept('power', phrase('Power colour'), from => ({ ...from, colors: everything(from.colors) }))
+  } else if (!showsEverything(query.colors, offered.powers)) {
     const kept = POWER_TILES.filter(tile => offered.powers.includes(tile.value) && query.colors[tile.value])
     kept.forEach(tile => set.push(entry('power', tile,
       from => ({
@@ -156,12 +173,18 @@ export const whatIsSet = (query: SearchQuery, offered: Offered, bonusCards: Bonu
 
   // The sets a player has: switches that are on from the start, like the kinds of card.
   const expansions = EXPANSION_TILES.map(tile => tile.value)
-  if (!showsEverything(query.expansion as any, expansions)) {
+  if (!expansions.some(expansion => query.expansion[expansion])) {
+    noneKept('expansions', phrase('Expansions'), from => (
+        { ...from, expansion: everything(from.expansion as any) as typeof from.expansion }
+    ))
+  } else if (!showsEverything(query.expansion as any, expansions)) {
     EXPANSION_TILES.filter(tile => query.expansion[tile.value]).forEach(tile => set.push(entry('expansions', tile,
       from => ({ ...from, expansion: switchedOff(from.expansion, tile.value, expansions) }))))
   }
   const packs = PACK_TILES.map(tile => tile.value)
-  if (!showsEverything(query.promoPack as any, packs)) {
+  if (!packs.some(pack => query.promoPack[pack])) {
+    noneKept('packs', phrase('Promo packs'), from => ({ ...from, promoPack: everything(from.promoPack as any) as typeof from.promoPack }))
+  } else if (!showsEverything(query.promoPack as any, packs)) {
     PACK_TILES.filter(tile => query.promoPack[tile.value]).forEach(tile => set.push(entry('packs', tile,
       from => ({ ...from, promoPack: switchedOff(from.promoPack, tile.value, packs) }))))
   }
