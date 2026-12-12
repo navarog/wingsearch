@@ -10,6 +10,7 @@ import { fromOwnServer } from './own-server'
 import { goOnTo, resizeTo } from './open-page'
 import { type PaintedText, paintedTexts } from './contrast'
 import { type Shift, watchThePage } from './page-watch'
+import { layoutFaults } from './part-layout'
 
 // "The bird" at the end of a card's page: what Wikipedia, Wikidata and old books say about the bird
 // itself, in ten parts, each statement with the place it rests on behind a small "i". Some birds
@@ -224,47 +225,6 @@ function differences(site: Drawn[], page: Drawn[], than = 'on the passed page') 
   }
   return out
 }
-
-/**
- * What is wrong with the part as it stands inside the site's page: the page scrolls sideways,
- * something reaches past the sheet, or a text is cut by the box it stands in.
- */
-const layoutFaults = (page: Page) => page.evaluate(() => {
-  const wrong: string[] = []
-  const part = document.querySelector<HTMLElement>('app-bird-side')
-  const scroller = document.querySelector('.card-page')
-  const sheet = document.querySelector('.sheet')
-  const pad = parseFloat(getComputedStyle(sheet).paddingLeft)
-  const inside = { left: sheet.getBoundingClientRect().left + pad - 0.5, right: sheet.getBoundingClientRect().right - pad + 0.5 }
-  const words = (el: Element) => (el.getAttribute('aria-label') ?? el.textContent).trim().slice(0, 40)
-  const name = (el: Element) => `${el.localName}.${el.getAttribute('class') ?? ''} “${words(el)}”`
-  if (scroller.scrollWidth > scroller.clientWidth) wrong.push(`the page scrolls sideways: ${scroller.scrollWidth}px in ${scroller.clientWidth}px`)
-  if (document.documentElement.scrollWidth > window.innerWidth) wrong.push('the window scrolls sideways')
-  for (const el of Array.from(part.querySelectorAll<HTMLElement>('*'))) {
-    if (el.closest('app-bird-side [popover], svg') && !el.matches('svg')) continue
-    if (!el.getClientRects().length) continue
-    const box = el.getBoundingClientRect()
-    if (box.left < inside.left || box.right > inside.right) wrong.push(`${name(el)} reaches past the sheet`)
-    const style = getComputedStyle(el)
-    if (el.matches('svg') || style.display === 'inline') continue
-    // A box that hides what does not fit, or scrolls it, holds more than it shows.
-    if (style.overflowX !== 'visible' && el.scrollWidth > el.clientWidth + 1)
-      wrong.push(`${name(el)} is cut at its side: ${el.scrollWidth}px in ${el.clientWidth}px`)
-    if (style.overflowY !== 'visible' && el.scrollHeight > el.clientHeight + 1)
-      wrong.push(`${name(el)} is cut at its foot: ${el.scrollHeight}px in ${el.clientHeight}px`)
-  }
-  // A word that is wider than its line reaches out of it without making the page wider where its box is cut further up.
-  const texts = document.createTreeWalker(part, NodeFilter.SHOW_TEXT)
-  const range = document.createRange()
-  for (let node = texts.nextNode(); node; node = texts.nextNode()) {
-    if (!node.textContent.trim() || node.parentElement.closest('app-bird-side [popover], svg')) continue
-    range.selectNodeContents(node)
-    for (const line of Array.from(range.getClientRects()))
-      if (line.width > 0 && (line.left < inside.left - 0.5 || line.right > inside.right + 0.5))
-        wrong.push(`the text “${node.textContent.trim().slice(0, 40)}” reaches past the sheet`)
-  }
-  return [...new Set(wrong)]
-})
 
 // ---- every bird ----
 
@@ -1317,8 +1277,12 @@ test('the look at the map’s lines finds an area that is given a stroke', async
 
 // ---- another language ----
 
-test('in another language of the site the part stays English, marked so for a screen reader, and its fixed words follow a translation', async ({
-  page, context, baseURL,
+// A language can have texts of the part (a pages memory, built into a file a bird: bird-texts.spec.ts shows a part
+// in such a language, a made-up one). This test is about a language that has none, which today is every language of
+// the site. So that it stays about that on the day German gets its texts, the language's file is answered here without
+// the list of the birds whose part has a file: to the site, German then has texts of no bird.
+test('in a language of the site that has no texts of the part, the part stays English, marked so for a screen reader, and its fixed words follow a translation', async ({
+  page, context, baseURL, guard,
 }) => {
   await visitor(context, baseURL, false, 'de')
   // A translator's row for two of the part's fixed words, and for a title of the bird's own page, which is no
@@ -1331,6 +1295,7 @@ test('in another language of the site the part stays English, marked so for a sc
     const file = await answer.json()
     const title = await side(page).locator('#lead h2').textContent()
     Object.assign(file.other, { Close: { Translated: 'Schließen' }, Range: { Translated: 'Verbreitung' }, [title]: { Translated: 'NICHT' } })
+    delete file.parameters?.['Translated bird pages']
     await held
     await route.fulfill({ response: answer, json: file })
   })
@@ -1356,6 +1321,16 @@ test('in another language of the site the part stays English, marked so for a sc
   const lines = new Set(table(`scripts/bird-side/record/facts/${slug}.tsv`).map(row => row.shown.replace(/\s+/g, ' ').trim()))
   expect(statements.filter(text => !lines.has(text))).toEqual([])
   await expect(side(page).locator('#lead h2')).toHaveText(title)
+  // Nothing of the part says another language but a fixed word the language has, the part has no mark of a
+  // translation at its head, and no file of texts was asked for.
+  // (The line the site puts after the part is no text of the part: it says its own language once the language has its words.)
+  const marked = await side(page).locator('[lang]').evaluateAll(all => all
+    .filter(el => !el.hasAttribute('data-label') && !el.closest('app-correct-page'))
+    .map(el => el.outerHTML.slice(0, 80)))
+  expect(marked).toEqual([])
+  await expect(side(page).locator('app-bird-texts-note')).toHaveCount(0)
+  await page.waitForLoadState('networkidle')
+  expect(guard.requests.filter(url => /\/bird-texts\//.test(url))).toEqual([])
   expect(await layoutFaults(page)).toEqual([])
 })
 

@@ -18,6 +18,12 @@ import { expect } from './fixtures'
 // that name an upscaler, and, with the place of every part of the sheet, before the credit has come
 // and after it, for every bird that has the part about the bird and a plate, in every language at
 // 320px and in English at every width the tests open. No number differed.
+//
+// For the texts of the part about the bird it was (11 Dec 2026): every marked text of the part, with
+// what its element says of its language, was read for every bird that has the part, in a made-up
+// language with a line for every text that can have one, on a page loaded from the card's address and
+// on a page that had gone on to the card from another card, and each reading was held to what the
+// builder's reader finds on the bird's page (bird-texts.spec.ts). No text differed on either road.
 
 /** Where each plate's scan is from: the address is a plate's own, so the link under a page's plate says whose credit that is. */
 const PLATES: Record<string, { page: string }> =
