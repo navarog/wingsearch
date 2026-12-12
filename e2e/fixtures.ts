@@ -150,10 +150,13 @@ export const tiles = (page: Page) => page.locator('.card-grid .card-tile')
 export const birdTile = (page: Page, name: string) =>
   tiles(page).filter({ has: page.locator('app-bird-card .title', { hasText: new RegExp(`^\\s*${name}\\s*$`) }) })
 
-/** The "N birds" figure in the stats bar, which is the size of the whole result, not of the page. */
-// textContent, not innerText: the counts stand in the filters, which are not drawn while they are closed.
-export const birdCount = async (page: Page) =>
-  Number((await page.locator('.stats-entry', { has: page.getByAltText('birds', { exact: true }) }).textContent()).trim())
+/** One of the six tiles of the filters that carry a count of the list: a kind of card or a habitat, by the word under its picture. */
+export const countTile = (page: Page, word: string) =>
+  page.locator('app-search .filters-form button.tile.stats-entry', { has: page.locator('.tile-name', { hasText: new RegExp(`^${word}$`) }) })
+
+/** The "N birds" figure on the tile of the birds, which is the size of the whole result, not of the page. */
+// textContent, not innerText: the tiles stand in the filters, which are not drawn while they are closed.
+export const birdCount = async (page: Page) => Number((await countTile(page, 'birds').locator('.tile-n').textContent()).trim())
 
 /**
  * What a press on each control among `selector` would hit instead of it: tried at the middle of the
