@@ -3136,9 +3136,9 @@ at 390px wide in windows 568,
 667,
 700 and 844px tall and at 1280x800 and 1280x600,
 each with the footer as it is and with the footer made 120px taller by a style of the test's own,
-one scroll to the page's end brings 18 more cards and no more in the three seconds after them,
+one scroll to the page's end brings a page of cards more and no more in the three seconds after them,
 the page stands where it stood with some of the new cards in the window,
-and a second scroll to the end brings the next 18;
+and a second scroll to the end brings the next page;
 and for a search that finds one card and one that finds none,
 a scroll takes nothing,
 with the same scroll over the whole list as the control;
@@ -4227,14 +4227,14 @@ With the page at its end, or with part of the list in view, nothing differs, and
 `e2e/list-end.spec.ts` holds both points.
 **A list that begins anew takes cards anew.**
 The library remembers the height the list had when it last took a page, for as long as its element is in the page, and takes no page at that height again.
-A search or a filter can leave a list as tall as it was then: eighteen cards again, with nothing above the list that is taller for it.
+A search or a filter can leave a list as tall as it was then: a first page of cards again, with nothing above the list that is taller for it.
 Such a list took no more cards at any scroll, the page's end included, whatever was filtered after it.
-Beside the filters that was the ordinary walk: a small scroll, at which eighteen cards beside the filters take their second page, a press on a filter, and a scroll on.
+Beside the filters that was the ordinary walk: a small scroll, at which the first page of cards beside the filters takes its second, a press on a filter, and a scroll on.
 At every width a letter typed into the search field did it, once the list had taken its second page: the field stays at the window's top and nothing above the list changes for a letter.
 On a phone a press on a filter did not: showing the filters brings the page to the row with the count, which is a scroll with the list not drawn, and after it the library remembered another height.
 So the library does not listen at the cards' own element:
 it listens at the list's end,
-a line of no height after the cards (`.list-end` in `display.component.html`),
+a line of no height after the cards (`.list-edge` in `display.component.html`),
 and the template makes that line anew for every result.
 The line is drawn from a list of one that is tracked by the counts of the result (`displayedStats`), which each search makes and which a page of cards that the list takes leaves as they are.
 So within one result the library's rule holds as it did, and the first scroll near the end of a new result takes a page whatever was taken before.
@@ -4549,7 +4549,7 @@ none lies over another,
 each door takes a press at its middle,
 at the middle of each edge and at the corners of its shape,
 nothing lies over the corners of its box,
-and the list starts below the chips and the question;
+and the list starts below the chips;
 from 850px the doors are where they were before the chips appeared,
 the list starts under the chips,
 and all is where it was once the sentence is deleted,
@@ -8647,7 +8647,7 @@ Birdle's page has no band and is as it was.
     Open,
     they stand in the list's place:
     the list,
-    and what stands above the list (the chips of a search read as a sentence, the first visit's line and the cookie question),
+    and what stands above the list (the chips of a search read as a sentence and the first visit's line),
     is not drawn until they close,
     and the page is brought to the row with the count.
     Their foot stays at the window's lower edge (`.dock`, `position: sticky`) with "Show {n} cards", which closes the filters and shows the list, and Reset.
@@ -8655,8 +8655,7 @@ Birdle's page has no band and is as it was.
     An open list of the form (the Expansions list, the bonus cards' suggestions) takes Escape for itself first.
     **A list that is not drawn takes no cards**:
     to the library that tells of a scroll near the list's end a list without a box always ends in view,
-    so `DisplayComponent.onScroll` does nothing while the list has no box,
-    and no `Scroll cards` is told to Analytics for a scroll of the filters.
+    so `DisplayComponent.onScroll` does nothing while the list has no box.
   - **A window that crosses that width opens or closes the filters**: wider, they open beside the list, and narrower, they close.
     Nothing is counted for it.
   - **The list says on its own element whether the filters stand beside it**:
@@ -8699,15 +8698,13 @@ Birdle's page has no band and is as it was.
   "808 cards" and Reset were 2px wider than the page at 320px,
   and a row that took a second line for the whole list gave it up when a filter made the count shorter,
   which moved every control of the open filters up by 52px under a finger.
-- **The parts of a first visit stand under the row with the count and above the list, across the list's width, at every width.**
-  The form lays them out in one box above the list (`.below-panel`):
-  the line of a first visit about its language,
-  the chips of a search read as a sentence,
-  and after them the cookie question,
-  which the shell hands to the form as content and which stands at the right.
+- **What stands above the list stands under the row with the count, across the list's width, at every width.**
+  The form lays it out in one box above the list (`.below-panel`): the line of a first visit about its language, and the chips of a search read as a sentence.
   They are in the flow: what one of them takes, the list starts lower by, and the list goes up by it when it leaves.
-  The room that the panel kept free under itself, into which the question and the row of links were laid, is gone with the panel.
-  A press on "Filters" is not needed to see or to answer any of them, and in a narrow window they are out of sight only while the filters stand in the list's place.
+  The room that the panel kept free under itself, into which the row of links was laid, is gone with the panel.
+  A press on "Filters" is not needed to see either of them, and in a narrow window they are out of sight only while the filters stand in the list's place.
+  **What is added above the list goes into `.below-panel`**, where the form lays one thing under the other, and gets a test of that kind on a first visit.
+  The list follows that box as an item of the same column (`.results`), so the margin that the list's grid keeps above its first row lies inside the list's own box (see "The list on the page's ground").
 - **The order of Tab is the order of the screen**:
   the band's link,
   the doors,
@@ -8728,7 +8725,6 @@ Birdle's page has no band and is as it was.
   "Show {n} cards" is `filters-show-cards`,
   the button that clears the search field `search-cleared`,
   the band's link `home-link` and the door "Cards" `cards-link` (see "The count without cookies").
-  Analytics hears what it heard: `Main search` and `Reset filter`, and nothing of the band or of the filters being shown.
 - **Every colour, face, type size and corner of the band, the two rows and the frame is a token of the new look** (`src/_tokens.scss`); the widths and the steps of the window are their own.
   The one type size that no token has is the site's name in the band.
   The controls inside the form keep the look they had.
@@ -8936,7 +8932,7 @@ The three kinds:
   a tooltip of the form goes when the mouse leaves what it is on,
   and a press where it lies is a press on what is under it.
   The setting is the form's alone.
-  The list and the cookie question, which the shell hands to the form, and every other part of the site have tooltips that stay under the mouse.
+  The list, which the shell hands to the form, and every other part of the site have tooltips that stay under the mouse.
   **What it costs**: a tooltip of the form cannot be kept by bringing the mouse onto it.
   The tooltip is on the row and not on the row's group of buttons from the time the filters were a panel of two columns,
   where a row was as wide as its column and its tooltip stood clear of most buttons of the row below.
@@ -12144,7 +12140,8 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   The file is still there and nothing draws it: the backdrop of a card's page is the page's ground as well, and the footer has a picture of its own.
   **A text that names no colour of its own takes the page's ink now**, wherever it stands on the page: the footer's plain words do, which were black.
   The cards do not (next point).
-  The site's name above the search panel is in the ink as well: it was the search panel's pale colour, which is 1.1 to 1 on the ground.
+  The site's large name is in the ink as well: it was the search panel's pale colour, which is 1.1 to 1 on the ground.
+  It stood above the search panel, and is drawn above Birdle's page alone since the list's page has its band.
 - **A tile paints nothing of its own.**
   A tile,
   `.card-tile`,
@@ -12174,7 +12171,9 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   The keyboard's ring is `3px solid var(--ws-focus)`, 2px off the control, under `:focus-visible` alone.
   It was drawn inside the card, in a blue of its own, while the control cut off what reached out of it.
 - **The list has the ground as its own fill, from its first row down.**
-  The page draws a bird's picture behind its head, as large as the window lets it (`.flycatcher` in `src/styles.scss`, which is not the list's), and that picture reaches down behind the list.
+  Until the list's page had its band it drew a bird's picture behind its head,
+  as large as the window let it (`.flycatcher` in `src/styles.scss`, which is not the list's),
+  and that picture reached down behind the list.
   A tile has no fill, so without one a card's name and the line after the last card stood on the picture, and could not be read where it is dark.
   In a window 495 to 659px wide,
   where three cards stand in a row with their names,
@@ -12182,16 +12181,28 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   8 to 15% of what was painted behind such a name was under 4.5 to 1,
   and the darkest of it 1 to 1.
   The line after a short list lay on it there too, and in a tall or a wide window (measured at 900x1200, 1024x1366, 1920x1200 and 2560x1440).
-  So `app-display` paints `--ws-ground` behind everything it holds, and the bird's picture ends at the top edge of the first row.
-  The fill begins 20px under the top of the list's box: the list is an item of the shell's column, so the grid's margin above the first row lies inside its box.
+  So `app-display` paints `--ws-ground` behind everything it holds, and the bird's picture ended at the top edge of the first row.
+  **On the list's page no picture is painted behind the list any more**:
+  the band took the place of the page's head,
+  and the bird's picture is Birdle's page's alone (see "The band, the search row and the filters' frame").
+  The fill stays, for whatever is painted behind the list again.
+  The fill begins 20px under the top of the list's box:
+  the list is an item of a column,
+  the search form's `.results`,
+  as it was an item of the shell's,
+  so the grid's margin above the first row lies inside its box.
   It is written as a picture of one colour (`linear-gradient`), because a plain colour cannot begin part of the way down a box.
-  The box itself is where it was: `e2e/panel-slides.spec.ts` holds its top to its place under the closed panel.
+  The box begins directly under what stands above the list: `e2e/filters-in-one-step.spec.ts` holds its top to its place under the row with the count of cards, and the first row to those 20px under it.
   A list that holds nothing paints nothing (`:host:has(.card-grid > *)`).
   **A text that is added to the list stands on that fill.**
   **A text put on the page in another way, outside `app-display`, stands on whatever is painted there**, and is measured by its pixels as these are.
-  The site's name is such a text, and not the list's.
-  In a window 850 to about 950px wide and taller than about 830px the tips of the bird's wing feathers reach the foot of its first letter.
-  Under 1% of the name's box is under 4.5 to 1 there, and the name reads whole; the picture and the name's place were left as they are.
+  The site's large name is such a text, and not the list's.
+  It was measured on the list's page while that page drew it:
+  in a window 850 to about 950px wide and taller than about 830px the tips of the bird's wing feathers reached the foot of its first letter,
+  under 1% of the name's box was under 4.5 to 1 there,
+  and the name read whole;
+  the picture and the name's place were left as they are,
+  and Birdle's page draws both.
 - **How many cards stand in a row goes by the window's width,
   as it did**:
   one under 330px,
@@ -12204,7 +12215,7 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   The narrowest card is 151.66px wide, at 990px, and the first card starts where it started (616px down the page at 1280×800, 152px at 390×844).
   **With the class `beside-filters` on the list's element, `app-display`, four cards stand in a row** with 18px and 16px between them, and five in a window from 1400px.
   It is for a list that is narrower than its window because the filters stand beside it.
-  Nothing sets the class today: whatever sets the filters there says so with it.
+  The search form sets the class, through the shell, exactly while the filters stand open beside the list, which is from 1080px of window (see "The band, the search row and the filters' frame").
 - **Under 660px a card's name stands under the card**, in the page's text face at 15px and weight 600, centred, and broken anywhere where a word is wider than the card.
   There a card's own print is small: the name printed on a card 185px wide, on a phone 390px wide, is set at 11.9px in a narrow face.
   It is the name the tile's control says to a screen reader (`name()` in the component), so it is hidden from one (`aria-hidden`), and it is inside the `mat-card`, so a press on it opens the card.
@@ -12231,8 +12242,14 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   A list of one card says "The one card is shown." and "1 of 1 card", and a list without a card has neither line.
   While a list has drawn only rulings and its cards are still to come, the pill says "0 of 808 cards".
   **Nothing is said aloud when the list takes its next cards**, as nothing was: no part of the list is a live region.
-  How many cards a search found is what the counts of the three kinds of card say, which are buttons named by their count ("707 birds"; see "Every control of the panel takes the keyboard").
-  In a window too narrow for them in the search row they stand inside the filters, and are told once those are open.
+  How many cards a search found is what the page's heading says,
+  "{n} cards",
+  in the row under the search row,
+  which is told politely when it changes (see "The band, the search row and the filters' frame").
+  The counts of the three kinds of card say it by kind,
+  as buttons named by their count ("707 birds"; see "Every control of the panel takes the keyboard"):
+  they stand at the head of the filters,
+  and are told once those are open.
   The four texts go through the lookup like every text of the site, the two with a number as `{n} of {m} cards` and `All {n} cards are shown.`.
   Neither line is what the browser holds the page by (`overflow-anchor: none`): both stand under the cards the list takes next (see "One reducer does everything").
 - **The last row is whole while cards are still to come.**
@@ -12244,10 +12261,13 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   **A ruling is no card of a row**: it spans the list, and the rulings come before the cards.
   So "whole" is said of the cards: a page that holds the last rulings and the first cards is made up until its cards fill their rows.
   Without `across` the reducer takes 18, as it did.
-  In the windows of `e2e/list-end.spec.ts`, two and six cards in a row, a page of cards is the 18 it was.
+  In the windows of `e2e/list-end.spec.ts` a page of cards is the 18 it was where two cards stand in a row, on the phone, and 20 at the desk, where four stand in a row beside the open filters.
 - **A ruling's panel and the note of a guess are panels of the page**: on `--ws-surface`, in the page's ink, with an edge of `--ws-edge` and the corners `--ws-r-panel`.
   Their words, their place and the note's `role="status"` are what they were.
-- **A browser test that waits for the list's first page waits for 18 cards, or for 20 in a window 660 to 989px wide.**
+- **A browser test that waits for the list's first page waits for 18 cards,
+  or for 20 in a window 660 to 989px wide and in a window from 1080px,
+  where the filters stand open beside the list when the page opens** (`firstPage()` in `e2e/fixtures.ts`).
+  With the filters hidden there, six cards stand in a row again, and a list that has taken its 20 makes them 24.
   `e2e/look-list.spec.ts` holds all of this on the build, and `display.component.spec.ts` and `app.reducer.spec.ts` what the component and the reducer do for it.
 
 ### The sign that asks for hand-made art

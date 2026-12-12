@@ -181,7 +181,7 @@ The last groups hold the words to what is sent (on the build as it is,
 handed a visits address alone,
 both addresses and none,
 in three of the translated languages and in one that has none of the rows,
-and no link to the counter anywhere) and the links under the search panel on a first visit at 1280x800,
+and no link to the counter anywhere) and the doors of the band on a first visit at 1280x800,
 1000x800 and 390x844:
 each takes a press at its middle and near both ends.
 The footer's line is held to one row at 1280 and 1000px, and at 720px and on a phone, where it takes two, to rows alike in length, so that it does not end on one word alone.
@@ -1865,8 +1865,6 @@ and then at widths from 320px to 1400px,
 1079 and 1080px among them,
 the middle of every button and of every way back must belong to it,
 and no way back may lie over the middle of another control.
-Beside the filters the banner stays in sight while the buttons are pressed.
-Where the filters stand in the list's place it is out of sight with the list, and has to be back, unanswered, once they are hidden.
 The filters are opened again after every change of width, because a window that becomes too narrow for them beside the list closes them.
 
 [filters-keyboard.spec.ts](filters-keyboard.spec.ts) walks the search row,
@@ -1982,8 +1980,6 @@ on a first visit,
 each takes a press at its middle and just inside either end,
 with the filters open,
 which is where the counts are drawn at every width.
-Beside the filters the question is in sight all the while.
-Where the filters stand in the list's place it is out of sight with the list, and has to be back, unanswered, once the list is shown again.
 **A control added to the filters goes into `controls()` at its place in the order of the screen**, and into the test that presses its kind.
 
 [fan-art-filter.spec.ts](fan-art-filter.spec.ts) is about the Fan Art Pack filter, which is hidden behind one flag (`FAN_ART_FILTER` in `src/app/store/fan-art-filter.ts`).
@@ -2036,12 +2032,7 @@ Reset and the counts at the head of the filters are those of the list without th
 and on a first visit every control of the form's right-hand column,
 every slider handle and the Reset in the foot of the filters takes a press at its middle,
 at 1280x800,
-1000x800 and 390x844,
-with the banner in sight beside the filters,
-and out of sight with the list where the filters stand in the list's place,
-where it has to be back,
-unanswered,
-once they are hidden.
+1000x800 and 390x844.
 Shown:
 the switch stands among the filters with the count 255 and is the Tab stop between the promo packs and the "Bird display" select,
 pressing it narrows the list to those birds and writes `fanart=on`,
@@ -3378,8 +3369,7 @@ on a first visit,
 the button,
 the beaks and the Expansions field beside it and every part of the open picker taking a press at their middle at 1280x800,
 1000x800 and 390x844.
-Beside the list the question is in sight all the while.
-Where the filters stand in the list's place it is out of sight with the list while they are shown, and it and the search field take their presses once they are hidden.
+With the panel closed again the button, its neighbours and the search field take their presses.
 
 [language-in-filters.spec.ts](language-in-filters.spec.ts) is about where the picker stands, on the build as it is, with its own twelve languages.
 The search row holds the search field and,
@@ -3582,16 +3572,15 @@ the weakest twentieth of them.
 The edges of the field, of the row's button and of the frame are held to 3 to 1, and so is the ring on each ground.
 In German and in Japanese at 360x640, 390x844 and 1280x800 the rows and the foot hold their words, with nothing cut and nothing over its neighbour.
 And on a first visit at 1280x800,
-1000x800 and 390x844 the cookie question stands under the row with the count and above the list,
-after the row of chips,
-outside the filters,
-and takes its own presses;
-Decline writes the answer's cookie and no other.
-Both files were run against four builds with one fault each,
+1000x800 and 390x844 the list stands under the row with the count of cards,
+with nothing of the shell's between them,
+the controls of the two rows take their own presses,
+the filters are shown and hidden,
+and no cookie is written.
+Both files were run against builds with one fault each,
 which each has to find:
 the list's class set while the filters are closed,
 `filters-opened` sent when the page opens the filters by itself,
-the cookie question back inside the filters' form,
 and the door to the rules question page drawn with the page switched off.
 
 [first-visit.spec.ts](first-visit.spec.ts) is about the language of a first visit and what is kept of a choice.
@@ -4137,8 +4126,7 @@ each of the three buttons takes a press at its middle and just inside each end,
 at the two usual sizes and at 1000x800;
 each press fetches the file;
 and no cookie is written and nothing is kept in the page's store.
-The question is held to being on the page still after the picker's press.
-Where the filters stand in the list's place it is not drawn while they are shown, so the test hides them again first.
+Where the filters stand in the list's place the list is not drawn while they are shown, so the test hides them again before it presses the button under the list.
 One test lets the service worker register,
 with the build's own list and files,
 because a handler of the test would stand between the worker and the server:
@@ -4988,7 +4976,7 @@ Some kinds of test are red on a late page without being wrong:
   Its frames are late too:
   `daily-reveal.spec.ts` counts the frames in which the reveal is on the page and finds three where it asks for more,
   and `ruling-note.spec.ts` waits two frames after each of 160 keys and runs out of its 30 s.
-  On a page 300 ms late `question-leaves.spec.ts`,
+  On a page 300 ms late `filters-in-one-step.spec.ts`,
   `card-page-sign.spec.ts` and one test of `bird-page-forms.spec.ts` do not see the frames they count within their time,
   and the tests of `bird-side.spec.ts`,
   which wait two frames in the page many times,
