@@ -10250,8 +10250,16 @@ and `.wingspan-icon` is `15cqw` of a card that is never wider than 400px (`.card
 Several masters were nonetheless 1000px+, which cost bytes on the wire and ~50× the decoded bitmap in memory with 18 cards on screen.
 
 `scripts/images/cap-icon-size.sh` re-encodes any icon over **256px on its longest edge** from its PNG master at that cap — 1.4× headroom over the worst case (wingspan at DPR 3) and 3×+ over everything else.
-It only rewrites files that exceed the cap *and* actually get smaller (`none.webp` is 267×101, and re-encoding it grows the file), so re-running it is a no-op and the diff stays reviewable.
+It only rewrites files that exceed the cap *and* actually get smaller (`none.webp` is 267×101, and re-encoding it grows the file), which made re-running it a no-op and kept the diff reviewable.
 Verified indistinguishable from the originals at 60 px / DPR 3.
+**Running it again is no longer a no-op, and it is not run as it stands.**
+Since the cards' symbols are drawn exactly,
+eleven of them (`advance`, `row_benefit`, `wingspan`, `map` and its regions but `map_an`) have a `.png` over the cap beside a `.webp` that is stored without loss,
+and the script goes over every `.png` of the folder and can leave no name out.
+It would write `advance.webp` again, with loss: the file is 12,822 bytes, and its `.png` came to about 7,000 bytes at the cap at quality 75.
+That was measured on copies, with another build of the encoder the script calls, and the script itself was not run.
+The measure came out 1.2 to 2 times the size of the files that the script itself had made of these eleven,
+so `wingspan.webp` and single regions of the map (`map_af.webp`, `map_na.webp`) may be written again as well.
 
 The footer illustration is the same rule for a non-icon:
 it is `max-width: 400px`,
@@ -10812,7 +10820,12 @@ So:
   800,000 bytes,
   and it is there to be noticed:
   the list was 768,777 bytes when it was written,
-  which leaves room for one more expansion's two symbols at the Americas' sizes (28 kB) and not for two.
+  which left room for one more expansion's two symbols at the Americas' sizes (28 kB) and not for two,
+  and it is 789,895 bytes since the cards' symbols are drawn exactly,
+  all but the five nests,
+  which leaves 10,105 bytes:
+  less than one more expansion's two symbols need at those sizes,
+  and room for the smaller of the two (6 kB) alone.
   A symbol that is drawn cannot be left out of the list, so past the cap either raise it on purpose or move a large picture that is not a symbol (the footer's) to `LEFT_TO_THE_VISIT`.
 - **A picture anywhere else** (a new background in a stylesheet, an `<img>` in a template) fails the test until it has a line in the group, or an entry in the test's `LEFT_TO_THE_VISIT` with the reason.
   The list's size is capped because the worker of every visitor fetches the whole list: what the page has just loaded is answered by the browser's cache, and the rest is a download.
