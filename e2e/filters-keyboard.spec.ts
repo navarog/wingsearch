@@ -1,6 +1,7 @@
 import { Locator, Page } from '@playwright/test'
 import { PNG } from 'pngjs'
 import { test, expect, tiles, pressesMissed, languageButton, filtersButton, filtersFrame, filtersOpen, showList } from './fixtures'
+import { Group, group, groupSays, setChips, tile } from './filter-controls'
 import { contrast } from './contrast'
 import { QUESTION } from './count-lines'
 import { THREE_STATES } from '../src/app/search/three-states'
@@ -8,12 +9,10 @@ import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 import { faults, row } from './search-row'
 
-// The search row and the filters with the keyboard alone. Seven controls of the filters were
-// elements with a click on them: the six counts of the list and the rulings switch. Tab passed
-// them by, and a screen reader was told a number. These tests walk the form as a visitor without
-// a mouse does: Tab to every control, in the order of the screen; Space and Enter on it; and the
-// list's counts read before and after. Each walk is made twice, on a first visit, with the cookie
-// question unanswered, and with the question answered.
+// The search row and the filters with the keyboard alone. These tests walk the form as a visitor
+// without a mouse does: Tab to every control, in the order of the screen; Space and Enter on it, or
+// a number typed into it; and the list's counts read before and after. Each walk is made twice, on
+// a first visit, with the cookie question unanswered, and with the question answered.
 //
 // The search field stands in a row of its own, which stays at the window's top. Under it is the
 // row of the button that shows and hides the filters and of "Reset", and under that the filters:
@@ -21,17 +20,30 @@ import { faults, row } from './search-row'
 // open when the page opens, and in the list's place in a narrower one, where they are closed then
 // and take the keyboard when they open.
 //
-// The language picker's button stands among the filters, after the beaks and before the list of
-// expansions, and is a stop of the walk: these tests hold it to its place among the others and to
-// showing the keyboard, and nothing else of it (e2e/language-picker.spec.ts and
+// The filters are groups, each under its heading, and every control of a group is a stop of Tab:
+// a tile, which is a button with a picture and a word; a step, which is a button with a number;
+// the two fields of a range, which a number is typed into, with the pills under them, each a
+// button that fills both fields, and for the wingspan the button for the flightless birds. A tile,
+// a step and a pill say whether they are on by `aria-pressed` and by their name, which ends ", on"
+// while they are.
+//
+// The six counts of the list are on the tiles of the first two groups, at the head of the form at
+// every width of window: the three kinds of card and the three habitats. They are the first stops
+// inside the filters, and the walk holds each to standing there.
+//
+// The language picker's button stands among the filters, after the bonus cards field and before
+// the expansions, and is a stop of the walk: these tests hold it to its place among the others and
+// to showing the keyboard, and nothing else of it (e2e/language-picker.spec.ts and
 // e2e/language-in-filters.spec.ts are the picker's own).
 //
-// The "Bird display" list stands at the form's foot, after the promo packs, for every visitor, and
-// is a stop of the walk like the list of expansions. The foot of the filters follows it: the button
-// that shows the list again, where the filters stand in the list's place, and the form's Reset.
+// The rulings switch and the "Bird display" list stand at the form's end, after the promo packs,
+// for every visitor. The foot of the filters follows them: the button that shows the list again,
+// where the filters stand in the list's place, and the form's Reset.
 //
-// The six counts are one row at the head of the form, at every width of window. They are the first
-// stops inside the filters, and the walk holds each to standing there.
+// A filter that is set has a chip under the row with the count of cards, at the head of the list's
+// column: a button that takes the filter off. The list follows the filters in the order of the
+// screen, and so do the chips, which are stops of Tab while they are drawn: they are not, as the
+// list is not, while the open filters stand in the list's place.
 //
 // A control of three states (a food, a habitat's count) is held to saying its state and what the
 // next press does, and to telling a press when it happens.
@@ -41,16 +53,22 @@ const VISITS = [
   { name: 'with the cookie question answered', answered: true },
 ]
 
-const POWERS = ['brown', 'pink', 'white', 'teal', 'yellow'].map(colour => `${colour} power`)
+// Each list in the order of the screen.
+const KINDS = ['birds', 'hummingbirds', 'bonus cards']
+const HABITATS = ['forest birds', 'grassland birds', 'wetland birds']
 const FOODS = ['invertebrate', 'seed', 'fruit', 'fish', 'rodent', 'nectar', 'wild (food)', 'no-food']
 const NESTS = ['bowl nest', 'cavity nest', 'ground nest', 'platform nest', 'wild nest', 'no nest']
-const BEAKS = ['beak pointing left', 'beak pointing right']
+const POWERS = ['brown', 'pink', 'white', 'teal', 'yellow'].map(colour => `${colour} power`)
+const EGGS = ['0 eggs', '1 egg', '2 eggs', '3 eggs', '4 eggs', '5 eggs', '6 eggs']
+const POINT_PILLS = [[0, 2], [3, 4], [5, 6], [7, 9]].map(([lo, hi]) => `Points ${lo} to ${hi}`)
+const WINGSPAN_PILLS = [[0, 30], [31, 40], [41, 50], [51, 65], [66, 75], [76, 100], [101, 500]]
+  .map(([lo, hi]) => `Wingspan ${lo} to ${hi} cm`)
+const STAR = 'Wingspan printed as a star: flightless birds'
+const COSTS = [0, 1, 2, 3].map(cost => `food cost ${cost}`)
+const BEAKS = ['beak pointing left', 'beak pointing right', 'Beak direction: Neither']
+const EXPANSIONS = ['Base game', 'European expansion', 'Oceania expansion', 'Asia', 'Americas expansion']
 const PACKS = ['Additional Asian Avians', 'British Birds', 'Birds of Canada', 'Birds of Continental Europe',
   'Birds of New Zealand', 'Birds of U.S.A.'].map(name => `${name} promo pack`)
-const SLIDERS = ['Fewest eggs', 'Most eggs', 'Fewest points', 'Most points', 'Smallest wingspan', 'Largest wingspan',
-  'Lowest food cost', 'Highest food cost']
-const KINDS = ['bonus cards', 'hummingbirds', 'birds']
-const HABITATS = ['forest birds', 'grassland birds', 'wetland birds']
 /**
  * Widths of window between a phone's and the one the filters come to stand beside the list at. The
  * counts used to stand in the search row from 706px of window and inside the filters below that,
@@ -60,15 +78,19 @@ const NARROW_END = [600, 660, 700, 705, 706, 720]
 
 const button = (page: Page, name: string) => page.getByRole('button', { name, exact: true })
 /**
- * A count of the list: its name is its number and what it counts. While its birds are left out its
- * name is what it counts and "excluded", without the number, which is 0 then and would say that
- * nothing is left out.
+ * A step of a number, a pill of a range or the button for the flightless birds: a button of its
+ * group, by what it is called. Its name ends ", on" while it is on.
  */
-const count = (page: Page, of: string) => page.getByRole('button', { name: new RegExp(`^(\\d+ ${of}|${of} excluded)$`) })
+const pressed = (page: Page, of: Group, name: string) =>
+  group(page, of).getByRole('button', { name: new RegExp(`^${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(, on)?$`) })
+/** A field of a range, by its label: the lowest number, "From", or the highest, "To". */
+const rangeField = (page: Page, of: 'points' | 'wingspan', label: 'From' | 'To') =>
+  group(page, of).getByRole('textbox', { name: label, exact: true })
+/** The cross of a range, which is there while a field of the range holds something. */
+const rangeCross = (page: Page, of: 'points' | 'wingspan') => group(page, of).getByRole('button', { name: 'Clear', exact: true })
 const rulings = (page: Page) => page.getByRole('switch', { name: /^\d+ Official rulings$/ })
 /** The Fan Art Pack's switch, which the filters have only while the site has that filter. */
 const fanArt = (page: Page) => page.getByRole('button', { name: /^Fan Art Pack \d+$/ })
-const slider = (page: Page, name: string) => page.getByRole('slider', { name, exact: true })
 const select = (page: Page, name: string) => page.getByRole('combobox', { name, exact: true })
 const searchField = (page: Page) => page.getByRole('textbox', { name: 'Search birds and bonus cards' })
 const bonusField = (page: Page) => select(page, 'Search birds by applicable bonus cards')
@@ -81,6 +103,9 @@ const rowReset = (page: Page) => button(page, 'Reset')
 const showCards = (page: Page) => page.getByRole('button', { name: /^Show \d+ cards?$/ })
 /** The button that clears the search field, which is there while the field holds a text. */
 const clearSearch = (page: Page) => page.locator('app-search .fieldrow').getByRole('button', { name: 'Clear', exact: true })
+/** A chip of what is set, by what it says: its name is that and what a press does. */
+const chip = (page: Page, says: string) =>
+  page.getByRole('group', { name: 'What is set', exact: true }).getByRole('button', { name: `${says}. Remove.`, exact: true })
 const question = (page: Page) => page.getByRole('region', { name: QUESTION })
 /** What a press on a button of three states told a screen reader. */
 const told = (page: Page) => page.locator('.three-state-told')
@@ -89,11 +114,14 @@ const told = (page: Page) => page.locator('.three-state-told')
 type State = [attribute: string, values: RegExp] | null
 const PRESSED: State = ['aria-pressed', /^(true|false)$/]
 const OPEN: State = ['aria-expanded', /^(true|false)$/]
+/** A field of a range says whether what it holds is a number. */
+const A_NUMBER: State = ['aria-invalid', /^(true|false)$/]
 
-/** The search row, the row under it, and the filters: where a control can be held to standing. */
+/** The search row, the row under it, the filters, and the list's column: where a control can be held to standing. */
 const ROW = 'app-search .fieldrow'
 const UNDER = 'app-search .found'
 const FILTERS = 'app-search aside.filters'
+const LIST = 'app-search section.results'
 
 /** Whether the filters stand beside the list in this window, where they are open when the page opens, or in the list's place. */
 const beside = (page: Page) => page.viewportSize().width >= FILTERS_BESIDE
@@ -106,32 +134,46 @@ type Control = { name: string, at: Locator, state: State, field?: boolean, withi
  * them while the site has that filter (src/app/store/fan-art-filter.ts), and no test here names how
  * many controls there are: a build with the flag set is held to its own form by the same tests.
  *
- * The button that clears the search field is not in the list: it is there only while the field holds
- * a text, and the test that types a search holds it to being the stop after the field. The button
- * that shows the list again is in it where the filters stand in the list's place, which is where it
- * is drawn. `field` is a field of Material's, which shows the keyboard by a line under itself.
+ * `set` is what the chips of the filters that are set say, in their order: the chips stand at the
+ * head of the list's column, which follows the filters, and are stops while they are drawn, which
+ * they are not while the open filters stand in the list's place.
+ *
+ * The button that clears the search field and the cross of a range are not in the list: each is
+ * there only while its field holds something, and the tests that type hold each to being the stop
+ * after its field. The button that shows the list again is in it where the filters stand in the
+ * list's place, which is where it is drawn. `field` is a field of Material's, which shows the
+ * keyboard by a line under itself.
  */
-function controls(page: Page): Control[] {
+function controls(page: Page, set: string[] = []): Control[] {
   const inFilters = (all: Omit<Control, 'within'>[]) => all.map(control => ({ ...control, within: FILTERS }))
+  const tilesOf = (names: string[]) => names.map(name => ({ name, at: tile(page, name), state: PRESSED }))
+  const buttonsOf = (of: Group, names: string[]) => names.map(name => ({ name, at: pressed(page, of, name), state: PRESSED }))
+  const fieldsOf = (of: 'points' | 'wingspan') => (['From', 'To'] as const).map(label =>
+    ({ name: `the field "${label}" of the ${of}`, at: rangeField(page, of, label), state: A_NUMBER }))
   return [
     { name: 'the search field', at: searchField(page), state: null, within: ROW },
     { name: 'the button that shows and hides the filters', at: filtersButton(page), state: OPEN, within: UNDER },
     { name: 'Reset, in the row under the search row', at: rowReset(page), state: null, within: UNDER },
     ...inFilters([
-      ...[...KINDS, ...HABITATS].map(of => ({ name: `the count of ${of}`, at: count(page, of), state: PRESSED })),
+      ...[...KINDS, ...HABITATS].map(of => ({ name: `the count of ${of}`, at: tile(page, of), state: PRESSED })),
+      ...tilesOf([...FOODS, ...NESTS, ...POWERS]),
+      ...buttonsOf('eggs', EGGS),
+      ...fieldsOf('points'),
+      ...buttonsOf('points', POINT_PILLS),
+      ...fieldsOf('wingspan'),
+      ...buttonsOf('wingspan', [...WINGSPAN_PILLS, STAR]),
+      ...buttonsOf('cost', COSTS),
+      ...tilesOf(BEAKS),
       { name: 'the bonus cards field', at: bonusField(page), state: OPEN, field: true },
-      ...[...POWERS, ...FOODS, ...NESTS].map(name => ({ name, at: button(page, name), state: PRESSED })),
-      ...SLIDERS.map(name => ({ name, at: slider(page, name), state: ['aria-valuenow', /^\d+$/] as State })),
-      { name: 'the rulings switch', at: rulings(page), state: ['aria-checked', /^(true|false)$/] as State },
-      ...BEAKS.map(name => ({ name, at: button(page, name), state: PRESSED })),
       { name: 'the language\'s button', at: languageButton(page), state: OPEN },
-      { name: 'the expansions', at: select(page, 'Expansions'), state: OPEN, field: true },
-      ...PACKS.map(name => ({ name, at: button(page, name), state: PRESSED })),
+      ...tilesOf([...EXPANSIONS, ...PACKS]),
+      { name: 'the rulings switch', at: rulings(page), state: ['aria-checked', /^(true|false)$/] as State },
       ...(FAN_ART_FILTER ? [{ name: 'the Fan Art Pack switch', at: fanArt(page), state: PRESSED }] : []),
       { name: 'the bird display', at: display(page), state: OPEN, field: true },
       ...(beside(page) ? [] : [{ name: 'the button that shows the list again', at: showCards(page), state: null }]),
       { name: 'Reset', at: reset(page), state: null },
     ]),
+    ...set.map(says => ({ name: `the chip of ${says}`, at: chip(page, says), state: null, within: LIST })),
   ]
 }
 
@@ -158,9 +200,12 @@ async function suggestionsHear(page: Page) {
   }
 }
 
-/** Tab, or Shift+Tab, until the keyboard is on `target`. No pointer and no script moves it. */
+/**
+ * Tab, or Shift+Tab, until the keyboard is on `target`. No pointer and no script moves it. The
+ * search row, the row under it and the filters hold some eighty stops between them.
+ */
 async function tabTo(page: Page, target: Locator, key: 'Tab' | 'Shift+Tab' = 'Tab') {
-  for (let presses = 0; presses < 70 && !await focused(target); presses++) {
+  for (let presses = 0; presses < 120 && !await focused(target); presses++) {
     await page.keyboard.press(key)
     await suggestionsHear(page)
   }
@@ -206,9 +251,37 @@ const hiddenBy = (at: Locator) => at.evaluate(el => {
   return hides
 })
 
-/** The counts of the list as the page shows them: the six of the bar, and the rulings switch's. */
+/** The counts of the list as the page shows them: the six on the tiles of the kinds and of the habitats, and the rulings switch's. */
 const counts = (page: Page) => page.evaluate(() =>
-  [...document.querySelectorAll('.stats-entry, .rulings-toggle')].map(each => parseInt(each.textContent, 10)))
+  [...document.querySelectorAll('.stats-entry .tile-n, .rulings-toggle .switch-n')].map(each => parseInt(each.textContent, 10)))
+
+/**
+ * Tab from stop to stop of `stops`, with the keyboard on the first of them. Each is held to being
+ * one control with a role and a name, to being the next stop, to showing the keyboard, to saying
+ * its state and to standing where the list says. What comes back are the stops that were not whole
+ * and in sight with the keyboard on them, with what hid each.
+ */
+async function walk(page: Page, stops: Control[]) {
+  const hidden: string[] = []
+  for (const [index, { name: what, at, state, within }] of stops.entries()) {
+    if (index) {
+      await suggestionsHear(page)
+      await page.keyboard.press('Tab')
+    }
+    // Found by its role and its name, which is what a screen reader says of it.
+    await expect(at, `${what} is one control, with a role and a name`).toHaveCount(1)
+    await expect(at, `${what} is stop ${index + 1} of Tab`).toBeFocused()
+    expect(await at.evaluate(el => el.matches(':focus-visible')), `${what} shows where the keyboard is`).toBe(true)
+    if (state) await expect(at, `${what} says its state`).toHaveAttribute(state[0], state[1])
+    expect(await at.evaluate((el, where) => !!el.closest(where), within), `${what} stands in ${within}`).toBe(true)
+    // The browser brings a control that takes the keyboard into the window, inside the key's own
+    // press. The search row and the foot of the filters stay in the window and lie over what
+    // is under them: a control that is brought under one of them has the keyboard out of sight.
+    const hides = await hiddenBy(at)
+    if (hides.length) hidden.push(`${what}: ${hides.join(' and ')}`)
+  }
+  return hidden
+}
 
 /**
  * Presses `keys` one after the other on the control the keyboard is on. The list's counts have to
@@ -239,40 +312,82 @@ for (const { name, answered } of VISITS) {
         // Back to the search field, the first of them: the keyboard is on the filters' button, or in
         // the filters that took the list's place.
         await tabTo(page, all[0].at, 'Shift+Tab')
-        const hidden: string[] = []
-        for (const [index, { name: what, at, state, within }] of all.entries()) {
-          if (index) {
-            await suggestionsHear(page)
-            await page.keyboard.press('Tab')
-          }
-          // Found by its role and its name, which is what a screen reader says of it.
-          await expect(at, `${what} is one control, with a role and a name`).toHaveCount(1)
-          await expect(at, `${what} is stop ${index + 1} of Tab`).toBeFocused()
-          expect(await at.evaluate(el => el.matches(':focus-visible')), `${what} shows where the keyboard is`).toBe(true)
-          if (state) await expect(at, `${what} says its state`).toHaveAttribute(state[0], state[1])
-          expect(await at.evaluate((el, where) => !!el.closest(where), within), `${what} stands in ${within}`).toBe(true)
-          // The browser brings a control that takes the keyboard into the window, inside the key's own
-          // press. The search row and the foot of the filters stay in the window and lie over what
-          // is under them: a control that is brought under one of them has the keyboard out of sight.
-          const hides = await hiddenBy(at)
-          if (hides.length) hidden.push(`${what}: ${hides.join(' and ')}`)
-        }
+        const hidden = await walk(page, all)
         // The form's Reset is the last: the next stop is outside the filters.
         await page.keyboard.press('Tab')
         expect(await page.evaluate(() => !!document.activeElement.closest('app-search aside.filters'))).toBe(false)
         expect(hidden, 'controls that were not whole and in sight with the keyboard on them, and what hid each').toEqual([])
       })
 
-    // The counts between a phone's width and a desk's. They are one row at the head of the filters
-    // at every width. While they stood in the search row from 600px, a part of each habitat's
-    // count was cut off at the row's end in a window up to 671px wide, and a count that is a button
-    // is a stop of Tab whether it can be seen or not. So at each of these widths every count Tab
-    // stops on is whole in the window, nothing cuts it, a press at its middle is its own, and the
-    // search field stands where it stood: a browser moves a row sideways when the keyboard comes
-    // to a control that the row cuts off.
-    // No tooltip is hidden for it. A tooltip of the form takes no press (search.component.ts), so
-    // the tooltip of the stop before, which is on its way out as Tab arrives and can lie for a
-    // moment on the count under its own, is not in the way of a press there. Each look is still
+    // A filter that is set has a chip at the head of the list's column, under the row with the
+    // count of cards. The list follows the filters in the order of the screen: where the filters
+    // stand open beside the list the chips are the stops after the Reset at the filters' foot, and
+    // where the filters are closed they are the stops after the Reset of the row. They are not
+    // drawn, as the list is not, while the open filters stand in the list's place, where the head
+    // of each group says what it has set. A chip that is pressed is gone with its filter, and the
+    // keyboard goes to the chip that stands in its place, or with none left to the button that
+    // shows the filters.
+    test('Tab reaches a chip for each filter that is set, at the head of the list, and a chip that is pressed hands the keyboard on',
+      async ({ page, baseURL }) => {
+        await visit(page, baseURL, answered)
+        await openWithKeys(page)
+        const everything = await counts(page)
+
+        await tabTo(page, tile(page, 'fish'))
+        await page.keyboard.press('Space')
+        await expect(tile(page, 'fish')).toHaveAttribute('aria-pressed', 'true')
+        await tabTo(page, pressed(page, 'eggs', '2 eggs'))
+        await page.keyboard.press('Enter')
+        await expect(pressed(page, 'eggs', '2 eggs')).toHaveAttribute('aria-pressed', 'true')
+        const set = ['fish', '2 eggs']
+        await expect(setChips(page), 'a chip for each filter that is set').toHaveCount(set.length)
+
+        if (!beside(page)) {
+          // The filters stand in the list's place: the chips are in the page and not drawn. The
+          // button at the foot of the filters shows the list again, and the chips with it.
+          for (const each of await setChips(page).all()) await expect(each, 'a chip, with the filters in the list\'s place').toBeHidden()
+          await tabTo(page, showCards(page))
+          await page.keyboard.press('Enter')
+          await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'false')
+          await expect(filtersButton(page)).toBeFocused()
+        }
+        // The stop before the first chip: the last control of the filters where they are open, and
+        // the Reset of the row under the search row where they are closed.
+        const all = controls(page, set)
+        const chips = all.slice(-set.length)
+        const before = all.find(({ name: what }) => what === (beside(page) ? 'Reset' : 'Reset, in the row under the search row'))
+        await tabTo(page, before.at)
+        expect(await walk(page, [before, ...chips]), 'stops that were not whole and in sight with the keyboard on them, and what hid each').toEqual([])
+        // The keyboard is on the last chip. Each shows it by the ring of the form's own controls.
+        await showsTheKeyboard(page, chips[1])
+        await page.keyboard.press('Shift+Tab')
+        await expect(chips[0].at).toBeFocused()
+        await showsTheKeyboard(page, chips[0])
+        // After the chips comes what stands under them.
+        await page.keyboard.press('Tab')
+        await page.keyboard.press('Tab')
+        expect(await page.evaluate(() => !document.activeElement.closest('app-search .found, app-search aside.filters, app-search app-filter-chips')),
+          'the stop after the chips is outside the row under the search row, the filters and the chips').toBe(true)
+
+        await tabTo(page, chips[0].at, 'Shift+Tab')
+        await page.keyboard.press('Enter')
+        await expect(setChips(page), 'the chips after Enter on the first').toHaveCount(1)
+        await expect(chips[1].at, 'the keyboard is on the chip that stands in its place').toBeFocused()
+        await expect.poll(() => counts(page), 'the list without the first filter').not.toEqual(everything)
+        await page.keyboard.press('Space')
+        await expect(setChips(page), 'the chips after Space on the last').toHaveCount(0)
+        await expect(filtersButton(page), 'the keyboard, with no chip left to take it').toBeFocused()
+        await expect.poll(() => counts(page), 'the whole list again').toEqual(everything)
+      })
+
+    // The counts between a phone's width and a desk's. They are on the tiles of the first two
+    // groups of the filters at every width: the kinds of card and, under them, the habitats. While
+    // they stood in the search row from 600px, a part of each habitat's count was cut off at the
+    // row's end in a window up to 671px wide, and a count that is a button is a stop of Tab whether
+    // it can be seen or not. So at each of these widths every count Tab stops on is whole in the
+    // window, nothing cuts it, a press at its middle is its own, and the search field stands where
+    // it stood: a browser moves a row sideways when the keyboard comes to a control that the row
+    // cuts off. A tile has no tooltip, so none can lie on the tile under it. Each look is still
     // taken again until the count rests.
     for (const width of NARROW_END) {
       test(`at ${width}px of window Tab comes to six counts at the head of the open filters, each whole in the window and taking a press at its middle`,
@@ -286,9 +401,10 @@ for (const { name, answered } of VISITS) {
           const fieldAt = () => searchField(page).evaluate(el => el.getBoundingClientRect().left)
           const stood = await fieldAt()
 
-          // The counts are the stops after the two buttons of the row under the search row.
+          // The counts are the stops after the two buttons of the row under the search row: the
+          // three kinds of card in the first group of the filters, and the three habitats in the second.
           await tabTo(page, rowReset(page), 'Shift+Tab')
-          for (const { name: what, at } of sixCounts) {
+          for (const [index, { name: what, at }] of sixCounts.entries()) {
             await page.keyboard.press('Tab')
             await expect(at, `${what} is the next stop of Tab`).toBeFocused()
             const look = () => at.evaluate((el, within) => {
@@ -305,6 +421,7 @@ for (const { name, answered } of VISITS) {
               const hit = document.elementFromPoint(box.left + box.width / 2, box.top + box.height / 2)
               return {
                 standsThere: !!el.closest(within),
+                itsGroup: el.closest('section.fgroup')?.getAttribute('aria-labelledby'),
                 showsTheKeyboard: el.matches(':focus-visible'),
                 wholeInTheWindow: box.left >= 0 && box.right <= layout && box.top >= 0 && box.bottom <= innerHeight,
                 cutOff: Math.round((box.width - Math.max(0, right - left)) * 100) / 100,
@@ -313,14 +430,15 @@ for (const { name, answered } of VISITS) {
               }
             }, FILTERS)
             await expect.poll(look, `${what}, with the keyboard on it`).toEqual({
-              standsThere: true, showsTheKeyboard: true, wholeInTheWindow: true, cutOff: 0, pressAtItsMiddleIsItsOwn: true, pageWiderThanItsWindow: 0,
+              standsThere: true, itsGroup: index < KINDS.length ? 'fg-kind' : 'fg-habitat', showsTheKeyboard: true, wholeInTheWindow: true,
+              cutOff: 0, pressAtItsMiddleIsItsOwn: true, pageWiderThanItsWindow: 0,
             })
             expect(await fieldAt(), `where the search field stands with the keyboard on ${what}`).toBe(stood)
           }
           // The search row and the counts as their own tests read them (search-row.ts), with the keyboard on the last count.
           await expect.poll(async () => faults(await row(page)), 'the search row and the counts').toEqual([])
           await page.keyboard.press('Tab')
-          await expect(bonusField(page), 'the stop after the counts').toBeFocused()
+          await expect(tile(page, FOODS[0]), 'the stop after the counts').toBeFocused()
         })
     }
 
@@ -329,21 +447,25 @@ for (const { name, answered } of VISITS) {
       await openWithKeys(page)
 
       for (const [index, of] of KINDS.entries()) {
-        await tabTo(page, count(page, of))
-        await expect(count(page, of)).toHaveAttribute('aria-pressed', 'true')
+        const kind = tile(page, of)
+        // In the list, a kind's name is its number, what it counts and that it is on.
+        const inTheList = new RegExp(`^[1-9]\\d* ${of}, on$`)
+        await tabTo(page, kind)
+        await expect(kind).toHaveAttribute('aria-pressed', 'true')
+        await expect(kind).toHaveAccessibleName(inTheList)
         const [first, second] = turns(index, 2)
 
         await page.keyboard.press(first)
-        await expect(count(page, of), `${of} after ${first}`).toHaveAttribute('aria-pressed', 'false')
-        await expect(count(page, of), `${of} are out of the list`).toHaveAccessibleName(`0 ${of}`)
-        await expect(count(page, of), 'the keyboard stays on the count').toBeFocused()
+        await expect(kind, `${of} after ${first}`).toHaveAttribute('aria-pressed', 'false')
+        await expect(kind, `${of} are out of the list`).toHaveAccessibleName(`0 ${of}`)
+        await expect(kind, 'the keyboard stays on the count').toBeFocused()
         // A press on a count is the count's: it does not show or hide the filters as well. (The counts
         // stood in the header of a panel that was a button itself, where it could.)
         await expect(filtersButton(page), `the filters after ${first} on ${of}`).toHaveAttribute('aria-expanded', 'true')
 
         await page.keyboard.press(second)
-        await expect(count(page, of), `${of} after ${second}`).toHaveAttribute('aria-pressed', 'true')
-        await expect(count(page, of)).not.toHaveAccessibleName(`0 ${of}`)
+        await expect(kind, `${of} after ${second}`).toHaveAttribute('aria-pressed', 'true')
+        await expect(kind, `${of} are in the list again`).toHaveAccessibleName(inTheList)
         await expect(filtersButton(page), `the filters after ${second} on ${of}`).toHaveAttribute('aria-expanded', 'true')
       }
     })
@@ -354,17 +476,19 @@ for (const { name, answered } of VISITS) {
       await openWithKeys(page)
 
       for (const [index, of] of HABITATS.entries()) {
-        const habitat = count(page, of)
+        const habitat = tile(page, of)
         await tabTo(page, habitat)
         const everything = await counts(page)
         const keys = turns(index, 3)
         await expect(habitat).toHaveAttribute('aria-pressed', 'false')
+        await expect(habitat).toHaveAccessibleName(new RegExp(`^\\d+ ${of}$`))
         await expect(habitat).toHaveAccessibleDescription(THREE_STATES[0])
         // Nothing is told before the first press of a visit.
         if (!index) await expect(told(page)).toHaveText('')
 
         await page.keyboard.press(keys[0])
         await expect(habitat, `${of}: only those birds`).toHaveAttribute('aria-pressed', 'true')
+        await expect(habitat).toHaveAccessibleName(new RegExp(`^\\d+ ${of}, on$`))
         await expect(habitat).toHaveAccessibleDescription(THREE_STATES[1])
         await expect(told(page)).toHaveText(`${of}. ${THREE_STATES[1]}`)
         await expect.poll(() => counts(page), `${of}: the list is shorter`).not.toEqual(everything)
@@ -379,6 +503,7 @@ for (const { name, answered } of VISITS) {
 
         await page.keyboard.press(keys[2])
         await expect(habitat, `${of}: no filter`).toHaveAttribute('aria-pressed', 'false')
+        await expect(habitat).toHaveAccessibleName(new RegExp(`^\\d+ ${of}$`))
         await expect(habitat).toHaveAccessibleDescription(THREE_STATES[0])
         await expect(told(page)).toHaveText(`${of}. ${THREE_STATES[0]}`)
         await expect.poll(() => counts(page), `${of}: the whole list again`).toEqual(everything)
@@ -390,62 +515,67 @@ for (const { name, answered } of VISITS) {
       await visit(page, baseURL, answered)
       await openWithKeys(page)
 
-      for (const [index, food] of FOODS.entries()) {
-        await tabTo(page, button(page, food))
+      for (const [index, name] of FOODS.entries()) {
+        const food = tile(page, name)
+        await tabTo(page, food)
         const everything = await counts(page)
         const keys = turns(index, 3)
-        await expect(button(page, food)).toHaveAccessibleDescription(THREE_STATES[0])
+        await expect(food).toHaveAttribute('aria-pressed', 'false')
+        await expect(food).toHaveAccessibleName(name)
+        await expect(food).toHaveAccessibleDescription(THREE_STATES[0])
 
         await page.keyboard.press(keys[0])
-        await expect(button(page, food), `${food}: must have it`).toHaveAttribute('aria-pressed', 'true')
-        await expect(button(page, food)).toHaveAccessibleDescription(THREE_STATES[1])
-        await expect(told(page)).toHaveText(`${food}. ${THREE_STATES[1]}`)
-        await expect.poll(() => counts(page), `${food}: the list is shorter`).not.toEqual(everything)
+        await expect(food, `${name}: must have it`).toHaveAttribute('aria-pressed', 'true')
+        await expect(food).toHaveAccessibleName(`${name}, on`)
+        await expect(food).toHaveAccessibleDescription(THREE_STATES[1])
+        await expect(told(page)).toHaveText(`${name}. ${THREE_STATES[1]}`)
+        await expect.poll(() => counts(page), `${name}: the list is shorter`).not.toEqual(everything)
         const only = await counts(page)
 
         await page.keyboard.press(keys[1])
-        const excluded = button(page, `${food} excluded`)
-        await expect(excluded, `${food}: must not have it`).toHaveAttribute('aria-pressed', 'true')
-        await expect(excluded).toHaveAccessibleDescription(THREE_STATES[2])
-        await expect(excluded, 'the keyboard stays on the food').toBeFocused()
-        await expect(told(page)).toHaveText(`${food} excluded. ${THREE_STATES[2]}`)
-        await expect.poll(() => counts(page), `${food}: another list than with it`).not.toEqual(only)
+        await expect(food, `${name}: must not have it`).toHaveAccessibleName(`${name} excluded`)
+        await expect(food).toHaveAttribute('aria-pressed', 'true')
+        await expect(food).toHaveAccessibleDescription(THREE_STATES[2])
+        await expect(food, 'the keyboard stays on the food').toBeFocused()
+        await expect(told(page)).toHaveText(`${name} excluded. ${THREE_STATES[2]}`)
+        await expect.poll(() => counts(page), `${name}: another list than with it`).not.toEqual(only)
 
         await page.keyboard.press(keys[2])
-        await expect(button(page, food), `${food}: does not matter`).toHaveAttribute('aria-pressed', 'false')
-        await expect(button(page, food)).toHaveAccessibleDescription(THREE_STATES[0])
-        await expect(told(page)).toHaveText(`${food}. ${THREE_STATES[0]}`)
-        await expect.poll(() => counts(page), `${food}: the whole list again`).toEqual(everything)
+        await expect(food, `${name}: does not matter`).toHaveAttribute('aria-pressed', 'false')
+        await expect(food).toHaveAccessibleName(name)
+        await expect(food).toHaveAccessibleDescription(THREE_STATES[0])
+        await expect(told(page)).toHaveText(`${name}. ${THREE_STATES[0]}`)
+        await expect.poll(() => counts(page), `${name}: the whole list again`).toEqual(everything)
       }
       // What a press told is true until the form changes in another way.
-      await tabTo(page, button(page, 'bowl nest'))
+      await tabTo(page, tile(page, 'bowl nest'))
       await page.keyboard.press('Space')
       await expect(told(page)).toHaveText('')
 
       // And until Back or Forward puts another view into the form: the line would go on saying a
       // press that was just undone.
       const food = FOODS[0]
-      await tabTo(page, button(page, food), 'Shift+Tab')
+      await tabTo(page, tile(page, food), 'Shift+Tab')
       await page.keyboard.press('Space')
       await expect(told(page)).toHaveText(`${food}. ${THREE_STATES[1]}`)
       await page.goBack()
-      await expect(button(page, food), 'Back undid the press').toHaveAttribute('aria-pressed', 'false')
+      await expect(tile(page, food), 'Back undid the press').toHaveAttribute('aria-pressed', 'false')
       await expect(told(page), 'after Back').toHaveText('')
       await page.goForward()
-      await expect(button(page, food), 'Forward made it again').toHaveAttribute('aria-pressed', 'true')
+      await expect(tile(page, food), 'Forward made it again').toHaveAttribute('aria-pressed', 'true')
       await expect(told(page), 'after Forward').toHaveText('')
     })
 
-    // In these rows the first press keeps what was pressed and the second, on the same button, shows everything again.
+    // In these groups the first press keeps what was pressed and the second, on the same tile, shows everything again.
     for (const [row, names] of [['power colours', POWERS], ['nests', NESTS]] as const) {
       test(`Space and Enter each press every button of the ${row}`, async ({ page, baseURL }) => {
         await visit(page, baseURL, answered)
         await openWithKeys(page)
 
         for (const [index, pick] of names.entries()) {
-          await tabTo(page, button(page, pick))
+          await tabTo(page, tile(page, pick))
           await pressesChangeTheList(page, turns(index, 2), pick)
-          await expect(button(page, pick)).toBeFocused()
+          await expect(tile(page, pick)).toBeFocused()
         }
       })
     }
@@ -454,31 +584,126 @@ for (const { name, answered } of VISITS) {
       await visit(page, baseURL, answered)
       await openWithKeys(page)
 
-      // The beak that was pressed is kept; the other one, pressed after it, makes the row whole again.
+      // A beak points left, right or neither way: each tile keeps its birds, and pressed again shows every bird.
       const everything = await counts(page)
-      await tabTo(page, button(page, BEAKS[0]))
+      for (const [index, beak] of BEAKS.entries()) {
+        await tabTo(page, tile(page, beak))
+        await pressesChangeTheList(page, turns(index, 2), beak)
+        await expect(tile(page, beak)).toBeFocused()
+      }
+      // Never two of them: a beak that is pressed while another is on takes its place.
+      const [left, right] = BEAKS.map(beak => tile(page, beak))
+      await tabTo(page, left, 'Shift+Tab')
       await page.keyboard.press('Space')
-      await expect(button(page, BEAKS[0])).toHaveAttribute('aria-pressed', 'true')
-      await expect.poll(() => counts(page)).not.toEqual(everything)
-      await tabTo(page, button(page, BEAKS[1]))
+      await expect(left).toHaveAttribute('aria-pressed', 'true')
+      await expect.poll(() => counts(page), 'the birds that face left').not.toEqual(everything)
+      const facingLeft = await counts(page)
+      await tabTo(page, right)
       await page.keyboard.press('Enter')
-      await expect.poll(() => counts(page)).toEqual(everything)
+      await expect(right).toHaveAttribute('aria-pressed', 'true')
+      await expect(left, 'the beak that was on').toHaveAttribute('aria-pressed', 'false')
+      await expect.poll(() => counts(page), 'the birds that face right').not.toEqual(facingLeft)
+      expect(await counts(page), 'the birds that face right are not every bird').not.toEqual(everything)
+      await page.keyboard.press('Space')
+      await expect(right).toHaveAttribute('aria-pressed', 'false')
+      await expect.poll(() => counts(page), 'no beak on: the whole list again').toEqual(everything)
 
       for (const [index, pack] of PACKS.entries()) {
-        await tabTo(page, button(page, pack))
+        await tabTo(page, tile(page, pack))
         await pressesChangeTheList(page, turns(index, 2), pack)
       }
     })
 
-    test('the arrow keys move every handle of the sliders', async ({ page, baseURL }) => {
+    // The eggs and the food cost are a button a number. The first press keeps the number that was
+    // pressed, and the second, on the same step, shows every number again.
+    test('Space and Enter each press every step of the eggs and of the food cost', async ({ page, baseURL }) => {
       await visit(page, baseURL, answered)
       await openWithKeys(page)
+      const everything = await counts(page)
 
-      for (const [index, name] of SLIDERS.entries()) {
-        await tabTo(page, slider(page, name))
-        // A handle at the low end goes up and one at the high end down, and back.
-        await pressesChangeTheList(page, index % 2 ? ['ArrowLeft', 'ArrowRight'] : ['ArrowRight', 'ArrowLeft'], name)
-        await expect(slider(page, name)).toBeFocused()
+      for (const [of, names] of [['eggs', EGGS], ['cost', COSTS]] as const) {
+        for (const [index, name] of names.entries()) {
+          const step = pressed(page, of, name)
+          const [first, second] = turns(index, 2)
+          await tabTo(page, step)
+          await expect(step).toHaveAttribute('aria-pressed', 'false')
+
+          await page.keyboard.press(first)
+          await expect(step, `${name} after ${first}`).toHaveAttribute('aria-pressed', 'true')
+          await expect(step).toHaveAccessibleName(`${name}, on`)
+          await expect.poll(() => counts(page), `${name}: the list is shorter`).not.toEqual(everything)
+
+          await page.keyboard.press(second)
+          await expect(step, `${name} after ${second}`).toHaveAttribute('aria-pressed', 'false')
+          await expect(step).toHaveAccessibleName(name)
+          await expect.poll(() => counts(page), `${name}: the whole list again`).toEqual(everything)
+          await expect(step, 'the keyboard stays on the step').toBeFocused()
+        }
+      }
+    })
+
+    // The points and the wingspan are two fields each, the lowest number and the highest, with the
+    // ranges the cards hold as pills under them. A number that is typed narrows the list as it is
+    // typed, and taken out again it leaves that end open. The cross of a range is there while a
+    // field holds something: it is the stop after the second field, empties both, and hands the
+    // keyboard to the first. A pill fills both fields, and pressed again empties them. The star
+    // shows the flightless birds alone, and pressed again every bird.
+    test('the keyboard types a number into each field of the points and of the wingspan, takes it away again, and presses every pill and the star',
+      async ({ page, baseURL }) => {
+      await visit(page, baseURL, answered)
+      await openWithKeys(page)
+      const everything = await counts(page)
+
+      for (const [of, low, high, pills] of [
+        ['points', '5', '2', POINT_PILLS],
+        ['wingspan', '99', '9', [...WINGSPAN_PILLS, STAR]],
+      ] as const) {
+        const cross = rangeCross(page, of)
+        for (const [label, typed] of [['From', low], ['To', high]] as const) {
+          const field = rangeField(page, of, label)
+          await tabTo(page, field)
+          await page.keyboard.type(typed)
+          await expect(field).toHaveValue(typed)
+          await expect.poll(() => counts(page), `${of}, ${label} ${typed}: the list is shorter`).not.toEqual(everything)
+          await expect(cross, 'the cross of the range, with a number in a field').toBeVisible()
+          for (let letter = 0; letter < typed.length; letter++) await page.keyboard.press('Backspace')
+          await expect(field).toHaveValue('')
+          await expect.poll(() => counts(page), `${of}, ${label} emptied: the whole list again`).toEqual(everything)
+          await expect(cross, 'the cross goes with what the fields held').toHaveCount(0)
+          await expect(field, 'the keyboard stays in the field').toBeFocused()
+        }
+
+        // The keyboard is in the second field. The cross is drawn in the pass after the number was
+        // typed, and Tab waits for it: sooner, the keyboard goes past where the cross will stand.
+        await page.keyboard.type(high)
+        await expect.poll(() => counts(page), `${of}, To ${high}: the list is shorter`).not.toEqual(everything)
+        await expect(cross).toBeVisible()
+        await page.keyboard.press('Tab')
+        await expect(cross, 'the cross is the stop after the second field').toBeFocused()
+        await page.keyboard.press(of === 'points' ? 'Enter' : 'Space')
+        await expect(rangeField(page, of, 'To')).toHaveValue('')
+        await expect.poll(() => counts(page), `${of}, after the cross: the whole list again`).toEqual(everything)
+        await expect(cross).toHaveCount(0)
+        await expect(rangeField(page, of, 'From'), 'the keyboard after the cross').toBeFocused()
+
+        for (const [index, name] of pills.entries()) {
+          const pill = pressed(page, of, name)
+          const [first, second] = turns(index, 2)
+          await tabTo(page, pill)
+          await expect(pill).toHaveAttribute('aria-pressed', 'false')
+
+          await page.keyboard.press(first)
+          await expect(pill, `${name} after ${first}`).toHaveAttribute('aria-pressed', 'true')
+          await expect(pill).toHaveAccessibleName(`${name}, on`)
+          await expect.poll(() => counts(page), `${name}: the list is shorter`).not.toEqual(everything)
+
+          await page.keyboard.press(second)
+          await expect(pill, `${name} after ${second}`).toHaveAttribute('aria-pressed', 'false')
+          await expect(pill).toHaveAccessibleName(name)
+          await expect.poll(() => counts(page), `${name}: the whole list again`).toEqual(everything)
+          await expect(pill, 'the keyboard stays on the pill').toBeFocused()
+        }
+        for (const label of ['From', 'To'] as const) await expect(rangeField(page, of, label), 'the fields after the pills').toHaveValue('')
       }
     })
 
@@ -519,60 +744,74 @@ for (const { name, answered } of VISITS) {
       }
     })
 
-    test('a key that is held presses a count and the rulings switch once', async ({ page, baseURL }) => {
+    test('a key that is held presses a count, a step, a pill and the rulings switch once', async ({ page, baseURL }) => {
       await visit(page, baseURL, answered)
       await openWithKeys(page)
       // A browser sends a key that is held again and again, and clicks a button at every Enter it is
-      // sent. Twice here, the second of which says that it is a repeat: two clicks would put a count
-      // or the switch back where it was, and take a habitat a state too far.
+      // sent. Twice here, the second of which says that it is a repeat: two clicks would put a count,
+      // a step, a pill or the switch back where it was, and take a habitat a state too far.
       const hold = async (key: string) => {
         for (let sent = 0; sent < 2; sent++) await page.keyboard.down(key)
         await page.keyboard.up(key)
       }
 
-      await tabTo(page, count(page, 'birds'))
+      await tabTo(page, tile(page, 'birds'))
       await hold('Enter')
-      await expect(count(page, 'birds')).toHaveAttribute('aria-pressed', 'false')
+      await expect(tile(page, 'birds')).toHaveAttribute('aria-pressed', 'false')
       await hold('Space')
-      await expect(count(page, 'birds')).toHaveAttribute('aria-pressed', 'true')
+      await expect(tile(page, 'birds')).toHaveAttribute('aria-pressed', 'true')
 
-      await tabTo(page, count(page, 'wetland birds'))
+      await tabTo(page, tile(page, 'wetland birds'))
       await hold('Enter')
-      await expect(count(page, 'wetland birds')).toHaveAccessibleDescription(THREE_STATES[1])
+      await expect(tile(page, 'wetland birds')).toHaveAccessibleDescription(THREE_STATES[1])
+
+      const step = pressed(page, 'eggs', '2 eggs')
+      await tabTo(page, step)
+      await hold('Enter')
+      await expect(step).toHaveAttribute('aria-pressed', 'true')
+      await hold('Space')
+      await expect(step).toHaveAttribute('aria-pressed', 'false')
+
+      const pill = pressed(page, 'points', POINT_PILLS[1])
+      await tabTo(page, pill)
+      await hold('Enter')
+      await expect(pill).toHaveAttribute('aria-pressed', 'true')
 
       await tabTo(page, rulings(page))
       await hold('Enter')
       await expect(rulings(page)).toHaveAttribute('aria-checked', 'true')
     })
 
-    test('the keyboard opens the list of expansions, and switches a set off and on in it', async ({ page, baseURL }) => {
+    test('Space and Enter each switch every expansion off and on, and the keyboard opens the list of bird displays', async ({ page, baseURL }) => {
       await visit(page, baseURL, answered)
       await openWithKeys(page)
 
-      const expansions = select(page, 'Expansions')
-      await tabTo(page, expansions)
+      // The expansions are tiles, each a switch that is on from the start. The tile the keyboard is
+      // on has the ring of the form's own controls, and a press shows or hides nothing else.
       const everything = await counts(page)
-      await page.keyboard.press('Space')
-      await expect(expansions).toHaveAttribute('aria-expanded', 'true')
-      // The option the keyboard is on has the ring, and it goes with the keyboard.
-      await expect.poll(() => ringedOptions(page), 'the set the list opens on').toEqual(['Base game'])
-      await page.keyboard.press('ArrowDown')
-      await expect.poll(() => ringedOptions(page), 'one arrow further').toEqual(['European expansion'])
-      await page.keyboard.press('ArrowUp')
-      await expect.poll(() => ringedOptions(page), 'and back').toEqual(['Base game'])
-      // The list opens on its first set, which is switched on: Space switches it off, and Enter on again.
-      await page.keyboard.press('Space')
-      await expect.poll(() => counts(page), 'the list without the first set').not.toEqual(everything)
-      await page.keyboard.press('Enter')
-      await expect.poll(() => counts(page), 'the list with it again').toEqual(everything)
-      await page.keyboard.press('Escape')
-      await expect(expansions).toHaveAttribute('aria-expanded', 'false')
-      await expect(expansions).toBeFocused()
-      // Escape put the list away and nothing else: the filters are still open.
-      await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'true')
+      for (const [index, name] of EXPANSIONS.entries()) {
+        const expansion = tile(page, name)
+        const [first, second] = turns(index, 2)
+        await tabTo(page, expansion)
+        await expect(expansion).toHaveAttribute('aria-pressed', 'true')
+        await expect(expansion).toHaveAccessibleName(`${name}, on`)
+        expect(await ringAround(expansion), `the ring on ${name}, with the keyboard on it`).toEqual(RING)
 
-      // The "Bird display" list is a list of the form too. It opens on the display that is chosen,
-      // the ring goes with the arrows, and Escape puts it away with nothing chosen.
+        await page.keyboard.press(first)
+        await expect(expansion, `${name} after ${first}`).toHaveAttribute('aria-pressed', 'false')
+        await expect(expansion).toHaveAccessibleName(name)
+        await expect.poll(() => counts(page), `the list without ${name}`).not.toEqual(everything)
+
+        await page.keyboard.press(second)
+        await expect(expansion, `${name} after ${second}`).toHaveAttribute('aria-pressed', 'true')
+        await expect.poll(() => counts(page), `the list with ${name} again`).toEqual(everything)
+        await expect(expansion, 'the keyboard stays on the tile').toBeFocused()
+        await expect(filtersButton(page), `the filters after ${name}`).toHaveAttribute('aria-expanded', 'true')
+      }
+
+      // The "Bird display" list is a list of the form. It opens on the display that is chosen, the
+      // ring is on the option the keyboard is on and goes with the arrows, and Escape puts the list
+      // away with nothing chosen.
       const displays = display(page)
       await tabTo(page, displays)
       const chosen = (await displays.innerText()).trim()
@@ -583,11 +822,15 @@ for (const { name, answered } of VISITS) {
       await expect.poll(() => ringedOptions(page), 'the display the list opens on').toEqual([chosen])
       const up = offered.indexOf(chosen) > 0
       await page.keyboard.press(up ? 'ArrowUp' : 'ArrowDown')
-      await expect.poll(() => ringedOptions(page), 'one arrow further').toEqual([offered[offered.indexOf(chosen) + (up ? -1 : 1)]])
+      const next = offered[offered.indexOf(chosen) + (up ? -1 : 1)]
+      await expect.poll(() => ringedOptions(page), 'one arrow further').toEqual([next])
+      await page.keyboard.press(up ? 'ArrowDown' : 'ArrowUp')
+      await expect.poll(() => ringedOptions(page), 'and back').toEqual([chosen])
       await page.keyboard.press('Escape')
       await expect(displays).toHaveAttribute('aria-expanded', 'false')
       await expect(displays).toBeFocused()
       await expect(displays, 'the display after Escape').toHaveText(chosen)
+      // Escape put the list away and nothing else: the filters are still open.
       await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'true')
     })
 
@@ -729,32 +972,57 @@ for (const { name, answered } of VISITS) {
       })
     }
 
-    test('the keyboard reaches the way back of every row, and the Reset at the foot of the filters, and each puts the list back', async ({ page, baseURL }) => {
+    // A filter that a group has set has a chip at the head of the list, and a press on the chip
+    // takes the filter off, whichever group it is of. The list follows the filters, so beside the
+    // list the chip is the stop after the Reset at the filters' foot. The chip is not drawn while
+    // the filters stand in the list's place: there the button at the foot of the filters shows the
+    // list first, and the chip is the stop after the Reset of the row under the search row.
+    // One test a group, and one for Reset: Tab goes through the whole form on its way from a tile to its chip.
+    // The first tile of a group, what the head of the group says with that tile on, and what its chip says.
+    const SET: [first: string, of: Group, head: string, says: string][] = [
+      ['brown power', 'power', 'brown power', 'brown power'],
+      ['invertebrate', 'food', 'invertebrate', 'invertebrate'],
+      ['bowl nest', 'nest', 'bowl nest', 'bowl nest'],
+      ['beak pointing left', 'beak', 'left', 'beak facing left'],
+    ]
+    for (const [index, [first, of, head, says]] of SET.entries()) {
+      test(`the keyboard reaches the chip of what a group has set, which puts the list back: ${first}`, async ({ page, baseURL }) => {
+        await visit(page, baseURL, answered)
+        await openWithKeys(page)
+        const everything = await counts(page)
+
+        await tabTo(page, tile(page, first))
+        await page.keyboard.press('Space')
+        await expect(tile(page, first)).toHaveAttribute('aria-pressed', 'true')
+        await expect.poll(() => counts(page), `${first}: the list is shorter`).not.toEqual(everything)
+        await expect(groupSays(page, of), `what the head of the group says, with ${first} on`).toHaveText(head)
+        if (!beside(page)) {
+          await tabTo(page, showCards(page))
+          await page.keyboard.press('Enter')
+          await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'false')
+          await expect(filtersButton(page)).toBeFocused()
+        }
+        await tabTo(page, beside(page) ? reset(page) : rowReset(page))
+        await page.keyboard.press('Tab')
+        await expect(chip(page, says), `the chip of ${first} is the stop after Reset`).toBeFocused()
+        await page.keyboard.press(index % 2 ? 'Space' : 'Enter')
+        await expect.poll(() => counts(page), `the chip of ${first}: the whole list again`).toEqual(everything)
+        // The chip is gone with the filter, and with no chip left the keyboard is on the button that shows the filters.
+        await expect(setChips(page)).toHaveCount(0)
+        await expect(filtersButton(page)).toBeFocused()
+        if (!beside(page)) await openWithKeys(page)
+        await expect(tile(page, first), `${first} after its chip was pressed`).toHaveAttribute('aria-pressed', 'false')
+        await expect(groupSays(page, of), `what the head of the group says, with ${first} off`).toHaveText('any')
+      })
+    }
+
+    test('the keyboard reaches the Reset at the foot of the filters, which puts the list back and keeps the keyboard', async ({ page, baseURL }) => {
       await visit(page, baseURL, answered)
       await openWithKeys(page)
       const everything = await counts(page)
 
-      const rows: [first: string, wayBack: string, to: 'Tab' | 'Shift+Tab'][] = [
-        ['brown power', 'Show all power colors', 'Tab'],
-        ['invertebrate', 'Show all foods', 'Tab'],
-        ['bowl nest', 'Show all nest types', 'Tab'],
-        // The beaks' way back stands before them.
-        ['beak pointing left', 'Show all beak directions', 'Shift+Tab'],
-      ]
-      for (const [index, [first, wayBack, to]] of rows.entries()) {
-        await tabTo(page, button(page, first))
-        await page.keyboard.press('Space')
-        await expect.poll(() => counts(page), `${first}: the list is shorter`).not.toEqual(everything)
-        await tabTo(page, button(page, wayBack), to)
-        await page.keyboard.press(index % 2 ? 'Space' : 'Enter')
-        await expect.poll(() => counts(page), `${wayBack}: the whole list again`).toEqual(everything)
-        // The way back is gone with the filter, and the keyboard is on the row's first button.
-        await expect(button(page, wayBack)).toHaveCount(0)
-        await expect(button(page, first)).toBeFocused()
-      }
-
-      for (const key of ['Enter', 'Space']) {
-        await tabTo(page, button(page, 'beak pointing left'), 'Shift+Tab')
+      for (const [index, key] of ['Enter', 'Space'].entries()) {
+        await tabTo(page, tile(page, 'beak pointing left'), index ? 'Shift+Tab' : 'Tab')
         await page.keyboard.press('Space')
         await expect.poll(() => counts(page), 'a beak: the list is shorter').not.toEqual(everything)
         await tabTo(page, reset(page))
@@ -765,33 +1033,42 @@ for (const { name, answered } of VISITS) {
     })
 
     // The Reset of the row under the search row does the same from above the filters. It stands
-    // before them, so Tab goes on from it to the counts, the bonus cards field and the power colours.
+    // before them, so Tab goes on from it to the counts, the foods and the groups after them.
     test('the keyboard reaches the Reset of the row under the search row, which puts the list back and keeps the keyboard', async ({ page, baseURL }) => {
       await visit(page, baseURL, answered)
       await openWithKeys(page)
       const everything = await counts(page)
 
       for (const key of ['Space', 'Enter']) {
-        await tabTo(page, button(page, 'brown power'))
+        await tabTo(page, tile(page, 'brown power'))
         await page.keyboard.press('Space')
+        await expect(tile(page, 'brown power')).toHaveAttribute('aria-pressed', 'true')
         await expect.poll(() => counts(page), 'a power colour: the list is shorter').not.toEqual(everything)
         await tabTo(page, rowReset(page), 'Shift+Tab')
         await page.keyboard.press(key)
         await expect.poll(() => counts(page), `Reset of the row by ${key}: the whole list again`).toEqual(everything)
         await expect(rowReset(page)).toBeFocused()
-        await expect(button(page, 'Show all power colors'), 'the way back of the row of power colours').toHaveCount(0)
+        // Nothing is set any more: the tile is off, the head of its group says so, and no chip is left.
+        await expect(tile(page, 'brown power'), 'the tile of the power colour').toHaveAttribute('aria-pressed', 'false')
+        await expect(groupSays(page, 'power'), 'what the head of the power colours says').toHaveText('any')
+        await expect(setChips(page), 'the chips of what is set').toHaveCount(0)
       }
     })
 
     // The ring is read from the pixels: a picture of the control with the keyboard on it and one
     // without, and the pixels that differ between the two by 3 to 1 or more. What lay there before
     // is what lies around the ring. A control with a ring has such pixels on all four sides of its
-    // middle, two or more deep, and enough of them for a line around seven tenths of its box. A
-    // field of Material's and a list keep the line Material draws under them, which is as wide as the
-    // field. The search field is no field of Material's: it has a ring, inside its edge.
-    // Two tests, so that neither is long: the search field to the foods, and the nests to Reset, which
-    // is the last control however many the form has and wherever a control stands before the nests.
-    for (const [part, first] of [['from the search field to the foods', true], ['from the nests to Reset', false]] as const) {
+    // middle, two or more deep, and enough of them for a line around seven tenths of its box. The
+    // bonus cards field and the "Bird display" list are fields of Material's and keep the line
+    // Material draws under them, which is as wide as the field. The search field and the fields of
+    // a range are no fields of Material's: each has a ring, the search field's inside its edge.
+    // Three tests, so that none is long: the search field to the power colours, the eggs to the
+    // beaks, and the bonus cards field to Reset, which is the last control however many the form has.
+    for (const [part, from, to] of [
+      ['from the search field to the power colours', 'the search field', EGGS[0]],
+      ['from the eggs to the beaks', EGGS[0], 'the bonus cards field'],
+      ['from the bonus cards field to Reset', 'the bonus cards field', null],
+    ] as const) {
       test(`every control ${part} shows where the keyboard is, by a ring or a line that is 3 to 1 against what was there`,
         async ({ page, baseURL }) => {
           await visit(page, baseURL, answered)
@@ -800,46 +1077,46 @@ for (const { name, answered } of VISITS) {
           await page.addStyleTag({ content: 'mat-tooltip-component { visibility: hidden !important }' })
 
           const all = controls(page)
-          // The two tests are about every control between them: the first ends where the second begins.
-          const nests = all.findIndex(({ name: what }) => what === NESTS[0])
-          expect(nests, 'the nests are in the list, after the foods').toBeGreaterThan(0)
-          expect(all[all.length - 1].name, 'and the second ends at the last control').toBe('Reset')
-          const walked = first ? all.slice(0, nests) : all.slice(nests)
-          // The search field is back from where the open filters left the keyboard, and the nests are on from there.
-          await tabTo(page, walked[0].at, first ? 'Shift+Tab' : 'Tab')
-          for (const [index, { name: what, at, field }] of walked.entries()) {
+          // The three tests are about every control between them: each ends where the next begins, and the last at the last control.
+          const [begins, ends] = [from, to].map(name => name === null ? all.length : all.findIndex(({ name: what }) => what === name))
+          expect(begins, `"${from}" is in the list`).toBeGreaterThanOrEqual(0)
+          expect(ends, `"${to}" is in the list, after "${from}"`).toBeGreaterThan(begins)
+          expect(all[all.length - 1].name, 'the last control').toBe('Reset')
+          const walked = all.slice(begins, ends)
+          // The search field is back from where the open filters left the keyboard, and every other control is on from there.
+          await tabTo(page, walked[0].at, begins ? 'Tab' : 'Shift+Tab')
+          for (const [index, control] of walked.entries()) {
             if (index) {
               await suggestionsHear(page)
               await page.keyboard.press('Tab')
             }
-            await expect(at).toBeFocused()
+            await expect(control.at).toBeFocused()
             // The suggestions of the bonus cards field open in the page's next passes and lie at the window's
             // corner until they are at their place: over the field itself, on a phone.
             await suggestionsHear(page)
-            const { strong, sides, box } = await ringOf(page, at)
-
-            if (field) {
-              expect(strong, `${what}: a line as wide as the field`).toBeGreaterThanOrEqual(Math.floor(0.9 * box.width))
-            } else {
-              expect(Math.min(sides.left, sides.right, sides.above, sides.below),
-                `${what}: the ring is two pixels deep on every side (${JSON.stringify(sides)})`).toBeGreaterThanOrEqual(2)
-              expect(strong, `${what}: enough of a ring to go round it`).toBeGreaterThanOrEqual(Math.floor(1.4 * (box.width + box.height)))
-            }
+            await showsTheKeyboard(page, control)
           }
         })
     }
 
-    test('a press with the pointer leaves no ring on the counts and the rulings switch', async ({ page, baseURL }) => {
+    test('a press with the pointer leaves no ring on the counts, on an expansion and on the rulings switch', async ({ page, baseURL }) => {
       await visit(page, baseURL, answered)
       await openWithKeys(page)
       // Put down by the keyboard above; a pointer takes it from here.
       const ringed = (target: Locator) =>
         target.evaluate(el => el.matches(':focus-visible') || getComputedStyle(el).outlineStyle !== 'none')
 
-      for (const of of [...KINDS, ...HABITATS]) {
-        await count(page, of).click()
-        expect(await ringed(count(page, of)), of).toBe(false)
+      // A press takes a kind of card out of the list, and a habitat to its first state.
+      for (const [of, after] of [...KINDS.map(kind => [kind, 'false']), ...HABITATS.map(habitat => [habitat, 'true'])]) {
+        await tile(page, of).click()
+        await expect(tile(page, of), `${of} after the press`).toHaveAttribute('aria-pressed', after)
+        expect(await ringed(tile(page, of)), of).toBe(false)
       }
+      // An expansion is a tile like a count, and a switch that is on from the start.
+      const expansion = tile(page, EXPANSIONS[0])
+      await expansion.click()
+      await expect(expansion).toHaveAttribute('aria-pressed', 'false')
+      expect(await ringed(expansion), EXPANSIONS[0]).toBe(false)
       await rulings(page).click()
       await expect(rulings(page)).toHaveAttribute('aria-checked', 'true')
       expect(await ringed(rulings(page)), 'the rulings switch').toBe(false)
@@ -849,23 +1126,14 @@ for (const { name, answered } of VISITS) {
       await visit(page, baseURL, answered)
       await openWithKeys(page)
 
-      const expansions = select(page, 'Expansions')
-      await expansions.click()
-      await expect(expansions).toHaveAttribute('aria-expanded', 'true')
-      // The list still opens on an option, in Material's shade: that is not the keyboard's place.
-      await expect(page.locator('mat-option.mat-mdc-option-active')).toHaveCount(1)
-      expect(await ringedOptions(page), 'the expansions, opened by a press').toEqual([])
-      // Put away by the pointer as well: a press beside the list, which the layer behind an open list takes,
-      // once the layer is there to take it.
-      await expect(page.locator('.cdk-overlay-backdrop-showing')).toBeVisible()
-      await page.mouse.click(2, 2)
-      await expect(expansions).toHaveAttribute('aria-expanded', 'false')
-
       const displays = display(page)
       await displays.click()
       await expect(displays).toHaveAttribute('aria-expanded', 'true')
+      // The list still opens on an option, in Material's shade: that is not the keyboard's place.
       await expect(page.locator('mat-option.mat-mdc-option-active')).toHaveCount(1)
       expect(await ringedOptions(page), 'the bird displays, opened by a press').toEqual([])
+      // Put away by the pointer as well: a press beside the list, which the layer behind an open list takes,
+      // once the layer is there to take it.
       await expect(page.locator('.cdk-overlay-backdrop-showing')).toBeVisible()
       await page.mouse.click(2, 2)
       await expect(displays).toHaveAttribute('aria-expanded', 'false')
@@ -884,19 +1152,44 @@ for (const { name, answered } of VISITS) {
   })
 }
 
+/** The ring of the form's own controls, as a stylesheet says it: 3px of the look's focus colour, 2px off the control. */
+const RING = { style: 'solid', width: '3px', colour: 'rgb(70, 44, 8)', offset: '2px' }
+
+/** The outline a control is drawn with now. */
+const ringAround = (at: Locator) => at.evaluate(el => {
+  const style = getComputedStyle(el)
+  return { style: style.outlineStyle, width: style.outlineWidth, colour: style.outlineColor, offset: style.outlineOffset }
+})
+
 /**
  * The options of the open list that are drawn with the keyboard's ring, by their first words: a
- * line of 2px in the form's ring colour, inside the option, which the list does not cut off.
+ * line of 3px in the form's ring colour, inside the option, which the list does not cut off.
  */
 function ringedOptions(page: Page): Promise<string[]> {
-  return page.locator('mat-option').evaluateAll(options => options
+  return page.locator('mat-option').evaluateAll((options, ring) => options
     .filter(option => {
       const style = getComputedStyle(option)
-      return style.outlineStyle === 'solid' && style.outlineWidth === '2px' && style.outlineColor === 'rgb(85, 85, 85)'
-        && parseFloat(style.outlineOffset) <= -2
+      return style.outlineStyle === ring.style && style.outlineWidth === ring.width && style.outlineColor === ring.colour
+        && parseFloat(style.outlineOffset) <= -parseFloat(ring.width)
     })
     // A bonus card's suggestion is its name and, with nothing between, what it asks for.
-    .map(option => option.textContent.trim().replace(/\s+/g, ' ').split(/(?<=[a-z])(?=[A-Z])/)[0]))
+    .map(option => option.textContent.trim().replace(/\s+/g, ' ').split(/(?<=[a-z])(?=[A-Z])/)[0]), RING)
+}
+
+/**
+ * Holds a control that has the keyboard to showing it: by a ring that is two pixels deep on every
+ * side of the control's middle and goes round it, or, for a field of Material's, by a line as wide
+ * as the field.
+ */
+async function showsTheKeyboard(page: Page, { name: what, at, field }: Pick<Control, 'name' | 'at' | 'field'>) {
+  const { strong, sides, box } = await ringOf(page, at)
+  if (field) {
+    expect(strong, `${what}: a line as wide as the field`).toBeGreaterThanOrEqual(Math.floor(0.9 * box.width))
+  } else {
+    expect(Math.min(sides.left, sides.right, sides.above, sides.below),
+      `${what}: the ring is two pixels deep on every side (${JSON.stringify(sides)})`).toBeGreaterThanOrEqual(2)
+    expect(strong, `${what}: enough of a ring to go round it`).toBeGreaterThanOrEqual(Math.floor(1.4 * (box.width + box.height)))
+  }
 }
 
 /**
@@ -931,32 +1224,28 @@ async function ringOf(page: Page, target: Locator) {
   for (let y = 0; y < height; y++)
     for (let x = 0; x < width; x++)
       if (drawn(x, y)) strong++
-  // Along a row and a column through the control's middle, on either side of it. The deepest of the
-  // nine nearest the middle counts: a slider's handle sits on its bar, which is as dark as the ring
-  // and two pixels high, so in the row of the bar itself the ring is not told from what was there.
+  // Along the row and the column through the control's middle, on either side of it. Where a
+  // control stands 4px from the next, as a step of a number does, the ring's outermost pixel lies on
+  // the edge of that neighbour, which is nearly the ring's colour, and is not told from what was there.
   const [midX, midY] = [Math.round(box.x + box.width / 2 - clip.x), Math.round(box.y + box.height / 2 - clip.y)]
-  const deepest = (from: number, to: number, at: (i: number, line: number) => boolean) => {
-    let most = 0
-    for (let line = -4; line <= 4; line++) {
-      let deep = 0
-      for (let i = Math.max(0, from); i < to; i++) if (at(i, line)) deep++
-      most = Math.max(most, deep)
-    }
-    return most
+  const deep = (from: number, to: number, at: (i: number) => boolean) => {
+    let pixels = 0
+    for (let i = Math.max(0, from); i < to; i++) if (at(i)) pixels++
+    return pixels
   }
   const inside = (x: number, y: number) => x >= 0 && y >= 0 && x < width && y < height && drawn(x, y)
   const sides = {
-    left: deepest(0, midX, (x, line) => inside(x, midY + line)),
-    right: deepest(midX, width, (x, line) => inside(x, midY + line)),
-    above: deepest(0, midY, (y, line) => inside(midX + line, y)),
-    below: deepest(midY, height, (y, line) => inside(midX + line, y)),
+    left: deep(0, midX, x => inside(x, midY)),
+    right: deep(midX, width, x => inside(x, midY)),
+    above: deep(0, midY, y => inside(midX, y)),
+    below: deep(midY, height, y => inside(midX, y)),
   }
   return { strong, sides, box }
 }
 
-// The buttons that were no buttons take a tap at their middle and just inside either end, with the
-// question still unanswered: at the two usual sizes and at a width between, where the filters stand
-// in the list's place as they do on a phone.
+// The tiles that carry the six counts, and the rulings switch, take a tap at their middle and just
+// inside either end, with the question still unanswered: at the two usual sizes and at a width
+// between, where the filters stand in the list's place as they do on a phone.
 test.describe('on a first visit, the counts and the rulings switch take their own presses', () => {
   const BUTTONS = '.stats-entry, .rulings-toggle'
 
