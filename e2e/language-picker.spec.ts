@@ -1,5 +1,5 @@
 import { Page } from '@playwright/test'
-import { test, expect, tiles, openFilters, languageButton, languagePanel, languageRow, searchBox } from './fixtures'
+import { test, expect, tiles, firstPage, openFilters, languageButton, languagePanel, languageRow, searchBox } from './fixtures'
 import { manyLanguages, withLanguages } from './made-up-languages'
 
 // The language picker: a button among the filters, where the language select stood, and the panel
@@ -55,7 +55,7 @@ const withLanguage = (page: Page) => page.evaluate(() => Array.from(document.que
 async function open(page: Page, address = './') {
   const made = await withLanguages(page, LIST)
   await page.goto(address)
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   expect(made.times(), 'the list of languages was put into the site\'s script').toBe(1)
   await openFilters(page)
   await languageButton(page).click()

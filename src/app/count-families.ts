@@ -1,6 +1,7 @@
 import BonusCards from '../assets/data/bonus.json'
 import HummingbirdCards from '../assets/data/hummingbirds.json'
 import Sides from '../assets/data/bird-side/index.json'
+import { PAGE_PARTS, PagePart } from './bird-card/card-page-parts'
 import type { View } from './bird-sightings/map-frame'
 import { PLATES, ROBBIE, SILHOUETTES, hasPlate } from './store/asset-packs'
 import { birdCards } from './store/card-data'
@@ -162,6 +163,8 @@ export interface Members {
   'bird-part-jump': PartSection
   'bird-part-box': PartSection
   'bird-map-switched': View
+  /** A container of a bird's page that the bar's pair leads to. */
+  'card-page-jump': PagePart
   'search-typed': SearchKind
   /** The display picked in the "Bird display" list, by the list's own value for it. */
   'bird-display': string
@@ -223,6 +226,7 @@ const VALUES: { [F in Family]: () => readonly (string | number)[] } = {
   'bird-part-jump': () => JUMP_SECTIONS,
   'bird-part-box': () => PART_SECTIONS,
   'bird-map-switched': () => MAP_VIEWS,
+  'card-page-jump': () => PAGE_PARTS,
   'search-typed': () => SEARCH_KINDS,
   'bird-display': () => DISPLAY_PACKS,
   'language-picked': () => LANGUAGE_CODES,

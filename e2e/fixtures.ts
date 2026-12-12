@@ -142,10 +142,40 @@ export const drawsCard = (page: Page, id: number | string) =>
   expect(page.locator('.card-page .sheet .card-content .content-wrapper').first(), `the open page draws card ${id}`)
     .toHaveAttribute('style', new RegExp(`/${id}\\.webp`))
 
+/**
+ * The parts of a card's page, as a selector for inside its `.sheet`: the head, the two containers,
+ * and what each container holds, down to the parts of the column beside the card.
+ */
+export const PARTS_OF_A_PAGE = ':scope > *, :scope > .box > *, :scope > .box > .cols > *, :scope > .box > .cols > .rest > *'
+
+/**
+ * The Tab key from where a card's page has the keyboard when it opens, its dialog, to "Back" in its
+ * bar: the first stop in a window narrower than 860px, and in a wider one the second, after the
+ * bar's link to the list.
+ */
+export async function tabToBack(page: Page) {
+  const bar = page.locator('.card-page app-card-page-bar')
+  await page.keyboard.press('Tab')
+  if (page.viewportSize().width >= 860) {
+    await expect(bar.getByRole('link', { name: 'Wingsearch: all cards', exact: true })).toBeFocused()
+    await page.keyboard.press('Tab')
+  }
+  await expect(bar.getByRole('button', { name: 'Back', exact: true })).toBeFocused()
+}
+
 export const searchBox = (page: Page) => page.getByRole('textbox', { name: 'Search birds and bonus cards' })
 
 /** Card tiles in the result grid (birds, hummingbirds, bonus cards; not rulings). */
 export const tiles = (page: Page) => page.locator('.card-grid .card-tile')
+
+/**
+ * How many cards the list's first page holds in the page's window: eighteen, made up to whole rows
+ * of the list, which is twenty where four or five cards stand in a row (a window 660 to 989px wide).
+ */
+export const firstPage = (page: Page) => {
+  const { width } = page.viewportSize()
+  return width >= 660 && width < 990 ? 20 : 18
+}
 
 /** A bird tile by the name printed on it. */
 export const birdTile = (page: Page, name: string) =>
