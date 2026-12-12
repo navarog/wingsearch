@@ -1,7 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { Browser, BrowserContext, Page } from '@playwright/test'
 import { test, expect, expectPath, pressesMissed, searchBox, birdTile, openFilters } from './fixtures'
-import { events, leave, visitor } from './analytics-stand-in'
 import { flatPicture } from './made-up-plate.mjs'
 import { type Shift, watchThePage } from './page-watch'
 
@@ -533,37 +532,9 @@ test('the link is the same in another language, from a filtered list and with an
   expect((await drawn(page)).pictures[0].alt).toBe('Eichelspecht, fan art by Robbie')
 })
 
-// The link leaves the site, and the site counts nothing for it: no event when it is pressed, and
-// nothing new in what a page view says. Pressed here with the press kept from going anywhere.
-test('pressing the links of the part tells Analytics nothing', async ({ browser, baseURL }) => {
-  const told = await visitor(browser, baseURL, 'granted')
-  const { page } = told
-  await players(page, { [WOODPECKER.id]: record(WOODPECKER) })
-  await open(page, WOODPECKER)
-  await expect.poll(() => events(told)).toEqual(['page_view'])
-  await reach(page)
-
-  // Whatever listens on a link hears the press; the browser is kept from following it.
-  await page.evaluate(() => addEventListener('click', event => {
-    if ((event.target as Element).closest('app-fan-art a')) event.preventDefault()
-  }))
-  const links = part(page).locator('a')
-  await expect(links).toHaveCount(4)
-  for (const link of await links.all()) await link.click()
-  // An event the site sends is with the stand-in in the same task as the press. This waits all the same.
-  await page.waitForTimeout(500)
-  expect(events(told), 'what Analytics was told of').toEqual(['page_view'])
-  expect(told.hits.map(hit => [...hit.keys()].filter(key => key.startsWith('ep')).join()), 'parameters of the page view').toEqual([''])
-  // Nothing of the part is in what was sent: not the form, not a player's name.
-  expect(told.attempts.filter(url => /github|issues|Jane|bird-art/i.test(url))).toEqual([])
-  expect(page.context().pages()).toHaveLength(1)
-  await leave(told)
-})
-
 // ---- a first visit ----
 
-// With the cookie question unanswered. The question stands in the list, behind the page of a card,
-// and the part's links are controls like any other: each has to take a press at its middle and just
+// The part's links are controls like any other: each has to take a press at its middle and just
 // inside both ends.
 for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
   test(`on a first visit at ${width}x${height} every link of the part takes its own presses`, async ({ page, isMobile }) => {
@@ -571,8 +542,6 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
     await page.setViewportSize({ width, height })
     await players(page, { [WOODPECKER.id]: record(WOODPECKER) })
     await open(page, WOODPECKER)
-    // The question is unanswered: it stands in the list, which a screen reader is not shown while a page is open.
-    await expect(page.getByRole('button', { name: 'Accept', includeHidden: true })).toHaveCount(1)
     await reach(page)
     await expect(part(page).locator('a')).toHaveCount(4)
     const { tried, missed } = await pressesMissed(page, '.card-page app-fan-art a')

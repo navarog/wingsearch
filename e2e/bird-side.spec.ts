@@ -807,17 +807,17 @@ test('the small “i” opens its box from the keyboard, Escape closes the box a
   await expectPath(page, '')
 })
 
-test('on a first visit, with the cookie question unanswered, every control of the part takes its own press', async ({ page, guard, isMobile }) => {
+test('on a first visit every control of the part takes its own press', async ({ page, guard, isMobile }) => {
   test.setTimeout(180_000)
   const press = (x: number, y: number) => isMobile ? page.touchscreen.tap(x, y) : page.mouse.click(x, y)
-  // The widths at which the cookie question stands in another place of the page behind.
+  // The widths at which the page behind is laid out another way.
   for (const width of isMobile ? [390] : [1280, 1000]) {
     await page.setViewportSize({ width, height: page.viewportSize().height })
     for (const { id, name } of THREE) {
       await open(page, id)
-      expect(await page.evaluate(() => document.cookie), 'the question is unanswered').not.toContain('consent')
+      expect(await page.evaluate(() => document.cookie), 'a first visit: nothing is kept').toBe('')
       // Every "i", every name of the row at the top, the map's button and every link out of the site: each
-      // is what lies at its own middle, also at the foot of the screen, where a question that floats would lie.
+      // is what lies at its own middle, also at the foot of the screen.
       const pressed = await side(page).evaluate(root => {
         // (On a bird that has a map of recorded sightings too, the frame of its two maps has arrows from 761px and
         // none on a narrower screen: an arrow that is not drawn is no control there, and takes no press.)
@@ -1591,37 +1591,6 @@ test('the part asks for no font but its signs’, and no text of it is drawn by 
   // The look finds a sign that no font of the site has: a snowman, in a statement.
   await side(page).locator('[data-fact]').first().evaluate(statement => statement.append('\u2603'))
   expect((await deviceFonts(page, context)).join('\n')).toMatch(/^U\+2603 “\u2603” set in [^\n]+: drawn by [^\n]+$/)
-})
-
-// ---- what the part tells nobody ----
-
-test('with the cookie question answered with Accept, the part tells analytics nothing', async ({ page, context, guard, baseURL }) => {
-  await context.addCookies([{ name: 'consent', value: 'granted', url: baseURL }])
-  const { id } = THREE[0]
-  await open(page, id)
-  await page.waitForLoadState('networkidle')
-  // What the site itself has said to the tag for this page: the commands of a page that was opened.
-  const said = () => page.evaluate(() => ((window as unknown as { dataLayer?: unknown[] }).dataLayer ?? []).length)
-  const before = await said()
-  expect(before, 'the visitor accepted, so the tag is started').toBeGreaterThan(0)
-
-  // Everything a reader can do with the part: open a box and close it, go to a part by its name, see a picture and the map.
-  const button = side(page).locator('button.i').first()
-  await button.scrollIntoViewIfNeeded()
-  await button.click()
-  await expect(openBoxes(page)).toHaveCount(1)
-  await page.keyboard.press('Escape')
-  await side(page).locator('.sx-jump a').nth(6).click()
-  await side(page).locator('svg.rangemap:not(.seenmap)').scrollIntoViewIfNeeded()
-  await expect.poll(() => side(page).locator('svg.rangemap:not(.seenmap) g.rm-b path').count()).toBeGreaterThan(100)
-  await side(page).locator('#sources').scrollIntoViewIfNeeded()
-
-  expect(await said(), 'no command was given to the tag for any of it').toBe(before)
-  // The only other host the page turned to is the analytics tag's, which these tests refuse.
-  const origin = new URL(page.url()).origin
-  const outside = guard.requests.filter(url => !url.startsWith(origin))
-  expect(outside.every(url => /googletagmanager\.com|google-analytics\.com|analytics\.google\.com/.test(url)), outside.join(' ')).toBe(true)
-  expect(outside.filter(url => /bird-side|bird_side|Where%20this/i.test(url))).toEqual([])
 })
 
 // A bird without the part that has a map of its recorded sightings ends its page with that map, in the part's

@@ -2,7 +2,6 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Page } from '@playwright/test'
 import { test, expect } from './fixtures'
-import { visitor, leave, events, heard } from './analytics-stand-in'
 import { FORM_ADDRESS, form, noTabs, tabs, takesPress } from './correction-form'
 import {
   ALPHABETS, ANY_TEXTS_FILE, IN_PLACE_OF, LETTERS, MadeUp, READY_ALPHABETS, TEXTS_FILE, madeUp, markedTexts, reads,
@@ -26,8 +25,8 @@ import { layoutFaults } from './part-layout'
 // every other text is as the part was passed; one request for a bird's texts, and none for a bird
 // the language has no texts of or in English; the mark, its box, the keyboard and the way out; the
 // English texts in place and back, with nothing asked for; a file that comes late, and one that does
-// not come; nothing past its box at the widths where the part's layout changes; a first visit; that
-// Analytics hears nothing; which face draws the letters of each alphabet; and, on every bird that has
+// not come; nothing past its box at the widths where the part's layout changes; a first visit;
+// which face draws the letters of each alphabet; and, on every bird that has
 // the part, that the site finds the texts the builder finds, each written the same way.
 //
 // No test is a test a language: the languages are a list, and a language more adds no test here.
@@ -582,7 +581,7 @@ for (const { slug, id, name } of THREE) {
 
 // ---- a first visit ----
 
-// With the cookie question unanswered nothing is kept and nothing kept is read, so the language is the address's.
+// Nothing is kept on a first visit, so the language is the address's: a language that an address names is shown and not kept.
 const firstVisit = async (page: Page, context: BrowserContext, baseURL: string) => {
   const { id } = THREE[0]
   await reads(context, baseURL, MADE(), undefined, false)
@@ -606,13 +605,12 @@ const firstVisit = async (page: Page, context: BrowserContext, baseURL: string) 
   expect((await tabs(page)).length).toBe(1)
   await swap(page).click()
   await expect(side(page).locator(`#lead h2[lang="${IN_PLACE_OF}"]`)).toHaveCount(1)
-  // The question is still to be answered, and nothing was kept.
+  // Nothing was kept.
   expect(await page.evaluate(() => document.cookie)).toBe('')
-  await expect(page.locator('app-consent')).toHaveCount(1)
   return size
 }
 
-test('on a first visit, with the cookie question unanswered, the mark and each control of its box take a press at their middle', async ({
+test('on a first visit the mark and each control of its box take a press at their middle, and nothing is kept', async ({
   page, context, baseURL, isMobile,
 }) => {
   const size = await firstVisit(page, context, baseURL)
@@ -636,42 +634,6 @@ test.describe('at 1000x800', () => {
     await firstVisit(page, context, baseURL)
   })
 })
-
-// ---- what the part tells nobody ----
-
-for (const consent of [undefined, 'denied', 'granted'] as const) {
-  test(`Analytics is told nothing of the texts, the mark, its buttons and the English texts: ${consent ?? 'unanswered'}`, async ({ browser, baseURL }) => {
-    const { id, name } = THREE[2]
-    const told = await visitor(browser, baseURL, consent)
-    await reads(told.context, baseURL, MADE(), undefined, false)
-    await noTabs(told.page)
-    await told.page.goto(`./card/${id}?lang=${IN_PLACE_OF}`)
-    await expect(mark(told.page)).toHaveCount(1)
-    await expect(told.page.locator('.card-page.arriving')).toHaveCount(0)
-    await told.page.waitForLoadState('networkidle')
-    const before = { attempts: told.attempts.length, events: events(told) }
-
-    await mark(told.page).click()
-    await expect(box(told.page)).toBeVisible()
-    await swap(told.page).click()
-    await expect(swap(told.page)).toHaveAttribute('aria-pressed', 'true')
-    await suggest(told.page).click()
-    await swap(told.page).click()
-    await told.page.keyboard.press('Escape')
-    await expect(box(told.page)).toBeHidden()
-    await told.page.waitForTimeout(300)
-
-    expect(told.attempts.length, 'requests to an analytics host because of the texts').toBe(before.attempts)
-    expect(events(told)).toEqual(before.events)
-    if (consent !== 'granted') expect(told.attempts, 'nothing reaches an analytics host without a yes').toEqual([])
-    expect(heard(told.hits), 'changes of the address the tag heard of').toEqual([])
-    // No request the tag was sent names the texts' folder, and the page's title is the card's, as in every language.
-    expect(told.attempts.filter(url => /bird-texts/.test(url))).toEqual([])
-    expect(await told.page.title()).toMatch(new RegExp(`^${name} .* \\| Wingsearch$`))
-    expect(told.errors).toEqual([])
-    await leave(told)
-  })
-}
 
 // ---- the letters ----
 

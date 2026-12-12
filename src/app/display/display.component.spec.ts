@@ -7,7 +7,6 @@ import { BehaviorSubject, NEVER, Subject, of } from 'rxjs'
 import { DisplayComponent, HOME_TITLE } from './display.component'
 import { selectCard } from '../store/router'
 import { tryRulesPage } from '../store/rules-page'
-import { AnalyticsService } from '../analytics.service'
 import { RouterTestingModule } from '@angular/router/testing'
 import { NO_ERRORS_SCHEMA } from '@angular/core'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
@@ -53,7 +52,6 @@ describe('DisplayComponent title', () => {
         } },
         { provide: Router, useValue: { navigate: () => {}, events: NEVER } },
         { provide: ActivatedRoute, useValue: {} },
-        { provide: AnalyticsService, useValue: { sendEvent: () => {} } },
         { provide: WayBackService, useValue: { leave: () => {} } },
       ]
     })
@@ -133,7 +131,6 @@ describe('DisplayComponent, the list behind a card\'s page', () => {
         } },
         { provide: Router, useValue: { navigateByUrl: () => {}, events: NEVER } },
         { provide: ActivatedRoute, useValue: {} },
-        { provide: AnalyticsService, useValue: { sendEvent: () => {} } },
         { provide: WayBackService, useValue: { leave: () => {} } },
       ]
     })
@@ -221,7 +218,6 @@ describe('DisplayComponent leaving a card', () => {
         } },
         { provide: Router, useValue: router },
         { provide: ActivatedRoute, useValue: {} },
-        { provide: AnalyticsService, useValue: { sendEvent: () => {} } },
         { provide: WayBackService, useValue: { leave } },
         // The lookup the component asks for the words of its note.
         TranslatePipe,
@@ -368,7 +364,6 @@ describe('DisplayComponent suggestion note', () => {
       providers: [
         TranslatePipe,
         provideMockStore({ initialState: { app: initialState } }),
-        { provide: AnalyticsService, useValue: jasmine.createSpyObj('AnalyticsService', ['sendEvent']) },
         { provide: MatDialog, useValue: jasmine.createSpyObj('MatDialog', ['open', 'closeAll', 'getDialogById']) },
       ],
       schemas: [NO_ERRORS_SCHEMA],
