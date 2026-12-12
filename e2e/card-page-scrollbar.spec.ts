@@ -30,8 +30,11 @@ const measure = (page: Page) => page.evaluate(() => {
 
 /** The card's page is open and longer than the window, so that it has a scrollbar to show. */
 async function shown(page: Page, name: string) {
-  await expect(page.locator('.card-page .sheet .card-content .title')).toHaveText(name)
-  await expect.poll(() => page.locator('.card-page').evaluate(el => el.scrollHeight > el.clientHeight)).toBe(true)
+  // The page of the card that was left can be there for a moment yet, on its way out (a bonus card's is a page
+  // too): the page that is waited for is the one whose card has this name.
+  const card = page.locator('.card-page', { has: page.locator('.sheet .card-content .title', { hasText: name }) })
+  await expect(card).toHaveCount(1)
+  await expect.poll(() => card.evaluate(el => el.scrollHeight > el.clientHeight)).toBe(true)
 }
 
 test.beforeEach(async ({ page, isMobile }) => {
