@@ -53,6 +53,10 @@ new_assets/
 # Python files
 __pycache__/
 
+# The texts of the part about the bird in a language: built from i18n/tm/<code>.pages.jsonl by
+# `npm run i18n:pages`, which the build scripts and `npm start` run first, and never committed
+/src/assets/data/bird-texts/
+
 # Browser smoke tests (Playwright) and the visual comparison
 /test-results
 /playwright-report
