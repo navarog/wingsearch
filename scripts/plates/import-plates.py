@@ -91,6 +91,19 @@ stands, and the plate stands on a ground that does not rest on its year). The wo
 quotes are words of a fetched page, and the check of the fetched files finds them there, like
 every quote.
 
+A note can also say how a name is tied, where the plate letters another name than the card's
+(answered on 12 December 2026; NAME_TIES). It gives the name the plate letters ("name", with the
+two readings of the lettering under "readings") and quotes what ties that name to the card's bird,
+and its kind says what the tie rests on: the page that Wikispecies has for the card's bird lists
+the lettered name ("name-tie-list"); the file's own page gives the plate the card's scientific name
+in its own words ("name-tie-page"); only a category of the file's page does ("name-tie-category");
+or the plate's own book gives both names ("name-tie-book"). A leaf of a book that letters no name
+says so ("name-tie-unlettered"): its note has the name its own book gives the bird, quoted from a
+text of that book, and that name in the words of the page Wikispecies has for the card's bird, and
+stands where the name printed on the plate would. The credit then says the name and the tie in one
+sentence. A tie with nothing quoted, a tie to another species than the card's, and a sentence typed
+into the note are refused: a search's table, a line of decisions.json or a finder's word ties no name.
+
 A plate can be held back: it keeps its record, and scripts/plates/decisions.json names it under
 "held" with the reason. A plate that is held back has no picture in the pack, no credit and no
 place in the index, and this script takes its picture out of the pack if it finds it there. To
@@ -1000,9 +1013,10 @@ def read_problems(record):
         found.append('"scan.cite": the citation the institution in "scan.by" asks for')
     if not found:
         found += shown_problems(record)
-    if from_a_book(record) and not any(isinstance(entry, dict) and entry.get('on') == 'plate' and text(entry.get('words'))
-                                       for entry in read.get('name') or [] if isinstance(read.get('name'), list)):
-        found.append('"read.name": the name the plate prints for its bird, marked "on": "plate"')
+    if from_a_book(record) and not unlettered(record) and not any(isinstance(entry, dict) and entry.get('on') == 'plate' and text(entry.get('words'))
+                                                                   for entry in read.get('name') or [] if isinstance(read.get('name'), list)):
+        found.append(f'"read.name": the name the plate prints for its bird, marked "on": "plate"; a leaf that letters no name says so '
+                     f'in a note ("{NAME_TIE_UNLETTERED}"), with the name its own book gives the bird')
     if record.get('ground') == DIED_BY_1955 and not found:
         # Both years of this ground are read on a fetched page, and the record says on which: a field of
         # the plate's own page, another fetched page ("in": its address), or the plate itself ("on").
@@ -1429,7 +1443,19 @@ SCAN_CUTS_FIGURE = 'scan-cuts-figure'    # the scan ends before the figure does
 SEX_FROM_PLUMAGE = 'sex-from-plumage'    # the plate shows the female alone, and nothing says so: read from the plumage
 MAKER_UNSURE = 'maker-unsure'            # the print names its maker in a line that was not read for certain
 YEAR_NOT_KNOWN_NOTE = 'year-not-known'   # no fetched page and no lettering gives the plate's year
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, MAKER_UNSURE, YEAR_NOT_KNOWN_NOTE)
+# How a name is tied, where the plate letters another name than the card's (answered on 12 December 2026). Each
+# kind says what the tie rests on, and the credit says the lettered name and the tie in one sentence.
+NAME_TIE_LIST = 'name-tie-list'          # the page of Wikispecies for the card's bird lists the name the plate letters
+NAME_TIE_PAGE = 'name-tie-page'          # the file's own page gives the plate the card's scientific name, in its own words
+NAME_TIE_CATEGORY = 'name-tie-category'  # only a category of the file's own page ties the plate to the card's bird
+NAME_TIE_BOOK = 'name-tie-book'          # the plate's own book gives the lettered name and the card's scientific name
+NAME_TIE_UNLETTERED = 'name-tie-unlettered'  # the leaf letters no name: its own book names the bird, and Wikispecies lists that name
+NAME_TIES = (NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED)
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, MAKER_UNSURE, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED)
+# The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
+WIKISPECIES = 'https://species.wikimedia.org/wiki/'
+# The field under which a record quotes a category of a file's page at Wikimedia Commons.
+CATEGORY_FIELD = 'category'
 # The edges of a scan, each with where a figure's box [left, top, right, bottom] touches it in a scan of [width, height].
 EDGES = {'left': lambda box, size: box[0] == 0, 'top': lambda box, size: box[1] == 0,
          'right': lambda box, size: box[2] == size[0], 'bottom': lambda box, size: box[3] == size[1]}
@@ -1507,6 +1533,134 @@ def maker_problems(record):
     return [f'"artist": the print letters who made it ({"; ".join(lines)}), and the credit names {text(record.get("artist"))}, whom '
             f'that line does not name. A credit names the one the plate prints as its maker; where the print\'s line could not be '
             f'read for certain, the record says so in a note ("{MAKER_UNSURE}") and quotes no name from it']
+
+
+def unlettered(record):
+    """Whether the record says, in a note, that its leaf letters no name for its bird (NAME_TIE_UNLETTERED)."""
+    notes = record.get('notes')
+    return isinstance(notes, list) and any(isinstance(note, dict) and note.get('kind') == NAME_TIE_UNLETTERED for note in notes)
+
+
+def lettered(words):
+    """A name as it is compared with a plate's lettering and with a list of names: small letters without the marks
+    over them, the joined letters written out, and no hyphen, full stop or comma (NOVÆ-HOLLANDIÆ is novaehollandiae)."""
+    return re.sub(r'\s+', ' ', re.sub(r'[-.,]', '', unmarked(plain(words)).replace('œ', 'oe'))).strip()
+
+
+def name_tie_problems(record, note, kinds):
+    """A note on how the plate's name is tied to the card's bird (NAME_TIES): the name the plate letters, as each of
+    two readers read it, and the words of a fetched page that tie it. The kind says what the tie rests on, and the
+    quotes are held to it: the page Wikispecies has for the card's scientific name, with the lettered name in its
+    words; the file's own page, with the card's scientific name in the words of a field that is no category; a
+    category of that page alone; or a text of the plate's own book, with both names. A leaf of a book that letters no
+    name at all (NAME_TIE_UNLETTERED) has the name its own book gives the bird, quoted from a text of that book, and
+    that name in the words of the page Wikispecies has for the card's bird. A tie to another name than the card's
+    scientific name is no tie, and neither is anything that is not quoted from a fetched page."""
+    kind, found = note['kind'], []
+    name, scientific = text(note.get('name')), text(record.get('scientific'))
+    on_the_plate = [text(entry.get('words')) for entry in (record.get('read') or {}).get('name') or []
+                    if isinstance(entry, dict) and entry.get('on') == 'plate']
+    if not name:
+        found.append(f'"notes" ({kind}): "name", the name the plate letters for its bird, which the credit gives' if kind != NAME_TIE_UNLETTERED
+                     else f'"notes" ({kind}): "name", the name the plate\'s own book gives its bird, which the credit gives')
+    elif lettered(name) in (lettered(scientific), lettered(text(record.get('bird')))):
+        found.append(f'"notes" ({kind}): {name!r} is a name of the card itself, and a note on how a name is tied is for another name '
+                     f'than the card\'s: leave the note out')
+    readings = note.get('readings')
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", the plate\'s lettering of the name as each of two readers read it: two readings' if kind != NAME_TIE_UNLETTERED
+                     else f'"notes" ({kind}): "readings", what each of two readers found lettered on the leaf, in plain words: two readings')
+    elif kind == NAME_TIE_UNLETTERED:
+        if name and any(lettered(name) in lettered(reading) for reading in readings):
+            found.append(f'"notes" ({kind}): a reading of the leaf holds {name!r}, so the leaf letters the name: the note is one of '
+                         f'{", ".join(other for other in NAME_TIES if other != kind)}')
+        if on_the_plate:
+            found.append(f'"notes" ({kind}): the record quotes a name as printed on the plate ("read.name", "on": "plate"), so the '
+                         f'leaf letters one: the note is for a leaf that letters no name')
+    elif name and not all(lettered(name) in lettered(reading) for reading in readings):
+        found.append(f'"notes" ({kind}): the two readings of the plate\'s lettering do not both hold {name!r}: the credit gives '
+                     f'the name as both readers read it')
+    elif name and not any(lettered(name) in lettered(words) for words in on_the_plate):
+        found.append(f'"notes" ({kind}): "read.name" quotes no lettering of the plate ("on": "plate") that holds {name!r}: the name '
+                     f'the credit gives is a name the record quotes as read on the plate')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    holds = lambda quote, words: plain(words) in plain(quote['words'])
+    commons = (record.get('source') or {}).get('name') == COMMONS
+    if unquoted or not scientific:
+        pass
+    elif kind == NAME_TIE_LIST:
+        page = WIKISPECIES + scientific.replace(' ', '_')
+        if not all(text(quote.get('in')) == page and 'field' not in quote for quote in quotes):
+            found.append(f'"notes" ({kind}): the words quoted are of the page Wikispecies has for the card\'s bird ("in": {page}), and '
+                         f'of no other page: a list of names ties a name to the bird whose list it is')
+        elif name and not any(lettered(name) in lettered(quote['words']) for quote in quotes):
+            found.append(f'"notes" ({kind}): the words quoted from the page of Wikispecies for {scientific} do not hold {name!r}, the '
+                         f'name the plate letters: the list ties no other name')
+    elif kind in (NAME_TIE_PAGE, NAME_TIE_CATEGORY):
+        own = [entry for entry in (record.get('read') or {}).get('name') or []
+               if isinstance(entry, dict) and text(entry.get('field')) and text(entry.get('field')) != CATEGORY_FIELD
+               and 'in' not in entry and 'on' not in entry and scientific in text(entry.get('words'))]
+        if not commons:
+            found.append(f'"notes" ({kind}): the note is for a file of {COMMONS}, whose own page speaks of the one plate; a plate from '
+                         f'a book is tied by its book ("{NAME_TIE_BOOK}") or by a list of names ("{NAME_TIE_LIST}")')
+        elif not all(text(quote.get('field')) and 'in' not in quote for quote in quotes):
+            found.append(f'"notes" ({kind}): the words quoted are of the file\'s own page, each with its field ("field"), and of no other page')
+        elif kind == NAME_TIE_PAGE and not any(quote['field'] != CATEGORY_FIELD and holds(quote, scientific) for quote in quotes):
+            found.append(f'"notes" ({kind}): no words quoted from a field of the file\'s page give the card\'s scientific name, {scientific}: '
+                         f'a tie to another name is no tie to the card\'s bird; where only a category of the page gives it, the note is "{NAME_TIE_CATEGORY}"')
+        elif kind == NAME_TIE_CATEGORY and not all(quote['field'] == CATEGORY_FIELD for quote in quotes):
+            found.append(f'"notes" ({kind}): the note quotes categories of the file\'s page ("field": "{CATEGORY_FIELD}") and nothing else: '
+                         f'it says that only a category ties the plate to the card\'s bird')
+        elif kind == NAME_TIE_CATEGORY and not any(holds(quote, scientific) for quote in quotes):
+            found.append(f'"notes" ({kind}): no category quoted gives the card\'s scientific name, {scientific}: a category of another '
+                         f'bird ties nothing to the card\'s')
+        elif kind == NAME_TIE_CATEGORY and own:
+            found.append(f'"notes" ({kind}): the record quotes words of the file\'s page that give the card\'s scientific name in the '
+                         f'field {own[0]["field"]} ("read.name"), so a category is not all that ties the plate: the note is "{NAME_TIE_PAGE}"')
+    elif kind == NAME_TIE_BOOK:
+        item = ARCHIVE_ITEM.fullmatch(text((record.get('source') or {}).get('page')))
+        of_the_book = lambda quote: bool(item) and 'field' not in quote and (f'/items/{item.group(1)}/' in text(quote.get('in'))
+                                                                          or text(quote.get('in')).startswith(f'https://archive.org/stream/{item.group(1)}'))
+        if not from_a_book(record):
+            found.append(f'"notes" ({kind}): the note is for a plate from a book, which its own book ties to a name')
+        elif not all(of_the_book(quote) for quote in quotes):
+            found.append(f'"notes" ({kind}): the words quoted are of a text of the plate\'s own book ("in": its address, a file of '
+                         f'{item.group(1) if item else "the book"} at the Internet Archive), and of no other text')
+        elif not any(holds(quote, scientific) for quote in quotes):
+            found.append(f'"notes" ({kind}): no words quoted from the plate\'s own book give the card\'s scientific name, {scientific}: '
+                         f'a tie to another name is no tie to the card\'s bird')
+        elif name and not any(lettered(name) in lettered(quote['words']) for quote in quotes):
+            found.append(f'"notes" ({kind}): no words quoted from the plate\'s own book hold {name!r}, the name the plate letters')
+    elif kind == NAME_TIE_UNLETTERED:
+        item = ARCHIVE_ITEM.fullmatch(text((record.get('source') or {}).get('page')))
+        page = WIKISPECIES + scientific.replace(' ', '_')
+        of_the_book = lambda quote: bool(item) and 'field' not in quote and (f'/items/{item.group(1)}/' in text(quote.get('in'))
+                                                                          or text(quote.get('in')).startswith(f'https://archive.org/stream/{item.group(1)}'))
+        listed = lambda quote: 'field' not in quote and text(quote.get('in')) == page
+        if not from_a_book(record):
+            found.append(f'"notes" ({kind}): the note is for a leaf of a book, whose own book names the bird where the leaf letters no name')
+        elif not all(of_the_book(quote) or listed(quote) for quote in quotes):
+            found.append(f'"notes" ({kind}): the words quoted are of a text of the plate\'s own book ("in": its address, a file of '
+                         f'{item.group(1) if item else "the book"} at the Internet Archive) and of the page Wikispecies has for the '
+                         f'card\'s bird ("in": {page}), and of no other page')
+        elif name and not any(of_the_book(quote) and lettered(name) in lettered(quote['words']) for quote in quotes):
+            found.append(f'"notes" ({kind}): no words quoted from the plate\'s own book hold {name!r}, the name the credit says the book gives the bird')
+        elif name and not any(listed(quote) and lettered(name) in lettered(quote['words']) for quote in quotes):
+            found.append(f'"notes" ({kind}): the words quoted from the page of Wikispecies for {scientific} do not hold {name!r}: '
+                         f'the list ties no other name to the card\'s bird')
+    if 'printedName' in record or 'nameOfAnother' in record:
+        found.append(f'"notes" ({kind}): the credit says one thing of the plate\'s name: this note, which says what ties the name, or '
+                     f'"{"printedName" if "printedName" in record else "nameOfAnother"}", and not both')
+    if sum(other in NAME_TIES for other in kinds) > 1:
+        found.append(f'"notes" ({kind}): one note on how the plate\'s name is tied: the kind says what the tie rests on')
+    if ANOTHER_BIRD in kinds:
+        found.append(f'"notes" ({kind}): a plate whose own page says that it shows another bird than the card\'s ("{ANOTHER_BIRD}") is '
+                     f'tied to the card by no name')
+    if set(note) - {'kind', 'name', 'readings', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "name", "readings" and "quotes", and nothing else')
+    return found
 
 
 def notes_problems(record):
@@ -1607,6 +1761,9 @@ def notes_problems(record):
                              f'year is not known; such a plate stands on a ground that does not ({", ".join(GROUNDS_WITHOUT_THE_YEAR)}) or on a licence alone')
             if set(note) - {'kind', 'read'}:
                 found.append(f'"notes" ({kind}): the kind and "read", and nothing else')
+        elif kind in NAME_TIES:
+            # The name the plate letters and what ties it to the card's bird, quoted.
+            found += name_tie_problems(record, note, kinds)
     if text(record.get('date')) == YEAR_NOT_KNOWN and YEAR_NOT_KNOWN_NOTE not in kinds:
         found.append(f'"notes": a record whose date is "{YEAR_NOT_KNOWN}" has the note "{YEAR_NOT_KNOWN_NOTE}", with what was read for the year')
     return found
@@ -1617,7 +1774,7 @@ def notes_credit(record):
 
     Every note of the record is here, in the record's order, so that the site says each. The year that is not known
     stands where the year stands ("year": "year not known"), and its note has nothing more to give."""
-    given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role'}
+    given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', **{kind: 'name' for kind in NAME_TIES}}
     notes = [{'kind': note['kind'], **({given[note['kind']]: note[given[note['kind']]].strip()} if note['kind'] in given else {})}
              for note in notes_of(record)]
     return notes or None

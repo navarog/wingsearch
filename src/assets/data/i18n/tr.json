@@ -5097,6 +5097,21 @@
     },
     "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird with the paper, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.": {
       "Translated": null
+    },
+    "The plate letters this bird {name}, a name that Wikispecies, which volunteers write, lists for this card's bird.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}, and the page of this plate gives it this card's scientific name.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}, and only a category of the page of this plate ties it to this card's bird.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}, and its own book also gives it this card's scientific name.": {
+      "Translated": null
+    },
+    "The plate bears no name. Its book names the bird {name}, which Wikispecies, written by volunteers, lists for this card's bird.": {
+      "Translated": null
     }
   },
   "parameters": {

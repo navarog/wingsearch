@@ -87,6 +87,13 @@ and the import holds the box to touching the edge the note names. The import rea
 this script reads the size of the fetched scan from the file's own header: the edge the box
 touches is then an edge of the scan as it was fetched, and not of a size somebody typed.
 
+A note can say how a name is tied, where the plate letters another name than the card's (answered
+on 12 December 2026). Its quotes are looked up like every note's: on the page Wikispecies has for the
+card's bird, on the file's own page, or in a text of the plate's own book. One kind says that only
+a category of the file's page ties the plate to the card's bird ("name-tie-category"), and for that
+kind words that stand somewhere on the page are not enough: each quoted category has to be one of
+the categories the fetched page is filed under, whole, as the list at the page's foot names them.
+
 Words that a record quotes from the plate itself ("on": "plate": the line that names who drew it,
 the name under the bird) are printed in the picture and in no text. This script counts them and
 does not read them; they are for a reader with the picture at hand.
@@ -125,6 +132,15 @@ def page_words(raw):
     page = re.sub(r'(?is)<(script|style)\b.*?</\1\s*>', ' ', page)
     tooltips = re.findall(r'(?is)\stitle="([^"]*)"', page)
     return html.unescape(re.sub(r'(?s)<[^>]*>', ' ', page) + ' ' + ' '.join(tooltips))
+
+
+def categories(raw):
+    """The categories a file page of Wikimedia Commons is filed under, as the list at the page's foot names them.
+    The hidden ones, which are the site's own housekeeping, are in another list and are left out."""
+    if raw[:2] == b'\x1f\x8b':
+        raw = gzip.decompress(raw)
+    block = re.search(r'(?s)<div id="mw-normal-catlinks"[^>]*>(.*?)</div>', raw.decode('utf-8', 'replace'))
+    return [html.unescape(name) for name in re.findall(r'title="Category:([^"]+)"', block.group(1))] if block else []
 
 
 def versions(raw):
@@ -343,6 +359,26 @@ def main():
                                 f'{said}: the edge the figure\'s box touches is an edge of the scan as it was fetched '
                                 f'({record["fetched"]["rendition"]["address"]})')
 
+    # A note that says that only a category of the file's page ties the plate to the card's bird quotes the category,
+    # and each quoted category is one the fetched page is filed under, whole: not words that stand somewhere on it.
+    filed = 0
+    for key, record in records.items():
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != 'name-tie-category':
+                continue
+            path = found.get(((record.get('fetched') or {}).get('page') or {}).get('sha256'))
+            if path is None:
+                continue    # the missing file is named above
+            under = categories(path.read_bytes())
+            for entry in note.get('quotes') or []:
+                if not isinstance(entry, dict):
+                    continue
+                filed += 1
+                if entry.get('words') not in under:
+                    problems.append(f'{key} notes (name-tie-category): {entry.get("words")!r} is no category the fetched page is filed under '
+                                    f'({"; ".join(under) or "it names none"}): the note says that a category ties the plate to the card\'s bird, '
+                                    f'and quotes the category as the page names it ({record["fetched"]["page"]["address"]})')
+
     words_of, fields_of, checked = {}, {}, 0
     for who, address, words, field in quotes(records, decisions):
         if address not in by_address:
@@ -505,7 +541,8 @@ def main():
           f'{embedded_quoted} rows of embedded data that records quote are rows of the tables on their pages; {copyright_rows} rows of those '
           f'tables speak of a copyright, and each is quoted by its record or is of a plate that is held back. '
           f'{histories} file histories list the number of versions their records say.'
-          + (f' {measured} scans have the size the notes on a figure that the scan cuts say.' if measured else ''))
+          + (f' {measured} scans have the size the notes on a figure that the scan cuts say.' if measured else '')
+          + (f' {filed} categories that notes quote for a name\'s tie are categories their pages are filed under.' if filed else ''))
 
 
 if __name__ == '__main__':

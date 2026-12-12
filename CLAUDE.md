@@ -1539,6 +1539,36 @@ a name in the note on a maker's line that was not read for certain;
 and a year that is not known on a ground that rests on the year,
 beside a year and without its note.
 It holds the import's check of the credits file to failing on a credit that has lost a note of its record.
+It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
+each in its form,
+which passes with the name in its credit,
+the two kinds of a file of Wikimedia Commons on changed copies of files of the pack.
+It holds the import to refusing such a note with nothing quoted from a fetched page,
+with the list of another species,
+with a list or a book that does not have the name the plate letters,
+with words that give another scientific name,
+with a category of another bird,
+with a page that is no page its kind names,
+with a line or a sentence typed into it,
+with one reading,
+with a name the record does not quote as read on the plate,
+beside `printedName` and beside `another-bird`,
+and a leaf of a book that letters no name without the note that says so.
+It runs `check-fetched.py` on a folder it makes with such notes:
+quoted words that the fetched page of Wikispecies or the text of the plate's book does not hold are refused,
+and so is a quoted category that the made-up file page is not filed under,
+or has only among its hidden categories.
+It holds a file found by the bird's name whose page gives only another name to the two steps of before or to a `name-tie-list` note,
+a plate from a book that prints neither name of its card to a line under `species` or to such a note,
+and a file that only a category ties and that letters another name to saying so,
+with the three files from before the note typed.
+It reads every list of the folder's README that names plates with a fault that stays,
+and fails on a plate without its fault's sentence,
+on a count that is not the list's,
+on a list that does not say when it was answered,
+on a bird that is not the card's,
+on a plate named twice,
+on a plate whose record pins no edit and on one without its row of the table of edited plates.
 It runs the import on a plate of the pack from a book whose edit takes the background away,
 with a row of the list of painted scenes that is made up for its leaf:
 which passes with the edit's words in its credit and no word for a scene that the cut left out,
@@ -13033,6 +13063,43 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the credit says "year not known" where the year stands,
   the note names what was read,
   and the plate stands on a ground that does not rest on its year (`artist` or `cc0`) or on a licence alone.
+  **A credit says how a name is tied** (answered on 12 December 2026).
+  Where a plate letters another name than its card's,
+  a note of the record can say what ties that name to the card's bird,
+  with every piece quoted from a fetched page,
+  and the note's kind names what the tie rests on.
+  `name-tie-list`: the page that Wikispecies has for the card's bird lists the name the plate letters.
+  `name-tie-page`: words of the file's own page, in a field that is no category, give the card's scientific name.
+  `name-tie-category`: only a category of the file's page gives it; the note quotes the category and nothing else, and the credit says that only a category ties the plate.
+  `name-tie-book`: a text of the plate's own book gives the name the plate letters and the card's scientific name.
+  `name-tie-unlettered`:
+  the leaf of a book letters no name;
+  the note has the name its own book gives the bird,
+  quoted from a text of that book,
+  and that name in the words of the page Wikispecies has for the card's bird.
+  Each note has the name, which the credit prints, and two readings: of the plate's lettering of the name, or for a leaf without lettering what each of two readers found on it.
+  The credit says in one sentence which name the plate letters, or that it letters none, and what ties the name (the five `NOTE_NAME_TIE_` constants of `plates.service.ts`).
+  The import refuses a tie with nothing quoted from a fetched page,
+  a tie to the list of another species or to another scientific name than the card's,
+  a page that is not the one the kind names,
+  anything in the note beyond its name,
+  its readings and its quotes,
+  a name the record does not quote as read on the plate,
+  and such a note beside `printedName`,
+  `nameOfAnother` or `another-bird`.
+  `check-fetched.py` refuses quoted words that the fetched page does not hold, and a quoted category that the fetched page is not filed under.
+  The ways a name was tied before stand:
+  the words of a file's own page,
+  the two steps that end at `scripts/species/wikidata.json`,
+  the line under `species` for a plate from a book,
+  `printedName` and `nameOfAnother`.
+  A file that comes in after the rule,
+  that only a category ties and that letters another name has the note `name-tie-category`;
+  `test/plates.test.mjs` types the three files of the pack that came in before it (cards 256, 459 and 612).
+  No plate came in with these kinds themselves.
+  **A plate can come in as it was shown, with a fault that stays** (answered on 11 December 2026 for seven plates and on 12 December 2026 for those that were shown then).
+  To the import and to the tool it is a plate like any other: its record pins its edit, its picture is made again byte for byte, and no check of a picture asks less of it.
+  The folder's README names each such plate in a list under a line that counts them and says when it was answered, with the fault that stays, and `test/plates.test.mjs` holds every such list to that.
   A credit names the one the plate prints as its maker:
   where a record quotes a line of the print that says who made it,
   the import refuses a credit that names somebody else,
