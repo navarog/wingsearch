@@ -1,0 +1,857 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Troglodytes troglodytes",
+ "common": "Eurasian Wren",
+ "card": {
+  "id": 510,
+  "common": "Eurasian Wren",
+  "set": "promoEurope",
+  "points": 3.0,
+  "wingspan_cm": 15,
+  "egg_limit": 4.0,
+  "nest": "wild",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Per unit weight, the wren can sing ten times louder than a rooster.",
+  "power": "When another player plays a bird that has a “When Played” (white) ability, gain 1 [die] from the birdfeeder.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1873-2",
+   "leaf": 257,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     257,
+     0
+    ],
+    [
+     257,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "unnumbered page",
+     "text_layer": "TROGLODYTES EUROPAMUS. Common Wren.",
+     "text": "TROGLODYTES EUROPÆUS. Common Wren.",
+     "differences": [
+      {
+       "text_layer": "EUROPAMUS.",
+       "scan": "EUROPÆUS."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Troglodytes Europæus”, “Common Wren”: the card’s bird under an older scientific name",
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n256/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 257,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     257,
+     9
+    ],
+    [
+     257,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "unnumbered page",
+     "text_layer": "As it is the habit of the Wren to frequent holes and caverns, hollow stems of decayed trees, and to build round dome-shaped structures for the purpose of roosting in during the long and severe nights of winter, the generic appellation of Trog/odytes assigned to it is not inappropriate.",
+     "text": "As it is the habit of the Wren to frequent holes and caverns, hollow stems of decayed trees, and to build round dome-shaped structures for the purpose of roosting in during the long and severe nights of winter, the generic appellation of Troglodytes assigned to it is not inappropriate.",
+     "differences": [
+      {
+       "text_layer": "Trog/odytes",
+       "scan": "Troglodytes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n256/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 257,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     257,
+     12
+    ],
+    [
+     257,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "unnumbered page",
+     "text_layer": "The Wren is a cheery little bird, which in its disposition exhibits two very opposite features—shyness and familiarity. ‘The former is shown by the way it retires from man by diving into the thicket and, mouse-like, running under and between the herbage, entering a furze-brake on one side and making its exit at the other, or by creeping through the interstices in a stone wall, and flying unseen to a distance.",
+     "text": "The Wren is a cheery little bird, which in its disposition exhibits two very opposite features—shyness and familiarity. The former is shown by the way it retires from man by diving into the thicket and, mouse-like, running under and between the herbage, entering a furze-brake on one side and making its exit at the other, or by creeping through the interstices in a stone wall, and flying unseen to a distance.",
+     "differences": [
+      {
+       "text_layer": "‘The former",
+       "scan": "The former"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n256/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 257,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     257,
+     15
+    ],
+    [
+     257,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "unnumbered page",
+     "text_layer": "Its familiarity, on the other hand, is exhibited in its frequently perching in his immediate presence on some upright spray or stone, and pouring forth its sprightly warbling song: this ended, its engagements during the next few minutes are among the flowers of the garden, the interior of the greenhouse, the barn, or perchance the pigstye.",
+     "text": "Its familiarity, on the other hand, is exhibited in its frequently perching in his immediate presence on some upright spray or stone, and pouring forth its sprightly warbling song: this ended, its engagements during the next few minutes are among the flowers of the garden, the interior of the greenhouse, the barn, or perchance the pigstye.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n256/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 257,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     257,
+     19
+    ],
+    [
+     257,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "unnumbered page",
+     "text_layer": "The neighbourhood of the ground appears to be its proper province; for, its wing-powers being limited, it seldom resorts to the branches of the high trees, and rarely flies high in the air; hence the Martin, which builds under the eaves, and the Wren which enters by the study window, are the very antipodes of each other in their habits and modes of life; yet the two birds partake of the same kind of food, for both are insect-eaters—the migratory Martin living on winged aérial creatures, and the stationary Wren on those frequenting interstices in the bark, of which spiders and their eggs form no inconsiderable part.",
+     "text": "The neighbourhood of the ground appears to be its proper province; for, its wing-powers being limited, it seldom resorts to the branches of the high trees, and rarely flies high in the air; hence the Martin, which builds under the eaves, and the Wren which enters by the study window, are the very antipodes of each other in their habits and modes of life; yet the two birds partake of the same kind of food, for both are insect-eaters—the migratory Martin living on winged aërial creatures, and the stationary Wren on those frequenting interstices in the bark, of which spiders and their eggs form no inconsiderable part.",
+     "differences": [
+      {
+       "text_layer": "aérial",
+       "scan": "aërial"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n256/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 257,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     257,
+     25
+    ],
+    [
+     257,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "unnumbered page",
+     "text_layer": "The Wren, then, is the familiar bird, equally known to the wealthiest noble and to the inmate of the most remote Highland bothy.",
+     "text": "The Wren, then, is the familiar bird, equally known to the wealthiest noble and to the inmate of the most remote Highland bothy.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n256/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 257,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     257,
+     26
+    ],
+    [
+     257,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "unnumbered page",
+     "text_layer": "Persons living at the Land’s End, and those who dwell in the Outer Hebrides, are alike cheered by its presence, amused by its peculiar actions, and charmed with its oft-repeated song.",
+     "text": "Persons living at the Land’s End, and those who dwell in the Outer Hebrides, are alike cheered by its presence, amused by its peculiar actions, and charmed with its oft-repeated song.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n256/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 257,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     257,
+     36
+    ],
+    [
+     257,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "unnumbered page",
+     "text_layer": "In these and many other situations the Wren builds its artfully formed domed structures, either for the purpose of depositing its eggs, or for a roosting-place for the male; for doubtless the number of nests which are made in a garden where there is but a single pair of Wrens is for both these purposes.",
+     "text": "In these and many other situations the Wren builds its artfully formed domed structures, either for the purpose of depositing its eggs, or for a roosting-place for the male; for doubtless the number of nests which are made in a garden where there is but a single pair of Wrens is for both these purposes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n256/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 257,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     257,
+     39
+    ],
+    [
+     257,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "unnumbered page",
+     "text_layer": "The cock-nests, as they are very generally called in England, are less neatly constructed than those im which the act of incubation is performed; they are also less complete, being seldom lined with finer materials or feathers.",
+     "text": "The cock-nests, as they are very generally called in England, are less neatly constructed than those in which the act of incubation is performed; they are also less complete, being seldom lined with finer materials or feathers.",
+     "differences": [
+      {
+       "text_layer": "those im which",
+       "scan": "those in which"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n256/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 257,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     257,
+     44
+    ],
+    [
+     257,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "unnumbered page",
+     "text_layer": "First, then, the Common Wren inhabits all parts of Europe, but does not visit Iceland, as stated by Yarrell and Morris.",
+     "text": "First, then, the Common Wren inhabits all parts of Europe, but does not visit Iceland, as stated by Yarrell and Morris.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n256/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 257,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     257,
+     46
+    ],
+    [
+     257,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 257,
+     "page": "unnumbered page",
+     "text_layer": "Our bird also visits North Africa, but not India, its place in that part of the world being filled by the 7. Mpalensis and T. punctatus of the Himalayas.",
+     "text": "Our bird also visits North Africa, but not India, its place in that part of the world being filled by the T. Nipalensis and T. punctatus of the Himalayas.",
+     "differences": [
+      {
+       "text_layer": "the 7. Mpalensis",
+       "scan": "the T. Nipalensis"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n256/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n256/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest8",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 258,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     258,
+     37
+    ],
+    [
+     258,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 258,
+     "page": "unnumbered page",
+     "text_layer": "The eggs are from six to nine in number, of a fleshy-white colour, sparingly spotted and speckled with reddish brown.",
+     "text": "The eggs are from six to nine in number, of a fleshy-white colour, sparingly spotted and speckled with reddish brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n257/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n257/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name3",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 258,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     258,
+     39
+    ],
+    [
+     258,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 258,
+     "page": "unnumbered page",
+     "text_layer": "For a singularly interesting and detailed account of the manner in which this bird constructs its nest, and of the number of times the young birds were fed during the course of a single day, amounting to no less than 278, I must refer my readers to the notes communicated by Mr. Weir to Mr. Macgillivray, and which will be found at pages 24 to 30 of the third volume of his ‘ History of British Birds.’ In like manner I must refer them to vol. i. p. 349 of Mr. Thompson’s ‘ Natural History of Ireland,’ for an account of the superstitious and other customs connected with this bird in that country.",
+     "text": "For a singularly interesting and detailed account of the manner in which this bird constructs its nest, and of the number of times the young birds were fed during the course of a single day, amounting to no less than 278, I must refer my readers to the notes communicated by Mr. Weir to Mr. Macgillivray, and which will be found at pages 24 to 30 of the third volume of his ‘History of British Birds.’ In like manner I must refer them to vol. i. p. 349 of Mr. Thompson’s ‘Natural History of Ireland,’ for an account of the superstitious and other customs connected with this bird in that country.",
+     "differences": [
+      {
+       "text_layer": "‘ History",
+       "scan": "‘History"
+      },
+      {
+       "text_layer": "‘ Natural",
+       "scan": "‘Natural"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n257/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n257/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sexes1",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 258,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     258,
+     45
+    ],
+    [
+     258,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 258,
+     "page": "unnumbered page",
+     "text_layer": "The only difference in the outward appearance of the sexes is the somewhat smaller size of the female.",
+     "text": "The only difference in the outward appearance of the sexes is the somewhat smaller size of the female.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n257/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n257/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "habitat1",
+     "voice1",
+     "food1",
+     "habits1",
+     "voice2",
+     "nest3",
+     "nest4",
+     "range3",
+     "range4",
+     "nest8",
+     "name3",
+     "sexes1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 257,
+   "parts": [
+    "Man. d’Orn., tom. iii. p. 161?"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 257,
+   "parts": [
+    [
+     "Its constitution is",
+     "it dwells."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 257,
+   "parts": [
+    [
+     "On the fallen",
+     "suitable breeding-place."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 257,
+   "parts": [
+    [
+     "How many species",
+     "have answered."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 257,
+   "parts": [
+    [
+     "Temminck described a",
+     "be distinct."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 257,
+   "parts": [
+    [
+     "According to Prince",
+     "to south."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 257,
+   "parts": [
+    [
+     "“The Wren,” says",
+     "its motions."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 258,
+   "parts": [
+    [
+     "Its aspect is",
+     "feet moderate."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 258,
+   "parts": [
+    [
+     "Its flight is",
+     "to stone."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 258,
+   "parts": [
+    [
+     "It is most frequently",
+     "chirring noise."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 258,
+   "parts": [
+    [
+     "Although it seldom",
+     "to another."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 258,
+   "parts": [
+    [
+     "In spring and",
+     "climbing plants."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 258,
+   "parts": [
+    [
+     "When the nest",
+     "cold nights."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 258,
+   "parts": [
+    [
+     "Frequently also the",
+     "be advanced."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 258,
+   "parts": [
+    [
+     "During the severity",
+     "and families."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 258,
+   "parts": [
+    [
+     "Our little friend",
+     "its purpose.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "habitat1",
+  "voice1",
+  "food1",
+  "habits1",
+  "voice2",
+  "nest3",
+  "nest4",
+  "range3",
+  "range4",
+  "nest8",
+  "name3",
+  "sexes1"
+ ]
+}

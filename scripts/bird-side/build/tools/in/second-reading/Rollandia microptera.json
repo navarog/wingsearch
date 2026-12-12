@@ -1,0 +1,43 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "CENTROPELMA MICROPTERUM. (LITTLE-WINGED GREBE)."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "This very remarkable Grebe was discovered by Mr. David Forbes, F.R.S., on the Lake of Titicaca some years ago, and described by Mr. Gould at a meeting of the Zoological Society of London on the 26th of March, 1868."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "The general size of this bird is rather less than that of the well-known Podiceps cristatus of Europe."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Although, as we have already said, the bird is nearly of the size of P. cristatus, the wings are hardly larger"
+  },
+  "habits1-2": {
+   "same": true,
+   "words": "than those of our common Dabchick (Sylbeocyclus minor), and can hardly, we should think, be available for flight."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "The only other individual we have met with, which is in the Gallery of the British Museum, was also obtained by Mr. Forbes on Lake Titicaca."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The species is, in all probability, exclusively confined to this enormous Alpine lake, which is situated among the Bolivian and Peruvian Andes at an elevation of upwards of 12,800 feet above the level of the sea."
+  },
+  "size21-1": {
+   "same": true,
+   "note": "A small raised tick stands between 'this' and 'Grebe' (it looks like an apostrophe: this' Grebe). It is most likely a speck on the paper and not a printed mark, but it cannot be told for certain from the cut-out; the words have no mark there.",
+   "words": "The wings of this Grebe, although perfectly formed, are remarkably diminutive, so as to render the specific name which Mr. Gould has bestowed upon it particularly apposite."
+  },
+  "name21-1": {
+   "same": true,
+   "note": "In the print a footnote asterisk follows the full stop after 'Centropelma' (Centropelma.*). It stands after the last word and mark given, so it is not counted, but the words do not show it.",
+   "words": "The tarsus of this Grebe is considerably shorter than the middle toe without the nail. As in all species of the genus, it is excessively compressed, and terminates posteriorly in a double series of scales, which, however, are much more prominent than in any other Grebe we are acquainted with, so as to constitute two rows of projecting spines, which run up the back of the tarsus and are particularly well developed at the proximal extremity. This striking peculiarity has induced us to bestow upon the bird the generic name Centropelma."
+  }
+ }
+}

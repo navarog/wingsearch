@@ -1,0 +1,32 @@
+{
+ "bird": "Accipiter gentilis",
+ "readings": [
+  {
+   "icon": "lorc/dove",
+   "word": "pigeons",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a flying bird seen from the front or below: both wings spread with fingered feather tips, fanned tail, head turned to one side; no beak detail to say which kind (could also be: a bird of prey (hawk or eagle) or a dove; a general bird is likelier than any one kind)",
+   "verdict": "stand-in",
+   "note": "It shows a flying bird with spread, fingered wings and fanned tail that I could not name as a pigeon (it reads as much like a hawk or eagle as a dove), so a visitor sees that the food is a bird but not that it is a pigeon.",
+   "round": "610"
+  },
+  {
+   "icon": "delapouite/squirrel",
+   "word": "squirrels",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a squirrel sitting upright, seen from the side, facing right: big bushy tail curled up behind the back, small ear, eye, forepaws held to the chest (could also be: a chipmunk (less likely))",
+   "verdict": "fits",
+   "note": "The picture is plainly a squirrel sitting upright in side view with its big bushy tail curled up behind.",
+   "round": "610"
+  },
+  {
+   "icon": "delapouite/rabbit",
+   "word": "rabbits",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a rabbit crouching, seen from the side, facing right: two long ears laid back, round eye, nose, small upturned tail, big hind leg (could also be: a hare (about as likely, the ears are long))",
+   "verdict": "fits",
+   "note": "The picture is plainly a crouching rabbit in side view with two long ears laid back and a small upturned tail (a hare would look the same in this shape).",
+   "round": "610"
+  }
+ ]
+}

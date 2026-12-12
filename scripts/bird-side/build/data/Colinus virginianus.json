@@ -1,0 +1,1516 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Colinus virginianus",
+ "common": "Northern Bobwhite",
+ "card": {
+  "id": 174,
+  "common": "Northern Bobwhite",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 33,
+  "egg_limit": 6.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "seed": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Bobwhites are prolific breeders, but their numbers are in decline.",
+  "power": "Lay 1 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-5",
+   "leaf": 101,
+   "page": "59",
+   "lines": [
+    [
+     101,
+     6
+    ],
+    [
+     101,
+     7
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 101,
+     "page": "59",
+     "text_layer": "THE COMMON AMERICAN PARTRIDGE. + ORTIX VIRGINIANA, Linn.",
+     "text": "THE COMMON AMERICAN PARTRIDGE. ORTIX VIRGINIANA, Linn.",
+     "differences": [
+      {
+       "text_layer": "+ ORTIX VIRGINIANA, Linn.",
+       "scan": "ORTIX VIRGINIANA, Linn."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Common American Partridge”, “Ortix virginiana, Linn.”: the card’s bird, the Northern Bobwhite, under the names Audubon used; he writes its call as Bob White",
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n82/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 101,
+   "page": "59",
+   "lines": [
+    [
+     101,
+     9
+    ],
+    [
+     101,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 101,
+     "page": "59",
+     "text_layer": "The common name given to this bird in the Eastern and Middle Districts of our Union is that of Quail, but in the Western and Southern States, the more appropriate appellation of Partridge is bestowed upon it.",
+     "text": "The common name given to this bird in the Eastern and Middle Districts of our Union is that of Quail, but in the Western and Southern States, the more appropriate appellation of Partridge is bestowed upon it.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n82/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n82/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 101,
+   "page": "59",
+   "lines": [
+    [
+     101,
+     11
+    ],
+    [
+     101,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 101,
+     "page": "59",
+     "text_layer": "It is abundantly met with in all parts of the United States, but more especially towards the interior.",
+     "text": "It is abundantly met with in all parts of the United States, but more especially towards the interior.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n82/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n82/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 102,
+   "page": "60",
+   "lines": [
+    [
+     102,
+     10
+    ],
+    [
+     102,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 102,
+     "page": "60",
+     "text_layer": "The usual cry of this species is a clear whistle, composed of three notes; the first and last nearly equal in length, the latter less loud than the first, but more so than the intermediate one.",
+     "text": "The usual cry of this species is a clear whistle, composed of three notes; the first and last nearly equal in length, the latter less loud than the first, but more so than the intermediate one.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n83/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n83/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice8",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 102,
+   "page": "60",
+   "lines": [
+    [
+     102,
+     22
+    ],
+    [
+     102,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 102,
+     "page": "60",
+     "text_layer": "A fancied similarity to the words Bob White renders this call familiar to the sportsman and farmer; but these notes are always preceded by another, easily heard at a distance of thirty or forty yards.",
+     "text": "A fancied similarity to the words Bob White renders this call familiar to the sportsman and farmer; but these notes are always preceded by another, easily heard at a distance of thirty or forty yards.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n83/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n83/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice9",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 102,
+   "page": "60",
+   "lines": [
+    [
+     102,
+     25
+    ],
+    [
+     102,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 102,
+     "page": "60",
+     "text_layer": "The three together resemble the words 4h bob White. ‘The first note is a kind of aspiration, and the last is very loud and clear.",
+     "text": "The three together resemble the words Ah Bob White. The first note is a kind of aspiration, and the last is very loud and clear.",
+     "differences": [
+      {
+       "text_layer": "4h bob White. ‘The first",
+       "scan": "Ah Bob White. The first"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n83/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n83/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice11",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 102,
+   "page": "60",
+   "lines": [
+    [
+     102,
+     31
+    ],
+    [
+     102,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 102,
+     "page": "60",
+     "text_layer": "The male is seen perched on a fence-stake, or on the low branch of a tree, standing nearly in the same position for hours together, and calling 4h Bob White at every interval of a few minutes.",
+     "text": "The male is seen perched on a fence-stake, or on the low branch of a tree, standing nearly in the same position for hours together, and calling Ah Bob White at every interval of a few minutes.",
+     "differences": [
+      {
+       "text_layer": "calling 4h Bob",
+       "scan": "calling Ah Bob"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n83/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n83/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 102,
+   "page": "60",
+   "lines": [
+    [
+     102,
+     39
+    ],
+    [
+     102,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 102,
+     "page": "60",
+     "text_layer": "The female prepares a nest composed of grasses, arranged in a circular form, leaving an entrance not unlike that of a common oven.",
+     "text": "The female prepares a nest composed of grasses, arranged in a circular form, leaving an entrance not unlike that of a common oven.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n83/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n83/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 103,
+   "page": "61",
+   "lines": [
+    [
+     103,
+     1
+    ],
+    [
+     103,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 103,
+     "page": "61",
+     "text_layer": "The eggs are from ten to eighteen, rather sharp at the smaller end, and of a pure white.",
+     "text": "The eggs are from ten to eighteen, rather sharp at the smaller end, and of a pure white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n84/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 103,
+   "page": "61",
+   "lines": [
+    [
+     103,
+     3
+    ],
+    [
+     103,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 103,
+     "page": "61",
+     "text_layer": "This species raises only one brood in the year, unless the eggs or the young when yet small have been destroyed.",
+     "text": "This species raises only one brood in the year, unless the eggs or the young when yet small have been destroyed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n84/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat6",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 103,
+   "page": "61",
+   "lines": [
+    [
+     103,
+     9
+    ],
+    [
+     103,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 103,
+     "page": "61",
+     "text_layer": "The Partridge rests at night on the ground, either amongst the grass or under a bent log.",
+     "text": "The Partridge rests at night on the ground, either amongst the grass or under a bent log.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n84/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 103,
+   "page": "61",
+   "lines": [
+    [
+     103,
+     10
+    ],
+    [
+     103,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 103,
+     "page": "61",
+     "text_layer": "The individuals which compose the flock form a ring, and moving backwards, approach each other until their bodies are nearly in contact.",
+     "text": "The individuals which compose the flock form a ring, and moving backwards, approach each other until their bodies are nearly in contact.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n84/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 104,
+   "page": "62",
+   "lines": [
+    [
+     104,
+     27
+    ],
+    [
+     104,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 104,
+     "page": "62",
+     "text_layer": "The ordinary food of the species consists of seeds of various kinds, and such berries as grow near the surface of the ground, along with which they pick up a quantity of sand or gravel. ‘Towards autumn, when the young have nearly attained their full size, their flesh becomes fat, juicy and tender, and being moreover white and extremely agreeable to the palate, is in much request.",
+     "text": "The ordinary food of the species consists of seeds of various kinds, and such berries as grow near the surface of the ground, along with which they pick up a quantity of sand or gravel. Towards autumn, when the young have nearly attained their full size, their flesh becomes fat, juicy and tender, and being moreover white and extremely agreeable to the palate, is in much request.",
+     "differences": [
+      {
+       "text_layer": "‘Towards autumn",
+       "scan": "Towards autumn"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n85/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n85/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits5",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 104,
+   "page": "62",
+   "lines": [
+    [
+     104,
+     35
+    ],
+    [
+     104,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 104,
+     "page": "62",
+     "text_layer": "This bird has béen introduced into various parts of Hurope, but is not much liked there, being of such pugnacious habits as to drive off the common Grey Partridge, which is considered a better bird for the table.",
+     "text": "This bird has been introduced into various parts of Europe, but is not much liked there, being of such pugnacious habits as to drive off the common Grey Partridge, which is considered a better bird for the table.",
+     "differences": [
+      {
+       "text_layer": "has béen introduced",
+       "scan": "has been introduced"
+      },
+      {
+       "text_layer": "of Hurope,",
+       "scan": "of Europe,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n85/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n85/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat9",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 104,
+   "page": "62",
+   "lines": [
+    [
+     104,
+     38
+    ],
+    [
+     104,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 104,
+     "page": "62",
+     "text_layer": "This species occurs far up the Missouri; and is extremely abundant in Texas, where it principally keeps on the prairies.",
+     "text": "This species occurs far up the Missouri; and is extremely abundant in Texas, where it principally keeps on the prairies.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n85/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n85/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat10",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 104,
+   "page": "62",
+   "lines": [
+    [
+     104,
+     39
+    ],
+    [
+     104,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 104,
+     "page": "62",
+     "text_layer": "In the Floridas I found it all over the pine barrens; but none were seen on any of the Keys.",
+     "text": "In the Floridas I found it all over the pine barrens; but none were seen on any of the Keys.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n85/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n85/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 106,
+   "page": "64",
+   "lines": [
+    [
+     106,
+     37
+    ],
+    [
+     106,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 106,
+     "page": "64",
+     "text_layer": "Length 10 inches, extent of wings 15; bill along the back 4, along the gap 75;",
+     "text": "Length 10 inches, extent of wings 15; bill along the back ½, along the gap 7⁄12;",
+     "differences": [
+      {
+       "text_layer": "the back 4,",
+       "scan": "the back ½,"
+      },
+      {
+       "text_layer": "the gap 75;",
+       "scan": "the gap 7⁄12;"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n87/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n87/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "audubon1840-5",
+   "leaf": 106,
+   "page": "64",
+   "lines": [
+    [
+     106,
+     37
+    ],
+    [
+     106,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 106,
+     "page": "64",
+     "text_layer": "Length 10 inches",
+     "text": "Length 10 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n87/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n87/mode/1up"
+   ],
+   "label": "Length",
+   "value": "10",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "25.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range2",
+     "voice3",
+     "voice8",
+     "voice9",
+     "voice11",
+     "nest2",
+     "nest3",
+     "nest4",
+     "habitat6",
+     "habits3",
+     "food2",
+     "habits5",
+     "habitat9",
+     "habitat10",
+     "size5",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range3",
+   "leaf": 101,
+   "parts": [
+    [
+     "In the States",
+     "large quantities."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 101,
+   "parts": [
+    [
+     "This species performs",
+     "Wild Turkey."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 101,
+   "parts": [
+    [
+     "For a few weeks",
+     "of Partridges."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 101,
+   "parts": [
+    [
+     "They ramble through",
+     "towards evening."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 101,
+   "parts": [
+    [
+     "Like the Turkeys,",
+     "being drowned."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 101,
+   "parts": [
+    [
+     "As soon as the",
+     "of life."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 101,
+   "parts": [
+    [
+     "The flight of",
+     "the ground."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 102,
+   "parts": [
+    [
+     "If they perceive",
+     "a distance."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 102,
+   "parts": [
+    [
+     "When these birds",
+     "the covey."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 102,
+   "parts": [
+    [
+     "When an enemy",
+     "fallen tree."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 102,
+   "parts": [
+    [
+     "At other times,",
+     "the pack."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 102,
+   "parts": [
+    [
+     "This species has",
+     "hundred yards."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 102,
+   "parts": [
+    [
+     "It consists of",
+     "male bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 102,
+   "parts": [
+    [
+     "This whistle is",
+     "shoot it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice10",
+   "leaf": 102,
+   "parts": [
+    [
+     "In the Middle",
+     "much earlier."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice12",
+   "leaf": 102,
+   "parts": [
+    [
+     "Should he hear",
+     "it proceeded."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 102,
+   "parts": [
+    [
+     "Several males may",
+     "another field."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 102,
+   "parts": [
+    [
+     "It is placed",
+     "is partly"
+    ],
+    {
+     "leaf": 103,
+     "p": "sunk in the ground.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 103,
+   "parts": [
+    [
+     "When this happens,",
+     "a third."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 103,
+   "parts": [
+    [
+     "Many are shot,",
+     "to frequent."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice13",
+   "leaf": 103,
+   "parts": [
+    [
+     "One or two of",
+     "few birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice14",
+   "leaf": 103,
+   "parts": [
+    [
+     "The sportsmen separate",
+     "the fence-rails."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 104,
+   "parts": [
+    [
+     "Most netters give",
+     "the weather."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 104,
+   "parts": [
+    [
+     "Again, when the",
+     "in time."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 104,
+   "parts": [
+    [
+     "The net is cylindrical,",
+     "of a bag."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 104,
+   "parts": [
+    [
+     "It is kept open",
+     "each other."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice15",
+   "leaf": 104,
+   "parts": [
+    [
+     "The mouth is",
+     "to a gate."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 104,
+   "parts": [
+    [
+     "Attempts -at rearing",
+     "young feed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 104,
+   "parts": [
+    [
+     "They suffer greatly",
+     "immense numbers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 104,
+   "parts": [
+    [
+     "In Texas, the",
+     "of Charleston,"
+    ],
+    {
+     "leaf": 105,
+     "p": [
+      "in South Carolina,",
+      "in September."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 105,
+   "parts": [
+    [
+     "The eggs had",
+     "Bantam hen."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 105,
+   "parts": [
+    [
+     "They were fed",
+     "the wing."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits6",
+   "leaf": 105,
+   "parts": [
+    [
+     "There was no",
+     "with my pen."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 105,
+   "parts": [
+    [
+     "The cats in the",
+     "of males."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice16",
+   "leaf": 105,
+   "parts": [
+    [
+     "The latter now",
+     "whole neighbourhood."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice17",
+   "leaf": 105,
+   "parts": [
+    [
+     "These notes were",
+     "the premises."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 105,
+   "parts": [
+    [
+     "In May they commenced",
+     "the purpose."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 105,
+   "parts": [
+    [
+     "The eggs were",
+     "were hatched."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 105,
+   "parts": [
+    [
+     "He placed in",
+     "adult state."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 105,
+   "parts": [
+    [
+     "These, in the",
+     "their eggs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 105,
+   "parts": [
+    [
+     "The males and",
+     "were hatched."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 106,
+   "parts": [
+    [
+     "These experiments, however,",
+     "rounded point."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 106,
+   "parts": [
+    "Biog., vol. i. p. 388; vol. v. p. 564."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 106,
+   "parts": [
+    [
+     "Feet of ordinary",
+     "arched, obtuse."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 107,
+   "parts": [
+    [
+     "Similar to the",
+     "duller grey."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 107,
+   "parts": [
+    "Length 93 inches, extent of wings 14."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number2",
+   "leaf": 107,
+   "parts": [
+    "Length 93 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 107,
+   "parts": [
+    [
+     "The cesophagus, Fig.",
+     "in breadth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 107,
+   "parts": [
+    [
+     "The stomach, e",
+     "lower perpendicular."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 107,
+   "parts": [
+    [
+     "The liver is",
+     "in length."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 107,
+   "parts": [
+    [
+     "The intestine, g",
+     "22 twelfths."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size11",
+   "leaf": 107,
+   "parts": [
+    [
+     "The duodenum, g",
+     "the stomach."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size12",
+   "leaf": 107,
+   "parts": [
+    [
+     "The ceca, Fig.",
+     "and con-"
+    ],
+    {
+     "leaf": 108,
+     "p": "voluted.",
+     "joins": "continues-word"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size13",
+   "leaf": 108,
+   "parts": [
+    [
+     "The intestine at",
+     "two portions."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat11",
+   "leaf": 113,
+   "parts": [
+    [
+     "This beautiful species",
+     "large flocks."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 113,
+   "parts": [
+    [
+     "Mr. Townsznp has",
+     "in California."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits7",
+   "leaf": 113,
+   "parts": [
+    [
+     "I have to regret,",
+     "its habits."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice18",
+   "leaf": 113,
+   "parts": [
+    [
+     "Mr. NuTTAaLL, in",
+     "just mentioned."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size14",
+   "leaf": 113,
+   "parts": [
+    [
+     "Feet of moderate",
+     "considerably longer"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2",
+  "voice3",
+  "voice8",
+  "voice9",
+  "voice11",
+  "nest2",
+  "nest3",
+  "nest4",
+  "habitat6",
+  "habits3",
+  "food2",
+  "habits5",
+  "habitat9",
+  "habitat10",
+  "size5",
+  "number1"
+ ]
+}

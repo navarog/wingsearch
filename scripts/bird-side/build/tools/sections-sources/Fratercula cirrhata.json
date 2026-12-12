@@ -1,0 +1,26 @@
+{
+ "bird": "Fratercula cirrhata",
+ "files": {
+  "sections/wikipedia/Tufted_puffin.html": {
+   "url": "https://en.wikipedia.org/wiki/Tufted_puffin",
+   "fetched": "2026-12-07T12:42:03Z",
+   "bytes": 189155,
+   "sha256": "ca8c09efc3f8024f308df59d50821625af2c5c1bef431adcfd93aab5a8f00363",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q838607.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q838607.json",
+   "fetched": "2026-12-05T05:52:33Z",
+   "bytes": 144908,
+   "sha256": "ea2de9f7094615a3841ac0b0b7aaec9a5e20b693ff18fef69e85bd4162db40d4",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q838607.html": {
+   "url": "https://www.wikidata.org/wiki/Q838607",
+   "fetched": "2026-12-07T12:42:40Z",
+   "bytes": 526481,
+   "sha256": "9a544cd013eeb70fa9963ed9c44247e0cb36c6db44c9961a336b1e79eb2506e2",
+   "licence": "CC0 1.0"
+  }
+ }
+}

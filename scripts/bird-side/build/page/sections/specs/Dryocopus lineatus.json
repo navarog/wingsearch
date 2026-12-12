@@ -1,0 +1,677 @@
+{
+ "bird": "Dryocopus lineatus",
+ "slug": "lineated-woodpecker",
+ "name": "Lineated Woodpecker",
+ "sources": {
+  "wikipedia": "Lineated_woodpecker",
+  "wikidata": "Q1269603",
+  "wikidata_status": "Q55111959"
+ },
+ "why": [
+  "The article says where the whitish lines run on a grown bird, and that the Latin word in its scientific name means lined; it does not say that the one was named for the other. So the lead is the lines, with the Latin word and the relative of the north beside them, under a title that says only what both carry.",
+  "The bird has no book and no picture: the page rests on the article, on Wikidata’s two weights and its status, and on the card’s nest. The article is short but rich in numbers on the nest, so Nesting draws them (the hole’s depth and its way in against the bird’s own length). The map is filled only for sentences that name a land of the map’s set."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Marked with lines",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This woodpecker is a very large one. On a grown bird, whitish lines run from the bottom of its bill down its neck and over its shoulders, though birds from the south-east of its range often have no line on the shoulders.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The lineatus in its scientific name is Latin. It means marked with lines, or lined.",
+      "on": [
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A close relative, the pileated woodpecker, lives in Canada and the United States, and the two look alike.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "31.5–36",
+        "unit": "cm",
+        "as": "31.5 to 36 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male’s weight",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:1"
+        }
+       },
+       {
+        "label": "A grown female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:2"
+        }
+       }
+      ],
+      "note": "Both weights are Wikidata’s, each marked as the weight of a grown bird."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Grown birds are mostly black on top, with a red crest. Underneath they are whitish, with heavy black bars.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "When they fly, white shows on their wings.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A grown male has a red forehead, and a red line from his bill to his throat. On a grown female these parts are black.",
+      "on": [
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Male and female usually have a black bill, but birds with a pale one turn up regularly.",
+      "on": [
+       "wp:Description/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives along the edges of forests and in other open woods.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Mountains are not its usual home. Now and then, though, it has been recorded in uplands, for example in Colombia’s Serranía de las Quinchas.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It mainly eats insects, above all ants and beetles with their larvae, termites and caterpillars.",
+      "on": [
+       "wp:Ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Ecology/p2/s2",
+        "from": "ants"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Ecology/p2/s2",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Ecology/p2/s2",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Ecology/p2/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat5",
+        "wpw": "wp:Ecology/p2/s2",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “beetles”. Insects are the main food; seeds and berries come with them."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Nuts, berries and fruits are eaten too, and some seeds, for example those of Clusia rosea and Heliconia.",
+      "on": [
+       "wp:Ecology/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "2–4 eggs",
+        "on": [
+         "wp:Ecology/p3/s4"
+        ]
+       },
+       "whose": "In Trinidad it is 2 to 3."
+      },
+      {
+       "kicker": "Nest’s height above ground",
+       "stat": {
+        "id": "nest-h",
+        "fig": "2–27",
+        "unit": "m",
+        "as": "from 2 to 27 m",
+        "on": [
+         "wp:Ecology/p3/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Depth of the nest",
+        "stat": {
+         "id": "nest-d",
+         "fig": "45",
+         "unit": "cm",
+         "as": "about 45 cm",
+         "on": [
+          "wp:Ecology/p3/s3"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "The way in, across",
+        "stat": {
+         "id": "nest-e",
+         "fig": "9",
+         "unit": "cm",
+         "as": "about 9 cm",
+         "on": [
+          "wp:Ecology/p3/s3"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "of": "len",
+        "label": "The bird’s own length",
+        "other": true
+       }
+      ],
+      "note": "The nest is deeper than the bird is long."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Both the male and the female dig the nest hole, in a dead tree.",
+      "on": [
+       "wp:Ecology/p3/s2",
+       "wp:Ecology/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "In Panama it breeds in March and April, in Belize in April and May, and in Trinidad and Suriname from February to April.",
+      "on": [
+       "wp:Ecology/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white. Both parents sit on them.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Both parents feed the chicks, about once an hour, with food they have swallowed and bring back up. Most of the feeding is the female’s work; the male keeps guard at the nest meanwhile.",
+      "on": [
+       "wp:Ecology/p3/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p3/s1",
+      "from": "a loud, ringing",
+      "to": "wic-wic-wic"
+     },
+     "lead_in": "Its call, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Male and female both drum.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "The bird is found far and wide, yet it is wary.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Looking for insects in trees, it chips out holes, and these are often quite big.",
+      "on": [
+       "wp:Ecology/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "southern Mexico"
+     }
+    },
+    {
+     "area": "BLZ",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Ecology/p3/s1",
+      "from": "Belize"
+     }
+    },
+    {
+     "area": "PAN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Ecology/p3/s1",
+      "from": "Panama"
+     }
+    },
+    {
+     "area": "su-TTD",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Ecology/p3/s1",
+      "from": "Trinidad"
+     }
+    },
+    {
+     "area": "SUR",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Ecology/p3/s1",
+      "from": "Suriname"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Mexico is filled whole, though the sentence names only its south. Belize, Panama and Suriname are each filled whole, and Trinidad without Tobago: the sentence names these lands by themselves.",
+    "on": [
+     "wp:lead/p1/s1",
+     "wp:Ecology/p3/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. Mexico is filled whole, though the range only begins in its south. Argentina, in whose north the range ends, is left plain: on this map it would stand far apart from the other fills. Not filled either: Colombia (named for occasional records in uplands), French Guiana (where the bird that Brisson described was collected), Canada and the United States (the home of another woodpecker).",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "hab2",
+     "nam1",
+     "lead3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It stays all year, and breeds, from the south of Mexico to the north of Argentina, and on Trinidad.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are believed to be going up.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Nobody has estimated how many there are.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "No particular threat to it has been found.",
+      "on": [
+       "wp:Status/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Over most of its range, the bird it is most likely to be taken for is the crimson-crested woodpecker, which is like it in size and plumage.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A female crimson-crested has a much broader pale line on her face, and her white shoulder lines join on the lower back in a V.",
+      "on": [
+       "wp:Description/p4/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "At night only the male sits on the eggs. By day, male and female take turns of two to three hours.",
+      "on": [
+       "wp:Ecology/p3/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Two things are not on record for this bird: how long its eggs take to hatch, and how long its chicks need until they fledge and leave the nest.",
+      "on": [
+       "wp:Ecology/p3/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Mathurin Jacques Brisson, a zoologist from France, described it in 1760. The specimen he worked from had been collected at Cayenne in French Guiana.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In 1766 Carl Linnaeus, a naturalist from Sweden, gave it the two-word name Picus lineatus, citing what Brisson had written.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Dryocopus, the genus it is placed in, was set up in 1826 by Friedrich Boie, a German naturalist.",
+      "on": [
+       "wp:Taxonomy/p1/s11",
+       "wp:Taxonomy/p1/s8"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Orthopterans are among the insects it eats most.",
+   "on": [
+    "wp:Ecology/p2/s2"
+   ],
+   "why": "a word a child of ten does not know, and the article does not explain it"
+  },
+  {
+   "say": "Of the six woodpeckers of its genus, only this one and the pileated woodpecker live in North America or Central America.",
+   "on": [
+    "wp:Taxonomy/p1/s9"
+   ],
+   "why": "the sentence is about a committee’s list and names two wide regions for two birds at once; the line under the map would have to explain them"
+  },
+  {
+   "say": "The two lists recognise five subspecies; a handbook sets one of them, fuscipennis, apart under the name dusky-winged woodpecker.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "the article’s list of the five is no sentence, and the handbook is named only by its initials there; Its names has its tiles"
+  },
+  {
+   "say": "A male of the crimson-crested kind has a head that is almost wholly red.",
+   "on": [
+    "wp:Description/p4/s3"
+   ],
+   "why": "the fun fact on the look-alike already has its smaller line"
+  },
+  {
+   "say": "Brisson gave the bird a French name and a Latin one of four words.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "two long old names that tell a child little; the line on Brisson says what became of his names"
+  },
+  {
+   "say": "For the twelfth edition of his great list Linnaeus took in 240 species that Brisson had described.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a fact about the book, not about the bird"
+  },
+  {
+   "say": "The Latin names Brisson made up do not follow the two-word system, and the commission that rules on animal names does not recognise them.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "a matter of the rules of naming, not worth a child’s while; left out for length"
+  },
+  {
+   "say": "Today the International Ornithological Committee and the Clements list count six species in its genus, this one among them.",
+   "on": [
+    "wp:Taxonomy/p1/s8"
+   ],
+   "why": "left out for length; Its names keeps who named the bird and its genus"
+  },
+  {
+   "say": "A daytime turn on the eggs lasts 2 to 3 hours.",
+   "on": [
+    "wp:Ecology/p3/s5"
+   ],
+   "why": "first set as a figure; that took the page over its measure of Wikipedia’s own words, so the hours are told in the fun fact on the night shift"
+  },
+  {
+   "say": "A nest measures 13 cm by 18 cm in width.",
+   "on": [
+    "wp:Ecology/p3/s3"
+   ],
+   "why": "two numbers that are no span cannot stand as a figure, and it is not plain whether the sentence’s hedge before the depth is meant of the width too"
+  },
+  {
+   "say": "The way into the nest is about 9 cm across; the nest is about 45 cm deep.",
+   "on": [
+    "wp:Ecology/p3/s3"
+   ],
+   "why": "shown as two rows of a ruler, not said again in a line"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Lineated woodpecker”, the revision of 7 December 2026: no sentence gives one. Wikidata, item Q1269603, as it stood on 2 December 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The clutch: one sentence of the article has three white eggs laid, another gives a span of 2 to 4 (2 to 3 in Trinidad). The figure shows the span; the line on the eggs says only that they are white. Wikidata’s “litter size” of 2.4 is no whole number and is not shown.",
+  "The weights are Wikidata’s alone (a grown male 194 g, a grown female 173 g, each citing a paper on how birds move); the article gives no weight. The card prints a wingspan of 54 cm; the article and the item give none, and a card’s wingspan is not shown on a page.",
+  "The sentence wp:Ecology/p1/s2 runs two sentences together (a full stop is missing after the bracket): the page takes the uplands from its first half and the white eggs kept warm by both parents from its second.",
+  "The article’s part on status speaks of two birds at once, since the Red List’s makers judge the dusky-winged form apart: “neither” has a count, “no threats to either”. The page says these of this bird; the rising numbers are said there of the lineated woodpecker by name.",
+  "The map rests on sentences alone. Filled, all as “breeds”: Mexico (the opening sentence makes its south the northern end of the range of a resident breeding bird; as an end it joins Belize; filled whole), Belize, Panama, Trinidad (the area of the island alone) and Suriname (one sentence gives the breeding months in each). The bird is resident, so “all year” would be as true of Mexico; “breeds” keeps the map to one kind.",
+  "Not filled: Argentina (the opening sentence makes its north the far end of the range; no land between Panama or Suriname and Argentina is named, so the fill would stand apart); Colombia (named for occasional records in one range of hills: a hedge, and a mountain range is no area of the set); French Guiana (named as the place where the first described specimen was collected, in a sentence on the bird’s naming); Canada and the United States (the home of the pileated woodpecker, another bird); Central and North America (named in a sentence on a committee’s list, for two birds at once; not on the page). The map therefore shows far less than the first line of Range says, and the line under the map says so.",
+  "The call is shown as a block of Wikipedia’s words, since a call written out cannot be said otherwise."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "names the Red List’s makers and says they judged one form apart; it states no status"
+  },
+  {
+   "on": "wp:Status/p1/s2",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

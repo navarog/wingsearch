@@ -1,0 +1,420 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Trogon elegans",
+ "common": "Elegant Trogon",
+ "card": {
+  "id": 624,
+  "common": "Elegant Trogon",
+  "set": "americas",
+  "points": 6.0,
+  "wingspan_cm": 41,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Trogons often build their nests by digging a hole in a termite nest in a tree.",
+  "power": "Discard 1 [invertebrate] to lay 1 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1838-gould1838",
+   "leaf": 33,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     33,
+     0
+    ],
+    [
+     33,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 33,
+     "page": "unnumbered page",
+     "text_layer": "TROGON ELEGANS. Graceful Trogon.",
+     "text": "TROGON ELEGANS. Graceful Trogon.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Graceful Trogon”, Trogon elegans, Gould: the card’s bird under the name its first describer gave it",
+   "scan": "https://archive.org/details/monographtrogon00goul/page/n32/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "gould1838-gould1838",
+   "leaf": 33,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     33,
+     34
+    ],
+    [
+     33,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 33,
+     "page": "unnumbered page",
+     "text_layer": "Total length about 12 inches",
+     "text": "Total length about 12 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographtrogon00goul/page/n32/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographtrogon00goul/page/n32/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "12",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "30.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1838-gould1838",
+   "leaf": 33,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     33,
+     41
+    ],
+    [
+     33,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 33,
+     "page": "unnumbered page",
+     "text_layer": "In point of affinity it is most nearly allied to the bird we have called ambiguus, the chief point of difference being in the decided barring of the outer tail-feathers, and in the stronger marking on the wings.",
+     "text": "In point of affinity it is most nearly allied to the bird we have called ambiguus, the chief point of difference being in the decided barring of the outer tail-feathers, and in the stronger marking on the wings.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographtrogon00goul/page/n32/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographtrogon00goul/page/n32/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "gould1838-gould1838",
+   "leaf": 33,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     33,
+     16
+    ],
+    [
+     33,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 33,
+     "page": "unnumbered page",
+     "text_layer": "Male. Face, fore part of the head, ear-coverts, and throat black; chest, back of the neck, back, and upper tail-coverts green; a white crescent separates the green of the chest from the breast, which together with the belly and under tail-coverts is scarlet; wings brownish black, the primaries having their outer edges fringed with white; secondaries and centre of the wings grey, strongly marked with zigzag transverse lines of black; two middle tailfeathers green with bronzy reflections on their outer webs, only the inner webs black; all six are largely tipped with black; the remaining six black at the base and white at the tip, the middle portions of these latter feathers barred with black and white, which is most strongly depicted on their outer edges; feet brown; bill fine gamboge yellow.",
+     "text": "Male. Face, fore part of the head, ear-coverts, and throat black; chest, back of the neck, back, and upper tail-coverts green; a white crescent separates the green of the chest from the breast, which together with the belly and under tail-coverts is scarlet; wings brownish black, the primaries having their outer edges fringed with white; secondaries and centre of the wings grey, strongly marked with zigzag transverse lines of black; two middle tail-feathers green with bronzy reflections on their outer webs, only the inner webs black; all six are largely tipped with black; the remaining six black at the base and white at the tip, the middle portions of these latter feathers barred with black and white, which is most strongly depicted on their outer edges; feet brown; bill fine gamboge yellow.",
+     "differences": [
+      {
+       "text_layer": "tailfeathers",
+       "scan": "tail-feathers"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/monographtrogon00goul/page/n32/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographtrogon00goul/page/n32/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1838-gould1838",
+   "leaf": 33,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     33,
+     36
+    ],
+    [
+     33,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 33,
+     "page": "unnumbered page",
+     "text_layer": "Tue beautiful bird here figured under the specific title of elegans is a native of Guatimala, a country rich beyond measure in zoological stores, and of the numberless productions of which a large proportion are yet to be characterized by the scientific.",
+     "text": "The beautiful bird here figured under the specific title of elegans is a native of Guatimala, a country rich beyond measure in zoological stores, and of the numberless productions of which a large proportion are yet to be characterized by the scientific.",
+     "differences": [
+      {
+       "text_layer": "Tue beautiful",
+       "scan": "The beautiful"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/monographtrogon00goul/page/n32/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographtrogon00goul/page/n32/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1838-gould1838",
+   "leaf": 33,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     33,
+     39
+    ],
+    [
+     33,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 33,
+     "page": "unnumbered page",
+     "text_layer": "The Graceful Trogon was received from Paris, to which city it was sent from Guatimala in company with several other species, as the Zrog. resplendens, &c.",
+     "text": "The Graceful Trogon was received from Paris, to which city it was sent from Guatimala in company with several other species, as the Trog. resplendens, &c.",
+     "differences": [
+      {
+       "text_layer": "Zrog. resplendens",
+       "scan": "Trog. resplendens"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/monographtrogon00goul/page/n32/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographtrogon00goul/page/n32/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "gould1838-gould1838",
+   "leaf": 33,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     33,
+     43
+    ],
+    [
+     33,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 33,
+     "page": "unnumbered page",
+     "text_layer": "The lengthened tails of many of the Mexican Trogons seems a feature which distinguishes them from all the other Trogons of the new continent; but in this particular the Tros. elegans is especially conspicuous, possessing as it does a more lengthened tail than any other of the smaller species of this genus.",
+     "text": "The lengthened tails of many of the Mexican Trogons seems a feature which distinguishes them from all the other Trogons of the new continent; but in this particular the Trog. elegans is especially conspicuous, possessing as it does a more lengthened tail than any other of the smaller species of this genus.",
+     "differences": [
+      {
+       "text_layer": "Tros. elegans",
+       "scan": "Trog. elegans"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/monographtrogon00goul/page/n32/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographtrogon00goul/page/n32/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look3",
+   "kind": "quotation",
+   "volume": "gould1838-gould1838",
+   "leaf": 33,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     33,
+     46
+    ],
+    [
+     33,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 33,
+     "page": "unnumbered page",
+     "text_layer": "The female is readily distinguished from the male by her more obscure and less gaudy colouring, a description of which is given above.",
+     "text": "The female is readily distinguished from the male by her more obscure and less gaudy colouring, a description of which is given above.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographtrogon00goul/page/n32/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/monographtrogon00goul/page/n32/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "number1",
+     "voice1",
+     "look1",
+     "range1",
+     "range2",
+     "look2",
+     "look3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size2",
+   "leaf": 33,
+   "parts": [
+    "Total length about 12 inches; wing, 54 to 5+; tazl, 7+."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "number1",
+  "voice1",
+  "look1",
+  "range1",
+  "range2",
+  "look2",
+  "look3"
+ ]
+}

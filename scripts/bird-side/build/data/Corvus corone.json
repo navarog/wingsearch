@@ -1,0 +1,954 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Corvus corone",
+ "common": "Carrion Crow",
+ "card": {
+  "id": 64,
+  "common": "Carrion Crow",
+  "set": "european",
+  "points": 3.0,
+  "wingspan_cm": 92,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "In their range, carrion crows are the primary scavengers of small animal carcasses.",
+  "power": "Choose any 1 player (including yourself). Cache 1 [rodent] from the supply on this bird for each [predator] that player has.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1873-3",
+   "leaf": 233,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     233,
+     0
+    ],
+    [
+     233,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "unnumbered page",
+     "text_layer": "CORVUS CORONE, Linn. Carrion-Crow.",
+     "text": "CORVUS CORONE, Linn. Carrion-Crow.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Carrion-Crow”, Corvus corone: the card’s bird under the scientific name it still has, and the book’s English name",
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 233,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     233,
+     19
+    ],
+    [
+     233,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "unnumbered page",
+     "text_layer": "The Crow, on the other hand, is a prowling marauder, prone to evil doings, shy and distrustful, builds a more concealed nest near the bole of an elm, an oak, or on a spreading branch of a large Scotch fir, nearly if not always in some central part of the park, where the sitting bird can see all around and escape from any threatened danger, and does not depend upon worms and grubs for its existence, but will readily attack a stranded sheep or peck to death a leveret or a Grouse.",
+     "text": "The Crow, on the other hand, is a prowling marauder, prone to evil doings, shy and distrustful, builds a more concealed nest near the bole of an elm, an oak, or on a spreading branch of a large Scotch fir, nearly if not always in some central part of the park, where the sitting bird can see all around and escape from any threatened danger, and does not depend upon worms and grubs for its existence, but will readily attack a stranded sheep or peck to death a leveret or a Grouse.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 233,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     233,
+     24
+    ],
+    [
+     233,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "unnumbered page",
+     "text_layer": "The Crow, too, commences breeding in February, which is a month earlier than the Rook and two months prior to the Daw, from each of which, as well as from the Raven and the Chough, it differs in the tone of its voice and in the hoarseness of its call.",
+     "text": "The Crow, too, commences breeding in February, which is a month earlier than the Rook and two months prior to the Daw, from each of which, as well as from the Raven and the Chough, it differs in the tone of its voice and in the hoarseness of its call.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 233,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     233,
+     27
+    ],
+    [
+     233,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "unnumbered page",
+     "text_layer": "The distribution of the Crow over our islands may be said to be very general in England and the southern parts of Scotland, whether it be along the flat muddy shores of the sea or the park- and forestlands of the interior; in the middle and northern parts of Scotland it is very uncommon; and it appears to be entirely absent from the Orkneys and Shetlands, for it is not included in the late Mr. Dunn’s list of the birds observed by him in those islands; and in Ireland it is much less frequently seen than with us.",
+     "text": "The distribution of the Crow over our islands may be said to be very general in England and the southern parts of Scotland, whether it be along the flat muddy shores of the sea or the park- and forest-lands of the interior; in the middle and northern parts of Scotland it is very uncommon; and it appears to be entirely absent from the Orkneys and Shetlands, for it is not included in the late Mr. Dunn’s list of the birds observed by him in those islands; and in Ireland it is much less frequently seen than with us.",
+     "differences": [
+      {
+       "text_layer": "forestlands",
+       "scan": "forest-lands"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 233,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     233,
+     32
+    ],
+    [
+     233,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "unnumbered page",
+     "text_layer": "On the continent of Europe the Crow is found in all the middle, southern, and western countries, but gradually becomes more scarce as we advance towards the north; according to Temminck it is entirely absent from Sweden and Norway, and is rare in Denmark.",
+     "text": "On the continent of Europe the Crow is found in all the middle, southern, and western countries, but gradually becomes more scarce as we advance towards the north; according to Temminck it is entirely absent from Sweden and Norway, and is rare in Denmark.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 233,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     233,
+     34
+    ],
+    [
+     233,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "unnumbered page",
+     "text_layer": "It occurs in Algeria; but I am not aware of its having been found in South Africa; Mr. Tristram states that it does not occur in Palestine.",
+     "text": "It occurs in Algeria; but I am not aware of its having been found in South Africa; Mr. Tristram states that it does not occur in Palestine.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 233,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     233,
+     35
+    ],
+    [
+     233,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "unnumbered page",
+     "text_layer": "Mr. Jerdon has included it in the birds of India on the authority of Dr. Adams, who also states that it is common in Cashmere; and Mr. Swinhoe secured one of two examples seen by him on Naochow, a small island lying off the right of the peninsula of Luichow, in China.",
+     "text": "Mr. Jerdon has included it in the birds of India on the authority of Dr. Adams, who also states that it is common in Cashmere; and Mr. Swinhoe secured one of two examples seen by him on Naochow, a small island lying off the right of the peninsula of Luichow, in China.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 233,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     233,
+     51
+    ],
+    [
+     233,
+     53
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "unnumbered page",
+     "text_layer": "Some part of this account is confirmed by the observation of Lord Hill, who tells me that, at Hawkstone, the Crows frequently take the mussels from the lake-side, mount with them into the air, and drop them on the hard road, never on the grass.",
+     "text": "Some part of this account is confirmed by the observation of Lord Hill, who tells me that, at Hawkstone, the Crows frequently take the mussels from the lake-side, mount with them into the air, and drop them on the hard road, never on the grass.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 234,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     234,
+     0
+    ],
+    [
+     234,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 234,
+     "page": "unnumbered page",
+     "text_layer": "Notwithstanding what I have said as to the unsociable nature of the Crow, I had frequent opportunities of observing small parties passing over the park at Tregothnan to roost in the great woods of Talverne, ever and anon uttering their hoarse croaking call.",
+     "text": "Notwithstanding what I have said as to the unsociable nature of the Crow, I had frequent opportunities of observing small parties passing over the park at Tregothnan to roost in the great woods of Talverne, ever and anon uttering their hoarse croaking call.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n233/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n233/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 234,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     234,
+     30
+    ],
+    [
+     234,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 234,
+     "page": "unnumbered page",
+     "text_layer": "The eggs are usually four or five in number, of a pale bluish green, spotted and speckled with two shades of ash-colour and dove-brown; but they vary much in the depth of the colouring, some being deeply and others lightly tinted; occasionally they are light blue, unspotted, but marked here and there with undertints of grey.",
+     "text": "The eggs are usually four or five in number, of a pale bluish green, spotted and speckled with two shades of ash-colour and dove-brown; but they vary much in the depth of the colouring, some being deeply and others lightly tinted; occasionally they are light blue, unspotted, but marked here and there with undertints of grey.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n233/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n233/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 234,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     234,
+     34
+    ],
+    [
+     234,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 234,
+     "page": "unnumbered page",
+     "text_layer": "The male feeds and spiritedly defends the female while sitting; and both bravely repel birds much larger than themselves (such as the Raven, the Kite, and the Buzzard) which may appear to have any evil designs upon their young.",
+     "text": "The male feeds and spiritedly defends the female while sitting; and both bravely repel birds much larger than themselves (such as the Raven, the Kite, and the Buzzard) which may appear to have any evil designs upon their young.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n233/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n233/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 234,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     234,
+     47
+    ],
+    [
+     234,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 234,
+     "page": "unnumbered page",
+     "text_layer": "In case ornithologists should desire to institute a comparison of the size of the European Crow with the Crows of other countries, I append the careful admeasurements of a fine old male, taken early in February, 1870:— Total length 172 inches, bill 24, wing 11 2, tail 74, tarsi 25.",
+     "text": "In case ornithologists should desire to institute a comparison of the size of the European Crow with the Crows of other countries, I append the careful admeasurements of a fine old male, taken early in February, 1870:— Total length 17½ inches, bill 2⅛, wing 11 ¾, tail 7½, tarsi 2⅝.",
+     "differences": [
+      {
+       "text_layer": "length 172 inches",
+       "scan": "length 17½ inches"
+      },
+      {
+       "text_layer": "bill 24,",
+       "scan": "bill 2⅛,"
+      },
+      {
+       "text_layer": "wing 11 2,",
+       "scan": "wing 11 ¾,"
+      },
+      {
+       "text_layer": "tail 74,",
+       "scan": "tail 7½,"
+      },
+      {
+       "text_layer": "tarsi 25.",
+       "scan": "tarsi 2⅝."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n233/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n233/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "gould1873-3",
+   "leaf": 234,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     234,
+     50
+    ],
+    [
+     234,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 234,
+     "page": "unnumbered page",
+     "text_layer": "Total length 172 inches",
+     "text": "Total length 17½ inches",
+     "differences": [
+      {
+       "text_layer": "length 172 inches",
+       "scan": "length 17½ inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n233/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n233/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "17½",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "44.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 233,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     233,
+     6
+    ],
+    [
+     233,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "unnumbered page",
+     "text_layer": "«« Brack as a Crow” is very descriptive of this well-known British bird; for it has none of the fine play of colours observable in the Rook; still some parts of its plumage are slightly glossed with purple and green, particularly the upper surface.",
+     "text": "“Black as a Crow” is very descriptive of this well-known British bird; for it has none of the fine play of colours observable in the Rook; still some parts of its plumage are slightly glossed with purple and green, particularly the upper surface.",
+     "differences": [
+      {
+       "text_layer": "«« Brack as",
+       "scan": "“Black as"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n232/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n232/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food6",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 234,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     234,
+     17
+    ],
+    [
+     234,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 234,
+     "page": "unnumbered page",
+     "text_layer": "Its food is much more varied than might be inferred from what has been said above, its omnivorous appetite inducing it to devour worms, snails, crustaceans, portions of dead fish or other garbage thrown up by the tide; neither does it object to the farmer’s beans and potatoes or the gardener’s walnuts and fruits, provided its pilfering can be carried on without a chance of detection.",
+     "text": "Its food is much more varied than might be inferred from what has been said above, its omnivorous appetite inducing it to devour worms, snails, crustaceans, portions of dead fish or other garbage thrown up by the tide; neither does it object to the farmer’s beans and potatoes or the gardener’s walnuts and fruits, provided its pilfering can be carried on without a chance of detection.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n233/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n233/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 234,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     234,
+     45
+    ],
+    [
+     234,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 234,
+     "page": "unnumbered page",
+     "text_layer": "The sexes are alike m colour; but the female is somewhat smaller than her mate. The young are like the adults, except that they have less of the metallic lustre on the upper surface.",
+     "text": "The sexes are alike in colour; but the female is somewhat smaller than her mate. The young are like the adults, except that they have less of the metallic lustre on the upper surface.",
+     "differences": [
+      {
+       "text_layer": "alike m colour",
+       "scan": "alike in colour"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n233/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n233/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size3",
+     "food2",
+     "nest2",
+     "habitat1",
+     "range1",
+     "range2",
+     "range3",
+     "habitat2",
+     "voice1",
+     "food6",
+     "nest6",
+     "food5",
+     "size4",
+     "size2",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habits1",
+   "leaf": 233,
+   "parts": [
+    [
+     "In their disposition,",
+     "dissimilarity exists."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 233,
+   "parts": [
+    [
+     "The Rook is a",
+     "the landscape."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 233,
+   "parts": [
+    [
+     "It is also less",
+     "in winter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 233,
+   "parts": [
+    [
+     "Some extremely curious",
+     "reprinted here."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 233,
+   "parts": [
+    [
+     "St. John, in",
+     "enclosed in it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 233,
+   "parts": [
+    [
+     "I have frequently",
+     "successive years.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 234,
+   "parts": [
+    [
+     "Although large trees",
+     "great inconvenience."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 234,
+   "parts": [
+    [
+     "Contrary to their",
+     "the islands."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 234,
+   "parts": [
+    [
+     "It was of most",
+     "five miles.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 234,
+   "parts": [
+    [
+     "The bird will",
+     "of detection."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 234,
+   "parts": [
+    [
+     "In its approach",
+     "to destruction."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 234,
+   "parts": [
+    [
+     "If the Crow can",
+     "for him."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 234,
+   "parts": [
+    [
+     "They are one",
+     "in diameter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 234,
+   "parts": [
+    [
+     "Waterton states that",
+     "still whole."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 234,
+   "parts": [
+    [
+     "A number of interesting",
+     "every one."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 234,
+   "parts": [
+    [
+     "I must not, however,",
+     "with it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size3",
+  "food2",
+  "nest2",
+  "habitat1",
+  "range1",
+  "range2",
+  "range3",
+  "habitat2",
+  "voice1",
+  "food6",
+  "nest6",
+  "food5",
+  "size4",
+  "size2",
+  "number1"
+ ]
+}

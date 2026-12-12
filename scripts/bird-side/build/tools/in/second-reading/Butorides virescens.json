@@ -1,0 +1,53 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in small capitals with larger initials: Green Heron. Fly-up-the-creek. Chalk-line. The stress mark after 'vires' is printed as a slanted prime-like stroke; the words give it as a straight apostrophe. The mark is there in both; not counted as a difference.",
+   "words": "B. vires'cens. (Lat. virescens, growing green.) Green Heron. Fly-up-the-creek. Chalk-line."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Adult ♂ ♀, in breeding dress: Crown, long soft occipital crest, and lengthened narrow feathers of back, lustrous dark green, sometimes with a bronzy iridescence; dorsal plumes in high plumage with a glaucous bluish cast."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "16.00–18.00 and 6.50– (divided at the line end before 7.50) both read as dashes; the one in 16.00–18.00 may be a little shorter than the one at the line end but is not a plain hyphen as far as I can see. tibiæ has the ligature.",
+   "words": "Length 16.00–18.00; extent about 25.00; wing 6.50–7.50; bill 2.50; tarsus 2.00; middle toe and claw about the same; tibiæ bare 1.00 or less."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The point after S in 'U. S.' sits a little above the line in the print (the one after U is on the line); it looks like an ill-set full stop, not certain.",
+   "words": "U. S. and a little beyond (Ontario, Manitoba), abundant in summer; resident in the South, and beyond in the West Indies and Central and northern South America."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Breeds anywhere in its range, sometimes in heronries with larger species, often by itself in pairs."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "'3-6' has a short mark (hyphen) in the print, as the words have it.",
+   "words": "Nest a platform of twigs, on tree or bush; rude as a rule, though neatly made nests occur; eggs 3-6, elliptical, 1.37 × 1.12, pale greenish."
+  },
+  "name2-1": {
+   "same": true,
+   "words": "This is a very pretty and engaging little Heron, in spite of the ridiculous nicknames by which it is so well known to the great unwashed democracy of America."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "Adult ♂ ♀, in breeding dress:"
+  },
+  "look1-2": {
+   "same": true,
+   "words": "Wing-coverts green, with conspicuous tawny edgings; neck rich dark purplish-chestnut, the throat-line variegated with dusky and white."
+  },
+  "look2-1": {
+   "same": true,
+   "words": "Adult ♂ ♀, in breeding dress:"
+  },
+  "look2-2": {
+   "same": true,
+   "words": "Bill greenish-black, much of under mandible yellow; lores and iris yellow; legs greenish-yellow."
+  }
+ }
+}

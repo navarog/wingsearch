@@ -1,0 +1,41 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three heading lines: ANNA HUMMING-BIRD. in full capitals; Trochilus Anna in capitals and small capitals, Less. in italics; PLATE CCLII. in capitals, then a dash, Males and Female. in capitals and small capitals. A small hand-drawn cross stands before Trochilus; it is not print.",
+   "words": "ANNA HUMMING-BIRD. Trochilus Anna, Less. PLATE CCLII.—Males and Female."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Thomas Nuttall is set in capitals and small capitals (type style). The print has toward, not towards, here, as the words do. The apostrophe in Humming-bird's is the curly form, as in the words.",
+   "words": "My good friend Thomas Nuttall, while travelling from the Rocky Mountains toward California, happened to observe on a low oak bush a Humming-bird’s nest on which the female was sitting."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The nest, which he has presented to me, is attached to a small branch, and several leaves from a twig issuing from it, which have apparently been bent down for the purpose."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "It is very small, even for the size of the bird, being an inch and a half in depth, and an inch and a quarter in breadth externally at the mouth, while its internal diameter is ten-twelfths, and its depth eight and a half twelfths."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The eggs, two in number, are pure white, of a nearly elliptical form, five-twelfths of an inch long, and three and a quarter twelfths in their greatest breadth."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Nuttall is set in capitals and small capitals (type style).",
+   "words": "The figures of the nest and female are taken from the specimens presented to me by Mr. Nuttall."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "This species is the fourth now found within the limits of the United States."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The print has towards here, as the words do.",
+   "words": "Rocky Mountains towards California."
+  }
+ }
+}

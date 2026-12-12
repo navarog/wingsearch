@@ -1,0 +1,26 @@
+{
+ "bird": "Eurylaimus ochromalus",
+ "files": {
+  "sections/wikipedia/Black-and-yellow_broadbill.html": {
+   "url": "https://en.wikipedia.org/wiki/Black-and-yellow_broadbill",
+   "fetched": "2026-12-07T20:04:21Z",
+   "bytes": 295485,
+   "sha256": "00c6e0c273fbba249548ab98d2f8c8206e259abb0e26f7049e4e2a44a86b5779",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1060483.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1060483.json",
+   "fetched": "2026-12-05T05:42:30Z",
+   "bytes": 122812,
+   "sha256": "dfe6384e4e1276006673703dddbfc3ffbbd83b95d80f105377bf99ccce26f04e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1060483.html": {
+   "url": "https://www.wikidata.org/wiki/Q1060483",
+   "fetched": "2026-12-07T20:04:26Z",
+   "bytes": 435020,
+   "sha256": "0d7c10a10c9488aa887a7c680e507a52afcd107c0e2e7f9bef2e44842923b7ef",
+   "licence": "CC0 1.0"
+  }
+ }
+}

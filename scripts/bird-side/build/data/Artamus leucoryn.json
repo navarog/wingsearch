@@ -1,0 +1,719 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Artamus leucoryn",
+ "common": "White-Breasted Woodswallow",
+ "card": {
+  "id": 354,
+  "common": "White-Breasted Woodswallow",
+  "set": "oceania",
+  "points": 3.0,
+  "wingspan_cm": 32,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "These woodswallows often perch in a tightly packed row when at rest.",
+  "power": "Lay 1 [egg] on each bird in your [grassland], including this one.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "mcgregor1909",
+   "leaf": 614,
+   "page": "590",
+   "lines": [
+    [
+     614,
+     7
+    ],
+    [
+     614,
+     8
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 614,
+     "page": "590",
+     "text_layer": "576. ARTAMUS LEUCORYNCHUS (Linnaeus). WHITE-BELLIED SWALLOW SHRIKE.",
+     "text": "576. ARTAMUS LEUCORYNCHUS (Linnæus). WHITE-BELLIED SWALLOW SHRIKE.",
+     "differences": [
+      {
+       "text_layer": "Linnaeus",
+       "scan": "Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Artamus leucorynchus (Linnæus), “White-bellied Swallow Shrike”: the card's bird under an older English name, as found in the Philippines",
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n613/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "p",
+   "volume": "mcgregor1909",
+   "leaf": 25,
+   "page": "3",
+   "lines": [
+    [
+     25,
+     0
+    ],
+    [
+     25,
+     0
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 25,
+     "page": "3",
+     "text_layer": "PREFACE.",
+     "text": "PREFACE.",
+     "differences": []
+    }
+   ],
+   "level": "running head",
+   "speaks_of": "“Preface”, the running head of the page: the manual on how it was made, not an account of one species",
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n24/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 614,
+   "page": "590",
+   "lines": [
+    [
+     614,
+     34
+    ],
+    [
+     614,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 614,
+     "page": "590",
+     "text_layer": "Australia, Papuan and Andaman Islands, Malay Archipelago.",
+     "text": "Australia, Papuan and Andaman Islands, Malay Archipelago.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n613/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n613/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 614,
+   "page": "590",
+   "lines": [
+    [
+     614,
+     42
+    ],
+    [
+     614,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 614,
+     "page": "590",
+     "text_layer": "A male from Siquijor measures: Wing, 136; tail, 67; culmen from base, 21; bill from nostril, 15; tarsus, 16.5.",
+     "text": "A male from Siquijor measures: Wing, 136; tail, 67; culmen from base, 21; bill from nostril, 15; tarsus, 16.5.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n613/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n613/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 614,
+   "page": "590",
+   "lines": [
+    [
+     614,
+     43
+    ],
+    [
+     614,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 614,
+     "page": "590",
+     "text_layer": "A female from Luzon, wing, 137; tail, 66; culmen from base, 20; bill from nostril, 14; tarsus, 15.",
+     "text": "A female from Luzon, wing, 137; tail, 66; culmen from base, 20; bill from nostril, 14; tarsus, 15.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n613/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n613/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest8",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 615,
+   "page": "591",
+   "lines": [
+    [
+     615,
+     28
+    ],
+    [
+     615,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 615,
+     "page": "591",
+     "text_layer": "This attractive species was found breeding in abundance along the Baco Eiver, Mindoro, in April, 1904.",
+     "text": "This attractive species was found breeding in abundance along the Baco River, Mindoro, in April, 1904.",
+     "differences": [
+      {
+       "text_layer": "Eiver",
+       "scan": "River"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n614/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n614/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest9",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 615,
+   "page": "591",
+   "lines": [
+    [
+     615,
+     29
+    ],
+    [
+     615,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 615,
+     "page": "591",
+     "text_layer": "The nests were usually placed among the upturned roots of fallen trees which had become stranded in the river.",
+     "text": "The nests were usually placed among the upturned roots of fallen trees which had become stranded in the river.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n614/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n614/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 614,
+   "page": "590",
+   "lines": [
+    [
+     614,
+     16
+    ],
+    [
+     614,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 614,
+     "page": "590",
+     "text_layer": "Git-git, Ticao, Lubang, and Manila; it-it, Bohol.",
+     "text": "Git-git, Ticao, Lubang, and Manila; it-it, Bohol.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n613/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n613/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size6",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 614,
+   "page": "590",
+   "lines": [
+    [
+     614,
+     36
+    ],
+    [
+     614,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 614,
+     "page": "590",
+     "text_layer": "Adult (sexes alilce). — Upper tail-coverts pure white; remainder of upper parts with wings and tail slate-gray; mantle and back decidedly browner; primaries and rectrices blacker; loral and nasal plumes black; sides of head and neck slate-gray; chin, throat, and fore part of chest blackish slate; remainder of under parts, axillars, and wing-lining pure white. Iris dark; bill light blue, its tip black; legs and nails black.",
+     "text": "Adult (sexes alike).—Upper tail-coverts pure white; remainder of upper parts with wings and tail slate-gray; mantle and back decidedly browner; primaries and rectrices blacker; loral and nasal plumes black; sides of head and neck slate-gray; chin, throat, and fore part of chest blackish slate; remainder of under parts, axillars, and wing-lining pure white. Iris dark; bill light blue, its tip black; legs and nails black.",
+     "differences": [
+      {
+       "text_layer": "alilce). — Upper",
+       "scan": "alike).—Upper"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n613/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n613/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size7",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 614,
+   "page": "590",
+   "lines": [
+    [
+     614,
+     36
+    ],
+    [
+     614,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 614,
+     "page": "590",
+     "text_layer": "Adult (sexes alilce).",
+     "text": "Adult (sexes alike).",
+     "differences": [
+      {
+       "text_layer": "alilce",
+       "scan": "alike"
+      }
+     ]
+    },
+    {
+     "leaf": 614,
+     "page": "590",
+     "text_layer": "Length, 190 to 200.",
+     "text": "Length, 190 to 200.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n613/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n613/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size8",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 615,
+   "page": "591",
+   "lines": [
+    [
+     615,
+     7
+    ],
+    [
+     615,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 615,
+     "page": "591",
+     "text_layer": "The nestling down is light buff.",
+     "text": "The nestling down is light buff.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n614/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n614/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "unit",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 25,
+   "page": "3",
+   "lines": [
+    [
+     25,
+     4
+    ],
+    [
+     25,
+     7
+    ]
+   ],
+   "heading": "p",
+   "parts": [
+    {
+     "leaf": 25,
+     "page": "3",
+     "text_layer": "All measurements are in the metric system. In copied descriptions inches and hundredths have been carefull;y reduced to millimeters and the English measurements omitted, tenths and hundredths of millimeters being disregarded in most instances.",
+     "text": "All measurements are in the metric system. In copied descriptions inches and hundredths have been carefully reduced to millimeters and the English measurements omitted, tenths and hundredths of millimeters being disregarded in most instances.",
+     "differences": [
+      {
+       "text_layer": "carefull;y",
+       "scan": "carefully"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n24/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n24/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "size1",
+     "size2",
+     "nest8",
+     "nest9",
+     "name1",
+     "size6",
+     "size7",
+     "size8",
+     "unit"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habits1",
+   "leaf": 614,
+   "parts": [
+    [
+     "Mus. (1890), 13,",
+     "Reid, Cat."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 614,
+   "parts": [
+    "Birds' Eggs (1905), 4, 257."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 614,
+   "parts": [
+    [
+     "Laboratories, Manila (1905),",
+     "(nesting habits)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 615,
+   "parts": [
+    [
+     "Iris brown; bill",
+     "nails black."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 615,
+   "parts": [
+    [
+     "\"The swallow shrike",
+     "the group."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 615,
+   "parts": [
+    [
+     "It hawks after",
+     "at sundown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 615,
+   "parts": [
+    [
+     "Hundreds often roost",
+     "coconut trees."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 615,
+   "parts": [
+    "Called 'git-git' and 'ala-git-git' by the natives."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 615,
+   "parts": [
+    [
+     "We found it nesting",
+     "a cotton-tree."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 615,
+   "parts": [
+    [
+     "The nest is composed",
+     "negro palm."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 615,
+   "parts": [
+    [
+     "The cavity of",
+     "in depth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 615,
+   "parts": [
+    "The exterior dimensions vary greatly in different nests."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 615,
+   "parts": [
+    "Three or four eggs are deposited."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 615,
+   "parts": [
+    "The eggs are remarkably uniform in shape."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 615,
+   "parts": [
+    [
+     "They vary from",
+     "in breadth.\""
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "size1",
+  "size2",
+  "nest8",
+  "nest9",
+  "name1",
+  "size6",
+  "size7",
+  "size8",
+  "unit"
+ ]
+}

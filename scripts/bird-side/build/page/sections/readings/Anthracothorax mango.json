@@ -1,0 +1,590 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The other hummingbirds of its genus are mostly bright green. This one is dark all over.",
+   "key_sha256": "466405afcba6d5c7ae5b478bce44bcfb0c34a3de69ef819630f3186012193042",
+   "note": "Grounds: 'differs from all […].'",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Underneath, it is velvety black.",
+   "key_sha256": "d41658e630f1c9fbcf4be8f5414573dcc3cfaad1a4b2c7d1de9b067a82715237",
+   "note": "Grounds: 'The underparts are […].'",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives on one island only: Jamaica.",
+   "key_sha256": "db2c4ac9d4969426c9741493db60ac99a96a9580cd470b9a0e4e3f4ad1434f0c",
+   "note": "Grounds: 'endemic to Jamaica' and 'found throughout the […]' carry 'one island only: Jamaica'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 11–12 cm",
+   "key_sha256": "dea659a6c4b5a5e01612bf01b807e6ffb2badab23f7382e53d2a0749ab562dfe",
+   "note": "Grounds: 'is 11 to […] ... long'. The number, the unit and the span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 8.5–9.1 g",
+   "key_sha256": "0535a4fc1303019e2782ffb1cf87f8c46c86bc107f946e148a4897325f30c381",
+   "note": "Grounds: 'weighs 8.5 to […]'. The number, the unit and the span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male has a dull green crown, and his back is a dull greenish bronze. The sides of his head and neck are a metallic magenta.",
+   "key_sha256": "454e74fad85ef3d4c7facf956dbc5dbe30b1273127df1fb05528aa49d8cf46a4",
+   "note": "Grounds: 'adult male's crown […].'",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The feathers in the middle of his tail are between dusky bronze and dull black in colour. The rest are metallic violet and carry a thin band of dark blue.",
+   "key_sha256": "832d5e5c7130e2fa5a6d0f7fa498ef138965ebb1326cf73b18d9331ff3b3539d",
+   "note": "Grounds: 'central tail feathers […]', said in the passage on the adult male.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female looks much the same. But her flanks are a faded velvety green, and her outer tail feathers have white tips.",
+   "key_sha256": "f19873fcc4ddd60627ad6fc953278c97dc71b09fe129cc1ac56650a60e538ac7",
+   "note": "Grounds: 'adult female is […].'",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in many kinds of open and half-open country: gardens, plantations, the edges of forests and dry places among them.",
+   "key_sha256": "1914c2075bc983e12c08b9cd2147b4cc371ce44de0b9a16735d2a34059e949a3",
+   "note": "Grounds: 'wide variety of […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It keeps away from mangroves.",
+   "key_sha256": "7f2dd776d998418cab7588ef8f16678b3659e3e59605a1e4b85a59772c1a9597",
+   "note": "Grounds: 'It shuns mangrove areas.'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "elev1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it lives no higher than: 800 m",
+   "key_sha256": "3978ac47265b6f8dea83cc5470a24a1321eda006284ca6b29a0c1eef3207cd28",
+   "note": "The source says \"mostly ranges from […]\", and the line keeps both the hedge \"mostly\" and the figure.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "elev2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Higher still, rare but regular: up to 1,500 m",
+   "key_sha256": "d30e84c209658d08f9468f89861b6cde85290abad5bd5843f1971bc3fc043c72",
+   "note": "The source says \"regular but rare […]\", and the line keeps the figure and both qualifiers.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From June to August it moves down from the higher ground to the middle heights. By then the flowering season higher up is over.",
+   "key_sha256": "30ed231aa26ce9ad0236380ba63b6eb8c24745d4ee85cc855d1c4727f64db1ab",
+   "note": "The source says it \"moves from the […]\". The line keeps the months, the direction and the reason.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on nectar and on arthropods, insects among them.",
+   "key_sha256": "9b93c3101ba8a27370f1324c51b702dc3d735e292a84e71f0fe33f9114ed467b",
+   "note": "The source says it \"feeds on both […]\", and \"Insects are mostly […]\" shows that insects are among its food.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It drinks nectar at a great many kinds of flowering trees, vines and shrubs, native ones and introduced ones alike.",
+   "key_sha256": "f2f42fb0c851cb2b51d76b8fbb36a7b7a96d2e36018526be7d134a6dfe403782",
+   "note": "The source says \"a large variety […]\"; \"a great many kinds\" is a fair plain rendering.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects it mostly catches in flight.",
+   "key_sha256": "1d6f659437c56e0d9cc33c1936fd655c4ca801a8698c87aa8832acaea6b27dcb",
+   "note": "The source says \"Insects are mostly […]\", and the line keeps the hedge \"mostly\".",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "e3328b0c93d3dd195f3ff2f21573a0d5f35a8fab82987e26495152c1affc3a6d",
+   "note": "The source says \"The clutch size […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "nest-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high up the nest is: usually 3–8 m",
+   "key_sha256": "51f536fcf35568fad4861fdb244e91036288aa5bb0857b28f173df427b373d56",
+   "note": "The source says \"typically between 3 […]\"; \"usually\" keeps the hedge, and the span and unit match.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a small cup. The bird weaves it from soft plant fibres and the down of seeds, with spider silk.",
+   "key_sha256": "23e22372498b000699f1135846663665374e3d85137fb663778b924a52036cf2",
+   "note": "The source says \"weaves a small […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sits on a thick branch of a tree.",
+   "key_sha256": "82cf2b7b6f6a03acbbec05f7c1cf48c24d754f078b9dffc44f2d0028cb2c8734",
+   "note": "The source places the nest \"on a thick […]\", which is what the line says.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is not known how long the eggs are sat on, or how long the young take until they can fly.",
+   "key_sha256": "a601cd12884c1f49e79783770796c7a8c9f0beefe72b8377cf146c4e14bdfe1b",
+   "note": "\"The incubation period […]\" is put into plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may nest in any month of the year, most often between January and May.",
+   "key_sha256": "982202e1f9f21ee80d18e16e0a49e612e3e3b54053c95c35e019a0a18744aa63",
+   "note": "\"nests at any […]\": \"may\" only softens the claim and \"most often\" keeps the source's hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The males defend trees that are in flower.",
+   "key_sha256": "d1072f13aefbea8641cd26cfa2d5d0fe293e228560210d3b1561611341a15387",
+   "note": "\"Males defend flowering trees.\"",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is not a very vocal bird: it does not use its voice much.",
+   "key_sha256": "d45c13f70de1223b97e077bc2187283a06ce5f5b773661211b6c1fadc7e10ea0",
+   "note": "\"is not highly vocal\" is said more plainly. The line leaves out the undescribed song, which is allowed.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call it gives is sharp and scratchy, a tick that is repeated.",
+   "key_sha256": "0cddd89fb91e4b4d5226e04cf8fa4ee025c97decc76b9b535e230230c9ef8c30",
+   "note": "\"a sharp, raspy […]'\" becomes \"sharp and scratchy\" and \"a tick that is repeated\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The one land filled is Jamaica, the bird’s only home. It is filled whole, and the bird is found all over the island.",
+   "key_sha256": "218feda8d1e21995072a9563b9c4c7d9e154c6792bbd3441a1c53a29268a1684",
+   "note": "\"endemic to Jamaica\" carries \"only home\". \"found throughout the […]\" carries \"all over the island\". The legend and map show Jamaica, filled under Lives.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found all over the island, and nowhere more thickly than along the north coast.",
+   "key_sha256": "7592692d97f8a39539daa14fccade1b97da91d3cfaf13fab2f0585f052c5befb",
+   "note": "\"found throughout the […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Throughout the island it is common, and it is a resident: a bird that stays the year round.",
+   "key_sha256": "627bab7db46060c0b39cccf1d735247a92dd04306aa5cd6c060a2a598035413d",
+   "note": "\"a common resident […]\". \"Stays the year round\" only explains the word resident.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How many of these birds there are is not known, nor whether their number is going up or down.",
+   "key_sha256": "ce3d359c8aa89f8530c09bcac2029ead2504e927a20268c689b2ff9e2eb5b199",
+   "note": "\"its population size […]\".",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It takes readily to places that people have made. That suggests it is unlikely to suffer from losing its habitat.",
+   "key_sha256": "7f0f6b1f7d063149bd338b9fb5e0afff695487e82caccaf5e3fe3f7627eb68d1",
+   "note": "\"Ready occupation of […]\". The line keeps both \"suggests\" and \"unlikely\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What its song sounds like, nobody has described.",
+   "key_sha256": "89e12f34dfd403d7f2837575bd71d3c3cd3bcee8047c24d4caef4dbe2a48e127",
+   "note": "The grounds say \"its song has […]\", and the line says no more than that.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The throat of a young male is deep blue. It turns black, like a grown bird’s, once his second year is over.",
+   "key_sha256": "05a66749d13f8b784116de5ceca08d9aa412ed65253e813af837d2c20c2a628f",
+   "note": "The grounds say \"immature male has […]\", and the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, formally described the bird in 1758 and called it Trochilus mango. He did so in his Systema Naturae, tenth edition.",
+   "key_sha256": "d3ba048bfa5370bd68f5b8e58af04aca16060acdaab485f77421c2476d406e44",
+   "note": "Every element is in the grounds: \"Swedish naturalist Carl […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His account rested on the “Mango bird” of Eleazar Albin, an English naturalist, who had described and pictured it in 1738.",
+   "key_sha256": "5bcc8271f77bd68492f67ecbdc5d968eaf3d318d190d54966c827db8d6c7811b",
+   "note": "The grounds say \"based his description […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus today is Anthracothorax, a genus that Friedrich Boie introduced in 1831.",
+   "key_sha256": "0e9b90408de89ddce36b7937c464bdeee0873feaa866208274699a8e9b631b19",
+   "note": "The grounds say \"now placed in […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has no recognised subspecies.",
+   "key_sha256": "c11e5cc5d28c501ae615815ae89aaa3d6d473c96c9ba0c867f1ad603bbb524ed",
+   "note": "The grounds say \"monotypic: No subspecies […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Jamaican mango”, the revision of 7 December 2026: no sentence gives one, and neither does the box of the species. Wikidata, item Q549247, revision 2552500055: no wingspan.",
+   "key_sha256": "2e50d70a3304498ec62ab6093b6929eaedffcd03f7ab85a79bb2d01994ab5182",
+   "note": "The article gives only a length (\"11 to 12 cm\") and a weight; no sentence and no box row gives a wingspan. The Wikidata statements hold no P2050. The article revision was last edited on 7 December 2026, as the line says."
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are heights above the sea.",
+   "key_sha256": "3b485b2521947c89cb9d95dabd749e6ff59ddbd73ee8ed856c040ee32ea5b0f6",
+   "note": "The sentence speaks of elevation: \"from sea level […]\" and \"as high as […]\". Both figures are therefore heights above the sea.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled for one sentence of Wikipedia’s, which names Jamaica. The map cannot show what the first line below adds: that the birds live most thickly along the north coast.",
+   "key_sha256": "7cf8cc9bebd74c223619ae3c7d9ed097001e16bac01bba58e45cd1a3b1957e7d",
+   "note": "The map is filled for \"It is endemic […]\". The added line rests on \"densest population being […]\", which the line renders faithfully.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Jamaica” is filled and listed under “Lives”, for these words of Wikipedia’s: “Jamaica”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ffe785b700442ab10b260b045337ca9e7228bf2c33c663b701889b580985a365",
+   "note": "\"It is endemic […]\" names Jamaica as where the bird lives, without a hedge, so filling it under Lives is carried.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d9abb20db7138ffaea0bd59bec1303479478b891492a89fec9ebba28802728fc",
+   "note": "The sentence says only \"assessed ... as being of […]\". It names no other Red List status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The dark one",
+   "key_sha256": "b3b3a8bfd24b757d9a70f03b765ea5e983ea3725994e220f690e5da2cd262f2d",
+   "note": "The title rests on \"differs from all […]\". It claims nothing beyond that.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "6e5860f9d1a901b72317fccaafc9ca2581d7cae9641868b5b781fed36a5724a5",
+   "note": "What stands under the title is length (11–12 cm), weight (8.5–9.1 g) and the plumage of male and female, so \"Size and look\" fits.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Anthracothorax mango",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The words introduce what the card prints, \"nest: none\", and claim nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  }
+ ]
+}

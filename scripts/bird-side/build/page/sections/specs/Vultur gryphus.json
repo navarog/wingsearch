@@ -1,0 +1,846 @@
+{
+ "bird": "Vultur gryphus",
+ "slug": "andean-condor",
+ "name": "Andean Condor",
+ "sources": {
+  "wikipedia": "Andean_condor",
+  "wikidata": "Q170598"
+ },
+ "why": [
+  "The lead is the bird’s size and its soaring: the article counts it among the largest birds that fly and says how seldom it flaps. The packet names no figure of the book, so the page opens without a picture, with a ruler of the bird’s length against its spread wings.",
+  "The article is long (156 sentences), so the page chooses: numbers are drawn where the article gives them (wings, the weights of male and female, the height it lives at, the egg, the daily journey). The 1888–89 book’s account is short; its description, its hunters’ tale, its nests that nobody could reach and its places stand beside the article’s lines. The map is filled for one sentence of the article: the book names mountains, a territory, a river and a shore, none of which the map can mark."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A giant that soars",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Few birds that fly are as big as the Andean condor. It is generally counted as the biggest bird of prey on Earth.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "100–130",
+         "unit": "cm",
+         "as": "100–130 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its length in a book of 1888–89",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       },
+       {
+        "label": "Its wings spread, on average",
+        "stat": {
+         "id": "span",
+         "fig": "283",
+         "unit": "cm",
+         "as": "around 283 cm",
+         "on": [
+          "wp:Description/p1/s8"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "The book’s figure, 38 inches in its own measure, lies a little under the article’s 100–130 cm."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It flaps to get off the ground. Once it is fairly high it flaps very rarely and lets thermals, warm rising air, hold it up.",
+      "on": [
+       "wp:Ecology_and_behavior/p1/s3",
+       "wp:Ecology_and_behavior/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Charles Darwin wrote that for half an hour he kept his eyes on condors and never saw a wing flap.",
+      "on": [
+       "wp:Ecology_and_behavior/p1/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Widest wingspan",
+       "stat": {
+        "id": "spanmax",
+        "fig": "3.3",
+        "unit": "m",
+        "as": "3.3 m",
+        "on": [
+         "wp:Description/p1/s9"
+        ]
+       }
+      },
+      {
+       "kicker": "Flying time spent flapping",
+       "stat": {
+        "id": "flap",
+        "fig": "1",
+        "unit": "%",
+        "as": "just 1%",
+        "on": [
+         "wp:Ecology_and_behavior/p1/s7"
+        ]
+       },
+       "whose": "Measured with flight recorders."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male, on average",
+        "stat": {
+         "id": "wmale",
+         "fig": "12.5",
+         "unit": "kg",
+         "as": "12.5 kg",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "A female, on average",
+        "other": true,
+        "stat": {
+         "id": "wfemale",
+         "fig": "10.1",
+         "unit": "kg",
+         "as": "10.1 kg",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sex1",
+      "say": "A female condor is not as big as a male. Among birds of prey that is an exception to the rule.",
+      "on": [
+       "wp:lead/p2/s4",
+       "wp:Description/p3/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown condor is black, with a white ruff of feathers round the base of its neck and big white bands on its wings, which show most on a male.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A book of 1888–89 describes glossy black plumage, a white neck-ruff, and a bare head and neck.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its head and neck have next to no feathers. The dull red skin may flush, changing colour with the mood the bird is in.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How high it lives",
+       "stat": {
+        "id": "high",
+        "fig": "5,000",
+        "unit": "m",
+        "as": "up to 5,000 m",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is mainly open grassland and high mountain country.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A book of 1888–89 tells of a journey to a river inland on which condors were commonly seen wherever the rocks were high and steep.",
+      "on": [
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "Whoever wrote the book’s account had seen only one condor personally: it was flying above the sea-shore.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "The condor is a scavenger. Its main food is carrion: the bodies of dead animals.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Inland it prefers large carcasses. Left to nature it eats the largest it can find: deer, armadillos, guanacos, llamas, alpacas and rheas can be among them.",
+      "on": [
+       "wp:Feeding/p1/s3",
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Today most condors that live inland feed largely on domestic animals such as sheep, goats, horses and cattle.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "By the sea their food is mainly the bodies of sea mammals washed up on the beach.",
+      "on": [
+       "wp:Feeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "A book of 1888–89 passes on a report that when colonists hunt near the sea-coast, the condor is the first of the scavenging birds to turn up once game has been killed.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–2",
+        "unit": "eggs",
+        "as": "One or two eggs are usually",
+        "on": [
+         "wp:lead/p3/s4"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days the egg is sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "54–58",
+        "unit": "days",
+        "as": "54 to 58 days",
+        "on": [
+         "wp:Breeding/p2/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "In one place the article has it lay one egg, bluish-white and about 280 g in weight. Both parents sit on the egg.",
+      "on": [
+       "wp:Breeding/p2/s4",
+       "wp:Breeding/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is no more than a few sticks set round the eggs, on a rock ledge that is hard to reach.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A book of 1888–89 tells of several pairs seen nesting on 16 November; nobody could get to the nests.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Condors breed about every second year. The young can fly after six months, yet they stay with their parents until the age of two.",
+      "on": [
+       "wp:Breeding/p2/s5",
+       "wp:Breeding/p2/s9",
+       "wp:Breeding/p2/s10"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It soars on wings held level, with the tips of its primary feathers turned upwards.",
+      "on": [
+       "wp:Ecology_and_behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Often travelled in a day",
+       "stat": {
+        "id": "daily",
+        "fig": "200",
+        "unit": "km",
+        "as": "more than 200 km",
+        "on": [
+         "wp:Feeding/p1/s2"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "To find a carcass it uses its eyes, or it goes after other scavengers. Among the scavengers of its range the condor always comes out on top.",
+      "on": [
+       "wp:Feeding/p2/s2",
+       "wp:Feeding/p2/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "Each land is filled whole, though the sentence has the range run along the Andes and names only the west of Argentina.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "VEN",
+      "COL"
+     ],
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Venezuela",
+      "to": "Colombia"
+     }
+    },
+    {
+     "area": [
+      "ECU",
+      "PER",
+      "CHL"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Ecuador",
+      "to": "Chile"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Bolivia"
+     }
+    },
+    {
+     "area": "ARG",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "western Argentina"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled for one sentence of Wikipedia’s. Colombia and Venezuela are filled although the bird is extremely rare there. Tierra del Fuego is not marked by itself. Nothing is filled for the book of 1888–89: the map marks no mountains, and none of the book’s other places: a territory it calls “Chupat”, a river and a sea-shore south of another river.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng3",
+     "food3",
+     "hab2",
+     "hab2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Today its range begins in the north, in Colombia and Venezuela, and there the bird is extremely rare. It then follows the Andes southwards through Bolivia, Chile, Ecuador, Peru and the west of Argentina, as far as Tierra del Fuego.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A book of 1888–89 gives its home as the Andes, and ranges of mountains next to them in what the book calls “La Plata”.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "in 2020 the bird was moved from Near Threatened to Vulnerable.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Condors left",
+       "stat": {
+        "id": "left",
+        "fig": "10,000",
+        "unit": "birds",
+        "as": "about 10,000 individuals",
+        "on": [
+         "wp:Conservation_status/p1/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Among its dangers: the loss of land it needs for finding food, poisoning by lead from carcasses of animals that hunters killed, and persecution.",
+      "on": [
+       "wp:Conservation_status/p1/s4",
+       "wp:lead/p4/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Condors hatched in zoos have been set free in Argentina, Colombia and Venezuela to strengthen the wild populations. The first went free in 1989.",
+      "on": [
+       "wp:Conservation_status/p1/s8",
+       "wp:Conservation_status/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Glove puppets shaped like adult condors are used to feed the chicks, so that the young birds do not grow up trusting people.",
+      "on": [
+       "wp:Conservation_status/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A male condor nicknamed Thaao lived in a zoo. Captive-born in 1930, he died in 2010 aged 79: the greatest age ever proved for any bird.",
+      "on": [
+       "wp:Longevity/p1/s7",
+       "wp:Longevity/p1/s8",
+       "wp:Longevity/p1/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A wild condor often eats nothing for a few days. Then it stuffs itself, sometimes so full that it cannot get off the ground.",
+      "on": [
+       "wp:Feeding/p2/s10"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "One study found that condors apparently take over pumas’ kills as a matter of routine. The pumas, it seems, have been driven to kill more often to make up for their losses.",
+      "on": [
+       "wp:Feeding/p2/s8",
+       "wp:Feeding/p2/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Kuntur is a Quechua word, and “condor” was made from it.",
+      "on": [
+       "wp:Etymology/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A book of 1888–89 calls it the Great Condor.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Four countries have made it their national bird: Ecuador, Colombia, Chile and Bolivia.",
+      "on": [
+       "wp:Role_in_culture/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata gives a wingspan of 3.048 metres, from a magazine piece about vultures.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "it does not say whether that is a usual or a largest span; the article’s two figures say which they are, and they are shown"
+  },
+  {
+   "say": "The heaviest condors reach 15 kg.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "in its sentence the word for the largest stands far before this figure; the ruler shows what a male and a female weigh on average"
+  },
+  {
+   "say": "All condors taken together weigh 11.3 kg on average; other sources named by the article say 10.3 kg.",
+   "on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6"
+   ],
+   "why": "two means that do not agree; the ruler keeps to the male and the female, and the doubts say so"
+  },
+  {
+   "say": "A male has a big dark red comb on top of his head, and a wattle on his neck.",
+   "on": [
+    "wp:lead/p2/s3"
+   ],
+   "why": "the page ran long; the look has two lines and the book’s"
+  },
+  {
+   "say": "The 1888–89 book calls the head black, with a large caruncle, and the throat wattled.",
+   "on": [
+    "size1"
+   ],
+   "why": "against the article, which has the head red; told in the doubts"
+  },
+  {
+   "say": "The 1888–89 book measures the wing at 29·0 and the tail at 14·0.",
+   "on": [
+    "size1"
+   ],
+   "why": "written without a unit; such a measure could stand only as a quotation, and the length is the measure a child can use"
+  },
+  {
+   "say": "Now and then condors hunt small living animals (rodents, birds, rabbits) and usually kill them with jabs of the bill.",
+   "on": [
+    "wp:Feeding/p1/s10"
+   ],
+   "why": "a small part of its food; a rat and a rabbit as pictures would stand for the food of a bird that lives on carrion, so Food has lines and no picture"
+  },
+  {
+   "say": "It also takes eggs from smaller birds’ nests.",
+   "on": [
+    "wp:Feeding/p1/s9"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Sometimes it ranges to lowlands: in the east of Bolivia, the north of Peru and the south-west of Brazil.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "the page ran long; Brazil is not filled on the map (the bird comes only now and then), and with this line the map would need one more sentence under it"
+  },
+  {
+   "say": "About two hundred years ago it bred along the whole of the Andes; people have since made its range much smaller.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "the page ran long; Range keeps the range of today and the book’s words"
+  },
+  {
+   "say": "It likes to roost and breed between 3,000 and 5,000 m up, in high spots that let it take off without much flapping.",
+   "on": [
+    "wp:Breeding/p2/s1",
+    "wp:Ecology_and_behavior/p1/s5"
+   ],
+   "why": "Habitat already shows how high it lives; the page ran long"
+  },
+  {
+   "say": "Large groups have a pecking order, with grown males mostly at the top.",
+   "on": [
+    "wp:Ecology_and_behavior/p3/s1",
+    "wp:Ecology_and_behavior/p3/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It first breeds when it is five or six, and a pair stays together for life.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long; Nesting has four tiles"
+  },
+  {
+   "say": "Like its relatives it often lets its droppings run over its own legs, which are then streaked white.",
+   "on": [
+    "wp:Ecology_and_behavior/p2/s1",
+    "wp:Ecology_and_behavior/p2/s3"
+   ],
+   "why": "the article itself doubts the reason that has been offered for it; without a reason it is only an oddity"
+  },
+  {
+   "say": "Some condors live past 70; a captive male called Kuzya reached 72.",
+   "on": [
+    "wp:lead/p3/s5",
+    "wp:Longevity/p1/s4"
+   ],
+   "why": "the fun fact gives the record, 79 years"
+  },
+  {
+   "say": "In 1988 female Andean condors were set free in California as a trial for the California condor, and all were caught again.",
+   "on": [
+    "wp:Conservation_status/p2/s1",
+    "wp:Conservation_status/p2/s2",
+    "wp:Conservation_status/p2/s3"
+   ],
+   "why": "about people’s work for another bird, in a land where this one does not live"
+  },
+  {
+   "say": "Farmers take it for a danger to their animals, and most of the persecution comes from that.",
+   "on": [
+    "wp:Conservation_status/p1/s6"
+   ],
+   "why": "the page ran long; the line on its dangers names persecution"
+  },
+  {
+   "say": "Linnaeus described it in 1758 as Vultur gryphus, the name it still has; Vultur is Latin for vulture, and gryphus goes back to a Greek word for hook-nosed.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Etymology/p1/s2",
+    "wp:Etymology/p1/s3"
+   ],
+   "why": "the page ran long; Its names keeps the word condor, the book’s name and the national bird"
+  },
+  {
+   "say": "People also name it after a country: the Chilean condor, the Peruvian condor and others.",
+   "on": [
+    "wp:Etymology/p1/s1"
+   ],
+   "why": "a list of names; the national bird says more to a child"
+  },
+  {
+   "say": "In the old beliefs of the Andes it stood with the sun god and ruled the upper world.",
+   "on": [
+    "wp:Role_in_culture/p1/s4"
+   ],
+   "why": "a belief of people, not a fact about the bird"
+  },
+  {
+   "say": "Where cliffs are few on the coast of Peru, some nests are no more than shaded hollows scraped out beside boulders.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The egg measures 75 to 100 mm.",
+   "on": [
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "the egg’s weight is shown; one measure of the egg is enough"
+  },
+  {
+   "say": "Three quarters of all its flapping happens at take-off.",
+   "on": [
+    "wp:Ecology_and_behavior/p1/s7"
+   ],
+   "why": "the lead shows the other figure of that sentence, the share of flying time spent flapping"
+  },
+  {
+   "say": "Its feet are made for walking: the claws are fairly straight and blunt, so it has to eat on the ground.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Feeding/p2/s11"
+   ],
+   "why": "the page ran long"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 100–130 cm, the 1888–89 book 38·0 inches, which is 96.5 cm and lies a little under Wikipedia’s lower end. Both stand on the lead’s ruler, each under its own name, and the note under the ruler says that they differ.",
+  "The wingspan: the article gives a largest span of 3.3 m (twice) and a mean of about 283 cm; both are shown. Wikidata’s 3.048 m (its source is a magazine piece) says neither mean nor largest and is not shown. The card prints 260.",
+  "The weight: the article gives a mean of 11.3 kg for all, 12.5 kg for males and 10.1 kg for females, then says that other sources have a mean of 10.3 kg, and its opening gives 15 kg as the most. The ruler shows male and female only; the two means that disagree and the largest weight are among the candidates.",
+  "The clutch: the article’s opening gives a usual clutch of one egg or two; its Breeding section has the bird lay one egg. The figure is the opening’s, and the line on the egg says that in one place the article has it lay one. A first form showed the second as a figure under the first; a second reader doubted the name over it twice (no clutch is named in that sentence), so it became a line.",
+  "The life span: the opening says that some live past 70, the Breeding section 50 years or more, the Longevity section captive birds of 72, 71 and 79 years. The page shows the oldest, Thaao, as a fun fact; the sentence gives his age without the word years, so it stands in a line and not as a figure.",
+  "The head: the article calls head and neck dull red (red to blackish-red in another place); the 1888–89 book calls the head black. The page gives the article’s colour; the book’s is among the candidates.",
+  "The status: Wikidata has Vulnerable from the Red List’s edition 2021.3. The article says the status was changed in 2020 from Near Threatened; that stands beside Wikidata’s as the article’s. The United States’ own list of 1970 is named in status_read and not shown.",
+  "The book’s names: “Great Condor” is told as the book’s. Its scientific name for the bird is another than today’s and no ground in the packet explains it, so the page does not show it. “La Plata” is said as the book says it, in quotation marks, and not explained; “Chupat” likewise, under the map.",
+  "The passage about one condor seen above a sea-shore speaks as “I” and the passages name no writer. A first wording (“the writer of that account”) was doubted: it could be read as the traveller of the line before. The page now says “whoever wrote the book’s account”.",
+  "Thermals are glossed as warm rising air; the gloss rests on the second cited sentence, which speaks of heat and of rising.",
+  "The map, the book: the book’s range line names the Andes, the continent they lie in, and ranges next to them in “La Plata”. The Andes are mountains and are not filled; the continent is named only as where the mountains lie and is not filled. A first form of the map filled Argentina for “La Plata” by the rule of names (an older name of the same land; a part fills the land whole), with the account’s words on condors commonly seen as its ground. The second reader doubted it (the words name ranges of mountains, and the name may mean a wider region than Argentina), and no ground in the packet explains the name, so the fill was taken out. Nothing on the map is filled for the book; its words stand in a line of Range and under the map. Its other places (the territory it calls “Chupat” with Ninfas Point, the Sengel river, a sea-shore south of the Rio Negro) are a territory under an old name, a point, a river and a direction from a river: not filled.",
+  "The map, Argentina: filled whole as “Lives” for the article’s sentence, which names only the west of Argentina (clause “part”: the map’s set has no west of Argentina, and the Andes run the length of the land, so the part is not small beside it). The line under the map’s legend and the first line of Range say that the source names only the west.",
+  "The map, Colombia and Venezuela: filled as “Lives” (clause “end”: the sentence has today’s range begin there, and on the map they join Ecuador). The sentence calls the bird extremely rare there. The rule of names leaves a land plain for a hedge (a vagrant, a report, a “may”); “extremely rare” says the bird is there, in small numbers. The ruling’s rows on “rare” speak of an old book’s words, and the writer is not sure they are meant for a sentence of the article too; drawn as the guide says (a named land is filled), and the line under the map says that the bird is extremely rare there. The second reader passed the fill.",
+  "The map, Ecuador, Peru, Chile, Bolivia: filled whole as “Lives” (clause “named”). Ecuador and Chile are filled as whole lands, not as their main parts: the Galápagos Islands and Easter Island are painted with them, though the sentence speaks of the Andes; the line under the legend says that each land is filled whole though the range runs along the Andes. The ruling on main parts is for Europe and was not widened.",
+  "The map, not filled and not named on the page: Brazil (the article has the bird only now and then in lowlands of its south-west: a hedge, and a small part of a large land); South America as a continent (the article names it and then the lands along the Andes: where a sentence names parts, the parts are filled); California (a trial release of females that were all caught again). Tierra del Fuego, the far end of the range, is named in Range and under the map: the map’s set has no such area, and two lands share the island.",
+  "Food has no pictures: the main food is carrion, for which the build holds no picture, and no other picture may stand for it. The rat and the rabbit would fit two words of the article’s sentence on hunting, but that is a small part of what the bird eats.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "The national bird: the page follows the one sentence that names four countries. The article’s two lists of lands whose national symbol it is do not agree with each other and are not shown.",
+  "Length: 52 statements and about 1,030 words on the face, a little above the guide’s 900 to 1,000 for a page with a map and rulers. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p4/s2",
+   "why": "the same status as Wikidata’s (Vulnerable); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "the same status as Wikidata’s (Vulnerable), with a second body that agrees; the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s3",
+   "why": "a list of one country, the United States, not the Red List; its year, 1970, is the year of that list"
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Columbina talpacoti",
+ "common": "Ruddy Ground Dove",
+ "card": {
+  "id": 668,
+  "common": "Ruddy Ground Dove",
+  "set": "americas",
+  "points": 2.0,
+  "wingspan_cm": 28,
+  "egg_limit": 5.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "These birds raise only 2 chicks at a time, but they may breed as often as 5 times a year.",
+  "power": "When another player resets the birdfeeder, lay 1 [egg] on this bird.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-2",
+   "leaf": 186,
+   "page": "144",
+   "lines": [
+    [
+     186,
+     1
+    ],
+    [
+     186,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 186,
+     "page": "144",
+     "text_layer": "363. CHAM£2PELIA TALPACOTI (Temm.). (TALPACOTI DOVE.)",
+     "text": "363. CHAMÆPELIA TALPACOTI (Temm.). (TALPACOTI DOVE.)",
+     "differences": [
+      {
+       "text_layer": "CHAM£2PELIA",
+       "scan": "CHAMÆPELIA"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Talpacoti Dove”, Chamæpelia talpacoti: the card’s Ruddy Ground Dove under its older genus",
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n185/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 186,
+   "page": "144",
+   "lines": [
+    [
+     186,
+     5
+    ],
+    [
+     186,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 186,
+     "page": "144",
+     "text_layer": "Description. — Above deep reddish vinaceous; head plumbeous; wings black; coverts and outer secondaries like the back, but the latter spotted with elongated black bands on the outer webs; tail black, tipped with vinaceous; middle rectrices like the back: beneath similar, but not so dark, and whitish on the throat; bill black; feet yellow: whole length 6-5 inches, wing 3'5, tail 2-5.",
+     "text": "Description.—Above deep reddish vinaceous; head plumbeous; wings black; coverts and outer secondaries like the back, but the latter spotted with elongated black bands on the outer webs; tail black, tipped with vinaceous; middle rectrices like the back: beneath similar, but not so dark, and whitish on the throat; bill black; feet yellow: whole length 6·5 inches, wing 3·5, tail 2·5.",
+     "differences": [
+      {
+       "text_layer": "Description. — Above",
+       "scan": "Description.—Above"
+      },
+      {
+       "text_layer": "length 6-5 inches",
+       "scan": "length 6·5 inches"
+      },
+      {
+       "text_layer": "wing 3'5",
+       "scan": "wing 3·5"
+      },
+      {
+       "text_layer": "tail 2-5",
+       "scan": "tail 2·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n185/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n185/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "sclater1888-2",
+   "leaf": 186,
+   "page": "144",
+   "lines": [
+    [
+     186,
+     9
+    ],
+    [
+     186,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 186,
+     "page": "144",
+     "text_layer": "length 6-5 inches",
+     "text": "length 6·5 inches",
+     "differences": [
+      {
+       "text_layer": "length 6-5 inches",
+       "scan": "length 6·5 inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n185/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n185/mode/1up"
+   ],
+   "label": "Length",
+   "value": "6·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "16.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 186,
+   "page": "144",
+   "lines": [
+    [
+     186,
+     11
+    ],
+    [
+     186,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 186,
+     "page": "144",
+     "text_layer": "Brazil, Paraguay, and Northern Argentina.",
+     "text": "Brazil, Paraguay, and Northern Argentina.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n185/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n185/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "number1",
+     "range1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 186,
+   "parts": [
+    "Nomencl. p. 133; White, P. Z. S. 1882, p. 626 (Salta)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 186,
+   "parts": [
+    [
+     "In Argentina it",
+     "the orange-groves."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 186,
+   "parts": [
+    [
+     "They are sometimes",
+     "in Misiones."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "number1",
+  "range1"
+ ]
+}

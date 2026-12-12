@@ -1,0 +1,26 @@
+{
+ "bird": "Luscinia megarhynchos",
+ "files": {
+  "sections/wikipedia/Common_nightingale.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_nightingale",
+   "fetched": "2026-12-08T00:14:33Z",
+   "bytes": 297290,
+   "sha256": "c259966d00a25c5037d5e0d845b6631e5e8e9ec03cfc8b7e0923a062d5bfaa1c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25393.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25393.json",
+   "fetched": "2026-12-05T02:51:17Z",
+   "bytes": 196466,
+   "sha256": "631776596ed1fae9d21d3b8258a0d6c65f7404d78c73869155d6aee84e86b90f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25393.html": {
+   "url": "https://www.wikidata.org/wiki/Q25393",
+   "fetched": "2026-12-08T00:14:39Z",
+   "bytes": 699327,
+   "sha256": "22b73452aca4dcc37de8e7dbaaf5b7678be15e3e2d7f9cf4f83b28e27f7341a6",
+   "licence": "CC0 1.0"
+  }
+ }
+}

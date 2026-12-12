@@ -1,0 +1,1142 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Passerina caerulea",
+ "common": "Blue Grosbeak",
+ "card": {
+  "id": 42,
+  "common": "Blue Grosbeak",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 28,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Grosbeaks especially like tangled vines and shrubby areas on forest edges.",
+  "power": "If this bird is to the right of all other birds in its habitat, move it to another habitat.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-3",
+   "leaf": 464,
+   "page": "204",
+   "lines": [
+    [
+     464,
+     10
+    ],
+    [
+     464,
+     11
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 464,
+     "page": "204",
+     "text_layer": "THE BLUE GROSBEAK. , Coccozorus C@RULEUS, Linn.",
+     "text": "THE BLUE GROSBEAK. Coccoborus cœruleus, Linn.",
+     "differences": [
+      {
+       "text_layer": ", Coccozorus C@RULEUS",
+       "scan": "Coccoborus cœruleus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Blue Grosbeak”, Coccoborus cœruleus: the card’s bird under its older name",
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n337/mode/1up",
+   "page_from": "read on the picture",
+   "note": "The print sets the scientific name in capitals and small capitals (“COCCOBORUS CŒRULEUS”); it is set here with small letters. The comma the text layer has before it is a cross in pencil on the page, no print.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 464,
+   "page": "204",
+   "lines": [
+    [
+     464,
+     13
+    ],
+    [
+     464,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 464,
+     "page": "204",
+     "text_layer": "While the Cardinal Grosbeak enlivens the neighbourhood of our southern cities and villages, and frequents the lawn of the planter’s habitation, the present species, shy and bashful, retires to the borders of the almost stagnant waters used as reservoirs for the purpose of irrigating the rice plantations.",
+     "text": "While the Cardinal Grosbeak enlivens the neighbourhood of our southern cities and villages, and frequents the lawn of the planter’s habitation, the present species, shy and bashful, retires to the borders of the almost stagnant waters used as reservoirs for the purpose of irrigating the rice plantations.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n337/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n337/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 464,
+   "page": "204",
+   "lines": [
+    [
+     464,
+     27
+    ],
+    [
+     464,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 464,
+     "page": "204",
+     "text_layer": "If the place is silent, and the weather calm, this cautious bird gradually ascends some high tree, from the top of which it pours forth its melting melodies, the female sitting the while on her eggs in her grassy nest, in some low sheltered bush hard by.",
+     "text": "If the place is silent, and the weather calm, this cautious bird gradually ascends some high tree, from the top of which it pours forth its melting melodies, the female sitting the while on her eggs in her grassy nest, in some low sheltered bush hard by.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n337/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n337/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 469,
+   "page": "205",
+   "lines": [
+    [
+     469,
+     6
+    ],
+    [
+     469,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 469,
+     "page": "205",
+     "text_layer": "Although this sweet songster spends the spring and summer in our Southern States, it must be considered as a rather scarce bird there. It seldom enters deep woods, but prefers such low grounds as I have described above, or the large and level abandoned fields covered with rank grasses and patches of low bushes.",
+     "text": "Although this sweet songster spends the spring and summer in our Southern States, it must be considered as a rather scarce bird there. It seldom enters deep woods, but prefers such low grounds as I have described above, or the large and level abandoned fields covered with rank grasses and patches of low bushes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n340/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n340/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 469,
+   "page": "205",
+   "lines": [
+    [
+     469,
+     10
+    ],
+    [
+     469,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 469,
+     "page": "205",
+     "text_layer": "It arrives in the lower parts of Louisiana about the middle of March, the males appearing eight or ten days before the females, in small parties of five or six, when their common call-note, a single chuck, is frequently uttered to attract the females. They proceed through Alabama, Georgia, and the Carolinas, in all which districts they breed. Beyond this, however, few are to be met with. I never observed this species on the Mississippi farther up than the neighbourhood of Natchez; nor is it ever seen in Kentucky, or in any other part of the western country. Along the Atlantic coast it is rarely found beyond the State of New Jersey.",
+     "text": "It arrives in the lower parts of Louisiana about the middle of March, the males appearing eight or ten days before the females, in small parties of five or six, when their common call-note, a single chuck, is frequently uttered to attract the females. They proceed through Alabama, Georgia, and the Carolinas, in all which districts they breed. Beyond this, however, few are to be met with. I never observed this species on the Mississippi farther up than the neighbourhood of Natchez; nor is it ever seen in Kentucky, or in any other part of the western country. Along the Atlantic coast it is rarely found beyond the State of New Jersey.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n340/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n340/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 469,
+   "page": "205",
+   "lines": [
+    [
+     469,
+     23
+    ],
+    [
+     469,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 469,
+     "page": "205",
+     "text_layer": "One or two pairs of these birds generally take possession of a field, for the purpose of breeding, making choice of one little frequented by other birds. There, in the most secluded part, the Blue Grosbeak builds its nest, placing it in the upright fork of some small slender bush, or attaching it to the tall blades of a tuft of rank grass. It is composed of fine dried grasses, which are more carefully arranged towards the interior, and is lined with a few delicate fibrous roots, dried moss, or horse-hair. There are seldom more than four eggs, but two broods are raised in the season.",
+     "text": "One or two pairs of these birds generally take possession of a field, for the purpose of breeding, making choice of one little frequented by other birds. There, in the most secluded part, the Blue Grosbeak builds its nest, placing it in the upright fork of some small slender bush, or attaching it to the tall blades of a tuft of rank grass. It is composed of fine dried grasses, which are more carefully arranged towards the interior, and is lined with a few delicate fibrous roots, dried moss, or horse-hair. There are seldom more than four eggs, but two broods are raised in the season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n340/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n340/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food4",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 469,
+   "page": "205",
+   "lines": [
+    [
+     469,
+     30
+    ],
+    [
+     469,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 469,
+     "page": "205",
+     "text_layer": "When the first broods leave their parents, the young birds assemble in small flocks composed of a few families, and resort mostly to the rice fields, feeding on the grain when yet in its milky state, and until it is gathered. The parents join them with their second brood, and shortly after, or about the first days of September, they all depart southward.",
+     "text": "When the first broods leave their parents, the young birds assemble in small flocks composed of a few families, and resort mostly to the rice fields, feeding on the grain when yet in its milky state, and until it is gathered. The parents join them with their second brood, and shortly after, or about the first days of September, they all depart southward.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n340/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n340/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food7",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 470,
+   "page": "206",
+   "lines": [
+    [
+     470,
+     38
+    ],
+    [
+     470,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 470,
+     "page": "206",
+     "text_layer": "The food of this species consists principally of different sorts of seeds. They are fond of those of rice and grass of all kinds during spring and summer.",
+     "text": "The food of this species consists principally of different sorts of seeds. They are fond of those of rice and grass of all kinds during spring and summer.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n341/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n341/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest14",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 471,
+   "page": "207",
+   "lines": [
+    [
+     471,
+     3
+    ],
+    [
+     471,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 471,
+     "page": "207",
+     "text_layer": "The song of the Blue Grosbeak is prolonged or rapidly renewed, and resembles that of the Rice-bird (Dolichonyx oryzivora), but it seldom sings after the breeding season. Its flight is prolonged, undulating, and rapid, resembling that of the Rose-breasted species. They hop on the ground, where they pick up gravel to mix with their food, and frequently bathe. They are confined to the maritime districts, seldom going more than forty or fifty miles inland.",
+     "text": "The song of the Blue Grosbeak is prolonged or rapidly renewed, and resembles that of the Rice-bird (Dolichonyx oryzivora), but it seldom sings after the breeding season. Its flight is prolonged, undulating, and rapid, resembling that of the Rose-breasted species. They hop on the ground, where they pick up gravel to mix with their food, and frequently bathe. They are confined to the maritime districts, seldom going more than forty or fifty miles inland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n342/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n342/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat6",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 471,
+   "page": "207",
+   "lines": [
+    [
+     471,
+     22
+    ],
+    [
+     471,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 471,
+     "page": "207",
+     "text_layer": "The Blue Grosbeak extends to the Rocky Mountains, on which it has been procured by Mr. Townsrnp. I found it abundant and breeding in the Texas.",
+     "text": "The Blue Grosbeak extends to the Rocky Mountains, on which it has been procured by Mr. Townsend. I found it abundant and breeding in the Texas.",
+     "differences": [
+      {
+       "text_layer": "Townsrnp",
+       "scan": "Townsend"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n342/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n342/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits4",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 471,
+   "page": "207",
+   "lines": [
+    [
+     471,
+     30
+    ],
+    [
+     471,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 471,
+     "page": "207",
+     "text_layer": "This bird frequently sang in the night, and before dawn. It was extremely tame, going out and returning to its cage, generally perched on the headdress of my wife, or on the heads of other members of the family, alighted on the table, and fed on almost any thing given to it. It is curious that if a gold or silver coin was thrown on the table, while he was near, he went to it, took it up in his bill, and tossed it about apparently with pleasure.",
+     "text": "This bird frequently sang in the night, and before dawn. It was extremely tame, going out and returning to its cage, generally perched on the head-dress of my wife, or on the heads of other members of the family, alighted on the table, and fed on almost any thing given to it. It is curious that if a gold or silver coin was thrown on the table, while he was near, he went to it, took it up in his bill, and tossed it about apparently with pleasure.",
+     "differences": [
+      {
+       "text_layer": "headdress",
+       "scan": "head-dress"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n342/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n342/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 472,
+   "page": "208",
+   "lines": [
+    [
+     472,
+     2
+    ],
+    [
+     472,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 472,
+     "page": "208",
+     "text_layer": "From Texas to New Jersey, and up the Mississippi to Memphis. Rocky Mountains. Rather rare. Migratory.",
+     "text": "From Texas to New Jersey, and up the Mississippi to Memphis. Rocky Mountains. Rather rare. Migratory.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n343/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n343/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 472,
+   "page": "208",
+   "lines": [
+    [
+     472,
+     8
+    ],
+    [
+     472,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 472,
+     "page": "208",
+     "text_layer": "Adult Male.",
+     "text": "Adult Male.",
+     "differences": []
+    },
+    {
+     "leaf": 472,
+     "page": "208",
+     "text_layer": "The general colour of the plumage is deep purplish-blue. Lore, chin, and a line round the base of the mandibles, black.",
+     "text": "The general colour of the plumage is deep purplish-blue. Lore, chin, and a line round the base of the mandibles, black.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n343/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n343/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "audubon1840-3",
+   "leaf": 472,
+   "page": "208",
+   "lines": [
+    [
+     472,
+     27
+    ],
+    [
+     472,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 472,
+     "page": "208",
+     "text_layer": "Length 73 inches",
+     "text": "Length 7½ inches",
+     "differences": [
+      {
+       "text_layer": "73",
+       "scan": "7½"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n343/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n343/mode/1up"
+   ],
+   "label": "Length, adult male",
+   "value": "7½",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "19.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "audubon1840-3",
+   "leaf": 472,
+   "page": "208",
+   "lines": [
+    [
+     472,
+     27
+    ],
+    [
+     472,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 472,
+     "page": "208",
+     "text_layer": "Length 73 inches, extent of wings 11",
+     "text": "Length 7½ inches, extent of wings 11",
+     "differences": [
+      {
+       "text_layer": "73",
+       "scan": "7½"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n343/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n343/mode/1up"
+   ],
+   "label": "Extent of wings, adult male",
+   "value": "11",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "27.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habits1",
+     "nest1",
+     "voice1",
+     "voice2",
+     "nest2",
+     "food4",
+     "food7",
+     "nest14",
+     "habitat6",
+     "habits4",
+     "range4",
+     "look1",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "food1",
+   "leaf": 464,
+   "parts": [
+    [
+     "There, where the",
+     "fertile soil."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 464,
+   "parts": [
+    [
+     "Her mate now",
+     "his song."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 464,
+   "parts": [
+    [
+     "One brood and",
+     "so abundantly"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 469,
+   "parts": [
+    [
+     "It seldom enters",
+     "low bushes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 469,
+   "parts": [
+    [
+     "Along the Atlantic",
+     "New Jersey."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 469,
+   "parts": [
+    [
+     "It is remarkable",
+     "usually inhabits."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 469,
+   "parts": [
+    [
+     "There, in the",
+     "rank grass."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 469,
+   "parts": [
+    [
+     "It is composed",
+     "or horse-hair."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 469,
+   "parts": [
+    [
+     "There are seldom",
+     "the season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 469,
+   "parts": [
+    [
+     "The parents join",
+     "depart southward."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 469,
+   "parts": [
+    [
+     "In the summer",
+     "from Philadelphia."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 469,
+   "parts": [
+    [
+     "I was attracted",
+     "Woodcock season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 469,
+   "parts": [
+    "I looked for the nest for some time in vain."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 470,
+   "parts": [
+    [
+     "Following them gradually,",
+     "large insects."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 470,
+   "parts": [
+    [
+     "Concluding that the",
+     "left them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 470,
+   "parts": [
+    [
+     "Visiting them repeatedly",
+     "the Plate."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 470,
+   "parts": [
+    [
+     "“Being desirous of",
+     "find a nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 470,
+   "parts": [
+    [
+     "Having found four",
+     "incubation commenced."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 470,
+   "parts": [
+    [
+     "The young of",
+     "the bush."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 470,
+   "parts": [
+    [
+     "Those of the",
+     "their cries."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 470,
+   "parts": [
+    [
+     "It went in a",
+     "its mouth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 470,
+   "parts": [
+    [
+     "On taking them",
+     "old ones."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 470,
+   "parts": [
+    [
+     "They were both",
+     "was secured."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 470,
+   "parts": [
+    [
+     "When left with",
+     "build a nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest13",
+   "leaf": 470,
+   "parts": [
+    [
+     "A full-plumaged male",
+     "the rats."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 470,
+   "parts": [
+    [
+     "They are fond",
+     "and summer."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food8",
+   "leaf": 470,
+   "parts": [
+    "Towards autumn, they now and then throw themselves into the",
+    {
+     "leaf": 471,
+     "p": [
+      "fields of Guinea",
+      "strong bills."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 471,
+   "parts": [
+    "I never saw them eat fruits or berries."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 471,
+   "parts": [
+    [
+     "Its flight is",
+     "Rose-breasted species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food10",
+   "leaf": 471,
+   "parts": [
+    [
+     "They hop on the",
+     "frequently bathe."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 471,
+   "parts": [
+    [
+     "Individuals are now",
+     "the pair."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 471,
+   "parts": [
+    [
+     "They retain their",
+     "that season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest15",
+   "leaf": 471,
+   "parts": [
+    "I found it abundant and breeding in the Texas."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest16",
+   "leaf": 471,
+   "parts": [
+    [
+     "One which is",
+     "nearly naked."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 471,
+   "parts": [
+    [
+     "After bathing he",
+     "dry himself."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food11",
+   "leaf": 471,
+   "parts": [
+    "He now and then held his food in his claws like a Hawk."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 472,
+   "parts": [
+    "Biog., vol. ii. p. 140; vol. v. p. 508."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 472,
+   "parts": [
+    [
+     "Length 73 inches,",
+     "tarsus 1."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habits1",
+  "nest1",
+  "voice1",
+  "voice2",
+  "nest2",
+  "food4",
+  "food7",
+  "nest14",
+  "habitat6",
+  "habits4",
+  "range4",
+  "look1",
+  "number1",
+  "number2"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Recurvirostra novaehollandiae",
+ "files": {
+  "sections/wikipedia/Red-necked_avocet.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-necked_avocet",
+   "fetched": "2026-12-07T15:13:37Z",
+   "bytes": 155436,
+   "sha256": "c3beaa0653089b4a377a2a8eac0af3d91d87fe173200eeda8d442524191fd48a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q691946.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q691946.json",
+   "fetched": "2026-12-05T03:05:33Z",
+   "bytes": 127934,
+   "sha256": "3ef123131332e2e55970b8d7e7b0b8fc86d4a1b3debdd82114ebc71628566a9d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q691946.html": {
+   "url": "https://www.wikidata.org/wiki/Q691946",
+   "fetched": "2026-12-07T15:13:48Z",
+   "bytes": 456749,
+   "sha256": "dce21dfe46d4197b267b76c48389b85242a579fe4d489f9de10f1897389de98f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

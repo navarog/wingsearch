@@ -1,0 +1,41 @@
+{
+ "bird": "Dryocopus lineatus",
+ "fills": [
+  {
+   "area": "MEX",
+   "kind": "breeds",
+   "words": "southern Mexico",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BLZ",
+   "kind": "breeds",
+   "words": "Belize",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAN",
+   "kind": "breeds",
+   "words": "Panama",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-TTD",
+   "kind": "breeds",
+   "words": "Trinidad",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SUR",
+   "kind": "breeds",
+   "words": "Suriname",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

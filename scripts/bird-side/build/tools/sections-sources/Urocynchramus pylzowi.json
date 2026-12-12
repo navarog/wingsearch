@@ -1,0 +1,26 @@
+{
+ "bird": "Urocynchramus pylzowi",
+ "files": {
+  "sections/wikipedia/Przevalski%27s_finch.html": {
+   "url": "https://en.wikipedia.org/wiki/Przevalski%27s_finch",
+   "fetched": "2026-12-08T00:08:04Z",
+   "bytes": 198386,
+   "sha256": "250a4ae29fe7798a7f278cd747277852a5fb424e1144583c5df555a15be27dc7",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1585404.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1585404.json",
+   "fetched": "2026-12-05T05:50:03Z",
+   "bytes": 114398,
+   "sha256": "cde02ee6c51ec74b0ff82080b405aea1c42d9588a439617697f7d7430c14d4d1",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1585404.html": {
+   "url": "https://www.wikidata.org/wiki/Q1585404",
+   "fetched": "2026-12-08T00:08:15Z",
+   "bytes": 409719,
+   "sha256": "494efd53dbdad9ee163712dbc919cb04db3838f612a5a6144babd483da56fef6",
+   "licence": "CC0 1.0"
+  }
+ }
+}

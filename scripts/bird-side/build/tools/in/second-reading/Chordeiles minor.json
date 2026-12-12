@@ -1,0 +1,37 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The stress mark after virginia is printed as a short slanting stroke (a prime); the words give it as a straight apostrophe. It is present in both, so not counted. The common names are set in capitals and small capitals with a large first letter (NIGHT-HAWK. MOSQUITO-HAWK. BULL-BAT. PIRAMIDIG. PISK.), taken as type style.",
+   "words": "C. virginia'nus. (Lat. Virginian. Figs. 379, 385, 386.) Night-hawk. Mosquito-hawk. Bull-bat. Piramidig. Pisk."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The decimal point in 23.00 is faint in the print, but a point on the line can be made out; all other points are clear and stand on the line.",
+   "words": "Length 9.00 or more; extent about 23.00; wing about 8.00; tail 4.50; whole foot 1.25; culmen scarcely 0.25; gape about 1.25."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Temperate N. Am., chiefly Eastern, abundant; migratory; breeds throughout its N. Am. range; winters beyond, in the Bahamas, Central, and much of South America."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "specimens is divided speci-/mens at a line end; the apostrophe in Hudson’s is curly in print.",
+   "words": "The N. limit is reached in Labrador, the region immediately S. of Hudson’s Bay and N. of Lake Winnipeg, and farther N. W. to lat. 65°; western limits uncertain, owing to blending with the two next varieties; but specimens indistinguishable from the stock form occur in British Columbia, Washington, Oregon, and California."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "This species flies abroad at all times, though perhaps most active toward"
+  },
+  "food1-2": {
+   "same": true,
+   "words": "evening and in dull weather; and is generally seen in companies, busily foraging for insects with rapid, easy, and protracted flight; in the breeding season it performs curious evolutions, falling through the air with a loud booming sound."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The mark between May and July is a short dash, a little longer than a hyphen, read as the en dash the words have. The print goes on after roof with a comma and 1.32 ×; the words stop at roof.",
+   "words": "No nest; 2 eggs laid May–July, mostly in June, on bare ground or rock in field or pasture (often burnt over) or on a flat city roof"
+  }
+ }
+}

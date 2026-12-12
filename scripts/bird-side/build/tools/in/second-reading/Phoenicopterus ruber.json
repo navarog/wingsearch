@@ -1,0 +1,55 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print reads: P. ru(stress mark)ber. (Lat. ruber, red. Fig. 622.) AMERICAN RED FLAMINGO. The stress mark is a slanted tick (prime) in the print; the words give it as a straight apostrophe, same place. English name in small capitals with large initials, compared as type style.",
+   "words": "P. ru'ber. (Lat. ruber, red. Fig. 622.) American Red Flamingo."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'Stature nearly 5 feet;' ends the first line, 'weight 6 or 8 lbs.' begins the second.",
+   "words": "Stature nearly 5 feet; weight 6 or 8 lbs."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All figures agree; 'tibia' without ligature in print as in the words; wide spaces before the semicolons after '4 feet' and '13.00' (space width, not counted); 'smaller.' begins the third line.",
+   "words": "Length about 4 feet; extent 5 feet or more; wing 16.00 inches; tail 6.00; bill 5.00; tibia bare 9.00; tarsus 13.00; middle toe and claw 3.50. ♀ like ♂ in color, but smaller."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length about 4 feet"
+  },
+  "number2-1": {
+   "same": true,
+   "words": "extent 5 feet"
+  },
+  "number3-1": {
+   "same": true,
+   "words": "wing 16.00 inches"
+  },
+  "range2-1": {
+   "same": true,
+   "note": "No comma after 'Florida' in print, as in the words; the print goes on '; now' beyond the words given.",
+   "words": "Bahamas, Florida and Gulf Coast, and southward; said to have been N. to S. Carolina"
+  },
+  "size4-1": {
+   "same": true,
+   "note": "All seven lines agree; long dash after 'over again' as in the words.",
+   "words": "The nest is made of mud scraped up into the shape of the frustum of a cone, about 18 or 20 inches or less across at the base, of less diameter at the top, and from a few inches to more than a foot high; the eggs are laid in a slight hollow, on the bare earth, which cakes and hardens on drying, keeps its shape for years, and may be used over and over again — probably not by the same birds by which it was first erected, but by some members of the colony which resorts to the same spot to breed year after year."
+  },
+  "size5-1": {
+   "same": true,
+   "words": "The nests are repaired by the addition of fresh mud, till they may become over two feet high."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'gen-erally' is divided at the line end; 'salt-water', 'feeding-grounds', 'nesting-places' hyphenated in print.",
+   "words": "The food, both of an animal and vegetable kind, is procured by scooping up and sifting the extremely soft, sticky ooze or slime which composes the bottom of the shallow salt-water bays and salt or brackish lagoons which are alike the feeding-grounds and the nesting-places of these singular birds; they are generally found fat, but their flesh is rank, oily, and unfit to be eaten."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The voice is a hoarse guttural outcry of one syllable, uttered instantly on alarm; the birds are extremely wary and watchful, when feeding or resting, and on this account, as well as from the nature of their haunts, are difficult to approach within gunshot range."
+  }
+ }
+}

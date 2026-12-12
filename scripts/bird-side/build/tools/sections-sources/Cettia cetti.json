@@ -1,0 +1,26 @@
+{
+ "bird": "Cettia cetti",
+ "files": {
+  "sections/wikipedia/Cetti%27s_warbler.html": {
+   "url": "https://en.wikipedia.org/wiki/Cetti%27s_warbler",
+   "fetched": "2026-12-07T20:03:44Z",
+   "bytes": 209622,
+   "sha256": "3e747b006dcc692e5d840e89573f2e04131c7a5dc3a46bbd8ea380462e6298fc",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q650114.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q650114.json",
+   "fetched": "2026-12-07T20:03:55Z",
+   "bytes": 168786,
+   "sha256": "2913f3a5e3372c10a553cadd856c7ab75b6e367f8929a4b99bab64a9caca611c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q650114.html": {
+   "url": "https://www.wikidata.org/wiki/Q650114",
+   "fetched": "2026-12-07T20:03:50Z",
+   "bytes": 600571,
+   "sha256": "af5e43b1997e7ec1fc8b155a6267d17b3fe763162afed78455dd22378b89513b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

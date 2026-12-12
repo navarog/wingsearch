@@ -1,0 +1,35 @@
+{
+ "bird": "Strix varia",
+ "fills": [
+  {
+   "area": "CAN",
+   "kind": "lives",
+   "words": "occurring in some parts of the Dominion of Canada",
+   "fact": "map2"
+  },
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "Eastern United States",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "eastern North America",
+   "why": "a part of a continent, told by a direction; of the lands the book goes on to name in it, Canada is filled",
+   "fact": "nd1"
+  },
+  {
+   "words": "common in woodland of the U. S., especially southerly (except the range of its subspecies alleni), west to Colorado",
+   "why": "the book sets the west of this land apart, where another owl takes its place; filled whole, the land would hold that west. “West to Colorado” is a limit",
+   "fact": "nd2"
+  },
+  {
+   "words": "replaced in Western U. S. by S. occidentalis, from the Rocky Mountains to the Pacific",
+   "why": "the book says the bird is missing there: another owl takes its place",
+   "fact": "nd3"
+  }
+ ]
+}

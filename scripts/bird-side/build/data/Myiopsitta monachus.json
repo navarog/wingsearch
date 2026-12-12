@@ -1,0 +1,1160 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Myiopsitta monachus",
+ "common": "Monk Parakeet",
+ "card": {
+  "id": 650,
+  "common": "Monk Parakeet",
+  "set": "americas",
+  "points": 3.0,
+  "wingspan_cm": 53,
+  "egg_limit": 5.0,
+  "nest": "wild",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "Monk parakeets construct bulky nests, sometimes in a complex with a dozen or more nest chambers.",
+  "power": "Lay 1 [egg] on each bird with a [star] nest.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-2",
+   "leaf": 77,
+   "page": "43",
+   "lines": [
+    [
+     77,
+     35
+    ],
+    [
+     77,
+     36
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 77,
+     "page": "43",
+     "text_layer": "280. BOLBORHYNCHUS MONACHUS (Bodd.). (GREEN PARRAKEET.)",
+     "text": "280. BOLBORHYNCHUS MONACHUS (Bodd.). (GREEN PARRAKEET.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Green Parrakeet”, Bolborhynchus monachus: the card’s Monk Parakeet under its older genus",
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n76/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 78,
+   "page": "44",
+   "lines": [
+    [
+     78,
+     5
+    ],
+    [
+     78,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 78,
+     "page": "44",
+     "text_layer": "Description. — Green; front grey, with paler margins to the feathers; wings blackish, with slight\" bluish edgings: beneath grey, with lighter margins to the breast-feathers; under wing-coverts, flanks, and crissum pale green; bill whitish: whole length 11-0 inches, wing 5'5, tail 5*3.",
+     "text": "Description.—Green; front grey, with paler margins to the feathers; wings blackish, with slight bluish edgings: beneath grey, with lighter margins to the breast-feathers; under wing-coverts, flanks, and crissum pale green; bill whitish: whole length 11·0 inches, wing 5·5, tail 5·3.",
+     "differences": [
+      {
+       "text_layer": "Description. — Green",
+       "scan": "Description.—Green"
+      },
+      {
+       "text_layer": "slight\" bluish",
+       "scan": "slight bluish"
+      },
+      {
+       "text_layer": "11-0 inches",
+       "scan": "11·0 inches"
+      },
+      {
+       "text_layer": "wing 5'5",
+       "scan": "wing 5·5"
+      },
+      {
+       "text_layer": "tail 5*3",
+       "scan": "tail 5·3"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n77/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n77/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "sclater1888-2",
+   "leaf": 78,
+   "page": "44",
+   "lines": [
+    [
+     78,
+     8
+    ],
+    [
+     78,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 78,
+     "page": "44",
+     "text_layer": "length 11-0 inches",
+     "text": "length 11·0 inches",
+     "differences": [
+      {
+       "text_layer": "length 11-0 inches",
+       "scan": "length 11·0 inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n77/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n77/mode/1up"
+   ],
+   "label": "Length",
+   "value": "11·0",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "27.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 78,
+   "page": "44",
+   "lines": [
+    [
+     78,
+     10
+    ],
+    [
+     78,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 78,
+     "page": "44",
+     "text_layer": "The Common Green Parrakeet, called Cotorra or Catita in the vernacular, is a well-known resident species in the Argentine Republic.",
+     "text": "The Common Green Parrakeet, called Cotorra or Catita in the vernacular, is a well-known resident species in the Argentine Republic.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n77/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n77/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; kept: the cut-out given to the second reading missed the first letter of the line at its left edge (the text layer places the line’s beginning too far right); cut wider and enlarged to 300 %, the line begins “nacular, is a well-known”; the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "in the vernacular, is a",
+        "picture_has": "in the ver- / acular, is a",
+        "class": "missing from the picture"
+       }
+      ],
+      "note": "The word is divided at the line end as 'ver-' and the second line of the cut-out begins at its very left edge with 'acular,'; the letter 'n' is not in the picture. It looks as if the left edge of the cut-out cuts off the first letter of that line (the cut-out is narrower on the left than the others of this page), but from the picture alone I cannot tell whether the 'n' is cut off or not printed. Everything else agrees; 'Cotorra' and 'Catita' are in italics and carry no accents.",
+      "words": "The Common Green Parrakeet, called Cotorra or Catita in the vernacular, is a well-known resident species in the Argentine Republic.",
+      "then": "kept: the cut-out given to the second reading missed the first letter of the line at its left edge (the text layer places the line’s beginning too far right); cut wider and enlarged to 300 %, the line begins “nacular, is a well-known”; the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 78,
+   "page": "44",
+   "lines": [
+    [
+     78,
+     12
+    ],
+    [
+     78,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 78,
+     "page": "44",
+     "text_layer": "It is a lively restless bird, shrill-voiced, and exceedingly vociferous, living and breeding in large communities, and though it cannot learn to speak so distinctly as some of the larger Parrots, it is impossible to observe its habits without being convinced that it shares in the intelligence of the highly-favoured order to which it belongs.",
+     "text": "It is a lively restless bird, shrill-voiced, and exceedingly vociferous, living and breeding in large communities, and though it cannot learn to speak so distinctly as some of the larger Parrots, it is impossible to observe its habits without being convinced that it shares in the intelligence of the highly-favoured order to which it belongs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n77/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n77/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 78,
+   "page": "44",
+   "lines": [
+    [
+     78,
+     17
+    ],
+    [
+     78,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 78,
+     "page": "44",
+     "text_layer": "In Buenos Ayres it was formerly very much more numerous than it is now; but it is exceedingly tenacious of its breeding-places, and there are some few favoured localities where it still exists in large colonies, in spite of the cruel persecution all birds easily killed are subjected to in a country where laws relating to such matters are little regarded, and where the agricultural population is chiefly Italian.",
+     "text": "In Buenos Ayres it was formerly very much more numerous than it is now; but it is exceedingly tenacious of its breeding-places, and there are some few favoured localities where it still exists in large colonies, in spite of the cruel persecution all birds easily killed are subjected to in a country where laws relating to such matters are little regarded, and where the agricultural population is chiefly Italian.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n77/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n77/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 78,
+   "page": "44",
+   "lines": [
+    [
+     78,
+     22
+    ],
+    [
+     78,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 78,
+     "page": "44",
+     "text_layer": "At Mr. Gibson's residence near Cape San Antonio, on tbe Atlantic coast, there is still a large colony of these birds inhabiting the Tala woods (Celtis tald), and I take the following facts from one of his papers on the ornithology of the district.",
+     "text": "At Mr. Gibson’s residence near Cape San Antonio, on the Atlantic coast, there is still a large colony of these birds inhabiting the Tala woods (Celtis tala), and I take the following facts from one of his papers on the ornithology of the district.",
+     "differences": [
+      {
+       "text_layer": "on tbe Atlantic",
+       "scan": "on the Atlantic"
+      },
+      {
+       "text_layer": "Celtis tald",
+       "scan": "Celtis tala"
+      },
+      {
+       "text_layer": "Gibson's",
+       "scan": "Gibson’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n77/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n77/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 78,
+   "page": "44",
+   "lines": [
+    [
+     78,
+     27
+    ],
+    [
+     78,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 78,
+     "page": "44",
+     "text_layer": "He describes the woods as being full of their nests, with their brightcoloured talkative denizens and their noisy chatter all day long drowning every other sound.",
+     "text": "He describes the woods as being full of their nests, with their bright-coloured talkative denizens and their noisy chatter all day long drowning every other sound.",
+     "differences": [
+      {
+       "text_layer": "brightcoloured",
+       "scan": "bright-coloured"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n77/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n77/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 78,
+   "page": "44",
+   "lines": [
+    [
+     78,
+     30
+    ],
+    [
+     78,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 78,
+     "page": "44",
+     "text_layer": "When a person enters the wood their subdued chatter suddenly ceases, and during the ominous silence a hundred pairs of black beady eyes survey the intruder from the nests and branches; and then follows a whirring of wings and an outburst of screams that spreads the alarm throughout the woods.",
+     "text": "When a person enters the wood their subdued chatter suddenly ceases, and during the ominous silence a hundred pairs of black beady eyes survey the intruder from the nests and branches; and then follows a whirring of wings and an outburst of screams that spreads the alarm throughout the woods.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n77/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n77/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 78,
+   "page": "44",
+   "lines": [
+    [
+     78,
+     36
+    ],
+    [
+     78,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 78,
+     "page": "44",
+     "text_layer": "In summer and autumn they feed principally on the thistle; first the flower is cut up and pulled to pieces for the sake of the green kernel, and later they eat the fallen seed on the ground.",
+     "text": "In summer and autumn they feed principally on the thistle; first the flower is cut up and pulled to pieces for the sake of the green kernel, and later they eat the fallen seed on the ground.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n77/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n77/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 78,
+   "page": "44",
+   "lines": [
+    [
+     78,
+     39
+    ],
+    [
+     78,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 78,
+     "page": "44",
+     "text_layer": "Their flight is rapid, with quick flutters of the wings, which seem never to be raised to the level of the body.",
+     "text": "Their flight is rapid, with quick flutters of the wings, which seem never to be raised to the level of the body.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n77/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n77/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 79,
+   "page": "45",
+   "lines": [
+    [
+     79,
+     4
+    ],
+    [
+     79,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 79,
+     "page": "45",
+     "text_layer": "The nests are suspended from the extremities of the branches, to which they are firmly woven.",
+     "text": "The nests are suspended from the extremities of the branches, to which they are firmly woven.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n78/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n78/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 79,
+   "page": "45",
+   "lines": [
+    [
+     79,
+     5
+    ],
+    [
+     79,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 79,
+     "page": "45",
+     "text_layer": "New nests consist of only two chambers, the porch and the nest proper, and are inhabited by a single pair of birds.",
+     "text": "New nests consist of only two chambers, the porch and the nest proper, and are inhabited by a single pair of birds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n78/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n78/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 79,
+   "page": "45",
+   "lines": [
+    [
+     79,
+     7
+    ],
+    [
+     79,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 79,
+     "page": "45",
+     "text_layer": "Successive nests are added, until some of them come to weigh a quarter of a ton, and contain material enough to fill a large cart.",
+     "text": "Successive nests are added, until some of them come to weigh a quarter of a ton, and contain material enough to fill a large cart.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n78/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n78/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest8",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 79,
+   "page": "45",
+   "lines": [
+    [
+     79,
+     9
+    ],
+    [
+     79,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 79,
+     "page": "45",
+     "text_layer": "Thorny twigs, firmly interwoven, form the only material, and there is no lining in the breeding-chamber, even in the breeding-season.",
+     "text": "Thorny twigs, firmly interwoven, form the only material, and there is no lining in the breeding-chamber, even in the breeding-season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n78/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n78/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest9",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 79,
+   "page": "45",
+   "lines": [
+    [
+     79,
+     10
+    ],
+    [
+     79,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 79,
+     "page": "45",
+     "text_layer": "Some old forest trees have seven or eight of these huge structures suspended from the branches, while the ground underneath is covered with twigs and remains of fallen nests.",
+     "text": "Some old forest trees have seven or eight of these huge structures suspended from the branches, while the ground underneath is covered with twigs and remains of fallen nests.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n78/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n78/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest11",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 79,
+   "page": "45",
+   "lines": [
+    [
+     79,
+     19
+    ],
+    [
+     79,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 79,
+     "page": "45",
+     "text_layer": "The number of pairs does not exceed a dozen, even with the largest nests.",
+     "text": "The number of pairs does not exceed a dozen, even with the largest nests.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n78/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n78/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 79,
+   "page": "45",
+   "lines": [
+    [
+     79,
+     21
+    ],
+    [
+     79,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 79,
+     "page": "45",
+     "text_layer": "Opossums are frequently found in one of the higher chambers, when the entrance has been made too high, but though they take up their abode there they cannot reach the other chambers, and the Parrakeets refuse to go away.",
+     "text": "Opossums are frequently found in one of the higher chambers, when the entrance has been made too high, but though they take up their abode there they cannot reach the other chambers, and the Parrakeets refuse to go away.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n78/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n78/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest13",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 79,
+   "page": "45",
+   "lines": [
+    [
+     79,
+     24
+    ],
+    [
+     79,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 79,
+     "page": "45",
+     "text_layer": "A species of Teal (probably Querquedula brasiliensis) also sometimes] occupies and breeds in their chambers, and in one case Mr. Gibson found an opossum domiciled in an upper chamber, Parrakeets occupying all the others except one, in which a Teal was sitting on eggs.",
+     "text": "A species of Teal (probably Querquedula brasiliensis) also sometimes occupies and breeds in their chambers, and in one case Mr. Gibson found an opossum domiciled in an upper chamber, Parrakeets occupying all the others except one, in which a Teal was sitting on eggs.",
+     "differences": [
+      {
+       "text_layer": "sometimes] occupies",
+       "scan": "sometimes occupies"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n78/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n78/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 600 %, two small marks stand tight against the s of “sometimes”, one above the height of the small letters and one under the foot of the line; a semicolon of this fount has its point at the height of the small letters and its comma on the line, after a thin space; these are specks, the sentence has no stop there, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "also sometimes occupies and",
+        "picture_has": "also sometimes; occupies and",
+        "class": "punctuation"
+       }
+      ],
+      "note": "UNCERTAIN MARK: directly after 'sometimes' the print shows a small dark two-part mark, a dot above and a comma-like stroke below, which has the form of a semicolon (or a raised comma over a dot). It stands close against the s without the space this book sets before its semicolons, sits a little high, and a semicolon makes no sense in the sentence, so it may well be a blemish or stray ink; I cannot read it for certain and do not decide it in favour of the words. Everything else agrees; 'Querquedula brasiliensis' is in italics.",
+      "words": "A species of Teal (probably Querquedula brasiliensis) also sometimes occupies and breeds in their chambers, and in one case Mr. Gibson found an opossum domiciled in an upper chamber, Parrakeets occupying all the others except one, in which a Teal was sitting on eggs.",
+      "then": "kept: enlarged to 600 %, two small marks stand tight against the s of “sometimes”, one above the height of the small letters and one under the foot of the line; a semicolon of this fount has its point at the height of the small letters and its comma on the line, after a thin space; these are specks, the sentence has no stop there, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nest14",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 79,
+   "page": "45",
+   "lines": [
+    [
+     79,
+     29
+    ],
+    [
+     79,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 79,
+     "page": "45",
+     "text_layer": "The breeding-season begins about November 1, and as many as seven or eight eggs are laid; these are dull white, very thin-shelled, elongated, and have the greatest diameter exactly equidistant from the two ends.",
+     "text": "The breeding-season begins about November 1, and as many as seven or eight eggs are laid; these are dull white, very thin-shelled, elongated, and have the greatest diameter exactly equidistant from the two ends.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n78/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n78/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 78,
+   "page": "44",
+   "lines": [
+    [
+     78,
+     9
+    ],
+    [
+     78,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 78,
+     "page": "44",
+     "text_layer": "Paraguay, Uruguay, and Argentina.",
+     "text": "Paraguay, Uruguay, and Argentina.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n77/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n77/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "number1",
+     "voice1",
+     "nest1",
+     "nest2",
+     "habitat1",
+     "nest3",
+     "nest4",
+     "food1",
+     "habits1",
+     "nest6",
+     "nest7",
+     "size2",
+     "nest8",
+     "nest9",
+     "nest11",
+     "range2",
+     "nest13",
+     "nest14",
+     "range3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 78,
+   "parts": [
+    [
+     "p. 113; Durnford,",
+     "(Entrerios); Burm."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 78,
+   "parts": [
+    "They are extremely sociable and breed in communities."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 78,
+   "parts": [
+    [
+     "The nests are",
+     "the day."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 78,
+   "parts": [
+    [
+     "They pay no regard",
+     "prey appearing"
+    ],
+    {
+     "leaf": 79,
+     "p": [
+      "in the woods,",
+      "angry screams."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 79,
+   "parts": [
+    [
+     "The breeding-chambers are",
+     "of birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 79,
+   "parts": [
+    [
+     "Repairs are carried",
+     "of spring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 79,
+   "parts": [
+    [
+     "Mr. Barrows speaks",
+     "entire year."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 79,
+   "parts": [
+    [
+     "It is commonly",
+     "the grain-fields."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest15",
+   "leaf": 79,
+   "parts": [
+    [
+     "They nest in",
+     "of nests."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest16",
+   "leaf": 79,
+   "parts": [
+    [
+     "I only saw these",
+     "their structure."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 79,
+   "parts": [
+    [
+     "They were placed",
+     "and twigs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest17",
+   "leaf": 79,
+   "parts": [
+    "Where the nests are abundant the",
+    {
+     "leaf": 80,
+     "p": [
+      "natives destroy the",
+      "fine eating."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 80,
+   "parts": [
+    [
+     "The young are",
+     "simple words.\""
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "number1",
+  "voice1",
+  "nest1",
+  "nest2",
+  "habitat1",
+  "nest3",
+  "nest4",
+  "food1",
+  "habits1",
+  "nest6",
+  "nest7",
+  "size2",
+  "nest8",
+  "nest9",
+  "nest11",
+  "range2",
+  "nest13",
+  "nest14",
+  "range3"
+ ]
+}

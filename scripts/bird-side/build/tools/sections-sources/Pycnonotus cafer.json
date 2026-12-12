@@ -1,0 +1,26 @@
+{
+ "bird": "Pycnonotus cafer",
+ "files": {
+  "sections/wikipedia/Red-vented_bulbul.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-vented_bulbul",
+   "fetched": "2026-12-08T00:06:41Z",
+   "bytes": 356058,
+   "sha256": "ef8c48769a4e74d7f9e16a6ecfdfbcfeaab491c99026ce6e3797db896cb70a4f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q509455.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q509455.json",
+   "fetched": "2026-12-05T05:26:58Z",
+   "bytes": 154563,
+   "sha256": "a00d89cbf135e06258d3740bf010b3e0a184f5bf59c82103ee66056056ef4af0",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q509455.html": {
+   "url": "https://www.wikidata.org/wiki/Q509455",
+   "fetched": "2026-12-08T00:06:52Z",
+   "bytes": 544294,
+   "sha256": "a7e0581f325a77aa95812f1370278cdcb6f6482bf441badaa46cb089f1cd43a4",
+   "licence": "CC0 1.0"
+  }
+ }
+}

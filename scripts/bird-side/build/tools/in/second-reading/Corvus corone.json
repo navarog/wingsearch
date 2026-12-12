@@ -1,0 +1,75 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "CORVUS CORONE, Linn. Carrion-Crow."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "The Crow, on the other hand, is a prowling marauder, prone to evil doings, shy and distrustful, builds a more concealed nest near the bole of an elm, an oak, or on a spreading branch of a large Scotch fir, nearly if not always in some central part of the park, where the sitting bird can see all around and escape from any threatened danger, and does not depend upon worms and grubs for its existence, but will readily attack a stranded sheep or peck to death a leveret or a Grouse."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The Crow, too, commences breeding in February, which is a month earlier than the Rook and two months prior to the Daw, from each of which, as well as from the Raven and the Chough, it differs in the tone of its voice and in the hoarseness of its call."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The print divides 'forest-lands' at a line end ('forest-' / 'lands'); the hyphen of the compound cannot be told apart from the line-end hyphen, the suspended 'park-' before it speaks for the hyphen as the words have it.",
+   "words": "The distribution of the Crow over our islands may be said to be very general in England and the southern parts of Scotland, whether it be along the flat muddy shores of the sea or the park- and forest-lands of the interior; in the middle and northern parts of Scotland it is very uncommon; and it appears to be entirely absent from the Orkneys and Shetlands, for it is not included in the late Mr. Dunn’s list of the birds observed by him in those islands; and in Ireland it is much less frequently seen than with us."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "On the continent of Europe the Crow is found in all the middle, southern, and western countries, but gradually becomes more scarce as we advance towards the north; according to Temminck it is entirely absent from Sweden and Norway, and is rare in Denmark."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "It occurs in Algeria; but I am not aware of its having been found in South Africa; Mr. Tristram states that it does not occur in Palestine."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "Mr. Jerdon has included it in the birds of India on the authority of Dr. Adams, who also states that it is common in Cashmere; and Mr. Swinhoe secured one of two examples seen by him on Naochow, a small island lying off the right of the peninsula of Luichow, in China."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "Some part of this account is confirmed by the observation of Lord Hill, who tells me that, at Hawkstone, the Crows frequently take the mussels from the lake-side, mount with them into the air, and drop them on the hard road, never on the grass."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Notwithstanding what I have said as to the unsociable nature of the Crow, I had frequent opportunities of observing small parties passing over the park at Tregothnan to roost in the great woods of Talverne, ever and anon uttering their hoarse croaking call."
+  },
+  "nest6-1": {
+   "same": true,
+   "note": "The print divides 'under-' / 'tints' at a line end; whether the word is 'undertints' (as the words have) or 'under-tints' cannot be told from the cut-out.",
+   "words": "The eggs are usually four or five in number, of a pale bluish green, spotted and speckled with two shades of ash-colour and dove-brown; but they vary much in the depth of the colouring, some being deeply and others lightly tinted; occasionally they are light blue, unspotted, but marked here and there with undertints of grey."
+  },
+  "food5-1": {
+   "same": true,
+   "words": "The male feeds and spiritedly defends the female while sitting; and both bravely repel birds much larger than themselves (such as the Raven, the Kite, and the Buzzard) which may appear to have any evil designs upon their young."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The fractions are set very small; they look like 17 1/2, 2 1/8, 11 3/4 (with a space after 11, as in the words), 7 1/2, 2 5/8, agreeing with the words, but the denominators of 2 1/8 and 2 5/8 are too small in the cut-out to be read for certain.",
+   "words": "In case ornithologists should desire to institute a comparison of the size of the European Crow with the Crows of other countries, I append the careful admeasurements of a fine old male, taken early in February, 1870:— Total length 17½ inches, bill 2⅛, wing 11 ¾, tail 7½, tarsi 2⅝."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The small fraction after 17 reads 1/2.",
+   "words": "Total length 17½ inches"
+  },
+  "size3-1": {
+   "same": true,
+   "note": "'Black' is set with a capital B and small capitals (type style); double quotation marks are curly as in the words.",
+   "words": "“Black as a Crow” is very descriptive of this well-known British bird; for it has none of the fine play of colours observable in the Rook; still some parts of its plumage are slightly glossed with purple and green, particularly the upper surface."
+  },
+  "food6-1": {
+   "same": true,
+   "note": "Not read for certain: the second letter of 'snails' is weak at the top in the print and could be taken for u ('suails'); read as n. Everything else agrees.",
+   "words": "Its food is much more varied than might be inferred from what has been said above, its omnivorous appetite inducing it to devour worms, snails, crustaceans, portions of dead fish or other garbage thrown up by the tide; neither does it object to the farmer’s beans and potatoes or the gardener’s walnuts and fruits, provided its pilfering can be carried on without a chance of detection."
+  },
+  "size4-1": {
+   "same": true,
+   "words": "The sexes are alike in colour; but the female is somewhat smaller than her mate. The young are like the adults, except that they have less of the metallic lustre on the upper surface."
+  }
+ }
+}

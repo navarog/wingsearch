@@ -1,0 +1,803 @@
+{
+ "bird": "Fratercula cirrhata",
+ "slug": "tufted-puffin",
+ "name": "Tufted Puffin",
+ "sources": {
+  "wikipedia": "Tufted_puffin",
+  "wikidata": "Q838607"
+ },
+ "why": [
+  "The lead is the yellow tufts: the article calls them the bird’s most distinctive feature and the thing it is named for, and the 1903 book measures them. The book’s picture, a head with its tufts drawn by Fuertes, stands beside them.",
+  "The sources do not agree on the wings, so the length and the book’s wingspan stand on one ruler with a line that says so. No food picture is shown: the build has none of a fish or a squid, so Food is told in lines. The map is filled from one sentence of the article; the book names coasts, islands and ends of a range, which fill nothing."
+ ],
+ "hero": {
+  "figure": "coues1903-2-leaf547",
+  "alt": "An old black-and-white picture of a bird’s head and neck, seen from the side and facing right. The bird is dark, with a pale face, a small eye and a big deep bill, and long pale tufts of feathers sweep back from its head over the neck.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap721"
+  },
+  "credit": "From Coues, 1903, p. 1067, in the upper part of the page. The caption names L. A. Fuertes, and the picture is signed “LAF”."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The yellow tufts",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Every year, as the summer breeding season nears, yellow tufts appear on this puffin, on males and females alike. They are its most distinctive mark, and it is named for them.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead2",
+      "say": "No other puffin is as big.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book calls the tufts crests. Of the grown bird in summer it says:",
+      "on": [
+       "crests",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3q",
+      "quote": "crests",
+      "from": "Crests about 4 inches long",
+      "to": "straw-yellow"
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "The tufts are moulted in the feeding season, and legs, bill and feathers turn much duller.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "lead4b",
+      "say": "A 1903 book on adults in winter: crests shed, and the white of the face turned dusky.",
+      "on": [
+       "winter"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "35",
+        "unit": "cm",
+        "as": "around 35 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about",
+        "others": [
+         {
+          "id": "len-book",
+          "number": "lenn"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure, for an adult."
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "number": "extn"
+       },
+       "whose": "A 1903 book’s measure.",
+       "also": {
+        "label": "Wikidata’s figure:",
+        "stat": {
+         "id": "span-wd",
+         "wd": "P2050"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ],
+      "note": "Two sources: the length is Wikipedia’s, the wingspan a 1903 book’s. Wikipedia’s article calls the wingspan similar to the length."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is mostly black, with a white patch on its face. The very thick bill is mainly red, partly yellow, and now and then marked with green.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "In summer its face is bright white and its feet turn bright red. A 1903 book calls bill, feet and eye-ring vermilion.",
+      "on": [
+       "wp:Description/p2/s3",
+       "bill"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "A young bird looks like a winter adult, but its breast is grey-brown, its belly white, and its bill shallow and yellowish-brown.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "A 1903 book: the young have no crests and no white face; chicks in down are sooty all over, only paler below.",
+      "on": [
+       "young",
+       "nestlings"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It typically chooses cliffs or islands that are fairly hard for predators to reach, with rich waters close by, and high enough for it to get into the air.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "The ideal place is steep, yet has fairly soft soil and grass, so that burrows can be made.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It dives from the surface of the sea for its food: fish of many kinds and sea animals without backbones (invertebrates).",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Grown birds depend largely on invertebrates, squid and krill above all.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Chicks at colonies on the coast get mostly fish, sandlance and rockfish for example. At colonies nearer the open sea, chicks depend more on invertebrates.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food4",
+      "say": "A puffin’s bill can hold small fish in large numbers; so loaded, the bird carries them to its chick.",
+      "on": [
+       "wp:Diet/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1",
+        "unit": "egg",
+        "as": "A single egg",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "egg",
+         "from": "Egg single, rough, dead-white",
+         "to": "Egg single, rough, dead-white"
+        }
+       }
+      },
+      {
+       "kicker": "Days the egg is sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "45",
+        "unit": "days",
+        "as": "about 45 days",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ],
+        "q": "about",
+        "others": [
+         {
+          "id": "incub-wd",
+          "wd": "P7770"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Leaves the nest at",
+       "stat": {
+        "id": "fledge",
+        "fig": "40–55",
+        "unit": "days",
+        "as": "between 40 and 55 days",
+        "on": [
+         "wp:Breeding/p1/s8"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For a nest it usually digs a plain burrow with its bill and feet. Now and then a gap between rocks serves instead.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The egg is usually laid in June, and both parents sit on it.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "It is pale buff or pure white, without gloss, very often with faint dull-purplish marks.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest4",
+      "say": "It breeds on isolated islands. More than 25,000 pairs have been counted in just one colony, off British Columbia’s coast.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Flight and enemies",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Its wings are fairly short: they are made for diving, for swimming under water and for catching prey. Gliding it cannot do.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Peregrine falcons, bald eagles, snowy owls and other birds of prey hunt it, and so do mammals, the Arctic fox for one.",
+      "on": [
+       "wp:Predators_and_threats/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Foxes seem to like puffin better than other birds, which makes it a main target.",
+      "on": [
+       "wp:Predators_and_threats/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Hard-to-reach cliffs and islands without any mammals keep it safe from hunters on land. Laying the egg in a burrow guards it from egg thieves such as gulls and ravens.",
+      "on": [
+       "wp:Predators_and_threats/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map_wikipedia": [
+    {
+     "area": [
+      "US-WA",
+      "CA-BC"
+     ],
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Washington state and British Columbia"
+     }
+    },
+    {
+     "area": "US-AK",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "southeastern Alaska and the Aleutian Islands"
+     }
+    },
+    {
+     "area": "RU-KAM",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Kamchatka"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Alaska is filled whole, though the sentence names only its south-east and the Aleutian Islands. Washington, British Columbia and Kamchatka are filled whole too.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The fills rest on one sentence of Wikipedia’s about the breeding colonies. Not filled: the Kuril Islands and the Sea of Okhotsk (no areas of the map’s set); Japan and California (for Wikipedia, ends of the winter range only). Russia is filled only in Kamchatka, the part that sentence names. A 1903 book fills nothing: its places are coasts and islands, limits of the range (Japan, southern California, and the Farallones off California for a “loomery”), and Maine as an accident.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3b",
+     "nam3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "In the summer breeding season it nests in dense colonies: all over the Sea of Okhotsk, on the Kuril Islands and Kamchatka, along the Aleutian Islands and south-eastern Alaska, and on to British Columbia and Washington state.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In winter it spreads over the whole North Pacific, south as far as Japan and California, and is almost always at sea.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A 1903 book: coasts and islands of the North Pacific; south in winter to Japan and to islands of southern California; by accident on the Atlantic coast, as far as Maine.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3b",
+      "say": "A 1903 book tells of a “loomery” of this bird on the Farallones, off San Francisco.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Wikipedia’s article calls it a relatively abundant seabird of the North Pacific Ocean.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Harvesting tufted puffins is now against the law, or discouraged, all over their range.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "From October 2016 to January 2017, puffins died in great numbers on St. Paul Island in Alaska. This has been put down to changes in the ecosystem that came with climate change.",
+      "on": [
+       "wp:Predators_and_threats/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A 1903 book says the Aleuts of Alaska sewed about 45 puffin skins together into one garment, the parka, using this bird’s skins and the horned puffin’s.",
+      "on": [
+       "parka"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Wikipedia’s article adds that the parkas were tough and worn with the feathers inside, and that the silky tufts went into ornaments.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Until it is three, a tufted puffin may live wholly at sea. When it does come to land, it is only for breeding, at the nesting cliffs where it hatched.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Young birds look much like another bird, the rhinoceros auklet. At first they were taken for a species of their own and named Sagmatorrhina lathami, which means “Latham’s saddle-billed auk”.",
+      "on": [
+       "wp:Taxonomy/p3/s1",
+       "wp:Description/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name is Fratercula cirrhata. The second word is Latin and means “curly-headed”; a cirrus is a curl of hair.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book spells it cirrata and translates it “having curly locks”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Fratercula goes back to a Medieval Latin word for a friar: the black and white feathers look like a monk’s robes.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "On the Pacific coast of Russia it is a familiar bird and is called toporok. The word means “small axe” and hints at the bill’s shape.",
+      "on": [
+       "wp:Relationship_with_humans/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Another English name for it is crested puffin.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The tufts and the thick red bill make it easy to recognise.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the lead’s first line and the line on its colours say both things"
+  },
+  {
+   "say": "Its weight is roughly 0.75 of a kilogram, given in words.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the article gives the weight in words, not as a figure; Wikidata’s 774 g stands under How heavy and agrees with it"
+  },
+  {
+   "say": "Males tend to be a little bigger than females, and birds of the western Pacific somewhat bigger than eastern ones.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "no figure comes with it; Size and look has four tiles"
+  },
+  {
+   "say": "Its breast muscles are thick and dark, built for fast, hard wingbeats that it can keep up for a long time.",
+   "on": [
+    "wp:Description/p3/s2"
+   ],
+   "why": "the page ran long; the sentence needs hard words to be told in full"
+  },
+  {
+   "say": "Courting birds point the bill at the sky, strut and bill.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "three bird-watchers’ terms that the article does not explain; a line of mine would have to guess what they mean"
+  },
+  {
+   "say": "The burrow gets a good lining of plants and feathers.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "What it eats changes a great deal with its age and with the place.",
+   "on": [
+    "wp:Diet/p1/s2"
+   ],
+   "why": "the lines on grown birds and on chicks show it"
+  },
+  {
+   "say": "Most chicks also get some bottom-living fish, a sign that puffins do some of their feeding at the sea floor.",
+   "on": [
+    "wp:Diet/p1/s5"
+   ],
+   "why": "the page ran long; Food has four tiles"
+  },
+  {
+   "say": "The places where it feeds can lie far offshore, well away from where it nests.",
+   "on": [
+    "wp:Diet/p2/s1"
+   ],
+   "why": "the page ran long; Food has four tiles"
+  },
+  {
+   "say": "The most southerly nests known, few in number, were on the northern islands of the Channel group, off southern California; the last confirmed sighting there was in 1997.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "hedged twice (small numbers, and nothing confirmed since 1997); Range keeps three lines, and the map could not fill California for it"
+  },
+  {
+   "say": "Its range lies generally farther east than the horned puffin’s, with which it shares some habitat.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "a comparison with a bird this page does not show"
+  },
+  {
+   "say": "Only two colonies where puffins nest are left in Puget Sound; one is on Protection Island, whose reserve is closed to the public.",
+   "on": [
+    "wp:Conservation_status_in_Puget_Sound/p1/s5",
+    "wp:Conservation_status_in_Puget_Sound/p1/s6"
+   ],
+   "why": "a matter of one bay; the share of 70% that the sentence adds is of a population it does not name plainly"
+  },
+  {
+   "say": "Washington State made water reserves around Smith and Minor Islands, with kelp beds and room for seabirds.",
+   "on": [
+    "wp:Conservation_status_in_Puget_Sound/p1/s2",
+    "wp:Conservation_status_in_Puget_Sound/p1/s4"
+   ],
+   "why": "about a reserve more than about the bird"
+  },
+  {
+   "say": "The oldest one on record was six years old, found in Alaska where it had been ringed.",
+   "on": [
+    "wp:Relationship_with_humans/p3/s1"
+   ],
+   "why": "a record by itself, and no surprise to a child"
+  },
+  {
+   "say": "It is sometimes put in a genus of its own, Lunda, because the rhinoceros auklet may be a closer relative than the other puffins; the 1903 book heads its account “L. cirrata”.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "H:s"
+   ],
+   "why": "genus names are hard for a child of ten; Its names keeps what the names mean. Told in the doubts"
+  },
+  {
+   "say": "Peter Simon Pallas, a German zoologist, gave the first description of it, in 1769.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the page ran long; Its names keeps what the names mean"
+  },
+  {
+   "say": "The word puffin first meant the salted meat of young Manx shearwaters, another seabird.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "about the word and about other birds, not about this species"
+  },
+  {
+   "say": "Aleut and Ainu people hunted it for food and feathers; the article gives the name Etupirka.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s1"
+   ],
+   "why": "the sentence does not say plainly which people used the name"
+  },
+  {
+   "say": "An islet off Bering Island, among its main places for breeding, is named after the bird’s Russian name.",
+   "on": [
+    "wp:Relationship_with_humans/p2/s2"
+   ],
+   "why": "a place name; the line on toporok tells the name itself"
+  },
+  {
+   "say": "A 1903 book: in winter the feet are pale salmon flesh-colour and the iris pale blue.",
+   "on": [
+    "winter"
+   ],
+   "why": "a detail of colour; the lead keeps to the tufts"
+  },
+  {
+   "say": "A 1903 book: the chick’s first belly feathers come out white.",
+   "on": [
+    "nestlings"
+   ],
+   "why": "the line on the young bird already holds the book’s chick in down"
+  },
+  {
+   "say": "A 1903 book: wing 7.75, tail 2.75 (bare figures, in inches).",
+   "on": [
+    "measures"
+   ],
+   "why": "the packet gives them as no number with a unit; nothing is converted that it does not give"
+  },
+  {
+   "say": "A 1903 book: its habits and its nesting are like those of other puffins.",
+   "on": [
+    "nest1"
+   ],
+   "why": "it says only that the bird is like others"
+  },
+  {
+   "say": "Wikidata gives 87.9 g as the weight at birth.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "no sentence of the article speaks of a chick’s weight, and the page ran long"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The wings: the sources do not agree. Wikipedia’s sentence gives no figure and calls the wingspan similar to the length (around 35 cm). The 1903 book’s extent is 27.00, in inches: 68.6 cm. Wikidata has 0.662 m, and the work it names is, by its title, about the Atlantic puffin’s flight muscles. The game card prints 38 cm (not shown: only the nest is taken from the card). On the face: the book’s measure, Wikidata’s under it, and a line under the ruler that says what Wikipedia says.",
+  "The length: Wikipedia has around 35 cm, the 1903 book 15.00–16.00 inches, which is 38.1–40.6 cm and lies above it. Wikipedia’s stands on the face; the book’s is behind the “i”.",
+  "The weight: Wikipedia gives it in words (roughly 0.75 of a kilogram), which cannot stand as a figure. Wikidata’s 774 g, marked adult weight, is shown and named as Wikidata’s; the two agree.",
+  "Days on the egg: Wikipedia has about 45, Wikidata 44. Wikipedia’s stands on the face, Wikidata’s behind the “i”.",
+  "The clutch: Wikipedia (a single egg), the 1903 book (“Egg single”) and Wikidata (litter size 1, not shown) agree.",
+  "The egg’s look: the 1903 book calls it rough and dead-white; the article has pale buff or pure white, without gloss, very often with faint purplish marks. Both are shown, the book’s in its own words.",
+  "When the tufts are lost: the article’s sentence says the feeding season, and another sentence names winter as the feeding season; the page keeps the sentence’s term. The 1903 book says of adults in winter that the crests are shed.",
+  "The lead’s small line (“No other puffin is as big”) rests on the article’s sentence that calls it the largest of the puffins.",
+  "The map, the book: the 1903 book fills nothing. Its range names coasts and islands of the North Pacific (no area of the map’s set), southern California and Japan as the ends of the winter range (limits), Maine as an accident (a straggler), and the Farallones off San Francisco after the words for a limit (and the Farallones are no area). So the spec has no book’s map, and the checker lets no word of a book stand in the box “About this map”; the line under the map says what the book names. The Farallones are the one place that can be read otherwise: the book puts a colony there, off San Francisco, “Cal.”; the rule of names counts the words for how far south as a limit, so California is not filled for it. A second reader doubted a first wording of the line under the map that passed over this colony; the line now names it.",
+  "The map, the sentence: one sentence on the breeding colonies fills Washington and British Columbia (clause “end”: the sentence begins the stretch with them, and they join Alaska), Alaska whole (clause “part”: the sentence names its south-east and the Aleutian Islands, which the map’s set does not have), and Kamchatka (clause “named”). The Kuril Islands and the Sea of Okhotsk have no area. Japan and California, the southern ends of the winter range, would each stand apart from the fills and are not filled; California is not filled for the nests on its Channel Islands either (small numbers, nothing confirmed since 1997). Russia is filled only in Kamchatka, though the line on the name toporok speaks of Russia’s Pacific coast.",
+  "The name in the book: its heading reads “L. cirrata”; the packet says the L. is the book’s genus Lunda, the card’s bird under an older scientific name. The article says the bird is sometimes placed in Lunda. The page tells only the book’s spelling and its translation of the name; the genus is among the candidates.",
+  "“Loomery” is the 1903 book’s word and no ground in hand explains it; the page shows it in quotation marks and does not explain it.",
+  "Two glosses are mine: “sea animals without backbones” beside the article’s invertebrates, and “the open sea” for its pelagic habitats.",
+  "Two sentences speak of puffins, not of tufted puffins by name: the one on carrying fish in the bill and the one on the die-off at St. Paul Island. The page says “puffin” and “puffins” there, as the sentences do.",
+  "Food pictures: none. The build has no picture of a fish or of a squid, the two foods a reader would look for first; a shrimp under “krill” would be a stand-in that no reader has held, and alone it would show the wrong main food.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The generator found no sentence of the article that speaks of a status; the heading over the part on Puget Sound has the words, no sentence under it states a status.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s), the litter size (the article and the book say the same) and the birth weight (among the candidates).",
+  "The picture: the figure’s file was opened and described from what it shows: a head and neck, no body. The caption is the book’s lettering, shown as a quotation.",
+  "Length: 57 statements and about 1150 words on the face, above the guide’s aim; the map with its legend and its two lines takes about 240 of them, and the lines of this page are longer than most. The cuts made for length are among the candidates."
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Anthracothorax mango",
+ "common": "Jamaican Mango",
+ "card": {
+  "id": 2028,
+  "common": "Jamaican Mango",
+  "set": "americas",
+  "points": 0,
+  "wingspan_cm": 0,
+  "egg_limit": 0,
+  "nest": "none",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [],
+  "fact_line": null,
+  "power": null,
+  "color": "white",
+  "predator": false,
+  "card_type": "Hummingbird",
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/hummingbirds.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Anthracothorax mango.json",
+  "result": "a heading carries the species word under another genus: read the leaf",
+  "volumes_searched": 98,
+  "volumes_not_searched": 0,
+  "headings_found": 2,
+  "lines_to_read": 10,
+  "read_by_a_person": "Audubon’s Birds of America, octavo edition, volume 4, leaves 352 and 357, the heading “The Mango Humming-bird. Trochilus mango, Linn.”: one skin taken at Key West in Florida and a second from Charleston of unknown origin, neither bird seen alive by the writers; the range line is “Florida Keys. Rare. Migratory.” and Jamaica is not named; nothing is told of food, nest, eggs or voice, and most of the text is John Bachman’s, quoted, on humming-birds in general. The male described has the fore part of the neck and the middle of the breast black, edged on each side with green. That is no account of how this bird lives and not plainly an account of this bird. Coues’s Key of 1903, volume 2, leaf 25, has the name in a line of running text only (Baird gave “Lampornis mango” “erroneously, as Audubon had done”): no entry of the bird. Gray’s Genera of Birds, volume 3, leaves 480 and 490, has “Polytmus mango” in lists of the figures of other books: a catalogue’s lines. The other lines the look names are headings of other birds whose English names begin with “Jamaican”."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

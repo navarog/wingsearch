@@ -1,0 +1,860 @@
+{
+ "bird": "Hirundo neoxena",
+ "slug": "welcome-swallow",
+ "name": "Welcome Swallow",
+ "sources": {
+  "wikipedia": "Welcome_swallow",
+  "wikidata": "Q938692"
+ },
+ "why": [
+  "The bird is known by its name: the article and the 1848 book of the man who named it both say that the name tells of the welcome it gets in the south of Australia when it comes back before spring. So the lead is the name, with the book’s own reason for it and its comparison with the swallow of Europe; the page has no picture, because the packet names no figure of the book.",
+  "The article is long (94 sentences, a third of them on breeding), so the page is a choice: a ruler of the bird against one male’s wing and tail, a ruler of days at the nest, and the 1848 book beside the article where it has something of its own (where the bird nested before and after Australia was colonised, how many eggs it usually had and, in the map’s legend, when it came to Van Diemen’s Land). The map is the book’s, with New Zealand added for a sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A welcome sign of spring",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its species name and its common name both tell of a welcome: people in the south of Australia greeting its return, a herald of spring.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "John Gould, who named it neoxena, wrote in an 1848 book that the name seemed fitting: its appearance all over the southern portions of Australia was hailed as a welcome sign of coming spring.",
+      "on": [
+       "range3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Gould’s 1848 book calls this swallow and the swallow of Europe “beautiful representatives of each other”, alike in their migratory movements and most closely in their whole habits.",
+      "on": [
+       "range3",
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Length, tail feathers included",
+        "stat": {
+         "id": "len",
+         "fig": "15",
+         "unit": "cm",
+         "as": "about 15 cm",
+         "on": [
+          "wp:Description/p1/s6"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Wing of one male",
+        "stat": {
+         "id": "wing-m",
+         "fig": "11.1",
+         "unit": "cm",
+         "as": "11.1 cm",
+         "on": [
+          "wp:Description/p1/s8"
+         ]
+        }
+       },
+       {
+        "label": "Tail of that male",
+        "other": true,
+        "stat": {
+         "id": "tail-m",
+         "fig": "7.4",
+         "unit": "cm",
+         "as": "7.4 cm",
+         "on": [
+          "wp:Description/p1/s8"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Its weight",
+       "stat": {
+        "id": "weight",
+        "fig": "9–20",
+        "unit": "g",
+        "as": "about 9-20g",
+        "on": [
+         "wp:Description/p1/s7"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "w-wd",
+         "wd": "P2067"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above it is blue-black with a metallic gloss, below light grey; forehead, throat and the top of the breast are rusty.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The long, forked tail bears white spots in a row. A female’s outer tail feathers are a little shorter than a male’s.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is more often found near coasts and wetlands, yet it can live in almost every kind of place, except alpine ground and very thick forest.",
+      "on": [
+       "wp:Habitat_preferences/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is well adapted to town and suburban life too, and commonly perches on a wire or a post.",
+      "on": [
+       "wp:Habitat_preferences/p1/s3",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat1",
+        "word": "food3",
+        "from": "flies",
+        "to": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food3",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are an 1848 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds on insects, taken in flight, and is an extremely agile flier.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Over open fields it often flies low and fast, in large circles or figures of eight. Often it will also swoop round people or animals in the open.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2",
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It has a habit of drinking in flight: its bill scoops water from the surface of a lake or pond.",
+      "on": [
+       "wp:Food_and_feeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–7",
+        "unit": "eggs",
+        "as": "two to seven eggs",
+        "on": [
+         "wp:Breeding/p1/s16"
+        ]
+       },
+       "also": {
+        "label": "An 1848 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "usually four in number",
+         "to": "usually four in number"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Building a nest, on average",
+        "stat": {
+         "id": "build",
+         "fig": "8–23",
+         "unit": "days",
+         "as": "on average take 8–23 days",
+         "on": [
+          "wp:Breeding/p1/s11"
+         ]
+        }
+       },
+       {
+        "label": "Young in the nest",
+        "stat": {
+         "id": "fledge",
+         "fig": "18–23",
+         "unit": "days",
+         "as": "from 18 to 23 days",
+         "on": [
+          "wp:Breeding/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "Young fully independent",
+        "other": true,
+        "stat": {
+         "id": "indep",
+         "fig": "35",
+         "unit": "days",
+         "as": "around 35 days",
+         "on": [
+          "wp:Breeding/p2/s4"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Both sexes build the nest, an open cup of grass and mud lined with fur and feathers, on some structure: a building, for instance, or an upright rock wall.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1848 book says its natural breeding places are deep clefts of rocks and dark caverns, but that since Australia was colonised it had taken to smoky chimneys, mills, out-houses or a shady verandah.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pink with brown speckles, and generally 18 mm long by 13 mm wide. Only the female sits on them, and they take two to three weeks to hatch.",
+      "on": [
+       "wp:Breeding/p1/s19",
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It flies fast, in circles, with swift, darting moves. Often it flies alone, as a couple or in a cluster.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its call mixes twittering with soft, warbling notes; alarm brings a sharp whistle. Normally the call is quiet and does not carry very far.",
+      "on": [
+       "wp:Description/p1/s10",
+       "wp:Description/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "its appearance throughout the whole of the southern portions of Australia",
+       "to": "its appearance throughout the whole of the southern portions of Australia"
+      }
+     },
+     {
+      "area": "AU-TAS",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "range21",
+       "from": "It arrives in Van Diemen’s Land",
+       "to": "at least two broods"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range5",
+       "from": "it certainly does not visit Java, nor I believe New Guinea",
+       "to": "it certainly does not visit Java, nor I believe New Guinea"
+      },
+      "why": "two lands the book has the bird missing from: Java for certain, New Guinea as its writer believes"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range5",
+       "from": "Port Essington or any part of the north coast",
+       "to": "Port Essington or any part of the north coast"
+      },
+      "why": "the writer had not yet seen the bird from there; he only thinks it probable that its range reaches so far"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest4",
+       "from": "Swan River",
+       "to": "Swan River"
+      },
+      "why": "a place the book names by a river; a river is not drawn"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range3",
+       "from": "our own pretty Swallow in Europe",
+       "to": "our own pretty Swallow in Europe"
+      },
+      "why": "the home of another swallow, with which the writer compares this bird; the book does not place this bird there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The main part of Australia is filled whole, though the book speaks of its southern portions; Tasmania is filled for the book’s “Van Diemen’s Land”. Java, New Guinea, Port Essington and Swan River are not drawn.",
+    "on": [
+     "range3",
+     "range21",
+     "range5",
+     "nest4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "NZL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:New_Zealand_range/p1/s2",
+      "from": "New Zealand"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Australia’s main part and Tasmania are filled from a book of 1848, for “the southern portions of Australia” and “Van Diemen’s Land”; New Zealand, whole, for a sentence of Wikipedia’s that gives the bird most of it. New Guinea and New Caledonia are not filled, since the article speaks only of records there; nor is Java, which by the book the bird “certainly does not visit”, or Europe, named for another swallow. Port Essington and “the north coast”, where the book’s writer had not seen it, and Swan River, a river, are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "nd1",
+     "nd2",
+     "nd3",
+     "nd4",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Most live in the south, east, west and centre of Australia; eastern birds move north within Australia for the winter. Records of it also exist from New Guinea and New Caledonia.",
+      "on": [
+       "wp:Natural_global_range/p1/s2",
+       "wp:Natural_global_range/p1/s3",
+       "wp:Natural_global_range/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its main predators are hawks, snakes and feral cats. In Australia especially, the snake is the most dangerous.",
+      "on": [
+       "wp:Predators,_parasites_and_diseases/p1/s1",
+       "wp:Predators,_parasites_and_diseases/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Nobody brought it to New Zealand: it introduced itself from Australia. People believe it flew across early in the 1900s; another sentence of the article says the mid-twentieth century.",
+      "on": [
+       "wp:New_Zealand_range/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It has been seen nesting on boats and ferries that move about, in mine tunnels and shafts, and in underground water tanks.",
+      "on": [
+       "wp:Breeding/p1/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It is a good indicator of temperature. Where swallows are about, it usually gets no colder than minus 2 or minus 3 degrees Celsius.",
+      "on": [
+       "wp:Breeding/p2/s8",
+       "wp:Breeding/p2/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It was John Gould who first described it, in 1842, in The Birds of Australia; he put it in the genus Hirundo.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The Pacific swallow is very similar to it, and the two are often counted as a single species.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Where it breeds, it is mostly in open country, in clearings that people made or in towns, and not in desert or thick forest.",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "Habitat already says where it can and cannot live; left out for length"
+  },
+  {
+   "say": "It has been recorded on farmland and grassland, in wooded country that is partly cleared, round lakes and reservoirs, and along the coast.",
+   "on": [
+    "wp:Habitat_preferences/p1/s2"
+   ],
+   "why": "a list of places; the first line of Habitat says it shorter"
+  },
+  {
+   "say": "With nesting materials that people provide, it can even live at high altitude.",
+   "on": [
+    "wp:Habitat_preferences/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It can work with other birds, or with companions, to herd insects together, and can remember the insects’ routines so as to forage more efficiently.",
+   "on": [
+    "wp:Food_and_feeding/p1/s7",
+    "wp:Food_and_feeding/p1/s8"
+   ],
+   "why": "a fourth fun fact; left out for length"
+  },
+  {
+   "say": "It needs to drink often, and while drinking it can take insects that are in the water too.",
+   "on": [
+    "wp:Food_and_feeding/p1/s6"
+   ],
+   "why": "the line on drinking in flight is enough"
+  },
+  {
+   "say": "A young bird is buffy white where a grown one is rufous, on forehead and throat, and has shorter tail streamers.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The article gives one female a wing of 10.9 cm and a tail of 6.25 cm, and male and female alike a 0.7 cm culmen.",
+   "on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ],
+   "why": "the ruler shows one bird against its own wing and tail; a second bird’s bars would nearly repeat them"
+  },
+  {
+   "say": "An 1848 book gives the forehead, chin, throat and chest as rust-red, the head, back and rump as deep steel-blue, the irides as dark brown and the bill and legs as black.",
+   "on": [
+    "size21"
+   ],
+   "why": "it says what the article’s line on the colours says; left out for length"
+  },
+  {
+   "say": "Another sentence gives a laying of three to five eggs; a clutch has four on average.",
+   "on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s16"
+   ],
+   "why": "three to five lies inside the span that stands as the figure, and the book’s “usually four” stands under it; doubts names both"
+  },
+  {
+   "say": "Often a pair raises two broods in a season; the most on record is three.",
+   "on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s15",
+    "wp:Breeding/p2/s12"
+   ],
+   "why": "left out for length; the 1848 book’s “at least two broods” stands in the map’s legend"
+  },
+  {
+   "say": "The nest measures from 5 to 13.5 centimetres.",
+   "on": [
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "the sentence does not say which measure of the nest this is"
+  },
+  {
+   "say": "Nests are often used again in later years.",
+   "on": [
+    "wp:Breeding/p1/s11",
+    "wp:Breeding/p1/s12"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In one study the nests placed highest tended to fledge more young, possibly because mammals could not get at them.",
+   "on": [
+    "wp:Breeding/p1/s7"
+   ],
+   "why": "one study’s finding, told with a “possibly”; left out for length"
+  },
+  {
+   "say": "It breeds from August to March. Pairs are monogamous, yet more birds than the pair may care for the young.",
+   "on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The male takes no part in sitting on the eggs: he forages, and he keeps watch at the nest briefly or goes along when the female forages.",
+   "on": [
+    "wp:Breeding/p1/s20",
+    "wp:Breeding/p1/s21"
+   ],
+   "why": "the line on the eggs says that only the female sits"
+  },
+  {
+   "say": "Both parents feed the young. One sentence has them leave two to three weeks after hatching, another has them stay 18 to 23 days.",
+   "on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "the ruler shows the span in days"
+  },
+  {
+   "say": "They do not start to breed before they are 8 to 14 months old, and some have been known to reach 6 years.",
+   "on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s12"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Breeding birds usually work as pairs, though often as small loose groups, to guard nest and territory, above all against predatory birds; outside the breeding season colonies gather in large numbers to roost.",
+   "on": [
+    "wp:Breeding/p1/s14",
+    "wp:Breeding/p2/s7"
+   ],
+   "why": "Behaviour keeps the flight and the voice; left out for length"
+  },
+  {
+   "say": "A chick’s wings grow slowly and keep growing even through as long as six hours without food; it is believed to lay on fat for times when food is scarce.",
+   "on": [
+    "wp:Food_and_feeding/p2/s1",
+    "wp:Food_and_feeding/p2/s2",
+    "wp:Food_and_feeding/p2/s3"
+   ],
+   "why": "a finding on growth that needs more words than a tile has"
+  },
+  {
+   "say": "In one New Zealand study a nest failed only when it was disturbed while the eggs were sat on: by people, by mammals such as mustelids, or by blackbirds that took the eggs.",
+   "on": [
+    "wp:Predators,_parasites_and_diseases/p1/s4"
+   ],
+   "why": "one study; left out for length"
+  },
+  {
+   "say": "Snakes can climb a tree to a nest and eat eggs or young birds.",
+   "on": [
+    "wp:Predators,_parasites_and_diseases/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Fowlpox, a disease that also troubles the poultry business, affects this swallow; poultry is usually vaccinated, wild animals are not.",
+   "on": [
+    "wp:Predators,_parasites_and_diseases/p1/s8",
+    "wp:Predators,_parasites_and_diseases/p1/s9"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Its droppings carry bacteria and parasites that breed in the nest; hatchlings depend on antibodies from the mother, passed on in the yolk.",
+   "on": [
+    "wp:Predators,_parasites_and_diseases/p1/s5",
+    "wp:Predators,_parasites_and_diseases/p1/s6"
+   ],
+   "why": "not a child’s fact; left out for length"
+  },
+  {
+   "say": "In winter, in the north of Australia, it shares its range with wintering barn swallows, which a blue breast band tells apart.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It is also on the Chatham Islands and the Kermadec Islands, and has now and then been seen on the Snares and on Campbell and Auckland Island; in Fiordland it is very rare.",
+   "on": [
+    "wp:New_Zealand_range/p1/s4",
+    "wp:New_Zealand_range/p1/s2"
+   ],
+   "why": "small islands and one district; New Zealand is filled whole, and the line under the map would have to name each"
+  },
+  {
+   "say": "Western birds and those of New Zealand mostly do not migrate.",
+   "on": [
+    "wp:Natural_global_range/p1/s4",
+    "wp:lead/p2/s3"
+   ],
+   "why": "left out for length; a mark of its own for Western Australia was weighed and not made (doubts)"
+  },
+  {
+   "say": "In winter it moves to warmer places that offer food enough and a safe shelter, and it may travel far when food is short.",
+   "on": [
+    "wp:Habitat_preferences/p1/s4",
+    "wp:Breeding/p2/s10",
+    "wp:Breeding/p2/s11"
+   ],
+   "why": "the first line of Range has the winter move"
+  },
+  {
+   "say": "The article says its range is very large, and that New Zealand’s long, narrow shape helped it reach places near water.",
+   "on": [
+    "wp:Natural_global_range/p1/s1",
+    "wp:New_Zealand_range/p1/s3"
+   ],
+   "why": "explanations without a figure; left out for length"
+  },
+  {
+   "say": "The 1848 book has it leave Van Diemen’s Land northwards in March. Its writer found that in New South Wales it arrived much earlier and left considerably later, and that a few stragglers stayed there the whole winter.",
+   "on": [
+    "range21",
+    "food2"
+   ],
+   "why": "the legend already shows the book’s words on Van Diemen’s Land; left out for length"
+  },
+  {
+   "say": "The 1848 book’s writer could never trace the bird very far north and believed it did not visit New Guinea.",
+   "on": [
+    "range5"
+   ],
+   "why": "the words stand in the box “About this map”, and the line under the map says how the article differs"
+  },
+  {
+   "say": "The 1848 book’s writer held that the swallow’s movements are ruled entirely by temperature and by the supply of food.",
+   "on": [
+    "range21"
+   ],
+   "why": "an old writer’s view; the third fun fact gives what the article says of temperature"
+  },
+  {
+   "say": "At Swan River, the 1848 book says, the breeding season is September and October.",
+   "on": [
+    "nest4"
+   ],
+   "why": "one place’s season; left out for length"
+  },
+  {
+   "say": "The shape of the nest depends on where it is built, the 1848 book says, but is generally rounded in front.",
+   "on": [
+    "nest2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The 1848 book has the eggs pinky white with numerous fine spots of purplish brown, and “from eight to nine lines long by six lines broad”.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the article’s measure in millimetres stands in the line on the eggs; the book’s is in lines, a unit a child would not know. It was kept in the book’s own words and units"
+  },
+  {
+   "say": "The 1848 book’s account is headed “Hirundo neoxena, Gould. Welcome Swallow.” Its writer says a new name was forced on him, because the one given in an earlier work had already been used by Sparmann.",
+   "on": [
+    "H:s",
+    "range3"
+   ],
+   "why": "the second line of the lead says who named the bird and why; left out for length"
+  },
+  {
+   "say": "The place of its first publication is often wrongly given as a journal of London’s Zoological Society.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "a point for a bibliographer, not for a child"
+  },
+  {
+   "say": "Wikidata has a litter size of 3.5 and 16 days on the eggs.",
+   "on": [
+    "wd:P7725",
+    "wd:P7770"
+   ],
+   "why": "the first is a count with a fraction, by its look a mean; the second cites a handbook that this site links and never copies. Neither may be shown"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Welcome swallow”, the revision of 7 December 2026: it gives the wing of one male and of one female, and no wingspan, in any sentence, list, table, caption or box. John Gould, The Birds of Australia, vol. 2, 1848: none in the heading and the eleven passages held. Wikidata, item Q938692, as it stood on 14 November 2026: none."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead. No picture was opened.",
+  "The book and the year. The book in hand is John Gould’s The Birds of Australia, vol. 2, 1848; its account is headed with the card’s two names, and its writer says there that he chose the name neoxena. The article dates the first description to 1842, in a work of the same title. The page gives each as its source has it: 1848 for the book’s words, 1842 under Its names as the article’s.",
+  "The map, the book’s side. “The southern portions of Australia” (range3) fills the area “Australia (main part)”: the main part, since the book names Van Diemen’s Land by itself; whole, by the rule of names, though the book speaks of the south. Van Diemen’s Land (range21) fills Tasmania as “Breeds”: the book has the bird arrive there in spring, rear at least two broods and leave in March. New South Wales, which the same passage and another (food2) name, lies inside the fill of the main part and has no mark of its own: a second fill of the kind “Lives” would add nothing, and the book does not say in so many words that the bird breeds there.",
+  "The map, not drawn. Java and New Guinea (range5: the book has the bird missing from both), Port Essington and the north coast (range5: not seen from there; that the range reaches so far is a guess), Swan River (nest4: a place named by a river) and Europe (range3: another swallow’s home). Rulings 1 and 2 are not met: no land of Europe is given to this bird, and the book gives it no far land.",
+  "The map, the article’s side. New Zealand is filled as “Lives” for the sentence that has the bird over most of the country (clause: part). The country is filled whole, with its far islands, though that sentence calls the bird very rare in one district and another has it only seen at times on three groups of islands. New Guinea and New Caledonia are not filled: the one sentence that names them says only that the bird has been recorded there, which was read as a hedge of the kind of “reported”; the book’s writer believed the bird did not visit New Guinea. Both lands are named in the line of Range and in the line under the map. Western Australia has no mark of its own: the sentences that name it say the birds there mostly do not migrate, a hedge that the legend’s “All year” would lose. The north of Australia, where eastern birds spend the winter, is no area of its own and lies inside the book’s fill.",
+  "The clutch: one sentence of the article gives two to seven eggs (four on average); another gives three to five; the 1848 book says usually four. The wider span stands as the figure, with the book’s words under it. Wikidata’s 3.5 is a count with a fraction and is not shown.",
+  "When it came to New Zealand: one sentence has it thought to have flown across early in the 1900s; the opening dates its coming to the mid-twentieth century. Both stand in the first fun fact.",
+  "Leaving the nest: one sentence has the young leave two to three weeks after hatching, another has them stay 18 to 23 days. The second stands on the ruler.",
+  "Days on the eggs: the article says two to three weeks; Wikidata’s 16 days cites a handbook that this site links and never copies, and is not shown.",
+  "Weight: the article gives about 9 to 20 g, Wikidata 15 g marked as an adult weight; both are shown. A wingspan was not found: the article measures the wing of single birds, and the card’s 28 cm is the game’s and is not shown.",
+  "The measured birds: the article gives wing, tail and culmen of one male of the Gould collection, and of one female. The ruler shows the male’s wing and tail beside the length, and its rows are named for one male.",
+  "Egg size: the article gives it in millimetres with “generally” (the line keeps the hedge), the 1848 book in lines. The book’s measure is not shown; it stands under candidates in the book’s own words and units.",
+  "Breeding season: the article gives August to March; the book gives September and October at Swan River, and has the bird in Van Diemen’s Land from September to March. Of these only the book’s words in the legend are shown.",
+  "Passage habits1 begins “The two species”: by the passage before it (range3) these are this swallow and the swallow of Europe. The third line of the lead names both and cites both passages.",
+  "S3: no sentence of the article speaks of a status; status_read is empty and the status tile has no second line.",
+  "Food pictures: “flies” under the fly and “insects” under the beetle (a stand-in) are pairs read before; both words are the 1848 book’s.",
+  "Length: 45 statements and 899 words on the face. Thirty-seven further facts were weighed and stand under candidates."
+ ]
+}

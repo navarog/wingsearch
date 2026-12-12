@@ -1,0 +1,737 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Tyrannus melancholicus",
+ "common": "Tropical Kingbird",
+ "card": {
+  "id": 693,
+  "common": "Tropical Kingbird",
+  "set": "americas",
+  "points": 3.0,
+  "wingspan_cm": 40,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "These birds find a high perch in an open area, fly to catch an insect, then return to the same perch.",
+  "power": "If this is the rightmost bird in its habitat, move it with the action cube to another habitat and continue your turn in the new habitat.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-1",
+   "leaf": 202,
+   "page": "158",
+   "lines": [
+    [
+     202,
+     21
+    ],
+    [
+     202,
+     22
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 202,
+     "page": "158",
+     "text_layer": "170. TYRANNUS MELANCHOLICUS, Vieill. (MELANCHOLY TYRANT.)",
+     "text": "170. TYRANNUS MELANCHOLICUS, Vieill. (MELANCHOLY TYRANT.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Melancholy Tyrant”, Tyrannus melancholicus: the card’s bird under the book’s English name",
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n201/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 202,
+   "page": "158",
+   "lines": [
+    [
+     202,
+     27
+    ],
+    [
+     202,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 202,
+     "page": "158",
+     "text_layer": "Description. — Above grey with a slight greenish tinge; head with a concealed vertical crest of scarlet and yellow; lores and ear-coverts blackish; wings and tail brownish black with more or less of paler margins; beneath yellow, throat greyish white, breast more or less greyish, under wing-coverts pale yellow; bill and feet black; outer primaries attenuated; tail deeply forked: whole length 8-5 inches, wing 4-6, tail 4O.",
+     "text": "Description. — Above grey with a slight greenish tinge; head with a concealed vertical crest of scarlet and yellow; lores and ear-coverts blackish; wings and tail brownish black with more or less of paler margins; beneath yellow, throat greyish white, breast more or less greyish, under wing-coverts pale yellow; bill and feet black; outer primaries attenuated; tail deeply forked: whole length 8·5 inches, wing 4·6, tail 4·0.",
+     "differences": [
+      {
+       "text_layer": "8-5 inches",
+       "scan": "8·5 inches"
+      },
+      {
+       "text_layer": "wing 4-6",
+       "scan": "wing 4·6"
+      },
+      {
+       "text_layer": "tail 4O",
+       "scan": "tail 4·0"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n201/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n201/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "sclater1888-1",
+   "leaf": 202,
+   "page": "158",
+   "lines": [
+    [
+     202,
+     31
+    ],
+    [
+     202,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 202,
+     "page": "158",
+     "text_layer": "whole length 8-5 inches",
+     "text": "whole length 8·5 inches",
+     "differences": [
+      {
+       "text_layer": "8-5 inches",
+       "scan": "8·5 inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n201/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n201/mode/1up"
+   ],
+   "label": "Whole length",
+   "value": "8·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "21.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 202,
+   "page": "158",
+   "lines": [
+    [
+     202,
+     35
+    ],
+    [
+     203,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 202,
+     "page": "158",
+     "text_layer": "The violent and bold temper exhibited by most Tyrant-birds during the breeding-season, a quality from which is derived the name of the family, is perhaps carried to a greater degree in this species than in any other; and when one spends many days or weeks in the marshy, littoral forests, where the bird is most abundant, and hears its incessant",
+     "text": "The violent and bold temper exhibited by most Tyrant-birds during the breeding-season, a quality from which is derived the name of the family, is perhaps carried to a greater degree in this species than in any other; and when one spends many days or weeks in the marshy, littoral forests, where the bird is most abundant, and hears its incessant",
+     "differences": []
+    },
+    {
+     "leaf": 203,
+     "page": "159",
+     "text_layer": "distressful screams, the specific name melancholicm does not seem altogether inappropriate; and that is the most that can be said of any specific name invented by science, and which does not merely describe some peculiarity of form or colour.",
+     "text": "distressful screams, the specific name melancholicus does not seem altogether inappropriate; and that is the most that can be said of any specific name invented by science, and which does not merely describe some peculiarity of form or colour.",
+     "differences": [
+      {
+       "text_layer": "melancholicm",
+       "scan": "melancholicus"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n201/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n201/mode/1up",
+    "https://archive.org/details/argentineornitho01sclarich/page/n202/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 203,
+   "page": "159",
+   "lines": [
+    [
+     203,
+     5
+    ],
+    [
+     203,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 203,
+     "page": "159",
+     "text_layer": "This Tyrant is one of the largest of its kind, its total length being nearly nine inches.",
+     "text": "This Tyrant is one of the largest of its kind, its total length being nearly nine inches.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n202/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n202/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 203,
+   "page": "159",
+   "lines": [
+    [
+     203,
+     6
+    ],
+    [
+     203,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 203,
+     "page": "159",
+     "text_layer": "The wings are long and suited for an aerial life; the legs are exceedingly short, and the feet are used for perching only, for this species never alights on the ground.",
+     "text": "The wings are long and suited for an aerial life; the legs are exceedingly short, and the feet are used for perching only, for this species never alights on the ground.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n202/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n202/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 203,
+   "page": "159",
+   "lines": [
+    [
+     203,
+     13
+    ],
+    [
+     203,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 203,
+     "page": "159",
+     "text_layer": "In Buenos Ay res these birds arrive in September, after which their shrill, angry cries are incessantly heard, while the birds are seen pursuing each other through the air or in and out amongst the trees — perpetually driven about by the contending passions of love, jealousy, and rage.",
+     "text": "In Buenos Ayres these birds arrive in September, after which their shrill, angry cries are incessantly heard, while the birds are seen pursuing each other through the air or in and out amongst the trees — perpetually driven about by the contending passions of love, jealousy, and rage.",
+     "differences": [
+      {
+       "text_layer": "Buenos Ay res",
+       "scan": "Buenos Ayres"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n202/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n202/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 203,
+   "page": "159",
+   "lines": [
+    [
+     203,
+     19
+    ],
+    [
+     203,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 203,
+     "page": "159",
+     "text_layer": "I have frequently spent hours watching the male, successively attacking, with scarcely an interval of rest, every bird, big or little, approaching the sacred tree where its nest was placed.",
+     "text": "I have frequently spent hours watching the male, successively attacking, with scarcely an interval of rest, every bird, big or little, approaching the sacred tree where its nest was placed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n202/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n202/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 203,
+   "page": "159",
+   "lines": [
+    [
+     203,
+     25
+    ],
+    [
+     203,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 203,
+     "page": "159",
+     "text_layer": "They are extremely active, and when not engaged in their endless aerial battles, are pursuing large insects on the wing, usually returning after each capture to their stand, from which they keep a jealous watch on the movements of all winged things about them.",
+     "text": "They are extremely active, and when not engaged in their endless aerial battles, are pursuing large insects on the wing, usually returning after each capture to their stand, from which they keep a jealous watch on the movements of all winged things about them.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n202/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n202/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 203,
+   "page": "159",
+   "lines": [
+    [
+     203,
+     28
+    ],
+    [
+     203,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 203,
+     "page": "159",
+     "text_layer": "They are fond of marshy places and water- courses, where they perch on a tall stalk to watch for insects, and also frequently skim over the water like Swallows to drink and dip their feathers.",
+     "text": "They are fond of marshy places and water-courses, where they perch on a tall stalk to watch for insects, and also frequently skim over the water like Swallows to drink and dip their feathers.",
+     "differences": [
+      {
+       "text_layer": "water- courses",
+       "scan": "water-courses"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n202/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n202/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 203,
+   "page": "159",
+   "lines": [
+    [
+     203,
+     32
+    ],
+    [
+     203,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 203,
+     "page": "159",
+     "text_layer": "A tall tree is usually selected for the nest, which is not unfrequently placed on the very topmost twigs, exposed to the sight of every creature passing overhead, and as if in defiance of birds of prey.",
+     "text": "A tall tree is usually selected for the nest, which is not unfrequently placed on the very topmost twigs, exposed to the sight of every creature passing overhead, and as if in defiance of birds of prey.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n202/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n202/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 203,
+   "page": "159",
+   "lines": [
+    [
+     203,
+     41
+    ],
+    [
+     203,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 203,
+     "page": "159",
+     "text_layer": "The parasitical Cowbird never enters this nest, which is not strange.",
+     "text": "The parasitical Cow-bird never enters this nest, which is not strange.",
+     "differences": [
+      {
+       "text_layer": "Cowbird",
+       "scan": "Cow-bird"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n202/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n202/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 204,
+   "page": "160",
+   "lines": [
+    [
+     204,
+     1
+    ],
+    [
+     204,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 204,
+     "page": "160",
+     "text_layer": "The eggs are four in number, small for the bird, pointed, parchmentwhite, spotted with dark brown at the larger end.",
+     "text": "The eggs are four in number, small for the bird, pointed, parchment-white, spotted with dark brown at the larger end.",
+     "differences": [
+      {
+       "text_layer": "parchmentwhite",
+       "scan": "parchment-white"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n203/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n203/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 202,
+   "page": "158",
+   "lines": [
+    [
+     202,
+     33
+    ],
+    [
+     202,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 202,
+     "page": "158",
+     "text_layer": "Hab. Mexico and Central and South America down to Buenos Ayres.",
+     "text": "Hab. Mexico and Central and South America down to Buenos Ayres.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n201/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n201/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "number1",
+     "nest1",
+     "size2",
+     "size3",
+     "voice1",
+     "nest2",
+     "food1",
+     "food2",
+     "food3",
+     "nest5",
+     "nest6",
+     "range2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 202,
+   "parts": [
+    [
+     "Nomenel. p. 53;",
+     "Sorrow*, Bull."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 202,
+   "parts": [
+    "Cl. vol. viii. p. 202 (Entrerios)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 202,
+   "parts": [
+    "Mexico and Central and South America down to Buenos Ayres."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 203,
+   "parts": [
+    [
+     "Its indignation at",
+     "to witness."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 203,
+   "parts": [
+    [
+     "With such an",
+     "high winds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "number1",
+  "nest1",
+  "size2",
+  "size3",
+  "voice1",
+  "nest2",
+  "food1",
+  "food2",
+  "food3",
+  "nest5",
+  "nest6",
+  "range2"
+ ]
+}

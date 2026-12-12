@@ -1,0 +1,26 @@
+{
+ "bird": "Gavia arctica",
+ "files": {
+  "sections/wikipedia/Black-throated_loon.html": {
+   "url": "https://en.wikipedia.org/wiki/Black-throated_loon",
+   "fetched": "2026-12-07T20:30:02Z",
+   "bytes": 347576,
+   "sha256": "ecc6bc456c1a4ae2f54522be2420099568ff0f09e3307116fc8ff777f8a4967d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q184432.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q184432.json",
+   "fetched": "2026-12-05T02:49:59Z",
+   "bytes": 192213,
+   "sha256": "b955d470d1c7e2988b6651af26cf8a314280b268c7729652ae849a063f55d9ef",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q184432.html": {
+   "url": "https://www.wikidata.org/wiki/Q184432",
+   "fetched": "2026-12-07T20:30:12Z",
+   "bytes": 677856,
+   "sha256": "33ef18c361c730a852f67b10fdb091976b695d78509b4d6c1c27f381e0152aa8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

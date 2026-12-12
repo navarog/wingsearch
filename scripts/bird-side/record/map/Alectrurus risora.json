@@ -1,0 +1,36 @@
+{
+ "bird": "Alectrurus risora",
+ "fills": [
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "It inhabits Paraguay, Uruguay",
+   "fact": "map1"
+  },
+  {
+   "area": "URY",
+   "kind": "lives",
+   "words": "It inhabits Paraguay, Uruguay",
+   "fact": "map1"
+  },
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "the eastern portion of the Argentine Republic",
+   "fact": "map2"
+  },
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Hab. S. Brazil",
+   "fact": "map3"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "ranging as far south as the pampas in the neighbourhood of Patagonia",
+   "why": "the southern end of the range (“as far south as”), not a place of its own",
+   "fact": "nd1"
+  }
+ ]
+}

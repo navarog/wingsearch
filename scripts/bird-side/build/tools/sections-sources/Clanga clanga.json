@@ -1,0 +1,26 @@
+{
+ "bird": "Clanga clanga",
+ "files": {
+  "sections/wikipedia/Greater_spotted_eagle.html": {
+   "url": "https://en.wikipedia.org/wiki/Greater_spotted_eagle",
+   "fetched": "2026-12-08T00:13:15Z",
+   "bytes": 734707,
+   "sha256": "c15b86af8be4adf03d5d578217747868844236db66f701587ec85985b96e0e3f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q21090684.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q21090684.json",
+   "fetched": "2026-12-08T00:13:36Z",
+   "bytes": 165000,
+   "sha256": "6e24af7670f4d2d10335706053520278673e370b34e2eeb8826bb0fb0fed5c4a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q21090684.html": {
+   "url": "https://www.wikidata.org/wiki/Q21090684",
+   "fetched": "2026-12-08T00:13:26Z",
+   "bytes": 573393,
+   "sha256": "d0c087842436213fa5b25e7c2b6a783c03c103f637a9e8c7260408a8e8d14487",
+   "licence": "CC0 1.0"
+  }
+ }
+}

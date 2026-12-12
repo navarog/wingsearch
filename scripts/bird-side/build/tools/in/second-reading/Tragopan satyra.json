@@ -1,0 +1,28 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "TRAGOPAN SATYRUS."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'larvæ' is printed with the ligature, as in the words.",
+   "words": "With reference to the present elegant species, it is an exclusive inhabitant of the colder regions of the mountains, in conjunction with the Lophophorus, its proximate relative; feeding on grains and roots, the larvæ of ants and other insects."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "The first word is printed THIS, a capital T followed by small capitals; taken as type style. Not counted, but named: the print sets a space between the opening quotation mark and 'Century', the words have none. The full stop stands inside the closing mark in both.",
+   "words": "This beautiful bird, so long classed among the Pheasants, but ultimately raised to the rank of a separate genus, was the only species known previously to the publication of the “Century.”"
+  },
+  "name2-1": {
+   "same": true,
+   "note": "'Phasianidæ' is in italics; the ligature is read as æ, but in this italic type its first half is a round bowl and at this size it cannot be told for certain from œ. RASORIAL is printed in small capitals after a capital R; taken as type style.",
+   "words": "The genus Tragopan appears to take an intermediate station between that of Meleagris and the more typical Phasianidæ, forming one of the links of a chain connecting these groups of the Rasorial Order."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "The head is ornamented with a crest of elongated narrow feathers, of which those arising from the forehead and the top of the head are black, those from the occiput rich scarlet maroon; the naked circle around the eye as well as the fleshy horns and wattles are of a mingled blue, purple and red colour; the throat, sides of the head and back of the neck are black; the rest of the neck rich scarlet maroon; the back and upper surface are olive brown marked with black bars, zigzag lines, and irregular spots of white; the shoulders approach to a blood-colour; the quills and tail are blackish brown; the under surface blood-colour or scarlet maroon, with numerous white spots encircled with a margin of black; the beak brown; the tarsi light brown."
+  }
+ }
+}

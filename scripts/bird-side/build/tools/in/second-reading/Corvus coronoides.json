@@ -1,0 +1,60 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals; the I of CORONOÏDES carries two dots (diaeresis) in print as in the words; comma after it, then 'Vig. and Horsf.' in italic with both full stops; second line 'White-eyed Crow.' agrees.",
+   "words": "CORVUS CORONOÏDES, Vig. and Horsf. White-eyed Crow."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The first word is printed as a capital T followed by small capitals (THIS); taken as type style, not counted. Semicolon after 'allied'; no commas around 'however' in print or words.",
+   "words": "This species is so intermediate in size, in the development of the feathers of the throat, in its voice, and in many parts of its economy, between the Carrion Crow and Raven of our own island, that it is difficult to say to which of those species it is most nearly allied; I prefer however placing it among the true Crows to assigning it to a companionship with the larger members of the family."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'differences' is divided at a line end in print (differ-ences); one word. Semicolons after 'it' and 'specific' agree.",
+   "words": "Every part of Australia yet explored has been found to be inhabited by it; some slight difference however is observable between individuals from Port Essington, Swan River, Van Diemen’s Land, and New South Wales, but these differences appear to me to be too trivial to be regarded as specific; specimens from Western Australia are somewhat less in size than those procured in the other localities mentioned."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Semicolon after 'singly'; apostrophe in 'farmer's' is a curly one in print.",
+   "words": "In Western Australia for the greater part of the year this bird is met with in pairs or singly; but in May and June it congregates in families of from twenty to fifty, and is then very destructive to the farmer’s seed crops, which appears to be its only inducement for assembling together, as it is not known to congregate at any other period."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "In New South Wales and Van Diemen’s Land it is also usually seen in pairs, but occasionally congregated in small flocks."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "'secluded' is divided at a line end in print (se-cluded); one word.",
+   "words": "At Port Essington, where it is mostly seen in pairs, in quiet secluded places, it is not so abundant as in other parts of Australia."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "The stomach is tolerably muscular, and the food consists of insects, carrion of all kinds, berries, seeds, grain, and other vegetable substances."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "Its croak very much resembles that of the Carrion Crow, but differs in the last note being lengthened to a great extent."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "In print 'gum-' ends a line and 'trees.' begins the next, so the cut-out alone cannot show whether the hyphen belongs to the word or only to the line end; the words have 'gum-trees'.",
+   "words": "Its nest, which is formed of sticks and of a large size, is usually placed near the top of the largest gum-trees."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'umber-brown' and 'three-quarters' with hyphens, semicolon after 'end'; agrees.",
+   "words": "The eggs, which are three or four in number, are very long in form, and of a pale dull green colour, blotched, spotted and freckled all over with umber-brown, the blotches being of a much greater size at the larger end; they are about one inch and three-quarters long by one inch and an eighth broad."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The whole of the plumage rich shining purplish black, with the exception of the elongated feathers on the throat, which are slightly glossed with green; bill and feet black; irides in some white, in others brown."
+  },
+  "name4-1": {
+   "same": true,
+   "words": "Crow of the Colonists."
+  }
+ }
+}

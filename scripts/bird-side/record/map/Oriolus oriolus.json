@@ -1,0 +1,54 @@
+{
+ "bird": "Oriolus oriolus",
+ "fills": [
+  {
+   "area": "sub-northern-africa",
+   "kind": "lives",
+   "words": "In North Africa the Golden Oriole breeds sparingly, but winters regularly",
+   "fact": "map4"
+  },
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "Europe",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-middle-africa",
+   "kind": "winters",
+   "words": "central and southern Africa",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-southern-africa",
+   "kind": "winters",
+   "words": "central and southern Africa",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "a mere wanderer to the south of Sweden, and is only known to have visited Heligoland once in the last fifty years",
+   "why": "the book knows the bird in these two places only as a wanderer and from one visit, and a straggler’s place is not filled for a book",
+   "fact": "nd1"
+  },
+  {
+   "words": "except in the eastern half of the Mediterranean basin, where it is better known as a migrant",
+   "why": "a direction and the basin of a sea, not the name of a land; the book has the bird there too, as a migrant",
+   "fact": "nd2"
+  },
+  {
+   "words": "it is found in Asia—north of the great mountain ranges—as far as Irkutsk; but in the Indian region it is represented by O. kundoo",
+   "why": "the book names the continent only north of the great mountain ranges and as far as one town, and in the Indian region it has another oriole in this bird’s place; these are limits, and a continent named only up to such limits is not filled",
+   "fact": "nd3"
+  },
+  {
+   "words": "its migrations extending to South Africa",
+   "why": "a limit (“extending to”): the book says how far its migrations go",
+   "fact": "nd4"
+  }
+ ]
+}

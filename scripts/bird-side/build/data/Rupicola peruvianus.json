@@ -1,0 +1,600 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Rupicola peruvianus",
+ "common": "Andean Cock-of-the-Rock",
+ "card": {
+  "id": 603,
+  "common": "Andean Cock-of-the-Rock",
+  "set": "americas",
+  "points": 4.0,
+  "wingspan_cm": 62,
+  "egg_limit": 2.0,
+  "nest": "wild",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "This showy bird builds mud nests attached to a rock face.",
+  "power": "Return up to 2 hummingbirds.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 71,
+   "page": "29",
+   "lines": [
+    [
+     71,
+     1
+    ],
+    [
+     71,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 71,
+     "page": "29",
+     "text_layer": "RUPICOLA SANGUINOLENTA (BLOOD-RED COCK-OF-THE-ROCK),",
+     "text": "RUPICOLA SANGUINOLENTA. (BLOOD-RED COCK-OF-THE-ROCK).",
+     "differences": [
+      {
+       "text_layer": "RUPICOLA SANGUINOLENTA (BLOOD-RED COCK-OF-THE-ROCK),",
+       "scan": "RUPICOLA SANGUINOLENTA. (BLOOD-RED COCK-OF-THE-ROCK)."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Rupicola sanguinolenta”, “Blood-red Cock-of-the-rock”: the bird of western Ecuador that the book holds for a species of its own and that today is one of the forms of the card’s bird, the Andean Cock-of-the-rock (Rupicola peruvianus sanguinolentus); the account speaks also of “R. peruviana”, the “Peruvian Cock-of-the-rock”, which is the card’s bird under an older spelling",
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n70/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 71,
+   "page": "29",
+   "lines": [
+    [
+     71,
+     12
+    ],
+    [
+     71,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 71,
+     "page": "29",
+     "text_layer": "The first skins of this brilliantly coloured species brought to Europe were, we believe, those collected by M. Jules Bourcier, during his consulateship in Ecuador, about the year 1850, but the bird was not distinguished from its close ally, the Peruvian Cock-of-the-rock, until 1859, when Mr. Gould pointed out its differential characters, in a communication made to the Zoological Society.",
+     "text": "The first skins of this brilliantly coloured species brought to Europe were, we believe, those collected by M. Jules Bourcier, during his consulateship in Ecuador, about the year 1850, but the bird was not distinguished from its close ally, the Peruvian Cock-of-the-rock, until 1859, when Mr. Gould pointed out its differential characters, in a communication made to the Zoological Society.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n70/mode/1up",
+   "scans": [
+    "https://archive.org/details/Exoticornitholo00Scla/page/n70/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 71,
+   "page": "29",
+   "lines": [
+    [
+     71,
+     19
+    ],
+    [
+     71,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 71,
+     "page": "29",
+     "text_layer": "Mr. L. Fraser obtained examples of this species in February 1859 at Nanegal, a village on the western slope of Pichincha, about 4000 feet above the sea-level.",
+     "text": "Mr. L. Fraser obtained examples of this species in February 1859 at Nanegal, a village on the western slope of Pichincha, about 4000 feet above the sea-level.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n70/mode/1up",
+   "scans": [
+    "https://archive.org/details/Exoticornitholo00Scla/page/n70/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 71,
+   "page": "29",
+   "lines": [
+    [
+     71,
+     20
+    ],
+    [
+     71,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 71,
+     "page": "29",
+     "text_layer": "We believe it to be restricted to the western slope of the main range, representing in this district the Rupicola peruviana of the eastern face of the Andes.",
+     "text": "We believe it to be restricted to the western slope of the main range, representing in this district the Rupicola peruviana of the eastern face of the Andes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n70/mode/1up",
+   "scans": [
+    "https://archive.org/details/Exoticornitholo00Scla/page/n70/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 71,
+   "page": "29",
+   "lines": [
+    [
+     71,
+     23
+    ],
+    [
+     71,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 71,
+     "page": "29",
+     "text_layer": "We have no account of the habits of this particular species in a state of nature, but they are doubtless similar to those of the other known members of the group.",
+     "text": "We have no account of the habits of this particular species in a state of nature, but they are doubtless similar to those of the other known members of the group.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n70/mode/1up",
+   "scans": [
+    "https://archive.org/details/Exoticornitholo00Scla/page/n70/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name3",
+   "kind": "quotation",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 72,
+   "page": "30",
+   "lines": [
+    [
+     72,
+     25
+    ],
+    [
+     72,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 72,
+     "page": "30",
+     "text_layer": "Our figure is taken from one of Fraser’s specimens, from Nanegal, now in Mr. Sclater’s collection.",
+     "text": "Our figure is taken from one of Fraser’s specimens, from Nanegal, now in Mr. Sclater’s collection.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n71/mode/1up",
+   "scans": [
+    "https://archive.org/details/Exoticornitholo00Scla/page/n71/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 71,
+   "page": "29",
+   "lines": [
+    [
+     71,
+     16
+    ],
+    [
+     71,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 71,
+     "page": "29",
+     "text_layer": "These are indeed but slight, consisting mainly in its slightly smaller size, and the blood-red rather than orange-tinted plumage. But the latter is sufficiently striking to be noticeable at first sight.",
+     "text": "These are indeed but slight, consisting mainly in its slightly smaller size, and the blood-red rather than orange-tinted plumage. But the latter is sufficiently striking to be noticeable at first sight.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n70/mode/1up",
+   "scans": [
+    "https://archive.org/details/Exoticornitholo00Scla/page/n70/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 72,
+   "page": "30",
+   "lines": [
+    [
+     72,
+     15
+    ],
+    [
+     72,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 72,
+     "page": "30",
+     "text_layer": "Moreover, D’Orbigny obtained examples of this bird in the adjoming wood-region . of Bolivia on the eastern slope of the Andes of Yungas and in the mountains east of Cochabamba.",
+     "text": "Moreover, D’Orbigny obtained examples of this bird in the adjoining wood-region of Bolivia on the eastern slope of the Andes of Yungas and in the mountains east of Cochabamba.",
+     "differences": [
+      {
+       "text_layer": "adjoming wood-region . of",
+       "scan": "adjoining wood-region of"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n71/mode/1up",
+   "scans": [
+    "https://archive.org/details/Exoticornitholo00Scla/page/n71/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 72,
+   "page": "30",
+   "lines": [
+    [
+     72,
+     18
+    ],
+    [
+     72,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 72,
+     "page": "30",
+     "text_layer": "As regards the present species, 2. sanguinolenta, we have already stated that we believe it to be strictly confined to the ‘Transandean forests of Ecuador.",
+     "text": "As regards the present species, R. sanguinolenta, we have already stated that we believe it to be strictly confined to the Transandean forests of Ecuador.",
+     "differences": [
+      {
+       "text_layer": "2. sanguinolenta,",
+       "scan": "R. sanguinolenta,"
+      },
+      {
+       "text_layer": "the ‘Transandean",
+       "scan": "the Transandean"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n71/mode/1up",
+   "scans": [
+    "https://archive.org/details/Exoticornitholo00Scla/page/n71/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range8",
+   "kind": "quotation",
+   "volume": "sclater1869-sclater1869",
+   "leaf": 72,
+   "page": "30",
+   "lines": [
+    [
+     72,
+     6
+    ],
+    [
+     72,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 72,
+     "page": "30",
+     "text_layer": "The specimens of the Peruvian Cock-of-the-rock (Z2. peruviana) that have come before us, have been mostly received in collections from Bogota.",
+     "text": "The specimens of the Peruvian Cock-of-the-rock (R. peruviana) that have come before us, have been mostly received in collections from Bogota.",
+     "differences": [
+      {
+       "text_layer": "(Z2. peruviana)",
+       "scan": "(R. peruviana)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/Exoticornitholo00Scla/page/n71/mode/1up",
+   "scans": [
+    "https://archive.org/details/Exoticornitholo00Scla/page/n71/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "size1",
+     "range2",
+     "habits1",
+     "name3",
+     "look1",
+     "range6",
+     "range7",
+     "range8"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest1",
+   "leaf": 71,
+   "parts": [
+    [
+     "Concerning these we",
+     "this subject."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 71,
+   "parts": [
+    [
+     "We subjoin some",
+     "three Guianas."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 71,
+   "parts": [
+    [
+     "Waterton gives a",
+     "34. t Rev."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 71,
+   "parts": [
+    "Zool. 1848, p. 1, et Mag. de Zool., 1843, pl. 37. | 29 |",
+    {
+     "leaf": 72,
+     "p": [
+      "as a locality",
+      "that colony."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 72,
+   "parts": [
+    [
+     "Richard Schomburgk, as",
+     "(Strychnos toxifera.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 72,
+   "parts": [
+    [
+     "Mr. Wallace encountered",
+     "Rio Negro."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 72,
+   "parts": [
+    [
+     "Goudot, whose nesting-experiences",
+     "observed it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 72,
+   "parts": [
+    [
+     "We cannot, however,",
+     "of Ecuador."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 72,
+   "parts": [
+    [
+     "Cabanis and Heine,",
+     "from Bolivia."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 72,
+   "parts": [
+    [
+     "Full reference to",
+     "Birds, p. 253."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "size1",
+  "range2",
+  "habits1",
+  "name3",
+  "look1",
+  "range6",
+  "range7",
+  "range8"
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "bird": "Mycteria americana",
+ "fills": [
+  {
+   "area": "US-FL",
+   "kind": "all-year",
+   "words": "Resident in Florida",
+   "fact": "map1"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "lives",
+   "words": "West Indies",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "lives",
+   "words": "Mexico, Central and South America",
+   "fact": "map3"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "lives",
+   "words": "Mexico, Central and South America",
+   "fact": "map3"
+  },
+  {
+   "area": "US-GA",
+   "kind": "breeds",
+   "words": "Georgia, and North and South Carolina",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-NC",
+   "kind": "breeds",
+   "words": "Georgia, and North and South Carolina",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-SC",
+   "kind": "breeds",
+   "words": "Georgia, and North and South Carolina",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CUB",
+   "kind": "breeds",
+   "words": "Cuba",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-AL",
+   "kind": "lives",
+   "words": "Alabama and Mississippi",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-MS",
+   "kind": "lives",
+   "words": "Alabama and Mississippi",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "S. Atlantic and Gulf States",
+   "why": "two groups of States, and no area of the map’s set has the name of either",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Gulf States",
+   "why": "a group of States, and no area of the map’s set has that name; Florida, named beside it, is drawn",
+   "fact": "nd5"
+  },
+  {
+   "words": "across in corresponding latitudes to the Colorado River",
+   "why": "a direction and a limit (“across … to”), and the limit is a river",
+   "fact": "nd2"
+  },
+  {
+   "words": "N. regularly coastwise to the Carolinas, and up the Mississippi to the Ohio",
+   "why": "limits (“N. … to”, “up … to”): the book says how far north the bird goes regularly, along the coast and up a river",
+   "fact": "nd3"
+  },
+  {
+   "words": "casually to Pennsylvania, New York, Wisconsin, and New England",
+   "why": "the book has the bird there only casually: a straggler",
+   "fact": "nd4"
+  }
+ ]
+}

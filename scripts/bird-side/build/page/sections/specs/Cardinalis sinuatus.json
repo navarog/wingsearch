@@ -1,0 +1,767 @@
+{
+ "bird": "Cardinalis sinuatus",
+ "slug": "pyrrhuloxia",
+ "name": "Pyrrhuloxia",
+ "sources": {
+  "wikipedia": "Pyrrhuloxia",
+  "wikidata": "Q166985"
+ },
+ "why": [
+  "The article begins with the bird’s other name, the desert cardinal, and sets it beside the northern cardinal; a book of the 1850s does the same and dwells on the bill. So the lead is the cardinal of the desert: where it lives, how like its kin it looks, and the bill that sets it apart. The packet names no figure of the book, so the page has no picture.",
+  "The article is short (43 sentences), so its own words are spent on four figures, the clutch as it writes it, three food words and two states of the map. The book gives the range as it was known in the 1850s; the words of travellers that it prints are told as theirs, not as its writer’s. The map joins the book’s Texas and Mexico with two states that only the article names."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The cardinal of the desert",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It is also called the desert cardinal. The name tells where it lives: in the south-west of North America, and often in dry regions.",
+      "on": [
+       "wp:Taxonomy/p2/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is a medium-sized songbird with a red crest, red wings and a short, stout bill, and it closely resembles two birds of its own genus: the vermilion cardinal and also the northern cardinal.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A book of the 1850s, which calls it the Texan Cardinal Bird, says it does not very closely resemble the Cardinal bird of the Northern States; yet its general form, most of all the long, handsome crest and the long tail, is strictly similar, and its habits are of the same general character.",
+      "on": [
+       "habits1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Its bill is yellow, stout and rounded, like a parrot’s.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "A book of the 1850s calls the bill singularly different from that of any other bird of its genus.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How long, about",
+        "stat": {
+         "id": "len",
+         "fig": "21",
+         "unit": "cm",
+         "as": "21 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A skin in a book of the 1850s",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      ],
+      "note": "The first bar is Wikipedia’s length, given for both sexes. The second is the total length of a skin, which a book of the 1850s gives in inches."
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Typical weight",
+       "stat": {
+        "id": "weight",
+        "fig": "24–43",
+        "unit": "g",
+        "as": "24–43 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Most of the bird is brownish-gray; its breast and its mask are red.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The plainest differences between a male and the northern cardinal lie in the colours. Females of the two kinds look much more alike, but the shape of the bill tells them apart.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "All year round it lives in mesquite thickets and desert scrub in three states of the United States, and at the edges of woodland in Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It prefers to live along the beds of streams.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Travellers whose words a book of the 1850s prints found it quite common at one place, near the houses of people, where it frequented the hedges and trees.",
+      "on": [
+       "habits3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "Cherries stand for “fruits”, a flying beetle for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It snatches insects from trees. Seeds it picks mostly off grass stalks and the stalks of similar plants.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Cactus fruit is another food it goes looking for.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Cotton fields gain from it: it helps to eat the cotton worms and weevils there.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Reproduction/p2/s3",
+        "from": "two to four eggs are most common"
+       }
+      },
+      {
+       "kicker": "Weeks the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "2",
+        "unit": "weeks",
+        "as": "two weeks",
+        "on": [
+         "wp:Reproduction/p2/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Age at which the chicks fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "10",
+        "unit": "days",
+        "as": "around 10 days",
+        "on": [
+         "wp:Reproduction/p2/s6"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It builds in dense shrub, where the nest is often hidden.",
+      "on": [
+       "wp:Reproduction/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It is a small nest, shaped like a cup or a bowl, of twigs, grass or pieces of bark from trees.",
+      "on": [
+       "wp:Reproduction/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Each egg is whitish, with gray or green specks.",
+      "on": [
+       "wp:Reproduction/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The male feeds the female while the eggs are incubated.",
+      "on": [
+       "wp:Reproduction/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "A newly hatched chick is helpless. Its bill is bright yellow, and the lining round its mouth is red. Male and female both tend the young.",
+      "on": [
+       "wp:Reproduction/p2/s5",
+       "wp:Reproduction/p2/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "song1",
+      "say": "One of its songs sounds clear and sharp. Another has a metallic sound.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In the breeding season it uses songs to set up territories and to defend them. Females sing as well, in softer, duller notes.",
+      "on": [
+       "wp:Ecology/p1/s1",
+       "wp:Ecology/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Its songs are the same as the northern cardinal’s, though not quite as loud.",
+      "on": [
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "While they forage, both sexes keep in touch with a regular call, a short one.",
+      "on": [
+       "wp:Ecology/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "In words that a book of the 1850s prints, it raises its crest as it moves actively about in search of food, and at intervals gives a clear, plaintive whistle, varied by a few detached notes.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-TX",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "resident in Texas",
+       "to": "resident in Texas"
+      }
+     },
+     {
+      "area": "MEX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range16",
+       "from": "another of the birds of Mexico",
+       "to": "another of the birds of Mexico"
+      }
+     },
+     {
+      "area": [
+       "MX-TAM",
+       "MX-NLE"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range12",
+       "from": "In Mexico, particularly in the States of Tamaulipas and Nueva Leon",
+       "to": "In Mexico, particularly in the States of Tamaulipas and Nueva Leon"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range16",
+       "from": "the southwestern countries of this Republic",
+       "to": "the southwestern countries of this Republic"
+      },
+      "why": "a region of the United States told by a direction (“southwestern”), not by a name; the map’s set has no area for such a part"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range16",
+       "from": "northwardly extends to within the limits of the United States",
+       "to": "northwardly extends to within the limits of the United States"
+      },
+      "why": "a limit: the book says how far north the range reaches, not that the bird lives all through the United States"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range7",
+       "from": "near the city of Mexico",
+       "to": "near the city of Mexico"
+      },
+      "why": "a city, near which one man’s specimens were obtained; not a land the book gives as the bird’s range"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range8",
+       "from": "at Ringgold Barracks",
+       "to": "at Ringgold Barracks"
+      },
+      "why": "barracks, the place where an officer first observed the bird within the United States; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat2",
+       "from": "the crossing of the San Pedro river",
+       "to": "until we reached El Paso"
+      },
+      "why": "a river crossing, near which one bird was seen that the writer thought probably a wanderer, and a place where the next were seen; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "habitat4",
+       "from": "on the Rio Grande river",
+       "to": "on the Rio Grande river"
+      },
+      "why": "a river, not a land; and the words are hearsay (“It is said to be”)"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Texas is filled whole for the book’s “resident in Texas”, though the book also says that the bird appears to be restricted to the southern part of the state. It is marked “Lives” and not “All year”, since the book adds “or of but limited migration during the coldest season”. Mexico is filled whole, and so are two of its states that the book names, Tamaulipas and Nuevo León. The book also names the south-west of the United States, the city of Mexico, Ringgold Barracks, a river crossing, El Paso and the Rio Grande: they are not drawn.",
+    "on": [
+     "range2",
+     "range15",
+     "range16",
+     "range12",
+     "range7",
+     "range8",
+     "habitat2",
+     "habitat4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-AZ",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Arizona"
+     }
+    },
+    {
+     "area": "US-NM",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "New Mexico"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Texas and Mexico, with two of Mexico’s states, are filled from a book of the 1850s; Arizona and New Mexico, as “All year”, for a sentence of Wikipedia’s. The United States is filled in these three states only, and each of them whole, though the first line below gives the bird only a part of each: the south-western half of Texas, the south-east of Arizona and about a third of New Mexico. Mexico is filled whole, though the second line gives its range there limits. No other land of North America is filled, though the page’s first line gives the bird that continent’s south-west; California, where one bird is reported, is not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng3b",
+     "lead1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "In the United States it lives in three states: the south-east of Arizona, about a third of New Mexico, in the south, and the south-western half of Texas.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "To a book of the 1850s it appeared to be restricted to Mexico and the southern part of Texas, though its range, the book adds, might yet be found to reach farther north.",
+      "on": [
+       "range15"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In Mexico its range takes in areas from the west coast to the east, north of these three: Sierra Madre del Sur, the Isthmus of Tehuantepec and the Trans-Mexican Volcanic Belt. The Sierra Madre Occidental is left out.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It does not migrate much, though now and then it may stray a little to the north of where it usually lives.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "A single bird has reportedly turned up as far from its main range as Costa Mesa, in California’s Orange County.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "People have taken large areas of its habitat in the north of its range. Unlike the northern cardinal’s, its numbers appear to be falling slightly.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In winter it gathers to feed in huge flocks, which sometimes number thousands. It comes to bird feeders, too.",
+      "on": [
+       "wp:Diet/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Where its territories and the northern cardinal’s overlap, no disputes between the two species have been recorded.",
+      "on": [
+       "wp:Ecology/p1/s5",
+       "wp:Reproduction/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Travellers whose words a book of the 1850s prints met their first one a little beyond the crossing of the San Pedro river. It sat on a bush and seemed weary and lost: probably a wanderer, they thought, for they saw no more until they reached El Paso.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Charles Lucien Bonaparte, an ornithologist, suggested pyrrhuloxia as the name of a new genus.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "He joined two names in one: Pyrrhula, the genus of the bullfinches, and Loxia, that of the crossbills, for he imagined the bird to stand between the two.",
+      "on": [
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A book of the 1850s says that the bird has the general form and look of Cardinalis but a quite different bill, and that the naturalist who first described it, the Prince of Canino, placed it in a subdivision he named Pyrrhuloxia.",
+      "on": [
+       "name1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "A young bird may wait as long as a month before it is fully fledged; by then it is independent and feeds in large flocks.",
+   "on": [
+    "wp:Reproduction/p2/s7"
+   ],
+   "why": "the sentence before it has the chicks fledge at around 10 days, which stands as the figure; the two together are hard to tell a child in one line"
+  },
+  {
+   "say": "In that time the bird grows to its full size.",
+   "on": [
+    "wp:Reproduction/p2/s8"
+   ],
+   "why": "says little by itself; it hangs on the sentence about the month"
+  },
+  {
+   "say": "Where the two birds’ ranges overlap, the pyrrhuloxia and the northern cardinal may breed with each other.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "a fourth fun fact, and one the article gives with a “may”"
+  },
+  {
+   "say": "It keeps the long, pointed red crest that all the species have.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "the lead already names the red crest; left out for length"
+  },
+  {
+   "say": "As the breeding season nears, the male sets up a territory and defends it: he chases intruders away, and he sings from a good lookout.",
+   "on": [
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s3"
+   ],
+   "why": "read true by a second reader, and taken out for length: the line on the songs already tells that territories are set up and defended"
+  },
+  {
+   "say": "Once breeding is over, the males stop being aggressive over territory.",
+   "on": [
+    "wp:Ecology/p1/s6"
+   ],
+   "why": "left out for length; the part tells how a territory is set up and held"
+  },
+  {
+   "say": "The genus Cardinalis holds three birds, and this is one.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the lead names the two others of its genus"
+  },
+  {
+   "say": "A book of the 1850s: Lieutenant Couch observed it in considerable numbers in Mexico, particularly in Tamaulipas and Nueva Leon, and Mr John H. Clark found it in Texas.",
+   "on": [
+    "range12"
+   ],
+   "why": "the map’s legend shows the book’s own words for the two states; the names of two collectors are for a grown reader"
+  },
+  {
+   "say": "A book of the 1850s: within the United States it was first observed by Captain J. P. McCown, of the army, at Ringgold Barracks in Texas.",
+   "on": [
+    "range8"
+   ],
+   "why": "a first record; the place is named under the map among those not drawn, and the page was near its length"
+  },
+  {
+   "say": "A book of the 1850s: Charles Lucian Bonaparte, Prince of Canino, first described it, as a bird of Mexico, in the Proceedings of the Zoological Society of London; his specimens were obtained near the city of Mexico.",
+   "on": [
+    "range6",
+    "range7"
+   ],
+   "why": "the line on the name tells of the Prince of Canino already; left out for length"
+  },
+  {
+   "say": "A book of the 1850s calls it resident in Texas, or of but limited migration during the coldest season.",
+   "on": [
+    "range2"
+   ],
+   "why": "the map’s legend shows the book’s word for Texas; the line on migrating is the article’s"
+  },
+  {
+   "say": "Dr Heermann, in the journal that a book of the 1850s gives, wrote that it is said to be quite common on the Rio Grande river and in Mexico.",
+   "on": [
+    "habitat4"
+   ],
+   "why": "hearsay, as the writer himself marks it; the river is named under the map among the places not drawn"
+  },
+  {
+   "say": "A book of the 1850s counts it among the most delicately coloured of the fine-plumaged birds of the south-west.",
+   "on": [
+    "range16"
+   ],
+   "why": "a writer’s praise; the look is told from the article"
+  },
+  {
+   "say": "Wikidata has a litter size of 2.4, and a mass of 4.07 gram marked as a birth weight.",
+   "on": [
+    "wd:P7725",
+    "wd:P2067"
+   ],
+   "why": "the first is no whole number, by its look a mean, and may not stand as a count; the second is no grown bird’s weight, and the article gives no weight at hatching to set beside it"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Pyrrhuloxia”, the revision of 6 December 2026: no sentence, list, table or caption gives one. Wikidata, item Q166985, as it stood on 30 November 2026: no wingspan. Cassin, 1853–55, pp. 204–206: none in the passages held, which give only the total length of a skin."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book for this bird (the book’s plate of it stands on a leaf of its own and is not held), so the page has no hero and opens with its lead.",
+  "“A book of the 1850s” is Cassin’s Illustrations, 1853–55, named as the build’s Acorn Woodpecker page names the same book.",
+  "Four passages are the words of Dr A. L. Heermann, from his Journal, as Cassin transcribes him. Three are told on the page (hab3, beh3b, ff3). A first wording named Heermann and his journal in each line; the second reader doubted all three, because the passages as held name the book and no writer. The lines now speak of “travellers whose words a book of the 1850s prints” and of “words that a book of the 1850s prints”, which the passages carry, and none tells the words as the book’s own writer’s; the box behind each line’s “i” says in the data’s words whose they are. The fourth passage, his hearsay about the Rio Grande and Mexico, stands under candidates.",
+  "The likeness to the northern cardinal: the article says the bird closely resembles it; the book says it does not very closely resemble the Cardinal bird of the Northern States, though its form is strictly similar. Both are told, each as its source’s.",
+  "The length: the article gives about 21 cm for both sexes; the book gives the total length of a skin as about 8 inches (20.3 cm). Both stand on one ruler, each named. The article’s “about” stands before the figure in inches, too far from the centimetres for the figure’s own hedge, so the name of the row carries it (“How long, about”).",
+  "The clutch: the article gives two to four as the most common number of eggs. Shown as a figure under the fixed name “Eggs in a clutch”, the span lost that hedge, and the second reader doubted it; so the article’s own six words stand there, marked as Wikipedia’s. Wikidata’s litter size of 2.4 is no whole number and is not shown.",
+  "Fledging: one sentence has the chicks fledge at around 10 days; the next lets a young bird wait as long as a month before it is fully fledged. The page shows the first as a figure; the second stands under candidates.",
+  "The songs: the article says the songs of this bird and of the northern cardinal are identical, and elsewhere tells of two songs, each with its sound written out inside quotation marks. The page tells both facts in lines of its own and shows no written-out sound: the quoted words are another work’s, not Wikipedia’s. The contact call is told the same way, without its two written-out forms.",
+  "The map, the book’s fills (Cassin, 1853–55). Texas is filled for “resident in Texas”. It was first marked “All year” for the word “resident”; the second reader doubted that, since the sentence goes on “or of but limited migration during the coldest season”, so Texas is marked “Lives”, and the line under the legend says why. Mexico is filled as “Lives” for “another of the birds of Mexico”. Tamaulipas and Nuevo León (the book’s “Nueva Leon”) are filled as “Lives” for the sentence that has the bird observed there in considerable numbers; they lie inside Mexico, so the fill changes nothing on the picture and stands in the legend with the book’s words.",
+  "The map, the book’s hedged words: “It is said to be quite common on the Rio Grande river and in Mexico” (hearsay) and “It appears to be restricted to Mexico and the southern part of Texas” (an “appears”) fill nothing by themselves; Mexico and Texas are filled for plainer words of the book. “Its northern range may yet be ascertained to extend farther” names no land.",
+  "The map, the United States: the book’s “the southwestern countries of this Republic” names a region of the United States as a whole. By the ruling of 7 Dec 2026 on such words the main part of the United States would be filled; but the article names the states (Texas, Arizona, New Mexico), and where a source names parts that the map’s set has, the parts are filled and not the land whole. So the United States is filled in three states only: Texas from the book, Arizona and New Mexico from the article’s sentence (S1, clause “named”, as “All year” for its “year-round resident”). That sentence says the same of Texas, which keeps the book’s fill: a sentence does not paint over a book’s fill. The book’s words stand among the places not drawn, and the line under the map says that only the three states are filled.",
+  "The map, parts the set lacks: the article gives the bird the south-western half of Texas, the south-east of Arizona and about a third of New Mexico, in its south, and in Mexico a range north of three landmarks without the Sierra Madre Occidental. By the ruling of 7 Dec 2026 on a part that the set does not have, each land is filled whole and the line under the map says which part the source names. The article also speaks of North America’s south-west: the continent is not filled, its named lands are, and the line under the map says so.",
+  "The map, places not filled: the city of Mexico (where the first specimens were obtained), Ringgold Barracks (where the bird was first observed in the United States), the crossing of the San Pedro river (one bird, probably a wanderer) and El Paso are a town, a post, a river crossing and a town; the Rio Grande is a river. California is named by the article for one bird reportedly seen at Costa Mesa: a land named with a hedge, for a stray, is not filled.",
+  "S3: no sentence of the article names a Red List status, the IUCN or a year of listing; one says the bird’s numbers seem to be falling slightly, which the page tells as a line of Conservation. Nothing is added to the status tile.",
+  "Wikidata: the status is shown. The litter size (2.4) and the mass marked as a birth weight (4.07 gram) are not shown; the range map image has no source and is a file of someone else’s. The game card’s wingspan is not a source of the page: a wingspan was looked for and not found.",
+  "Food pictures: wheat under “seeds”, cherries under “fruits” and a flying beetle under “insects” are pairs that a reader of pictures has held already (the last two as stand-ins, named under the pictures). The build has no picture of a cactus fruit; it is told in a line.",
+  "The article has 43 sentences and 785 words; the page shows 23 of its own words (the most allowed is 39): four figures as written, the clutch in its own words, three food words and two states in the map’s legend."
+ ]
+}

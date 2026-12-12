@@ -1,0 +1,944 @@
+{
+ "bird": "Geococcyx californianus",
+ "slug": "greater-roadrunner",
+ "name": "Greater Roadrunner",
+ "sources": {
+  "wikipedia": "Greater_roadrunner",
+  "wikidata": "Q634804"
+ },
+ "why": [
+  "Both sources begin with the running: the article gives its speeds and sets them against an ostrich’s, and the 1903 book has the bird tax a horse in a race. So the lead is the runner, with the speeds on one ruler right under its first line.",
+  "Where the sources give numbers they are drawn: the bird’s length against its spread wings and its height, how far two of its calls carry, how much energy it saves at night. Keeping warm and keeping cool fill Behaviour, since the article tells them most fully. The map has California and Mexico from the book and six more states from the one sentence of the article that lists the states."
+ ],
+ "hero": {
+  "figure": "coues1903-2-leaf86",
+  "alt": "An old black-and-white engraving of a bird standing on open ground with tall grass behind it, seen from the side and facing right. It has a crest on its head, a long bill, streaked feathers, strong legs and a very long tail held up behind it.",
+  "credit": "From Coues, 1903, vol. 2, p. 606, in the middle of the page. The caption says “From Brehm”. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The cuckoo that runs",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This cuckoo can fly only a little. It lives mostly on the ground, and there it is a fast runner.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "It runs at up to",
+        "stat": {
+         "id": "v-top",
+         "fig": "32",
+         "unit": "km/h",
+         "as": "32 km/h",
+         "on": [
+          "wp:Description/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "Fastest runs reported",
+        "stat": {
+         "id": "v-rec",
+         "fig": "42",
+         "unit": "km/h",
+         "as": "42 km/h",
+         "on": [
+          "wp:Description/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "An ostrich",
+        "other": true,
+        "stat": {
+         "id": "v-ostrich",
+         "fig": "60",
+         "unit": "km/h",
+         "as": "60 km/h",
+         "on": [
+          "wp:Description/p2/s3"
+         ]
+        }
+       }
+      ],
+      "note": "No bird that can fly has been clocked running faster than the roadrunner. The ostrich is much larger and cannot fly at all."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "When it runs, head and tail are held level with the ground, and the tail serves as a rudder for changing direction.",
+      "on": [
+       "wp:Locomotion/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "A 1903 book says it is noted for its swiftness of foot: with its wings held out like outriggers, it “taxes the horse in a race”.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "52–62",
+        "unit": "cm",
+        "as": "about 52–62 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about",
+        "others": [
+         {
+          "id": "len-book",
+          "word": "size2",
+          "from": "Nearly two feet long; tail a foot or less",
+          "to": "Nearly two feet long; tail a foot or less"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "43–61",
+        "unit": "cm",
+        "as": "43–61 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "221–538",
+        "unit": "g",
+        "as": "221–538 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "How tall it stands",
+        "other": true,
+        "stat": {
+         "id": "tall",
+         "fig": "25–30",
+         "unit": "cm",
+         "as": "around 25–30 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "No other cuckoo of the Americas is as large."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is mostly brown above, streaked with black, and white on the belly. Brown feathers stand up as a crest on its head.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A foot has four toes. Two point forward and two point back.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is dry and half-dry scrubland with scattered plants: they typically cover less than half the ground and stand under 3 m high.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Up to 8,000 years ago it was a bird of thin forest, not of scrubby desert, as prehistoric remains suggest. Only afterwards did it take to dry country.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "reptiles",
+        "to": "reptiles"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "fruits",
+        "to": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "A snake stands for “reptiles”, a beetle for “insects” and cherries for “fruits”. The three words are a 1903 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Small animals are its main food: lizards, young rattlesnakes, mice, scorpions, centipedes, small birds, insects and spiders, even black widows and tarantulas. It eats some plants too.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It is quick enough to run its prey down.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–6",
+        "unit": "eggs",
+        "as": "three to six eggs",
+        "on": [
+         "wp:Breeding_and_nesting/p3/s4"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size3",
+         "from": "ordinarily 4 to 6, 7, 8, or 9",
+         "to": "ordinarily 4 to 6, 7, 8, or 9"
+        }
+       }
+      },
+      {
+       "kicker": "Days until the eggs hatch",
+       "stat": {
+        "id": "hatch",
+        "fig": "20",
+        "unit": "days",
+        "as": "20 days",
+        "on": [
+         "wp:Breeding_and_nesting/p3/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Male and female build together: he brings the material, she makes the nest. It is a compact platform of thorny branches, low in a cactus, a bush or something man-made.",
+      "on": [
+       "wp:Breeding_and_nesting/p3/s1",
+       "wp:Breeding_and_nesting/p3/s2",
+       "wp:Breeding_and_nesting/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book thought less of it: “a rather slight structure of twigs”, made “as if the birds were just learning how to build”.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The 1903 book calls the eggs white, under a chalky film, and counts 2 to 12 in a nest, perhaps not all laid by one female.",
+      "on": [
+       "size3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Like some other cuckoos, a roadrunner now and then lays eggs in another bird’s nest: a northern mockingbird’s, say, or a common raven’s.",
+      "on": [
+       "wp:Breeding_and_nesting/p4/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It often sunbathes, and in the morning that warms it up faster: back to the sun, wings apart, the feathers of its back and head ruffled so that the black skin under them takes up the heat.",
+      "on": [
+       "wp:Thermoregulation/p2/s4",
+       "wp:Thermoregulation/p2/s6",
+       "wp:Thermoregulation/p2/s7"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Energy saved at night",
+       "stat": {
+        "id": "night",
+        "fig": "30",
+        "unit": "%",
+        "as": "more than 30%",
+        "on": [
+         "wp:Thermoregulation/p2/s3"
+        ],
+        "q": "over"
+       },
+       "whose": "The body cools down to 34 °C; before, it was at 40 °C."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "In the hot season the bird keeps busy mostly from sunrise till mid-morning, and again from late afternoon into the evening. Through the hottest hours it rests in shade.",
+      "on": [
+       "wp:Thermoregulation/p1/s2",
+       "wp:Thermoregulation/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The male’s cooing, heard from",
+        "stat": {
+         "id": "coo",
+         "fig": "250",
+         "unit": "m",
+         "as": "250 m",
+         "on": [
+          "wp:Vocalizations/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "The female’s shrills, heard from",
+        "other": true,
+        "stat": {
+         "id": "shrill",
+         "fig": "300",
+         "unit": "m",
+         "as": "300 m",
+         "on": [
+          "wp:Vocalizations/p1/s4"
+         ]
+        }
+       }
+      ],
+      "note": "Hers, up to 22 short shrills, sound like a coyote’s squeals."
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-CA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "through California",
+       "to": "through California"
+      }
+     },
+     {
+      "area": "MEX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "S. through much of Mexico",
+       "to": "S. through much of Mexico"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "Western U. S., southerly",
+       "to": "Western U. S., southerly"
+      },
+      "why": "a region of the United States named as a whole; the map does not fill the whole land for it, only single states, which the legend lists"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "to Oregon",
+       "to": "southeastern Texas"
+      },
+      "why": "limits: the book says how far north and how far east the bird goes; of these states Nevada, Utah, Oklahoma and Texas are filled for a sentence of Wikipedia’s"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "including Lower California",
+       "to": "including Lower California"
+      },
+      "why": "the peninsula lies inside Mexico, which is already filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Mexico and California are filled whole, though the book says less of Mexico.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "US-AZ",
+      "US-NM",
+      "US-TX",
+      "US-OK",
+      "US-NV",
+      "US-UT"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Texas",
+      "to": "Utah"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1903 and, for six states, from a sentence of Wikipedia’s. The United States is filled in seven states only; Mexico whole, though the lines below place the bird in its north. Arkansas, Kansas, Louisiana and Missouri, where it is seen less often, are not filled; nor is Colorado, where it has a small part; nor are the Americas as a whole, of whose cuckoos it is the largest.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "tall"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in the south-west of the United States and in northern Mexico, and it does not migrate.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is seen regularly in seven states of the United States and in a small part of Colorado; in Arkansas, Kansas, Louisiana and Missouri less often. Mexico has it in 18 of its states.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and enemies",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its main enemies include cougars, lynxes, bobcats and coyotes on the ground, and red-tailed hawks and Cooper’s hawks from the air.",
+      "on": [
+       "wp:Predators/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The roadrunner kept evil spirits away: so believed some Pueblo peoples, the Hopi among them.",
+      "on": [
+       "wp:Relationship_to_humans/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A long-running Warner Bros. cartoon series has two main characters: the Road Runner and Wile E. Coyote. It began in 1949.",
+      "on": [
+       "wp:Relationship_to_humans/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Real coyotes are among the animals that hunt roadrunners.",
+      "on": [
+       "wp:Predators/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A New Mexico cave gave up the oldest roadrunner fossil known, put at 33,500 years of age.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In English, Geococcyx californianus is the “earth-cuckoo” of California.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It is also called the ground cuckoo, the snake killer and the chaparral cock.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Among the names a 1903 book lists: Ground Cuckoo, Chaparral Cock, Road Runner, Snake Killer, Lizard Bird, Churca and Paisano.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "New Mexico has made the roadrunner its state bird.",
+      "on": [
+       "wp:Relationship_to_humans/p3/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It would rather run where the ground is open: on a road, a firm trail or a dry riverbed, not through thick plants.",
+   "on": [
+    "wp:Locomotion/p1/s3"
+   ],
+   "why": "the page ran long; the lead keeps the speeds and how the bird holds itself"
+  },
+  {
+   "say": "On a long run it can keep up 29 to 32 km/h.",
+   "on": [
+    "wp:Locomotion/p1/s1"
+   ],
+   "why": "its upper end is the figure of the ruler’s first row; Wikipedia’s words are few on this page, and the map’s legend takes many"
+  },
+  {
+   "say": "It seldom flies; more rarely still it makes a short flight, 4 m or 5 m long, from one possible roost to the next.",
+   "on": [
+    "wp:Locomotion/p1/s4",
+    "wp:Locomotion/p1/s6"
+   ],
+   "why": "the lead’s first line says that it flies little"
+  },
+  {
+   "say": "Each eye has a patch of bare skin behind it, blue and orange; in grown males white takes the place of most of the blue.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the page ran long, and the colours differ between the sexes"
+  },
+  {
+   "say": "The female is the smaller one, by 2 cm and 30 g on average; the feathers of the two are the same.",
+   "on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The beak is long and stout, grey-brown to grey, with a hook at the tip.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "the picture shows the bill"
+  },
+  {
+   "say": "The neck and the top of the breast are pale brown or white, streaked darker; there may be pink spots above. Pale gold spots mark its brown toes.",
+   "on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s10"
+   ],
+   "why": "details of colour; the look has two lines"
+  },
+  {
+   "say": "Its heights: 61 m under sea level at the lowest, 2,300 m at the top, and seldom over 3,000 m.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "the page ran long; Habitat keeps the kind of country"
+  },
+  {
+   "say": "When winter winds blow cold, it hides among rocks or in thick plants.",
+   "on": [
+    "wp:Thermoregulation/p2/s5"
+   ],
+   "why": "the page ran long; Behaviour keeps the sunbathing and the cool nights"
+  },
+  {
+   "say": "Its body holds water back, and glands in its nose get rid of salt.",
+   "on": [
+    "wp:Thermoregulation/p1/s4",
+    "wp:Thermoregulation/p1/s5"
+   ],
+   "why": "the sentences name parts of the gut that a child of ten does not know"
+  },
+  {
+   "say": "It gets rid of heat as water vapour, through breath and skin; in great heat it sometimes pants to speed that up.",
+   "on": [
+    "wp:Thermoregulation/p2/s1",
+    "wp:Thermoregulation/p2/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It may hold the sunbathing pose for two hours, even three, early in the morning. In winter, at about 20 °C, it may sun itself several times a day.",
+   "on": [
+    "wp:Thermoregulation/p2/s8",
+    "wp:Thermoregulation/p2/s9"
+   ],
+   "why": "the page ran long; the line on sunbathing says how it is done"
+  },
+  {
+   "say": "It has seven kinds of call. A fence post, a cactus or a dead tree serves the male as a high perch for his cooing, usually early in the day.",
+   "on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s3"
+   ],
+   "why": "the page ran long; the ruler keeps two calls and how far they carry"
+  },
+  {
+   "say": "Both sexes chatter five or six times with a groaning sound, heard 200 m away; it is the commonest call while eggs are sat on and chicks are raised.",
+   "on": [
+    "wp:Vocalizations/p1/s5",
+    "wp:Vocalizations/p1/s6"
+   ],
+   "why": "a third row on the ruler; Wikipedia’s words are few on this page"
+  },
+  {
+   "say": "Until it finds a mate it typically lives alone. Pairs stay together for a long time.",
+   "on": [
+    "wp:Breeding_and_nesting/p1/s1",
+    "wp:Breeding_and_nesting/p1/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Breeding starts between the middle of March and early September.",
+   "on": [
+    "wp:Breeding_and_nesting/p1/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Courtship is long: play-fighting, wagging of tails, chases and calls. Then the male brings food or stuff for the nest.",
+   "on": [
+    "wp:Breeding_and_nesting/p1/s4",
+    "wp:Breeding_and_nesting/p1/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A pair defends a territory, the male more fiercely; some pairs hold theirs all year.",
+   "on": [
+    "wp:Breeding_and_nesting/p2/s4",
+    "wp:Breeding_and_nesting/p2/s5",
+    "wp:Breeding_and_nesting/p2/s6"
+   ],
+   "why": "the article gives the territory’s size as a length (700 to 800 m), which says little of an area; no figure is shown"
+  },
+  {
+   "say": "In rainy summers with plenty of food a pair may now and then raise a second brood.",
+   "on": [
+    "wp:Breeding_and_nesting/p3/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The chicks fledge 18 days after hatching, and typically keep to their parents till an age of 50 days or more.",
+   "on": [
+    "wp:Breeding_and_nesting/p3/s5",
+    "wp:Breeding_and_nesting/p3/s7"
+   ],
+   "why": "the page ran long; Nesting keeps the clutch and the days to hatching"
+  },
+  {
+   "say": "The nest is lined with grass, feathers, snakeskin and roots.",
+   "on": [
+    "wp:Breeding_and_nesting/p3/s2"
+   ],
+   "why": "the page ran long; the line on the nest keeps what it is built of and where"
+  },
+  {
+   "say": "The 1903 book: the chicks grow fast; fresh eggs and newly hatched young may lie in one nest, and when the last hatch the first may be half the size of an adult.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the page ran long; the book’s count of eggs in a nest stands on the page"
+  },
+  {
+   "say": "The 1903 book: the nest stands in bushes or low trees, about a foot across and half as deep; now and then an old nest of another bird is taken over.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the article’s line says where the nest is; the book’s words on how it is built are shown"
+  },
+  {
+   "say": "The 1903 book: wing 6–7 inches; tarsus 2.00; bill 1.66–2.00. Its eggs range from 1.45 to 1.75 in length.",
+   "on": [
+    "size2",
+    "size3"
+   ],
+   "why": "measures of parts in inches, hard for a child; the book’s length of the bird and of its tail is shown"
+  },
+  {
+   "say": "The 1903 book adds land mollusks to its food and, sometimes, small mammals and birds.",
+   "on": [
+    "food1"
+   ],
+   "why": "the article’s list is fuller; three of the book’s words stand under pictures"
+  },
+  {
+   "say": "It also takes other birds’ eggs and young, and carrion: animals found dead.",
+   "on": [
+    "wp:Feeding/p1/s4"
+   ],
+   "why": "the page ran long; Food keeps its main prey and how it hunts"
+  },
+  {
+   "say": "It has been seen feeding on dead ground squirrels and bats, and on one young desert cottontail.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "the line on carrion says it shortly"
+  },
+  {
+   "say": "Fossils of the Pleistocene and the Holocene come from Texas, New Mexico, Arizona and California, and from Nuevo León in Mexico; the tar pits of La Brea gave pieces of 25.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ],
+   "why": "places of fossils, not of the living bird; the fun fact keeps the oldest one"
+  },
+  {
+   "say": "Some Mexicans said that it was the bringer of babies; some Anglo people of the frontier held that roadrunners guided the lost to trails.",
+   "on": [
+    "wp:Relationship_to_humans/p1/s2",
+    "wp:Relationship_to_humans/p1/s3"
+   ],
+   "why": "the page ran long; one belief stands among the fun facts"
+  },
+  {
+   "say": "In 1982 it was on a sheet of stamps of the United States with the birds and flowers of the states.",
+   "on": [
+    "wp:Relationship_to_humans/p3/s1"
+   ],
+   "why": "about people more than about the bird"
+  },
+  {
+   "say": "Many schools and colleges of the United States have it as their mascot, and so has a hockey team in Tucson.",
+   "on": [
+    "wp:Relationship_to_humans/p4/s1",
+    "wp:Relationship_to_humans/p4/s3"
+   ],
+   "why": "about people more than about the bird; Its names keeps the state bird"
+  },
+  {
+   "say": "Its genus, Geococcyx, holds two roadrunners; the other is the lesser roadrunner.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Lately it has begun to spread north-east of its usual range. One reason is the way people have changed the land; thin forests grow there, much as in the south-west of prehistoric times.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s2",
+    "wp:Taxonomy_and_systematics/p2/s3"
+   ],
+   "why": "the page ran long; hard to tell shortly, and the article gives no place for it"
+  },
+  {
+   "say": "A 1903 book calls it a common resident in most of its range in the United States.",
+   "on": [
+    "range1"
+   ],
+   "why": "the page ran long; the first line of Range says that it does not migrate"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird from people, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Greater roadrunner”, the revision of 12 October 2026: no sentence speaks of either; one names the animals that hunt it, which the page shows. Wikidata, item Q634804, revision 2569311290: the status alone. Coues, 1903, vol. 2, pp. 605–607: calls it a common resident, and says nothing on either."
+  }
+ ],
+ "doubts": [
+  "The length: the article gives about 52–62 cm, the 1903 book “Nearly two feet long”, which is about 61 cm; they agree. The book’s measures are words and not numbers in the proved data, so the book’s length and tail stand behind the “i” of the figure, in the book’s own words.",
+  "The wingspan: the article’s 43–61 cm stands; the card prints 56 cm, which lies inside it.",
+  "The speeds: the article has the bird run at up to 32 km/h, says that runs of 42 km/h were reported, and gives 29–32 km/h for long distances. In the first two the hedge stands before the figure in miles, so the figure itself carries none; the rows’ names carry it (“It runs at up to”, “Fastest runs reported”). The third is among the candidates.",
+  "The clutch: the article has three to six eggs; the 1903 book says ordinarily 4 to 9 and counts 2 to 12 in a nest, perhaps not all of one female. Both are shown.",
+  "The nest: the article calls it a compact platform of thorny branches, the book a rather slight structure of twigs. Both are shown, the book’s as a quotation; the card prints “platform”.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article has no sentence on a status, on a threat from people or on the bird’s numbers; Conservation therefore has the status and the animals that hunt it, and a note in the sources says what was not found. That the bird has lately begun to spread to the north-east is among the candidates.",
+  "The map, the United States: the book’s “Western U. S.” is a region named as a whole, which the rulings of 7 Dec 2026 draw as the United States. The book and the article both name states of that land, and the rule of 6 Dec 2026 fills the parts where parts are named; the narrower of the two holds. So the land is filled in seven states: California for the book’s words that the range runs through it, and Arizona, Nevada, New Mexico, Oklahoma, Texas and Utah for the article’s sentence. The book’s “Western U. S.” is listed as not drawn.",
+  "The map, the book’s limits: the states after “to” in the book’s passage (Oregon, Nevada, Utah, Colorado, Kansas, Oklahoma, Texas) are limits and fill nothing by the book. Oregon is named in no line of the page.",
+  "The map, Mexico: filled whole for the book’s words that the range runs south through much of Mexico (the rule of names: the whole area, also where the book means a part). A first form of the map filled Mexico in 18 states: the two of Baja California for the book’s “Lower California”, sixteen for the article’s sentence. A second reader doubted the sixteen: in that sentence the Mexican states follow the four states where the bird is seen less often, and it is not clear which of the two the sentence means of them; a land named with a hedge is not filled. So the sentence fills no state of Mexico, and the land is drawn as the book names it. The rule of 6 Dec 2026 would have a land filled in its parts where a sentence names them; here the parts could not be filled, and the line under the map says that Mexico is filled whole though the bird is placed in its north. This lies between the rulings.",
+  "The map, the four states where the bird is seen less often (Kansas, Louisiana, Arkansas, Missouri): a first form filled them, by the clause “named”, since the rulings of 7 Dec 2026 fill a land that a book calls rare (“rare is not a straggler”) and these words were taken for words of that kind. A second reader read “less frequently” as a hedge and the fill as false. They are not filled, and the line under the map says so.",
+  "The map, Colorado: the sentence names only a small portion of it. A part that is small beside its land may be left unfilled; it is, and the line under the map says so.",
+  "The Americas: named in the note under the ruler of Size, for the largest cuckoo. Named in passing, not as the bird’s range; the line under the map says that they are not filled as a whole.",
+  "The book’s heading ends with the name Paisano; the proved data notes that one more name follows in the book, divided at the line’s end. So the page says “among the names”.",
+  "The picture: the packet gives no passage for the caption, so the page shows none; the credit says that the caption reads “From Brehm”.",
+  "Not used from Wikidata: the range map image (it names no source of its own, and a page reads nothing from a map of someone else’s).",
+  "The lead: the running is taken as what the bird is known for. That it kills snakes, which two of its old names tell, stands under Food and under Its names.",
+  "Length: 53 statements and about 990 words on the face, at the top of the guide’s span for a page with a map and three rulers. What was cut for length is among the candidates."
+ ],
+ "status_read": []
+}

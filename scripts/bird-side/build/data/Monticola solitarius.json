@@ -1,0 +1,597 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Monticola solitarius",
+ "common": "Blue Rock-Thrush",
+ "card": {
+  "id": 366,
+  "common": "Blue Rock-Thrush",
+  "set": "asia",
+  "points": 0.0,
+  "wingspan_cm": 35,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "This bird was initially considered a thrush, but is actually more closely related to flycatchers.",
+  "power": "If this bird has no birds to the right of it, you may move it (only the card) to the player mat of the player on your left (you choose its habitat). If you do, draw 3 [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1873-2",
+   "leaf": 177,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     177,
+     0
+    ],
+    [
+     177,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 177,
+     "page": "unnumbered page",
+     "text_layer": "PETROCOSSYPHUS CYANUS. Blue Roeck-Thrush.",
+     "text": "PETROCOSSYPHUS CYANUS. Blue Rock-Thrush.",
+     "differences": [
+      {
+       "text_layer": "Roeck",
+       "scan": "Rock"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Petrocossyphus cyanus, “Blue Rock-Thrush”: the name the book gives the card's bird, the Blue Rock-Thrush",
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n176/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 177,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     177,
+     39
+    ],
+    [
+     177,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 177,
+     "page": "unnumbered page",
+     "text_layer": "That sooner or later the bird would be included in the list of our accidental visitors there can be but little doubt, since it is dispersed over countries close at hand (France, Portugal, and Spain), while in those lying further to the south and east (even in India) the bird is a common denizen.",
+     "text": "That sooner or later the bird would be included in the list of our accidental visitors there can be but little doubt, since it is dispersed over countries close at hand (France, Portugal, and Spain), while in those lying further to the south and east (even in India) the bird is a common denizen.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n176/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n176/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 177,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     177,
+     43
+    ],
+    [
+     177,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 177,
+     "page": "unnumbered page",
+     "text_layer": "Its habits are peculiar, its colouring is unusual; and the associations connected with it are of a pleasing character, inasmuch as by most recent writers it is supposed to be the “sparrow which sitteth alone on the house-top”",
+     "text": "Its habits are peculiar, its colouring is unusual; and the associations connected with it are of a pleasing character, inasmuch as by most recent writers it is supposed to be the “sparrow which sitteth alone on the house-top”",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n176/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n176/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits4",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 177,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     177,
+     45
+    ],
+    [
+     177,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 177,
+     "page": "unnumbered page",
+     "text_layer": "and from what I saw of it in Malta, where it was frequently to be seen perched solitary on the front walls of the flat-roofed houses, I think the supposition is probably correct.",
+     "text": "and from what I saw of it in Malta, where it was frequently to be seen perched solitary on the front walls of the flat-roofed houses, I think the supposition is probably correct.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n176/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n176/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 177,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     177,
+     47
+    ],
+    [
+     177,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 177,
+     "page": "unnumbered page",
+     "text_layer": "During my visit to the islands composing the Maltese group I never saw two together on the same wall, while sparrows (Passer hispaniolensis) were abundant; and it must be borne in mind that one of the earliest specific designations assigned to it, that of sohtarius, had reference to this peculiarity in its habits.",
+     "text": "During my visit to the islands composing the Maltese group I never saw two together on the same wall, while sparrows (Passer hispaniolensis) were abundant; and it must be borne in mind that one of the earliest specific designations assigned to it, that of solitarius, had reference to this peculiarity in its habits.",
+     "differences": [
+      {
+       "text_layer": "sohtarius",
+       "scan": "solitarius"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n176/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n176/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 177,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     177,
+     51
+    ],
+    [
+     177,
+     52
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 177,
+     "page": "unnumbered page",
+     "text_layer": "I have stated that the Blue Rock-Thrush is found in France, Portugal, and Spain; it also occurs in the south of Germany, in Savoy, Egypt, Algeria, Northern Africa, and Palestine.",
+     "text": "I have stated that the Blue Rock-Thrush is found in France, Portugal, and Spain; it also occurs in the south of Germany, in Savoy, Egypt, Algeria, Northern Africa, and Palestine.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n176/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n176/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1873-2",
+   "leaf": 178,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     178,
+     35
+    ],
+    [
+     178,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "unnumbered page",
+     "text_layer": "The figures represent what I consider to be male and female, drawn from Mentone specimens, of the size of life.",
+     "text": "The figures represent what I consider to be male and female, drawn from Mentone specimens, of the size of life.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita2goul/page/n177/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita2goul/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range5",
+     "habits2",
+     "habits4",
+     "habits3",
+     "range6",
+     "size2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 177,
+   "parts": [
+    "Nat., tom. i. p. 296. — solitarius, Lath."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 177,
+   "parts": [
+    "Beng., vol. xvi. p. 150. cyanea, Degl. et Gerbe, Orn."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 177,
+   "parts": [
+    [
+     "I dare say your",
+     "in England."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 177,
+   "parts": [
+    [
+     "Sharpe and Dresser",
+     "Ireland . . . ."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 177,
+   "parts": [
+    [
+     "Without commenting on",
+     "prepared skin."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 177,
+   "parts": [
+    [
+     "On the other",
+     "in Europe.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 177,
+   "parts": [
+    [
+     "While the specimen",
+     "in Messrs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 177,
+   "parts": [
+    "Mr. Moggeridge states that",
+    {
+     "leaf": 178,
+     "p": [
+      "it remains all",
+      "about Rome."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 178,
+   "parts": [
+    [
+     "In the south",
+     "a cage-bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 178,
+   "parts": [
+    [
+     "Speaking of the",
+     "other times."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 178,
+   "parts": [
+    [
+     "The eggs are",
+     "to occupy."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 178,
+   "parts": [
+    [
+     "The young are",
+     "good songster.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 178,
+   "parts": [
+    [
+     "This affection is",
+     "strange place."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 178,
+   "parts": [
+    [
+     "Almost fabulous prices",
+     "good songster."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 178,
+   "parts": [
+    [
+     "An instance is",
+     "unusual price."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 178,
+   "parts": [
+    [
+     "The male nestlings",
+     "always solitary."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 178,
+   "parts": [
+    [
+     "I scarcely expected",
+     "and shrimps."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 178,
+   "parts": [
+    [
+     "On two occasions",
+     "my specimens."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 178,
+   "parts": [
+    [
+     "The ‘ vomitoria’",
+     "dolorous ditty."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 178,
+   "parts": [
+    [
+     "Mr. Cochrane and",
+     "of Galilee."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 178,
+   "parts": [
+    [
+     "The nest was",
+     "of cow-dung."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 178,
+   "parts": [
+    [
+     "The eggs are very",
+     "the Thrush.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range5",
+  "habits2",
+  "habits4",
+  "habits3",
+  "range6",
+  "size2"
+ ]
+}

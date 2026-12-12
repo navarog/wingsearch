@@ -1,0 +1,912 @@
+{
+ "bird": "Dryocopus pileatus",
+ "slug": "pileated-woodpecker",
+ "name": "Pileated Woodpecker",
+ "sources": {
+  "wikipedia": "Pileated_woodpecker",
+  "wikidata": "Q930712",
+  "wikidata_status": "Q28065561"
+ },
+ "why": [
+  "The article’s opening says what the bird is famous for: the big, almost rectangular holes it cuts into trees. So the lead is the holes, with the ants they are cut for and what the writer of the 1840s book saw on the bark of hemlock and spruce. The packet names no figure of the book, so the page opens with its lead and a ruler: today’s length and wingspan against the book’s two measures.",
+  "Where the sources give numbers they are drawn: the adult’s weight against male, female and Wikidata’s weight at birth; the eggs and the days on them. The book stands beside the article wherever its writer watched the bird himself: the shy bird that peeps round the trunk, the head at the hole in winter, the stump struck with a cap. The map is filled for two states the book names, and for Canada and the United States, which one sentence of the article names as breeding lands."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The big woodpecker that carves almost rectangular holes",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This large woodpecker is famous for what it carves into trees: big holes that are almost rectangular. It makes them to pull out prey from inside a tree, or as a nest.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s4",
+       "wp:Foraging/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "40–49",
+         "unit": "cm",
+         "as": "40 to 49 cm",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "66–75",
+         "unit": "cm",
+         "as": "66 to 75 cm",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Length in an 1840s book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       },
+       {
+        "label": "Wings, spread, in the 1840s book",
+        "kind": "span",
+        "stat": {
+         "id": "span-book",
+         "number": "number2"
+        }
+       }
+      ],
+      "note": "Both of the 1840s book’s figures lie inside the spans Wikipedia gives."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Often it chips such holes out while searching for insects, ant colonies above all. Its long tongue also reaches into cracks to lap up ants.",
+      "on": [
+       "wp:Foraging/p1/s1",
+       "wp:Foraging/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A book of the 1840s watched it strike the bark of hemlock and spruce sideways, in close lines, until the trunk looked as if a carpenter had grooved it with a gouge.",
+      "on": [
+       "food11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "An adult’s weight",
+        "stat": {
+         "id": "weight",
+         "fig": "225–400",
+         "unit": "g",
+         "as": "225 to 400 g",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Males, on average",
+        "other": true,
+        "stat": {
+         "id": "wm",
+         "fig": "300",
+         "unit": "g",
+         "as": "about 300 g",
+         "on": [
+          "wp:Description/p1/s5"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Females, on average",
+        "other": true,
+        "stat": {
+         "id": "wf",
+         "fig": "256",
+         "unit": "g",
+         "as": "about 256 g",
+         "on": [
+          "wp:Description/p1/s5"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Weight at birth, by Wikidata",
+        "other": true,
+        "stat": {
+         "id": "hatch",
+         "wd": "P2067"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "No woodpecker of North America that is confirmed to be still living is larger. In the whole world just two living kinds are bigger: the black woodpecker and the great slaty woodpecker.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Most of it is black; the crest is red, and a white line runs down each side of the throat.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A grown male wears a red stripe between bill and throat; on a grown female that stripe is black. White wing feathers show when the bird flies.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It favours mature forests and parks that are heavily wooded. It prefers places with large, old hardwood trees, and is often found in big stretches of forest.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A smaller patch of woods will do as well, so long as tall trees are scattered through it. It is able to survive in suburbs with trees or parks too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A book of the 1840s found it everywhere in the wild woods, but scarce and shy where people had settled.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Distribution_and_habitat/p2/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Foraging/p1/s2",
+        "from": "ants"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Distribution_and_habitat/p2/s2",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. All three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects are its main food. It eats carpenter ants above all, and the larvae of beetles that bore into wood.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It is known to eat nuts, berries and fruits too, even those that grow on poison ivy, and the seeds of poison oak.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Foraging/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "On the upright sides of a large tree it is sure of itself. Among small branches and vines, eating berries and fruits, it can seem awkward.",
+      "on": [
+       "wp:Foraging/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "A book of the 1840s calls it fond of Indian corn, chestnuts, acorns and fruits of every kind, wild grapes in particular.",
+      "on": [
+       "food6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "3-5 eggs",
+        "on": [
+         "wp:Breeding_behavior/p1/s11"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12–16",
+        "unit": "days",
+        "as": "12 to 16 days",
+        "on": [
+         "wp:Breeding_behavior/p1/s11"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Usually it digs its large nest in a dead tree. The male makes most of the hole, with the female assisting. Inside there is no lining, only wood chips.",
+      "on": [
+       "wp:Breeding_behavior/p1/s3",
+       "wp:Breeding_behavior/p1/s5",
+       "wp:Breeding_behavior/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A book of the 1840s gives the hole a usual depth of twelve to eighteen inches. Its writer generally found it on the southern side of the tree.",
+      "on": [
+       "size3",
+       "nest10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are laid in late spring, once the nest is ready: four to a nest on average. Both parents sit on them. The young may need a month to fledge.",
+      "on": [
+       "wp:Breeding_behavior/p1/s11",
+       "wp:Breeding_behavior/p1/s12",
+       "wp:Breeding_behavior/p1/s13"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "after1",
+      "say": "When the young are raised the birds leave the hole, and they do not nest in it the next year. Old nest holes may still be used for roosting.",
+      "on": [
+       "wp:Breeding_behavior/p1/s14",
+       "wp:Breeding_behavior/p1/s15"
+      ]
+     },
+     "more": {
+      "id": "after1b",
+      "say": "For their own nests, owls and ducks that nest in trees may depend largely on holes this woodpecker made. Even mammals, raccoons for example, may use such holes.",
+      "on": [
+       "wp:Breeding_behavior/p1/s17",
+       "wp:Breeding_behavior/p1/s18"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Two birds that have found each other typically remain a pair for life. Together they defend their territory in every season.",
+      "on": [
+       "wp:Breeding_behavior/p1/s2",
+       "wp:Territorial_behavior/p1/s1",
+       "wp:Territorial_behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "To announce a territory the birds drum, often on a hollow tree, so that the sound rings as much as it can. The roll is typically deep and fairly slow, and about 3 seconds long.",
+      "on": [
+       "wp:Territorial_behavior/p1/s5",
+       "wp:Territorial_behavior/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "beh3",
+      "say": "A book of the 1840s calls its notes loud and clear and like laughter, and says the rolling sound of its hammering may be heard a quarter of a mile away.",
+      "on": [
+       "voice6",
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "The same book calls it shy at all times. Followed, it always lands on the tallest branches or trunks, slips round to the far side and peeps out every moment.",
+      "on": [
+       "habits1",
+       "habits6"
+      ]
+     },
+     "more": {
+      "id": "beh4b",
+      "say": "In winter, the book says, it is often seen with its head out of its hole, as if looking at the weather.",
+      "on": [
+       "nest14"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-LA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "voice4",
+       "from": "While in Louisiana",
+       "to": "crept up to one"
+      }
+     },
+     {
+      "area": "US-PA",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "food11",
+       "from": "the Great Pine Forest of Pennsylvania",
+       "to": "the Great Pine Forest of Pennsylvania"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat13",
+       "from": "inhabits the Oregon territory about the Columbia river",
+       "to": "inhabits the Oregon territory about the Columbia river"
+      },
+      "why": "a territory, which the book places by a river (“about the Columbia river”)"
+     },
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat16",
+       "from": "From Texas to the Columbia river",
+       "to": "to the Fur Countries"
+      },
+      "why": "the two ends of a stretch (“from … to …”), the second of them a river; a coast and an inland without a name; and a limit (“to”) that no area of the map’s set is named for"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat13",
+       "from": "in the interior of the Fur Countries",
+       "to": "skirt the Rocky Mountains"
+      },
+      "why": "no area of the map’s set is named the Fur Countries; the parallel is a limit, Hudson’s Bay is a bay near which the book says the bird rarely appears, and the Rocky Mountains are a range of mountains"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Louisiana and Pennsylvania are each filled whole, though in Pennsylvania the book names one forest. Canada and the United States are filled whole for a sentence of Wikipedia’s; of the United States it names the east. The book’s “Oregon territory” is not drawn.",
+    "on": [
+     "voice4",
+     "food11",
+     "habitat13",
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": "USA",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "the eastern United States"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Louisiana and Pennsylvania are filled from a book of the 1840s. Canada and the United States are marked as breeding lands for a sentence of Wikipedia’s. The United States is filled whole, Alaska and Hawaii with it, though that sentence names its east; the west is filled too, where the first line below has the bird only on parts of the coast. The book’s “Oregon territory” fills nothing.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "nd3",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "North America is its home. It lives in Canada’s boreal forests, around the Great Lakes, in deciduous forests of the east and, in parts, on the Pacific Coast.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It does not migrate. A pair remains on its territory the whole year through.",
+      "on": [
+       "wp:Territorial_behavior/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A book of the 1840s calls it a permanent resident wherever it occurs: from Texas to the Columbia river, along the Atlantic coast and in the interior, up to the Fur Countries.",
+      "on": [
+       "habitat3",
+       "habitat16"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and people",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "During the 1700s and the 1800s its numbers fell drastically as habitat was lost; it has recovered nicely since. Today an estimated 2.6 million live in North America, and that number is growing.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6",
+       "wp:Status/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "It keeps many insects in check, tree beetles above all. Even so, some people may see it as harmful on their land, for it can do considerable damage to trees and homes.",
+      "on": [
+       "wp:Status/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The cartoon bird Woody Woodpecker is believed to have his looks from the pileated woodpecker.",
+      "on": [
+       "wp:Cultural_references/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "For the call, it is believed, his maker Walter Lantz went by another bird: the acorn woodpecker.",
+      "on": [
+       "wp:Cultural_references/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A book of the 1840s tells how its writer crept up to one on a low stump and suddenly struck the stump with his cap. The bird fell to the ground as if dead, but soon recovered and flew off faster than usual.",
+      "on": [
+       "voice4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It does not migrate. All the same, the law that protects it in the United States is the Migratory Bird Act.",
+      "on": [
+       "wp:Status/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The Latin word pileatus, in its scientific name, means “capped”.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Mark Catesby, a naturalist from England, described the bird and pictured it in a book that came out between 1729 and 1732. Carl Linnaeus, a naturalist from Sweden, cited that book in 1758 and coined a scientific name for the bird: Picus pileatus.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A book of the 1840s uses that name too, under the heading “The Pileated Woodpecker”. Country people, it says, commonly called the bird the “Woodcock” or the “Logcock”.",
+      "on": [
+       "H:s",
+       "name1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Taken over both sexes, the mean weight is about 277 g.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the ruler shows the male’s and the female’s means, which say more"
+  },
+  {
+   "say": "The article also measures the wing chord, the tail, the bill and the tarsus.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "measures for people who handle birds; cut for length"
+  },
+  {
+   "say": "Southern birds are smaller, with ebony feathers; northern birds have larger wings, tails and beaks, and their black is lighter, tinged brown and grey.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ],
+   "why": "a difference between two forms of the bird that the article names only in a list, which is not cited; cut for length"
+  },
+  {
+   "say": "Young birds tend to have crests that curve less; some people call the crest a mohawk.",
+   "on": [
+    "wp:Description/p4/s1"
+   ],
+   "why": "cut for length: the page stood above 60 statements"
+  },
+  {
+   "say": "Its flight is strong and straight, with the rise and fall that woodpeckers show.",
+   "on": [
+    "wp:Description/p4/s2"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Two relatives of the Old World fill the place in their own ranges that this bird fills in North America; the ivory-billed and the imperial woodpecker are the only birds of the continent with like plumage and size.",
+   "on": [
+    "wp:Description/p4/s3",
+    "wp:Description/p4/s4"
+   ],
+   "why": "said of other birds; cut for length"
+  },
+  {
+   "say": "It is believed to matter much to its habitat: its carvings give other species nest holes, it holds down some insects, and it breaks pieces off dying trees, which then rot sooner.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ],
+   "why": "a belief, and two of its three reasons stand on the page already (the holes under Nesting, the insects under Conservation)"
+  },
+  {
+   "say": "It may also look for food on the ground or close to it, above all around dead trees that have fallen; after a forest fire people have watched the birds flock to such trees.",
+   "on": [
+    "wp:Foraging/p1/s4",
+    "wp:Foraging/p1/s5"
+   ],
+   "why": "cut for length; Food has its four tiles"
+  },
+  {
+   "say": "It may come to feeders with suet, and to the sides of houses and cars; where winters are harsh it may come to feeders regularly.",
+   "on": [
+    "wp:Foraging/p1/s7",
+    "wp:Foraging/p1/s8"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Courting birds drum, wave their bills and call.",
+   "on": [
+    "wp:Breeding_behavior/p1/s1"
+   ],
+   "why": "the sentence writes a call out in quotation marks, which the page does not show; cut for length"
+  },
+  {
+   "say": "While the pair picks the site and makes the hole, it mainly talks by tapping. A nest that was begun may be given up for a new one elsewhere and finished in a later year. A pair may move when an egg has dropped from the nest, which few birds do.",
+   "on": [
+    "wp:Breeding_behavior/p1/s8",
+    "wp:Breeding_behavior/p1/s9",
+    "wp:Breeding_behavior/p1/s10"
+   ],
+   "why": "cut for length; Nesting has its four tiles"
+  },
+  {
+   "say": "Work on the hole begins in early spring and goes on through the season.",
+   "on": [
+    "wp:Breeding_behavior/p1/s6"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "In winter the pair puts up with birds that hold no territory. At the nest the female does more of the defending. In a clash the birds show wings and crest, chase, call at a high pitch, hit with the wings and jab with the bill.",
+   "on": [
+    "wp:Territorial_behavior/p1/s2",
+    "wp:Territorial_behavior/p1/s3",
+    "wp:Territorial_behavior/p1/s4"
+   ],
+   "why": "cut for length; the sentence’s word for the birds without a territory is not explained in the article"
+  },
+  {
+   "say": "At the nest, grey foxes, rat snakes, squirrels, weasels and martens can be predators; grown birds can be taken by several hawks, owls and eagles. A nest that was attacked may be moved.",
+   "on": [
+    "wp:Predation/p1/s1",
+    "wp:Predation/p1/s2",
+    "wp:Predation/p1/s4",
+    "wp:Predation/p2/s1",
+    "wp:Predation/p2/s2"
+   ],
+   "why": "lists of hunters and how they kill; the page keeps what the woodpecker itself does when a bird of prey is seen"
+  },
+  {
+   "say": "Against a hunter at the nest it shows quick head movements and flapping wings, and strikes with its bill if that fails; in the air it can fly an unpredictable course.",
+   "on": [
+    "wp:Predation/p1/s3",
+    "wp:Predation/p2/s4"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Taking out invasive honeysuckle and buckthorn to restore woodland seems to help it: it can then look for food on the ground more easily.",
+   "on": [
+    "wp:Status/p1/s3"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Between 1966 and 2015 its numbers rose by more than 1.5% a year on average in four regions of the United States and Canada.",
+   "on": [
+    "wp:Status/p1/s5"
+   ],
+   "why": "cut for length; the line on the 2.6 million says that the number is growing"
+  },
+  {
+   "say": "It has been seen making nest holes in new telephone poles, often with heavy damage to the poles.",
+   "on": [
+    "wp:Status/p1/s8"
+   ],
+   "why": "cut for length; the line before says that it can damage trees and homes"
+  },
+  {
+   "say": "South Carolina is given as the place the bird was first named from.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "a matter of how a name is fixed, not of where the bird lives; it is no place of the map"
+  },
+  {
+   "say": "Catesby gave it an English name and a Latin one of his own.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the English name is six words of the article’s and could only stand as Wikipedia’s own words; Its names has three tiles without it"
+  },
+  {
+   "say": "A book of the 1840s says the young follow their parents for a long time and stay with them until spring returns; old and young like to go to their holes at night, in winter above all.",
+   "on": [
+    "food8"
+   ],
+   "why": "cut for length; the book’s winter hole stands under Behaviour"
+  },
+  {
+   "say": "The writer of the 1840s book believed that it rears only one brood in a season.",
+   "on": [
+    "size3"
+   ],
+   "why": "a belief of an old writer, and Nesting has its four tiles"
+  },
+  {
+   "say": "A book of the 1840s says that farmers, angry about the maize, often took revenge on the bird.",
+   "on": [
+    "name1"
+   ],
+   "why": "the book goes on to the killing of the bird; not told on a page for readers of ten"
+  },
+  {
+   "say": "A book of the 1840s says that in the Great Pine Forest it often strips the whole trunks of the largest trees.",
+   "on": [
+    "food11"
+   ],
+   "why": "cut for length; the lead keeps how the bark is worked"
+  },
+  {
+   "say": "Wikidata gives a litter size of 2.8.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a count with a fraction is by its look a mean, and the item does not say so; a page may not show it. It also lies below the article’s clutch"
+  },
+  {
+   "say": "When a bird of prey is sighted, the woodpecker goes up the trunk to see better and calls, as an alarm and perhaps to distract the attacker.",
+   "on": [
+    "wp:Predation/p2/s3"
+   ],
+   "why": "the sentence writes a call out in quotation marks; no line of the page rests on it"
+  },
+  {
+   "say": "It can nest in a box hung about 4.6 m above the ground.",
+   "on": [
+    "wp:Breeding_behavior/p1/s3"
+   ],
+   "why": "cut for length; the line keeps the usual nest, a hole in a dead tree"
+  },
+  {
+   "say": "A book of the 1840s has it attack the maize while the grains are still milky, and lay it bare.",
+   "on": [
+    "food6"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "A book of the 1840s says it almost always breeds deep inside the forests, often on trees that stand in deep swamps over the water.",
+   "on": [
+    "nest10"
+   ],
+   "why": "cut for length"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The book’s year: the packet’s citation gives 1840–44 for the volume; the page says “a book of the 1840s”.",
+  "Length and wingspan: the article gives 40 to 49 cm and 66 to 75 cm; the 1840s book’s 18 inches (45.7 cm) and 28 inches (71.1 cm) both lie inside. The game card prints a wingspan of 74 cm, inside the span as well. The packet’s entries call the book’s two measures an adult male’s, and another passage of the book has “Male, 18, 28.”; the passages of the two numbers themselves do not say whose they are, so the rows are named for the book only.",
+  "Weight: the article’s span for adults and its means for males and females stand on one ruler. Wikidata’s only mass is 11 gram, marked “birth weight”; it stands on the same ruler under Wikidata’s own word, since the item does not say more of it (a bird hatches; the page does not turn the word into “at hatching”).",
+  "The clutch: the article says 3 to 5 eggs in one sentence and an average of four in the next. Wikidata’s “litter size” of 2.8 (from a paper on clutch sizes) agrees with neither and is not shown: a count with a fraction is refused.",
+  "The largest: the article’s opening calls it the largest woodpecker of North America that is confirmed to be alive today, and the third-largest alive in the world. The page keeps “confirmed”, which the article does not explain in that sentence; another sentence calls the ivory-billed woodpecker likely extinct.",
+  "The holes: the opening speaks of carvings, the part on foraging of holes; the lead says holes and rests on both. A sentence on holes so large that a small tree can break says “woodpeckers” and not this bird; no line rests on it. Two more sentences speak of all woodpeckers (the homes their holes give, and the family’s use to other birds) and are not used either.",
+  "Calls: two sentences write a call out in quotation marks. The page shows neither word, and no line rests on either sentence; what they tell is among the candidates. No sentence of the article stands as a whole in quotation marks as the words of another work.",
+  "Migration: the article says the bird is not migratory; the 1840s book says resident everywhere and a permanent resident wherever it occurs. They agree; both are in Range.",
+  "The map, the book: two states are filled as “Lives” for places where the book’s writer tells of the bird: Louisiana (he crept up to one there) and Pennsylvania (he watched it in the Great Pine Forest of that state; one forest, filled whole as a part fills a land). The book’s range sentence (from Texas to the Columbia river, the Atlantic coast, the interior, the Fur Countries) is made of limits, a river, a coast and a name no area has, and fills nothing; it is listed as not drawn and told in the small line under the second line of Range. “All year” was not used for the two states, though the book says resident everywhere: the passages that name the two states say only that the writer met the bird there, so the legend’s word for them is “Lives”.",
+  "The map, Oregon: a first build filled the state of Oregon for the book’s “Oregon territory” (the smallest area that holds the name). The second reader of round 601 doubted that the territory of the 1840s is the same land as the state, so the fill came out; the book’s words are listed as not drawn, and the two lines under the map say that they fill nothing. Put to the builder as a decision.",
+  "The map, Canada: filled whole as “Breeds” for the sentence on the breeding habitat, which names the land outright (clause “named”). A first build filled it as “Lives” for the sentence of the opening that has the bird in the boreal forests of that land (clause “part”; read true in round 601); it was changed when the United States was added, so that the two lands of one sentence carry one word of the legend.",
+  "The map, the United States: the sentence on the breeding habitat names its east, a part for which the map’s set has no area. By the rule of the named lands, and by the answer of 7 Dec 2026 on a part the set lacks, the land is filled whole for it (clause “part”); the east is not small beside the land. The area is the whole land, Alaska and Hawaii with it, as the guide says where a source names no far part by itself. The main part alone was tried in a build: the generator refuses it, because it would paint over the book’s two states. The book’s Louisiana and Pennsylvania keep their “Lives” inside the filled land. The line under the map says that Alaska, Hawaii and the west are filled though the sentence names the east. Put to the builder as a decision.",
+  "The map, not added: North America and its east (a continent and a part of one told by a direction), the Great Lakes and the Pacific Coast (no area of those names), the north-east of the United States, the Maritimes and the Ohio River Valley (named for a growth in numbers; all three lie inside the two filled lands), South Carolina (where the name is fixed), Carolina, Florida and the Bahamas (the title of Catesby’s book), the Southeastern United States, Cuba and Mexico (said of other woodpeckers).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s opening states the same status and names no year, so the status tile has no second line.",
+  "Threats: the article names a loss of habitat two and three centuries ago and a recovery since; that stands under Conservation. No note of the kind “threats” is needed.",
+  "Not used from Wikidata: the range map image (it has no source, and nothing is read from a map of someone else’s).",
+  "Food pictures: the three pairs (a beetle for “insects”, an ant for “ants”, a raspberry for “berries”) were all read before; the page asks for no new reading of a picture. The book’s Indian corn, chestnuts, acorns and fruits are told in a line.",
+  "Length of the page: 58 statements and about 1,330 words on the face, above the 500 to 800 aimed at; the Range with its legend and its two lines takes over 230 of them. What was cut for length is among the candidates.",
+  "The article’s first sentence (the builder’s note, after the checker): wp:lead/p1/s1 is cited nowhere. In the pinned bytes the way to say the name stands inside that sentence with its own markup, so the sentence as the reader tool gives it does not stand there as plain words, and the checker refuses a line on it. What only that sentence says (that the bird is about as big as a crow, that the crest stands out) is no longer on the page; “large” in the lead now rests on the sentence that calls it the largest woodpecker of North America that is known to live."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s5",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

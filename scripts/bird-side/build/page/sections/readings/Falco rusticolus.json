@@ -1,0 +1,962 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Falco rusticolus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No falcon in the world is larger. As in other falcons, the female is much bigger than the male.",
+   "key_sha256": "1e870728e1b12246062e494b7d432e1bf4b9a6936fcf7ae03cb3bc497161de9a",
+   "note": "\"the largest falcon […]\" carry \"No falcon in the world is larger\". \"Like other falcons... the female much […]\" carries the second sentence.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of a male: 48–61 cm",
+   "key_sha256": "87c5b0592b1b291a682314f261053d7d0e2566321b752a56de87b45e2c2f4bb9",
+   "note": "\"Males are 48 […] ... long\" matches the line in number, unit, span and subject.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of a female: 51–65 cm",
+   "key_sha256": "559d349f6b52cdf340aac29d4569aa23ef233b13abe5a0103e4533bc983c0197",
+   "note": "\"Females are ... 51 to 65 cm ... long\" matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "span-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s wings, spread: 110–130 cm",
+   "key_sha256": "ff984de23d114d4fdcd463144a91c3961337b7baf6979914c46dc3daa396cad1",
+   "note": "Males \"have a wingspan […]\". This is wingspan, as \"wings, spread\" says.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "span-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s wings, spread: 124–134 cm",
+   "key_sha256": "3a18ca7068df77224e6d4e9185944de6998c50d370ac40da794ee8b89b876257",
+   "note": "Females have a \"124 to 134 cm ... wingspan\", which matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "hunt1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have prized it as a hunting bird for hundreds of years.",
+   "key_sha256": "63c87c9f781a485acefdc712324407bbb4c73eef18fdf9d4fc76afcd611335f5",
+   "note": "\"For centuries, the […]\" is fairly put as \"hundreds of years\".",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "hunt1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In “the palmy days of falconry”, says an 1873 book, the Norwegian bird, its Gyrfalcon, was commonly used to catch “the Crane, the Wild Goose, and the Bustard”.",
+   "key_sha256": "55083f0d6c0aa2124b6050ce78b75a2d20263d5195d431bd76c0b4b56a817de0",
+   "note": "The quoted words and the 1873 Gould book are right, but the book says \"this noble bird\". The grounds do not show that this means the Norwegian bird under the heading \"Norwegian or Gyrfalcon\" rather than the gyrfalcons as a group, which the book also separates by kind.",
+   "rests_on": [
+    "range6",
+    "H:s",
+    "size21"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a male: 805–1,350 g",
+   "key_sha256": "4f44250c1242da102fb5fa8a05d1f3f4947d5712ce9032687d5af4b245333a10",
+   "note": "Males \"weigh 805 to […]\", which matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a female: 1,180–2,100 g",
+   "key_sha256": "9c6ce15993e7f9aebffe487bf396e4034d3a6f1748e5ba5f9a0a4f5e6b14b448",
+   "note": "Females are \"of 1,180 to […] ... weight\", which matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "w-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One female, eastern Siberia: 2,600 g",
+   "key_sha256": "b1e6767e997e90786b8759602b435028016395da717c5119637fbf635d6f2fe3",
+   "note": "\"An outsized female […]\". The line names one female, the place and the figure as the sentence does.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers differ from place to place. Some birds are white all over, others dark grey-brown; Greenland’s are the palest.",
+   "key_sha256": "832c8070a29202dd71a76d77e71e44b0f4f443aeac3752bf7e1d10793aec1d7e",
+   "note": "The grounds say plumage \"varies with location\", birds run \"from all-white […]\", and \"Greenland gyrfalcons are lightest\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Systematics_and_evolution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of three falcons that an 1873 book tells apart, the Norwegian, the Iceland and the Greenland, it calls the Norwegian “by far the darkest in colour, and somewhat the smallest in size”.",
+   "key_sha256": "3416872971a41bcb290145b7e5427282d2f3254d0988d40b3f06ca99859d0dc6",
+   "note": "Gould's 1873 book names \"the Norwegian, the Iceland, and the Greenland Falcons\" and regards them \"as distinct from each other\". The quotation \"by far the darkest in colour, and somewhat the smallest in size\" matches the text exactly.",
+   "rests_on": [
+    "size21",
+    "name21"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "prey-s",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small bird prey: redpolls: about 20 g",
+   "key_sha256": "6451dcbfa5d0ff0d009d44c33c63816da08c129c8f958bfac37b94373789ef27",
+   "note": "The sentence says \"redpolls around 20 g\" at the small end of avian prey. The number, the unit and the hedge \"around\" (rendered \"about\") all match.",
+   "rests_on": [
+    "wp:Dietary_biology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "prey-l",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Large: geese, capercaillie: up to […]",
+   "key_sha256": "e08095406ecffb9d613999c768d438f469c9796f3cc78a0e3325ea18be466bb6",
+   "note": "The sentence says \"geese and capercaillie […]\" at the large end of avian prey. The number, the unit and the \"up to\" are kept.",
+   "rests_on": [
+    "wp:Dietary_biology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds and mammals are nearly all it eats. On the tundra, willow grouse and rock ptarmigan are often its chief prey.",
+   "key_sha256": "470781b00369ab2b0bec0aca5f6d7a9d916c285f7c55f380f6f9361cbd3c892d",
+   "note": "The grounds say \"feeds only on […]\" and that other prey is \"extremely rare\", which supports \"nearly all\". They also say rock ptarmigan and willow grouse \"are often chief […]\".",
+   "rests_on": [
+    "wp:Dietary_biology/p1/s2",
+    "wp:Dietary_biology/p2/s4",
+    "wp:Dietary_biology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–5 eggs",
+   "key_sha256": "591fc7e432d33bf784da2761358d2c7fd1489c4dde677b27dc866acba1bb7bfc",
+   "note": "The sentence says \"can range from […]\", and the line gives that span. Leaving out \"usually 2 to 4\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs, on average: 35 days",
+   "key_sha256": "f83877eaeaf9b521f5cd3c5c280f1833a2f6eaa000218ab6cf0e0af2d01ce332",
+   "note": "The sentence says \"The incubation period […]\", and the label carries \"on average\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It builds no nest of its own. Nearly always it nests on a cliff, often on a bare ledge or in an old nest of other birds, above all common ravens and golden eagles.",
+   "key_sha256": "b933d0db4e1bdf29fec245f67baaaa1ffb47b6e5a8090d069daf61971d7aa5ed",
+   "note": "The grounds say pairs \"do not […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An average egg measures 58.46 mm by 45 mm and weighs 62 g. The young leave the nest when 7 to 8 weeks old.",
+   "key_sha256": "1c5dd7486c57c86ff4d316c45c6e68f646fce8b778af258c2b975583a61ed418",
+   "note": "The grounds give the \"average size […]\" and \"the average weight […]\". They say the young \"leave the nest […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually hunts by chasing its prey in level flight, not by the fast dive from a height that the peregrine uses.",
+   "key_sha256": "5324c6592a1d4e13d8cab6667058736eb1fd20b8efd3a92202ba8f7e02d6fa04",
+   "note": "The sentence says it \"usually hunts […]\", and the line keeps \"usually\".",
+   "rests_on": [
+    "wp:Dietary_biology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "pred",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Golden eagles are its only natural predators, and they too seldom take on so formidable a falcon.",
+   "key_sha256": "977597e5cff58705a9c1d447b2ed95a5ee2a26eaff61127eae52afe2fe35e671",
+   "note": "The grounds say \"The only natural […]\", and the line keeps both the \"only\" and the \"rarely\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "age",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Years a grown bird may live: up to […]",
+   "key_sha256": "596216e921ab157a1f4708ab9f12cc8979f056f09c1a4e7d67d05a5d18b26ce3",
+   "note": "The grounds say birds \"that survive into […]\". The figure, the unit, the \"up to\" and the name \"grown bird\" all match.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the book, Norway’s main part and Finland are filled whole, and the Netherlands’ main part for “Holland”. No other place is filled for the book.",
+   "key_sha256": "a09b6a768c4d8804ed857712d5e91153878187b49955abfcf9399ed422b169c8",
+   "note": "The legend fills for the book's words only Norway (main part) and Finland (Breeds) and Netherlands (main part) for \"Holland\" (Winters). Every other filled area rests on Wikipedia's words.",
+   "rests_on": [
+    "range3",
+    "habits1",
+    "range4",
+    "nest19"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It breeds on Arctic coasts and tundra, in Siberia and on the islands in the north of North America. For the most part it stays there all year.",
+   "key_sha256": "fc1345c0a7f9a1db0dba8fa31ee186d62bb398b1c33f943ec7410d5797b45152",
+   "note": "The source's \"the islands of […]\" can be read as islands of both regions, so \"in Siberia\" may say more than it carries. \"Mainly a resident species\" is fairly given as \"for the most part it stays there all year\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some wander more widely once nesting is over, or in winter, and a stray bird can travel a long way.",
+   "key_sha256": "44eecff7add8a8b50eacce371df02dd678281969a292e93e03651d383c8098dc",
+   "note": "The line keeps \"Some\" and follows \"disperse more widely […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In June 2011 it came out that it spends long spells of winter out on the sea ice, far from any land.",
+   "key_sha256": "cb700fc8354cbc53139cf7f080071428f652e9014a40996a74fbb82571e13fca",
+   "note": "The grounds say \"in June 2011 […]\". \"Long spells\" is a plain rendering of \"considerable periods\".",
+   "rests_on": [
+    "wp:Dietary_biology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was counted as Near Threatened until 1994.",
+   "key_sha256": "a53ceca9c8be3b0f60d903813d5fe5f29299c601bbf9fc28fe995335b9b84bdf",
+   "note": "The grounds say \"until 1994 it […]'\", and the line says the same.",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pollution, pesticides for one, cut its numbers in the middle of the 20th century. As developed countries took better care of the environment, the birds made a comeback.",
+   "key_sha256": "d9aba3dd4c605df218ec10ea5c42513cf80fc14b1ac0efe9c224facf4b5ee6f4",
+   "note": "The line follows \"pollution, for instance […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s2",
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Early in the 2000s, peregrine falcons were seen moving north into parts of Greenland as Arctic summers grew milder. There they compete with the gyrfalcon, which is larger but less aggressive.",
+   "key_sha256": "482b15eb3f7db85dfea236836a6247bb82fd75843c576de660f43157b9c87503",
+   "note": "The line rests on \"In the early […]\" and on \"larger than the […]\". It leaves out the hedged cause but adds nothing to it.",
+   "rests_on": [
+    "wp:Threat_from_climate_change/p1/s1",
+    "wp:Threat_from_climate_change/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Gyrfalcons have been recorded fiercely harassing animals that come close to their nests. Even brown bears have reportedly been dive-bombed.",
+   "key_sha256": "88c0a3838c56b697750769980efe0e02a87d3bef41f8b9748033fa6e3f38a900",
+   "note": "The line follows \"recorded as aggressively […]\" and \"Even brown bears […]\", keeping the \"reportedly\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A tax paid in gyrfalcons helped to bring down an empire.",
+   "key_sha256": "e86780dfbc89d6f6eee924d6c3bf05768a3ccfdcd3cbaadb42b37fb2fb305fa7",
+   "note": "The grounds say the gyrfalcon tax was \"one cause […]\". \"Helped to bring down\" keeps that hedge.",
+   "rests_on": [
+    "wp:Interaction_with_humans/p3/s2",
+    "wp:Interaction_with_humans/p3/s3"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When more of the birds were wanted than could be had, the Liao emperor made the Jurchen pay a tax in gyrfalcons. This helped to cause a Jurchen revolt; in 1125 its leader wiped out the Liao’s empire.",
+   "key_sha256": "cf48d5f213a39c51c11e58e7ed0a7dd6a1655d2518d5ed0922b1581a5aaf2744",
+   "note": "This follows \"When demand for […]\" and \"one cause of […]\". \"Helped to cause\" keeps \"one cause\".",
+   "rests_on": [
+    "wp:Interaction_with_humans/p3/s2",
+    "wp:Interaction_with_humans/p3/s3"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, described it in 1758 under the scientific name it still has, Falco rusticolus.",
+   "key_sha256": "45c9f47e886f4f03d41c91b91124abebad8d1657917bfa20388db61c511ad2c3",
+   "note": "The ground says \"formally described by […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account “Falco gyrfalco” and “Norwegian or Gyrfalcon”. Its writer could not “but regard” the Norwegian, the Iceland and the Greenland Falcons “as distinct from each other”.",
+   "key_sha256": "3908d1e5636daa9ea6a8d61cadac46b7dd49e899e8b1cfc78bcf8b6b1db840ea",
+   "note": "The grounds show John Gould, The Birds of Great Britain, vol. 1, 1873, headed \"FALCO GYRFALCO, Linn. Norwegian or Gyrfalcon\", and \"I for my own part cannot but regard them as distinct from each other\", said of the Norwegian, Iceland and Greenland Falcons.",
+   "rests_on": [
+    "H:s",
+    "name21"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "nam5",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today no living subspecies is accepted: several were named, but none of the differences is consistent.",
+   "key_sha256": "083ca2b0314134e1572671d4fb0c452368a72caa1dba2d341c594417c704033e",
+   "note": "The ground says \"Several subspecies have […]\".",
+   "rests_on": [
+    "wp:Systematics_and_evolution/p3/s2"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals”.",
+   "key_sha256": "1b20c112e5e332af6dc7650f0416d20858f45175883e860634f10daae0b64f26",
+   "note": "The picture under \"small mammals\" is delapouite/rat, judged a \"stand-in\" for the word. The line says it stands for small mammals.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Lapland”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "ab00d861938c8eed5af46a9675f0ba5e91726fe6cda56633497dc0bd76fb09be",
+   "note": "The book names \"Norway, Lapland, and Finland\", and the page's map lists Lapland as \"Named in the book, not drawn\". The map's set of names is not among the grounds, but no sign is given that it holds a Lapland area.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in all probability it is also found in the northern parts of Russia, if not in Siberia”, and the map does not draw it: the book only thinks it likely (“in all probability”, “if not”); it does not say that the bird is there.",
+   "key_sha256": "3a344fe845a27df9faaa7ce8291ff4ab7550f507ee376f38888721ace47359bc",
+   "note": "The book's words are \"in all probability it is also found in the northern parts of Russia, if not in Siberia\". These are a hedge, so not drawing the area is rightly explained.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Gyrfalcon inhabits the Dovre fjeld”, and the map does not draw it: the book calls it an “elevated region”: high ground, and no area of the map’s set has that name.",
+   "key_sha256": "6fc3fe8472fa57ba2e8a745232a9529d98e12ec6fc31af82c8b4100a3323fb63",
+   "note": "The book calls the Dovre fjeld \"that elevated region\". The map lists it as named in the book and not drawn; the map's set itself is not given among the grounds.",
+   "rests_on": [
+    "nest19"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from an 1873 book, whose Gyrfalcon is the Norwegian bird: Norway’s main part, Finland and, for winter, the Netherlands’ main part (“Holland”). Lapland and the Dovre fjeld are not drawn: the map has no area of those names. European Russia is not filled: the book has the bird in the north of that land only “in all probability”. Filled for sentences of Wikipedia’s: Siberia (as Russia in Asia), Greenland, Iceland, Canada and Alaska, each whole.",
+   "key_sha256": "90bd9bf6fa3280b89cac79da607f52da66edd519fba1924bfa5889f551e157ed",
+   "note": "The note matches the map as described: Norway and Finland are filled from \"countries inhabited by the Gyrfalcon\" (filled as Breeds), and Holland from \"winter … appears in Holland\". Lapland and the Dovre fjeld are not drawn, Russia's north is hedged \"in all probability\", and Siberia, Greenland, Iceland, Canada and Alaska are filled for the cited Wikipedia sentences. The note only reports what the page does.",
+   "rests_on": [
+    "range3",
+    "range4",
+    "range3",
+    "range3",
+    "nest19",
+    "wp:lead/p1/s2",
+    "wp:Systematics_and_evolution/p2/s2",
+    "wp:Systematics_and_evolution/p2/s3",
+    "wp:Systematics_and_evolution/p4/s1",
+    "wp:lead/p1/s2",
+    "H:s",
+    "name21"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Norway, Lapland, and Finland”. The legend’s word rests on: “It habitually breeds in the three countries first mentioned”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3d0bc6d3eb347a5c5d93a86c5cb801ebc3e33f9e6c46efda1a5299320a8807a9",
+   "note": "Gould names Norway among the countries inhabited and says \"It habitually breeds in the three countries first mentioned\", which supports Breeds for Norway.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Finland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Norway, Lapland, and Finland”. The legend’s word rests on: “It habitually breeds in the three countries first mentioned”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1775527e178ba9360079a527f3fdd151eeeb8c90566176891e8693d30f045fc8",
+   "note": "Finland is one of \"the three countries first mentioned\" in which the bird \"habitually breeds\", so Breeds for Finland is carried.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “winter in more temperate latitudes; thus it is at that season that it appears in Holland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fe0757c79591f6a4875908b70108c9c0adc7347a42f63fc42644b3f37c63d24d",
+   "note": "\"winter in more temperate latitudes; thus it is at that season that it appears in Holland\" says the bird is in Holland in winter. Holland is an older, shorter name for the Netherlands; that it may mean only part of the country is allowed by the rule.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Siberia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d69ae79f873881ddb7fafe2f39b66c3790acb57022f388421ac37e0f6a2d0801",
+   "note": "\"breeds on ... the islands of […]\" names Siberia as a breeding place without a hedge. Siberia lies in Russia (in Asia).",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Greenland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Greenland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5f67ec2a554221c2447f53597f2e2ff3dbedf5f22117f8ec4638eb74c5656ec8",
+   "note": "\"Greenland gyrfalcons are […]...\" is a sentence about plumage. It names Greenland only in passing and does not say the bird lives there.",
+   "rests_on": [
+    "wp:Systematics_and_evolution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Iceland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Icelandic birds”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ef6fd46259fb42d3c0751e1ce76fa663f8697f396c1d0192b67da54fc7567970",
+   "note": "\"the Icelandic birds […]\" speaks of the colour of morphs. It names Iceland only in passing and says nothing of where the bird lives.",
+   "rests_on": [
+    "wp:Systematics_and_evolution/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the areas “Canada” and “Alaska” are filled and listed under “Lives”, for these words of Wikipedia’s: “Canada, Alaska”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c9899ad0c587001374581c1003ffe32dc552e45bf2f85e25535561da38fa5ddd",
+   "note": "\"sampled populations in ... Canada, Alaska, and Norway\" belongs to a sentence about a genetic study. It names these lands in passing and does not state that the bird lives there.",
+   "rests_on": [
+    "wp:Systematics_and_evolution/p4/s1"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "18d617349808d39a49837fb734bc3e830dab6540b77c384578f3d989374b5d5b",
+   "note": "\"remains on the […]\" gives the same status as Wikidata and no newer year.",
+   "rests_on": [
+    "wp:Threat_from_climate_change/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ade9881f33e2640aae9148a01e93d586d0250d4667cc77ebf76d3e0c1a264a8a",
+   "note": "\"it is not […]\" states no Red List status other than least concern and gives no year.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The world’s largest falcon",
+   "key_sha256": "7b487d78b7116a7b852371ae921107e257978d1802367cfd87eb77575009bef6",
+   "note": "The title matches \"The gyrfalcon is […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s6",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:lead/p2/s1",
+    "range6",
+    "H:s",
+    "size21"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8888cda0bc82c3df7fb1c92e3efd6aaf278837fdc59c4c3f0685abb19d61575c",
+   "note": "The title is borne out by what stands under it: the male and female weights, the 2,600 g female, the plumage that varies 'from all-white […]', and the 1873 book's 'darkest in colour, and somewhat the smallest in size'. It claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:Systematics_and_evolution/p2/s2",
+    "size21",
+    "name21"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually 2 to 4.",
+   "key_sha256": "cc6b80acdecb321760e086a878923d6c3369d8486bb63d57b2ec0e9499b5898c",
+   "note": "The line keeps the source's hedge: 'The clutch can […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The words only lead in to what the card prints, 'nest: wild', and claim nothing of their own.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "6a525490d39b5961e84ea0d06115dea5d04bd7e46eaf1a9fb8cea19a69fe7c0d",
+   "note": "The title is a general one over the bird's range: where it breeds ('breeds on the […]'), where it stays ('mainly a resident species'), where it winters ('appears in Holland', 'on sea ice') and where it wanders. Those grounds bear it out. The map's single fills are not judged here.",
+   "rests_on": [
+    "wp:Systematics_and_evolution/p2/s2",
+    "wp:Systematics_and_evolution/p2/s3",
+    "wp:Systematics_and_evolution/p4/s1",
+    "range3",
+    "habits1",
+    "wp:lead/p1/s2",
+    "range4",
+    "range3",
+    "range3",
+    "nest19",
+    "range3",
+    "habits1",
+    "range4",
+    "nest19",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Dietary_biology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "hunt1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In its account of the Norwegian bird, its Gyrfalcon, an 1873 book says that “this noble bird” was commonly used in “the palmy days of falconry” to catch “the Crane, the Wild Goose, and the Bustard”.",
+   "key_sha256": "f22272aaebf28b4929d99d6db8122f77cfbbfbcc7898d1aeb0c12f88089fc609",
+   "note": "The book heads its account “Norwegian or Gyrfalcon” and says “this noble bird” was “commonly employed to capture the Crane, the Wild Goose, and the Bustard” in “the palmy days of falconry”. The line follows these words and gives the right year and kind of source.",
+   "rests_on": [
+    "range6",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its feathers differ from place to place. Some birds are white all over, others dark grey-brown.",
+   "key_sha256": "d64e0a15cd7bcfcafaf671a3e3d3ba4e04b9daf93169dd85841f818c0bbf525d",
+   "note": "The ground says “plumage varies with […]”. The line gives the two ends of that range plainly and adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "For the book, Norway’s main part and Finland are filled whole, and the Netherlands’ main part for “Holland”. No other place is filled for the book.",
+   "key_sha256": "3f0fedf70367148ada07adefe717c87586fa010334165c0736b3bf656910d019",
+   "note": "The map fills Norway (main part) and Finland for the book's “Norway, Lapland, and Finland”, and the Netherlands (main part) for “appears in Holland” in winter. The only other fill, Russia in Asia, rests on Wikipedia's “Siberia”, so the line is right that nothing else is filled for the book.",
+   "rests_on": [
+    "range3",
+    "habits1",
+    "range4",
+    "nest19"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It breeds on Arctic coasts and tundra, and on the islands of the north of North America and Siberia. For the most part it stays there all year.",
+   "key_sha256": "a688e572343f81b89ac1ef1114d007370c9d82f130359277cb7bf223ba9d9ffa",
+   "note": "The ground says “breeds on the […]”. “For the most part it stays there all year” keeps the hedge “mainly”.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Early in the 2000s, peregrine falcons were seen moving north as Arctic summers grew milder, and competing with the gyrfalcon, which is larger but less aggressive.",
+   "key_sha256": "7797fd5267eff0594b002665900fc7ff26e409d6af1894970b452dd336b903f1",
+   "note": "The grounds say peregrines “were expanding their […]”, and that the gyrfalcon is “larger than the peregrine” but “less aggressive”. The line drops the cause rather than asserting it, which is no fault.",
+   "rests_on": [
+    "wp:Threat_from_climate_change/p1/s1",
+    "wp:Threat_from_climate_change/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from an 1873 book, whose Gyrfalcon is the Norwegian bird: Norway’s main part, Finland and, for winter, the Netherlands’ main part (“Holland”). Siberia is filled, as Russia in Asia, for a sentence of Wikipedia’s. Lapland and the Dovre fjeld are not drawn: the map has no area of those names. European Russia is not filled: the book has the bird in “the northern parts of Russia” only “in all probability”. Iceland and Greenland are not filled: the book names them for falcons it counts as other species. North America is not filled: the line below names no land of it.",
+   "key_sha256": "24646f3b6f9096ccd9889f58c79164d0c8452bd075986d37b7facff0a543b055",
+   "note": "The note matches the map's fills. It rightly says European Russia is left out because of the book's “in all probability”, and Iceland and Greenland because the writer regards those falcons “as distinct from each other”. Its claim that the map has no area named Lapland or Dovre fjeld agrees with “Named in the book, not drawn”, but the map's list of areas is not among the grounds, so I could not check that reason.",
+   "rests_on": [
+    "range3",
+    "range4",
+    "range3",
+    "range3",
+    "nest19",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "H:s",
+    "name21"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The world’s largest falcon",
+   "key_sha256": "662aadba2edeec4e75ee25ac96c3997771233b0af2431a58b981c2db7a0aed15",
+   "note": "Wikipedia says “the largest species […]” and “the largest falcon […]”, which carries the title.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s6",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:lead/p2/s1",
+    "range6",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "400999c28a3b4ced68349d943239f2e01991919af68483ee5cd0426a570642aa",
+   "note": "Under the title stand weights (805–1,350 g, 1,180–2,100 g, 2,600 g) and plumage colour, both from the grounds, so “Size and look” claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:lead/p1/s4",
+    "size21",
+    "name21"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "863b340fb5175c275b3e25d474eaadadc2fa0a9c3fc684fcb8936f96e19fbd0f",
+   "note": "Under the title stand the bird's range, breeding and wintering places, its wandering, and its winters on sea ice. “Where it lives” claims nothing beyond these.",
+   "rests_on": [
+    "range3",
+    "habits1",
+    "wp:lead/p1/s2",
+    "range4",
+    "range3",
+    "range3",
+    "nest19",
+    "range3",
+    "habits1",
+    "range4",
+    "nest19",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Dietary_biology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "No falcon in the world is larger. As in other falcons, the female is much bigger than the male.",
+   "key_sha256": "4205f107910bd3f6b3e349dcf02e11eff9c6c9e3be103d9548c400e51af4f163",
+   "note": "\"the largest falcon […]\" carries \"No falcon in the world is larger\". \"Like other falcons... the female much […]\" carries the second sentence.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco rusticolus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "The world’s largest falcon",
+   "key_sha256": "261a657275c2881862eedff16f02b4a42105789e4c5fe1485a546fbbba0e5af7",
+   "note": "The title rests on \"The gyrfalcon is […]\". It claims nothing more than that, and it fits the size figures and hunting-bird lines it stands over.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s6",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:lead/p2/s1",
+    "range6",
+    "H:s"
+   ]
+  }
+ ]
+}

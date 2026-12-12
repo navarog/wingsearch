@@ -1,0 +1,74 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals with the ligature Æ twice (NOVÆ-HOLLANDIÆ) and a hyphen, then a comma and 'Wagl.' in italics; second line 'Cockatoo Parrakeet.'",
+   "words": "NYMPHICUS NOVÆ-HOLLANDIÆ, Wagl. Cockatoo Parrakeet."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "First word in small capitals (THE) as type style; 'Fauna' with a capital.",
+   "words": "The interior portion of the vast continent of Australia may be said to possess a Fauna almost peculiar to itself, but of which our present knowledge is extremely limited."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "A small speck stands before 'great' in the second line (a stray mark, not a quotation mark). Semicolons after 'denizens' and 'sea'; 'Plate' with a capital.",
+   "words": "The beautiful and elegant bird forming the subject of the present Plate is one of its denizens; I have it is true seen it cross the great mountain ranges and breed on the flats between them and the sea; still this is an unusual occurrence, and the few there found compared to the thousands observed on the plains stretching from the interior side of the mountains, proves that they have as it were overstepped their natural boundary."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "Its range is extended over the whole of the southern portion of Australia, and being strictly a migratory bird, it makes a simultaneous movement southward to within one hundred miles of the coast in September, arriving in the York district near Swan River in Western Australia precisely at the same time that it appears on the Liverpool Plains in the eastern portion of the country."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "After breeding and rearing a numerous progeny, the whole again retire northwards in February and March, but to what degree of latitude towards the tropics they wend their way I have not been able satisfactorily to ascertain."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "It would appear to be more numerous in the eastern division of Australia than in the western."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Figure 1839; 'apple-tree' with hyphen; 'Angophora' in italics in brackets.",
+   "words": "During the summer of 1839 it was breeding in all the apple-tree (Angophora) flats on the Upper Hunter, as well as on all similar districts on the Peel, and other rivers which flow northwards."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "'breeding-season' with hyphen.",
+   "words": "After the breeding-season is over it congregates in immense flocks before taking its departure."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'circum-stance' is divided at a line end; 'gum-trees' with hyphen; a small speck stands above the comma after 'water'; semicolon after 'existence'.",
+   "words": "I have seen the ground quite covered by them while engaged in procuring food, and it was not an unusual circumstance to see hundreds together on the dead branches of the gum-trees in the neighbourhood of water, a plentiful supply of which would appear to be essential to its existence; hence we may reasonably suppose that the interior of the country is not so sterile and inhospitable as is ordinarily imagined, and that it yet may be made available for the uses of man."
+  },
+  "habits3-1": {
+   "same": true,
+   "words": "When roused from the ground it flies up into the nearest tree, almost invariably selecting a dead branch, upon which it frequently perches lengthwise."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "Its form admirably adapts it for terrestrial progression, hence it is enabled readily to procure the seeds of the various grasses, upon which it almost solely subsists."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "It breeds in the holes of gum and other trees growing on the flats and in the neighbourhood of water."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'three quarters' without hyphen, as given.",
+   "words": "The eggs are white, five or six in number, one inch long by three quarters of an inch broad."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Semicolons, commas and hyphens (ear-coverts, tail-feathers, lead-colour) as given.",
+   "words": "The male has the forehead, crest and cheeks lemon yellow; ear-coverts rich reddish orange; back of the neck, two centre tail-feathers, and the external margins of the primaries brownish grey; back, shoulders, all the under surface and outer tail-feathers greyish chocolate brown, the shoulders and flanks being the darkest; a white mark extends from the shoulders lengthwise down the centre of the wing; irides dark brown; bill bluish lead-colour, lighter on the under side of the lower mandible; legs and feet bluish grey."
+  },
+  "habits5-1": {
+   "same": true,
+   "note": "'cage-bird' with hyphen.",
+   "words": "As a cage-bird this species is particularly interesting, becoming readily domesticated, playful and amusing."
+  }
+ }
+}

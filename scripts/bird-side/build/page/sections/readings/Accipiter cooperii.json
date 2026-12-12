@@ -1,0 +1,1194 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This hawk is known as a bold, aggressive hunter. It hunts mostly birds, small to middle-sized ones; small mammals are common prey too, and reptiles now and then.",
+   "key_sha256": "6e103f68f4875573da577ae7e2efb6ab469c40098151433ff8877bee027c7c76",
+   "note": "The grounds say \"bold and aggressive predators\" and \"primarily hunts small […]\". \"Mostly\", \"common\" and \"now and then\" keep each hedge.",
+   "rests_on": [
+    "wp:Hunting_methods/p1/s1",
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "kills",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds one hawk kills a year, an estimated average: 700 birds",
+   "key_sha256": "3ec3cfe55b1fbf194a948bc6d5cb04af04a479be4375efa90db81bc8a542e6c5",
+   "note": "The grounds say \"is estimated to […] … 700 birds a year\". The line keeps both the estimate and the average.",
+   "rests_on": [
+    "wp:Predation_rates_and_passerines/p1/s3"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book counts it among the common “chicken” hawks and calls it:",
+   "key_sha256": "5961463a0ef43b97c22e1eb24b8f42886662eef63eb712ab8c59871bf2807ef7",
+   "note": "The 1903 Coues Key says \"one of the common “chicken” Hawks, and a fellow of great audacity and prowess\". The line only leads into that quote and names the right kind of source and year.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length: 35–46 cm",
+   "key_sha256": "0b4befe907011804da50042f21cd1214c76cb5b1e52e2dadf49901b319441fc1",
+   "note": "The grounds say \"can vary from […] … in males\" of full-grown birds. Number, unit and sex all match.",
+   "rests_on": [
+    "wp:Size/p3/s4"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s length: 42–50 cm",
+   "key_sha256": "8d1fa4efae4236dc89191f6453320705a5d78edbde2c6b337b1ed549fa8c1983",
+   "note": "The grounds say \"42 to 50 cm … in females\" of full-grown birds. Number, unit and sex all match.",
+   "rests_on": [
+    "wp:Size/p3/s4"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wings, spread: 62–99 cm",
+   "key_sha256": "061bb28e6feac61791e40d33d4f330bf9587bd8f102b07800a728e1d31c116f1",
+   "note": "The grounds say \"Wingspan may range […]\". The figure is the wingspan and gives the same span; leaving out the average is no fault.",
+   "rests_on": [
+    "wp:Size/p3/s5"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "bigger",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is considerably larger than the male. Generally a male is about as big as a small crow, and a female as big as a large one.",
+   "key_sha256": "0166a271ec84b75f8028ecaca075d0014d6f0b461127d43adb4c70e1109b2a22",
+   "note": "The grounds say \"females being considerably […]\" and \"Generally … males about the […]\".",
+   "rests_on": [
+    "wp:Size/p1/s1",
+    "wp:Confusion_species/p1/s6"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird may be blue-grey or brown-grey above, and usually has a cap of blackish-brown feathers. Underneath it is whitish, thickly barred with reddish brown to cinnamon.",
+   "key_sha256": "87b25ef17e0aa9432e8467b28f8fdba49e6d45790b799c3aadd452b3c94887d0",
+   "note": "The grounds say \"may be a […]\" and \"whitish base color […]\". The hedges \"may\" and \"usually\" are kept.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A 1903 book says the crown of the adult is usually noticeably darker slate than the back.",
+   "key_sha256": "34327cbc9b6115cb861ce264ce910759e0cbaf5657ff34da38a177cd8f43a925",
+   "note": "The book says \"crown of adult usually appreciably darker slate than back\", but only within a list headed \"The chief differences are:\". It is on p. 659, while the Cooper's account is cited at p. 661, so the grounds do not show which bird the list describes or what it is set against.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "eyes",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eyes change with age: yellow in young birds, light orange to red in grown ones. Males typically have the darker eyes.",
+   "key_sha256": "ffa0368ac3a45f24abd1c5fc90a8717b3e32ffb7a5ede9ee66d450699adc0aed",
+   "note": "The grounds say \"Adults' eyes range […]\". \"Change with age\" only restates the contrast between young and adult.",
+   "rests_on": [
+    "wp:Description/p7/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends to live in temperate forest of several kinds: woods of trees that drop their leaves, and mixed woods. It may also be found in some forests of conifers alone.",
+   "key_sha256": "9b31c43b5cadd9b6a9095f56a5d7b3b4df957225202e2cef3c65541d1fa4cd26",
+   "note": "Matches 'tend to occur […]' and 'may further may […]'. The hedges 'tend' and 'may' are kept.",
+   "rests_on": [
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In thicker forest it tends to prefer having roads, clearings, waterways and forest edges within easy reach. The edges tend to matter especially: they are its best hunting grounds.",
+   "key_sha256": "6d3b3a9b9966627c0b1c6f063a4fa462afee7c9428d52c9bb0f2151e8a81e590",
+   "note": "Matches 'In denser forest […]' and 'Forest edges, in […]'.",
+   "rests_on": [
+    "wp:Habitat/p2/s1",
+    "wp:Habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People once thought it avoided towns. Now it is fairly common in cities and suburbs and even nests there. Cities give it plenty to hunt: doves and pigeons, for example.",
+   "key_sha256": "d162fb9f2f9b061f1ba2b5eb0ad7838a52c2ad386e24854e25f7c9f17458687a",
+   "note": "Matches 'once thought to […]' and 'Cities provide plenty […]'.",
+   "rests_on": [
+    "wp:Habitat/p5/s4",
+    "wp:Habitat/p5/s5",
+    "wp:Habitat/p5/s7"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "eat-b",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Birds, of all its food: about 71.1%",
+   "key_sha256": "a3c466bb5c2e56bda73b6cbad4d268ac266c65e1825064d26d3b0b0695075d7d",
+   "note": "The sentence gives this as 'One estimate is […]'. The line keeps 'about' but drops that it is only one estimate, and states it as a plain fact of 'all its food'.",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s6"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "eat-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Mammals: 17.9%",
+   "key_sha256": "b0cb4a6c4f23acf1ed7b4890bb094dee7dd5f36a34504086a8f2f38e57c01724",
+   "note": "The sentence's '17.9% mammals' stands under 'One estimate' and the 'about' that heads the list. The line gives a bare 17.9% with neither hedge.",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s6"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "eat-r",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Reptiles: 8.9%",
+   "key_sha256": "667ec8db18a89fc35ca724a8fd907b6b7892c7b790a92581a3d8bf6645746a86",
+   "note": "The sentence's '8.9% reptiles' stands under 'One estimate' and the 'about' that heads the list. The line gives a bare 8.9% with neither hedge.",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s6"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In most areas birds are by far its main prey. It is known to take well over 250 kinds of bird.",
+   "key_sha256": "8d770a7a29184cb26f9417d85903298aa90f377827354825c1cc82cfc530f868",
+   "note": "Matches 'Birds are by […]' and 'considerably over 250 […]'.",
+   "rests_on": [
+    "wp:Predation_rates_and_passerines/p1/s1",
+    "wp:Predation_rates_and_passerines/p1/s2"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The prey reported most widely appears to be the American robin. The common starling may come a close second, and a woodpecker, the northern flicker, is about third.",
+   "key_sha256": "7c0c428e10f21ea75b27440d86493f58554d03535e40bf2046c165b206da75f3",
+   "note": "'appears to be […]' and 'about the third […]' are carried. But 'a close second' adds closeness: the grounds say only that the starling 'may be' the 'closest rival […]'.",
+   "rests_on": [
+    "wp:Predation_rates_and_passerines/p1/s10",
+    "wp:Predation_rates_and_passerines/p1/s14",
+    "wp:Columbids_and_woodpeckers/p2/s1",
+    "wp:Columbids_and_woodpeckers/p2/s2"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "false",
+   "line": "Eggs in a clutch: about 3–5 eggs",
+   "key_sha256": "924593c8916fab89b64c7c880c53f7ad3b2dea66119b1ee4c8eb94fefe6278bb",
+   "note": "The sentence says 'Often about 3 […]'. The line drops the hedge 'Often'.",
+   "rests_on": [
+    "wp:Eggs/p1/s13"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 34–36 days",
+   "key_sha256": "f632445576948192802a1a9d8b9107de70129febb5d91f869cfec3db3fa79c85",
+   "note": "Matches 'Incubation lasts for […]'. The line leaves out 'sometimes may be […]', which is an omission, not a fault.",
+   "rests_on": [
+    "wp:Parental_behavior/p1/s6"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a bulky platform, nearly always made of sticks and often lined with bark or bits of greenery. It often sits between 8 and 15.1 metres up, on a level branch near the trunk or in the tree’s main fork.",
+   "key_sha256": "106ba9c78cc724a7e4c73a49cc2c20023d0df01a24759e315295e14dd5cbbb5f",
+   "note": "The grounds say \"sticks are almost […]\", nests are \"often lined… with bark or […]\", and they are \"often located […]\". The line keeps every hedge.",
+   "rests_on": [
+    "wp:Nest/p1/s1",
+    "wp:Nest/p1/s4",
+    "wp:Nest/p1/s5",
+    "wp:Nest/p1/s8"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book adds that it often makes use of the nest of some other hawk, or of a crow.",
+   "key_sha256": "5e4d0ae1f28bf568449604729e9badb7d73d53b213e81cf7828874437329a326",
+   "note": "Coues 1903 says \"the nest of some other Hawk, or of a Crow, is often utilized\". The kind of source and the year match the grounds.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs are smooth. They are pale sky blue at first and fade to a dirty white.",
+   "key_sha256": "a606866b9d0d9b793817b02eb5e509621dd48f442fd7eb206aa89d3ebc771f0b",
+   "note": "The grounds say \"pale sky blue […]\".",
+   "rests_on": [
+    "wp:Eggs/p2/s13"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls their ground colour bluish-white, and says the marks, where there are any, are usually faint drab blotches that are easy to overlook.",
+   "key_sha256": "b6599559fc5e9d3e0198407c94b135d08737cca74ffe9febe5692dce83fa056c",
+   "note": "Coues 1903 says \"The ground is bluish-white… if marked, it is usually with faint… blotches of drab, liable to be overlooked\". Leaving out the more strongly spotted specimens is an omission, not a fault.",
+   "rests_on": [
+    "eggs1",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A hunting hawk that sees birds as it flies does not go straight at them. It circles round to trees and bushes that are at hand, often sits a moment or two on a perch, and only then attacks.",
+   "key_sha256": "ad76cb52b07a0d4eef8d0829a8a3e922695fc0d54ccd91e7297ff940b9ec11c9",
+   "note": "The grounds say \"does not fly […]\".",
+   "rests_on": [
+    "wp:Hunting_methods/p2/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It catches many birds that happen to fly round the very tree in which a hawk sits unnoticed.",
+   "key_sha256": "4c8930e8bf09422e12d4f5967b063527f9c13322c8c44427af28c178780791a1",
+   "note": "The grounds say \"Many birds are […]\".",
+   "rests_on": [
+    "wp:Hunting_methods/p2/s6"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may follow its prey right into cover, or chase it from bush to bush. Sometimes it catches rabbits in a chase along the ground, part run and part flight.",
+   "key_sha256": "13690a9cea3151522d3ae974656271351336204e35e2a371474cbc28b74503f6",
+   "note": "The grounds say \"may chase prey […]\" and \"sometimes capture rabbits […]\". The line keeps both hedges.",
+   "rests_on": [
+    "wp:Hunting_methods/p2/s8",
+    "wp:Hunting_methods/p3/s2"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it is not breeding, it generally keeps silent.",
+   "key_sha256": "ff55b1f4f83db312d40a9c8fec09c88a4dc19ba2038a455c4f965ed0b4087de5",
+   "note": "The grounds say \"Generally, Cooper's hawks […]\".",
+   "rests_on": [
+    "wp:Voice/p2/s5"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole",
+   "key_sha256": "a69f8bc80a90acac876716c7ed26fd1ea359c249c5c840d5872a1db724f5dc4c",
+   "note": "The only ground is Coues's \"Temperate N. Am. at large, and southward\". Nothing in the grounds shows that a ruling of 7 Dec 2026 exists. Filling Canada whole also takes in land that is not temperate, so the grounds cannot carry this line.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says “Temperate N. Am.”: the temperate part of North America. For those words the map fills Canada and the main part of the United States, each whole, which is more land than the book means. Its “and southward” is a direction and is not drawn.",
+   "key_sha256": "19171e2279256337822d3bc98062dd9ec4d7abcb57acad6987e09e8e0b935c1a",
+   "note": "The legend gives \"Temperate N. Am.\" as filling Canada and the United States (main part), and the map lists \"and southward\" as \"Named in the book, not drawn\". The line rightly says this is more land than the book's \"Temperate N. Am.\" means.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds from the south of Canada down to the north of Mexico. At some time of the year it can be found in every one of the contiguous states of the United States, except in the northernmost part of Maine.",
+   "key_sha256": "53ccb6f9e38506bd48a0717bb6bb7c0ae36e0611d23c1987c9ec76aebfdc00c5",
+   "note": "Matches 'breeding range extends […]' and 'across the entirety […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it is common all over Mexico, the Yucatán Peninsula excepted. In Central America it is found in Guatemala, and in Honduras and Nicaragua near their borders.",
+   "key_sha256": "8f8dc174f8fd13824dc026d8ac6da9e0d20fa1c6182144249e819e5206ef34be",
+   "note": "Matches 'common through all […]' and 'Guatemala and the […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only some of these hawks migrate. Those of the north tend to travel most; elsewhere they largely or partly stay put.",
+   "key_sha256": "3c09e838772ff58bbbf1f2e26b00a9f75ee662b25e06ed34eb86e18cf5f3e86b",
+   "note": "'Partial migrants' is rendered as 'only some migrate', and 'most migratory in […]' is kept with its hedges.",
+   "rests_on": [
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Between 1925 and 1957 many of these hawks were shot, poisoned or trapped, which the law then allowed. Much of the anger against it arose because it hunts quail and other gamebirds, which human hunters wanted for themselves.",
+   "key_sha256": "81ca97271db7b8fece3c64a548fa8036904ecbd365d26228531ecf9623a57212",
+   "note": "'Legalized direct persecution […]' and 'estimated at 12 […]%' shot support 'many were shot, poisoned or trapped, which the law then allowed'. The gamebird sentence matches 'hunting of gamebirds […]'.",
+   "rests_on": [
+    "wp:Historic_status/p1/s3",
+    "wp:Historic_status/p1/s4",
+    "wp:Historic_status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Late in the 1960s the government gave it protection, and people then hunted it less.",
+   "key_sha256": "d546ea160e640bf2884830cd5215b0e9609941988b749f11b629e0524538e736",
+   "note": "Matches 'Human hunting of […]'.",
+   "rests_on": [
+    "wp:Historic_status/p1/s10"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the 1960s into the 1970s its breeding went less well, almost certainly in step with people’s use of chemical poisons, mostly DDT. Eggshells were measured to be around 7% thinner on average.",
+   "key_sha256": "d1d6b8ed2176dd9e1711b137feddcb4b7f43a4b34cf8d7f08f7c45786f331303",
+   "note": "Matches 'in the 1960 […]' and 'measured to average […]%'.",
+   "rests_on": [
+    "wp:Historic_status/p2/s1",
+    "wp:Historic_status/p2/s4"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After DDT was banned in North America, its numbers shot up through the 1980s and the 1990s, and in the end were thought to level off.",
+   "key_sha256": "3603052cd5ea3a5c7eecee98d40bedc00d542eb195c73eae14923c9f09b16493",
+   "note": "Matches 'Subsequent to the […]'.",
+   "rests_on": [
+    "wp:Historic_status/p2/s9"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada and the United States together are thought to hold around 800,000 of these hawks today. As of 2024 the number is going up.",
+   "key_sha256": "2810c76d1c230edf2e3a9308cb4b3383aefccae81c1c2f04e59f019531c6eb33",
+   "note": "Matches 'thought to number […]' and 'population is increasing […]'.",
+   "rests_on": [
+    "wp:Current_status/p1/s2",
+    "wp:lead/p6/s2"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it hunts bats it can follow every twist and turn, and it may catch one on as many as 90% of its hunts.",
+   "key_sha256": "aac5906e70cb27ac41e4cde5467f889b9632e4fa6cc3ec2ecd27366a2e2ddd40",
+   "note": "Matches 'can follow all […]', with the hedges kept as 'may' and 'as many as'.",
+   "rests_on": [
+    "wp:Hunting_methods/p3/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hummingbirds are all but safe from this hawk, because they are so nimble themselves. In California some were seen to gain by nesting close to it: few of their enemies come near while the hawks are about.",
+   "key_sha256": "40f15d04c504337bcc1919ec7b8d5f266fc895138909e84330c1c2c116482c37",
+   "note": "Matches 'essentially immune to […]'.",
+   "rests_on": [
+    "wp:Predation_rates_and_passerines/p3/s14"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several times, young hawks have been reported lying back-down on a branch, apparently to sun themselves. It is a rare thing to see.",
+   "key_sha256": "a6673d58f4d4b3910bf617266be236a67de0cf81319eba1e397d3544a3a8fea1",
+   "note": "The source has \"Although a rare […]\". The line keeps \"apparently\" and the rarity, and only drops the rare ground case.",
+   "rests_on": [
+    "wp:Behavior/p1/s5"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Charles Lucien Bonaparte named the species in 1828. He chose the name to honour William Cooper, a friend of his who studied birds too.",
+   "key_sha256": "d2319bf151a319ddc1aa10b3835db5837dc23a1c1178e646b63a6a48c91fb910",
+   "note": "The source has \"named in 1828 […]\".",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has had many other names: swift hawk, striker, quail hawk, hen hawk, flying cross, chicken hawk and big blue darter. Many of its names point to the great agility with which it hunts prey that is large or hard to catch.",
+   "key_sha256": "9d6b3839899ac29ef3c19271749503750751e30875d59622d4626ca31e48b9ea",
+   "note": "The seven names match the source's list. \"refer to their […]\" carries the second sentence, which keeps \"Many\".",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book heads its account “Cooper’s Hawk” and adds two more names: Chicken Hawk and Big Blue Darter.",
+   "key_sha256": "04cdf35dc9aff71a212a9133146048ff8328c848c38fb74ecd766472a63b5a2d",
+   "note": "Coues 1903, p. 659, gives \"Cooper’s Hawk. Chicken Hawk ... Big Blue Darter.\" Leaving out that Chicken Hawk is shared with Buteo is an omission, not a fault.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Formerly its genus was Accipiter. After a study of 2024 that genus was split into six, and Wikipedia’s article now writes the name Astur cooperii.",
+   "key_sha256": "4457f4d9e29267830344aef51fd2b60e5ebe0dd2f5eb572c8b73729bcd00ea7a",
+   "note": "The grounds have \"formerly placed in […]\", the 2024 study, \"Accipiter was divided […]\" and the article's \"(Astur cooperii)\". The split is given as the study's outcome, so \"after\" is carried.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The lengths are of full-grown birds. From tip to tip the wings average around 84 cm.",
+   "key_sha256": "8fe39641c3bcb973a722ee637845ecf49a1cf43eb44f383e775f7d566bdedf67",
+   "note": "The source has \"Total length of […]\" and \"Wingspan ... with an average […]\". \"From tip to tip the wings\" is a plain word for wingspan, and \"around\" is kept.",
+   "rests_on": [
+    "wp:Size/p3/s4",
+    "wp:Size/p3/s4",
+    "wp:Size/p3/s5"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A dove stands for “pigeons and doves”, a rat for “small mammals”, a snake for “reptiles”.",
+   "key_sha256": "3b634261a83b84f13e387bb6b37066795d461780431bda67ff02e5b222401c5f",
+   "note": "The labels \"pigeons and doves\", \"small mammals\" and \"reptiles\" are the article's words. The pictures are lorc/dove, delapouite/rat and lorc/snake, each held as a stand-in.",
+   "rests_on": [
+    "wp:Habitat/p5/s7",
+    "wp:lead/p4/s1",
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "One estimate, for the whole world. The 2.1% left over is other prey.",
+   "key_sha256": "d5aadf68401530cda0a2067f17698724397403a15f79b55c45d06698ad683a1b",
+   "note": "The source has \"One estimate is […] ... 2.1% other prey\".",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s6",
+    "wp:Prey_spectrum/p1/s6",
+    "wp:Prey_spectrum/p1/s6"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “and southward”, and the map does not draw it: a direction: the book does not say how far south, and names no land there.",
+   "key_sha256": "a2ece017702e43c75b25c8b6e711d5124b02d0ec1f468e074e7d6b41680b5539",
+   "note": "In the book, \"Temperate N. Am. at large, and southward\" is only a direction, with no land named and no limit. The map lists it as named, not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada and the main part of the United States are each filled whole for a 1903 book’s “Temperate N. Am.”. That is more land than the lines below name: the first has the bird breeding from the south of Canada, not all over it. Mexico and Guatemala are filled for sentences of Wikipedia’s. Honduras and Nicaragua are not filled: the second line names only places near their borders.",
+   "key_sha256": "f85ee1db70e00e578941a8a1ed4b30ff8f42f16572c1c9a367dd73fafd1f2ed5",
+   "note": "The map fills Canada and the US for the book's \"Temperate N. Am.\", while Wikipedia has breeding \"from southern Canada […]\". Mexico and Guatemala rest on Wikipedia sentences, and Honduras and Nicaragua appear only as \"the border regions […]\" and are unfilled.",
+   "rests_on": [
+    "range1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate N. Am.”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a65cf15101d9fe4f0bd81316b1cace905948d8a9116a222ff47dce6ef7aad921",
+   "note": "The book says the bird is found in \"Temperate N. Am. at large\", and the ruling of 7 Dec 2026 fills Canada whole for those words. The book means only the temperate part, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate N. Am.”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0e4ab08ab9b78acb762caad4d703c9f4f696ea82b5300569b3e47a9f701dfd4f",
+   "note": "The book says the bird is found in \"Temperate N. Am. at large\", and the ruling of 7 Dec 2026 fills the main part of the United States whole for those words. The book means only the temperate part, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "8cdd055f6456ce2880d82a1aa2da9ba0ac55983d04535f20a47fde8e3a056137",
+   "note": "\"found from southern […]\" gives Mexico as the southern end of the range where the bird is found, so the sentence carries \"Lives\" there.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Guatemala” is filled and listed under “Winters”, for these words of Wikipedia’s: “Guatemala”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "64a8b0c49e87bde7fe0d22bf1a151dc00971f486693f69e39d60b196a1aafed2",
+   "note": "\"Wintering Cooper's hawks … with Central American […]\" says, without a hedge, that wintering birds occur in Guatemala.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e926056d3130d6c60a125efea4e8facba5435877853609aeb9c121efb5764b70",
+   "note": "The sentence speaks only of bird strikes and translocation near airports and states no Red List status or year.",
+   "rests_on": [
+    "wp:Potential_threats/p2/s6"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ffab78c5d7bd7657a603830b5fd6805bea0b1b1b1d1cb1780554ab79f15cf42d",
+   "note": "\"state-endangered\" in […] is a status on a state's list, not a Red List status, and the sentence gives no other Red List status of the bird.",
+   "rests_on": [
+    "wp:Potential_threats/p3/s4"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e3e8fe13e54c04e0d9f83a9eb68376ba71cbbc1c89e19912e5d6b2b5be280875",
+   "note": "\"threatened species\" refers to the prey birds, not to Cooper's hawk, and the sentence gives no Red List status of the hawk.",
+   "rests_on": [
+    "wp:Threat_to_conservation_dependent_species/p1/s6"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bold hunter of birds",
+   "key_sha256": "b1b14049568214ee6fa1c986d1202810a9182db526d99712842b033a1b4973c1",
+   "note": "\"known as bold […]\" and \"primarily hunts small […]\" carry the title, and nothing under it goes past its grounds.",
+   "rests_on": [
+    "wp:Hunting_methods/p1/s1",
+    "wp:lead/p4/s1",
+    "wp:Predation_rates_and_passerines/p1/s3",
+    "range1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "7f2589580bc8a18dc794e1250f13fa513fe1458352ed6a7a60c23c88dd2fc677",
+   "note": "Everything under the title is length, wingspan, size relative to crows, colour and eye colour, each matching its grounds, including the hedges \"may\", \"usually\" and \"typically\".",
+   "rests_on": [
+    "wp:Size/p3/s4",
+    "wp:Size/p3/s4",
+    "wp:Size/p3/s5",
+    "wp:Size/p1/s1",
+    "wp:Confusion_species/p1/s6",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s4",
+    "look1",
+    "wp:Description/p7/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often so many, Wikipedia’s article says.",
+   "key_sha256": "ac18748ae1e8a4dde0a08fe722509db95af53986dd4dc09321e21712e34561c4",
+   "note": "\"Often about 3 […]\" carries \"Often so many\", and the line correctly names Wikipedia's article as its source.",
+   "rests_on": [
+    "wp:Eggs/p1/s13"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "ba3b11bf438ef33084e13c64efa1dc692933f6342238f5465dd92085bcba4a19",
+   "note": "The ground cites Elliott Coues, Key to North American Birds, vol. 2, 1903, a book of 1903, and the quoted line \"Three or four eggs are the usual nest-complement\" is its words.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes it may be as few as 30 days.",
+   "key_sha256": "9d1adedec0241d357863159262c063e340c5f86b3bb144bd699e682cc4a03986",
+   "note": "The source says \"sometimes may be […]\", and the line keeps both \"sometimes\" and \"may\" with the same figure.",
+   "rests_on": [
+    "wp:Parental_behavior/p1/s6"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", which is what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual call, in Wikipedia’s words",
+   "key_sha256": "12733b5182b5e9463ca4858bedb3c245f0dd1515b9f3ee58a550736ea212f63e",
+   "note": "\"The typical call […]\" carries \"Its usual call\", and the block below is Wikipedia's own words.",
+   "rests_on": [
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How it hunts, and its voice",
+   "key_sha256": "08bd81c7df0d539959a70ac0de7bc2730df905ed4696e737d5f6ebb091b404b7",
+   "note": "The part holds hunting sentences (circling to trees, chasing into cover, capturing rabbits) and voice sentences (the keh-keh-keh call, silence outside the breeding season), so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Hunting_methods/p2/s1",
+    "wp:Hunting_methods/p2/s6",
+    "wp:Hunting_methods/p2/s8",
+    "wp:Hunting_methods/p3/s2",
+    "wp:Voice/p1/s2",
+    "wp:Voice/p2/s5"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A 1903 book, listing this hawk’s chief differences, has the crown of the adult usually noticeably darker slate than the back.",
+   "key_sha256": "475093580a01838811ac022c149970f1dfea8153fd85b5e81eac2e13253c97a4",
+   "note": "The grounds give Coues, Key to North American Birds, vol. 2, 1903, with \"The chief differences are: crown of adult usually appreciably darker slate than back\". \"Noticeably\" is a plainer word for \"appreciably\", and \"usually\" is kept.",
+   "rests_on": [
+    "H:s",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "eat-b",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Birds, by one estimate: about 71.1%",
+   "key_sha256": "42249d819dad3e82b4cc72b6a7fa7d0eb60f47a6734d51301bbec5bcb9a0fe00",
+   "note": "The source says \"One estimate is […]\". The figure, the hedge and the estimate framing are all kept.",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s6"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "eat-m",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Mammals, about, by that estimate: 17.9%",
+   "key_sha256": "e49b2bce943235abc7f06cc6d79d361cfa1fe029c98dbdc6d12ba9814486ae7c",
+   "note": "The same sentence gives \"17.9% mammals\" within the \"about\" estimate, so the figure and the hedge match.",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s6"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "eat-r",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Reptiles, about, by that estimate: 8.9%",
+   "key_sha256": "deb3812a2591d8081a73de73acdd8a42f5ea3b7168ddc7231713a535dc1eff3e",
+   "note": "The same sentence gives \"8.9% reptiles\" within the \"about\" estimate, so the figure and the hedge match.",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s6"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "food2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The prey reported most widely appears to be the American robin. The common starling may be its closest rival, and a woodpecker, the northern flicker, is about third.",
+   "key_sha256": "df421b215772db173a3c3a7ac5c8c528db2b5a0c011e9c8345e0af5bf6b7063c",
+   "note": "The line keeps each hedge of the source: \"appears to be […]\", \"closest rival... may be the […]\", and the northern flicker \"being about the […]\".",
+   "rests_on": [
+    "wp:Predation_rates_and_passerines/p1/s10",
+    "wp:Predation_rates_and_passerines/p1/s14",
+    "wp:Columbids_and_woodpeckers/p2/s1",
+    "wp:Columbids_and_woodpeckers/p2/s2"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "“Temperate N. Am.” names no land of the map’s set. By a ruling of the map’s owner (7 Dec 2026), Canada and the main part of the United States are filled for it, each whole: more land than the book means",
+   "key_sha256": "109a1614df49c28a2161156dcfa4d1005f0c3effc02c1a2d7866ed6bf6e0adfe",
+   "note": "\"Temperate N. Am. at large\" is a continent-wide phrase and names no country or subunit. The line openly says the fill covers more land than the book means. The 7 Dec 2026 ruling does not appear in the grounds, so it is taken as the page's stated rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The estimate is for the whole world. The 2.1% left over is other prey.",
+   "key_sha256": "1c4cbfb601719e0f198f1f547337122195c11165000feb5d13d11dd93787f63d",
+   "note": "\"globally\" carries \"for the whole world\", and the sentence gives \"2.1% other prey\".",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s6",
+    "wp:Prey_spectrum/p1/s6",
+    "wp:Prey_spectrum/p1/s6"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate N. Am.”. The legend’s word rests on: “Temperate N. Am.” names no land of the map’s set. By a ruling of the map’s owner (7 Dec 2026), Canada and the main part of the United States are filled for it, each whole: more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b51878a15c95b648e7b912e9b7e0d9545d0dbb9bed1ecc1ada413dfe4c85fa6b",
+   "note": "Judged by the named ruling. The book says the bird is found in \"Temperate N. Am. at large\", which supports \"Lives\". Canada filled whole is more than the book's temperate zone, but the ruling allows this.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate N. Am.”. The legend’s word rests on: “Temperate N. Am.” names no land of the map’s set. By a ruling of the map’s owner (7 Dec 2026), Canada and the main part of the United States are filled for it, each whole: more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bb17bfff9d1e287a2b51424d2fd46cc923c6dedab938a691d68dc38bab02d931",
+   "note": "Judged by the named ruling. The book says the bird is found in \"Temperate N. Am. at large, and southward\", which supports \"Lives\" for the main part of the United States.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c8d49d7c40ca293d3cfbaf2eb044dadb8ade9708972a57ae88ab3f397a4dd0a4",
+   "note": "The title fits what stands under it: lengths, wingspan, the size difference between the sexes, plumage, the 1903 crown note and eye colour. It claims nothing beyond these.",
+   "rests_on": [
+    "wp:Size/p3/s4",
+    "wp:Size/p3/s4",
+    "wp:Size/p3/s5",
+    "wp:Size/p1/s1",
+    "wp:Confusion_species/p1/s6",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s4",
+    "H:s",
+    "look1",
+    "wp:Description/p7/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch",
+   "key_sha256": "ed6bccbfd5dfe324dc7b431efb53a7e21ee4e7480d6c66ecea06b6a491a340cd",
+   "note": "The sentence says \"Often about 3 […]\". It is about the laying interval and never uses \"clutch\", so it is unclear whether it gives the clutch size that the label \"Eggs in a clutch\" claims.",
+   "rests_on": [
+    "wp:Eggs/p1/s13"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "c2b929d367ed18aa1c959bf09b202116dfe2febce96c0a863551aa9ad883d38e",
+   "note": "The label 'Eggs in a clutch' names what the figure measures: 'The clutch size […].' The hedges 'averages' and 'about' stay in the figure it stands over, so the label claims nothing more.",
+   "rests_on": [
+    "wp:Eggs/p1/s11"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "“Temperate N. Am.” names the temperate part of a continent and no land of the map’s set. The map fills Canada and the main part of the United States for it, each whole, and no other land of the continent: more land than the book means",
+   "key_sha256": "98c2fcd182ac1cc27a4998eefff6e5148833ee8854ac0bf369eedab2cea62cb2",
+   "note": "The book's words \"Temperate N. Am. at large, and southward\" name a part of a continent and no country or subunit of the map's set. Filling Canada and the United States whole is more land than \"temperate\" covers. The line says this plainly and claims nothing the grounds do not carry.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "620",
+   "verdict": "false",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate N. Am.”. The legend’s word rests on: “Temperate N. Am.” names the temperate part of a continent and no land of the map’s set. The map fills Canada and the main part of the United States for it, each whole, and no other land of the continent: more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1eeb9d22e6ceda7737a8c537b7ef5aa8d49cc0560ed96afc404a3c7b1fe70e59",
+   "note": "\"Temperate N. Am.\" names a continent's temperate part, not Canada or any older or shorter name for it. Under the page's rule the book's words must hold the name of an area of the map, so this does not carry filling Canada under \"Lives\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "620",
+   "verdict": "false",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate N. Am.”. The legend’s word rests on: “Temperate N. Am.” names the temperate part of a continent and no land of the map’s set. The map fills Canada and the main part of the United States for it, each whole, and no other land of the continent: more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ed0dffecde5d90705da4ffe4f4473a0597487f5d0873150632db0adf7f49b3cc",
+   "note": "\"Temperate N. Am.\" does not name the United States or any older or shorter name of that land. It names a continent's temperate part, so the book's words do not hold the name of this area and the fill under \"Lives\" is not carried.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "“Temperate N. Am.” names the temperate part of a continent, and the map’s set has no area for that part. For such words this page’s maps do not go by a name: they fill Canada and the main part of the United States, each whole, and no other land of the continent. That is more land than the book means",
+   "key_sha256": "7ced157d794d5c01029758e5a59af6c45fcad75ac98782fea189d5ab9b3a2fa6",
+   "note": "The book says only “Temperate N. Am. at large, and southward”. The line rightly calls this the temperate part of a continent, not a land of the map's set, and owns that filling Canada and the United States whole is more land than the book means.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "621",
+   "verdict": "false",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate N. Am.”. The legend’s word rests on: “Temperate N. Am.” names the temperate part of a continent, and the map’s set has no area for that part. For such words this page’s maps do not go by a name: they fill Canada and the main part of the United States, each whole, and no other land of the continent. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "90577331fd07c95afe56f5f861980021bf7fe946eed4e62ee95c0c4cdafdeed6",
+   "note": "“Temperate N. Am.” does not name Canada by any name, older or shorter, so the rule's demand for a named area is not met. Canada filled whole also holds lands, such as the arctic north, that the book's “temperate” does not cover.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "621",
+   "verdict": "false",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate N. Am.”. The legend’s word rests on: “Temperate N. Am.” names the temperate part of a continent, and the map’s set has no area for that part. For such words this page’s maps do not go by a name: they fill Canada and the main part of the United States, each whole, and no other land of the continent. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5a9c24420435254be422280cbb8a0fa08bdaeb1c89ad1384258546635e00ed04",
+   "note": "“Temperate N. Am.” does not name the United States; it names a belt of a continent. A fill by name is not carried by these words, even if much of the land lies within that belt.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "627",
+   "verdict": "true",
+   "line": "“Temperate N. Am.” names no land of the map’s set. By a ruling of 7 Dec 2026 for this page’s maps, Canada and the main part of the United States are filled for it, each whole: more land than the book means",
+   "key_sha256": "d95d4128d4666bb6b710ad6e75283f6be0b03b67c47a0f4e763c1bc478ef2953",
+   "note": "The book says only “Temperate N. Am. at large, and southward”, which names no single country of the map's set. The line openly says the ruling of 7 Dec 2026 fills Canada and the United States whole, more than the book means. I take that ruling as the line names it, since the grounds hold only the book.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "627",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate N. Am.”. The legend’s word rests on: “Temperate N. Am.” names no land of the map’s set. By a ruling of 7 Dec 2026 for this page’s maps, Canada and the main part of the United States are filled for it, each whole: more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "178b495b28e5f6b7c5baa67c98305fa564a6f97990e2c05c35758df1a6900507",
+   "note": "Under the named ruling of 7 Dec 2026, “Temperate N. Am. at large” fills Canada whole. The book says the bird is found there (“at large”), so “Lives” fits. The book means only the temperate part of Canada, which the rule allows and the line states.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Accipiter cooperii",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "627",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate N. Am.”. The legend’s word rests on: “Temperate N. Am.” names no land of the map’s set. By a ruling of 7 Dec 2026 for this page’s maps, Canada and the main part of the United States are filled for it, each whole: more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bc50288f813e6b9371cdc781b8c295553a44bb793f9d4b604625f79c5ce66ed3",
+   "note": "Under the named ruling of 7 Dec 2026, “Temperate N. Am. at large” fills the main part of the United States. The book says the bird is found there, so “Lives” fits. That this is more land than the book strictly means is said in the line itself.",
+   "rests_on": [
+    "range1"
+   ]
+  }
+ ]
+}

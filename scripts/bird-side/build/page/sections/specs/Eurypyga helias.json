@@ -1,0 +1,678 @@
+{
+ "bird": "Eurypyga helias",
+ "slug": "sunbittern",
+ "name": "Sunbittern",
+ "sources": {
+  "wikipedia": "Sunbittern",
+  "wikidata": "Q601107"
+ },
+ "why": [
+  "What the article tells most vividly is the wings: spread out, they show eyespots, which the bird uses when it courts, when it threatens and when it wants to startle. So the lead is the eyespots, with the quiet colours of the rest of the bird beside them.",
+  "The bird has no book and no picture: the page rests on the article, on the item’s status, weight and daily rhythm, and on the card’s nest. The article is short and gives no length, so Size and look has Wikidata’s weight and the colours; the map is filled only for three lands that sentences name, and the line under it names the lands left plain."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The eyespots on its wings",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "When it spreads its wings all the way, bright eyespots show on them, in black, yellow and red.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its colouring is generally subdued, with fine line patterns in brown, grey and black.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Wikipedia’s article calls it a cryptic bird.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "When it feels threatened, it displays its large wings, and their pattern looks like eyes.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067"
+       },
+       "whose": "Wikidata’s figure, for a grown bird."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its bill is long and pointed, and black on top.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "East of the Andes, South America’s lowland subspecies is mainly brown above. Its legs are orange-yellow, and so is the lower half of its bill.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Birds of the other two subspecies are greyer on top, and sometimes have redder legs and bills.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "A grown male and a grown female can be told apart by small differences: the patterns of the feathers on head and throat.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is humid forest in the tropics of the Americas.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Generally the forest has an open understorey, and water is near: a pond, a lagoon, a stream or a river.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "One subspecies, in Peru, lives at heights of",
+        "stat": {
+         "id": "alt",
+         "fig": "800–1,830",
+         "unit": "m",
+         "as": "800–1,830 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "This subspecies is called E. h. meridionalis. Its range is more restricted: the lower subtropical zone on the eastern slope of the Andes, in south-central Peru.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats many kinds of animals. Insects are an important part of its food.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "crabs"
+       }
+      },
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "shrimps"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Feeding/p1/s4",
+        "from": "frogs"
+       }
+      }
+     ],
+     "tiles_note": "Flies are among the insects it takes; crabs, shrimps and frogs are other prey."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Among the insects it takes are moths, water beetles, katydids, cockroaches and the larvae of dragonflies.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Spiders and earthworms are prey too.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Lizards, toads, frogs, tadpoles, eels and fish are taken as well.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How high its display flights go",
+       "stat": {
+        "id": "disp",
+        "fig": "10–15",
+        "unit": "m",
+        "as": "10–15 m",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is open, and built in a tree.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are marked with blotches.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "After they hatch, the young spend several weeks in the nest.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Nesting starts early in the wet season. Before that, the birds make display flights high in the forest’s canopy.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It shows its eyespots to others of its kind, in courtship displays and in threat displays.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "They are also used to startle animals that might prey on it.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Wikidata lists it as active by day.",
+      "on": [
+       "wd:P9566"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Brazil"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "south-central Peru"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "western Ecuador"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Peru and Ecuador are filled whole, though the sentences name only south-central Peru and western Ecuador. Brazil is filled whole, as one end of the range.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s3",
+     "wp:Distribution_and_habitat/p1/s4",
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled only for sentences of Wikipedia’s, and only in Brazil, Peru and Ecuador. Guatemala, where the range begins (one sentence names its south), is not filled; nor are the lands between it and Ecuador, which the sentences do not name one by one. Central America and South America are not filled as wholes. Mexico is left plain: the article says only that the bird may live in its south, with old reports from Chiapas. The Andes, the Chocó, the Pantanal and the river basins have no area of their own. Wyoming, where a fossil was found, and New Caledonia, the kagu’s land, are no places of the living sunbittern.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng3",
+     "con1",
+     "ff2",
+     "ff3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in South America and in Central America. Its range runs from Guatemala to Brazil.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "One subspecies, E. h. helias, lives east of the Andes, across tropical lowland of South America: in the basins of the Orinoco and the Amazon, and in the Pantanal.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Another subspecies, E. h. major, lives at various heights. Its range begins in southern Guatemala, passes through Central America and then the Chocó, and ends in western Ecuador.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It may also live in southern Mexico. By tradition it is reported from Chiapas, on the Atlantic slope; yet no specimen is known, and no record is recent.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5",
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Sunbitterns are said to fish with bait or lures, which bring their prey within striking distance. So far, only captive birds have been seen doing it.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "They are one of 12 bird species, from five families, described as fishing this way. By the common definition, it counts as tool use.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The kagu, a bird of New Caledonia, seems to be its closest living relative: studies of molecules seem to confirm it.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The kagu’s wing display is similar.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In Wyoming, USA, the Green River Formation has given science a fossil bird of the sunbittern’s family: a full skeleton. It is the group’s oldest fossil and the only one known.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "It suggests that birds of this family once ranged much farther north. A 2003 dissertation gave it an unofficial name, Eoeurypyga olsoni, but as yet it remains unnamed.",
+      "on": [
+       "wp:Taxonomy/p2/s2",
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Its names and family",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is the only member of its genus, Eurypyga, and of its family, the Eurypygidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The family’s name is sometimes spelled Eurypigidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Split into",
+       "stat": {
+        "id": "subsp",
+        "fig": "3",
+        "unit": "subspecies",
+        "as": "three subspecies",
+        "on": [
+         "wp:Subspecies/p1/s2"
+        ]
+       },
+       "whose": "Told apart by plumage and by size."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It used to be counted as two species, E. major and E. helias. Today they are one species, and its subspecies vary considerably.",
+      "on": [
+       "wp:Subspecies/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "By tradition it was placed in a group called the Gruiformes, but that was always held to be preliminary. It is probably not one of them.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "The clade Eurypygiformes holds both it and the kagu.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It has powder down, as some other birds do; the kagu and the mesites have it too.",
+   "on": [
+    "wp:Description/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "the article does not say what powder down is, and a child of ten would not know"
+  },
+  {
+   "say": "Like rails and shorebirds, it has a short hallux.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "a word for a toe that the article does not explain"
+  },
+  {
+   "say": "No two of its subspecies share a range.",
+   "on": [
+    "wp:Subspecies/p1/s3"
+   ],
+   "why": "the article says it in one learned word and explains nothing; the three range lines show the ranges apart"
+  },
+  {
+   "say": "Its chicks are precocial.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "a word the article does not explain; the page says only how long the young stay in the nest"
+  },
+  {
+   "say": "With the kagu it seems to form a small Gondwanan lineage, which might also hold the mesites or the extinct adzebills, or both.",
+   "on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:lead/p1/s3"
+   ],
+   "why": "three names a child does not know, under a double hedge; the kagu stands in the fun facts"
+  },
+  {
+   "say": "The eyespots sit on the middle webs of certain feathers of the wing.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the sentence’s word for those feathers is unexplained; the lead says only that the spread wings show the eyespots"
+  },
+  {
+   "say": "Taken altogether, the kagu is the bird most like it.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the fun fact has the nearer claim, the closest living relative"
+  },
+  {
+   "say": "The fossil from Wyoming has been pictured in several studies.",
+   "on": [
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "nothing a reader would repeat"
+  },
+  {
+   "say": "The article’s first words call it bittern-like.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "it says what the bird resembles without saying what a bittern is, and the article does not explain the name"
+  },
+  {
+   "say": "A proposed group named Metaves is supported just as weakly as the old placing.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a proposal the article names and does not explain"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Sunbittern”, the revision of 23 October 2026: no sentence gives one, nor does its box, a list or a caption. Wikidata, item Q601107, as it stood on 24 November 2026: no wingspan."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "what endangers the bird as a species, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Sunbittern”, the revision of 23 October 2026: it speaks of predators that the bird startles and of the bird’s own threat displays, but of no danger to the species, and it gives no count and no trend. Wikidata, item Q601107, as it stood on 24 November 2026: the status alone."
+  }
+ ],
+ "doubts": [
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it. No sentence of the article names a status; its box has the same one, and a page cites sentences alone.",
+  "Size: the article gives no length, no wingspan and no weight. The weight on the page is Wikidata’s (227 g, marked as an adult’s weight, from a paper on the body sizes of birds). The card prints a wingspan of 65 cm; a page shows only the card’s nest, so it is not shown. A length is no kind of note the generator knows, so it is said here and not among the things not found.",
+  "The eyespots: the card’s line and a caption of the article speak of two; no sentence gives a number, and the page gives none.",
+  "When the display flights happen: the sentence’s “it” may mean the wet season or the nesting. The line says “before that” and decides nothing.",
+  "The fossil from Wyoming is one of the family, not of this species; the fun fact says so. The article writes “northernly”.",
+  "Fishing with bait: the article says the bird is one of 12 species so described, and that so far only birds kept captive were seen at it. Both hedges are kept.",
+  "Wikidata’s statement that the bird is active by day names its source only by another item’s number (Q38715521); the line names Wikidata as its source.",
+  "The map rests on sentences alone. Filled: Brazil (an end of the range that joins Peru), Peru (a part: its south-centre, on the eastern slope of the Andes; a small part of the land, filled whole by the ruling on parts), Ecuador (the end of one subspecies’ range, named for its west; it joins Peru). Ecuador is filled whole, the Galápagos with it: the guide takes a land’s main part only where the source names the far parts by themselves, and the ruling of 7 Dec 2026 on main parts speaks of lands of Europe. The picture’s frame (84° W to 32° W, 8° N to 36° S) does not reach those islands, so nothing of them is seen.",
+  "The one ruler: the checker wants a bar on a page that shows figures. The only span the article gives of one thing is the band of heights of one subspecies in Peru, so it stands as a ruler of one row. The display flights (10 to 15 m) are another thing in the same unit and are not set beside it.",
+  "Not filled: Guatemala. Two sentences name it, both as the beginning of a range (the second for its south); on the map it would stand apart from the three fills, with six lands between that no sentence names, and an end that stands apart is not filled. Central America and South America, which the opening names as wholes, are not filled whole: sentences name lands inside them, and the set’s Central America holds all of Mexico, where the article only says the bird may live. Mexico and Chiapas are hedged (may; old reports, no specimen, nothing recent). Wyoming is named for a fossil of the family, New Caledonia for another bird, and a caption names a zoo in Seattle.",
+  "Conservation is thin: the article has no sentence on threats or numbers. Its one line beside the status is the doubtful presence in southern Mexico.",
+  "The food pictures: the build holds no picture of a fish, which the card names as food; fish stand in a line. The four pictures (a fly, a crab, a shrimp, a frog) have yet to be held against their words by a reader of pictures.",
+  "The article’s list of subspecies gives each an English name (Amazonian, northern and foothill sunbittern); a list is no sentence, so the page uses the scientific names the sentences give."
+ ],
+ "status_read": []
+}

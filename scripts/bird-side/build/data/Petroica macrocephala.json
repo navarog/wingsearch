@@ -1,0 +1,813 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Petroica macrocephala",
+ "common": "Tomtit",
+ "card": {
+  "id": 543,
+  "common": "Tomtit",
+  "set": "promoNZ",
+  "points": 0.0,
+  "wingspan_cm": 18,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "Tomtits hunt for their insect prey at all levels of the forest, usually alone or in pairs.",
+  "power": "Cache 1 [invertebrate] from your supply on this bird to lay 1 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1888-1",
+   "leaf": 140,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     140,
+     2
+    ],
+    [
+     140,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 140,
+     "page": "unnumbered page",
+     "text_layer": "M Y I 0 M 0 I E A MACROCEPHALA. (SOUTH-ISLAND TOMTIT.)",
+     "text": "MYIOMOIRA MACROCEPHALA. (SOUTH-ISLAND TOMTIT.)",
+     "differences": [
+      {
+       "text_layer": "M Y I 0 M 0 I E A MACROCEPHALA.",
+       "scan": "MYIOMOIRA MACROCEPHALA."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Myiomoira macrocephala”, “South-Island Tomtit”: the card’s bird under its older genus name (the list of names under the heading has “Petroica macrocephala, Gray”); Buller’s account is of the Tomtit of the South Island, with the birds of the Chatham and Auckland Islands, and he keeps the North Island’s Tomtit, today a form of the same species, as a species of its own under the heading before (“Myiomoira toitoi”)",
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n139/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 140,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     140,
+     22
+    ],
+    [
+     140,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 140,
+     "page": "unnumbered page",
+     "text_layer": "Adult male. Similar to M. toitoi, except in the colour of the under surface, which is pale lemon-yellow instead of being white, deepening to orange where it meets the black of the fore neck, and fading away into yellowish white on the vent and under tail-coverts ,• the white frontal spot, moreover, is somewhat less distinct than in the former bird.",
+     "text": "Adult male. Similar to M. toitoi, except in the colour of the under surface, which is pale lemon-yellow instead of being white, deepening to orange where it meets the black of the fore neck, and fading away into yellowish white on the vent and under tail-coverts; the white frontal spot, moreover, is somewhat less distinct than in the former bird.",
+     "differences": [
+      {
+       "text_layer": "tail-coverts ,• the",
+       "scan": "tail-coverts; the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n139/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n139/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 140,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     140,
+     26
+    ],
+    [
+     140,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 140,
+     "page": "unnumbered page",
+     "text_layer": "Total length 5'4 inches; extent of wings 8'5; wing, from flexure, 3 2; tail 2'2; bill, along the ridge ’35, along the edge of lower mandible ’55; tarsus ’7; middle toe and claw 8, hind toe and claw ‘7.",
+     "text": "Total length 5·4 inches; extent of wings 8·5; wing, from flexure, 3·2; tail 2·2; bill, along the ridge ·35, along the edge of lower mandible ·55; tarsus ·7; middle toe and claw ·8; hind toe and claw ·7.",
+     "differences": [
+      {
+       "text_layer": "length 5'4",
+       "scan": "length 5·4"
+      },
+      {
+       "text_layer": "wings 8'5",
+       "scan": "wings 8·5"
+      },
+      {
+       "text_layer": "flexure, 3 2",
+       "scan": "flexure, 3·2"
+      },
+      {
+       "text_layer": "tail 2'2",
+       "scan": "tail 2·2"
+      },
+      {
+       "text_layer": "ridge ’35",
+       "scan": "ridge ·35"
+      },
+      {
+       "text_layer": "mandible ’55",
+       "scan": "mandible ·55"
+      },
+      {
+       "text_layer": "tarsus ’7",
+       "scan": "tarsus ·7"
+      },
+      {
+       "text_layer": "claw 8,",
+       "scan": "claw ·8;"
+      },
+      {
+       "text_layer": "claw ‘7",
+       "scan": "claw ·7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n139/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n139/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 9 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 140,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     140,
+     29
+    ],
+    [
+     140,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 140,
+     "page": "unnumbered page",
+     "text_layer": "Female. Similar to the female of M. toitoi, but having the breast and abdomen washed with very pale lemonyellow, and the wing-bar tinged with fulvous.",
+     "text": "Female. Similar to the female of M. toitoi, but having the breast and abdomen washed with very pale lemon-yellow, and the wing-bar tinged with fulvous.",
+     "differences": [
+      {
+       "text_layer": "lemonyellow",
+       "scan": "lemon-yellow"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n139/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n139/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look3",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 141,
+   "page": "43",
+   "lines": [
+    [
+     141,
+     3
+    ],
+    [
+     141,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 141,
+     "page": "43",
+     "text_layer": "Individuals vary much both in size and in the tone of their colouring, some males having the underparts of a uniform pale lemon-yellow, others rich canary-yellow, deepening into orange on the breast.",
+     "text": "Individuals vary much both in size and in the tone of their colouring, some males having the underparts of a uniform pale lemon-yellow, others rich canary-yellow, deepening into orange on the breast.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n140/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n140/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 141,
+   "page": "43",
+   "lines": [
+    [
+     141,
+     9
+    ],
+    [
+     141,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 141,
+     "page": "43",
+     "text_layer": "This Tomtit is the South-Island representative of the preceding species, which is only found north of Cook’s Strait.",
+     "text": "This Tomtit is the South-Island representative of the preceding species, which is only found north of Cook’s Strait.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n140/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n140/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 141,
+   "page": "43",
+   "lines": [
+    [
+     141,
+     10
+    ],
+    [
+     141,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 141,
+     "page": "43",
+     "text_layer": "It appears, however, to enjoy a wider geographical range; for I obtained specimens at the Chatham Islands, and the Antarctic Expedition brought some from the Auckland Islands.",
+     "text": "It appears, however, to enjoy a wider geographical range; for I obtained specimens at the Chatham Islands, and the Antarctic Expedition brought some from the Auckland Islands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n140/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n140/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 141,
+   "page": "43",
+   "lines": [
+    [
+     141,
+     12
+    ],
+    [
+     141,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 141,
+     "page": "43",
+     "text_layer": "The stomachs of all those 1 opened were crammed with small diptera, coleoptera, and caterpillars, showing the strictly insectivorous character of this species.",
+     "text": "The stomachs of all those I opened were crammed with small diptera, coleoptera, and caterpillars, showing the strictly insectivorous character of this species.",
+     "differences": [
+      {
+       "text_layer": "those 1 opened",
+       "scan": "those I opened"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n140/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n140/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 141,
+   "page": "43",
+   "lines": [
+    [
+     141,
+     14
+    ],
+    [
+     141,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 141,
+     "page": "43",
+     "text_layer": "The habits of this bird are similar to those of its northern ally (M. toitoi), except that it appears to be less recluse in its nidification; for it is a common thing to find its somewhat elaborate nest, and often in exposed situations, a favourite location being under the head of the ti ( Cordyline australis).",
+     "text": "The habits of this bird are similar to those of its northern ally (M. toitoi), except that it appears to be less recluse in its nidification; for it is a common thing to find its somewhat elaborate nest, and often in exposed situations, a favourite location being under the head of the ti (Cordyline australis).",
+     "differences": [
+      {
+       "text_layer": "( Cordyline",
+       "scan": "(Cordyline"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n140/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n140/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 141,
+   "page": "43",
+   "lines": [
+    [
+     141,
+     17
+    ],
+    [
+     141,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 141,
+     "page": "43",
+     "text_layer": "There is much variation in nests from different localities, but a very typical example in my collection is of a rounded basket-shape, with a thick foundation, measuring four inches across the top, with a maximum depth of a little over three inches.",
+     "text": "There is much variation in nests from different localities, but a very typical example in my collection is of a rounded basket-shape, with a thick foundation, measuring four inches across the top, with a maximum depth of a little over three inches.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n140/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n140/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size6",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 141,
+   "page": "43",
+   "lines": [
+    [
+     141,
+     19
+    ],
+    [
+     141,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 141,
+     "page": "43",
+     "text_layer": "It is composed of moss, dry leaves, roots of umbelliferous plants, minute fragments of bark and other vegetable substances, compactly bound together; and the cup, which is fully an inch and a half in depth, is thickly lined with soft tree-moss.",
+     "text": "It is composed of moss, dry leaves, roots of umbelliferous plants, minute fragments of bark and other vegetable substances, compactly bound together; and the cup, which is fully an inch and a half in depth, is thickly lined with soft tree-moss.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n140/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n140/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size8",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 141,
+   "page": "43",
+   "lines": [
+    [
+     141,
+     25
+    ],
+    [
+     141,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 141,
+     "page": "43",
+     "text_layer": "The eggs, which are generally three in number, but occasionally four, are ovoido-conical, measuring -75 inch in length by - 6 in breadth; they are white, with a broad freckled zone of purplish brown at the larger end, and with the whole surface dusted or minutely freckled with paler brown; sometimes without the zone, and beautifully speckled all over with various shades of brown.",
+     "text": "The eggs, which are generally three in number, but occasionally four, are ovoido-conical, measuring ·75 inch in length by ·6 in breadth; they are white, with a broad freckled zone of purplish brown at the larger end, and with the whole surface dusted or minutely freckled with paler brown; sometimes without the zone, and beautifully speckled all over with various shades of brown.",
+     "differences": [
+      {
+       "text_layer": "measuring -75",
+       "scan": "measuring ·75"
+      },
+      {
+       "text_layer": "by - 6",
+       "scan": "by ·6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n140/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n140/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look1",
+     "size2",
+     "look2",
+     "look3",
+     "range1",
+     "range2",
+     "food1",
+     "nest1",
+     "size5",
+     "size6",
+     "size8"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 140,
+   "parts": [
+    "Nat. i. p. 1013 (1788, ex Lath.)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 140,
+   "parts": [
+    "Zool. xiii. p. 267 (1826)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 140,
+   "parts": [
+    "Muscicapa macrocephala, Ellman, Zool. 1861, p. 7465."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 140,
+   "parts": [
+    "Muscicapa minitta, Ellman, tom. cit. p. 7 465."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 140,
+   "parts": [
+    [
+     "Legs and feet",
+     "toes orange-yellow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 141,
+   "parts": [
+    [
+     "Wings and tail",
+     "feet white."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 141,
+   "parts": [
+    [
+     "A specimen in",
+     "Mr. G. It."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 141,
+   "parts": [
+    [
+     "Mixed with the",
+     "inches long f."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 141,
+   "parts": [
+    [
+     "In the critical",
+     "Mr. G. It."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 141,
+   "parts": [
+    [
+     "Gray describes Petroica",
+     "the chest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 141,
+   "parts": [
+    [
+     "It is therefore",
+     "clay bank."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 141,
+   "parts": [
+    [
+     "I have also met",
+     "the ground."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 141,
+   "parts": [
+    [
+     "I have observed",
+     "highly finished.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 141,
+   "parts": [
+    [
+     "Mr. Potts writes:",
+     "sixteen inches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 141,
+   "parts": [
+    "New-Zealaud Inst. 1869, vol. ii. p. 59)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 141,
+   "parts": [
+    [
+     "In a letter to",
+     "as usual."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 141,
+   "parts": [
+    [
+     "The whole fabric",
+     "this bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 141,
+   "parts": [
+    [
+     "It was placed",
+     "bad eggs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 141,
+   "parts": [
+    [
+     "No. 2: this nest",
+     "eggs.” g2"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "look1",
+  "size2",
+  "look2",
+  "look3",
+  "range1",
+  "range2",
+  "food1",
+  "nest1",
+  "size5",
+  "size6",
+  "size8"
+ ]
+}

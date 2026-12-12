@@ -1,0 +1,26 @@
+{
+ "bird": "Pipilo maculatus",
+ "files": {
+  "sections/wikipedia/Spotted_towhee.html": {
+   "url": "https://en.wikipedia.org/wiki/Spotted_towhee",
+   "fetched": "2026-12-07T16:35:03Z",
+   "bytes": 203925,
+   "sha256": "66f32733b9637734692547b5c843e8f2f5b427e28a18c8916f88b4b87cefbf3f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1586862.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1586862.json",
+   "fetched": "2026-12-05T02:47:19Z",
+   "bytes": 126892,
+   "sha256": "383369b0c8df9a5e7b34190d5e0a779a8ecf3a33c9c8e919c1731dcc9346fe35",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1586862.html": {
+   "url": "https://www.wikidata.org/wiki/Q1586862",
+   "fetched": "2026-12-07T16:35:14Z",
+   "bytes": 470453,
+   "sha256": "2fb98600c9f05404fb048ff96e57477174cbd08663044079262842d214ea3ebb",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,895 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Bubo bubo",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "This owl ranks among the largest kinds there are. Its great size, its upright ear tufts and its orange eyes set it apart.",
+   "key_sha256": "89a18a2e0148e69efa142f1657a4267cf1e2343d2526611091fe265adf140dc3",
+   "note": "The grounds say \"one of the […]\". The line drops \"of owl\", so \"the largest kinds there are\" can be read as among all birds or all species. The size, ear tufts and […] are carried.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Distinguishing_from_other_species/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 56–75 cm",
+   "key_sha256": "8b2a70584ed4d60f28293c091f4a3082578c5b7c8a6dabb5c7a8b87509471d67",
+   "note": "\"The total length […]\" matches the name, the number, the unit and the span.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: usually 131–188 cm",
+   "key_sha256": "148ed6f8dc9ecd933e53870824f57290e2deece4fb99e052c5363c1f1b791a85",
+   "note": "\"typically has a […]\": \"usually\" keeps the hedge, and the figure is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "big-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book calls it “unquestionably the largest and finest species” among the birds then named Bubo.",
+   "key_sha256": "809804f270c1177c82c62fcedf998ce75723849c687ee860303b6627ff3459b0",
+   "note": "Gould, The Birds of Great Britain, 1873, says \"unquestionably the largest and finest species of the birds for which the generic term of Bubo is now employed\". \"Then named Bubo\" renders \"now employed\" as of 1873.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female can weigh: 1.75–4.6 kg",
+   "key_sha256": "31bdda133306f20b59a97688514c0813348800a60c50eb0bd25a144a1ca2c483",
+   "note": "\"Females can weigh […]\" matches the sex, the hedge \"can\" and the span.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male can weigh: 1.2–3.2 kg",
+   "key_sha256": "b12c3492f14dbe949197e5a8822267d3009033983ba8bd9e8420f2cd0c6c8512",
+   "note": "\"males can weigh […]\" matches the sex, the hedge \"can\" and the span.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is the larger bird; in other ways the sexes look much alike.",
+   "key_sha256": "7db15c015f42cc36452894376b4404935e373e5457296783c84337f57960529a",
+   "note": "\"Besides the female […]\". The line leaves out the reported difference in the ear tufts, which is allowed.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "size1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book, though, says “the female is somewhat smaller than the male”.",
+   "key_sha256": "b18fe627c5bd61e906de71c6e72bab5c06b8638412081905ccda5fd31ac8d725",
+   "note": "Gould, 1873: \"the female is somewhat smaller than the male\". It is quoted exactly, and the book and year are right.",
+   "rests_on": [
+    "size21"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its plumage is mottled blackish and tawny above, buff with darker streaks below.",
+   "key_sha256": "cf1df8720e6c725b4bc7db17864e0d694e09d9612b2a86f3801857f3db086299",
+   "note": "\"upper parts that […]\" and \"underparts are a […]\" carry the line.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in many kinds of country, mostly among mountains and rocks, often near woodland edges and scrubby ground with openings or wetland.",
+   "key_sha256": "1bb3c90adac69a3cc9bff9de9e208eda3dec830d5a8a5f38bc917009d201b44b",
+   "note": "\"found in many […]\": the hedges \"mostly\" and \"often\" are kept.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conifer forest, steppe and remote places hold it too, and now and then farmland or a park-like corner of a city.",
+   "key_sha256": "0c65509365e82aac6949a47f37494d05c2827367ddb4cf76d668e29c3cf3eae9",
+   "note": "The grounds say \"also inhabit coniferous […]\" and \"Occasionally ... in farmland and […]\". \"Now and then\" keeps the hedge.",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts mostly small mammals, but birds and bigger mammals too.",
+   "key_sha256": "6a008535fa2fc60c19142b00fa1d2c2efda43cde9ddbe1cf26685a9eda7be6b8",
+   "note": "The grounds say \"Predominantly, they hunt […]\". \"Mostly\" keeps \"predominantly\".",
+   "rests_on": [
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book lists “fawns, hares, grouse, and other birds”, seized on the ground with its feet.",
+   "key_sha256": "f647799153fd5f1459af47178b054646976ffc88e2f27ac0b549518da92429de",
+   "note": "Gould's 1873 book lists \"fawns, hares, grouse, and other birds, which are pounced upon on the ground and seized with its feet\". The source kind and year match.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2–4 eggs",
+   "key_sha256": "439d79a5158aadef9850f191ddf4131829dc726070c0b0fc176d6d40a92ad430",
+   "note": "The grounds say \"a clutch of […]\". The line has the same number and span, and \"usually\" keeps \"typically\".",
+   "rests_on": [
+    "wp:lead/p5/s2"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days to first hatching: 31–36 days",
+   "key_sha256": "f472b15ace56f47a07999a2b4f326ca4da84d0896f25c07b657093c02ed49e5f",
+   "note": "The grounds say \"The first egg […]\". The name and the figure match.",
+   "rests_on": [
+    "wp:Eggs_and_offspring_development/p3/s1"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It builds no nest. The eggs lie in a scrape, typically on a cliff ledge, among rocks or in a gully.",
+   "key_sha256": "57316f5db97e89e2da1fa523e0eeb2b62625516be392a16c21d97be6d0555d87",
+   "note": "The grounds say \"do not build nests\", \"The nest is […]\" and \"typically breeds on […]\". The line keeps the hedge \"typically\".",
+   "rests_on": [
+    "wp:Nests/p1/s4",
+    "wp:lead/p5/s1",
+    "wp:lead/p5/s2"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the white eggs, while her mate brings food to the nest.",
+   "key_sha256": "a24539860126e900c5fbe632bbea75bf3a7b3dbb241b39d46b04881628359c2b",
+   "note": "The grounds say \"incubated only by […]\" and \"A single clutch […]\".",
+   "rests_on": [
+    "wp:Eggs_and_offspring_development/p1/s1",
+    "wp:Eggs_and_offspring_development/p1/s3",
+    "wp:Eggs_and_offspring_development/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Elsewhere the article says: usually one or two eggs, rarely three or four.",
+   "key_sha256": "07c57c9fb89143917b14b254c24cd1adfcad9e0973878f6840347b8dac595c71",
+   "note": "The grounds say \"Usually clutch size […]\". Leaving out the exceptional six adds nothing.",
+   "rests_on": [
+    "wp:Eggs_and_offspring_development/p1/s8"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By 5 or 6 weeks old the young have left the nest; both parents care for them for about five months.",
+   "key_sha256": "41ea63781c43367fc37289456da81609c028ba4c2e65490fc70a3d075692fb0a",
+   "note": "The grounds say \"leave the nest […] \"parental care ... provided by both […]\".",
+   "rests_on": [
+    "wp:Eggs_and_offspring_development/p4/s5",
+    "wp:lead/p5/s5"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "young1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book gives a chick one day old a “body covered with buffy white down”.",
+   "key_sha256": "fc4eedd5b8af4d096106700fff62be90b41b8a93108f6b9d520ec8e3062f8057",
+   "note": "Gould's 1873 book says of \"the young at one day old\": \"body covered with buffy white down\". The quote and the year match.",
+   "rests_on": [
+    "size7"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is active largely by night, above all for a few hours after the sun sets and a few before it rises.",
+   "key_sha256": "80151ffacb26dfe989c121ba38179d1f49af81931eb73fedc2f4ca92e43e24d7",
+   "note": "The grounds say \"largely nocturnal\", with activity \"focused in […]\". The line keeps the hedge and the times.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s territorial song, a deep and resonant “ooh-hu”, carries a great distance; the female’s “uh-hu” is pitched higher.",
+   "key_sha256": "5d2f2a5dd4cd2d4925f43372effbe2238254e44302f71ea748e55a8ba40bad1c",
+   "note": "The grounds give the territorial song as one \"heard at great distance\", \"a deep resonant […]. The line says no more than this.",
+   "rests_on": [
+    "wp:Behaviour/p2/s3"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is considered a bird that never migrates: a grown bird normally holds one territory all its adult life.",
+   "key_sha256": "f596d66ac1b410d3ade08e5bd2a2abfbf78dc3cafd33509c1f127cb1311e996a",
+   "note": "The grounds say \"considered a completely […]\" and \"normally maintaining a […]\". The line keeps both \"considered\" and \"normally\".",
+   "rests_on": [
+    "wp:Behaviour/p4/s1",
+    "wp:Behaviour/p3/s8"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Norway’s main part, Sweden and Russia are filled whole, though the book speaks only of their “forest- or mountain-districts”. Its “Siberia” is drawn as Russia in Asia.",
+   "key_sha256": "2e1d29d914c3c166b043a4f9550ff9d467b16f429abc3650a5fc555f5313803c",
+   "note": "The legend fills Norway (main part), Sweden, Russia (in Europe) and Russia (in Asia) for the book's \"forest- or mountain-districts of ... Norway, Sweden, Russia, and Siberia\". The note states both the whole fill and the Siberia-as-Russia-in-Asia drawing correctly.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It counts among the most widespread of all owls, and lives over a large part of both Europe and Asia.",
+   "key_sha256": "7ca2033400ce5d3e757d734d60a169f8df074da669b878fd356297864e28972e",
+   "note": "The grounds say \"one of the […]\" and \"a very wide […]\". The line matches.",
+   "rests_on": [
+    "wp:lead/p6/s1",
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is missing from the high Arctic tundra and from Southeast Asia’s humid rainforest.",
+   "key_sha256": "ba65b335f4cbcf43bdf7dcad0f70f0e595fc4e8207c91e01ca3015f78cc57da9",
+   "note": "The grounds say \"they are absent […]\".",
+   "rests_on": [
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book warns that a traveller hoping to meet it in Norway or Switzerland “would probably be disappointed; for nowhere is the bird abundant”.",
+   "key_sha256": "7142ec67dbcc963045c635ab4f778ba2f46eb47679931c0dd1d6b1bbe140a121",
+   "note": "The grounds are from Gould, The Birds of Great Britain, 1873, a book. The quoted words \"would probably be disappointed; for nowhere is the bird abundant\" and the mention of Norway or Switzerland match.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today some pairs breed in Britain; many authorities say Britain’s eagle-owls escaped from captivity.",
+   "key_sha256": "899ca9f2707cb6abfd13f07beb41e1d62a039cc3554cb6b436763db08e6a4646",
+   "note": "The grounds say \"Some breeding pairs […]\" and \"Many authorities state […]\".",
+   "rests_on": [
+    "wp:Occurrence_in_Great_Britain/p1/s6",
+    "wp:Occurrence_in_Great_Britain/p2/s2"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is estimated to hold between 19,000 and 38,000 breeding pairs; numbers are thought to be falling.",
+   "key_sha256": "49897265d219445b377fd17e16deaa54773bba33c6a1d0be14d50de8c78cb55e",
+   "note": "The grounds say \"In Europe, the […]\". The hedges are kept.",
+   "rests_on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chief causes of death are of people’s making: shooting, traffic accidents and electric shocks frequently kill these owls.",
+   "key_sha256": "47dc6e18f4803463e614b3ae3b3119d247203f45e27b3264f373b4fc49668c30",
+   "note": "The grounds say \"The leading causes […]\".",
+   "rests_on": [
+    "wp:Longevity/p1/s9"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the 1960s, after heavy persecution, it was deemed extinct in Germany as a breeding bird; large programmes then set owls free there.",
+   "key_sha256": "f151845ddf9231054370d2ab95f90115e3ff69e6f58177ce737751820f02a2c2",
+   "note": "The source says 'Large reintroduction programs […].' The line follows it, and setting owls free is a fair plain word for reintroduction.",
+   "rests_on": [
+    "wp:Conservation_and_reintroductions/p3/s1"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An eagle-owl landed in Helsinki’s crowded Olympic Stadium during a football match in June 2007, and play stopped for six minutes.",
+   "key_sha256": "c82f461fdc0ea43544324d45c6c241340db5c025bcac57adec94d6a5d0562bce",
+   "note": "The source says 'In June 2007 […]' and 'The match was […].' The line only leaves details out.",
+   "rests_on": [
+    "wp:Habitat/p3/s6",
+    "wp:Habitat/p3/s7"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Finland’s football team has been nicknamed Huuhkajat ever since: Finnish for these owls.",
+   "key_sha256": "778bc005834526258287d44ef3020c6c1ce176f05e188a8b7480a98249be585f",
+   "note": "The source says 'Finland's national football […].' The line matches.",
+   "rests_on": [
+    "wp:Habitat/p3/s9"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A wild bird’s life can last as long as 20 years. In zoos, some may have survived as long as 68 years.",
+   "key_sha256": "513b8a26e33c860965ded223994fe13dc557af91f40ba482a846c202d115adfa",
+   "note": "The source says 'can live for […]' and 'may have survived […].' The line keeps both 'up to' and 'may'.",
+   "rests_on": [
+    "wp:Longevity/p1/s2",
+    "wp:Longevity/p1/s7"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, the Swedish naturalist, formally described it in 1758.",
+   "key_sha256": "afff34669f3a5b535452a611119937ae8341dcb37b59fb3ea00d0da00d2e6d53",
+   "note": "The source says 'formally described by […].' The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Germany and some other parts of Europe it is widely called “uhu”, after its song.",
+   "key_sha256": "2912f05d37a07fc1864594b59bf5efcb070ed8ef431a410a296ce02f4a5a319a",
+   "note": "The source says 'The widely used […].' The line matches.",
+   "rests_on": [
+    "wp:Behaviour/p2/s5"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account “Eagle Owl”, with the scientific name Bubo maximus.",
+   "key_sha256": "b5c44aca1e694adad4e6aae2094954870d2aca37eca9cc58ef166b42f4994bcb",
+   "note": "The grounds give 'BUBO MAXIMUS, Sibb. Eagle Owl.' from Gould, The Birds of Great Britain, vol. 1, 1873. The book and the year agree with the line.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “rodents”.",
+   "key_sha256": "7ad74f7a1f1e0c724d0b157188b6dbd6126c526004ec25e6351bb17cae2eb072",
+   "note": "The picture under 'rodents' is delapouite/rat, and its reader saw a small rodent, 'a mouse or a rat'. The word 'rodents' stands in 'small mammals, such […]'.",
+   "rests_on": [
+    "wp:lead/p4/s2",
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Central Europe”, and the map does not draw it: a region of Europe; the words name no single land of it.",
+   "key_sha256": "8ea9c6c7ff1c9507b84eaec3e860b0882eb8b860bc2e5daf6a42141bea11f012",
+   "note": "The book names 'the forest- or mountain-districts of Central Europe'. That is a region and names no single land, so the map has nothing to draw.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far as the Amoor land”, and the map does not draw it: a limit (“as far as”): the book says how far the bird’s range reaches.",
+   "key_sha256": "cf41579b37decbc6e590a715c79a224396a81b4862438e0ecf6948ef3ef0f706",
+   "note": "The book's words are 'and Siberia, as far as the Amoor land'. This is a limit telling how far the range reaches, as the note says.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “a native of the northern regions of the Old World”, and the map does not draw it: a part of the world, told by a direction; the words name no single land.",
+   "key_sha256": "81af076bfd0475586878803b2a3fcb40c6fb2b1c63dd6c68e7d545f4e86002c6",
+   "note": "The book says \"a native of the northern regions of the Old World\". That is a direction over a part of the world and names no single land, so leaving it off the map fits the grounds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In England, Ireland, and Scotland it is extremely scarce, and its presence, when it does occur therein, must be regarded as purely accidental”, and the map does not draw it: the book says the bird’s presence there is “purely accidental”: a straggler, not a bird that lives there.",
+   "key_sha256": "02b738ccd2ead530adc0b07f8b726ca03a608d96a5e2fe37a92e9ab1f1993c1a",
+   "note": "The book says the bird is \"extremely scarce\" in England, Ireland and Scotland and that its presence there is \"purely accidental\". That supports calling it a straggler there and not filling those lands.",
+   "rests_on": [
+    "range21"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from an 1873 book: Norway’s main part, Sweden and Russia. Sentences of Wikipedia’s fill the other lands whole, though they give the bird most of Spain, Finland and China, and of Germany mostly the south and centre. Europe and Asia are not filled whole: the bird is missing from parts. England, Ireland and Scotland are not filled: the book calls its presence there “purely accidental”, and many say Britain’s pairs of today escaped from captivity. The book’s “Central Europe” and “northern regions of the Old World” are not drawn: they name no single land. Nor is its “Amoor land”, a limit of the range.",
+   "key_sha256": "0707a6346ed6608eae73fab944c092a295bbdd013fec8d45550e3ae3745b4385",
+   "note": "The note matches its grounds: Norway (main part), Sweden and Russia come from the book; Spain is \"almost throughout\"; Finland is \"a majority\"; China is \"almost the entirety\"; Germany is \"mostly in the […]\"; Europe and Asia are \"much of\", with gaps in rainforest and tundra; Britain is \"purely accidental\", and \"many authorities\" say its birds escaped from captivity. The Amoor land is given only as a limit (\"as far as\").",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "range1",
+    "range21",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s6",
+    "wp:Distribution/p1/s8",
+    "wp:Distribution/p1/s12",
+    "wp:Distribution/p2/s3",
+    "wp:Distribution/p2/s7",
+    "wp:lead/p6/s1",
+    "wp:Status/p1/s1",
+    "wp:Habitat/p1/s3",
+    "nest1",
+    "wp:Occurrence_in_Great_Britain/p1/s6",
+    "wp:Occurrence_in_Great_Britain/p2/s2"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Norway, Sweden, Russia, and Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "65723d76d4b85486b64c116d60f0e9fc613a323a2156c1022f0ac717abf4d31e",
+   "note": "The book says the bird \"dwells\" in \"the forest- or mountain-districts of ... Norway\". It means only those districts, which is no fault under the page's rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Norway, Sweden, Russia, and Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2007ae70006fad5da66dcac5c4ff76457d7c187f563d450ff2cbb934f2e770f2",
+   "note": "The book says the bird \"dwells\" in the forest- or mountain-districts of \"Sweden\". That is only part of the land, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Norway, Sweden, Russia, and Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c1ed69b0b89d1bcb697d295228df255b910c42f6e08a7630f56227f0938f92db",
+   "note": "The book names \"Russia\" among the regions in which the bird \"dwells\" (its forest- or mountain-districts). That carries Russia in Europe, and meaning only a part is allowed by the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Norway, Sweden, Russia, and Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d3cc818ae4f1e724fc5ad55087175f776751e7cfcdcd6ac16a9588d445245ef8",
+   "note": "The book names \"Russia, and Siberia\" as regions where the bird dwells, so Russia in Asia is carried. \"As far as the Amoor land\" is a limit, and the book means only a part of the area, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Spain”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2bfa0b596d4829f36d2c9075fa483962a49d29a327da3d59dd4a5cf65e8ae450",
+   "note": "The sentence says the bird is found \"almost throughout Spain\", which states plainly that it lives there. \"Almost\" qualifies how much of Spain it covers, not whether it is present.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” is filled and listed under “Lives”, for these words of Wikipedia’s: “Germany”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8251d803036188aca4fe21222d8ff74c8254ce0063c186077c5e9000b35aef0f",
+   "note": "The sentence says that \"In Germany, the […]\". That names Germany as a place where the bird lives, with absences in parts such as Brandenburg; the line's clause admits it fills the whole land from a part.",
+   "rests_on": [
+    "wp:Distribution/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Switzerland” and “Austria” are filled and listed under “Lives”, for these words of Wikipedia’s: “Switzerland and Austria”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6651784d4570edb696a87db437f094edf081230f087b19add27f043f1edeb5ac",
+   "note": "The sentence says that \"In ... Switzerland and Austria […]\", which states that it lives in both lands.",
+   "rests_on": [
+    "wp:Distribution/p1/s8"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Finland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Finland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "be8279f7bfe0e8f758f001671ea8f59003309929c1bede23a1494d1f6230bb95",
+   "note": "\"The species also […]\" says the bird lives in Finland, though only in most of it. Filling the land under Lives does not claim more than that.",
+   "rests_on": [
+    "wp:Distribution/p1/s12"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central Asia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Central Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "420c438c2cca45a68f32722683c11cb2e799f329209dee74c1a00cb7f5c3c9df",
+   "note": "\"they are found […]\" names Central Asia as a place the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p2/s3"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Mongolia” and “People's Republic of China” are filled and listed under “Lives”, for these words of Wikipedia’s: “Mongolia, almost the entirety of China”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3c274daf91aea030c2faeeaa857ab6dc729c064c4778d3d493e50bef5d510bb4",
+   "note": "\"This species resides […]\" says it lives in both lands. The small gaps in southern Yunnan and Guangxi do not undo the fill.",
+   "rests_on": [
+    "wp:Distribution/p2/s7"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1f1f893d8525d9489dda36ebe63fa0dd2162a2994fbc95ed30911fa7c6f3a392",
+   "note": "\"the IUCN lists […]\" gives the same status and no year. The decreasing trend is not a different status.",
+   "rests_on": [
+    "wp:lead/p6/s2"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "505f1038770370960ea76c01c16d5fe86cf54ec94c71810d5e7a6d059c83ddd1",
+   "note": "\"the International Union […]\" gives the same status and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d66486bab329e49836f08c4879827e27e2d7aa0b362c2b814babb5e362218013",
+   "note": "The sentence speaks only of CITES \"Appendix II\", which is not a Red List status.",
+   "rests_on": [
+    "wp:Status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "728ce6a8d3d13e1e1ee779c1930910dc135d46889c786b928ddda2d5d8b324e4",
+   "note": "\"do take rare […]\" speaks of prey species, not the owl's own Red List status.",
+   "rests_on": [
+    "wp:Effect_on_conservation-dependent_species/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "eadaaff764bed407310e7a78fb4230bcd4049b98e2ac86c19de7421deda343ac",
+   "note": "The statuses \"vulnerable\" and \"critically endangered\" are said of prey species, not of the eagle-owl.",
+   "rests_on": [
+    "wp:Effect_on_conservation-dependent_species/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A giant among owls",
+   "key_sha256": "41e1cae3b77c1fd374eec1bbcc17b2af8a7bbc4a5bf6f9adc156a2ac7931b2c2",
+   "note": "\"It is one […]\", together with \"great size\", carries the title \"A giant among owls\" for the lines under it.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Distinguishing_from_other_species/p1/s1",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s6",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "556bc088c55ad49bc4ad452cc2426ee7b92c36b85b72d5038fc7ac7f71ed0fc8",
+   "note": "The part under the title gives weights, \"the female being larger\" and the plumage colours, so \"Size and look\" claims nothing more than what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "wp:Description/p2/s1",
+    "size21",
+    "wp:lead/p2/s4",
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the page shows \"platform\" under the label \"On the game card, the nest is:\", which claims nothing more than that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "This owl ranks among the largest kinds of owl there are. Its great size, its upright ear tufts and its orange eyes set it apart.",
+   "key_sha256": "a4d57a69af748906ea80842cae48ec0839f9d30e7e28686df638c4faa17a60d0",
+   "note": "\"Ranks among the largest kinds of owl\" matches \"one of the […]\". \"Set it apart\" plainly restates \"render this as […]\" for the great size, erect ear tufts […].",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Distinguishing_from_other_species/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A giant among owls",
+   "key_sha256": "e20fdb427c8e7e7a5348ce1e02714b1eac55fc4ce06a2502659021260a69dc58",
+   "note": "\"A giant among owls\" is carried by \"one of the […]\" and \"the great size\", and by the lengths and wingspans that stand under it. It claims no \"largest\" or \"only\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Distinguishing_from_other_species/p1/s1",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s6",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "food1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "It hunts mostly small mammals such as rabbits, but birds and bigger mammals too.",
+   "key_sha256": "c4f99e5c863a59fd1596bf9052cb8e9f9ba173be601154a795be0d78e1b9f964",
+   "note": "The source says \"Predominantly, they hunt […].\" \"Mostly\" keeps the hedge of \"predominantly\", and leaving out rodents is only an omission.",
+   "rests_on": [
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Bubo bubo",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "A rat stands for “rodents”.",
+   "key_sha256": "3326cee5ae065aa9e983b70fb6e99cbafee7d521b86e05c72745122fe6643a3b",
+   "note": "The picture is \"delapouite/rat\" and is held against the word as a \"stand-in\" for \"rodents\", which is just what the note says. The reader who saw it thought it could also be a mouse, but the note's \"a rat\" matches the picture's name.",
+   "rests_on": [
+    "wp:lead/p4/s2"
+   ]
+  }
+ ]
+}

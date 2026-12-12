@@ -1,0 +1,46 @@
+{
+ "bird": "Hirundo neoxena",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "its appearance throughout the whole of the southern portions of Australia",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-TAS",
+   "kind": "breeds",
+   "words": "It arrives in Van Diemen’s Land about the middle or end of September, and after rearing at least two broods",
+   "fact": "map2"
+  },
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "New Zealand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "it certainly does not visit Java, nor I believe New Guinea",
+   "why": "two lands the book has the bird missing from: Java for certain, New Guinea as its writer believes",
+   "fact": "nd1"
+  },
+  {
+   "words": "Port Essington or any part of the north coast",
+   "why": "the writer had not yet seen the bird from there; he only thinks it probable that its range reaches so far",
+   "fact": "nd2"
+  },
+  {
+   "words": "Swan River",
+   "why": "a place the book names by a river; a river is not drawn",
+   "fact": "nd3"
+  },
+  {
+   "words": "our own pretty Swallow in Europe",
+   "why": "the home of another swallow, with which the writer compares this bird; the book does not place this bird there",
+   "fact": "nd4"
+  }
+ ]
+}

@@ -1,0 +1,1089 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This wren gets its name from the desert cacti it is so often found among, saguaro and cholla for example. In them it builds its nests, roosts, and seeks safety from predators.",
+   "key_sha256": "4de266f1e4eb7d5ab5774f4bce8aa876363a0c5501ae2b9fcab4d6abc7f146e0",
+   "note": "The grounds say its name 'derives from […]'. 'So often found among' is a fair plain rendering of 'frequenting'.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "h-avg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nest above the ground, on average: about 1 m",
+   "key_sha256": "b0fdc4bd852ce35cb34171cfcd3bc5011402ca808c4dfa4cb4ad986e256ddf3d",
+   "note": "The grounds say 'Nests average about […]'. The number, the unit and the hedge 'about' all match.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s3"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "h-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Highest nests on record: up to 9.1 m",
+   "key_sha256": "925e204fe3312552fa86b51a2e877c06df6ca20e768b47f6d4be06717ed1f2cc",
+   "note": "The grounds say nests 'have been recorded […])', and 'Highest nests on record: up to 9.1 m' matches this.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s3"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of all the wrens of the United States it is the biggest; Arizona has made it its state bird.",
+   "key_sha256": "1118aa5d9caeb620bfc157baa280f33dfef673d84760e168c5d140bf4b0bf3f5",
+   "note": "The grounds say 'It is the […].'",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the Brown-headed Cactus Wren, and says it is common in cactus and chaparral.",
+   "key_sha256": "829330aaef67c45d89a3d3a378f19d64082f6af71aad8e3b6ae4bf5f4ae2f6f6",
+   "note": "Coues, Key to North American Birds, 1903, names it 'Brown-headed Cactus Wren' and says 'common in cactus and chaparral'. The line gives the kind of source (a book) and the year 1903 rightly.",
+   "rests_on": [
+    "H:s",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 18–19 cm",
+   "key_sha256": "dc0b85bee11c584e5c33620042715c97a204230c7bce9f928a35b35dbb4ceef3",
+   "note": "The grounds say 'between 18 and […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 33.4–46.9 g",
+   "key_sha256": "044ec2184a10e6b694bfdf0088d33422ad8af47b969fc4408e84dc752c63e3f0",
+   "note": "The grounds say it 'weighs between 33.4 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "w-avg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight, on average: 38.9 g",
+   "key_sha256": "d8d4ecb5796680911132be5a8d42582ca4c7a407e4e6c1d6c479b9dc310dd1d1",
+   "note": "The grounds say 'with an average […]', and this is said of the bird's weight.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "egg-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One egg, on average: 3.57 g",
+   "key_sha256": "41b2e3a8bf23e6cd3b87b6164511db30cfd6ed4489f97909871452a85b89f8d2",
+   "note": "The grounds say eggs 'average 3.57 g […]'.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p4/s5"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It is brown, speckled with white. One mark sets it apart: a white eyebrow that starts at the bill and reaches back to the nape.",
+   "key_sha256": "0ba7f977155ee725f2a5095c3841623bdea75c1d8ca8aedfbb31ea6837821ee2",
+   "note": "The grounds give 'brown with white speckles' and 'A distinctive white […]'. But 'One mark sets it apart' can be read as saying this is its only distinguishing mark, and the grounds call it only 'distinctive'.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes a long white stripe “from nostril to nape”.",
+   "key_sha256": "e4343d0e31d59c4836c42f951ddbdb647186d25d749dbc29ea44f655571afa3a",
+   "note": "Coues, Key to North American Birds, vol. 1, 1903, p. 291 gives \"A long white superciliary stripe from nostril to nape\". The year and kind of source match, and leaving out \"superciliary\" is no fault.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a bird of dry lands and half-deserts; the Sonoran Desert and the Chihuahuan Desert are part of its range. For nesting it generally needs spiny cacti.",
+   "key_sha256": "6682a2af9475ca4e902eb19152bdc54c05bc068226b4c7949f5a56ad1538b78a",
+   "note": "\"Arid and semi […]\" and \"range includes the […]\" are all carried, hedge included.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sets up a territory for good and defends it hard. A territory typically covers 1.3 to 1.9 hectares.",
+   "key_sha256": "49a6a0e7b099e99a85c7edcdca3e6442a423117d61901d792a910532780b64ce",
+   "note": "\"Establishes a permanent […]\" and \"typically 1.3 ha ... to 1.9 ha\" match, and the hedge \"typically\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above all it eats insects. It also takes nectar, fruits and seeds, and even small reptiles.",
+   "key_sha256": "547ae52991d27add5f9f2c9519c92e4d27c7e621f1807073a565834adb438dc2",
+   "note": "\"Primarily an insectivore […]\" is rendered faithfully.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds mostly on the ground and is a curious searcher: it flips leaves and other things over to find food. It will look in larger plants too.",
+   "key_sha256": "c1793e2ed46b42e4776043aa4cc1d5e7288ec05b9843c63b227d910c60b74d20",
+   "note": "\"Primarily ground feeders\", \"inquisitive foragers\", \"overturn leaves and […]\" and \"also forage in […]\" carry every part of the line.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It starts feeding late in the morning. When the day heats up it moves into the shade to feed: partly to save water and keep cool, and also because insects are slower in the cool and easier to catch.",
+   "key_sha256": "bae7f6128653f2e347ad39a3d273dc751d2ba161bd572b5d2f25800973181c52",
+   "note": "\"Feeding begins in […]\" and \"prey is more […]\" all match.",
+   "rests_on": [
+    "wp:Feeding/p1/s5",
+    "wp:Feeding/p1/s6",
+    "wp:Feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "food4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cactus fruits are an important way for it to get water. It also drinks nectar from saguaro flowers and eats the insects caught inside, and so it pollinates them.",
+   "key_sha256": "dabb4801b4085acdba64580d1f9e8d51c9d5be816012dcd35ed93c49746c7663",
+   "note": "\"Eating cactus fruits […]\" match. Leaving out the sap drinking is no fault.",
+   "rests_on": [
+    "wp:Feeding/p1/s9",
+    "wp:Feeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3–4 eggs",
+   "key_sha256": "55c74f21c836dc245f1e366b255c13f159741c99a0787d437a8118cf9dceebe6",
+   "note": "\"Usually lay three […]\" matches the line, hedge included.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p4/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 16 days",
+   "key_sha256": "e28e00d950e9e668d22461dc29d23c7290e5ccf20ece0e8a3ff8be21789efbad",
+   "note": "\"Incubation takes about […]\" matches the figure and its hedge, and \"days the eggs are sat on\" names incubation correctly.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p4/s7"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When that is possible, a nest has the shape of a rugby ball or an American football, and the size of one. It is like a pouch, and a tube about 15 cm long leads inside.",
+   "key_sha256": "6407aa26565cc5d933b0f40c2b536539a33c7e241293617aaf34ab1f0eb277e1",
+   "note": "\"Size and shape […]\", \"pouchlike\" and \"tubelike entrance, about […]\" match, and the hedges \"when possible\" and \"about\" are kept.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s4",
+    "wp:Breeding_and_nesting/p2/s10"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it “building a large purse-shaped nest in bushes”.",
+   "key_sha256": "e43905ffb222b2bdc087a06629a171284f373dc505a24b980df0080113039287",
+   "note": "The quoted words “building a large purse-shaped nest in bushes” stand as given in Coues, Key to North American Birds, 1903, p. 291.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It builds in cactus, commonly prickly pear, saguaro or cholla, or else in yucca or a thorny desert tree. Where jumping cholla grows, that is by far its favourite.",
+   "key_sha256": "fdc06870b3604408f7599c257057d006ef269431b5696ee338763c50cf94147a",
+   "note": "“Nests are built […]” and “Where available, jumping […]” carry both sentences. The hedges “commonly” and “where available” are kept.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s1",
+    "wp:Breeding_and_nesting/p2/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are smooth, pale pink to white, and speckled all over with brown. Clutches of up to seven are on record.",
+   "key_sha256": "6cd196099fff5f6860714b8a21e4a63bc3b126423512802ed95606d970bca8fd",
+   "note": "“smooth and ovate […]” and “as many as […]” carry the line. Leaving out the usual three or four is no fault.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p4/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls them “white, but so uniformly and minutely dotted with reddish-brown as to produce a nearly flat salmon-color”.",
+   "key_sha256": "7d30cd97e58e9955cdfb3185f879044ac222e1674e2557acc67d1d4d59c36faf",
+   "note": "The quotation matches the 1903 Coues text word for word: “white, but so uniformly and minutely dotted with reddish-brown as to produce a nearly flat salmon-color”.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call gets louder and higher as it goes on. Some ornithologists liken the song to a car whose engine refuses to start.",
+   "key_sha256": "aaa5dcb868367255380b31b0d704c0098ab828dc3f5e8f8f24fa39ae6d98e09a",
+   "note": "“increase in volume […]” and “akin in the […]” carry the line, with “some” kept.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:lead/p1/s8"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls can reach as far as 300 metres.",
+   "key_sha256": "ec336f92ce0d3732b09fb108e71977821f3d7cdd9d92a08fef87cda8ec228520",
+   "note": "“calls can carry […]”: “can reach as far as” keeps the hedge, and the figure and unit match.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is not a strong flier, and much of its time is spent on the ground. Any flight is a little erratic: fast flapping, then gliding, by turns.",
+   "key_sha256": "d80fa9b8b393fd87c278678a5aad9ac78a37b6a1a943d9dab09f39dae7c366cd",
+   "note": "“spend much of […]” matches the line. “A little erratic” renders “somewhat erratic”.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair stays together for good. The two have a greeting of their own: each spreads its wings and tail and gives a harsh call.",
+   "key_sha256": "f65cb0db0debbba69d79b2cf4a4b012b4c9cc35e582878eb40f09841590a2da5",
+   "note": "“form permanent pair […]” carry the line.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p1/s1",
+    "wp:Breeding_and_nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each state is filled whole, though the book says “southern Utah and Nevada” and “portions of California”. Mexico is filled whole for “S. into Mexico”. “Southwestern U. S.” is not drawn by itself: the book goes on to list the states, and those are filled.",
+   "key_sha256": "7fbd65b0bd2f1555b43985dfd9a9c7b9493a80536b4ac6b190b61e9277030654",
+   "note": "The line matches the legend and the map as given: Utah, Nevada and California are filled whole for “southern Utah and Nevada” and “portions of California”, and Mexico for “S. into Mexico”. “Southwestern U. S.” is listed as named but not drawn.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in two countries only: in the deserts of northern and central Mexico and of the south-western United States. It does not migrate.",
+   "key_sha256": "ee487c476fcd3bd48463eb69f262d57f223ea68aab92765ec9c5d9be90fc5e97",
+   "note": "“endemic to the […]” and “They do not migrate” carry every part of the line.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United States it is found in Texas, New Mexico, Arizona, Utah, Nevada and California. Nevada is as far north as it goes, at that state’s southern tip; Utah has it only in its far south-west, California mainly along its southern coast.",
+   "key_sha256": "46759ebdd5e879859580bd50833cbc0a9921865833318713a92295b3a0d4922f",
+   "note": "Grounds list the same six states, say 'Nevada represents the […]', 'In Utah… only in the […]' and 'In California… mainly as southern […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Within Mexico it lives in Hidalgo, Nuevo León, Coahuila, Chihuahua, Sonora and Sinaloa, and all over Baja California except its mountains and its interior.",
+   "key_sha256": "14c340a97535280702db2f40675ba959caaf4a245052c21b87682bc2cc33252b",
+   "note": "Grounds name the same six states and 'throughout Baja California', with 'not found in […]'. Leaving out the hedged range expansion is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s10",
+    "wp:Distribution_and_habitat/p2/s12"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "decline",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fall in its numbers, 1966 to 2015: 55%",
+   "key_sha256": "de6702e409ed5e79616f697571e84b5013bbf2b6d840066ad9069e08d4678df4",
+   "note": "'Populations declined by […]' matches the figure, the span and the name.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is plentiful over most of its range. Estimates put it at about seven million birds, a little over half of them in Mexico and the rest in the United States.",
+   "key_sha256": "0d9aef304d1d76da86f0a5889ca3d87b04a11872b197043e4f033c53e04ee147",
+   "note": "'abundant in most […]' and 'estimates put the […]' carry the line, hedges kept.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All over its range, the breaking up of its habitat into pieces is a major problem. Fire hits it hard too: after one, the birds hold on only in patches that did not burn.",
+   "key_sha256": "cce93e3a9e4120127e6bfa82bc7aa8d7617cf75ed5296132394b26280b53d1f3",
+   "note": "'habitat fragmentation is […]' across the range, and 'fire has a […]'. Leaving out the reason (territoriality) is no fault.",
+   "rests_on": [
+    "wp:Status/p3/s1",
+    "wp:Status/p3/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even so, it has shown that it can adapt, above all to what people change. It can get by in damaged country as long as it still finds somewhere fit to nest, such as spiny cactus.",
+   "key_sha256": "3c715bc7686b7505f903f29cf38826f8959aefab95323e4d04d0c7e7028146c4",
+   "note": "'proved adaptable, especially […]' and 'can survive in […]'.",
+   "rests_on": [
+    "wp:Status/p3/s9",
+    "wp:Status/p3/s10"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some of these wrens have learned to pick insects out of the radiator grilles of vehicles.",
+   "key_sha256": "815da5740b041bbef545cda2b2f140acabdf33208094bb38d649358dc750ce7c",
+   "note": "'Some individuals have […]'. The hedge 'some' is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can live with no water to drink at all: nearly all of its water comes from what it eats.",
+   "key_sha256": "654ccd16b17aee75969316e59a1ecd90e557d43cd022b9c0e141d8b2d8c76aec",
+   "note": "'existing without any […]'. 'Can' and 'nearly all' keep the source's sense.",
+   "rests_on": [
+    "wp:Feeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds have been seen drinking the sap of a cactus where Gila woodpeckers had wounded it.",
+   "key_sha256": "a698d9021553befa69179187ab2436f9feac3a52425cf4cfae5a410ccf08b412",
+   "note": "'individuals have been […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The curve-billed thrasher likes to nest in the same cactus, the jumping cholla, and the two birds often clash. Each works hard to wreck the other’s nests, though typically it is only roosting nests that get destroyed.",
+   "key_sha256": "8ce7323b9f76a85e215d715cc440ce6d86871844e8d32d7fbf13e57ed11d46a3",
+   "note": "'the jumping cholla […]… interspecific conflict is frequent' and 'vigorously work to […]… are destroyed'.",
+   "rests_on": [
+    "wp:Survival/p4/s1",
+    "wp:Survival/p4/s3"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Yet nests of the two were once noted only 20 centimetres apart, which is highly unusual, and neither was destroyed all season.",
+   "key_sha256": "aab82f5b543518ea83efbfc91d38a202f7170d13f80a8a5ad883c1d4bd43db15",
+   "note": "The source says \"neither nest was […]\". The line drops \"by the other\", so \"neither was destroyed all season\" can be read as saying no harm came from anything. The 20 cm figure and \"highly unusual\" are carried.",
+   "rests_on": [
+    "wp:Survival/p4/s5"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name tells of its look. Campylorhynchus, from Greek, means roughly “curved beak”; brunneicapillus means “brown hair”, for the brown of its head and back.",
+   "key_sha256": "af72c0f869518d8834b13613a9fb8db7f41272782b3bd6492071a46d976553db",
+   "note": "Grounds: \"roughly translates to […]'\" (Greek) and \"translates as 'brown […]\". The hedge \"roughly\" is kept.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p3/s1",
+    "wp:Taxonomy_and_systematics/p3/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book spells out the Latin: brunneus, brown, and capillus, hair.",
+   "key_sha256": "184eeb147712ea51bc302e515bd317473789248d74bc9db272e6add737b146a8",
+   "note": "Coues 1903, p. 291: \"(Lat. brunneus, brown; capillus, hair.)\". The kind of source and the year are right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Frédéric de Lafresnaye, a French ornithologist who never set foot in America, described the bird first, in 1835. He thought Peru might be where his specimen came from, though that lies far beyond the wren’s range; it had probably been picked up in Sonora, at the harbour of Guaymas.",
+   "key_sha256": "327893440082a1f7b557954f3d396e18daee3280f34d4f296139cabdbc675295",
+   "note": "Each part is carried: \"first description ... in 1835 by […])\" and \"It is likely […]\". The hedges are kept.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p2/s2",
+    "wp:Taxonomy_and_systematics/p2/s4",
+    "wp:Taxonomy_and_systematics/p2/s5"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Arizona made it the state bird on 16 March 1931. The law names the race couesi, and calls the bird “Coues’ Cactus Wren” as well as plain “Cactus Wren”.",
+   "key_sha256": "22032a92f64b9c0e141089631b3e55dfad2ccc6cad7599d5f4ea4f605abe3dcf",
+   "note": "Grounds: \"so designated on […]\". Also: \"specifically designates the […]'\".",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s1",
+    "wp:Relationship_to_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The race is named for Elliot Coues, who from 1864 worked as a surgeon in Arizona, at Fort Whipple. The 1903 book quoted on this page is by Elliott Coues.",
+   "key_sha256": "386780e61a460511ee9ceb9fb825f1a460e93e887a20108048cc8b2d49085250",
+   "note": "Grounds: \"Elliot Coues, served […]\". The book's author is printed as \"Elliott Coues\" in the 1903 reference. The line gives each spelling as its source has it and does not claim they are one person.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s3",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Cactus wren”, the revision of 16 October 2026: no sentence gives one, nor does its box, a list, a table or a caption. Wikidata, item Q969006, revision 2569475700: no wingspan. Coues, 1903, vol. 1, p. 291: a measure of the wing only (“wing 3.50”), no spread of the wings.",
+   "key_sha256": "885e1873370425abe3b33cfa8806b51e1428ea7652a130570652f52bef4177ef",
+   "note": "No wingspan appears in any sentence, list, table, caption or box of the article. The Wikidata statements have no P2050 (wingspan). The book gives only \"wing 3.50\"."
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects” and cherries for “fruits”; the three words are Wikipedia’s.",
+   "key_sha256": "71133accd080f07a85dcef0e9448bb8d9630af32083ea32a419bcf5cef145417",
+   "note": "\"insects\" (lead/p1/s9) and \"seeds, fruits\" (Feeding/p1/s1) are Wikipedia's words. The beetle is held as a stand-in for insects and the cherries as a stand-in for fruits.",
+   "rests_on": [
+    "wp:lead/p1/s9",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Southwestern U. S.”, and the map does not draw it: a part of a land told by a direction, for which the map’s set has no area; the book goes on to name the states of that part one by one, and those are filled.",
+   "key_sha256": "6702c106dab9e1d61e6a9c6ac0ed688d856a37c921cbe4cb98e7eab562a50a69",
+   "note": "The book reads \"Southwestern U. S., Texas, New Mexico, Arizona, southern Utah and Nevada, portions of California\". The map rule lists \"Named in the book, not drawn: Southwestern U. S.\" and fills those six states.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903. It fills whole states, and Mexico whole, where the lines below give the bird less: the north and centre of Mexico, with seven parts of it named; the southern tip of Nevada; the far south-west of Utah; mainly the southern coast of California. Peru, named under “Its names”, is not filled: the bird does not live there.",
+   "key_sha256": "bfed2a5015ae3aab0dd5e24fc7c7bcf2fc695b776aaa83a214648bcd3f66aa3a",
+   "note": "The map fills whole states and \"Mexico\" from the 1903 book. The article names seven Mexican parts (Sinaloa, Sonora, Chihuahua […], Baja California), Nevada's \"southern tip\", Utah's \"extreme southwest\" and California's \"mainly as southern […]\". Peru is \"far outside the […]\", and the wren is \"found […]\".",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p2/s3",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s10",
+    "wp:Distribution_and_habitat/p2/s12",
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p2/s2",
+    "wp:Taxonomy_and_systematics/p2/s4",
+    "wp:Taxonomy_and_systematics/p2/s5"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Texas” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Texas, New Mexico, Arizona”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "54ca3a38d257e9220f1eafdf672a08214e572c4a6d99195c8b3d57a50aab5a9c",
+   "note": "The book names \"Texas\" among the lands of the range and says the bird is \"common in cactus and chaparral\" there, which carries \"Lives\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Mexico” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Texas, New Mexico, Arizona”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "78d3e527239af51e47532598f635e299c2107197c1b7e0b84029426dc9087419",
+   "note": "The book names \"New Mexico\" in its list of the range, which says the bird is found there.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Arizona” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Texas, New Mexico, Arizona”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "70158c8be94d1f46b8b8e8d48a4e1e6920014f651cea593474215cf80a456b36",
+   "note": "The book names \"Arizona\" in its list of the range, which says the bird is found there.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Utah” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “southern Utah and Nevada”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b73da1fe2669442e4870e229efcbb2072d8e962bc4ed57610bcf52cb0eca551c",
+   "note": "\"southern Utah\" says the bird is found in Utah. The book means only the south of the state, which is no fault under the rule.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nevada” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “southern Utah and Nevada”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2f23e440dbf753fd335bb78ecdd67869614f67e8cd760999a9ddeaa5eae7390e",
+   "note": "\"southern Utah and Nevada\" names Nevada as part of the range. It may mean only southern Nevada, which is no fault under the rule.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “California” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “portions of California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fb0f116e51df2da074f642614cf76eecaaaab87dd5b5b2fc2c9ac06a1f22e97b",
+   "note": "\"portions of California\" says the bird is found in part of California, which is no fault under the rule.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “S. into Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9586e3d769ccb9462e6a7ca70aeaaf164e105ba179b16efb105db37d4425b79d",
+   "note": "\"and S. into Mexico\" says the range reaches into Mexico, so the bird is found there. This is not only a direction or a limit, though the book means only part of Mexico, which is no fault under the rule.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7c032a3bc3e5d7ef97528bf20beb28f3814e443b29e8e8ec05ffda3fd8f37d76",
+   "note": "The sentence states only \"a species of […]\" and gives no year.",
+   "rests_on": [
+    "wp:lead/p3/s7"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0816d0249b0dbee67a748169ab0d9fbad8053b6d0e7fae581e50d9e9c8935349",
+   "note": "\"decreasing\" is a population trend, not a status. The status the sentence states is \"least concern\", with no year.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "17db039d41f337dac77e0a60bba9ed7f1401cff94cf6eca444a2ad6653999c10",
+   "note": "The sentence speaks of a petition to list a subspecies as \"federally endangered\". That is a national listing of a subspecies, not a Red List status of the bird.",
+   "rests_on": [
+    "wp:Status/p2/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a5eefc2e3497bddf721d918348aebc6180f2fa50e1a6a86c2b76a5bd8e666031",
+   "note": "The sentence gives only a \"California Species […]\" listing, which is a state list and not the Red List. It is also given for the subspecies C. b. sandiegensis alone, so it states no other Red List status or newer year for the bird.",
+   "rests_on": [
+    "wp:Status/p2/s5"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "At home in the cactus",
+   "key_sha256": "9c5d3cd549736b65535d554f0debf5c7eb30f67d9c6ee4f2c4a9db2bfb224621",
+   "note": "The grounds say the bird is known for \"frequenting desert cactus […]\". \"At home in the cactus\" claims no more than that.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Breeding_and_nesting/p2/s3",
+    "wp:Breeding_and_nesting/p2/s3",
+    "wp:lead/p1/s2",
+    "H:s",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book, with no unit named:",
+   "key_sha256": "beebf9cb5a3bd50b20bb22ef2c3c88ab8e1d29dfecfd403870baab859effdc1f",
+   "note": "The book prints \"Length near 8.00\" with no unit, so \"with no unit named\" is right. The grounds show the book as Coues, Key to North American Birds, 1903.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird’s weight",
+   "key_sha256": "cc401fc9f03644e756991837c90e4d68bd6b5fb0091eef7ab44e838827564650",
+   "note": "The figure 33.4–46.9 g is what the bird \"weighs between\", so the row name \"The bird's weight\" is right.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f1d5e829ffdf25c565256b61c3afd302051767d5a4e90c7ee28485c5c1705268",
+   "note": "Under the title stand the bird's length, its weight and its colouring and eyebrow (\"brown with white speckles\", \"white supercilium\"). An egg weight also stands there, but the broad title \"Size and look\" does not claim it as the bird's.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "size1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Breeding_and_nesting/p4/s5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3",
+    "wp:lead/p1/s4",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "e7e39ffbea4aa45395a8f9c2d81ebf88e7f62a73bf253f781d4f5f740ad04de5",
+   "note": "The 1903 book (Coues) says \"eggs about 6\", which fits a second figure under \"Eggs in a clutch\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main call, in Wikipedia’s words",
+   "key_sha256": "dc2d048b480029e78169015dceb745b1daa81b8a0c53625e5b6e7ca804880fdc",
+   "note": "Wikipedia's words are \"The main call […]\", and the block quotes them as written.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "429a7a8fed12139b1db6e358c8f7b0406446ed482043fd779bd04f7317d1d72b",
+   "note": "Under the title stand the call and song (voice) and the flight, ground feeding, pair bond and greeting ceremony (behaviour). Each line is grounded in the quoted sentences.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s1",
+    "wp:lead/p1/s8",
+    "wp:Vocalizations/p1/s2",
+    "wp:Behavior_and_ecology/p1/s4",
+    "wp:Breeding_and_nesting/p1/s1",
+    "wp:Breeding_and_nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It is brown, speckled with white. Its white eyebrow is distinctive: it starts at the bill and reaches back to the nape.",
+   "key_sha256": "bce8424231b3d87862adf000576489cdd957f1094952be5d0fd2e6c356007d3a",
+   "note": "The grounds say \"coloration is brown […]\" and \"a distinctive white […]\". The line says no more than this.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Yet nests of the two were once noted only 20 centimetres apart, which is highly unusual, and all season long neither wrecked the other’s nest.",
+   "key_sha256": "977cbe0e3e87be5108f20b2a8e2ad7dc66841028ecae1ea9e76a546f2f513c69",
+   "note": "The grounds say \"a minimum nest […]\" and \"neither nest was […]\". The line keeps the figure and the \"highly unusual\" and adds nothing.",
+   "rests_on": [
+    "wp:Survival/p4/s5"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Size and look",
+   "key_sha256": "8841bd3ce9cc730d639a91f7e5eb18e3a89b79af75112dabc34a97c8569e4801",
+   "note": "The title fits the length, weight and plumage lines beneath it. But it also stands over \"3.57 g\", which the grounds give as the eggs' average weight (\"Eggs are approximately […] × 17 mm and average 3.57 g\"), so the title can be read as making that the bird's size.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "size1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Breeding_and_nesting/p4/s5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3",
+    "wp:lead/p1/s4",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "egg-w",
+   "kind": "fig",
+   "round": "603",
+   "verdict": "true",
+   "line": "One egg weighs, on average: 3.57 g",
+   "key_sha256": "de7cc472e04e1cb06a0dcc193d6a8de3875e83a3501fd794abb366af45680458",
+   "note": "The ground says eggs \"average 3.57 g […]\". The figure, its unit and the hedge \"on average\" all match.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p4/s5"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ff15a8d0d40cbcceaa559785c9d898d557f2c1fbd149aa6c9f38fb5fe3457cb3",
+   "note": "Everything under the title is length (18–19 cm; Coues 1903 \"Length near 8.00\"), weight (33.4–46.9 g, average 38.9 g) or plumage (brown with white speckles, white eyebrow from bill or nostril to nape). \"Size and look\" claims no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "size1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3",
+    "wp:lead/p1/s4",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903. Of the United States it fills only the six states the book lists, each whole, and it fills Mexico whole, where the lines below give the bird less: the north and centre of Mexico, with seven parts of it named; the southern tip of Nevada; the far south-west of Utah; mainly the southern coast of California. Peru, named under “Its names”, is not filled: the bird does not live there.",
+   "key_sha256": "a92bfc18fd5a48303157bea465ed813ad640125082d684ebeaa9c0176d0e427a",
+   "note": "The map lists Texas, New Mexico, Arizona, Utah, Nevada, California and Mexico, filled whole from Coues 1903 (\"Texas, New Mexico, Arizona, southern Utah and Nevada, portions of California, and S. into Mexico\"). The narrower lines match Wikipedia: \"northern and central Mexico\" with seven parts named (Sinaloa, Sonora, Chihuahua […], Baja California), \"southern tip\" of Nevada, \"extreme southwest\" of Utah, \"mainly as southern […]\" in California; Peru is \"far outside the range\" and the bird \"is found only […]\". The grounds do not show the page's section title \"Its names\", but the Peru line they quote does stand on the page.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p2/s3",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s10",
+    "wp:Distribution_and_habitat/p2/s12",
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p2/s2",
+    "wp:Taxonomy_and_systematics/p2/s4",
+    "wp:Taxonomy_and_systematics/p2/s5"
+   ]
+  },
+  {
+   "bird": "Campylorhynchus brunneicapillus",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "630",
+   "verdict": "doubt",
+   "line": "The race is named for Elliot Coues, as the article spells him, who from 1864 worked as a surgeon in Arizona, at Fort Whipple. The 1903 book quoted on this page is by Elliott Coues.",
+   "key_sha256": "8be9c35812b219875840247ffddcf004ae88b880da96a5f485c6d893016a01aa",
+   "note": "The grounds carry 'Elliot Coues, served […]' and the 1903 'Key to North American Birds' by 'Elliott Coues'. But 'as the article spells him' implies that the namesake and the book's author are one man, and no ground says so.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s3",
+    "H:s"
+   ]
+  }
+ ]
+}

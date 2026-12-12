@@ -1,0 +1,52 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals with the ligature Æ at the end of AMHERSTIÆ and a full stop; second line Lady Amherst’s Pheasant. with a curly apostrophe.",
+   "words": "THAUMALEA AMHERSTIÆ. Lady Amherst’s Pheasant."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The print has 'Nepaul' and then 'Napaulese', as the words have.",
+   "words": "Mr. B. H. Hodgson, formerly the British resident in Nepaul, and so well known for his devotion to natural history, obtained two specimens which had been brought into the Napaulese territory, from some distant country to the eastwards; they are now in the British Museum, and two more have, I believe, been sent to Paris."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "'ornithologist' is divided at a line end (ornitho-logist).",
+   "words": "It would give me great pleasure to see a female of this fine bird, and every ornithologist would be truly gratified by the arrival of any information respecting the part of the celestial empire in which it dwells, and any details as to its habits."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "A speck stands before 'the crown' at the baseline; it is a mark on the paper. 'pendent', 'velvety', 'three-eighths', 'three-quarters' (twice) as in the words.",
+   "words": "Irides white; naked skin surrounding the eyes light verditer-blue; feathers of the crown green; crest crimson; pendent tippet white, each feather tipped with a narrow, crescentic, dark green band, with an interior edging of a lighter tint and a straight band of the same kind about three-eighths of an inch from the tip; neck, back, shoulders, chest, and wing-coverts beautiful metallic green, each feather tipped with a broad zone of velvety black; primaries dark brown, with lighter shafts and white edgings; greater wing-coverts and secondaries bluish black; breast and belly white; thighs and under tail-coverts mottled dark brown and white; legs light blue; feathers of the rump brown at the base, green in the middle, and the exposed portion bright saffron-yellow; tail-coverts brown at the base, barred with green and white in the middle, and ending in scarlet; two broad middle tail-feathers olive-grey, crossed with curved bars of green about three-quarters of an inch apart, between which a series of oblique wavy lines of a blackish brown; the remaining feathers have the inner web narrow and mottled black and white, the outer web with curved brownish green bars, about three-quarters of an inch apart, on a ground the inner portion of which is greyish white, the outer light chestnut-brown."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "When Lady Amherst brought home the two examples from which Mr. Leadbeater’s characters were taken, nothing certain was known of their history, of the locality whence they came, or of the country of which they were natives; and the time which has since elapsed has not enabled us to acquire this very desirable information."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "It is now, however, believed that the bird is an inhabitant of the Chinese province of Yunnan and the adjoining region of Tibet."
+  },
+  "name5-1": {
+   "same": true,
+   "note": "Single curly quotation marks round Transactions of the Linnean Society, set off by spaces in the print; colon after 'specimens', semicolon after 'Liverpool'. A speck stands after 'it' in 'it is from this specimen'; it is a mark on the paper.",
+   "words": "It was seen by the preceding extract from the sixteenth volume of the ‘Transactions of the Linnean Society’ how Lady Amherst became possessed of her two specimens: one of them, I believe, is still in the possession of her family, the other, which was presented to Mr. Leadbeater by Lady Amherst, passed into the possession of the late Earl of Derby, and now forms part of the fine collection bequeathed by his lordship to the town of Liverpool; it is from this specimen that my figure was taken, and I am much indebted to the Trustees of the Derby Museum for their kindness in permitting me to make a drawing of it."
+  },
+  "name6-1": {
+   "same": true,
+   "words": "The six specimens enumerated, all of which are males, are probably all that have yet been collected."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "A speck stands above the line after the comma in 'brighter one,'; it is a mark on the paper, not a quotation mark.",
+   "words": "The bird would, doubtless, be as easily kept in our aviaries as its near ally the Golden Pheasant; and it is my ardent wish to see it thus located before I leave this lower world for the higher and brighter one, which is the end of our hopes and desires."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Long dash without spaces between 'quadriaurita' and 'argyrea', as in the words; 'Papilio Paris' with a capital P in both.",
+   "words": "The figure of the bird is about two-thirds of the natural size. The accompanying ferns are the two varieties of the Pteris quadriaurita—argyrea and tricolor. The beautiful butterfly is the Papilio Paris."
+  }
+ }
+}

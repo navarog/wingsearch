@@ -1,0 +1,13 @@
+{
+ "bird": "Erythrura gouldiae",
+ "fills": [
+  {
+   "area": "AU-NT",
+   "kind": "lives",
+   "words": "Northern Territory",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

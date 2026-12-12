@@ -1,0 +1,549 @@
+{
+ "bird": "Heliomaster squamosus",
+ "slug": "stripe-breasted-starthroat",
+ "name": "Stripe-Breasted Starthroat",
+ "sources": {
+  "wikipedia": "Stripe-breasted_starthroat",
+  "wikidata": "Q839013"
+ },
+ "why": [
+  "The article says nowhere what this hummingbird is known for; its name does: a stripe on the breast. So the lead is the white stripe that both sexes wear, and nothing else stands under its title; the rest of its colours, with the violet throat patch of a breeding male, stand under Size and look, sex by sex.",
+  "The bird has no book and no picture: the page rests on a short article, the item’s status and the card’s nest. The article’s few numbers are drawn where they can stand as figures (the length, the weight, the days of nesting, the highest ground); the map is filled for the one sentence that says where in Brazil the bird lives, and the lines under it say that this is the east alone."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A white stripe on its underside",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A white stripe runs down the middle of this hummingbird’s underside. Breeding males have it, and females have it too.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s11"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Round the stripe, a breeding male is greenish-black below.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Round a female’s stripe, her chest and belly are greyish.",
+      "on": [
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "11.2–12.4",
+        "unit": "cm",
+        "as": "11.2 to 12.4 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "5–6.5",
+        "unit": "g",
+        "as": "5 to 6.5 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Male and female both have a long black bill that curves down slightly. Behind the eye runs a streak of white, and each wears what looks like a white moustache.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The tail is forked in both. A male’s fork is cut deeper than a female’s.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Above, a breeding male is bronzy green, with a shimmering green crown. His middle tail feathers are black, the others dark blue-green.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A breeding male’s throat patch, called a gorget, glitters violet, and its sides flare out.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "A female is coloured like the male above. The feathers of her throat are blackish green, edged in white, and her flanks are greenish.",
+      "on": [
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s10",
+       "wp:Description/p1/s11"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "A female’s tail is green. Its outer feathers have white tips and, near the end, a band of steel blue.",
+      "on": [
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s10",
+       "wp:Description/p1/s11",
+       "wp:Description/p1/s12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in forest and in savannah.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Highest ground it lives on",
+       "stat": {
+        "id": "alt",
+        "fig": "800",
+        "unit": "m",
+        "as": "to 800 m",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s3"
+        ]
+       },
+       "whose": "The lowest is the level of the sea."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It drinks nectar, and takes it from many different kinds of flowering plants.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Small insects are part of its food too. It catches them in flight.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "When it looks for food, it usually keeps 3 to 8 m above the ground.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days the eggs are sat on",
+        "stat": {
+         "id": "incub",
+         "fig": "14–16",
+         "unit": "days",
+         "as": "14 to 16 days",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Days from hatching to fledging",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "21–24",
+         "unit": "days",
+         "as": "21 to 24 days",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It builds a little cup for a nest. The cup usually rests 6 to 8 m up from the ground, where a branch of a tree grows level.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Some nests have been found higher up.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "It is the female who sits on the eggs.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Usually it breeds between February and April. In November, too, it has been found sitting on eggs.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Patches of flowers are its territory, and it defends them.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "For the most part it stays where it lives and does not migrate.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Now and then, though, it may wander higher up than usual.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "eastern Brazil"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Brazil is filled whole, though the sentence places the bird in the country’s east: from Pernambuco south as far as São Paulo state.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for a sentence of Wikipedia’s. It places the bird in the east of Brazil; the map fills the whole country. Pernambuco and São Paulo state, the two ends of the range in the second line below, are not marked on their own. Argentina, named in the third line for a stray, is not filled.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives nowhere but Brazil.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its home is the east of Brazil. The range runs from Pernambuco south as far as São Paulo state.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In Argentina, too, a stray has been recorded: in the Iguazú National Park.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Near Threatened was the IUCN’s first rating for this bird. Since 2004 its rating has been Least Concern.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Nobody knows how many of these birds there are, but their number is believed to be steady.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It is counted as common in some places.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "At least one national park in Brazil is home to it.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "One nest, if not more, was found on a utility wire.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When breeding is over, a male’s violet throat turns greyish, spotted with black.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It guards its flower patches more against its own kind than against other hummingbirds.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It was once placed in a genus called Lepidolarynx. Since the middle of the 1900s its genus has been Heliomaster.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It belongs to a group of hummingbirds known as the “mountain gems”.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It is not split into subspecies.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata gives a clutch of 2.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "the statement has a reference of its own and may be shown, but it says what the article’s figure says; the same number twice under one name tells a child nothing more"
+  },
+  {
+   "say": "Its tribe is Lampornithini, its subfamily Trochilinae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "two names of science that a child of ten gains nothing from; the group’s English name stands under Its names"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Stripe-breasted starthroat”, the revision of 15 November 2026: nothing in it gives one. Wikidata, item Q839013, as it stood on 8 September 2026: no wingspan."
+  },
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird.",
+   "looked": "Wikipedia, “Stripe-breasted starthroat”, the revision of 15 November 2026: no sentence names one. Wikidata, item Q839013, as it stood on 8 September 2026: nothing on threats."
+  }
+ ],
+ "doubts": [
+  "The lead: no sentence says what the bird is known for. The title takes the first thing its English name points at, the stripe; no line says that the name comes from it, since no sentence does. A first title named a violet throat as well; a second reader in round 601 found that it could be read of the bird as a whole, where the sentences give the violet to breeding males alone. A second title named the stripe alone while the line on the throat patch still stood under it, and a reader in round 602 would not pass a title that left that line uncovered. The lead now holds the stripe and nothing else, and its title says where the stripe is.",
+  "Whose colours: the article describes the male in five sentences and then the female in four, and only the first of each row names the sex. A line on the male’s or the female’s colours therefore cites the row from its first sentence on, so that a reader can see whose feathers are meant.",
+  "The sentences on the male speak of males in breeding plumage; the lines say “a breeding male”. After breeding only the throat is said to change.",
+  "The white mark by the bill: the article sets its word for it in quotation marks, as a likeness; the line says that it looks like a moustache.",
+  "The weight: the article has 5 to 6.5 g. Wikidata’s mass of 5.7 gram (an adult’s) cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown.",
+  "The days on the eggs: the article has 14 to 16. Wikidata’s 15 days cite the same Handbook and are not shown.",
+  "The clutch: the article and Wikidata’s “litter size” agree on two. The figure is the article’s; Wikidata’s is kept among the candidates.",
+  "The voice: the article gives the song and the call in two sentences that stand in quotation marks as the words of another work (wp:Vocalization/p1/s1 and wp:Vocalization/p1/s2). Nothing of that work may stand on a page but a link, so no line rests on either sentence and no word of them is shown: the page says nothing of the voice.",
+  "The heights: where it feeds (3 to 8 m, with a hedge) and where the nest sits (6 to 8 m, with a hedge that stands far before the figure) are told in lines, not as figures: 5% of this short article is 25 words, and the figures shown and the map’s two words take 23 of them.",
+  "The highest ground: the sentence gives a span whose low end is the level of the sea and whose high end is 800 m. The figure shows the 800 m under a name that says it is the highest, and the small line under it says that the lowest is the sea’s level.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it (least concern). One sentence of the article gives the same status with a year of its own, 2004, and an earlier rating; it is shown beside the status as the article’s.",
+  "Food pictures: none. The build holds no picture of nectar, the food the article names first, and by the guide no other picture stands for a main food; the insects are told in a line.",
+  "The map rests on one sentence (wp:Distribution_and_habitat/p1/s1). It names the country’s east, a part that the map’s set does not have, and two states that the set has, as the two ends of the range. The ends are not filled by themselves: other states of the set lie between them, which the sentence does not name, so each would stand apart from the other, and the rule fills an end only where it joins the other fills. What remains is the part: Brazil is filled whole by the clause “part”, as the owner’s answer on southern Brazil has it, and the two lines under the map say which part the source names. The other reading (the two states alone, since a sentence names parts that the set has) is put in the hand-back as a decision.",
+  "Argentina is not filled: the sentence names it for a vagrant, in one national park. The line under the map says so.",
+  "The opening sentence that calls the bird endemic to Brazil names the land alone; the fill rests on the sentence that names the part, so that the legend shows the words “eastern Brazil”.",
+  "“Mountain gems”: the opening sentence sets the English name of the bird’s group in quotation marks, as a name and not as the words of another work; the line under Its names keeps the name so. The sentence can be read to give that name to the tribe; the line says only that the bird’s group goes by it.",
+  "No ruler of the length: the page’s ruler is the one of the days of nesting, two figures of one unit. A ruler of one row for the length would draw nothing that a reader can compare, and the checker asks for one ruler on a page with figures, which the days give."
+ ],
+ "status_read": []
+}

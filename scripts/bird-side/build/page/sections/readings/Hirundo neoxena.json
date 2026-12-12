@@ -1,0 +1,745 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its species name and its common name both tell of a welcome: people in the south of Australia greeting its return, a herald of spring.",
+   "key_sha256": "00329e2f49d79ade45431e8b45eecbbd02b8aedd9c85f9340581c8fd1259c467",
+   "note": "Matches 'Both its species […].'",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Gould, who named it neoxena, wrote in an 1848 book that the name seemed fitting: the bird’s appearance all over the southern portions of Australia was hailed as a welcome sign of coming spring.",
+   "key_sha256": "8727d2f614862aa39305e798393e180dcb9ea9e7e3cf7a91a08b3af181e83272",
+   "note": "Gould writes that the name 'neoxena has suggested itself as appropriate', because its appearance 'throughout the whole of the southern portions of Australia' is 'hailed as a welcome indication of the approach of spring'. The book is The Birds of Australia, vol. 2, 1848.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Gould’s 1848 book calls this swallow and the swallow of Europe “beautiful representatives of each other”, alike in their migratory movements and most closely in their whole habits.",
+   "key_sha256": "8b31f7df72bf6491f29f9df2f827e41d54c3738418c59a23f2afdd581debac0c",
+   "note": "Gould: 'The two species are in fact beautiful representatives of each other, and assimilate not only in their migratory movements, but also most closely in their whole habits, actions and economy'. The two species are the Australian bird and 'our own pretty Swallow in Europe'.",
+   "rests_on": [
+    "range3",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length, tail feathers included: about 15 cm",
+   "key_sha256": "37da45a857cc8d7aa0547fc769a3ef949a0aabe76e42a905bb5a3175577a61e8",
+   "note": "'about 15 cm […]'. The hedge and the inclusion of the tail are kept.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "wing-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wing of one male: 11.1 cm",
+   "key_sha256": "e65e60fadfde9d303ba5198fa197c4fd3758dbbe26e0789c3e014a4e3acdf143",
+   "note": "'a \"natural size […]'. This is one male of the Gould collection.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "tail-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tail of that male: 7.4 cm",
+   "key_sha256": "f252ca06657cee9309634d80f2ce946dc4a6c3ceb98894f095c3c3356b2f0f59",
+   "note": "'tail size of […])' is given for the same male.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight: about 9–20 g",
+   "key_sha256": "26bbed33ea91b1595fecb56944ed9c86cf80e82dda89d64b3f627d963fae728a",
+   "note": "'The welcome swallow's […].' The hedge and the span are kept.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above it is blue-black with a metallic gloss, below light grey; forehead, throat and the top of the breast are rusty.",
+   "key_sha256": "33c51b570e88e7bf9bc686cafa889e1093886f2e0b5335ad00538644aa1f790e",
+   "note": "'metallic blue-black […].'",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long, forked tail bears white spots in a row. A female’s outer tail feathers are a little shorter than a male’s.",
+   "key_sha256": "f840b2e6db2b132341b71735e751dfefcd3919278d2d5dc72b9aced44b34639c",
+   "note": "'a long forked […]' and 'outer tail feathers […]'.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is more often found near coasts and wetlands, yet it can live in almost every kind of place, except alpine ground and very thick forest.",
+   "key_sha256": "c840932885c171cbd03c068bbe789d6f043c90b953759f0dbe694ae4eec38871",
+   "note": "'more often near […].' The hedges are kept.",
+   "rests_on": [
+    "wp:Habitat_preferences/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is well adapted to town and suburban life too, and is commonly found perched on a wire or a post.",
+   "key_sha256": "be2fed7adcc988c04a66349731f7809ce35a5b1d5e666404d975ba81130b5203",
+   "note": "The grounds say \"well-adapted for […]\" and \"commonly found on […]\"; the line keeps \"commonly\".",
+   "rests_on": [
+    "wp:Habitat_preferences/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on insects, taken in flight, and is an extremely agile flier.",
+   "key_sha256": "b6cfcd6c67f4dd7e3a79390c8ac05b70d70139058e3bd2a96c899742e2347081",
+   "note": "The grounds say \"extremely agile fliers […]\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over open fields it often flies low and fast, in large circles or figures of eight. Often, too, it will swoop round people or animals out in the open.",
+   "key_sha256": "930fdc0e785448a2519ce78cc57f3e344603c8ec435beefcb799ea22bad02ca5",
+   "note": "The grounds say \"often fly fast […]\" and \"will often swoop […]\"; both \"often\" hedges are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has a habit of drinking in flight: its bill scoops water from the surface of a lake or pond.",
+   "key_sha256": "eddad7587bb93a28c8f0e27a92c35a2ea72eefb9b52ac4e3b9bbaad5abe9517a",
+   "note": "The grounds say \"a habit of […]\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–7 eggs",
+   "key_sha256": "c68d2e74a49dd14784c647aebee577e12e2925c0ac153f0df8622244dc319ee1",
+   "note": "The grounds say \"Each brood or […]\"; the figure is the same span and unit.",
+   "rests_on": [
+    "wp:Breeding/p1/s16"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "build",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Building a nest, on average: 8–23 days",
+   "key_sha256": "ba5a65e947c28e7e71f8add96d0fd4dc9ada81d6ea4b187f593e0773eb7e7d25",
+   "note": "The grounds say \"Nests on average […]\"; the page keeps both the span and \"on average\".",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young in the nest: 18–23 days",
+   "key_sha256": "851959527be47a93dbd385350fb6015698f3adce421a1580f0e59111573b5a75",
+   "note": "The grounds say \"The fledglings stay […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "indep",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young fully independent: about 35 days",
+   "key_sha256": "45841297c057a4b7b218a85d7502b1d03d407ee8a052cc767233e109c5d71dd3",
+   "note": "The grounds say \"become completely independent […]\"; \"about\" keeps the hedge \"around\".",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both sexes build the nest, an open cup of grass and mud lined with fur and feathers, on some structure: a building, for instance, or an upright rock wall.",
+   "key_sha256": "d971e4bcad9e04143322618ed517cadddd863fc6d8cc5550b9a69a2f441c5c0f",
+   "note": "The grounds say \"open cup of […]\" and \"lined with feathers […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book says its natural breeding places are deep clefts of rocks and dark caverns, but that since Australia was colonised it had taken to smoky chimneys, mills, out-houses or a shady verandah.",
+   "key_sha256": "f735237f31ae11efe4fa8e4fe4234c15d666735087568021db870445b27fb984",
+   "note": "Gould's Birds of Australia, vol. 2, 1848, says \"natural breeding-places … deep clefts of rocks and dark caverns, but since the colonization of Australia … smoky chimneys, the chambers of mills and out-houses, or the corner of a shady verandah\"; \"An 1848 book\" matches this kind of source and year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pink with brown speckles, and generally 18 mm long by 13 mm wide. Only the female sits on them, and they take two to three weeks to hatch.",
+   "key_sha256": "3723f6be17e2b3312aafefee48118c93e1a13b5eb3e3798d537c875505f7dc3d",
+   "note": "Matches \"generally 18 mm […]\" and \"The female alone […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s19",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies fast, in circles, with swift, darting moves. Often it flies alone, as one of a couple or in a cluster.",
+   "key_sha256": "92dec961de6f6a40ea696a16d50e9f6497564f6fa7c119d5adeb5aee11af8217",
+   "note": "Matches \"small fast-flying bird\", \"circular in pattern […]\" and \"often flies singly […]\"; the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call mixes twittering with soft, warbling notes; alarm brings a sharp whistle. Normally the call is quiet and does not carry very far.",
+   "key_sha256": "b43039e1d77848834e0dfe9f2ec3a16d7b3031b677b23615489ae746d4eeddd5",
+   "note": "Matches \"a mixture of […]\" and \"normally quiet and […]\".",
+   "rests_on": [
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of Australia is filled whole, though the book speaks of its southern portions; Tasmania is filled for the book’s “Van Diemen’s Land”. Java, New Guinea, Port Essington and Swan River are not drawn.",
+   "key_sha256": "69cbba0f237fc54a96b8ded569e126e6aed0d289d1cfa66e87f275f65991d108",
+   "note": "The line describes the map as its grounds give it: Australia (main part) is filled for \"the whole of the southern portions of Australia\" (the partial cover is stated, and is no fault under the rule), and Tasmania for \"Van Diemen's Land\". Java, New Guinea, Port Essington and Swan River stand in the \"named in the book, not drawn\" list; leaving out Europe is an omission only.",
+   "rests_on": [
+    "range3",
+    "range21",
+    "range5",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most live in the south, east, west and centre of Australia; eastern birds move north within Australia for the winter. Records of it also exist from New Guinea and New Caledonia.",
+   "key_sha256": "0357b434a25ad30ce091ae99d22597ba4ee48bcb6f0ba1d31ed0758f699244de",
+   "note": "\"live mostly in […]\" and \"recorded in New […]\" carry the line; it only leaves things out.",
+   "rests_on": [
+    "wp:Natural_global_range/p1/s2",
+    "wp:Natural_global_range/p1/s3",
+    "wp:Natural_global_range/p1/s6"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main predators are hawks, snakes and feral cats. In Australia especially, the snake is the most dangerous.",
+   "key_sha256": "82c4cb555df23d78d1a9f897adb0e84a0452a11808e446e7d545aa855a53364b",
+   "note": "Matches \"The hawk, snake […]\" and \"Especially in Australia […]\".",
+   "rests_on": [
+    "wp:Predators,_parasites_and_diseases/p1/s1",
+    "wp:Predators,_parasites_and_diseases/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody brought it to New Zealand: it introduced itself from Australia. One sentence of the article has it believed to have flown across early in the 1900s; another dates its coming to the mid-twentieth century.",
+   "key_sha256": "54d97739ddedd6af9b66770dd9fb64b648c8749147de632c79c449ce9e3bc57c",
+   "note": "It reports both sentences faithfully: \"believed to have […]\" (hedge kept) and \"self-introduced into […]\".",
+   "rests_on": [
+    "wp:New_Zealand_range/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been seen nesting on boats and ferries that move about, in mine tunnels and shafts, and in underground water tanks.",
+   "key_sha256": "73de8add4c5d309d6787b4b5df1ce3df7132a38c1ede0cce6cee23e69eea4a82",
+   "note": "\"moveable boats and ferries ... mine tunnels and […]\"; the line picks a subset, and \"that move about\" is a plain rendering of \"moveable\".",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a good indicator of temperature. Where swallows are about, it usually gets no colder than minus 2 or minus 3 degrees Celsius.",
+   "key_sha256": "2131ba998c3cc726a0aca7d461b0cb964b608c8e79f323b60804c64a504b0891",
+   "note": "\"good indicators of temperature\" and \"When swallows are […]\"; the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s8",
+    "wp:Breeding/p2/s9"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was John Gould who first described it, in 1842, in The Birds of Australia; he put it in the genus Hirundo.",
+   "key_sha256": "3b3cc0336e7740874a2467a5d037be6ef8bfbb2a1c783f19b3e7b1eb27151abd",
+   "note": "\"first described in […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Pacific swallow is very similar to it, and the two are often counted as a single species.",
+   "key_sha256": "db3c7037811f05c0ab76c73a9ef323ce5bab0941c84313b8104ce8e33e6b31f0",
+   "note": "\"very similar to […]\". \"Often counted as a single species\" says the same thing, and the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Welcome swallow”, the revision of 7 December 2026: it gives the wing of one male and of one female, and no wingspan, in any sentence, list, table, caption or box. John Gould, The Birds of Australia, vol. 2, 1848: none in the heading and the eleven passages held. Wikidata, item Q938692, as it stood on 14 November 2026: none.",
+   "key_sha256": "e31c5078b4e2a27d698b788aeeae9af4fd1bbb33950a132d8148df26585edf2b",
+   "note": "The article gives only wing sizes: 11.1 cm for a male and 10.9 cm for a female, and no wingspan in any part. Wikidata has no P2050 statement. The book file holds the heading [s] and eleven passages, none with a wingspan."
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are an 1848 book’s.",
+   "key_sha256": "da0d99fe3a9cd6624e410500171c393f0e423cab526ab45a77496315d18deaa0",
+   "note": "\"flies\" and \"insects\" both come from \"The food consists of small flies and other insects\" (Gould, 1848). The picture under \"insects\" is a scarab beetle, judged a stand-in.",
+   "rests_on": [
+    "food3",
+    "food3"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it certainly does not visit Java, nor I believe New Guinea”, and the map does not draw it: two lands the book has the bird missing from: Java for certain, New Guinea as its writer believes.",
+   "key_sha256": "97f4ee6a9f3481d9d32579384d00e71e81dbdc8bba9900fbe91d7e2df4fd511b",
+   "note": "\"it certainly does not visit Java, nor I believe New Guinea\": Java is stated as certain and New Guinea only as the writer's belief, as the line keeps it.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Port Essington or any part of the north coast”, and the map does not draw it: the writer had not yet seen the bird from there; he only thinks it probable that its range reaches so far.",
+   "key_sha256": "aadb72d0c64ba0703503f63c2a6e0829809fe1c2db8e853f253f5da519b88300",
+   "note": "\"neither have I yet seen it from Port Essington or any part of the north coast, although it is probable that its range does extend thus far\" matches the line, hedge included.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Swan River”, and the map does not draw it: a place the book names by a river; a river is not drawn.",
+   "key_sha256": "fbe4b81d0db3b337b2bc3cb4cf09e2c58fe15f85f9fc20b57ff1f57257b9f40b",
+   "note": "The ground is \"At Swan River the breeding-season is in September and October\": the place is named only by the river, and a river is not drawn under the rule.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “our own pretty Swallow in Europe”, and the map does not draw it: the home of another swallow, with which the writer compares this bird; the book does not place this bird there.",
+   "key_sha256": "7e2973d33146924dafaa8ff81d6dc25a13514972d3ba90f53204b6b7abfa2fb6",
+   "note": "\"the same ideas as those popularly entertained respecting our own pretty Swallow in Europe\" is a comparison with another bird. It does not place this bird in Europe.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of Australia and Tasmania are filled from a book of 1848, for “the southern portions of Australia” and “Van Diemen’s Land”; New Zealand, for a sentence of Wikipedia’s. New Guinea and New Caledonia are not filled, since the article speaks only of records of the bird there; nor is Java, which by the book the bird “certainly does not visit”, or Europe, named for another swallow. Port Essington and “the north coast”, where the book’s writer had not seen the bird, and Swan River, a river, are not drawn.",
+   "key_sha256": "87d60e0fc39c74ee232a826b5bf5e1dfb9ebc7d663e11d92b78c1d460c2fe2f1",
+   "note": "Each part matches its ground: the map lists Australia (main part) and New Zealand under Lives and Tasmania under Breeds. New Guinea and New Caledonia are \"has been recorded in\" only, Java is \"certainly does not visit\", and Europe is named for another swallow. Port Essington is \"neither have I yet seen it\", and Swan River is a river.",
+   "rests_on": [
+    "range3",
+    "range21",
+    "wp:New_Zealand_range/p1/s2",
+    "range5",
+    "range5",
+    "nest4",
+    "range3",
+    "wp:Natural_global_range/p1/s2",
+    "wp:Natural_global_range/p1/s3",
+    "wp:Natural_global_range/p1/s6"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “its appearance throughout the whole of the southern portions of Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fd144582e9dfa53066eebde0e1793a6b2bea22ca4f61ce02ad2344dd3a502282",
+   "note": "\"its appearance throughout the whole of the southern portions of Australia\" says the bird is found in Australia, so the legend word Lives fits. The book means only the southern part of the area, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It arrives in Van Diemen’s Land about the middle or end of September, and after rearing at least two broods”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8146e22030f10a437e8bbb0a1fe249fdea5ca6d6e33423615bf00f948d26db15",
+   "note": "Van Diemen's Land is the older name of Tasmania. \"arrives in Van Diemen's Land ... after rearing at least two broods departs\" says the bird nests there, so Breeds fits.",
+   "rests_on": [
+    "range21"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "7828f6eaf3b45a00d7a498a308e970917323bab550475c33446779e4330a1644",
+   "note": "The sentence says the bird \"is found throughout […]\", which carries a Lives fill. The page's clause speaks of a part of the land, but the sentence names the land itself; its exception, \"very rare in Fiordland\", is only a part of it.",
+   "rests_on": [
+    "wp:New_Zealand_range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A welcome sign of spring",
+   "key_sha256": "ef173cf461245c6795ada57183a89ac98e03738ac6634a1947f0d31e9b44de5e",
+   "note": "Gould's words \"hailed as a welcome indication of the approach of spring\" and the article's \"welcoming its return […]\" carry the title. It claims no more than these.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "range3",
+    "range3",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "04cd7ae93c81e7a1fcea33ed77e5e76657337bfc856cfdad2c842560dddad5b2",
+   "note": "The 15 g under it is Wikidata's statement \"mass: 15 gram\", with a named source.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8dbf3053a6f1260471f31a9cb348de173f0508b2dfc0d29e538717d2da77324f",
+   "note": "Everything under the title is a length, wing, tail or weight figure, or a description of plumage and tail, so \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s7",
+    "wd:P2067",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book says:",
+   "key_sha256": "849073c3f5b12d1318f6d6cdf996b6c131119792784ddb30f0e72e33030fbee2",
+   "note": "The quoted words \"usually four in number\" come from Gould, The Birds of Australia, vol. 2, 1848, which is a book of 1848.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", and the page shows \"wild\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "John Gould, who named it neoxena, wrote in an 1848 book that the name seemed fitting: its appearance all over the southern portions of Australia was hailed as a welcome sign of coming spring.",
+   "key_sha256": "7197796a2ccf8644c55d0b167e650f0129a5f023816715b3845689bbe014f692",
+   "note": "Gould, The Birds of Australia vol. 2, 1848: neoxena 'suggested itself as appropriate, from the circumstance of its appearance throughout the whole of the southern portions of Australia being hailed as a welcome indication of the approach of spring'. The line keeps the book, the year and the reason.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "It is well adapted to town and suburban life too, and commonly perches on a wire or a post.",
+   "key_sha256": "f0364ef0dcc9a947b04e1305a5619524b4e40fd339f5831317a3aea162130374",
+   "note": "'well-adapted for […]' and 'commonly found on […]'. 'Commonly' is kept, and the line only leaves things out.",
+   "rests_on": [
+    "wp:Habitat_preferences/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "food2",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Over open fields it often flies low and fast, in large circles or figures of eight. Often it will also swoop round people or animals in the open.",
+   "key_sha256": "1847970ba20e0cd9d13f5b72919778799d2eaa55c71bdbcfc082e49763ead45c",
+   "note": "'often fly fast […]' and 'will often swoop […]'. Both instances of 'often' are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Nobody brought it to New Zealand: it introduced itself from Australia. People believe it flew across early in the 1900s; another sentence of the article says the mid-twentieth century.",
+   "key_sha256": "9f26fcc43c4d6fda7729671ba1663b73c3371a9349a521a959b5d57a91ab2449",
+   "note": "'self-introduced species […]' and 'self-introduced into […]'. The hedge 'believed' is kept, and both dates are given as the article's.",
+   "rests_on": [
+    "wp:New_Zealand_range/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "A welcome sign of spring",
+   "key_sha256": "bae1452351c7db25a49da45bceff69a86b8588580360d269b3df2ab4186a6781",
+   "note": "The part says 'both its species […]', and Gould writes 'hailed as a welcome indication of the approach of spring'. The title claims no more than these lines.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "range3",
+    "range3",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "It flies fast, in circles, with swift, darting moves. Often it flies alone, as a couple or in a cluster.",
+   "key_sha256": "c6c38c970d7af6166bda6530f282e0b177521f0382b2642eb544386f8870f225",
+   "note": "The grounds say \"small fast-flying bird\", \"circular in pattern […]\" and \"often flies singly […]\". The line keeps the hedge \"often\" and adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "Australia’s main part and Tasmania are filled from a book of 1848, for “the southern portions of Australia” and “Van Diemen’s Land”; New Zealand, whole, for a sentence of Wikipedia’s that gives the bird most of it. New Guinea and New Caledonia are not filled, since the article speaks only of records there; nor is Java, which by the book the bird “certainly does not visit”, or Europe, named for another swallow. Port Essington and “the north coast”, where the book’s writer had not seen it, and Swan River, a river, are not drawn.",
+   "key_sha256": "0efd5f85542d23662f27d2f4fb983eab962073cbb3b4f259f7ee855861ddf99a",
+   "note": "The note matches the map and its grounds. Gould 1848 gives \"the southern portions of Australia\" (only a part of the main land, which the rule allows) and broods reared in \"Van Diemen's Land\"; Wikipedia says \"most parts of […]\" and has New Guinea and New Caledonia only as \"recorded\". The book says the bird \"certainly does not visit Java\", has not seen it \"from Port Essington or any part of the north coast\", and names \"our own pretty Swallow in Europe\" for another bird.",
+   "rests_on": [
+    "range3",
+    "range21",
+    "wp:New_Zealand_range/p1/s2",
+    "range5",
+    "range5",
+    "nest4",
+    "range3",
+    "wp:Natural_global_range/p1/s2",
+    "wp:Natural_global_range/p1/s3",
+    "wp:Natural_global_range/p1/s6"
+   ]
+  }
+ ]
+}

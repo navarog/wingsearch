@@ -1,0 +1,40 @@
+{
+ "bird": "Dicrurus bracteatus",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "equally abundant in all parts of the northern and eastern portions of Australia",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-QLD",
+   "kind": "breeds",
+   "words": "Queensland",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the north-west coast",
+   "why": "a stretch of coast named by its direction, not a land",
+   "fact": "nd1"
+  },
+  {
+   "words": "Port Essington",
+   "why": "a single place where one man found the bird, not a land",
+   "fact": "nd2"
+  },
+  {
+   "words": "the neighbourhood of Moreton Bay on the east coast",
+   "why": "the country round a bay, not a land",
+   "fact": "nd3"
+  },
+  {
+   "words": "Africa, the continent of India and the Indian islands",
+   "why": "the homes of the other species of the genus, with which the writer compared this bird; the book does not place this bird there",
+   "fact": "nd4"
+  }
+ ]
+}

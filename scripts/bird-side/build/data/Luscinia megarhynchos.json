@@ -1,0 +1,857 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Luscinia megarhynchos",
+ "common": "Common Nightingale",
+ "card": {
+  "id": 90,
+  "common": "Common Nightingale",
+  "set": "european",
+  "points": 3.0,
+  "wingspan_cm": 23,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "The nightingale's song has been called one of the most beautiful sounds of nature.",
+  "power": "Choose a food type. All players gain 1 of that food from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 157,
+   "page": "39",
+   "lines": [
+    [
+     157,
+     2
+    ],
+    [
+     157,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 157,
+     "page": "39",
+     "text_layer": "THE NIGHTINGALE. Daulias luscinia (Linngeus).",
+     "text": "THE NIGHTINGALE. Daúlias luscínia (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Daulias luscinia (Linngeus)",
+       "scan": "Daúlias luscínia (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Nightingale”, Daulias luscinia (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n156/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 157,
+   "page": "39",
+   "lines": [
+    [
+     157,
+     4
+    ],
+    [
+     157,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 157,
+     "page": "39",
+     "text_layer": "This noted songster comes to us in the first or second week in April; the males preceding the females by several days.",
+     "text": "This noted songster comes to us in the first or second week in April; the males preceding the females by several days.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n156/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n156/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 157,
+   "page": "39",
+   "lines": [
+    [
+     157,
+     18
+    ],
+    [
+     157,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 157,
+     "page": "39",
+     "text_layer": "On the Continent, Northern Germany appears to be the highest authenticated latitude for our Nightingale; south of which it is generally distributed throughout Central Europe.",
+     "text": "On the Continent, Northern Germany appears to be the highest authenticated latitude for our Nightingale; south of which it is generally distributed throughout Central Europe.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n156/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n156/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 157,
+   "page": "39",
+   "lines": [
+    [
+     157,
+     20
+    ],
+    [
+     157,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 157,
+     "page": "39",
+     "text_layer": "In such southern countries as Portugal, Spain, Italy, Greece and Turkey, it abounds in suitable localities; while it breeds also in North Africa, Palestine and Asia Minor.",
+     "text": "In such southern countries as Portugal, Spain, Italy, Greece and Turkey, it abounds in suitable localities; while it breeds also in North Africa, Palestine and Asia Minor.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n156/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n156/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 157,
+   "page": "39",
+   "lines": [
+    [
+     157,
+     23
+    ],
+    [
+     158,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 157,
+     "page": "39",
+     "text_layer": "Its north-eastern limit in Europe appears to be the valley of the Vistula; and in Russia it is confined to the",
+     "text": "Its north-eastern limit in Europe appears to be the valley of the Vistula; and in Russia it is confined to the",
+     "differences": []
+    },
+    {
+     "leaf": 158,
+     "page": "40",
+     "text_layer": "southern provinces.",
+     "text": "southern provinces.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n156/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n156/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n157/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 158,
+   "page": "40",
+   "lines": [
+    [
+     158,
+     7
+    ],
+    [
+     158,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 158,
+     "page": "40",
+     "text_layer": "In autumn our Nightingale leaves Europe and even Asia Minor: wintering as far south as Abyssinia and the Gold Coast.",
+     "text": "In autumn our Nightingale leaves Europe and even Asia Minor: wintering as far south as Abyssinia and the Gold Coast.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n157/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n157/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 158,
+   "page": "40",
+   "lines": [
+    [
+     158,
+     9
+    ],
+    [
+     158,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 158,
+     "page": "40",
+     "text_layer": "The nest, commenced early in May, is composed of dead leaves of the oak and other trees, and is usually placed on or near the ground in low underwood and close hedgerow bottoms — always on the warmer side.",
+     "text": "The nest, commenced early in May, is composed of dead leaves of the oak and other trees, and is usually placed on or near the ground in low underwood and close hedge-row bottoms—always on the warmer side.",
+     "differences": [
+      {
+       "text_layer": "hedgerow bottoms — always",
+       "scan": "hedge-row bottoms—always"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n157/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n157/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 158,
+   "page": "40",
+   "lines": [
+    [
+     158,
+     14
+    ],
+    [
+     158,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 158,
+     "page": "40",
+     "text_layer": "The 4-6 eggs are mostly of an olivebrown, but some birds, which often return to the same place, lay eggs of a blue-green mottled with reddish-brown, somewhat resembling those of the Bluethroat: measurements \"8 by \"6 in.",
+     "text": "The 4–6 eggs are mostly of an olive-brown, but some birds, which often return to the same place, lay eggs of a blue-green mottled with reddish-brown, somewhat resembling those of the Bluethroat: measurements ·8 by ·6 in.",
+     "differences": [
+      {
+       "text_layer": "4-6 eggs",
+       "scan": "4–6 eggs"
+      },
+      {
+       "text_layer": "olivebrown",
+       "scan": "olive-brown"
+      },
+      {
+       "text_layer": "\"8 by \"6 in",
+       "scan": "·8 by ·6 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n157/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n157/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 158,
+   "page": "40",
+   "lines": [
+    [
+     158,
+     18
+    ],
+    [
+     158,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 158,
+     "page": "40",
+     "text_layer": "The young are hatched in June; after which the male discontinues his melodious song — uttered hitherto by day as well as by night in genial weather — and merely retains a harsh croak.",
+     "text": "The young are hatched in June; after which the male discontinues his melodious song—uttered hitherto by day as well as by night in genial weather—and merely retains a harsh croak.",
+     "differences": [
+      {
+       "text_layer": "song — uttered",
+       "scan": "song—uttered"
+      },
+      {
+       "text_layer": "weather — and",
+       "scan": "weather—and"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n157/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n157/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 158,
+   "page": "40",
+   "lines": [
+    [
+     158,
+     20
+    ],
+    [
+     158,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 158,
+     "page": "40",
+     "text_layer": "Spiders, ants, and small green caterpillars are the food of the nestlings, and in July and August the young frequent fields planted with peas and beans; the adults live on worms, insects, ants' eggs, fruit and berries, especially those of the elder.",
+     "text": "Spiders, ants, and small green caterpillars are the food of the nestlings, and in July and August the young frequent fields planted with peas and beans; the adults live on worms, insects, ants’ eggs, fruit and berries, especially those of the elder.",
+     "differences": [
+      {
+       "text_layer": "ants' eggs",
+       "scan": "ants’ eggs"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n157/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n157/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 158,
+   "page": "40",
+   "lines": [
+    [
+     158,
+     24
+    ],
+    [
+     158,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 158,
+     "page": "40",
+     "text_layer": "Favourite resorts are small woods at no great distance from water and the coppices bordering damp meadows.",
+     "text": "Favourite resorts are small woods at no great distance from water and the coppices bordering damp meadows.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n157/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n157/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 158,
+   "page": "40",
+   "lines": [
+    [
+     158,
+     28
+    ],
+    [
+     158,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 158,
+     "page": "40",
+     "text_layer": "The well-known song needs no description; the alarm-note being a wate, ivate, cur-cur.",
+     "text": "The well-known song needs no description; the alarm-note being a wate, wate, cur-cur.",
+     "differences": [
+      {
+       "text_layer": "ivate",
+       "scan": "wate"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n157/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n157/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 158,
+   "page": "40",
+   "lines": [
+    [
+     158,
+     31
+    ],
+    [
+     158,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 158,
+     "page": "40",
+     "text_layer": "Migration is supposed to be performed singly and not in flocks; but Mr. T. J. Monk states that on April 13th, 1872, Nightingales were resting in numbers under the bathingmachines along the whole length of the shore at Brighton.",
+     "text": "Migration is supposed to be performed singly and not in flocks; but Mr. T. J. Monk states that on April 13th, 1872, Nightingales were resting in numbers under the bathing-machines along the whole length of the shore at Brighton.",
+     "differences": [
+      {
+       "text_layer": "bathingmachines",
+       "scan": "bathing-machines"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n157/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n157/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 158,
+   "page": "40",
+   "lines": [
+    [
+     158,
+     35
+    ],
+    [
+     158,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 158,
+     "page": "40",
+     "text_layer": "In the adult the upper parts are russet-brown shading into reddishchestnut on the tail-coverts and tail, the colour of the latter being very noticeable in flight; under parts greyish-white, turning to buff on the flanks and breast; bill, legs and feet brown.",
+     "text": "In the adult the upper parts are russet-brown shading into reddish-chestnut on the tail-coverts and tail, the colour of the latter being very noticeable in flight; under parts greyish-white, turning to buff on the flanks and breast; bill, legs and feet brown.",
+     "differences": [
+      {
+       "text_layer": "reddishchestnut",
+       "scan": "reddish-chestnut"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n157/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n157/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 300 %, the mark after “greyish-white” has a short tail to the lower left; it is a comma, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "greyish-white, turning to buff",
+        "picture_has": "greyish-white. turning to buff",
+        "class": "punctuation"
+       }
+      ],
+      "note": "Not certain. The mark after greyish-white shows in the cut-out as a point on the line with no tail, unlike the commas after tail and bill in the same cut-out, which have clear tails; it may be a comma whose tail did not print (the next word begins with a small letter), but as it stands it looks like a full stop. All else agrees: reddish- stands at a line end and chestnut begins the next line (the words give reddish-chestnut; not counted); the hyphen of tail-coverts is faint but present; two semicolons (flight; breast;).",
+      "words": "In the adult the upper parts are russet-brown shading into reddish-chestnut on the tail-coverts and tail, the colour of the latter being very noticeable in flight; under parts greyish-white, turning to buff on the flanks and breast; bill, legs and feet brown.",
+      "then": "kept: enlarged to 300 %, the mark after “greyish-white” has a short tail to the lower left; it is a comma, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 158,
+   "page": "40",
+   "lines": [
+    [
+     158,
+     39
+    ],
+    [
+     158,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 158,
+     "page": "40",
+     "text_layer": "Length 6-5 in.; wing to tip of 3rd and longest primary 3-35 in.",
+     "text": "Length 6·5 in.; wing to tip of 3rd and longest primary 3·35 in.",
+     "differences": [
+      {
+       "text_layer": "6-5",
+       "scan": "6·5"
+      },
+      {
+       "text_layer": "3-35",
+       "scan": "3·35"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n157/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n157/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 158,
+   "page": "40",
+   "lines": [
+    [
+     158,
+     39
+    ],
+    [
+     158,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 158,
+     "page": "40",
+     "text_layer": "Length 6-5 in.",
+     "text": "Length 6·5 in.",
+     "differences": [
+      {
+       "text_layer": "6-5",
+       "scan": "6·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n157/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n157/mode/1up"
+   ],
+   "label": "Length",
+   "value": "6·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "16.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "range2",
+     "range3",
+     "range4",
+     "range6",
+     "nest1",
+     "nest2",
+     "voice2",
+     "food1",
+     "habitat1",
+     "voice3",
+     "voice4",
+     "size2",
+     "size3",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 157,
+   "parts": [
+    [
+     "A straggler to",
+     "of Northumberland."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 158,
+   "parts": [
+    [
+     "From the Caucasus",
+     "bastard primary."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 158,
+   "parts": [
+    [
+     "In Spain I have",
+     "myrtle trees."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 158,
+   "parts": [
+    [
+     "The Nightingale does",
+     "in confinement."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "range2",
+  "range3",
+  "range4",
+  "range6",
+  "nest1",
+  "nest2",
+  "voice2",
+  "food1",
+  "habitat1",
+  "voice3",
+  "voice4",
+  "size2",
+  "size3",
+  "number1"
+ ]
+}

@@ -1,0 +1,654 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Phoenicopterus ruber",
+ "common": "American Flamingo",
+ "card": {
+  "id": 601,
+  "common": "American Flamingo",
+  "set": "americas",
+  "points": 6.0,
+  "wingspan_cm": 153,
+  "egg_limit": 1.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Flamingoes live in salty lagoons, submerging their heads to strain invertebrates through their bills.",
+  "power": "Tuck up to 2 [card] from your hand behind this bird. If you tuck at least 1, gain 1 [invertebrate] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 368,
+   "page": "888",
+   "lines": [
+    [
+     368,
+     35
+    ],
+    [
+     368,
+     35
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 368,
+     "page": "888",
+     "text_layer": "P. ru'ber. (Lat. ruher^ red. Fig. 622.) American Red Flamingo.",
+     "text": "P. ru'ber. (Lat. ruber, red. Fig. 622.) American Red Flamingo.",
+     "differences": [
+      {
+       "text_layer": "ruher^ red",
+       "scan": "ruber, red"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "P. ruber, “American Red Flamingo”: the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n367/mode/1up",
+   "note": "the English name stands in small capitals in the print and is set here with small letters",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 368,
+   "page": "888",
+   "lines": [
+    [
+     368,
+     37
+    ],
+    [
+     368,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 368,
+     "page": "888",
+     "text_layer": "Stature nearly 5 feet; weight 6 or 8 lbs.",
+     "text": "Stature nearly 5 feet; weight 6 or 8 lbs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n367/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n367/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 368,
+   "page": "888",
+   "lines": [
+    [
+     368,
+     38
+    ],
+    [
+     368,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 368,
+     "page": "888",
+     "text_layer": "Length about 4 feet; extent 5 feet or more; wing 16.00 inches; tail 6.00: bill 5.00; tibia bare 9.00; tarsus 13.00; middle toe and claw 3.50. 9 like $ in color, but smaller.",
+     "text": "Length about 4 feet; extent 5 feet or more; wing 16.00 inches; tail 6.00; bill 5.00; tibia bare 9.00; tarsus 13.00; middle toe and claw 3.50. ♀ like ♂ in color, but smaller.",
+     "differences": [
+      {
+       "text_layer": "tail 6.00: bill",
+       "scan": "tail 6.00; bill"
+      },
+      {
+       "text_layer": "9 like $ in color",
+       "scan": "♀ like ♂ in color"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n367/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n367/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 368,
+   "page": "888",
+   "lines": [
+    [
+     368,
+     38
+    ],
+    [
+     368,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 368,
+     "page": "888",
+     "text_layer": "Length about 4 feet",
+     "text": "Length about 4 feet",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n367/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n367/mode/1up"
+   ],
+   "label": "Length",
+   "value": "4",
+   "unit": "feet",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 30.48,
+    "decimals": 1,
+    "value": "121.9",
+    "how": "1 foot = 30.48 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 368,
+   "page": "888",
+   "lines": [
+    [
+     368,
+     38
+    ],
+    [
+     368,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 368,
+     "page": "888",
+     "text_layer": "extent 5 feet",
+     "text": "extent 5 feet",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n367/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n367/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "5",
+   "unit": "feet",
+   "conversion": {
+    "unit": "cm",
+    "factor": 30.48,
+    "decimals": 1,
+    "value": "152.4",
+    "how": "1 foot = 30.48 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number3",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 368,
+   "page": "888",
+   "lines": [
+    [
+     368,
+     38
+    ],
+    [
+     368,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 368,
+     "page": "888",
+     "text_layer": "wing 16.00 inches",
+     "text": "wing 16.00 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n367/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n367/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "16.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "40.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 368,
+   "page": "888",
+   "lines": [
+    [
+     368,
+     46
+    ],
+    [
+     368,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 368,
+     "page": "888",
+     "text_layer": "Bahamas, Florida and Gulf Coast, and southward; said to have been N. to S. Carolina",
+     "text": "Bahamas, Florida and Gulf Coast, and southward; said to have been N. to S. Carolina",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n367/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n367/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 369,
+   "page": "889",
+   "lines": [
+    [
+     369,
+     3
+    ],
+    [
+     369,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 369,
+     "page": "889",
+     "text_layer": "The nest is made of mud scraped up into the shape of the frustum of a cone, about 18 or 20 inches or less across at the base, of less diameter at the top, and from a few inches to more than a foot high; the eggs are laid in a slight hollow, on the bare earth, which cakes and hardens on drying, keeps its shape for years, and may be used over and over again — probably not by the same birds by which it was first erected, but by some members of the colony which resorts to the same spot to breed year after year.",
+     "text": "The nest is made of mud scraped up into the shape of the frustum of a cone, about 18 or 20 inches or less across at the base, of less diameter at the top, and from a few inches to more than a foot high; the eggs are laid in a slight hollow, on the bare earth, which cakes and hardens on drying, keeps its shape for years, and may be used over and over again — probably not by the same birds by which it was first erected, but by some members of the colony which resorts to the same spot to breed year after year.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n368/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n368/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 369,
+   "page": "889",
+   "lines": [
+    [
+     369,
+     9
+    ],
+    [
+     369,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 369,
+     "page": "889",
+     "text_layer": "The nests are repaired by the addition of fresh mud, till they may become over two feet high.",
+     "text": "The nests are repaired by the addition of fresh mud, till they may become over two feet high.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n368/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n368/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 369,
+   "page": "889",
+   "lines": [
+    [
+     369,
+     13
+    ],
+    [
+     369,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 369,
+     "page": "889",
+     "text_layer": "The food, both of an animal and vegetable kind, is i)rocured by scooping up and sifting tlie e.xtremely soft, sticky ooze or slime which composes the bottom (tf tiie shallow salt-water bays and salt or brackish lagoons which are alike the feeding-grounds and the nesting-places of these singular l)irds; they are generally found fat, but their flesh is rank, oily, and unfit to be eaten.",
+     "text": "The food, both of an animal and vegetable kind, is procured by scooping up and sifting the extremely soft, sticky ooze or slime which composes the bottom of the shallow salt-water bays and salt or brackish lagoons which are alike the feeding-grounds and the nesting-places of these singular birds; they are generally found fat, but their flesh is rank, oily, and unfit to be eaten.",
+     "differences": [
+      {
+       "text_layer": "i)rocured",
+       "scan": "procured"
+      },
+      {
+       "text_layer": "tlie e.xtremely",
+       "scan": "the extremely"
+      },
+      {
+       "text_layer": "(tf tiie",
+       "scan": "of the"
+      },
+      {
+       "text_layer": "l)irds",
+       "scan": "birds"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n368/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n368/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 369,
+   "page": "889",
+   "lines": [
+    [
+     369,
+     20
+    ],
+    [
+     369,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 369,
+     "page": "889",
+     "text_layer": "The voice is a hoarse guttural outcry of one syllable, uttered instantly on alarm; tlie birds are e.Ktremely wary and watchful, when feedintr or resting, and on this account, as well as from tiu' natUH' of their haunts, are difliciilt to approach witliiu gunshot range.",
+     "text": "The voice is a hoarse guttural outcry of one syllable, uttered instantly on alarm; the birds are extremely wary and watchful, when feeding or resting, and on this account, as well as from the nature of their haunts, are difficult to approach within gunshot range.",
+     "differences": [
+      {
+       "text_layer": "tlie birds are e.Ktremely",
+       "scan": "the birds are extremely"
+      },
+      {
+       "text_layer": "feedintr",
+       "scan": "feeding"
+      },
+      {
+       "text_layer": "tiu' natUH'",
+       "scan": "the nature"
+      },
+      {
+       "text_layer": "difliciilt",
+       "scan": "difficult"
+      },
+      {
+       "text_layer": "witliiu",
+       "scan": "within"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n368/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n368/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "size2",
+     "number1",
+     "number2",
+     "number3",
+     "range2",
+     "size4",
+     "size5",
+     "food1",
+     "voice1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size3",
+   "leaf": 368,
+   "parts": [
+    [
+     "Young hatch clothed",
+     "1)ent or set."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 368,
+   "parts": [
+    [
+     "Several years are",
+     "Anserine birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 368,
+   "parts": [
+    [
+     "S. even in Florida,",
+     "hundreds or a"
+    ],
+    {
+     "leaf": 369,
+     "p": "thousand.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 369,
+   "parts": [
+    [
+     "(From a photograph",
+     "tlii' belly."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 369,
+   "parts": [
+    [
+     "The flocks nt",
+     "the \" dress"
+    ],
+    {
+     "leaf": 370,
+     "p": [
+      "890 SYSTEMATIC SYNOPSIS.-",
+      "pp. 59-69)."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 370,
+   "parts": [
+    [
+     "The accompanying illustration,",
+     "1, 1884."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "size2",
+  "number1",
+  "number2",
+  "number3",
+  "range2",
+  "size4",
+  "size5",
+  "food1",
+  "voice1"
+ ]
+}

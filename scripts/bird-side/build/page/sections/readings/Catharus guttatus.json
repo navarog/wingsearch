@@ -1,0 +1,1072 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Catharus guttatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song of this thrush has been called the finest of all sounds in nature.",
+   "key_sha256": "82c14421a7abb19ab7a30f9b6ff9a47305af792470bb0e586465cac4f78b22db",
+   "note": "The source says the song \"has been […]'\". \"Finest of all sounds in nature\" is the same superlative in plainer words.",
+   "rests_on": [
+    "wp:Song/p1/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sounds like a flute. After one opening note come several musical phrases that go down, in a minor key, and are repeated at different pitches.",
+   "key_sha256": "455aa5d24b28430966e48c200a2abd72932f1f56de901122834a494b42fd643b",
+   "note": "The source says \"flute-like, consisting […]\". The line restates this and only leaves out \"ethereal\".",
+   "rests_on": [
+    "wp:Song/p1/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often it picks a high, open place to sing from.",
+   "key_sha256": "a61fc8ce4cf76269e22ed293ab8ea4d3a09bc23f93878fcc8ab09c512749efc9",
+   "note": "\"It often sings […]\": the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Song/p1/s2"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A study of its song’s notes points to simple whole-number ratios between their pitches, as in many sorts of human music.",
+   "key_sha256": "a28957a18f5574b125b2225247d0ef497dbeb36c7a59901ade454904ac526932",
+   "note": "\"Analysis of the […]\": the line keeps \"indicates\" as \"points to\" and keeps \"many\".",
+   "rests_on": [
+    "wp:Song/p1/s3"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other birds’ songs, looked at in the same way, are not like that.",
+   "key_sha256": "549e97c78db88c2b894ac1864afe26717be6483e4f8dc74d5ad9d2cb213c7c2d",
+   "note": "\"Unlike the songs […]\": the line keeps the limit to birds \"looked at in the same way\".",
+   "rests_on": [
+    "wp:Song/p1/s3"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 15–18 cm",
+   "key_sha256": "65be7a7d17cbfd12d5da9476ef4da6e61b1b722a74e3a1e15a1a4edd07404032",
+   "note": "\"Measures 15 to […] ... in length\": the number, unit and name match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 25–30 cm",
+   "key_sha256": "611ae5cd44b057b69f7b396fcfac9ce4fc8a67a51d9eb7ec84fb39259741e783",
+   "note": "\"Spans 25 to […] ... across the wings\": this is the wingspan, as the line names it.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 18–37 g",
+   "key_sha256": "837630867e083eed73d53c350a07863f7ea289ac46f15c996e776cf1f7e3cb45",
+   "note": "\"Weighs 18 to […]\": the number and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 1.6–1.9 cm",
+   "key_sha256": "8c1fde6de01bccdc45e9ad52a279e5642c2789483669ced41159c8118cceba4b",
+   "note": "\"The bill is […]\": the number, unit and name match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds are mostly brown above, with a reddish tail. Below they are white; the breast has dark spots, and the flanks are grey or brownish.",
+   "key_sha256": "cbe00c8f38caa190b5f4fb165ee951575514f32186d4527e8a7792e1b07108a0",
+   "note": "\"Adults are mainly […]\" and \"underparts are white […]\": \"mostly\" keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its legs are pink, and it has a white ring round the eye.",
+   "key_sha256": "583c4f8abdac04b7cb67a82c86681068aa460b48086197b16289895e7084c8a7",
+   "note": "The ground says \"They have pink […].\" The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the east the upper side is a more olive brown, in the west a greyer brown.",
+   "key_sha256": "b7fceccb36c271fd7eb0f0bf68da7892bfb35d77566528fb151fbb349bb66d4c",
+   "note": "This matches \"Birds in the […].\"",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in woods of conifers or in mixed woods.",
+   "key_sha256": "ec6e43fa247a61dc2a2916891bb15beb328da7415bbe293e2d7e33ee9421f704",
+   "note": "This matches \"breed in coniferous […]\". The line only leaves out the regions.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Forests are its usual breeding places. In winter it will sometimes live in parks and in wooded suburbs.",
+   "key_sha256": "80858af86c14f9b21d8c5a64302a90149db1e9e727d17b952c124c4aa06d3799",
+   "note": "\"usually breed in forests\" and \"will sometimes winter […]\" are kept with both hedges.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says that, except in winter, it prefers the darkest, swampiest and most secluded cane-brakes along the Mississippi.",
+   "key_sha256": "6489ac3bd16892e7dd4b339bf4fc8afaa68ba7006efd0a7db57e916eb8b759b0",
+   "note": "The grounds give Audubon's The Birds of America, 1840–44: \"Except during winter, this Thrush prefers the darkest, most swampy, and most secluded cane-brakes along the margins of the Mississippi.\" The line follows this.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When floods cover those low grounds, the book says, it retires to higher land.",
+   "key_sha256": "8b5c0366fcedd6c23b9bd933fcbedb8f146c4af3706c87bcab732243e2fe3116",
+   "note": "This matches \"retiring to higher lands during the period when the alluvial grounds are covered with the water which, during freshets, generally inundates these low cane-brakes\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats mainly insects and berries.",
+   "key_sha256": "b2c02d9fbc882e46d0df770b19c2aaef65a33192971cb3a2b04201ffbe8e570f",
+   "note": "The hedge in \"mainly eating insects […]\" is kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says its food is altogether fruits and berries of different kinds, plentiful in the woods at all seasons.",
+   "key_sha256": "2d826637c037300aa03101218855dc769b7298704a90c43d67504ff4ce8f8f16",
+   "note": "This matches the 1840–44 book: \"its food is altogether composed of different fruits and berries, which are at all seasons abundant in our woods.\"",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is cup-shaped and sits on the ground, or in a tree, fairly low down.",
+   "key_sha256": "b22e20602c9c6d4e64989e318a9b8285edebf80814f375099c6e31391077bcd2",
+   "note": "This matches \"make a cup […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1840–44 describes the nest: very compact, no mud, coarse dry weeds outside and a long, delicate grass laid in a circle inside.",
+   "key_sha256": "2c28319d019f514a154d68bfa6f059f6a571e1e668d38ed84e148bd7efa8da22",
+   "note": "The grounds say \"no mud or plaster\", \"extremely compact\", \"outer parts being formed of coarse dry weeds\", \"interior composed of a long delicate kind of grass\" and \"arranged in a circular manner\". All of this is carried; the withered leaf is only left out.",
+   "rests_on": [
+    "habitat4",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1840–44 calls the eggs light blue, sprinkled with dark dots towards the large end.",
+   "key_sha256": "fc4981d930ee39977404bf5c77cc33eb6a388eae9c59880650382cb30860c239",
+   "note": "The book says \"of a light blue colour, sprinkled with dark dots towards the large end\", and the grounds date it 1840–44.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Lower Louisiana, it says, there are two broods a year: eggs early in April, and again about the middle of June.",
+   "key_sha256": "fa3818b29a3bde02478633c5bc217fd3f13613d509d3cb68f60cc8345597d76a",
+   "note": "The book says \"The first set are laid early in April, the second about the middle of June; for, in Lower Louisiana, this species rears two broods in the year\". The line keeps the \"about\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It searches for food on the floor of the forest, and up in trees or shrubs too.",
+   "key_sha256": "dfbd096bd798bf548cb21aa7f1fdc6e2ede16e344d896c7e3b60d965d326b8f0",
+   "note": "Wikipedia says \"forage on the […]\". Leaving out the diet is no fault.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says it is most often seen on the ground, where it hops with the same movements as the little redbreast of Europe.",
+   "key_sha256": "b77e90de28dac3ca5be84767833fa75cc47bc73e2111536077995b5efb33a1e8",
+   "note": "The book says \"most frequently seen on the ground, where it hops with the same movements employed by the well-known little Red-breast of Europe\", and is dated 1840–44.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before a hop its breast almost touches the ground, the tail a little raised, the wings drooping. After it, the bird runs a few steps, lifts its head and looks around.",
+   "key_sha256": "26cdabbee5440f14d8cef68970e5295d3be495e11904ecc9d26231d009d65902",
+   "note": "The book says \"before it hops its breast almost comes in contact with the ground, the tail is a little raised, the wings droop, and after hopping, it runs a few steps, erects its head, and looks around\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The South of the United States is filled for “the Southern States”. Kentucky, Indiana and Tennessee are filled whole; the book names their lower parts.",
+   "key_sha256": "d8fe653223fa1e2884960aa8afee7adadeb4b0b818d9b5a7533b7405e95614f0",
+   "note": "The legend fills South (United States of America) under All year for \"the Southern States\", and fills Kentucky, Indiana and Tennessee under Lives. The book's words are \"In the lower parts of Kentucky, Indiana and Tennessee\", so the line describes the map correctly.",
+   "rests_on": [
+    "range1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds across Canada, in southern Alaska, and in the north-east and the west of the United States.",
+   "key_sha256": "2da5c25d62e3eaf9908febc0476c74e7c76e061bebc32c77f893706e7f751714",
+   "note": "Wikipedia says \"breed in coniferous […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most migrate for the winter to the south of the United States and on as far as Central America. Some stay in northern states on the coast and in southern Ontario.",
+   "key_sha256": "4d5b801954e0368adbf2b801cbb9055d94aab4fcb9b28f39dd77ed39b0bb5754",
+   "note": "Wikipedia says \"most hermit thrushes […]\". The hedges \"most\" and \"some\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 calls it a constant resident of the Southern States, above all Mississippi and Louisiana.",
+   "key_sha256": "d015f15e91aee5df3a3654b74f0407402618507ac443c835b17f37037a4b96b8",
+   "note": "The book says \"another constant resident in the Southern States, more especially those of Mississippi and Louisiana\". \"Above all\" renders \"more especially\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Mississippi and Louisiana a book of 1840–44 found it abounding in the winter months, and in considerable numbers in spring and summer.",
+   "key_sha256": "80470cccb13304724e538c252f96268328cf056e85ae677019404176a10f4952",
+   "note": "The book says \"where it abounds during the winter months, and is found in considerable numbers during spring and summer\" of Mississippi and Louisiana.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Vermont’s state bird is the hermit thrush.",
+   "key_sha256": "d9663b877d96d92837ae190d60efba1d5d96b7764271eb77b94494d136e55bad",
+   "note": "The line matches the ground word for word: \"The hermit thrush […].\"",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A former indie-rock band from Canada took the bird’s name, turned it round, and became Thrush Hermit.",
+   "key_sha256": "31de18f798ec76114656c3cd1cbf19fb5b31e433cf0a9f0a226e0ddad6d07528",
+   "note": "\"Former Canadian indie […]\"; \"turned it round\" is a plain way of saying reversal.",
+   "rests_on": [
+    "wp:In_culture/p3/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two American bands share the bird’s name as well: Hermit Thrush and Hermit Thrushes.",
+   "key_sha256": "4d957c92e48633490d125b0bf63b8be5e7fea370d7bc4db836fa7e213e70d6be",
+   "note": "\"It is also […]\" names two American bands bearing the name.",
+   "rests_on": [
+    "wp:In_culture/p3/s1",
+    "wp:In_culture/p3/s2"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the poem that Walt Whitman wrote to mourn Abraham Lincoln, the hermit thrush stands for the American voice.",
+   "key_sha256": "1e293a05f9ec9b6fe3a2db9cd54d618b4170140bb602de0d0047acca80860ef2",
+   "note": "\"construes the hermit […]\"; an elegy is a poem of mourning.",
+   "rests_on": [
+    "wp:In_culture/p2/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Guttatus, the second word of its scientific name, is Latin and means “spotted”.",
+   "key_sha256": "d8ccd0f56c50ba5cb118adb84c8ef7ea4338a34399fba4559072d6eb71f9b430",
+   "note": "\"The specific name […]'\", with the name Catharus guttatus given in the lead.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over the years writers gave this one species 17 more names; today all are treated as other names for it.",
+   "key_sha256": "588266bc116a9c8f1db1500a14def11023ce847f97cf33793009e600a34859fd",
+   "note": "\"given 17 additional […]\"; \"other names for it\" is a plain rendering of synonyms.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 heads its account “Hermit Thrush” and gives the scientific name Turdus solitarius.",
+   "key_sha256": "53628eccef2fdf05fcede46f816a35d8285e7d10d065fb8873a6c5113b7430c2",
+   "note": "\"HERMIT THRUSH. Turdus solitarius, Wils.\" in Audubon, The Birds of America, vol. 3, 1840–44, p. 29; a book of 1840–44 is right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Hermit thrush”, the revision of 25 October 2026: no sentence speaks of either. Wikidata, item Q846350, revision 2569470996: the status alone. Audubon, 1840–44, vol. 3, pp. 29–31: where the bird was plentiful and where scarce in its day, nothing on a threat or on a rise or fall.",
+   "key_sha256": "5bff0630149f3027fe0d8418b3d103355afd5bd646058941934dfe794481e525",
+   "note": "No sentence, list, caption or box row of the article speaks of a threat or a population trend; the box gives only \"Least Concern (IUCN 3.1)\", a status. Wikidata gives only P141, and the Audubon passages speak only of where the bird abounds or is scarcer."
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which is Wikipedia’s word, and cherries stand for “fruits”. “Fruits” and “berries” are words of a book of 1840–44.",
+   "key_sha256": "d2d1cfe6632b5da866e593eb35dfa10c1387faedac6eb52c366c3518a0c2e521",
+   "note": "Wikipedia says \"mainly eating insects […]\" and Audubon (1840–44) says \"different fruits and berries\". The beetle is under \"insects\" and the cherries under \"fruits\", both as stand-ins, which the line's \"stands for\" allows.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "food2",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Middle Districts, where a few are occasionally seen about the low woodlands of the Atlantic shores”, and the map does not draw it: no area of the map’s set has the name of these Districts or of that shore, and the book sees only a few birds there, now and then.",
+   "key_sha256": "a171ae7bf547d38118d5fcc4505e5bc8150940e4e9b48ad9ca499045a51e2e21",
+   "note": "The book says only \"a few are occasionally seen about the low woodlands of the Atlantic shores\" of the Middle Districts, which names no state or country. The map's set is not among the grounds, but no list of land names would hold \"Middle Districts\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the margins of the Mississippi”, and the map does not draw it: the banks of a river, not a land: the name here is the river’s.",
+   "key_sha256": "37e197340a008057383142d9dc206237b47f7aa596d5874cf313912a17f8f458",
+   "note": "The book's words are \"cane-brakes along the margins of the Mississippi\". That is a river's banks, not an area of the map, so leaving it undrawn fits the rule.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Red-breast of Europe”, and the map does not draw it: the home of another bird, whose way of hopping the book likens this bird’s to.",
+   "key_sha256": "594faa2a92c22ee7209de0a98b362aaeca5c266dccd2ae81d0480b382a701b8b",
+   "note": "The book says \"it hops with the same movements employed by the well-known little Red-breast of Europe\". Europe is named only to compare the hopping with another bird's, not as a place this bird lives.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 fills the South of the United States and seven states by name; sentences of Wikipedia’s fill Canada, Alaska and Central America. The west of the United States, breeding land in the first line below, is not filled, and of the north-east, named there too, only two states are, for the book. The South is “All year” for the book, a winter land in the second line. Ontario has no mark of its own. Vermont, named among the fun facts, and Europe, the redbreast’s home, are not filled.",
+   "key_sha256": "42139d2925379e970b67d2bf099600fd46de1d48dbd5b71857d66d49d4aaa56d",
+   "note": "The map lists the South plus seven states from the book (Mississippi, Louisiana, Kentucky, Indiana, Tennessee, New Jersey, New York), and Canada, Alaska and Central America from Wikipedia's sentences. It has no western US, no other north-eastern state, no Ontario, no Vermont and no Europe. The South is \"All year\" and is the winter land of the line \"Most migrate for the winter to the south of the United States\".",
+   "rests_on": [
+    "range1",
+    "habitat1",
+    "habitat6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "range1",
+    "habits1",
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South (United States of America)” (a region of the map’s set) is filled whole and listed under “All year”, for these words of the book: “another constant resident in the Southern States, more especially those of Mississippi and Louisiana”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "07096c24ecc0232a5662dae7dcfb730cf8f719d135214c07bb3cafa2b36f176b",
+   "note": "The book says \"constant resident in the Southern States\", abounding in winter and found in spring and summer, which carries \"All year\" for the South.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mississippi” (a state of the map’s set) is filled whole and listed under “All year”, for these words of the book: “another constant resident in the Southern States, more especially those of Mississippi and Louisiana”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8f27a810249950542c3f49e3f5867b5ca46eb73728979511df8b988a51a2d49b",
+   "note": "The book says \"constant resident in the Southern States, more especially those of Mississippi\", which names the state and carries \"All year\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Louisiana” (a state of the map’s set) is filled whole and listed under “All year”, for these words of the book: “another constant resident in the Southern States, more especially those of Mississippi and Louisiana”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0a31917e90352283164fd8ab609c2586aaf2419005b3676fd7365075cb466fce",
+   "note": "The book says \"constant resident in the Southern States, more especially those of ... Louisiana\", which names the state and carries \"All year\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Kentucky” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In the lower parts of Kentucky, Indiana and Tennessee, it is also observed during spring and summer”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a5b46ff4d89981747cbe90cea9d6a8b33bcba20e7ee6a09b7f627b79a4f5db22",
+   "note": "The book says \"In the lower parts of Kentucky ... it is also observed during spring and summer\", so it is found there. The book means only the lower parts, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Indiana” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In the lower parts of Kentucky, Indiana and Tennessee, it is also observed during spring and summer”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2e2e74ea8158ddc136ece979c4d58b51c19dc236b7973811aea43831a7485a94",
+   "note": "The book says \"In the lower parts of ... Indiana ... it is also observed during spring and summer\", so it is found there. The book means only part of the state, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tennessee” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In the lower parts of Kentucky, Indiana and Tennessee, it is also observed during spring and summer”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6b0d77d06f343d483065c2a3ca68fcfa4ca37e40db25ad9685308f04a774ac1d",
+   "note": "The book says \"In the lower parts of ... Tennessee, it is also observed during spring and summer\", so it is found there. The book means only part of the state, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “New Jersey” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “the States of New Jersey and New York”. The legend’s word rests on: “there spends the summer months”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9acf51c15904c17f2005fb34b581422ad019596fe7ddea251223e5ad558e4ef5",
+   "note": "The book says only that it \"there spends the summer months, frequenting the lowest and most shady thickets\". It does not say the bird nests in New Jersey, so the legend's word \"Breeds\" says more than the book does.",
+   "rests_on": [
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “New York” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “the States of New Jersey and New York”. The legend’s word rests on: “there spends the summer months”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e8e6654cbd02d150de8fe191bd34f14a8507a32e00cc378f600235b4dfd8e94e",
+   "note": "The book says the bird \"arrives in the States of New Jersey and New York\" and \"there spends the summer months\". That is a summer stay, not a statement that it nests there, so the legend's word \"Breeds\" says more than these words carry.",
+   "rests_on": [
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "47342034b52d352e324fbd007e6fcc5b19943fb59d4447799239556f89415b4a",
+   "note": "\"Hermit thrushes breed […]\": the sentence names Canada as a breeding land, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern Alaska”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6182252a6faf4cd01610ba2599e9661e5a478d029c832aa7507565db2ccc7cb4",
+   "note": "\"breed in ... southern Alaska\": the sentence says the bird breeds in Alaska, though only in its south. The whole area is filled from that part under the page's rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Central America” is filled and listed under “Winters”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "d7ae5c801e23bce45c62077311846cbe805aa241385890837d08133cde01ac18",
+   "note": "\"migrate to wintering […]\": \"south to\" reads as the limit of the winter range. It is unclear whether the sentence says the bird winters in Central America itself.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song",
+   "key_sha256": "4c5230b56ddad22940e40335bcc9bcf1eb045fd6c7a28c7db6f018a15d044d83",
+   "note": "Every line under the title speaks of the song: \"the finest sound […]\", \"flute-like\", \"sings from a […]\" and the pitch ratios of its notes.",
+   "rests_on": [
+    "wp:Song/p1/s1",
+    "wp:Song/p1/s1",
+    "wp:Song/p1/s2",
+    "wp:Song/p1/s3",
+    "wp:Song/p1/s3"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "e1e44cd8bea2689a91eac23064ddcf0868ac7d3071d0ca998e9ccf07ae723c59",
+   "note": "\"measures 15 to […] ... in length\" matches the row's name \"Its length\" and the figure 15–18 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "6a3150cf21e0a44d47d52d726415c95f2b789d21c63dbefcef8de9c0a0e9e500",
+   "note": "\"spans 25 to […] ... across the wings\" is the wingspan, which the row's name \"Its wings, spread\" fits.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "fee06e61f3aaee6247b0062321f6990da339cfdd1547c8c3656ca577d051356f",
+   "note": "The lines under it give measurements (length, wingspan, weight, bill) and plumage, legs and eye ring, which are all size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "cdaa7a8d206894038dd0e2420b9c71e682f333aa8893e2230f23d8e90c25db6c",
+   "note": "\"The female lays from four to six eggs\" is a number of eggs laid together, so the name \"Eggs in a clutch\" fits.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words of a book of 1840–44.",
+   "key_sha256": "516f1d5d452c884c9576e86ecd3b4903f8d0f5743a927fd162db5b4a1c09ca8e",
+   "note": "The ground is Audubon's The Birds of America, vol. 3, \"1840–44\". The line names a book and that span of years correctly.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high the nests sat",
+   "key_sha256": "c14ee3bbe0a6a24978706722fda6ef05ff02957564c7772c68ba29f6f2af3752",
+   "note": "The title names a height of nests, and what stands under it is Audubon's 'seldom above seven or eight feet from the ground' about the nests he found. It claims nothing more.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44, on nests its writer found in trees.",
+   "key_sha256": "b39539145638f546ef93e47f77d532056c546f57b7a6380c5a2640680fa986cf",
+   "note": "The grounds give the book as The Birds of America, vol. 3, 1840–44, and its words are about 'All the nests ... which I have found' placed 'on the branches of trees'. 'On nests' reads as describing the passage, not the whole book's subject.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints 'nest: wild', and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The South of the United States is filled for “the Southern States”. Kentucky, Indiana and Tennessee are filled whole; the book names their lower parts.",
+   "key_sha256": "433f5c195e86613578d27d1b1a97ddbf5fcbd81b4e8cf50f36bca061cc37fb21",
+   "note": "The map grounds fill \"South (United States of America)\" under All year for \"constant resident in the Southern States\", and fill Kentucky, Indiana and Tennessee under Lives. The book's words are \"In the lower parts of Kentucky, Indiana and Tennessee\", so the line is right that only their lower parts are named.",
+   "rests_on": [
+    "range1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1840–44 fills the South of the United States and seven states by name; sentences of Wikipedia’s fill Canada and Alaska. The west of the United States, breeding land in the first line below, is not filled, and of the north-east, named there too, only two states are, for the book. The South is “All year” for the book, a winter land in the second line. Central America, the far end in that line, is not filled. Ontario has no mark of its own. Vermont, named among the fun facts, and Europe, the redbreast’s home, are not filled.",
+   "key_sha256": "ba6640e93742b02f73a84d9f00222e0d9461e75d20179278b85d569ad6dc18e5",
+   "note": "The map fills Mississippi, Louisiana, Kentucky, Indiana, Tennessee, New Jersey and New York from the book (seven states) plus the South, and Canada and Alaska from Wikipedia. The west of the United States, Central America, Ontario, Vermont and Europe are not filled, and the South is All year, all as the line says.",
+   "rests_on": [
+    "range1",
+    "habitat1",
+    "habitat6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "range1",
+    "habits1",
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “New Jersey” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the States of New Jersey and New York”. The legend’s word rests on: “there spends the summer months”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cac1a47e39a5724f3cf31e0ed1055187754136bcf44555f7f91f02c8198c7e9c",
+   "note": "The book says \"It arrives in the States of New Jersey and New York ... there spends the summer months\", which names New Jersey as a place where the bird is found, as \"Lives\" requires.",
+   "rests_on": [
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “New York” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the States of New Jersey and New York”. The legend’s word rests on: “there spends the summer months”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "63a072ff764bec47ee609ef3bfc769f56ef7836d21110fab07936f2859577050",
+   "note": "The book says \"It arrives in the States of New Jersey and New York ... there spends the summer months\", which names New York as a place where the bird is found, as \"Lives\" requires.",
+   "rests_on": [
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "A book of 1840–44 fills the South of the United States and seven states by name; sentences of Wikipedia’s fill Canada and, named for its south, the whole of Alaska. The west of the United States, breeding land in the first line below, is not filled, and of the north-east, named there too, only two states are, for the book. The South is “All year” for the book, a winter land in the second line. Central America, the far end in that line, is not filled. Ontario has no mark of its own. Vermont, named among the fun facts, and Europe, the redbreast’s home, are not filled.",
+   "key_sha256": "a34fc1004d074755f0ca53f2e118d1652f00737e757b389408c62cdbb6277e70",
+   "note": "The map's rule lists Lives: Kentucky, Indiana, Tennessee, New Jersey, New York and All year: South, Mississippi, Louisiana, all from the 1840–44 book, so seven states plus the South. Breeds: Canada, Alaska comes from the Wikipedia sentence that names \"southern Alaska\". No west of the United States, Central America, Ontario of its own, Vermont or Europe is filled, and Europe stands under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1",
+    "habitat1",
+    "habitat6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "range1",
+    "habits1",
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Forests are its usual breeding places.",
+   "key_sha256": "1a40ab002e654edc952b0fc2d54d18be66e47b44b0b902ce4196ce3796a59bd6",
+   "note": "\"They usually breed […]\" carries the line, and its \"usual\" keeps the source's \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Alaska is filled whole; the sentence names its south. The north-east and the west of the United States are filled as the states that the map’s set counts to them, the west without Hawaii; in the north-east, New Jersey and New York are filled for a book of 1840–44.",
+   "key_sha256": "5ba770bcc54becd384d729fd3850e818cb96be57c3dd79a39c7cd8071a0185a6",
+   "note": "The legend shows Alaska filled for \"southern Alaska\", the north-east as CT, MA, ME, NH, PA, RI, VT and the west as eleven states without Hawaii. New Jersey and New York are filled as \"Lives\" for Audubon's 1840–44 words \"the States of New Jersey and New York\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "In winter it will sometimes live in parks and in wooded suburbs.",
+   "key_sha256": "3c08b78fe7a8b1368b54a0e8e377ad1c6fcb28d4f7b39fc02ef49ac007e87bd7",
+   "note": "\"will sometimes winter […]\" carries the line, and \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Hermit thrush”, the revision of 25 October 2026: no sentence speaks of either. Wikidata, item Q846350, revision 2569470996: the status alone. Audubon, 1840–44, vol. 3, pp. 29–31: nothing on a threat or on a rise or fall.",
+   "key_sha256": "6f953840851719a82e7ecc24ecdbd8b7d9625d21e5573cdf032b336da653f963",
+   "note": "No sentence, list, caption or box row of the article speaks of a threat or a trend; the box has only \"Least Concern (IUCN 3.1)\". Wikidata has only P141, and the Audubon passages say nothing of threats or of numbers rising or falling."
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which is Wikipedia’s word.",
+   "key_sha256": "d72fafccbc4150b7ad5142c6ccb92faef89ec0d5f5ba9426b1f3b1fb997750b2",
+   "note": "The picture is a scarab beetle standing for \"insects\", which is the article's word in \"mainly eating insects […]\".",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "New Jersey and New York are filled from a book of 1840–44, which has the bird there in the summer months; they are marked “Lives”. Every other fill is from a sentence of Wikipedia’s. Alaska is filled whole, though the first line below names its south. Hawaii, which the map’s set counts to the west, is not filled: no line names it. Central America, the far end of the winter journeys in the second line below, is not filled: no line names Mexico, which lies between, so the fill would stand apart from the others. The northern states on the coast and southern Ontario, where some stay the winter, are not marked as winter land: “some” is too little for a fill; Ontario lies in Canada, which is breeding land on the map. Europe, the redbreast’s home, is not filled.",
+   "key_sha256": "0723f9f63bde008d92a22f6849789d63d58550b85779a09df3d4ffeef7c32880",
+   "note": "The map rule matches the note: NJ and NY are marked \"Lives\" for the book's \"there spends the summer months\", and the other fills follow Wikipedia's sentences. Hawaii, Central America and Mexico are unfilled, \"some remain in […]\" gives no winter fill, and the \"Red-breast of Europe\" is not drawn. That Mexico lies between and Ontario is in Canada are plain geography, not drawn from the grounds.",
+   "rests_on": [
+    "habitat6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the areas “Connecticut”, “Massachusetts”, “Maine”, “New Hampshire”, “Pennsylvania”, “Rhode Island” and “Vermont” are filled and listed under “Breeds”, for these words of Wikipedia’s: “northeastern”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "386baa816b9931909143ce1db59cd332ac7a605e736820050ba54c737ad96ab0",
+   "note": "\"Hermit thrushes breed in ... the northeastern ... United States\" names the north-east as breeding land with no hedge. NJ and NY are filled separately from the book.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the areas “Arizona”, “California”, “Colorado”, “Idaho”, “Montana”, “New Mexico”, “Nevada”, “Oregon”, “Utah”, “Washington” and “Wyoming” are filled and listed under “Breeds”, for these words of Wikipedia’s: “western United States”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "65e36cdd9e5244da6cf83c9999ad916956616ac029f47804520d9e410517c515",
+   "note": "\"breed in ... western United States\" names the west as breeding land with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “South (United States of America)” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern United States”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bbd03bd1263eefb772d480624e247bd8e4ece4bef7dd2c8168bf0f9823bb3317",
+   "note": "\"migrate to wintering […]\" names the South as winter land. \"Most\" speaks of the birds, and the land stated is wintering ground.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Catharus guttatus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Home and nest",
+   "key_sha256": "694c93b5778ff39b16f50fdeaea99494fe4c3ee077d64ac1438ea012241bc1a9",
+   "note": "The lines under it are breeding woods, \"usually breed in forests\", the cup nest \"on […]\" and the card's \"nest: wild\". All are home and nest, and the title claims no more.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s1",
+    "card:nest"
+   ]
+  }
+ ]
+}

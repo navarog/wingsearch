@@ -1,0 +1,871 @@
+{
+ "bird": "Accipiter cooperii",
+ "slug": "coopers-hawk",
+ "name": "Cooper's Hawk",
+ "sources": {
+  "wikipedia": "Cooper%27s_hawk",
+  "wikidata": "Q862896"
+ },
+ "why": [
+  "The lead is the hunter of birds: the article says the hawk is known as a bold predator and gives an estimate of the birds one hawk kills in a year, and the 1903 book speaks of its audacity and prowess. The book’s picture, a head signed by Fuertes, stands beside it.",
+  "The article is very long, so the page keeps what a child would repeat. Where it gives numbers they are drawn: male, female and the spread wings on one ruler, and the shares of birds, mammals and reptiles in its food on another. The book gives no measures of this bird, so every figure is Wikipedia’s; the book carries the clutch, the eggs’ colour, the nest, the crown, two names and the map’s words."
+ ],
+ "hero": {
+  "figure": "coues1903-2-leaf141",
+  "alt": "An old black-and-white picture of a hawk’s head and shoulders, seen from the side and facing right. It has a short, strongly hooked bill, a large dark eye, a dark crown with a whitish patch behind it, and fine markings on the throat and breast.",
+  "credit": "From Coues, 1903, p. 661, in the middle of the page. The picture is signed “LAF”, the monogram of Louis Agassiz Fuertes."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A bold hunter of birds",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This hawk is known as a bold, aggressive hunter. It hunts mostly birds, small to middle-sized ones; small mammals are common prey too, and reptiles now and then.",
+      "on": [
+       "wp:Hunting_methods/p1/s1",
+       "wp:lead/p4/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Birds one hawk kills a year, an estimated average",
+       "stat": {
+        "id": "kills",
+        "fig": "700",
+        "unit": "birds",
+        "as": "700 birds a year",
+        "on": [
+         "wp:Predation_rates_and_passerines/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book counts it among the common “chicken” hawks and calls it:",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "lead2q",
+      "quote": "range1",
+      "from": "a fellow of great audacity and prowess",
+      "to": "domestic poultry."
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s length",
+        "stat": {
+         "id": "len-m",
+         "fig": "35–46",
+         "unit": "cm",
+         "as": "35 to 46 cm",
+         "on": [
+          "wp:Size/p3/s4"
+         ]
+        }
+       },
+       {
+        "label": "A female’s length",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "fig": "42–50",
+         "unit": "cm",
+         "as": "42 to 50 cm",
+         "on": [
+          "wp:Size/p3/s4"
+         ]
+        }
+       },
+       {
+        "label": "The wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "62–99",
+         "unit": "cm",
+         "as": "62 to 99 cm",
+         "on": [
+          "wp:Size/p3/s5"
+         ]
+        }
+       }
+      ],
+      "note": "The lengths are of full-grown birds. From tip to tip the wings average around 84 cm."
+     }
+    },
+    {
+     "line": {
+      "id": "bigger",
+      "say": "The female is considerably larger than the male. Generally a male is about as big as a small crow, and a female as big as a large one.",
+      "on": [
+       "wp:Size/p1/s1",
+       "wp:Confusion_species/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird may be blue-grey or brown-grey above, and usually has a cap of blackish-brown feathers. Underneath it is whitish, thickly barred with reddish brown to cinnamon.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2",
+       "wp:Description/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book, listing this hawk’s chief differences, has the crown of the adult usually noticeably darker slate than the back.",
+      "on": [
+       "H:s",
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eyes",
+      "say": "The eyes change with age: yellow in young birds, light orange to red in grown ones. Males typically have the darker eyes.",
+      "on": [
+       "wp:Description/p7/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It tends to live in temperate forest of several kinds: woods of trees that drop their leaves, and mixed woods. It may also be found in some forests of conifers alone.",
+      "on": [
+       "wp:Habitat/p1/s1",
+       "wp:Habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In thicker forest it tends to prefer having roads, clearings, waterways and forest edges within easy reach. The edges tend to matter especially: they are its best hunting grounds.",
+      "on": [
+       "wp:Habitat/p2/s1",
+       "wp:Habitat/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "People once thought it avoided towns. Now it is fairly common in cities and suburbs and even nests there. Cities give it plenty to hunt: doves and pigeons, for example.",
+      "on": [
+       "wp:Habitat/p5/s4",
+       "wp:Habitat/p5/s5",
+       "wp:Habitat/p5/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/dove",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Habitat/p5/s7",
+        "from": "pigeons and doves"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p4/s1",
+        "from": "small mammals"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:lead/p4/s1",
+        "from": "reptiles"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A dove stands for “pigeons and doves”, a rat for “small mammals”, a snake for “reptiles”."
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Birds, by one estimate",
+        "stat": {
+         "id": "eat-b",
+         "fig": "71.1",
+         "unit": "%",
+         "as": "about 71.1%",
+         "on": [
+          "wp:Prey_spectrum/p1/s6"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Mammals, about, by that estimate",
+        "other": true,
+        "stat": {
+         "id": "eat-m",
+         "fig": "17.9",
+         "unit": "%",
+         "as": "17.9%",
+         "on": [
+          "wp:Prey_spectrum/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Reptiles, about, by that estimate",
+        "stat": {
+         "id": "eat-r",
+         "fig": "8.9",
+         "unit": "%",
+         "as": "8.9%",
+         "on": [
+          "wp:Prey_spectrum/p1/s6"
+         ]
+        }
+       }
+      ],
+      "note": "The estimate is for the whole world. The 2.1% left over is other prey."
+     }
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "In most areas birds are by far its main prey. It is known to take well over 250 kinds of bird.",
+      "on": [
+       "wp:Predation_rates_and_passerines/p1/s1",
+       "wp:Predation_rates_and_passerines/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "The prey reported most widely appears to be the American robin. The common starling may be its closest rival, and a woodpecker, the northern flicker, is about third.",
+      "on": [
+       "wp:Predation_rates_and_passerines/p1/s10",
+       "wp:Predation_rates_and_passerines/p1/s14",
+       "wp:Columbids_and_woodpeckers/p2/s1",
+       "wp:Columbids_and_woodpeckers/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Eggs/p1/s11",
+        "from": "averages anywhere from about three to five"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "Three or four eggs are the usual nest-complement",
+         "to": "Three or four eggs are the usual nest-complement"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "34–36",
+        "unit": "days",
+        "as": "34–36 days",
+        "on": [
+         "wp:Parental_behavior/p1/s6"
+        ]
+       },
+       "whose": "Sometimes it may be as few as 30 days."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a bulky platform, nearly always made of sticks and often lined with bark or bits of greenery. It often sits between 8 and 15.1 metres up, on a level branch near the trunk or in the tree’s main fork.",
+      "on": [
+       "wp:Nest/p1/s1",
+       "wp:Nest/p1/s4",
+       "wp:Nest/p1/s5",
+       "wp:Nest/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book adds that it often makes use of the nest of some other hawk, or of a crow.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its eggs are smooth. They are pale sky blue at first and fade to a dirty white.",
+      "on": [
+       "wp:Eggs/p2/s13"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book calls their ground colour bluish-white, and says the marks, where there are any, are usually faint drab blotches that are easy to overlook.",
+      "on": [
+       "eggs1",
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "How it hunts, and its voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A hunting hawk that sees birds as it flies does not go straight at them. It circles round to trees and bushes that are at hand, often sits a moment or two on a perch, and only then attacks.",
+      "on": [
+       "wp:Hunting_methods/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It catches many birds that happen to fly round the very tree in which a hawk sits unnoticed.",
+      "on": [
+       "wp:Hunting_methods/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It may follow its prey right into cover, or chase it from bush to bush. Sometimes it catches rabbits in a chase along the ground, part run and part flight.",
+      "on": [
+       "wp:Hunting_methods/p2/s8",
+       "wp:Hunting_methods/p3/s2"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Voice/p1/s2",
+      "from": "a harsh, cackling yelp",
+      "to": "keh-keh-keh"
+     },
+     "lead_in": "Its usual call, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "When it is not breeding, it generally keeps silent.",
+      "on": [
+       "wp:Voice/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "CAN",
+       "su-USB"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Temperate N. Am.",
+       "to": "Temperate N. Am."
+      },
+      "why": {
+       "id": "map1w",
+       "say": "“Temperate N. Am.” names no land of the map’s set. By a ruling of 7 Dec 2026 for this page’s maps, Canada and the main part of the United States are filled for it, each whole: more land than the book means",
+       "on": [
+        "range1"
+       ]
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "and southward",
+       "to": "and southward"
+      },
+      "why": "a direction: the book does not say how far south, and names no land there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book says “Temperate N. Am.”: the temperate part of North America. For those words the map fills Canada and the main part of the United States, each whole, which is more land than the book means. Its “and southward” is a direction and is not drawn.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": "GTM",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s3",
+      "from": "Guatemala"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Canada and the main part of the United States are each filled whole for a 1903 book’s “Temperate N. Am.”. That is more land than the lines below name: the first has the bird breeding from the south of Canada, not all over it. Mexico and Guatemala are filled for sentences of Wikipedia’s. Honduras and Nicaragua are not filled: the second line names only places near their borders.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds from the south of Canada down to the north of Mexico. At some time of the year it can be found in every one of the contiguous states of the United States, except in the northernmost part of Maine.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In winter it is common all over Mexico, the Yucatán Peninsula excepted. In Central America it is found in Guatemala, and in Honduras and Nicaragua near their borders.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Only some of these hawks migrate. Those of the north tend to travel most; elsewhere they largely or partly stay put.",
+      "on": [
+       "wp:Migration/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Between 1925 and 1957 many of these hawks were shot, poisoned or trapped, which the law then allowed. Much of the anger against it arose because it hunts quail and other gamebirds, which human hunters wanted for themselves.",
+      "on": [
+       "wp:Historic_status/p1/s3",
+       "wp:Historic_status/p1/s4",
+       "wp:Historic_status/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Late in the 1960s the government gave it protection, and people then hunted it less.",
+      "on": [
+       "wp:Historic_status/p1/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "From the 1960s into the 1970s its breeding went less well, almost certainly in step with people’s use of chemical poisons, mostly DDT. Eggshells were measured to be around 7% thinner on average.",
+      "on": [
+       "wp:Historic_status/p2/s1",
+       "wp:Historic_status/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "After DDT was banned in North America, its numbers shot up through the 1980s and the 1990s, and in the end were thought to level off.",
+      "on": [
+       "wp:Historic_status/p2/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Canada and the United States together are thought to hold around 800,000 of these hawks today. As of 2024 the number is going up.",
+      "on": [
+       "wp:Current_status/p1/s2",
+       "wp:lead/p6/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "When it hunts bats it can follow every twist and turn, and it may catch one on as many as 90% of its hunts.",
+      "on": [
+       "wp:Hunting_methods/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Hummingbirds are all but safe from this hawk, because they are so nimble themselves. In California some were seen to gain by nesting close to it: few of their enemies come near while the hawks are about.",
+      "on": [
+       "wp:Predation_rates_and_passerines/p3/s14"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Several times, young hawks have been reported lying back-down on a branch, apparently to sun themselves. It is a rare thing to see.",
+      "on": [
+       "wp:Behavior/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Charles Lucien Bonaparte named the species in 1828. He chose the name to honour William Cooper, a friend of his who studied birds too.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It has had many other names: swift hawk, striker, quail hawk, hen hawk, flying cross, chicken hawk and big blue darter. Many of its names point to the great agility with which it hunts prey that is large or hard to catch.",
+      "on": [
+       "wp:lead/p3/s2",
+       "wp:lead/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book heads its account “Cooper’s Hawk” and adds two more names: Chicken Hawk and Big Blue Darter.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Formerly its genus was Accipiter. After a study of 2024 that genus was split into six, and Wikipedia’s article now writes the name Astur cooperii.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2",
+       "wp:Taxonomy/p2/s2",
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It usually lives between sea level and 2,500 m up, less often as high as 3,000 m.",
+   "on": [
+    "wp:Habitat/p2/s5"
+   ],
+   "why": "the hedge stands far before the figure, so it cannot be a figure; Habitat keeps three lines"
+  },
+  {
+   "say": "A female may be around 20% larger than a male in her measurements, and around 40% heavier.",
+   "on": [
+    "wp:Size/p1/s2"
+   ],
+   "why": "the ruler of male and female shows the difference in length; the page ran long"
+  },
+  {
+   "say": "Sometimes two hunt together: one dashes after the prey, the other waits behind a tree trunk or a thicket.",
+   "on": [
+    "wp:Hunting_methods/p2/s5"
+   ],
+   "why": "the page ran long; Behaviour keeps two lines on the hunt"
+  },
+  {
+   "say": "Caught prey that is still alive has at times been held under water, presumably to drown it.",
+   "on": [
+    "wp:Hunting_methods/p3/s9"
+   ],
+   "why": "grim for a child’s page"
+  },
+  {
+   "say": "A grouse once got away from a hunting hawk: it dived into deep snow, belly first.",
+   "on": [
+    "wp:Galliforms/p1/s4"
+   ],
+   "why": "one sighting, and more about the grouse; Fun facts has three"
+  },
+  {
+   "say": "Newly fledged young often play with pinecones and with sticks.",
+   "on": [
+    "wp:Development_of_young/p1/s27"
+   ],
+   "why": "Fun facts has three; the sunning young stand there"
+  },
+  {
+   "say": "The oldest wild bird on record reached 20 years and five months, yet 136 banded hawks died at a mean age of 16.3 months.",
+   "on": [
+    "wp:Longevity_and_parasitism/p1/s4",
+    "wp:Longevity_and_parasitism/p1/s5"
+   ],
+   "why": "a record by itself is no fun fact, and the page ran long"
+  },
+  {
+   "say": "A chick just out of the egg weighs about 28 g on average and is about 9 cm long.",
+   "on": [
+    "wp:Development_of_young/p1/s5"
+   ],
+   "why": "the page ran long; Nesting keeps the clutch, the days on the eggs, the nest and the eggs"
+  },
+  {
+   "say": "The female does most of the sitting, at night too; the male brings her food and may take over for 10–30 minutes.",
+   "on": [
+    "wp:Parental_behavior/p1/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The nest is usually 61–76 cm across and 15–45 cm deep.",
+   "on": [
+    "wp:Nest/p1/s1"
+   ],
+   "why": "the page ran long; the nest line says what it is made of and where it sits"
+  },
+  {
+   "say": "In towns, most deaths that town life brings are likely crashes into things people made: wires, cars and windows.",
+   "on": [
+    "wp:Potential_threats/p2/s1",
+    "wp:Potential_threats/p2/s2"
+   ],
+   "why": "Conservation has its four tiles"
+  },
+  {
+   "say": "While DDT was in use the mean clutch fell from 3.5 to 2.7, and after the ban it rose again to 3.3.",
+   "on": [
+    "wp:Eggs/p2/s1"
+   ],
+   "why": "four means in one sentence with no unit word beside them, so no ruler can be drawn; the line on DDT tells the story"
+  },
+  {
+   "say": "A 1903 book: in the Northern and Middle States the eggs are laid in May, in the Southern also late in April, and in some places they are found fresh in June.",
+   "on": [
+    "nest3"
+   ],
+   "why": "a list of months by region; the article’s dates differ from place to place as well"
+  },
+  {
+   "say": "A 1903 book: the number of eggs ranges from 2 to 6.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the book’s usual clutch stands under the figure; the range would make the cell long"
+  },
+  {
+   "say": "A 1903 book: the yellow of the cere and feet is often or usually obscured with greenish.",
+   "on": [
+    "size1"
+   ],
+   "why": "said of two species at once, and “cere” would need explaining"
+  },
+  {
+   "say": "A 1903 book: white spots on the shoulders smaller, fewer or wanting; the tail more decidedly white-tipped.",
+   "on": [
+    "look1"
+   ],
+   "why": "differences from another hawk, which the passage itself does not name"
+  },
+  {
+   "say": "A 1903 book: the nesting site varies more in height and kind of tree, and the nest is relatively smaller.",
+   "on": [
+    "nest1"
+   ],
+   "why": "a comparison with another hawk’s nesting, which the page does not describe"
+  },
+  {
+   "say": "The first bird described was collected near Bordentown, in New Jersey.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the page ran long; Its names keeps who named it and for whom"
+  },
+  {
+   "say": "The great horned owl is almost surely the hunter that takes it most often.",
+   "on": [
+    "wp:Interspecific_predatory_relationships/p4/s2"
+   ],
+   "why": "the page ran long; no part on its enemies"
+  },
+  {
+   "say": "Breeding birds may have well over 40 call variations, as has been claimed, though the differences are probably slight.",
+   "on": [
+    "wp:Voice/p1/s1"
+   ],
+   "why": "a claimed count; the usual call stands in Wikipedia’s own words"
+  },
+  {
+   "say": "The sharp-shinned hawk looks alike but is smaller, and the two are easily mixed up.",
+   "on": [
+    "wp:lead/p2/s3"
+   ],
+   "why": "about telling two birds apart; the page shows only this one"
+  },
+  {
+   "say": "It usually breeds for the first time when 2 years old.",
+   "on": [
+    "wp:Development_of_young/p2/s7"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Few have ever been taken for falconry, where the bird is fairly unpopular for its high-strung nature.",
+   "on": [
+    "wp:Potential_threats/p4/s1",
+    "wp:Potential_threats/p4/s2"
+   ],
+   "why": "about people more than about the bird"
+  },
+  {
+   "say": "Far into the 1900s it had a poor name for what it eats; one account called it an “avian outlaw”.",
+   "on": [
+    "wp:Hunting_methods/p1/s2"
+   ],
+   "why": "the line on the years when it could be killed tells the same story with its reason"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The weight: the pinned article gives no weight of a grown hawk in a sentence, a table or a list (it has weights of prey, of an egg and of a hatchling, and says how much heavier a female may be); the 1903 book gives none, and Wikidata has no mass. The page shows no weight. No note stands in the sources: the generator’s search by words finds the prey’s weights and would make the note say that the article has the thing.",
+  "The crown: the 1903 book’s list of chief differences stands under its heading for this hawk and does not name the bird it is set against. The line tells only what the list has of the crown; the rest of the list is among the candidates.",
+  "The length and the wings: the 1903 book gives no measures of this bird in the kept passages, so the three figures of the ruler are Wikipedia’s. Wikidata’s wingspan of 75.5 cm lies inside Wikipedia’s span; its source is a work this site only links, so it is not shown. The card prints 79.",
+  "The clutch: one sentence of Wikipedia’s has a clutch size that averages about three to five, another has 3–5 eggs laid, with “often” and “about” before the figure; the 1903 book says three or four are usual and 2 to 6 the range. A figure of 3–5 eggs was first drawn from the second sentence: one second reader would not take it without its “often”, the next doubted that a sentence on the days between eggs gives a clutch at all. So the first sentence stands under “Eggs in a clutch” in Wikipedia’s own words, with its “averages”. The book’s usual clutch is shown under it.",
+  "The eggs: Wikipedia calls them sky blue and pale, fading to a dirty white, and says that spotted sets are reported now and then, which some take for another hawk’s eggs. The 1903 book has a bluish-white ground that is often faintly blotched, and a good many with clear pale brown spots. Both are on the page, each named.",
+  "The shares of its food: the sentence gives one estimate for the whole world and sets “about” before the first of its figures. A second reader wanted both said of each figure, so the name of every row carries them.",
+  "The prey: the 1903 book has it taking birds up to the size of grouse and domestic poultry. The article names grouse and pheasants among the prey taken at times, and a test in which chickens reacted to it; it does not call poultry a usual food. The book’s words stand in the lead as a quotation, and no food picture shows a chicken.",
+  "The years of lawful killing: the article’s sentence gives 1925 to 1957 for the death rates it speaks of, and says the killing was legalized; protection came late in the 1960s by another sentence. The line says that between those years many were killed, which the law then allowed; whether it was also lawful before and after, the sentence does not say.",
+  "The name: the card and the 1903 book have Accipiter; the article now writes Astur cooperii, after a study of 2024. The page keeps the card’s name at its head and tells the change under Its names.",
+  "The picture: the cut is signed “LAF” and the packet’s ground names Louis Agassiz Fuertes; the book’s lettering under the figure is no passage of the proved data, so the page shows no caption.",
+  "The map, the book: “Temperate N. Am.” fills Canada and the main part of the United States, each whole, by the ruling of 7 Dec 2026 (the row “Temperate N. Am.”), as “Lives”. The legend’s small line names the ruling, as on the earlier pages with the same words; one second reader doubted that line as first worded, since the ruling is not among its grounds, and it now says first what the book’s words carry. “And southward” is a direction and is listed as not drawn. All of Canada is filled though the article has the bird only in its south: the line under the map says so.",
+  "The map, Wikipedia: Mexico is filled as “Lives” for the opening sentence, which names it as the southern end of where the bird is found (clause “end”; it joins the filled United States). Guatemala is filled as “Winters” for the sentence on wintering birds (clause “named”). Honduras and Nicaragua are not filled: that sentence names only their border regions, a small part beside each land. Not added: the Canadian provinces the article lists for the south of Canada (they lie inside the book’s fill and would be seven places), Maine’s far north (a part of a state, not a land of its own), Oaxaca (named for records and one first breeding report) and the Mexican states of the breeding range (inside the filled Mexico).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s box says Least Concern as well; no sentence of its text names a Red List status.",
+  "Not used from Wikidata: the range map image (it names no source, and a page reads nothing from a map of someone else’s) and the wingspan (its source is a work this site links and never copies).",
+  "Length: 57 statements and about 1,400 words on the face, above the guide’s aim. Many lines are two sentences long, and the map with its legend and its lines takes about 275 of the words. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Potential_threats/p2/s6",
+   "why": "it speaks of a danger, aircraft hitting hawks that live near airports; it states no status of the species"
+  },
+  {
+   "on": "wp:Potential_threats/p3/s4",
+   "why": "a listing by one state, New Jersey, early in the 1990s: not a Red List status of the species, and no line of the page shows it"
+  },
+  {
+   "on": "wp:Threat_to_conservation_dependent_species/p1/s6",
+   "why": "it names threatened birds that this hawk hunts; it states no status of the hawk itself"
+  }
+ ]
+}

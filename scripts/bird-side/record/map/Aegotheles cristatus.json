@@ -1,0 +1,29 @@
+{
+ "bird": "Aegotheles cristatus",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "throughout the southern portion of Australia",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-TAS",
+   "kind": "lives",
+   "words": "being found in every part of Tasmania",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from Swan River on the western coast to Queensland on the eastern",
+   "why": "the two ends of a stretch (“from … to …”): a river, whose name no area of the map’s set has, and a state that gets no fill of its own inside the mainland, which is filled",
+   "fact": "nd1"
+  },
+  {
+   "words": "how far it may be found to the northward",
+   "why": "a direction, and the book says that only time and exploration can tell how far",
+   "fact": "nd2"
+  }
+ ]
+}

@@ -1,0 +1,1039 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pale yellow feathers ring its eyes and run on round the back of the head: the mark this penguin is most easily known by. Its eye is yellow too.",
+   "key_sha256": "f24d50bfe9d3b4f89e081af3b2231720d000dff18a57eca25d8a374352e09b7a",
+   "note": "Grounds: 'most easily identified […]' and 'Its eye is yellow.' The line keeps both.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1888 book calls it the Yellow-crowned Penguin. Its male from Campbell Island has a clear band of pale yellow that runs on, narrower, through the eyes to the corners of the mouth,",
+   "key_sha256": "4687f79a0be148fe357cca1ab8a243a44e1bdcb430537d46dd016b722fc2e8be",
+   "note": "Buller describes one 'specimen of the male bird in my collection from Campbell Island'. 'Its male from Campbell Island has' can be read as true of all such males. The line also breaks off at a comma, so it is unclear what it goes on to claim.",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird has a greyer head and no yellow band round its eyes.",
+   "key_sha256": "14be74574e8eb5e090bc0edaa4b9ae64f382ba18b6d2080de0e2779f192856fc",
+   "note": "Grounds: 'Juvenile birds have […].'",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How tall it stands: 62–79 cm",
+   "key_sha256": "1c3389c371ec79d7541a54cd926e369e724e7b349f8770005dcba830d70246f4",
+   "note": "Grounds: 'It stands 62 […]'. The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 3–8.5 kg",
+   "key_sha256": "620bdbe285c154b7984bc95fb1019d1632c96cde1d906f85cebdf618bf70948e",
+   "note": "Grounds: 'weighs 3–8.5 kilograms'. The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male, on average: about 5.53 kg",
+   "key_sha256": "0a39b0aea9ce22f1514f5fe4385839cebbc4c8dd45b3aeb0323e8475a23af163",
+   "note": "Grounds: 'Males at around […]'. The hedge 'around' is kept as 'about'.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female, on average: 5.13 kg",
+   "key_sha256": "488363669c72c542dbb61cf0fddc4e0c114a5c60ac116aa162b1075d19b219a3",
+   "note": "Grounds: 'females at an […]'. The source has no hedge here, and the line adds none.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above, on its back and tail, it is slate blue-black. Below it is white: chest, belly, thighs and the undersides of the flippers.",
+   "key_sha256": "f599b5d728dff1d9619d01c6019798562c2a188565a442ffcd91fa349444703a",
+   "note": "Grounds: 'The back and […]' and 'Its chest, stomach […]'.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "big1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of the penguins alive today that breed on New Zealand’s mainland, it is the largest. Among all living penguins it comes fourth or fifth by weight.",
+   "key_sha256": "74956189940c720d47c353148b9637a79bbc6005218c5cfe84a0fd9ad8bf3ae9",
+   "note": "Grounds: 'the largest living […]'.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For its nest it likes forest or scrub best, where plants give thick cover.",
+   "key_sha256": "b7d08f6798c949bb61af209e378611f5e8dedc0f46886c51fb28a41abf85ca78",
+   "note": "Grounds: 'prefers to nest […]'. 'Likes best' is a plain rendering of 'prefers'.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Penguins can be seen landing four to six together, or more. Then each takes a track to its own nest site, up to a kilometre inland.",
+   "key_sha256": "a196a633ba90742ed9fe77d71ff025925339c6cc70ef71c7ab67b814b899525a",
+   "note": "The grounds say \"coming ashore in […]\". The line keeps the \"or more\" and the \"up to\".",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "fishshare",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How much of its food is fish: about 90%",
+   "key_sha256": "70ab7e1ea335671ce66b41fe97bd1b400f0e352dd0990cd1253aada2297aa70f",
+   "note": "\"Around 90% of […]\" matches \"about 90%\", and the name gives the share of its food correctly.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of that fish is of kinds living close to the seafloor: opalfish, red cod, blue cod and silversides among them.",
+   "key_sha256": "26d60351fe3cefda294fc0698b39a4f221047dfee4b3e5b5fdeb361b4f61900c",
+   "note": "\"chiefly demersal species […], blue cod, red cod, and opalfish\": \"Most\" and \"among them\" keep the hedges of \"chiefly\" and \"including\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also takes New Zealand blueback sprat and arrow squid, and eats some crustaceans, krill among them.",
+   "key_sha256": "03e2aaa3c7e4b6b9b78a91840d4f6f3b19bf16d025563f67fa33d69c0a881f71",
+   "note": "The grounds name \"New Zealand blueback sprat\" and \"arrow squid\", and say \"They also eat […]\". The line says no more than that.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "diet1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1980s, studies found red cod to be a key part of its diet. Red cod have become fewer since, and the penguins now eat blue cod instead, which nourishes them less well.",
+   "key_sha256": "ac5f9ed57879d1a8d2e17e47a2b90ca5d13c6df3545a629ffa88cbf219d012b1",
+   "note": "\"Studies carried out […] ... populations have since declined ... feeding on blue […]\". \"Now\" fairly renders \"more recent investigation […]\".",
+   "rests_on": [
+    "wp:Threats/p4/s1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "guard",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the chicks are guarded full-time, after hatching: 40–50 days",
+   "key_sha256": "8e9ed82a450283c1f214094673fe9f6ff25605582b261d7a910a8e5a8bfa4518",
+   "note": "\"After hatching, chicks […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p6/s1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "fledge-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick’s weight when it fledges: usually 5–6 kg",
+   "key_sha256": "72f9011a39bfda9431bdaae399f256a4af8379b4b6640305463ec47261b60a1f",
+   "note": "\"Chick fledge weights […]\": the hedge \"generally\" is kept as \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p6/s7"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "alone1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No penguin is thought to be less of a colony bird. Other penguins nest in big crowds; this one tends to nest as a single pair or in a loose group.",
+   "key_sha256": "26f5d1469581dace7beac295553710aaf3e0e7729963d1a1a144defa3fe32b2f",
+   "note": "\"thought to be […]\" keeps its hedge. \"other penguin species […]\" is matched too.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adults work plants into the nest: leaves, grasses and twigs, for example. They often go back each year to the nesting area they used before.",
+   "key_sha256": "0ad1b4306b0282ecd0467359a26de262c84931d05ba3aaad38116b7b9ff588c8",
+   "note": "\"incorporate vegetation such […]\". The line keeps \"often\".",
+   "rests_on": [
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents take turns on the eggs, from September to November, and each may stay on the nest for several days at a time.",
+   "key_sha256": "e082d94a2f2d87bc83a731ae6224059a81317e7c60e68e7a0f30a2ed784b4bca",
+   "note": "\"Incubation duties are […]\" and \"incubation from September […]\" carry the line, hedge kept.",
+   "rests_on": [
+    "wp:Breeding/p6/s2",
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "eggbook",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book describes an egg as creamy-white, with a roughish surface and a thin chalky covering.",
+   "key_sha256": "fb38368edd311c21fede43cb64d59e2ca223c5ddcf4df7a749d1e857596c38ac",
+   "note": "Buller 1888, p. 295: \"creamy-white and having a roughish surface with a thin chalky covering\". The source kind and year match.",
+   "rests_on": [
+    "size6",
+    "egg2"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "dive1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts almost only at the bottom of the sea, searching the seafloor for prey. Up to 90% of its dives go down to the bottom.",
+   "key_sha256": "40268a7d458602f08894bddd22c69544a7c33e100c78fc5a958f8b8ca29a4efa",
+   "note": "\"an almost exclusive […]\" and \"up to 90 […]\". Both hedges are kept.",
+   "rests_on": [
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "deep",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How deep it can swim: up […] m",
+   "key_sha256": "69bb518698f96033d65cadef5ee72efdba8e3144f8ad74d1f3fdf6be5adf0a73",
+   "note": "\"can swim up […]\". The number, unit, \"up to\" and the name all match.",
+   "rests_on": [
+    "wp:Feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "trip-day",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A day trip, from the colony: up to 25 km",
+   "key_sha256": "ae30a24461429e08b13203f572a4bc4603705a3e9276c5bd54d0f625f045f10b",
+   "note": "\"day trips … ranging up to […]\". The figure and \"up to\" match. The \"usually\" applies to the kinds of trips, not to the figure.",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "trip-eve",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An evening trip, seldom farther than: 7 km",
+   "key_sha256": "6bb4c007610dfa867c0b2c51b8044a7378e79bcd7fe55344db8d19a07ec94e7a",
+   "note": "\"shorter evening trips […]\". \"Seldom\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mostly silent. At its nest and at breeding sites it gives a shrill call, like a bray.",
+   "key_sha256": "1f844cdc74bf5f2fec6e04608116c36c74f22e96fbb3df11e7e17c5353d06759",
+   "note": "\"mostly silent\" and \"makes a shrill […]\".",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The South Island is filled whole, though the 1888 book names only its east coast. “About this map” lists the places the book names that are not drawn. Canterbury and Otago stand in the book only in the names of museums.",
+   "key_sha256": "312c615798ea8105d66932f13b63070ed7e90659835ff809bac216c3fd42ff3e",
+   "note": "The legend fills South Island from \"Oamaru on the east coast of the […]\". The other book places (Cape Campbell, Akaroa, Dunedin) are east-coast places listed under \"Named in the book, not drawn\". In the book's words given, Canterbury and Otago appear only in \"Canterbury Museum\" and \"Otago Museum\".",
+   "rests_on": [
+    "voice1",
+    "rec1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives nowhere but New Zealand. It breeds along the South Island’s eastern and south-eastern coasts, on Stewart Island, and on the Campbell Islands and Auckland Islands.",
+   "key_sha256": "ee9dd6ea9d77a9136555c9a3c008c47d9a09f06a5f0373340e7565da02f4a2eb",
+   "note": "\"endemic to New Zealand\" and \"breeds along the […]\".",
+   "rests_on": [
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book looks back to a time when the colony knew a single specimen, a young bird got at Oamaru on the South Island’s east coast. Many were taken later, all of them further south.",
+   "key_sha256": "8d4324a7698449dc9c5ea02c2ccbb80263a2b527bb2b4fd1667777409c5a1592",
+   "note": "Buller 1888: \"only a single example known in the Colony—an immature specimen obtained at Oamaru\" and \"Numerous individuals have since been taken, but in every instance further south\".",
+   "rests_on": [
+    "voice1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Study of its genes showed that it spread to mainland New Zealand only within the past 200 years, out of the subantarctic. It replaced the Waitaha penguin, an extinct kind that had lived on Codfish Island, Stewart Island, the South Island and the North Island.",
+   "key_sha256": "ba4c90f1565f4e4f1f11009700087785f3a9590be5daba8d5f7dd1229d443374",
+   "note": "\"genetic analysis has […]\" and \"expanded out of […] … Waitaha penguin\". The Waitaha is an […]\" present in the four places named.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Megadyptes_antipodes_waitaha/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Another extinct kind, Richdale’s penguin, lived on the Chatham Islands. Today’s birds do not breed there.",
+   "key_sha256": "670a9eb141afe50ef0bd121d94ad3e30c42cc59b1c88523b649c8243e40979d0",
+   "note": "The grounds carry 'extinct island dwarf […]' and 'modern population... does not breed […]'. But 'Another extinct kind' points to a second extinct form that these grounds do not name.",
+   "rests_on": [
+    "wp:Megadyptes_antipodes_richdalei/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "enderby",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs breeding on Enderby Island in a year, on average (2012–2017): 577 pairs",
+   "key_sha256": "8c1f6794e45e964650210d736d6b4a9e52673fd136fefdd3101ad727471f1809",
+   "note": "'Based on monitoring […]' matches the number, the span and the name.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s7"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "enderby-share",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Their share of all the breeding pairs: 37–49%",
+   "key_sha256": "0e61cca8dffcd07f0e42586f60778053b9c9c5177745487611bfd3cff5fb4752",
+   "note": "'which comprise 37 […]' is the same span, said of the Enderby pairs.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s7"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "it came onto the Red List in 1988, as threatened; in 2000 its status there became endangered. In 2010 the United States protected it under the Endangered Species Act.",
+   "key_sha256": "8693c6cb733ccd4988646cca95c03077ec2794d4fce5e43826ef41ae481cde5b",
+   "note": "'first included on […]' and 'granted protection under […]' carry every part.",
+   "rests_on": [
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s3",
+    "wp:Mitigations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "rare1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is held to be among the world’s rarest penguins.",
+   "key_sha256": "25668146be452a3a5d0b9e5816b98c135a6778f9fe5be2f40d0ab66a1cf75e07",
+   "note": "'is considered one […]'. The hedge 'considered' is kept as 'held to be'.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Department of Conservation’s counts: 739 pairs bred in the northern population in 2008, and only 143 in 2025. That is 80 percent fewer.",
+   "key_sha256": "b7c3eb8a17c0165e3b7ebc4ffcb8de394d1ffa6609e7f9a16e7619021f1a7c8a",
+   "note": "'Data from the […]' matches the numbers, years and source.",
+   "rests_on": [
+    "wp:Northern_population/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A risk assessment of November 2025 named its biggest dangers: fishing, disease, predators, malnutrition, and other injuries or causes that could not be told.",
+   "key_sha256": "b5573cce6e91a7409258ce63bf1f00617033a6bd1ea3094e9586658ad4f10414",
+   "note": "'A risk assessment […]' names the same five, only in another order.",
+   "rests_on": [
+    "wp:Threats/p2/s1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Gillnets are named as a particular threat. A ban on set nets round the Otago Peninsula, made to protect this penguin, became permanent in July 2026.",
+   "key_sha256": "bec8eb091cc749c7e828a40ee23c7274a0cb8eb53721589a69128d55bea872d0",
+   "note": "'gillnets has been […]' and 'In July 2026... made permanent' carry the line.",
+   "rests_on": [
+    "wp:Threats/p3/s4",
+    "wp:Set_net_fishing_ban/p1/s1",
+    "wp:Set_net_fishing_ban/p3/s1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Disease is a key threat too. In 2004 a disease not described before killed 60% of the chicks in North Otago and on the Otago Peninsula.",
+   "key_sha256": "8f5cdc6901ffad3883ac545d9efa60e79f0f16bda785bd2b45adf8b4a7b59252",
+   "note": "'Disease also poses […]' and 'A previously undescribed […]' match.",
+   "rests_on": [
+    "wp:Threats/p5/s1",
+    "wp:Threats/p5/s2"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These penguins were found to go for jellyfish. Cameras then showed what they were really after: the young fish and fish larvae that keep close to jellyfish.",
+   "key_sha256": "99168718a2ba9b85d4b17454861c046f5d565edd6040ac1c776c211db36629a4",
+   "note": "'jellyfish were found […]' and 'camera loggers revealed […]' carry the line.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "You will not find it in a zoo: it will not breed in captivity.",
+   "key_sha256": "aab552a4c9525c78060f8d259c40b210b8d9d1cc246a84940fd1bca89151a28c",
+   "note": "The grounds say 'cannot be found […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Tourism/p1/s4"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is heaviest just before its moult. While it moults it may lose 3 to 4 kg.",
+   "key_sha256": "095d910c899c911334a92a2aca39240324a4d663460b7492fc096643eb44f458",
+   "note": "The grounds say 'heaviest just before […]'. The line keeps the hedge 'may' and the same span.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also known as the hoiho.",
+   "key_sha256": "c043d4642b30fcd42b6d1162936c28e41cd9de62ac107ca0665b6032f4617e5f",
+   "note": "The grounds say 'known also as hoiho'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the only living species of its genus, Megadyptes. The name is made of two Ancient Greek words that mean “large” and “diver”.",
+   "key_sha256": "39df7a1d82d4c254d99d3369b233dea9bc2a48c49bc9c82800825e3a42abc417",
+   "note": "'Sole extant species […]' carries 'only living species'. The grounds give μέγας as 'large' and δύπτης as 'diver', both Ancient Greek.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was first described in 1841, by Honoré Jacquinot and Jacques Bernard Hombron.",
+   "key_sha256": "2c49cd99f57a3f1154aa909b35bb23c2d0a3381a85af04e6dc0acd6fc043763d",
+   "note": "The grounds say 'first described by […]'. The line only changes the order of the names.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The scientific name an 1888 book gives it is Eudyptes antipodum.",
+   "key_sha256": "4b65ca5eee117603a660e223c023a53ee58ada331efe4b833e0a6f79eb174cfa",
+   "note": "Buller's 1888 History of the Birds of New Zealand heads the account 'EUDYPTES ANTIPODUM'. The line names the right kind of source and year.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: the number of eggs in a clutch. Read for it: Wikipedia, “Yellow-eyed penguin”, the revision of 1 December 2026: no sentence, list, table or caption gives a number of eggs. Wikidata, item Q206654, as it stood on 27 November 2026: its “litter size” is 1.5, which is no whole number and is not shown as a count. Buller, 1888, vol. 2, the passages proved for this page (an unnumbered page and p. 295): they describe one egg and give no number of eggs in a nest.",
+   "key_sha256": "4320e8594abde9852943edd773f3aa9c7937b5ba46bc908c1912eb047d6c9b1b",
+   "note": "No sentence, list, caption or box row of the article gives a number of eggs; the hospital line says only 'hatched eggs'. Wikidata's litter size is 1.5, and Buller's passages describe 'The egg' and give no clutch number."
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average a male weighs a little more than a female.",
+   "key_sha256": "aee80df4b7df3a10074efc10fc1e378f1fd6aba31ff5e9946c76a95940518b2a",
+   "note": "The grounds say 'Males at around […]'. 'A little more' matches 'somewhat heavier'.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding penguins usually make trips of these two kinds: a day trip from dawn to evening, or a shorter trip in the evening.",
+   "key_sha256": "c271fc41cbb0db90d69b9a255c1b68e9b589d6015a973dc976bad569d47e4dd0",
+   "note": "The grounds say 'usually undertake two […] … and shorter evening trips'. The line keeps 'usually' and adds nothing.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “obtained at Cape Campbell”, and the map does not draw it: a cape, not a land; no area of the map’s set has that name.",
+   "key_sha256": "9583954de71fc5ea1e51f79e088011b5df95bf28687eef64589649a74601af8a",
+   "note": "The book says 'obtained at Cape Campbell', which names a cape and not a land. The map's set of names is not among the grounds, so the claim that no area has that name cannot be checked from them, but a cape is no ground for a fill.",
+   "rests_on": [
+    "rec1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “an example from Akaroa in the Canterbury Museum; and the young bird described above was captured near Dunedin”, and the map does not draw it: Akaroa and Dunedin are no areas of the map’s set, and Canterbury stands here only in a museum’s name.",
+   "key_sha256": "252bc553d59bce47eb22917ef8c213abb9facbf634f234d2ec72083929199599",
+   "note": "The book names \"an example from Akaroa in the Canterbury Museum\" and a bird \"captured near Dunedin\". Akaroa and Dunedin are towns, not map areas, and Canterbury appears only in the museum's name, so leaving them undrawn is right.",
+   "rests_on": [
+    "rec1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “further south”, and the map does not draw it: a direction, not a land.",
+   "key_sha256": "54dec7f6a0150a96f6c09b5f248727ce27ec2ee223de26f08ad5203369baf4ab",
+   "note": "\"in every instance further south\" is only a direction, not a land, so it is rightly not drawn.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled from a book of 1888: the Campbell Islands, and the South Island, whole, though the bird keeps to its eastern and south-eastern coasts. Otago and the Auckland Islands are marked “Breeds” for sentences of Wikipedia’s; the Campbell Islands, where it breeds too, keep the book’s “Lives”. Stewart Island is drawn with the South Island. Only these parts of New Zealand are filled: the North Island and the Chatham Islands, named below for extinct kinds, are not drawn.",
+   "key_sha256": "250961295df3c908b54fdce9f0f2ec00295802d0cf5e5b3c9c509168dee0477a",
+   "note": "The map lists Lives: South Island and Campbell Islands, and Breeds: Otago and Auckland Islands, which matches the note, and no North Island or Chatham Islands fill is listed. But nothing in the grounds shows that \"Stewart Island is drawn with the South Island\"; the map's own words never mention Stewart Island.",
+   "rests_on": [
+    "voice1",
+    "range3",
+    "range1",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:lead/p3/s1",
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:lead/p3/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Megadyptes_antipodes_waitaha/p1/s1",
+    "wp:Megadyptes_antipodes_richdalei/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Island (New Zealand)” (a region of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Oamaru on the east coast of the South Island”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6aab8a5f11de73eee58bed54356dd8641b36ef0f3ab98d9dbf862896591dff4a",
+   "note": "\"an immature specimen obtained at Oamaru on the east coast of the […]\": the book names the South Island as a place the bird was found. It means only one part of the island, which is no fault under the rule.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Campbell Islands” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “from Campbell Island”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c3ceb46e8f63473608096c721c383b5f87a7d1bacf6c17c5338eb31e03853978",
+   "note": "\"A specimen of the male bird ... from Campbell Island\": Campbell Island is a shorter name for the Campbell Islands, and the book says the bird was taken there, which carries \"Lives\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Otago” is filled and listed under “Breeds”, for these words of Wikipedia’s: “North Otago, Otago Peninsula”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "7656cabe35c5aa4915f51c25a910af6b8ee7ea7cb1bf0dd752f48bb2ed606167",
+   "note": "\"four main breeding […] ... North Otago, Otago Peninsula\": these are parts of Otago named as breeding areas, which carries \"Breeds\" for Otago.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Auckland Islands” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Auckland Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a516565a792102c6208df798c4b3bebb212b57ef311800e5dd9fdf5be7e688e8",
+   "note": "\"The species breeds along ... as well as […]\": the sentence names the Auckland Islands plainly as a breeding place, with no hedge.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The yellow band",
+   "key_sha256": "779b8387cbf8b60d0ac8adf2895c0d44a38fb4b6b2c937aca830d21b4ad5edca",
+   "note": "Everything under the title concerns the band of […]: round the eyes and back of the head, the 1888 \"band of pale yellow\", and the young bird with \"no yellow band\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "H:s",
+    "range1",
+    "range1",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book, total length of an adult male:",
+   "key_sha256": "9a66b0f91072939c062db38d5d332b4de6b961250cde62eae4071556296230cf",
+   "note": "\"Adult male. ... Total length 32 inches\" from the 1888 book: 32 in is 81.3 cm, and the label names the book, its year, the measure and the sex correctly.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight",
+   "key_sha256": "a002df8c2688c17c11851a5b977226354e7bab7b881ca9bd9ab3a9cbbb8052a7",
+   "note": "\"weighs 3–8.5 kilograms\" matches the row's figure of 3–8.5 kg, so the row name \"Its weight\" is right.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "9375b4d800d103f2d3295a2fd8a9b6c0f52f1dd6099feea05c467c68da9b6fcc",
+   "note": "What stands under the title is height, length, weight, colour and size rank ('stands 62–79 centimetres… tall', 'Total length 32 inches', 'The back and […]'). 'Size and look' claims nothing more than that.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "number1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of an egg, in an 1888 book",
+   "key_sha256": "4845a336c41511f15b541412e0dd081f059e366390943b522371c561b2fdcb30",
+   "note": "Buller's 1888 second edition says the egg is 'measuring 2·85 inches in length'. The name matches the figure, the kind of source and the year.",
+   "rests_on": [
+    "size6"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints 'nest: wild', and the words before it only introduce what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "6c3c881a06f5e21386dd9ad3c5db165e9f5059ef96f90657fe602ae8b07b9197",
+   "note": "Under the title stand foraging and diving ('benthic forager', 'up to 240 meters', foraging trips) and the voice ('mostly silent', 'shrill bray-like call'). That is behaviour and voice and nothing more. The bare '7 km' figure lacks its 'seldom… farther than' hedge, but that is a fault of the figure, not of this title.",
+   "rests_on": [
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s3",
+    "wp:Feeding/p2/s4",
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s1",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1888 book calls it the Yellow-crowned Penguin. One male it describes, from Campbell Island, has a clear band of pale yellow that runs on, narrower, through the eyes to the corners of the mouth.",
+   "key_sha256": "f0f826915fc9fc6e1cd43b7f88c7c718f7bd90ea4e3714a3b233421d0055444b",
+   "note": "Buller 1888 heads it \"YELLOW-CROWNED PENGUIN\". It describes \"A specimen of the male bird … from Campbell Island\" with a \"well-defined band of pale yellow, which is continued, although in a narrower form, through the eyes to the angles of the mouth\".",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Richdale’s penguin, an extinct dwarf subspecies, lived on the Chatham Islands. Today’s birds do not breed there.",
+   "key_sha256": "c2a2ad80ca476d4f00f59471f80be8a345ee37a49cce79be59ce4023500661f6",
+   "note": "\"Richdale's penguin (M […]\" and \"The modern population … does not breed […]\" carry both sentences.",
+   "rests_on": [
+    "wp:Megadyptes_antipodes_richdalei/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Filled from a book of 1888: the Campbell Islands, and the South Island, whole, though the bird keeps to its eastern and south-eastern coasts. Otago and the Auckland Islands are marked “Breeds” for sentences of Wikipedia’s; the Campbell Islands, where it breeds too, keep the book’s “Lives”. Stewart Island has no fill of its own. Only these parts of New Zealand are filled: the North Island and the Chatham Islands, named below for extinct kinds, are not drawn.",
+   "key_sha256": "057dc248efe56ac0f3163d078388d98d6dad2407823be44c3a0e28715f3c2f2a",
+   "note": "Most of the note matches the map's rule: Lives for the South Island and Campbell Islands, Breeds for Otago and the Auckland Islands, and no fill for Stewart Island, the North Island or the Chathams. But \"the bird keeps to its eastern and south-eastern coasts\" goes beyond the grounds, which say only that it \"breeds along the […]\", not that it is found nowhere else on the island.",
+   "rests_on": [
+    "voice1",
+    "range3",
+    "range1",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:lead/p3/s1",
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:lead/p3/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Megadyptes_antipodes_waitaha/p1/s1",
+    "wp:Megadyptes_antipodes_richdalei/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The yellow band",
+   "key_sha256": "ec6639553f2a89b72d564603b1241ab4e225a283f5803c6947d04a6c968cfb16",
+   "note": "Everything under the title concerns the yellow band: \"most easily identified […]\", Buller's \"well-defined band of pale yellow\", and juveniles \"with no yellow […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "H:s",
+    "range1",
+    "range1",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled from a book of 1888: the Campbell Islands, and the South Island, whole, though the first line below has the bird breed along its eastern and south-eastern coasts. Otago and the Auckland Islands are marked “Breeds” for sentences of Wikipedia’s; the Campbell Islands, where it breeds too, keep the book’s “Lives”. Stewart Island has no fill of its own. Only these parts of New Zealand are filled: the North Island and the Chatham Islands, named below for extinct kinds, are not drawn.",
+   "key_sha256": "e08cd5344b2d448118eb67d61c8dd4fa7ae434f642532136392bc43d4f4c3288",
+   "note": "The map's rule lists Lives: South Island and Campbell Islands, from the 1888 book's 'obtained at Oamaru on the east coast of the […]' and 'from Campbell Island'. It lists Breeds: Otago ('North Otago, Otago […] Auckland Islands, from Wikipedia's breeding sentences, which also name the Campbell Islands. No Stewart Island fill is listed. The North Island and the Chatham Islands are named only for the extinct Waitaha and Richdale's penguins and are not filled; 'not drawn' here can only mean unfilled, since the picture's bounds take them in.",
+   "rests_on": [
+    "voice1",
+    "range3",
+    "range1",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:lead/p3/s1",
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:lead/p3/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Megadyptes_antipodes_waitaha/p1/s1",
+    "wp:Megadyptes_antipodes_richdalei/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "Filled from a book of 1888: the Campbell Islands, and the South Island, whole, though the first line below has the bird breed along its eastern and south-eastern coasts. Otago and the Auckland Islands are marked “Breeds” for sentences of Wikipedia’s; the Campbell Islands, where it breeds too, keep the book’s “Lives”. Stewart Island, Codfish Island and Enderby Island have no fill of their own. Only these parts of New Zealand are filled: the North Island and the Chatham Islands, named below for extinct kinds, are not drawn.",
+   "key_sha256": "770d998c0179c38c038b89aff705bbbccb296deb3e916c384571155c26d0dd9d",
+   "note": "The map gives Lives for South Island and Campbell Islands, from Buller 1888 ('obtained at Oamaru on the east coast of the […]', 'from Campbell Island'). It gives Breeds for Otago and Auckland Islands, from 'North Otago, Otago […] 'Auckland Islands'. Wikipedia's 'breeds … Campbell Islands' and the page's lines on the Waitaha penguin (North Island) and Richdale's penguin (Chatham Islands) match what the note says beside the map.",
+   "rests_on": [
+    "voice1",
+    "range3",
+    "range1",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:lead/p3/s1",
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:lead/p3/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Megadyptes_antipodes_waitaha/p1/s1",
+    "wp:Megadyptes_antipodes_richdalei/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p3/s7"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "An 1888 book looks back to a time when a single specimen was known “in the Colony”, its word for the New Zealand of its day: a young bird got at Oamaru on the South Island’s east coast. Many were taken later, all of them further south.",
+   "key_sha256": "12179565b7cfc81693c1ccdfefa1d61ba93a430522530d3e2376dbf42eb08b4d",
+   "note": "The grounds say \"At that period there was only a single example known in the Colony—an immature specimen obtained at Oamaru on the east coast of the […]\" and \"Numerous individuals have since been taken, but in every instance further south\", from Buller's 1888 second edition. Reading \"Colony\" as New Zealand is carried by the book's title and its mention of the South Island.",
+   "rests_on": [
+    "voice1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Megadyptes antipodes",
+   "fact": "con2",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "A risk assessment of November 2025 named its biggest dangers: fishing, disease, predators, malnutrition, and other injuries or causes that could not be identified.",
+   "key_sha256": "7dd577b82abfe4ae446707881998d3f56bc3f98486b0ae856be7a8cf776c88c5",
+   "note": "The ground says \"A risk assessment […]\". The line gives the same five threats in another order and in plainer words.",
+   "rests_on": [
+    "wp:Threats/p2/s1"
+   ]
+  }
+ ]
+}

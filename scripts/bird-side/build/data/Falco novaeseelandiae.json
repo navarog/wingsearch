@@ -1,0 +1,1398 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Falco novaeseelandiae",
+ "common": "New Zealand Falcon",
+ "card": {
+  "id": 531,
+  "common": "New Zealand Falcon",
+  "set": "promoNZ",
+  "points": 3.0,
+  "wingspan_cm": 70,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "Small- to medium-sized birds and mammals alike make up the diet of this slender-bodied raptor.",
+  "power": "Tuck 1 bird with wingspan less than 65 cm from your hand behind this bird. If you do, cache 1 [rodent] from the supply on this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1888-1",
+   "leaf": 345,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     345,
+     2
+    ],
+    [
+     345,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 345,
+     "page": "unnumbered page",
+     "text_layer": "HAEPA NOY^E ZEALANDIJL (QUAIL-HAWK.)",
+     "text": "HARPA NOVÆ ZEALANDIÆ. (QUAIL-HAWK.)",
+     "differences": [
+      {
+       "text_layer": "HAEPA NOY^E ZEALANDIJL",
+       "scan": "HARPA NOVÆ ZEALANDIÆ."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Harpa novæ zealandiæ”, “Quail-Hawk”: the card’s bird under its older name (the list of names under the heading has “New-Zealand Falcon, Lath.” and “Falco novæ seelandiæ, Gm.”); it is Buller’s larger falcon of the open country, which he keeps apart from the smaller “Bush-Hawk” of the next heading (“Harpa ferox”); the two are counted as one species today",
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n344/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name11",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 345,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     345,
+     14
+    ],
+    [
+     345,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 345,
+     "page": "unnumbered page",
+     "text_layer": "Native names. Karearea, Kaiaia, Kaeaea, Kakarapiti, Karewarewa, and Tawaka.",
+     "text": "Native names. Karearea, Kaiaia, Kaeaea, Kakarapiti, Karewarewa, and Tawaka.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n344/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n344/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 346,
+   "page": "214",
+   "lines": [
+    [
+     346,
+     2
+    ],
+    [
+     346,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "214",
+     "text_layer": "Extreme length 19 inches; extent of wings 31; wing, from flexure, 11 '25; tail 8'25; culmen 1-2; tarsus 2'5; middle toe and claw 2 - 75; hind toe and claw 1'75.",
+     "text": "Extreme length 19 inches; extent of wings 31; wing, from flexure, 11·25; tail 8·25; culmen 1·2; tarsus 2·5; middle toe and claw 2·75; hind toe and claw 1·75.",
+     "differences": [
+      {
+       "text_layer": "flexure, 11 '25",
+       "scan": "flexure, 11·25"
+      },
+      {
+       "text_layer": "tail 8'25",
+       "scan": "tail 8·25"
+      },
+      {
+       "text_layer": "culmen 1-2",
+       "scan": "culmen 1·2"
+      },
+      {
+       "text_layer": "tarsus 2'5",
+       "scan": "tarsus 2·5"
+      },
+      {
+       "text_layer": "claw 2 - 75",
+       "scan": "claw 2·75"
+      },
+      {
+       "text_layer": "claw 1'75",
+       "scan": "claw 1·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n345/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n345/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "buller1888-1",
+   "leaf": 346,
+   "page": "214",
+   "lines": [
+    [
+     346,
+     3
+    ],
+    [
+     346,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "214",
+     "text_layer": "length 19 inches",
+     "text": "length 19 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n345/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n345/mode/1up"
+   ],
+   "label": "Extreme length, adult male",
+   "value": "19",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "48.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size13",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 346,
+   "page": "214",
+   "lines": [
+    [
+     346,
+     5
+    ],
+    [
+     346,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "214",
+     "text_layer": "Adult female. The plumage is similar to that of the male, excepting, perhaps, that the spotted markings on the sides are more distinct; but there is a slight difference in the size. Extreme length 19-5; wing, from flexure, 11'5; tail 8 - 5; tarsus 2'75.",
+     "text": "Adult female. The plumage is similar to that of the male, excepting, perhaps, that the spotted markings on the sides are more distinct; but there is a slight difference in the size. Extreme length 19·5; wing, from flexure, 11·5; tail 8·5; tarsus 2·75.",
+     "differences": [
+      {
+       "text_layer": "length 19-5",
+       "scan": "length 19·5"
+      },
+      {
+       "text_layer": "flexure, 11'5",
+       "scan": "flexure, 11·5"
+      },
+      {
+       "text_layer": "tail 8 - 5",
+       "scan": "tail 8·5"
+      },
+      {
+       "text_layer": "tarsus 2'75",
+       "scan": "tarsus 2·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n345/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n345/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 348,
+   "page": "216",
+   "lines": [
+    [
+     348,
+     4
+    ],
+    [
+     348,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "216",
+     "text_layer": "Apart from the manifest difference in size already mentioned, the Quail-Hawk may be distinguished from the smaller species by the colour of the irides, which become yellow in the fully adult bird, whereas in llavpct, ferox they are dark brown.",
+     "text": "Apart from the manifest difference in size already mentioned, the Quail-Hawk may be distinguished from the smaller species by the colour of the irides, which become yellow in the fully adult bird, whereas in Harpa ferox they are dark brown.",
+     "differences": [
+      {
+       "text_layer": "llavpct, ferox",
+       "scan": "Harpa ferox"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 348,
+   "page": "216",
+   "lines": [
+    [
+     348,
+     7
+    ],
+    [
+     348,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "216",
+     "text_layer": "This larger form is seldom if ever met with in the North Island, where the other is comparatively plentiful.",
+     "text": "This larger form is seldom if ever met with in the North Island, where the other is comparatively plentiful.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range8",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 348,
+   "page": "216",
+   "lines": [
+    [
+     348,
+     9
+    ],
+    [
+     348,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "216",
+     "text_layer": "It is met with in suitable localities all over the South Island.",
+     "text": "It is met with in suitable localities all over the South Island.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 348,
+   "page": "216",
+   "lines": [
+    [
+     348,
+     11
+    ],
+    [
+     348,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "216",
+     "text_layer": "Its food consists of birds, rats, mice, lizards, and the larger kinds of insects.",
+     "text": "Its food consists of birds, rats, mice, lizards, and the larger kinds of insects.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 348,
+   "page": "216",
+   "lines": [
+    [
+     348,
+     11
+    ],
+    [
+     348,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "216",
+     "text_layer": "It often takes its prey on the wing, swooping down on its terrified quarry with the rapidity of an arrow.",
+     "text": "It often takes its prey on the wing, swooping down on its terrified quarry with the rapidity of an arrow.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food4",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 348,
+   "page": "216",
+   "lines": [
+    [
+     348,
+     12
+    ],
+    [
+     348,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "216",
+     "text_layer": "It never feeds on carrion or offal.",
+     "text": "It never feeds on carrion or offal.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 348,
+   "page": "216",
+   "lines": [
+    [
+     348,
+     14
+    ],
+    [
+     348,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "216",
+     "text_layer": "I have been informed by a credible eye-witness that on one occasion a Quail-Hawk swooped down upon a man who was carrying a dead Pigeon, and, striking the bird foicibly out of his hands, retired to its station in a puriri tree to wait the course of events. It unfortunately fell a victim to its intrepidity, as it was instantly shot.",
+     "text": "I have been informed by a credible eye-witness that on one occasion a Quail-Hawk swooped down upon a man who was carrying a dead Pigeon, and, striking the bird forcibly out of his hands, retired to its station in a puriri tree to wait the course of events. It unfortunately fell a victim to its intrepidity, as it was instantly shot.",
+     "differences": [
+      {
+       "text_layer": "foicibly",
+       "scan": "forcibly"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 348,
+   "page": "216",
+   "lines": [
+    [
+     348,
+     22
+    ],
+    [
+     348,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "216",
+     "text_layer": "Mr. Eeischek, who has been collecting for eight years in every part of the country, declares that all the examples obtained by him in the North Island were undoubtedly referable to the smaller form He has collected both species in the South Island, where he invariably found the Quail-Hawk on the plains and lower ranges of hills, and the Bush-Hawk near the summits of the wooded ranges.",
+     "text": "Mr. Reischek, who has been collecting for eight years in every part of the country, declares that all the examples obtained by him in the North Island were undoubtedly referable to the smaller form. He has collected both species in the South Island, where he invariably found the Quail-Hawk on the plains and lower ranges of hills, and the Bush-Hawk near the summits of the wooded ranges.",
+     "differences": [
+      {
+       "text_layer": "Mr. Eeischek",
+       "scan": "Mr. Reischek"
+      },
+      {
+       "text_layer": "smaller form He",
+       "scan": "smaller form. He"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 349,
+   "page": "217",
+   "lines": [
+    [
+     349,
+     28
+    ],
+    [
+     349,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 349,
+     "page": "217",
+     "text_layer": "He gives October, November, and December as the breeding-months; and states that above the upper gorge of the Ashburton or Haketere River he discovered a nesting-place on the bare soil, sheltered by a large isolated rock.",
+     "text": "He gives October, November, and December as the breeding-months; and states that above the upper gorge of the Ashburton or Haketere River he discovered a nesting-place on the bare soil, sheltered by a large isolated rock.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n348/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n348/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest14",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 349,
+   "page": "217",
+   "lines": [
+    [
+     349,
+     31
+    ],
+    [
+     349,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 349,
+     "page": "217",
+     "text_layer": "It contained two young Hawks covered with grey down; and the old birds were very bold in defence of their offspring.",
+     "text": "It contained two young Hawks covered with grey down; and the old birds were very bold in defence of their offspring.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n348/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n348/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name11",
+     "size1",
+     "number1",
+     "size13",
+     "look1",
+     "range7",
+     "range8",
+     "food2",
+     "food3",
+     "food4",
+     "habits1",
+     "habitat2",
+     "nest6",
+     "nest14"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 345,
+   "parts": [
+    "New-Zealand Falcon, Lath."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 345,
+   "parts": [
+    "Nat. i. p. 268 (1788, ex Lath.)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 345,
+   "parts": [
+    [
+     "Ilypotriorchis novas zealandice,",
+     "20 (1844)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 345,
+   "parts": [
+    [
+     "Hieracidea novas zealandias,",
+     "1 (1873)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 345,
+   "parts": [
+    "Birds, vol. i. p. 372 (1874)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 346,
+   "parts": [
+    [
+     "Extreme length 19-5;",
+     "tarsus 2'75."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 346,
+   "parts": [
+    [
+     "The figure of",
+     "my collection."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 346,
+   "parts": [
+    [
+     "In a specimen,",
+     "quite exceptional."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 346,
+   "parts": [
+    [
+     "Gray’s ‘List of",
+     "our country."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 346,
+   "parts": [
+    [
+     "Mr. Gray himself",
+     "Zealand ’ (Voy."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 347,
+   "parts": [
+    [
+     "In Captain Hutton’s",
+     "the female.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 347,
+   "parts": [
+    [
+     "On the other",
+     "the woods."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 347,
+   "parts": [
+    [
+     "Mr. Gurney also",
+     "his notice."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 347,
+   "parts": [
+    [
+     "Of these, the",
+     "very unsatisfactory."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 347,
+   "parts": [
+    [
+     "The fact that",
+     "specific separation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 347,
+   "parts": [
+    [
+     "Having, however, brought",
+     "in size."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 347,
+   "parts": [
+    [
+     "In this examination",
+     "of confidence."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 347,
+   "parts": [
+    [
+     "Mr. Sharpe afterwards",
+     "another title."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 347,
+   "parts": [
+    [
+     "In his official",
+     "novce zealandice."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 347,
+   "parts": [
+    [
+     "Professor Hutton contributed",
+     "Tide Trans."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 347,
+   "parts": [
+    [
+     "Instit. vol. i,",
+     "Hutton, Geol."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 348,
+   "parts": [
+    [
+     "The late Sir",
+     "the bush."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 348,
+   "parts": [
+    [
+     "Even on the Hen",
+     "the hills."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 348,
+   "parts": [
+    [
+     "Mr. Smith, whose",
+     "two species.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range10",
+   "leaf": 348,
+   "parts": [
+    [
+     "He states that",
+     "months longer."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range11",
+   "leaf": 348,
+   "parts": [
+    [
+     "Mr. Potts, who",
+     "novce zealandice."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 348,
+   "parts": [
+    [
+     "In this case",
+     "Acclimatization Society."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 348,
+   "parts": [
+    [
+     "He stated to",
+     "the first."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name7",
+   "leaf": 348,
+   "parts": [
+    "Instit. vol. xvi. pp. 318-322."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 349,
+   "parts": [
+    [
+     "The smaller Falcon",
+     "unequalled audacity."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 349,
+   "parts": [
+    [
+     "I have also known",
+     "small cottage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 349,
+   "parts": [
+    [
+     "On the breeding-habits",
+     "of country."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 349,
+   "parts": [
+    [
+     "Several of the",
+     "regards situation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 349,
+   "parts": [
+    [
+     "Amongst bold rocks,",
+     "its young."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 349,
+   "parts": [
+    [
+     "The eggs very",
+     "feeblest description.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 349,
+   "parts": [
+    [
+     "From my brother,",
+     "this species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 349,
+   "parts": [
+    [
+     "Although taken from",
+     "their colouring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 349,
+   "parts": [
+    [
+     "One of them measures",
+     "(Nestor meridionalis)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 349,
+   "parts": [
+    [
+     "It was near the",
+     "Lake Mapourika."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 349,
+   "parts": [
+    [
+     "Standing just within",
+     "its talons."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 349,
+   "parts": [
+    [
+     "Borne downwards with",
+     "the wood."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 350,
+   "parts": [
+    [
+     "The other is",
+     "diameter 1-45."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 350,
+   "parts": [
+    [
+     "The fine series",
+     "individual variation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 350,
+   "parts": [
+    [
+     "Two specimens, taken",
+     "smaller end."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 350,
+   "parts": [
+    [
+     "In two other",
+     "more distinct."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 350,
+   "parts": [
+    [
+     "Among the more",
+     "this species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 350,
+   "parts": [
+    [
+     "It is very ovoido-elliptical",
+     "darker brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 350,
+   "parts": [
+    [
+     "A very handsome",
+     "with chocolate-brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range12",
+   "leaf": 350,
+   "parts": [
+    [
+     "On the subject",
+     "fifth equal."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 350,
+   "parts": [
+    [
+     "Mr. Sharpe, who",
+     "when young.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range13",
+   "leaf": 350,
+   "parts": [
+    [
+     "In a communication",
+     "reasonable one."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food8",
+   "leaf": 350,
+   "parts": [
+    [
+     "Mr. Gurney in",
+     "proposed by MM."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name8",
+   "leaf": 350,
+   "parts": [
+    "Inst. vol. xi. pp. 366, 367."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name9",
+   "leaf": 351,
+   "parts": [
+    [
+     "Jacquinot in the",
+     "novce zealandice."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name10",
+   "leaf": 351,
+   "parts": [
+    [
+     "He also questions",
+     "distinct genus.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range14",
+   "leaf": 351,
+   "parts": [
+    [
+     "Mr. Gurney, after",
+     "comes in."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range15",
+   "leaf": 351,
+   "parts": [
+    [
+     "Before passing on,",
+     "the male."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest13",
+   "leaf": 351,
+   "parts": [
+    [
+     "“For this purpose",
+     "Canterbury Museum."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 351,
+   "parts": [
+    "H. ferocc. inches. inches."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size11",
+   "leaf": 351,
+   "parts": [
+    [
+     "Extreme length 19-5",
+     "H. ferox."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size12",
+   "leaf": 351,
+   "parts": [
+    [
+     "It has a proportionately",
+     "more robust."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name11",
+  "size1",
+  "number1",
+  "size13",
+  "look1",
+  "range7",
+  "range8",
+  "food2",
+  "food3",
+  "food4",
+  "habits1",
+  "habitat2",
+  "nest6",
+  "nest14"
+ ]
+}

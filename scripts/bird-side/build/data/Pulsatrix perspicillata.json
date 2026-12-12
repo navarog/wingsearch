@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Pulsatrix perspicillata",
+ "common": "Spectacled Owl",
+ "card": {
+  "id": 683,
+  "common": "Spectacled Owl",
+  "set": "americas",
+  "points": 5.0,
+  "wingspan_cm": 84,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "rodent": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "This nocturnal hunter likes to catch animals up to the size of opossums, rabbits, and skunks.",
+  "power": "Reset the birdfeeder. Cache 1 [rodent] from the birdfeeder on this bird, if available.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Pulsatrix perspicillata.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 26,
+  "lines_to_read": 38,
+  "read_by_a_person": "No account of this bird stands on the leaves the look names. Gould’s monograph of the partridges of America, leaf 56, has “Perdix perspicillata” in a line of older names of a partridge; Sclater and Hudson’s Argentine Ornithology, volume 1, leaf 173, is the account of “Lichenops perspicillatus”, the Silver-bill Tyrant, a flycatcher; volume 2, leaf 84, is the Barn Owl’s (“Strix flammea”). The other lines are of catalogues and indexes."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

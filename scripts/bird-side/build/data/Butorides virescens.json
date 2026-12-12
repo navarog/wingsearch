@@ -1,0 +1,483 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Butorides virescens",
+ "common": "Green Heron",
+ "card": {
+  "id": 141,
+  "common": "Green Heron",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 66,
+  "egg_limit": 3.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Green herons drop insects and other objects onto the water to attract fish.",
+  "power": "Trade 1 [wild] for any other type from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 361,
+   "page": "881",
+   "lines": [
+    [
+     361,
+     13
+    ],
+    [
+     361,
+     14
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 361,
+     "page": "881",
+     "text_layer": "B. vires'cens. (Lat. virescens, growing green.) Green Heron. Fly-up-the-creek. Chalk-line.",
+     "text": "B. vires'cens. (Lat. virescens, growing green.) Green Heron. Fly-up-the-creek. Chalk-line.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "B. virescens, “Green Heron”, “Fly-up-the-creek”, “Chalk-line”: the card's bird under the name it has today",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n360/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 361,
+   "page": "881",
+   "lines": [
+    [
+     361,
+     14
+    ],
+    [
+     361,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 361,
+     "page": "881",
+     "text_layer": "Adult (? 9 > '» breeding dress: Crown, long soft occipital crest, and lengthened narrow feathers of back, lustrous dark green, sometimes with a bronzy iridescence; dorsal plumes in high jilumage with a glaucous bluish cast.",
+     "text": "Adult ♂ ♀, in breeding dress: Crown, long soft occipital crest, and lengthened narrow feathers of back, lustrous dark green, sometimes with a bronzy iridescence; dorsal plumes in high plumage with a glaucous bluish cast.",
+     "differences": [
+      {
+       "text_layer": "Adult (? 9 > '» breeding dress:",
+       "scan": "Adult ♂ ♀, in breeding dress:"
+      },
+      {
+       "text_layer": "jilumage",
+       "scan": "plumage"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n360/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n360/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 361,
+   "page": "881",
+   "lines": [
+    [
+     361,
+     23
+    ],
+    [
+     361,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 361,
+     "page": "881",
+     "text_layer": "Length 16.00-18.00; extent about 25.00; wing 6.50- 7.50; bill 2.50; tarsus 2.00; middle toe and claw about the same; tibise bare LOO or less.",
+     "text": "Length 16.00–18.00; extent about 25.00; wing 6.50–7.50; bill 2.50; tarsus 2.00; middle toe and claw about the same; tibiæ bare 1.00 or less.",
+     "differences": [
+      {
+       "text_layer": "6.50- 7.50",
+       "scan": "6.50–7.50"
+      },
+      {
+       "text_layer": "tibise",
+       "scan": "tibiæ"
+      },
+      {
+       "text_layer": "LOO",
+       "scan": "1.00"
+      },
+      {
+       "text_layer": "16.00-18.00",
+       "scan": "16.00–18.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n360/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n360/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 361,
+   "page": "881",
+   "lines": [
+    [
+     361,
+     25
+    ],
+    [
+     361,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 361,
+     "page": "881",
+     "text_layer": "U. S. and a little beyond (Ontario, Manitoba), abundant in summer; resident in the South, and beyond in the West Indies and Central and northern Soutli America.",
+     "text": "U. S. and a little beyond (Ontario, Manitoba), abundant in summer; resident in the South, and beyond in the West Indies and Central and northern South America.",
+     "differences": [
+      {
+       "text_layer": "Soutli",
+       "scan": "South"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n360/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n360/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 361,
+   "page": "881",
+   "lines": [
+    [
+     361,
+     28
+    ],
+    [
+     361,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 361,
+     "page": "881",
+     "text_layer": "Breeds anywhere in its range, sometimes in heronries with larger species, often by itself in pairs.",
+     "text": "Breeds anywhere in its range, sometimes in heronries with larger species, often by itself in pairs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n360/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n360/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 361,
+   "page": "881",
+   "lines": [
+    [
+     361,
+     29
+    ],
+    [
+     361,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 361,
+     "page": "881",
+     "text_layer": "Nest a platform of twigs, on tree or bush; rude as a rule, though neatly made nests occur; eggs 3-6, elliptical, 1.37 x 1.12, pale greenish.",
+     "text": "Nest a platform of twigs, on tree or bush; rude as a rule, though neatly made nests occur; eggs 3-6, elliptical, 1.37 × 1.12, pale greenish.",
+     "differences": [
+      {
+       "text_layer": "1.37 x 1.12",
+       "scan": "1.37 × 1.12"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n360/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n360/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 361,
+   "page": "881",
+   "lines": [
+    [
+     361,
+     26
+    ],
+    [
+     361,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 361,
+     "page": "881",
+     "text_layer": "This is a very pretty and engaging little Heron, in spite of the ridiculous nicknames by which it is so well known to the great unwashed democracy of America.",
+     "text": "This is a very pretty and engaging little Heron, in spite of the ridiculous nicknames by which it is so well known to the great unwashed democracy of America.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n360/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n360/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 361,
+   "page": "881",
+   "lines": [
+    [
+     361,
+     14
+    ],
+    [
+     361,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 361,
+     "page": "881",
+     "text_layer": "Adult (? 9 > '» breeding dress:",
+     "text": "Adult ♂ ♀, in breeding dress:",
+     "differences": [
+      {
+       "text_layer": "Adult (? 9 > '» breeding dress:",
+       "scan": "Adult ♂ ♀, in breeding dress:"
+      }
+     ]
+    },
+    {
+     "leaf": 361,
+     "page": "881",
+     "text_layer": "Wing-coverts green, with conspicuous tawny edgings; neck rich dark i)urplish-chestnut, the throat-line variegated with dusky and white.",
+     "text": "Wing-coverts green, with conspicuous tawny edgings; neck rich dark purplish-chestnut, the throat-line variegated with dusky and white.",
+     "differences": [
+      {
+       "text_layer": "i)urplish-chestnut",
+       "scan": "purplish-chestnut"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n360/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n360/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 361,
+   "page": "881",
+   "lines": [
+    [
+     361,
+     14
+    ],
+    [
+     361,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 361,
+     "page": "881",
+     "text_layer": "Adult (? 9 > '» breeding dress:",
+     "text": "Adult ♂ ♀, in breeding dress:",
+     "differences": [
+      {
+       "text_layer": "Adult (? 9 > '» breeding dress:",
+       "scan": "Adult ♂ ♀, in breeding dress:"
+      }
+     ]
+    },
+    {
+     "leaf": 361,
+     "page": "881",
+     "text_layer": "Bill greenish-black, much of under mandible yellow; lores and iris yellow; legs greenish-yellow.",
+     "text": "Bill greenish-black, much of under mandible yellow; lores and iris yellow; legs greenish-yellow.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n360/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n360/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "size1",
+     "range1",
+     "habits1",
+     "nest2",
+     "name2",
+     "look1",
+     "look2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "nest1",
+  "size1",
+  "range1",
+  "habits1",
+  "nest2",
+  "name2",
+  "look1",
+  "look2"
+ ]
+}

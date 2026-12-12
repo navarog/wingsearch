@@ -1,0 +1,899 @@
+{
+ "bird": "Tadorna variegata",
+ "slug": "paradise-shelduck",
+ "name": "Paradise Shelduck",
+ "sources": {
+  "wikipedia": "Paradise_shelduck",
+  "wikidata": "Q747813"
+ },
+ "why": [
+  "The lead is the pair that does not match: the article opens with the dark-headed male and the white-headed female, and the 1888 book tells how young birds come by the white head. Voice and weight differ between the sexes too, so the two calls and the two average weights stand in the lead.",
+  "The packet names no figure of the book, so the page has no picture. The map is the 1888 book’s: the two main islands, each whole; the regions the article names lie inside them. Where the sources give numbers they are drawn: the length against the spread wings, a typical life against the longest one known."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Black head, white head",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The female has the white head, on a chestnut body. The male’s head is black, and so is his barred body. Both are striking.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A male’s weight, on average",
+       "stat": {
+        "id": "w-m",
+        "fig": "1.72",
+        "unit": "kg",
+        "as": "1.72 kg",
+        "on": [
+         "wp:Description/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "A female’s weight, on average",
+       "stat": {
+        "id": "w-f",
+        "fig": "1.29",
+        "unit": "kg",
+        "as": "1.29 kg",
+        "on": [
+         "wp:Description/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Their voices differ too. His call is a deep honk, zonk-zonk; hers is a penetrating zeek-zeek.",
+      "on": [
+       "wp:Vocalization/p1/s1",
+       "wp:Vocalization/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1888 book: the drake bends his head down for a long, throaty “tuk-o-o-o”; the duck lifts hers and answers shrilly, “like the high note of a clarionet”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A young male looks much like a grown one. A young female is smaller, and gets her white head in her first moult.",
+      "on": [
+       "wp:Description/p3/s2",
+       "wp:Description/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "An 1888 book tells of four young birds, all black on head and neck in their first feathers. In the autumn moult three of them got the female’s white head.",
+      "on": [
+       "young1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "63–71",
+        "unit": "cm",
+        "as": "63 to 71 cm",
+        "on": [
+         "wp:Description/p1/s4"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "1.09–2",
+        "unit": "kg",
+        "as": "between 1.09 and 2 kg",
+        "on": [
+         "wp:Description/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "90",
+        "unit": "cm",
+        "as": "around 90 centimetres",
+        "on": [
+         "wp:Description/p1/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "big1",
+      "say": "Of the six species in its genus, Tadorna, this one is the largest.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It likes wetland, tussock grassland and pasture best, whether on the mainland or on islands off the coast.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "On the North Island it is common around hilly farmland that has natural pools, farm dams and fertile riversides. On the South Island it can commonly be found by high-country lakes and in tussock river valleys.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1888 book: at certain seasons large flocks move about the country, now to river-mouths and salt-marshes near the sea, now to grassy plains and lagoons inland.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Grown birds eat mainly plants, and what they prefer is clover and the grasses of pastures.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s4",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Seeds” is from a record of what one bird in Canterbury ate."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It feeds by day and can take many kinds of food: pasture crops, earthworms, insects, crustaceans, and the seed heads of weeds and grasses.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "For their first five weeks the young eat mostly water insects. After that they graze on land.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "5–15",
+        "unit": "eggs",
+        "as": "usually range from 5 to 15 eggs",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ],
+        "q": "usually"
+       },
+       "whose": "Typically 8 to 10.",
+       "also": {
+        "label": "An 1888 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest8",
+         "from": "from five to nine",
+         "to": "from five to nine"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "30–35",
+        "unit": "days",
+        "as": "30 to 35 days",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Weeks until the young fledge, on average",
+       "stat": {
+        "id": "fledge",
+        "fig": "8",
+        "unit": "weeks",
+        "as": "on average eight weeks",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A nest may be in a hollow log, in a hole in the ground or in a tree up to 20 m high, in a rabbit burrow, among tree roots or under a haystack.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1888 book: generally the nest lies among reeds and tussocks near the water’s edge, made of dry grass and deeply lined with feathers and down.",
+      "on": [
+       "nest7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "While the eggs are incubated, the female alone tends the nest, for 21 to 22 hours of each day. She leaves at dawn and at dusk, an hour each time, to feed.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1888 book: the eggs are a regular oval, perfectly smooth and yellowish cream, 2·6 inches long by 1·9 broad.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A pair stays together for a long time, often for life, and defends its territory.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "If one of the two dies, the other keeps the territory and finds a new mate.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "An 1888 book: one bird seems to keep watch while its mate feeds, and sounds a warning at the slightest alarm; both take wing at the first approach of danger.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "From December to February the birds moult. Flocks then gather at traditional sites: open water, with high and open hillsides all round.",
+      "on": [
+       "wp:Breeding/p4/s1",
+       "wp:Breeding/p4/s3",
+       "wp:Breeding/p4/s4"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Māori hunted them then, while they could not fly, and left them alone in the breeding seasons, to keep their numbers up.",
+      "on": [
+       "wp:Breeding/p4/s1",
+       "wp:Breeding/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "NZ-region-south-island",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "spread all over the South Island",
+       "to": "spread all over the South Island"
+      }
+     },
+     {
+      "area": "NZ-region-north-island",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "in the North Island",
+       "to": "in the North Island"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "abundant in the Wairarapa",
+       "to": "in the Ruataniwha plains"
+      },
+      "why": "the book names these two districts as parts of the North Island, where it found the bird abundant, not as lands of their own"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "its range does not extend beyond lat. 39° S.",
+       "to": "after passing the Petane district"
+      },
+      "why": "a limit: the latitude, and the district on the east coast, where the book says the bird’s range ends"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest7",
+       "from": "in the Upper Manawatu",
+       "to": "in the Upper Manawatu"
+      },
+      "why": "named for one instance, a single pair nesting in a cliff over the river there; a river’s upper country is not filled"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest8",
+       "from": "in the Upper Waimakariri",
+       "to": "in the Upper Waimakariri"
+      },
+      "why": "named for one brood met with there; a river’s upper country is not filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The North Island is filled whole, though the 1888 book says the bird’s range there ended at latitude 39° S. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "habitat1",
+     "nest7",
+     "nest8"
+    ]
+   },
+   "map_note": {
+    "text": "Filled from a book of 1888: the North Island and the South Island, each whole; of New Zealand, no more is filled. Today, the lines below say, the bird lives on both islands. The other places those lines name have no fill of their own: Stewart Island, Kapiti Island and the two Barrier Islands, Taranaki, Poverty Bay, Hawke’s Bay, Tongariro National Park, Wellington, Waikato and the Canterbury Plains.",
+    "of": [
+     "map1",
+     "map2",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives nowhere but New Zealand, and no other waterfowl is spread so widely there.",
+      "on": [
+       "wd:P183",
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It lives on the North Island, the South Island and islands off the coast, such as Great Barrier Island, Stewart Island, Little Barrier Island and Kapiti Island.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its numbers are highest in the North Island, Taranaki, Poverty Bay, Hawke’s Bay and Tongariro National Park. Wellington and Waikato have scattered populations.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "It is uncommon on the Canterbury Plains. High up in the mountains it is generally absent.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A book of 1888 found it all over the South Island. On the North Island, it says, the bird was plentiful in the Wairarapa and on the Ruataniwha plains, but its range did not reach beyond latitude 39° S.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Today its numbers are stable, at 600,000 to 700,000. Before settlers cleared forest for pasture, the birds were far fewer.",
+      "on": [
+       "wp:Conservation/p1/s4",
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "People hunt it as a game bird all over New Zealand. The season usually opens on May’s first Saturday and closes on 31 July.",
+      "on": [
+       "wp:lead/p2/s3",
+       "wp:Hunting/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "It once had no predators. Now animals that people brought in, weasels and stoats among them, can threaten some smaller populations.",
+      "on": [
+       "wp:Threats_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A typical life",
+        "stat": {
+         "id": "life",
+         "fig": "2.3",
+         "unit": "years",
+         "as": "around 2.3 years",
+         "on": [
+          "wp:Breeding/p3/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "The longest life known",
+        "other": true,
+        "stat": {
+         "id": "oldest",
+         "fig": "23",
+         "unit": "years",
+         "as": "23 years",
+         "on": [
+          "wp:Breeding/p3/s1"
+         ]
+        }
+       }
+      ],
+      "note": "Some birds live much longer than is typical."
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "When a predator comes near their young, the parents play hurt: they run off in a crouch, lifting and dropping half-open wings. Once the predator follows, one parent goes back to the young.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6",
+       "wp:Behaviour_and_ecology/p1/s7",
+       "wp:Behaviour_and_ecology/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The writer of an 1888 book was fooled himself: he followed a duck that feigned a disabled wing for a hundred yards or more before he saw the trick.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A nest with more than 12 eggs is, most times, the shared nest of two females.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In April 1773 Georg Forster, who went along on James Cook’s second voyage, drew a female of this duck in water-colour at Dusky Sound. That picture, kept at London’s Natural History Museum, is now the holotype of the species.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its Māori name is pūtangitangi. Other common names are paradise duck, painted duck, pari, parry and parrie.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Etymology/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1888 book writes Putangitangi, and Putakitaki in the South Island; the colonists, it says, called it the “Paradise Duck”.",
+      "on": [
+       "native1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Johann Friedrich Gmelin, a German naturalist, described it for science in 1789 and named it Anas variegata. The second word is from the Latin for “variegated”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2",
+       "wp:Etymology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1888 book heads its account Casarca variegata, the New-Zealand Sheldrake.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Of the eggs laid, 83% hatch; of the hatchlings, 89% survive.",
+   "on": [
+    "wp:Breeding/p1/s8"
+   ],
+   "why": "the page ran long; Nesting keeps the clutch, the days and the weeks as its figures"
+  },
+  {
+   "say": "A female sets a male on to fight rivals, and takes the winner as her partner.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "would make a fun fact, but the sentence is not clear about who is attacked; a second reader could not hold a plain wording against it"
+  },
+  {
+   "say": "They first breed when two or three years old, in a season that runs from August to December.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the page ran long; Nesting has its four tiles"
+  },
+  {
+   "say": "Both parents look after the young, which feed themselves and are kept within about 500 m of the nest.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "the page ran long; the sentence’s other figure, the weeks to fledging, is shown"
+  },
+  {
+   "say": "The male stands beside the nest only once the young have hatched.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "the page ran long; the line on the sitting female rests on the same sentence"
+  },
+  {
+   "say": "Overhunting by settlers first made the numbers swing wildly; protection from 1900 to 1920, and shooting kept within limits on the South Island, let them reach a historical high by 1935.",
+   "on": [
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s3"
+   ],
+   "why": "a row of years; Conservation keeps today’s numbers and the one line on the time before the settlers"
+  },
+  {
+   "say": "A hunter’s daily limit is 6 to 25 birds, by region.",
+   "on": [
+    "wp:Hunting/p1/s3"
+   ],
+   "why": "the page ran long; the hunting season is told"
+  },
+  {
+   "say": "Hunters’ harvest is 5% to 48% by region, a little over 30% on average.",
+   "on": [
+    "wp:Hunting/p1/s1"
+   ],
+   "why": "the sentence does not say of what the harvest is a share, so the page cannot name the figure truly"
+  },
+  {
+   "say": "Both sexes are chestnut under the tail, with mostly black wing feathers, green secondaries and white on the upper wing; legs are black and feet webbed.",
+   "on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ],
+   "why": "the lead already tells the look that matters, the two heads; Its size keeps to the figures"
+  },
+  {
+   "say": "A young female has a white patch where her bill begins.",
+   "on": [
+    "wp:Description/p3/s2"
+   ],
+   "why": "cut for length from the lead’s line on the young"
+  },
+  {
+   "say": "The young in down are white, brown on the crown and striped with brown down to the tail.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A male threatens with his head held low and his bill level; a female on land lowers her head and charges.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ],
+   "why": "Behaviour has its three tiles; the broken-wing show, from the same paragraph, is a fun fact"
+  },
+  {
+   "say": "At the moulting sites the young birds of one and two years come first, then pairs whose nesting failed, and late in January the pairs that raised young.",
+   "on": [
+    "wp:Breeding/p4/s3"
+   ],
+   "why": "the page ran long; the moult line tells when and where the flocks gather"
+  },
+  {
+   "say": "Males and fledglings can be mistaken for the Australian shelduck, a vagrant, which has a white collar and a chestnut band on the breast.",
+   "on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ],
+   "why": "about telling two birds apart in the field; not for a child of ten"
+  },
+  {
+   "say": "For breeding it wants water close by as a nursery for the young; lookout points with long views count for more than how deep or clean the water is.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "the page ran long; Habitat keeps the article’s two lines on where it lives and the book’s one on its flocks"
+  },
+  {
+   "say": "Its worms, an occasional outbreak of botulism and a bacterium found on it are named among the threats; what the last may do is not yet known.",
+   "on": [
+    "wp:Threats_and_conservation/p1/s2",
+    "wp:Threats_and_conservation/p1/s3",
+    "wp:Threats_and_conservation/p2/s1",
+    "wp:Threats_and_conservation/p2/s3"
+   ],
+   "why": "hard words for a child, and no sentence says how much any of them harms the bird"
+  },
+  {
+   "say": "The genus Tadorna, set up by Friedrich Boie in 1822, is named from Tadorne, the French word for the common shelduck.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Etymology/p1/s1"
+   ],
+   "why": "Its names keeps the bird’s own names and its first describer"
+  },
+  {
+   "say": "Gmelin worked from John Latham’s “Variegated goose” of 1785, and Latham from the water-colour that Joseph Banks gave him.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a chain of three names; the fun fact keeps the painter, the place and the museum"
+  },
+  {
+   "say": "An 1888 book: it lives to a great extent on tender grasses and other juicy plants.",
+   "on": [
+    "habitat6"
+   ],
+   "why": "says what the article’s line on grasses and clover says; the page ran long"
+  },
+  {
+   "say": "An 1888 book calls it undoubtedly the finest of the eight species of its tribe in New Zealand.",
+   "on": [
+    "range4"
+   ],
+   "why": "a judgement of the writer’s, not a fact about the bird; cut for length"
+  },
+  {
+   "say": "An 1888 book measured an adult male in inches: total length 24, extent of wings 47.",
+   "on": [
+    "size1"
+   ],
+   "why": "the book’s length stands behind the “i” of the length; its extent of wings is no number of the proved data and could stand only in the book’s own units, which a child cannot set beside the article’s centimetres"
+  },
+  {
+   "say": "An 1888 book: sometimes the nest is on rising ground far from the bird’s usual haunts, and once the writer found a pair nesting in a small cave in a sandstone cliff above the Upper Manawatu.",
+   "on": [
+    "nest7"
+   ],
+   "why": "the page ran long; the book’s usual nest is told"
+  },
+  {
+   "say": "An 1888 book: occasionally there are more than nine eggs; a Mr. Enys met with a nest of eleven, and with a brood of thirteen young.",
+   "on": [
+    "nest8"
+   ],
+   "why": "the article’s figure already reaches 15, and its sentence on shared nests is a fun fact"
+  },
+  {
+   "say": "An 1888 book: birds differ much in how they come to their grown plumage, the females above all; white feathers come first on head and neck.",
+   "on": [
+    "range3"
+   ],
+   "why": "the story of the four young birds tells the same change more plainly"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The book and the bird: Buller’s account of 1888 is headed Casarca variegata, the New-Zealand Sheldrake; it is the card’s bird under an older genus, and its line of names has the colonists’ “Paradise Duck”. Nothing in the article sets the two apart.",
+  "Where it lives, then and now: the 1888 book ends the bird’s range on the North Island at latitude 39° S.; the article has it on both islands, with its highest numbers on the North Island. Both are shown, each with its source and the book’s year.",
+  "The article’s sentence on where the bird is most numerous sets the North Island in one row with places that lie on it; the page keeps the row as it stands, in another order.",
+  "The length: the article gives 63 to 71 cm, the book 24 inches (61.0 cm) for an adult male, which lies below the article’s span. The article’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: the article has about 90 cm; the book’s adult male has an extent of wings of 47, in inches, which is far more; the card prints 100. The book’s measure is no number of the proved data and is not shown (it is among the candidates).",
+  "The weight: the article gives 1.09 to 2 kg, with averages of 1.72 kg for males and 1.29 kg for females. Wikidata has 1.712 kg (male) and 1.387 kg (female), from a paper on avian body sizes; they are not shown: the male’s agrees, the female’s is a little higher, and the item does not say that they are means. Wikidata’s 91 gram is marked as a birth weight.",
+  "The clutch: the article says usually 5 to 15 eggs and typically 8 to 10; the 1888 book five to nine, with more now and then. Both are shown. Wikidata’s “litter size” of 8.9 is no whole number and is not shown.",
+  "A typical life of about 2.3 years sits oddly beside pairs that last for life and a first breeding at two or three years; all three are the article’s, and the page shows the life span as the article gives it.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says least concern too, in two sentences, and names no year.",
+  "The numbers today (600,000 to 700,000) stand in a line and not as a figure: the article’s sentence names no unit word after them (a request is written).",
+  "“Holotype” in the third fun fact is the article’s word and is not explained: no source in hand says what a holotype is.",
+  "The names: the article writes the Māori name with long vowels, the 1888 book without, and the book adds a South Island form. Both are given, each with its source.",
+  "The food pictures: the build holds no picture of grass or clover, the main foods; they are said in the first line of Food. The two pictures are pairs already held by a reader (a beetle for “insects”, grain for “seeds”); “seeds” stands in a sentence on one bird’s diet, and the line under the pictures says so.",
+  "The map is the book’s alone: the South Island (“spread all over”) and the North Island, each whole, as “Lives”. The North Island is filled whole by the rule of names though the book’s bird stopped at latitude 39° S.: the part the book means is no area of the map’s set. No place is added from the article: the North Island and the South Island, which it names, are the book’s fills already; Hawke’s Bay, Taranaki, Waikato, Wellington and Canterbury lie inside them and would get the same kind, which the generator does not let a sentence name again.",
+  "The map, parts or the whole: the article names four regions of the North Island that the set has (Hawke’s Bay and Taranaki where the bird is most numerous, Waikato and Wellington for scattered populations). By the ruling on parts one could fill those regions alone; the page fills the island whole, for the book’s words and because the article’s own sentence has the bird on the North Island. Left to the builder as a decision.",
+  "The map, New Zealand: the book has the bird among the ducks of New Zealand and the article calls it endemic there; the country is filled in its two main islands only, since the book names them, and not whole: the Chatham Islands and the far southern islands, where no source places the bird, stay plain.",
+  "The map, not drawn: the Wairarapa, the Ruataniwha plains and the Petane district (no areas of the set, and the last a limit), latitude 39° S. (a limit), the Upper Manawatu and the Upper Waimakariri (the upper country of two rivers, each named for one nest or brood). The set has an area Manawatu-Wanganui; it is not filled as a breeding land for the one pair on the Upper Manawatu. Stewart Island, Kapiti Island and the two Barrier Islands, Poverty Bay, Tongariro National Park and Dusky Sound are no areas of the set.",
+  "Length: 60 statements and about 1,200 words on the face, above the guide’s aim; the map with its legend and lines takes over 200 of them. The cuts made for length are among the candidates.",
+  "Round 601: a second reader doubted the reason given for not drawing the Wairarapa and the Ruataniwha plains: it spoke of the map’s set and of the island’s fill, which that reader is not given. The reason now says only what the book’s words carry; it was read true in round 602."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s3",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation/p1/s4",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

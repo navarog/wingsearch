@@ -1,0 +1,831 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Megaceryle alcyon",
+ "common": "Belted Kingfisher",
+ "card": {
+  "id": 27,
+  "common": "Belted Kingfisher",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 53,
+  "egg_limit": 4.0,
+  "nest": "wild",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "A kingfisher burrow can go up to 2 meters into a riverbank and slopes to shed water.",
+  "power": "When another player plays a bird in their [wetland], gain 1 [fish] from the supply.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 53,
+   "page": "573",
+   "lines": [
+    [
+     53,
+     13
+    ],
+    [
+     53,
+     13
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 53,
+     "page": "573",
+     "text_layer": "C. (S.) arcyon. (Lat. alcyon, a kingfislior. Fig. 388.) Belted Kingfisher.",
+     "text": "C. (S.) al'cyon. (Lat. alcyon, a kingfisher. Fig. 388.) Belted Kingfisher.",
+     "differences": [
+      {
+       "text_layer": "arcyon",
+       "scan": "al'cyon"
+      },
+      {
+       "text_layer": "kingfislior",
+       "scan": "kingfisher"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "C. (S.) alcyon, “Belted Kingfisher”: the card's bird under an older genus name (Ceryle, subgenus Streptoceryle)",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n52/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the mark after “al” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "al'cyon",
+        "picture_has": "al′cyon",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark after 'al' is printed as a slanting prime-like stroke (′); the words give a straight apostrophe (') in its place. All letters, figures, points and brackets otherwise agree. The English name is set in capitals and small capitals as type style (BELTED KINGFISHER.), read as 'Belted Kingfisher.'; the line runs on with 'Upper' after the words given.",
+      "words": "C. (S.) al'cyon. (Lat. alcyon, a kingfisher. Fig. 388.) Belted Kingfisher.",
+      "then": "kept: the mark after “al” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 53,
+   "page": "573",
+   "lines": [
+    [
+     53,
+     13
+    ],
+    [
+     53,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 53,
+     "page": "573",
+     "text_layer": "Upper parts, broad pectoral bar, and sides under wings, dull blue with tine black shaft-lines.",
+     "text": "Upper parts, broad pectoral bar, and sides under wings, dull blue with fine black shaft-lines.",
+     "differences": [
+      {
+       "text_layer": "tine",
+       "scan": "fine"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n52/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n52/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 53,
+   "page": "573",
+   "lines": [
+    [
+     53,
+     14
+    ],
+    [
+     53,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 53,
+     "page": "573",
+     "text_layer": "Lower eyelid, spot before eye, a cervical collar and under parts except as said, pure white; 9 \"'it'' chestnut belly-band and sides of the same color.",
+     "text": "Lower eyelid, spot before eye, a cervical collar and under parts except as said, pure white; ♀ with chestnut belly-band and sides of the same color.",
+     "differences": [
+      {
+       "text_layer": "9 \"'it''",
+       "scan": "♀ with"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n52/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n52/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 53,
+   "page": "573",
+   "lines": [
+    [
+     53,
+     24
+    ],
+    [
+     53,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 53,
+     "page": "573",
+     "text_layer": "A long, tliin, pointed occipital crest; plumage comjiact and oily to resist water, into which the birds constantly plunge after their finny prey.",
+     "text": "A long, thin, pointed occipital crest; plumage compact and oily to resist water, into which the birds constantly plunge after their finny prey.",
+     "differences": [
+      {
+       "text_layer": "tliin",
+       "scan": "thin"
+      },
+      {
+       "text_layer": "comjiact",
+       "scan": "compact"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n52/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n52/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 53,
+   "page": "573",
+   "lines": [
+    [
+     53,
+     30
+    ],
+    [
+     53,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 53,
+     "page": "573",
+     "text_layer": "Leiii^nh 12.00-1.3.00",
+     "text": "Length 12.00–13.00",
+     "differences": [
+      {
+       "text_layer": "Leiii^nh 12.00-1.3.00",
+       "scan": "Length 12.00–13.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n52/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n52/mode/1up"
+   ],
+   "label": "Length",
+   "value": "12.00–13.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "30.5–33.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 53,
+   "page": "573",
+   "lines": [
+    [
+     53,
+     30
+    ],
+    [
+     53,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 53,
+     "page": "573",
+     "text_layer": "Leiii^nh 12.00-1.3.00; extent 2l.()()-23.()0",
+     "text": "Length 12.00–13.00; extent 21.00–23.00",
+     "differences": [
+      {
+       "text_layer": "Leiii^nh 12.00-1.3.00",
+       "scan": "Length 12.00–13.00"
+      },
+      {
+       "text_layer": "2l.()()-23.()0",
+       "scan": "21.00–23.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n52/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n52/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "21.00–23.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "53.3–58.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 53,
+   "page": "573",
+   "lines": [
+    [
+     53,
+     34
+    ],
+    [
+     53,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 53,
+     "page": "573",
+     "text_layer": "X. Am., common everywhere, resident or only forced Sfuithward by freezing of the waters.",
+     "text": "N. Am., common everywhere, resident or only forced southward by freezing of the waters.",
+     "differences": [
+      {
+       "text_layer": "X. Am.",
+       "scan": "N. Am."
+      },
+      {
+       "text_layer": "Sfuithward",
+       "scan": "southward"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n52/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n52/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 53,
+   "page": "573",
+   "lines": [
+    [
+     53,
+     37
+    ],
+    [
+     53,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 53,
+     "page": "573",
+     "text_layer": "This fine bird, whose loud rattling notes are as familiar sounds along our streams as tlie noise of the mill-dam or the machinery, burrows to tlie depth of 6 or 8 feet in the ground, and lays as many crystal white subsplieroidal eggs, 1.35 X 1.05, at the enlarged extremity of the tunnel.",
+     "text": "This fine bird, whose loud rattling notes are as familiar sounds along our streams as the noise of the mill-dam or the machinery, burrows to the depth of 6 or 8 feet in the ground, and lays as many crystal white subspheroidal eggs, 1.35 × 1.05, at the enlarged extremity of the tunnel.",
+     "differences": [
+      {
+       "text_layer": "as tlie noise",
+       "scan": "as the noise"
+      },
+      {
+       "text_layer": "to tlie depth",
+       "scan": "to the depth"
+      },
+      {
+       "text_layer": "subsplieroidal",
+       "scan": "subspheroidal"
+      },
+      {
+       "text_layer": "1.35 X 1.05",
+       "scan": "1.35 × 1.05"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n52/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n52/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 53,
+   "page": "573",
+   "lines": [
+    [
+     53,
+     43
+    ],
+    [
+     53,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 53,
+     "page": "573",
+     "text_layer": "Although tisli ftirms tiie main fare, tliis bird shows its family traits by devouring many other animals, as small snakes, lizanis, frogs, toads, crawfish, grasshoppers, crickets, beetles, etc.",
+     "text": "Although fish forms the main fare, this bird shows its family traits by devouring many other animals, as small snakes, lizards, frogs, toads, crawfish, grasshoppers, crickets, beetles, etc.",
+     "differences": [
+      {
+       "text_layer": "tisli ftirms tiie",
+       "scan": "fish forms the"
+      },
+      {
+       "text_layer": "tliis",
+       "scan": "this"
+      },
+      {
+       "text_layer": "lizanis",
+       "scan": "lizards"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n52/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n52/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 53,
+   "page": "573",
+   "lines": [
+    [
+     53,
+     45
+    ],
+    [
+     53,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 53,
+     "page": "573",
+     "text_layer": "I have often i*eoii it away from water in the West, where no fish could be had.",
+     "text": "I have often seen it away from water in the West, where no fish could be had.",
+     "differences": [
+      {
+       "text_layer": "i*eoii",
+       "scan": "seen"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n52/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n52/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 53,
+   "page": "573",
+   "lines": [
+    [
+     53,
+     46
+    ],
+    [
+     53,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 53,
+     "page": "573",
+     "text_layer": "The situation of the burrow in the face of cut-iianks of earth is more constant tlian its dimensions; sometimes the eggs can almost be reached at arm's lengtli, and again they may be three to five yards under ground.",
+     "text": "The situation of the burrow in the face of cut-banks of earth is more constant than its dimensions; sometimes the eggs can almost be reached at arm’s length, and again they may be three to five yards under ground.",
+     "differences": [
+      {
+       "text_layer": "cut-iianks",
+       "scan": "cut-banks"
+      },
+      {
+       "text_layer": "tlian",
+       "scan": "than"
+      },
+      {
+       "text_layer": "lengtli",
+       "scan": "length"
+      },
+      {
+       "text_layer": "arm's",
+       "scan": "arm’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n52/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n52/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 53,
+   "page": "573",
+   "lines": [
+    [
+     53,
+     49
+    ],
+    [
+     53,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 53,
+     "page": "573",
+     "text_layer": "Tlie usual diameter of the hole will hardly admit the arm, but tlie farther end of the burrow i.s pocketed to a diameter of 8 or 10 inchts.",
+     "text": "The usual diameter of the hole will hardly admit the arm, but the farther end of the burrow is pocketed to a diameter of 8 or 10 inches.",
+     "differences": [
+      {
+       "text_layer": "Tlie usual",
+       "scan": "The usual"
+      },
+      {
+       "text_layer": "tlie farther",
+       "scan": "the farther"
+      },
+      {
+       "text_layer": "i.s pocketed",
+       "scan": "is pocketed"
+      },
+      {
+       "text_layer": "inchts",
+       "scan": "inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n52/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n52/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 54,
+   "page": "574",
+   "lines": [
+    [
+     54,
+     2
+    ],
+    [
+     54,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 54,
+     "page": "574",
+     "text_layer": "The eggs are oftenest 6 or 8 in numher, as said, sometimes only 5, and again 12 or more may he found in a nest.",
+     "text": "The eggs are oftenest 6 or 8 in number, as said, sometimes only 5, and again 12 or more may be found in a nest.",
+     "differences": [
+      {
+       "text_layer": "numher",
+       "scan": "number"
+      },
+      {
+       "text_layer": "may he",
+       "scan": "may be"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n53/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n53/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 54,
+   "page": "574",
+   "lines": [
+    [
+     54,
+     5
+    ],
+    [
+     54,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 54,
+     "page": "574",
+     "text_layer": "Cock-burrows are sometimes made by the $ , and the holes of Swallows are sometimes enlarged to suit the Kingfisher.",
+     "text": "Cock-burrows are sometimes made by the ♂, and the holes of Swallows are sometimes enlarged to suit the Kingfisher.",
+     "differences": [
+      {
+       "text_layer": "$ ,",
+       "scan": "♂,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n53/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n53/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look1",
+     "look2",
+     "food1",
+     "len",
+     "ext",
+     "range1",
+     "size3",
+     "habitat1",
+     "food2",
+     "nest1",
+     "nest2",
+     "nest4",
+     "nest5"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 53,
+   "parts": [
+    "Feet dark; tibia} naked below."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 53,
+   "parts": [
+    [
+     "Leiii^nh 12.00-1.3.00; extent",
+     "culmeu 1.75-2.25."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 53,
+   "parts": [
+    [
+     "Tliirf is no",
+     "BeUe<l KiiiKfislier."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 54,
+   "parts": [
+    [
+     "SYSTEMA TIC SYNOPSIS.",
+     "and scales."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "look1",
+  "look2",
+  "food1",
+  "len",
+  "ext",
+  "range1",
+  "size3",
+  "habitat1",
+  "food2",
+  "nest1",
+  "nest2",
+  "nest4",
+  "nest5"
+ ]
+}

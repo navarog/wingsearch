@@ -1,0 +1,772 @@
+{
+ "bird": "Volatinia jacarina",
+ "slug": "blue-black-grassquit",
+ "name": "Blue-Black Grassquit",
+ "sources": {
+  "wikipedia": "Blue-black_grassquit",
+  "wikidata": "Q1099397"
+ },
+ "why": [
+  "The article’s liveliest part is the male’s jumping show, which gave the bird a local name: so the lead is the jump, with the wheezy call that goes with it and what the show costs.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. Its map is filled only for sentences that name lands of the map’s set; where the article gives numbers the page shows them (the bird against its nest on one ruler, the height it lives at, with the greater heights of three lands in a line)."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Johnny jump-up",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male shows off by jumping, and he often keeps it up for a long time. In some places people call the bird johnny jump-up for it.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "With the jumps goes a wheezy call that he gives over and over. He jumps several times each minute.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The show has its price: it catches the eye of predators too, and more nests are lost to them.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "8.7–10.9",
+        "unit": "cm",
+        "as": "8.7 to 10.9 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "8–12",
+        "unit": "g",
+        "as": "8 to 12 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown male of the subspecies jacarina is black for the most part, with a dark blue gloss.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Under the wing he has a white patch. Usually it shows only when he flies.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Grown females are warm brown on the head and above, and warm buff on the throat and below. Darker streaks cross the breast in a band and go on along the sides.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s10",
+       "wp:Description/p1/s11"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Young birds look much like grown females. Their wings and tail are darker, though, and they are streakier underneath.",
+      "on": [
+       "wp:Description/p1/s12"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bill1",
+      "say": "Its bill is shaped like a cone and is rather long.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is described as a bird of pastures and farmland, of low grassland that is wet for part of the year, of dry lowland scrub, of scrub that has grown back, and of thickets beside rivers.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "The tropical zone is where it mostly lives.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Height above the sea, mostly up to",
+       "stat": {
+        "id": "elev1",
+        "fig": "1,100",
+        "unit": "m",
+        "as": "1,100 m",
+        "on": [
+         "wp:Distribution_and_habitat/p3/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "The sources do not agree on its greatest height, though: 1,700 m is given for Costa Rica, 2,200 m for Colombia and 2,400 m for Peru.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s4",
+       "wp:Distribution_and_habitat/p3/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "Seeds are the main food; berries and insects are eaten in small amounts. A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It lives mainly on seeds. Its favourites come from grasses named Paspalum and Panicum.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Most of its food it finds on the ground, but it also plucks seeds right off the grasses.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3",
+        "unit": "eggs",
+        "as": "usually three eggs",
+        "on": [
+         "wp:Breeding/p1/s10"
+        ],
+        "q": "usually"
+       },
+       "whose": "Two eggs in a nest are known as well."
+      },
+      {
+       "kicker": "Days from hatching to fledging",
+       "stat": {
+        "id": "fledge",
+        "fig": "9",
+        "unit": "days",
+        "as": "about nine days",
+        "on": [
+         "wp:Breeding/p1/s12"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a small cup made of little roots, built by male and female alike. It is found in soft-stemmed plants 10 to 50 cm high.",
+      "on": [
+       "wp:Breeding/p1/s8",
+       "wp:Breeding/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The breeding season differs from place to place, but in general it falls between April and October.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "The bird’s length"
+       },
+       {
+        "label": "The nest, from side to side",
+        "other": true,
+        "stat": {
+         "id": "nest-w",
+         "fig": "7.5",
+         "unit": "cm",
+         "as": "about 7.5 cm",
+         "on": [
+          "wp:Breeding/p1/s8"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "The nest is not as wide as the bird is long."
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Each egg is a bluish white and has darker spots.",
+      "on": [
+       "wp:Breeding/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Both parents bring food to the chicks. When breeding fails, predators are the main cause.",
+      "on": [
+       "wp:Breeding/p1/s12",
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "At breeding time, males guard small territories.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "While breeding it looks for food in pairs. At other times it usually feeds in flocks, often with other seed-eating birds in them.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "People write its song down in different ways: one as two simple notes said over and over, another as a dry sizzle.",
+      "on": [
+       "wp:Vocalization/p1/s1",
+       "wp:Vocalization/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "It is believed to stay in the same place all year round, though some moves to higher or lower ground are suspected.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "HND",
+      "SLV",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "every Central American country"
+     }
+    },
+    {
+     "area": [
+      "COL",
+      "VEN",
+      "GUY",
+      "SUR",
+      "su-ECD",
+      "PER",
+      "BRA",
+      "BOL",
+      "PRY",
+      "URY",
+      "ARG",
+      "su-CHL"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "every mainland South American country"
+     }
+    },
+    {
+     "area": "TTO",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Trinidad and Tobago"
+     }
+    },
+    {
+     "area": "GRD",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Grenada"
+     }
+    },
+    {
+     "area": "su-GUF",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s5",
+      "from": "the Guianas"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Mexico is filled whole, though a sentence starts the bird’s range there in the south of Sonora and of Tamaulipas. Chile’s main part, Uruguay and Argentina are filled whole as well, though sentences name only the north-west of Chile and the north of the other two.",
+    "on": [
+     "wp:lead/p1/s2",
+     "wp:Distribution_and_habitat/p1/s2",
+     "wp:Distribution_and_habitat/p2/s1",
+     "wp:Distribution_and_habitat/p2/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s, and each land whole (Ecuador and Chile without their far islands). French Guiana is filled for the words “the Guianas”. The north of Mexico and the south of Chile, Uruguay and Argentina are filled too, though the lines below place the bird only in parts of those lands. Arizona and Bonaire, where it has only strayed, are not filled.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in Mexico, in every country of Central America, in every country on the mainland of South America, and on the islands of Trinidad, Tobago and Grenada.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In Mexico it is found on the west side from the south of Sonora southwards, and on the east side from the south of Tamaulipas.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "On Bonaire and in Arizona, strays have turned up.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In Chile it is found in the north-west. In Uruguay and Argentina it is found in the north, in Argentina as far south as three provinces: northern Buenos Aires, Córdoba and Mendoza.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "pop1",
+      "say": "Its numbers are estimated at 50 million grown birds or more, and are believed to be rising.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It lives across an extremely large area, and no pressing threats to it have been found.",
+      "on": [
+       "wp:Status/p1/s2",
+       "wp:Status/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "How long its eggs must be sat on before they hatch is not known.",
+      "on": [
+       "wp:Breeding/p1/s11"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Long ago, in 1648, Georg Marcgrave, a German naturalist, described the Jacarni in his book Historia Naturalis Brasiliae. Linnaeus built his own description on that.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The calls of a predator can set off an immune-related reaction in this bird (a reaction of the body’s own defences).",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a Swedish naturalist, described the bird for science in 1766 and named it Tanagra jacarina.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Jacarina goes back to a word of the Tupi language for a sort of finch.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Today it is the only species in its genus, Volatinia. That name is a diminutive (a form for something small) of the Latin word volatus, which means flying.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s5",
+       "wp:Taxonomy_and_systematics/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It belongs to the tanagers and their relatives, a family called Thraupidae. In earlier days it was placed with the buntings.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy_and_systematics/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It also eats a little of something that grows on Cecropia plants.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "the sentence names the thing in two learned words and does not say what it is; a child’s line would have to explain it without a source"
+  },
+  {
+   "say": "A male’s territory measures about 13 to 72.5.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the sentence writes metres where its own conversion is in square feet, so the unit is unsure; the page says only that the territories are small"
+  },
+  {
+   "say": "Males that rank highest are normally lighter.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the sentence does not say whether lighter in weight or in colour"
+  },
+  {
+   "say": "A pair keeps together, but eggs fathered or laid by other birds are common in a nest.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "three learned terms that the sentence does not explain; not what a child asks first"
+  },
+  {
+   "say": "Nests stand in clusters, by choice where the plant cover is tall and tangled.",
+   "on": [
+    "wp:Breeding/p1/s8"
+   ],
+   "why": "the second half of the sentence is hard to read with certainty"
+  },
+  {
+   "say": "Tail and flight feathers of the male are a flat black; the female has two faint wing bars; both have a brown eye and grey legs.",
+   "on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s15"
+   ],
+   "why": "left out for length; Size and look has its four tiles"
+  },
+  {
+   "say": "The other two subspecies differ in how much white they have under the wing.",
+   "on": [
+    "wp:Description/p1/s13",
+    "wp:Description/p1/s14"
+   ],
+   "why": "a detail for the hand, not for a child’s page"
+  },
+  {
+   "say": "The greatest heights given for Venezuela and Brazil are 2,000 m each; in Ecuador most live up to 1,000 m and some as high as 2,500 m; for the north of Central America 1,800 m is given.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s6",
+    "wp:Distribution_and_habitat/p3/s7"
+   ],
+   "why": "the line keeps three lands beside the general figure; eight heights are more than a child reads"
+  },
+  {
+   "say": "A second account lists roadsides, the edges of fields, grassy fields, open thickets and weedy fields with shrubs.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "much the same places as the first list; left out for length"
+  },
+  {
+   "say": "There are three subspecies; the one named splendens has by far the widest range.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p3/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "left out for length; the page names one subspecies only where the male’s colours need it"
+  },
+  {
+   "say": "Ludwig Reichenbach, a German naturalist, set up the genus in 1850.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s5"
+   ],
+   "why": "a second name and year in Its names; left out for length"
+  },
+  {
+   "say": "It is counted as very common in Venezuela, and as common in Ecuador, Colombia, Costa Rica and northern Central America.",
+   "on": [
+    "wp:Status/p1/s4"
+   ],
+   "why": "a list of lands; the count of birds and the lack of threats say how it fares"
+  },
+  {
+   "say": "One work puts the greatest height at 2,600 m.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s5"
+   ],
+   "why": "the sentence gives the figure as that of a Cornell Lab work, which this site links and never copies"
+  },
+  {
+   "say": "In Peru it is most common on the coast and in one river valley, less so in Amazonia; in Brazil it is less frequent in the Amazon Basin than elsewhere.",
+   "on": [
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s6"
+   ],
+   "why": "left out for length, with the other sentence on where it is common"
+  },
+  {
+   "say": "It is placed in a subfamily of the tanagers beside two other genera.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ],
+   "why": "names of groups only; Its names has its three tiles"
+  },
+  {
+   "say": "Inside its lands the range has gaps: the middle of Chiapas, the far east of Nicaragua, Costa Rica’s Central Highlands, Venezuela’s Andes and a large part of Bolívar.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "too fine for the map, which fills lands whole, and too many names for a child’s line"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Blue-black grassquit”, the revision of 18 November 2026: it gives the bird’s length and weight and no wingspan. Wikidata, item Q1099397, revision 2553305696: no wingspan among its statements."
+  }
+ ],
+ "doubts": [
+  "The card prints a wingspan of 15 cm; neither the article nor the item gives one, so the page shows none and says so in the sources.",
+  "The colours of the male are told in the article for one subspecies, jacarina; the page says so and does not make them the whole species’ colours. The females’ and the young birds’ colours are given without a subspecies.",
+  "How high it lives: one description ends at 1,100 m, and the article then says that the sources differ and lists greater heights land by land. The page shows the general figure and, in a line under it, three lands’ heights with the words that the sources do not agree; a figure rests on one sentence, and the sentence with the lands’ heights does not itself say what they are, so they are no rows of a ruler. The largest figure of all, 2,600 m, is given as that of a Cornell Lab work and is not shown.",
+  "The territory: the article gives its size in metres and, in brackets, in square feet. The unit cannot be both; the page shows no figure for it.",
+  "The clutch is the article’s (usually three, two known); the item gives none. How long the eggs are sat on is not known, says the article: told as a fun fact, and no figure stands for it.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says least concern too, in one sentence, and names no year.",
+  "The map rests on two sentences. The second of the article’s opening names Mexico, the countries of Central America, the mainland countries of South America, Trinidad and Tobago, and Grenada: five places, each with the kind “lives” and the clause “named”. A sentence on the range names the Guianas, for which French Guiana is filled (it is no country, so the first sentence does not hold it; Guyana and Suriname are filled with the countries). The article calls the bird a resident all year only with a “believed”, so the kind is not “all year”.",
+  "The two names for many lands are drawn land by land, as one place each: seven countries for Central America, twelve for mainland South America. The set’s own area named Central America holds Mexico too, and its South America holds the Falkland Islands and the Galápagos, which the sentence’s word “mainland” leaves out; so neither is used. For the same word Ecuador and Chile are filled as their main parts, without their far islands; the guide would fill the whole land where no far part is named by itself. This is a question for the builder.",
+  "Mexico is filled whole. Other sentences start the range in the south of Sonora and of Tamaulipas, two states the set has, and say it includes the Yucatán Peninsula. They are read here as ends of the range and as a part inside a land that is filled, not as parts to be filled alone: filled alone, the two states would stand apart from every other fill and the south of Mexico, where the ranges meet, would stay plain. This is a question for the builder.",
+  "Every land is filled whole, though later sentences go through them one by one and give all of some and a part of others (the east of one, the north of another). Those parts are no areas of the set, so by the rule each land is filled whole; the lines under the map name the parts for Mexico, Chile, Uruguay and Argentina.",
+  "Not filled: Arizona and Bonaire (strays only). Sonora, Tamaulipas, Chiapas, Yucatán, Mato Grosso and Maranhão are states of the set that sentences name as ends, as a gap or as a line across Brazil; they lie inside filled lands and have no fill of their own.",
+  "The food pictures: grain for seeds, a blackcurrant for berries and a beetle as a stand-in for insects are pairs a reader of pictures has already held."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

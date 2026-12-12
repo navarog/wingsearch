@@ -1,0 +1,636 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Bucephala clangula",
+ "common": "Common Goldeneye",
+ "card": {
+  "id": 82,
+  "common": "Common Goldeneye",
+  "set": "european",
+  "points": 2.0,
+  "wingspan_cm": 73,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "Goldeneyes do not excavate nest holes; they look for natural cavities or old woodpecker nests.",
+  "power": "Lay 1 [egg] on this bird for each other bird with a [cavity] nest that you have.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 408,
+   "page": "928",
+   "lines": [
+    [
+     408,
+     31
+    ],
+    [
+     408,
+     34
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 408,
+     "page": "928",
+     "text_layer": "C. clan'gula america'na. (Fig. 649.) American Garrot. American MoRiLLON. American Golden-eye. American Whistler. Whistle Duck. Whistle-w^ing. Brasseyed Whistler. Whiffler. Jingler. Merry-wing. Great-head. Bull-head. Iron-head. Copperhead. Cub-head or Cob-head. Cur (Curre).",
+     "text": "C. clan'gula america'na. (Fig. 649.) American Garrot. American Morillon. American Golden-eye. American Whistler. Whistle Duck. Whistle-wing. Brass-eyed Whistler. Whiffler. Jingler. Merry-wing. Great-head. Bull-head. Iron-head. Copperhead. Cub-head or Cob-head. Cur (Curre).",
+     "differences": [
+      {
+       "text_layer": "MoRiLLON",
+       "scan": "Morillon"
+      },
+      {
+       "text_layer": "Whistle-w^ing",
+       "scan": "Whistle-wing"
+      },
+      {
+       "text_layer": "Brasseyed",
+       "scan": "Brass-eyed"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "C. clangula americana, “American Golden-eye”: the American form of the card's species",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n407/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 408,
+   "page": "928",
+   "lines": [
+    [
+     408,
+     45
+    ],
+    [
+     408,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 408,
+     "page": "928",
+     "text_layer": "Adult 9: Bill, eyes, and feet as in ^, but former usually varied with yellowish at end. Head less puffy, snuffybrown, without white loral space. White collar on neck.",
+     "text": "Adult ♀: Bill, eyes, and feet as in ♂, but former usually varied with yellowish at end. Head less puffy, snuffy-brown, without white loral space. White collar on neck.",
+     "differences": [
+      {
+       "text_layer": "Adult 9:",
+       "scan": "Adult ♀:"
+      },
+      {
+       "text_layer": "as in ^,",
+       "scan": "as in ♂,"
+      },
+      {
+       "text_layer": "snuffybrown",
+       "scan": "snuffy-brown"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n407/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n407/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 409,
+   "page": "929",
+   "lines": [
+    [
+     409,
+     4
+    ],
+    [
+     409,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 409,
+     "page": "929",
+     "text_layer": "Length 17.00-20.00; extent 27.00-82.00; w^ng 8.00-9.00; tail 3.00-4.00; tarsus 1.30-1.50; middle toe and claw 2.50; bill 1.30 along culinen, about 2.00 along gape, 0.90-1.05 deep and 0.75- 0.85 wide at base; nail 0.25 wide. 9 smaller than $ — about at the minimum of the dimensions just given.",
+     "text": "Length 17.00–20.00; extent 27.00–32.00; wing 8.00–9.00; tail 3.00–4.00; tarsus 1.30–1.50; middle toe and claw 2.50; bill 1.30 along culmen, about 2.00 along gape, 0.90–1.05 deep and 0.75–0.85 wide at base; nail 0.25 wide. ♀ smaller than ♂ — about at the minimum of the dimensions just given.",
+     "differences": [
+      {
+       "text_layer": "27.00-82.00",
+       "scan": "27.00–32.00"
+      },
+      {
+       "text_layer": "w^ng",
+       "scan": "wing"
+      },
+      {
+       "text_layer": "culinen",
+       "scan": "culmen"
+      },
+      {
+       "text_layer": "0.75- 0.85",
+       "scan": "0.75–0.85"
+      },
+      {
+       "text_layer": "9 smaller than $",
+       "scan": "♀ smaller than ♂"
+      },
+      {
+       "text_layer": "17.00-20.00",
+       "scan": "17.00–20.00"
+      },
+      {
+       "text_layer": "8.00-9.00",
+       "scan": "8.00–9.00"
+      },
+      {
+       "text_layer": "3.00-4.00",
+       "scan": "3.00–4.00"
+      },
+      {
+       "text_layer": "1.30-1.50",
+       "scan": "1.30–1.50"
+      },
+      {
+       "text_layer": "0.90-1.05",
+       "scan": "0.90–1.05"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 10 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 409,
+   "page": "929",
+   "lines": [
+    [
+     409,
+     13
+    ],
+    [
+     409,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 409,
+     "page": "929",
+     "text_layer": "North America at large, resident northerly or only forced S. from its summer home by freezing of the waters; a common winter Duck of the U. S., and somewhat farther S., breeding largely in high latitudes, N. to the limit '^ 'i^: of trees, but also from the nortlicrn ,-- borders of the U. S.",
+     "text": "North America at large, resident northerly or only forced S. from its summer home by freezing of the waters; a common winter Duck of the U. S., and somewhat farther S., breeding largely in high latitudes, N. to the limit of trees, but also from the northern borders of the U. S.",
+     "differences": [
+      {
+       "text_layer": "limit '^ 'i^: of trees",
+       "scan": "limit of trees"
+      },
+      {
+       "text_layer": "nortlicrn ,-- borders",
+       "scan": "northern borders"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 409,
+   "page": "929",
+   "lines": [
+    [
+     409,
+     23
+    ],
+    [
+     409,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 409,
+     "page": "929",
+     "text_layer": "eggs indefinitely many, 5 or G to 10-12 or more, 2.20-2.40 X about 1.70, smooth, rather gh)ssy, pale greenish, ranging from dear sea-green to dingy grayish-green, but not buflfy.",
+     "text": "eggs indefinitely many, 5 or 6 to 10–12 or more, 2.20–2.40 × about 1.70, smooth, rather glossy, pale greenish, ranging from clear sea-green to dingy grayish-green, but not buffy.",
+     "differences": [
+      {
+       "text_layer": "5 or G",
+       "scan": "5 or 6"
+      },
+      {
+       "text_layer": "2.20-2.40 X about",
+       "scan": "2.20–2.40 × about"
+      },
+      {
+       "text_layer": "gh)ssy",
+       "scan": "glossy"
+      },
+      {
+       "text_layer": "dear sea-green",
+       "scan": "clear sea-green"
+      },
+      {
+       "text_layer": "buflfy",
+       "scan": "buffy"
+      },
+      {
+       "text_layer": "10-12",
+       "scan": "10–12"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "male1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 408,
+   "page": "928",
+   "lines": [
+    [
+     408,
+     35
+    ],
+    [
+     408,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 408,
+     "page": "928",
+     "text_layer": "Adult ^: Gloss of head chieHy green. A large round or oval spot before eye, not touching base of bill throughout; no white behind eye. Bill black, or greeiiish-du.sky. Iris golden-yellow. Feet orange, with dusky webs and black claws.",
+     "text": "Adult ♂: Gloss of head chiefly green. A large round or oval spot before eye, not touching base of bill throughout; no white behind eye. Bill black, or greenish-dusky. Iris golden-yellow. Feet orange, with dusky webs and black claws.",
+     "differences": [
+      {
+       "text_layer": "Adult ^:",
+       "scan": "Adult ♂:"
+      },
+      {
+       "text_layer": "chieHy",
+       "scan": "chiefly"
+      },
+      {
+       "text_layer": "greeiiish-du.sky",
+       "scan": "greenish-dusky"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n407/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n407/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "young1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 409,
+   "page": "929",
+   "lines": [
+    [
+     409,
+     3
+    ],
+    [
+     409,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 409,
+     "page": "929",
+     "text_layer": "DuckUngs in down dark sooty-brown above; spotted with white; cheeks and throat white; lower parts dingy whitish, shaded across breast and along sides.",
+     "text": "Ducklings in down dark sooty-brown above; spotted with white; cheeks and throat white; lower parts dingy whitish, shaded across breast and along sides.",
+     "differences": [
+      {
+       "text_layer": "DuckUngs",
+       "scan": "Ducklings"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 409,
+   "page": "929",
+   "lines": [
+    [
+     409,
+     4
+    ],
+    [
+     409,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 409,
+     "page": "929",
+     "text_layer": "Length 17.00-20.00",
+     "text": "Length 17.00–20.00",
+     "differences": [
+      {
+       "text_layer": "17.00-20.00",
+       "scan": "17.00–20.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up"
+   ],
+   "label": "Length",
+   "value": "17.00–20.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "43.2–50.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 409,
+   "page": "929",
+   "lines": [
+    [
+     409,
+     4
+    ],
+    [
+     409,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 409,
+     "page": "929",
+     "text_layer": "extent 27.00-82.00",
+     "text": "extent 27.00–32.00",
+     "differences": [
+      {
+       "text_layer": "27.00-82.00",
+       "scan": "27.00–32.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "27.00–32.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "68.6–81.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 409,
+   "page": "929",
+   "lines": [
+    [
+     409,
+     24
+    ],
+    [
+     409,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 409,
+     "page": "929",
+     "text_layer": "An expert diver, and very strong flier on its wliistling wings; very handsome, too, but meat rank and fishy.",
+     "text": "An expert diver, and very strong flier on its whistling wings; very handsome, too, but meat rank and fishy.",
+     "differences": [
+      {
+       "text_layer": "wliistling",
+       "scan": "whistling"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n408/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "male1",
+     "size2",
+     "young1",
+     "size3",
+     "len",
+     "ext",
+     "nest1",
+     "nest2",
+     "habits1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 408,
+   "parts": [
+    "Feet orange, with dusky webs and black claws."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 408,
+   "parts": [
+    [
+     "Various imperfect plumages",
+     "of adult"
+    ],
+    {
+     "leaf": 409,
+     "p": [
+      "^ aud 9; but",
+      "(which sec)."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "male1",
+  "size2",
+  "young1",
+  "size3",
+  "len",
+  "ext",
+  "nest1",
+  "nest2",
+  "habits1"
+ ]
+}

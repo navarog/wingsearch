@@ -1,0 +1,918 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Columba palumbus",
+ "common": "Common Wood Pigeon",
+ "card": {
+  "id": 506,
+  "common": "Common Wood Pigeon",
+  "set": "promoEurope",
+  "points": 2.0,
+  "wingspan_cm": 74,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Wood pigeons can peck more than 100 times per minutes.",
+  "power": "If any 2 [die] in the birdfeeder show the same face, gain 1 of them.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 753,
+   "page": "479",
+   "lines": [
+    [
+     753,
+     2
+    ],
+    [
+     753,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 753,
+     "page": "479",
+     "text_layer": "THE RINCx-DOVE OR WOOD-PIGEON. COLUMKA PALUMBUS, LinilffiUS.",
+     "text": "THE RING-DOVE OR WOOD-PIGEON. Colúmba palúmbus, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "RINCx-DOVE",
+       "scan": "RING-DOVE"
+      },
+      {
+       "text_layer": "COLUMKA PALUMBUS, LinilffiUS",
+       "scan": "Colúmba palúmbus, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Ring-Dove or Wood-Pigeon”, Columba palumbus, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n752/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 753,
+   "page": "479",
+   "lines": [
+    [
+     753,
+     4
+    ],
+    [
+     753,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 753,
+     "page": "479",
+     "text_layer": "The Ring-Dove — so called from the white feathers on the neck of the adult — is also well-known in many parts of England as the Wood-Pigeon, and in the North as the Cushat or Queest.",
+     "text": "The Ring-Dove—so called from the white feathers on the neck of the adult—is also well-known in many parts of England as the Wood-Pigeon, and in the North as the Cushat or Queest.",
+     "differences": [
+      {
+       "text_layer": "Ring-Dove — so called from the white feathers on the neck of the adult — is",
+       "scan": "Ring-Dove—so called from the white feathers on the neck of the adult—is"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n752/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n752/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 754,
+   "page": "480",
+   "lines": [
+    [
+     754,
+     1
+    ],
+    [
+     754,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 754,
+     "page": "480",
+     "text_layer": "In London every park, and nearly everv square, is now frequented by this species.",
+     "text": "In London every park, and nearly every square, is now frequented by this species.",
+     "differences": [
+      {
+       "text_layer": "everv",
+       "scan": "every"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 754,
+   "page": "480",
+   "lines": [
+    [
+     754,
+     3
+    ],
+    [
+     754,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 754,
+     "page": "480",
+     "text_layer": "The Ring-Dove occasionally wanders to the Faeroes, and is found in summer over the wooded districts of Europe up to lat. 65°-66° N.; but the northern birds migrate from the colder regions in winter, and join those which are resident in the central and southern districts as well as in Northern Africa.",
+     "text": "The Ring-Dove occasionally wanders to the Færoes, and is found in summer over the wooded districts of Europe up to lat. 65°–66° N.; but the northern birds migrate from the colder regions in winter, and join those which are resident in the central and southern districts as well as in Northern Africa.",
+     "differences": [
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      },
+      {
+       "text_layer": "65°-66°",
+       "scan": "65°–66°"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 754,
+   "page": "480",
+   "lines": [
+    [
+     754,
+     7
+    ],
+    [
+     754,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 754,
+     "page": "480",
+     "text_layer": "The nearer islands of the Azores and Madeira seem to mark the western limit, while eastward the range cannot be traced with certainty beyond long. 60*^ E., a meridian which skirts the Ural Mountains and the Persian Gulf.",
+     "text": "The nearer islands of the Azores and Madeira seem to mark the western limit, while eastward the range cannot be traced with certainty beyond long. 60° E., a meridian which skirts the Ural Mountains and the Persian Gulf.",
+     "differences": [
+      {
+       "text_layer": "60*^ E.",
+       "scan": "60° E."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 754,
+   "page": "480",
+   "lines": [
+    [
+     754,
+     11
+    ],
+    [
+     754,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 754,
+     "page": "480",
+     "text_layer": "Breeding begins in March or early in April, while a second clutch of eggs is usually laid in June, and a third brood is often produced in October.",
+     "text": "Breeding begins in March or early in April, while a second clutch of eggs is usually laid in June, and a third brood is often produced in October.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 754,
+   "page": "480",
+   "lines": [
+    [
+     754,
+     13
+    ],
+    [
+     754,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 754,
+     "page": "480",
+     "text_layer": "The nest, slightly built of twigs laid cross-wise, is placed in almost any kind of tree; frequently in thick ivy on cliffs and old walls, commonly in bushes or hedge-rows, and sometimes on former habitations of other birds or squirrels.",
+     "text": "The nest, slightly built of twigs laid cross-wise, is placed in almost any kind of tree; frequently in thick ivy on cliffs and old walls, commonly in bushes or hedge-rows, and sometimes on former habitations of other birds or squirrels.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 754,
+   "page": "480",
+   "lines": [
+    [
+     754,
+     16
+    ],
+    [
+     754,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 754,
+     "page": "480",
+     "text_layer": "The eggs, usually 2, but exceptionally 3 in number, are oval and pure glossy white: measurements i*6 by i\"2 in.",
+     "text": "The eggs, usually 2, but exceptionally 3 in number, are oval and pure glossy white: measurements 1·6 by 1·2 in.",
+     "differences": [
+      {
+       "text_layer": "i*6 by i\"2 in",
+       "scan": "1·6 by 1·2 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 754,
+   "page": "480",
+   "lines": [
+    [
+     754,
+     18
+    ],
+    [
+     754,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 754,
+     "page": "480",
+     "text_layer": "They are laid at intervals of two or three days, and incubation lasts about seventeen; the male, as a rule, sitting in the day-time.",
+     "text": "They are laid at intervals of two or three days, and incubation lasts about seventeen; the male, as a rule, sitting in the day-time.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 754,
+   "page": "480",
+   "lines": [
+    [
+     754,
+     20
+    ],
+    [
+     754,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 754,
+     "page": "480",
+     "text_layer": "The young are blind and helpless till about the ninth day, and remain in the nest until able to fly; being fed at first with a curd-like secretion from the crops of their parents, and afterwards by regurgitated food.",
+     "text": "The young are blind and helpless till about the ninth day, and remain in the nest until able to fly; being fed at first with a curd-like secretion from the crops of their parents, and afterwards by regurgitated food.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 754,
+   "page": "480",
+   "lines": [
+    [
+     754,
+     23
+    ],
+    [
+     754,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 754,
+     "page": "480",
+     "text_layer": "Grain of all sorts, peas, young clover, the leaves and bulbs of turnips, beech-nuts and berries, with seeds of a good many plants, form the chief articles of diet.",
+     "text": "Grain of all sorts, peas, young clover, the leaves and bulbs of turnips, beech-nuts and berries, with seeds of a good many plants, form the chief articles of diet.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 754,
+   "page": "480",
+   "lines": [
+    [
+     754,
+     26
+    ],
+    [
+     754,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 754,
+     "page": "480",
+     "text_layer": "The Ring-Dove is strictly monogamous, and in summer is generally seen in pairs, but in cold weather it becomes gregarious.",
+     "text": "The Ring-Dove is strictly monogamous, and in summer is generally seen in pairs, but in cold weather it becomes gregarious.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 754,
+   "page": "480",
+   "lines": [
+    [
+     754,
+     29
+    ],
+    [
+     754,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 754,
+     "page": "480",
+     "text_layer": "Its note is the well-known coo rod, coo coo.",
+     "text": "Its note is the well-known coo rōō, coo coo.",
+     "differences": [
+      {
+       "text_layer": "rod",
+       "scan": "rōō"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 754,
+   "page": "480",
+   "lines": [
+    [
+     754,
+     31
+    ],
+    [
+     754,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 754,
+     "page": "480",
+     "text_layer": "The adult male has the head bluish-grey; sides and back of the neck glossed with violet and green, which is bounded on each side by a patch of white; mantle brownish-grey; wing-coverts grey, broadly edged with white, which forms a conspicuous bar; lower back slate-grey; tail-feathers nearly black, except at their bases; breast rich vinous-purple, belly paler, flanks and vent ash-grey.",
+     "text": "The adult male has the head bluish-grey; sides and back of the neck glossed with violet and green, which is bounded on each side by a patch of white; mantle brownish-grey; wing-coverts grey, broadly edged with white, which forms a conspicuous bar; lower back slate-grey; tail-feathers nearly black, except at their bases; breast rich vinous-purple, belly paler, flanks and vent ash-grey.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 754,
+   "page": "480",
+   "lines": [
+    [
+     754,
+     37
+    ],
+    [
+     754,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 754,
+     "page": "480",
+     "text_layer": "Length 17 in.; wing 10 in.",
+     "text": "Length 17 in.; wing 10 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 754,
+   "page": "480",
+   "lines": [
+    [
+     754,
+     42
+    ],
+    [
+     754,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 754,
+     "page": "480",
+     "text_layer": "Weight, from 17-26 ozs.",
+     "text": "Weight, from 17–26 ozs.",
+     "differences": [
+      {
+       "text_layer": "17-26",
+       "scan": "17–26"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 754,
+   "page": "480",
+   "lines": [
+    [
+     754,
+     37
+    ],
+    [
+     754,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 754,
+     "page": "480",
+     "text_layer": "Length 17 in.",
+     "text": "Length 17 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up"
+   ],
+   "label": "Length",
+   "value": "17",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "43.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 754,
+   "page": "480",
+   "lines": [
+    [
+     754,
+     37
+    ],
+    [
+     754,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 754,
+     "page": "480",
+     "text_layer": "wing 10 in.",
+     "text": "wing 10 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n753/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "10",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "25.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "habitat3",
+     "habitat1",
+     "habitat2",
+     "nest2",
+     "nest3",
+     "nest4",
+     "nest5",
+     "food2",
+     "food3",
+     "habits2",
+     "voice2",
+     "look1",
+     "size1",
+     "size2",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "food1",
+   "leaf": 753,
+   "parts": [
+    [
+     "Owing to the",
+     "century ago."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 753,
+   "parts": [
+    [
+     "Immense flights sometimes",
+     "in 1894."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 753,
+   "parts": [
+    [
+     "On the west side",
+     "the Shetlands."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 753,
+   "parts": [
+    [
+     "In Ireland, as",
+     "distributed, and its"
+    ],
+    {
+     "leaf": 754,
+     "p": "numbers receive additions in winter.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 754,
+   "parts": [
+    [
+     "Exceptionally it has",
+     "domestic Pigeon."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "habitat3",
+  "habitat1",
+  "habitat2",
+  "nest2",
+  "nest3",
+  "nest4",
+  "nest5",
+  "food2",
+  "food3",
+  "habits2",
+  "voice2",
+  "look1",
+  "size1",
+  "size2",
+  "number1",
+  "number2"
+ ]
+}

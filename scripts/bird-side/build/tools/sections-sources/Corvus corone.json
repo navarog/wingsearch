@@ -1,0 +1,26 @@
+{
+ "bird": "Corvus corone",
+ "files": {
+  "sections/wikipedia/Carrion_crow.html": {
+   "url": "https://en.wikipedia.org/wiki/Carrion_crow",
+   "fetched": "2026-12-07T15:11:27Z",
+   "bytes": 279738,
+   "sha256": "bbb772086880c35066adaeafe008a517501a96c58de477a6b2e0b84e88516624",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26198.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26198.json",
+   "fetched": "2026-12-05T02:50:14Z",
+   "bytes": 189140,
+   "sha256": "01fbfa250678fd8828d830f27f15466c7f846da0b553630da28fa2af0f0a1d39",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26198.html": {
+   "url": "https://www.wikidata.org/wiki/Q26198",
+   "fetched": "2026-12-07T15:11:37Z",
+   "bytes": 673044,
+   "sha256": "2fb7f11fed3bafed6caa592bacff64162948ab0cd7633d99e06b31a0fcd68b97",
+   "licence": "CC0 1.0"
+  }
+ }
+}

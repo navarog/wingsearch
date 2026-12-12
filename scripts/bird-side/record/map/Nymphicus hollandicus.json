@@ -1,0 +1,28 @@
+{
+ "bird": "Nymphicus hollandicus",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "the whole of the southern portion of Australia",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the York district near Swan River",
+   "why": "a district beside a river; no area of the map’s set has either name",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Liverpool Plains in the eastern portion of the country",
+   "why": "plains, placed by a direction (“the eastern portion”); no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "on the Upper Hunter, as well as on all similar districts on the Peel, and other rivers which flow northwards",
+   "why": "rivers, and districts along them; no area of the map’s set has these names",
+   "fact": "nd3"
+  }
+ ]
+}

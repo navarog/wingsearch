@@ -31,20 +31,1787 @@
   "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
  },
  "names": [],
- "headings": [],
- "items": [],
- "book": "none",
- "look": {
-  "file": "look/Fregata magnificens.json",
-  "result": "a heading carries the bird’s genus: read the species under it",
-  "volumes_searched": 51,
-  "volumes_not_searched": 0,
-  "headings_found": 0,
-  "lines_to_read": 8,
-  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the leaves the look names. The look found no line with the bird’s name, only the genus: “1. Fregata aquila.” in the British Museum’s Catalogue, vol. 26, leaf 467, and in Salvin and Godman’s Biologia Centrali-Americana, Aves, vol. 3, leaf 148. Both are catalogue entries (older names, the plumage or a Latin diagnosis, where it is found) under the one name then used for the large frigatebirds of several seas. By the plan’s rule a catalogue’s entry is no account: the bird is written without a book. Beside the look, Audubon’s Birds of America, vol. 7, leaf 18, has “The Frigate Pelican.—Man-of-war-bird.”, an account of the frigatebird of Florida under the name Tachypetes aquilus; the look does not try that name, no page picture of it could be asked for in this half, and nothing of it is used."
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-7",
+   "leaf": 18,
+   "page": "10",
+   "lines": [
+    [
+     18,
+     1
+    ],
+    [
+     18,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 18,
+     "page": "10",
+     "text_layer": "THE FRIGATE PELICAN.—MAN-OF-W AR-BIRD.",
+     "text": "THE FRIGATE PELICAN.—MAN-OF-WAR-BIRD.",
+     "differences": [
+      {
+       "text_layer": "MAN-OF-W AR-BIRD",
+       "scan": "MAN-OF-WAR-BIRD"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Frigate Pelican” or “Man-of-War-Bird”, Tachypetes aquilus: the one name then given to the large frigatebirds; Audubon's birds, of the Florida Keys, are the card's bird",
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n17/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 18,
+   "page": "10",
+   "lines": [
+    [
+     18,
+     9
+    ],
+    [
+     18,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 18,
+     "page": "10",
+     "text_layer": "This bird rarely travels farther eastward than the Bay of Charleston in South Carolina, although it is abundant at all seasons from Cape Florida to Cape Sable, the two extreme points of the peninsula.",
+     "text": "This bird rarely travels farther eastward than the Bay of Charleston in South Carolina, although it is abundant at all seasons from Cape Florida to Cape Sable, the two extreme points of the peninsula.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n17/mode/1up",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n17/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 18,
+   "page": "10",
+   "lines": [
+    [
+     18,
+     13
+    ],
+    [
+     18,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 18,
+     "page": "10",
+     "text_layer": "The Frigate Pelicans may be said to be as gregarious as our Vultures.",
+     "text": "The Frigate Pelicans may be said to be as gregarious as our Vultures.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n17/mode/1up",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n17/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 18,
+   "page": "10",
+   "lines": [
+    [
+     18,
+     14
+    ],
+    [
+     18,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 18,
+     "page": "10",
+     "text_layer": "Like our Vultures, they spend the greater part of the day on wing, searching for food; and like them also, when gorged or roosting, they collect in large flocks, either to fan themselves or to sleep close together.",
+     "text": "Like our Vultures, they spend the greater part of the day on wing, searching for food; and like them also, when gorged or roosting, they collect in large flocks, either to fan themselves or to sleep close together.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n17/mode/1up",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n17/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits4",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 18,
+   "page": "10",
+   "lines": [
+    [
+     18,
+     22
+    ],
+    [
+     18,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 18,
+     "page": "10",
+     "text_layer": "About the middle of May, a period which to me appeared very late for birds found in so warm a climate as that of the Florida Keys, the Frigate Pelicans assemble in flocks of from fifty to five hundred pairs or more.",
+     "text": "About the middle of May, a period which to me appeared very late for birds found in so warm a climate as that of the Florida Keys, the Frigate Pelicans assemble in flocks of from fifty to five hundred pairs or more.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n17/mode/1up",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n17/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 18,
+   "page": "10",
+   "lines": [
+    [
+     18,
+     25
+    ],
+    [
+     18,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 18,
+     "page": "10",
+     "text_layer": "They are seen flying at a great height over the islands on which they have bred many previous seasons, courting for hours together; after which they return towards the mangroves, alight on them, and at once begin to repair the old nests or construct new ones.",
+     "text": "They are seen flying at a great height over the islands on which they have bred many previous seasons, courting for hours together; after which they return towards the mangroves, alight on them, and at once begin to repair the old nests or construct new ones.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n17/mode/1up",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n17/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 18,
+   "page": "10",
+   "lines": [
+    [
+     18,
+     28
+    ],
+    [
+     18,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 18,
+     "page": "10",
+     "text_layer": "They pillage each other’s nests of their materials, and make excursions for more to the nearest keys.",
+     "text": "They pillage each other’s nests of their materials, and make excursions for more to the nearest keys.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n17/mode/1up",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n17/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 18,
+   "page": "10",
+   "lines": [
+    [
+     18,
+     29
+    ],
+    [
+     18,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 18,
+     "page": "10",
+     "text_layer": "They break the dry twigs of trees with ease, passing swiftly on wing, and snapping them off by a single grasp of their powerful bill.",
+     "text": "They break the dry twigs of trees with ease, passing swiftly on wing, and snapping them off by a single grasp of their powerful bill.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n17/mode/1up",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n17/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 23,
+   "page": "11",
+   "lines": [
+    [
+     23,
+     7
+    ],
+    [
+     23,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 23,
+     "page": "11",
+     "text_layer": "The nests are usually placed on the south side of the keys, and on such trees as hang over the water, some low, others high, several in a single tree, or only one, according to the size of the mangrove, but in some cases lining the whole side of the island.",
+     "text": "The nests are usually placed on the south side of the keys, and on such trees as hang over the water, some low, others high, several in a single tree, or only one, according to the size of the mangrove, but in some cases lining the whole side of the island.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n20/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n20/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 23,
+   "page": "11",
+   "lines": [
+    [
+     23,
+     10
+    ],
+    [
+     23,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 23,
+     "page": "11",
+     "text_layer": "They are composed of sticks crossing each other to the height of about two inches, and are flattish, but not very large.",
+     "text": "They are composed of sticks crossing each other to the height of about two inches, and are flattish, but not very large.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n20/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n20/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 23,
+   "page": "11",
+   "lines": [
+    [
+     23,
+     12
+    ],
+    [
+     23,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 23,
+     "page": "11",
+     "text_layer": "When the birds are incubating, their long wings and tail are seen extending beyond the nest for more than a foot.",
+     "text": "When the birds are incubating, their long wings and tail are seen extending beyond the nest for more than a foot.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n20/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n20/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 23,
+   "page": "11",
+   "lines": [
+    [
+     23,
+     17
+    ],
+    [
+     23,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 23,
+     "page": "11",
+     "text_layer": "The young are covered with yellowish-white down, and look at first as if they had no feet.",
+     "text": "The young are covered with yellowish-white down, and look at first as if they had no feet.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n20/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n20/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 23,
+   "page": "11",
+   "lines": [
+    [
+     23,
+     18
+    ],
+    [
+     23,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 23,
+     "page": "11",
+     "text_layer": "They are fed by regurgitation, but grow tardily, and do not leave the nest until they are able to follow their parents on wing.",
+     "text": "They are fed by regurgitation, but grow tardily, and do not leave the nest until they are able to follow their parents on wing.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n20/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n20/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 24,
+   "page": "12",
+   "lines": [
+    [
+     24,
+     18
+    ],
+    [
+     24,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 24,
+     "page": "12",
+     "text_layer": "The bird of which I speak comes from on high with the velocity of a meteor, and on nearing the object of its pursuit, which its keen eye has spied while fishing at a distance, darts on either side to cut off all retreat, and with open bill forces it to drop or disgorge the fish which it has just caught.",
+     "text": "The bird of which I speak comes from on high with the velocity of a meteor, and on nearing the object of its pursuit, which its keen eye has spied while fishing at a distance, darts on either side to cut off all retreat, and with open bill forces it to drop or disgorge the fish which it has just caught.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n21/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n21/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food4",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 24,
+   "page": "12",
+   "lines": [
+    [
+     24,
+     26
+    ],
+    [
+     24,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 24,
+     "page": "12",
+     "text_layer": "Already fifty yards above the sea, he spies a porpoise in full chase, launches towards the spot, and in passing seizes the mullet that had escaped from its dreaded foe; but now, having obtained a fish too large for his gullet, he rises, munching it all the while, as if bound for the skies.",
+     "text": "Already fifty yards above the sea, he spies a porpoise in full chase, launches towards the spot, and in passing seizes the mullet that had escaped from its dreaded foe; but now, having obtained a fish too large for his gullet, he rises, munching it all the while, as if bound for the skies.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n21/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n21/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits8",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 26,
+   "page": "14",
+   "lines": [
+    [
+     26,
+     13
+    ],
+    [
+     26,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 26,
+     "page": "14",
+     "text_layer": "But although their flight is easy and powerful, in a degree not surpassed by any other bird, they move with great difficulty on the ground.",
+     "text": "But although their flight is easy and powerful, in a degree not surpassed by any other bird, they move with great difficulty on the ground.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n23/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n23/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food13",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 26,
+   "page": "14",
+   "lines": [
+    [
+     26,
+     27
+    ],
+    [
+     26,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 26,
+     "page": "14",
+     "text_layer": "When the Frigate Pelican is in want of a dead fish, a crab, or any floating garbage suited to its appetite, it approaches the water in the manner of Gulls, holding its wings high, and beating them until the bill has performed its duty, which being accomplished, the bird immediately rises in the air and devours its prey.",
+     "text": "When the Frigate Pelican is in want of a dead fish, a crab, or any floating garbage suited to its appetite, it approaches the water in the manner of Gulls, holding its wings high, and beating them until the bill has performed its duty, which being accomplished, the bird immediately rises in the air and devours its prey.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n23/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n23/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits9",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 26,
+   "page": "14",
+   "lines": [
+    [
+     26,
+     33
+    ],
+    [
+     26,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 26,
+     "page": "14",
+     "text_layer": "At various times I have accidentally sailed by mangrove keys on which hundreds were roosted, and apparently sound asleep, when, on my firing a gun for the purpose of starting whatever birds might be there, they would all take to wing and sail as beautifully as during day, returning to the trees as the boats proceeded.",
+     "text": "At various times I have accidentally sailed by mangrove keys on which hundreds were roosted, and apparently sound asleep, when, on my firing a gun for the purpose of starting whatever birds might be there, they would all take to wing and sail as beautifully as during day, returning to the trees as the boats proceeded.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n23/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n23/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 27,
+   "page": "15",
+   "lines": [
+    [
+     27,
+     14
+    ],
+    [
+     27,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 27,
+     "page": "15",
+     "text_layer": "They are extremely silent, and the only note which I heard them utter was a rough croaking one.",
+     "text": "They are extremely silent, and the only note which I heard them utter was a rough croaking one.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n24/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n24/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food15",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 27,
+   "page": "15",
+   "lines": [
+    [
+     27,
+     15
+    ],
+    [
+     27,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 27,
+     "page": "15",
+     "text_layer": "They devour the young of the Brown Pelican when quite small, as well as those of other birds whose nests are flat and exposed during the absence of the parent birds; but their own young suffer in the same manner from the still more voracious Turkey Buzzard.",
+     "text": "They devour the young of the Brown Pelican when quite small, as well as those of other birds whose nests are flat and exposed during the absence of the parent birds; but their own young suffer in the same manner from the still more voracious Turkey Buzzard.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n24/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n24/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food17",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 27,
+   "page": "15",
+   "lines": [
+    [
+     27,
+     23
+    ],
+    [
+     27,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 27,
+     "page": "15",
+     "text_layer": "The Cayenne Tern, and other species of that genus, as well as several small Gulls, all abundant on the Florida coasts, are its purveyors, and them it forces to disgorge or drop their prey.",
+     "text": "The Cayenne Tern, and other species of that genus, as well as several small Gulls, all abundant on the Florida coasts, are its purveyors, and them it forces to disgorge or drop their prey.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n24/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n24/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 27,
+   "page": "15",
+   "lines": [
+    [
+     27,
+     35
+    ],
+    [
+     27,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 27,
+     "page": "15",
+     "text_layer": "Resides constantly on and about the Florida Keys, where it breeds in vast numbers on trees.",
+     "text": "Resides constantly on and about the Florida Keys, where it breeds in vast numbers on trees.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n24/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n24/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 27,
+   "page": "15",
+   "lines": [
+    [
+     27,
+     36
+    ],
+    [
+     27,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 27,
+     "page": "15",
+     "text_layer": "Ranges over the Gulf of Mexico, Bays of Texas, but rarely seen to the eastward of North Carolina.",
+     "text": "Ranges over the Gulf of Mexico, Bays of Texas, but rarely seen to the eastward of North Carolina.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n24/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n24/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size13",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 28,
+   "page": "16",
+   "lines": [
+    [
+     28,
+     40
+    ],
+    [
+     29,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 28,
+     "page": "16",
+     "text_layer": "Length to end of tail 41 inches, to end of wings 37; to end of claws 243; wing from flexure 25, tail 18; extent of wings 86; bill along the back 54,",
+     "text": "Length to end of tail 41 inches, to end of wings 37; to end of claws 24¾; wing from flexure 25, tail 18; extent of wings 86; bill along the back 5½,",
+     "differences": [
+      {
+       "text_layer": "claws 243",
+       "scan": "claws 24¾"
+      },
+      {
+       "text_layer": "back 54,",
+       "scan": "back 5½,"
+      }
+     ]
+    },
+    {
+     "leaf": 29,
+     "page": "16",
+     "text_layer": "along the edge of lower mandible 574; tarsus 2; middle toe 24, its claw 18.",
+     "text": "along the edge of lower mandible 5 7/12; tarsus ¾; middle toe 2¼, its claw 10/12.",
+     "differences": [
+      {
+       "text_layer": "mandible 574",
+       "scan": "mandible 5 7/12"
+      },
+      {
+       "text_layer": "tarsus 2;",
+       "scan": "tarsus ¾;"
+      },
+      {
+       "text_layer": "toe 24,",
+       "scan": "toe 2¼,"
+      },
+      {
+       "text_layer": "claw 18.",
+       "scan": "claw 10/12."
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n25/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n25/mode/1up",
+    "https://archive.org/details/birdsofamericafr07audu/page/n26/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits12",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 24,
+   "page": "12",
+   "lines": [
+    [
+     24,
+     11
+    ],
+    [
+     24,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 24,
+     "page": "12",
+     "text_layer": "The Frigate Pelican is possessed of a power of flight which I conceive superior to that of perhaps any other bird.",
+     "text": "The Frigate Pelican is possessed of a power of flight which I conceive superior to that of perhaps any other bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n21/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n21/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size29",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 28,
+   "page": "16",
+   "lines": [
+    [
+     28,
+     30
+    ],
+    [
+     28,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 28,
+     "page": "16",
+     "text_layer": "The general colour of the plumage is brownish-black, the head, neck, back, breast, and sides, splendent with green and purple reflections, the former predominating on the head, the latter on the back.",
+     "text": "The general colour of the plumage is brownish-black, the head, neck, back, breast, and sides, splendent with green and purple reflections, the former predominating on the head, the latter on the back.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n25/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n25/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size30",
+   "kind": "quotation",
+   "volume": "audubon1840-7",
+   "leaf": 29,
+   "page": "17",
+   "lines": [
+    [
+     29,
+     2
+    ],
+    [
+     29,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "17",
+     "text_layer": "Weight 3 lbs. 6 oz.",
+     "text": "Weight 3 lbs. 6 oz.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr07audu/page/n26/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr07audu/page/n26/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range2",
+     "habits2",
+     "food1",
+     "habits4",
+     "nest1",
+     "nest2",
+     "voice1",
+     "nest4",
+     "size1",
+     "nest5",
+     "size3",
+     "nest6",
+     "food2",
+     "food4",
+     "habits8",
+     "food13",
+     "habits9",
+     "voice3",
+     "food15",
+     "food17",
+     "range4",
+     "range5",
+     "size13",
+     "habits12",
+     "size29",
+     "size30"
+    ]
+   }
+  }
  },
- "page": {},
  "left_out": [],
- "dropped": [],
- "uses": []
+ "dropped": [
+  {
+   "item": "habits1",
+   "leaf": 18,
+   "parts": [
+    [
+     "Previous to my",
+     "of flight."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 18,
+   "parts": [
+    [
+     "On approaching Indian",
+     "were observed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 18,
+   "parts": [
+    "How far south it may be found I cannot tell."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 18,
+   "parts": [
+    [
+     "You see them",
+     "to circumstances."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 23,
+   "parts": [
+    [
+     "It sometimes happens",
+     "the waves."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 23,
+   "parts": [
+    [
+     "The eggs are",
+     "the nests."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 23,
+   "parts": [
+    [
+     "After the first",
+     "older birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 23,
+   "parts": [
+    [
+     "The third spring,",
+     "the breast."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 23,
+   "parts": [
+    [
+     "The white of",
+     "pale blue."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 23,
+   "parts": [
+    "The bird is now capable of",
+    {
+     "leaf": 24,
+     "p": [
+      "breeding, although its",
+      "breast pure."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 24,
+   "parts": [
+    "They also commence breeding the third spring."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits6",
+   "leaf": 24,
+   "parts": [
+    [
+     "But I now return",
+     "other bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 24,
+   "parts": [
+    [
+     "Yonder, over the",
+     "the water."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 24,
+   "parts": [
+    [
+     "They are now",
+     "his prey."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 24,
+   "parts": [
+    [
+     "See! one has",
+     "it drops."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 24,
+   "parts": [
+    [
+     "From bill to",
+     "the deep."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food8",
+   "leaf": 24,
+   "parts": [
+    "While standing in the cool veranda of Major Guas-",
+    {
+     "leaf": 25,
+     "p": [
+      "sEL of the United",
+      "it fell."
+     ],
+     "joins": "continues-word"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 25,
+   "parts": [
+    [
+     "This fish was",
+     "in length."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 25,
+   "parts": [
+    [
+     "A second time",
+     "immediately swallowed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 25,
+   "parts": [
+    [
+     "When the morning",
+     "roosting place."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits7",
+   "leaf": 25,
+   "parts": [
+    [
+     "Pure is.the azure",
+     "rapid flight."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food10",
+   "leaf": 25,
+   "parts": [
+    [
+     "Thrice, four times,",
+     "of prey."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food11",
+   "leaf": 25,
+   "parts": [
+    [
+     "If he cannot",
+     "its tranquillity."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 25,
+   "parts": [
+    [
+     "Thave frequently observed",
+     "I killed"
+    ],
+    {
+     "leaf": 26,
+     "p": "it when almost over my head, and immediately picked it up.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 26,
+   "parts": [
+    [
+     "I had been for",
+     "the ears."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 26,
+   "parts": [
+    [
+     "At such times,",
+     "sometimes do."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food12",
+   "leaf": 26,
+   "parts": [
+    [
+     "It never dives,",
+     "accustomed to do."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits10",
+   "leaf": 26,
+   "parts": [
+    [
+     "They are by no",
+     "been obtained."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food14",
+   "leaf": 27,
+   "parts": [
+    [
+     "When shot at",
+     "and nauseous."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food16",
+   "leaf": 27,
+   "parts": [
+    [
+     "The notion that",
+     "is erroneous."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 27,
+   "parts": [
+    [
+     "Those of the",
+     "the water."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food18",
+   "leaf": 27,
+   "parts": [
+    [
+     "“Their flesh is",
+     "of starvation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 27,
+   "parts": [
+    "Biog., vol. iii. p. 495; vol. v. p. 634."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size11",
+   "leaf": 28,
+   "parts": [
+    [
+     "Feet very short,",
+     "the latter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size12",
+   "leaf": 28,
+   "parts": [
+    "Feet light carmine above, orange beneath."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size14",
+   "leaf": 29,
+   "parts": [
+    [
+     "The mouth is",
+     "the eye."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size15",
+   "leaf": 29,
+   "parts": [
+    [
+     "The posterior aperture",
+     "in length."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size16",
+   "leaf": 29,
+   "parts": [
+    [
+     "The lower mandible",
+     "5 twelfths."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size17",
+   "leaf": 29,
+   "parts": [
+    [
+     "The tongue is",
+     "tip obtuse."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size18",
+   "leaf": 29,
+   "parts": [
+    [
+     "The aperture of",
+     "is 4 inch."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size19",
+   "leaf": 29,
+   "parts": [
+    [
+     "The heart is",
+     "2 twelfths."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size20",
+   "leaf": 29,
+   "parts": [
+    [
+     "The lobes of",
+     "in breadth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size21",
+   "leaf": 29,
+   "parts": [
+    [
+     "The cesophagus, a",
+     "prominent ruge."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size22",
+   "leaf": 29,
+   "parts": [
+    [
+     "The stomach, ¢",
+     "upon it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food19",
+   "leaf": 29,
+   "parts": [
+    "The stomach differs from that of all the other Voz, VII. 3",
+    {
+     "leaf": 30,
+     "p": "Pelecaninz in having no pyloric lobe.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size23",
+   "leaf": 30,
+   "parts": [
+    [
+     "The duodenum also,",
+     "9 folds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size24",
+   "leaf": 30,
+   "parts": [
+    [
+     "It is 36 inches",
+     "in diameter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size25",
+   "leaf": 30,
+   "parts": [
+    [
+     "The trachea is",
+     "32 twelfths."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size26",
+   "leaf": 30,
+   "parts": [
+    [
+     "The lateral muscles",
+     "slip on each"
+    ],
+    {
+     "leaf": 31,
+     "p": "side going to the bronchial membrane.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size27",
+   "leaf": 31,
+   "parts": [
+    [
+     "The bronchi are",
+     "24 inches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits11",
+   "leaf": 31,
+   "parts": [
+    [
+     "Now, in this",
+     "evidently fallacious."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size28",
+   "leaf": 31,
+   "parts": [
+    [
+     "Feet short, and",
+     "than third."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range2",
+  "habits2",
+  "food1",
+  "habits4",
+  "nest1",
+  "nest2",
+  "voice1",
+  "nest4",
+  "size1",
+  "nest5",
+  "size3",
+  "nest6",
+  "food2",
+  "food4",
+  "habits8",
+  "food13",
+  "habits9",
+  "voice3",
+  "food15",
+  "food17",
+  "range4",
+  "range5",
+  "size13",
+  "habits12",
+  "size29",
+  "size30"
+ ]
 }

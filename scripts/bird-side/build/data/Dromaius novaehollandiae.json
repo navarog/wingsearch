@@ -1,0 +1,829 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Dromaius novaehollandiae",
+ "common": "Emu",
+ "card": {
+  "id": 286,
+  "common": "Emu",
+  "set": "oceania",
+  "points": 4.0,
+  "wingspan_cm": "*",
+  "egg_limit": 6.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "Some indigenous cultures see an emu in the clouds of the Milky Way – it emerges at nesting time.",
+  "power": "Gain all [seed] that are in the birdfeeder. Keep half (rounded up), then choose how to distribute the remainder among the other player(s).",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1848-6",
+   "leaf": 13,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     13,
+     0
+    ],
+    [
+     13,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 13,
+     "page": "unnumbered page",
+     "text_layer": "DROMAIUS NOV A#=HOLLANDIA. The Emu.",
+     "text": "DROMAIUS NOVÆ-HOLLANDIÆ. The Emu.",
+     "differences": [
+      {
+       "text_layer": "NOV A#=HOLLANDIA.",
+       "scan": "NOVÆ-HOLLANDIÆ."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Dromaius novæ-hollandiæ, “The Emu”: the card’s bird, the Emu, under the scientific name it has today",
+   "scan": "https://archive.org/details/birdsAustraliav6Goul/page/n12/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name12",
+   "kind": "quotation",
+   "volume": "gould1848-6",
+   "leaf": 13,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     13,
+     15
+    ],
+    [
+     13,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 13,
+     "page": "unnumbered page",
+     "text_layer": "Tuts fine bird, which is only exceeded in size by the Ostrich of Africa, was first described and figured under the name of the New Holland Cassowary in Governor Phillip’s “‘ Voyage to Botany Bay,” published in 1789, and it has been included in all ornithological works of a general nature that have appeared since that date; but by far the most accurate figure and account of it that has yet been given are those published by the late Mr. Bennett in the ‘‘ Gardens and Menagerie of the Zoological Society delineated.”",
+     "text": "This fine bird, which is only exceeded in size by the Ostrich of Africa, was first described and figured under the name of the New Holland Cassowary in Governor Phillip’s “Voyage to Botany Bay,” published in 1789, and it has been included in all ornithological works of a general nature that have appeared since that date; but by far the most accurate figure and account of it that has yet been given are those published by the late Mr. Bennett in the “Gardens and Menagerie of the Zoological Society delineated.”",
+     "differences": [
+      {
+       "text_layer": "Tuts fine",
+       "scan": "This fine"
+      },
+      {
+       "text_layer": "“‘ Voyage",
+       "scan": "“Voyage"
+      },
+      {
+       "text_layer": "‘‘ Gardens",
+       "scan": "“Gardens"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav6Goul/page/n12/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav6Goul/page/n12/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1848-6",
+   "leaf": 13,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     13,
+     35
+    ],
+    [
+     13,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 13,
+     "page": "unnumbered page",
+     "text_layer": "The researches that have been made in Australia since the above account was published prove that it is universally dispersed over the whole of the Australian continent, and that it is even more numerous in the northern or tropical regions than it would seem to have formerly been in the southern; on the other hand, from Van Diemen’s Land, the islands in Bass’s Straits and the colony of New South Wales it is almost extirpated; a few still range over the western part of Van Diemen’s Land, and it may yet be met with on the Liverpool Plains, in New South Wales, and probably on some of the low islands at the mouth of the Hunter, where I observed its recent foot-marks.",
+     "text": "The researches that have been made in Australia since the above account was published prove that it is universally dispersed over the whole of the Australian continent, and that it is even more numerous in the northern or tropical regions than it would seem to have formerly been in the southern; on the other hand, from Van Diemen’s Land, the islands in Bass’s Straits and the colony of New South Wales it is almost extirpated; a few still range over the western part of Van Diemen’s Land, and it may yet be met with on the Liverpool Plains, in New South Wales, and probably on some of the low islands at the mouth of the Hunter, where I observed its recent foot-marks.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav6Goul/page/n12/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav6Goul/page/n12/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "gould1848-6",
+   "leaf": 13,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     13,
+     41
+    ],
+    [
+     13,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 13,
+     "page": "unnumbered page",
+     "text_layer": "In South Australia it has suffered less from the encroachments of the white man than in New South Wales, and the same may be said of the colony of Swan River.",
+     "text": "In South Australia it has suffered less from the encroachments of the white man than in New South Wales, and the same may be said of the colony of Swan River.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav6Goul/page/n12/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav6Goul/page/n12/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "gould1848-6",
+   "leaf": 13,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     13,
+     59
+    ],
+    [
+     14,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 13,
+     "page": "unnumbered page",
+     "text_layer": "I may remark that its flesh proved of the greatest service to Dr. Leichhardt and his intrepid companions during their overland",
+     "text": "I may remark that its flesh proved of the greatest service to Dr. Leichhardt and his intrepid companions during their overland",
+     "differences": []
+    },
+    {
+     "leaf": 14,
+     "page": "unnumbered page",
+     "text_layer": "route from Moreton Bay to Port Essington, in the course of which, but more particularly between the head of the Gulf of Carpentaria and Port Essington, the sight and capture of the Emu was almost a daily occurrence; so abundant in fact was it, that he states that he saw in the short space of eight miles at least a hundred, in flocks of three, five, ten, and even more, at a time.",
+     "text": "route from Moreton Bay to Port Essington, in the course of which, but more particularly between the head of the Gulf of Carpentaria and Port Essington, the sight and capture of the Emu was almost a daily occurrence; so abundant in fact was it, that he states that he saw in the short space of eight miles at least a hundred, in flocks of three, five, ten, and even more, at a time.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav6Goul/page/n12/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav6Goul/page/n12/mode/1up",
+    "https://archive.org/details/birdsAustraliav6Goul/page/n13/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1848-6",
+   "leaf": 14,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     14,
+     3
+    ],
+    [
+     14,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 14,
+     "page": "unnumbered page",
+     "text_layer": "Dr. Leichhardt mentions that the natives on killmg an Emu invariably break the wings—why, he was at a loss to conceive, as they could but slightly assist the animal in making its escape, should it survive; some curious practices also exist with respect to this bird among the natives, the particulars of which I have not been able to learn, but I may mention that the young men and boys are not allowed to feed upon it.",
+     "text": "Dr. Leichhardt mentions that the natives on killing an Emu invariably break the wings—why, he was at a loss to conceive, as they could but slightly assist the animal in making its escape, should it survive; some curious practices also exist with respect to this bird among the natives, the particulars of which I have not been able to learn, but I may mention that the young men and boys are not allowed to feed upon it.",
+     "differences": [
+      {
+       "text_layer": "on killmg an",
+       "scan": "on killing an"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav6Goul/page/n13/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav6Goul/page/n13/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "gould1848-6",
+   "leaf": 14,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     14,
+     8
+    ],
+    [
+     14,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 14,
+     "page": "unnumbered page",
+     "text_layer": "The only vocal sound the Emu has been heard to utter is a low ipoonrine or pumping noise, which we know is produced in the female by means of the expansion and contraction of a large membranous bag, surrounding an oblong opening through the rings of the trachea; but whether this peculiarity of structure is also to be found in the male I am not aware.",
+     "text": "The only vocal sound the Emu has been heard to utter is a low booming or pumping noise, which we know is produced in the female by means of the expansion and contraction of a large membranous bag, surrounding an oblong opening through the rings of the trachea; but whether this peculiarity of structure is also to be found in the male I am not aware.",
+     "differences": [
+      {
+       "text_layer": "low ipoonrine or",
+       "scan": "low booming or"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav6Goul/page/n13/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav6Goul/page/n13/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1848-6",
+   "leaf": 14,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     14,
+     13
+    ],
+    [
+     14,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 14,
+     "page": "unnumbered page",
+     "text_layer": "The eggs are six or seven in number, of a beautiful dark green, resembling shagreen in appearance; five inches and three-quarters in length by three inches and three-quarters in breadth; they are held in much esteem by the natives, who feed upon them exclusively whenever they can be procured. They are merely placed in a cavity scooped in the earth, generally in a sandy soil.",
+     "text": "The eggs are six or seven in number, of a beautiful dark green, resembling shagreen in appearance; five inches and three-quarters in length by three inches and three-quarters in breadth; they are held in much esteem by the natives, who feed upon them exclusively whenever they can be procured. They are merely placed in a cavity scooped in the earth, generally in a sandy soil.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav6Goul/page/n13/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav6Goul/page/n13/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits4",
+   "kind": "quotation",
+   "volume": "gould1848-6",
+   "leaf": 14,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     14,
+     18
+    ],
+    [
+     14,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 14,
+     "page": "unnumbered page",
+     "text_layer": "In captivity they speedily become tame and domesticated, and have been bred without difficulty in various collections in this country.",
+     "text": "In captivity they speedily become tame and domesticated, and have been bred without difficulty in various collections in this country.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav6Goul/page/n13/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav6Goul/page/n13/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1848-6",
+   "leaf": 14,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     14,
+     17
+    ],
+    [
+     14,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 14,
+     "page": "unnumbered page",
+     "text_layer": "They pair with tolerable constancy, and the male bird appears to take a large share in the task of incubation.",
+     "text": "They pair with tolerable constancy, and the male bird appears to take a large share in the task of incubation.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav6Goul/page/n13/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav6Goul/page/n13/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "gould1848-6",
+   "leaf": 14,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     14,
+     21
+    ],
+    [
+     14,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 14,
+     "page": "unnumbered page",
+     "text_layer": "The entire plumage is of a dull brown, mottled, particularly on the under surface, with dir ty grey; the feathers of the head and neck becoming gradually shorter, and so thinly placed that the purplish hue of the skin of the throat and round the ears is perfectly visible; irides brown; bill and legs dusky black.",
+     "text": "The entire plumage is of a dull brown, mottled, particularly on the under surface, with dirty grey; the feathers of the head and neck becoming gradually shorter, and so thinly placed that the purplish hue of the skin of the throat and round the ears is perfectly visible; irides brown; bill and legs dusky black.",
+     "differences": [
+      {
+       "text_layer": "with dir ty grey",
+       "scan": "with dirty grey"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav6Goul/page/n13/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav6Goul/page/n13/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "gould1848-6",
+   "leaf": 14,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     14,
+     24
+    ],
+    [
+     14,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 14,
+     "page": "unnumbered page",
+     "text_layer": "The young on first quitting the shell have a very dleaat appearance, the ground-colour being greyish white, with two longitudinal broad black stripes along the back, and two others on each side, each subdivided by a narrow middle line of white; these stripes being continued along the neck without subdivision and broken into irregular spots on the head; two other broken stripes pass down the fore-part of the neck and breast, and terminate in a broad band across the thighs.",
+     "text": "The young on first quitting the shell have a very elegant appearance, the ground-colour being greyish white, with two longitudinal broad black stripes along the back, and two others on each side, each subdivided by a narrow middle line of white; these stripes being continued along the neck without subdivision and broken into irregular spots on the head; two other broken stripes pass down the fore-part of the neck and breast, and terminate in a broad band across the thighs.",
+     "differences": [
+      {
+       "text_layer": "very dleaat appearance",
+       "scan": "very elegant appearance"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav6Goul/page/n13/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav6Goul/page/n13/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name12",
+     "habitat2",
+     "habitat3",
+     "habits3",
+     "food2",
+     "range5",
+     "size3",
+     "habits4",
+     "nest2",
+     "size4",
+     "size5"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 13,
+   "parts": [
+    "Bay, pl. in p. 271.—White’s Journ., pl. in p. 129,—Lath."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 13,
+   "parts": [
+    "Supp., vol. ii. p. 290.—Ib."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 13,
+   "parts": [
+    "Hist., vol. viii. p. 383."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 13,
+   "parts": [
+    "Southern Cassowary, Shaw, Nat."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 13,
+   "parts": [
+    [
+     "Emu of New South",
+     "in p. 307."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 13,
+   "parts": [
+    "Orn., vol. ii. p. 665.—Cuv."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 13,
+   "parts": [
+    "Aust., tom. i. p. 467. pls. 36 and 41."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name7",
+   "leaf": 13,
+   "parts": [
+    "Gal. des Ois., tom. ii. pl. 226.—Less."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name8",
+   "leaf": 13,
+   "parts": [
+    "Hist., vol. viii. p. 384. pl. exxxviil."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name9",
+   "leaf": 13,
+   "parts": [
+    "Class. of Birds, vol. ii. p. 346."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name10",
+   "leaf": 13,
+   "parts": [
+    "Zool., vol. xi. p. 439, and vol. xiv. p. 307. pl. 39."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name11",
+   "leaf": 13,
+   "parts": [
+    [
+     "Dromawus Nove-Hollandia, G.",
+     "in Brit."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 13,
+   "parts": [
+    [
+     "Its average measurement",
+     "in height."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 13,
+   "parts": [
+    [
+     "As in the Ostriches",
+     "same shaft....."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 13,
+   "parts": [
+    [
+     "These birds appear",
+     "Port Jackson."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 13,
+   "parts": [
+    [
+     "On the south",
+     "under D’Entrecasteaux."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 13,
+   "parts": [
+    [
+     "They seem also",
+     "and Peron."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 13,
+   "parts": [
+    [
+     "According to the",
+     "is situated.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 13,
+   "parts": [
+    [
+     "Its food appears",
+     "perfectly offensive."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 13,
+   "parts": [
+    [
+     "The length of",
+     "within gun-shot."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 13,
+   "parts": [
+    [
+     "Captain Currie states",
+     "quickly despatched.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 14,
+   "parts": [
+    [
+     "For the loan",
+     "Yarrell, Esq."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 14,
+   "parts": [
+    [
+     "The Plate represents",
+     "young ones."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name12",
+  "habitat2",
+  "habitat3",
+  "habits3",
+  "food2",
+  "range5",
+  "size3",
+  "habits4",
+  "nest2",
+  "size4",
+  "size5"
+ ]
+}

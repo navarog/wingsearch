@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Harpia harpyja",
+ "common": "Harpy Eagle",
+ "card": {
+  "id": 634,
+  "common": "Harpy Eagle",
+  "set": "americas",
+  "points": 8.0,
+  "wingspan_cm": 204,
+  "egg_limit": 1.0,
+  "nest": "platform",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "rodent": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Harpy eagles primarily hunt medium-sized mammals, such as sloths and monkeys.",
+  "power": "Cache 1 [rodent] from the supply on this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Harpia harpyja.json",
+  "result": "a heading carries the bird’s genus: read the species under it",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 0,
+  "lines_to_read": 2,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the two lines the look names. Both are headings of the genus Vultur in the British Museum’s Catalogue of Birds, vol. 1 (1874), leaves 20 and 21: “1. VULTUR.” and “1. Vultur monachus.”, a vulture of the Old World. The look met them because the Harpy Eagle’s first name was “Vultur harpyja”. No line of a held English book of Central or South America carries the bird’s own name as a heading, and no account of it was found: the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

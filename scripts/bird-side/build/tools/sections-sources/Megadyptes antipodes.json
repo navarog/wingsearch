@@ -1,0 +1,26 @@
+{
+ "bird": "Megadyptes antipodes",
+ "files": {
+  "sections/wikipedia/Yellow-eyed_penguin.html": {
+   "url": "https://en.wikipedia.org/wiki/Yellow-eyed_penguin",
+   "fetched": "2026-12-07T15:14:44Z",
+   "bytes": 559214,
+   "sha256": "eba1d623686fdb44bc9a7237282fad581284639fee332f9a8166d0d6249783e7",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q206654.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q206654.json",
+   "fetched": "2026-12-05T00:45:24Z",
+   "bytes": 149371,
+   "sha256": "58a8ad22caa38b013e89a5112d895a485f0dc28a7f0bf25310a5e4b2bbfd2edf",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q206654.html": {
+   "url": "https://www.wikidata.org/wiki/Q206654",
+   "fetched": "2026-12-07T15:14:55Z",
+   "bytes": 517657,
+   "sha256": "6d58c194ea34d9abfcb6c2567b06bdf25dd6cc2ae0d32a1e85870f7ce720fb48",
+   "licence": "CC0 1.0"
+  }
+ }
+}

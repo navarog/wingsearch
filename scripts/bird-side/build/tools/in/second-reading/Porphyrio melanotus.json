@@ -1,0 +1,47 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The first line is in capitals with Temm. in italics. The second line is set in capitals and small capitals as a type style, with large initials B and P and a small-capital b in backed, which agrees with Black-backed Porphyrio.",
+   "words": "Sp. 563. PORPHYRIO MELANOTUS, Temm. Black-backed Porphyrio."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "This bird is universally distributed over Tasmania and the greater part of the continent of Australia wherever situations suitable to its habits occur, such as marshes, lagoons clothed with sedge and rushes, and the sides of rivers."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "first- and stands with its hanging hyphen within the line in the print, as in the words. Essing- / ton and pro- / cured are ordinary divisions. The apostrophe in Gilbert’s is curly in both.",
+   "words": "On comparing specimens from Tasmania, South Australia, and Port Essington, I find them to differ in size; those from the first- and last-mentioned localities being smaller than examples procured in South Australia and New South Wales: Gilbert’s notes also indicate a difference in the habits of the Port Essington bird, but I am inclined to believe this to be merely the result of a difference in the nature of the locality and the kind of vegetation."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Cla- / rence is an ordinary division at a line end.",
+   "words": "In Tasmania the Porphyrio melanotus is very abundant on the banks of the Derwent above Bridgewater; I also found it on the lagoons between Kangaroo Point and Clarence Plains, on the Tamar for ten miles below Launceston, and in every part of the island wherever favourable localities occur. Early in the morning, and on the approach of evening, it sallies forth over the land in search of food, which consists of snails, insects, grain, and various vegetable substances; it runs with great facility, and readily avails itself of this power on the approach of an intruder, making for the thickest covert, and threading it with amazing quickness, much after the manner of the Moorhen (Gallinula chloropus) of Europe; its flight is also very similar to that of the Moorhen, and like that bird it resorts to this mode of progression only when hard-pressed."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "A small speck stands over the o of holding; it is a blot, not an accent.",
+   "words": "My friend Dr. Bennett, of Sydney, informs me that one he had seen domesticated in a poultry-yard was in the habit of roosting upon the roofs of sheds, and was very fond of perching on some parrot-cages; he mentions also that the bird invariably seizes maize, or any vegetable it intends eating, in the palm of the foot, holding it in that manner until it be devoured; after watching it for some time he never saw it take food in any other manner, and the owner assured him that it never did."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "fron- / tal is an ordinary division at a line end.",
+   "words": "Cheeks, back of the head, centre of the abdomen, and thighs sooty-black; back of the neck, breast, and flanks rich deep indigo-blue; back, wings, and tail deep shining black, the primaries with a wash of indigo-blue on their outer webs; under tail-coverts pure white; irides bright orange-red; frontal plate, bill, legs, and feet red."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "do- / mesticated is an ordinary division at a line end.",
+   "words": "It soon becomes domesticated, and may be allowed to roam at large in the garden or inclosure without fear of its wandering away."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The sexes do not differ in colouring, but the female is somewhat smaller than the male, and the young have the naked space on the crown less developed and not so bright as in the adult."
+  },
+  "name3-1": {
+   "same": true,
+   "words": "Ar-ra-weid-bit, Aborigines of Port Essington."
+  }
+ }
+}

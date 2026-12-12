@@ -1,0 +1,53 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "fus'cus",
+     "picture_has": "fus′cus",
+     "class": "accent"
+    }
+   ],
+   "note": "The stress mark after fus is there in both, but the print sets it as a thin slanting stroke (a prime-like stress mark, leaning to the right), while the words give an upright straight apostrophe. Everything else agrees; the English name is in capitals and small capitals (type style).",
+   "words": "P. fus'cus. (Lat. fuscus, brown. Figs. 670, 671.) American Brown Pelican.",
+   "then": "kept: enlarged to 400 %, the mark between “fus” and “cus” is the Key’s stress mark, a thin stroke leaning to the right, set after the stressed syllable. Every heading of this book in the build gives that mark as a straight apostrophe (“L. curviros'tra mi'nor.”, “A. phœni'ceus.”), and so does this one: the letters and the place of the mark are the print’s, and the first reading stands"
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Decimal points stand on the line, as given. The dash after 18.50 falls at the line end and is a long (en) dash, as given.",
+   "words": "Length about 4.50 feet; extent 6.50 feet; wing 18.50–21.00 inches; bill a foot or less; gular pouch extending about the same distance along neck."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length about 4.50 feet"
+  },
+  "number2-1": {
+   "same": true,
+   "words": "extent 6.50 feet"
+  },
+  "range2-1": {
+   "same": true,
+   "words": "The Brown Pelican is exclusively maritime, inhabiting the Atlantic coast of America from tropical regions to North Carolina, and only casually occurring inland, as in Wyoming."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "It plunges for its prey like a Gannet, not scooping it up swimming like the White Pelican."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The words end with the line-end hyphen of indiffer-, exactly as the print breaks the word.",
+   "words": "Breeds in colonies, indiffer-"
+  },
+  "habitat1-2": {
+   "same": true,
+   "words": "ently on the ground or on bushes and low trees."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "2–3 has a long (en) dash and the sign between 3.00 and 2.00 is a multiplication cross, both as given; decimal points on the line.",
+   "words": "Eggs 2–3 commonly, white, chalky, elliptical, 3.00 × 2.00."
+  }
+ }
+}

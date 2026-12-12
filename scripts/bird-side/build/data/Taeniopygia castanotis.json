@@ -1,0 +1,363 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Taeniopygia castanotis",
+ "common": "Australian Zebra Finch",
+ "card": {
+  "id": 272,
+  "common": "Australian Zebra Finch",
+  "set": "oceania",
+  "points": 1.0,
+  "wingspan_cm": 22,
+  "egg_limit": 3.0,
+  "nest": "wild",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "Zebra finches will nest in colonies of as many as 50, building round nests with a side entrance.",
+  "power": "If the player to your right has a [seed] in their personal supply, tuck a [card] from the deck behind this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1848-3",
+   "leaf": 357,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     357,
+     0
+    ],
+    [
+     357,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 357,
+     "page": "unnumbered page",
+     "text_layer": "AMADINA CAST A NOT IS, Gould. Chestnut-eared Finch.",
+     "text": "AMADINA CASTANOTIS, Gould. Chestnut-eared Finch.",
+     "differences": [
+      {
+       "text_layer": "AMADINA CAST A NOT IS",
+       "scan": "AMADINA CASTANOTIS"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Amadina castanotis, Gould, “Chestnut-eared Finch”: the card's bird under its older name",
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n356/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 357,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     357,
+     3
+    ],
+    [
+     357,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 357,
+     "page": "unnumbered page",
+     "text_layer": "This bird, which is nearly allied to the Bengali mouchete of Vieillot’s ‘ Oiseaux Chanteurs,’ plate 3, appears to be almost peculiar to the interior of Australia; among other places it inhabits the large plains to the north of the Liverpool range, and is particularly abundant about Brezi and the banks of the river Mokai; but that it sometimes occurs on the southern side of the range, is proved by my having killed five specimens in Mr. Coxen’s Garden at Yarrundi on the Upper Hunter.",
+     "text": "This bird, which is nearly allied to the Bengali moucheté of Vieillot’s ‘Oiseaux Chanteurs,’ plate 3, appears to be almost peculiar to the interior of Australia; among other places it inhabits the large plains to the north of the Liverpool range, and is particularly abundant about Brezi and the banks of the river Mokai; but that it sometimes occurs on the southern side of the range, is proved by my having killed five specimens in Mr. Coxen’s Garden at Yarrundi on the Upper Hunter.",
+     "differences": [
+      {
+       "text_layer": "mouchete",
+       "scan": "moucheté"
+      },
+      {
+       "text_layer": "‘ Oiseaux",
+       "scan": "‘Oiseaux"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n356/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n356/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 357,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     357,
+     7
+    ],
+    [
+     357,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 357,
+     "page": "unnumbered page",
+     "text_layer": "It has also been found, though very sparingly, at Swan River, and a specimen is contained in the collection formed by Mr. Bynoe at Port Essington: like the Amadina Lathami , this species resorts much to the ground and feeds upon the seeds of various kinds of grasses.",
+     "text": "It has also been found, though very sparingly, at Swan River, and a specimen is contained in the collection formed by Mr. Bynoe at Port Essington: like the Amadina Lathami, this species resorts much to the ground and feeds upon the seeds of various kinds of grasses.",
+     "differences": [
+      {
+       "text_layer": "Lathami ,",
+       "scan": "Lathami,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n356/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n356/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 357,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     357,
+     10
+    ],
+    [
+     357,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 357,
+     "page": "unnumbered page",
+     "text_layer": "On the plains it congregates in small flocks, and evinces a decided preference to those spots where the trees are thinly dispersed and grasses abundant.",
+     "text": "On the plains it congregates in small flocks, and evinces a decided preference to those spots where the trees are thinly dispersed and grasses abundant.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n356/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n356/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 357,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     357,
+     12
+    ],
+    [
+     357,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 357,
+     "page": "unnumbered page",
+     "text_layer": "The Chestnut-eared Finch is one of the smallest of the genus yet discovered in Australia; it is also one of the most beautiful, and in the chasteness of its colouring can scarcely be excelled.",
+     "text": "The Chestnut-eared Finch is one of the smallest of the genus yet discovered in Australia; it is also one of the most beautiful, and in the chasteness of its colouring can scarcely be excelled.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n356/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n356/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 357,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     357,
+     14
+    ],
+    [
+     357,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 357,
+     "page": "unnumbered page",
+     "text_layer": "The two sexes differ very considerably in their markings, and may be thus described: — The male has the crown of the head, nape and back brownish grey; wings brown; rump white; upper tail-coverts jet black, each feather having three large and conspicuous oval spots of white; tail-feathers blackish brown slightly tinged with white at their tips; cheeks and ear-coverts reddish chestnut, separated from the bill by a narrow transverse line of white, which white line is bounded on each side by a still finer line of black; throat and chest grey, the feathers transversely marked with fine lines of black; a small black patch on the middle of the chest; abdomen white; under tail-coverts buffy white; flanks chestnut, each feather marked near the tip with two small oval spots of white; bill reddish orange; feet reddish orange, rather lighter than the bill; irides red.",
+     "text": "The two sexes differ very considerably in their markings, and may be thus described:— The male has the crown of the head, nape and back brownish grey; wings brown; rump white; upper tail-coverts jet black, each feather having three large and conspicuous oval spots of white; tail-feathers blackish brown slightly tinged with white at their tips; cheeks and ear-coverts reddish chestnut, separated from the bill by a narrow transverse line of white, which white line is bounded on each side by a still finer line of black; throat and chest grey, the feathers transversely marked with fine lines of black; a small black patch on the middle of the chest; abdomen white; under tail-coverts buffy white; flanks chestnut, each feather marked near the tip with two small oval spots of white; bill reddish orange; feet reddish orange, rather lighter than the bill; irides red.",
+     "differences": [
+      {
+       "text_layer": "described: — The",
+       "scan": "described:— The"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n356/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n356/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 357,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     357,
+     23
+    ],
+    [
+     357,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 357,
+     "page": "unnumbered page",
+     "text_layer": "The female has the transverse lines on the face, upper tail-coverts and feet, as in the male; upper surface, ear-coverts, wings, tail and flanks greyish brown; throat and chest grey, slightly tinged with brown; abdomen yellowish brown; bill reddish orange.",
+     "text": "The female has the transverse lines on the face, upper tail-coverts and feet, as in the male; upper surface, ear-coverts, wings, tail and flanks greyish brown; throat and chest grey, slightly tinged with brown; abdomen yellowish brown; bill reddish orange.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n356/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n356/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "food1",
+     "habitat2",
+     "range1",
+     "size1",
+     "size2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "habitat1",
+  "food1",
+  "habitat2",
+  "range1",
+  "size1",
+  "size2"
+ ]
+}

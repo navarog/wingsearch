@@ -1,0 +1,1023 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Setophaga citrina",
+ "common": "Hooded Warbler",
+ "card": {
+  "id": 149,
+  "common": "Hooded Warbler",
+  "set": "core",
+  "points": 7.0,
+  "wingspan_cm": 18,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "This bird spends its time in the understory and nests within a meter of the ground.",
+  "power": null,
+  "color": null,
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-2",
+   "leaf": 18,
+   "page": "12",
+   "lines": [
+    [
+     18,
+     13
+    ],
+    [
+     18,
+     13
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 18,
+     "page": "12",
+     "text_layer": "THE HOODED FLYCATCHING-W ARBLER.",
+     "text": "THE HOODED FLYCATCHING-WARBLER.",
+     "differences": [
+      {
+       "text_layer": "FLYCATCHING-W ARBLER",
+       "scan": "FLYCATCHING-WARBLER"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Hooded Flycatching-Warbler”, Myiodioctes mitrata: the card's bird under its older name",
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n17/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 18,
+   "page": "12",
+   "lines": [
+    [
+     18,
+     30
+    ],
+    [
+     18,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 18,
+     "page": "12",
+     "text_layer": "The Southern and Western States are those to which this beautiful bird gives a preference.",
+     "text": "The Southern and Western States are those to which this beautiful bird gives a preference.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n17/mode/1up",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n17/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 18,
+   "page": "12",
+   "lines": [
+    [
+     18,
+     32
+    ],
+    [
+     18,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 18,
+     "page": "12",
+     "text_layer": "It is equally plentiful in the northern parts of the Floridas, Georgia, and the two Carolinas, after which it becomes rare.",
+     "text": "It is equally plentiful in the northern parts of the Floridas, Georgia, and the two Carolinas, after which it becomes rare.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n17/mode/1up",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n17/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 18,
+   "page": "12",
+   "lines": [
+    [
+     18,
+     34
+    ],
+    [
+     18,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 18,
+     "page": "12",
+     "text_layer": "None, I believe, are ever seen east of the State of New York.",
+     "text": "None, I believe, are ever seen east of the State of New York.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n17/mode/1up",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n17/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 23,
+   "page": "13",
+   "lines": [
+    [
+     23,
+     1
+    ],
+    [
+     23,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 23,
+     "page": "13",
+     "text_layer": "It arrives in South Carolina in April, immediately constructs its nest, and has young quite as soon as in Louisiana.",
+     "text": "It arrives in South Carolina in April, immediately constructs its nest, and has young quite as soon as in Louisiana.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n20/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n20/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 23,
+   "page": "13",
+   "lines": [
+    [
+     23,
+     5
+    ],
+    [
+     23,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 23,
+     "page": "13",
+     "text_layer": "Fond of secluded places, it is equally to be met with in the thick cane brakes of the high or low lands, or amid the rank weeds and tangled bushes of the lowest and most impenetrable swamps.",
+     "text": "Fond of secluded places, it is equally to be met with in the thick cane brakes of the high or low lands, or amid the rank weeds and tangled bushes of the lowest and most impenetrable swamps.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n20/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n20/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 23,
+   "page": "13",
+   "lines": [
+    [
+     23,
+     7
+    ],
+    [
+     23,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 23,
+     "page": "13",
+     "text_layer": "You recognise it instantly on seeing it, for the peculiar graceful opening and closing of its broad tail distinguishes it at once, as it goes on gambolling from bush to bush, now in sight, now hid from your eye, but constantly within hearing.",
+     "text": "You recognise it instantly on seeing it, for the peculiar graceful opening and closing of its broad tail distinguishes it at once, as it goes on gambolling from bush to bush, now in sight, now hid from your eye, but constantly within hearing.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n20/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n20/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 23,
+   "page": "13",
+   "lines": [
+    [
+     23,
+     11
+    ],
+    [
+     23,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 23,
+     "page": "13",
+     "text_layer": "Its common call-note so resembles that of the Painted Finch or Nonpareil, that it requires a practised ear to distinguish them.",
+     "text": "Its common call-note so resembles that of the Painted Finch or Nonpareil, that it requires a practised ear to distinguish them.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n20/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n20/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 23,
+   "page": "13",
+   "lines": [
+    [
+     23,
+     13
+    ],
+    [
+     23,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 23,
+     "page": "13",
+     "text_layer": "It is rather loud, lively, yet mellow, and consists of three notes, resembling the syllables weet, weet, weeteé, a marked emphasis being laid on the last.",
+     "text": "It is rather loud, lively, yet mellow, and consists of three notes, resembling the syllables weet, weet, weeteē, a marked emphasis being laid on the last.",
+     "differences": [
+      {
+       "text_layer": "weeteé",
+       "scan": "weeteē"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n20/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n20/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 23,
+   "page": "13",
+   "lines": [
+    [
+     23,
+     15
+    ],
+    [
+     23,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 23,
+     "page": "13",
+     "text_layer": "Although extremely loquacious during the early part of spring, it becomes almost silent the moment it has a brood; after which its notes are heard only while the female is sitting on her eggs; for they raise two, sometimes three, broods in a season.",
+     "text": "Although extremely loquacious during the early part of spring, it becomes almost silent the moment it has a brood; after which its notes are heard only while the female is sitting on her eggs; for they raise two, sometimes three, broods in a season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n20/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n20/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 23,
+   "page": "13",
+   "lines": [
+    [
+     23,
+     19
+    ],
+    [
+     23,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 23,
+     "page": "13",
+     "text_layer": "Full of activity and spirit, it flies swiftly after its insect prey, securing the greater part of it on wing.",
+     "text": "Full of activity and spirit, it flies swiftly after its insect prey, securing the greater part of it on wing.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n20/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n20/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 23,
+   "page": "13",
+   "lines": [
+    [
+     23,
+     23
+    ],
+    [
+     23,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 23,
+     "page": "13",
+     "text_layer": "The nest of this gay bird is always placed low, and is generally attached to the forks of small twigs.",
+     "text": "The nest of this gay bird is always placed low, and is generally attached to the forks of small twigs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n20/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n20/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 23,
+   "page": "13",
+   "lines": [
+    [
+     23,
+     24
+    ],
+    [
+     23,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 23,
+     "page": "13",
+     "text_layer": "It is neatly and compactly formed of mosses, dried grasses, and fibrous roots, and is carefully lined with hair, and not unfrequently a few large feathers.",
+     "text": "It is neatly and compactly formed of mosses, dried grasses, and fibrous roots, and is carefully lined with hair, and not unfrequently a few large feathers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n20/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n20/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 23,
+   "page": "13",
+   "lines": [
+    [
+     23,
+     26
+    ],
+    [
+     23,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 23,
+     "page": "13",
+     "text_layer": "The eggs are from four to six, of a dull white, spotted with reddish-brown towards the larger end.",
+     "text": "The eggs are from four to six, of a dull white, spotted with reddish-brown towards the larger end.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n20/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n20/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 24,
+   "page": "14",
+   "lines": [
+    [
+     24,
+     3
+    ],
+    [
+     24,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 24,
+     "page": "14",
+     "text_layer": "This species, like many of its delicate tribe, appears to suffer so much from occasional cold, that, although at all other times a shy and wary bird, when chilly weather surprises it, it becomes at once careless of its safety.",
+     "text": "This species, like many of its delicate tribe, appears to suffer so much from occasional cold, that, although at all other times a shy and wary bird, when chilly weather surprises it, it becomes at once careless of its safety.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n21/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n21/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 24,
+   "page": "14",
+   "lines": [
+    [
+     24,
+     7
+    ],
+    [
+     24,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 24,
+     "page": "14",
+     "text_layer": "By the middle of September they all retire farther south.",
+     "text": "By the middle of September they all retire farther south.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n21/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n21/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range21",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 18,
+   "page": "12",
+   "lines": [
+    [
+     18,
+     31
+    ],
+    [
+     18,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 18,
+     "page": "12",
+     "text_layer": "It abounds in Louisiana, along the Mississippi, and by the Ohio nearly to Cincinnati.",
+     "text": "It abounds in Louisiana, along the Mississippi, and by the Ohio nearly to Cincinnati.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n17/mode/1up",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n17/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size21",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 24,
+   "page": "14",
+   "lines": [
+    [
+     24,
+     14
+    ],
+    [
+     24,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 24,
+     "page": "14",
+     "text_layer": "Male with the forehead, sides of the head, breast, sides, abdomen, lower wing and tail coverts rich pure yellow; hind head and neck all round black; upper parts yellowish-olive; wings and tail dusky brown, margined with yellowish-olive, an oblique patch of white on the inner webs of the three outer tail-coverts.",
+     "text": "Male with the forehead, sides of the head, breast, sides, abdomen, lower wing and tail coverts rich pure yellow; hind head and neck all round black; upper parts yellowish-olive; wings and tail dusky brown, margined with yellowish-olive, an oblique patch of white on the inner webs of the three outer tail-coverts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n21/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n21/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range22",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 24,
+   "page": "14",
+   "lines": [
+    [
+     24,
+     23
+    ],
+    [
+     24,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 24,
+     "page": "14",
+     "text_layer": "From Texas to Virginia. In the interior, as far as Memphis on the Mississippl. Rather common. Migratory.",
+     "text": "From Texas to Virginia. In the interior, as far as Memphis on the Mississippi. Rather common. Migratory.",
+     "differences": [
+      {
+       "text_layer": "Mississippl",
+       "scan": "Mississippi"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n21/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n21/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "range1",
+     "range2",
+     "nest2",
+     "habitat2",
+     "habitat3",
+     "voice2",
+     "voice4",
+     "nest3",
+     "food1",
+     "nest4",
+     "habitat4",
+     "nest5",
+     "habits2",
+     "range3",
+     "range21",
+     "size21",
+     "range22"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 18,
+   "parts": [
+    [
+     "In many parts",
+     "all around."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 18,
+   "parts": [
+    [
+     "The tall trees",
+     "to tree."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 23,
+   "parts": [
+    "May has laid its eggs, or sometimes even hatched them."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 23,
+   "parts": [
+    "Its song, however, is very different."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 23,
+   "parts": [
+    [
+     "Its flight is",
+     "obtained it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 23,
+   "parts": [
+    [
+     "The male and",
+     "or young."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 23,
+   "parts": [
+    [
+     "“J found a nest",
+     "through it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 23,
+   "parts": [
+    "The nest was not placed more than two feet from the ground."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 23,
+   "parts": [
+    [
+     "This was in the",
+     "it contained."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 23,
+   "parts": [
+    [
+     "Not far from",
+     "build a nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 23,
+   "parts": [
+    [
+     "The male, to",
+     "as if Vox."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 23,
+   "parts": [
+    "IL 3",
+    {
+     "leaf": 24,
+     "p": "fully determined to make him drop his prey.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 24,
+   "parts": [
+    "Adult Male and Female; vol. v. p. 465."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 24,
+   "parts": [
+    [
+     "In imagination I",
+     "mountainous districts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 24,
+   "parts": [
+    [
+     "Methinks I see",
+     "other syl-"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "range1",
+  "range2",
+  "nest2",
+  "habitat2",
+  "habitat3",
+  "voice2",
+  "voice4",
+  "nest3",
+  "food1",
+  "nest4",
+  "habitat4",
+  "nest5",
+  "habits2",
+  "range3",
+  "range21",
+  "size21",
+  "range22"
+ ]
+}

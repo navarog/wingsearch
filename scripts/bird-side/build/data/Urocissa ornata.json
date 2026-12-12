@@ -1,0 +1,1214 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Urocissa ornata",
+ "common": "Sri Lanka Blue-Magpie",
+ "card": {
+  "id": 434,
+  "common": "Sri Lanka Blue-Magpie",
+  "set": "asia",
+  "points": 9.0,
+  "wingspan_cm": 74,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "This intelligent corvid rubs caterpillars on branches to remove their hairs before eating them.",
+  "power": "You may cache 1 [wild] from your supply on each of your other birds.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "legge1880-1",
+   "leaf": 443,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     443,
+     0
+    ],
+    [
+     443,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 443,
+     "page": "unnumbered page",
+     "text_layer": "CISSA ORNATA., (THE CEYLONESE JAY.)",
+     "text": "CISSA ORNATA. (THE CEYLONESE JAY.)",
+     "differences": [
+      {
+       "text_layer": "ORNATA.,",
+       "scan": "ORNATA."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Cissa ornata, “The Ceylonese Jay”: the card's bird under its older name",
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n442/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 443,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     443,
+     20
+    ],
+    [
+     443,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 443,
+     "page": "unnumbered page",
+     "text_layer": "Length 18-0 to 18-5 inches; wing 6:5 to 6-7; tail 10-25 to 10°7, outer feathers 6-5 shorter than central; tarsus 1:6 to 1°8; mid toe and claw 1:5; bill to gape 1-5 to 16.",
+     "text": "Length 18·0 to 18·5 inches; wing 6·5 to 6·7; tail 10·25 to 10·7, outer feathers 6·5 shorter than central; tarsus 1·6 to 1·8; mid toe and claw 1·5; bill to gape 1·5 to 1·6.",
+     "differences": [
+      {
+       "text_layer": "18-0",
+       "scan": "18·0"
+      },
+      {
+       "text_layer": "18-5",
+       "scan": "18·5"
+      },
+      {
+       "text_layer": "6:5",
+       "scan": "6·5"
+      },
+      {
+       "text_layer": "6-7",
+       "scan": "6·7"
+      },
+      {
+       "text_layer": "10-25",
+       "scan": "10·25"
+      },
+      {
+       "text_layer": "10°7",
+       "scan": "10·7"
+      },
+      {
+       "text_layer": "6-5",
+       "scan": "6·5"
+      },
+      {
+       "text_layer": "1:6",
+       "scan": "1·6"
+      },
+      {
+       "text_layer": "1°8",
+       "scan": "1·8"
+      },
+      {
+       "text_layer": "1:5",
+       "scan": "1·5"
+      },
+      {
+       "text_layer": "1-5",
+       "scan": "1·5"
+      },
+      {
+       "text_layer": "to 16.",
+       "scan": "to 1·6."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n442/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n442/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 12 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 443,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     443,
+     22
+    ],
+    [
+     443,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 443,
+     "page": "unnumbered page",
+     "text_layer": "Tris ight brown; eyelid deep red, orbital skin somewhat paler; bill, legs, and feet coral-red; claws reddish yellow at base, dusky at tip.",
+     "text": "Iris light brown; eyelid deep red, orbital skin somewhat paler; bill, legs, and feet coral-red; claws reddish yellow at base, dusky at tip.",
+     "differences": [
+      {
+       "text_layer": "Tris ight",
+       "scan": "Iris light"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n442/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n442/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 443,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     443,
+     24
+    ],
+    [
+     443,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 443,
+     "page": "unnumbered page",
+     "text_layer": "Whole head, neck, and chest deep shining chestnut; interscapulary region, lesser wing-coverts, and beneath the hue of the chest cobalt-blue, paling into light cerulean blue on the lower back, rump, and underparts; greater wingcoverts duller blue than the lesser; quills light chestnut on their outer webs, and dull black on the inner, those of the tertials overcast with blue, basal inner edges of quills rufescent grey; tail greenish blue, the edges brightest and the terminal inch white with a dividing black band chiefly developed on the inner web, the four lateral pairs of feathers with the white running up the outer edge; thighs dusky cobalt-blue.",
+     "text": "Whole head, neck, and chest deep shining chestnut; interscapulary region, lesser wing-coverts, and beneath the hue of the chest cobalt-blue, paling into light cærulean blue on the lower back, rump, and underparts; greater wing-coverts duller blue than the lesser; quills light chestnut on their outer webs, and dull black on the inner, those of the tertials overcast with blue, basal inner edges of quills rufescent grey; tail greenish blue, the edges brightest and the terminal inch white with a dividing black band chiefly developed on the inner web, the four lateral pairs of feathers with the white running up the outer edge; thighs dusky cobalt-blue.",
+     "differences": [
+      {
+       "text_layer": "cerulean",
+       "scan": "cærulean"
+      },
+      {
+       "text_layer": "wingcoverts",
+       "scan": "wing-coverts"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n442/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n442/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 443,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     443,
+     36
+    ],
+    [
+     443,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 443,
+     "page": "unnumbered page",
+     "text_layer": "Distribution —The Ceylon Jay inhabits the mountains of the Central Province, including the detached Muneragala range beyond the south-eastern slopes of Madulsima, and all the peak forests which descend into the Western Province and form the northern slopes of Saffragam.",
+     "text": "Distribution.—The Ceylon Jay inhabits the mountains of the Central Province, including the detached Muneragala range beyond the south-eastern slopes of Madulsima, and all the peak forests which descend into the Western Province and form the northern slopes of Saffragam.",
+     "differences": [
+      {
+       "text_layer": "Distribution —The",
+       "scan": "Distribution.—The"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n442/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n442/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 444,
+   "page": "354",
+   "lines": [
+    [
+     444,
+     2
+    ],
+    [
+     444,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 444,
+     "page": "354",
+     "text_layer": "Its chief home now is in the forests of the main range, the Nuwara-Elliya plateau, the Peak wilderness, the upper part of Haputale, and the summits of the Knuckles.",
+     "text": "Its chief home now is in the forests of the main range, the Nuwara-Elliya plateau, the Peak wilderness, the upper part of Haputale, and the summits of the Knuckles.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 444,
+   "page": "354",
+   "lines": [
+    [
+     444,
+     4
+    ],
+    [
+     444,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 444,
+     "page": "354",
+     "text_layer": "In patna-jungles, however, it is always liable to be found, particularly during the boisterous weather of the S.W. monsoon, when it is driven down from the mountains above.",
+     "text": "In patna-jungles, however, it is always liable to be found, particularly during the boisterous weather of the S.W. monsoon, when it is driven down from the mountains above.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 444,
+   "page": "354",
+   "lines": [
+    [
+     444,
+     6
+    ],
+    [
+     444,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 444,
+     "page": "354",
+     "text_layer": "The Jay was first made known by Wagler, who described it in the ‘Isis’ for 1829, from a specimen in the Berlin Museum, to which the East Indies was assigned as the habitat.",
+     "text": "The Jay was first made known by Wagler, who described it in the ‘Isis’ for 1829, from a specimen in the Berlin Museum, to which the East Indies was assigned as the habitat.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat6",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 444,
+   "page": "354",
+   "lines": [
+    [
+     444,
+     13
+    ],
+    [
+     444,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 444,
+     "page": "354",
+     "text_layer": "I am glad to hear that many gentlemen in the planting districts are endeavouring to preserve this handsome species, and thus prevent the disappearance of such a pleasing ornament to the woods in the vicinity of their estates.",
+     "text": "I am glad to hear that many gentlemen in the planting districts are endeavouring to preserve this handsome species, and thus prevent the disappearance of such a pleasing ornament to the woods in the vicinity of their estates.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 444,
+   "page": "354",
+   "lines": [
+    [
+     444,
+     16
+    ],
+    [
+     444,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 444,
+     "page": "354",
+     "text_layer": "Habits —This beautiful bird is of a shy disposition; it associates generally in parties of about half a dozen, and passes most of its time in the branches of tall trees, searching for lizards and large beetles, and partaking of fruit of many kinds.",
+     "text": "Habits.—This beautiful bird is of a shy disposition; it associates generally in parties of about half a dozen, and passes most of its time in the branches of tall trees, searching for lizards and large beetles, and partaking of fruit of many kinds.",
+     "differences": [
+      {
+       "text_layer": "Habits —This",
+       "scan": "Habits.—This"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 444,
+   "page": "354",
+   "lines": [
+    [
+     444,
+     18
+    ],
+    [
+     444,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 444,
+     "page": "354",
+     "text_layer": "It is, however, often met with in low underwood; and I have several times flushed it from the ground, when it flies on to low branches and speedily makes its way off.",
+     "text": "It is, however, often met with in low underwood; and I have several times flushed it from the ground, when it flies on to low branches and speedily makes its way off.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 444,
+   "page": "354",
+   "lines": [
+    [
+     444,
+     19
+    ],
+    [
+     444,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 444,
+     "page": "354",
+     "text_layer": "It is fond of the green lizard (Calotes), which I have on several occasions found in its stomach in large fragments.",
+     "text": "It is fond of the green lizard (Calotes), which I have on several occasions found in its stomach in large fragments.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 444,
+   "page": "354",
+   "lines": [
+    [
+     444,
+     20
+    ],
+    [
+     444,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 444,
+     "page": "354",
+     "text_layer": "At early morning they roam about the forest, keeping to the tops of the trees, and following each other with a loud clanking ery, until suitable trees to feed in have been found, in which they settle down, uttering a harsh croaking note as they move from branch to branch.",
+     "text": "At early morning they roam about the forest, keeping to the tops of the trees, and following each other with a loud clanking cry, until suitable trees to feed in have been found, in which they settle down, uttering a harsh croaking note as they move from branch to branch.",
+     "differences": [
+      {
+       "text_layer": "clanking ery",
+       "scan": "clanking cry"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food4",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 444,
+   "page": "354",
+   "lines": [
+    [
+     444,
+     23
+    ],
+    [
+     444,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 444,
+     "page": "354",
+     "text_layer": "When feeding in underwood or on the ground I have noticed that they are usually silent and very watchful, which they have need to be, for their beautiful blue plumage quickly attracts the attention of the sportsman.",
+     "text": "When feeding in underwood or on the ground I have noticed that they are usually silent and very watchful, which they have need to be, for their beautiful blue plumage quickly attracts the attention of the sportsman.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 444,
+   "page": "354",
+   "lines": [
+    [
+     444,
+     25
+    ],
+    [
+     444,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 444,
+     "page": "354",
+     "text_layer": "It has, notwithstanding its wary habits, a considerable amount of inquisitiveness in-its disposition.",
+     "text": "It has, notwithstanding its wary habits, a considerable amount of inquisitiveness in its disposition.",
+     "differences": [
+      {
+       "text_layer": "in-its",
+       "scan": "in its"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 444,
+   "page": "354",
+   "lines": [
+    [
+     444,
+     35
+    ],
+    [
+     444,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 444,
+     "page": "354",
+     "text_layer": "The beauty of the Jay’s plumage has caused it to be recklessly shot for the sake of its feathers; but in this matter people in Ceylon are no more to blame than those in Norway, South America, and Australia, who have so ruthlessly slaughtered Kingfishers, Humming-birds, and Parrakeets to satisfy a culpable taste on the part of the fair sex for the ornamentation of their hats with the feathers of many of the most lovely members of the bird creation!",
+     "text": "The beauty of the Jay’s plumage has caused it to be recklessly shot for the sake of its feathers; but in this matter people in Ceylon are no more to blame than those in Norway, South America, and Australia, who have so ruthlessly slaughtered Kingfishers, Humming-birds, and Parrakeets to satisfy a culpable taste on the part of the fair sex for the ornamentation of their hats with the feathers of many of the most lovely members of the bird creation!",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size8",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 444,
+   "page": "354",
+   "lines": [
+    [
+     444,
+     40
+    ],
+    [
+     444,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 444,
+     "page": "354",
+     "text_layer": "I found its nest in the Kandapolla jungles in January; it was situated in a fork of the top branch of a tall sapling, about 45 feet in height, and was a tolerably bulky structure, externally made of small sticks, in the centre of which was a deep cup, 5 inches in diameter by 23 in depth, made entirely of fine roots; there was but one egg in the nest, which unfortunately got broken in being lowered to the ground.",
+     "text": "I found its nest in the Kandapolla jungles in January; it was situated in a fork of the top branch of a tall sapling, about 45 feet in height, and was a tolerably bulky structure, externally made of small sticks, in the centre of which was a deep cup, 5 inches in diameter by 2½ in depth, made entirely of fine roots; there was but one egg in the nest, which unfortunately got broken in being lowered to the ground.",
+     "differences": [
+      {
+       "text_layer": "by 23 in depth",
+       "scan": "by 2½ in depth"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size9",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 444,
+   "page": "354",
+   "lines": [
+    [
+     444,
+     45
+    ],
+    [
+     444,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 444,
+     "page": "354",
+     "text_layer": "It measured 0°98 inch in diameter by about 1:3 in length.",
+     "text": "It measured 0·98 inch in diameter by about 1·3 in length.",
+     "differences": [
+      {
+       "text_layer": "0°98",
+       "scan": "0·98"
+      },
+      {
+       "text_layer": "1:3",
+       "scan": "1·3"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 443,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     443,
+     2
+    ],
+    [
+     443,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 443,
+     "page": "unnumbered page",
+     "text_layer": "(Peculiar to Ceylon.)",
+     "text": "(Peculiar to Ceylon.)",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n442/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n442/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 444,
+   "page": "354",
+   "lines": [
+    [
+     444,
+     1
+    ],
+    [
+     444,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 444,
+     "page": "354",
+     "text_layer": "Since the jungle in the Central Province has been felled to such an enormous extent for coffee-planting, the Jay has decreased very much in numbers below 4000 feet.",
+     "text": "Since the jungle in the Central Province has been felled to such an enormous extent for coffee-planting, the Jay has decreased very much in numbers below 4000 feet.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 444,
+   "page": "354",
+   "lines": [
+    [
+     444,
+     40
+    ],
+    [
+     444,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 444,
+     "page": "354",
+     "text_layer": "Nidification—This bird breeds during the cool season.",
+     "text": "Nidification.—This bird breeds during the cool season.",
+     "differences": [
+      {
+       "text_layer": "Nidification—This",
+       "scan": "Nidification.—This"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n443/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "size2",
+     "size3",
+     "habitat2",
+     "habitat3",
+     "habitat4",
+     "habits1",
+     "habitat6",
+     "food1",
+     "habits2",
+     "food2",
+     "food3",
+     "food4",
+     "habits3",
+     "range2",
+     "size8",
+     "size9",
+     "range3",
+     "range4",
+     "nest1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 443,
+   "parts": [
+    [
+     "A. S. B. p. 93",
+     "Ann. & Mag."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 443,
+   "parts": [
+    "Hist. 1854, xiii. p. 213."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 443,
+   "parts": [
+    [
+     "Cissa pyrrhocyanea, Gould,",
+     "ex Licht."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 443,
+   "parts": [
+    [
+     "Cissa ornata, Blyth,",
+     "Gray, Hand-l."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 443,
+   "parts": [
+    [
+     "B. ii. p. 7 (1869);",
+     "Sharpe, Cat."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 443,
+   "parts": [
+    "The Mountain-Jay, Europeans in Ceylon; also Blue Jay."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 443,
+   "parts": [
+    [
+     "Tail in nestling",
+     "feathers pointed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 443,
+   "parts": [
+    [
+     "Iris brown, with",
+     "dusky red."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 443,
+   "parts": [
+    [
+     "Beyond this district,",
+     "the Kaluganga."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 443,
+   "parts": [
+    [
+     "This latter district",
+     "1700 feet."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 443,
+   "parts": [
+    [
+     "I found it in",
+     "there. 22"
+    ],
+    {
+     "leaf": 444,
+     "p": [
+      "Since the jungle",
+      "4000 feet."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 444,
+   "parts": [
+    [
+     "Layard writes of",
+     "near Ambegamoa.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 444,
+   "parts": [
+    [
+     "I was creeping",
+     "my face."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 444,
+   "parts": [
+    [
+     "Mr. Holdsworth remarks,",
+     "and flying."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 444,
+   "parts": [
+    [
+     "There is consequently",
+     "of them.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat9",
+   "leaf": 444,
+   "parts": [
+    [
+     "The front figure",
+     "young bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "size2",
+  "size3",
+  "habitat2",
+  "habitat3",
+  "habitat4",
+  "habits1",
+  "habitat6",
+  "food1",
+  "habits2",
+  "food2",
+  "food3",
+  "food4",
+  "habits3",
+  "range2",
+  "size8",
+  "size9",
+  "range3",
+  "range4",
+  "nest1"
+ ]
+}

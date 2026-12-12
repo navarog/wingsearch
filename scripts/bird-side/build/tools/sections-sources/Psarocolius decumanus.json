@@ -1,0 +1,26 @@
+{
+ "bird": "Psarocolius decumanus",
+ "files": {
+  "sections/wikipedia/Crested_oropendola.html": {
+   "url": "https://en.wikipedia.org/wiki/Crested_oropendola",
+   "fetched": "2026-12-08T00:12:49Z",
+   "bytes": 194983,
+   "sha256": "caba4de50be2bdb56951222823122c28d5a47504658eab07b3457455d69c1767",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q906518.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q906518.json",
+   "fetched": "2026-12-08T00:13:10Z",
+   "bytes": 123902,
+   "sha256": "63a7ed09ecdf31730e1be4785c08eb996f98f4f27a01f711fc2a49e374da369b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q906518.html": {
+   "url": "https://www.wikidata.org/wiki/Q906518",
+   "fetched": "2026-12-08T00:13:00Z",
+   "bytes": 445151,
+   "sha256": "fa477e52b582ade98347935284e167700f00cd383ff3f25ef9c2c72b77155d56",
+   "licence": "CC0 1.0"
+  }
+ }
+}

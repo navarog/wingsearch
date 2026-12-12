@@ -1,0 +1,26 @@
+{
+ "bird": "Paradisaea raggiana",
+ "files": {
+  "sections/wikipedia/Raggiana_bird-of-paradise.html": {
+   "url": "https://en.wikipedia.org/wiki/Raggiana_bird-of-paradise",
+   "fetched": "2026-12-07T20:05:02Z",
+   "bytes": 158625,
+   "sha256": "b82782998cf04ae02c4425b505a4f081f626791c2f9c8a9aa17baa6cedb21771",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q749577.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q749577.json",
+   "fetched": "2026-12-05T03:01:26Z",
+   "bytes": 130688,
+   "sha256": "4a4f0d680e850f0dbf698ddb7a9780be332e820b6bc1ebcd632316183010608e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q749577.html": {
+   "url": "https://www.wikidata.org/wiki/Q749577",
+   "fetched": "2026-12-07T20:05:08Z",
+   "bytes": 456779,
+   "sha256": "2f22120acac0f18c30685eee09778389f7facf133caacc57ebc9e500be5062c8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

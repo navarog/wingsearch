@@ -1,0 +1,707 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This hummingbird is the only sunbeam with no white in its feathers.",
+   "key_sha256": "6d143f4b2563238ff26f8c22c6a334a78932a288831baaacf23b8a27f64a025a",
+   "note": "\"Unique among sunbeams […]\" carries \"the only sunbeam with no white in its feathers\". The second ground names it a hummingbird.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Neither males nor females have any.",
+   "key_sha256": "5b0728d2361edfd2882f1b454c8309b4544790ca0b36cc67ee87a9ebb7c669c4",
+   "note": "\"neither sex has […]\" is the same as neither males nor females having any.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 12–13 cm",
+   "key_sha256": "a7799caf299ede97fce19c978a707e1c5f4dc93133517daf6cb61a3f5cdb2074",
+   "note": "\"12 to 13 cm ... long\" matches the length figure in number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 7.6–8.1 g",
+   "key_sha256": "d8dd665cbc918807dc79b277e259bc3185315c6a464e156b4800ef4490933afa",
+   "note": "\"Males weigh 7.6 […]\" matches the male weight figure.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 6.9–7.5 g",
+   "key_sha256": "b30dfec48626d8a988436410402a105022d2cba3070c9bed5e4cb403f7257cc9",
+   "note": "\"females 6.9 to […]\" matches the female weight figure.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females both have a black bill that is short and straight.",
+   "key_sha256": "52a46e4e3f2bfa9e0354539048b2d78f86e3ed5d384781bffe825ccd01582bdb",
+   "note": "\"Both sexes have […].\"",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female looks much like a male. The green and gold low on her back and on her rump are duller, though, or missing.",
+   "key_sha256": "349954b30cdbc58f5724f552181c43ae7edc0b8d2ad3d9f3d79ae6b7ee7e98df",
+   "note": "\"Females are similar […]\". \"Much like\" is a plain rendering of \"similar\", and \"or missing\" keeps \"or absent\".",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On a male of the subspecies cupripennis, the crown and the upper back are dark brown. Lower down, the back and the rump are lilac-gold, and that turns silvery green just above the tail.",
+   "key_sha256": "239b80e2c613075030837187ec9ea54cff33488f14f3e61d6f450acae6dcf5ac",
+   "note": "The nominate subspecies is A. c. cupripennis. \"Dark brown crown […]\". \"Just above the tail\" is a plain gloss of the uppertail coverts.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His throat is rufous with dusky grey dots, his belly is reddish brown, and his breast is buff in patches.",
+   "key_sha256": "3c988b7f939eb32c82e26bbfde8e703cbdceee575a57adb8d24f558859317aae",
+   "note": "\"Their throat is […]\". This is said of the nominate males.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His tail feathers range from dark brown to rufous, and their edges are usually bronzy.",
+   "key_sha256": "b7dbcb092df8faa6caad237920d247c5e4829f0dcf98c76dc0dd2bdedea0655c",
+   "note": "\"Their tail feathers […]\". The line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is páramo and sub-páramo: grassland country with shrubs and trees scattered over it.",
+   "key_sha256": "799824186b1020023ece91a2ae0100fd58a2351ab9491ebb4390a4b075bec384",
+   "note": "Matches 'inhabits sub-páramo […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cloudforest is another of its homes. So are semi-arid ridges that have a few trees.",
+   "key_sha256": "9ad8affdea626b54d5d39305aeea2a0cb8203265e141b4a18540c8a99655d98c",
+   "note": "Matches 'It also inhabits […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nectar is what it looks for, anywhere from the ground up to the treetops.",
+   "key_sha256": "e0ff67eebc7eecc900fcc37a2a535c1c692b8a78a7a580e204376c3a25656c05",
+   "note": "Matches 'forages for nectar […]'. The line does not say nectar is its only food.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The plants it feeds at are of many kinds: trees, vines and bromeliads. Three of them are Fuchsia, Puya and Embothrium.",
+   "key_sha256": "f4e107e3386c5835a5bdab2484d017cf27d37510259ac67cad36f7d90ee8bc7a",
+   "note": "Matches 'a wide variety […]'. 'Three of them' is used correctly for genera named among the plants it feeds at.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats small arthropods as well, and gets them by hawking.",
+   "key_sha256": "eae5963b66058d5c675e5b4aba861c122ee50454bfe2b4e033bdd7c1c328cd1d",
+   "note": "Matches 'also feeds on […].'",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "e2f6ad3e141548043242b594d47616bf1b999b5aef63a005786d4c00c59b14e1",
+   "note": "Matches 'the clutch of […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 16–18 days",
+   "key_sha256": "086236a7627515f841fd3bb6f989a588e279809c2416ae0dd4b24b27f878b3fd",
+   "note": "Matches 'incubates the clutch ... for 16 to […]'. The page's name for the figure fits incubation.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From hatching to fledging: 24–27 days",
+   "key_sha256": "fb17a7550fc9454ac87cc2a2c7b0bc017da6028a942e51ff1fd2fe20bb2d7050",
+   "note": "Matches 'fledging occurs 24 […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Moss and cobweb are what the nest is built of: a compact cup, lined inside with soft plant fibres.",
+   "key_sha256": "1a58f27cdefefc4cc5f1f2f7e33b7ad624b8c21f8e247da0acd368dcb0ae7f4e",
+   "note": "Matches 'a compact cup […]'. Leaving out the decoration is not a fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest’s place is a branch or an epiphyte, 4 to 10 m up as a rule. Sometimes it is higher: up to 15 m above the ground.",
+   "key_sha256": "8f7b73de419c3a473cc3b3e65413a7db1b6cb1aafce372928b9ea9ba1b743097",
+   "note": "Matches 'placed on a […]'. The hedge 'usually' is kept as 'as a rule'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white. The female sits on them alone.",
+   "key_sha256": "d0f19c2cd89dafbdbaf754beb4c6113f942f0cf613e8365449d99480b1e6f718",
+   "note": "The ground says \"The female alone […]\". The line says only this.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males defend patches of plants that are in flower.",
+   "key_sha256": "7958ba3939f5f30621ff841d5014f1e1f66312bb567df69dc56eb1bc5c358c7b",
+   "note": "The ground says \"males defend patches […]\"; the line puts this in plainer words.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Colombia at least, it moves between higher and lower ground with the seasons.",
+   "key_sha256": "08a857fd79b51c4293a7b1a09579028cf0d4958b8f9f46a50971cc767d8fbe5a",
+   "note": "The ground says \"In Colombia at […]\". The line keeps the hedge \"at least\".",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Colombia, Ecuador and Peru are each filled whole, though other sentences say less: the three ranges of the Andes in Colombia, Peru only as far south as Lima and Cuzco, two of its departments, and heights between 2,500 and 4,300 m.",
+   "key_sha256": "1b0898aeb2ba05cd87a4ba8646ca6ff6a95b31d64898f4a14015aab16eea83b4",
+   "note": "The legend fills Colombia, Ecuador and Peru as \"Lives\". The narrower sentences do say what the line gives: \"all three Andean […]\", caumatonota \"south to the […]\" and \"2,500 to 4,300 m\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three countries are home to it: Colombia, Ecuador and Peru.",
+   "key_sha256": "71cfbd9d292403bacc86ccdf19ec73805fd11626ea4017fc050666a8b9bcbe9a",
+   "note": "The ground says \"It is found […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is large.",
+   "key_sha256": "6912b041f4771e955a374e1089ff7745a3d6a9c47d84d943274733db3707df43",
+   "note": "The ground says \"It has a […]\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Colombia the subspecies cupripennis lives in all three ranges of the Andes. Southward its range crosses Ecuador and reaches two departments of Peru, La Libertad and Huánuco.",
+   "key_sha256": "8df3c691562880cca5921144581df19a94dd1f6fc5c01675bcac842d9aad4fea",
+   "note": "The ground says the nominate is \"found in […]\". The ground also names cupripennis as the nominate.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The other subspecies, caumatonota, lives in Peru, from the range of cupripennis south as far as two more departments, Lima and Cuzco.",
+   "key_sha256": "a278a67a4ad7e35c529d969848d48f3c2a52f1a3e032f2b5fac81f2906dc40a9",
+   "note": "The ground says \"A. c. caumatonota […]\". It also says there are two subspecies, so \"the other\" fits.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives at heights between 2,500 and 4,300 m.",
+   "key_sha256": "ac299325daa00fc2dc64b776eda49944cb97573f81637d1ed671978d13946d62",
+   "note": "The ground says \"In elevation it […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody knows how many there are. The number is believed to be steady.",
+   "key_sha256": "6d9f0fefef022d8b907a8db1bf1413c77c4126ebb98ad2dc89304d69e65d547e",
+   "note": "The ground says \"its population size […]\". The line keeps \"believed\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule it is fairly common.",
+   "key_sha256": "0d3577e86cfcce033128296bf363ff71b75322ecf0994afaca5341b387bd88c3",
+   "note": "\"As a rule\" keeps the hedge of \"generally fairly common\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in many kinds of habitat, and several protected areas are home to it.",
+   "key_sha256": "b190511b5787086a21a84448de88e525a5a66a497b7e6d76de49ef2a4e4d36ac",
+   "note": "Matches \"occurs in a […]\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s colours depend on where he lives. The further south, the redder his tail, the darker his crown and the brighter his underparts.",
+   "key_sha256": "4e3a03e77158c38f026a5ed9d09a4b83ba70d12752a00cab8a14506140206589",
+   "note": "Matches \"From north to […]\"; the line keeps it to the male.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird sometimes decorates the outside of its nest with bark or lichen.",
+   "key_sha256": "05d270156ccee08bbea424ad1736debbb83a6eb6a92294a115475c9d3682149b",
+   "note": "Keeps \"sometimes decorated on […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it breeds depends on the place. In Colombia the season runs from March to September, while Ecuador’s lies between February and April.",
+   "key_sha256": "954b14efc6d0b67c90ee9cf4e3f4bd27d5b84ec0a63ae3568957e0e336766fc5",
+   "note": "Matches \"differ throughout its […]\". Leaving out Peru is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Peru it breeds in November and in April, and possibly in the months between.",
+   "key_sha256": "d3cb6662bb27b4463991ba342bcc5b8aa84a8c9a02fa4ef50f21d444d2666b4a",
+   "note": "Follows \"in (and possibly […]\" and keeps the hedge on the months between.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It belongs to a group of hummingbirds known as the “brilliants”.",
+   "key_sha256": "32939ed1a769209b387534d0570ec89cdb195795fb8f6849d858b7e0b2de58e0",
+   "note": "Matches \"a species of […]\\\"\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two subspecies were recognised as of 2022. Their names are cupripennis and caumatonota.",
+   "key_sha256": "d0c42c70d05d26af6386418b1c313836e272d95182a22d1e390ee0ed55349558",
+   "note": "Matches \"As of 2022 […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The rump of caumatonota is a shimmering amethyst; that sets it apart from cupripennis.",
+   "key_sha256": "b40d330b68646d9b4306aa88ec594cf847fc8c9eba6b52eb31bc2bb06a0ea9a4",
+   "note": "\"Shimmering amethyst\" renders \"iridescent amethyst rump\", which the grounds give as what sets caumatonota apart from the nominate. The line leaves out the uppertail coverts, which is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s10",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Earlier, people divided it into more subspecies: as many as six.",
+   "key_sha256": "90b18120bf1a24f999d6233eb0bc52e23096eb3abb487774de938b3df279a1e6",
+   "note": "Keeps \"In the past ... as many as […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today’s purple-backed sunbeam, too, has been counted as one of this bird’s subspecies.",
+   "key_sha256": "6b603b5d14c007fabf88834593742c7ba093081fbad283652658bf16f3810e2a",
+   "note": "The ground says 'what is now […]', and the line says just that.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Shining sunbeam”, the revision of 28 July 2026: nothing in it gives one. Wikidata, item Q1271890, as it stood on 7 September 2026: no wingspan.",
+   "key_sha256": "29f95f6a6b7ce13e738573ecafd47109f16d271c769336bd3225d91586678eef",
+   "note": "The article gives only a length ('12 to 13 cm') and weights, with no wingspan in any sentence, list or box. Wikidata has no P2050 statement."
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird. Read for it: Wikipedia, “Shining sunbeam”, the revision of 28 July 2026: no sentence names one. Wikidata, item Q1271890, as it stood on 7 September 2026: nothing on threats.",
+   "key_sha256": "ecbbc962c64c2a7af8fe9d91046a20089c645a51f6a2c4e054a10fff321f4763",
+   "note": "No sentence names a threat: the Status section says only 'Least Concern', 'believed to be stable' and 'fairly common'. The box's 'CITES Appendix II' is a listing, not a threat, and Wikidata has nothing on threats."
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The males are the heavier birds.",
+   "key_sha256": "ee9df86e3a9e671eab361e4aa5cc2eda356a733fbb51e12d8d0f9e5ea294c9f1",
+   "note": "'Males weigh 7.6 […]': the whole male range lies above the female range.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for a sentence of Wikipedia’s, which names the three countries of the first line below and no part of any, so each is filled whole. The lines on the two subspecies name parts: the Andes in Colombia, and Peru no further south than two of its departments, Lima and Cuzco. The map set has no such parts, and the map marks no heights.",
+   "key_sha256": "62e6cba3fc1286e4705fcfbe49ef422f72c030f5ce71e9260ab33ccd03b0dd94",
+   "note": "'It is found […]' names the three countries whole. The subspecies sentences name 'all three Andean […] a range 'south to […]', and the map lists only the three countries, with no heights.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3aca60fff70893fb5b6adec3637626f66483bc2f6dcd0ab86683c3a3168d3db3",
+   "note": "'It is found […]', without hedge, says the bird lives there.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ee5664737c61705facc363e6ad6ea33aac1b6610ff0482d0e7b5ec5d4308227a",
+   "note": "'It is found in ... Ecuador', without hedge, says the bird lives there.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "cfd37a48e769561359308e28dbb1b4d7549c78cb30daccb01e5054bf7cc433dd",
+   "note": "'It is found in ... Peru', without hedge, says the bird lives there.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3d0fbd0cd1b08bf360e385ec0711f50550e21d301c72b885dc3bfd86534edbca",
+   "note": "The sentence states only 'Least Concern' and gives no year, so it states no other status and no newer year than Wikidata's 2021.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The sunbeam with no white",
+   "key_sha256": "9b52fe498f43d6ba5a760355c6f10bbf8d2be0025447a1bc3a79f689f3965c10",
+   "note": "'Unique among sunbeams […]' carries the title 'The sunbeam with no white'.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "330cf173a5f40052c73926ef5fb0fcd4792aaa2126b692c13e38d706d3869a05",
+   "note": "The title 'Size and look' stands over the weights of males and females ('Males weigh 7.6 […]') and the plumage and bill descriptions. These are size and appearance, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s5",
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aglaeactis cupripennis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The words introduce what the game card prints, and the card does print 'nest: none'. The label claims nothing beyond that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  }
+ ]
+}
