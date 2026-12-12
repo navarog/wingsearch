@@ -5,6 +5,7 @@ import { RULES_PAGE } from '../src/app/store/rules-page'
 import { contrast, paintedTexts } from './contrast'
 import { counted, leave } from './count-stand-in'
 import { test, expect, expectPath, searchBox, tiles } from './fixtures'
+import { holdBack } from './page-watch'
 
 // The band at the head of the list's page (src/app/band): the site's name with what the site is,
 // which together are one link to the list, the logo's bird, and the doors to the parts of the
@@ -249,6 +250,54 @@ test('the page that Birdle\'s address is served with stands at one place from it
   if (wide(page) >= 850)
     expect([...new Set(frames.map(frame => frame.top))], `where the page began in each of ${frames.length} frames`).toHaveLength(1)
   await expect(band(page)).toHaveCount(0)
+})
+
+// A card's address is served with a page that holds the card's summary until the app starts. It is
+// no puzzle's page: the large name, the room over it and the painted flycatcher are not drawn on
+// it, from its first frame. The stylesheet arrives after a page is first drawn, so until then the
+// page has the rules that the build writes into its head, and the rule that takes the room and the
+// painting away has to be among them (styles.scss says how it is written for that). Left out, the
+// summary stood under the room, across the painting, until the stylesheet came, and jumped up when
+// it did. The stylesheet and the app's scripts are held back here, as a slow connection holds them.
+test('the page that a card\'s address is served with has no room and no painting above its summary before the stylesheet is there, and stays where it is when it comes', async ({ page }) => {
+  const stylesheet = await holdBack(page, /\/styles[^/]*\.css$/)
+  const scripts = await holdBack(page, /\.js$/)
+  stylesheet.hold()
+  scripts.hold()
+  /** The page as it is drawn now: whether the stylesheet is there, the room and the painting above the summary, and where the summary begins. */
+  const look = () => page.evaluate(() => {
+    const frame = document.querySelector('.flycatcher')
+    const name = document.querySelector<HTMLElement>('.wingsearch-title')
+    return {
+      stylesheet: Array.from(document.styleSheets).some(sheet => /\/styles[^/]*\.css$/.test(sheet.href ?? '') && sheet.media.mediaText !== 'print'),
+      room: getComputedStyle(frame).paddingTop,
+      painting: getComputedStyle(frame).backgroundImage,
+      name: Math.round(name.getBoundingClientRect().height),
+      summary: Math.round(document.querySelector('app-root .card-summary').getBoundingClientRect().top),
+    }
+  })
+  const without = { room: '0px', painting: 'none', name: 0 }
+
+  await page.goto('card/182', { waitUntil: 'commit' })
+  await expect(page.locator('app-root .card-summary h1')).toHaveText('Osprey')
+  await drawn(page)
+  const before = await look()
+  expect(before.stylesheet, 'whether the stylesheet is there while it is held back').toBe(false)
+  expect({ room: before.room, painting: before.painting, name: before.name }, 'above the summary, before the stylesheet is there').toEqual(without)
+
+  stylesheet.letGo()
+  await expect.poll(async () => (await look()).stylesheet, 'whether the stylesheet is there once it is let go').toBe(true)
+  await drawn(page)
+  const after = await look()
+  expect({ room: after.room, painting: after.painting, name: after.name }, 'above the summary, with the stylesheet').toEqual(without)
+  // The stylesheet sets the summary's own margins, which move it by a few pixels and no more.
+  expect(Math.abs(after.summary - before.summary), `how far the summary moved when the stylesheet came (from ${before.summary}px to ${after.summary}px)`)
+    .toBeLessThanOrEqual(4)
+
+  // The app starts and draws the card's page over the list, as at any card's address.
+  scripts.letGo()
+  await expect(page.locator('app-root .card-summary')).toHaveCount(0)
+  await expect(band(page)).toBeVisible()
 })
 
 test('the link with the site\'s name and the door "Cards" keep a visitor\'s search and filters, add nothing to the history and bring the page to its top', async ({ page }) => {
