@@ -245,23 +245,39 @@ export class SearchComponent implements OnInit, AfterViewInit {
   }
 
   /**
+   * Where the page stands when the list's part of the page begins at the search row's foot. Beside
+   * the list the filters begin there too: from this place on the search row holds them.
+   */
+  private listPlace(): number {
+    return window.scrollY + this.filtersLine.nativeElement.getBoundingClientRect().top
+  }
+
+  /**
    * A result that begins anew is seen from its first card. The search row stays at the window's top
    * and the filters stay beside the list, so a visitor searches and filters from anywhere down the
    * list, and a new result begins with one page of cards: where the page stood further down than
    * that, the browser showed the page's end, the footer and no card, and then ran down the new list
-   * by itself, a page of cards at each step, to where the page had stood. So where the page stands
-   * below the row with the count, it is brought to that row, as it is when the filters are shown in
-   * a narrow window. It is set there in one step, for every visitor, and the keyboard stays where it
-   * is. Nothing moves where the page stands at that row or above it, and nothing while the filters
+   * by itself, a page of cards at each step, to where the page had stood. So the page is brought up
+   * to the list's beginning, in one step, for every visitor, and the keyboard stays where it is.
+   *
+   * How far up goes by where the change was made, so that what was pressed stays under the pointer.
+   * A change in the search row, which stays where it is, brings the page to the row with the count
+   * of cards, as showing the filters in a narrow window does. A change in the filters brings it to
+   * where the list begins at the search row's foot and no further: beside the list the search row
+   * holds the filters from that place on, so they stand where they stood, and the row with the count
+   * is just above the window. Brought to that row, the filters stood 50px lower than a moment
+   * before, and a second press at the same place was a press on the control of the row above.
+   *
+   * Nothing moves where the page stands at that place or above it, and nothing while the filters
    * stand in the list's place, where no list is drawn and a control would leave the finger.
    */
-  private fromItsFirstCard() {
-    if (!this.foundRow || !this.fieldRow || (this.filtersOpen() && !this.wide())) {
+  private fromItsFirstCard(from: 'search row' | 'filters') {
+    if (!this.foundRow || !this.fieldRow || !this.filtersLine || (this.filtersOpen() && !this.wide())) {
       return
     }
-    // A browser keeps the page at whole pixels of the screen, so a page that was brought to the row
-    // can stand a part of a pixel past the row's place: that is the row's place.
-    const top = this.rowPlace()
+    // A browser keeps the page at whole pixels of the screen, so a page that was brought to a place
+    // can stand a part of a pixel past it: that is the place.
+    const top = from === 'search row' ? this.rowPlace() : this.listPlace()
     if (window.scrollY - top > 1) {
       window.scrollTo(0, Math.max(0, top))
     }
@@ -518,10 +534,17 @@ export class SearchComponent implements OnInit, AfterViewInit {
     this.store.dispatch(changeAssetPack({ assetPack: this.assetPack }))
   }
 
-  onQueryChange() {
-    // The visitor changed the search text or a filter: the list begins anew. Before the address is
-    // written, so that the entry a step back leads to keeps the page at the row as well.
-    this.fromItsFirstCard()
+  /**
+   * The visitor changed the search text or a filter. `from` says where: in the search row, in the
+   * filters (and wherever else the form has a control), or by a chip of a search read as a sentence.
+   */
+  onQueryChange(from: 'search row' | 'filters' | 'chips' = 'filters') {
+    // The list begins anew, and the page is brought up to it. Before the address is written, so that
+    // the entry a step back leads to keeps that place as well. Not for a chip that is removed: the
+    // chips stand above the list, so the list begins under the chip that was pressed.
+    if (from !== 'chips') {
+      this.fromItsFirstCard(from)
+    }
     // What the last press on a button of three states was told is true until the form changes.
     this.told.set([])
     // A removed chip stays plain text for as long as its words are in the box, and no longer:
@@ -576,7 +599,7 @@ export class SearchComponent implements OnInit, AfterViewInit {
    */
   readAsText(words: string, index: number, touch = false) {
     this.query = { ...this.query, asText: [...(this.query.asText ?? []), words] }
-    this.onQueryChange()
+    this.onQueryChange('chips')
     // The button that had the focus is gone. Leaving the focus on nothing would send a keyboard or
     // screen reader user back to the top of the page, so it goes to the chip now in that place, or
     // to the search box after the last one. Not after a tap, though: a phone opens its keyboard for a

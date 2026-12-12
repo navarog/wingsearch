@@ -2850,9 +2850,12 @@ describe('SearchComponent, the filters\' frame', () => {
 
   // The search row stays at the window's top and the filters stay beside the list, so a visitor
   // changes the search or a filter from anywhere down the list. The list then begins anew, with one
-  // page of cards, and the page is brought to the row with the count, from which the result is seen
-  // from its first card. The page the specs run in is scrolled for these, by a room of the spec's own
-  // under the form; `window.scrollTo`, which the form calls, is the spy.
+  // page of cards, and the page is brought up to where the list begins, from which the result is
+  // seen from its first card: to the row with the count for a change in the search row, and for a
+  // change in the filters to where the list begins at the search row's foot and no further, because
+  // from that place on the search row holds the filters beside the list, which then stand where they
+  // stood under the pointer. The page the specs run in is scrolled for these, by a room of the spec's
+  // own under the form; `window.scrollTo`, which the form calls, is the spy.
   describe('a change of the search or of a filter while the page stands down the list', () => {
     let room: HTMLElement
     const field = () => one<HTMLInputElement>('.fieldrow input.main-field')
@@ -2860,6 +2863,9 @@ describe('SearchComponent, the filters\' frame', () => {
     /** How far under the search row's lower edge the row under it begins, with the page scrolled to `y`. */
     const underTheSearchRow = (y: number) =>
       window.scrollY + one('.found').getBoundingClientRect().top - y - one('.fieldrow').offsetHeight
+    /** How far under the search row's lower edge the list's part of the page begins, with the page scrolled to `y`. */
+    const listUnderTheSearchRow = (y: number) =>
+      window.scrollY + one('.lay').getBoundingClientRect().top - y - one('.fieldrow').offsetHeight
     /** Where the page stands when the row with the count stands at the search row's foot. */
     const atTheRow = () => window.scrollY + one('.found').getBoundingClientRect().top - one('.fieldrow').offsetHeight - 6
     /** The page, scrolled for real: so far below the place of the row, or above it. */
@@ -2892,33 +2898,57 @@ describe('SearchComponent, the filters\' frame', () => {
       expect(document.activeElement).toBe(field())
     })
 
-    it('bring the page to the same place when a filter is pressed, beside the list and with the filters hidden', async () => {
+    it('bring the page to where the list begins at the search row\'s foot, and no further, when a filter is pressed', async () => {
       made(true)
       stand(900)
 
       await press(power())
 
       expect(scrollTo).toHaveBeenCalledTimes(1)
-      const [, beside] = scrollTo.calls.mostRecent().args
-      expect(underTheSearchRow(beside)).toBeGreaterThanOrEqual(0)
-      expect(underTheSearchRow(beside)).toBeLessThan(16)
+      const [x, beside] = scrollTo.calls.mostRecent().args
+      expect(x).toBe(0)
+      expect(listUnderTheSearchRow(beside)).toBeGreaterThanOrEqual(0)
+      expect(listUnderTheSearchRow(beside)).toBeLessThan(16)
+      // The row with the count is above that place, behind the search row.
+      expect(underTheSearchRow(beside)).toBeLessThan(0)
+      expect(beside).toBeGreaterThan(atTheRow() + 16)
 
+      // With the filters hidden the search row is what changes the list, and the row is the place.
       scrollTo.calls.reset()
       await press(rowButton())
       expect(open()).toBe(false)
       type(field(), 'o')
 
       expect(scrollTo).toHaveBeenCalledTimes(1)
-      expect(scrollTo.calls.mostRecent().args).toEqual([0, beside])
+      const [, hidden] = scrollTo.calls.mostRecent().args
+      expect(underTheSearchRow(hidden)).toBeGreaterThanOrEqual(0)
+      expect(underTheSearchRow(hidden)).toBeLessThan(16)
     })
 
-    it('bring the page there from two pixels below the row\'s place, and move nothing at that place or above it', async () => {
+    it('bring the page there from two pixels below the place, and move nothing at the place or above it', async () => {
       made(true)
+      // Something typed: the place is the row's.
       expect(stand(2)).toBeCloseTo(2, 0)
       type(field(), 'o')
       expect(scrollTo).toHaveBeenCalledTimes(1)
 
+      // A filter pressed there moves nothing: the list begins further down than the row.
       scrollTo.calls.reset()
+      await press(power())
+      expect(scrollTo).not.toHaveBeenCalled()
+
+      // A filter pressed: the place is where a press from far down the list brings the page.
+      document.documentElement.scrollTop = atTheRow() + 900
+      await press(power())
+      const [, beside] = scrollTo.calls.mostRecent().args
+      scrollTo.calls.reset()
+      document.documentElement.scrollTop = beside + 2
+      await press(power())
+      expect(scrollTo.calls.allArgs()).toEqual([[0, beside]])
+
+      scrollTo.calls.reset()
+      document.documentElement.scrollTop = beside
+      await press(power())
       document.documentElement.scrollTop = atTheRow()
       type(field(), 'os')
       await press(power())
@@ -2965,6 +2995,21 @@ describe('SearchComponent, the filters\' frame', () => {
 
       // The step back searched again, with the view of the entry it led to.
       expect(searches()).toBe(1)
+      expect(scrollTo).not.toHaveBeenCalled()
+    })
+
+    // The chips of a search read as a sentence stand above the list and are in the window when one
+    // is pressed, so the list begins under the chip, and the next chip stays under the pointer.
+    it('move nothing for a chip of a sentence that is removed', () => {
+      const form = made(true)
+      type(field(), 'cheap wetland birds')
+      scrollTo.calls.reset()
+      stand(900)
+
+      form.readAsText('cheap', 0)
+      fixture.detectChanges()
+
+      expect(form.query.asText).toEqual(['cheap'])
       expect(scrollTo).not.toHaveBeenCalled()
     })
   })
