@@ -498,11 +498,13 @@ async function shown(page: Page, card: Card) {
 //     high at 390x844;
 //   - its left edge is the left column's (26.59px from the card's edge on a card 380px wide,
 //     23.09px on one 330px wide, 22.05px at 390x844);
-//   - its top is 9.60px under the lowest egg at 1280x800 (9.59 to 9.60px over the birds measured)
-//     and 9.39px at 390x844, and 2.59px under the foot of the points on a bird without an egg;
+//   - its top is 9.60px under the lowest egg at 1280x800 (9.59 to 9.60px over the birds measured),
+//     and at 390x844 8.42px on the phone of these tests (a mobile browser with three device pixels
+//     to a CSS pixel) and 9.39px in a desktop browser's window of that size; on a bird without an
+//     egg it is 2.59px under the foot of the points;
 //   - two icons (a bird that faces both ways) stand 4.46px apart, 36.46px in all.
 // The mark of such a card stays there: these are the numbers the test holds it to, to half a pixel.
-const ON_THE_PAGE = { size: 16, underTheEggs: { desktop: 9.6, phone: 9.39 }, bothWide: 36.46 }
+const ON_THE_PAGE = { size: 16, underTheEggs: { desktop: 9.6, phone: 8.42 }, bothWide: 36.46 }
 
 for (const [who, kept] of VISITORS) {
   test(`the card of a bird's page keeps its small mark under the eggs, where it was, for a visitor ${who}`,
