@@ -170,12 +170,16 @@ export const searchBox = (page: Page) => page.getByRole('textbox', { name: 'Sear
 export const tiles = (page: Page) => page.locator('.card-grid .card-tile')
 
 /**
- * How many cards the list's first page holds in the page's window: eighteen, made up to whole rows
- * of the list, which is twenty where four or five cards stand in a row (a window 660 to 989px wide).
+ * How many cards the list's first page holds in the page's window, as the page opens: eighteen,
+ * made up to whole rows of the list, which is twenty where four or five cards stand in a row. That
+ * is a window 660 to 989px wide, and a window in which the filters stand open beside the list when
+ * the page opens (from FILTERS_BESIDE on), where the list has four cards across, and five from
+ * 1400px. A list of six across, which a wide window's is once the filters are hidden, holds
+ * eighteen, as a list of one, two or three across does.
  */
 export const firstPage = (page: Page) => {
   const { width } = page.viewportSize()
-  return width >= 660 && width < 990 ? 20 : 18
+  return (width >= 660 && width < 990) || width >= FILTERS_BESIDE ? 20 : 18
 }
 
 /** A bird tile by the name printed on it. */

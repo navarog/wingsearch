@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
-import { test, expect, tiles } from './fixtures'
+import { test, expect, tiles, firstPage } from './fixtures'
 
 // The text search in a script other than the Latin one, on the build. The index used to know the
 // letters a to z and no others: a Japanese word was no word, and a Ukrainian word with an о in it was
@@ -71,7 +71,7 @@ async function openIn(page: Page, baseURL: string, language: string) {
   ])
   await page.goto('./')
   await expect(page.locator('html')).toHaveAttribute('lang', language)
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(box(page)).toHaveCount(1)
 }
 
@@ -174,7 +174,7 @@ test('an English word finds the cards it found, in their order', async ({ page }
   expect(ids.map(nameOf).filter(name => !name)).toEqual([])
 
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(box(page)).toHaveCount(1)
   await ask(page, 'tuck', {
     birds: ids.filter(id => birds.has(id)).length,
@@ -188,7 +188,7 @@ test('an English word finds the cards it found, in their order', async ({ page }
 test('a Cyrillic word finds nothing among the English cards', async ({ page }) => {
   // It used to find nearly every card, here as in every language: no English card has the letters.
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(box(page)).toHaveCount(1)
   await ask(page, 'чорновола', { birds: 0, hummingbirds: 0, bonus: 0 })
   await expect(tiles(page)).toHaveCount(0)

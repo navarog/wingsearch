@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { BrowserContext, Page } from '@playwright/test'
 import { pickSets } from './controls-walk'
-import { birdCount, expect, openFilters, pickLanguage, test, tiles } from './fixtures'
+import { birdCount, expect, openFilters, pickLanguage, test, tiles, firstPage } from './fixtures'
 
 // What a visitor picks is kept from the pick on: the language, the sets and the display, each in
 // a cookie (src/app/view-address.service.ts, src/app/search/search.component.ts). Until December
@@ -27,7 +27,7 @@ const birds: { Set: string }[] = JSON.parse(readFileSync('src/assets/data/master
 
 async function list(page: Page, path = './') {
   await page.goto(path)
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
 }
 
 test('a language picked on a first visit is kept from the pick: the address stays plain, and the next load of it is in that language', async ({ page, context }) => {
@@ -41,7 +41,7 @@ test('a language picked on a first visit is kept from the pick: the address stay
   expect(new URL(page.url()).search).toBe('')
 
   await page.reload()
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(page.locator('html')).toHaveAttribute('lang', 'de')
   // And in a tab of its own, by the plain address.
   const tab = await context.newPage()
@@ -89,7 +89,7 @@ test('picks made on a page that was loaded at a card\'s address lie on the site\
   await expect(page.locator('app-bird-card-detail')).toBeVisible()
   await page.keyboard.press('Escape')
   await expect(page.locator('app-bird-card-detail')).toHaveCount(0)
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   expect(await cookies(context)).toEqual([])
 
   await pickLanguage(page, 'Deutsch')

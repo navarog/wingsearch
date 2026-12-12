@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { Page } from '@playwright/test'
 import {
   test, expect, tiles, openFilters, closeFilters, filtersButton, filtersFrame, filtersOpen,
-  languageButton, languagePanel, languageRow, searchBox,
+  languageButton, languagePanel, languageRow, searchBox, firstPage,
 } from './fixtures'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 
@@ -29,7 +29,7 @@ test.beforeEach(async ({ context, baseURL }) => {
 
 async function start(page: Page) {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await page.evaluate(() => document.fonts.ready)
 }
 

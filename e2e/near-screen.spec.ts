@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Page } from '@playwright/test'
-import { test, expect, tiles } from './fixtures'
+import { test, expect, tiles, firstPage } from './fixtures'
 
 // A card of the list asks for its bird's picture when the card comes near the screen
 // (src/app/near-screen.ts): within a window's height above or below the window. The list draws
@@ -59,7 +59,7 @@ const shownOf = (picture: string) => {
 async function visit(page: Page, width: number, height: number) {
   await page.setViewportSize({ width, height })
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await page.evaluate(() => document.fonts.ready)
   await page.waitForLoadState('networkidle')
 }

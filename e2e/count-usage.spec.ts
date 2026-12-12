@@ -6,7 +6,7 @@ import { FAMILIES_NOT_ON_THE_SITE, MORE_FAMILIES } from './count-more'
 import { Drawn, FAMILIES, VIEW_NAMES, cardOf, cardsOf, familyOf, isMet, isUse, member, membersOf, metBy } from './count-names'
 import { COUNTER, Counted, VIEWS, VISITS, counted, kept, leave } from './count-stand-in'
 import { ZONE, answerOf, birdNamed, guess, openDaily, reveal, rows, wrongGuessThat } from './daily'
-import { test, expect, openFilters, pickLanguage, searchBox, tiles } from './fixtures'
+import { test, expect, openFilters, pickLanguage, searchBox, tiles, firstPage } from './fixtures'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 
 // Which of the site's own things is used, as the count without cookies is told it
@@ -98,7 +98,7 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
         const told = await visitor(browser, baseURL)
         const { page } = told
         await page.goto('./')
-        await expect(tiles(page)).toHaveCount(18)
+        await expect(tiles(page)).toHaveCount(firstPage(page))
         const expected = ['language-shown-en', 'view-list']
         await expect.poll(() => sinceVisit(told), soon).toEqual(sorted(expected))
 
@@ -210,7 +210,7 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
           const told = await visitor(browser, baseURL)
           const { page } = told
           await page.goto('./')
-          await expect(tiles(page)).toHaveCount(18)
+          await expect(tiles(page)).toHaveCount(firstPage(page))
           await expect.poll(() => sinceVisit(told), soon).toEqual(sorted(['language-shown-en', 'view-list']))
           // Nothing of the page's link is drawn, and no element of the page is one that says its name.
           await expect(page.locator('app-ruling-finder-link, a.finder-link, [appcount="rules-link"]')).toHaveCount(0)
@@ -236,7 +236,7 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
             const told = await visitor(browser, baseURL)
             const { page } = told
             await page.goto(address)
-            await expect(tiles(page)).toHaveCount(18)
+            await expect(tiles(page)).toHaveCount(firstPage(page))
             await expect(page.getByRole('dialog')).toHaveCount(0)
             // The list's own address takes the entry's place: no question is left in it.
             await expect.poll(() => new URL(page.url()).pathname + new URL(page.url()).search).toBe('/wingsearch/')
@@ -264,7 +264,7 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
           const told = await visitor(browser, baseURL)
           const { page } = told
           await page.goto('./')
-          await expect(tiles(page)).toHaveCount(18)
+          await expect(tiles(page)).toHaveCount(firstPage(page))
           await openFilters(page)
           const chip = (alt: string) => page.locator('.stats-entry', { has: page.getByAltText(alt, { exact: true }) })
 
@@ -399,7 +399,7 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
       const { page } = told
       await page.clock.install()
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await expect.poll(() => sinceVisit(told), soon).toEqual(sorted(['language-shown-en', 'view-list']))
       await page.clock.pauseAt(Date.now() + 60_000)
       /** What has arrived once the requests that left have had time to. */
@@ -435,7 +435,7 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
       const told = await visitor(browser, baseURL)
       const { page } = told
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await expect.poll(told.languages, soon).toEqual(['language-shown-en'])
 
       const pick = async (name: string, code: string) => {
@@ -461,7 +461,7 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
       // A page loaded again is shown in the language that was picked last: a cookie keeps it.
       // It is told once its words are there, and English is not.
       await page.reload()
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await expect(page.locator('html')).toHaveAttribute('lang', 'fr')
       await expect.poll(() => sinceVisit(told), soon).toEqual(sorted(['language-shown-fr', 'view-list']))
       await page.waitForTimeout(1500)
@@ -490,7 +490,7 @@ test.describe('by its number', () => {
     const told = await counted(browser, baseURL)
     const { page } = told
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await openFilters(page)
     const field = page.getByRole('combobox', { name: 'Search birds by applicable bonus cards' })
     // Every tenth bonus card of the data, and the last, of those the field's list shows by a name of plain words that no other card has.
@@ -522,7 +522,7 @@ test.describe('by its number', () => {
     const told = await counted(browser, baseURL)
     const { page } = told
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     const some = (kind: Drawn['kind']) => {
       const all = cardsOf(kind)
       return [all[0], all[Math.floor(all.length / 3)], all[Math.floor(2 * all.length / 3)], all[all.length - 1]]
@@ -589,7 +589,7 @@ test.describe('the language', () => {
     }
     // A word that names no language is none: the page is English, and says so.
     await page.goto(`./?lang=${WORD}`)
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await expect.poll(() => sinceVisit(told), soon).toEqual(sorted(['language-shown-en', 'view-list']))
     await page.waitForTimeout(1500)
     expect(told.languages()).toEqual(['ja', 'da', 'en'].map(code => `language-shown-${code}`))
@@ -603,7 +603,7 @@ test.describe('the language', () => {
     const { page } = told
     await told.context.route('**/assets/data/i18n/tr.json', route => route.abort('connectionrefused'))
     await page.goto('./?lang=tr')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await page.waitForTimeout(2500)
     expect(sinceVisit(told)).toEqual(['view-list'])
     // What is told is that a file of that kind did not arrive: one fixed name, with nothing of the language or of the file's address.
@@ -741,7 +741,7 @@ test.describe('Birdle', () => {
       await page.goBack()
       await expect(openCards(page)).toHaveCount(0)
       await page.getByRole('link', { name: 'All cards' }).click()
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await tiles(page).first().click()
       await expect(page).toHaveURL(/\/card\/\d+$/)
       await expect.poll(told.cards, soon).toEqual([own(cardAt(page))])
@@ -811,7 +811,7 @@ test.describe('Birdle', () => {
 
     // From the list a card is counted by its number again: the tab's card is left for the list, and a tile is pressed.
     await tab.locator('.card-page-panel').getByRole('button', { name: 'Back', exact: true }).click()
-    await expect(tiles(tab)).toHaveCount(18)
+    await expect(tiles(tab)).toHaveCount(firstPage(tab))
     await tiles(tab).first().click()
     await expect(tab).toHaveURL(/\/card\/\d+$/)
     await expect.poll(told.cards, soon).toEqual([own(cardAt(tab))])
@@ -838,7 +838,7 @@ for (const views of ['', VIEWS])
     const told = await counted(browser, baseURL, { consent: 'denied', views })
     const { page } = told
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await expect.poll(() => sinceVisit(told), soon).toEqual(['language-shown-en', 'view-list'])
     // The visit has left more than a second ago: the next four leave at once.
     await page.waitForTimeout(1500)

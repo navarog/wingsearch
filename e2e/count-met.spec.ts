@@ -12,7 +12,7 @@ import {
 } from './count-names'
 import { Counted, LIVE, VIEWS, VISITS, counted, leave } from './count-stand-in'
 import { ZONE, answerOf, guess, openDaily, reveal, rows, wrongGuessThat, wrongGuesses } from './daily'
-import { test, expect, languagePanel, languageRow, openFilters, searchBox, tiles } from './fixtures'
+import { test, expect, languagePanel, languageRow, openFilters, searchBox, tiles, firstPage } from './fixtures'
 import { IN_PLACE_OF, MadeUp, madeUp as madeUpTexts, reads } from './made-up-bird-texts'
 import { languageFile, manyLanguages, withLanguages } from './made-up-languages'
 import { madeUp, serveMadeUp } from './made-up-sightings'
@@ -237,7 +237,7 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
       const { page } = told
       await staysHere(told.context)
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await openFilters(page)
 
       // The three displays, each picked from the list: the list's name once, and each display by the word the code has for it.
@@ -277,7 +277,7 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
       await staysHere(told.context)
       await noLetters(told)
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await openFilters(page)
 
       // The picker: a made-up word typed into its field finds no language and says nothing; letters that find one say so.
@@ -463,14 +463,14 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
       await expect.poll(() => met(told), soon).toEqual(['list-empty'])
       // A list that shows cards says nothing, and one that a visitor's typing empties says so once it has rested.
       await loaded(told, './')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await page.waitForTimeout(2000)
       expect(met(told)).toEqual([])
       await searchBox(page).fill(`${WORD}${WORD}`)
       await expect(tiles(page)).toHaveCount(0)
       await expect.poll(() => met(told), soon).toEqual(['list-empty'])
       await searchBox(page).fill('')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await searchBox(page).fill(`${WORD}${WORD}`)
       await expect(tiles(page)).toHaveCount(0)
       await page.waitForTimeout(2500)
@@ -642,7 +642,7 @@ test.describe('a file that does not arrive is told by its kind', () => {
     const told = await counted(browser, baseURL)
     const { page } = told
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await page.waitForLoadState('networkidle')
     // From here on no script arrives: the puzzle's is asked for at the press on its link.
     await told.context.route(/\/wingsearch\/[^/?]+\.js(\?|$)/, route => route.abort('connectionrefused'))
@@ -928,7 +928,7 @@ test.describe('a first visit\'s line about its language', () => {
     const told = await counted(browser, baseURL)
     await told.context.addInitScript(() => Object.defineProperty(navigator, 'languages', { get: () => ['de-DE', 'de', 'en'] }))
     await told.page.goto('./')
-    await expect(tiles(told.page)).toHaveCount(18)
+    await expect(tiles(told.page)).toHaveCount(firstPage(told.page))
     await expect.poll(() => sinceLoad(told), soon).toContain('language-shown-en')
     await told.page.waitForTimeout(1500)
     expect(met(told)).toEqual([])

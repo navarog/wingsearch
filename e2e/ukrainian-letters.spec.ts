@@ -1,5 +1,5 @@
 import { Page } from '@playwright/test'
-import { test, expect, tiles, searchBox, openFilters, showList } from './fixtures'
+import { test, expect, tiles, searchBox, openFilters, showList, firstPage } from './fixtures'
 
 // Jost, the face of the site's running text, has the Russian alphabet but not the letters
 // Ukrainian adds to it that the site's text uses: Є І Ї є і ї. A browser took those six from a
@@ -116,7 +116,7 @@ const PLACES = [
       await inUkrainian(page, baseURL, 'card/1000')
       await expect(page.locator('.card-detail-panel .card-content > app-bonus-card')).toBeVisible()
       await expect(page.locator('.card-detail-panel .note')).toContainText('Європи')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
     },
   },
   {
@@ -136,7 +136,7 @@ const PLACES = [
       // The rulings list the birds they apply to by name, in Jost. Australian Ibis is «Ібіс
       // молуцький», and general rulings apply to it.
       await inUkrainian(page, baseURL, './')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await openFilters(page)
       await page.locator('.rulings-toggle').click()
       await searchBox(page).fill('ібіс')
@@ -202,7 +202,7 @@ const MASTERS = [100, 400, 900]
 
 test('the six letters are outlines of Jost: І і Ї ї are its I i Ï ï, Є є its Э э turned half a turn', async ({ page, baseURL }) => {
   await inUkrainian(page, baseURL, './')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
 
   const letters = await page.evaluate(async ({ pairs, weights }) => {
     const SIDE = 1400
@@ -300,7 +300,7 @@ for (const language of OTHER_LANGUAGES) {
     await page.goto('card/1000')
     await translation
     await expect(page.locator('.card-detail-panel .card-content > app-bonus-card')).toBeVisible()
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await settled(page)
 
     // It did load Jost, so the text was there to ask for them.
