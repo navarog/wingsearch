@@ -200,7 +200,9 @@ for (const width of [LINE_FROM - 1, LINE_FROM]) {
     const line = await birdle(page).locator('.about').boundingBox()
     if (width < LINE_FROM) expect(line.width, 'the line is not drawn').toBeLessThanOrEqual(1)
     else {
-      expect(line.width, 'the line is drawn').toBeGreaterThan(40)
+      // Two doors are 161px wide each at this width and the line has 93px of its 121px. With the door
+      // of the rules question page there are three, 107px wide each, and the line has 39px, cut by an ellipsis.
+      expect(line.width, 'the line is drawn').toBeGreaterThan(RULES_PAGE ? 30 : 80)
       expect(line.x + line.width, 'the line ends inside its door').toBeLessThanOrEqual(door.x + door.width + 0.5)
     }
     const name = await box(birdle(page).locator('.name'))
@@ -291,8 +293,12 @@ test('Tab goes through the band in the order of the screen and on to the search 
     const on = await page.evaluate(() => {
       const element = document.activeElement as HTMLElement
       const style = getComputedStyle(element)
+      // What a screen reader is told of it: its words without what is kept from a screen reader
+      // (the icon of the rules question page's door is such a thing, and its text is the icon's name).
+      const told = element.cloneNode(true) as HTMLElement
+      told.querySelectorAll('[aria-hidden="true"]').forEach(kept => kept.remove())
       return {
-        name: element.getAttribute('aria-label') || element.textContent.trim().replace(/\s+/g, ' '),
+        name: element.getAttribute('aria-label') || told.textContent.trim().replace(/\s+/g, ' '),
         inBand: !!element.closest('app-site-band'), shown: element.matches(':focus-visible'),
         ring: [style.outlineStyle, style.outlineWidth, style.outlineOffset], colour: style.outlineColor,
       }

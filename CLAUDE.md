@@ -7957,6 +7957,12 @@ Birdle's page has no band and is as it was.
   a screen reader is told the whole line at every width.
   The picture of a die that the link had is gone.
   Every door is as wide as the next, and 44px high or more.
+  **With the door of the rules question page the band has three doors, and that door's words are cut at every width.**
+  The door keeps the link's icon and its one row of the sheets, "Rules question?
+  Find the closest rulings", and ends them with an ellipsis where it has no room: on a phone 390px wide it reads "Rules…", and at 1280px "Rules question?
+  Find t…"; a screen reader is told the whole line.
+  Birdle's line has 39px at 420px then, and is whole from about 670px.
+  A shorter word for that door would be a new row of the sheets, and none was made while the site has no such page.
   **The link with the site's name and the door "Cards" lead to the list's own address.**
   On the list the router is at that address already, whatever is searched for and filtered, because the view is no part of what the router routes on (see "View in the address").
   So a press there takes nothing of the visitor's search or filters away and writes nothing to the address: it brings the page to its top.
