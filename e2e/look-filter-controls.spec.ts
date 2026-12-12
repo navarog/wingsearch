@@ -845,12 +845,16 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       expect(inForm.tried).toBeGreaterThan(3 * 60)
       expect(inForm.missed).toEqual([])
 
-      // The row with the count: the button with the number, Reset and the chips, which are drawn once the list is.
+      // The row with the count and the chips under it: the button with the number, Reset and the
+      // three chips, which are drawn once the list is.
       await showList(page)
       await expect(setChips(page)).toHaveCount(3)
-      const inRow = await pressesMissed(page, 'app-search .found button')
+      const inRow = await pressesMissed(page, 'app-search .found button, app-search section.results app-filter-chips button.tag')
       expect(inRow.tried).toBe(3 * 5)
       expect(inRow.missed).toEqual([])
+      // A chip is a finger's height.
+      expect(await setChips(page).evaluateAll(all => all.map(chip => Math.round(chip.getBoundingClientRect().height)).filter(tall => tall < 44)),
+        'chips lower than 44px').toEqual([])
 
       // A finger's height, and width, for everything a finger presses.
       await openFilters(page)
