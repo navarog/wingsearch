@@ -7,19 +7,37 @@
 //   - an HTML tag, or an attribute of one, that is not in the list below (TAGS). No `style`, no `class`,
 //     no `id`, no script, no comment: what GitHub's renderer takes out of a page, it takes out silently;
 //   - a picture that is no file of the repository, or that comes from another host;
-//   - a picture with no `width`, or whose file is more than twice as wide as the width it is shown at;
+//   - a picture with no `width`, or whose file is more than twice as wide as the width it is shown at.
+//     A picture written the Markdown way (`![words](file)`) has no width, so every `![` is a fault,
+//     also inside a link (a badge) and with its address in a list of references;
+//   - what this check cannot read where it stands, because it reads a line at a time: a list of
+//     references (`[name]: address`), a link or a picture whose words or whose address are on another
+//     line, and a `<` that begins a tag which does not end on its line or is written in a way the list
+//     does not know (a value with a `>` in it, an attribute twice);
+//   - code that is written in another way than the plainest: a span is one backtick, words, one backtick,
+//     on one line, and a block is a line of three backticks, its lines, a line of three backticks. What
+//     is quoted as code is not read as markup, so a check that took for code what GitHub draws would pass
+//     a picture written there; whatever else could be code is a fault, and is read as markup. In a block
+//     of HTML nothing is code to GitHub, and a tag between backticks there is read as a tag;
 //   - a relative link that leads to no file, or to no heading of the file it names. A heading's address
 //     is made as GitHub makes it (`anchor`, as in test/count.test.mjs);
-//   - an absolute link to a file of this repository, where a relative one does;
+//   - an absolute link to a file of this repository, where a relative one does, also where the address
+//     stands bare in the text or between `<` and `>`;
 //   - a line of HTML with a line of Markdown straight after it: Markdown is read as Markdown again only
 //     after a blank line, so the line after `<summary>…</summary>` has to be blank;
-//   - a heading that stands twice in one file, because then its address is no longer its own.
+//   - a heading that stands twice in one file, because then its address is no longer its own. A heading
+//     is a line that begins with `#`, a line with `=` or `-` under it, or an `<h1>`.
 //
 //   node scripts/readme/check.mjs            # the three files; says what it counted
 //   node scripts/readme/check.mjs a.md b.md  # other files, from the folder it is started in
 //
 // It reads files of the repository and nothing else: no request is made. `npm run test:data` runs it
 // (test/readme.test.mjs), on the files as they are and on copies with one fault each.
+//
+// What it does not do: it is no reader of Markdown as GitHub's is. It takes more for markup than GitHub
+// does (a line indented as code, a bracket or a tag after a backslash, a line that begins with a tag of
+// a few words), which is a fault too many and never one too few. It opens no link to another site, and
+// it reads the width of a PNG only.
 import { existsSync, readFileSync, realpathSync, statSync } from 'node:fs'
 import { dirname, join, normalize } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -41,20 +59,109 @@ const BLOCKS = ['p', 'h1', 'div', 'details', 'summary', 'picture', 'source']
 /** No picture file is wider than this many times the width it is shown at. */
 export const SHARPEST = 2
 /** This repository on GitHub: a link to one of its files is written from the file it stands in. */
-const OWN_FILE = /^https?:\/\/(?:github\.com\/navarog\/wingsearch\/(?:blob|tree|raw)\/|raw\.githubusercontent\.com\/navarog\/wingsearch\/|github\.com\/navarog\/wingsearch\/?(?:#|$))/i
+const OWN_FILE = /^https?:\/\/(?:www\.)?(?:github\.com\/navarog\/wingsearch\/(?:blob|tree|raw)\/|raw\.githubusercontent\.com\/navarog\/wingsearch\/|github\.com\/navarog\/wingsearch\/?(?:[?#]|$))/i
 
 /** The fragment GitHub gives a heading: small letters, a hyphen for each space, nothing for what is neither a letter, a digit nor a hyphen. */
 export const anchor = heading => heading.trim().toLowerCase().replace(/[^\p{L}\p{N} _-]/gu, '').replaceAll(' ', '-')
 
-/** A Markdown text with its fenced blocks and its code spans blanked, line for line, so that what is quoted as code is not read as markup. */
-function withoutCode(text) {
-  let fenced = false
-  return text.split('\n').map(line => {
-    if (/^\s*(```|~~~)/.test(line)) {
-      fenced = !fenced
-      return ''
+/** A line of `=` or `-` makes a heading of the line of words above it; a list's item, a table's row, a quotation and a line of HTML are no such words. */
+const UNDERLINE = /^ {0,3}(?:=+|-+)[ \t]*$/
+const UNDERLINED = /^ {0,3}(?![#|>=<]|[-*+] |\d+[.)] |-+[ \t]*$)\S/
+
+/**
+ * The lines of a Markdown text, each with whether it is a line of a fenced block of code. A block opens with a
+ * line of three or more backticks or tildes and ends with a line of as many of the same or more. `odd` is told
+ * of a block that is written in another way than the plain one, three backticks at the line's start with at
+ * most a word after them, and of one that does not end.
+ */
+function fencesOf(text, odd = () => {}) {
+  let open = null
+  const lines = text.split('\n').map((line, index) => {
+    if (open) {
+      if (new RegExp(`^\\s*${open.mark[0]}{${open.mark.length},}[ \\t]*$`).test(line)) open = null
+      return { line, code: true }
     }
-    return fenced ? '' : line.replace(/`[^`\n]*`/g, span => ' '.repeat(span.length))
+    const [, indent, mark, after] = /^(\s*)(`{3,}|~{3,})(.*)$/.exec(line) ?? []
+    if (!mark || (mark[0] === '`' && after.includes('`'))) return { line, code: false }
+    if (indent.length > 3 || mark !== '```' || !/^[ \t]*[\w+-]*[ \t]*$/.test(after))
+      odd(index + 1, `a block of code that is opened by "${line.trim().slice(0, 30)}": write three backticks at the line's start, with at most a word after them`)
+    open = { mark, line: index + 1 }
+    return { line, code: true }
+  })
+  if (open) odd(open.line, 'a block of code that does not end: every line after it is code to GitHub')
+  return lines
+}
+
+/** A whole tag on one line, and an address between `<` and `>`, which Markdown makes a link of. */
+const TAG = /<(\/?)([a-zA-Z][a-zA-Z0-9-]*)((?:\s[^<>]*)?)\/?>/g
+const POINTED = /<([a-zA-Z][a-zA-Z0-9+.-]{1,31}:[^\s<>]*)>/g
+const TAG_HERE = new RegExp(TAG.source, 'y')
+const POINTED_HERE = new RegExp(POINTED.source, 'y')
+/** The tag, or the address between `<` and `>`, that begins at a place of a line. */
+function tagAt(line, at) {
+  TAG_HERE.lastIndex = POINTED_HERE.lastIndex = at
+  return (TAG_HERE.exec(line) ?? POINTED_HERE.exec(line))?.[0]
+}
+
+/**
+ * A line with its code spans blanked. A span is one backtick, words without a backtick, one backtick; a tag
+ * that begins before a backtick is a tag, as it is to Markdown. `odd` is told of every backtick that is written
+ * in another way, and such a backtick blanks nothing: what a check takes for code and GitHub does not is not looked at.
+ */
+function withoutSpans(line, odd) {
+  let out = ''
+  for (let at = 0; at < line.length;) {
+    const sign = line[at]
+    if (sign === '\\') {
+      if (line[at + 1] === '`') odd('a backtick after a backslash: write code between two single backticks, and no backtick elsewhere')
+      out += line.slice(at, at + 2)
+      at += 2
+    } else if (sign === '<' && tagAt(line, at)) {
+      const tag = tagAt(line, at)
+      if (tag.includes('`')) odd(`a backtick inside a tag (${tag.slice(0, 40)}): write code between two single backticks, and no backtick elsewhere`)
+      out += tag
+      at += tag.length
+    } else if (sign === '`') {
+      const close = line.indexOf('`', at + 1)
+      if (line[at + 1] === '`' || close < 0 || line[close + 1] === '`') {
+        const run = /^`+/.exec(line.slice(at))[0].length
+        odd(run > 1 || close < 0 ? `${run > 1 ? `${run} backticks in a row` : 'a backtick that opens code which does not end on its line'}: write code between two single backticks, on one line`
+          : 'code that holds a backtick: write code between two single backticks, with no backtick in it')
+        out += ' '.repeat(run)
+        at += run
+      } else {
+        out += ' '.repeat(close + 1 - at)
+        at = close + 1
+      }
+    } else {
+      out += sign
+      at++
+    }
+  }
+  return out
+}
+
+/**
+ * A Markdown text, line for line, with what is quoted as code blanked, so that it is not read as markup. In a
+ * block of HTML nothing is code: GitHub reads the lines of such a block as they are written, up to the next
+ * blank line, so a tag between backticks there is a tag. A block is taken to begin at every line that begins
+ * with a tag, also as an item of a list or in a quotation, which is more than GitHub takes for one: so a tag is
+ * read wherever it may be one. `odd` is told, with the line, of code that is written in a way this check does
+ * not read as code.
+ */
+function withoutCode(text, odd) {
+  let html = false
+  let shown = false
+  return fencesOf(text, odd).map(({ line, code }, index) => {
+    if (code) {
+      if (html && !shown) odd(index + 1, 'a block of code straight after a line of HTML: leave a blank line between the two, or GitHub reads the code as it reads the HTML')
+      shown ||= html
+      return shown ? line : ''
+    }
+    shown = false
+    if (line.trim() === '') html = false
+    else if (/^(?:\s|[-*+>]|\d+[.)])*<[a-zA-Z/!?]/.test(line)) html = true
+    return html ? line : withoutSpans(line, words => odd(index + 1, words))
   })
 }
 
@@ -62,10 +169,12 @@ function withoutCode(text) {
 export function headingsOf(text) {
   const seen = new Map()
   const headings = []
-  withoutCode(text).forEach((line, index) => {
+  const lines = fencesOf(text).map(({ line, code }) => code ? '' : line)
+  lines.forEach((line, index) => {
     const words = /^#{1,6} +(.*?)\s*#*\s*$/.exec(line)?.[1] ?? /^\s*<h[1-6]\b[^>]*>(.*?)<\/h[1-6]>\s*$/i.exec(line)?.[1]
+      ?? (UNDERLINE.test(lines[index + 1] ?? '') && UNDERLINED.test(line) ? line.trim() : undefined)
     if (words === undefined) return
-    const plain = words.replace(/<[^>]+>/g, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+    const plain = words.replace(/`/g, '').replace(/<[^>]+>/g, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
     const base = anchor(plain)
     const times = seen.get(base) ?? 0
     seen.set(base, times + 1)
@@ -74,10 +183,35 @@ export function headingsOf(text) {
   return headings
 }
 
+/** After `](`, an address: between `<` and `>`, where it may hold spaces, or up to the first space, with round brackets in it in pairs; then a title. */
+const ADDRESS = /\]\(\s*(?:<([^<>]*)>|((?:[^()\s]|\((?:[^()\s]|\([^()\s]*\))*\))*))(?:\s+(?:"[^"]*"|'[^']*'|\([^()]*\)))?\s*\)/g
+/** An address that stands bare in the text, which GitHub makes a link of. */
+const BARE = /\b(?:https?:\/\/|www\.)[^\s<>"'`]+/gi
+
+/** Where the square bracket opens that closes at `close`, in a line, or -1 where it opens on no place of the line. */
+function opensAt(written, close) {
+  let depth = 0
+  for (let at = close - 1; at >= 0; at--) {
+    if (written[at] === ']') depth++
+    else if (written[at] === '[' && depth-- === 0) return at
+  }
+  return -1
+}
+
+/** An address with its `%xx` read, or as it is written where they cannot be read. */
+function decoded(address) {
+  try {
+    return decodeURIComponent(address)
+  } catch {
+    return address
+  }
+}
+
 /** The attributes of a tag as written: name and value, a bare name with the value `true`. */
+const ATTRIBUTE = /([^\s"'=<>/]+)(\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'=<>`]+)))?/g
 function attributesOf(written) {
   const found = []
-  for (const [, name, , double, single, bare] of written.matchAll(/([^\s"'=<>/]+)(\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'=<>`]+)))?/g))
+  for (const [, name, , double, single, bare] of written.matchAll(ATTRIBUTE))
     found.push([name.toLowerCase(), double ?? single ?? bare ?? true])
   return found
 }
@@ -100,7 +234,7 @@ export function checkFile(path, text, tree) {
   const faults = []
   const counted = { lines: 0, headings: 0, links: 0, relative: 0, pictures: 0, tags: {} }
   const say = (line, words) => faults.push(`${path}, line ${line}: ${words}`)
-  const lines = withoutCode(text)
+  const lines = withoutCode(text, say)
   counted.lines = text.split('\n').length - (text.endsWith('\n') ? 1 : 0)
   const folder = dirname(path) === '.' ? '' : dirname(path)
   /** A relative address as a path from the top of the repository; one that begins with a slash starts there. */
@@ -111,30 +245,34 @@ export function checkFile(path, text, tree) {
   for (const heading of headings.filter(each => each.again))
     say(heading.line, `the heading "${heading.words}" stands a second time in this file, so its address is no longer its own`)
 
+  /** The addresses that were read as a link's, each with its line, so that one that also stands bare in its line is not read twice. */
+  const read = new Set()
+  const own = (line, address) => say(line, `${address} is a file of this repository: write the link from this file (a relative link), so that it also leads there in a clone and on a branch`)
   /** A link's address: where it leads, or what is wrong with it. */
   const link = (line, address) => {
     counted.links++
+    read.add(`${line} ${address}`)
     if (/^https?:\/\//i.test(address)) {
-      if (OWN_FILE.test(address)) say(line, `${address} is a file of this repository: write the link from this file (a relative link), so that it also leads there in a clone and on a branch`)
+      if (OWN_FILE.test(address)) own(line, address)
       return
     }
     if (/^[a-z][a-z0-9+.-]*:/i.test(address)) return say(line, `${address} is neither a web address nor a file of the repository`)
     counted.relative++
     const [file, fragment] = address.split('#')
-    const target = file ? fromTop(decodeURIComponent(file)) : path
+    const target = file ? fromTop(decoded(file)) : path
     if (target.startsWith('..')) return say(line, `the link ${address} leads out of the repository`)
     const kind = tree.kind(target)
     if (!kind) return say(line, `the link ${address} leads to ${target}, which is no file of the repository`)
     if (fragment === undefined || fragment === '') return
     if (kind !== 'file' || !target.endsWith('.md')) return say(line, `the link ${address} names a heading, and ${target} is no Markdown file`)
     const there = headingsOf(target === path ? text : tree.text(target)).map(heading => heading.anchor)
-    if (!there.includes(decodeURIComponent(fragment))) say(line, `the link ${address} names the heading #${fragment}, and ${target} has no heading with that address`)
+    if (!there.includes(decoded(fragment))) say(line, `the link ${address} names the heading #${fragment}, and ${target} has no heading with that address`)
   }
   /** A picture: a file of the repository, shown no narrower than half its own width. */
   const picture = (line, address, width) => {
     counted.pictures++
     if (/^(?:[a-z][a-z0-9+.-]*:)?\/\//i.test(address) || /^data:/i.test(address)) return say(line, `the picture ${address.slice(0, 80)} is no file of this repository: every picture these files show is one`)
-    const target = fromTop(decodeURIComponent(address.split('#')[0]))
+    const target = fromTop(decoded(address.split('#')[0]))
     if (target.startsWith('..') || tree.kind(target) !== 'file') return say(line, `the picture ${address} is no file of the repository`)
     if (width === undefined) return say(line, `the picture ${address} has no width: write it as <img src="…" alt="…" width="…">, so that it is shown at a size this check can hold`)
     if (!/^\d+$/.test(String(width))) return say(line, `the picture ${address} has the width "${width}", which is no number of pixels`)
@@ -145,13 +283,28 @@ export function checkFile(path, text, tree) {
 
   lines.forEach((written, index) => {
     const line = index + 1
-    // Markdown's own pictures and links. A picture written that way has no width.
-    for (const [, bang, , address] of written.matchAll(/(!?)\[([^\]]*)\]\(\s*<?([^)\s>]+)>?(?:\s+"[^"]*")?\s*\)/g)) {
-      if (bang) picture(line, address, undefined)
-      else link(line, address)
+    // Markdown's own links and pictures: every `](address)`, with the bracket it closes. A picture written
+    // that way has no width; inside a link, which is how a badge is written, it is a picture all the same.
+    const closed = new Set()
+    const pictures = new Set()
+    for (const found of written.matchAll(ADDRESS)) {
+      closed.add(found.index)
+      const address = found[1] ?? found[2]
+      const opens = opensAt(written, found.index)
+      if (opens < 0) say(line, `a link or a picture whose words begin on another line (…](${address.slice(0, 60)})): write it on one line, so that this check reads which of the two it is`)
+      else if (written[opens - 1] === '!') {
+        pictures.add(opens)
+        picture(line, address, undefined)
+      } else link(line, address)
     }
+    for (const found of written.matchAll(/!\[/g))
+      if (!pictures.has(found.index + 1)) say(line, `a picture written as ![…] whose address this check cannot read where it stands (${written.slice(found.index, found.index + 40)}): write a picture as <img src="…" alt="…" width="…">, on one line`)
+    for (const found of written.matchAll(/\]\(/g))
+      if (!closed.has(found.index) && written[opensAt(written, found.index) - 1] !== '!')
+        say(line, `a link whose address this check cannot read where it stands (${written.slice(found.index, found.index + 40)}): write the address straight after the bracket, on the same line, without a space in it`)
+    if (/^ {0,3}\[[^\]]+\]:/.test(written)) say(line, `a list of references (${written.trim().slice(0, 40)}): write the address of a link where the link stands, so that this check reads it there`)
     if (/<!--/.test(written)) say(line, 'an HTML comment: these files hold none')
-    for (const [whole, closing, name, rest] of written.matchAll(/<(\/?)([a-zA-Z][a-zA-Z0-9-]*)((?:\s[^<>]*)?)\/?>/g)) {
+    for (const [whole, closing, name, rest] of written.matchAll(TAG)) {
       const tag = name.toLowerCase()
       counted.tags[tag] = (counted.tags[tag] ?? 0) + (closing ? 0 : 1)
       if (!(tag in TAGS)) {
@@ -160,7 +313,10 @@ export function checkFile(path, text, tree) {
       }
       if (closing) continue
       const attributes = attributesOf(rest.replace(/\/$/, ''))
+      // What is left of a tag beside its attributes is a quote that does not close: a value that holds a ">" ends the tag for this check and not for a browser.
+      if (rest.replace(ATTRIBUTE, '').replace(/[\s/]/g, '')) say(line, `a tag that this check cannot read to its end (${whole.slice(0, 60)}): write every value between two quotes, with no "<" and no ">" in it`)
       for (const [attribute, value] of attributes) {
+        if (attributes.filter(([each]) => each === attribute).length > 1 && attributes.find(([each]) => each === attribute)[1] === value) say(line, `<${tag}> has the attribute ${attribute} twice: ${whole.slice(0, 80)}`)
         if (!TAGS[tag].includes(attribute)) say(line, `<${tag}> has the attribute ${attribute}, and may have ${TAGS[tag].length ? `only ${TAGS[tag].join(', ')}` : 'none'}: ${whole.slice(0, 80)}`)
         else if (attribute === 'align' && value !== 'center') say(line, `<${tag} align="${value}">: the one value these files use is "center"`)
       }
@@ -179,6 +335,16 @@ export function checkFile(path, text, tree) {
         else for (const each of of('srcset').split(',')) picture(line, each.trim().split(/\s+/)[0], 'as its <img>')
       }
     }
+    // An address between `<` and `>` is a link, and so is one that stands bare in the text.
+    for (const [, address] of written.matchAll(POINTED)) link(line, address)
+    for (const [found] of written.matchAll(BARE)) {
+      const address = found.replace(/[.,;:!?)\]]+$/, '')
+      if (OWN_FILE.test(address.replace(/^www\./i, 'https://www.')) && !read.has(`${line} ${address}`)) own(line, address)
+    }
+    // What is left of a `<` that begins a tag is a tag this check did not read: one that ends on another line, or one written in a way it does not know.
+    const blank = found => ' '.repeat(found.length)
+    for (const found of written.replace(TAG, blank).replace(POINTED, blank).replace(ADDRESS, blank).matchAll(/<(?!!--)[a-zA-Z/!?][^\s<>]*/g))
+      say(line, `${found[0].slice(0, 40)} begins a tag that this check cannot read: write a tag whole on one line, as <name attribute="value">, and a "<" that is no tag as &lt;`)
     // A block of HTML ends at a blank line, and what follows it before that is not read as Markdown.
     const block = /^\s*<\/?([a-zA-Z][a-zA-Z0-9]*)\b/.exec(written)?.[1]?.toLowerCase()
     const next = lines[index + 1]

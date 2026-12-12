@@ -840,11 +840,29 @@ one from another host,
 one without a width,
 one shown narrower than half its file's width,
 one without words for a reader who cannot see it,
+a picture inside a link,
+which is how a badge is written,
+a picture and a link whose address stands in a list of references or on another line,
+a tag that is broken over two lines,
+one with a `>` in a value and one with an attribute twice,
 a link to no file,
 to no heading of its file and out of the repository,
 a link to a file of this repository by its address on GitHub,
+as a link,
+between `<` and `>` and bare in the text,
 a line of Markdown straight after a line of HTML,
-a heading that stands twice) and has to name the fault;
+a heading that stands twice,
+as a line with `#`,
+as an `<h1>` and as a line of words with a line under it,
+and code that is written in a way that could hide a tag:
+two backticks in a row,
+a span that does not end on its line,
+a backtick after a backslash,
+a block opened by tildes,
+by four backticks or away from the line's start,
+a block that does not end,
+a tag between backticks in a block of HTML and a block of code straight after a line of HTML) and has to name the fault;
+it holds the check to passing the same things as plain text and as code;
 the README links to both pages and each page leads back;
 no `README.md` stands in `docs/` or in `.github/`;
 the pictures of `docs/readme` are the ones the README shows,
@@ -13650,6 +13668,21 @@ and the fonts.
   on a relative link that leads to no file or to no heading of its file,
   on a link to a file of this repository by its address on GitHub,
   and on a heading that stands twice.
+  **The check reads a line at a time, and what it cannot read that way is a fault.**
+  So a picture is an `<img>` with its `src`, its `alt` and its `width`, whole on one line: every `![` is a fault, also inside a link, which is how a badge is written.
+  A link's address stands where the link stands: a list of references (`[name]: address`) is a fault, and so is a link whose words or whose address are on another line.
+  A tag is whole on one line, with every value between quotes and no `<` or `>` in a value.
+  And code is written in its plainest forms,
+  a span as one backtick,
+  words and one backtick,
+  and a block as a line of three backticks,
+  its lines and a line of three backticks:
+  what is quoted as code is not read as markup,
+  so the check takes nothing for code that GitHub might draw.
+  The first check read a picture inside a link as a link, read no list of references and no tag that was broken over two lines, and passed a badge in each of those forms.
+  **It is no reader of Markdown as GitHub's is**:
+  it takes more for markup than GitHub does (a line indented as code, a line that begins with a tag of a few words),
+  which is a fault too many and never one too few.
 - **There is no `README.md` in `docs/` and none in `.github/`**,
   and the test fails on one:
   by GitHub's documentation a repository's front page is the README of `.github`,

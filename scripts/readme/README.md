@@ -27,6 +27,19 @@ It holds the README and the two pages beside the pictures, `docs/plates.md` and 
 every picture is a file of the repository and no wider than twice the width it is shown at, every relative link leads to a file and to a heading of it,
 no heading stands twice, and the HTML in them is of a short list of tags and attributes.
 
+It reads a line at a time, and what it cannot read that way is a fault, so that nothing is passed because it was not seen:
+
+- **A picture is an `<img>` with its `src`, `alt` and `width`, whole on one line.**
+  Every `![` is a fault, also inside a link, which is how a badge is written, and with its address in a list of references.
+- **A link's address stands where the link stands.**
+  A list of references (`[name]: address`) is a fault, and so is a link whose words or whose address are on another line.
+- **A tag is whole on one line**, with every value between quotes and no `<` or `>` in a value.
+- **Code is written in its plainest forms**: a span as one backtick, words, one backtick, and a block as a line of three backticks, its lines and a line of three backticks.
+  What is quoted as code is not read as markup, so the check takes nothing for code that GitHub might draw: two backticks in a row, a backtick after a backslash, a block opened by tildes and a block straight after a line of HTML are faults.
+  In a block of HTML (a line that begins with a tag, and the lines after it up to a blank one) nothing is code to GitHub, and a tag between backticks there is read as a tag.
+
+It is no reader of Markdown as GitHub's is: it takes more for markup than GitHub does, which is a fault too many and never one too few.
+
 ```bash
 node scripts/readme/check.mjs             # says what it counted; ends with an error on a fault, and names it
 ```

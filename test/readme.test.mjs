@@ -8,7 +8,9 @@
 //
 // 1. The three files pass the check as they are.
 // 2. The check is tried on the files with one fault each, of every kind it says it finds, and has to
-//    name the fault.
+//    name the fault: also a picture inside a link, which is how a badge is written, a picture or a link
+//    whose address stands in a list of references or on another line, and a tag that is broken over
+//    two lines, none of which it found at first.
 // 3. The credits and the account of the plates that the README once held in long paragraphs are one
 //    click away: the README links to both pages, and each page leads back.
 // 4. The pictures of the site that the README shows are the files of docs/readme, each written by
@@ -76,6 +78,11 @@ test('the check names a fault of each kind it says it finds', () => {
     assert.equal(faults.length, times, faults.join('\n'))
     for (const fault of faults) assert.match(fault, pattern)
   }
+  /** Several faults, each named in its turn. */
+  const each = (faults, patterns) => {
+    assert.equal(faults.length, patterns.length, faults.join('\n'))
+    patterns.forEach((pattern, index) => assert.match(faults[index], pattern))
+  }
 
   // A tag that is not in the list, each on a line of its own at the file's end.
   for (const tag of ['span', 'center', 'font', 'script', 'style', 'iframe', 'svg', 'table', 'video'])
@@ -105,6 +112,27 @@ test('the check names a fault of each kind it says it finds', () => {
   named(faultsWith(text => text.replace(written, written.replace(/alt="[^"]+"/, 'alt=""'))), /has no words for a reader who cannot see it/)
   named(faultsWith(text => after(text, '<img src="package.json" alt="no picture" width="10">')), /is no PNG/)
 
+  // A picture the Markdown way is a picture wherever it stands: inside a link, which is how a badge is written, and with its address between < and >.
+  const BADGE = 'https://img.example.org/badge/build-passing-green'
+  named(faultsWith(text => after(text, `[![build](${BADGE})](https://example.org/)`)), /the picture https:\/\/img\.example\.org\/badge\/build-passing-green is no file of this repository/)
+  named(faultsWith(text => after(text, `Words, [![build](${BADGE})](https://example.org/) and [![more](${BADGE})](docs/plates.md).`)), /is no file of this repository/, 2)
+  named(faultsWith(text => after(text, `[![the site](docs/readme/${name})](docs/plates.md)`)), /has no width/)
+  named(faultsWith(text => after(text, '![a badge](<https://img.example.org/a badge.svg>)')), /the picture https:\/\/img\.example\.org\/a badge\.svg is no file of this repository/)
+  // A picture or a link whose address stands in a list of references: the picture is named, and so is every line of the list.
+  each(faultsWith(text => after(text, `![build][badge]\n\n[badge]: ${BADGE}`)), [/line \d+: a picture written as !\[…\] whose address this check cannot read where it stands \(!\[build\]\[badge\]\)/, /line \d+: a list of references \(\[badge\]: https:/])
+  each(faultsWith(text => after(text, `[![build][badge]][there]\n\n[badge]: ${BADGE}\n[there]: https://example.org/`)), [/a picture written as !\[…\]/, /a list of references \(\[badge\]:/, /a list of references \(\[there\]:/])
+  named(faultsWith(text => after(text, '[the plates][]\n\n[the plates]: docs/no-such-page.md')), /a list of references \(\[the plates\]: docs\/no-such-page\.md\)/)
+  named(faultsWith(text => after(text, 'Words.[^1]\n\n[^1]: A note.')), /a list of references/)
+  // A picture or a link whose words or whose address are on another line.
+  each(faultsWith(text => after(text, `![a\nbadge](${BADGE})`)), [/a picture written as !\[…\] whose address this check cannot read where it stands/, /a link or a picture whose words begin on another line/])
+  named(faultsWith(text => after(text, `![a badge](\n${BADGE})`)), /a picture written as !\[…\] whose address this check cannot read where it stands/)
+  named(faultsWith(text => after(text, '[the plates](\ndocs/no-such-page.md)')), /a link whose address this check cannot read where it stands/)
+  // A tag that is broken over two lines, or written in a way the list does not know, is read by a browser and not by a check that reads a line at a time.
+  named(faultsWith(text => after(text, `Words <img\nsrc="${BADGE}" alt="a badge" width="90">`)), /line \d+: <img begins a tag that this check cannot read/)
+  named(faultsWith(text => after(text, 'Words <a\nhref="docs/plates.md" style="color: red" onclick="x()">here</a>.')), /line \d+: <a begins a tag that this check cannot read/)
+  named(faultsWith(text => after(text, `<img/src="${BADGE}" alt="a badge" width="90">`)), /line \d+: <img\/src="https:\/\/img\.example\.org\S* begins a tag that this check cannot read/)
+  named(faultsWith(text => after(text, '<someone@example.org>')), /begins a tag that this check cannot read/)
+
   // A link: to no file, to no heading of its file, to no heading of this file, out of the repository, and to a file of this repository by its address on GitHub.
   named(faultsWith(text => after(text, '[the plates](docs/no-such-page.md)')), /leads to docs\/no-such-page\.md, which is no file of the repository/)
   named(faultsWith(text => after(text, '[the plates](docs/plates.md#no-such-heading)')), /names the heading #no-such-heading, and docs\/plates\.md has no heading with that address/)
@@ -113,11 +141,22 @@ test('the check names a fault of each kind it says it finds', () => {
   named(faultsWith(text => after(text, '[out](../somewhere.md)')), /leads out of the repository/)
   named(faultsWith(text => after(text, '[a folder](src#top)')), /names a heading, and src is no Markdown file/)
   for (const address of ['https://github.com/navarog/wingsearch/blob/master/CONTRIBUTING.md', 'https://github.com/navarog/wingsearch/tree/master/i18n',
-    'https://raw.githubusercontent.com/navarog/wingsearch/master/docs/readme/card-and-plate.png', 'https://github.com/navarog/wingsearch#license'])
-    named(faultsWith(text => after(text, `[here](${address})`)), /is a file of this repository: write the link from this file/)
+    'https://raw.githubusercontent.com/navarog/wingsearch/master/docs/readme/card-and-plate.png', 'https://github.com/navarog/wingsearch#license',
+    'https://github.com/navarog/wingsearch?tab=readme-ov-file#license', 'https://www.github.com/navarog/wingsearch/blob/master/README.md'])
+    for (const written of [`[here](${address})`, `<a href="${address}">here</a>`, `<${address}>`, `It is at ${address}.`, `[the [whole] file](${address})`])
+      named(faultsWith(text => after(text, written)), /is a file of this repository: write the link from this file/)
+  // A link whose words hold brackets is a link, and its address is read; so is one whose address holds a pair of round brackets.
+  named(faultsWith(text => after(text, '[the [old] plates](docs/no-such-page.md)')), /leads to docs\/no-such-page\.md, which is no file of the repository/)
+  named(faultsWith(text => after(text, '[the plates](docs/no-such-page_(old).md)')), /leads to docs\/no-such-page_\(old\)\.md, which is no file of the repository/)
+  named(faultsWith(text => after(text, '[the plates](docs/100%.md)')), /leads to docs\/100%\.md, which is no file of the repository/)
   // And not a page of the repository on GitHub that is no file of it, nor another site.
   for (const address of ['https://github.com/navarog/wingsearch/issues', 'https://github.com/navarog/wingsearch/issues/new?template=bird-art.yml', 'https://navarog.github.io/wingsearch/'])
-    assert.deepEqual(checkFile(FRONT, after(front, `[there](${address})`), tree).faults, [], address)
+    for (const written of [`[there](${address})`, `<${address}>`, `It is at ${address}.`])
+      assert.deepEqual(checkFile(FRONT, after(front, written), tree).faults, [], written)
+  // Nor is plain text a fault: brackets that are no link, a "<" that begins no tag, a pair of round brackets in an address, a title, a listed tag inside a sentence.
+  for (const written of ['A [note] in brackets, [another][] and a count of 3<4, x < y.', '[A tit](https://en.wikipedia.org/wiki/Tit_(bird)) and [the plates](docs/plates.md "the fuller page").',
+    'Words <b>bold</b> and <sub>small</sub><br/>more, <a href="docs/plates.md">here</a>.', 'Words.\n\n---\n\nMore words.', '| a | b |\n| --- | --- |\n| 1 | 2 |'])
+    assert.deepEqual(checkFile(FRONT, after(front, written), tree).faults, [], written)
   // From a page one folder down, a link is read from that folder.
   const page = read('docs/plates.md')
   named(faultsWith(text => after(text, '[the README](README.md)'), 'docs/plates.md', page), /leads to docs\/README\.md, which is no file of the repository/)
@@ -132,13 +171,37 @@ test('the check names a fault of each kind it says it finds', () => {
   assert.ok(heading, 'the README has the part "Thanks"')
   named(faultsWith(text => after(text, '## Thanks')), /the heading "Thanks" stands a second time in this file/)
   named(faultsWith(text => after(text, '<h1 align="center">Wingsearch</h1>')), /the heading "Wingsearch" stands a second time in this file/)
-  // What is quoted as code is no markup: a tag in a code span and a fenced block are left alone.
-  assert.deepEqual(checkFile(FRONT, after(front, 'Write `<span class="x">` so.\n\n```html\n<script src="https://example.org/x.js"></script>\n## Thanks\n```'), tree).faults, [])
+  // And as a line of words with a line of = or - under it.
+  for (const under of ['------', '======', '-'])
+    named(faultsWith(text => after(text, `Thanks\n${under}`)), /the heading "Thanks" stands a second time in this file/)
+  // What is quoted as code is no markup: a tag, a picture and a list of references in a code span and in a fenced block are left alone.
+  assert.deepEqual(checkFile(FRONT, after(front, 'Write `<span class="x">` so, and `![a](b)`, and `[c]: d`.\n\n```html\n<script src="https://example.org/x.js"></script>\n![x](https://example.org/x.png)\n[c]: d\n## Thanks\n```'), tree).faults, [])
+  // Code is read in its plainest forms only: one backtick on either side of a span, three at the start of the first and of the last line of a block.
+  // Whatever else could be code is a fault, and is read as markup: a check that took for code what GitHub draws would pass a picture written there.
+  const REMOTE = `<img src="${BADGE}" alt="a badge" width="90">`
+  const seen = /the picture https:\/\/img\.example\.org\/badge\/build-passing-green is no file of this repository/
+  each(faultsWith(text => after(text, `Words \`\` a \`\` ${REMOTE} \`\` b \`\`.`)), [/2 backticks in a row/, /2 backticks in a row/, /2 backticks in a row/, /2 backticks in a row/, seen])
+  named(faultsWith(text => after(text, `Words \` that begin code\nwhich ends \` here ${REMOTE} \` and more.`)), /a backtick that opens code which does not end on its line/)
+  each(faultsWith(text => after(text, `Words \\\` ${REMOTE} \\\` more.`)), [/a backtick after a backslash/, /a backtick after a backslash/, seen])
+  named(faultsWith(text => after(text, `Words <b title="\`">bold</b> ${REMOTE} <b title="\`">bold</b>.`)).slice(0, 2), /a backtick inside a tag \(<b title="`">\)/, 2)
+  named(faultsWith(text => after(text, `~~~\n${REMOTE}\n~~~`)), /a block of code that is opened by "~~~"/)
+  named(faultsWith(text => after(text, `\`\`\`\`\n\`\`\`\n${REMOTE}\n\`\`\`\``)), /a block of code that is opened by "````"/)
+  named(faultsWith(text => after(text, `    \`\`\`\n${REMOTE}\n    \`\`\``)), /a block of code that is opened by "```": write three backticks at the line's start/)
+  named(faultsWith(text => after(text, '```\ncode')), /a block of code that does not end/)
+  // In a block of HTML nothing is code to GitHub, so a tag between backticks there is read as a tag; and a block of code straight after a line of HTML is read as that line is.
+  named(faultsWith(text => after(text, `<p align="center">\`${REMOTE}\`</p>`)), seen)
+  named(faultsWith(text => after(text, `- <p>\`${REMOTE}\`</p>`)), seen)
+  each(faultsWith(text => after(text, `<b>Words.</b>\n\`\`\`\ncode\n\n${REMOTE}\n\`\`\``)), [/a block of code straight after a line of HTML/, seen])
+  // A value that holds a ">" ends the tag for a check that reads to the first ">", and an attribute that stands twice has two values.
+  assert.match(faultsWith(text => after(text, `<img src="docs/readme/${name}" width="${width}" alt="a > b">`))[0], /a tag that this check cannot read to its end/)
+  named(faultsWith(text => after(text, `<img src="docs/readme/${name}" src="${BADGE}" alt="the site" width="${width}">`)), /<img> has the attribute src twice/)
 
   // The address of a heading, as GitHub makes it.
   assert.equal(anchor('What is counted'), 'what-is-counted')
   assert.equal(anchor('Proposing or correcting a bird\'s page'), 'proposing-or-correcting-a-birds-page')
   assert.deepEqual(headingsOf('# One\n\n## Two words\n\n## Two words\n\n```\n## Not one\n```\n').map(each => each.anchor), ['one', 'two-words', 'two-words-1'])
+  assert.deepEqual(headingsOf('## The `assets/` folder\n\n~~~\n## Not one\n```\n## Nor this\n~~~\n\n## The last\n').map(each => each.anchor), ['the-assets-folder', 'the-last'])
+  assert.deepEqual(headingsOf('One more\n========\n\nWords.\n\n---\n\n- an item\n---\n\n| a |\n|---|\n\nTwo more\n---\n').map(each => each.anchor), ['one-more', 'two-more'])
 })
 
 test('the account of the plates and the credits are one click from the README, and each page leads back', () => {
