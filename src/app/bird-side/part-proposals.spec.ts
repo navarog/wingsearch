@@ -4,6 +4,7 @@ import { provideHttpClientTesting } from '@angular/common/http/testing'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { of } from 'rxjs'
 import { CORRECT_TEMPLATE, correctPageUrl } from '../bird-page-forms/bird-page-forms'
+import { PART_SOURCE } from '../count-families'
 import { CountService } from '../count.service'
 import { englishText } from '../store/english-card'
 import { TranslatePipe } from '../translate.pipe'
@@ -222,6 +223,6 @@ describe('a part of a bird’s page that is not written', () => {
     // A source of the same part is still told, and so is a name of the row.
     press(host.querySelector('.src a'))
     press(host.querySelector('.sx-jump a'))
-    expect(used.calls.allArgs()).toEqual([['link-source'], ['bird-part-jump', 'lead']])
+    expect(used.calls.allArgs()).toEqual([['link-source', PART_SOURCE], ['bird-part-jump', 'lead']])
   })
 })
