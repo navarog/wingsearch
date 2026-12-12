@@ -1,0 +1,714 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Blue Jay",
+ "box": [
+  -2015.7,
+  -1244.6,
+  2016.1,
+  2016.1
+ ],
+ "by_step": [
+  6,
+  8,
+  8,
+  12,
+  40
+ ],
+ "card": 43,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -45,
+   -13,
+   164
+  ],
+  [
+   -43,
+   -13,
+   60
+  ],
+  [
+   -41,
+   -13,
+   242
+  ],
+  [
+   -39,
+   -13,
+   1
+  ],
+  [
+   -46,
+   -12,
+   10
+  ],
+  [
+   -44,
+   -12,
+   9219
+  ],
+  [
+   -42,
+   -12,
+   28719
+  ],
+  [
+   -40,
+   -12,
+   6233
+  ],
+  [
+   -38,
+   -12,
+   1247
+  ],
+  [
+   -36,
+   -12,
+   43
+  ],
+  [
+   -24,
+   -12,
+   1
+  ],
+  [
+   -45,
+   -11,
+   264
+  ],
+  [
+   -43,
+   -11,
+   4699
+  ],
+  [
+   -41,
+   -11,
+   126005
+  ],
+  [
+   -39,
+   -11,
+   26309
+  ],
+  [
+   -37,
+   -11,
+   18596
+  ],
+  [
+   -35,
+   -11,
+   13392
+  ],
+  [
+   -33,
+   -11,
+   250
+  ],
+  [
+   -31,
+   -11,
+   64
+  ],
+  [
+   -29,
+   -11,
+   7
+  ],
+  [
+   -27,
+   -11,
+   9
+  ],
+  [
+   -25,
+   -11,
+   1073
+  ],
+  [
+   -23,
+   -11,
+   1060
+  ],
+  [
+   -5,
+   -11,
+   5
+  ],
+  [
+   -46,
+   -10,
+   23
+  ],
+  [
+   -44,
+   -10,
+   1977
+  ],
+  [
+   -42,
+   -10,
+   28190
+  ],
+  [
+   -40,
+   -10,
+   7186
+  ],
+  [
+   -38,
+   -10,
+   12887
+  ],
+  [
+   -36,
+   -10,
+   139585
+  ],
+  [
+   -34,
+   -10,
+   212896
+  ],
+  [
+   -32,
+   -10,
+   88155
+  ],
+  [
+   -30,
+   -10,
+   112422
+  ],
+  [
+   -28,
+   -10,
+   456329
+  ],
+  [
+   -26,
+   -10,
+   186768
+  ],
+  [
+   -24,
+   -10,
+   48960
+  ],
+  [
+   -22,
+   -10,
+   34616
+  ],
+  [
+   -45,
+   -9,
+   367
+  ],
+  [
+   -43,
+   -9,
+   1607
+  ],
+  [
+   -41,
+   -9,
+   3947
+  ],
+  [
+   -39,
+   -9,
+   21125
+  ],
+  [
+   -37,
+   -9,
+   24148
+  ],
+  [
+   -35,
+   -9,
+   659641
+  ],
+  [
+   -33,
+   -9,
+   1582494
+  ],
+  [
+   -31,
+   -9,
+   2098061
+  ],
+  [
+   -29,
+   -9,
+   2306733
+  ],
+  [
+   -27,
+   -9,
+   2127438
+  ],
+  [
+   -25,
+   -9,
+   220327
+  ],
+  [
+   -23,
+   -9,
+   487
+  ],
+  [
+   -46,
+   -8,
+   69
+  ],
+  [
+   -44,
+   -8,
+   136
+  ],
+  [
+   -42,
+   -8,
+   15
+  ],
+  [
+   -40,
+   -8,
+   1185
+  ],
+  [
+   -38,
+   -8,
+   432211
+  ],
+  [
+   -36,
+   -8,
+   402973
+  ],
+  [
+   -34,
+   -8,
+   556562
+  ],
+  [
+   -32,
+   -8,
+   1143403
+  ],
+  [
+   -30,
+   -8,
+   2439832
+  ],
+  [
+   -28,
+   -8,
+   2578470
+  ],
+  [
+   -41,
+   -7,
+   4
+  ],
+  [
+   -39,
+   -7,
+   4641
+  ],
+  [
+   -37,
+   -7,
+   147602
+  ],
+  [
+   -35,
+   -7,
+   378330
+  ],
+  [
+   -33,
+   -7,
+   504657
+  ],
+  [
+   -31,
+   -7,
+   1298150
+  ],
+  [
+   -29,
+   -7,
+   401941
+  ],
+  [
+   -40,
+   -6,
+   41
+  ],
+  [
+   -38,
+   -6,
+   11997
+  ],
+  [
+   -36,
+   -6,
+   865942
+  ],
+  [
+   -34,
+   -6,
+   336661
+  ],
+  [
+   -32,
+   -6,
+   450203
+  ],
+  [
+   -30,
+   -6,
+   388699
+  ],
+  [
+   -37,
+   -5,
+   105
+  ],
+  [
+   -31,
+   -5,
+   686990
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "un-americas",
+ "hexagon_width": 60,
+ "hexagons": 74,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 4,
+ "keys": [
+  "32NKH"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Cyanocitta cristata"
+ ],
+ "records": 23644860,
+ "records_beyond": 0,
+ "records_left_out": 5,
+ "scientific": "Cyanocitta cristata",
+ "slug": "blue-jay",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    19100532
+   ],
+   [
+    "Canada",
+    3019997
+   ],
+   [
+    "Mexico",
+    34
+   ],
+   [
+    "United Kingdom",
+    2
+   ]
+  ],
+  "records": 23644860,
+  "sea": 1524295,
+  "states": [
+   [
+    "New York",
+    1871136
+   ],
+   [
+    "Pennsylvania",
+    1563219
+   ],
+   [
+    "Michigan",
+    1131230
+   ],
+   [
+    "Ohio",
+    1111790
+   ],
+   [
+    "Florida",
+    1076929
+   ],
+   [
+    "Texas",
+    1016099
+   ],
+   [
+    "Virginia",
+    921630
+   ],
+   [
+    "Wisconsin",
+    905019
+   ],
+   [
+    "Massachusetts",
+    825057
+   ],
+   [
+    "Illinois",
+    732307
+   ],
+   [
+    "New Jersey",
+    715478
+   ],
+   [
+    "North Carolina",
+    628486
+   ],
+   [
+    "Maryland",
+    525010
+   ],
+   [
+    "Minnesota",
+    514308
+   ],
+   [
+    "Georgia",
+    511669
+   ],
+   [
+    "Indiana",
+    451215
+   ],
+   [
+    "Tennessee",
+    415939
+   ],
+   [
+    "Colorado",
+    414732
+   ],
+   [
+    "Missouri",
+    405018
+   ],
+   [
+    "New Hampshire",
+    352715
+   ],
+   [
+    "Maine",
+    328630
+   ],
+   [
+    "Vermont",
+    302655
+   ],
+   [
+    "Connecticut",
+    289354
+   ],
+   [
+    "South Carolina",
+    257951
+   ],
+   [
+    "Kentucky",
+    235927
+   ],
+   [
+    "Kansas",
+    222587
+   ],
+   [
+    "Alabama",
+    214061
+   ],
+   [
+    "Louisiana",
+    205554
+   ],
+   [
+    "Arkansas",
+    182983
+   ],
+   [
+    "Iowa",
+    178060
+   ],
+   [
+    "Oklahoma",
+    137320
+   ],
+   [
+    "Nebraska",
+    114094
+   ],
+   [
+    "West Virginia",
+    96806
+   ],
+   [
+    "Mississippi",
+    70897
+   ],
+   [
+    "Delaware",
+    38416
+   ],
+   [
+    "South Dakota",
+    34330
+   ],
+   [
+    "North Dakota",
+    29134
+   ],
+   [
+    "Montana",
+    24679
+   ],
+   [
+    "Rhode Island",
+    23043
+   ],
+   [
+    "Wyoming",
+    13610
+   ],
+   [
+    "New Mexico",
+    5300
+   ],
+   [
+    "Idaho",
+    2522
+   ],
+   [
+    "Washington",
+    1889
+   ],
+   [
+    "Oregon",
+    886
+   ],
+   [
+    "Utah",
+    695
+   ],
+   [
+    "California",
+    144
+   ],
+   [
+    "Nevada",
+    14
+   ],
+   [
+    "Arizona",
+    5
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 74 hexagons hold 23,644,860 records. Most records lie in the United States of America (81%) and Canada (13%). In the United States of America most lie in New York, Pennsylvania and Michigan. 6% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 5 records in 4 hexagons. The picture shows: 169° E to 11° E, 88° N to 65° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 5 records in 4 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 660 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 5 records in 4 hexagons. A hexagon is about 660 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (81%) and Canada (13%). In the United States of America most lie in New York, Pennsylvania and Michigan. 6% lie at sea or on small islands the map does not name."
+ }
+}

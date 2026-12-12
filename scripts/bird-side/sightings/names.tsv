@@ -25,7 +25,7 @@ card_id	scientific_name	name	kind	asked	joined	region	source
 21	Icterus galbula	Icterus galbula	card	yes	yes		keys.tsv, the card's scientific name
 22	Tyto alba	Tyto alba	card	yes	to be confirmed		keys.tsv, the card's scientific name | waits for a person's yes: scripts/species/overrides.json says of this name "Tyto alba is now the Western Barn Owl of Europe and Africa, which does not occur in North America", and that the card's bird is the "American Barn Owl (Tyto furcata)"; GBIF's list of names of 9 Dec 2026 holds Tyto furcata beside this name
 22	Tyto alba	Strix alba	wikidata-alias	no	yes		Wikidata Q25317: English alias, revision 2567770650, read on 2026-12-05
-22	Tyto alba	Tyto furcata	ebird	no	to be confirmed		scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, a hand decision of that file) | in GBIF's list of names of 9 Dec 2026
+22	Tyto alba	Tyto furcata	ebird	follow-up	confirmed on 2026-12-10		scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, a hand decision of that file); confirmed by a person on 10 Dec 2026 | in GBIF's list of names of 9 Dec 2026
 23	Hirundo rustica	Hirundo rustica	card	yes	yes		keys.tsv, the card's scientific name
 24	Strix varia	Strix varia	card	yes	yes		keys.tsv, the card's scientific name
 25	Bucephala islandica	Bucephala islandica	card	yes	yes		keys.tsv, the card's scientific name
@@ -767,7 +767,7 @@ card_id	scientific_name	name	kind	asked	joined	region	source
 598	Icterus gularis	Icterus gularis	card	yes	yes		keys.tsv, the card's scientific name
 599	Chloroceryle amazona	Chloroceryle amazona	card	yes	yes		keys.tsv, the card's scientific name
 600	Nannopsittaca dachilleae	Nannopsittaca dachilleae	card	yes	yes		keys.tsv, the card's scientific name
-601	Phoenicopterus ruber	Phoenicopterus ruber	card	yes	yes		keys.tsv, the card's scientific name
+601	Phoenicopterus ruber	Phoenicopterus ruber	card	yes	to be confirmed		keys.tsv, the card's scientific name | waits for a person's yes: the look at the maps of the downloads of 9 Dec 2026 found hexagons of this name in Africa and Europe as well as in the Americas; keys.tsv has the flamingo of Africa and Europe as another card's bird (card 138, Phoenicopterus roseus), so the lines under this name would draw two cards' birds on one map
 602	Pluvialis dominica	Pluvialis dominica	card	yes	yes		keys.tsv, the card's scientific name
 602	Pluvialis dominica	Charadrius marmoratus	old-book	no	yes		printed for the bird in Audubon, The Birds of America, octavo edition (1840-44) (Internet Archive, birdsofamericafr05audu, leaf 351: "AMERICAN GOLDEN PLOVER. +CHARADRIUS MARMORATUS, Wagler. PLATE CCCXVI."); tied to the card's bird: Charadrius marmoratus is Charadrius dominicus in the British Museum's Catalogue of the Birds (vol. 24, 1896) (Internet Archive, catalogueofbirds24brit, leaf 211: "2. Charadrius dominions." and leaf 216: "Charadrius marnioratus, Wagl. Syst. Av., Charadrius, p. 70, sp. 42 (1827, ex Temm. MSS.) ; Audub. Orn. Biogr. v. p. 575 (1839) ; id. B. Amer. 8vo, v. p. 203, pi. 316 (1842)"); Charadrius dominicus is the card's bird by Wikidata Q216836 names Q106447096 as original combination (P1403), and this is that item's taxon name (P225); revision 2569138338, read on 2026-12-05; Q106447096 at revision 2533956857, read on 2026-12-05
 603	Rupicola peruvianus	Rupicola peruvianus	card	yes	yes		keys.tsv, the card's scientific name
@@ -902,7 +902,7 @@ card_id	scientific_name	name	kind	asked	joined	region	source
 706	Leptotila verreauxi	Leptotila verreauxi	card	yes	yes		keys.tsv, the card's scientific name
 707	Setophaga petechia	Setophaga petechia	card	yes	to be confirmed		keys.tsv, the card's scientific name | waits for a person's yes: scripts/species/overrides.json says of this name "Setophaga petechia is now the resident Mangrove Yellow Warbler", and that the card's bird is the "Northern Yellow Warbler (Setophaga aestiva)"; GBIF's list of names of 9 Dec 2026 holds Setophaga aestiva beside this name
 707	Setophaga petechia	Dendroica petechia	wikidata-synonym	no	yes		Wikidata Q21962227 names Q754042 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2576890798, read on 2026-12-05; Q754042 at revision 2569372530, read on 2026-12-05
-707	Setophaga petechia	Setophaga aestiva	ebird	no	to be confirmed		scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, a hand decision of that file) | in GBIF's list of names of 9 Dec 2026
+707	Setophaga petechia	Setophaga aestiva	ebird	follow-up	confirmed on 2026-12-10		scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, a hand decision of that file); confirmed by a person on 10 Dec 2026 | in GBIF's list of names of 9 Dec 2026
 708	Daptrius chimachima	Daptrius chimachima	card	yes	yes		keys.tsv, the card's scientific name
 708	Daptrius chimachima	Milvago chimachima	wikidata-taxon-name	follow-up	yes		Wikidata Q28484: taxon name (P225), revision 2569113095, read on 2026-12-05 | Wikidata Q28484: English alias, revision 2569113095, read on 2026-12-05 | in GBIF's list of names of 9 Dec 2026
 708	Daptrius chimachima	Milvago chimnachima	wikidata-alias	no	yes		Wikidata Q28484: English alias, revision 2569113095, read on 2026-12-05

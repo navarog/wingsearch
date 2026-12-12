@@ -37,7 +37,7 @@ const WIDEST: Framed[] = [
   { id: 459, name: 'Great Eared Nightjar', box: [73, 193, 355, 155], tall: 40 },
   { id: 229, name: 'Sprague\'s Pipit', box: [73, 192, 355, 157], tall: 40 },
 ]
-// The fourth widest, and an edited plate too: it was the widest, in the lowest frame too, until its
+// The fifth widest, and an edited plate too: it was the widest, in the lowest frame too, until its
 // painted scene was taken away. Its page is the one the tests of the two files open.
 const ROADRUNNER: Framed = { id: 140, name: 'Greater Roadrunner', box: [73, 189, 355, 163], tall: 42 }
 // The three narrowest. All are taller than the tallest frame, which is the last step under the

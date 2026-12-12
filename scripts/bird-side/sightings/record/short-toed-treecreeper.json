@@ -1,0 +1,779 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Short-Toed Treecreeper",
+ "box": [
+  -701.9,
+  -1146.3,
+  1594.1,
+  1594.1
+ ],
+ "by_step": [
+  17,
+  13,
+  22,
+  19,
+  25
+ ],
+ "card": 221,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   4,
+   -20,
+   2
+  ],
+  [
+   -1,
+   -19,
+   155
+  ],
+  [
+   1,
+   -19,
+   200
+  ],
+  [
+   3,
+   -19,
+   18
+  ],
+  [
+   5,
+   -19,
+   1
+  ],
+  [
+   -2,
+   -18,
+   2138
+  ],
+  [
+   0,
+   -18,
+   53904
+  ],
+  [
+   2,
+   -18,
+   3075
+  ],
+  [
+   4,
+   -18,
+   1086
+  ],
+  [
+   6,
+   -18,
+   6
+  ],
+  [
+   8,
+   -18,
+   3
+  ],
+  [
+   -7,
+   -17,
+   5
+  ],
+  [
+   -5,
+   -17,
+   55
+  ],
+  [
+   -3,
+   -17,
+   428398
+  ],
+  [
+   -1,
+   -17,
+   40278
+  ],
+  [
+   1,
+   -17,
+   22894
+  ],
+  [
+   3,
+   -17,
+   5972
+  ],
+  [
+   5,
+   -17,
+   2814
+  ],
+  [
+   7,
+   -17,
+   12
+  ],
+  [
+   -8,
+   -16,
+   2
+  ],
+  [
+   -6,
+   -16,
+   2382
+  ],
+  [
+   -4,
+   -16,
+   161886
+  ],
+  [
+   -2,
+   -16,
+   213362
+  ],
+  [
+   0,
+   -16,
+   22825
+  ],
+  [
+   2,
+   -16,
+   11828
+  ],
+  [
+   4,
+   -16,
+   6611
+  ],
+  [
+   6,
+   -16,
+   788
+  ],
+  [
+   8,
+   -16,
+   7
+  ],
+  [
+   -7,
+   -15,
+   18104
+  ],
+  [
+   -5,
+   -15,
+   77819
+  ],
+  [
+   -3,
+   -15,
+   76258
+  ],
+  [
+   -1,
+   -15,
+   90681
+  ],
+  [
+   1,
+   -15,
+   13450
+  ],
+  [
+   3,
+   -15,
+   3813
+  ],
+  [
+   5,
+   -15,
+   1977
+  ],
+  [
+   7,
+   -15,
+   3
+  ],
+  [
+   -10,
+   -14,
+   1060
+  ],
+  [
+   -8,
+   -14,
+   598
+  ],
+  [
+   -6,
+   -14,
+   25255
+  ],
+  [
+   -4,
+   -14,
+   52937
+  ],
+  [
+   -2,
+   -14,
+   68584
+  ],
+  [
+   0,
+   -14,
+   7001
+  ],
+  [
+   2,
+   -14,
+   3802
+  ],
+  [
+   4,
+   -14,
+   1601
+  ],
+  [
+   6,
+   -14,
+   62
+  ],
+  [
+   8,
+   -14,
+   105
+  ],
+  [
+   10,
+   -14,
+   7
+  ],
+  [
+   14,
+   -14,
+   207
+  ],
+  [
+   -11,
+   -13,
+   415
+  ],
+  [
+   -9,
+   -13,
+   52753
+  ],
+  [
+   -7,
+   -13,
+   66919
+  ],
+  [
+   -5,
+   -13,
+   85230
+  ],
+  [
+   -3,
+   -13,
+   32182
+  ],
+  [
+   -1,
+   -13,
+   331
+  ],
+  [
+   1,
+   -13,
+   9736
+  ],
+  [
+   3,
+   -13,
+   356
+  ],
+  [
+   5,
+   -13,
+   363
+  ],
+  [
+   7,
+   -13,
+   881
+  ],
+  [
+   9,
+   -13,
+   1854
+  ],
+  [
+   11,
+   -13,
+   90
+  ],
+  [
+   13,
+   -13,
+   96
+  ],
+  [
+   15,
+   -13,
+   563
+  ],
+  [
+   17,
+   -13,
+   6
+  ],
+  [
+   -10,
+   -12,
+   64623
+  ],
+  [
+   -8,
+   -12,
+   79743
+  ],
+  [
+   -6,
+   -12,
+   21088
+  ],
+  [
+   -4,
+   -12,
+   12
+  ],
+  [
+   2,
+   -12,
+   2114
+  ],
+  [
+   4,
+   -12,
+   602
+  ],
+  [
+   6,
+   -12,
+   1093
+  ],
+  [
+   8,
+   -12,
+   1821
+  ],
+  [
+   10,
+   -12,
+   818
+  ],
+  [
+   12,
+   -12,
+   80
+  ],
+  [
+   14,
+   -12,
+   53
+  ],
+  [
+   16,
+   -12,
+   2
+  ],
+  [
+   -9,
+   -11,
+   32143
+  ],
+  [
+   -7,
+   -11,
+   12990
+  ],
+  [
+   -5,
+   -11,
+   25
+  ],
+  [
+   -3,
+   -11,
+   413
+  ],
+  [
+   -1,
+   -11,
+   90
+  ],
+  [
+   1,
+   -11,
+   498
+  ],
+  [
+   3,
+   -11,
+   33
+  ],
+  [
+   5,
+   -11,
+   241
+  ],
+  [
+   7,
+   -11,
+   445
+  ],
+  [
+   9,
+   -11,
+   383
+  ],
+  [
+   11,
+   -11,
+   1609
+  ],
+  [
+   13,
+   -11,
+   75
+  ],
+  [
+   -10,
+   -10,
+   100
+  ],
+  [
+   -8,
+   -10,
+   817
+  ],
+  [
+   -6,
+   -10,
+   8
+  ],
+  [
+   -2,
+   -10,
+   2
+  ],
+  [
+   0,
+   -10,
+   2
+  ],
+  [
+   10,
+   -10,
+   3
+  ],
+  [
+   -11,
+   -9,
+   3
+  ],
+  [
+   -9,
+   -9,
+   477
+  ],
+  [
+   -7,
+   -9,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-con-africa-con-europe",
+ "hexagon_width": 40,
+ "hexagons": 96,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 4,
+ "keys": [
+  "69N9M"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Certhia brachydactyla"
+ ],
+ "records": 1898213,
+ "records_beyond": 0,
+ "records_left_out": 6,
+ "scientific": "Certhia brachydactyla",
+ "slug": "short-toed-treecreeper",
+ "where": {
+  "countries": [
+   [
+    "Netherlands (main part)",
+    500235
+   ],
+   [
+    "France (main part)",
+    365493
+   ],
+   [
+    "Spain (main part)",
+    269642
+   ],
+   [
+    "Germany",
+    220426
+   ],
+   [
+    "Belgium",
+    151343
+   ],
+   [
+    "Portugal (main part)",
+    91046
+   ],
+   [
+    "Switzerland",
+    67781
+   ],
+   [
+    "Denmark (main part)",
+    30055
+   ],
+   [
+    "Italy (main part)",
+    25413
+   ],
+   [
+    "Poland",
+    18168
+   ],
+   [
+    "Czech Republic",
+    8009
+   ],
+   [
+    "Austria",
+    6843
+   ],
+   [
+    "Turkey",
+    3395
+   ],
+   [
+    "Hungary",
+    3388
+   ],
+   [
+    "Sweden",
+    2910
+   ],
+   [
+    "Greece",
+    2763
+   ],
+   [
+    "Luxembourg",
+    2411
+   ],
+   [
+    "Croatia",
+    2067
+   ],
+   [
+    "Slovenia",
+    1879
+   ],
+   [
+    "Morocco",
+    1424
+   ],
+   [
+    "Cyprus",
+    1369
+   ],
+   [
+    "Bulgaria",
+    1115
+   ],
+   [
+    "Slovakia",
+    975
+   ],
+   [
+    "Serbia",
+    759
+   ],
+   [
+    "Georgia",
+    506
+   ],
+   [
+    "Algeria",
+    456
+   ],
+   [
+    "Sicily",
+    421
+   ],
+   [
+    "Russia",
+    226
+   ],
+   [
+    "Ukraine",
+    200
+   ],
+   [
+    "Romania",
+    133
+   ],
+   [
+    "Albania",
+    124
+   ],
+   [
+    "Bosnia and Herzegovina",
+    82
+   ],
+   [
+    "North Macedonia",
+    78
+   ],
+   [
+    "Tunisia",
+    60
+   ],
+   [
+    "Montenegro",
+    55
+   ],
+   [
+    "United Kingdom",
+    55
+   ],
+   [
+    "Lithuania",
+    7
+   ],
+   [
+    "Corsica",
+    2
+   ],
+   [
+    "Belarus",
+    1
+   ],
+   [
+    "Bornholm",
+    1
+   ],
+   [
+    "Latvia",
+    1
+   ]
+  ],
+  "records": 1898213,
+  "sea": 116896,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 96 hexagons hold 1,898,213 records. Most records lie in the Netherlands (main part) (26%), France (main part) (19%) and Spain (main part) (14%). 6% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 6 records in 4 hexagons. The picture shows: 59° W to 100° E, 84° N to 42° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 6 records in 4 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 420 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 6 records in 4 hexagons. A hexagon is about 420 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the Netherlands (main part) (26%), France (main part) (19%) and Spain (main part) (14%). 6% lie at sea or on small islands the map does not name."
+ }
+}

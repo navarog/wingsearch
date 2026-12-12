@@ -1,0 +1,850 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "White-Throated Dipper",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  15,
+  20,
+  28,
+  12,
+  16
+ ],
+ "card": 248,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   3,
+   -13,
+   85
+  ],
+  [
+   5,
+   -13,
+   92
+  ],
+  [
+   0,
+   -12,
+   709
+  ],
+  [
+   2,
+   -12,
+   4680
+  ],
+  [
+   4,
+   -12,
+   3806
+  ],
+  [
+   6,
+   -12,
+   122
+  ],
+  [
+   -1,
+   -11,
+   7688
+  ],
+  [
+   1,
+   -11,
+   16257
+  ],
+  [
+   3,
+   -11,
+   12589
+  ],
+  [
+   5,
+   -11,
+   2180
+  ],
+  [
+   9,
+   -11,
+   1
+  ],
+  [
+   11,
+   -11,
+   4
+  ],
+  [
+   13,
+   -11,
+   6
+  ],
+  [
+   -4,
+   -10,
+   488
+  ],
+  [
+   -2,
+   -10,
+   15941
+  ],
+  [
+   0,
+   -10,
+   68896
+  ],
+  [
+   2,
+   -10,
+   70623
+  ],
+  [
+   4,
+   -10,
+   10926
+  ],
+  [
+   6,
+   -10,
+   72
+  ],
+  [
+   8,
+   -10,
+   2
+  ],
+  [
+   10,
+   -10,
+   54
+  ],
+  [
+   12,
+   -10,
+   302
+  ],
+  [
+   -5,
+   -9,
+   2443
+  ],
+  [
+   -3,
+   -9,
+   27475
+  ],
+  [
+   -1,
+   -9,
+   31266
+  ],
+  [
+   1,
+   -9,
+   72905
+  ],
+  [
+   3,
+   -9,
+   433
+  ],
+  [
+   5,
+   -9,
+   2
+  ],
+  [
+   7,
+   -9,
+   48
+  ],
+  [
+   9,
+   -9,
+   7
+  ],
+  [
+   11,
+   -9,
+   231
+  ],
+  [
+   13,
+   -9,
+   240
+  ],
+  [
+   19,
+   -9,
+   114
+  ],
+  [
+   21,
+   -9,
+   61
+  ],
+  [
+   23,
+   -9,
+   1
+  ],
+  [
+   25,
+   -9,
+   1
+  ],
+  [
+   -6,
+   -8,
+   439
+  ],
+  [
+   -4,
+   -8,
+   21326
+  ],
+  [
+   -2,
+   -8,
+   21206
+  ],
+  [
+   0,
+   -8,
+   22791
+  ],
+  [
+   2,
+   -8,
+   9045
+  ],
+  [
+   4,
+   -8,
+   329
+  ],
+  [
+   12,
+   -8,
+   37
+  ],
+  [
+   14,
+   -8,
+   2
+  ],
+  [
+   18,
+   -8,
+   526
+  ],
+  [
+   20,
+   -8,
+   211
+  ],
+  [
+   22,
+   -8,
+   40
+  ],
+  [
+   24,
+   -8,
+   114
+  ],
+  [
+   26,
+   -8,
+   1
+  ],
+  [
+   -5,
+   -7,
+   4635
+  ],
+  [
+   -3,
+   -7,
+   23358
+  ],
+  [
+   -1,
+   -7,
+   93711
+  ],
+  [
+   1,
+   -7,
+   14453
+  ],
+  [
+   3,
+   -7,
+   3237
+  ],
+  [
+   5,
+   -7,
+   1
+  ],
+  [
+   7,
+   -7,
+   1095
+  ],
+  [
+   9,
+   -7,
+   947
+  ],
+  [
+   15,
+   -7,
+   30
+  ],
+  [
+   17,
+   -7,
+   524
+  ],
+  [
+   19,
+   -7,
+   80
+  ],
+  [
+   21,
+   -7,
+   16
+  ],
+  [
+   23,
+   -7,
+   2
+  ],
+  [
+   25,
+   -7,
+   1
+  ],
+  [
+   -4,
+   -6,
+   10277
+  ],
+  [
+   -2,
+   -6,
+   5207
+  ],
+  [
+   0,
+   -6,
+   589
+  ],
+  [
+   2,
+   -6,
+   998
+  ],
+  [
+   4,
+   -6,
+   1082
+  ],
+  [
+   6,
+   -6,
+   404
+  ],
+  [
+   8,
+   -6,
+   1743
+  ],
+  [
+   10,
+   -6,
+   567
+  ],
+  [
+   12,
+   -6,
+   22
+  ],
+  [
+   14,
+   -6,
+   74
+  ],
+  [
+   16,
+   -6,
+   294
+  ],
+  [
+   22,
+   -6,
+   170
+  ],
+  [
+   -5,
+   -5,
+   888
+  ],
+  [
+   -3,
+   -5,
+   2
+  ],
+  [
+   -1,
+   -5,
+   31
+  ],
+  [
+   5,
+   -5,
+   74
+  ],
+  [
+   7,
+   -5,
+   11
+  ],
+  [
+   9,
+   -5,
+   57
+  ],
+  [
+   11,
+   -5,
+   170
+  ],
+  [
+   15,
+   -5,
+   41
+  ],
+  [
+   17,
+   -5,
+   662
+  ],
+  [
+   21,
+   -5,
+   412
+  ],
+  [
+   23,
+   -5,
+   700
+  ],
+  [
+   -4,
+   -4,
+   1
+  ],
+  [
+   10,
+   -4,
+   15
+  ],
+  [
+   18,
+   -4,
+   51
+  ],
+  [
+   20,
+   -4,
+   594
+  ],
+  [
+   22,
+   -4,
+   108
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 91,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 3,
+ "keys": [
+  "VDPH"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Cinclus cinclus"
+ ],
+ "records": 594151,
+ "records_beyond": 0,
+ "records_left_out": 4,
+ "scientific": "Cinclus cinclus",
+ "slug": "white-throated-dipper",
+ "where": {
+  "countries": [
+   [
+    "Sweden",
+    167116
+   ],
+   [
+    "Norway (main part)",
+    73544
+   ],
+   [
+    "France (main part)",
+    54612
+   ],
+   [
+    "United Kingdom",
+    44639
+   ],
+   [
+    "Switzerland",
+    40274
+   ],
+   [
+    "Denmark (main part)",
+    29862
+   ],
+   [
+    "Spain (main part)",
+    28109
+   ],
+   [
+    "Germany",
+    27850
+   ],
+   [
+    "Italy (main part)",
+    15885
+   ],
+   [
+    "Finland",
+    14524
+   ],
+   [
+    "Austria",
+    10820
+   ],
+   [
+    "Netherlands (main part)",
+    10264
+   ],
+   [
+    "Russia",
+    5229
+   ],
+   [
+    "Poland",
+    4470
+   ],
+   [
+    "Ireland",
+    4104
+   ],
+   [
+    "Czech Republic",
+    4088
+   ],
+   [
+    "Portugal (main part)",
+    2563
+   ],
+   [
+    "Bulgaria",
+    2110
+   ],
+   [
+    "Estonia",
+    1920
+   ],
+   [
+    "Slovakia",
+    1681
+   ],
+   [
+    "People's Republic of China",
+    1626
+   ],
+   [
+    "Belgium",
+    1590
+   ],
+   [
+    "Luxembourg",
+    1535
+   ],
+   [
+    "Slovenia",
+    1503
+   ],
+   [
+    "Turkey",
+    1252
+   ],
+   [
+    "Romania",
+    1075
+   ],
+   [
+    "Morocco",
+    891
+   ],
+   [
+    "Georgia",
+    742
+   ],
+   [
+    "Iran",
+    724
+   ],
+   [
+    "Jammu and Kashmir",
+    647
+   ],
+   [
+    "Serbia",
+    638
+   ],
+   [
+    "Kyrgyzstan",
+    557
+   ],
+   [
+    "Corsica",
+    538
+   ],
+   [
+    "Greece",
+    498
+   ],
+   [
+    "Ukraine",
+    466
+   ],
+   [
+    "Armenia",
+    441
+   ],
+   [
+    "Bornholm",
+    420
+   ],
+   [
+    "Bosnia and Herzegovina",
+    329
+   ],
+   [
+    "Croatia",
+    312
+   ],
+   [
+    "Kazakhstan",
+    279
+   ],
+   [
+    "India",
+    235
+   ],
+   [
+    "Arunachal Pradesh",
+    183
+   ],
+   [
+    "Albania",
+    165
+   ],
+   [
+    "Azerbaijan",
+    156
+   ],
+   [
+    "Montenegro",
+    148
+   ],
+   [
+    "North Macedonia",
+    117
+   ],
+   [
+    "Lithuania",
+    93
+   ],
+   [
+    "Mongolia",
+    92
+   ],
+   [
+    "Bhutan",
+    88
+   ],
+   [
+    "Latvia",
+    69
+   ],
+   [
+    "Tajikistan",
+    68
+   ],
+   [
+    "Åland",
+    63
+   ],
+   [
+    "Belarus",
+    59
+   ],
+   [
+    "Hungary",
+    54
+   ],
+   [
+    "Nepal",
+    39
+   ],
+   [
+    "Algeria",
+    31
+   ],
+   [
+    "Uzbekistan",
+    29
+   ],
+   [
+    "Iraq",
+    19
+   ],
+   [
+    "Lebanon",
+    11
+   ],
+   [
+    "Pakistan",
+    11
+   ],
+   [
+    "Afghanistan",
+    3
+   ],
+   [
+    "Turkmenistan",
+    3
+   ],
+   [
+    "Aksai Chin",
+    1
+   ],
+   [
+    "Myanmar",
+    1
+   ],
+   [
+    "Sicily",
+    1
+   ]
+  ],
+  "records": 594151,
+  "sea": 32685,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 91 hexagons hold 594,151 records. Most records lie in Sweden (28%), Norway (main part) (12%) and France (main part) (9%). 6% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 4 records in 3 hexagons. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 4 records in 3 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 4 records in 3 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Sweden (28%), Norway (main part) (12%) and France (main part) (9%). 6% lie at sea or on small islands the map does not name."
+ }
+}

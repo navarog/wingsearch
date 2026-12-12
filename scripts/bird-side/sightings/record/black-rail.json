@@ -1,0 +1,397 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Black Rail",
+ "box": [
+  -2015.7,
+  -1244.6,
+  2016.1,
+  2016.1
+ ],
+ "by_step": [
+  23,
+  13,
+  6,
+  0,
+  0
+ ],
+ "card": 609,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -33,
+   -9,
+   4
+  ],
+  [
+   -44,
+   -8,
+   740
+  ],
+  [
+   -38,
+   -8,
+   28
+  ],
+  [
+   -36,
+   -8,
+   3
+  ],
+  [
+   -32,
+   -8,
+   1
+  ],
+  [
+   -30,
+   -8,
+   4
+  ],
+  [
+   -28,
+   -8,
+   16
+  ],
+  [
+   -41,
+   -7,
+   4
+  ],
+  [
+   -39,
+   -7,
+   2
+  ],
+  [
+   -37,
+   -7,
+   1
+  ],
+  [
+   -31,
+   -7,
+   4
+  ],
+  [
+   -29,
+   -7,
+   6
+  ],
+  [
+   -42,
+   -6,
+   97
+  ],
+  [
+   -36,
+   -6,
+   51
+  ],
+  [
+   -34,
+   -6,
+   14
+  ],
+  [
+   -32,
+   -6,
+   3
+  ],
+  [
+   -30,
+   -6,
+   12
+  ],
+  [
+   -37,
+   -5,
+   3
+  ],
+  [
+   -31,
+   -5,
+   5
+  ],
+  [
+   -29,
+   -5,
+   1
+  ],
+  [
+   -32,
+   -4,
+   20
+  ],
+  [
+   -30,
+   -4,
+   32
+  ],
+  [
+   -28,
+   -4,
+   1
+  ],
+  [
+   -26,
+   -4,
+   2
+  ],
+  [
+   -33,
+   -3,
+   65
+  ],
+  [
+   -31,
+   -3,
+   14
+  ],
+  [
+   -30,
+   -2,
+   1
+  ],
+  [
+   -29,
+   -1,
+   2
+  ],
+  [
+   -21,
+   -1,
+   66
+  ],
+  [
+   -20,
+   0,
+   28
+  ],
+  [
+   -19,
+   1,
+   47
+  ],
+  [
+   -30,
+   2,
+   369
+  ],
+  [
+   -28,
+   2,
+   5
+  ],
+  [
+   -20,
+   2,
+   1
+  ],
+  [
+   -29,
+   3,
+   9
+  ],
+  [
+   -27,
+   3,
+   7
+  ],
+  [
+   -28,
+   4,
+   9
+  ],
+  [
+   -26,
+   4,
+   6
+  ],
+  [
+   -27,
+   5,
+   319
+  ],
+  [
+   -28,
+   6,
+   190
+  ],
+  [
+   -27,
+   7,
+   655
+  ],
+  [
+   -28,
+   8,
+   165
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "un-americas",
+ "hexagon_width": 60,
+ "hexagons": 42,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "3SHXZ"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Laterallus jamaicensis"
+ ],
+ "records": 3012,
+ "records_beyond": 0,
+ "records_left_out": 7,
+ "scientific": "Laterallus jamaicensis",
+ "slug": "black-rail",
+ "where": {
+  "countries": [
+   [
+    "Chile (main part)",
+    1168
+   ],
+   [
+    "United States of America",
+    863
+   ],
+   [
+    "Peru",
+    353
+   ],
+   [
+    "Mexico",
+    75
+   ],
+   [
+    "French Guiana",
+    66
+   ],
+   [
+    "Brazil",
+    53
+   ],
+   [
+    "Guatemala",
+    32
+   ],
+   [
+    "Belize",
+    24
+   ],
+   [
+    "Cuba",
+    20
+   ],
+   [
+    "Honduras",
+    13
+   ],
+   [
+    "Colombia",
+    2
+   ],
+   [
+    "Nicaragua",
+    1
+   ],
+   [
+    "The Bahamas",
+    1
+   ]
+  ],
+  "records": 3012,
+  "sea": 341,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 42 hexagons hold 3,012 records. Most records lie in Chile (main part) (39%), the United States of America (29%) and Peru (12%). 11% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 7 records in 2 hexagons. The picture shows: 169° E to 11° E, 88° N to 65° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 7 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 660 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 7 records in 2 hexagons. A hexagon is about 660 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Chile (main part) (39%), the United States of America (29%) and Peru (12%). 11% lie at sea or on small islands the map does not name."
+ }
+}
