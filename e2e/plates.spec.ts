@@ -1838,10 +1838,28 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   await expect.poll(() => page.locator('.mat-expansion-panel-content-wrapper, .mat-expansion-panel-content')
     .evaluateAll(els => els.reduce((n, el) => n + el.getAnimations().length, 0))).toBe(0)
   await page.evaluate(() => window.scrollTo(0, 0))
+  // A card of the list is painted once it has been near the screen, and on a phone a visit begins
+  // with some of the first 18 far from it: of their nine rows five are near, with a card's name
+  // under each card. So the cards that still wait are brought near once, by a scroll to the
+  // eighteenth, and the page is put back to its top: the walk then has every card of the first 18
+  // that has a plate, at every size. The list takes its next cards at that scroll, under the
+  // first 18, which stay where they stood.
+  const waiting = () => page.locator('.card-grid .card-tile:nth-child(-n+18) .content-wrapper')
+    .evaluateAll(cards => cards.filter(card => !/\/cards\/birds/.test(card.getAttribute('style') ?? '')).length)
+  if (await waiting()) {
+    const tops = () => page.locator('.card-grid .card-tile:nth-child(-n+18)')
+      .evaluateAll(tiles => tiles.map(tile => Math.round(tile.getBoundingClientRect().top + scrollY)))
+    const stood = await tops()
+    await page.locator('.card-grid .card-tile:nth-child(18)').scrollIntoViewIfNeeded()
+    await expect.poll(waiting, 'cards of the first 18 that still wait for their picture').toBe(0)
+    await page.evaluate(() => window.scrollTo(0, 0))
+    await expect.poll(() => page.evaluate(() => scrollY)).toBe(0)
+    expect(await tops(), 'where the first 18 cards stand, after the scroll to the eighteenth and back').toEqual(stood)
+  }
   await expect(platesInGrid(page).first()).toBeVisible()
   await page.evaluate(() => document.fonts.ready)
-  // Of the first 18, which a visit begins with (the list may have grown on the way here), the cards
-  // that are painted with a plate: a card of the list is painted once it has been near the screen.
+  // Of the first 18, which a visit begins with (the list has grown on the way here where it was
+  // scrolled), the cards that are painted with a plate.
   const withPlate = page.locator('.card-grid .card-tile:nth-child(-n+18) mat-card')
     .filter({ has: page.locator('.content-wrapper[style*="birds-plates/"]') })
   const cards = await Promise.all((await withPlate.all()).map(async card => ({

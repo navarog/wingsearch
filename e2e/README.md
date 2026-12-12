@@ -2408,6 +2408,8 @@ the link to the scan's page and "Plate credits" under it,
 the list of credits that button opens with the links to the scans' pages in its first two rows,
 its first link to a licence's text and Close,
 and the link to the licence's text under the plate of the first of those cards whose scan is under a licence that asks for credit.
+A card of the list is painted once it has been near the screen, and on the phone a visit begins with some cards of the first page far from it.
+So the walk brings the cards that still wait near once, by a scroll to the eighteenth, and puts the page back to its top, where the first eighteen stand as they stood.
 For each part it asks the browser what a press would land on,
 at the part's middle,
 4px inside its left end,
