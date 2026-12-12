@@ -4,6 +4,7 @@ import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { RULES_PAGE } from '../src/app/store/rules-page'
 import { test, expect, searchBox, tiles, birdTile, openFilters, filtersOpen, showList, languageName, pickLanguage } from './fixtures'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
+import { group, rangeField, step, tile, tileState } from './filter-controls'
 import { QUESTION } from './count-lines'
 
 // The view in the address: the search text and every filter are kept in the query string, so a
@@ -21,8 +22,8 @@ const banner = (page: Page) => page.getByRole('region', { name: QUESTION })
 /** The address without the site's own start: `?nest=bowl`, `card/182?nest=bowl`, or nothing. */
 const address = (page: Page) => page.url().replace(/^.*\/wingsearch\//, '')
 
-/** The figures of the stats bar: bonus cards, hummingbirds, birds and the three habitats. */
-const figures = (page: Page) => page.locator('.stats-entry').allTextContents().then(all => all.map(text => text.trim()))
+/** The figures on the six tiles that count the list: birds, hummingbirds, bonus cards and the three habitats. */
+const figures = (page: Page) => page.locator('app-search .filters-form .stats-entry .tile-n').allTextContents().then(all => all.map(text => text.trim()))
 
 /** The names on the cards drawn so far, in the order they are drawn. */
 const names = (page: Page) => tiles(page).locator('.title').allTextContents().then(all => all.map(text => text.trim()))
@@ -30,14 +31,30 @@ const names = (page: Page) => tiles(page).locator('.title').allTextContents().th
 /** What a visitor would compare between two windows: the figures and the cards in order. */
 const list = async (page: Page) => ({ figures: await figures(page), names: await names(page) })
 
-// A button of the filter panel, by the name a screen reader gives it: "platform nest", "fish",
-// "brown power", "British Birds promo pack". In the rows of power colours and nests the first click
-// keeps the clicked value and takes the others away (filter-buttons.spec.ts); a food and a promo
+// A tile of the filters, by the words its name begins with: "platform nest", "fish", "brown power",
+// "British Birds promo pack". Among the power colours and the nests the first press keeps the
+// value that was pressed and takes the others away (filter-buttons.spec.ts); a food and a promo
 // pack are each a switch of their own.
-const toggle = (page: Page, name: string) => page.getByRole('button', { name, exact: true }).click()
-/** Drawn faint: a value that is out of the list, or a food that is not asked for. */
-const switchedOff = (page: Page, name: string) =>
-  page.getByRole('button', { name, exact: true }).evaluate(button => button.classList.contains('inactive'))
+const toggle = (page: Page, name: string) => tile(page, name).click()
+/** A tile that is on: a value that was picked, a food that is asked for, a pack that is in the list. */
+const on = async (page: Page, name: string) => await tileState(tile(page, name)) === 1
+/** The tiles of a group that are on, by their names' first words: none while the group shows everything. */
+const picked = (page: Page, of: 'nest' | 'power') => group(page, of).locator('button.tile[aria-pressed="true"]')
+  .evaluateAll(tiles => tiles.map(each => each.getAttribute('aria-label').replace(/, on$/, '')))
+/** The steps of the eggs that are pressed, by their numbers: none while every number is in the list. */
+const eggs = (page: Page) => group(page, 'eggs').locator('button.step')
+  .evaluateAll(steps => steps.flatMap((each, n) => each.getAttribute('aria-pressed') === 'true' ? [n] : []))
+
+/**
+ * An event of the site's own, sent while the address holds a view: a press on the search field,
+ * which tells Analytics "Main search" and changes nothing. A tile of the filters tells Analytics
+ * nothing, so the tests that waited for a filter's event wait for this one.
+ */
+async function ownEvent(told: Told, page: Page = told.page) {
+  const before = events(told).filter(name => name === 'Main search').length
+  await searchBox(page).click()
+  await expect.poll(() => events(told).filter(name => name === 'Main search').length, 'the search field\'s own event').toBe(before + 1)
+}
 
 /** The list has been drawn for the view the address names. */
 async function settled(page: Page, expected: string | RegExp) {
@@ -80,9 +97,8 @@ test('a filtered view survives a reload', async ({ page }) => {
   await openFilters(page)
   await toggle(page, 'platform nest')
   await toggle(page, 'fish')
-  await page.getByRole('slider', { name: 'Fewest eggs' }).focus()
-  await page.keyboard.press('ArrowRight')
-  await page.keyboard.press('ArrowRight')
+  // Two eggs or more: the steps from 2 up, each pressed by itself. A run of numbers is written as its two ends.
+  for (const n of [2, 3, 4, 5, 6]) await step(page, 'eggs', n).click()
   await settled(page, '?find=heron&food=fish&nest=platform&eggs=2-6')
   await showList(page)
   await expect(birdTile(page, 'Great Blue Heron')).toBeVisible()
@@ -98,10 +114,9 @@ test('a filtered view survives a reload', async ({ page }) => {
   // The form says what the list shows.
   await expect(searchBox(page)).toHaveValue('heron')
   await openFilters(page)
-  expect(await switchedOff(page, 'platform nest')).toBe(false)
-  expect(await switchedOff(page, 'bowl nest')).toBe(true)
-  expect(await switchedOff(page, 'fish')).toBe(false)
-  await expect(page.getByRole('slider', { name: 'Fewest eggs' })).toHaveAttribute('aria-valuenow', '2')
+  expect(await picked(page, 'nest')).toEqual(['platform nest'])
+  expect(await on(page, 'fish')).toBe(true)
+  expect(await eggs(page)).toEqual([2, 3, 4, 5, 6])
 })
 
 test('the address copied from one browser opens the same list in the same order in another', async ({ page, browser, baseURL }) => {
@@ -110,8 +125,8 @@ test('the address copied from one browser opens the same list in the same order 
   await toggle(page, 'wild nest')
   await toggle(page, 'brown power')
   await toggle(page, 'British Birds promo pack')
-  await page.getByRole('slider', { name: 'Most points' }).focus()
-  for (let i = 0; i < 4; i++) await page.keyboard.press('ArrowLeft')
+  // Five points at the most: a number typed into the field of the highest.
+  await rangeField(page, 'points', 'to').fill('5')
   await settled(page, '?power=brown&nest=wild&points=0-5&promo=asia,ca,europe,nz,us')
   const copied = page.url()
   const mine = await list(page)
@@ -144,25 +159,23 @@ test('Back undoes the last filter and Forward puts it back', async ({ page }) =>
   await page.goBack()
   await settled(page, '?nest=platform')
   await expect.poll(() => figures(page)).toEqual(first)
-  expect(await switchedOff(page, 'pink power')).toBe(false)
-  expect(await switchedOff(page, 'brown power')).toBe(false)
-  expect(await switchedOff(page, 'platform nest')).toBe(false)
-  expect(await switchedOff(page, 'bowl nest')).toBe(true)
+  // Every power colour is in the list again, so none is picked; the nest is.
+  await expect.poll(() => picked(page, 'power')).toEqual([])
+  expect(await picked(page, 'nest')).toEqual(['platform nest'])
 
   await page.goBack()
   await settled(page, '')
   await expect.poll(() => figures(page)).toEqual(everything)
-  expect(await switchedOff(page, 'bowl nest')).toBe(false)
+  await expect.poll(() => picked(page, 'nest')).toEqual([])
 
   await page.goForward()
   await page.goForward()
   await settled(page, '?power=pink&nest=platform')
   await expect.poll(() => figures(page)).toEqual(second)
-  expect(await switchedOff(page, 'pink power')).toBe(false)
-  expect(await switchedOff(page, 'brown power')).toBe(true)
+  await expect.poll(() => picked(page, 'power')).toEqual(['pink power'])
 })
 
-test('a search is one step back however many letters it has, and so is a slider however far it moves', async ({ page }) => {
+test('a search is one step back however many letters it has, and so is a typed range whichever of its two numbers is typed', async ({ page }) => {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
   const everything = await figures(page)
@@ -172,16 +185,18 @@ test('a search is one step back however many letters it has, and so is a slider 
   await showList(page)
   await expect(birdTile(page, OSPREY.name)).toBeVisible()
   await openFilters(page)
-  await page.getByRole('slider', { name: 'Fewest points' }).focus()
-  for (let i = 0; i < 3; i++) await page.keyboard.press('ArrowRight')
-  await page.getByRole('slider', { name: 'Most points' }).focus()
-  for (let i = 0; i < 2; i++) await page.keyboard.press('ArrowLeft')
+  // The lowest and the highest number of the points, typed one after the other, and the highest typed anew.
+  await rangeField(page, 'points', 'from').pressSequentially('3')
+  await settled(page, '?find=osprey&points=3-9')
+  await rangeField(page, 'points', 'to').pressSequentially('8')
+  await settled(page, '?find=osprey&points=3-8')
+  await rangeField(page, 'points', 'to').fill('7')
   await settled(page, '?find=osprey&points=3-7')
 
   await page.goBack()
   await settled(page, '?find=osprey')
-  await expect(page.getByRole('slider', { name: 'Fewest points' })).toHaveAttribute('aria-valuenow', '0')
-  await expect(page.getByRole('slider', { name: 'Most points' })).toHaveAttribute('aria-valuenow', '9')
+  await expect(rangeField(page, 'points', 'from')).toHaveValue('')
+  await expect(rangeField(page, 'points', 'to')).toHaveValue('')
 
   await page.goBack()
   await settled(page, '')
@@ -205,7 +220,7 @@ test('Back from the first view leaves the site', async ({ page }) => {
   // One step back for the one change made...
   await page.goBack()
   await settled(page, '')
-  expect(await switchedOff(page, 'bowl nest')).toBe(false)
+  await expect.poll(() => picked(page, 'nest')).toEqual([])
 
   // ...and the next one is out of the site, where the visitor came from.
   await page.goBack()
@@ -264,8 +279,7 @@ test('a link to a card with a view opens the card over the filtered list', async
   await settled(page, '?habitat=wetland&nest=platform')
   expect(await figures(page)).toEqual(behind)
   await openFilters(page)
-  expect(await switchedOff(page, 'platform nest')).toBe(false)
-  expect(await switchedOff(page, 'bowl nest')).toBe(true)
+  expect(await picked(page, 'nest')).toEqual(['platform nest'])
 })
 
 // GitHub Pages answers /card/<id> with the file card/<id>.html and status 200, and so does the
@@ -313,14 +327,19 @@ test('an address that is broken or half right shows what it can, without an erro
   await settled(page, '')
   expect(await list(page)).toEqual(everything)
 
-  // Half of it can: that half is shown, a number past the slider's end is held at the end, and a
-  // parameter that is not the view's is left alone.
+  // Half of it can: that half is shown, a number of eggs past the last step is held at that step,
+  // and a parameter that is not the view's is left alone. The points are numbers a visitor types,
+  // so a number that no card holds stands as it was written: it lists what 5 to 9 points list.
   await page.goto('./?nest=PLATFORM,burrow&eggs=9-2&points=5-77&utm_source=test&habitat=-forest')
-  await settled(page, '?utm_source=test&habitat=-forest&nest=platform&eggs=2-6&points=5-9')
+  await settled(page, '?utm_source=test&habitat=-forest&nest=platform&eggs=2-6&points=5-77')
+  const upTo77 = await figures(page)
   await openFilters(page)
-  await expect(page.getByRole('slider', { name: 'Fewest eggs' })).toHaveAttribute('aria-valuenow', '2')
-  await expect(page.getByRole('slider', { name: 'Most eggs' })).toHaveAttribute('aria-valuenow', '6')
-  await expect(page.getByRole('slider', { name: 'Most points' })).toHaveAttribute('aria-valuenow', '9')
+  expect(await eggs(page)).toEqual([2, 3, 4, 5, 6])
+  await expect(rangeField(page, 'points', 'from')).toHaveValue('5')
+  await expect(rangeField(page, 'points', 'to')).toHaveValue('77')
+  await page.goto('./?nest=platform&eggs=2-6&points=5-9&habitat=-forest')
+  await settled(page, '?habitat=-forest&nest=platform&eggs=2-6&points=5-9')
+  expect(await figures(page), 'the list of 5 to 9 points').toEqual(upTo77)
 
   // `q` is not the view's: the search text is `find`. It is left as it was written and searches nothing.
   await page.goto('./?q=osprey&nest=platform')
@@ -602,7 +621,7 @@ test.describe('what Analytics is told', () => {
       await openFilters(told.page)
       await toggle(told.page, 'platform nest')
       await settled(told.page, '?find=osprey&food=fish&nest=platform')
-      await expect.poll(() => events(told)).toContain('Toggle nest')
+      await ownEvent(told)
       await showList(told.page)
       await birdTile(told.page, OSPREY.name).locator('mat-card').click()
       await settled(told.page, `card/${OSPREY.id}?find=osprey&food=fish&nest=platform`)
@@ -626,7 +645,8 @@ test.describe('what Analytics is told', () => {
       await settled(told.page, '?find=osprey&food=fish&nest=platform#top')
       await openFilters(told.page)
       await toggle(told.page, 'ground nest')
-      await expect.poll(() => events(told).filter(name => name === 'Toggle nest').length).toBe(2)
+      await settled(told.page, '?find=osprey&food=fish&nest=ground,platform#top')
+      await ownEvent(told)
 
       expectNoView(told)
       for (const hit of told.hits) expect(new URL(hit.get('dl')).search, `${hit.get('en')}: the page address`).toBe('')
@@ -636,7 +656,7 @@ test.describe('what Analytics is told', () => {
       // and the fragment end at the site.
       expect(heard(told.hits)).toEqual([`bfcache ${new URL(baseURL).origin}/wingsearch/`])
       // The address each event was sent from is the one it would have had before: the list's.
-      expect(told.hits.filter(hit => hit.get('en') === 'Toggle nest').map(hit => hit.get('dl'))).toEqual([site, site])
+      expect(told.hits.filter(hit => hit.get('en') === 'Main search').map(hit => hit.get('dl'))).toEqual([site, site])
       await speaks(told, baseURL)
       await leave(told)
     })
@@ -672,8 +692,9 @@ test.describe('what Analytics is told', () => {
     await expect(dialog(told.page)).toHaveCount(0)
     await openFilters(told.page)
     await toggle(told.page, 'brown power')
-    await expect.poll(() => events(told)).toContain('Toggle power')
-    expect(told.hits.find(hit => hit.get('en') === 'Toggle power').get('dl')).toBe(site)
+    await settled(told.page, '?find=osprey&habitat=wetland&power=brown')
+    await ownEvent(told)
+    expect(told.hits.find(hit => hit.get('en') === 'Main search').get('dl')).toBe(site)
     // A reload: the stand-in starts again, on the filtered list this time (the Osprey is still in
     // it: its power is brown).
     await told.page.reload()
@@ -718,7 +739,7 @@ test.describe('what Analytics is told', () => {
       await dialog(tab).getByRole('button', { name: 'Close', exact: true }).click()
       await openFilters(tab)
       await toggle(tab, 'bowl nest')
-      await expect.poll(() => events(told)).toContain('Toggle nest')
+      await ownEvent(told, tab)
 
       expectNoView(told)
       expect(heard(told.hits), 'changes of the address the stand-in heard of by itself').toEqual([])
@@ -760,10 +781,10 @@ test.describe('what Analytics is told', () => {
     await expect(wetland).toHaveCount(0)
     await settled(told.page, `${SENTENCE_FIND}&plain=wetland`)
     await openFilters(told.page)
-    // The first click in the nests' row keeps the nest that was clicked: the ground nest, which Common Teal has.
+    // The first press among the nests keeps the nest that was pressed: the ground nest, which Common Teal has.
     await toggle(told.page, 'ground nest')
     await settled(told.page, `${SENTENCE_FIND}&plain=wetland&nest=ground`)
-    await expect.poll(() => events(told)).toContain('Toggle nest')
+    await ownEvent(told)
 
     // A card, Back and Forward across the removed chip, a page shown again, a reload.
     await showList(told.page)
@@ -1179,7 +1200,7 @@ test.describe('what Analytics is told', () => {
         await closeCard(tab)
         await openFilters(tab)
         await toggle(tab, 'fish')
-        await expect.poll(() => events(told)).toContain('Toggle food')
+        await ownEvent(told, tab)
 
         expectNoQuestion(told)
         expect(heard(told.hits), 'changes of the address the stand-in heard of by itself').toEqual([])

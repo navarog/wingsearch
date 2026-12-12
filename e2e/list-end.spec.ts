@@ -2,6 +2,7 @@ import { Page } from '@playwright/test'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 import { test, expect, closeFilters, openFilters, searchBox, tiles } from './fixtures'
 import { events, leave, visitor } from './analytics-stand-in'
+import { tile } from './filter-controls'
 
 // The list's end. The list shows 18 cards and takes 18 more when a visitor comes near the page's
 // end. One arrival at the end is one page of cards, whatever the window's height and the footer's:
@@ -351,10 +352,17 @@ for (const { width, height, depth } of [{ width: 1280, height: 800, depth: 2400 
     await downTheList(page, depth)
     const all = await said(page)
 
-    const brown = page.locator('app-search aside.filters').getByRole('button', { name: 'brown power', exact: true })
+    // The tile of the brown powers, by the words its name begins with: once it is pressed its name says that it is on.
+    const brown = tile(page, 'brown power')
     const beside = width >= FILTERS_BESIDE
+    // Beside the list the filters scroll by themselves, and the power colours stand some way down
+    // them: the tile is brought into the window first, as a visitor scrolls the filters to it, and
+    // where it then stands is where it is pressed.
+    if (beside) await brown.scrollIntoViewIfNeeded()
+    const down = await page.evaluate(() => window.scrollY)
     const pressedAt = beside ? await brown.boundingBox() : null
     if (beside) {
+      expect(down, 'the page stands where it stood: the filters scrolled, not the page').toBe(depth)
       await brown.click()
     } else {
       // On a phone the way to the filters from down the list is the button of the search row.

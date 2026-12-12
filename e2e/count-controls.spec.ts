@@ -43,9 +43,11 @@ const WORD = 'zzyzxq'
 // foot that shows the list again, and the walk hides them at its end.
 const PANEL = (phone: boolean) => [
   'search-typed', 'search-cleared', ...(phone ? [] : ['filters-hidden']), 'filters-opened',
-  'bonus-filter', 'filter-power', 'filter-food', 'filter-nest', 'filter-beak', 'filter-packs', 'filter-eggs',
-  'filter-points', 'filter-wingspan', 'filter-food-cost', 'filter-rulings', 'filter-card-kinds', 'filter-habitats', 'language-opened',
-  'filter-expansions', 'filter-reset', ...(phone ? ['filters-show-cards', 'filters-hidden'] : []),
+  'bonus-filter', 'filter-power', 'filter-food', 'filter-nest', 'filter-beak', 'filter-packs', 'filter-eggs', 'filter-food-cost',
+  'filter-points', 'filter-wingspan', 'filter-rulings', 'filter-card-kinds', 'filter-habitats', 'language-opened',
+  // A chip of what is set stands in the row with the count, which is not drawn while the filters
+  // stand in the list's place: there the walk shows the list before it presses a chip.
+  'filter-expansions', ...(phone ? ['filters-show-cards'] : []), 'filter-chip', 'filter-reset', ...(phone ? ['filters-hidden'] : []),
 ]
 // The list is loaded three times, once for each kind of card; the source of a ruling is pressed after the first and the third,
 // and after the first a link to a card under a ruling. The link to the rules question page is on the list, and is pressed,
@@ -76,10 +78,14 @@ const whichSince = (told: Counted) => {
   return all.slice(all.lastIndexOf('/') + 1).filter(name => isMember(name) && !isCard(name) && !isLanguage(name) && !isMet(name))
 }
 
+/** A pill under a typed range, by its own label: two numbers of the pill's range, or one after "up to" or "over". */
+const PILL = /^filter-(points|wingspan)-([0-9]+-[0-9]+|up-to-[0-9]+|over-[0-9]+)$/
+
 /**
  * Every request to the counter is a POST without a body, a cookie or a referrer, and a name of
  * use stands alone in it: a control's or a screen's fixed name, small letters and hyphens, or
- * after such a name which one it was, where a digit stands only in the number of a card.
+ * after such a name which one it was, where a digit stands only in the number of a card and in
+ * the fixed label of a pill under a typed range, which names the pill's own range.
  */
 async function expectOnlyNames(told: Counted) {
   // A request is in `arrived` the moment it comes and in `counts` once its headers are read: the newest may be between the two.
@@ -97,6 +103,7 @@ async function expectOnlyNames(told: Counted) {
     expect(count.fields, count.url).toEqual({ p: name, e: 'true', b: '153' })
     if (!isMember(name)) expect(name, 'a fixed name is small letters and hyphens').toMatch(/^[a-z]+(-[a-z]+)+$/)
     else if (isCard(name) || name.startsWith('bonus-filter-')) expect(name, 'a card by its number').toMatch(/^[a-z]+(-[a-z]+)+-[1-9][0-9]*$/)
+    else if (PILL.test(name)) expect(isMember(name), `${name} is a pill the site has`).toBe(true)
     else expect(name, 'which one it was is small letters and hyphens').toMatch(/^[a-z]+(-[a-z]+)+$/)
   }
 }
@@ -946,8 +953,8 @@ test.describe('a finger', () => {
     await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'true')
     await expect(filtersFrame(page)).toBeVisible()
     await tile(page, 'wetland birds').tap()
-    await page.getByRole('button', { name: 'seed', exact: true }).tap()
-    await page.getByRole('button', { name: 'seed', exact: true }).tap()
+    await tile(page, 'seed').tap()
+    await tile(page, 'seed').tap()
     await filtersButton(page).tap()
     await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'false')
     await expect(tiles(page).first()).toBeVisible()

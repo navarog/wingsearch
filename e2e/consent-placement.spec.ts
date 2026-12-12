@@ -15,14 +15,15 @@ import { QUESTION } from './count-lines'
 const banner = (page: Page) => page.getByRole('region', { name: QUESTION })
 
 /**
- * Everything in the filters a player can tap: the toggles (`.pointer`), the text and select fields,
- * the slider handles and the buttons, the language picker's among the filters among them. A
- * text field counts as its whole form field, because a tap on its floating label is a tap on the
- * field. Before them the search field, and the buttons of the search row and of the row under it.
+ * Everything in the filters a player can tap: the buttons (the tiles, the steps, the pills under
+ * a typed range, the switches, the language picker's and the foot's among them), the fields of
+ * the typed ranges, and the text and select fields. A text field of Material's counts as its whole
+ * form field, because a tap on its floating label is a tap on the field. Before them the search
+ * field, and the buttons of the search row and of the row under it, the chips of what is set among them.
  */
 const CONTROLS = [
   'app-search .fieldrow input', 'app-search .fieldrow button', 'app-search .found button',
-  ...['.pointer', 'mat-form-field', '.ngx-slider-pointer', 'button'].map(s => `app-search aside.filters ${s}`),
+  ...['mat-form-field', '.rng-fields input', 'button'].map(s => `app-search aside.filters ${s}`),
 ].join(', ')
 
 interface Miss { control: string, x: number, y: number, hit: string }

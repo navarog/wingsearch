@@ -2,6 +2,7 @@ import { Locator, Page } from '@playwright/test'
 import {
   test, expect, expectPath, searchBox, openFilters, showList, filtersButton, filtersFrame, filtersOpen, tiles, languageButton,
 } from './fixtures'
+import { group, rangeField, tile } from './filter-controls'
 
 // A player using only the keyboard can reach every card tile with Tab. Enter and Space have to
 // open it, the dialog has to take the focus and be named after the card, and closing it has to
@@ -98,7 +99,7 @@ test('the focused tile shows a focus ring, and a clicked one does not', async ({
 })
 
 // Soft assertions, so a run on a build without the names reports each missing one, not the first.
-test('the filters name their icons, the bonus card field and the sliders', async ({ page }) => {
+test('the filters name their pictures, the bonus card field, the steps and the fields of the typed ranges', async ({ page }) => {
   await page.goto('./')
   await openFilters(page)
   const panel = filtersFrame(page)
@@ -112,17 +113,26 @@ test('the filters name their icons, the bonus card field and the sliders', async
   const language = languageButton(page)
   await expect.soft(language).toHaveAccessibleName('Language: English')
   await expect.soft(language.locator('img')).toHaveAttribute('alt', '')
-  const expansions = page.getByRole('combobox', { name: 'Expansions' })
-  for (const name of ['Base game', 'European expansion', 'Oceania expansion', 'Asia', 'Americas expansion'])
-    await expect.soft(expansions.getByRole('img', { name, exact: true })).toBeVisible()
+  // The expansions are tiles: each a button named by its set, which says that it is on. Its picture
+  // stands beside its word, so the picture is decoration.
+  for (const name of ['Base game', 'European expansion', 'Oceania expansion', 'Asia', 'Americas expansion']) {
+    await expect.soft(tile(page, name)).toHaveAccessibleName(`${name}, on`)
+    await expect.soft(tile(page, name).locator('img')).toHaveAttribute('alt', '')
+  }
 
   await expect.soft(page.getByRole('combobox', { name: 'Search birds by applicable bonus cards' })).toBeVisible()
 
-  const sliders = await panel.getByRole('slider').evaluateAll(els => els.map(el => el.getAttribute('aria-label')))
-  expect.soft(sliders).toEqual([
-    'Fewest eggs', 'Most eggs', 'Fewest points', 'Most points',
-    'Smallest wingspan', 'Largest wingspan', 'Lowest food cost', 'Highest food cost',
-  ])
+  // A step of the eggs and of the food cost is a button named by its number and what it counts.
+  const steps = (of: 'eggs' | 'cost') => group(page, of).getByRole('button').evaluateAll(els => els.map(el => el.getAttribute('aria-label')))
+  expect.soft(await steps('eggs')).toEqual(['0 eggs', '1 egg', '2 eggs', '3 eggs', '4 eggs', '5 eggs', '6 eggs'])
+  expect.soft(await steps('cost')).toEqual(['food cost 0', 'food cost 1', 'food cost 2', 'food cost 3'])
+  // The two fields of a typed range are named by their labels, inside a group named by its heading.
+  for (const [of, heading] of [['points', 'Points'], ['wingspan', 'Wingspan']] as const) {
+    await expect.soft(group(page, of)).toHaveAccessibleName(heading)
+    await expect.soft(rangeField(page, of, 'from')).toHaveAccessibleName('From')
+    await expect.soft(rangeField(page, of, 'to')).toHaveAccessibleName('To')
+  }
+  expect.soft(await panel.getByRole('slider').count(), 'sliders among the filters').toBe(0)
 
   // The open picker: a dialog with a name, the keyboard in its named search field, and each
   // language a button named by its own name and its English one. Each flag is beside its

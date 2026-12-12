@@ -950,8 +950,9 @@ test('the families of this file and of count-controls.spec.ts are the families o
     'bonus-filter', 'bird-part-jump', 'bird-part-box', 'search-typed', 'view-card-bird', 'view-card-hummingbird', 'view-card-bonus',
     'language-shown',
   ]
+  // The pills under the two typed ranges are count-controls.spec.ts's, which presses every one of them.
   // The frame of a bird's two maps is count-controls.spec.ts's, with a made-up map: no test of this file turns the frame of a bird of the build.
   // The families that came with the links, the picker, Birdle's buttons and what a page meets are count-met.spec.ts's.
-  expect(sorted([...here, 'bird-map-switched', ...MORE_FAMILIES, ...FAMILIES_NOT_ON_THE_SITE])).toEqual(sorted(FAMILIES))
+  expect(sorted([...here, 'filter-points', 'filter-wingspan', 'bird-map-switched', ...MORE_FAMILIES, ...FAMILIES_NOT_ON_THE_SITE])).toEqual(sorted(FAMILIES))
   expect(ANATOMIST).toBe(BONUS[0].id)
 })

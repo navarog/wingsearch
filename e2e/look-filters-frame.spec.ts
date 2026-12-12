@@ -46,9 +46,9 @@ type Box = { x: number, y: number, width: number, height: number }
 const apart = (a: Box, b: Box) =>
   Math.min(a.x + a.width, b.x + b.width) - Math.max(a.x, b.x) <= 0.5 || Math.min(a.y + a.height, b.y + b.height) - Math.max(a.y, b.y) <= 0.5
 
-/** The cards the list holds, by the six counts at the head of the form: bonus cards, hummingbirds and birds. */
-const counts = (page: Page) => page.locator('app-stats .stats-entry').allTextContents()
-  .then(all => all.slice(0, 3).reduce((sum, text) => sum + Number(text.trim()), 0))
+/** The cards the list holds, by the numbers on the three tiles of the kinds of card at the head of the form: birds, hummingbirds and bonus cards. */
+const counts = (page: Page) => page.locator('app-search .filters-form section.fgroup[aria-labelledby="fg-kind"] .stats-entry .tile-n').allTextContents()
+  .then(all => all.reduce((sum, text) => sum + Number(text.trim()), 0))
 const said = (cards: number) => cards === 1 ? '1 card' : `${cards} cards`
 
 const rgbOf = (colour: string) => /rgba?\(([^)]+)\)/.exec(colour)[1].split(/[\s,/]+/).slice(0, 3).map(Number)
@@ -223,9 +223,14 @@ test.describe('for a visitor who has answered the cookie question', () => {
   test('the row under the search row holds the button that shows and hides the filters, the count of cards as the page\'s one heading, and Reset', async ({ page }) => {
     await open(page)
     await expect(tiles(page)).toHaveCount(18)
-    // Three things and no box between them: what is set will stand after the heading.
-    expect(await found(page).evaluate(row => Array.from(row.children, child => `${child.tagName.toLowerCase()}.${child.classList[child.classList.length - 1]}`)))
-      .toEqual(['button.filters-toggle', 'h1.count', 'button.row-reset'])
+    // Three things, and after them what is set: the chips' own element, which draws nothing while nothing is set.
+    const children = await found(page).evaluate(row => Array.from(row.children, child => `${child.tagName.toLowerCase()}.${child.classList[child.classList.length - 1] ?? ''}`))
+    expect(children.slice(0, 3)).toEqual(['button.filters-toggle', 'h1.count', 'button.row-reset'])
+    expect(children).toHaveLength(4)
+    expect(children[3]).toMatch(/^app-filter-chips\.(in-row)?$/)
+    const chips = found(page).locator('app-filter-chips')
+    expect(await chips.evaluate(place => place.children.length), 'what the chips\' place holds while nothing is set').toBe(0)
+    expect((await chips.boundingBox())?.height ?? 0, 'how tall the chips\' place is while nothing is set').toBe(0)
     await expect(heading(page)).toHaveCount(1)
     const everything = await counts(page)
     expect(everything, 'cards in the whole list').toBeGreaterThan(700)
@@ -387,8 +392,10 @@ test.describe('for a visitor who has answered the cookie question', () => {
     // the window's lower edge there.
     let own = await at()
     expect(own.left, 'how far the filters scroll by themselves').toBeGreaterThan(1)
+    // As many notches as the filters are tall: the form is some screens long.
+    const most = Math.ceil(own.left / 100) + 4
     let now = await notch()
-    for (let notches = 0; notches < 12 && now.page === 0 && now.own > own.own; notches++) [own, now] = [now, await notch()]
+    for (let notches = 0; notches < most && now.page === 0 && now.own > own.own; notches++) [own, now] = [now, await notch()]
     if (now.page === 0) own = now
     expect(own.page, 'where the page stands while the filters scroll').toBe(0)
     expect(own.left, 'what is left of the filters\' own scroll when the wheel goes on').toBeLessThanOrEqual(1)
@@ -497,7 +504,8 @@ test.describe('for a visitor who has answered the cookie question', () => {
     await page.keyboard.press('Space')
     await expect(filtersFrame(page)).toBeVisible()
     await drawn(page)
-    const sets = filtersFrame(page).getByRole('combobox', { name: 'Expansions' })
+    // The list of "Bird display": the form's one field that opens a list of options.
+    const sets = filtersFrame(page).getByRole('combobox', { name: 'Bird display' })
     await expect(sets).toHaveCount(1)
     await sets.focus()
     await page.keyboard.press('Enter')

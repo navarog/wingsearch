@@ -3,6 +3,7 @@ import { join } from 'node:path'
 import { Locator } from '@playwright/test'
 import { test, expect, tiles, birdTile, searchBox, openFilters, pickLanguage } from './fixtures'
 import { QUESTION } from './count-lines'
+import { tile } from './filter-controls'
 
 // The languages, in a browser. The page says which language it is shown in (`<html lang>` and
 // `<html dir>`), and what is English inside another language says so of itself. A link and a cookie
@@ -105,22 +106,23 @@ test('a name is set in the capitals of the language it is in', async ({ page, co
   await expect.poll(drawn).toBe('AMAZON KINGFISHER')
 })
 
-test('an English word under a slider keeps English capitals on the Turkish site', async ({ page, context, baseURL }) => {
-  // The two ends of the wingspan slider are words set in capitals, and the Turkish file has a word
-  // for neither. The slider draws them as plain text, which cannot say it is English, so capitals
-  // made by the stylesheet followed the page's language: `MİN`.
+test('an English word under a tile of the filters keeps an English capital on the Turkish site', async ({ page, context, baseURL }) => {
+  // The word under a tile is a row of the sheets in small letters, and the stylesheet makes its
+  // first letter a capital. The Turkish file has no word for "invertebrate". A capital made by the
+  // stylesheet follows the language a text says it is in, so a word that did not say that it is
+  // English would begin with the Turkish capital of its letter: `İnvertebrate`.
   await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: 'tr', url: baseURL }])
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
   await expect(page.locator('html')).toHaveAttribute('lang', 'tr')
   await openFilters(page)
 
-  const slider = page.locator('ngx-slider').filter({ has: page.getByRole('slider', { name: 'Smallest wingspan' }) })
-  const ticks = slider.locator('.ngx-slider-tick-value')
-  await expect(ticks.first()).toBeVisible()
-  const drawn = (tick: Locator) => tick.evaluate((el: HTMLElement) => el.innerText.trim())
-  expect(await drawn(ticks.first())).toBe('MIN')
-  expect(await drawn(ticks.last())).toBe('MAX')
-  // The numbers between them are as they were.
-  expect(await drawn(ticks.nth(1))).toMatch(/^\d+$/)
+  const word = tile(page, 'invertebrate').locator('.tile-name')
+  await expect(word).toBeVisible()
+  await expect(word).toHaveAttribute('lang', 'en')
+  await expect(word).toHaveAttribute('dir', 'ltr')
+  const drawn = (text: Locator) => text.evaluate((el: HTMLElement) => el.innerText.trim())
+  expect(await drawn(word)).toBe('Invertebrate')
+  // The numbers beside the words are as they were: the steps of the eggs say 0 to 6.
+  expect(await page.locator('app-search section.fgroup[aria-labelledby="fg-eggs"] .step-n').allInnerTexts()).toEqual(['0', '1', '2', '3', '4', '5', '6'])
 })

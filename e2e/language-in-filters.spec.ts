@@ -91,19 +91,26 @@ test('the search row holds the search field, the row under it the filters\' butt
   await searchBox(page).fill('')
   await expect.poll(() => controls(SEARCH)).toEqual(['Search birds and bonus cards'])
 
-  // The picker: after the beaks, before the expansions, inside the filters.
+  // The picker: in a group of its own inside the filters, named by its heading, after the group of
+  // the bonus cards and before the expansions.
   const place = await page.evaluate(() => {
     const picker = document.querySelector('app-language-picker')
+    const own = picker.closest('section.fgroup')
+    const heading = (section: Element | null) => section?.getAttribute('aria-labelledby') ?? ''
     return {
       pickers: document.querySelectorAll('app-language-picker').length,
-      before: picker.previousElementSibling?.className ?? '',
-      after: picker.nextElementSibling?.className ?? '',
+      group: heading(own),
+      named: document.getElementById(heading(own))?.textContent.trim(),
+      before: heading(own?.previousElementSibling ?? null),
+      after: heading(own?.nextElementSibling ?? null),
       inFilters: !!picker.closest('app-search aside.filters .filters-form'),
     }
   })
   expect(place.pickers).toBe(1)
-  expect(place.before).toContain('beak-wrapper')
-  expect(place.after).toContain('expansion-wrapper')
+  expect(place.group).toBe('fg-language')
+  expect(place.named).toBe('Language')
+  expect(place.before).toBe('fg-bonus')
+  expect(place.after).toBe('fg-expansions')
   expect(place.inFilters).toBe(true)
 
   // With the filters hidden the button is not there to see or to press; shown, it is, with the flag
@@ -258,8 +265,10 @@ test.describe('where the filters stand in the list\'s place', () => {
     expect(now.side).toBe('below')
     expect(now.panel.top).toBeGreaterThanOrEqual(now.button.bottom)
     expect(now.panel.bottom).toBeLessThanOrEqual(now.window.tall - EDGE)
-    // The page scrolled under the open panel: the panel is where its button is.
-    await page.mouse.move(100, 560)
+    // The page scrolled under the open panel: the panel is where its button is. The wheel is turned
+    // over the page beside the panel, which begins at the button's left: over the panel it would be the panel's own.
+    expect(now.panel.right, 'the window has room beside the panel').toBeLessThan(now.window.wide - 40)
+    await page.mouse.move(now.panel.right + 20, 560)
     await page.mouse.wheel(0, -40)
     await expect.poll(async () => Math.round((await measured(page)).button.top)).toBe(140)
     await expect.poll(async () => { const then = await measured(page); return Math.round(then.panel.top - then.button.bottom) }).toBe(GAP)
@@ -270,12 +279,15 @@ test('beside the list the filters scroll by themselves, and the open panel goes 
   test.skip(isMobile, 'the desktop\'s panel; the phone has the sheet wherever the button is')
   await start(page)
   await openFilters(page)
-  // The filters are taller than the room they have beside the list in a window 800px tall. Scrolled
-  // to their end, with the page at its top, the button is in the window, low in it.
+  // The filters are taller than the room they have beside the list in a window 800px tall. They are
+  // scrolled, with the page at its top, until the button is in the window, low in it: the
+  // expansions and the promo packs follow the button, so that is not the filters' end.
   const room = await filtersFrame(page).evaluate(filters => {
-    filters.scrollTop = filters.scrollHeight
-    return { scrolled: filters.scrollTop, y: scrollY }
+    const button = filters.querySelector('app-language-picker .language-button')
+    filters.scrollTop += button.getBoundingClientRect().bottom - (innerHeight - 40)
+    return { scrolled: filters.scrollTop, y: scrollY, low: innerHeight - button.getBoundingClientRect().bottom }
   })
+  expect(room.low, 'from the button\'s foot to the window\'s lower edge').toBeCloseTo(40, 0)
   expect(room.scrolled, 'the filters scroll by themselves').toBeGreaterThan(40)
   expect(room.y).toBe(0)
   await languageButton(page).click()
