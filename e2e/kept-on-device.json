@@ -1,0 +1,208 @@
+{
+  "about": [
+    "Everything the site keeps on a visitor's device, and every host a visit asks: one list, read by two tests.",
+    "e2e/kept-on-device.spec.ts makes each walk of e2e/device-walks.ts on the build, in a browser that holds nothing, and holds every look of the walk to `walks`: a cookie, a stored key, a cache, a service worker or a host that is not here fails it.",
+    "test/count.test.mjs holds the README's part \"Kept on your device\" to the `readme` sentences of `kept`, in this order, and to no other.",
+    "A cookie is written as its name and value, the host and folder it lies on, and how long it lasts. The caches of the site's service worker are one line, by the beginning of their names. A host is written as what it is, so that the list does not change with the two count lines of src/index.html: a build with a line emptied asks that counter for nothing."
+  ],
+  "kept": [
+    {
+      "kind": "cookie",
+      "fits": "^language$",
+      "readme": "The language you pick: a cookie, `language`, kept for 180 days from the pick."
+    },
+    {
+      "kind": "cookie",
+      "fits": "^expansion\\.[A-Za-z]+$",
+      "readme": "The expansions and promo packs you switch on or off: a cookie for each set, `expansion.<set>`, kept for a year."
+    },
+    {
+      "kind": "cookie",
+      "fits": "^assetPack$",
+      "readme": "The bird display you pick, where it is not the one a first visit is shown: a cookie, `assetPack`, kept for 180 days."
+    },
+    {
+      "kind": "localStorage",
+      "fits": "^wingsearch\\.daily$",
+      "readme": "Your Birdle results and streak: one entry of the browser's storage for the site, `wingsearch.daily`, kept until you clear it with \"Clear my results\"."
+    },
+    {
+      "kind": "service worker",
+      "fits": "^https://[^/]+/wingsearch/$",
+      "readme": "The site's own files, so that it opens without a connection: its service worker, and the copies of the site's files that the worker keeps in the browser's caches."
+    },
+    {
+      "kind": "cache",
+      "fits": "^ngsw:/wingsearch/",
+      "readme": null
+    },
+    {
+      "kind": "cache",
+      "fits": "^wingsearch:language-files$",
+      "readme": null,
+      "note": "No walk meets this one: the app writes it only where a language's file cannot be fetched and the service worker still has the file under the language's former code (src/app/store/app.effects.ts)."
+    }
+  ],
+  "walks": {
+    "a first visit without a press": [
+      {
+        "at": "the list, loaded",
+        "hosts": [
+          "the counter of visits",
+          "the site",
+          "the counter of page views"
+        ]
+      }
+    ],
+    "a language picked": [
+      {
+        "at": "German picked",
+        "cookies": [
+          "language=de; navarog.github.io/wingsearch; 180 days"
+        ],
+        "hosts": [
+          "the counter of visits",
+          "the site",
+          "the counter of page views"
+        ]
+      },
+      {
+        "at": "the plain address loaded again",
+        "cookies": [
+          "language=de; navarog.github.io/wingsearch; 180 days"
+        ],
+        "hosts": [
+          "the counter of visits",
+          "the site",
+          "the counter of page views"
+        ]
+      }
+    ],
+    "an expansion switched off": [
+      {
+        "at": "the European expansion switched off",
+        "cookies": [
+          "expansion.americas=1; navarog.github.io/wingsearch; 365 days",
+          "expansion.asia=1; navarog.github.io/wingsearch; 365 days",
+          "expansion.core=1; navarog.github.io/wingsearch; 365 days",
+          "expansion.european=0; navarog.github.io/wingsearch; 365 days",
+          "expansion.oceania=1; navarog.github.io/wingsearch; 365 days"
+        ],
+        "hosts": [
+          "the counter of visits",
+          "the site",
+          "the counter of page views"
+        ]
+      }
+    ],
+    "the display changed": [
+      {
+        "at": "the silhouettes chosen",
+        "cookies": [
+          "assetPack=silhouette; navarog.github.io/wingsearch; 180 days"
+        ],
+        "hosts": [
+          "the counter of visits",
+          "the site",
+          "the counter of page views"
+        ]
+      }
+    ],
+    "a card opened: a bird, a bonus card, a hummingbird": [
+      {
+        "at": "the three cards opened and closed",
+        "hosts": [
+          "the counter of visits",
+          "the site",
+          "the counter of page views"
+        ]
+      }
+    ],
+    "a bird's page with both views of its map used": [
+      {
+        "at": "the range map and the sightings each shown",
+        "hosts": [
+          "the counter of visits",
+          "the site",
+          "the counter of page views"
+        ]
+      }
+    ],
+    "Birdle played to its end, its results opened and cleared": [
+      {
+        "at": "the game played to its end",
+        "localStorage": [
+          "wingsearch.daily"
+        ],
+        "hosts": [
+          "the counter of visits",
+          "the site",
+          "the counter of page views"
+        ]
+      },
+      {
+        "at": "the results cleared",
+        "hosts": [
+          "the counter of visits",
+          "the site",
+          "the counter of page views"
+        ]
+      }
+    ],
+    "the installed app: loaded, loaded again, and once without a network": [
+      {
+        "at": "loaded, with its service worker",
+        "caches": [
+          "ngsw:/wingsearch/…"
+        ],
+        "workers": [
+          "https://navarog.github.io/wingsearch/"
+        ],
+        "hosts": [
+          "the counter of visits",
+          "the site",
+          "the counter of page views"
+        ]
+      },
+      {
+        "at": "loaded again",
+        "caches": [
+          "ngsw:/wingsearch/…"
+        ],
+        "workers": [
+          "https://navarog.github.io/wingsearch/"
+        ],
+        "hosts": [
+          "the counter of visits",
+          "the site",
+          "the counter of page views"
+        ]
+      },
+      {
+        "at": "loaded once more, without a network",
+        "caches": [
+          "ngsw:/wingsearch/…"
+        ],
+        "workers": [
+          "https://navarog.github.io/wingsearch/"
+        ],
+        "hosts": [
+          "the counter of visits",
+          "the site",
+          "the counter of page views"
+        ]
+      }
+    ],
+    "a page shown again by the browser's Back": [
+      {
+        "at": "back on the list",
+        "hosts": [
+          "another site, which the walk goes to itself",
+          "the counter of visits",
+          "the site",
+          "the counter of page views"
+        ]
+      }
+    ]
+  }
+}

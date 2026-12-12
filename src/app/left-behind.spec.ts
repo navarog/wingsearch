@@ -52,8 +52,8 @@ describe('LeftBehind', () => {
       keep('_ga_ABC123XYZ', 'GS1.1.1')
       keep('_gid', 'GA1.1.2.2')
       keep('_gat', '1')
-      keep('_gat_gtag_UA_1_1', '1')
-      expect(names().sort()).toEqual(['_ga', '_ga_ABC123XYZ', '_gat', '_gat_gtag_UA_1_1', '_gid'])
+      keep('_gat_UA_1_1', '1')
+      expect(names().sort()).toEqual(['_ga', '_ga_ABC123XYZ', '_gat', '_gat_UA_1_1', '_gid'])
 
       start()
 
@@ -181,9 +181,9 @@ describe('LeftBehind', () => {
     // Google's tag wrote its cookies on the path `/` of the host, which every site on that host
     // shares, for the host itself or for the host with a dot before it.
     it('removes each of Google\'s cookies on the path /, for the host as the page has it and with a dot before it', () => {
-      startAt('/wingsearch/card/182', '_ga=GA1.1.1.1; language=de; _ga_ABC123XYZ=GS1.1.1; _gid=1; _gat_gtag_UA_1_1=1; _ga=GA1.2.2.2')
+      startAt('/wingsearch/card/182', '_ga=GA1.1.1.1; language=de; _ga_ABC123XYZ=GS1.1.1; _gid=1; _gat_UA_1_1=1; _ga=GA1.2.2.2')
 
-      expect(removed()).toEqual(['_ga', '_ga_ABC123XYZ', '_gid', '_gat_gtag_UA_1_1'].flatMap(name => [
+      expect(removed()).toEqual(['_ga', '_ga_ABC123XYZ', '_gid', '_gat_UA_1_1'].flatMap(name => [
         `${name} on /`, `${name} on / for ${HOST}`, `${name} on / for .${HOST}`,
       ]))
     })

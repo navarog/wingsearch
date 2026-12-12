@@ -245,6 +245,8 @@ export async function walked(
   try {
     await walk.does(told, async at => { looks.push(await looked(told, at, hosts)) })
   } finally {
+    // The pages first, so that nothing of them is still on its way to a counter when the stand-in is taken off.
+    for (const page of told.context.pages()) await page.close().catch(() => {})
     await told.context.unrouteAll({ behavior: 'ignoreErrors' })
     await told.context.close()
   }
