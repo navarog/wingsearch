@@ -2640,7 +2640,8 @@ of the page, under `read.name`, that give the card's scientific name in another 
 category is not all that ties the plate, and the note is `name-tie-page`. `check-fetched.py`
 holds each quoted category to the list of categories the fetched page is filed under: words that
 stand elsewhere on the page are no category of it, and a hidden category, which is the site's
-own housekeeping, is none either. **A file that comes in after this rule, that only a category
+own housekeeping, is none either. A category that has no page of its own is one all the same,
+by the name its link shows. **A file that comes in after this rule, that only a category
 ties and that letters another name has this note**: `test/plates.test.mjs` fails on one without
 it, and types the three files of the pack that came in before the note and say nothing of the
 category in their credit (cards 256, 459 and 612), a list that only gets shorter.

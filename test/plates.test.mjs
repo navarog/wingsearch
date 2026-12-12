@@ -4026,6 +4026,13 @@ test('the words that tie a name are on the fetched pages, and a category a note 
         assert.notEqual(elsewhere.status, 0, 'a category the page is not filed under went unnoticed')
         assert.match(elsewhere.stderr, new RegExp(`^${id} notes \\(name-tie-category\\): '${category.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}' is no category the fetched page is filed under \\(Birds in art\\): `
             + 'the note says that a category ties the plate to the card\'s bird, and quotes the category as the page names it '))
+        // A category that has no page of its own is a category all the same: the page files the file under it, and
+        // its link is named after it with "(page does not exist)" behind the name, which is no part of the name.
+        const pageless = name => `<li><a href="/w/index.php?title=Category:${encodeURIComponent(name.replaceAll(' ', '_'))}&amp;action=edit&amp;redlink=1" class="new" `
+            + `title="Category:${escaped(name)} (page does not exist)">${escaped(name)}</a></li>`
+        const withoutAPage = onTheFile(Buffer.from(filePage(['Birds in art']).toString().replace(link('Birds in art'), link('Birds in art') + pageless(category))))
+        assert.equal(withoutAPage.status, 0, withoutAPage.stderr)
+        assert.match(withoutAPage.stdout, / 1 categories that notes quote for a name's tie are categories their pages are filed under\.$/m)
         // A category that is hidden on the page is the site's housekeeping and ties nothing.
         const hidden = structuredClone(plate)
         hidden.notes[0].quotes = [{ field: 'category', words: 'Files from a made-up collection' }]

@@ -1557,7 +1557,8 @@ and a leaf of a book that letters no name without the note that says so.
 It runs `check-fetched.py` on a folder it makes with such notes:
 quoted words that the fetched page of Wikispecies or the text of the plate's book does not hold are refused,
 and so is a quoted category that the made-up file page is not filed under,
-or has only among its hidden categories.
+or has only among its hidden categories,
+while a category that has no page of its own is taken by the name its link shows.
 It holds a file found by the bird's name whose page gives only another name to the two steps of before or to a `name-tie-list` note,
 a plate from a book that prints neither name of its card to a line under `species` or to such a note,
 and a file that only a category ties and that letters another name to saying so,

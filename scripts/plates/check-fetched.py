@@ -140,7 +140,12 @@ def categories(raw):
     if raw[:2] == b'\x1f\x8b':
         raw = gzip.decompress(raw)
     block = re.search(r'(?s)<div id="mw-normal-catlinks"[^>]*>(.*?)</div>', raw.decode('utf-8', 'replace'))
-    return [html.unescape(name) for name in re.findall(r'title="Category:([^"]+)"', block.group(1))] if block else []
+    if not block:
+        return []
+    # A category is named by the words of its link: the link's title says the same for a category that has a page,
+    # and adds "(page does not exist)" for one that has none, which is no part of the category's name.
+    links = re.findall(r'(?s)<a\b[^>]*\btitle="Category:[^"]*"[^>]*>(.*?)</a>', block.group(1))
+    return [html.unescape(re.sub(r'<[^>]+>', '', shown)).strip() for shown in links]
 
 
 def versions(raw):
