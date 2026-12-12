@@ -45,23 +45,18 @@ describe('RulingCardComponent', () => {
 
   // A ruling's text is the site's summary of an answer, and the note beside it says so
   // (ruling-note.component.spec.ts has what it says, and of which ruling). Here: that no panel is
-  // drawn without it, that each note is handed its panel's ruling, and that its link is counted
-  // as the source's own link beside it is.
+  // drawn without it, and that each note is handed its panel's ruling.
   it('puts the note in the heading of every ruling the list can show, after the source', () => {
     expect(corpus.length).toBeGreaterThan(50)
     for (const card of corpus) {
       const el = show(card)
       const row = Array.from(el.querySelectorAll('.ruling-header > *'))
-      const note = row[2] as unknown as HTMLElement & { ruling: unknown, counted: unknown }
+      const note = row[2] as unknown as HTMLElement & { ruling: unknown }
 
       expect(row.map(part => part.tagName)).withContext(card.id).toEqual(['H2', 'A', 'APP-RULING-NOTE'])
       expect(el.querySelectorAll('app-ruling-note').length).withContext(card.id).toBe(1)
       expect(note.ruling).withContext(card.id).toBe(card)
-      expect(note.counted).withContext(card.id).toBe(true)
       expect(note.classList).withContext(card.id).toContain('in-row')
-      // The source's own link is the one that tells Analytics, where the source is a link.
-      expect(row[1].getAttribute('appAnalyticsEvent')).withContext(card.id)
-        .toBe(card.source.startsWith('http') ? 'Ruling source' : null)
       fixture.destroy()
     }
   })

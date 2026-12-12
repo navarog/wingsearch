@@ -3,10 +3,13 @@ import { hash32 } from './daily-schedule'
 
 /**
  * What Birdle remembers, and where: one entry of the browser's `localStorage`,
- * `wingsearch.daily`, as readable JSON. The entry is never sent anywhere (what Analytics is told of
- * a game after Accept, six events with whole numbers, is `DailyPageComponent`'s matter). It is kept
- * whatever the visitor answered the cookie question, because it is the visitor's own game and not
- * a count of them; the stats panel says so and has a button that removes it.
+ * `wingsearch.daily`, as readable JSON. The entry is never sent anywhere. It is the visitor's own
+ * game and not a count of them; the stats panel says that it is kept and has a button that
+ * removes it.
+ *
+ * Until December 2026 a day's record could also hold `e`, the events of that puzzle that Google
+ * Analytics had been sent. The site no longer uses Google Analytics: the field is not read, so an
+ * entry that has it is written without it the next time it is saved.
  *
  * A guess is stored as a number made from the bird's scientific name (`guessMark`), not as a name
  * and not as a card id: ids move when the card data is regenerated, and the day's bird, once it is
@@ -20,9 +23,6 @@ export const STORAGE_KEY = 'wingsearch.daily'
 
 export type Result = 'won' | 'lost' | 'gave'
 
-/** Which events of a puzzle have been sent to Analytics, as bits of `DayRecord.e`. */
-export const SENT = { view: 1, start: 2, solved: 4, gaveUp: 8, share: 16 }
-
 export interface DayRecord {
   /** The guesses in order, each as `guessMark` of the bird. Older days keep only how many (`c`). */
   g?: number[]
@@ -30,8 +30,6 @@ export interface DayRecord {
   r?: Result
   /** How many hints were shown. */
   h?: number
-  /** Events sent, see `SENT`. Only ever set once the visitor has accepted Analytics. */
-  e?: number
 }
 
 export interface Progress {
@@ -61,7 +59,6 @@ export function parseProgress(text: string | null): Progress {
       else if (Number.isInteger(day.c)) record.c = Math.min(Math.max(day.c, 0), GUESS_LIMIT)
       if (day.r === 'won' || day.r === 'lost' || day.r === 'gave') record.r = day.r
       if (Number.isInteger(day.h) && day.h > 0) record.h = day.h
-      if (Number.isInteger(day.e) && day.e > 0) record.e = day.e
       days[number] = record
     }
     return { v: 1, days }
