@@ -1,9 +1,10 @@
 import { DOCUMENT } from '@angular/common'
 import { HttpClient } from '@angular/common/http'
-import { Injectable, InjectionToken, inject } from '@angular/core'
-import { Observable, forkJoin, of } from 'rxjs'
+import { Injectable, InjectionToken, Injector, inject } from '@angular/core'
+import { Observable, forkJoin, of, race, timer } from 'rxjs'
 import { catchError, map, shareReplay } from 'rxjs/operators'
 import Index from '../../assets/data/bird-side/index.json'
+import { BirdTexts, TEXTS_WITHIN } from './bird-texts.service'
 
 /**
  * The part about the bird itself at the end of a card's page, as `scripts/bird-side/take-in.py` writes
@@ -19,7 +20,8 @@ export interface BirdSide {
   sheets: string[]
   /**
    * The site's own words in the part, as the page has them: the ones that go through the translation.
-   * Every other text of a part is the bird's own page and English in every language.
+   * Every other text of a part is the bird's own page, and English here: a language's translations
+   * of those texts are a file of their own (`BirdTexts`).
    */
   labels: string[]
   /** The part: ten sections, from "The bird" to the sources. */
@@ -67,12 +69,20 @@ export const PART_SHEET_LOADER = new InjectionToken<() => Observable<boolean>>('
  * (a name and a file name each), so for every other bird the answer is `null` at once and nothing is
  * asked for. A bird's own file is fetched when its page is opened, and with the first of them the
  * part's style sheet; the map base when a map comes near the screen. Each is kept for the session.
+ *
+ * In a language that has texts of the bird's part, the bird's texts in that language are asked for
+ * with its file (`BirdTexts`), and the part is handed out once they have answered: it is first drawn
+ * in the language, and not in English and then again. Without them the part is the English part, and
+ * it is that, too, when they have not answered `TEXTS_WITHIN` after they were asked for: the part is
+ * then drawn in English, and its texts change where they stand when the file comes.
  */
 @Injectable({ providedIn: 'root' })
 export class BirdSideService {
   private http = inject(HttpClient)
   private birds = inject(BIRD_SIDES)
   private loadSheet = inject(PART_SHEET_LOADER)
+  // Asked for when a part is: a map of recorded sightings needs the style sheet and no language.
+  private injector = inject(Injector)
   private asked = new Map<string, Observable<BirdSide | null>>()
   private sheet$: Observable<boolean> | null = null
   private base$: Observable<string | null> | null = null
@@ -103,7 +113,9 @@ export class BirdSideService {
       )
       this.asked.set(scientificName, side)
     }
-    return side
+    // In English, and for a bird the language has no texts of, the answer is there at once and no clock is started.
+    const texts = race(this.injector.get(BirdTexts).ask(this.birds[scientificName]), timer(TEXTS_WITHIN).pipe(map(() => null)))
+    return forkJoin([side, texts]).pipe(map(([bird]) => bird))
   }
 
   /**
