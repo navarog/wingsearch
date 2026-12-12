@@ -6791,7 +6791,17 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     and the heights below that name a narrow column were measured in that one:
     no plate is drawn 270px wide beside other parts now.
     The longest of a bird's page is the credit of the Plain Chachalaca's plate (card 660),
-    380.0px in both columns (in the narrow one in German, Japanese, Dutch and Ukrainian, and in the wide one in German and Japanese only).
+    380.0px in the column,
+    in German and Japanese,
+    measured on the page as it is now in a window 860px wide and in one 1424px wide (12 Dec 2026).
+    Below 860px it is no taller:
+    380.0px on a phone 320px wide,
+    where the plate is 288px wide,
+    in German,
+    Japanese and Dutch,
+    304.7px on a phone 390px wide and 285.8px in a window 859px wide,
+    where the plate is 400px wide.
+    In the sheet's narrow column it came to those 380.0px as well, in German, Japanese, Dutch and Ukrainian.
     It is one of the eight plates from Cassin's *Illustrations*: the book's title takes three lines, and after the ground comes the sentence about the copyright notice in the source's record of the book.
     And it is one of those of the eight that were edited after the cut, which a credit says in a line more (21px; see "A plate can be edited after the cut" under "The historical plates").
     Its line names two things that were done, "background removed, edges softened", and takes two lines in either column (19px more).
