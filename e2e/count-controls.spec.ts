@@ -644,6 +644,10 @@ test.describe('what is never in a name', () => {
     const drawn = [...new Set([182, Number(other)])].map(number => member(`view-card-${cardOf(number).kind}`, number))
     await expect.poll(told.cards, { timeout: 10_000 }).toEqual(drawn)
     await expect.poll(told.languages, { timeout: 10_000 }).toEqual(['language-shown-en', 'language-shown-de'])
+    // Which kind of source was pressed is a name of the list the cards' own names wait in, and it was pressed last:
+    // it leaves after them, one turn at a time, so the cards' names can all be there while it still waits.
+    const sources = () => told.members().filter(name => name === member('link-source', 'ruling')).length
+    await expect.poll(sources, { message: 'which kind of source was pressed, told before the page is left', timeout: 10_000 }).toBe(1)
 
     // The rules question page: a question typed, a result's source pressed. While the site has
     // no such page (src/app/store/rules-page.ts) the word comes in the page's old address, as a
@@ -664,6 +668,8 @@ test.describe('what is never in a name', () => {
     const afterTheQuestion = [...onTheList, ...(RULES_PAGE ? ['rulings-asked', 'link-source'] : [])]
     await sent(told, afterTheQuestion)
     await expect.poll(() => told.languages().length, { timeout: 10_000 }).toBe(3)
+    // With the rules question page the source of a result is a second one of its kind, which is told before that page is left too.
+    await expect.poll(sources, { message: 'which kind of source was pressed, told before the page is left', timeout: 10_000 }).toBe(RULES_PAGE ? 2 : 1)
 
     // Birdle: a name typed into the guess box.
     await page.goto('./birdle')
