@@ -477,6 +477,10 @@ const olderNameProblems = (id, plate, ofThePage, line, entries) => {
 const CUT_ON_7_DECEMBER = ['173', '326', '413', '418', '443', '445', '528', '546', '564', '599', '615', '634', '639', '642', '681', '690']
 // And those whose pictures were cut on 9 Dec 2026, the day their plates came into the pack.
 const CUT_ON_9_DECEMBER = ['323', '381', '405', '410', '419', '447', '452', '459', '515', '616', '630', '633', '638', '658', '689', '702']
+// And the files whose pictures were cut on 10 Dec 2026 and whose rows name a fault that stays in the folder's README: they are held with the
+// files found by the bird's name, their file pages are of 9 Dec 2026, and the rows the fetch table has of them are held one by
+// one in the test of the typed numbers.
+const CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT = ['313', '361', '432', '618', '671']
 // The files that came on 10 Dec 2026, with the ground of the two years and with the page that speaks as the holder of
 // its file: their pictures were cut on that day, and what the table has of them that is not of 4 Dec is of 9 and 10 Dec.
 // After them, in the list's second line: nine more files found by the bird's name, whose plain cut could not enter the
@@ -4639,10 +4643,19 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     assert.deepEqual(difference(CUT_ON_7_DECEMBER, forBirdsWithoutAPlate), [], 'a plate cut on 7 December that is no file found by the bird\'s name')
     assert.deepEqual(difference(CUT_ON_9_DECEMBER, forBirdsWithoutAPlate), [], 'a plate cut on 9 December that is no file found by the bird\'s name')
     assert.deepEqual(difference(CUT_ON_10_DECEMBER, forBirdsWithoutAPlate), [], 'a plate cut on 10 December that is no file found by the bird\'s name')
-    const cutOn5December = difference(forBirdsWithoutAPlate, [...CUT_ON_7_DECEMBER, ...CUT_ON_9_DECEMBER, ...CUT_ON_10_DECEMBER])
+    assert.deepEqual(difference(CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT, forBirdsWithoutAPlate), [], 'a plate cut on 10 December whose row names a fault that stays, and that is no file of Wikimedia Commons outside the first import')
+    const cutOn5December = difference(forBirdsWithoutAPlate, [...CUT_ON_7_DECEMBER, ...CUT_ON_9_DECEMBER, ...CUT_ON_10_DECEMBER, ...CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT])
     // The files of Wikimedia Commons, renditions and file pages, that the table has of another day than the first.
     const commonsFiles = table.filter(row => ['rendition', 'page'].includes(row.what) && /^https:\/\/(commons|upload)\.wikimedia\.org\//.test(row.address))
-    const fetchedLater = commonsFiles.filter(row => !row.log_time_utc.startsWith('2026-12-04T'))
+    const fetchedLater = commonsFiles.filter(row => !CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.includes(row.card_id) && (!row.log_time_utc.startsWith('2026-12-04T')))
+    // The files of the plates whose pictures were cut on 10 Dec 2026 and whose rows name a fault that stays are held here, each row with its
+    // day, and are left out of the rows above: their file pages are of 9 Dec 2026, and a rendition is of the day this list gives.
+    const fetchedForThePlatesCutOn10DecemberWithANamedFault = commonsFiles.filter(row => CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.includes(row.card_id))
+    assert.deepEqual(fetchedForThePlatesCutOn10DecemberWithANamedFault.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
+        ['2026-12-04: Baya Weaver, rendition', '2026-12-04: Masked Lapwing, rendition', '2026-12-04: Rufous-Collared Sparrow, rendition', '2026-12-09: Baya Weaver, page',
+            '2026-12-09: Chiloé Wigeon, page', '2026-12-09: Masked Lapwing, page', '2026-12-09: Rufous-Collared Sparrow, page', '2026-12-09: Spoon-Billed Sandpiper, page',
+            '2026-12-10: Chiloé Wigeon, rendition', '2026-12-10: Spoon-Billed Sandpiper, rendition'],
+        'the files of the plates whose pictures were cut on 10 December and whose rows name a fault that stays: these are the rows the fetch table has of them, each with its day')
     // Of 5 December; of the files that came into the pack on 9 December, whose file pages are of that day; and of 9 and
     // 10 December: the third are files of the plates that came on the 10th and of no other.
     const fetchedOn5 = fetchedLater.filter(row => row.log_time_utc.startsWith('2026-12-05T'))
@@ -4696,13 +4709,16 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         ['on which day the files of Wikimedia Commons were fetched', new RegExp('were fetched on 4 December 2026 '
             + '\\((\\w+) files on 5 December: the Red Avadavat\'s rendition, the file page and the rendition of the American Bittern\'s wider scan, '
             + 'and of the files found after the first nineteen [^()]*; and on 9 December the file pages of the (\\d+) files that came into the pack that day[^();]*; '
-            + '(\\w+) files on 9 and 10 December, of the (\\w+) plates that came on the 10th\\),'),
-            [fetchedOn5.length, fetchedForThe9th.length, fetchedForThe10th.length, CUT_ON_10_DECEMBER.length]],
+            + '(\\w+) files on 9 and 10 December, of the (\\w+) plates that came on the 10th'
+            + '; (\\w+) file pages? on 9 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 10 December and whose rows? names? a fault that stays[^()]*\\),'),
+            [fetchedOn5.length, fetchedForThe9th.length, fetchedForThe10th.length, CUT_ON_10_DECEMBER.length,
+                fetchedForThePlatesCutOn10DecemberWithANamedFault.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-09T')).length, CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.length]],
         ['when the pictures were cut', new RegExp('\\(the pictures of the first (\\d+) were cut on 3 December [^;]*; '
             + 'those of the first (\\d+) files found later were cut on 5 December [^,]*, the American Bittern\'s, from its wider scan, on 6 December, '
             + 'and those of the files found after these (\\d+), (\\d+) in all, on 7 December, and those of the (\\d+) files that came on 9 December on that day, '
-            + 'and those of the (\\w+) that came on 10 December on that day\\)'),
-            [FIRST_IMPORT.length, cutOn5December.length, cutOn5December.length, CUT_ON_7_DECEMBER.length, CUT_ON_9_DECEMBER.length, CUT_ON_10_DECEMBER.length]],
+            + 'and those of the (\\w+) that came on 10 December on that day'
+            + ', and on 10 December those of the (\\w+) files? whose rows? names? a fault that stays\\)'),
+            [FIRST_IMPORT.length, cutOn5December.length, cutOn5December.length, CUT_ON_7_DECEMBER.length, CUT_ON_9_DECEMBER.length, CUT_ON_10_DECEMBER.length, CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.length]],
         ['how many plates the review left out', /\((\d+) left out for good,/, [Object.keys(decisions.drop).length]],
         // A clause for each reason that holds a plate back today, in this order, and none for a reason that holds none:
         // the sentence is looked for with exactly those clauses, so one that lost its last plate, or one that is missing, fails.
