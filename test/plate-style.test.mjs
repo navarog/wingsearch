@@ -23,6 +23,10 @@
 // scripts/plates/requirements.txt, this test runs `plate_style.py check`, which makes every edited
 // picture again and compares the bytes, and plants three faults for it in a copy of the pack.
 //
+// A removed background may keep a scene, or the water a swimming bird sits on, inside an oval. The tool's
+// ground check holds such an oval in five ways, and the last part of this file tries each on a plate it
+// draws itself, green and with its fault planted; that part needs the cutter's three packages and no scan.
+//
 // No model runs in any of this. The masks were made once, by scripts/plates/style/make_masks.py with a
 // segmentation model, and are files of the repository; nothing here, in a build or in CI runs that step.
 //
@@ -805,4 +809,347 @@ test('the tool finds an edit whose picture is not what it makes, a changed mask,
     } finally {
         rmSync(folder, { recursive: true, force: true })
     }
+})
+
+// ---- An oval: a scene, or the water a swimming bird sits on, kept inside an ellipse --------------------
+//
+// A removed background may keep a ground. A ground that names no kind is a patch under the feet, held to
+// a patch's two limits (no wider than the birds together, no taller than a quarter of their height). A
+// ground that says "kind": "oval" is the same ellipse, drawn the same way, for a painted scene that stays
+// behind the bird: solid in its middle, clear at its rim. The tool's ground check holds it in five ways,
+// and each is tried here on a plate the test draws itself (a dark bird on a post, before a painted block of
+// sky and water, on paper), through the tool's own commands: green as it should be, and red with its fault planted.
+// No scan of the pack is needed, only the cutter's three packages.
+//
+// The plate, its mask, a pack of its own with the cutter's cut of it, and a record with nothing decided.
+const MADE_UP = `
+import json, sys
+sys.dont_write_bytecode = True
+from pathlib import Path
+import numpy as np
+from PIL import Image
+sys.path.insert(0, "scripts/plates/style")
+import plate_style as ps
+
+W, H = 620, 820
+BLOCK = (60, 60, 560, 760)      # the painted scene: a block with straight sides, on the page's paper
+
+
+def draw(folder):
+    folder = Path(folder)
+    rng = np.random.default_rng(11)
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    img = np.ones((H, W, 3), np.float32) * np.array([236, 228, 205], np.float32) + rng.normal(0, 1.5, (H, W, 3))
+    x0, y0, x1, y1 = BLOCK
+    block = (xx >= x0) & (xx < x1) & (yy >= y0) & (yy < y1)
+    sky = block & (yy < 470)
+    img[sky] = np.array([120, 160, 170]) + rng.normal(0, 4, (int(sky.sum()), 3))
+    water = block & (yy >= 470)
+    img[water] = np.array([70, 105, 120]) + 12 * np.sin(yy[water] / 5)[:, None] + rng.normal(0, 4, (int(water.sum()), 3))
+    # a post in the water, on which the bird stands: it runs down to 3 px above the block's lower side
+    post = (np.abs(xx - 300) < 16) & (yy >= 540) & (yy < 757)
+    img[post] = np.array([120, 90, 60]) + rng.normal(0, 8, (int(post.sum()), 3))
+    bird = ((xx - 300) / 105) ** 2 + ((yy - 400) / 150) ** 2 < 1
+    img[bird] = np.array([70, 50, 40]) + 25 * np.sin(xx[bird] / 9)[:, None] + rng.normal(0, 6, (int(bird.sum()), 3))
+    scan = folder / "scan.png"
+    Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).save(scan)
+    work, pack = folder / "work", folder / "pack"
+    work.mkdir()
+    pack.mkdir()
+    Image.fromarray(bird).convert("1").save(work / "7.bird.png")
+    Image.fromarray(post & ~bird).convert("1").save(work / "7.perch.png")
+    cut = ps.cutter.cut(scan, {"threshold": 38})
+    (pack / "7.webp").write_bytes(cut)
+    pin = {"bytes": len(cut), "sha256": ps.sha256(cut)}
+    theirs = {"bird": "Made-up Bird", "fetched": {"rendition": {"sha256": ps.sha256(scan)}}, "picture": pin, "cut": {"threshold": 38}}
+    # the pack's record, as the pack writes it: one plate a line
+    (folder / "records.json").write_text('{\\n"plates": {\\n "7": ' + json.dumps(theirs) + '\\n}\\n}\\n')
+    record = {"id": 7, "bird": "Made-up Bird", "scan": {"sha256": ps.sha256(scan), "bytes": scan.stat().st_size}, "base": pin,
+              "outcome": "remove-background", "why": "the bird stands before a painted block of sky and water", "cut": {"threshold": 38},
+              "ops": [], "picture": dict(pin), "prompts": {},
+              "masks": {name: {"file": f"7.{name}.png", "sha256": ps.sha256(work / f"7.{name}.png")} for name in ("bird", "perch")}}
+    (work / "7.json").write_text(json.dumps(record, indent=2) + "\\n")
+
+
+def sliver(folder, level):
+    """The record's picture with a fault painted into its opacity before the scaling: along the right
+    half of the oval's rim the scene keeps a sliver of opacity. The rim is worked out here, from the
+    record's box, and the colours are the scan's own."""
+    work = Path(folder) / "work"
+    record = json.loads((work / "7.json").read_text())
+    state = ps.edit(record, Path(folder) / "scan.png", work)
+    x0, y0, x1, y1 = next(op["ground"] for op in record["ops"] if op.get("ground"))["box"]
+    ox, oy = state["base"]["origin"]
+    h, w = state["alpha"].shape
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    r = np.sqrt(((xx + ox - (x0 + x1) / 2) / ((x1 - x0) / 2)) ** 2 + ((yy + oy - (y0 + y1) / 2) / ((y1 - y0) / 2)) ** 2)
+    arc = (r > 0.96) & (r < 1.0) & (xx + ox > (x0 + x1) / 2)
+    alpha = np.where(arc, np.maximum(state["alpha"], float(level) / 255.0), state["alpha"])
+    (Path(folder) / "sliver.webp").write_bytes(ps.webp(ps.to_card(state["rgb"], alpha, state["box"])))
+
+
+{"draw": draw, "sliver": sliver}[sys.argv[1]](*sys.argv[2:])
+`
+const withTheTool = { skip: !canEdit && `needs numpy, pillow and scipy for ${python} (scripts/plates/requirements.txt)`, timeout: 600000 }
+const quiet = { cwd: root, encoding: 'utf8', env: { ...process.env, PYTHONDONTWRITEBYTECODE: '1' } }
+const tool = (...args) => spawnSync(python, ['-B', `${styleDir}/plate_style.py`, ...args], quiet)
+
+// The limits the oval is held to, as the tool has them and as the rules state them.
+const OVAL_LIMITS = { rim: 3, run: 34, shows: 0.05, step: 3 }
+// The scene's block is 60 to 560 by 60 to 760 px of the made-up scan, the bird 195 to 405 by 250 to 550, and
+// the cutter's window 13 to 607 by 16 to 804. This oval lies 10 px inside the block all round.
+const BOX = [70, 70, 550, 750]
+const oval = (box = BOX, more = {}) => ({ op: 'remove-background', keep: ['bird'], ground: { box, kind: 'oval' }, ...more })
+
+const madeUpPlate = () => {
+    const folder = mkdtempSync(join(tmpdir(), 'plate-style-oval-'))
+    const record = join(folder, 'work', '7.json'), scan = join(folder, 'scan.png')
+    const python_ = (...args) => spawnSync(python, ['-B', '-c', MADE_UP, ...args], quiet)
+    const drawn = python_('draw', folder)
+    assert.equal(drawn.status, 0, drawn.stderr)
+    const where = ['--pack-records', join(folder, 'records.json'), '--pack', join(folder, 'pack'), '--masks', join(folder, 'masks')]
+    const withOps = ops => writeFileSync(record, JSON.stringify({ ...JSON.parse(readFileSync(record, 'utf8')), ops }, null, 2))
+    /** The checks of the record with these operations, as `measure` prints them; `status` is 1 where a check is red. */
+    const measure = (ops, ...more) => {
+        withOps(ops)
+        const run = tool('measure', '--record', record, '--scan', scan, ...more)
+        assert.ok(run.stdout.startsWith('{'), `measure printed no numbers: ${run.stderr}`)
+        const numbers = JSON.parse(run.stdout)
+        const red = Object.keys(numbers).filter(check => numbers[check]?.ok === false)
+        assert.equal(run.status, red.length ? 1 : 0, 'the exit code of measure says whether a check is red')
+        return { numbers, red, ground: numbers.ground }
+    }
+    const apply = (ops, out = 'made') => {
+        withOps(ops)
+        const run = tool('apply', '--record', record, '--scan', scan, '--out', join(folder, out), '--write')
+        assert.equal(run.status, 0, run.stderr)
+        return { ...run, picture: join(folder, out, '7.webp') }
+    }
+    const pin = picture => tool('pin', '--record', record, '--scan', scan, '--picture', picture, ...where)
+    return { folder, record, scan, where, python_, withOps, measure, apply, pin, close: () => rmSync(folder, { recursive: true, force: true }) }
+}
+
+test('the oval\'s limits are the tool\'s, and the rules state them', () => {
+    const style = read(`${styleDir}/plate_style.py`)
+    assert.match(style, /^OVAL = "oval" /m)
+    assert.match(style, new RegExp(`^OVAL_RIM_MAX = ${OVAL_LIMITS.rim} `, 'm'))
+    assert.match(style, new RegExp(`^OVAL_SHOWS = ${OVAL_LIMITS.shows} `, 'm'))
+    assert.match(style, new RegExp(`^OVAL_BIRD_STEP = ${OVAL_LIMITS.step} `, 'm'))
+    assert.match(style, new RegExp(`^HARD_RUN_MAX = ${OVAL_LIMITS.run} `, 'm'))
+    // The limits of a patch are what they were, and so is the limit on what shows beside a bird.
+    assert.match(style, /^GROUND_HEIGHT_MAX = 0\.25 /m)
+    assert.match(style, /^GROUND_WIDTH_MAX = 1\.0 /m)
+    assert.match(style, /^REST_MAX = 7\.0 /m)
+    const rules = read(`${styleDir}/RULES.md`)
+    const row = /^\| ground \|([^|\n]*)\|([^|\n]*)\|$/m.exec(rules)
+    assert.ok(row, 'RULES.md, the table of checks: the row "ground"')
+    assert.match(row[2], /^ 1\.0; 0\.25\. For an oval: 1; inside; 3 levels of 255; 34 card px; 0 $/)
+    assert.match(row[1], /where the oval's own opacity is above a twentieth/)
+    assert.match(row[1], /made clearer by more than 3 levels/)
+})
+
+test('an oval keeps a painted scene behind a bird: green where a patch of its size is red, and the same picture', withTheTool, () => {
+    const plate = madeUpPlate()
+    try {
+        const kept = plate.measure([oval()])
+        assert.deepEqual(kept.red, [], 'an oval inside its scene, round a bird its mask keeps')
+        assert.deepEqual(kept.ground, { kind: 'oval', grounds: 1, box: BOX, window: [13, 16, 607, 804], inside_the_window: true,
+            width_to_birds: 2.3, height_to_birds: 2.27, rim: 0, cut_by_a_side: { bottom: 0, top: 0, right: 0, left: 0 }, birds_lowered: 0, ok: true })
+        // Every other check ran on it as on any edit, the limit on what shows beside the bird among them.
+        for (const check of ['whole_bird', 'size', 'colours', 'paint', 'halo', 'edges', 'frame']) assert.equal(kept.numbers[check].ok, true, check)
+        assert.equal(kept.numbers.size.rest_max, 7)
+        assert.equal(kept.numbers.paint.opacity_off, 0)
+
+        // The same box without the kind is a patch: red by a patch's two limits, as it always was, and by nothing else.
+        const asAPatch = plate.measure([{ op: 'remove-background', keep: ['bird'], ground: { box: BOX } }])
+        assert.deepEqual(asAPatch.red, ['ground'])
+        assert.deepEqual(asAPatch.ground, { width_to_birds: 2.3, height_to_birds: 2.27, ok: false })
+        // Each of the two limits by itself: too wide for the bird (209 px), too tall for it (299 px); and a patch inside both.
+        assert.deepEqual(plate.measure([{ op: 'remove-background', keep: ['bird'], ground: { box: [180, 520, 420, 590] } }]).ground,
+            { width_to_birds: 1.15, height_to_birds: 0.23, ok: false })
+        assert.deepEqual(plate.measure([{ op: 'remove-background', keep: ['bird'], ground: { box: [200, 500, 400, 590] } }]).ground,
+            { width_to_birds: 0.96, height_to_birds: 0.3, ok: false })
+        const patch = plate.measure([{ op: 'remove-background', keep: ['bird'], ground: { box: [200, 520, 400, 590] } }])
+        assert.deepEqual(patch.red, [])
+        assert.deepEqual(patch.ground, { width_to_birds: 0.96, height_to_birds: 0.23, ok: true })
+
+        // The kind changes how the ground is held and not what is drawn: the two pictures are the same bytes.
+        const withTheKind = readFileSync(plate.apply([oval()], 'oval').picture)
+        const without = readFileSync(plate.apply([{ op: 'remove-background', keep: ['bird'], ground: { box: BOX } }], 'patch').picture)
+        assert.ok(withTheKind.equals(without), 'an oval is drawn another way than a patch')
+        // And a ground of another kind is no ground: the tool makes no picture of it.
+        plate.withOps([{ op: 'remove-background', keep: ['bird'], ground: { box: BOX, kind: 'square' } }])
+        const refused = tool('measure', '--record', plate.record, '--scan', plate.scan)
+        assert.notEqual(refused.status, 0)
+        assert.match(refused.stderr, /^square: not a kind of ground$/m)
+    } finally {
+        plate.close()
+    }
+})
+
+test('an oval whose box reaches past the cut\'s window is red', withTheTool, () => {
+    const plate = madeUpPlate()
+    try {
+        // The window ends at 607: this box ends 3 px past it, so the scan's side would cut the ellipse.
+        const { ground, red } = plate.measure([oval([70, 70, 610, 750])])
+        assert.equal(ground.inside_the_window, false)
+        assert.equal(ground.ok, false)
+        assert.ok(red.includes('ground'))
+        // A box that ends on the window's side is inside it. (Here the scene's own side then cuts the oval: the fault below.)
+        assert.equal(plate.measure([oval([70, 70, 607, 750])]).ground.inside_the_window, true)
+    } finally {
+        plate.close()
+    }
+})
+
+test('an oval whose rim is not clear is red: a scene left standing at the rim, and a sliver of opacity along it', withTheTool, () => {
+    const plate = madeUpPlate()
+    try {
+        // The operation is held to the left of the plate, so right of it the scene stands as it was, across the oval's rim.
+        const standing = plate.measure([oval(BOX, { region: [0, 0, 400, 820] })])
+        assert.equal(standing.ground.rim, 255)
+        assert.equal(standing.ground.ok, false)
+        assert.ok(standing.red.includes('ground'))
+        // A picture that claims to be the oval's, with a sliver of 40 levels of opacity along the right half of the rim.
+        plate.withOps([oval()])
+        const painted = plate.python_('sliver', plate.folder, '40')
+        assert.equal(painted.status, 0, painted.stderr)
+        // A perch that its mask keeps is no exception: the post runs down to the scene's lower side, across the rim,
+        // and kept by its mask it stands there at full strength. Not kept, it fades with the oval (the oval above).
+        const post = plate.measure([oval(BOX, { keep: ['bird', 'perch'] })])
+        assert.equal(post.ground.rim, 255)
+        assert.equal(post.ground.ok, false)
+        const sliver = plate.measure([oval()], '--picture', join(plate.folder, 'sliver.webp'))
+        // (The scaling to the card overshoots a little at so thin a line: the rim reads a few levels more than 40.)
+        assert.ok(sliver.ground.rim >= 35 && sliver.ground.rim <= 50, `the rim reads ${sliver.ground.rim}`)
+        assert.equal(sliver.ground.ok, false)
+        assert.deepEqual(sliver.ground.cut_by_a_side, { bottom: 0, top: 0, right: 0, left: 0 })
+        // A sliver of 8 levels, a thirtieth of full opacity, is still found; one of 2 levels is clear by the limit of 3.
+        assert.equal(plate.python_('sliver', plate.folder, '8').status, 0)
+        const thin = plate.measure([oval()], '--picture', join(plate.folder, 'sliver.webp'))
+        assert.ok(thin.ground.rim > OVAL_LIMITS.rim, `the rim reads ${thin.ground.rim}`)
+        assert.equal(thin.ground.ok, false)
+        assert.equal(plate.python_('sliver', plate.folder, '2').status, 0)
+        const faint = plate.measure([oval()], '--picture', join(plate.folder, 'sliver.webp'))
+        assert.ok(faint.ground.rim <= OVAL_LIMITS.rim, `the rim reads ${faint.ground.rim}`)
+        assert.equal(faint.ground.ok, true)
+    } finally {
+        plate.close()
+    }
+})
+
+test('an oval that a side of the picture cuts is red: the scene\'s lower side, and its right side', withTheTool, () => {
+    const plate = madeUpPlate()
+    try {
+        // The scene ends at 760 in a straight line. This oval reaches down to 800, inside the window: the scene's
+        // lower side crosses it where it still shows, and the oval ends there in a straight line.
+        const below = plate.measure([oval([70, 200, 550, 800])])
+        assert.deepEqual(below.red, ['ground'], 'no other check sees a straight end at part strength')
+        assert.equal(below.ground.inside_the_window, true)
+        assert.equal(below.ground.rim, 0)
+        assert.ok(below.ground.cut_by_a_side.bottom > OVAL_LIMITS.run, `the run at the bottom reads ${below.ground.cut_by_a_side.bottom}`)
+        assert.equal(below.numbers.edges.ok, true)
+        assert.deepEqual(below.numbers.edges.hard_run, { bottom: 0, top: 0, right: 0, left: 0 })
+        // The same at the right: the scene ends at 560, the oval at 600.
+        const beside = plate.measure([oval([70, 70, 600, 750])])
+        assert.deepEqual(beside.red, ['ground'])
+        assert.ok(beside.ground.cut_by_a_side.right > OVAL_LIMITS.run)
+        assert.deepEqual({ ...beside.ground.cut_by_a_side, right: 0 }, { bottom: 0, top: 0, right: 0, left: 0 })
+    } finally {
+        plate.close()
+    }
+})
+
+test('an oval that lowers a bird\'s pixels is red, also where the whole-bird check does not see it', withTheTool, () => {
+    const plate = madeUpPlate()
+    try {
+        // The bird's mask is not kept, so the bird shows through the oval alone: its outer parts lie where the oval
+        // has begun to fall. They lose up to a twentieth of their opacity, which is under the step of the whole-bird check.
+        const faded = plate.measure([{ op: 'remove-background', keep: [], ground: { box: BOX, kind: 'oval' } }])
+        assert.deepEqual(faded.red, ['ground'])
+        assert.equal(faded.numbers.whole_bird.lost_to_the_edit, 0)
+        assert.ok(faded.ground.birds_lowered > 0, 'no pixel of the bird was counted as lowered')
+        assert.equal(faded.ground.ok, false)
+        // Kept by its own mask the bird loses nothing, wherever in the oval it lies.
+        assert.equal(plate.measure([oval()]).ground.birds_lowered, 0)
+    } finally {
+        plate.close()
+    }
+})
+
+test('a record with two ovals, or with an oval and a patch, is red: what is kept is one oval', withTheTool, () => {
+    const plate = madeUpPlate()
+    try {
+        const two = plate.measure([oval(), oval([150, 200, 470, 650])])
+        assert.equal(two.ground.grounds, 2)
+        assert.equal(two.ground.ok, false)
+        assert.deepEqual(two.red, ['ground'])
+        const withAPatch = plate.measure([oval(), { op: 'remove-background', keep: ['bird'], ground: { box: [200, 520, 400, 590] } }])
+        assert.equal(withAPatch.ground.grounds, 2)
+        assert.equal(withAPatch.ground.ok, false)
+        // Two patches, each inside a patch's limits, are what they were: no oval, no count.
+        const patches = plate.measure([{ op: 'remove-background', keep: ['bird'], ground: { box: [200, 520, 300, 590] } },
+            { op: 'remove-background', keep: ['bird'], ground: { box: [300, 520, 400, 590] } }])
+        assert.deepEqual(patches.ground, { width_to_birds: 0.48, height_to_birds: 0.23, ok: true })
+    } finally {
+        plate.close()
+    }
+})
+
+test('pin takes an oval whose checks are green, and refuses one with a red check, as it refuses every red check', withTheTool, () => {
+    const plate = madeUpPlate()
+    try {
+        const before = readFileSync(join(plate.folder, 'records.json'), 'utf8')
+        const cut = readFileSync(join(plate.folder, 'pack', '7.webp'))
+        // Red: the scene's lower side cuts the oval. apply writes the picture and says FAIL; pin writes nothing.
+        const bad = plate.apply([oval([70, 200, 550, 800])], 'bad')
+        assert.match(bad.stdout, /^7 Made-up Bird: \d+ bytes, checks FAIL$/m)
+        const refused = plate.pin(bad.picture)
+        assert.notEqual(refused.status, 0)
+        assert.match(refused.stderr, /^7 Made-up Bird: red: ground\nnothing pinned\.$/m)
+        assert.equal(readFileSync(join(plate.folder, 'records.json'), 'utf8'), before, 'pin wrote the pack\'s record')
+        assert.ok(readFileSync(join(plate.folder, 'pack', '7.webp')).equals(cut), 'pin wrote the pack\'s picture')
+        assert.equal(existsSync(join(plate.folder, 'masks')), false, 'pin wrote a mask')
+        // A ground of the oval's size that names no kind is refused in the same way, by the patch's limits.
+        const large = plate.apply([{ op: 'remove-background', keep: ['bird'], ground: { box: BOX } }], 'large')
+        assert.match(plate.pin(large.picture).stderr, /^7 Made-up Bird: red: ground\nnothing pinned\.$/m)
+        assert.equal(readFileSync(join(plate.folder, 'records.json'), 'utf8'), before)
+
+        // Green: the oval inside its scene. It is pinned, and the pack is then held to it like every edited plate.
+        const good = plate.apply([oval()], 'good')
+        assert.match(good.stdout, /^7 Made-up Bird: \d+ bytes, checks pass$/m)
+        const pinned = plate.pin(good.picture)
+        assert.equal(pinned.status, 0, pinned.stderr)
+        assert.match(pinned.stdout, /^7 Made-up Bird: pinned\. \d+ bytes, Edited for Wingsearch: background removed, edges softened\. /m)
+        const edit = JSON.parse(readFileSync(join(plate.folder, 'records.json'), 'utf8')).plates['7'].edit
+        assert.deepEqual(edit.ops, [oval()])
+        assert.equal(edit.credit, `${CREDIT}background removed, edges softened`)
+        assert.deepEqual(wordsOf(edit.ops), ['background removed', 'edges softened'])
+        assert.ok(readFileSync(join(plate.folder, 'pack', '7.webp')).equals(readFileSync(good.picture)))
+        const held = tool('check', '--scans', plate.folder, ...plate.where, '--green')
+        assert.equal(held.status, 0, held.stderr)
+        assert.match(held.stdout, /^1 edited plates: every picture is made again byte for byte from its scan, its operations and its masks, is the pack's file, and its credit says what its operations did; every check is green\.$/m)
+        // The pinned oval with its box moved in the pack's record: the picture is no longer the record's, and check says so.
+        const moved = JSON.parse(readFileSync(join(plate.folder, 'records.json'), 'utf8'))
+        moved.plates['7'].edit.ops[0].ground.box = [70, 200, 550, 800]
+        writeFileSync(join(plate.folder, 'records.json'), JSON.stringify(moved))
+        assert.match(tool('check', '--scans', plate.folder, ...plate.where).stderr, /^7 Made-up Bird: the picture made now is not the one the record pins$/m)
+    } finally {
+        plate.close()
+    }
+})
+
+// What the credit of a plate with an oval says is the import's to write, from the operations, and the
+// import reads no kind of a ground: an oval's soft rim is a softened edge, as a patch's is. Here the
+// import is run on a plate of the pack whose edit keeps a patch, with that patch named an oval; the
+// picture is the same picture, because the same ellipse is drawn.
+test('the import writes for an oval the words it writes for a patch', needsPython, () => {
+    const id = edited.find(key => now.records[key].edit.ops.some(op => op.op === 'remove-background' && op.ground) && !now.held.includes(key))
+    assert.ok(id, 'no edited plate of the pack keeps a ground')
+    const plate = structuredClone(now.records[id])
+    for (const op of plate.edit.ops) if (op.ground) op.ground.kind = 'oval'
+    const taken = importOf({ [id]: plate }, { mode: [] })
+    assert.equal(taken.status, 0, taken.stderr)
+    assert.deepEqual(taken.written[id].edited, wordsOf(plate.edit.ops))
+    assert.deepEqual(taken.written[id].edited, now.credits[id].edited)
 })
