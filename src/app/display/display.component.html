@@ -1,3 +1,6 @@
+<!-- A card of the list draws its beak mark only while a beak filter is on: one fact of the store,
+     read here once and handed to every bird and hummingbird card. -->
+@let beakMarks = beakFilterOn$ | async;
 <div class="card-grid" infiniteScroll [infiniteScrollDistance]="3" [infiniteScrollThrottle]="50"
   [infiniteScrollDisabled]="scrollDisabled$ | async" (scrolled)="onScroll()">
   <!-- The query found nothing, so these cards are a guess at what it meant (see name-suggest.ts). Said
@@ -16,13 +19,13 @@
         @if (isBirdCard(card)) {
           <mat-card appAnalyticsEvent="Bird detail" [eventLabel]="card['Common name']" appCount="card-opened-bird"
             class="fill-parent" routerLink="/card/{{card.id}}" appPressToOpen [attr.aria-label]="card['Common name']">
-            <app-bird-card [card]="card" [artWhenNear]="true"></app-bird-card>
+            <app-bird-card [card]="card" [artWhenNear]="true" [showBeakDirection]="beakMarks"></app-bird-card>
           </mat-card>
         }
         @if (isHummingbirdCard(card)) {
           <mat-card appAnalyticsEvent="Hummingbird detail" [eventLabel]="card['Common name']" appCount="card-opened-hummingbird"
             class="fill-parent" routerLink="/card/{{card.id}}" appPressToOpen [attr.aria-label]="card['Common name']">
-            <app-hummingbird-card [card]="card" [artWhenNear]="true"></app-hummingbird-card>
+            <app-hummingbird-card [card]="card" [artWhenNear]="true" [showBeakDirection]="beakMarks"></app-hummingbird-card>
           </mat-card>
         }
         @if (isBonusCard(card)) {

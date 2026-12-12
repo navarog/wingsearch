@@ -20,7 +20,7 @@
         <div class="card-content">
           @for (card of cards; track card.id) {
             @if (hummingbird) {
-              <app-hummingbird-card [card]="card"></app-hummingbird-card>
+              <app-hummingbird-card [card]="card" [showBeakDirection]="true"></app-hummingbird-card>
             } @else {
               <app-bird-card [card]="card" [showBeakDirection]="true"></app-bird-card>
             }

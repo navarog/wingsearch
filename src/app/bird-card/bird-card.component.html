@@ -1,5 +1,4 @@
-<!-- One subscription for the card: the picture and, on a plate, the printed beak direction
-     both follow the chosen pack. -->
+<!-- One subscription for the card: the picture follows the chosen pack. -->
 @let assetPack = assetPack$ | async;
 <div class="content-wrapper" [style]="getBirdSilhouette(assetPack)">
   <div class="upper-row">
@@ -43,11 +42,11 @@
           </picture>
         }
       </div>
-      @if (plateShown(assetPack)) {
-        <span class="beak printed" [class.neither]="printedBeak.neither" [innerHTML]="printedBeak.icons | iconize"
-          [attr.title]="words('Beak direction')"></span>
-      } @else if (showBeakDirection) {
-        <span [innerHTML]="getBeakDirectionIcon() | iconize" class="beak"></span>
+      <!-- The beak mark: the printed card's direction, whatever picture the card is painted with.
+           One element, the last of the column, under the eggs. -->
+      @if (showBeakDirection) {
+        <span class="beak" [class.neither]="printedBeak.neither" [class.beside]="card['Egg limit'] > 4"
+          [attr.title]="words('Beak direction')"><span class="icons" [innerHTML]="printedBeak.icons | iconize"></span></span>
       }
     </div>
     <div class="right-column">

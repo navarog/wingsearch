@@ -2,7 +2,7 @@ import { Component, DestroyRef, OnInit, inject } from '@angular/core'
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { Store } from '@ngrx/store'
 import {
-  BirdCard, BonusCard, RulingCard, isBirdCard, isHummingbirdCard, isBonusCard, isRulingCard
+  BirdCard, BonusCard, RulingCard, beakFilterOn, isBirdCard, isHummingbirdCard, isBonusCard, isRulingCard
 } from '../store/app.interfaces'
 import { isRulingsUrl, selectCard, State } from '../store/router'
 import { Observable } from 'rxjs'
@@ -43,6 +43,8 @@ export class DisplayComponent implements OnInit {
   selectedCard$: Observable<BirdCard | BonusCard>
   scrollDisabled$: Observable<boolean>
   suggestionsFor$: Observable<string | null>
+  /** Whether a beak filter is on, which is when the list's bird and hummingbird cards draw their beak mark. */
+  beakFilterOn$: Observable<boolean>
 
   /**
    * The note above cards that are a guess at what was typed: two texts of the translators' sheet
@@ -69,6 +71,7 @@ export class DisplayComponent implements OnInit {
     this.cards$ = this.store.select(({ app }) => app.displayedCards)
     this.scrollDisabled$ = this.store.select(({ app }) => app.scrollDisabled)
     this.suggestionsFor$ = this.store.select(({ app }) => app.suggestionsFor)
+    this.beakFilterOn$ = this.store.select(({ app }) => beakFilterOn(app))
     this.selectedCard$ = this.store.select(selectCard)
     // While a dialog is open the page is pinned (MatDialog's block scroll strategy) and reads as
     // scrolled to the top, so the browser saves 0 for every card entry in the history. Left to
