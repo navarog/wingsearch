@@ -1835,11 +1835,30 @@ and a control that the browser brought under one of them would have the keyboard
 The list reads the flag of the Fan Art Pack filter and has that switch while the build draws it, and no test names how many controls there are.
 The stops after the search field are the two buttons of the row under it, the button that shows and hides the filters and that row's Reset.
 The button that clears the search field is not in the list: it is there only while the field holds a text, and the test that types a search holds it to being the stop after the field.
-The language picker's button is one of the stops, among the filters, after the beaks and before the list of expansions.
+The language picker's button is one of the stops, among the filters, after the bonus cards field and before the expansions' tiles.
 Nothing else of the picker is held here; [language-picker.spec.ts](language-picker.spec.ts) and [language-in-filters.spec.ts](language-in-filters.spec.ts) are its own.
-The "Bird display" list is the stop after the promo packs, for every visitor.
-The foot of the filters follows it: the button that shows the list again, where the filters stand in the list's place, and the form's Reset, which is the last stop of the filters.
-The six counts are the first stops inside the filters, one row at the head of the form at every width of window, and the walk holds each count to standing there.
+The rulings switch and the "Bird display" list are the stops after the promo packs, for every visitor.
+The foot of the filters follows them: the button that shows the list again, where the filters stand in the list's place, and the form's Reset, which is the last stop of the filters.
+The six counts are the first stops inside the filters, the tiles of the first two groups at every width of window, and the walk holds each count to standing there.
+After them the walk goes through the groups in the order of the screen:
+the tiles of the foods,
+the nests and the power colours,
+the steps of the eggs,
+the two fields and the pills of the points and of the wingspan,
+with the button for the flightless birds,
+the steps of the food cost,
+the three tiles of the beaks,
+the bonus cards field,
+the language's button,
+the tiles of the expansions and of the promo packs.
+**The chips of what is set are stops after the filters, at the head of the list.**
+One test sets a food and a step by the keyboard and holds Tab to reaching a chip for each,
+whole and in sight,
+with the ring of the form's own controls,
+after the Reset at the foot of the filters beside the list,
+and after the Reset of the row under the search row once the list is shown again where the filters stood in its place;
+Enter on the first chip takes its filter off and leaves the keyboard on the chip that stands in its place,
+and Space on the last hands the keyboard to the button that shows the filters.
 **The counts between a phone's width and a desk's** are walked at six widths from 600 to 720px,
 on either side of the width from which the counts used to stand in the search row (706px),
 in the desktop project:
@@ -1850,21 +1869,23 @@ to being whole in the window with nothing cut off,
 to a press at its middle being its own,
 and to the search field standing where it stood,
 because a browser moves a row sideways when the keyboard comes to a control that the row cuts off.
-No tooltip is hidden for that test: one that stayed on a count's middle would be found.
-The tooltip of the stop before is on its way out as Tab arrives, and it can lie for a moment on the count under its own, so each look is taken again until the count rests.
+A tile has no tooltip, so none can lie on the tile under it; each look is still taken again until the count rests.
 The others press:
-Space and Enter on the counts of the three kinds of card and on the rulings switch;
-a habitat's count and a food through their three states,
+Space and Enter on the tiles of the three kinds of card and on the rulings switch;
+a habitat's tile and a food through their three states,
 each held to its name,
 to "pressed",
 to the line that describes it and to what the press told a screen reader;
-every button of the power colours,
-the nests,
-the beaks and the promo packs;
-the arrow keys on every handle of the sliders;
-the list of expansions,
-opened,
-with a set switched off and on in it;
+every tile of the power colours,
+of the nests and of the promo packs,
+and the three tiles of the beaks,
+of which never two are on;
+every step of the eggs and of the food cost;
+a number typed into each field of the points and of the wingspan and taken out again,
+the cross that empties a range,
+every pill and the button for the flightless birds;
+every tile of the expansions,
+switched off and on;
 the "Bird display" list,
 opened and put away by Escape with the display left as it was;
 a search typed and cleared,
@@ -1882,7 +1903,7 @@ and afterwards no card is chosen,
 the address names no bonus card,
 the history has what one press makes,
 and the next Enter chooses the marked card;
-the way back of every row and the Reset at the foot of the filters;
+the chip of what a group has set and the Reset at the foot of the filters;
 the Reset of the row under the search row,
 which puts the list back and keeps the keyboard;
 and the button that shows and hides the filters,
@@ -1891,9 +1912,9 @@ which says "Hide filters" or "Filters" and keeps the keyboard beside the list,
 and gets it back by Shift+Tab where the filters,
 opened in the list's place,
 have taken it.
-Each press reads the list's counts, the six of the bar and the rulings switch's: they have to be other counts after the first press and the counts of before after the last.
+Each press reads the list's counts, the six of the tiles and the rulings switch's: they have to be other counts after the first press and the counts of before after the last.
 Space goes first on one control and Enter on the next, so each key makes each step somewhere.
-A key that is held presses a count and the switch once.
+A key that is held presses a count, a step, a pill and the switch once.
 A press on a count, the Escape that puts an open list of the form away and the button that clears the search each leave the filters shown, which is read from their button.
 Beside the list the rulings are seen in the list as the switch is pressed.
 Where the filters stand in the list's place the rulings are in the page and not drawn:
@@ -1906,13 +1927,12 @@ because what lay there before the ring is what lies around it.
 A control with a ring has such pixels on every side of its middle, two or more deep, and enough of them for a line around seven tenths of its box.
 A field of Material's and a list are held to the line Material draws under them, as wide as the field.
 The search field is no field of Material's: it has a ring, inside its edge.
-A slider's handle sits on its bar, which is as dark as the ring, so the sides are read in the deepest of the nine rows and columns nearest the middle.
-The measure is two tests, from the search field to the foods and from the nests to Reset, so that neither is long.
-A press with the pointer on a count or on the rulings switch must leave no ring.
+The sides are read on the row and the column through the control's middle.
+Where a step has a neighbour, two of the ring's three pixels show at 3 to 1 on that side: the third lies on the neighbour's edge, which is nearly the ring's colour.
+The measure is three tests, from the search field to the power colours, from the eggs to the beaks and from the bonus cards field to Reset, so that none is long.
+A press with the pointer on a count, on an expansion's tile or on the rulings switch must leave no ring.
 **In an open list the option the keyboard is on has the ring**,
 which `ringedOptions()` reads from the option's own style:
-the list of expansions opened by Space,
-one arrow further and back,
 the "Bird display" list opened by Enter,
 on the display that is chosen and one arrow further,
 and the suggestions of the bonus cards field when the keyboard comes to it and after typing.

@@ -1924,6 +1924,7 @@ old addresses),
 the search row,
 the row under it and the filters with the keyboard alone (`e2e/filters-keyboard.spec.ts`:
 Tab to every control in the order of the screen,
+and to a chip for each filter that is set,
 the six counts at the head of the open filters,
 each whole in the window and taking a press at its middle at six widths,
 Space and Enter on it and the list's counts before and after,
