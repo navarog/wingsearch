@@ -1418,8 +1418,8 @@ describe('SearchComponent template', () => {
     })
   })
 
-  // The rows of filter buttons: what a click does, what the row then shows, and what the keyboard
-  // and a screen reader get. Rendered, because the buttons and their state are the template's.
+  // The tiles of the filters: what a press does, what the group then shows, and what the keyboard
+  // and a screen reader get. Rendered, because the tiles and their state are the template's.
   // The groups of the filters: tiles with a picture and a word, a button for each number of eggs and
   // of food cost, and two typed ranges.
   describe('the groups of the filters', () => {
