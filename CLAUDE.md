@@ -12789,15 +12789,19 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `another-bird`:
   the plate's own page says that it shows another bird than the card's;
   the note quotes the page,
+  by its field and never another fetched page,
   the credit names the other bird in the page's words,
   and one card may have it,
   the Emu's (card 286),
   by a list that `test/plates.test.mjs` types.
   `scan-cuts-figure`:
   the scan ends before the figure does;
-  the note names the edge and the part of the bird beyond it and gives a measure,
+  the note names the edge and the part of the bird beyond it,
+  in at most twelve plain words,
+  which the credit sets into its sentence,
+  and gives a measure,
   the size of the scan and the box of the figure in it,
-  which touches that edge,
+  which touches that edge and is not the whole scan,
   and `check-fetched.py` holds that size to the fetched scan.
   `sex-from-plumage`:
   the plate shows the female alone and neither the sheet nor a fetched page says so;

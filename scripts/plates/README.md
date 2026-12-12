@@ -2437,8 +2437,9 @@ to failing on a credit that has lost a note of its record.
 ```
 
 `bird` is the other bird as the page names it: a piece of the quoted words, which the credit
-prints. The import refuses the note without quoted words, with words read on the plate, and with
-a `bird` that the quoted words do not hold. One card may have the note, the Emu's (card 286):
+prints. The import refuses the note without quoted words, with words read on the plate, with
+words of another fetched page than the plate's own (a quote with `in`: the credit says "The page of
+this plate says"), and with a `bird` that the quoted words do not hold. One card may have the note, the Emu's (card 286):
 `test/plates.test.mjs` types that list (`ANOTHER_BIRD_CARDS`), fails on the note on any other
 card, and fails on card 286's plate in the pack without the note or with a credit that does not
 say it. Every other plate is tied to its card's name as before.
@@ -2454,8 +2455,10 @@ say it. Every other plate is tied to its card's name as before.
 box of the figure in it: left, top, right and bottom, counted from the scan's upper left corner,
 the right and the bottom one past the box's last pixel, so that a box that reaches the scan's
 right edge has the scan's width as its right. `edge` is `left`, `top`, `right` or `bottom`, and
-`part` says in plain words which part of the bird lies beyond it. The import refuses a box that
-does not touch the edge the note names. It reads no file, so `check-fetched.py` reads the size of
+`part` says in plain words which part of the bird lies beyond it: the credit sets it into its own
+sentence, so it is at most twelve plain words in small letters, with no full stop, figure or
+bracket, and the import refuses anything else. The import refuses a box that does not touch the
+edge the note names, and a box that is the whole scan, which measures the sheet and not the figure. It reads no file, so `check-fetched.py` reads the size of
 the fetched scan from the file's own header and refuses a measure of a scan of another size.
 
 **A sheet with a second figure that the page names.** A sheet with the card's bird and another
