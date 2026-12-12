@@ -1,0 +1,53 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals with the ligature Œ in CŒLICOLOR, then a comma and 'Hodgs.' in italics; second line 'Celestial Grandala.'",
+   "words": "GRANDALA CŒLICOLOR, Hodgs. Celestial Grandala."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The cut-out is small in scale. The word after 'hot' reads 'terri' (t-e-r-r-i), as given; the letters are small but I see no 'a' in it. 'snow-clad' with hyphen; question mark at the end.",
+   "words": "Who for a moment would suppose that this beautiful bird is an inhabitant of the lofty snow-clad ranges of the Himalayas, and that it never leaves these icy regions, neither the temperate valleys nor the hot terri having any temptation for it?"
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'Saxi-coline' is divided at a line end; 'Petrocinclinæ' and 'Saxicolinæ' are in italics in brackets with the ligature æ; semicolon after 'places'.",
+   "words": "In its habits it is truly Saxicoline, and, like the Rock Thrushes (Petrocinclinæ) and Stone Chats (Saxicolinæ), frequents the most rocky and sterile places; consequently it is never seen in a state of nature, except by those who traverse the lofty passes, or ascend the alpine districts, of the magnificent range of mountains which afford it a congenial habitat."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "A small speck stands above the last letter of 'whose' (it looks like a stray dot, not an accent). Brackets open before 'whose' and close after 'me', as given.",
+   "words": "I am indebted to the brothers Robert and Hermann de Schlagintweit (whose scientific reputation, acquired among the lofty alpine regions of Europe and Asia, is too well known to need any comment from me) for the fine specimens from which my figures were taken."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "Mr. Blyth states that it occurs in Simla, and probably frequents the whole of the elevated portions of the Himalayas, from east to west."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'body-plumage' with hyphen; commas after 'rich' and 'shining'; semicolon after 'blue'; no comma between 'bill' and 'and feet', as given.",
+   "words": "The whole of the body-plumage of the male is rich, shining, lazuline blue; the wings, tail, bill and feet being black, and the eyes dark or blackish brown."
+  },
+  "snow1-1": {
+   "same": true,
+   "note": "Semicolon after 'exceptions'.",
+   "words": "At the same time we do not fail to observe that these laws, like all others, have their exceptions; and thus we occasionally find brilliantly coloured birds inhabiting regions so elevated that they are almost perpetually clothed with snow."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "Colon after 'Stone Chats', semicolon after 'drawing', as given.",
+   "words": "The sexes present a marked difference in their colouring, in which respect they also resemble the Rock Thrushes and Stone Chats: these differences will be readily seen on reference to the accompanying drawing; I need not, therefore, trouble my readers with a lengthened description of what the eye will at once detect."
+  },
+  "look2-1": {
+   "same": true,
+   "note": "Semicolons after 'surface' and 'bases'; commas after 'legs' and 'throat' as given.",
+   "words": "In the female the entire plumage is brown, striated with white on the head, neck, upper part of the back, chin, throat, and under surface; a broad band of white crosses the primaries and secondaries, near their bases; the bill, legs, and eyes are the same as in the male."
+  },
+  "plate1-1": {
+   "same": true,
+   "words": "The Plate represents the two sexes, of the size of life."
+  }
+ }
+}

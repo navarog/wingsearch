@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cochlearius cochlearius",
+ "common": "Boat-Billed Heron",
+ "card": {
+  "id": 615,
+  "common": "Boat-Billed Heron",
+  "set": "americas",
+  "points": 2.0,
+  "wingspan_cm": 76,
+  "egg_limit": 3.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "This nocturnal bird uses its large beak to scoop up minnows and other small aquatic prey.",
+  "power": "Reset the birdfeeder. Cache all [invertebrate] and [fish] from the birdfeeder on this bird, if available.",
+  "color": "teal",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Cochlearius cochlearius.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 4,
+  "lines_to_read": 12,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names and the leaf the list’s row names. The row’s leaf (Coues’s Key of 1903, vol. 2, leaf 351, printed page 871) names the Boat-bill twice in the text that opens the Herons, as the one bird of a family of its own, and gives it no entry. One heading is this bird’s under its older name: “1. Cancroma cochlearia.” in the British Museum’s Catalogue of Birds, vol. 26 (1898), leaves 185 to 187. What stands under it is a catalogue’s entry: the older names with where each was printed, the plumage of an adult and of a young bird with measures in inches, one line of where it is found, and the specimens the museum held. The other lines are the genus’s heading and key there, the next species’ heading (“2. Cancroma zeledoni.”, the Boat-bill of Central America, which that catalogue counts apart), the same bird’s entry in Salvin and Godman’s Biologia Centrali-Americana, Aves, vol. 3, leaf 194 (older names, the plumage in Latin, where it is found), and two lines of Gray’s Genera of Birds, vol. 3 (a list of plates on leaf 477, the genus’s characters on leaf 191). The list of held books marks all three as catalogues. None tells how the bird lives, feeds or nests. A catalogue’s entry is no account: the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

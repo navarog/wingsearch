@@ -1,0 +1,972 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Rhea americana",
+ "common": "Greater Rhea",
+ "card": {
+  "id": 633,
+  "common": "Greater Rhea",
+  "set": "americas",
+  "points": 3.0,
+  "wingspan_cm": "*",
+  "egg_limit": 6.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "seed": 1,
+   "wild": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "South America’s largest bird cannot fly.",
+  "power": "If at least 1 [ground] bird is adjacent to this bird, lay 1 [egg] on this bird. If at least 3 [ground] birds are adjacent to this bird, lay 1 additional [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-2",
+   "leaf": 262,
+   "page": "216",
+   "lines": [
+    [
+     262,
+     8
+    ],
+    [
+     262,
+     9
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 262,
+     "page": "216",
+     "text_layer": "433. RHEA AMERICANA, Lath. (COMMON RHEA.)",
+     "text": "433. RHEA AMERICANA, Lath. (COMMON RHEA.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Common Rhea”, Rhea americana: the card’s Greater Rhea",
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n261/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 262,
+   "page": "216",
+   "lines": [
+    [
+     262,
+     13
+    ],
+    [
+     262,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 262,
+     "page": "216",
+     "text_layer": "Description. — Above, head blackish; neck whitish, becoming black at the base of the neck and between the shoulders; rest slaty grey: beneath, throat and upper neck whitish, becoming black at the base of the neck, whence arise two black lateral crescents, one on either side of the upper breast; rest of under surface whitish; front of tarsus throughout covered with broad transverse scutes: whole length about 52'0 inches, tarsus 12*0; tarsus bare.",
+     "text": "Description.—Above, head blackish; neck whitish, becoming black at the base of the neck and between the shoulders; rest slaty grey: beneath, throat and upper neck whitish, becoming black at the base of the neck, whence arise two black lateral crescents, one on either side of the upper breast; rest of under surface whitish; front of tarsus throughout covered with broad transverse scutes: whole length about 52·0 inches, tarsus 12·0; tarsus bare.",
+     "differences": [
+      {
+       "text_layer": "Description. — Above",
+       "scan": "Description.—Above"
+      },
+      {
+       "text_layer": "52'0 inches",
+       "scan": "52·0 inches"
+      },
+      {
+       "text_layer": "tarsus 12*0",
+       "scan": "tarsus 12·0"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n261/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n261/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 500 %, the mark after “the” is a faint point much smaller and paler than the comma after “neck” and the full stops of the page; it is a speck, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "at the base of the neck, whence arise",
+        "picture_has": "at the base of the. neck, whence arise",
+        "class": "punctuation"
+       }
+      ],
+      "note": "In the third line a small point stands on the baseline directly after 'the' (second 'base of the neck'). It is smaller and fainter than the full stops after 'Description' and 'bare', and may be a stray speck or a risen space rather than a printed stop; it cannot be read for certain, so it is reported and not passed. Everything else agrees, including the raised points in 52·0 and 12·0.",
+      "words": "Description.—Above, head blackish; neck whitish, becoming black at the base of the neck and between the shoulders; rest slaty grey: beneath, throat and upper neck whitish, becoming black at the base of the neck, whence arise two black lateral crescents, one on either side of the upper breast; rest of under surface whitish; front of tarsus throughout covered with broad transverse scutes: whole length about 52·0 inches, tarsus 12·0; tarsus bare.",
+      "then": "kept: enlarged to 500 %, the mark after “the” is a faint point much smaller and paler than the comma after “neck” and the full stops of the page; it is a speck, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 262,
+   "page": "216",
+   "lines": [
+    [
+     262,
+     19
+    ],
+    [
+     262,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 262,
+     "page": "216",
+     "text_layer": "Pampas of S. America north of Rio Negro.",
+     "text": "Pampas of S. America north of Rio Negro.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n261/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n261/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 262,
+   "page": "216",
+   "lines": [
+    [
+     262,
+     22
+    ],
+    [
+     263,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 262,
+     "page": "216",
+     "text_layer": "The Common Rhea (called \"Nandu\" in the Guarani language, \" Chueke\" by the pampas Indians, and \"Ostrich\" by Europeans) is",
+     "text": "The Common Rhea (called “Ñandú” in the Guarani language, “Chueké” by the pampas Indians, and “Ostrich” by Europeans) is",
+     "differences": [
+      {
+       "text_layer": "\"Nandu\"",
+       "scan": "“Ñandú”"
+      },
+      {
+       "text_layer": "\" Chueke\"",
+       "scan": "“Chueké”"
+      },
+      {
+       "text_layer": "\"Ostrich\"",
+       "scan": "“Ostrich”"
+      }
+     ]
+    },
+    {
+     "leaf": 263,
+     "page": "217",
+     "text_layer": "found throughout the Argentine Republic down to the Rio Negro in Patagonia, and, in decreasing numbers, and associating with Darwin's Rhea, to a considerable distance south of that river.",
+     "text": "found throughout the Argentine Republic down to the Rio Negro in Patagonia, and, in decreasing numbers, and associating with Darwin’s Rhea, to a considerable distance south of that river.",
+     "differences": [
+      {
+       "text_layer": "Darwin's",
+       "scan": "Darwin’s"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n261/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n261/mode/1up",
+    "https://archive.org/details/argentineornitho02sclarich/page/n262/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 263,
+   "page": "217",
+   "lines": [
+    [
+     263,
+     3
+    ],
+    [
+     263,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 263,
+     "page": "217",
+     "text_layer": "Until within very recent times it was very abundant on the pampas, and I can remember the time when it was common within forty miles of Buenos Ay res city.",
+     "text": "Until within very recent times it was very abundant on the pampas, and I can remember the time when it was common within forty miles of Buenos Ayres city.",
+     "differences": [
+      {
+       "text_layer": "Ay res",
+       "scan": "Ayres"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n262/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n262/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 263,
+   "page": "217",
+   "lines": [
+    [
+     263,
+     9
+    ],
+    [
+     263,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 263,
+     "page": "217",
+     "text_layer": "The Rhea is peculiarly well adapted, in its size, colour, faculties, and habits, to the conditions of the level woodless country it inhabits; its lofty stature, which greatly exceeded that of any of its enemies before the appearance of the European mounted hunter, enables it to see far; its dim grey plumage, the colour of the haze, made it almost invisible to the eye at a distance, the long neck being so slender and the bulky body so nearly on a level with the tall grasses; while its speed exceeded that of all other animals inhabiting the same country.",
+     "text": "The Rhea is peculiarly well adapted, in its size, colour, faculties, and habits, to the conditions of the level woodless country it inhabits; its lofty stature, which greatly exceeded that of any of its enemies before the appearance of the European mounted hunter, enables it to see far; its dim grey plumage, the colour of the haze, made it almost invisible to the eye at a distance, the long neck being so slender and the bulky body so nearly on a level with the tall grasses; while its speed exceeded that of all other animals inhabiting the same country.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n262/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n262/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 263,
+   "page": "217",
+   "lines": [
+    [
+     263,
+     39
+    ],
+    [
+     263,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 263,
+     "page": "217",
+     "text_layer": "Where they are not persecuted they show no fear of man, and come about the houses, and are as familiar and tame as domestic animals.",
+     "text": "Where they are not persecuted they show no fear of man, and come about the houses, and are as familiar and tame as domestic animals.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n262/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n262/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat5",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 264,
+   "page": "218",
+   "lines": [
+    [
+     264,
+     8
+    ],
+    [
+     264,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 264,
+     "page": "218",
+     "text_layer": "When persecuted, Rheas soon acquire a wary habit, and escape by running almost before the enemy has caught a sight of them; or else crouch down to conceal themselves in the long grass; and it then becomes difficult to find them, as they lie close, and will not rise until almost trodden on.",
+     "text": "When persecuted, Rheas soon acquire a wary habit, and escape by running almost before the enemy has caught a sight of them; or else crouch down to conceal themselves in the long grass; and it then becomes difficult to find them, as they lie close, and will not rise until almost trodden on.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n263/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n263/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits4",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 264,
+   "page": "218",
+   "lines": [
+    [
+     264,
+     22
+    ],
+    [
+     264,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 264,
+     "page": "218",
+     "text_layer": "The young males in the flock are attacked and driven off by the old cock-bird; and when there are two old males they fight for the hens.",
+     "text": "The young males in the flock are attacked and driven off by the old cock-bird; and when there are two old males they fight for the hens.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n263/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n263/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 264,
+   "page": "218",
+   "lines": [
+    [
+     264,
+     24
+    ],
+    [
+     264,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 264,
+     "page": "218",
+     "text_layer": "Their battles are conducted in a rather curious manner, the combatants twisting their long necks together like a couple of serpents, and then viciously biting at each other's heads with their beaks; meanwhile, they turn round and round in a circle, pounding the earth with their feet, so that where the soil is wet or soft they make a circular trench where they tread.",
+     "text": "Their battles are conducted in a rather curious manner, the combatants twisting their long necks together like a couple of serpents, and then viciously biting at each other’s heads with their beaks; meanwhile, they turn round and round in a circle, pounding the earth with their feet, so that where the soil is wet or soft they make a circular trench where they tread.",
+     "differences": [
+      {
+       "text_layer": "other's",
+       "scan": "other’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n263/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n263/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 264,
+   "page": "218",
+   "lines": [
+    [
+     264,
+     29
+    ],
+    [
+     264,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 264,
+     "page": "218",
+     "text_layer": "The females of a flock all lay together in a natural depression in the ground, with nothing to shelter it from sight, each hen laying a dozen or more eggs.",
+     "text": "The females of a flock all lay together in a natural depression in the ground, with nothing to shelter it from sight, each hen laying a dozen or more eggs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n263/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n263/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 264,
+   "page": "218",
+   "lines": [
+    [
+     264,
+     31
+    ],
+    [
+     264,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 264,
+     "page": "218",
+     "text_layer": "It is common to find from thirty to sixty eggs in a nest, but sometimes a larger number, and I have heard of a nest being found containing one hundred and twenty eggs.",
+     "text": "It is common to find from thirty to sixty eggs in a nest, but sometimes a larger number, and I have heard of a nest being found containing one hundred and twenty eggs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n263/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n263/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 264,
+   "page": "218",
+   "lines": [
+    [
+     264,
+     36
+    ],
+    [
+     264,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 264,
+     "page": "218",
+     "text_layer": "The hens then drop their eggs about on the plains; and from the large number of wasted eggs found it seems probable that more are dropped out of than in the nest.",
+     "text": "The hens then drop their eggs about on the plains; and from the large number of wasted eggs found it seems probable that more are dropped out of than in the nest.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n263/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n263/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 500 %, the second letter of “more” is a whole ring that took little ink on both sides; it is an o, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "more are dropped",
+        "picture_has": "mcre are dropped",
+        "class": "letter"
+       }
+      ],
+      "note": "The second letter of the first word of the third line is printed as an open shape that reads as c ('mcre'). It is most likely a broken o, but the letter cannot be read for certain from the print, so it is reported and not passed. Everything else agrees.",
+      "words": "The hens then drop their eggs about on the plains; and from the large number of wasted eggs found it seems probable that more are dropped out of than in the nest.",
+      "then": "kept: enlarged to 500 %, the second letter of “more” is a whole ring that took little ink on both sides; it is an o, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 264,
+   "page": "218",
+   "lines": [
+    [
+     264,
+     38
+    ],
+    [
+     264,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 264,
+     "page": "218",
+     "text_layer": "The egg when fresh is of a fine golden yellow, but this colour grows paler from day to day, and finally fades to a parchment-white.",
+     "text": "The egg when fresh is of a fine golden yellow, but this colour grows paler from day to day, and finally fades to a parchment-white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n263/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n263/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits5",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 264,
+   "page": "218",
+   "lines": [
+    [
+     264,
+     41
+    ],
+    [
+     265,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 264,
+     "page": "218",
+     "text_layer": "After hatching, the young are assiduously tended and watched over by the cock, and it is then dangerous to approach the Rhea on horseback, as the bird with neck stretched out horizontally and outspread",
+     "text": "After hatching, the young are assiduously tended and watched over by the cock, and it is then dangerous to approach the Rhea on horseback, as the bird with neck stretched out horizontally and outspread",
+     "differences": []
+    },
+    {
+     "leaf": 265,
+     "page": "219",
+     "text_layer": "wings charges suddenly, making So huge and grotesque a figure that the tamest horse becomes ungovernable with terror.",
+     "text": "wings charges suddenly, making so huge and grotesque a figure that the tamest horse becomes ungovernable with terror.",
+     "differences": [
+      {
+       "text_layer": "making So huge",
+       "scan": "making so huge"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n263/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n263/mode/1up",
+    "https://archive.org/details/argentineornitho02sclarich/page/n264/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 265,
+   "page": "219",
+   "lines": [
+    [
+     265,
+     3
+    ],
+    [
+     265,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 265,
+     "page": "219",
+     "text_layer": "Eagles and the large Polyborus are the enemies the Rhea most fears when the young are still small, and at the sight of one flying overhead he crouches down and utters a loud snorting cry, whereupon the scattered young birds run in the greatest terror to shelter themselves under his wings.",
+     "text": "Eagles and the large Polyborus are the enemies the Rhea most fears when the young are still small, and at the sight of one flying overhead he crouches down and utters a loud snorting cry, whereupon the scattered young birds run in the greatest terror to shelter themselves under his wings.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n264/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n264/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits6",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 263,
+   "page": "217",
+   "lines": [
+    [
+     263,
+     38
+    ],
+    [
+     263,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 263,
+     "page": "217",
+     "text_layer": "The Rhea lives in bands of from three or four to twenty or thirty individuals.",
+     "text": "The Rhea lives in bands of from three or four to twenty or thirty individuals.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n262/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n262/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 262,
+   "page": "216",
+   "lines": [
+    [
+     262,
+     20
+    ],
+    [
+     262,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 262,
+     "page": "216",
+     "text_layer": "Head of Rhea americana. (P. Z. S. 1860, p. 208.)",
+     "text": "Head of Rhea americana. (P. Z. S. 1860, p. 208.)",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n261/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n261/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "range1",
+     "voice1",
+     "range2",
+     "habitat1",
+     "habits1",
+     "habitat5",
+     "habits4",
+     "size2",
+     "nest1",
+     "nest2",
+     "nest3",
+     "nest4",
+     "habits5",
+     "voice2",
+     "habits6",
+     "cap1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat2",
+   "leaf": 263,
+   "parts": [
+    [
+     "When watching the",
+     "net perfect."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 263,
+   "parts": [
+    [
+     "The Rhea runs",
+     "its escape."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 263,
+   "parts": [
+    [
+     "When I questioned",
+     "such obstructions."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 263,
+   "parts": [
+    [
+     "This small infirmity",
+     "the ^Epyornis."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 263,
+   "parts": [
+    "Sometimes they become too familiar."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 263,
+   "parts": [
+    [
+     "At one estancia",
+     "figure in"
+    ],
+    {
+     "leaf": 264,
+     "p": [
+      "petticoats, that the",
+      "its attacks."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 264,
+   "parts": [
+    [
+     "It is this natural",
+     "think of."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "range1",
+  "voice1",
+  "range2",
+  "habitat1",
+  "habits1",
+  "habitat5",
+  "habits4",
+  "size2",
+  "nest1",
+  "nest2",
+  "nest3",
+  "nest4",
+  "habits5",
+  "voice2",
+  "habits6",
+  "cap1"
+ ]
+}

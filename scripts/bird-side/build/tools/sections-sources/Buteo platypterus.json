@@ -1,0 +1,26 @@
+{
+ "bird": "Buteo platypterus",
+ "files": {
+  "sections/wikipedia/Broad-winged_hawk.html": {
+   "url": "https://en.wikipedia.org/wiki/Broad-winged_hawk",
+   "fetched": "2026-12-07T15:09:40Z",
+   "bytes": 244362,
+   "sha256": "86d0eef72408fb8f4acc178c51fe1ec6cd451f4bb178cb8e18451ae1b71b261c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1075004.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1075004.json",
+   "fetched": "2026-12-05T02:38:27Z",
+   "bytes": 150816,
+   "sha256": "03c2a1c9832839de65de3ffba23ee4360bbd85e5140dee07941e08d7e4450ffc",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1075004.html": {
+   "url": "https://www.wikidata.org/wiki/Q1075004",
+   "fetched": "2026-12-07T15:09:50Z",
+   "bytes": 553237,
+   "sha256": "3c75c8261bf128c5e9966d130bcd3b2c598258e02ccb0870a6d3e6be11b164f2",
+   "licence": "CC0 1.0"
+  }
+ }
+}

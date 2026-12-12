@@ -1,0 +1,14 @@
+{
+ "bird": "Troglodytes aedon",
+ "readings": [
+  {
+   "icon": "delapouite/caterpillar",
+   "word": "butterfly larvae",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a caterpillar seen from the side, creeping with its back humped up in the middle: a ringed, striped body and small feet at both ends (could also be: a worm or a centipede; caterpillar is likelier because of the hump and the short feet)",
+   "verdict": "fits",
+   "note": "The picture shows a humped, creeping caterpillar, and a caterpillar is the larva of a butterfly.",
+   "round": "620"
+  }
+ ]
+}

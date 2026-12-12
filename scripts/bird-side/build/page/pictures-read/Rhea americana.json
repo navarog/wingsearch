@@ -1,0 +1,25 @@
+{
+ "bird": "Rhea americana",
+ "readings": [
+  {
+   "figure": "sclater1888-2-leaf262",
+   "kind": "alt",
+   "text": "A black-and-white engraving of the head and upper neck of a bird, seen from the side, with the bill pointing to the right. Short, hair-like feathers cover the head and neck and stick out like bristles along the outline; the eye is large and round, a small round ring lies behind it, and the bill is long and flattish with a slit-like nostril.",
+   "agrees": true,
+   "remark": "The figure is a line engraving in black ink of a bird's head and upper neck in side view with the bill to the right; hair-like feathers cover it and stand out as bristles along the crown, nape and chin, the eye is large and round, a small round ring filled with spoke-like lines sits just behind and a little below it, and the bill is long, low and flattish. Two words are loose but not wrong: the paper of the scan is yellowed, not white, and the nostril is a long narrow opening that is rounded at the back and tapers toward the bill tip, so 'slit-like' holds only broadly; the feathers also grow longer toward the ragged lower end of the neck. Left out, and worth telling a visitor: the crown and back of the neck are dark, the face, cheek and throat paler, with a dark patch on the front of the neck under the chin; the eye has a white triangular glint; the bill tip is rounded; there is no background or setting and no lettering on the figure.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  },
+  {
+   "figure": "sclater1888-2-leaf262",
+   "kind": "credit",
+   "text": "From Sclater & Hudson, 1888–89, p. 216, in the lower part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The page number printed at the top left of the page is 216, beside the running head RHEIDAE (printed with the AE ligature), and the figure stands in the lower half of the page, below the description and the Hab. line and above its caption and two lines of text, so the page and the place are right. I searched all four quarters and read no name, initials or monogram; the only marks apart from the bird are two tiny specks below the lower left edge of the neck feathers, which are not readable as letters. The author and year of the book (Sclater & Hudson, 1888-89) cannot be seen on these pictures, so that part is not judged. The credit leaves out that the caption printed under the figure on the page reads 'Head of Rhea americana. (P. Z. S. 1860, p. 208.)', which points to an earlier printing of the figure.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  }
+ ]
+}

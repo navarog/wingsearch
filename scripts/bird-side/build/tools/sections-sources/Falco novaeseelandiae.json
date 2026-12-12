@@ -1,0 +1,26 @@
+{
+ "bird": "Falco novaeseelandiae",
+ "files": {
+  "sections/wikipedia/New_Zealand_falcon.html": {
+   "url": "https://en.wikipedia.org/wiki/New_Zealand_falcon",
+   "fetched": "2026-12-07T15:10:50Z",
+   "bytes": 417616,
+   "sha256": "cc7befb4fc2dbf599c67a9cdc4d0e843670b6040432686488094dee7580cbea7",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q756643.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q756643.json",
+   "fetched": "2026-12-07T15:11:11Z",
+   "bytes": 137347,
+   "sha256": "ce4f6701fe010915dbed334fa7e059043b145ac44f0c1c03c30683bba9528053",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q756643.html": {
+   "url": "https://www.wikidata.org/wiki/Q756643",
+   "fetched": "2026-12-07T15:11:01Z",
+   "bytes": 486032,
+   "sha256": "257a91e6a251611f196dc93edcf4e2b2d43b38088afec2d7ec965c6fe6c384fe",
+   "licence": "CC0 1.0"
+  }
+ }
+}

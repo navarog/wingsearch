@@ -1,0 +1,728 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Milvus milvus",
+ "common": "Red Kite",
+ "card": {
+  "id": 195,
+  "common": "Red Kite",
+  "set": "european",
+  "points": 4.0,
+  "wingspan_cm": 157,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "rodent": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": true,
+  "continents": [
+   "Europe"
+  ],
+  "fact_line": "When threatened, red kite mothers will signal for their young to play dead.",
+  "power": "Instead of paying any costs, you may play this bird on top of another bird on your player mat. Discard any eggs and food from that bird. It becomes a tucked card.",
+  "color": "white",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1873-1",
+   "leaf": 243,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     243,
+     0
+    ],
+    [
+     243,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 243,
+     "page": "unnumbered page",
+     "text_layer": "MILVUS REGALIS. Kite or Glead. Falco milvus, Linn. Faun. Suec., p. 20.",
+     "text": "MILVUS REGALIS. Kite or Glead. Falco milvus, Linn. Faun. Suec., p. 20.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Milvus regalis, “Kite or Glead”, over the first of the older names the book lists, Linnæus's Falco milvus: the card's bird under an older name",
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n242/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 243,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     243,
+     21
+    ],
+    [
+     243,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 243,
+     "page": "unnumbered page",
+     "text_layer": "The short-wmged Hawk, with its quick-dashing low flight, differs from the hovering Kestrel; the impetuous stoops of the true Falcons differ from the soaring, buoyant, and gracefully circling flights of the Kites, birds which suddenly descend upon, but never pursue, their prey, which live partly on carrion, dead fish, insects, small rodents, and fledgeling gallinacez, but have neither the courage nor the disposition to encounter even so little formidable an opponent as the domestic Hen, the Pheasant, or the Partridge.",
+     "text": "The short-winged Hawk, with its quick-dashing low flight, differs from the hovering Kestrel; the impetuous stoops of the true Falcons differ from the soaring, buoyant, and gracefully circling flights of the Kites, birds which suddenly descend upon, but never pursue, their prey, which live partly on carrion, dead fish, insects, small rodents, and fledgeling gallinaceæ, but have neither the courage nor the disposition to encounter even so little formidable an opponent as the domestic Hen, the Pheasant, or the Partridge.",
+     "differences": [
+      {
+       "text_layer": "short-wmged",
+       "scan": "short-winged"
+      },
+      {
+       "text_layer": "gallinacez",
+       "scan": "gallinaceæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n242/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n242/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 243,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     243,
+     26
+    ],
+    [
+     243,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 243,
+     "page": "unnumbered page",
+     "text_layer": "They have been called ‘‘docile” birds, because it is the nature of some, if not of all the species, to sit about on the branches of trees near cities, villages, cantonments, and farm-steads, and thence to make forays into the very streets, and sometimes to become so bold as to suddenly descend and clutch the passing joint while being carried from the kitchen to the house or tent.",
+     "text": "They have been called “docile” birds, because it is the nature of some, if not of all the species, to sit about on the branches of trees near cities, villages, cantonments, and farm-steads, and thence to make forays into the very streets, and sometimes to become so bold as to suddenly descend and clutch the passing joint while being carried from the kitchen to the house or tent.",
+     "differences": [
+      {
+       "text_layer": "‘‘docile”",
+       "scan": "“docile”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n242/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n242/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 243,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     243,
+     30
+    ],
+    [
+     243,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 243,
+     "page": "unnumbered page",
+     "text_layer": "That something like this was the conduct of our bird in olden times, we may justly conclude from a statement of Clusius, who, according to Mr. Harting’s ‘ Birds of Middlesex,’ visited England in 1571, during the reign of Elizabeth, and who says that the Kite was formerly abundant in the streets of London, and that it was forbidden to kill it on account of its acting the part of a scavenger.",
+     "text": "That something like this was the conduct of our bird in olden times, we may justly conclude from a statement of Clusius, who, according to Mr. Harting’s ‘Birds of Middlesex,’ visited England in 1571, during the reign of Elizabeth, and who says that the Kite was formerly abundant in the streets of London, and that it was forbidden to kill it on account of its acting the part of a scavenger.",
+     "differences": [
+      {
+       "text_layer": "‘ Birds of Middlesex,’",
+       "scan": "‘Birds of Middlesex,’"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n242/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n242/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 243,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     243,
+     43
+    ],
+    [
+     243,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 243,
+     "page": "unnumbered page",
+     "text_layer": "In further confirmation of how common the Kite must have been, and how intimately its disposition and habits were known, especially to Shakespeare, we have abundant evidence in the many allusions made and the reproachful terms applied by him to the bird.",
+     "text": "In further confirmation of how common the Kite must have been, and how intimately its disposition and habits were known, especially to Shakespeare, we have abundant evidence in the many allusions made and the reproachful terms applied by him to the bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n242/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n242/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 244,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     244,
+     16
+    ],
+    [
+     244,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 244,
+     "page": "unnumbered page",
+     "text_layer": "In olden times the Kite was not only around and in the metropolis, but the citizens could not take a jaunt to Highgate or Epping Forest without witnessing its charming aérial flight and circling evolutions between them and the azure sky, a sight that would gladden the eyes of every naturalist, but which is not now to be seen.",
+     "text": "In olden times the Kite was not only around and in the metropolis, but the citizens could not take a jaunt to Highgate or Epping Forest without witnessing its charming aërial flight and circling evolutions between them and the azure sky, a sight that would gladden the eyes of every naturalist, but which is not now to be seen.",
+     "differences": [
+      {
+       "text_layer": "aérial",
+       "scan": "aërial"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n243/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n243/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 244,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     244,
+     19
+    ],
+    [
+     244,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 244,
+     "page": "unnumbered page",
+     "text_layer": "Of course in the great forests and large clumps of trees in every English county the bird was equally numerous, and not less so in most parts of Scotland, Wales, and Ireland; sanitary science, the clearance of woods and forests, extended cultivation, and the preservation of game have, however, so thinned its numbers that it is almost extirpated.",
+     "text": "Of course in the great forests and large clumps of trees in every English county the bird was equally numerous, and not less so in most parts of Scotland, Wales, and Ireland; sanitary science, the clearance of woods and forests, extended cultivation, and the preservation of game have, however, so thinned its numbers that it is almost extirpated.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n243/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n243/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 244,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     244,
+     22
+    ],
+    [
+     244,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 244,
+     "page": "unnumbered page",
+     "text_layer": "From the moment these measures commenced, the fate of the bird was sealed; and were I to affirm that now, in 1868, there are not five pairs of Kites in the © British Islands, I should scarcely exceed the chances of probability; and where to look for a breeding pair, either in the New Forest or in any part of the Highlands, Wales, Scotland, or Ireland, I know not",
+     "text": "From the moment these measures commenced, the fate of the bird was sealed; and were I to affirm that now, in 1868, there are not five pairs of Kites in the British Islands, I should scarcely exceed the chances of probability; and where to look for a breeding pair, either in the New Forest or in any part of the Highlands, Wales, Scotland, or Ireland, I know not",
+     "differences": [
+      {
+       "text_layer": "the © British",
+       "scan": "the British"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n243/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n243/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 244,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     244,
+     39
+    ],
+    [
+     244,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 244,
+     "page": "unnumbered page",
+     "text_layer": "The persecution to which the bird has been subjected in Britain has been less relentlessly carried out on the continent of Europe; and in North Africa and many other countries it still holds its own. Lord Lilford observed it to be rather abundant in Acarnania, and states that it is very common and a constant resident in Sicily and Calabria. It is not found so far to the eastward as India, its place there being occupied by the Ales govinda.",
+     "text": "The persecution to which the bird has been subjected in Britain has been less relentlessly carried out on the continent of Europe; and in North Africa and many other countries it still holds its own. Lord Lilford observed it to be rather abundant in Acarnania, and states that it is very common and a constant resident in Sicily and Calabria. It is not found so far to the eastward as India, its place there being occupied by the Milvus govinda.",
+     "differences": [
+      {
+       "text_layer": "Ales govinda",
+       "scan": "Milvus govinda"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n243/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n243/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1873-1",
+   "leaf": 244,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     244,
+     45
+    ],
+    [
+     244,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 244,
+     "page": "unnumbered page",
+     "text_layer": "To this short history of our Kite I may add that it is the finest species of its genus, that the sexes are very similar in colour, that it usually builds its nest on the fork of a large tree, of sticks, lined with dry grass, wool, and other soft materials, and lays two, and sometimes three eggs, which are subject to much diversity of colouring: they are of a short oval form, measuring two inches and two lines in length by one inch and nine lines in breadth; of a dull white hue, marked with a few reddish spots over the larger end.",
+     "text": "To this short history of our Kite I may add that it is the finest species of its genus, that the sexes are very similar in colour, that it usually builds its nest on the fork of a large tree, of sticks, lined with dry grass, wool, and other soft materials, and lays two, and sometimes three eggs, which are subject to much diversity of colouring: they are of a short oval form, measuring two inches and two lines in length by one inch and nine lines in breadth; of a dull white hue, marked with a few reddish spots over the larger end.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita1goul/page/n243/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita1goul/page/n243/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "food1",
+     "nest1",
+     "range1",
+     "habits2",
+     "habitat2",
+     "habitat3",
+     "size2",
+     "range3",
+     "size3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 243,
+   "parts": [
+    "Orn., tom. i. p. 414, pl. xxxiil. —— ictinus, Savig."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 243,
+   "parts": [
+    "Nat. tom. i. p. 88. ——— castaneus, Daud."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 243,
+   "parts": [
+    [
+     "Traité d’Orn., tom.",
+     "vulgaris, Flem."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 243,
+   "parts": [
+    [
+     "Deutschl., tom. i.",
+     "Vog., p. 114."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 243,
+   "parts": [
+    [
+     "I nave remarked",
+     "genus Falco."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 243,
+   "parts": [
+    [
+     "Since the period",
+     "the Eagles."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 243,
+   "parts": [
+    [
+     "Each of these",
+     "dwelt upon."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 243,
+   "parts": [
+    [
+     "The late Mr.",
+     "Old London."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 243,
+   "parts": [
+    [
+     "How few of the",
+     "i. p- 36."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 243,
+   "parts": [
+    [
+     "Mr. Harting, in",
+     "any sort."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 243,
+   "parts": [
+    [
+     "Our poet, therefore,",
+     "V., Act II."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 243,
+   "parts": [
+    [
+     "Scene 1); and",
+     "the ignoble"
+    ],
+    {
+     "leaf": 244,
+     "p": [
+      "habits of the",
+      "of reproach."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 244,
+   "parts": [
+    [
+     "Scene 1:— * *",
+     "(Act IV."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 244,
+   "parts": [
+    [
+     "Scene 2), where",
+     "at Newcastle."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 244,
+   "parts": [
+    [
+     "The outside is",
+     "two eges.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 244,
+   "parts": [
+    [
+     "H. B. Tristram,",
+     "409 et seg."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 244,
+   "parts": [
+    [
+     "Waterton has noticed",
+     "and Cumberland."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 244,
+   "parts": [
+    [
+     "Dr. Heysham says",
+     "near Ullswater.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 244,
+   "parts": [
+    [
+     "Lord Lilford observed",
+     "and Calabria."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 244,
+   "parts": [
+    [
+     "Species of the",
+     "or America."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "food1",
+  "nest1",
+  "range1",
+  "habits2",
+  "habitat2",
+  "habitat3",
+  "size2",
+  "range3",
+  "size3"
+ ]
+}

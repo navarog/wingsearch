@@ -1,0 +1,915 @@
+{
+ "bird": "Tympanuchus phasianellus",
+ "slug": "sharp-tailed-grouse",
+ "name": "Sharp-Tailed Grouse",
+ "sources": {
+  "wikipedia": "Sharp-tailed_grouse",
+  "wikidata": "Q19068"
+ },
+ "why": [
+  "What the article tells best of this bird is its spring dance: the males meet on a lek, stamp, rattle their tails and are chosen by the females. So the lead is the dancing ground. It is told in lines and has no ruler: the article gives the stamping and the count of males without a unit the page can draw. The page has no picture, because the packet names no figure of the book.",
+  "The article is long (161 sentences), and much of it is about habitat and how people measure it, so the page is a choice and the surplus stands under candidates. The book of 1840–44 is thin here (eight passages; its writer says he does not know the bird’s habits): it stands where it has something of its own, namely its measures in inches, the colour over the eye, the neck’s bare space, one fill of the map, and what Mr. Townsend told its writer."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The dancing ground",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In spring the males meet on open ground and display there together. Such a place is a lek, or dancing ground.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s4",
+       "wp:Lekking_habitat/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead-count",
+      "say": "One lek may hold a single male or upwards of 20; on average 8 to 12.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A dancing male stamps his feet about 20 times a second. His tail feathers rattle as he spins in circles or dances forward.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Purple sacs on his neck fill with air and empty again as he displays.",
+      "on": [
+       "wp:Breeding/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "lead-book",
+      "say": "A book of 1840–44 notes “a large bare space” on each side of the neck; its writer had “no doubt” that it is inflated in “the love season”.",
+      "on": [
+       "size21"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "The females pick the one or two most dominant males, in the middle of the lek, and mate with them.",
+      "on": [
+       "wp:Breeding/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male, on Wikidata",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:1"
+        }
+       },
+       {
+        "label": "A grown female, on Wikidata",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:2"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "A book of 1840–44 measures it: “Length to end of tail 17½ inches, to end of wings 14, to end of claws 17, extent of wings 23”.",
+      "on": [
+       "size4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its feathers are mottled dark and light brown on white, with faint V-shaped marks all over the white belly.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A grown male has a yellow comb above each eye, and on his neck a violet patch for display. A female is smaller, and her combs tend to show less.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "In a book of 1840–44 the membrane over the eye is vermilion: “superciliary membrane vermilion”.",
+      "on": [
+       "size22",
+       "size21"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "A prairie bird, it mostly uses savannah-like prairie: chiefly grass, with shrub patches throughout and hardly any patches of trees.",
+      "on": [
+       "wp:Habitat_selection/p1/s1",
+       "wp:Habitat_selection/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In winter it seems to shift to thicker cover, for warmth. As the snow deepens, it leaves cropland and prairie for shelterbelts and woody plants.",
+      "on": [
+       "wp:Winter_habitat/p1/s1",
+       "wp:Winter_habitat/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats leaves, buds, seeds, berries and forbs. Summer brings insects too, grasshoppers above all.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In summer it feeds on the ground; in winter, up in trees.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "9–12",
+        "unit": "eggs",
+        "as": "9–12 eggs",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "21–23",
+        "unit": "days",
+        "as": "21–23 days",
+        "on": [
+         "wp:Breeding/p2/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a hollow that takes in the plants growing beside it.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The chicks hatch from the eggs with open eyes and look after themselves; their mother need not feed them.",
+      "on": [
+       "wp:Brood_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Soon after the hatch, mother and chicks go off from the nest site to look for cover and food.",
+      "on": [
+       "wp:Brood_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "From March to July the males come to the leks, most in late April and early May.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The males also coo, to attract the females and compete for them.",
+      "on": [
+       "wp:Breeding/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh-book",
+      "say": "The writer of a book of 1840–44 says he is “entirely unacquainted” with this bird’s habits.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "CA-SK",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range21",
+       "from": "Abundant on the Saskatchewan Plains",
+       "to": "Abundant on the Saskatchewan Plains"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range21",
+       "from": "Missouri, lat. 41°, to Slave Lake, lat. 61°",
+       "to": "Missouri, lat. 41°, to Slave Lake, lat. 61°"
+      },
+      "why": "the two ends of a stretch (“… to …”), each given with its latitude: limits, not places of their own"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range21",
+       "from": "Rocky Mountains",
+       "to": "Rocky Mountains"
+      },
+      "why": "a range of mountains"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range21",
+       "from": "Accidental in the northern parts of Illinois",
+       "to": "Accidental in the northern parts of Illinois"
+      },
+      "why": "the book calls the bird “accidental” there: a straggler"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "food2",
+       "from": "the north branch of the Platte (Lorimie’s Fork)",
+       "to": "the north branch of the Platte (Lorimie’s Fork)"
+      },
+      "why": "a branch of a river"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "food2",
+       "from": "any of the other large species that occur in the United States",
+       "to": "any of the other large species that occur in the United States"
+      },
+      "why": "the words set the bird, as food, against the other large species of that land; they do not give the land as this bird’s range"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-AK",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Alaska"
+     }
+    },
+    {
+     "area": "CA-AB",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Nesting_habitat/p1/s8",
+      "from": "Alberta"
+     }
+    },
+    {
+     "area": "US-ND",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Breeding/p1/s6",
+      "from": "North Dakota"
+     }
+    },
+    {
+     "area": [
+      "US-MI",
+      "US-WI"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Winter_habitat/p1/s2",
+      "from": "Michigan and Wisconsin"
+     }
+    },
+    {
+     "area": "US-WA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Winter_habitat/p1/s7",
+      "from": "Washington"
+     }
+    },
+    {
+     "area": "US-NE",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Management/p2/s3",
+      "from": "Nebraska Sandhills"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Saskatchewan is filled whole, though the book speaks only of “the Saskatchewan Plains”. Its limits, its mountains, a river’s branch and Illinois are not drawn.",
+    "on": [
+     "range21",
+     "food2"
+    ]
+   },
+   "map_note": {
+    "text": "Saskatchewan is filled from a book of 1840–44, for “the Saskatchewan Plains”; Alaska, Alberta and five more states for sentences of Wikipedia’s (Nebraska whole, for its Sandhills). Canada and the United States are not filled beyond these: the first line below gives the bird only parts of them. Iowa, Illinois, Kansas, Nevada, California and New Mexico are not filled: the bird is gone from them. Not drawn: the book’s limits “Missouri, lat. 41°, to Slave Lake, lat. 61°”, its “Rocky Mountains”, and the river Platte.",
+    "of": [
+     "map1",
+     "nd1",
+     "nd2",
+     "nd3",
+     "nd4",
+     "nd5",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives all over Alaska, in much of Canada’s north and west, and in parts of the West and Midwest of the United States.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Since Europeans settled, it has disappeared from six states: Iowa, Illinois, Kansas, Nevada, California and New Mexico.",
+      "on": [
+       "wp:Distribution/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Mr. Townsend told the writer of a book of 1840–44 that he found it breeding while crossing “the north branch of the Platte”.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are going up.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Yet broken-up habitat has been one cause of decline for all its subspecies, across the whole range.",
+      "on": [
+       "wp:Habitat_fragmentation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Farming has broken up the most habitat; fire control, tree planting, limits on logging and more invasive woody plants have added to it.",
+      "on": [
+       "wp:Habitat_fragmentation/p1/s4",
+       "wp:Habitat_fragmentation/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Researchers reported in 1951 that it would pick large snow banks and burrow in, to keep warm on cold nights.",
+      "on": [
+       "wp:Winter_habitat/p1/s12"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Once in a while a male of low rank may behave like a female, walk up to the dominant male, and then fight him.",
+      "on": [
+       "wp:Breeding/p1/s11"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Saskatchewan, a province of Canada, has it as its provincial bird.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "People also call it the sharptail or the fire grouse.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Carl Linnaeus named it Tetrao phasianellus in 1758.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam-book",
+      "say": "A book of 1840–44 heads its account “Sharp-tailed Grouse” and “Tetrao Phasianellus, Linn.”",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It is named for its tail: fairly short, with two square-tipped middle feathers a little longer than the paler outer ones.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Tympanuchus, its genus today, joins Ancient Greek words for “kettle-drum” and “to sound”. Phasianellus is a small form of the Latin for “pheasant”.",
+      "on": [
+       "wp:Taxonomy/p1/s6",
+       "wp:Taxonomy/p1/s7",
+       "wp:Taxonomy/p1/s8"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s1",
+   "why": "the same status as Wikidata’s, and no year; the part’s first line tells what else the sentence says, that the numbers are rising"
+  },
+  {
+   "on": "wp:Distribution/p1/s3",
+   "why": "it tells which six states the bird is gone from: no Red List status and no year; a line of Range tells it"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A book of 1840–44 says the female “is considerably smaller, but is coloured like the male, the tints being duller”.",
+   "on": [
+    "size23"
+   ],
+   "why": "the article’s line on the smaller female stands on the face; left out for length"
+  },
+  {
+   "say": "Prairie chickens, lesser and greater alike, are heavily barred below; the faint V-shaped marks tell this bird from them.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The male’s violet neck patch also sets him apart from male prairie chickens, whose air sacs are orange or yellow.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "On a female the middle tail feathers carry regular marks running across; on a male the marks are irregular and run along the shaft.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "a mark for a bird in the hand; left out for length"
+  },
+  {
+   "say": "From the lek the males can watch the other dancers, the females that come, and predators.",
+   "on": [
+    "wp:Lekking_habitat/p1/s12"
+   ],
+   "why": "the line on the lek’s site keeps the wide view; left out for length"
+  },
+  {
+   "say": "For a lek the males choose a hilltop, a ridge or any spot with a wide view; the plants there are usually short native ones.",
+   "on": [
+    "wp:Lekking_habitat/p1/s11",
+    "wp:Lekking_habitat/p1/s1"
+   ],
+   "why": "the lead tells of the lek as open ground; left out for length"
+  },
+  {
+   "say": "Leks are also held on farmed land, fresh burns, mown ground, grazed hilltops and wet meadows.",
+   "on": [
+    "wp:Lekking_habitat/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Males gave up leks when the plants around grew too tall, or when trees and woody plants moved in; in one study half of 14 leks were given up once aspen covered more than 56 percent of the land within 1 km.",
+   "on": [
+    "wp:Lekking_habitat/p1/s7",
+    "wp:Lekking_habitat/p1/s8",
+    "wp:Lekking_habitat/p1/s10"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Usually a nest site has thick, tall growth left from the year before, with woody plants at the nest or near it; what the hens choose differs widely between subspecies.",
+   "on": [
+    "wp:Nesting_habitat/p1/s6",
+    "wp:Nesting_habitat/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The first nests of hens in Alberta were more often in shrub steppe, where the shrubs hid them better early in the season than old grass did.",
+   "on": [
+    "wp:Nesting_habitat/p1/s8"
+   ],
+   "why": "one study of one province; the sentence carries Alberta’s fill of the map"
+  },
+  {
+   "say": "An egg is a little over four centimetres long and a little over three wide.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "a ruler of the two measures was built and taken out for length: with its fixed line it cost some forty words"
+  },
+  {
+   "say": "After mating a female leaves the lek; she nests and brings up the young alone, apart from the male.",
+   "on": [
+    "wp:Breeding/p1/s10"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The dates of the dancing shift with the weather from year to year; in North Dakota it was seen to be delayed by as much as a fortnight.",
+   "on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "left out for length; the second sentence carries North Dakota’s fill of the map"
+  },
+  {
+   "say": "In hard weather small flocks were seen in North Dakota to join into bigger packs, which leave the open prairie for shelterbelts and nearby fields where corn and sunflowers still stand.",
+   "on": [
+    "wp:Winter_habitat/p1/s8",
+    "wp:Winter_habitat/p1/s9"
+   ],
+   "why": "the line on winter cover under Habitat tells much the same; left out for length"
+  },
+  {
+   "say": "In the 1951 study of Michigan and Wisconsin, birds met in the open stayed within a few hundred metres of thicker cover and were usually in grain fields.",
+   "on": [
+    "wp:Winter_habitat/p1/s3",
+    "wp:Winter_habitat/p1/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A second researcher noted the snow burrows in 1988.",
+   "on": [
+    "wp:Winter_habitat/p1/s13"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Before European settlement it lived in eight provinces of Canada and 21 states; its old limits were Alaska in the north, New Mexico and California in the south, and Quebec in the east.",
+   "on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2"
+   ],
+   "why": "the old range, told as limits; Quebec, an end that would stand apart from the fills, would have to be answered under the map; left out for length"
+  },
+  {
+   "say": "A book of 1840–44 sums the bird up as resident, abundant on “the Saskatchewan Plains” and “accidental in the northern parts of Illinois”.",
+   "on": [
+    "range21"
+   ],
+   "why": "the legend shows the book’s words for Saskatchewan, and the box of the map those for Illinois; left out for length"
+  },
+  {
+   "say": "A book of 1840–44 gives the range as “Missouri, lat. 41°, to Slave Lake, lat. 61°” and adds “Rocky Mountains”.",
+   "on": [
+    "range21"
+   ],
+   "why": "limits and a range of mountains, which the map does not draw; the words stand under not_drawn"
+  },
+  {
+   "say": "Mr. Townsend told the writer of a book of 1840–44 that as food it proved “a very well-flavoured and plump bird”, better than the other large species of the United States.",
+   "on": [
+    "food2"
+   ],
+   "why": "it tells of the bird as meat; the same passage stands in Range for where Mr. Townsend found it breeding; left out for length"
+  },
+  {
+   "say": "A book of 1840–44 has the bill dusky above and brown beneath, the iris light hazel, the toes brownish-grey and the claws brownish-black.",
+   "on": [
+    "size22"
+   ],
+   "why": "the vermilion membrane from the same passage stands on the face; left out for length"
+  },
+  {
+   "say": "A book of 1840–44 calls the tail short and much graduated, of sixteen feathers, those at the sides three inches shorter than those in the middle, “the two middle projecting an inch beyond the next”.",
+   "on": [
+    "size3"
+   ],
+   "why": "the article’s line on the tail stands under Its names; left out for length"
+  },
+  {
+   "say": "George Edwards, an English naturalist, drew and described it in 1750 from a preserved bird that James Isham had carried from Hudson Bay to London; his English name for it was a long-tailed grouse of that bay.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "left out for length; a bay named on the page would have to be answered under the map"
+  },
+  {
+   "say": "The genus Tympanuchus was set up in 1841 by Constantin Gloger, a German zoologist, for the greater of the two prairie chickens; it holds three species, this bird among them, and lives only in North America.",
+   "on": [
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p2/s1",
+    "wp:lead/p1/s2"
+   ],
+   "why": "a point of classification; North America named on the page would have to be answered under the map"
+  },
+  {
+   "say": "Seven subspecies are recognised: six living, and one that has died out.",
+   "on": [
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "the list that follows the sentence in the article is no sentence and cannot be cited; left out for length"
+  },
+  {
+   "say": "Two grasshoppers it is known to eat are named in the article: Pseudochorthippus curtipennis and Melanoplus dawsoni.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "two scientific names are no help to a child"
+  },
+  {
+   "say": "Cattle that graze too much and unwatched break up the habitat as well; managed properly, a herd can serve as an important tool for shaping it.",
+   "on": [
+    "wp:Habitat_fragmentation/p2/s5",
+    "wp:Habitat_fragmentation/p2/s6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "By 1905 homesteads covered about 41 million hectares in the west, and ploughing changed that land for good; in the drought of the 1930s agencies sowed foreign grasses that in places drove the native plants out.",
+   "on": [
+    "wp:Habitat_fragmentation/p2/s2",
+    "wp:Habitat_fragmentation/p2/s4",
+    "wp:Habitat_fragmentation/p3/s3",
+    "wp:Habitat_fragmentation/p3/s6"
+   ],
+   "why": "the history of the land more than of the bird; left out for length"
+  },
+  {
+   "say": "It does not favour land with one kind of plant only; it prefers sites with a rich mix.",
+   "on": [
+    "wp:Habitat_fragmentation/p3/s7"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Leks can be kept open by grazing, mowing, burning or clear-cutting; trees may give birds of prey a perch.",
+   "on": [
+    "wp:Management/p2/s10",
+    "wp:Management/p2/s13"
+   ],
+   "why": "advice to managers of land; left out for length"
+  },
+  {
+   "say": "Much of the article tells how people measure the cover (boards, a pole, photographs) and how high the plants should stand for a nesting hen; a rule of thumb gives 3.5 inches.",
+   "on": [
+    "wp:Habitat_assessment/p1/s8",
+    "wp:Management/p2/s9"
+   ],
+   "why": "about the measuring of habitat, not about the bird"
+  },
+  {
+   "say": "Brood habitat has shrubs to hide in, short plants close by to feed in, and many forbs; in one study 119 of 207 broods (57%) kept to savannah-like habitat.",
+   "on": [
+    "wp:Brood_habitat/p1/s3",
+    "wp:Habitat_assessment/p1/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "One researcher put it so in 1963: the taller the woody plants, the fewer of them the habitat should hold.",
+   "on": [
+    "wp:Habitat_selection/p1/s6"
+   ],
+   "why": "left out for length"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "the wingspan Wikipedia gives. It stands there only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Sharp-tailed grouse”, the revision of 23 November 2026: its section Description gives a wingspan in a list under the heading “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. Audubon, 1840–44, vol. 5, p. 113: an “extent of wings” in inches, which the page gives in the book’s words. Wikidata, item Q19068, as it stood on 14 November 2026: none.",
+   "stands": true
+  },
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the weight Wikipedia gives. It stands there only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Sharp-tailed grouse”, the revision of 23 November 2026: its section Description gives a weight in a list under the heading “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. Audubon, 1840–44, vol. 5, pp. 110–113: none. Wikidata, item Q19068, as it stood on 14 November 2026: two masses, 953 gram for a male and 817 gram for a female, each marked as an adult weight; the page shows both.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and no picture was opened. The lead has no ruler: the article gives the stamping as a rate (times in a second) and the males on a lek as a span without a unit word beside it, and neither can stand as a figure; both are told in lines. The one ruler is the two weights under Size and look.",
+  "The map, the book’s fill (Audubon, 1840–44): Saskatchewan as “Lives” for “Abundant on the Saskatchewan Plains”. Weighed by the rule of names: the words hold the name of the set’s area Saskatchewan, and the book says the bird is abundant there; but in the book’s day the name was a river’s, and the plains of that river reach beyond today’s province. The fill was tried in round 601, as the builder’s note allows, and was read true: the reader took the words to name Saskatchewan and to mean a part of it. A reader may rule otherwise. “Resident.” is the last word of the book’s summary and is not said of the plains alone, so the legend’s word is “Lives”, not “All year”.",
+  "The map, the book’s words not drawn: “Missouri, lat. 41°, to Slave Lake, lat. 61°” (the two ends of a stretch; the Missouri given with a latitude is read as the river, not the state), “Rocky Mountains” (mountains), “Accidental in the northern parts of Illinois” (a straggler; the book’s word is “accidental”, not “rare”, so the ruling on a land a book calls rare is not met), “the north branch of the Platte (Lorimie’s Fork)” (a river’s branch, where Mr. Townsend found the bird breeding), and “the United States”, named in that passage only for the other large species.",
+  "The map, the places from sentences, all as “Lives”: Alaska (the opening has the bird all through it), Alberta (hens and their first nests there), North Dakota (the dancing delayed there), Michigan and Wisconsin (a study of winter cover in both), Washington (a report of winter cover there) and Nebraska (nesting birds in its Sandhills; clause “part”, the state filled whole). Each state or province is the smallest area that holds the name.",
+  "Canada and the United States are filled in these parts only. The opening gives the bird much of Canada’s north and west and parts of the American West and Midwest. The set has areas with such names (Northern Canada, Western Canada, West, Midwest); they are not used. Ruling 3’s row for the west of the United States draws such a region as its land, not as a region of the set; a land whose parts the sources name singly is filled in those parts and not whole; the two regions of the United States hold the six states the bird is gone from; and a fill of Canada’s west would lie over the whole of the book’s Saskatchewan, which the generator refuses.",
+  "Lands the article names that the map leaves out: the six states the bird is gone from (Iowa, Illinois, Kansas, Nevada, California, New Mexico): a place where the bird is missing is not filled, and no “not here” is made, since no fill of a book’s lies over them. California is also named beside Washington in the report of winter cover; Washington is filled and California is not, for the sentence on the six states. Quebec is named only as the old eastern limit and would stand apart. Montana is named twice, once for a trend that the sentence does not spell out and once for nests that its sentence does not call the bird’s own: neither sentence alone carries a fill. South Dakota is named only for grasslands where a way of measuring is used. Saskatchewan is named in the opening as the province whose bird this is, which is no statement that the bird lives there; its fill rests on the book.",
+  "The comb: the article gives a grown male a yellow comb over the eyes; the book of 1840–44 has “superciliary membrane vermilion”. Both are shown, the book’s in the smaller line under the article’s.",
+  "The neck: the book’s writer had “no doubt” that the bare space on the neck is inflated in the love season, which is a guess and is told as his; the article says that purple neck sacs are blown up and let down in display. Both stand in the lead.",
+  "Weights: Wikidata has 953 g for a grown male and 817 g for a grown female, each with a source of its own; they stand on the ruler. The article gives a weight only in a list of measurements (596 to 880 g), which is no sentence and is not cited; Wikidata’s male lies above that span. The note in the sources says that the article’s weight is not shown.",
+  "Length and wingspan: the article has both only in the same list (not cited). The book’s measures stand in a line in its own words and inches; the passage does not say of which sex they are, and the page does not either. The game card’s wingspan of 51 cm is not shown (only the nest is taken from the card).",
+  "Numbers: the article’s last sentence has the birds increasing, while its part on broken-up habitat speaks of a decline of every subspecies. Both are told, one under the other, in Conservation.",
+  "The status: Wikidata’s alone. The article’s one sentence that names a status gives the same one and no year; it is named in status_read, with the sentence on the six states.",
+  "What the book’s writer was told: both things in the passage food2 are Mr. Townsend’s, and the Range line says so. The book’s writer says himself that he does not know the bird’s habits; that is told under Behaviour as his own words.",
+  "Studies: the article gives many findings with a researcher’s name and a year. The snow burrows are told as reported in 1951, without the names.",
+  "Food pictures: seeds under the grain, berries under the blackcurrant, insects under the beetle (a stand-in, named so). All three pairs were read before; no picture waits for a reader. Grasshoppers, the insects the article singles out, are said in the line.",
+  "The lek’s names: the article uses “lek” and, once, “dancing ground”; the title of the lead takes the second.",
+  "Length: 58 statements and 897 words on the face. A first build had 72 statements and 1,358 words; the ruler of the egg’s measures, the line on the lek’s site, the winter packs and ten more lines went to candidates before the first round, and the line under the map was shortened twice."
+ ]
+}

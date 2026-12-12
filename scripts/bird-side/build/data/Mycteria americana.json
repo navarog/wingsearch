@@ -1,0 +1,470 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Mycteria americana",
+ "common": "Wood Stork",
+ "card": {
+  "id": 256,
+  "common": "Wood Stork",
+  "set": "core",
+  "points": 6.0,
+  "wingspan_cm": 155,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 1,
+   "rodent": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "The wood stork was removed from the US endangered species list in 2014.",
+  "power": "Draw 2 new bonus cards and keep 1.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 349,
+   "page": "869",
+   "lines": [
+    [
+     349,
+     44
+    ],
+    [
+     349,
+     45
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 349,
+     "page": "869",
+     "text_layer": "T. locula'tor. (Lat. locus, a place; loculus, a little place, but rpi. loculator in its application to this bird? Fig. COD.) Amkricax Wood Stork. Wood Iiiis. -• Colorado Tirkky.\"",
+     "text": "T. locula'tor. (Lat. locus, a place; loculus, a little place, but qu. loculator in its application to this bird? Fig. 609.) American Wood Stork. Wood Ibis. “Colorado Turkey.”",
+     "differences": [
+      {
+       "text_layer": "rpi. loculator",
+       "scan": "qu. loculator"
+      },
+      {
+       "text_layer": "Fig. COD.)",
+       "scan": "Fig. 609.)"
+      },
+      {
+       "text_layer": "Amkricax",
+       "scan": "American"
+      },
+      {
+       "text_layer": "Wood Iiiis.",
+       "scan": "Wood Ibis."
+      },
+      {
+       "text_layer": "-• Colorado Tirkky.\"",
+       "scan": "“Colorado Turkey.”"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "T. loculator, “American Wood Stork”, “Wood Ibis”, “Colorado Turkey”: the card's bird under an older name, in the genus Tantalus of the Key",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n348/mode/1up",
+   "note": "the English names stand in small capitals in the print and are set here with small letters",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 349,
+   "page": "869",
+   "lines": [
+    [
+     349,
+     48
+    ],
+    [
+     350,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 349,
+     "page": "869",
+     "text_layer": "Length ^",
+     "text": "Length ♂",
+     "differences": [
+      {
+       "text_layer": "Length ^",
+       "scan": "Length ♂"
+      }
+     ]
+    },
+    {
+     "leaf": 350,
+     "page": "870",
+     "text_layer": "nearly 4 feet; extent 5.50 feet; wing 18.00-19.50 inches; tail 6.00; bill 9.00, 2-00 or more deep at base; tibite bare ti.OO; tarsus 8.00; uiiddle toe and claw 4.75.",
+     "text": "nearly 4 feet; extent 5.50 feet; wing 18.00–19.50 inches; tail 6.00; bill 9.00, 2.00 or more deep at base; tibiæ bare 6.00; tarsus 8.00; middle toe and claw 4.75.",
+     "differences": [
+      {
+       "text_layer": "2-00 or more",
+       "scan": "2.00 or more"
+      },
+      {
+       "text_layer": "tibite bare ti.OO",
+       "scan": "tibiæ bare 6.00"
+      },
+      {
+       "text_layer": "uiiddle",
+       "scan": "middle"
+      },
+      {
+       "text_layer": "18.00-19.50",
+       "scan": "18.00–19.50"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n348/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n348/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n349/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 350,
+   "page": "870",
+   "lines": [
+    [
+     350,
+     2
+    ],
+    [
+     350,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "870",
+     "text_layer": "Weight 10 or 12 pounds. 9 smaller than $.",
+     "text": "Weight 10 or 12 pounds. ♀ smaller than ♂.",
+     "differences": [
+      {
+       "text_layer": "9 smaller than $.",
+       "scan": "♀ smaller than ♂."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n349/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n349/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 350,
+   "page": "870",
+   "lines": [
+    [
+     350,
+     4
+    ],
+    [
+     350,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "870",
+     "text_layer": "S. Atlantic and Gulf States, and across in corresponding latitudes to the Colorado River, where abundant; N. regularly coastwise to the Carolinas, and up the Mississippi to the Ohio; casually to Pennsylvania, New York, Wisconsin, and New England",
+     "text": "S. Atlantic and Gulf States, and across in corresponding latitudes to the Colorado River, where abundant; N. regularly coastwise to the Carolinas, and up the Mississippi to the Ohio; casually to Pennsylvania, New York, Wisconsin, and New England",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n349/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n349/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 350,
+   "page": "870",
+   "lines": [
+    [
+     350,
+     10
+    ],
+    [
+     350,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "870",
+     "text_layer": "West Indies, Mexico, Central and South America.",
+     "text": "West Indies, Mexico, Central and South America.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n349/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n349/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 350,
+   "page": "870",
+   "lines": [
+    [
+     350,
+     11
+    ],
+    [
+     350,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "870",
+     "text_layer": "Resident in Florida and the Gulf States; abundant; gregarious; frequents the most thickly wooded swamps and bayous, fairly swarming in its breeding-places; Hight performed with alternate flapping and sailing; at times mounts high in air and performs the most beautiful evolutions, with motionless wings, like a Turkey-buzzard.",
+     "text": "Resident in Florida and the Gulf States; abundant; gregarious; frequents the most thickly wooded swamps and bayous, fairly swarming in its breeding-places; flight performed with alternate flapping and sailing; at times mounts high in air and performs the most beautiful evolutions, with motionless wings, like a Turkey-buzzard.",
+     "differences": [
+      {
+       "text_layer": "Hight performed",
+       "scan": "flight performed"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n349/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n349/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 350,
+   "page": "870",
+   "lines": [
+    [
+     350,
+     14
+    ],
+    [
+     350,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "870",
+     "text_layer": "Nest a platform of sticks in trees.",
+     "text": "Nest a platform of sticks in trees.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n349/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n349/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 350,
+   "page": "870",
+   "lines": [
+    [
+     350,
+     15
+    ],
+    [
+     350,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "870",
+     "text_layer": "Eggs 2-3, 2.75 X 1.75, elliptical, rough with flaky substance, dead white with various brownish stains.",
+     "text": "Eggs 2–3, 2.75 × 1.75, elliptical, rough with flaky substance, dead white with various brownish stains.",
+     "differences": [
+      {
+       "text_layer": "2.75 X 1.75",
+       "scan": "2.75 × 1.75"
+      },
+      {
+       "text_layer": "2-3",
+       "scan": "2–3"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n349/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n349/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "size2",
+     "habitat2",
+     "range1",
+     "nest1",
+     "nest2",
+     "nest3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 349,
+   "parts": [
+    "Wood Iiiis. -• Colorado Tirkky.\""
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 350,
+   "parts": [
+    [
+     "Club, viii, July,",
+     "Washington, D. C)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "size2",
+  "habitat2",
+  "range1",
+  "nest1",
+  "nest2",
+  "nest3"
+ ]
+}

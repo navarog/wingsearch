@@ -1,0 +1,880 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A swallow named for its wings. In grown males of the subspecies ruficollis, the outer primaries of the wings have stiff barbs, bent back, on their outer webs. Its English name comes from those barbs.",
+   "key_sha256": "1487cf9a0abe1e373b2304ab50a9ca06ec54cbfc70d973c8d1641f122f4adadd",
+   "note": "The grounds say adult males of S. r. ruficollis have 'stiff recurved […]' on the outer primaries, and that these 'give the bird […]'. 'Bent back' is a plain rendering of 'recurved'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females do not have these barbs.",
+   "key_sha256": "3edff0289240eb2e4bd4c7af96761b23e30ed9cfa313caeb4a5fa67b864a7e04",
+   "note": "'Females lack these barbs.'",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The throat of such a male is cinnamon. A book of 1888–89 calls the bird’s throat rufous.",
+   "key_sha256": "47e8acb6b5fc9b818547ed7e3624640037c85b144fb48c36609c40767f197789",
+   "note": "The grounds give the adult male of the nominate subspecies 'a cinnamon throat'. Sclater and Hudson's Argentine Ornithology, 1888–89, says 'throat rufous'.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 13 cm",
+   "key_sha256": "ffcbc19eb6861611c024a0a7334d7522cf6f6d51be2ff0b765dc117a8dc45cee",
+   "note": "'is about 13 […]': the figure, unit and hedge all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 14–18 g",
+   "key_sha256": "adcff9f1dc6262ff376078742b6a595e757d55ed6983665a1d857549619f68d8",
+   "note": "'weighs 14 to […]': the span and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown males of the subspecies ruficollis are mostly dark grey-brown on the head and on the upperparts, with a rump that is slightly paler.",
+   "key_sha256": "1fcf1a9e236e9a5969d46800b6cd074b16b436c5e389fc707e16a0cb0cdab59d",
+   "note": "'mostly dark gray […]' and 'Their upperparts are […]'. Both are said of adult males of […].",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Their square tail is blackish brown, and so are the wings.",
+   "key_sha256": "fb37b34b98ccd4b76c2c4beee2e169fef631c2dc93867edc176a71d7fade3e72",
+   "note": "'Their tail is […].'",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females alike have a dark grey-brown breast, a belly of yellowish grey-brown, and white coverts under the tail.",
+   "key_sha256": "dc7bf539d22ff1446a16c8526e073fece348298831363c6226f19a98b7d1d133",
+   "note": "'Both sexes have […].'",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The sexes look nearly alike.",
+   "key_sha256": "f85aeb740f522020d3c9c8b7a1c21afccdeb53a6562772f6db074c942ce36b8b",
+   "note": "'The sexes have […]': 'nearly alike' keeps the hedge.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird’s throat is duller than an adult’s, and the feathers of its back have pale edges.",
+   "key_sha256": "8a790e9809aa6fe77965b1238ab4b1f00c7b91e53a4179184e797f927b8bf0a7",
+   "note": "'Juveniles have a […].'",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 describes the bird as brown above, with the head darker and the rump paler.",
+   "key_sha256": "1997f679d07505a37679523579a1330ec964fa6c26f606bb39da56dd548b4832",
+   "note": "The source is Sclater and Hudson, 'Argentine Ornithology', vol. 1, 1888–89, which is a book of that date. It reads 'Above brown, head darker, rump paler', as the line says.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in open country of many kinds, above all where there is water.",
+   "key_sha256": "3677bf7a94129e0fa6942bb0a2b503d7803b40b72c7c666f29c510d5b520162e",
+   "note": "The ground says 'inhabits a variety […]'. 'Above all' keeps the sense of 'especially'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found in clearings inside forest as well.",
+   "key_sha256": "e1b55e5b4cdd20c2fb58d5fa9f7fdc53f5e83c16f7a684db8e69b4ef5af90f5d",
+   "note": "The ground says 'It also occurs […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "alt-most",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly found, up to […]",
+   "key_sha256": "597188ea617f389b08f2f1fdff1141fc872b9f670d89231802dd55d7e043bcb4",
+   "note": "The ground says 'mostly is found […]'. The figure, its unit and both hedges ('mostly', 'about') are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "alt-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Recorded at heights: up to 3,600 m",
+   "key_sha256": "e88b8fe9b33c371d20b4b42075036375ede25df5276e92cc121c48b99257a24a",
+   "note": "The ground says 'there are records […]'. 'Recorded at heights: up to 3,600 m' matches this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Colombia it reaches 2,200 m, in Costa Rica 1,800 m, in Honduras 1,200 m.",
+   "key_sha256": "c495a1c946228e1ba353322aabf0e7dc990046f3d08249f16b07e7d5334cfaa0",
+   "note": "The ground gives '1,200 m … in Honduras, 1,800 m … in Costa Rica […] … in Colombia', and the line has the same figures. Leaving out Ecuador, Peru and Venezuela is not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats insects, which it catches in the air.",
+   "key_sha256": "1d0200e6bd5bfbffba0b9b7aa29e490b2b8c8b9f1c8c180f49508ecb4203a6f1",
+   "note": "The ground says it 'feeds on insects […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The details of its diet are not known, but flies, beetles, true bugs, and Hymenoptera, flying ants for one, are part of it.",
+   "key_sha256": "59167912d4126d3876eb9ac1391b02f5bfd4b53f8e0a6db41a04dab1d0bf49de",
+   "note": "The ground says 'its diet is […] …, beetles …, true bugs …, and Hymenoptera such […]'. The line keeps both the hedge and the list.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule it feeds in little flocks. It flies slowly then, low over the ground or a bit higher, over water as well as over land.",
+   "key_sha256": "791095be178ee8116d5560220c1dafaf34e7737cb41ffe85f3b8cd33f598b64a",
+   "note": "The ground says 'typically forages in […]'. 'As a rule' keeps the sense of 'typically'.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch, Central America: 4–6 eggs",
+   "key_sha256": "ff39164a52a92e93ea0b3888c2152e5c82f8fe64eb30c96c93e0083d6cadb0d9",
+   "note": "The ground says 'four to six […]'. The line gives the figure and names the right region.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 15–18 days",
+   "key_sha256": "2bcd21b403891d3a49913b51ea06629cb8f310e0b1bf2baa8334f1ea591b2ee5",
+   "note": "\"for a period […]\" of incubation. The number, unit and span match.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in holes in banks of earth, alone or in small colonies.",
+   "key_sha256": "f9f789fad7832c6160943eb5ebf811acb404c854f188c9474414ed239c8cdffa",
+   "note": "\"breeds singly or […]\". The line only uses plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 has it from a Mr. Barrows that the bird is said to nest in holes in banks.",
+   "key_sha256": "e8b412e681d4575fe3522f32dc50cfef46037b20e6a4181bf8726185201c8b39",
+   "note": "The 1888–89 Argentine Ornithology says \"Mr. Barrows tells us … is said to nest in holes in banks\". The source, year and the hedge \"is said\" are all kept.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Inside the burrow it makes a nest out of feathers, leaves and dry grass.",
+   "key_sha256": "3a1b3d5215197abe2c783272456a4f1420ea43f81d5173a54d78e3fa6dbbc02a",
+   "note": "\"Within the burrow […]\". Only the order of the materials is changed.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs. Both parents feed the nestlings, which fledge once 18 to 21 days have passed since they hatched.",
+   "key_sha256": "1346efefaa63aafc149aac7b5f009b66a8f5fada59b5bfe69e732371d123dc12",
+   "note": "\"The female alone incubates\" and \"Fledging occurs 18 […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding season it gathers in large flocks.",
+   "key_sha256": "c5ccc49b90ee5fba84a6342ce03be7350344e4e2524c226d20b20089f3704652",
+   "note": "\"It forms large […].\"",
+   "rests_on": [
+    "wp:Movement/p1/s5"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its commonest call has been described in several ways: as slurred upwards, as musical and rising, as rough.",
+   "key_sha256": "89efd804d1c6348ae0b64ed2164984db5868e8d1c2d6eb570e3853653281c92e",
+   "note": "\"most common vocalization […]'\". The line's three descriptions are fair plain paraphrases of these.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It twitters too, and makes other buzzy sounds.",
+   "key_sha256": "11cdef52c584c917572d7a7d893976d3ee236efcd42d38ed99ff6a33fd2307b2",
+   "note": "\"It also makes […].\"",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "South America is filled whole for the book’s word, except Chile, which a sentence of Wikipedia’s takes out. Entrerios, named in the book, is not drawn by itself.",
+   "key_sha256": "0acb473be3582e961839215a5fedf396647edfadfee7ac4e1907ae41a361bb1e",
+   "note": "The legend fills \"South America\" for the book's words and sets Chile as \"Not here\" for Wikipedia's \"except Chile\". The map text gives Entrerios as \"Named in the book, not drawn\", so the line describes the page as the grounds show it.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives from Honduras southward through Central America, in every country of mainland South America but Chile, and on Trinidad.",
+   "key_sha256": "eecc1ff33d56c23aecf2fdac38a26dfe2a8a52d620193579d8caa1e5b064dc9c",
+   "note": "\"found in Central […]\". Leaving out the vagrant records is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a vagrant it has reached Tobago, Curaçao, Bonaire and Aruba, islands along South America’s north coast, and the Falkland Islands far to the south-east.",
+   "key_sha256": "4f427699501f58967cbc747e517ad34bfdbe4eed25a8f957151bf42b663d1e9b",
+   "note": "The grounds say it is 'documented as a […]'. The line matches this.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a partial migrant. For the southern winter, the birds of southern South America leave and go north of a line that runs roughly from the north of Argentina eastward to the Atlantic, at São Paulo state in Brazil.",
+   "key_sha256": "4fec21e24e120d4fee45f83eff92af890237797568b94a8522e15ece18d615e3",
+   "note": "The grounds say it is 'a partial migrant' and 'vacates southern South […]'. The line keeps the hedge 'roughly'.",
+   "rests_on": [
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North of that line it stays all year, and migrants from the south swell some of its populations.",
+   "key_sha256": "e4ebf45d10d9cabbd696d85d490c32fc3938c2545ef959f558dab2f6bf9d8134",
+   "note": "The grounds say it is 'a year […]'. The line keeps 'some'.",
+   "rests_on": [
+    "wp:Movement/p1/s3"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Just where the migrants spend the winter is not well known. Some have gone north as far as Suriname and Colombia.",
+   "key_sha256": "90d33d3cdbdba359c9f75ec15b453d25762ca29a1130ed3d685d66aae16b65b8",
+   "note": "The grounds say 'The details of […].' The line keeps 'some'.",
+   "rests_on": [
+    "wp:Movement/p1/s4"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "rng-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 about the birds of the Argentine Republic has it from a Mr. Barrows that the bird is abundant in Entrerios throughout the summer, arriving from the north early in August.",
+   "key_sha256": "e9904106dd05491b11571fd0a14dc21d6c9ff70b7787250222a57418819aedf0",
+   "note": "The grounds give Sclater and Hudson, Argentine Ornithology, a catalogue of the birds of the Argentine Republic, 1888–89. They quote 'Mr. Barrows tells us that this species is abundant in Entrerios throughout the summer, arriving from the north early in August'. Source kind, year and words all match.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is extremely large. At least fifty million grown birds are estimated to be alive, and that number is believed to be steady.",
+   "key_sha256": "947fa4b00f48e2d1dc2b39966d213eb4b19123637eecf357affb6fb5444aa869",
+   "note": "The grounds say 'extremely large range […]'. The line keeps the hedges 'estimated', 'at least' and 'believed'.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No pressing threat to it has been identified.",
+   "key_sha256": "08c5a8f1dbaec8f0166877377e9b0e22b89f76f28e5e06bef90e6871209bb777",
+   "note": "The grounds say 'No immediate threats […]'. 'Pressing' is a plain rewording of 'immediate'.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yet it lives only where there are natural places to nest: it does not often take to man-made ones.",
+   "key_sha256": "49c904acc7acb6b237eb80f0028d60c15eb907ff8cb202fe286f61dfa3d068bf",
+   "note": "The grounds say '[r]estricted to […]'. The line keeps 'not often'.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually moves into an empty burrow that another species, a motmot or a jacamar for one, dug and then left.",
+   "key_sha256": "45baaaff725ce342c53d5f3a9639d825b648e798996e8eb269647e2c09536ab7",
+   "note": "The grounds say 'it usually takes […])'. The line keeps 'usually' and gives the two birds as examples.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "But it has been watched digging a burrow itself.",
+   "key_sha256": "d2348419118083671f232be461735ea56288ce5e65dfd2a56a2ac6fdbefaee71",
+   "note": "The grounds say 'it has been […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Through much of the 1900s, this bird and the swallow now called “northern rough-winged” were treated as a single species.",
+   "key_sha256": "6783a3bc594e6808e01d3beaf66a96903d465c4246bd547f52d390e667e1a987",
+   "note": "\"For much of […] ... were treated as conspecific\" matches \"through much of the 1900s ... a single species\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other species belongs to their genus.",
+   "key_sha256": "e8873d630cc3e766a1d7e2d199202f5bf5b9ac6f412e4fe1a5b16ab7b5e73f02",
+   "note": "\"They are the […]\" carries \"No other species belongs to their genus\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The French ornithologist Louis Vieillot first described it, in 1817. He named it Hirundo ruficollis.",
+   "key_sha256": "2553cb9c977c2b4a61eb6a3b4b29ca14362f4cf193aa1cef5fd45f2c7f106eac",
+   "note": "\"originally described in […]\" matches the line.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 lists it as Stelgidopteryx ruficollis, with “Vieill.” after the name, and calls it the “Red-necked Swallow”.",
+   "key_sha256": "c08cf1b5f7b7efcff794585f040fb8024a1bed792c31df662a66e2bbd1048f73",
+   "note": "Sclater and Hudson, Argentine Ornithology, 1888–89, prints \"STELGIDOPTERYX RUFICOLLIS (Vieill.). (RED-NECKED SWALLOW.)\"; the kind of source and the years are right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has four subspecies.",
+   "key_sha256": "545b65c83f40035081f0ed1582923a205a7a2fe74424d3f5db77932b2a92ee0a",
+   "note": "\"has these four subspecies\"; the list under Taxonomy gives four.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Southern rough-winged swallow”, the revision of 20 January 2026: no sentence, list or caption gives one. Wikidata, item Q2718656, as it stood on 21 August 2026: no wingspan. Sclater and Hudson, 1888–89, p. 36: the folded wing only (“wing 4·3”).",
+   "key_sha256": "4689964e6b3a637a0a514b867a994a1b0b08b566688fb57f14cad92fd983b2f5",
+   "note": "No sentence, list, box row or caption of the article gives a wingspan. Wikidata's statements have no P2050. The book gives only \"wing 4·3\"."
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Heights above the level of the sea.",
+   "key_sha256": "56e17ad02b7d22cf8c6003fa668d870399b10b6379987357fe8a150296ba9b2f",
+   "note": "Both figures stand in \"up to about […]\", so they are heights above sea level.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A scarab beetle stands for “beetles”.",
+   "key_sha256": "9cf1aa64d31309ebb056b74f826aebfe0248fa57e88c024b71ce8351664f03cf",
+   "note": "The reader saw the picture under \"beetles\" as a beetle that \"looks like an Egyptian scarab\", judged a stand-in, and the diet sentence names \"beetles (Coleoptera)\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “abundant in Entrerios throughout the summer”, and the map does not draw it: a name that no area of the map’s set has.",
+   "key_sha256": "6792e8231c23cddb3a19786f6eead06c8e0b2f40632026d6be93f17d8fe578cd",
+   "note": "The map lists \"Named in the book, not drawn: abundant in Entrerios throughout the summer\". The map's set of area names is not among the grounds, so the reason given, that no area of the set has the name, cannot be checked.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "South America is filled from a book of 1888–89; Honduras, Costa Rica and Trinidad from sentences of Wikipedia’s. Chile is left plain: by the first line below, the bird does not live there. Central America south of Honduras, which that line gives the bird, is filled only where a sentence names a land, in Honduras and in Costa Rica; no other land of it is filled. Tobago, Curaçao, Bonaire and Aruba, which the bird has reached only as a vagrant, are not filled. Nothing but Chile is taken out of the book’s South America, although the bird is only a vagrant on the Falkland Islands. Entrerios, named in the book, is not drawn by itself.",
+   "key_sha256": "9308b47562e3b5a891d6d0c68fa3cea2801f032788710b28a278ced7b8f4daeb",
+   "note": "Most of the note fits the map and the grounds (Chile left plain, Honduras, Costa Rica and Trinidad filled, the vagrant islands unfilled, Entrerios not drawn). But the line it cites says \"from Honduras southward\", which includes Honduras, while the note calls this \"Central America south of Honduras\" and then counts Honduras inside it.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "wp:Status/p1/s4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "15010342b6b7591f2b6635da0e46d28ce7ae5ff3deea11b317291d6d7f9cb8ab",
+   "note": "The book says \"Hab. South America.\", which names the whole area of the map as where the bird is found, so filling it under \"Lives\" follows the book's words. By the grounds alone this covers every land of the area, Chile and the Falklands included.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Honduras” and “Costa Rica” are filled and listed under “Lives”, for these words of Wikipedia’s: “Honduras and Costa Rica”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "dce97ecde0cb45f63445ee096b251c09025f57ff0a62d81a42ab55411b589826",
+   "note": "\"It is considered […]\" names both lands as places the bird lives, with no hedge on its presence.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Trinidad”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b24900ab5d78728d52ca70a3adff6eb7fbdc2d4ce21569a661d5c8015ca65d03",
+   "note": "\"It is found ... on Trinidad\" names Trinidad as a place the bird lives; the vagrant clause covers Tobago, not Trinidad.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Chile” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Chile”.",
+   "key_sha256": "68337ff99de283f5785c8e4586b35ce865f8de02e8a9085f40e84678c86e9ada",
+   "note": "\"in every mainland […]\" says the bird is missing from Chile.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "80f43cc97c77fd4069201aeef2aa48dcc3e0c836a699e4625b636a2c0b8ba949",
+   "note": "\"The IUCN has […]\" states the same status and gives no year, so no newer one.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The barbs that named it",
+   "key_sha256": "dda85cfe98bc83007ce28381cbde79439daa37c9280f10d3b77529a2f17cb405",
+   "note": "\"stiff recurved barbs […]\" carries the title \"The barbs that named it\". The throat lines beneath it do not contradict the title.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s3",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says:",
+   "key_sha256": "9c712a409b1cd3383b4eb6ecb80b6a8d5b1877ffcfa1c8201e2ff4e32522b3aa",
+   "note": "The quoted \"total length 5·0 inches\" is from Sclater and Hudson's Argentine Ornithology, dated 1888–89, which is a book.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "514046ab4fd20e8c3228c5eabdf5e7076199d1d6dcdae4e5f5821d6c16cb1da1",
+   "note": "Everything under the title is length, weight or plumage (\"about 13 cm\", \"14 to 18 g\", the colour descriptions), so \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "size1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s9",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Trinidad: 3 to 6. The south of its range: 3 to 5.",
+   "key_sha256": "05e45cec68d3d56d84ab6907fd2f38e30bc55704c38d28b79bb8d421087d3e89",
+   "note": "\"three to six […]\" matches the line exactly.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which is what the line introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One way that call has been written down",
+   "key_sha256": "c17b00268cc03376fc08693d7fdecce8be89873f1d90771e6e8ea24c44272503",
+   "note": "The source says the most common vocalization […]' three renderings, one being 'a musical, rising zwee'. 'One way that call has been written down' claims no more than that, provided 'that call' points to the most common vocalization named above it.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “abundant in Entrerios throughout the summer”, and the map does not draw it: one place’s name, given on the word of a Mr. Barrows; the book does not say here which land it lies in.",
+   "key_sha256": "420d89249a0c3af21630d1cd7db66b4423ec4729b720c5fff6f8dc7c699843f9",
+   "note": "The book says \"Mr. Barrows tells us that this species is abundant in Entrerios throughout the summer\" and names no land for Entrerios in that passage. The map's own words (\"Named in the book, not drawn\") bear out that it is not drawn.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "South America is filled from a book of 1888–89; Honduras, Costa Rica and Trinidad from sentences of Wikipedia’s. Chile is left plain: by the first line below, the bird does not live there. Central America from Honduras southward, which that line gives the bird, is filled only where a sentence names a land: in Honduras and in Costa Rica. No other land of it is filled. Tobago, Curaçao, Bonaire and Aruba, which the bird has reached only as a vagrant, are not filled. Nothing but Chile is taken out of the book’s South America, although the bird is only a vagrant on the Falkland Islands. Entrerios, named in the book, is not drawn by itself.",
+   "key_sha256": "dea1419edae0536739ec30e4fe4dfa26dac9b46574617e631bbc349ef145e716",
+   "note": "The map reads \"Lives: South America, Honduras, Costa Rica, Trinidad (main part). Not here: Chile\", which matches \"Hab. South America\" and \"from Honduras south […]\". The fill for Honduras and Costa Rica rests on \"fairly common in […]\", and the sentence gives Aruba, Bonaire, Curaçao […] only \"as a vagrant\", as the note says.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "wp:Status/p1/s4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Stelgidopteryx ruficollis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "South America is filled from a book of 1888–89; Honduras, Costa Rica and Trinidad from sentences of Wikipedia’s. Chile is left plain: by the first line below, the bird does not live there. Central America from Honduras southward, which that line gives the bird, is filled only where a sentence names a land: in Honduras and in Costa Rica. The rest of Central America is not filled. Tobago, Curaçao, Bonaire and Aruba, which the bird has reached only as a vagrant, are not filled. Nothing but Chile is taken out of the book’s South America, although the bird is only a vagrant on the Falkland Islands. Entrerios, named in the book, is not drawn by itself.",
+   "key_sha256": "6b3b32fb3df3ded11d6f6144b6ae9b7d67dd24d11bfdcac760b6cc1293e85c48",
+   "note": "The note matches its grounds. The map's rule reads 'Lives: South America, Honduras, Costa Rica, Trinidad (main part). Not here: Chile', and 'Named in the book, not drawn: abundant in Entrerios'. The sentence gives Chile as the exception and Aruba, Bonaire, Curaçao […] Falklands as vagrant places, and the note openly says the Falklands are left inside the book's South America.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "wp:Status/p1/s4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  }
+ ]
+}

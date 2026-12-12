@@ -1,0 +1,962 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This is a sociable bird, well known for one habit: a flock huddles up tightly, usually on a branch or a power line.",
+   "key_sha256": "afedc82fb945fb8f129705888a1ca80e92c904be3c957df8c7007a393f310f8f",
+   "note": "The grounds say \"social birds, well […]\". The line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s7"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting packed like this helps the birds to keep warm and to save energy.",
+   "key_sha256": "6b5036c4f498574071ab67b0985029a2886a6e4d876fa81c88c32174a75f5501",
+   "note": "The grounds say \"This behaviour enables […]\"; the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Behaviour/p1/s8"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flock, generally: 10–50 birds",
+   "key_sha256": "db7cf2783ed2f2b57af5378b13be1a60dd4bb2da4659948d0568df0bd0b41a0c",
+   "note": "The grounds say \"generally seen in […]\". The number, the span and the hedge \"generally\" all match; leaving out \"sometimes up to 100\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When evening comes, flocks tend to bunch up for the night’s roost.",
+   "key_sha256": "dcc575c317ccbf9e7c496b5af2786370d7ef47bfc22a2d4582acf4142484b4fe",
+   "note": "The grounds say \"Flocks tend to […]\". The line keeps \"tend to\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s6"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The longest known: 18 cm",
+   "key_sha256": "c3bd352a5616683fe9ab07595e7d1ff3cebd2732213afa06f1e61a368256df82",
+   "note": "The grounds say \"can grow to […]\". A size given in centimetres is a length, so \"The longest known: 18 cm\" matches the sentence.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 35–45 g",
+   "key_sha256": "9a499f413e6f26dadd0add72179aff00f491a26297891eb67721381b80e458af",
+   "note": "The grounds say \"weigh between 35 […]\", which matches the line's number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "bk-len",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 manual of Philippine birds, whose preface says all its measurements are metric, gives a grown bird’s length:",
+   "key_sha256": "1f6535414a2ab92409fd5b804396941db489c585f024aaf2935dc118190fc888",
+   "note": "McGregor's \"A Manual of Philippine Birds, 1909\" states on p. 3, under \"PREFACE\", \"All measurements are in the metric system\". The length is given under \"Adult (sexes alike)\", which supports \"a grown bird's length\".",
+   "rests_on": [
+    "size7",
+    "unit",
+    "H:p"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its head and neck are dark grey and its underparts white. The white is where its common name comes from.",
+   "key_sha256": "229540901b20fc140186b8e81ba9d7ff735427ab4f26d7ee365aeaefb1b94244",
+   "note": "The grounds say \"dark grey on […]\". The line names only the common name, which is an omission and not a fault.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is stout and bluish grey, black at the tip. The tail is black and short, and the feet are grey.",
+   "key_sha256": "f15df15bc6bfe56dc571a949afbd48cb467a1d07eb0f290c3989a98a9ecc6049",
+   "note": "The grounds say \"The stout bill […]\" and \"short, black tail […]\"; the line matches both.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look exactly alike.",
+   "key_sha256": "3a44936fdfd13fbb99208e63f01e875f1f0a415543311590171730991744788d",
+   "note": "The grounds say \"Males and females […]\", which carries \"exactly alike\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds are more brownish about the head and mantle, usually with heavy streaking.",
+   "key_sha256": "395112dfdcd7501e61662a86d1ae81dc1fee8346a3063dd9f4f5d64853886bdd",
+   "note": "The source says juveniles have 'a […]'. The line keeps the 'usually'.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across its vast range it is found in forests, open woodland and semi-arid plains, among grasses, shrubs, mangroves and forest clearings, often near a watercourse.",
+   "key_sha256": "29ca84f85beb2982253de39339c01d62e75f5822acf78bc680a5c2501e24b984",
+   "note": "Every habitat and plant type in the line matches 'forests, open woodlands […]'. 'Often' is kept, and leaving out 'Australasia' is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Found from sea level up to: 1,500 m",
+   "key_sha256": "3ce78d2367fa1b7d3a5d5661c74147afaf59c4737fe27c27c350ccb72aa0f042",
+   "note": "This matches 'from sea level […])': the number, unit and span are the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives mainly on insects, which it catches on the wing or from a perch.",
+   "key_sha256": "4801c9053d500116e0ff1d1eacad13ac14329e0042d5c795132e80c63bf7b9f4",
+   "note": "'Primarily feeding on […]' carries 'mainly on insects… on the wing or from a perch'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it takes nectar from flowers as well.",
+   "key_sha256": "30a03c95eaacfa42ac328c7fbf12c9677248481dcd056008a978a113bbbffb83",
+   "note": "'Occasionally feeding on […]' carries 'now and then it takes nectar from flowers'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also searches for food on the ground or among the treetops, though mostly it feeds on insects it catches flying.",
+   "key_sha256": "f22753d817815e73593c776bbcb3d777b6b2760579b0dc466c0c99931e86ebc7",
+   "note": "'Mostly feed on […]' matches the line.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds often feed together when a catch is too big for one of them.",
+   "key_sha256": "c577fb14b915801508b198f5d6c335e04a86050137f3d6709fa9783daa9a8663",
+   "note": "This matches 'Feeding can often […]', and 'often' is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: 2–5 eggs",
+   "key_sha256": "6edef338e51ec4d1b1d7e4723fce1e3653f5f58b40a039cf86d9acab4c520d3c",
+   "note": "The source says 'The normal clutch […]'. The line drops 'normal', so it can be read as a fixed range rather than the usual one.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 15 days",
+   "key_sha256": "15bc32baf11ac44fc07abff171f88a5b2195a8165b51e8d825e29851bf8d0d50",
+   "note": "This matches 'The eggs are […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a shallow bowl made of grass, twigs and roots, with fine grass as its lining.",
+   "key_sha256": "7471c8825c4844665dafd4bc611f1d0f498ce9120b8b2bd49e3b43ce2ece5394",
+   "note": "This matches 'shallow, bowl-shaped […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is placed in the fork of a tree or in a hollow stump.",
+   "key_sha256": "9aee854b910127b241e089de263f89ff51a78a800eae7e5a1d160cfdc1fd169b",
+   "note": "The ground says \"Nests are situated […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "nest-bk",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 manual of Philippine birds found it breeding in abundance along the Baco River, Mindoro, in April 1904, and says of the nests:",
+   "key_sha256": "f3d499748fd5be9585a4d2e323d5be724909e4bfb1bb4acea40038dca75e9ca8",
+   "note": "The book gives \"found breeding in abundance along the Baco River, Mindoro, in April, 1904\" and is A Manual of Philippine Birds, 1909. The passive \"was found\" is put loosely as the manual finding it, but nothing is added.",
+   "rests_on": [
+    "nest8",
+    "nest9"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are tapered ovals, cream or pinkish, speckled with a darker brown.",
+   "key_sha256": "15d8a4994ac49ceddf01ac84f8ff44faa9567e854c645b77e1d70487a6d2f736",
+   "note": "The ground says \"tapered oval-shaped […]\", and the line matches it.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female both build the nest, sit on the eggs and feed the young.",
+   "key_sha256": "5a135c87db12041e878db5beab19d35cb29d333a15c478804abda96c59e71795",
+   "note": "The ground says \"Both sexes participate […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "With its large, pointed wings it is very agile in the air, whether it flaps or glides.",
+   "key_sha256": "43f2b6fa9e418a615c09191a692729e48fd5178c1715faf7b510c7736bb4e7c5",
+   "note": "The ground says \"large, pointed wings […]\"; \"flaps or glides\" is a plainer wording of the same.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies fast, and it is one of the few passerines able to soar.",
+   "key_sha256": "be810f90eac9bda851dc2c6200a9e932dc98455a1885edc7c559e04e3eff507b",
+   "note": "The ground says \"fast-flying and […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small as they are, these birds can be aggressive and are quite territorial. In groups they mob bigger birds, as a way of defending themselves.",
+   "key_sha256": "a74547baddb16611e8efd39aa6b720a900df4c1b3b902d201bc8b942e5eacf8b",
+   "note": "The ground says \"can be aggressive […]\". The hedge \"can be\" is kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They are cooperative breeders: birds that are not the parents help to look after the young.",
+   "key_sha256": "639a3200ad6b777e67c011f5f8b60d14b14f857ba94f3958fbcb2ba80306d8a6",
+   "note": "The ground says \"cooperative breeders, with […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The breeding season varies with the place: usually March to May in northern areas, August to January in the south, before the wet season and during it.",
+   "key_sha256": "e05290231e66079aaaeb0066227f365f5a906f2273f3c39c03c34c9ca3e44601",
+   "note": "The ground says \"varies throughout its range\" and \"usually occurs between […]\" in the north and \"between August and January\" in the south, \"pre and during […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the 1909 book’s words Australia is filled whole, and so are the Andaman Islands. The book’s Papuan islands and its Malay Archipelago are not drawn: no area of the map has those names.",
+   "key_sha256": "d5411a55aa056351790d55876bbf12338293efc9c29c2a44d5dac7619692e546",
+   "note": "The book names \"Australia, Papuan and Andaman Islands, Malay Archipelago\". The legend fills Australia and Andaman Is. for those words and lists Papuan and Malay Archipelago as not drawn. The map's full set of areas is not given, so the claim \"no area of the map has those names\" rests on the page's own account.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range starts at the Andaman Islands and runs east, through Indonesia and through the north of Australia.",
+   "key_sha256": "6b496613b37a13a3c83589655270f64da0fe30f0c8bb05051c7eb6ecd05a18b9",
+   "note": "Matches 'breeds from the […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brisson, a French zoologist who described the bird in 1760, had examined a specimen from Manila, on Luzon in the Philippines.",
+   "key_sha256": "196fa84ef3decd8c44f554d6afb94fdb2405f9bf86ea3cc7a483f318acb8b120",
+   "note": "Grounds say it was 'described and illustrated […]' and that he 'examined a specimen […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It is partly a migrant: southern flocks move north for the autumn and go back south in spring.",
+   "key_sha256": "0567bf9b5421902ecba78a145bb67378f5d1729c46a12ffa5195f53131367703",
+   "note": "The source says flocks move north 'during Autumn'. The line's 'for the autumn' can be read as staying north through the autumn, which the source does not say.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The species has an extensive range and a large, stable population, and it is recognised as common.",
+   "key_sha256": "ebbe7ae3bec287338e50a7b307d3ed468142d1ac51c3bf78358ae12b60da20f0",
+   "note": "Grounds give 'extensive range', 'stable and large […]' and 'recognised as common'.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the only woodswallow with no white on its tail: the tail is black all over.",
+   "key_sha256": "f41a2bcbb87cad750b0e4b38aa9c10a617a394010a13e13b6c020741a0c54a7e",
+   "note": "Grounds say 'completely black tail […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tongue is divided in two and tipped like a brush, the kind usually linked with nectar feeders. Yet it eats mainly insects.",
+   "key_sha256": "4a8c8ea750329d8bac405d4953a53e4f6145b3a863a76895be2e44fa3aa42efb",
+   "note": "Grounds give 'bifurcated (divided) brush […]' and 'insectivores primarily feeding […]'. The hedges are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Woodswallows are known to move into nests that magpie-larks have abandoned, and to use them as their own.",
+   "key_sha256": "b0c55b8f8d7967453fa1beccfea291f756332c80646a4472e042b4d4c858442e",
+   "note": "Grounds say 'known to recycle […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name “woodswallow” is misleading: these birds are not close relatives of the true swallows.",
+   "key_sha256": "21e9c658b706d7418c65750524daf8d63051e23becbd8533545844b42c0e8f92",
+   "note": "Grounds say 'a misnomer as […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Their family, the Artamidae, is also the family of the Australian magpie, the currawongs and the butcherbirds.",
+   "key_sha256": "0075b12298162e70da9a53bd75b6bb3c8dca96fde6e33867a9553604431c7108",
+   "note": "Grounds say 'family Artamidae, which […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, formally described the bird in 1771. He put it among the shrikes.",
+   "key_sha256": "2fd9eebfb41eafad8803bf7c7c117afd95e5b488f304226ad04c2304353e054f",
+   "note": "Grounds say 'formally described in […]' and 'placed it with […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 manual of Philippine birds calls it the White-bellied Swallow Shrike.",
+   "key_sha256": "cab68fe23fa7ecedeb53352d19d0d37c4192b81fee214305ae490640cb8cd228",
+   "note": "The ground gives \"WHITE-BELLIED SWALLOW SHRIKE\" in Richard C. McGregor, A Manual of Philippine Birds, 1909, p. 590. The kind of source and the year match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The species part of its scientific name comes from two Ancient Greek words: leukos, “white”, and rhynchos, “bill”.",
+   "key_sha256": "4dde299a1f37cefe799704bd221ed5634614750bf9fc581ac59b9b3cf5535581",
+   "note": "The line follows \"derived from the […]'\" with nothing added.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same manual sets down two local names with their places:",
+   "key_sha256": "c5fc0d6c8db79b37cf6fab5349bf3d3711d920fa204f931c88bd0ccbdf095518",
+   "note": "The ground gives two names with places: \"Git-git, Ticao, Lubang, and Manila; it-it, Bohol\", from the same 1909 manual.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “White-breasted woodswallow”, the revision of 23 November 2026: no sentence gives one. Wikidata, item Q795046, as it stood on 14 November 2026: no wingspan. McGregor, 1909, pp. 590–591: the length of the wing only (“Wing, 136”).",
+   "key_sha256": "a2675e6b6e7c5213b8e2ec377107352771dbbd157354c6d56297d40cf0daa931",
+   "note": "No article sentence, list, table or box row gives a wingspan, and Wikidata has no P2050 statement. The book gives wing lengths only (\"Wing, 136\" for a male; it also gives 137 for a female), so the note's reading holds."
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes one flock holds up to 100.",
+   "key_sha256": "a9f0b397b569d62d7237699dc181927baf37d78f011b20bffc25fd98a4267418",
+   "note": "The line matches \"sometimes up to […]\", and the hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, Wikipedia’s word.",
+   "key_sha256": "e9c5cba185ec603e9d2f868211f25f3680341a7863eb8e2c6d7c4dfeabb63436",
+   "note": "Wikipedia's word is \"insects\", and the picture is a beetle, judged a stand-in. The line claims only that the beetle stands for the word.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Papuan”, and the map does not draw it: the book’s Papuan islands are a group of islands, and no area of the map’s set has that name.",
+   "key_sha256": "26e1f9c1761c8a60cf65a58dcc5e77e341ca3145fddd66e54675e20fd0dbfb2c",
+   "note": "The book's words are \"Papuan and Andaman Islands\", so \"Papuan\" names a group of islands, not a land. The map lists it as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Malay Archipelago”, and the map does not draw it: an archipelago; no area of the map’s set has that name.",
+   "key_sha256": "65b1490fa70795ac77dc80f531772173f2802890b8ca84fae114029ed54d2eca",
+   "note": "The book's \"Malay Archipelago\" is an archipelago, and the map lists it among the names not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “along the Baco River, Mindoro”, and the map does not draw it: a river; and no area of the map’s set has the name Mindoro.",
+   "key_sha256": "4bdc22b3abb627c55d4e1923041891f271320cfa4b8558ef3f5d350b2dc15b21",
+   "note": "The book's words are \"along the Baco River, Mindoro\". This is a river on an island that has no area of its own, and the map lists it as not drawn.",
+   "rests_on": [
+    "nest8"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia and the Andaman Islands are filled from a book of 1909, Indonesia and the Philippines for sentences of Wikipedia’s. The first line below says only the north of Australia; the whole is filled. The Philippines are filled whole for one specimen from Manila. The Baco River on Mindoro, and Ticao, Lubang and Bohol, which this page names from the book, have no area of their own on the map.",
+   "key_sha256": "78faaf952fd34d86895b0032fd6f535f3de15e8c83a6d291f3e8edb1a5800f65",
+   "note": "The map's rule gives \"Lives: Australia, Andaman Is., Philippines. Breeds: Indonesia\". These match the book's \"Australia, Papuan and Andaman Islands\", the lead's \"through Indonesia and […]\" and Brisson's \"specimen collected in Manila\"; the note states openly that Australia is filled whole and the Philippines for one specimen.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s4",
+    "nest8",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "nest8",
+    "nest9",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "12747b7653582b3901f188cb13aeed7bc82e81138499e753830b719a6e5a67b0",
+   "note": "The 1909 book lists the range as \"Australia, Papuan and Andaman Islands, Malay Archipelago\", which names Australia as a place where the bird is found.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Andaman Is.” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Andaman Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8ae713422c4a8f9081f9289fa74bb264599e75aebc98d6c129383c4d1a01ff98",
+   "note": "The book's \"Papuan and Andaman Islands\" names the Andaman Islands as part of the bird's range.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Indonesia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Indonesia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "90ee3d3e689867bcc88ac5c3dbc7c7e908c3c9f6a1ab594564bb26df2b7cdccd",
+   "note": "\"breeds from the […]\" names Indonesia as a breeding area, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Philippines” is filled and listed under “Lives”, for these words of Wikipedia’s: “the Philippines”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f56f46aac033ac7246d626e39022fc0ecdaec353bc490a74015b4ff42a48f4cc",
+   "note": "\"Brisson had examined […]\" names the Philippines only in passing, as where the type specimen came from. It does not say the bird lives there, so it does not carry the fill.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2023). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "8230354fec0b25010274d9d53e51660cbe1df063f233e184dfd0d68b44634456",
+   "note": "\"justifying its allocation […]\" states only Least Concern and gives no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The huddle",
+   "key_sha256": "7f24d5671727874b701052a7392730cce36d7efe923b50532dfd6b037cfeb3f9",
+   "note": "Everything under the title concerns the habit of huddling tightly in flocks (\"well known for […]\"), which the title fairly names.",
+   "rests_on": [
+    "wp:Behaviour/p1/s7",
+    "wp:Behaviour/p1/s8",
+    "wp:Behaviour/p1/s5",
+    "wp:Behaviour/p1/s6"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "361a423341f527178e64bc55ec95d30b3d07680a4fa4ee17d7af016e84d87069",
+   "note": "The part gives size (18 cm, 35–45 g, length 190 to 200) and plumage, bill, tail and feet, so \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "size7",
+    "unit",
+    "H:p",
+    "size7",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A normal clutch.",
+   "key_sha256": "d79be67e604264eb8f6759ee395b22cc359259d8093398fb1f5d37441aa8a45f",
+   "note": "\"The normal clutch […]\" matches \"A normal clutch.\"",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "a696a286a3b54ee77a0be9dd137c4deaebf8237a70427f89db72834cde9c1ec7",
+   "note": "Under the title stand the range and breeding places (book's range, \"breeds from the […] … northern Australia\", breeding along the Baco River, Mindoro) and its movements. The Philippines fill itself rests on a specimen sentence (see map-4), but the title claims no more than the part shows.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Taxonomy/p1/s4",
+    "wp:lead/p1/s1",
+    "range1",
+    "range1",
+    "nest8",
+    "range1",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "For the 1909 book’s words Australia is filled whole, and so are the Andaman Islands. The book’s Papuan islands and its Malay Archipelago are not drawn: no area of the map has those names.",
+   "key_sha256": "3d63bb90287cf12d176e2aa8da5279671440e1a394f6d26e872dd921bdf73002",
+   "note": "The book lists \"Australia, Papuan and Andaman Islands, Malay Archipelago\". The map fills Australia and Andaman Is. under Lives and lists \"Papuan; Malay Archipelago\" as named in the book but not drawn, which is what the line says.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It is partly a migrant: in autumn southern flocks move north, and in spring they go back south.",
+   "key_sha256": "95ab98ae9b003f68cb3092774970b42e8ceeb7e391ce3ce715e8cab2dac72a94",
+   "note": "The source says \"partially migratory, with […]\". The line keeps the hedge (\"partly\") and the seasons.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Australia and the Andaman Islands are filled from a book of 1909, Indonesia for a sentence of Wikipedia’s. The first line below says only the north of Australia; the whole is filled. The Philippines are left plain: the one sentence of Wikipedia’s that names them tells only where a specimen came from. Nor are the places drawn that this page names from the 1909 manual of Philippine birds (the Baco River on Mindoro, Ticao, Lubang, Bohol): the map has no areas of those names.",
+   "key_sha256": "f05eab6c9a55dd7e8578ee3231846030a7abec630e8384a99d4d91bd140aeea0",
+   "note": "This matches the legend: Australia and Andaman Is. are filled from the 1909 book, and Indonesia from Wikipedia's \"breeds from the […]\" (which names only northern Australia). The only Wikipedia sentence given that names the Philippines is \"Brisson had examined […]\"; the Baco River, Ticao, Lubang and Bohol are not drawn on the map.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:lead/p1/s1",
+    "nest8",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "nest8",
+    "nest9",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "d1b3a592bbf1df428155bc56b3480f8500d4e331f92337cdbbc4231a3eeff6f2",
+   "note": "The title stands over \"The normal clutch […]\", and that is a count of eggs in a clutch.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A normal clutch.",
+   "key_sha256": "a7bdab5734057aa5396bc22cc73d86d9290ed52ba3151b635523b385860424bc",
+   "note": "The source says \"The normal clutch […]\", so \"normal\" is the source's own word.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "6dc21548a27eedbfe247b9eff0d42dbb85fa964da4664266ef5fc40ffbdcb2ab",
+   "note": "Under the title stand range statements (the book's list of lands, the breeding range from the Andaman Islands to northern Australia, the partial migration) and the map. The title claims nothing beyond these.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:lead/p1/s1",
+    "range1",
+    "range1",
+    "nest8",
+    "range1",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "bk-len",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "A 1909 manual of Philippine birds, whose preface says all its measurements are metric and speaks of millimetres, gives a grown bird’s length. Read as millimetres, it is a little more than the 18 cm above:",
+   "key_sha256": "75dceb413d0e0c8d652e32ecbcd5a8e4b3cc373c83d835a33547f4ba9a84010b",
+   "note": "The preface (p. 3) says 'All measurements are in the metric system' and speaks of millimetres. 'Length, 190 to 200' read as millimetres is 19–20 cm, a little more than the article's 'maximum known size […]'.",
+   "rests_on": [
+    "size7",
+    "unit",
+    "H:p",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Artamus leucoryn",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4b617fdb62d828f63e0286ecd32cb4d3be1a98f364cc698f4a8c748727948946",
+   "note": "What stands under the title is length, weight, plumage, bill, tail, feet, the sexes and juveniles, which is all size and look. The title claims nothing beyond these grounds, though the '18 cm' shown under it drops the article's 'maximum known'.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "size7",
+    "unit",
+    "H:p",
+    "wp:Description/p1/s8",
+    "size7",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  }
+ ]
+}

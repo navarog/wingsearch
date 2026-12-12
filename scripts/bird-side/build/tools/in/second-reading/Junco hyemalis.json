@@ -1,0 +1,73 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Second line is in capitals and small capitals with the ligature Æ: N-E-P-H-Æ-A; the second letter reads as a small-capital E (three bars), as in the words. 'Linn.' in italics. A tiny speck stands high after the full stop of 'SNOW-BIRD.'; a blemish.",
+   "words": "COMMON SNOW-BIRD. NEPHÆA HYEMALIS, Linn."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "This is one of our winter visitants from the north, which, along with many others, makes its appearance in Louisiana about the beginning of November, to remain a few months, and again, when spring returns, fly off, to seek in higher latitudes a place in which to nestle and rear its young."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "So gentle and tame does it become on the least approach of hard weather, that it forms, as it were, a companion to every child."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Indeed, there is not an individual in the Union who does not know the little Snow-bird, which, in America, is cherished as the Robin is in Europe."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "They are aware of the advantages to be derived by them from larger birds scratching the earth, and in some degree keep company with Partridges, Wild Turkeys, and even Squirrels, for the purpose of picking up such food as these animals may deem beneath their notice."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "It is a true hopping bird, and performs its little leaps without the least appearance of moving either feet or legs, in which circumstance it resembles the Sparrows."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The print does read 'is it resorting at night' (not 'its'), as the words have it.",
+   "words": "Another of its habits, also indicative of affinity to these birds, is it resorting at night, during cold weather, to stacks of corn or hay, in which it forms a hole that affords a snug retreat during the continuance of such weather, or its recurrence through the winter."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "In fine weather, however, it prefers the evergreen foliage of the holly, the cedar or low pines, among which to roost."
+  },
+  "habits4-1": {
+   "same": true,
+   "words": "Its flight is easy, and as spring approaches, and its passions become excited by the increased temperature, the males chase each other on wing, when their tails being fully expanded, the white and black colours displayed in them present a quite remarkable contrast."
+  },
+  "food3-1": {
+   "same": true,
+   "words": "During the period when the huckleberries are ripe, they feed partially upon them, being found chiefly on the poorest mountain lands, in which that shrub grows most abundantly."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "I have seen the Snow-birds far up the Arkansas, and in the province of Maine, as well as on our Upper Lakes."
+  },
+  "habits5-1": {
+   "same": true,
+   "note": "The opening 'I' stands at the end of the first line of the cut-out.",
+   "words": "I have been told of their congregating so as to form large flocks of a thousand individuals, but have never seen so many together."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "A faint pale line runs high between 'breeding' and 'places'; it is not at hyphen height and looks like a blemish, so I read two words without a hyphen.",
+   "words": "The principal breeding places of this species are in the range of the Alleghany Mountains, and their spurs, commencing in the State of Virginia, and continuing eastward."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "It arrives in South Carolina in November, and departs in March."
+  },
+  "habitat6-1": {
+   "same": true,
+   "words": "Distributed, in winter, over the Southern, Western, and Middle Districts, as far as the base of the Rocky Mountains, and in the Fur Countries."
+  },
+  "habitat7-1": {
+   "same": true,
+   "words": "Breeds from Maryland eastward, on the mountains."
+  }
+ }
+}

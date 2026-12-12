@@ -1,0 +1,959 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "bill1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its long, crimson bill curves downward like the bill of an ibis, though an ibis is no relative of this bird.",
+   "key_sha256": "c3d2ca4a4fa246b7332a450b5c0628bdbe81e2383d32c142e61df438b40bebae",
+   "note": "The grounds say \"a crimson, long […]\", which carries both the likeness and the lack of kinship.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "bill1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the air it looks like an ibis too: it flies with its neck stretched out, on rounded wings.",
+   "key_sha256": "1ec6f43b44fd6b8bf640402bc1de8ed74a4646f40b4be8ff284b5810e0930347",
+   "note": "The grounds say \"In flight, its […]\", and the line says only that.",
+   "rests_on": [
+    "wp:Description/p1/s13"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 38–41 cm",
+   "key_sha256": "76dfde1a7a54390bf58f22ec6182a66223d2b8f898cf75ad1d1135d159b772a8",
+   "note": "The sentence says \"38–41 cm […]\". The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 6.8–8.2 cm",
+   "key_sha256": "8cad56d715426a7135a639f0f78e5acbb8ad9e192c4037002667ecb3bf8b42f8",
+   "note": "The sentence says \"The bill is […]\". The figure is the bill's length as the page's name says. The page leaves out that it is slightly longer […], which is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "bill2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An old book, John Gould’s The Birds of Asia (1850–83), calls this bird by an older name, the Red-billed Erolia. It gives the bill as “coral-red”.",
+   "key_sha256": "791fc3bbe310b207820d739acb6f99e6a57a9871556d40e776340481040eacea",
+   "note": "Gould's The Birds of Asia, vol. 7, 1850–83, heads the entry \"Red-billed Erolia\" and says \"bill coral-red\". The book's kind and years match the line. \"Older name\" is fair for a name used in a book of that age.",
+   "rests_on": [
+    "H:s",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "bill2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In certain of its specimens the bill was “reddish horn-colour” instead. The book guesses that these may be females, or young males not yet in full plumage.",
+   "key_sha256": "6f0b96903741eca83e0daab3d90698c90650361de15538e6034c5c5b76081e1f",
+   "note": "The book says \"in certain individuals, is reddish horn-colour instead of bright coral-red; the examples thus characterized may probably be females or young male birds which have not yet assumed their full plumage\". The line keeps the hedge with \"guesses\" and \"may be\".",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "fam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The waders are its relatives, yet it is so unlike them that it has a family of birds all to itself, the Ibidorhynchidae.",
+   "key_sha256": "56a59aaaed13fe323148e1c2f1af6484e4cb61fe54e3ebadb243421b67bd3648",
+   "note": "The grounds say \"related to the […]\". The line says this in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "fam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A group that holds the oystercatchers, the avocets and the stilts seems to be its nearest kin.",
+   "key_sha256": "145815bf8fa53312562a8a31c38ba2c9ef8593cc0bd2c77cd5b9853c21ab8f1a",
+   "note": "The grounds say \"appears to be […]\". The line's \"seems to be its nearest kin\" keeps the hedge.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: usually 270–320 g",
+   "key_sha256": "447fa05317fadfc06f3b206aba444ca0ca40806dce8bd7b8974e0d30c5c6f7d5",
+   "note": "The sentence says \"typically weighs 270 […]\". The line's \"usually\" keeps that hedge, and the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is grey, and white on the belly. Its face is black, and so is a band across its breast.",
+   "key_sha256": "e05545d331e8377f688c0992d7f663358b93b9b930811e20bfd8d42193e4b18c",
+   "note": "The grounds say \"The adult is […]\". The line says nothing beyond this.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The old book adds a “conspicuous streak of white” that parts the black of the head and face from the pale grey neck.",
+   "key_sha256": "02fd25cb8a7fbded246310762e9e04930c99c5e8b4d34a2088930a94ebe53bc3",
+   "note": "Gould: \"neck pale cinereous, separated from the black of the head and face by a conspicuous streak of white\". Cinereous means ash-grey, so \"pale grey neck\" is a fair plain rendering.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look alike. The female’s bill is slightly longer, and she weighs slightly more.",
+   "key_sha256": "70be5708a2ba1c19fa65b1fc86b2cb24799e6e165da44fc1d4f47763418df6b0",
+   "note": "\"The sexes are similar\", the bill \"is slightly longer […]\" carry all three claims.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird has no black on its face or breast, and its bill is duller.",
+   "key_sha256": "be27abc584297e017e039996fe52b39a9f4e6e982eb1dc6b1b9d45bce45b7ac8",
+   "note": "\"young birds lack […]\" is said again in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding height: usually 1,700–4,400 m",
+   "key_sha256": "99cd0f9b9472496424ac7e71d112cb014c0142fd3e57ecd1ade19f92681a03cc",
+   "note": "\"breeds ... typically between 1,700 […]\". \"Usually\" keeps the hedge of \"typically\", and the span and unit match. The lower breeding records are left out, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "alt-win",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "When not breeding, may go down to: 100 m",
+   "key_sha256": "8759848339107194652cebc980d86db4c53ba05354f59208e1485bc6f248a62e",
+   "note": "\"Outside the breeding […]\". The name, the hedge \"may\" and the figure all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is the shingle of river banks, in the Himalayas and on central Asia’s high plateaux.",
+   "key_sha256": "53130209f242e3ec3f968d5e838c52729717751d7142a7e3ff163d2044d1eccf",
+   "note": "\"It occurs on […]\" is reordered with nothing added.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For all its striking looks, it does not catch the eye in the stony places where it lives.",
+   "key_sha256": "c7aa028e2b9a701075bb053511c9d244e58982d5a35b29c0b6a31d10c0e496e0",
+   "note": "\"In spite of […]\" is faithfully paraphrased.",
+   "rests_on": [
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically it is found in river valleys 100 to 1,500 m wide, where sand and silt lie in patches among the pebbles and small boulders of a shingle bed.",
+   "key_sha256": "4565c6e65491bda7c61509fc3bfa126b196115be18cc4500a8291d835814d53d",
+   "note": "\"typically ... shingle-bed river […]\". The hedge, figures and contents all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "To feed, it has to live beside slow water. That keeps the places where it can live few, though its range is large.",
+   "key_sha256": "685cadccabdefc4f090ad78c811c95e2e4d2afbc634011d7cfe117fbfeb40c02",
+   "note": "\"must live near […]\". \"Keeps the places where it can live few\" claims scarcity, which says more than \"limiting\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The old book reasons from collections: specimens turned up so seldom in Indian ones that it calls it “pretty certain” that the bird’s habitat is “somewhat restricted”.",
+   "key_sha256": "5b34712a521f957a74d3a9019bc33e52167aa2057ff70fa7ca151e8bbb6d83e7",
+   "note": "Gould: \"somewhat restricted is rendered pretty certain from the unfrequent occurrence of specimens in Indian collections\". The quotes and the reasoning match.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds by probing beneath the rocks or the gravel that lie on the beds of streams.",
+   "key_sha256": "a4806d2af7db218c115f382eecb2b33ef7fe888a83b6a2b18af31357a624dd55",
+   "note": "Matches 'feeds by probing […].'",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It takes a variety of invertebrates (animals without a backbone), some from land and some from water, and small fish as well.",
+   "key_sha256": "c1be2503aa11b91b151ff493994486a7d93b6b54de7115e9655b6da2b89f312f",
+   "note": "'a variety of […] … and also small fish' carries the line; leaving out the examples is no fault.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–4 eggs",
+   "key_sha256": "e6410892ee6918136f6668ea2394e189b0c35996619e5968a33270a078829c88",
+   "note": "'The clutch size […]' gives 2–4, and the name 'eggs in a clutch' is right.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are oval. They are laid as April ends and May begins; the exact time shifts with the weather.",
+   "key_sha256": "713bb08699e1660e9c96084ab14ee93aead84d45e7b3a72d678a45a890515dd3",
+   "note": "'oval eggs' and 'laid in the […])' match the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is hardly more than a scrape in the ground. Sometimes it may have a lining of small pebbles. It lies on a bank, an island or a peninsula of the river.",
+   "key_sha256": "283669d1134a10e47b88973c834b66746c55c9e27a8dfef7b8bc93ab7f2cc3af",
+   "note": "'little more than […]' keeps its hedge, and 'on a bank […]' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents take their turns on the eggs. How long the eggs take to hatch is not known exactly.",
+   "key_sha256": "f5b7b1b24e490343c54a322e1d8807e94735da416d1a3a8273a89df2742a7fd3",
+   "note": "'The exact time […]' carries both sentences.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "care1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young from the brood before may lend a hand at the nest; so it is suspected.",
+   "key_sha256": "ecd6d1d367cd0efd1482eb113238284e41f8acf4c2ba988c6f5c1f3915ee92bc",
+   "note": "'It is suspected […]' keeps both 'suspected' and 'may'.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A small flock: up to 8 birds",
+   "key_sha256": "74fb5ab8d6fa64eb1e904dd246a89e3a004fb47a97ad2684f0832dcf129886a9",
+   "note": "'small flocks of […]' matches the figure, its 'up to' and its name.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "group",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One group reported: 25 birds",
+   "key_sha256": "f2d4a4dfbadc38b64a3ab07678bfea418eb1c1615ba29c070b900115ebf22c09",
+   "note": "'One group of […]' matches the figure, and 'reported' is kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In autumn and winter it typically keeps to itself, though pairs and small flocks are met with too.",
+   "key_sha256": "425146738df37e71dd908c6198f9cf4bc071b79ecf9f7818729ef32b6f860c06",
+   "note": "'During the autumn […]' keeps the hedge 'typically'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds apart from others of its kind and holds a territory. Where fitting ground is scarce, though, ibisbills can end up breeding next to one another.",
+   "key_sha256": "9dca6925cc3385d3d9c3154fac52604ce064d59a089b245ad52b99caf885abe7",
+   "note": "Matches \"breed solitarily and […]\"; the line keeps \"can\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season it is known to run a short way with its head held low, and to stand up straight only for a look around.",
+   "key_sha256": "879215da1d354511361712f846164edbc33d4cb8d68c4b853d1ee714976885c9",
+   "note": "Matches \"During the breeding […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule it is not shy of people. It calls klew-klew, a ringing sound like the call of a greenshank.",
+   "key_sha256": "90f58287e8e60b887076bf1c9041c3286130bb3a861c4fffd88ce8591c289859",
+   "note": "\"generally not shy […]\" becomes \"As a rule\", so the hedge is kept. The call matches \"a ringing klew […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s4",
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The old book regrets that “even now, after a lapse of five-and-twenty years”, no account of the bird’s habits had been received.",
+   "key_sha256": "451d0cb3bd1858e42e8b34eb4e8cc616bf372e0461a28b3a3c1ef41da537b5a9",
+   "note": "Gould's The Birds of Asia (1850–83) is an old book. The quote \"even now, after a lapse of five-and-twenty years, no account has been received of the habits\" and its regret are given rightly.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kazakhstan is filled whole, though its sentence names only river valleys there. Of Russia, only the two areas that bear the Altai’s name are filled.",
+   "key_sha256": "4de74246782f4103ef5897b0896749f7cdca5666b0325c03765f37033e8ef92d",
+   "note": "The legend fills Kazakhstan, while its sentence names only river valleys \"within Kazakhstan\". For Russia, \"in Russia in […]\" fills only Gorno-Altay and Altay, so the line describes the map correctly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is common in the Himalayas and in Central Asia. One end of its range is Lake Issyk-Kul, the other the southern edge of Manchuria. In Russia it is found in the Altai.",
+   "key_sha256": "c40e83d6ef75c599a86ec5588984447844949e96292bbbe24eb15d2a3fecd60c",
+   "note": "\"common in Central […]\": the from–to span is given as the ends of the range, and no more is added.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The highlands of the Tien Shan are home to it as well. In Kazakhstan it is found there in river valleys, those of the Chilik and the Issyk among them.",
+   "key_sha256": "961add65e2082a2d18bf0ee39e295028d4a690e722a784a59331e1cbc975f53d",
+   "note": "\"highlands of the […] ... Chilik, Issyk ...\". Leaving out \"Central and Northern\" and the other rivers is only an omission.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The old book has it on the southern slopes of the Himalayas, from “Nepaul” (Nepal) to “our western frontier”: “probably the only parts of the country it frequents”.",
+   "key_sha256": "a2f004b7f854ca3e261616269dcfe1e04246c59b0d9a6c16eb7c14234e1c4d82",
+   "note": "\"The southern slopes of the Himalayas from Nepaul to our western frontier are probably the only parts of the country it frequents\": the quote keeps \"probably\", and Nepaul is glossed as Nepal.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is large: an estimated 5 million square kilometres. It is not believed to be shrinking or breaking up into pieces.",
+   "key_sha256": "065ca0292bcd256e2b953a6c955562a938527d347f384a87839fb94c82ed8fa7",
+   "note": "\"large range, estimated […]\": the line keeps both \"estimated\" and \"believed\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How many ibisbills there are is unknown; the thinking is that they are not getting fewer.",
+   "key_sha256": "bfce1bf3ecf7b9f19c0dbf38d2b85228aca7f36900ce6b4977406d7588b876b4",
+   "note": "\"Although its population […]\": the line keeps \"unknown\", and \"the thinking is\" keeps the hedge of \"thought\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a good swimmer, and would rather swim across a river than fly over it.",
+   "key_sha256": "5f44a9dc41037a509f9d7165944a9f201736232e1502ea8a914733fe3afad6ea",
+   "note": "The source says \"They are good […].\" The line restates this faithfully.",
+   "rests_on": [
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "To scratch the feathers of its head, it brings its toes up over the wing. Other waders, such as stone-plovers, reach straight up from beneath it.",
+   "key_sha256": "3bb3ee4370a2161bcc0b95781660778ef66df42e6afd5623cd54a464825b2b1f",
+   "note": "The source says the over-wing pattern \"is also […].\" The line's bare \"Other waders\" can be read as all other waders, which the source contradicts for plovers and lapwings.",
+   "rests_on": [
+    "wp:Behaviour/p3/s1",
+    "wp:Behaviour/p3/s2"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Soon after an ibisbill dies, its legs turn crimson, close to the shade of its bill.",
+   "key_sha256": "6907f7fc08a60f1988603ae64bef1bf923dde43dc3bae6d53f2271d96b77bf62",
+   "note": "The source says \"The legs of […].\" The line matches it.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A breeding adult’s legs are greyish purple. The old book, of 1850–83, gives the feet as red.",
+   "key_sha256": "a5c1644da1fbfc2a5291294ef14e70803afb491b4d876db03a0a37e46eea9a1f",
+   "note": "Wikipedia gives \"greyish purple in […] Gould's Birds of Asia, vol. 7, 1850–83, gives \"feet red\". The kind of source and the year span both match.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The species is named after a Dr. Struthers. He gathered specimens of it in the Himalayas.",
+   "key_sha256": "48adeb86d60bbb896747ae323cdfbd251340a09b2245d5897175684fc538d0c4",
+   "note": "The source says \"named in honour […].\" The line matches it.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1831 Vigors described the species from a painting of John Gould’s.",
+   "key_sha256": "89e9fdd027847b76c9c002c0a3690b3f58666a2fc973ef79e787a3117a978519",
+   "note": "The source says \"described in 1831 […].\" The line matches it.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two years before that, Brian Hodgson had sent Bengal’s Asiatic Society a manuscript that called it the “Red-billed Erolia”. It came out only in 1835, and the editor apologised.",
+   "key_sha256": "cb6e6bc93d9304eda8c4890eded4a99d326a3d713c169de5b5b6dc28092a1b28",
+   "note": "The source says Hodgson \"had sent […].\" The line matches it.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan with a source that this page may use. Read for it: Wikipedia, “Ibisbill”, the revision of 15 November 2026: no sentence gives one, and no list, caption or box. Wikidata, item Q217704, as it stood on 14 November 2026: one wingspan, 74 centimetres, and the only source it names for it is the Handbook of the Birds of the World, a work that this site links and never copies; so this page does not show it. Gould, 1850–83, vol. 7, the unnumbered page of the account: none in the passages in hand.",
+   "key_sha256": "90a9bacddbe9ad456be9f75f8e95ac4636d9f7400d97368946eccf67e315cef0",
+   "note": "No sentence, caption, list or box row of the article gives a wingspan. Wikidata P2050 gives 74 centimetre, stated in the Handbook of the Birds of the World, and the Gould passages hold none, so all three parts of the line hold."
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first row is Wikipedia’s range. The two below are Wikidata’s figures, which it marks “adult weight” and “birth weight”.",
+   "key_sha256": "be7857d8f5da3219625c3d936d63e3ebb4c5ffa766543148533f57adf101d72c",
+   "note": "The first row rests on Wikipedia's \"typically weighs 270 […]\". The other two rows rest on Wikidata's 294 g marked \"adult weight\" and 37 g marked \"birth weight\".",
+   "rests_on": [
+    "wp:Description/p1/s10",
+    "wd:P2067:2",
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A maggot stands for “caddisfly and mayfly larvae”, a cricket for “grasshoppers”.",
+   "key_sha256": "70e7ab75a40e6af408012dc5a79ac29f9874ac92629a42cda5cbee21516acfa0",
+   "note": "Both captions are Wikipedia's words from the Feeding sentence. The grounds name the pictures lorc/maggot for \"caddisfly and mayfly larvae\" and delapouite/cricket for \"grasshoppers\", as the line says.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “The southern slopes of the Himalayas”, and the map does not draw it: the slopes of a range of mountains, and no area of the map’s set has that name.",
+   "key_sha256": "e5f568acb9bd726e1f43408b64b71d97a5d1b0af0cba169f7da7965637c936bb",
+   "note": "The book's words are \"The southern slopes of the Himalayas\". These are the slopes of a range of mountains, not an area of the map's set, so leaving them undrawn is right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from Nepaul to our western frontier”, and the map does not draw it: the two ends of that stretch of slopes: “Nepaul” is Nepal, but the book names it only as the end the stretch starts from, and a limit is not filled; a frontier is no area of the map’s set.",
+   "key_sha256": "2efb3742869c0a8f0449d692f251a42f5231e55b37907aa081676339176c4580",
+   "note": "In \"from Nepaul to our western frontier\", Nepaul is only the end the stretch starts from, a limit and not a place the book says the bird frequents. \"our western frontier\" is not an area of the set.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from two sentences of Wikipedia’s; the old book’s words fill no land. Kazakhstan is filled whole, though the article names only river valleys in the Tien Shan there. Of Central Asia, which the first line below names as a whole, no other land is filled: Kazakhstan is the one land of it that the lines name by itself. Russia is filled in the Altai alone. Not drawn: the Himalayas and the Tien Shan (mountains), Lake Issyk-Kul, Manchuria (the range only reaches its border) and Nepal (in the old book, one end of a stretch of slopes).",
+   "key_sha256": "95328cc103cf412162eb657a3484b44c561db1836bd0a76b327e92925fa2020a",
+   "note": "The map shows \"Lives: Kazakhstan, Gorno-Altay, Altay\", which rests on two Wikipedia sentences: \"within Kazakhstan along […]…\" and \"in Russia in […]\". The undrawn names are mountains, a lake, a border limit (\"to the southern […]\") and the book's limit \"Nepaul\", as the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Kazakhstan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Kazakhstan”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "31c3b44563ff8532c590e3212ec63c619fd97db7aff67323735e0ab4bec55600",
+   "note": "\"They also live … within Kazakhstan along […]…\" says the bird lives in a part of Kazakhstan. That carries the \"Lives\" fill under the stated part-for-whole clause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Gorno-Altay” and “Altay” are filled and listed under “Lives”, for these words of Wikipedia’s: “the Altai”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2ac6d70d3bc9092052db90d76a3dc9fc4cbf5cdc07e4fe3b097fd2019e1b4141",
+   "note": "\"common in … in Russia in […]\" names the Altai as a place of the bird, with no hedge. Under the ruling of 6 Dec 2026, a name that holds two areas (Gorno-Altay and Altay) fills both.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c71fd3848a1a27d993207d71454b32e29dfe3522f5b2868a5953cd7234caf85b",
+   "note": "\"evaluated as Least […]\" states the same status as Wikidata. It gives no year, so it states no newer one.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bill like an ibis’s",
+   "key_sha256": "88256246a5bc81e68463ff8764f8e7a4e90af26f4c246a3225dd8b2724dcde14",
+   "note": "The part rests on \"a crimson, long […] \"ibis-like appearance\" in flight. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s13",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "H:s",
+    "size3",
+    "habits3",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a grown bird",
+   "key_sha256": "a8d9b5a995e2485d38fb45390db49b398477f6da59c7cf206c6bdfaf2ac22f22",
+   "note": "Wikidata marks the 294 g figure with the role \"adult weight\", which the row name renders fairly.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight at hatching",
+   "key_sha256": "db82b396ff2453fdd4130c84ed0a4b57ae86bf1f3b7bd042fb3712fa94a4f784",
+   "note": "Wikidata marks the 37 g figure with the role \"birth weight\". For a bird, birth is hatching, so the row name says no more than its ground.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "38058a6bc90caef2d6f7e585ab37b599984733ced0cc90a69088176f976775d2",
+   "note": "The part holds weights, plumage, the differences between the sexes and the young bird's look. \"Size and look\" claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:Description/p1/s10",
+    "wd:P2067:2",
+    "wd:P2067:1",
+    "wp:Description/p1/s2",
+    "size3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The label \"On the game card, the nest is:\" stands over \"ground\", and the game card prints \"nest: ground\". The label claims nothing more than that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "To feed, it has to live beside slow water. That limits where it can live, though its range is large.",
+   "key_sha256": "20e2cb952845afcfdf9092a9483c31fcb358928a3f09d15eed4c487b57737541",
+   "note": "The ground says \"It must live […]\". The line restates each part of that and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Kazakhstan is filled whole, though its sentence names only river valleys there. Of Russia, only the two areas that bear the Altai’s name are filled.",
+   "key_sha256": "94569668ca5c7c29c390f1b83f116f527b6cf18df3b2a5d2a770e2521a9779f1",
+   "note": "The map fills Kazakhstan whole, while the sentence names only valleys of rivers there (\"within Kazakhstan along […]…\"). For Russia it fills only Gorno-Altay and Altay, for \"in Russia in […]\", as the legend and map grounds show.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "To scratch the feathers of its head, it brings its toes up over the wing. Plovers and lapwings scratch that way too. Stone-plovers do not: they are among the waders that reach straight up from under the wing.",
+   "key_sha256": "091914df40f9661a5e8869bb96872dc1c596c3a8792e423141382fbd326caf96",
+   "note": "The grounds say \"they reach from […]\" and the pattern is \"also […]\". \"Straight up\" is a plain rendering of \"directly\".",
+   "rests_on": [
+    "wp:Behaviour/p3/s1",
+    "wp:Behaviour/p3/s2"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "602",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan with a source that this page may use. Read for it: Wikipedia, “Ibisbill”, the revision of 15 November 2026: no sentence gives one, and no list, caption or box. Wikidata, item Q217704, as it stood on 14 November 2026: one wingspan, 74 centimetres, and the only source it names for it is a handbook that this site never copies from; so this page does not show it. Gould, 1850–83, vol. 7, the unnumbered page of the account: none in the passages in hand.",
+   "key_sha256": "12aad301b546af21e6ad4ecec4c037e0e12d3c8a8dac94577e22de18f955b26e",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. Wikidata's P2050 is 74 centimetre, \"stated in: Handbook of the Birds of the World\", as the line says. The Gould passages in hand give no wingspan."
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from two sentences of Wikipedia’s; the old book’s words fill no land. Kazakhstan is filled whole, though the article names only river valleys in the Tien Shan there. Of Central Asia, which the first line below names as a whole, no other land is filled: Kazakhstan is the one land of it that the lines name by itself. Russia is filled in the Altai alone. Not drawn: the Himalayas and the Tien Shan (mountains), Lake Issyk-Kul, Manchuria (the range only reaches its border) and Nepal (in the old book, one end of a stretch of slopes).",
+   "key_sha256": "cc928069310be32e282d9503b9589effca2834c3f67bbdc67cb9141383bfe4f7",
+   "note": "The map fills only \"Kazakhstan, Gorno-Altay, Altay\", so the book's words fill no land. The article names only river valleys of the Tien Shan in Kazakhstan, and Manchuria only as \"the southern border\". Gould's \"from Nepaul to our western frontier\" does make Nepal one end of a stretch of slopes.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "bill2b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "In certain of its specimens the bill was “reddish horn-colour” instead. The book guesses that these may be females, or young males that do not have their full plumage, all their grown feathers, yet.",
+   "key_sha256": "265249474cef1f702cdfdbc5fa9de32077946dc6a1d9ee5a53704f2b8e91ab6d",
+   "note": "The grounds say \"the bill too, in certain individuals, is reddish horn-colour instead of bright coral-red; the examples thus characterized may probably be females or young male birds which have not yet assumed their full plumage.\" The line keeps the hedge as \"guesses that these may be\", and its gloss of plumage adds nothing.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Specimens of it were seldom found in Indian collections, says the old book. From that it calls it “pretty certain” that the bird’s habitat is “somewhat restricted”.",
+   "key_sha256": "42b87bde64bedae7274d585c4f78fe7af8436a27d174dfb0231fb52fc52e5eb6",
+   "note": "The grounds say \"That its habitat is somewhat restricted is rendered pretty certain from the unfrequent occurrence of specimens in Indian collections.\" \"Seldom found\" fairly renders \"unfrequent occurrence\", and both quotes are exact.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "A bill like an ibis’s",
+   "key_sha256": "2618c6eabc7be653df71dc7d72d3f47c50daa84046df1ec3dcd5c92dd69c087f",
+   "note": "The title is carried by \"a crimson, long […]\". It claims nothing more about the size, Gould or classification lines beneath it.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s13",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "H:s",
+    "size3",
+    "habits3",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ibidorhyncha struthersii",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A maggot stands for “caddisfly and mayfly larvae”, a cricket for “grasshoppers”.",
+   "key_sha256": "663aeb3cac08a9d234a1c4ca9b67864fafff36f3f3d2bebb3f8c100cea40f82a",
+   "note": "Both captions, “caddisfly and mayfly larvae” and “grasshoppers”, are Wikipedia's words in the diet sentence. The pictures are the lorc/maggot icon, judged a stand-in, and the delapouite/cricket icon, judged a fit, so the note names them truly.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2"
+   ]
+  }
+ ]
+}

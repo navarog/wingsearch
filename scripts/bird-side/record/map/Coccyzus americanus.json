@@ -1,0 +1,125 @@
+{
+ "bird": "Coccyzus americanus",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "the Southern States",
+   "fact": "map1"
+  },
+  {
+   "area": "US-FL",
+   "kind": "winters",
+   "words": "Many spend the winter in the Floridas",
+   "fact": "map2"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "southern Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MEX",
+   "kind": "breeds",
+   "words": "northwestern Mexican",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "breeds",
+   "words": "the Caribbean",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BLZ",
+   "kind": "lives",
+   "words": "Central America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GTM",
+   "kind": "lives",
+   "words": "Central America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HND",
+   "kind": "lives",
+   "words": "Central America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SLV",
+   "kind": "lives",
+   "words": "Central America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NIC",
+   "kind": "lives",
+   "words": "Central America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CRI",
+   "kind": "lives",
+   "words": "Central America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAN",
+   "kind": "lives",
+   "words": "Central America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "winters",
+   "words": "South America",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "in Massachusetts, along the line of Upper Canada, pretty high on the Mississippi and Arkansas",
+   "why": "Massachusetts lies inside the United States, which is filled, and has no mark of its own; the line of Upper Canada is a border, and the Mississippi and the Arkansas are rivers here: they say how far the writer met the bird",
+   "fact": "nd1"
+  },
+  {
+   "words": "from Texas to Nova Scotia, and throughout the interior to the eastern bar of the Rocky Mountains",
+   "why": "limits of the breeding range: its two ends (“from … to …”) and a range of mountains; “the interior” is no area’s name",
+   "fact": "nd2"
+  },
+  {
+   "words": "when very mild winters occur in Louisiana, some individuals remain there",
+   "why": "only some birds, and only in very mild winters; Louisiana lies inside the filled United States",
+   "fact": "nd3"
+  }
+ ],
+ "not_here": [
+  {
+   "area": "US-WA",
+   "words": "British Columbia, Washington, and Oregon",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-OR",
+   "words": "British Columbia, Washington, and Oregon",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  }
+ ]
+}

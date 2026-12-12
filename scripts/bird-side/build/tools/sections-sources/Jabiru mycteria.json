@@ -1,0 +1,26 @@
+{
+ "bird": "Jabiru mycteria",
+ "files": {
+  "sections/wikipedia/Jabiru.html": {
+   "url": "https://en.wikipedia.org/wiki/Jabiru",
+   "fetched": "2026-12-07T14:44:09Z",
+   "bytes": 222282,
+   "sha256": "6f7dd85255455545bf80b9f14a02e90d9b29be58447e8c950ad80eeefae198ad",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q17970.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q17970.json",
+   "fetched": "2026-12-05T05:32:38Z",
+   "bytes": 144580,
+   "sha256": "6e730abc0927236c8a56870cf8c4e71cff2e628370bd2e9768d778da24b61aa1",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q17970.html": {
+   "url": "https://www.wikidata.org/wiki/Q17970",
+   "fetched": "2026-12-07T14:44:15Z",
+   "bytes": 526604,
+   "sha256": "b168d8a0c6dca111ced6636db6c06dd41d208228d8019a2d1e3cc7db65d5eeae",
+   "licence": "CC0 1.0"
+  }
+ }
+}

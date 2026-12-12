@@ -1,0 +1,48 @@
+{
+ "bird": "Rhyticeros plicatus",
+ "fills": [
+  {
+   "area": "ID-MA",
+   "kind": "lives",
+   "words": "Moluccas",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-MU",
+   "kind": "lives",
+   "words": "Moluccas",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-PNX",
+   "kind": "lives",
+   "words": "New Guinea",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-PA",
+   "kind": "lives",
+   "words": "New Guinea",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-PB",
+   "kind": "lives",
+   "words": "New Guinea",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SLB",
+   "kind": "lives",
+   "words": "Solomon Islands",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

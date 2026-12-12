@@ -1,0 +1,74 @@
+{
+ "bird": "Toxostoma rufum",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "a constant resident in the United States",
+   "fact": "map1"
+  },
+  {
+   "area": "US-LA",
+   "kind": "all-year",
+   "words": "found all the year round in Louisiana, the Floridas, Georgia, and the Carolinas",
+   "fact": "map2"
+  },
+  {
+   "area": "US-FL",
+   "kind": "all-year",
+   "words": "found all the year round in Louisiana, the Floridas, Georgia, and the Carolinas",
+   "fact": "map2"
+  },
+  {
+   "area": "US-GA",
+   "kind": "all-year",
+   "words": "found all the year round in Louisiana, the Floridas, Georgia, and the Carolinas",
+   "fact": "map2"
+  },
+  {
+   "area": "US-NC",
+   "kind": "all-year",
+   "words": "found all the year round in Louisiana, the Floridas, Georgia, and the Carolinas",
+   "fact": "map2"
+  },
+  {
+   "area": "US-SC",
+   "kind": "all-year",
+   "words": "found all the year round in Louisiana, the Floridas, Georgia, and the Carolinas",
+   "fact": "map2"
+  },
+  {
+   "area": "US-TX",
+   "kind": "breeds",
+   "words": "abundant in the Texas, and breeds there",
+   "fact": "map3"
+  },
+  {
+   "area": "US-ME",
+   "kind": "breeds",
+   "words": "in Maine, it seldom has it finished before June",
+   "fact": "map4",
+   "why": "“builds its nest”",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "in all our Eastern States",
+   "why": "no area of the map’s set has the name “Eastern States”; the United States, where they lie, is filled",
+   "fact": "nd1"
+  },
+  {
+   "words": "enter the British provinces, and are sometimes seen in Nova Scotia",
+   "why": "“the British provinces” is a name that no area of the map’s set has; of Nova Scotia the book says only that the bird is sometimes seen there, so the province is not filled for the book’s words",
+   "fact": "nd2"
+  }
+ ]
+}

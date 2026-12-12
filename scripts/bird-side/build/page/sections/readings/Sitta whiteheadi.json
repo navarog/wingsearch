@@ -1,0 +1,819 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small bird lives on one island in all the world: Corsica.",
+   "key_sha256": "5b1a50b7aa6a23d7467b4e943bb98a7b40cddc1f9ae9b1fb4aa8b39d18d2da8a",
+   "note": "\"found only on […]\" and \"a small bird\" carry the line.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Plumage_and_measurements/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other kind of bird is found only on Corsica, or even only in metropolitan France.",
+   "key_sha256": "2decd4d14fa4d47a1eacf3bd74d524e8bfef704dcef3a6f1e8aff18ff5c2e1d4",
+   "note": "\"the only species […]\" says the same in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There it lives in old, high-lying forests of Corsican pine, and comes down lower in winter.",
+   "key_sha256": "a09b4d41c906bf6aebcd83b05deca526d7e34ce7d13c72509a7d2f351d006524",
+   "note": "\"populates the old […]\" matches the line.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 11–12 cm",
+   "key_sha256": "84e9643d8a27529b306358ef332e412e1d969078e01b25926a590c53083471ef",
+   "note": "\"measuring 11–12 cm ... long\": the number, unit and span match, and the figure is the length.",
+   "rests_on": [
+    "wp:Plumage_and_measurements/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 11–12.6 g",
+   "key_sha256": "a7fa89a84ea716f17f9e989ec646242011dbca43030b8a0aafc9d7eb64efebe0",
+   "note": "\"a weight of […]\": the number, unit and span match.",
+   "rests_on": [
+    "wp:Plumage_and_measurements/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings, tip to tip: 21–22 cm",
+   "key_sha256": "ab95ac912df5045ec15e23d0df4ce0a173cc59aad4bd2039e954213d31dafce6",
+   "note": "\"a wingspan of […]\" is the tip-to-tip span, not the folded wing.",
+   "rests_on": [
+    "wp:Plumage_and_measurements/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 1.6 cm",
+   "key_sha256": "23900146577b3a9f7fdd444f899658319df4b859b834e0ac4d460bdc577c0a5f",
+   "note": "\"the tarsus and […]\" gives the beak's length as 1.6 cm.",
+   "rests_on": [
+    "wp:Plumage_and_measurements/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above it is bluish-grey; below, greyish-white with more or less buff. In both sexes the throat and the head’s sides are white.",
+   "key_sha256": "cba6c04fd3799ec906c36d29d8c6b4d2305d658a158ff7d8b8cf276dd7ed94f5",
+   "note": "\"upperparts are overall […].\"",
+   "rests_on": [
+    "wp:Plumage_and_measurements/p2/s1",
+    "wp:Plumage_and_measurements/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male has a black cap and a black stripe through the eye, with a broad white stripe between the two. A female’s cap is grey like her back.",
+   "key_sha256": "32e4c3b9184f6583dabef5f857665f41d4938f6d40c2768320056c35e4640174",
+   "note": "\"black crown and […]\"; \"In females, the crown ... are the same […].\"",
+   "rests_on": [
+    "wp:Plumage_and_measurements/p2/s2",
+    "wp:Plumage_and_measurements/p2/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers forests of Corsican pine with clearings scattered through them.",
+   "key_sha256": "1724027242cebe709679997ad28db904a34debefdcc265b28ed5fb5a141c4b6c",
+   "note": "\"favours Corsican pine ... forests interspersed with clearings\": \"prefers\" keeps the sense of \"favours\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high up it can be found: 750–1,800 m",
+   "key_sha256": "7ac201ec3b06eb7ef233f16f1c4fecd1314d5c8293741c56ec34b359edfa17ca",
+   "note": "The source says it \"can be found […]\". The number, unit, span and sense all match the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From April to October its usual home is deep valleys 1,000 to 1,500 m above the sea.",
+   "key_sha256": "c1b486fa5501753849f2c877358e8d5a8843a7d02d3c0fbee93f9c3f3674f5f3",
+   "note": "The source says it \"generally lives […] and 1,500 m above sea level […]\". \"Usual home\" keeps the hedge of \"generally\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Old pines give it plenty to eat. It is missing where the trees are thinner than 28 cm across, and where Corsican pines are outnumbered by other trees.",
+   "key_sha256": "cbe13e1cfff4f440ab71daef14a0f02cd8ace7506145cab2816db0fa05cefef6",
+   "note": "The source says \"Old pines provide […] that it is \"absent from […]\". The line follows this faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it comes lower, and may then live where Corsican pines grow mixed with maritime pines, or in forests of silver fir.",
+   "key_sha256": "59bad5a4f2ab8cfa7e5f3ac52013c142e5fb5fc18597dd731b61d9d13a002d32",
+   "note": "The source says \"It descends lower […]\". The hedge \"may\" is kept, and leaving out the lower stand indices is an allowed omission.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pine seeds are its main food. In summer it also takes small insects.",
+   "key_sha256": "abd463d08bc8c8ab9e36770c5462e25515fa1adef842529a921f8951cd999c81",
+   "note": "The source says it \"consumes mainly pine […]\". The line matches this.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In November the pine cones start to open, and it pulls the seeds out with its fine bill.",
+   "key_sha256": "4dfdefcb056264517c2d9989d3118e55844e96a17a0f88d1c6727cc3f91cdff7",
+   "note": "The source says \"November marks the […]\". The line matches this.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Between March and November it lives mostly on small creatures: insects, their larvae and spiders. One catch in four is made in the air, from a lookout perch.",
+   "key_sha256": "29af9dd4d6b3cec99c189a6fafa4397207ae95e83c41d00321d7bc6b38ea1d35",
+   "note": "The source says \"From March to […]\" and \"a quarter of […]\". The line matches both.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is more often up in the treetops during spring and summer, picking among the pine needles at the branch tips as a tit does. Come autumn, it searches trunks and big branches instead.",
+   "key_sha256": "acf6d79d8a332a40fffb7fb3a709e758e2d063e4d98bb8cc0fef2093e11ea59b",
+   "note": "The source says it is \"more […]\" and that \"in autumn … along the trunks […]\". \"Pine needles\" is a plain word for the pine foliage.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 5–6 eggs",
+   "key_sha256": "6ab7f203577a7921458bfa913a2100f98eab6fe4549519e984d4eaf4188a3449",
+   "note": "The source says \"the clutch has […]\". The figure and its name match.",
+   "rests_on": [
+    "wp:lead/p1/s8"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 14–17 days",
+   "key_sha256": "51193546a9450216d49cd2ebee4945240b22ad407222fc0a439546fd07892c78",
+   "note": "The source says \"Brooding lasts from […]. This is the sitting on the eggs, so the name and figure match.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age when the young leave the nest: 22–24 days",
+   "key_sha256": "ee24fa372ea021120b34f5c8736f8751070e57396b588e2d3d29847f64105091",
+   "note": "The grounds say the fledglings \"leave the nest […]\". The figure, unit and span match.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a hole in an old pine’s trunk, 2 to 30 m above the ground.",
+   "key_sha256": "9e319a486a26bf3f10556adf29cd22f4d5b16478e784f40909d004b9929cb06b",
+   "note": "\"placed in the […]\", \"between 2–30 m … above the ground\" and the pair \"excavate […]\" carry a hole in the trunk at that height.",
+   "rests_on": [
+    "wp:lead/p1/s8",
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To nest, it needs conifers 200 to 300 years old whose trunks are soft enough: dead, worm-eaten or partly struck by lightning.",
+   "key_sha256": "7dd049376453a8bfeb93e72de70261da5b4db2c5dab838b3ca9e8d3efa1b3659",
+   "note": "This matches \"conifers that are […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both birds of the pair dig the hole, and often they reuse one that great spotted woodpeckers dug.",
+   "key_sha256": "c9fe2edfb8beebb6f57f3f4898c380f2dadd95867fdfdeeb267f7e15dbed3627",
+   "note": "This matches \"Both members of […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are oval and white, with reddish-brown spots, mostly at the broad end. Only the female sits on them, and the male feeds her 3.2 times an hour on average.",
+   "key_sha256": "c2884e1f490ac8ac78d748504af4bf7449625a4994cd639b0b0d1a659e24e9fd",
+   "note": "\"oval white eggs […]\" is fairly rendered as \"mostly at the broad end\". \"carried out by […]\" carries the rest.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The article gives two counts: five to six eggs in one sentence, four to six (5.1 on average) in another.",
+   "key_sha256": "858f7c0a64acea6d2a3b95e24dfeb1d3862de905bd7907983f1c867c424fdad0",
+   "note": "One sentence says \"the clutch has […]\" and another says \"four to six […])\". Both counts are given correctly.",
+   "rests_on": [
+    "wp:lead/p1/s8",
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like every nuthatch it can climb along branches head down. It is rarely seen on the ground.",
+   "key_sha256": "2d1a4dd46f32f5e621f3976526a6354d5acb08e9e9db49b120b8c429b3c8dba2",
+   "note": "This matches \"Like all nuthatches … can move head […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair keeps one territory all year, and both birds defend it against intruders. It is not a shy bird.",
+   "key_sha256": "6081aff6e324c9eef7b4bab64a5d32a62cabd8568843f1a6cd109ee61a428176",
+   "note": "\"pairs evolving all […]\" and \"is not shy\" carry the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "terr",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair’s territory: 3–10 ha",
+   "key_sha256": "bff5eac5c1baaa0322330b62898e9e3e304c28240be79d27801192fbea805a92",
+   "note": "The grounds say \"the same territory […]\" of monogamous pairs. The figure and its name match.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is clear, ringing and fast, and brings the alpine swift to mind.",
+   "key_sha256": "bf60783851ac63e1dafda7942774304e804131837d0d583c9520796066b3fa42",
+   "note": "The song is described as \"clear, sonorous, rapid\" and \"is reminiscent of […] line keeps the sense, though it drops that this is a quoted description.",
+   "rests_on": [
+    "wp:Vocalisations/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males start to sing in late December, though the breeding season is not until April and May.",
+   "key_sha256": "012fe523d3a2b9ebc6a36a400d1ed10115903efa7114861cbf05a061010b8626",
+   "note": "The ground says \"Male Corsican nuthatches […]\"; the line matches it.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Corsica is filled whole. The bird’s range covers most of the island, not all of it.",
+   "key_sha256": "ecdbecca007de6aefdc60ba975df3e09476b0661d9b99c14cb457b068ccc3033",
+   "note": "\"Its range covers […]\" carries \"most of the island, not all of it\". The map fills Corsica under Lives, as the legend shows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found over most of Corsica, a very mountainous island.",
+   "key_sha256": "09415693afc2a17e7797f72a7f6b0e881d172a851e963cc035864a27a5ae2ddc",
+   "note": "\"Its range covers […]\" is said plainly in the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not migrate: it stays all year.",
+   "key_sha256": "279bef5794905da0adae1af5407b98cc6cc8e15e07ba143624679c3f4fba7706",
+   "note": "\"This nuthatch is sedentary\" carries \"does not migrate: it stays all year\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Tartagine-Melaja forest is the northern end of its range, the Ospedale forest the southern end.",
+   "key_sha256": "73376ad5521a9fa174129be833786f31e7185eb37892db731f808cc60172460f",
+   "note": "\"found from the […]\" gives the two ends as the line states them.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two groups live apart from the rest: in Castagniccia, in the island’s north-east, and in the southern forest of Cagna.",
+   "key_sha256": "855c2455f9f22cce42678e0a7eb6a3c4c625c262f46335731771009ac5862bc6",
+   "note": "\"two isolated populations […]\" matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1988 it was counted as near threatened; for 2004, 2008 and 2009 as least concern. From 2010 on it has been counted as vulnerable.",
+   "key_sha256": "e93a22ef799d630b07aad823d90169f8fb8532cf462e0a6c028f727878292cd4",
+   "note": "The grounds give \"near threatened\" in 1988, \"least concern\" in […], and \"Since 2010 ... vulnerable\"; the line keeps all of these.",
+   "rests_on": [
+    "wp:Numbers_and_status/p1/s5",
+    "wp:Numbers_and_status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "pop-all",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "All birds, a 2013 estimate: 4,600–6,600 birds",
+   "key_sha256": "eb47e1b3447e82c6835aa6ec9196c6bf0c6e69cc29a853def5c611dcd5c3634b",
+   "note": "\"In 2013 ... Thibault and colleagues estimate ... 4,600–6,600 birds […]\" matches the figure, the year and the word \"estimate\".",
+   "rests_on": [
+    "wp:Numbers_and_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "pop-grown",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds among them: 3,100–4,400 birds",
+   "key_sha256": "835f3c6432858f1d73ce5c4f31a30a3e790cfc4082f2095e406c0294246b54a4",
+   "note": "\"3,100–4,400 mature individuals\" matches the figure, and \"grown birds\" is a plainer word for mature individuals.",
+   "rests_on": [
+    "wp:Numbers_and_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "pop-lead",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another estimate, with no year: about 2,000 birds",
+   "key_sha256": "6b3a7868e94604669d7da2fe6fac8d0f66caf7efe82ed43eda7c905ffa16678c",
+   "note": "\"an estimated population […]\" keeps the hedge \"about\", and the ground gives no year. Leaving out \"possibly in moderate decline\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fall in its numbers can be put down to fire and logging. Corsican pines are lost faster than they grow back, and cutting down dead pines makes nesting harder for it.",
+   "key_sha256": "c083640d5ee24439d293b3e0cce2724010b2dd3c784b46091340ddb58baa6410",
+   "note": "The source says the decrease \"can be explained […] pines \"regenerate less quickly […]\". The line restates this faithfully.",
+   "rests_on": [
+    "wp:Threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In August 2003 forest fires struck hard; by the following spring the population was down by 37.5%.",
+   "key_sha256": "14448ae29c8800b07b5c5c4fc124a9e3487b72ae412bfc2df15368652b5d3c2f",
+   "note": "The source names \"major impacts of […]\" and a population \"reduced by 37.5 […]\". The figure and time match.",
+   "rests_on": [
+    "wp:Threats/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In France the law protects it fully: nobody may kill, catch or disturb it on purpose, or take its eggs and nests.",
+   "key_sha256": "7e3ba14a13a01a91a2b1e00d0b51acfb442c4ded5434e6fd4a6e3ec46fb6670a",
+   "note": "The source says it is \"fully protected […]\" and \"forbidden to destroy […]… intentionally disturb… destroy or remove […]\". The line's kill, catch, disturb on purpose and take eggs and nests are carried.",
+   "rests_on": [
+    "wp:Protection/p1/s1",
+    "wp:Protection/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Whitehead found the bird on 13 June 1883, when he had gone out to watch alpine swifts. He would not say exactly where, for fear that collectors would wipe the species out.",
+   "key_sha256": "8c27ebb643d675250129bf64100904703409108383afeadf0b1b3d084877ef38",
+   "note": "The source says Whitehead \"went to […]… on 13 June 1883\" and \"did not […]\".",
+   "rests_on": [
+    "wp:Discovery_and_studies/p1/s1",
+    "wp:Discovery_and_studies/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nearly six years before Whitehead, an Italian ornithologist had already watched one. He thought it was a Eurasian nuthatch, did not shoot it, and only reported it in 1890.",
+   "key_sha256": "caefcf5d2d66f889c5fe94574086cbe50764a5f26adbb9e10f434ff876d74b79",
+   "note": "The source says Giglioli \"reported in […]\".",
+   "rests_on": [
+    "wp:Discovery_and_studies/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hides some seeds under bark, lichens or plant litter, to eat out of season: above all when early spring snow blocks the pine cones, or on cold, wet days when the cones stay shut.",
+   "key_sha256": "3b58362f8c3fa208d6505cd9e4ecdf68d521495db39be8aec47163a11900928d",
+   "note": "The source says it \"hides some seeds […]\". The hedges \"some\" and \"especially\" are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whiteheadi in its scientific name, Sitta whiteheadi, is for John Whitehead. He was the ornithologist who made the bird known to science in 1883.",
+   "key_sha256": "4cb8a1b78eaf080d372c59c7e921cf55902f03129129e51a9a8593fca080f32f",
+   "note": "The source says the name \"comes from […]\".",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is sometimes called Whitehead’s nuthatch. Corsican speakers have several names for it, among them capinera, furmicula, pichja sorda and pichjarina.",
+   "key_sha256": "d88e9cf78151990d7039be733fccef5ccd71015fbd15c06932bb4c661c929c6e",
+   "note": "The source says it is \"sometimes referred […]\", listing the four given. Leaving out \"at least in Corte\" for capinera is an omission, not an addition.",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From 1905 until the 1950s, experts treated it as one form (a subspecies) of another bird, the red-breasted nuthatch.",
+   "key_sha256": "a013d085b45d1cae4b9f3b2237675d018a053996d30f971566fecaf3b295c237",
+   "note": "The source says \"In 1905… Hartert treated the […]\".",
+   "rests_on": [
+    "wp:Nomenclature/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The seeds are pine seeds; the picture shows grain.",
+   "key_sha256": "afd9a9137193b53b5ec6b607bf78039742f0899d9b7e1167ce293545c4676396",
+   "note": "The beetle picture is judged a \"stand-in\" for insects, and the grain picture shows grain, while the text says \"mainly pine seeds\". The note says exactly this.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled for a sentence of Wikipedia’s that names Corsica. France, which two other lines of the page name, is filled in Corsica alone: the bird is found only on that island. The forests that the lines name lie on Corsica and have no fill of their own.",
+   "key_sha256": "f644cc0c9a29b9a48c918ff312bc5923aaa7e11dd3dd6cd9c2540c8c345f9327",
+   "note": "\"found only on […]\" carries the fill of Corsica alone. France is named in two lines (\"metropolitan France\", \"French territory\"), and the forests are given within \"the island\" (\"Castagniccia in the […]\").",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Protection/p1/s1",
+    "wp:Protection/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The numbers do not agree. The first two are one estimate of 2013; for the third its sentence names no year.",
+   "key_sha256": "fbe38cae481c6fc62a921edbdc0623049271f35e676dc5363734c5634b98dfa1",
+   "note": "\"In 2013 ... 3,100–4,400 mature […]\" is one estimate. \"an estimated population […]\" names no year, and the figures disagree.",
+   "rests_on": [
+    "wp:Numbers_and_status/p1/s3",
+    "wp:Numbers_and_status/p1/s3",
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Corsica” is filled and listed under “Lives”, for these words of Wikipedia’s: “Corsica”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "22774f6b0c65aaf616e5e126abdb99be8479d457de5b7c9b58061ab9ed5016f2",
+   "note": "\"found only on […]\" says the bird lives there, with no hedge.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1bb403968bd8488e657ff444debc969a5c353ee828a9d537c8171f32cae373be",
+   "note": "The sentence states only \"classed as \\\"vulnerable […]\", with no year and no other status.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only on Corsica",
+   "key_sha256": "757bc0b4ac75e9b7b730a675fa8c57aee17a050a0b544e7cda7482ce98f7f645",
+   "note": "\"found only on […]\" and \"the only species […]\" carry the title.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Plumage_and_measurements/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "d741b8b6544fd265d67939d2ee13a912344c34ebf03716d12e69b5f88223d90a",
+   "note": "\"measuring 11–12 […]\" is the bird's length.",
+   "rests_on": [
+    "wp:Plumage_and_measurements/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "9a36f9a7047724d50b9354e90d0b26a3ab4805f91b86a95fdaae55b4c2254da3",
+   "note": "Under the title stand length, weight, wingspan, tarsus and beak measures and plumage (\"bluish grey\", \"black crown\"): size and look.",
+   "rests_on": [
+    "wp:Plumage_and_measurements/p1/s1",
+    "wp:Plumage_and_measurements/p1/s1",
+    "wp:Plumage_and_measurements/p1/s1",
+    "wp:Plumage_and_measurements/p1/s2",
+    "wp:Plumage_and_measurements/p2/s1",
+    "wp:Plumage_and_measurements/p2/s4",
+    "wp:Plumage_and_measurements/p2/s2",
+    "wp:Plumage_and_measurements/p2/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "\"The game card: nest: cavity.\"",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its contact call, in Wikipedia’s words",
+   "key_sha256": "85454ee94c56a8bf4f56e3d441cd5b1965293676a2f10b5ecfe6781a5271b121",
+   "note": "\"The contact call […]...\" is quoted as Wikipedia's words.",
+   "rests_on": [
+    "wp:Vocalisations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta whiteheadi",
+   "fact": "food2",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "For the months from March to November, though, the article says it lives mostly on small creatures: insects, their larvae and spiders. One catch in four is made in the air, from a lookout perch.",
+   "key_sha256": "2884f92219dd48f7ebf2e137a507ec36fca6a583b4c5c1cc256feb5e3b6ff569",
+   "note": "The grounds say \"From March to […]\", which the line's \"mostly\" keeps. They also say \"it makes a […]\", which matches \"one catch in four ... from a lookout perch\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals with full stop. Second line in small capitals with capital P and capital A, comma, then 'Aud.' in italics. A handwritten pencil cross stands before the second line; it is not print.",
+   "words": "AMERICAN WHITE PELICAN. Pelecanus Americanus, Aud."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "I feel great pleasure, good reader, in assuring you, that our White Pelican, which has hitherto been considered the same as that found in Europe, is quite different. In consequence of this discovery, I have honoured it with the name of my beloved country, over the mighty streams of which, may this splendid bird wander free and unmolested to the most distant times, as it has already done from the misty ages of unknown antiquity."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "When, somewhat more than thirty years ago, I first removed to Kentucky, Pelicans of this species were frequently seen by me on the sand-bars of the Ohio, and on the rock-bound waters of the rapids of that majestic river, situated, as you well know, between Louisville and Shippingport."
+  },
+  "habits4-1": {
+   "same": true,
+   "words": "Should one chance to gape, all, as if by sympathy, in succession open their long and broad mandibles, yawning lazily and ludicrously."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "'enormous' is divided at the line end (enor-/mous); 'bag-nets' has its hyphen inside the line.",
+   "words": "And now the Pelicans, aware of the faculties of their scaly prey, at once spread out their broad wings, press closely forward with powerful strokes of their feet, drive the little fishes toward the shallow shore, and then, with their enormous pouches spread like so many bag-nets, scoop them out and devour them in thousands."
+  },
+  "voice6-1": {
+   "same": true,
+   "words": "hollow guttural sound somewhat resembling that produced by blowing through the bung-hole of a cask."
+  },
+  "habitat8-1": {
+   "same": true,
+   "words": "The White Pelicans appear almost inactive during the greater part of the day, fishing only soon after sunrise, and again about an hour before sunset; though at times the whole flock will mount high in the air, and perform extended gyrations in the manner of the Hooping Crane, Wood Ibis, and Vultures."
+  },
+  "food7-1": {
+   "same": true,
+   "note": "'Hernandez' is set as capital H with small capitals (type style, not counted); 'opening' is divided at the line end (open-/ing).",
+   "words": "The number of small fishes destroyed by a single bird of this species may appear to you, as it did to me, quite extraordinary. While I was at General Hernandez’s plantation in East Florida, one of them chanced to pass close over the house of my generous host, and was brought dead to the ground. It was not a mature bird, but apparently about eighteen months old. On opening it, we found in its stomach several hundreds of fishes, of the size of what are usually called minnows."
+  },
+  "size4-1": {
+   "same": true,
+   "note": "Not certain from the picture alone: 'love-' ends a line and 'season' begins the next, so the print cannot show whether the hyphen of 'love-season' in the words is the compound's own hyphen or only the line-end division. All letters agree. 'represented' is divided at the line end (represent-/ed). Comma followed by a long dash in both places (species,-- and water,--) as in the words.",
+   "words": "This beautiful species,—for, reader, it is truly beautiful, and you would say so were you to pick it up in all the natural cleanness of its plumage, from the surface of the water,—carries its crest broadly expanded, as if divided into two parts from the centre of the head. The brightness of its eyes seemed to me to rival that of the purest diamond; and in the love-season, or the spring of the year, the orange-red colour of its legs and feet, as well as of the pouch and bill, is wonderfully enriched, being as represented in my plate, while during the autumnal months these parts are pale."
+  },
+  "nest6-1": {
+   "same": true,
+   "note": "'any thing' is two words in the print as in the words.",
+   "words": "I regret exceedingly that I cannot say any thing respecting their nests, eggs, or young, as I have not been in the countries in which they are said to breed."
+  },
+  "habitat9-1": {
+   "same": true,
+   "note": "Degree sign after 61, then full stop, as in the words.",
+   "words": "Common during winter from Texas to South Carolina, both along the coast and about the lakes and rivers adjoining the Missouri, Mississippi, and Ohio. Breeds from California northward to lat. 61°. Accidental in the Middle Atlantic Districts."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "The general colour of the plumage is pure white; the crest, the elongated feathers on the fore part of the breast, and those near the edge of the cubitus, pale yellow. The alula, primary coverts, and primary quills, black, the shafts white, becoming brownish-black toward the end."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Print has 61 with the fraction three-quarters set small after it, then 'inches,'; the comma is after the last word given.",
+   "words": "Dimensions of an old male. Length to end of tail 61¾ inches"
+  },
+  "number3-1": {
+   "same": true,
+   "note": "Same line as number2-1: 61 with the small fraction three-quarters.",
+   "words": "Dimensions of an old male. Length to end of tail 61¾ inches"
+  },
+  "number3-2": {
+   "same": true,
+   "note": "Print: '40; extent of wings 103;' and the words given lie between the two semicolons.",
+   "words": "extent of wings 103"
+  },
+  "number4-1": {
+   "same": true,
+   "words": "Dimensions of an old male."
+  },
+  "number4-2": {
+   "same": true,
+   "note": "Print has 17 with the fraction one-half set small after it, then 'lbs.' with full stop.",
+   "words": "Weight 17½ lbs."
+  }
+ }
+}

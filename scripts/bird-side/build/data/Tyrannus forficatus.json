@@ -1,0 +1,429 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Tyrannus forficatus",
+ "common": "Scissor-Tailed Flycatcher",
+ "card": {
+  "id": 220,
+  "common": "Scissor-Tailed Flycatcher",
+  "set": "core",
+  "points": 8.0,
+  "wingspan_cm": 38,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 2,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "The mating display of these birds involves aerial acrobatics that show off their long tails.",
+  "power": "All players gain 1 [invertebrate] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "bonaparte1825-1",
+   "leaf": 33,
+   "page": "15",
+   "lines": [
+    [
+     33,
+     0
+    ],
+    [
+     33,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 33,
+     "page": "15",
+     "text_layer": "SWALLOW-TAILED FLYCATCHER. MUSCICAPA FORFICJ1TA. Plate II. Fig. 1.",
+     "text": "SWALLOW-TAILED FLYCATCHER. MUSCICAPA FORFICATA. Plate II. Fig. 1.",
+     "differences": [
+      {
+       "text_layer": "FORFICJ1TA",
+       "scan": "FORFICATA"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Swallow-tailed Flycatcher”, Muscicapa forficata: the card's bird under its older name",
+   "scan": "https://archive.org/details/americanornitho1bona/page/n32/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "bonaparte1825-1",
+   "leaf": 33,
+   "page": "15",
+   "lines": [
+    [
+     33,
+     22
+    ],
+    [
+     33,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 33,
+     "page": "15",
+     "text_layer": "The specimen before us, which is a fine adult male, was shot by Mr. Titian Peale, on the twentyfourth of August, on the Canadian fork of the Arkansaw river.",
+     "text": "The specimen before us, which is a fine adult male, was shot by Mr. Titian Peale, on the twenty-fourth of August, on the Canadian fork of the Arkansaw river.",
+     "differences": [
+      {
+       "text_layer": "twentyfourth",
+       "scan": "twenty-fourth"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/americanornitho1bona/page/n32/mode/1up",
+   "scans": [
+    "https://archive.org/details/americanornitho1bona/page/n32/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "bonaparte1825-1",
+   "leaf": 34,
+   "page": "16",
+   "lines": [
+    [
+     34,
+     10
+    ],
+    [
+     34,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "16",
+     "text_layer": "The Swallow-tailed Flycatcher, when in full plumage, is eleven inches long.",
+     "text": "The Swallow-tailed Flycatcher, when in full plumage, is eleven inches long.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/americanornitho1bona/page/n33/mode/1up",
+   "scans": [
+    "https://archive.org/details/americanornitho1bona/page/n33/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "bonaparte1825-1",
+   "leaf": 34,
+   "page": "16",
+   "lines": [
+    [
+     34,
+     26
+    ],
+    [
+     34,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 34,
+     "page": "16",
+     "text_layer": "The external one is five inches and a half long; the second and third gradually decrease in length, but the fourth is disproportionately shorter, and from this feather there is again a gradual decrease to the sixth, which is little more than two inches long.",
+     "text": "The external one is five inches and a half long; the second and third gradually decrease in length, but the fourth is disproportionately shorter, and from this feather there is again a gradual decrease to the sixth, which is little more than two inches long.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/americanornitho1bona/page/n33/mode/1up",
+   "scans": [
+    "https://archive.org/details/americanornitho1bona/page/n33/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "bonaparte1825-1",
+   "leaf": 35,
+   "page": "17",
+   "lines": [
+    [
+     35,
+     2
+    ],
+    [
+     35,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 35,
+     "page": "17",
+     "text_layer": "The Swallow-tailed Flycatcher is as audacious as the Kingbird, attacking with unhesitating intrepidity, and turning the flight of the most powerful of the feathered tribe.",
+     "text": "The Swallow-tailed Flycatcher is as audacious as the Kingbird, attacking with unhesitating intrepidity, and turning the flight of the most powerful of the feathered tribe.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/americanornitho1bona/page/n34/mode/1up",
+   "scans": [
+    "https://archive.org/details/americanornitho1bona/page/n34/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "bonaparte1825-1",
+   "leaf": 35,
+   "page": "17",
+   "lines": [
+    [
+     35,
+     4
+    ],
+    [
+     35,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 35,
+     "page": "17",
+     "text_layer": "Its note consists of a chirping, sounding like tsch, tsch, much resembling that of the Prairie Dog (Jlrctomys ludoviciana, Ord), by which it deceived the members of Long’s party into a belief that they were ap¬ proaching one of the villages of this animal.",
+     "text": "Its note consists of a chirping, sounding like tsch, tsch, much resembling that of the Prairie Dog (Arctomys ludoviciana, Ord), by which it deceived the members of Long’s party into a belief that they were approaching one of the villages of this animal.",
+     "differences": [
+      {
+       "text_layer": "ap¬ proaching",
+       "scan": "approaching"
+      },
+      {
+       "text_layer": "Jlrctomys",
+       "scan": "Arctomys"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/americanornitho1bona/page/n34/mode/1up",
+   "scans": [
+    "https://archive.org/details/americanornitho1bona/page/n34/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "bonaparte1825-1",
+   "leaf": 35,
+   "page": "17",
+   "lines": [
+    [
+     35,
+     24
+    ],
+    [
+     35,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 35,
+     "page": "17",
+     "text_layer": "The range of the Swallow-tailed Flycatcher appears to be limited to the trans-Mississippian territories, lying on the south¬ western frontier of the United States, more especially frequenting the scanty forests, which, with many partial, and often total inter¬ ruptions, extend along the Arkansaw, Canadian, and Platte rivers, where, in some districts, they do not seem to be very uncommon.",
+     "text": "The range of the Swallow-tailed Flycatcher appears to be limited to the trans-Mississippian territories, lying on the southwestern frontier of the United States, more especially frequenting the scanty forests, which, with many partial, and often total interruptions, extend along the Arkansaw, Canadian, and Platte rivers, where, in some districts, they do not seem to be very uncommon.",
+     "differences": [
+      {
+       "text_layer": "south¬ western",
+       "scan": "southwestern"
+      },
+      {
+       "text_layer": "inter¬ ruptions",
+       "scan": "interruptions"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/americanornitho1bona/page/n34/mode/1up",
+   "scans": [
+    "https://archive.org/details/americanornitho1bona/page/n34/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat2",
+     "size1",
+     "size3",
+     "habits1",
+     "voice1",
+     "habitat4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 33,
+   "parts": [
+    [
+     "Tyr annus forficatus,",
+     "II, p. 224."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 33,
+   "parts": [
+    [
+     "Hence it appears,",
+     "it inhabits."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 34,
+   "parts": [
+    [
+     "The bill and",
+     "to authors)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 35,
+   "parts": [
+    [
+     "“A note, like",
+     "of a Crow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 35,
+   "parts": [
+    [
+     "Not at first",
+     "of wind."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 35,
+   "parts": [
+    [
+     "The feathered warrior",
+     "chirping note."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat2",
+  "size1",
+  "size3",
+  "habits1",
+  "voice1",
+  "habitat4"
+ ]
+}

@@ -1,0 +1,1043 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The koel is a familiar bird with a loud call. Poems, myths and folk tales often speak of it.",
+   "key_sha256": "29312505481ee5627a6c1f355fb7a78a258ae0ed476ad427dec11c36e4905e11",
+   "note": "The line matches \"familiar birds with […]\"; \"often speak of it\" keeps \"common\".",
+   "rests_on": [
+    "wp:In_culture/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1880 book on the birds of Ceylon, today’s Sri Lanka, counts it among the noisiest birds there: its call makes the woods and rice fields ring.",
+   "key_sha256": "fa637a509606990b6994a1406c1ea2c98953fdee62a97fafb346737d93a097f3",
+   "note": "\"one of the noisiest birds in Ceylon, making the woods and paddy-fields ring\" carries the claim, and the 1880 book is right. But the gloss \"today's Sri Lanka\" is not in the grounds, so they cannot confirm it.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "That book calls the bird the Indian Koel, Eudynamys honorata: the same bird under an older name.",
+   "key_sha256": "09373fcc14d2c401e681146360b4c4d4a4b4cb390bfdf8ecfb60c5d31fe52547",
+   "note": "The heading \"EUDYNAMYS HONORATA. (THE INDIAN KOEL.)\" gives the name. Nothing in the grounds says it is the same bird as Eudynamys scolopaceus or that the name is older.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1880 book writes the male’s note as “ku-il, ku-il” or “koyo koyo”. Each time it climbs higher and grows stronger, until it rings through the woods.",
+   "key_sha256": "7649991c4fd8c498340556b703ec89859e7b63f2f59a980507964bd19a142b7f",
+   "note": "This matches \"the male which utters the peculiar note ku-il, ku-il, or koyo koyo, which mounts each time higher and higher and increases in vigour until it fairly rings through the woods\".",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 39–46 cm",
+   "key_sha256": "b75fd2c20c7d8eb52c97a240f3456887b8601bc5608b32cafcc8687517478e27",
+   "note": "The figure is the sentence's \"measuring 39–46 cm\", said of the whole bird.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 190–327 g",
+   "key_sha256": "ecfe9fcdc8d3280e1b008c07add2f438e2be0248ed098629514f5cb2b4b89b11",
+   "note": "The figure is the sentence's \"weighing 190–327 g\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of the form called the nominate race, the male is bluish black and glossy. His eye is crimson, his bill a pale greenish grey, and his legs and feet are grey.",
+   "key_sha256": "6ba7deb5a6ccd3959735b73241ff6917e9373dec6688dcddb5f4eac15ba57c81",
+   "note": "This matches \"male of the […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female of that form has a brownish crown and reddish-brown streaks on her head. Her back is dark brown, spotted white and buff, and her underside whitish with heavy stripes.",
+   "key_sha256": "7337d439fa40e1b03921def757e28b0a4a2c6011a2d2829f83e4a159787e7661",
+   "note": "This matches \"brownish on the […]\" and \"underparts are whitish […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Light woodland and farmed land are where it lives.",
+   "key_sha256": "f09f2b8a912fdb1856c6c9ad4cf1e3dbf4efd44a9c803e6d6d55ac0d34a0fa3b",
+   "note": "This matches \"a bird of […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book finds it in groves of trees, in compounds, on wooded knolls among rice fields, and in jungle that is near water or borders open ground.",
+   "key_sha256": "d806f092655f4e13696ec10d203799e4a2ec3c1c04d2f908851490f7b3207949",
+   "note": "This matches \"frequents groves of trees, compounds, wooded knolls in paddy-fields, and jungle near water or bordering open ground\", from the 1880 book.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book calls it a skulking bird: it loves to hide in thick trees and tangled bushes, and in the shade of trees whose tops are matted with creepers.",
+   "key_sha256": "fe3f9e73ba8e8763358d40d7b57af87d0c52cf35183a217ce8ffc7782369646c",
+   "note": "Matches Legge 1880: 'a skulking bird, loving concealment in thick trees and tangled bushes, and delighting in the shady foliage of trees which are matted at the top with creepers.' Whether 'the same book' points to the right earlier book depends on the page's preceding line, which the grounds do not show.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown koels feed mainly on fruit. Among cuckoos that is unusual.",
+   "key_sha256": "e8aac049f34c40c750b165f64d120278b8c11aceec446815f5ebf1c1b60fef84",
+   "note": "'Adults feed mainly […]' and 'unusual among the […]' carry both sentences, hedge kept.",
+   "rests_on": [
+    "wp:Behaviour/p3/s2",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All the same it is an omnivore, and also eats eggs, caterpillars, insects and small animals with backbones.",
+   "key_sha256": "ec59152dd57c2392e695c0613405551d2c4297cb38ee074516f3bf35a049b9fd",
+   "note": "'omnivorous, consuming a […]'; 'small animals with backbones' is a plain rendering of small vertebrates.",
+   "rests_on": [
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book calls it almost entirely a fruit-eater, greedy for all sorts of juicy seeds and berries, and fond of the fruit of the banyan.",
+   "key_sha256": "0ff1413f1b173d710793ca7149534b5b1d781c74263d20679240cb2c3b104768",
+   "note": "Legge 1880: 'almost exclusively a fruit-eating species, and feeds greedily on all sorts of luscious seeds and berries … it is fond of the banyan-fruit'. Leaving out the Ceylon qualification about localities is an omission, not an addition.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its writer once took two whole nuts of the kitool palm from the stomach of a male.",
+   "key_sha256": "5d5a966809729fbce32b8d5379af77d69b823ae2946f424355de5b3743c82896",
+   "note": "'from the stomach of a male I once took two entire nuts of the Kitool-palm'.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A koel’s mouth opens wide. It can swallow big fruits, hard palm fruits among them.",
+   "key_sha256": "d1829a93b06c528587361a4fc56ab9f49731670ab89dceb5b9b8d36a32f8141b",
+   "note": "'They have a […]'.",
+   "rests_on": [
+    "wp:Behaviour/p3/s6"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Koels eat fruits known to be poisonous to mammals: those of the plant Cascabela thevetia.",
+   "key_sha256": "0f0c6ca1c7d6ffcf13fdfab4f5964e00909599b066a9745ffc5bc05134a6d918",
+   "note": "'They feed on […].'",
+   "rests_on": [
+    "wp:Behaviour/p4/s1"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "hatch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Until the eggs hatch: 12–14 days",
+   "key_sha256": "4555d01dd34bd9a043d7511a5ebdb16ebab908cdafce287b4d56b793c8c1be35",
+   "note": "'Eggs hatch in […].'",
+   "rests_on": [
+    "wp:Behaviour/p2/s12"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Until the young can fly: 20–28 days",
+   "key_sha256": "141dff412f6ca129557ac644c16e74910901e798031dc7ab4bd327262da41eba",
+   "note": "'The young fledge […]'; 'until the young can fly' is a plain rendering of fledging.",
+   "rests_on": [
+    "wp:Behaviour/p2/s14"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The koel lays in the nest of another bird, such as a jungle crow or a house crow, and leaves that bird to raise its young.",
+   "key_sha256": "fa6fa893e2eb8b1866a625fef68f3213c7cfec5ca7baed6bdc666db4e7f6e120",
+   "note": "'lays its single […]' and the hosts 'raise its young'.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book has it laying, in Ceylon’s Western Province, nearly always in the nest of the Black Crow, in May and June: not, as in India, in that of “the smaller citizen species”.",
+   "key_sha256": "363728f585eac090b98b77b2f883172326d14695a6a59c054c241c1d39d366af",
+   "note": "The source is Legge's 1880 book: \"breeds in May and June, laying nearly always in the nest of Corvus levaillanti (the Black Crow), and not in that of the smaller citizen species, as in India\". The line keeps the hedge \"nearly always\" and the year matches.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No koel is known to lay in a host’s nest that is still empty. In Pakistan a study found that the koel’s first eggs came, on average, within a day and a half of the first egg the host laid.",
+   "key_sha256": "4d362ae7338f57ef59fbffaa1ddc48aa13e17b4a470d8fd43c05a403799faab4",
+   "note": "The ground says \"not known to […] the first koel eggs came \"on average, within […]. The line keeps both the \"not known\" and the \"on average\".",
+   "rests_on": [
+    "wp:Behaviour/p2/s8"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young koels came out of the egg about 3 days sooner than the hosts’ own chicks.",
+   "key_sha256": "6d67cd7923343befc378c0d1f690647b2f2db8ddc3a7a11f24ddd8af6850a8f5",
+   "note": "The ground says \"hatched about 3 […]\". The line keeps \"about\".",
+   "rests_on": [
+    "wp:Behaviour/p2/s9"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male may keep the nest’s owners busy while the female lays her egg there. More often, though, the female comes to the nest alone.",
+   "key_sha256": "69e70b6398cd038b9433e58f985fe938b8b559dc14bc848aeca8d7a9482fc4a2",
+   "note": "The grounds say \"Males may distract […]\" and \"More often however […].\" The line keeps the \"may\" and the \"more often\".",
+   "rests_on": [
+    "wp:Behaviour/p2/s6",
+    "wp:Behaviour/p2/s7"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs and chicks of the hosts are not always pushed out by the young koel, and unlike some other cuckoos it does not try to kill the chicks beside it.",
+   "key_sha256": "574b064d70415afb712a566adb0902d386c9757fd095b08149b89765d7d89d4c",
+   "note": "The grounds say \"does not always […]\". The line's \"the chicks beside it\" is a plainer way of saying the host chicks.",
+   "rests_on": [
+    "wp:Behaviour/p2/s13",
+    "wp:Behaviour/p2/s15"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Early on, its call is like a crow’s.",
+   "key_sha256": "72e43abc7902c6db533469c6d20eb0007234d3b00e13c58b8a5cd3fde380fe66",
+   "note": "The ground says the young koel \"initially calls like […]\", and the line's \"its\" refers to the young koel.",
+   "rests_on": [
+    "wp:Behaviour/p2/s13"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mother koels are known to have fed young koels in the hosts’ nests. Grown males have not been noted feeding young that have left the nest.",
+   "key_sha256": "05e74ef3c4ac072e27de70d317b101eeeed3ff06d7c8f38c60cf90178b68b9d8",
+   "note": "The grounds say \"Adult female parents […]\" and \"Adult males have […]\". The line carries the \"known\" and the \"not been noted\".",
+   "rests_on": [
+    "wp:Behaviour/p2/s19",
+    "wp:Behaviour/p2/s20"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Ceylon” is drawn as Sri Lanka: this site’s own match of an old name. India’s main part is filled whole, though the book says “most parts of the Indian peninsula”. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "0606a443d8bc2d8b1a6fbf8eebb2d39589e67ff0b22a8db0d89f1ce8d5aa9c7b",
+   "note": "The legend maps \"Ceylon\" to Sri Lanka and \"most parts of the Indian peninsula\" to India (main part). The map text lists the book's places that are not drawn (Ramisserum Island, Palani hills, Deccan, Jaffna peninsula), so the line describes the page as the grounds show it.",
+   "rests_on": [
+    "voice1",
+    "range7",
+    "range8",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is Southeast Asia, China and the Indian subcontinent.",
+   "key_sha256": "1de0042bdec3e32f7e37360473bdae4105c0dfed86465c726d581a162392386a",
+   "note": "The ground says \"found in the […]\", which the line repeats in a different order.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mostly a bird that stays all year and breeds where it lives, in the tropical south of Asia. That range runs from Iran, Pakistan, India, Sri Lanka, Bangladesh and the Maldives to the south of China and the Greater Sunda islands.",
+   "key_sha256": "e84145e1101f07e402c145e1b2b6320ccbd0348163f11af4ac1b639e97537b64",
+   "note": "The ground says \"a mainly resident […]\". The line's \"mostly\" keeps the hedge \"mainly\" and its places match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book found it all over the low country of Ceylon (today’s Sri Lanka), as common in the north of the island as in the south, and very common in most parts of the Indian peninsula.",
+   "key_sha256": "dd857763d2f40542db9c996dab1ff682283885da12a09296ddba0f63472f923b",
+   "note": "The 1880 Legge book on the birds of Ceylon says 'found all over the low country', 'equally common in the northern and southern portions of the island' and 'very common in most parts of the Indian peninsula'. The gloss '(today's Sri Lanka)' only names the place.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Koels have great potential for settling in new places. The 1980s saw the first of them arrive in Singapore, where they grew very common.",
+   "key_sha256": "270b889f49e641f8a60c9c2587d093e312169b4f91b59bdb0e76c8930b6a8a73",
+   "note": "'great potential in […]' are carried faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By tradition people think highly of the koel for its song. It is revered in a text called the Manusmriti, which has a decree to protect koels from harm.",
+   "key_sha256": "f019101fb8a6eacd5bb519bc92816a431cac5b55a4805482f6892836249430ee",
+   "note": "'traditionally held in […]' matches the line.",
+   "rests_on": [
+    "wp:In_culture/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Koels were once very popular cage birds in India. They were hardy: fed even on boiled rice, they lived up to 14 years in captivity.",
+   "key_sha256": "ff0dda8e3994a141b34d9af022ab1f2225ba78a261af02513e03ccf0b0790fe2",
+   "note": "'once very popular […]' and 'Feeding even on […]'. 'Up to 14 years' keeps the same bound.",
+   "rests_on": [
+    "wp:In_culture/p2/s1",
+    "wp:In_culture/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Vedas, Sanskrit writings of about 2000 BC, the koel is Anya-Vapa: a name that has been translated as: raised by others.",
+   "key_sha256": "95e3e6e587312d21f0faba78ab44165353d54ec9fea3b37268d2b99a7b82dbc5",
+   "note": "'The Vedas, Sanskrit […]\"'. The hedge 'about' is kept, and leaving out the second translation is no fault.",
+   "rests_on": [
+    "wp:In_culture/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That has been read as the earliest written mention of a bird that leaves its young for others to raise.",
+   "key_sha256": "0a50a9557bcea5696637e534349ce63cac4037fdff3af15bb598c68c007bb12b",
+   "note": "'interpreted as the […]'. The line keeps the hedge and puts brood parasitism in plainer words.",
+   "rests_on": [
+    "wp:In_culture/p1/s6"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book passes on a remark of a writer named Layard: poets liken the koel’s note to the voices of the women they love, voices that cannot be very soft, for the koel can be heard a mile away!",
+   "key_sha256": "f8ebd62402a0faa365fa325c37fbe7f07cdfbea5eb0a81bbe48d9c76e849e53d",
+   "note": "The 1880 Legge book says 'Layard remarks that ... their poets compare it to the voices of their mistresses, which ... cannot be very soft, for the Koel can be heard a mile away!' The line paraphrases this faithfully.",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Sri Lanka the koel is tied to the Sinhalese New Year. The belief is that the call of koels tells of the new year’s coming, in April.",
+   "key_sha256": "a00e877f6b059a18174a79738ffc904cb46d042dfcbc442824fae247a108dcbb",
+   "note": "'an unbreakable bond […]'. 'Tied to' only weakens this.",
+   "rests_on": [
+    "wp:In_culture/p3/s1"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word “koel” began as an echo of a sound. So did the Sanskrit name “Kokila”, and so did the bird’s names in several languages of India.",
+   "key_sha256": "cfcdbaebafcc2e2baa280ab7c9cb1455f5be33d3e38be14320e1821862b659f6",
+   "note": "The grounds say 'The word \"koel […]' and 'The Sanskrit name […]'.",
+   "rests_on": [
+    "wp:lead/p1/s6",
+    "wp:In_culture/p1/s1",
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today its genus is Eudynamys, a name built from Ancient Greek words for “fine” and for “power” or “strength”. Scolopaceus is Modern Latin for “snipe-like”.",
+   "key_sha256": "d89c7329e25a5b4e16c98ca92e18343f20755866ceb0aba9a66949400090dc51",
+   "note": "The grounds say 'now placed in […]\"' and 'scolopaceus is Modern […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7",
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Asian koel”, the revision of 22 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q798401, as it stood on 5 December 2026: no wingspan. Legge, 1880, pp. 251–253: the folded wing only (“wing 7·0 to 7·4” of the male).",
+   "key_sha256": "c1756463ce1c14b86db84f190faa95f18445310f6ffb0adc564c760ed03718a2",
+   "note": "The article gives only a length (39–46 cm) and a weight (190–327 g), and no wingspan in any sentence, list, caption or box. Wikidata has no P2050, and Legge gives only folded wing lengths ('wing 7·0 to 7·4' for the male, 7·3 to 7·75 for the female)."
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cherries stand for “fruits”, which is Wikipedia’s word. “Berries” is an 1880 book’s word.",
+   "key_sha256": "f64be07a574b9d99b886a0ee562c2ffa8310bbb727916ed6f71e0088ffc263e5",
+   "note": "Wikipedia says 'They feed on […]', and Legge's 1880 book says 'feeds greedily on all sorts of luscious seeds and berries'. The cherry picture is marked as a stand-in for 'fruits'.",
+   "rests_on": [
+    "wp:Behaviour/p4/s1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Ramisserum Island”, and the map does not draw it: an island; no area of the map’s set has that name.",
+   "key_sha256": "fd12bf69f77d0d5a4eebf45dca9f3c13243e2de02eddf722121ae61ee95c5375",
+   "note": "The book says 'It is abundant in Ramisserum Island'. It is named as an island and is not an area name of the map's set.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “in the Palani hills it likewise occurs; in the Deccan”, and the map does not draw it: hills, and a region under a name of the book’s day; no area of the map’s set has either name.",
+   "key_sha256": "71d5119a3e27c80028afa054ef85e386b95d4e4a940d14ed6004a33840d914c5",
+   "note": "The book names 'the Palani hills' and 'the Deccan', and neither is an area of the map's set. Nothing in the grounds says 'Deccan' is a name only of the book's day, so 'a name of the book's day' claims more than the grounds show.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Jaffna peninsula”, and the map does not draw it: a peninsula of the island; no area of the map’s set has that name.",
+   "key_sha256": "1c6eaba35ec395fe8418577e81a23048eebba2a877c35e0c956ab104f52ff8fe",
+   "note": "The book says 'the northern and southern portions of the island, including the Jaffna peninsula', so it is a peninsula of the island and not a map area.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sri Lanka and India’s main part are filled from a book of 1880; every other land for a sentence of Wikipedia’s. China’s main part is coloured whole, though one sentence says only its south; Thailand whole for “Southern Thailand”; Indonesia, Malaysia and Brunei whole for “the Greater Sundas”. No land is coloured for the wide names “Southeast Asia” and “the Indian subcontinent” alone: there the map shows less than the first line below says.",
+   "key_sha256": "d232fbde13755ddc3655e1e6910440c81d818de34ef36da8f633337f1d968d74",
+   "note": "Sri Lanka and India are filled from Legge 1880, and the rest from Wikipedia sentences: China whole although one sentence says 'southern China', Thailand for 'Southern Thailand', and Indonesia, Malaysia and Brunei for 'the Greater Sundas'. The lead's 'Indian subcontinent ... Southeast Asia' covers lands the listed fills leave out, so the map does show less than that line.",
+   "rests_on": [
+    "voice1",
+    "range7",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Behaviour/p2/s3",
+    "wp:Behaviour/p2/s5",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “one of the noisiest birds in Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "913c0a57788ead2629f9b0676da61b4d0f2ab53e212db1b6fc92e43dfac80801",
+   "note": "'one of the noisiest birds in Ceylon': Ceylon is the older name of Sri Lanka, and the words say the bird is there, so 'Lives' fits.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “very common in most parts of the Indian peninsula”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9ea94db7748d639d2d803bda971459c1c90b0a201674fc6b24f0035a3630e051",
+   "note": "'very common in most parts of the Indian peninsula' says the bird is found in India. The book means only part of India ('most parts', the peninsula), which the rule allows.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Iran”, “Pakistan”, “Bangladesh” and “Maldives” are filled and listed under “Lives”, for these words of Wikipedia’s: “Iran, Pakistan, India, Bangladesh, Maldives”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "d6e362c4a0806e21642f97ecd32b0808205abf7920e8b247661207dbbdf8e03b",
+   "note": "'a mainly resident […]...' names each land as part of its range, which carries 'Lives'. Only Iran is strictly an end of the range; the others stand in the 'from' list.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “China” is filled and listed under “Lives”, for these words of Wikipedia’s: “China”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e7ac355eb96b8a4d27a0621e32760639bb7e72489cf4e8e908f59e7ca73d4303",
+   "note": "'It is found […]' names China as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Indonesia”, “Malaysia” and “Brunei” are filled and listed under “Lives”, for these words of Wikipedia’s: “the Greater Sundas”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e748c2a67a1dde1c956d4e6b0f8ba423f4536b7d2afbb6ea460665d6c3d3b666",
+   "note": "The sentence calls it a \"mainly resident […] a range running \"to southern China […]\". The Greater Sundas take in parts of Indonesia, Malaysia (Borneo) and Brunei, so Lives fits under the page's part-fills-whole rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Singapore” is filled and listed under “Lives”, for these words of Wikipedia’s: “Singapore”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "12dd3fd5f96564516c80ddfe86e56a24ab05759893ffef1b2ce72d3bc39c1b80",
+   "note": "\"They first arrived […]\" says the bird is found there now, so Lives is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Thailand” is filled and listed under “Lives”, for these words of Wikipedia’s: “Southern Thailand”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "81968ec0ed7883db7df52aa4d278c1b29f6e303a5b7a743f0f0214cee78dcc2c",
+   "note": "\"In Southern Thailand ... koels have shifted host\" says they breed there, so Lives is carried. Southern Thailand is a part of the land, which fills it whole under the rule.",
+   "rests_on": [
+    "wp:Behaviour/p2/s3"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Philippines” is filled and listed under “Lives”, for these words of Wikipedia’s: “the Philippines”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "707aafd37be34859c99a2f828ae39e64195130178925fbc19f43c72e3aff5a73",
+   "note": "\"In the Philippines […]\" nests there, so the bird is found in that land and Lives is carried.",
+   "rests_on": [
+    "wp:Behaviour/p2/s5"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s song, as Wikipedia writes it",
+   "key_sha256": "a54d5c39e021be6c013e230ecad40824559ae57bb694dcb884460d3322c02e58",
+   "note": "What stands under the label is Wikipedia's \"The familiar song […]\", so the label is accurate.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The loud call",
+   "key_sha256": "1d1381dfec6172b4f40055041ed04ad64da7e789f26e0686f6c0fb2e3afe78de",
+   "note": "\"familiar birds with […]\" and Legge's \"one of the noisiest birds in Ceylon\" carry the title.",
+   "rests_on": [
+    "wp:In_culture/p1/s3",
+    "voice1",
+    "H:s",
+    "voice2",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male, in an 1880 book",
+   "key_sha256": "a916aa3344e40d511bd431cbe9c764d4e69dab4f618e9fa7bd2a1423fec6940f",
+   "note": "The figure is Legge 1880, \"Adult male. Length 15·0 to 15·3 inches\", so \"grown male\" and \"1880 book\" are right.",
+   "rests_on": [
+    "size15"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female, in the same book",
+   "key_sha256": "781edf46c51bda7032300036671e216685deef7833f897d15830c01d77bd25fa",
+   "note": "The figure is Legge 1880, \"Adult female. Length 15·5 to 16·5 inches\", from the same book as label-3.",
+   "rests_on": [
+    "size16"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "bccc13e0de52d48f8e5cda858e8efe9c9545f90b0283a18b8daf0f54d8c0b4e0",
+   "note": "What stands under the title is size (39–46 cm, 190–327 g, Legge's lengths) and plumage, so \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "size15",
+    "size16",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch",
+   "key_sha256": "afba2b9fea205c76adafd5b3d9bd746b16b2d526096a941bedc5a5c0934eb5e2",
+   "note": "The source speaks of eggs laid \"in a single nest\" of a host, with up to seven to eleven found in some host nests. \"Clutch\" can be read as the female's own clutch size, which the source does not give.",
+   "rests_on": [
+    "wp:Behaviour/p2/s10"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a single nest of another bird.",
+   "key_sha256": "989b67d1a857435818b3f3966a219a4957bf165b1d5aa9f56c65e3350f47bf6f",
+   "note": "The source says koels lay an egg or […]\", and \"host nests\" shows the nest is another bird's. The small line adds nothing more.",
+   "rests_on": [
+    "wp:Behaviour/p2/s10"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The game card prints \"nest: none\". The line only introduces what the card prints and claims nothing of its own.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and people",
+   "key_sha256": "69f6645156d7be45d296f8b1f0cd9ccc76adcc6151d423abacff392ebacbfbd1",
+   "note": "The title stands over the IUCN status \"least concern\" from Wikidata and over the lines on reverence in the Manusmriti and cage-keeping in India. Both conservation and people are covered.",
+   "rests_on": [
+    "wd:P141",
+    "wp:In_culture/p1/s4",
+    "wp:In_culture/p2/s1",
+    "wp:In_culture/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Ceylon (today’s Sri Lanka) counts it among the noisiest birds there: its call makes the woods and rice fields ring.",
+   "key_sha256": "fce9f66353afb15bdf570b061abee3be38fe12b1fceda930257aa5449b8b0f13",
+   "note": "Legge 1880 p. 252: \"one of the noisiest birds in Ceylon, making the woods and paddy-fields ring with its peculiar scale-like call\". The line matches, and \"rice fields\" is a plain word for \"paddy-fields\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "That book has the bird under the names of its own day: the Indian Koel, Eudynamys honorata.",
+   "key_sha256": "a9b54a6dbdd821e574c3119eb853162757c21eae676c1c3e58cfcfd821be670c",
+   "note": "Legge 1880 p. 251 heads the account \"EUDYNAMYS HONORATA. (THE INDIAN KOEL.)\".",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "602",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Asian koel”, the revision of 22 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q798401, as it stood on 5 December 2026: no wingspan. Legge, 1880, pp. 251–253, in the passages this site holds: the folded wing only (“wing 7·0 to 7·4” of the male).",
+   "key_sha256": "4fffe361a406a34f09b77bc7ec5a22bec0594c1b131acf591a6697aa3ec0624b",
+   "note": "No sentence, list, table, caption or box row of the article gives a wingspan. Wikidata has no P2050. Legge gives only \"wing 7·0 to 7·4\" for the adult male (and a wing figure for the female)."
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "602",
+   "verdict": "true",
+   "line": "Not shown: the number of eggs in a clutch. The koel lays in other birds’ nests, and Wikipedia counts only the eggs it lays in one such nest; Nesting shows that count as what it is. Read for it: Wikipedia, “Asian koel”, the revision of 22 November 2026: its section Behaviour speaks of one egg left in the nest of another bird (the first sentence of its first paragraph) and of the eggs a koel usually leaves in one nest (the tenth sentence of its second paragraph); no sentence, list, table or caption gives a clutch of the bird’s own. Wikidata, item Q798401, as it stood on 5 December 2026: none. Legge, 1880, pp. 251–253, in the passages this site holds: the size of some eggs, and no number of them.",
+   "key_sha256": "99bfd7629993dd1a1cf82ca5336f75ba2c96e6fc3b0ebe3f011ce96608e4181e",
+   "note": "Behaviour p1 s1 (\"lays its single […]\") and p2 s10 (\"usually lay only […]\") are cited correctly. No own clutch is given; the caption \"in a clutch of Corvus splendens\" gives no count. Wikidata has no litter size, and Legge gives only \"The average size of these eggs\"."
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “in the Palani hills it likewise occurs; in the Deccan”, and the map does not draw it: hills and a region; no area of the map’s set has either name.",
+   "key_sha256": "94109f7d855ecc04084c0ce3b9f20d5e8aaf4b9b25b0f39ef29b327066516c35",
+   "note": "Legge p. 252: \"in the Palani hills it likewise occurs; in the Deccan it is common\". These are hills and a region, and neither stands among the map's lands.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Sri Lanka and India’s main part are filled from a book of 1880; every other land for a sentence of Wikipedia’s. China’s main part is coloured whole, though the first line below says only its south; Thailand whole for “Southern Thailand”; Indonesia, Malaysia and Brunei whole for “the Greater Sundas”. Lands between the two ends of the range in that line are not named there; they stay plain unless another sentence names them.",
+   "key_sha256": "785f544636f793cd871aae78a4788c2e1f5e915262c8add4ed93c05b5641c70d",
+   "note": "The note matches the map grounds. Sri Lanka and India rest on Legge (\"Ceylon\", \"the Indian peninsula\"). China is filled whole from \"found in the […] the note discloses that the range line says \"southern China\". Thailand rests on \"Southern Thailand\", and Indonesia, Malaysia and Brunei on \"the Greater Sundas\". Singapore and the Philippines come from their own sentences.",
+   "rests_on": [
+    "voice1",
+    "range7",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Behaviour/p2/s3",
+    "wp:Behaviour/p2/s5",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The loud call",
+   "key_sha256": "5868e8954f1f898e68df081847ef57b34f7139b8e57483e9580622a931150317",
+   "note": "Everything under the title speaks of the call: \"familiar birds with […]\", \"one of the noisiest birds\", \"ku-il, ku-il\" and \"a repeated koo-Ooo\". The title claims no more than these.",
+   "rests_on": [
+    "wp:In_culture/p1/s3",
+    "voice1",
+    "H:s",
+    "voice2",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs laid in a single host nest",
+   "key_sha256": "87e5eda61d255fdcd149b492af803af809f2be3033fca45a73f88a5f582c8e67",
+   "note": "Behaviour p2 s10: \"Koels usually lay […]\". The name says what the figure counts.",
+   "rests_on": [
+    "wp:Behaviour/p2/s10"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "The male may keep the host birds busy while the female lays her egg in their nest. More often, though, the female comes to the nest alone.",
+   "key_sha256": "64d8abe5febb06a2a11fa337763dfa2becac125b3b1f56f80cb0d6a28cd44c62",
+   "note": "\"Males may distract […]\" keeps its hedge as \"may keep the host birds busy\", and \"More often however […]\" is matched by \"More often, though, the female comes to the nest alone.\"",
+   "rests_on": [
+    "wp:Behaviour/p2/s6",
+    "wp:Behaviour/p2/s7"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Grown koels feed mainly on fruit. Among cuckoos that is unusual. All the same the koel is an omnivore, and also eats eggs, caterpillars, insects and small animals with backbones.",
+   "key_sha256": "b3cbb917e4d597100b28a2141606c4f9aed657f71ca9ec65e6f664d4a031a4d6",
+   "note": "The grounds say \"Adults feed mainly […]\", and \"omnivorous, consuming a […]\". The line keeps the hedge \"mainly\" and adds nothing.",
+   "rests_on": [
+    "wp:Behaviour/p3/s2",
+    "wp:lead/p1/s5",
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Some populations may move very far and turn up in places such as Australia.",
+   "key_sha256": "66e047789c28244452ff1d35188925869e09b3269f66afd997b5f2ec484faeaa",
+   "note": "The line follows \"Some populations may […]\" and keeps both \"some\" and \"may\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eudynamys scolopaceus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Sri Lanka and India’s main part are filled from a book of 1880; every other land for a sentence of Wikipedia’s. China’s main part is coloured whole, though the first line below says only its south; Thailand whole for “Southern Thailand”; Indonesia, Malaysia and Brunei whole for “the Greater Sundas”. Not coloured: lands between the two ends of the range in that line, unless another sentence names them; any land for the wide names “the Indian subcontinent” and “Southeast Asia”, which stand beside “China” in its sentence; and Australia, named in the last line below only for populations that may move very far.",
+   "key_sha256": "6e87ca78aef429f175f6cb587fb0a0130a5b5004d7ea509840ce4db68655f5bb",
+   "note": "The map's list matches the note. Sri Lanka and India's main part come from Legge's 1880 book (\"noisiest birds in Ceylon\", \"most parts of the Indian peninsula\"). China is filled whole, and the note itself says the range sentence names only \"southern China\". Thailand is filled for \"Southern Thailand\", and Indonesia, Malaysia and Brunei for \"the Greater Sundas\". Australia, the lands between the range's two ends, and the wide names \"Indian subcontinent\" and \"Southeast Asia\" are all left unfilled, as the note says.",
+   "rests_on": [
+    "voice1",
+    "range7",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Behaviour/p2/s3",
+    "wp:Behaviour/p2/s5",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  }
+ ]
+}

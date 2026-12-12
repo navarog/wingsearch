@@ -1,0 +1,48 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print reads: T. locula(stress mark)tor. (Lat. locus, a place; loculus, a little place, but qu. loculator in its application to this bird? Fig. 609.) AMERICAN WOOD STORK. WOOD IBIS. \"COLORADO TURKEY.\" with curly double quotation marks and the full stop inside the closing mark, as in the words. The stress mark is a slanted tick (prime) in the print; the words give it as a straight apostrophe, same place. English names in small capitals with large initials, compared as type style.",
+   "words": "T. locula'tor. (Lat. locus, a place; loculus, a little place, but qu. loculator in its application to this bird? Fig. 609.) American Wood Stork. Wood Ibis. “Colorado Turkey.”"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'Length' and the male sign stand at the end of the line.",
+   "words": "Length ♂"
+  },
+  "size1-2": {
+   "same": true,
+   "note": "All figures agree; en dash in 18.00-19.50; 'tibiae' is set with the ligature in print as in the words; baseline decimal points.",
+   "words": "nearly 4 feet; extent 5.50 feet; wing 18.00–19.50 inches; tail 6.00; bill 9.00, 2.00 or more deep at base; tibiæ bare 6.00; tarsus 8.00; middle toe and claw 4.75."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Female sign, 'smaller than', male sign, full stop.",
+   "words": "Weight 10 or 12 pounds. ♀ smaller than ♂."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "'Penn-sylvania' is divided at the line end; the print goes on with an opening bracket after 'New England', beyond the words given.",
+   "words": "S. Atlantic and Gulf States, and across in corresponding latitudes to the Colorado River, where abundant; N. regularly coastwise to the Carolinas, and up the Mississippi to the Ohio; casually to Pennsylvania, New York, Wisconsin, and New England"
+  },
+  "range1-1": {
+   "same": true,
+   "words": "West Indies, Mexico, Central and South America."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'beau-tiful' is divided at the line end; 'breeding-places' and 'Turkey-buzzard' hyphenated in print.",
+   "words": "Resident in Florida and the Gulf States; abundant; gregarious; frequents the most thickly wooded swamps and bayous, fairly swarming in its breeding-places; flight performed with alternate flapping and sailing; at times mounts high in air and performs the most beautiful evolutions, with motionless wings, like a Turkey-buzzard."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Nest a platform of sticks in trees."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "'Eggs 2-3' with an en dash; '2.75 x 1.75' with baseline points and a true multiplication cross.",
+   "words": "Eggs 2–3, 2.75 × 1.75, elliptical, rough with flaky substance, dead white with various brownish stains."
+  }
+ }
+}

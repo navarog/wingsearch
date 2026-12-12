@@ -1,0 +1,75 @@
+{
+ "bird": "Cardinalis sinuatus",
+ "fills": [
+  {
+   "area": "US-TX",
+   "kind": "lives",
+   "words": "resident in Texas",
+   "fact": "map1"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "another of the birds of Mexico",
+   "fact": "map2"
+  },
+  {
+   "area": "MX-TAM",
+   "kind": "lives",
+   "words": "In Mexico, particularly in the States of Tamaulipas and Nueva Leon",
+   "fact": "map3"
+  },
+  {
+   "area": "MX-NLE",
+   "kind": "lives",
+   "words": "In Mexico, particularly in the States of Tamaulipas and Nueva Leon",
+   "fact": "map3"
+  },
+  {
+   "area": "US-AZ",
+   "kind": "all-year",
+   "words": "Arizona",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-NM",
+   "kind": "all-year",
+   "words": "New Mexico",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the southwestern countries of this Republic",
+   "why": "a region of the United States told by a direction (“southwestern”), not by a name; the map’s set has no area for such a part",
+   "fact": "nd1"
+  },
+  {
+   "words": "northwardly extends to within the limits of the United States",
+   "why": "a limit: the book says how far north the range reaches, not that the bird lives all through the United States",
+   "fact": "nd2"
+  },
+  {
+   "words": "near the city of Mexico",
+   "why": "a city, near which one man’s specimens were obtained; not a land the book gives as the bird’s range",
+   "fact": "nd3"
+  },
+  {
+   "words": "at Ringgold Barracks",
+   "why": "barracks, the place where an officer first observed the bird within the United States; no area of the map’s set has that name",
+   "fact": "nd4"
+  },
+  {
+   "words": "the crossing of the San Pedro river. … perched on a bush, and seemed weary and lost, and was probably a wanderer, as no more were observed until we reached El Paso",
+   "why": "a river crossing, near which one bird was seen that the writer thought probably a wanderer, and a place where the next were seen; no area of the map’s set has either name",
+   "fact": "nd5"
+  },
+  {
+   "words": "on the Rio Grande river",
+   "why": "a river, not a land; and the words are hearsay (“It is said to be”)",
+   "fact": "nd6"
+  }
+ ]
+}

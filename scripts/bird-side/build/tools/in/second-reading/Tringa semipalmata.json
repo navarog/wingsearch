@@ -1,0 +1,57 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Names in small capitals (type style); the large and small capitals agree with the capitals and small letters of the words (Duck-snipe, Pied-winged, Will-willet, Pill-willet, Pill-will-willet with small second parts; Willie with a large W). The stress mark after 'semipalma' is a slanting prime-like mark; the words give a straight apostrophe (mark present in both). 'TAT-' ends a line and 'TLER' begins the next (one word). PIED- stands at a line end with WINGED on the next line, and BILL- at a line end with WILLIE on the next, so the print alone cannot show whether the hyphens of 'Pied-winged' and 'Bill-Willie' are true hyphens or only line divisions; the words keep them.",
+   "words": "S. semipalma'ta. (Lat. semipalmata, half-webbed. Figs. 578, 579.) Semipalmated Tattler. Semipalmated Snipe. Duck-snipe. Spanish Plover. Stone Curlew. Pied-winged Curlew. Willet. Will-willet. Pill-willet. Pill-will-willet. Bill-Willie. Humility."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The sentence runs down a narrow column beside a figure; male and female signs, comma after them and colon after 'summer' as in the words; 'lighter-colored' with a hyphen inside the line.",
+   "words": "Adult ♂ ♀, in summer: Upper parts ashy, confoundedly speckled to greater or less extent with blackish; this sometimes giving the prevailing tone, but in lighter-colored cases blackish restricted to an irregular central field on each feather, throwing out angular processes and tending to become transverse bars."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Full-stop decimals and a range dash in 2.00–2.50, as in the words.",
+   "words": "Length about 16.00; extent about 28.00; wing 8.00; tail 3.00; bill 2.00–2.50; tarsus the same or a little more; middle toe and claw 1.67."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "'in-' ends a line and 'vaded' begins the next (one word); 'neighborhood' without u, as in the words.",
+   "words": "A large, stout Tattler, known at a glance by its white-mirrored black-lined wings and blue legs, too plentiful (for such a wary, restless, and noisy bird) in marshes for the convenience of gunners, as its shrill reiterated cries, incessant when its breeding places are invaded, alarm the whole neighborhood."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "'umber-' stands at a line end with 'brown' on the next line; the words keep the hyphen (cannot be told from the print whether true hyphen or line division). Full-stop decimals, range dashes and multiplication signs as in the words.",
+   "words": "Breeds by pairs or in small companies in fresh or salt marshes; nest a slight affair in a tussock of grass or reeds just out of the water; eggs 3–4, 1.90–2.12 × 1.45–1.55, averaging 2.00 × 1.50, less pointedly pyriform than usual in this family, brownish or buffy-olive or clay color, boldly and distinctly spotted and splashed with umber-brown shades, little massed at the great end, with the usual shell-markings."
+  },
+  "soft1-1": {
+   "same": true,
+   "note": "'legs' ends one line and 'bluish.' begins the next.",
+   "words": "Bill dark; legs bluish."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length about 16.00"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent about 28.00"
+  },
+  "chicks1-1": {
+   "same": true,
+   "words": "In the down, chicks are brownish-gray marked with dusky above, the front and sides of head and all lower parts whitish, with a dusky spot before the eye and two dusky streaks behind it."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "Degree sign after 56; 'U. S.;' with the semicolon straight after the full stop.",
+   "words": "Temperate North America at large, N. to 56° at least in the interior, but chiefly U. S.; breeding throughout its U. S. range, but rarely and locally on"
+  },
+  "range4-2": {
+   "same": true,
+   "note": "'mi-' ends a line and 'grating' begins the next (one word).",
+   "words": "the Atlantic coast beyond New Jersey; resident in the Southern States, but in winter also migrating to the West Indies and South America; not common on the Atlantic coast beyond Massachusetts."
+  }
+ }
+}

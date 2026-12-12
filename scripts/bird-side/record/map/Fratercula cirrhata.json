@@ -1,0 +1,34 @@
+{
+ "bird": "Fratercula cirrhata",
+ "fills": [
+  {
+   "area": "US-WA",
+   "kind": "breeds",
+   "words": "Washington state and British Columbia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-BC",
+   "kind": "breeds",
+   "words": "Washington state and British Columbia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-AK",
+   "kind": "breeds",
+   "words": "southeastern Alaska and the Aleutian Islands",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "RU-KAM",
+   "kind": "breeds",
+   "words": "Kamchatka",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

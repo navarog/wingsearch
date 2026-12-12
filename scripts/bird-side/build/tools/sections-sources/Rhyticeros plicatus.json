@@ -1,0 +1,26 @@
+{
+ "bird": "Rhyticeros plicatus",
+ "files": {
+  "sections/wikipedia/Blyth%27s_hornbill.html": {
+   "url": "https://en.wikipedia.org/wiki/Blyth%27s_hornbill",
+   "fetched": "2026-12-08T00:12:55Z",
+   "bytes": 136802,
+   "sha256": "2f74906eb774c2fabaac010334556d855db4560ce050ef1b4d66efc01d4878c7",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1193728.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1193728.json",
+   "fetched": "2026-12-05T03:00:55Z",
+   "bytes": 123079,
+   "sha256": "52b18468ca874ad22fede1d5b1bc8fbe349cdd5ae75ada6d18ca026b5d447f1c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1193728.html": {
+   "url": "https://www.wikidata.org/wiki/Q1193728",
+   "fetched": "2026-12-08T00:13:05Z",
+   "bytes": 437966,
+   "sha256": "9d676bc4df66060d07e5c45f2db96c03b2498db3f83d8f17ca397136c82a72e4",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,618 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Falco berigora",
+ "common": "Brown Falcon",
+ "card": {
+  "id": 278,
+  "common": "Brown Falcon",
+  "set": "oceania",
+  "points": 5.0,
+  "wingspan_cm": 102,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "Brown falcons have a powerful, notched bill designed to kill prey with a bite to the spine.",
+  "power": "Look at a [card] from the deck. If its food cost includes an [invertebrate] or a [rodent], tuck it behind this bird. If not, discard it.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1848-1",
+   "leaf": 181,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     181,
+     0
+    ],
+    [
+     181,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 181,
+     "page": "unnumbered page",
+     "text_layer": "IERACIDEA BERIGORA. Brown Hawk.",
+     "text": "IERACIDEA BERIGORA. Brown Hawk.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Ieracidea berigora, “Brown Hawk”: the card's bird under an older genus name; the book counts the birds of western and north-western Australia as another species",
+   "scan": "https://archive.org/details/birdsAustraliav1Goul/page/n180/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1848-1",
+   "leaf": 181,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     181,
+     4
+    ],
+    [
+     181,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 181,
+     "page": "unnumbered page",
+     "text_layer": "Berigora, Aborigines of New South Wales.",
+     "text": "Berigora, Aborigines of New South Wales.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav1Goul/page/n180/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav1Goul/page/n180/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1848-1",
+   "leaf": 181,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     181,
+     7
+    ],
+    [
+     181,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 181,
+     "page": "unnumbered page",
+     "text_layer": "Tuis species is universally distributed over Van Diemen’s Land and New South Wales.",
+     "text": "This species is universally distributed over Van Diemen’s Land and New South Wales.",
+     "differences": [
+      {
+       "text_layer": "Tuis species",
+       "scan": "This species"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav1Goul/page/n180/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav1Goul/page/n180/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "gould1848-1",
+   "leaf": 181,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     181,
+     7
+    ],
+    [
+     181,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 181,
+     "page": "unnumbered page",
+     "text_layer": "It is represented in western and north-western Australia by a nearly allied species, to which I have given the name of occidentalis.",
+     "text": "It is represented in western and north-western Australia by a nearly allied species, to which I have given the name of occidentalis.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav1Goul/page/n180/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav1Goul/page/n180/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1848-1",
+   "leaf": 181,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     181,
+     9
+    ],
+    [
+     181,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 181,
+     "page": "unnumbered page",
+     "text_layer": "In its disposition it is neither so bold nor so daring as the typical Falcons, and while it partakes much of the habits and actions of the true Kestrils, particularly in the mode in which it hovers in the air, it also often soars and skulks about after the manner of the Harriers.",
+     "text": "In its disposition it is neither so bold nor so daring as the typical Falcons, and while it partakes much of the habits and actions of the true Kestrils, particularly in the mode in which it hovers in the air, it also often soars and skulks about after the manner of the Harriers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav1Goul/page/n180/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav1Goul/page/n180/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1848-1",
+   "leaf": 181,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     181,
+     11
+    ],
+    [
+     181,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 181,
+     "page": "unnumbered page",
+     "text_layer": "Although it sometimes captures and preys upon birds and small quadrupeds, its principal food consists of carrion, reptiles and insects; the crops of several that I dissected were literally crammed with the latter kind of food.",
+     "text": "Although it sometimes captures and preys upon birds and small quadrupeds, its principal food consists of carrion, reptiles and insects; the crops of several that I dissected were literally crammed with the latter kind of food.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav1Goul/page/n180/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav1Goul/page/n180/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1848-1",
+   "leaf": 181,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     181,
+     13
+    ],
+    [
+     181,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 181,
+     "page": "unnumbered page",
+     "text_layer": "It is generally to be met with in pairs, but at those seasons when hordes of caterpillars infest the newly-sprung herbage it congregates in flocks of many hundreds; a fact I myself witnessed during the spring of 1840, when the downs near Yarrundi, on the Upper Hunter, were infested with this noxious insect, which spread destruction throughout the entire district.",
+     "text": "It is generally to be met with in pairs, but at those seasons when hordes of caterpillars infest the newly-sprung herbage it congregates in flocks of many hundreds; a fact I myself witnessed during the spring of 1840, when the downs near Yarrundi, on the Upper Hunter, were infested with this noxious insect, which spread destruction throughout the entire district.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav1Goul/page/n180/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav1Goul/page/n180/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1848-1",
+   "leaf": 181,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     181,
+     20
+    ],
+    [
+     181,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 181,
+     "page": "unnumbered page",
+     "text_layer": "After the morning meal it perches on the dead branches of the neighbouring Eucalypti until hunger again impels it to exert itself for a further supply. ‘To give an idea of the numbers of this bird to be met with at one time, I may state that I have frequently seen from ten to forty on a single tree, so sluggish and indisposed to fly that any number of specimens might have been secured.",
+     "text": "After the morning meal it perches on the dead branches of the neighbouring Eucalypti until hunger again impels it to exert itself for a further supply. To give an idea of the numbers of this bird to be met with at one time, I may state that I have frequently seen from ten to forty on a single tree, so sluggish and indisposed to fly that any number of specimens might have been secured.",
+     "differences": [
+      {
+       "text_layer": "‘To give",
+       "scan": "To give"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav1Goul/page/n180/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav1Goul/page/n180/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1848-1",
+   "leaf": 181,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     181,
+     31
+    ],
+    [
+     181,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 181,
+     "page": "unnumbered page",
+     "text_layer": "I discovered the Leracidea Berigora breeding in the months of October and November both in Van Diemen’s Land and New South Wales, the nests in both countries being placed on the highest branches of the lofty Eucalypt:.",
+     "text": "I discovered the Ieracidea Berigora breeding in the months of October and November both in Van Diemen’s Land and New South Wales, the nests in both countries being placed on the highest branches of the lofty Eucalypti.",
+     "differences": [
+      {
+       "text_layer": "Leracidea",
+       "scan": "Ieracidea"
+      },
+      {
+       "text_layer": "Eucalypt:.",
+       "scan": "Eucalypti."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav1Goul/page/n180/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav1Goul/page/n180/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1848-1",
+   "leaf": 181,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     181,
+     34
+    ],
+    [
+     181,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 181,
+     "page": "unnumbered page",
+     "text_layer": "The nest is similar in size to that of a Crow, it is composed outwardly of sticks, and lined with strips of stringy bark, leaves, &c.; the eggs, which are two, and sometimes three in number, vary so much in colour, that they are seldom found alike, even in the same nest; they are also longer or of a more oval shape than those of the generality of Falcons; the prevailing colour is,—the ground buffy white, covered nearly all over with reddish brown: in some specimens an entire wash of this colour extends over nearly half the egg, while in others it is blotched or freckled in small patches over the surface generally: their medium length is two inches and two lines, and breadth one inch and six lines.",
+     "text": "The nest is similar in size to that of a Crow, it is composed outwardly of sticks, and lined with strips of stringy bark, leaves, &c.; the eggs, which are two, and sometimes three in number, vary so much in colour, that they are seldom found alike, even in the same nest; they are also longer or of a more oval shape than those of the generality of Falcons; the prevailing colour is,—the ground buffy white, covered nearly all over with reddish brown: in some specimens an entire wash of this colour extends over nearly half the egg, while in others it is blotched or freckled in small patches over the surface generally: their medium length is two inches and two lines, and breadth one inch and six lines.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav1Goul/page/n180/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav1Goul/page/n180/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name21",
+   "kind": "quotation",
+   "volume": "gould1848-1",
+   "leaf": 181,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     181,
+     5
+    ],
+    [
+     181,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 181,
+     "page": "unnumbered page",
+     "text_layer": "Orange-speckled Hawk of the Colonists.",
+     "text": "Orange-speckled Hawk of the Colonists.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav1Goul/page/n180/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav1Goul/page/n180/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name22",
+   "kind": "quotation",
+   "volume": "gould1848-1",
+   "leaf": 181,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     181,
+     6
+    ],
+    [
+     181,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 181,
+     "page": "unnumbered page",
+     "text_layer": "Brown Hawk, Colonists of Van Diemen’s Land.",
+     "text": "Brown Hawk, Colonists of Van Diemen’s Land.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav1Goul/page/n180/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav1Goul/page/n180/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range2",
+     "range3",
+     "name1",
+     "habits1",
+     "food1",
+     "food2",
+     "voice1",
+     "nest1",
+     "size1",
+     "name21",
+     "name22"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 181,
+   "parts": [
+    "Birds of Australia, Part ITI."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 181,
+   "parts": [
+    [
+     "So much difference",
+     "one species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 181,
+   "parts": [
+    [
+     "During the first",
+     "with yellow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 181,
+   "parts": [
+    [
+     "Crown of the",
+     "light lead-colour."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range2",
+  "range3",
+  "name1",
+  "habits1",
+  "food1",
+  "food2",
+  "voice1",
+  "nest1",
+  "size1",
+  "name21",
+  "name22"
+ ]
+}

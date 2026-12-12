@@ -1,0 +1,26 @@
+{
+ "bird": "Piaya cayana",
+ "files": {
+  "sections/wikipedia/Common_squirrel_cuckoo.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_squirrel_cuckoo",
+   "fetched": "2026-12-07T14:45:30Z",
+   "bytes": 169759,
+   "sha256": "d882ff66a6bd816b22bacba660740105d231dbf319ae300f08898134ce0b3947",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1270495.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1270495.json",
+   "fetched": "2026-12-05T05:36:14Z",
+   "bytes": 142814,
+   "sha256": "1412bd73e164c55698a791d3c254d848521761b7945a26c0859abcd47ff26216",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1270495.html": {
+   "url": "https://www.wikidata.org/wiki/Q1270495",
+   "fetched": "2026-12-07T14:45:36Z",
+   "bytes": 513958,
+   "sha256": "81e0a7224684f3afa0dbbe380ed16d1a88528c20e5176e4a9e8c1c5ab6dee838",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,949 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Grus grus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The crane is a traveller: it moves north and south with the seasons, and on its journeys it gathers in flocks.",
+   "key_sha256": "fa8c6e128d6e827f92eaa3ee7221aaf8907327764f73ce3fa735c9c8a8175ec6",
+   "note": "Gould's 'a bird of passage, migrating north and south according to the seasons' and 'During its migrations it becomes gregarious' carry the line.",
+   "rests_on": [
+    "range6",
+    "habits1",
+    "wp:Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flock on migration may hold: up to 400 birds",
+   "key_sha256": "7944f7c59ec422a9e51c2ee39b0bae08250a68df5d9aa57866e37c3181eedabc",
+   "note": "'Flocks of up […]' matches the number and the 'up to' hedge.",
+   "rests_on": [
+    "wp:Sociality/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "height",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high they are known to fly: up to 10,000 m",
+   "key_sha256": "e07a43cf8d36e147065c0c7176d38db643e4767550a3a31386fee57eb202b86a",
+   "note": "'have been known […]' keeps the number, the unit and the 'known to' hedge.",
+   "rests_on": [
+    "wp:Sociality/p1/s6"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flocks on migration fly in the shape of a V.",
+   "key_sha256": "b9150252cb3170b05186ec102954d4da17ee5a5ce490212ea88f012d9aa36212",
+   "note": "'Migrating flocks fly […].'",
+   "rests_on": [
+    "wp:Distribution/p2/s14"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book calls the moving flocks a wonderful sight for the people they pass over in spring and autumn.",
+   "key_sha256": "8181ec154d68cf48036b92ca923d27d8332932722450f7e6ce0f66da592ef0ef",
+   "note": "The ground is Gould's 1873 book: 'both wonderful and interesting is the appearance which the moving flocks present to the inhabitants of the regions over which they pass in spring and autumn.'",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 100–130 cm",
+   "key_sha256": "171534480757aef09d7c99dcad4d0fc423b412405817101e9ebc7e411fb15740",
+   "note": "'It is 100 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 180–240 cm",
+   "key_sha256": "e4def9ece2b0103a5bd813a3c520df499e8d29dbac53f8677687f318915b3799",
+   "note": "'with a 180 […]'; the figure is the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 3–6.1 kg",
+   "key_sha256": "7b40af1c0877523167311b4fc0861058a83893c1dfc53cdf22ff93185b86c518",
+   "note": "'The body weight […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is slate-grey, darkest on the back. The top of the head is bare and red, and a white stripe runs from behind each eye to the upper back.",
+   "key_sha256": "1e9cc7e9b3bc1d99be60ad542a6b2f236fde8734754d5c9b0f715404f1fed06b",
+   "note": "'slate-grey overall', 'darkest on the […]'. The line only leaves things out.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The largest number of cranes breed in bogs, wooded swamps and wetlands. They seem to need quiet, peaceful places, with people hardly disturbing them.",
+   "key_sha256": "aa22dcbed54a684f2a0234dd438dca2d3cb15d280289cfe9322be67f98f26366",
+   "note": "'the largest number […]'. The line keeps the 'seem' hedge.",
+   "rests_on": [
+    "wp:Habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it moves to flooded ground, sheltered shallow bays and swampy meadows; later it regularly winters in open country, often farmland.",
+   "key_sha256": "8b73976029bc1686b5899f848898bdc77d7aa701db4ccf2eac3cfc7c19f75686",
+   "note": "Matches 'moves to flooded […]' and 'after the migration […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Habitat/p2/s1",
+    "wp:Habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like every crane it eats both plants and animals, but mostly plants: seeds, fruits, leaves, stems, roots and tubers.",
+   "key_sha256": "22d3c5c511fe57a856f04d26f1e1c29c8a4040241f6ab318da28d860b1cd6c7e",
+   "note": "'omnivorous, as are […]' and 'largely eats plant […]' carry the line. Leaving out rhizomes is no fault.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the summer breeding season animal food matters more, and may then be its main food: insects, above all dragonflies, and also small birds, fish, spiders, earthworms and snails.",
+   "key_sha256": "45e6165e900f679e02ce8cff7e1579756df359d0b315ab3fd9b318cee846f5a5",
+   "note": "'Animal foods become […]' keeps the hedge 'may'. Every animal food named stands in the list 'insects, especially dragonflies… snails, earthworms… spiders… fish… small birds'.",
+   "rests_on": [
+    "wp:Diet/p2/s1",
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it mostly eats grain left behind on harvested fields.",
+   "key_sha256": "de750c6fec019645dcb499d4ea8dafa27fab0c0cef11215db56efb99d040f8d4",
+   "note": "'they mostly consume […]' carries the line.",
+   "rests_on": [
+    "wp:Diet/p3/s2"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2 eggs",
+   "key_sha256": "5a76f4a589c2401d22e771315a4c2558989af73f41674b61efb34b3a4679f366",
+   "note": "'The clutch of […].' The figure and the hedge 'usually' match.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 30 days",
+   "key_sha256": "e42098ae92c0bb3f3c2ba4943065838468a417ece2cae2aa4ea96488e9b0fedc",
+   "note": "'The incubation period […].' 'About' matches 'around', and 'sat on' is a plain word for incubation.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is in shallow water or very close to it, often with thick plants on the shore nearby. One nest may serve for several years.",
+   "key_sha256": "1c99f01d8266ceaaaa3d331ed3bcee28ec53befcbeadd9be2a2b27f859999fd6",
+   "note": "'either in or […]' carries the line, with its hedges kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are usually laid in May. Mostly the female sits on them, now and then both parents.",
+   "key_sha256": "1070057f1515cf283d9c82a24d6cff3531b055f9b76c3422efdadab72b6814b0",
+   "note": "'usually lays eggs […]' and 'done primarily by […]' match 'usually', 'mostly' and 'now and then'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At 24 hours old a chick can run along with its parents; by 9 weeks it can fly a short way.",
+   "key_sha256": "126a2fa5a31ad46869b229ddd3e18f748294bf73b97606c69c5f4c9b7bf3c74b",
+   "note": "'can run with […]' and 'by 9 weeks […]' carry the line.",
+   "rests_on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cranes dance, leaping with wings lifted. A dance may include bobs, bows, spins and stops, and may come at nearly any time of year.",
+   "key_sha256": "f0da4a9a67436b551f8a6e84918f9490efc7ff688e642786657c5608f2a8fc1c",
+   "note": "'a dancing display […]' carry the line. 'Spins' is a plain word for pirouettes.",
+   "rests_on": [
+    "wp:Description/p4/s3",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is a loud, piercing trumpeting that can be heard far off. It calls in flight and in display.",
+   "key_sha256": "3d69a269eff99b8011a2277a82eb6869269bfb2e99d7db3b61529899562e8b79",
+   "note": "The grounds say 'a loud trumpeting […]' and 'piercing and can […]'.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cranes attack mammals at the nest, such as wild boar, wolverines and red foxes, and have been known to fight back against eagles.",
+   "key_sha256": "65b0a1360bbd6a99025496a6dc705b63c4fefca45a2be1e746a3faf27e85498c",
+   "note": "The grounds say 'Mammals such as […], wolverine and red foxes are attacked at […]' and the crane 'has […]'.",
+   "rests_on": [
+    "wp:Interspecies_interactions/p1/s3",
+    "wp:Interspecies_interactions/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North Africa, India and China are each filled whole for an 1873 book’s words. Britain and Ireland, where the book knew only uncertain visits, are not filled for it; the United Kingdom is filled for a sentence of Wikipedia’s.",
+   "key_sha256": "2304539896be678993bbf2b7d51373318af863e1c5d9613189e2a5e0aaffae2a",
+   "note": "The book says it is found 'throughout North Africa, India, and China', and the legend fills Northern Africa, India and China under Lives. For Britain and Ireland the book gives only captures or visits 'at uncertain intervals', and these are listed as not drawn; the legend fills the United Kingdom under Breeds for Wikipedia's words.",
+   "rests_on": [
+    "range3",
+    "range10",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds from Europe east to Siberia, in Russia as far as the Chukchi Peninsula. The biggest breeding populations are in Sweden, Finland and Russia.",
+   "key_sha256": "367fa165f86a9ce6963fac72e0d18986aa21966bb09b68f6369771d2c9b4556f",
+   "note": "The grounds say 'breeds in Europe […]', and 'By far the […] ... Russia, Finland and Sweden'.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s5",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe’s breeding cranes mostly winter in Spain, Portugal and the north of Africa. Others winter in the Indian subcontinent’s northern half or in eastern China.",
+   "key_sha256": "bf5cbbfb96b003c8a24d2b98c9abb4a635c9a1d943a2292037bb27ace8f414ba",
+   "note": "'Predominantly winter in […]' is kept as 'mostly'. The other regions are 'the northern half […]' and 'eastern China'.",
+   "rests_on": [
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s11",
+    "wp:Distribution/p2/s13"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says it bred in Spain, and probably in most other countries of Europe northwards to the Arctic Circle and even inside it.",
+   "key_sha256": "0a28982c98b04eb5a55862a9c3d596c0013c888bd32dfd71e69bc25d291b1bcc",
+   "note": "The 1873 book says 'In Europe, it breeds in Spain and probably in most other countries in a northerly direction to the verge and even within the limits of the Arctic circle'. The hedge 'probably' is kept.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Spain cranes had not bred since 1954.",
+   "key_sha256": "94ee14f14b0ff3f566dbc87c0dc665cbb1a871d2a00bc264350f14fcbc20bba8",
+   "note": "The grounds say 'the last breeding […]'.",
+   "rests_on": [
+    "wp:Population_and_conservation/p2/s11"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "About 500,000 common cranes were estimated in the world in 2025. In several countries of Europe it had grown rare or vanished and is now coming back, and Europe’s numbers are rising overall.",
+   "key_sha256": "7b4131d242d9a8e8f283e33f773d53d89abc97cdbb3ebe717cb4ab83d232a4e7",
+   "note": "The source places the decline 'on the fringes […]' and hedges it with 'often'. It says only that 'in several European […]'. The line ties the rarity and vanishing to several European countries and reads the reversal as the bird coming back, perhaps even where it had vanished, which the grounds do not clearly say.",
+   "rests_on": [
+    "wp:Population_and_conservation/p1/s1",
+    "wp:Population_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main threat is the loss and spoiling of its habitat by dams, growing towns, spreading farms and drained wetlands.",
+   "key_sha256": "187766353de9c88aeb796539bcfc8413b5310b644b0a10fe98b7f89d21c085da",
+   "note": "The grounds say the main threat is 'habitat loss and […]'.",
+   "rests_on": [
+    "wp:Population_and_conservation/p4/s1"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "ger1978",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs in Germany, 1978: 700 pairs",
+   "key_sha256": "4736e7f4a8c8248aa9b94d70acfacdb487dfc423bc1e6b028be59b7d48e71fdd",
+   "note": "The grounds say 'The German breeding […]'.",
+   "rests_on": [
+    "wp:Population_and_conservation/p2/s4"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "ger2017",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs in Germany, 2017: over 10,000 pairs",
+   "key_sha256": "8bd66ba7d832155dba4e0a20266d95d31286fa085a7f5feafd912ff51fc6ba48",
+   "note": "\"more than 10,000 […]\" for the German breeding population matches \"over 10,000 pairs\".",
+   "rests_on": [
+    "wp:Population_and_conservation/p2/s4"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says earlier writers tell of cranes nesting in Britain, but no longer: the country had plainly become unfit for such fine birds.",
+   "key_sha256": "13c0c6fcd32e95484f9073aa39907c2e8b89c4abadce49a13b78124112d33f04",
+   "note": "Gould's 1873 Birds of Great Britain says \"By the earlier writers... we are told that it nested in Britain; but this is no longer the case\" and \"our country having evidently become unfitted for such fine birds\". \"Plainly\" renders \"evidently\".",
+   "rests_on": [
+    "range10"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United Kingdom lost its cranes during the 17th century. Now a small, growing population nests in the Norfolk Broads again, cranes have been brought back to the Somerset Levels since 2010, and in 2021 Britain had 72 pairs.",
+   "key_sha256": "b3490153428399a6f68e71c54a2fd856f52c21547d004866c4c6efd323d09155",
+   "note": "The grounds give \"extirpated in the […]\" and \"In 2021, the […]\".",
+   "rests_on": [
+    "wp:Population_and_conservation/p3/s1",
+    "wp:Population_and_conservation/p3/s4"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cranes “paint” themselves with mud or rotting plants, apparently to blend in with the place where they nest. Among cranes, only the sandhill crane does the same.",
+   "key_sha256": "4b61f76052d2ecfff8e70682df90ebfff94399f8763a2fc8942b303842a119a9",
+   "note": "\"In common with […])\" carries the \"only\", and \"apparently in order […]\" keeps its hedge.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cranberry, one of the berries it eats, was possibly named after the crane.",
+   "key_sha256": "d51dc02fbb01cf48c61ddb83fdd1568592ee586d60f65efd1042aefed14704ed",
+   "note": "\"Amongst the berries […]\": the line keeps the hedge \"possibly\".",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every second year, before migrating, an adult crane sheds and regrows all its feathers. It cannot fly for the six weeks the new ones take to grow.",
+   "key_sha256": "5fc50861a7896fdbfe7200c11fa5e4e916a922a6f425dfe645890b43968c3d71",
+   "note": "The grounds give \"Every two years […]\".",
+   "rests_on": [
+    "wp:Description/p3/s7"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also called the Eurasian crane. In Latin, “grus” means crane.",
+   "key_sha256": "32f2c464aaf4921cf930340806f698c2c59580567055060c88b7e33b559d9a85",
+   "note": "The grounds give \"also known as […]\" and \"Grus is the […]'\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus first described it formally, in 1758, as Ardea grus. An 1873 book heads its account Grus cinerea and cites Linnaeus’s name under that.",
+   "key_sha256": "61482415661c5dc0a912f34a16ad164cf70d208a396c54c9166b0df54b5a4cbd",
+   "note": "Linnaeus described it \"in 1758 ... under the binomial […]\". Gould's 1873 book is headed \"GRUS CINEREA\" and cites \"Ardea grus, Linn. Faun. Suec.\" under it.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. All three words are Wikipedia’s.",
+   "key_sha256": "670548441c43fb5e016fda5871c1cff8a211052ed0f3b0f76820f9fa67922f7e",
+   "note": "The beetle picture is judged a \"stand-in\" for \"insects\". \"seeds\", \"acorns\" and \"insects\" each stand in the quoted Wikipedia sentences.",
+   "rests_on": [
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s3",
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “probably in most other countries in a northerly direction to the verge and even within the limits of the Arctic circle”, and the map does not draw it: a guess of the book’s (“probably”) that names no land, with a direction and a limit.",
+   "key_sha256": "558277a37585c7aee69c17b6c58137ef8d2166b55f9c0776d14673ea52f507a3",
+   "note": "The book's words \"probably in most other countries in a northerly direction to the verge and even within the limits of the Arctic circle\" are hedged with \"probably\". They name no land, only a direction and a limit.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it nested in Britain; but this is no longer the case, and we now only hear of an example having been captured in our islands at uncertain intervals”, and the map does not draw it: the book says the bird nests there no longer and is only caught there now and then: a straggler.",
+   "key_sha256": "4b984d48a39b4275fedb3ba1edc0b69b0f159f92d2e1ee730258d6a8f43040f9",
+   "note": "The book says \"it nested in Britain; but this is no longer the case\" and that a bird is only \"captured in our islands at uncertain intervals\". That is a straggler, so not drawing it is right.",
+   "rests_on": [
+    "range10"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Crane in Ireland, states that although it formerly bred there, its visits are now as uncertain as in Britain”, and the map does not draw it: the book says the bird bred there once and now only visits at uncertain times: a straggler.",
+   "key_sha256": "5a9891b52b2fdbfd0c61779c773bcdb51c8b25353ba119201deb2f74860e5e0a",
+   "note": "The book says \"although it formerly bred there, its visits are now as uncertain as in Britain\". The line's \"bred there once and now only visits at uncertain times\" matches this.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Africa”, and the map does not draw it: the book’s fuller name for the place, in another passage, is North Africa; the continent is not filled whole for the shorter word.",
+   "key_sha256": "c6231ad4316db12f7595ce2cf24eaea2e24aaa6ff4884bc054e19091d32d29f8",
+   "note": "The winter sentence names only \"Africa\", and the other passage of the same book says \"throughout North Africa\". The line rightly calls North Africa the book's fuller name and does not fill the whole continent.",
+   "rests_on": [
+    "range7",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1873 or, where marked “Wikipedia”, from the article. For the book Spain is “Breeds” and North Africa, India and China are “Lives”; the lines below know Spain, the north of Africa, the north of the Indian subcontinent and eastern China as winter lands. The United Kingdom is filled whole for a sentence that names the Norfolk Broads and the Somerset Levels. Of Europe, only the lands in the legend are filled.",
+   "key_sha256": "23e800293012a23b511964199e17d04a763bdfe0b7448a9266899ca33c6665e5",
+   "note": "The book gives \"it breeds in Spain\" and \"found... throughout North Africa, India, and China\", and Wikipedia's lines give the winter lands as \"Portugal, Spain and […]\" and \"eastern China\". The United Kingdom sentence names \"breeds again in […] the \"Somerset levels\", and the map lists the UK under Breeds.",
+   "rests_on": [
+    "range3",
+    "range4",
+    "wp:Distribution/p1/s2",
+    "wp:Habitat/p1/s3",
+    "wp:Population_and_conservation/p3/s1",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s5",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s11",
+    "wp:Distribution/p2/s13",
+    "range4",
+    "wp:Population_and_conservation/p2/s11"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even so, Germany once had many more.",
+   "key_sha256": "0c9538781fbc509bf1463dcb8e2bc4c6800ede2f7c773b5cabdd4d310c20c326",
+   "note": "The ground says the 2017 figure \"is still a […]\".",
+   "rests_on": [
+    "wp:Population_and_conservation/p2/s4",
+    "wp:Population_and_conservation/p2/s4"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Lives”, for these words of the book: “throughout North Africa, India, and China”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f4d7c3cc8e11c294d4d9732b55fb43b32eef344b4fe8b7b528c66a2ab97b3e3a",
+   "note": "The book's words \"found in all suitable situations throughout North Africa\" name the area under its shorter name and say the bird is found there, which is \"Lives\". If the book means only part of the area (for example not Sudan), that is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “throughout North Africa, India, and China”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "dce0a8b8750099d30285e0aba87e5a7dd90de2ecddf8524b1913945da3fde21c",
+   "note": "The book says \"found... throughout... India\", which names the area and says the bird is found there. The India of 1873 was wider than the modern country, and no part of the modern country falls outside it.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “throughout North Africa, India, and China”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6a59308011871dba688ef885ea4614cd3ec56ebb3bbb11c6b6cf39a3cc9a611d",
+   "note": "The book says \"found... throughout... China\", and \"China\" is the shorter name of the land. The bird is said to be found there, which is \"Lives\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds in Spain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0c7aa2d69fa9a79853c20ca8f4d465b67dae82193c41eddc66d71d4c1efac9cb",
+   "note": "The book says \"In Europe, it breeds in Spain\", which names the area and says the bird nests there. That carries \"Breeds\".",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Russia”, “Finland” and “Sweden” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Russia, Finland and Sweden”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "71451803958418f05a525972e4f8eb8c97515a26321825d0b65e04766acf0008",
+   "note": "The sentence says \"By far the […]\". It names all three as breeding lands, with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Germany”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "352b9a328ae07403c48abbac3edec713072bec391c0c86ba157551252ab700f8",
+   "note": "The ground says \"in Germany, marshy […]\" by \"breeders\", so it names Germany as a place where the bird breeds, without a hedge.",
+   "rests_on": [
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” is filled and listed under “Breeds”, for these words of Wikipedia’s: “United Kingdom”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e31a76af0d1dcae9e00fc491ab09155bfff91c1bc81383b1efeed4a523ca2e68",
+   "note": "The ground says \"a small and […]\" in the United Kingdom. That is a part of the land, which fills the land whole under the page's clause.",
+   "rests_on": [
+    "wp:Population_and_conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Portugal (main part)” is filled and listed under “Winters”, for these words of Wikipedia’s: “Portugal”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c9fe85f3fa2d64d46ecd5cdfc8ffbf5e5a3d59ec29c2d6f812b1b3f14046aa24",
+   "note": "The ground says cranes that breed […]\". \"Predominantly\" speaks of how many of the birds winter there, not of whether Portugal is a wintering land, and the sentence names Portugal whole.",
+   "rests_on": [
+    "wp:Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6498922394bc55b66e7f0c2821c96e2f262440525f61a22ea8aa8773507369ae",
+   "note": "The ground says the bird is \"not currently classified […]\". That states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "804dda22b03f7cb33aaf6fd0b897875d879fec337dd3aed35977a1966cb3036a",
+   "note": "The ground speaks only of the bird reappearing as a breeder in the United Kingdom and Ireland. It states no Red List status or year.",
+   "rests_on": [
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b2d4b21fd5ae9e3ed8a0d5135f979fe89e7fd6ea8a4716165be4172fc95f7f55",
+   "note": "The ground speaks of range trends (\"overall the European […]\"). It states no Red List status.",
+   "rests_on": [
+    "wp:Population_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d07cb250b0f5dab61225753fad5706bd6decb15126fa7495e64e22eddc58f464",
+   "note": "The ground speaks of the bird being extirpated from Italy and Hungary. It states no Red List status.",
+   "rests_on": [
+    "wp:Population_and_conservation/p2/s13"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "62c5babb74a946af617169a74a24d0b617dba2ed8621661d9cc563c7920f78c7",
+   "note": "The ground speaks of the bird being extirpated from the United Kingdom and of a reintroduction there. It states no Red List status.",
+   "rests_on": [
+    "wp:Population_and_conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The travelling flocks",
+   "key_sha256": "d873e73c75ff490c331e7aff406132d5104ce2f89f0ae9855684d4d474a55a66",
+   "note": "What stands under the title speaks of migration (\"a bird of passage\", \"Migrating flocks\") and of flocks on the move (\"the moving flocks\"). The title claims nothing more.",
+   "rests_on": [
+    "range6",
+    "habits1",
+    "wp:Distribution/p2/s1",
+    "wp:Sociality/p1/s2",
+    "wp:Sociality/p1/s6",
+    "wp:Distribution/p2/s14",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "4206bd81e7e0f7962b91d3b49cea1b580a03a84ad2f54f9bc7d11bc44af565f2",
+   "note": "The figure stands for \"100–130 cm […]\", which is the bird's length and not its wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "bcdd3cb9df2abd0bdd42afef83560d905acdf78f6c9da5e40afd0cec0e07da9c",
+   "note": "The row stands over 180–240 cm, which the sentence calls the 'wingspan'. 'Its wings, spread' names that span and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "7c183c37a2ad4e89d2a1677e7230dec183ecb1728fcf8269aefade24a9826433",
+   "note": "The title stands over the length ('100–130 cm long'), the wingspan, the body weight […]') and the plumage ('slate-grey overall', 'bare red crown', 'white streak'). All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The words introduce what the card prints, 'nest: ground', and claim nothing beyond it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "012bbd516fc718dd65b080d9b367dbb3f4d2c5840eb57b9ebde9f06b3995996a",
+   "note": "The title stands over the dancing display, the 'loud trumpeting call […]', and the attacks on mammals 'at the nest' and on eagles. All of these are behaviour or voice, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p4/s3",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2",
+    "wp:Interspecies_interactions/p1/s3",
+    "wp:Interspecies_interactions/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "About 500,000 common cranes were estimated in the world in 2025. At the edges of its range the bird has often grown rare or even vanished, but Europe’s numbers are rising overall.",
+   "key_sha256": "6563286afd8027341aff56e9d6f31fc69650c2a2cd61183a90ff22c0347b9c95",
+   "note": "The grounds say \"In 2025, the […],\" and the line keeps both the year and the hedges \"estimated\" and \"about\". It also keeps \"often\" in \"often become rare […]\" carries \"Europe's numbers are rising overall\"; leaving out the several countries is no fault.",
+   "rests_on": [
+    "wp:Population_and_conservation/p1/s1",
+    "wp:Population_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "650",
+   "verdict": "true",
+   "line": "In Spain cranes had not bred since 1954. Then, in 2017, a pair bred there after it had been cared for and set free.",
+   "key_sha256": "ccc2ef7de3d5d2b123c0dd9257c6ea797a81261defa09b889f924f801a1c4855",
+   "note": "The grounds say \"the last breeding […]\" and \"In 2017, a […]\". \"Cared for and set free\" is a plain rendering of rehabilitated and released.",
+   "rests_on": [
+    "wp:Population_and_conservation/p2/s11",
+    "wp:Population_and_conservation/p2/s12"
+   ]
+  },
+  {
+   "bird": "Grus grus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "650",
+   "verdict": "true",
+   "line": "The fills are from a book of 1873 or, where marked “Wikipedia”, from the article. For the book Spain is “Breeds” and North Africa, India and China are “Lives”; the lines below know Spain, the north of Africa, the north of the Indian subcontinent and eastern China as winter lands. The United Kingdom is filled whole for a sentence that names the Norfolk Broads and the Somerset Levels. Of Europe, only the lands in the legend are filled.",
+   "key_sha256": "d034f7bff3388bc8f2114b4d55480e3b01fd7facc0fb05a3ab0ef543a4ec6600",
+   "note": "The map gives Spain as Breeds and Northern Africa, India and China as Lives, matching Gould 1873 (\"it breeds in Spain\"; \"found in all suitable situations throughout North Africa, India, and China\"). The lines show Spain, northern Africa, the northern half […] and eastern China as wintering lands. The UK fill rests on the sentence naming the Norfolk Broads and the Somerset levels, and the European lands filled are only those in the legend.",
+   "rests_on": [
+    "range3",
+    "range4",
+    "wp:Distribution/p1/s2",
+    "wp:Habitat/p1/s3",
+    "wp:Population_and_conservation/p3/s1",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s5",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s11",
+    "wp:Distribution/p2/s13",
+    "range4",
+    "wp:Population_and_conservation/p2/s11",
+    "wp:Population_and_conservation/p2/s12"
+   ]
+  }
+ ]
+}

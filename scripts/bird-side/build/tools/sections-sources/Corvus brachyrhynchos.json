@@ -1,0 +1,26 @@
+{
+ "bird": "Corvus brachyrhynchos",
+ "files": {
+  "sections/wikipedia/American_crow.html": {
+   "url": "https://en.wikipedia.org/wiki/American_crow",
+   "fetched": "2026-12-07T15:11:53Z",
+   "bytes": 415282,
+   "sha256": "009f953ff204fac55e1a99d3fd9d4aa56ce67516d6a1f8eefb6ac16ae8aec185",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q267735.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q267735.json",
+   "fetched": "2026-12-05T02:35:13Z",
+   "bytes": 157636,
+   "sha256": "c9e98f0a4dc642ea9e18d285548a0e7dfc64f1eddc8091ae751a7540e40cdcd9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q267735.html": {
+   "url": "https://www.wikidata.org/wiki/Q267735",
+   "fetched": "2026-12-07T15:12:04Z",
+   "bytes": 580599,
+   "sha256": "646575ad617d4505ef037df9b50b5b7fca9e874e0dc866b42b6ba960adddb31b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

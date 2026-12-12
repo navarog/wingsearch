@@ -1,0 +1,757 @@
+{
+ "bird": "Bucephala islandica",
+ "slug": "barrows-goldeneye",
+ "name": "Barrow's Goldeneye",
+ "sources": {
+  "wikipedia": "Barrow%27s_goldeneye",
+  "wikidata": "Q369767"
+ },
+ "why": [
+  "The lead is the white crescent on the male’s face: Wikipedia has it as the mark of the grown male, the 1903 book describes its shape at length, and the book’s own picture shows it. It is also what tells this duck from the common goldeneye, which both sources set beside it.",
+  "Where the sources give numbers they are shown: the lengths of male and female on one ruler beside the 1903 book’s longer male, the two weights as figures (a ruler in kilograms would draw them as slivers), the egg’s length against its width. The map is the 1903 book’s, with Iceland added for a sentence of Wikipedia’s; the book’s doubt about Europe stands in a line under it."
+ ],
+ "hero": {
+  "figure": "coues1903-2-leaf409-fig650",
+  "alt": "An old black-and-white picture of a duck’s head and neck, seen from the side and facing left. The head is dark and puffy, with a small pale eye and a short dark bill; a white patch between the bill and the eye runs up to a point, and the neck below is white.",
+  "credit": "From Coues, 1903, p. 929, in the lower part of the page. The caption names L. A. Fuertes."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The white crescent",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A white crescent marks the front of a grown male’s face. His head is dark and shines purplish.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book describes the mark as a large white spot before the eye, wedge-shaped, triangular or crescentic, running up in a point. The gloss of the head it calls chiefly purple and violet, “pansy-purple”.",
+      "on": [
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Grown birds look much like the common goldeneye. But the male of that duck has round white patches on his face instead, shines greenish, has a bigger bill, and shows not so much black on his back.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "A 1903 book finds the male in full plumage well marked off from the duck before it in the book, but the female and the young male not easily told from it.",
+      "on": [
+       "diff1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s length, on average",
+        "stat": {
+         "id": "len-m",
+         "fig": "49",
+         "unit": "cm",
+         "as": "49 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A female’s length",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "fig": "43",
+         "unit": "cm",
+         "as": "typically 43 cm",
+         "q": "usually",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A male’s length in a 1903 book",
+        "stat": {
+         "id": "len-book",
+         "number": "lenm"
+        }
+       }
+      ],
+      "note": "The book’s span for a male lies above the average that Wikipedia gives for one."
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "70–73",
+        "unit": "cm",
+        "as": "70–73 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book, of a male:",
+        "stat": {
+         "id": "span-book",
+         "number": "extm"
+        }
+       }
+      },
+      {
+       "kicker": "A male’s weight, on average",
+       "stat": {
+        "id": "wt-m",
+        "fig": "0.97",
+        "unit": "kg",
+        "as": "0.97 kg",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "A female’s weight, typically",
+       "stat": {
+        "id": "wt-f",
+        "fig": "0.59",
+        "unit": "kg",
+        "as": "0.59 kg",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown female has a bill that is mostly yellow. On a female common goldeneye only the tip of the bill is yellow, and her head is less round.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book notes that a dark bar more or less divides the white area on the wing.",
+      "on": [
+       "look1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its breeding places are lakes and ponds among woods. It tends not to live in the same places as the common goldeneye, which is far more numerous.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Behavior/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Most spend the winter on sheltered waters along the coast, or on open waters inland.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Like many other sea ducks, it relies on estuaries by the coast where towns have grown up. They are important places on its migration, and excellent places to stop or to spend the winter.",
+      "on": [
+       "wp:Behavior/p1/s2",
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "This duck is a diver: it looks for its food under water. It eats insects that live in water, crustaceans and the plants of ponds.",
+      "on": [
+       "wp:Behavior/p2/s1",
+       "wp:Behavior/p2/s2"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behavior/p2/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behavior/p2/s2",
+        "from": "crustaceans"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Mussels and gastropods (snails and their relatives) make up a large part of its food. Its main staples are two crustaceans of the sea, which scientists call Calliopius laeviusculus and Gammarus oceanicus.",
+      "on": [
+       "wp:Behavior/p2/s4",
+       "wp:Behavior/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "6–12",
+        "unit": "eggs",
+        "as": "6–12 eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "An egg’s length",
+        "stat": {
+         "id": "egg-l",
+         "fig": "5.7–7",
+         "unit": "cm",
+         "as": "5.7–7 cm",
+         "on": [
+          "wp:Breeding/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "An egg’s width",
+        "other": true,
+        "stat": {
+         "id": "egg-w",
+         "fig": "3.96–4.72",
+         "unit": "cm",
+         "as": "3.96–4.72 cm",
+         "on": [
+          "wp:Breeding/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It counts as a bird of the trees, because it does a good deal of its nesting in holes in full-grown trees. It also uses burrows and sheltered spots on the ground for its nest.",
+      "on": [
+       "wp:Behavior/p3/s1",
+       "wp:Behavior/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Year after year a female comes back to breed in the same place, and she tends to pick the same nest site again.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female picks the hole where the eggs will lie, and she alone looks after the nest.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book, which finds females and young males hard to tell from the duck before it in the book, calls the nest and the eggs “indistinguishable”.",
+      "on": [
+       "diff1",
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It is a rather quiet bird. As a rule it calls only when it is courting and in the breeding season. Its calls can include squeaks, grunts and croaks, all low in volume.",
+      "on": [
+       "wp:Vocalizations/p1/s1",
+       "wp:Vocalizations/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It tends to defend its ground against other birds that come into it, and the drakes most of all. It may come to a fight.",
+      "on": [
+       "wp:Behavior/p3/s4",
+       "wp:Behavior/p3/s5",
+       "wp:Behavior/p3/s6"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A drake often puts on a display along the edges of his territory, on land and on water alike. Such a show lasts about 6 minutes on average, and it often prompts other males to start a show of their own.",
+      "on": [
+       "wp:Behavior/p3/s7",
+       "wp:Behavior/p3/s8",
+       "wp:Behavior/p3/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pair1",
+      "say": "The male stays with his mate all winter and guards their territory in the breeding season. Then he goes off to moult. A pair often holds together even so, though the two are apart for long stretches of the summer, and they meet again where they spend the winter.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Days it cannot fly while it moults",
+       "stat": {
+        "id": "moult",
+        "fig": "20–40",
+        "unit": "days",
+        "as": "20–40 days",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ]
+       },
+       "whose": "When breeding is over, the birds travel to particular places to moult: they lose their feathers and grow new ones."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "CAN",
+       "su-USB"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "North America, northerly",
+       "to": "North America, northerly"
+      },
+      "why": {
+       "id": "map1w",
+       "say": "“North America, northerly” names the north of a continent and no one land. A ruling of 7 Dec 2026 for this page’s maps fills Canada and the United States (main part) for words such as “Temperate N. Am.”; the page takes these words as of that kind and fills both, each whole, as far as the book has the bird there: this book has it in winter south to places in the United States. That is more land than the book means",
+       "on": [
+        "range2"
+       ]
+      }
+     },
+     {
+      "area": "GRL",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "Greenland",
+       "to": "Greenland"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "in winter S. to New York",
+       "to": "N. to high latitudes"
+      },
+      "why": "limits (“S. to”, “from … N. to”), told by states, a bay, a gulf and mountains: they say how far south the book has the bird in winter and where its breeding lands begin, and none is filled by itself"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "rare or only casual in Europe",
+       "to": "rare or only casual in Europe"
+      },
+      "why": "the book has the bird in Europe as rare or only casual, a visitor that may be no more than a straggler, and a straggler’s place is not filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Canada and the United States (main part) are filled whole for the book’s “North America, northerly”, and Greenland whole for the book’s one word. That is more land than the book means: it has the bird in the continent’s north, and in winter south to a row of places in the United States. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "range2",
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "ISL",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Iceland"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Canada, the United States (main part) and Greenland are filled from a book of 1903, each whole. Iceland is marked “Breeds” for a sentence of Wikipedia’s; the book names Iceland too, but calls the bird rare or only casual even there. Europe apart from Iceland is not filled: the book calls the bird rare or only casual in Europe, and in the lines below the only records from there that are accepted as wild are three vagrants in Scotland. The north-west of North America and the east of Canada, where the first line below has the bird breed, are not marked “Breeds”. Alaska is not filled: no source of this page names it for the bird.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "nd2",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds mainly in the north-west of North America. There are scattered breeding places in the east of Canada and in Iceland as well.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Lake Mývatn in northern Iceland is one place where it is common.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is a migratory bird. In western Europe and in the south of North America it is a vagrant, and an extremely rare one.",
+      "on": [
+       "wp:Behavior/p1/s1",
+       "wp:Behavior/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Three vagrants are on record from Scotland. No other records from Europe outside Iceland are accepted as wild birds.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book says the bird belongs to North America, and is rare or only casual in Europe, even in Iceland.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The oil spill of 1989 that is known as the Exxon Valdez spill hit this duck hard. It did great harm to the areas where the birds winter, and their numbers there went down after the spill.",
+      "on": [
+       "wp:1989_Exxon_Valdez_oil_spill/p1/s1",
+       "wp:1989_Exxon_Valdez_oil_spill/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The ducks met the oil mainly in the mussel beds of the shallow water along the coast.",
+      "on": [
+       "wp:1989_Exxon_Valdez_oil_spill/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "When it flies, its wings beat so fast that they make a low whistling sound.",
+      "on": [
+       "wp:Vocalizations/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In Iceland its name is húsönd, which means “house-duck”.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A 1903 book tells of Brisson, to its writer “the greatest ornithologist of the last century”: he described this duck unmistakably from one specimen, yet thought it was the common golden-eye.",
+      "on": [
+       "name1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The bird is named in honour of Sir John Barrow.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book says it was Dr. Richardson who dedicated “the handsome bird” to Sir John Barrow, “of Arctic fame”, in 1831.",
+      "on": [
+       "name2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The second half of its scientific name, islandica, means Iceland. Johann Friedrich Gmelin, a German naturalist, formally described the bird in 1789 and named it Anas islandica.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its genus today is Bucephala, which it shares with the bufflehead and the common goldeneye. Spencer Baird, an American naturalist, set the genus up in 1858.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Bucephala comes from an Ancient Greek word for “bullheaded”. It points to the bulb-like shape of the bufflehead’s head.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A 1903 book sets the bird under the short name “C. islan'dica”, explains the name as “Of Island or Iceland”, and calls it Barrow’s Golden-eye and Rocky Mountain Garrot.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book says this duck averages larger than the one before it in the book.",
+   "on": [
+    "size1"
+   ],
+   "why": "the lengths of the two birds are not side by side on this page; the book’s own length of a male is on the ruler"
+  },
+  {
+   "say": "A 1903 book has it breed from the Gulf of St. Lawrence, the mountains of Oregon and, in the Rocky Mountains, from Colorado, north to high latitudes.",
+   "on": [
+    "range2"
+   ],
+   "why": "a row of limits; Range has three lines with their small lines already, and “About this map” shows the words"
+  },
+  {
+   "say": "A 1903 book names Swainson’s plate 70 of 1831 as the best picture of the bird.",
+   "on": [
+    "name2"
+   ],
+   "why": "about a book’s plate, not about the bird"
+  },
+  {
+   "say": "The places where it moults are often wetlands that stand a drought better and have plenty of food, with less trouble from people and predators.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "the page ran long; the moult has its figure under Behaviour"
+  },
+  {
+   "say": "The species has no subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "The Greek word behind Bucephala is built from the words for “bull” and “head”.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "the small line under the genus says what the name means"
+  },
+  {
+   "say": "The article’s opening has it as a sea duck, middling in size.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the figures of Size say how big it is"
+  },
+  {
+   "say": "A 1903 book has it go south in winter to New York, Virginia, Illinois, Utah and San Francisco Bay.",
+   "on": [
+    "range2"
+   ],
+   "why": "a row of limits; the page ran over 60 statements, and “About this map” shows the words"
+  },
+  {
+   "say": "The book’s proof that Brisson had this duck before him: his note that the white spot before the eye runs up in a point on the forehead.",
+   "on": [
+    "name1"
+   ],
+   "why": "the page ran over 60 statements; the fun fact tells the story without it"
+  },
+  {
+   "say": "Gmelin went by a short description of 1776 by Otto Friedrich Müller, a Danish naturalist, of a bird named “Hravn Oend”.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the page ran over 60 statements; Its names keeps the names a child may meet"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives an average of 49 cm for a male and typically 43 cm for a female; the 1903 book gives 20.00–22.50 inches for a male, which is 50.8–57.1 cm and lies above Wikipedia’s average. All three stand on one ruler, and the line under it says that the book’s span lies higher.",
+  "The spread wings: Wikipedia has 70–73 cm; the 1903 book has 30.00 inches or more for a male, which is 76.2 cm or more and lies above it. Both are shown. The card prints 71. Wikidata’s 75.5 cm rests on a work this site links and never copies, and is not shown.",
+  "The weight: Wikipedia’s averages (0.97 kg for a male, 0.59 kg for a female) stand as two figures; the word “typically” in its sentence stands before the female’s length and is read as said of her weight too. Wikidata has 1.09 kg for a male and 730 gram for a female, as adult weights from a paper on body sizes: both are higher, and neither is shown. Its 70 gram is marked as a birth weight.",
+  "The clutch: Wikipedia has 6–12 eggs. Wikidata’s “litter size” is 9.4, a number with a fraction, and is not shown. The 1903 book gives no number.",
+  "The egg’s size: the article’s figure in inches for the length is written “2.–2.8 in”, with a figure missing; the page shows only the centimetres.",
+  "The book’s other measures (wing 9.00–10.00, tarsus 1.60) are written without a unit in the packet and are not shown.",
+  "The food: one sentence of the article names two crustaceans of the sea as the main staples, another says that mussels and gastropods are a large part of the food. The page says both and does not weigh them. “Snails and their relatives” is this page’s own gloss of “gastropods”; a second reader passed it. The shrimp under “crustaceans” is a pair of picture and word that no reader of pictures has held yet; the line under the pictures names only the beetle as a stand-in until then.",
+  "“The duck before it in the book”: the 1903 book compares this bird with “the foregoing” and “the last”. No passage in hand names that bird in so many words, so the page does not name it either, though the book’s later sentence on Brisson speaks of the common Golden-eye.",
+  "The nest and eggs: the book says only that they are “indistinguishable”, in the sentence after its comparison with the bird before. The page reads it as said of the two birds.",
+  "The display: the article gives its length as about 6 minutes on average. The generator has no unit for minutes, so the figure stands in a line.",
+  "The map, North America: the book’s range line says “North America, northerly”, a part of the continent named by the continent. It was taken as words of the kind of “Temperate N. Am.” and “Arctic America”, which the rulings of 7 Dec 2026 draw as Canada and the United States (main part), each whole, as far as the book has the bird there; the book has it winter south to New York and San Francisco Bay and breed from Oregon and Colorado north. The book’s other sentence, that the bird belongs to North America, was not taken as a fill of the whole continent: it sets the bird against Europe, and the range line itself says “northerly”.",
+  "The map, Greenland: filled as “Lives” for the book’s one word. The article does not name Greenland; it lies between Canada and Iceland, which the article names, so it was taken as a neighbour of named lands and filled as the rule of names says.",
+  "The map, Iceland: the book’s range line lists Iceland, but its text calls the bird rare or only casual in Europe, even in Iceland. The article has the bird breed at scattered places in Iceland and calls it common at one lake in the north. Iceland is filled as “Breeds” for the article’s sentence (clause “part”: scattered places), not for the book; the line under the map says that the book names it too and what the book says.",
+  "The map, Europe: the book’s range line lists Europe, and its text says rare or only casual there. The ruled row for a land that a book calls rare (filled) and the guide’s rule for a straggler (not filled) meet here; the book’s own “or only casual”, and the article’s extremely rare vagrants in western Europe, decided for not filling. The book’s words stand in “About this map” and in the line under the map.",
+  "The map, lands left out: Scotland (three records of vagrants: a hedge), Alaska (no source in hand names it, though the bird’s main breeding range is given as the north-west of North America), the south of North America beyond the United States (stray birds only). The east of Canada, named by the article as a breeding place, is not marked apart: on the map Canada keeps the book’s “Lives”, and marking the east alone as “Breeds” would show the smaller breeding place and not the main one.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article names no Red List status.",
+  "The lead: the white crescent is taken as what the bird is known for; the name’s story, Sir John Barrow and Iceland, stands under Its names.",
+  "The picture: Fig. 650 of the book, the head of a male. The leaf holds a second figure, Fig. 649, which belongs to another bird’s account and is not used. The packet has no passage for the figure’s caption, so the page shows none."
+ ],
+ "status_read": []
+}

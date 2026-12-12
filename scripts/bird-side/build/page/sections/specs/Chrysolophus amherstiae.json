@@ -1,0 +1,632 @@
+{
+ "bird": "Chrysolophus amherstiae",
+ "slug": "chinese-copper-pheasant",
+ "name": "Chinese Copper Pheasant",
+ "sources": {
+  "wikipedia": "Lady_Amherst%27s_pheasant",
+  "wikidata": "Q385750"
+ },
+ "why": [
+  "The article’s description opens with the male: his cape, his red crest and a tail that makes up most of his length. So the lead is the male’s look, with his length, his tail and Wikidata’s wingspan on one ruler, and the old book’s own words for the cape beside the article’s; the packet names no figure of the book, so the page has no picture.",
+  "The article is short (26 sentences) and half of it tells of the birds that people brought to England, so Range and Conservation are mostly that story, told as England’s. The book of 1850–83 counts six specimens, all males, as probably all yet collected: it gives the page what was then believed of the bird’s home (the map’s two fills in China), how little was known when the first two were brought home, and its writer’s wishes. No source in hand says anything of nest or eggs, so there is no Nesting part."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A cape, a red crest and a long tail",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Nobody could take the grown male for any other bird. He wears a cape of white and black at the nape, and a red crest.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "In display the cape can be lifted.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male’s length",
+        "stat": {
+         "id": "len",
+         "fig": "100–120",
+         "unit": "cm",
+         "as": "100–120 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Of that, his tail",
+        "stat": {
+         "id": "tail",
+         "fig": "80",
+         "unit": "cm",
+         "as": "80 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Wingspan, as Wikidata has it",
+        "other": true,
+        "stat": {
+         "id": "span",
+         "wd": "P2050"
+        }
+       }
+      ],
+      "note": "The tail makes up most of a grown male’s length."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Black bars cross his long, greyish-white tail, and red streaks mark its base.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A book of 1850–83 speaks of a “pendent tippet”, a hanging cape: white, each feather tipped with a narrow, crescent-shaped band of dark green.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "How it looks",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "The grown male is white below, on belly and chest, and dark green on the back. His throat is scaled with green, his wings are brown and blue, and his rump is yellow.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eye1",
+      "say": "Its eye is yellow, and the bare skin round the eye is blue-green.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eye1b",
+      "say": "A book of 1850–83 describes the irides as white, and the naked skin round the eyes as “light verditer-blue”.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fem1",
+      "say": "The hen is far plainer: mottled brown all over, and duller. She looks like a hen common pheasant (P. colchicus), only with finer bars.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its natural home is forest that is dense and dark, with thick undergrowth.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Showy as the male is, these birds are very hard to see there.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "So not much is known about what they do in the wild.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet_and_behaviour/p1/s1",
+        "from": "grain"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It finds its food on the ground: leaves, grain and invertebrates.",
+      "on": [
+       "wp:Diet_and_behaviour/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is able to fly, yet it would rather run.",
+      "on": [
+       "wp:Diet_and_behaviour/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Startled, it can burst upward suddenly, very fast, with a wing sound all its own.",
+      "on": [
+       "wp:Diet_and_behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "When night comes, it roosts up in trees.",
+      "on": [
+       "wp:Diet_and_behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "At breeding time the male calls: a metallic sound.",
+      "on": [
+       "wp:Diet_and_behaviour/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "CN-YN",
+       "CN-XZ"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "believed that the bird is an inhabitant of the Chinese province of Yunnan",
+       "to": "the adjoining region of Tibet"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "brought into the Napaulese territory, from some distant country to the eastwards",
+       "to": "brought into the Napaulese territory, from some distant country to the eastwards"
+      },
+      "why": "two specimens were carried there from a land farther east; the book does not give Nepal as a home of the bird"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habits1",
+       "from": "the part of the celestial empire in which it dwells",
+       "to": "the part of the celestial empire in which it dwells",
+       "also": [
+        "range3"
+       ]
+      },
+      "why": "an old name for China, given here without the part that is meant; another passage of the book names the parts, Yunnan and Tibet, and the map fills those and not China whole"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MMR",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "far northern Myanmar"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Yunnan, Tibet (Xizang on the map) and Myanmar are each filled whole; the sentence names only Myanmar’s far north. Nepal and “the celestial empire”, which the book also names, are not drawn.",
+    "on": [
+     "range3",
+     "range1",
+     "habits1",
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Yunnan and Tibet are filled whole from a book of 1850–83, which gives the province and “the adjoining region of Tibet” as what was then believed; Myanmar, whole, for a sentence of Wikipedia’s that names only its far north. China is not filled outside the book’s two lands, though the first line below gives the bird its south-west. England, where the brought-in birds are believed gone since 2015, and the rest of the United Kingdom are not filled. Nepal, into which the book says two specimens were brought, is not drawn.",
+    "of": [
+     "map1",
+     "mapw1",
+     "nd1",
+     "nd2",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its native home is the south-west of China and the far north of Myanmar. People have brought it to other places as well.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In England a population of birds gone wild once kept itself going; its stronghold was the west of Bedfordshire.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Britain’s brought-in birds are thought to be gone, locally, since 2015. Occasional later sightings, all over the UK, are probably escapees from private collections.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A book of 1850–83 says that when Lady Amherst brought two examples home, nothing certain was known of the country they came from.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In England the bird declined. One reason given: Eurasian goshawks preyed on it. When the pheasants were brought in, the goshawk was largely missing from the island.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Another: Reeves’s muntjac, brought in by people as well, browsed the understorey of the woods away.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "A third: lost habitat. More hardwood forest was felled and replaced with commercial softwoods that have no understorey, and people used other woods more for recreation.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A book of 1850–83 counts six specimens, every one a male, and says they are probably all that had yet been collected.",
+      "on": [
+       "name6"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Its writer wrote that it would give him great pleasure to see a female.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The same writer had no doubt it could be kept in aviaries as easily as its near ally, the Golden Pheasant. His ardent wish, he wrote, was to see it so before he left this world.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Among the golden pheasant populations of today, most have this bird somewhere in their ancestry, a trace at the least.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "In England it was recorded breeding a great deal with golden pheasants, brought there too and more numerous, and less with common pheasants.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Wikipedia’s article calls this bird Lady Amherst’s pheasant. Chinese copper pheasant, it says, is a name sometimes used for it too.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The name Lady Amherst’s pheasant and the word amherstiae both honour Sarah Amherst. It was her doing that the first specimen went to London, in 1828.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A book of 1850–83 heads its account with the scientific name Thaumalea amherstiæ and the English name Lady Amherst’s Pheasant.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Chrysolophus, the name of its genus, means “with golden crest”. The word is Ancient Greek.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "A close relative, and slightly smaller, is C. pictus, the golden pheasant.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s5",
+   "why": "the same status as Wikidata’s, and no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Sarah Amherst, Countess Amherst, was the first to bring the bird in as an ornament, on her estates close to Woburn Abbey; there it was shot as game too, and interbred.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "Range has its four tiles; the line on England’s wild population and its end is the weightier half of the story"
+  },
+  {
+   "say": "A book of 1850–83 says its figure of the bird is about two-thirds of the natural size, and that the plate shows two ferns and a butterfly, Papilio Paris, with it.",
+   "on": [
+    "size2"
+   ],
+   "why": "the page shows no picture (the packet names no figure), so a line about the plate would speak of something the reader cannot see"
+  },
+  {
+   "say": "The book of 1850–83 gives light blue legs, a crimson crest and a rump whose exposed part is bright saffron-yellow.",
+   "on": [
+    "size1"
+   ],
+   "why": "the article’s colours stand on the face; the book’s are shown where they add something or differ (the cape, the tail, the eye)"
+  },
+  {
+   "say": "The book says one of Lady Amherst’s two specimens was, as its writer believed, still with her family.",
+   "on": [
+    "name5"
+   ],
+   "why": "left out for length; where a specimen was kept is not worth a child’s while"
+  },
+  {
+   "say": "The book tells of two more specimens, which Mr. Hodgson obtained in Nepal: they had been brought into that territory from some distant country to the east. They are now in the British Museum, and two more have, its writer believes, been sent to Paris.",
+   "on": [
+    "range1"
+   ],
+   "why": "left out for length: the first build had 1176 words on the face. The line under the map still says that Nepal is not drawn"
+  },
+  {
+   "say": "A book of 1850–83 describes the two broad middle tail feathers as olive-grey, crossed with curved bars of green about three-quarters of an inch apart.",
+   "on": [
+    "size1"
+   ],
+   "why": "left out for length; the lead keeps the book’s words for the cape"
+  },
+  {
+   "say": "She is much like a hen golden pheasant too; her head is darker, though, and her underparts are cleaner.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "left out for length; one likeness of the hen is enough for a child"
+  },
+  {
+   "say": "The writer of a book of 1850–83 wrote that every ornithologist would be truly gratified by any details as to its habits.",
+   "on": [
+    "habits1"
+   ],
+   "why": "left out for length; the first fun fact rests on the same passage"
+  },
+  {
+   "say": "A book of 1850–83 says Lady Amherst brought home two examples, and that Mr. Leadbeater’s characters of the species were taken from them.",
+   "on": [
+    "range2"
+   ],
+   "why": "the last line of Range already has the two examples brought home; left out for length"
+  },
+  {
+   "say": "Wildlife corridors were lost too, which cut the populations that were left off from each other.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s2"
+   ],
+   "why": "left out for length; a wildlife corridor would need a line of its own to explain to a child"
+  },
+  {
+   "say": "The bill has the colour of horn. The legs are blue-grey.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "left out for length; the line above it already has seven colours"
+  },
+  {
+   "say": "The book’s figure, it says, was drawn from one of Lady Amherst’s two specimens: presented by her to Mr. Leadbeater, it passed to the late Earl of Derby, who bequeathed his collection to the town of Liverpool.",
+   "on": [
+    "name5"
+   ],
+   "why": "left out for length (the page stood above 900 words on the face), and the page shows no picture: a line on what the figure was drawn from would speak of something the reader cannot see"
+  },
+  {
+   "say": "It belongs to the family Phasianidae, in the order Galliformes.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "two Latin names are not worth a child’s while; left out for length"
+  },
+  {
+   "say": "On the game card the nest is “ground”.",
+   "on": [
+    "card:nest"
+   ],
+   "why": "the card’s nest stands in the Nesting part, and this page has none: no source in hand says anything of nest or eggs"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 6.5.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a number with a fraction, by its look a mean; the item does not say so, and the rules do not let a page show it as a count"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "the number of eggs in a clutch. Wikidata has only a “litter size” of 6.5, which is no whole number and is not shown as a count.",
+   "looked": "Wikipedia, “Lady Amherst's pheasant”, the revision of 5 December 2026: no sentence, list or caption speaks of eggs. Wikidata, item Q385750, as it stood on 14 November 2026: a “litter size” of 6.5 and no other count of eggs. Gould, 1850–83, the unnumbered page of the account: no eggs in the passages held."
+  },
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Lady Amherst's pheasant”, the revision of 5 December 2026: no sentence, list or caption gives one. Wikidata, item Q385750, as it stood on 14 November 2026: no mass. Gould, 1850–83, the unnumbered page of the account: none in the passages held."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The names: the page’s name is the card’s, Chinese Copper Pheasant. The article’s own name is Lady Amherst’s pheasant, and it gives the card’s name as one sometimes used; the 1850–83 book has Lady Amherst’s Pheasant under an older scientific name, Thaumalea amherstiæ. Each is told under Its names as its source’s.",
+  "The eye: the article has a yellow eye, the 1850–83 book white irides. Both are shown, one under the other, each as its source’s. The skin round the eye is blue-green in the article and “light verditer-blue” in the book: shown the same way. The legs are blue-grey in the article and light blue in the book; neither stands on the face (both lines are under candidates).",
+  "The cape: the article’s sentence has it “white black” (so written); the page says white and black. The book has it white with dark green bands; told in the lead as the book’s.",
+  "The tail: in the article it is greyish white and barred with black; the book describes the two middle feathers as olive-grey with green bars three-quarters of an inch apart. The article’s stands in the lead; the book’s line, with its measure in inches, went under candidates for length.",
+  "The first specimens: by the article it was Sarah Amherst’s doing that a first specimen reached London, in 1828; the book speaks of two examples that Lady Amherst brought home. One specimen or two is not settled here: each line says what its source says.",
+  "The map, the book: one fill, Yunnan and Xizang (Tibet), for the book’s words that the bird is believed to be an inhabitant of both. The book gives this as a belief of its time; the guide’s rule of names for a book keeps out a limit, a direction, a place where the bird is missing or a straggler, and does not name a belief, and the article of today has the bird native to south-western China. So the fill is made, and the legend shows the book’s word “believed”. The writer was not sure of this.",
+  "The map, Tibet: “the adjoining region of Tibet” may mean Tibet as the neighbouring region or only the part of Tibet next to Yunnan. Either way the area is filled whole, as the rule of names has it (a part fills the land), and the line under the map gives the book’s words. The ruling of 7 Dec 2026 on a land’s part would also have let Tibet stay unfilled, if only a small part is meant; it is filled, as the guide says.",
+  "The map, China: the book’s “celestial empire” is an old name for China and stands with “the part … in which it dwells”; since another passage names parts the set has (Yunnan, Tibet), China is filled in those parts and not whole, and the words stand under not_drawn.",
+  "The map, south-western China: the set has a region of that name, which holds Yunnan and Xizang and three more areas. A place for the article’s words on that region would paint over the whole of the book’s fill, which the generator refuses by the rules (section 10); so no place is made for those words, the book’s fill stands, and the line under the map says that China is not filled outside the book’s two lands, though the first line of Range gives the bird its south-west. The map shows less than the page’s words there; by the rulings of 7 Dec 2026 that is no fault and stays, with its line.",
+  "The map, Myanmar: the article names only its far north, a small part of the land, and the set has no part of Myanmar. Filled whole by the clause “part”, as the guide says; the ruling of 7 Dec 2026 on a land’s part would also have let it stay unfilled. It joins Yunnan on the map, and the legend and the line under the map say “far north”.",
+  "The map, England and the United Kingdom: the article tells of a feral population in England, brought by people, cut off from the bird’s home and believed gone since 2015, and of occasional sightings in the UK that are likely escaped birds. A cut-off population and a hedge: not filled, and the line under the map says so. No “not here” is set either: no book fills these lands.",
+  "The map, Nepal: the book names it only as the territory two specimens were brought into from the east; not a home of the bird, so not drawn.",
+  "The status: Wikidata has Least Concern from the Red List’s edition of 2021. The article’s opening gives the same status without a year: named in status_read, not shown beside it.",
+  "The decline in England stands under Conservation, said as England’s: it is the article’s only word on what harms the bird, and it is told of birds that people brought there, not of the bird in its home.",
+  "Nest and eggs: no sentence, passage or referenced whole number in hand. Wikidata’s “litter size” of 6.5 is no whole number and is not shown. The card’s nest (“ground”) has no part to stand in.",
+  "The wingspan: Wikidata’s 78 cm (it cites the BTO’s BirdFacts) stands on the lead’s ruler as Wikidata’s; the article gives none, and the card prints the same number.",
+  "The lengths: the article gives the adult male’s length and how much of it is tail; no length of the hen.",
+  "Food pictures: only “grain” has a picture (the wheat, a pair read before as fitting). The build has no picture for leaves, and none read for invertebrates; both are said in the line.",
+  "Length: the first build had 53 statements and 1176 words on the face. Before the first round seven statements went under candidates and several lines were shortened (46 statements, 919 words); after the rounds one more line, on the specimen the book’s figure was drawn from, went the same way. The map’s legend, the two lines of the map and the fixed lines of the status and the ruler are a good third of the words that remain.",
+  "Readings: round 601 doubted one thing, words in the note on the clutch that said the book knows the bird only from six skins (the book says specimens, and does not say that); the words were taken out and the note read true in round 602."
+ ]
+}

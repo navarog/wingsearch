@@ -1,0 +1,26 @@
+{
+ "bird": "Chaetura pelagica",
+ "files": {
+  "sections/wikipedia/Chimney_swift.html": {
+   "url": "https://en.wikipedia.org/wiki/Chimney_swift",
+   "fetched": "2026-12-07T16:32:06Z",
+   "bytes": 412195,
+   "sha256": "b9df4cfea6657de48bb5632c232a80d90240d3945d00f254f3934a39ab0f3330",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q912863.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q912863.json",
+   "fetched": "2026-12-05T02:39:55Z",
+   "bytes": 156139,
+   "sha256": "262fd11e4f29d5798d64be67f9e687482fa6d0b09f816acc0c9f5f96bdc184b4",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q912863.html": {
+   "url": "https://www.wikidata.org/wiki/Q912863",
+   "fetched": "2026-12-07T16:32:16Z",
+   "bytes": 569813,
+   "sha256": "bd032b04a2c7a6bb2008d044a988ca53ffa6c9ff5cdde6cbaa353dbb91041147",
+   "licence": "CC0 1.0"
+  }
+ }
+}

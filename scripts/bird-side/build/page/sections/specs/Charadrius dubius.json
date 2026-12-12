@@ -1,0 +1,682 @@
+{
+ "bird": "Charadrius dubius",
+ "slug": "little-ringed-plover",
+ "name": "Little Ringed Plover",
+ "sources": {
+  "wikipedia": "Little_ringed_plover",
+  "wikidata": "Q18851"
+ },
+ "why": [
+  "The lead is the yellow ring round the eye: the article names it twice, the second time as a mark that tells the bird from the common ringed plover, and the 1873 book describes it too. The book’s account has no figure among its text, so the page has no picture and opens with its lead.",
+  "The article is short (22 sentences) and holds no figure, so the three figures are Wikidata’s (wings, clutch, days on the eggs) and the old book carries much of the page; its two weights stand in its own words and units. The map is the book’s: three lands of Europe that it names singly, India, China and Africa, each as a land where the bird is found."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The yellow eye-ring",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small plover has a black mask over its eyes. Round the eye runs a yellow ring that is easy to notice.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The clear yellow ring is one way to tell it from the common ringed plover, which is larger. The pattern of the head and the colour of the legs differ as well.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1873 book describes the ring round the eye as thick and fleshy, and of a bright straw-yellow.",
+      "on": [
+       "habits6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "span",
+        "label": "Its wings, spread"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "An adult is mostly brown above: its back and wings are grey-brown and its cap is brown. Its forehead, breast and belly are white, and one black band goes round the neck.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3",
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "It has a short dark bill and flesh-coloured legs, and every one of its toes is webbed.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "wt1",
+      "say": "An 1873 book gives the weight of one bird, a young male of that year in excellent condition, and beside it that of a female of “the Common Ring-Dotterel” shot on the same day.",
+      "on": [
+       "size2"
+      ]
+     },
+     "more": {
+      "id": "wt1q",
+      "quote": "size2",
+      "from": "was 1¼ oz. and 65 grains",
+      "to": "was 2¼ oz."
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds on open gravel near fresh water. Islands, gravel pits and the edges of rivers are places of that kind.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Habitats_and_range/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1873 book says it is often found on shingly beaches of the coast, yet is on the whole less a bird of the sea than its relative: it rather prefers the sides of inland waters.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "larvæ",
+        "to": "larvæ"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are an 1873 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mostly it feeds on worms and insects. It looks for them on muddy ground, usually by sight.",
+      "on": [
+       "wp:lead/p1/s5",
+       "wp:Habitats_and_range/p2/s2",
+       "wp:Habitats_and_range/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1873 book lists larvae, worms and the countless insects that live at the edges of the waters it visits.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wd": "P7725"
+       },
+       "whose": "Wikidata’s figure.",
+       "also": {
+        "label": "An 1873 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "its four freckled eggs",
+         "to": "its four freckled eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "wd": "P7770"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It makes its nest on stony ground where little or nothing grows.",
+      "on": [
+       "wp:Habitats_and_range/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1873 book has the eggs laid on bare shingle, or among the thin plants that grow in the places it likes.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Male and female take turns sitting on the eggs.",
+      "on": [
+       "wp:Habitats_and_range/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "An 1873 book reports what a Mr. Harting noticed beside a reservoir, where several of “the common species” stood at the same time: this bird’s note was not a double whistle like theirs. It was similar to the note of the Common Sandpiper.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "An 1873 book says it is said to be sociable, with several broods brought up in one place.",
+      "on": [
+       "nest6"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It is also said not to be shy: one may come fairly near it.",
+      "on": [
+       "nest6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "DEU",
+      "kind": "lives",
+      "word": {
+       "id": "map5",
+       "word": "range5",
+       "from": "it is found in Germany",
+       "to": "it is found in Germany"
+      }
+     },
+     {
+      "area": "su-ITX",
+      "kind": "lives",
+      "word": {
+       "id": "map6",
+       "word": "range5",
+       "from": "it certainly inhabits Provence and Italy",
+       "to": "it certainly inhabits Provence and Italy"
+      }
+     },
+     {
+      "area": "MLT",
+      "kind": "lives",
+      "word": {
+       "id": "map7",
+       "word": "range5",
+       "from": "it is common in Malta and Gozo, where it arrives in March",
+       "to": "it is common in Malta and Gozo, where it arrives in March"
+      }
+     },
+     {
+      "area": [
+       "IND",
+       "CHN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "as well as in India and China, it is a regular migrant",
+       "to": "as well as in India and China, it is a regular migrant"
+      }
+     },
+     {
+      "area": "con-africa",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "habits1",
+       "from": "it is also found in Africa",
+       "to": "it is also found in Africa"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "On the continent of Europe it is numerous",
+       "to": "On the continent of Europe it is numerous",
+       "also": [
+        "range1"
+       ]
+      },
+      "why": "the book means the mainland, which it sets against the British Islands; an area for the mainland alone is not in the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "In the British Islands",
+       "to": "In the British Islands"
+      },
+      "why": "the book calls the bird seldom seen there and a merely accidental visitor: a straggler, and such a place is not filled"
+     },
+     {
+      "word": {
+       "id": "nd8",
+       "word": "range5",
+       "from": "it occasionally visits Sweden in summer",
+       "to": "it occasionally visits Sweden in summer"
+      },
+      "why": "by the book’s word an occasional visitor there, in summer, which may be no more than a straggler; a land named with such a hedge is not filled"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range5",
+       "from": "Central Europe",
+       "to": "Central Europe"
+      },
+      "why": "a part of a continent, for which the map’s set has no area"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range5",
+       "from": "Provence",
+       "to": "Provence"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range5",
+       "from": "Ornithologie de la Savoie",
+       "to": "Ornithologie de la Savoie"
+      },
+      "why": "the title of another writer’s book, and no area of the map’s set has the name Savoie"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "range5",
+       "from": "tolerably abundant in Corfu",
+       "to": "only remaining a few days"
+      },
+      "why": "an island for which the map’s set has no area, and the birds stayed there only a few days"
+     },
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habits1",
+       "from": "plentiful on the Nile",
+       "to": "plentiful on the Nile"
+      },
+      "why": "a river, not a land; it runs inside the filled Africa"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "In Europe the map fills three lands that the book names singly: Germany, Malta and Italy’s main part. Not filled are Europe as a whole, though the book calls the bird numerous on the continent of Europe; Sweden, which it visits occasionally in summer; and the British Islands, where the book calls it a merely accidental visitor. India, China and Africa are filled whole.",
+    "on": [
+     "range1",
+     "range2",
+     "range5",
+     "habits1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled from a book of 1873, as lands where the bird is found. The lines below say more than the map shows: it breeds across the Palearctic and winters in Africa (Wikipedia), and it is numerous on the continent of Europe (the book). Provence, Corfu and the other places the book names that are not drawn stand under “About this map”.",
+    "of": [
+     "map2",
+     "map3",
+     "map5",
+     "map6",
+     "map7",
+     "nd2",
+     "nd3",
+     "nd5",
+     "nd7",
+     "nd8",
+     "rng1",
+     "rng2",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is a bird of the Old World. It breeds across the Palearctic, north-western Africa included.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Habitats_and_range/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2",
+      "say": "It is a migrant, and Africa is where it spends the winter.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Habitats_and_range/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1873 book says that in the British Islands the bird is seldom seen: a merely accidental visitor on its migrations, nearly every time in spring or autumn.",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "On the continent of Europe, it says, the bird is numerous. It names India, China and Africa as well, and says the bird breeds in all the countries it has named, except Britain.",
+      "on": [
+       "range2",
+       "habits1",
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "AEWA, an agreement for conserving the migratory waterbirds of Africa and Eurasia, applies to this plover.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The word dubius in its scientific name is Latin for “doubtful” or “uncertain”.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The reason: Pierre Sonnerat, a naturalist from France, had thought that the common ringed plover and this bird might be one and the same, with this one just a variant.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1873 book says this plover is said to migrate in small parties of five to ten, and always at night.",
+      "on": [
+       "nest6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1873 book points to the wing: of this bird’s primaries, the big flight feathers, only the outermost has a white shaft, while in “the larger species” they all have.",
+      "on": [
+       "habits6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Giovanni Antonio Scopoli, a naturalist from Austria, formally described the bird in 1786.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Wikipedia’s article gives the scientific name as Thinornis dubius. The genus Thinornis now holds seven plovers, and this is one of them.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Thinornis joins two words of Ancient Greek, one for “beach” or “sand” and one for “bird”.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1873 book heads its account with the scientific name Ægialitis minor and the English name Little Ringed Plover. In its text it also calls the bird the Little Ring-Dotterel and the Little Ring-Plover.",
+      "on": [
+       "H:s",
+       "nest1",
+       "nest6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1873 book describes the bill as black, tinged with fleshy yellow at the base of its lower half, and the eyes as black, full and round.",
+   "on": [
+    "habits6"
+   ],
+   "why": "read true by a second reader, then cut for length: the page had passed 1,000 words on its face, and the article’s line already gives the bill"
+  },
+  {
+   "say": "Three subspecies of the bird are recognised.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "needs “subspecies” explained, and the article’s list of the three is no sentence that can be cited"
+  },
+  {
+   "say": "Johann Friedrich Gmelin set up the genus Thinornis; the year was 1789.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "a second name and year; Its names keeps to the bird’s own describer and to what the names mean"
+  },
+  {
+   "say": "An 1873 book: the outer tail-feathers of one bird had a dusky spot on their inner webs, where “the ordinary species” generally has them wholly white.",
+   "on": [
+    "habits6"
+   ],
+   "why": "a detail of one specimen; the white shaft among the fun facts is the plainer mark"
+  },
+  {
+   "say": "An 1873 book: Lord Lilford found it fairly abundant in Corfu in April and May, but staying only a few days.",
+   "on": [
+    "range5"
+   ],
+   "why": "a record of birds passing through; the map has no area for Corfu, and “About this map” names it"
+  },
+  {
+   "say": "An 1873 book passes on what others reported: Nilsson, that it visits Sweden occasionally in summer; Temminck, that it is found in Germany; a Mr. Wright, that it is common in Malta and arrives there in March.",
+   "on": [
+    "range5"
+   ],
+   "why": "a first wording left out who reported what, and a second reader doubted it; the map’s legend now shows these lands in the book’s own words, so the line was dropped"
+  },
+  {
+   "say": "An 1873 book says no one should be surprised to find it in Africa, given the vast powers of flight that all plovers have.",
+   "on": [
+    "habits1"
+   ],
+   "why": "said of all plovers, not of this species"
+  },
+  {
+   "say": "An 1873 book says the bird is plentiful on the Nile and in the provinces of Algeria and Constantine.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the map fills Africa whole for the book’s words before these; the Nile is a river and stands under “About this map”"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Little ringed plover”, the revision of 4 May 2026: no sentence speaks of either. Wikidata, item Q18851, as it stood on 14 November 2026: the status alone. Gould, 1873, vol. 4, the two unnumbered pages of the bird’s account: nothing on either."
+  }
+ ],
+ "doubts": [
+  "The lead: the yellow eye-ring is taken as what the bird is known for. The article names it in its opening and again as a mark against the common ringed plover; the 1873 book describes it.",
+  "The length: no source in hand gives one (the article has no figure at all, the item none, the book’s kept passages none). There is no kind of “not found” note for a length, so it is said here only.",
+  "The wingspan: Wikidata’s 45 centimetre, whose reference is a link to the British Trust for Ornithology’s BirdFacts, stands alone; the card prints 45.",
+  "The weight: the article gives none. Wikidata’s only mass is 7.7 gram, marked “birth weight”; it is not shown. The 1873 book’s weight of one young male (1¼ oz. and 65 grains) stands in the book’s own words and units beside that of a female of the larger bird (2¼ oz.), and is not converted. Because the page shows that weight, it carries no “not found” note for one.",
+  "The clutch: Wikidata’s 4 (its source is a paper on clutch sizes) stands as the figure and the 1873 book’s “four freckled eggs” under it; they agree. The article names no number of eggs.",
+  "Days on the eggs: the article gives no figure. Wikidata’s 24 days (its source: the British Trust for Ornithology) is shown and named as Wikidata’s.",
+  "Wikidata’s four statements “endemic to” name parks and reserves in India, each with a link as its reference. By the other sources the bird is not endemic to any of them, and the page shows none.",
+  "The article’s dates: it has the bird described in 1786 and says the name dubius goes back to a thought Sonnerat had “in 1876”, ninety years later. The two do not fit, so the page gives Scopoli’s year and none for Sonnerat. The article also spells the genus of the first name “Chadrius”; the page does not repeat that name.",
+  "The scientific name: the game card and this site say Charadrius dubius, the article Thinornis dubius, the 1873 book Ægialitis minor. The page’s heading keeps the card’s; Its names tells the other two, each as its source’s.",
+  "The other plover: the article names the common ringed plover. The 1873 book speaks of “the Common Ring-Dotterel”, “the common species”, “the larger species” and “its congener”; the page keeps those words as the book’s and does not say that they are the article’s bird.",
+  "The toes: the article says every toe is webbed. The page says so as the article’s; no other source in hand speaks of the feet.",
+  "The map, Europe as a whole: the book says the bird is numerous “on the continent of Europe”. A first draft filled the map’s Europe for these words, as the rule of names fills a continent that the book names and as the ruling of 7 Dec 2026 draws Europe named as a whole. The map’s Europe holds the British Islands, Iceland, the Faroe Islands, Svalbard and Jan Mayen, and the second reader of that fill doubted that “the continent” covers the islands. The fill was taken out: the continent stands among the places not drawn, and the map shows less of Europe than the page’s words say. Named in the hand-back as a case for a decision.",
+  "The map, the British Islands: the book calls the bird seldom seen there and a merely accidental visitor on migration. That is taken for a straggler, which the rule of names does not fill, and not for a land where the bird is merely rare, which the ruling of 7 Dec 2026 fills. Named in the hand-back.",
+  "The map, the lands of Europe named singly: Germany and Malta are filled whole (the set has no main part for them) and Italy as its main part, by the ruling of 7 Dec 2026 on European lands. The Germany and Italy of 1873 were not the lands of today’s map; the fills follow the names.",
+  "The map, Sweden: the book passes on that the bird visits Sweden occasionally in summer. A second draft filled Sweden as “Lives”, taking the words for a visitor of a season, which the ruling of 7 Dec 2026 fills; the second reader of that fill doubted that an occasional visitor is more than a straggler. The fill was taken out and Sweden stands among the places not drawn. Named in the hand-back as a case between a row of the ruling and the guide’s hedge.",
+  "The map, Provence, Corfu, Savoy and Central Europe: none is the name of an area of the set. Provence is a small part of France and Corfu one island of Greece, so neither land is filled for its part; each stands under “About this map”. On Corfu the birds stayed only a few days.",
+  "The map, India and China: the article names neither land; it says only that the bird belongs to the Old World and breeds across the Palearctic. Both lands lie inside the first and China mostly inside the second, so they are not taken for far lands that the old book alone names, and are filled as the guide says. A case between the two clauses of the ruling of 7 Dec 2026, named in the hand-back.",
+  "The map, Africa: the book names the continent (“it is also found in Africa”) and the article does too, as the winter home. The book’s fill stands as “Lives”; the article’s “winters” is not added as a place of its own, since it would paint over the whole of the book’s fill, and is told in the lines under the map. The Nile is a river and is not drawn; Algeria lies inside the fill. North-western Africa, where the article has the bird breeding, is no area of the map’s set.",
+  "The map, the kind: every fill is “Lives”. The book says the bird breeds “in all the countries above mentioned” except Britain, but that passage does not list the countries, so the legend does not rest “Breeds” on it; the small line under the book’s line on the British Islands tells it in words.",
+  "The status: Wikidata’s least concern is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "Length: the article yields few lines, so the page is at the lower end of the guide’s aim; nothing was added to fill it."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s2",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

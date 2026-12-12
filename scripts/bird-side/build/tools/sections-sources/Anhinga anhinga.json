@@ -1,0 +1,26 @@
+{
+ "bird": "Anhinga anhinga",
+ "files": {
+  "sections/wikipedia/Anhinga.html": {
+   "url": "https://en.wikipedia.org/wiki/Anhinga",
+   "fetched": "2026-12-07T20:02:11Z",
+   "bytes": 295618,
+   "sha256": "02fecab0a9e2720a3eb659a63ca329ab2cb0837cf7f6449655e493b36cafd23f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q469940.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q469940.json",
+   "fetched": "2026-12-05T02:35:58Z",
+   "bytes": 145734,
+   "sha256": "ed9624bf2796816e02fda1d0fd26fc94ac5e544bd93ca3f4a76a7b422849e5e4",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q469940.html": {
+   "url": "https://www.wikidata.org/wiki/Q469940",
+   "fetched": "2026-12-07T20:02:16Z",
+   "bytes": 524766,
+   "sha256": "4439011755531bfeb6fc57980fcb1d6d6f5ca959fd9d0f3ec69f14c4c329628c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

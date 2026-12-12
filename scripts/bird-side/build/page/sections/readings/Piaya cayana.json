@@ -1,0 +1,1003 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Piaya cayana",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This large, lively cuckoo runs along branches and jumps from one branch to the next, as a squirrel does. Its English name comes from that habit.",
+   "key_sha256": "41a839bf47a975ff17ddbef5b26381297891fc6e714a3ba6bb4a8ad8fd61efc6",
+   "note": "The grounds say \"large and active […]\" and that the name \"derives from […]\"; the line says no more.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says that in Colombia it is said to be called “Pajaro ardilla”, squirrel-bird, for its chestnut colour.",
+   "key_sha256": "c4e51483b715855663e705964ff729d344210e470e45585668399bd855f71a15",
+   "note": "Sclater and Hudson, Argentine Ornithology vol. 2, 1888–89, says \"In Colombia this Cuckoo is said to be called Pajaro ardilla (Squirrel-bird), from its chestnut tint\"; the line keeps the hedge \"is said to be\" and the right kind of source and year.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It normally flies only a short way, mostly gliding, with a flap of the wings now and then.",
+   "key_sha256": "8883e758890de73555353cd3bcf32ebe4f2bfff522837e35f5ba4413716c7492",
+   "note": "The line matches \"normally flies only […]\" and keeps the hedges \"normally\" and \"mainly\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 40.5–50 cm",
+   "key_sha256": "286ad4a267abeaefd0cff0597708cae0467af5275e664bc3f6486160b7331d41",
+   "note": "The ground says \"is 40.5–50 cm ... long\"; the number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 95–120 g",
+   "key_sha256": "67e571e9c0603ee871196925746d6acd18ac38fbf88361bbccffbee1989b0be8",
+   "note": "The ground says \"weighs 95–120 g\"; the figure and its name match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is mostly chestnut on its head and upper side, and paler on the throat. It is grey on the lower breast and blackish on the belly. Its bill is yellow; the iris of its eye is red.",
+   "key_sha256": "04f690bd41bc2e687f4029bf9bb1b850a1fa6346dc29df508343be9a13d4b321",
+   "note": "The line matches \"mainly chestnut upperparts […]\" and \"bill is yellow […]\", and it keeps \"mainly\" as \"mostly\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "tail1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tail is extremely long. Its middle feathers are rufous; the outer ones are black and tipped with white.",
+   "key_sha256": "6dab1ec1977112bbaa8b69b9d51fa0fd3625aa3be2eefabf3fca3e33a14e1240",
+   "note": "The ground says \"extremely long-tailed\", \"central tail feathers […]\"; the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "tail1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 calls the tail “very long in proportion, about 11 inches”, on a bird “about 18 inches long”.",
+   "key_sha256": "6318e9344570e5469a3ca8d9d76f6814e31c8d3de0688520717b75ef6af72033",
+   "note": "The 1888–89 book says \"whole bird is about 18 inches long, and the tail very long in proportion, about 11 inches\"; the quotes are accurate and the source and year are right.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in woodland, up in the canopy and along the edges, and also in second growth, in hedges and in half-open places.",
+   "key_sha256": "6ef4b1282b2538c2846d2d1a0c5b1708a302b8d9fdbefb67aaceac0bb659dbbc",
+   "note": "The ground says \"found in woodland […]\"; the line rephrases this faithfully and leaves out only the altitude.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "alt-top",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Highest it is found: up to 2,500 m",
+   "key_sha256": "5d3b753ce7684eae10d024889ad7d3bc804fe7924ad3478f12d8aa2e7f7aa57c",
+   "note": "The ground says \"from sea level […]\", so \"up to 2,500 m\" as the highest it is found matches. Leaving out \"uncommon above 1,200 m\" is an omission, not a claim.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "alt-unc",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Uncommon above: 1,200 m",
+   "key_sha256": "65e894bd1f47dee23aeabeb7d7a3aeb4602b95ad6150a33d9e57c52391c1a3b1",
+   "note": "The ground says \"although it is […])\". The figure, the unit and the name match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food is large insects: wasps, cicadas and caterpillars, for example, even caterpillars that have stinging hairs or spines.",
+   "key_sha256": "3b42f59e09bca78598b016266983fe334a851735247bbd3b3c2826413e4a4c8b",
+   "note": "The ground says \"feeds on large […])\". The line keeps \"for example\" for \"such as\" and does not add an \"only\"; the occasional foods are left to the next line.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it also takes spiders, small amphibians, or reptiles, small lizards for example. Fruit it eats rarely.",
+   "key_sha256": "6419023e4ef4969f895a8859776f95117c36437d87a1ce8413c0692b8fc8dd05",
+   "note": "The ground says \"occasionally spiders, small […]\". \"Now and then\" keeps \"occasionally\" and \"rarely\" is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Prey that does not fly is typically taken from the leaves in one quick lunge. Wasps may be caught in flight.",
+   "key_sha256": "3cd8578ff42a76d0f31245262dd214e5c04bba322a1a8b5df172a08a892c9b75",
+   "note": "The ground says \"non-flying prey […]\". Both hedges, \"typically\" and \"may\", are kept; \"one quick lunge\" is only a plainer wording of \"a quick lunge\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 tells it another way: there the bird “seems to feed chiefly, if not altogether, on the ground”.",
+   "key_sha256": "948754ff73974e781d92dfef813ba3acb5e52115b45a3b6d0bc5c1f0d21a1019",
+   "note": "The quote matches Sclater and Hudson, Argentine Ornithology, 1888–89, word for word, and the line names it rightly as a book of 1888–89. It does differ from the article's \"taken off the foliage\", so \"another way\" is fair.",
+   "rests_on": [
+    "food1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–3 eggs",
+   "key_sha256": "459879ea1ab53a14dad92f6c51e0f5ee7eee78726ac96deed36761130bf5436a",
+   "note": "The ground says \"The female lays […]\". That gives 2–3 eggs in a clutch.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "nest-high",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high the nest sits: 1–12 m",
+   "key_sha256": "0a94c218cdf7bb758b932e2bcc3f55cc385ba196a671a734bf892471bb2ab800",
+   "note": "The ground says the nest is \"hidden in dense […]\". The span and the unit match.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: about 18 days",
+   "key_sha256": "f89a68d4c3759a584f48c05cce06349dd66205e670ab57bdc0aa5a2a5a087685",
+   "note": "The ground says \"incubated by both […]\". \"About\" keeps the hedge \"around\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the young stay in the nest: 8 days",
+   "key_sha256": "9b3ab6667c3022561711bf8bcd7a6d42a974b98acf1d3cde3dc0faa99c76442a",
+   "note": "The ground says the young \"leave the nest […]\". The figure is the time they stay in the nest, as the name says.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a platform, shallow and made of leaves, on a base of twigs. It lies hidden in thick growth, up in a tree.",
+   "key_sha256": "90dd056889c9e896e528b2899ae2613e56fec5e042088bce9892b16f9d3b8247",
+   "note": "The ground says \"a shallow platform […] ... high in a tree\". The line only rewords this.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both sexes sit on the eggs, and both parents feed the young, with insects.",
+   "key_sha256": "120535cf85629ea55fd6efecc339cf783eac31f13514902fe1728228002cd30e",
+   "note": "\"incubated by both sexes\" and \"The young are […]\" carry the line; leaving out the 18 days and 8 days is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are chalky white and measure 35 mm by 26 mm.",
+   "key_sha256": "909aa5506905dd181fd0178026c0cf36cc6edb25fc57febacf9c2ee9d2a87750",
+   "note": "\"chalky white eggs […]\" match; leaving out the clutch size is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several broods are brought up in a year.",
+   "key_sha256": "f6b6b59956fac341403c4a7094a4b0e1e2fe33233cf88c86834596dd0c3b2e2f",
+   "note": "\"Several broods are […]\" says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls are explosive: a kip!, or a kip! weeuu. The song is a whistle, wheep, repeated.",
+   "key_sha256": "a1f1ddd220f4249ceee1e2142f05dbf338d4afdc50cba1b370c3aae461427193",
+   "note": "\"explosive kip! and […]\" match the explosive calls and the repeated whistled wheep.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Set beside many of the world’s cuckoos, it is fairly bold and easy to see. Even so, it is most often met skulking about among the plants.",
+   "key_sha256": "d07d5357bbc78de20b10a35087e8af630373344d156a13e13b9dc016ee0acd8e",
+   "note": "\"Compared to many […]\" is kept with its hedges.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 saw it otherwise, as “a very shy retiring bird”.",
+   "key_sha256": "a7768d6ad109e2dff76ad2dd906fcbf74a6cca85f08e5bbe1e81a067836170d0",
+   "note": "The 1888–89 book (Sclater and Hudson) says \"It is a very shy retiring bird\", which is quoted exactly. Setting it against Wikipedia's \"relatively bold and conspicuous\" as \"otherwise\" is fair.",
+   "rests_on": [
+    "habits2",
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says that when perched it “always appears awkward and ill-at-ease”.",
+   "key_sha256": "a9d55c5f6c0c4186db50f3cf158ce1119f4bae4504138846a34416b619e52bc7",
+   "note": "The book of 1888–89 says \"when perched always appears awkward and ill-at-ease\"; the quote is exact.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it joins flocks in which birds of different species feed together.",
+   "key_sha256": "d9c7235edcfe9b47c212bb3cce3a0958afc0fb34b56ef3b32dab614ec6699dab",
+   "note": "\"occasionally will join […]\" is kept by \"Now and then\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "South America is filled whole for the book’s line of range, “Central and South America”. Of Central America the book names no single land, and that region is filled only for a sentence of Wikipedia’s. “About this map” lists what else the book names.",
+   "key_sha256": "e845b7cf3ce439fbbfc19cb26b967b44c42194116a624f22e0ad4bfdfb746707",
+   "note": "The book gives \"Central and South America\", and the legend fills South America from the book's words and Central America from Wikipedia's words. Within Central America the book names no land; the places it does name (Argentine Republic, Tucuman, Misiones) are those listed as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The range runs from north-western Mexico as far as Uruguay and northern Argentina. The bird is found on Trinidad too.",
+   "key_sha256": "5494cb2b5e3e959dc253525dd81f0f9789f73850ccc499dd4f2d504b228b66a7",
+   "note": "\"from northwestern Mexico […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 calls it widely spread in Central and South America, and says it reaches “the northern territories of the Argentine Republic”.",
+   "key_sha256": "d9ab63123029c471983ff017d132687e737cc1946ae21c29a90fc72125d0a0a6",
+   "note": "The book says 'a widely-spread form of Cuckoo in Central and South America, and reaches the northern territories of the Argentine Republic'. The source kind and the year 1888–89 match the citation.",
+   "rests_on": [
+    "range2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has thirteen recognised subspecies. In Mexico, in Central America and in the north and west of South America, the ring round the eye is yellow; in the rest of South America it is red.",
+   "key_sha256": "0d2fae5bc3476ca2f9613e698be31c31fc48801ad5909b9825150ea7d1dd2995",
+   "note": "The grounds say 'Thirteen subspecies are recognised'. They also say the subspecies 'from […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over most of its range there are plenty of these cuckoos.",
+   "key_sha256": "af2ff1f0e44ea2e2c81e46f3c4352d6f9377f35e000f2ff6d4cab4bf2ab00992",
+   "note": "The grounds say 'plentiful in most […] the line keeps the hedge 'most'.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It appears to put up quite well with disturbance by people, so long as woodland is left.",
+   "key_sha256": "54a80b9602092856d5398fb3ecb4d82885f80bb1a597070185612d9d1a722d5e",
+   "note": "The grounds say 'appears to be […]'. The line keeps both 'appears' and the condition.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article gives the bird’s wide range as the reason why it is counted as Least Concern.",
+   "key_sha256": "d38c850e6a520443561e633f6442cf0bdc385df7b92586c38936aaf60e716de7",
+   "note": "The grounds say 'Owing to its […]'. The line gives the same reason and status and only leaves out the name IUCN.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says the Brazilians call it “Alma do gato”, which implies that it has the soul of a cat.",
+   "key_sha256": "d04e27893218b0d803c501e091651dc1f43643e6cc29e183e49a5b286f14e9b2",
+   "note": "The book says 'the Brazilians call it Alma do gato, implying that it possesses the soul of a cat'. The source kind and the year match.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The reason the book gives is its voice: “a loud screaming cry”.",
+   "key_sha256": "1316627640c3be1ef3b2e53e6e2fee31f3910f3706bdadae9016569330191368",
+   "note": "The book says 'Its language is a loud screaming cry, on account of which the Brazilians call it Alma do gato'.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This cuckoo is often seen looking for food in peace next to small mammals; the common marmoset is one of them.",
+   "key_sha256": "ec57defa79f6ed026e1037a390a2b1a3e8ead7d8ea5e1283871e06272084cedc",
+   "note": "The grounds say 'often observed to […]'. The line keeps 'often' and only leaves out the dry-season and cocoa context.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They can be seen together at columns of army ants, picking off the prey that the ants flush out.",
+   "key_sha256": "c6be5189e8f798ac7d2710580312f63c9e6e583080e287536fe80362cb12ec70",
+   "note": "The grounds say 'they can be […]'. In context 'they' is the cuckoos and the small mammals.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young squirrel cuckoo is out of its nest before it is able to fly.",
+   "key_sha256": "6eb1fae738ae77c6a5597927acc10eb9c458237f708496e853462af833850e0b",
+   "note": "The grounds say the young 'leave the nest […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 heads its account “Chestnut Cuckoo”, and describes the bird as “deep chestnut-red” above.",
+   "key_sha256": "08fb35332934b3d1fdb7a07f050ffb46d4a7b0181aa0eccbf3a0c5df3a06878f",
+   "note": "The book heads the account \"(CHESTNUT CUCKOO.)\" and gives \"Above deep chestnut-red\"; it is Sclater & Hudson, Argentine Ornithology, vol. 2, 1888–89.",
+   "rests_on": [
+    "H:s",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mathurin Jacques Brisson, a zoologist from France, described the bird in 1760 from a specimen collected at Cayenne, in French Guiana. His French name for it was Le coucou de Cayenne.",
+   "key_sha256": "76e472bab9378fe24c30cc736cd144839c89f670cfe8935699f100c1e87f6835",
+   "note": "Grounds: \"In 1760 the […]\" and \"He used the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus gave it the name Cuculus cayanus in 1766.",
+   "key_sha256": "f475ef165c85e37de52e5125835a6e4c47f33c6d9fc59e7dbce33d1b8a961ad8",
+   "note": "Grounds: \"in 1766 ... Carl Linnaeus ... coined the binomial […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it is placed in the genus Piaya. The black-bellied cuckoo is in that genus too, and so is the Mexican squirrel cuckoo.",
+   "key_sha256": "c868ecdf3d1dfa87752f251819028063acfd1f5be46a9e7af269c7a94e2f0a26",
+   "note": "Grounds: \"now placed with […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird and the Mexican squirrel cuckoo were once counted as one species.",
+   "key_sha256": "82aaf4a320d2d1ad6cfbf2f0a1c40491b7a4e9f64e6b30da1e2701c8886a0637",
+   "note": "Grounds: \"formerly considered to […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Common squirrel cuckoo”, the revision of 23 November 2026: no sentence gives one, and neither do its lists, its captions or its box. Wikidata, item Q1270495: no wingspan. Sclater & Hudson, 1888–89, vol. 2, p. 36: the length of one wing only (“wing 5·5”); no spread of the wings.",
+   "key_sha256": "32f15f0e38b8f9b55026387b97611fbe7b9e2923e029b54658cc373cbdd31012",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan, and Wikidata has no P2050. The book gives only \"wing 5·5\", as the line says."
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sea level is where its span of heights starts.",
+   "key_sha256": "ef142ff03f1b8ec634925b21367b6a2338afb499da40015194ffd78b49b069b7",
+   "note": "The sentence says \"from sea level […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A beetle stands for “large insects”. Both words are Wikipedia’s.",
+   "key_sha256": "a48f55c2c5f143cc49a913cee160b94670cd57a4f760b36d542c66b48432c33c",
+   "note": "\"Large insects\" is Wikipedia's phrase, but the article never says \"beetle\". \"Both words are Wikipedia's\" can be read as claiming the beetle as Wikipedia's word. The picture is held only as a stand-in.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “reaches the northern territories of the Argentine Republic”, and the map does not draw it: a limit (“reaches”): the book says how far the bird’s range goes; these territories are not marked by themselves.",
+   "key_sha256": "820c615c45f51baf8a56bda1462ee4849f867b81606b3f210128485c4b0282da",
+   "note": "\"reaches the northern territories of the Argentine Republic\" states how far the range goes, a limit. It names no single area for the map to fill.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “obtained by Durnford near Tucuman”, and the map does not draw it: the neighbourhood of one place where a collector got the bird (“near”), not a land; the map marks no such place by itself.",
+   "key_sha256": "96562fe85a44c25c002e103fa90ee5ffdcc1f647416f6dff88593275981601af",
+   "note": "\"obtained by Durnford near Tucuman\" names the neighbourhood of a collecting place (\"near\"), not a land of the map.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “by White in Misiones”, and the map does not draw it: a place in those northern territories where a collector got the bird; the map marks no such place by itself.",
+   "key_sha256": "228344c7d60b017364bbcb1dbfc1983d9c8f9308724a746944b180952fbffb55",
+   "note": "The book says the bird reaches \"the northern territories of the Argentine Republic, having been obtained ... by White in Misiones\". So Misiones is a place in those territories where a collector got it, and the map does not mark it.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "South America is filled from a book of 1888–89; Mexico, Central America and Trinidad are added for sentences of Wikipedia’s. The map shows more than the lines below say: South America is filled whole, though the range ends at Uruguay and northern Argentina, and Mexico whole, though the range begins in its north-west. The book’s “near Tucuman” and “in Misiones” are not marked by themselves.",
+   "key_sha256": "5021074625626b2ab9f34e582330a6f5fafeb7870e9bc803cfb81810a6b0959c",
+   "note": "The book gives \"Central and South America\". Wikipedia gives \"from northwestern Mexico […]\" and the Central America eye-ring sentence. The note rightly says the whole-area fills of South America and Mexico show more than these lines, and that Tucuman and Misiones are not marked.",
+   "rests_on": [
+    "range1",
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s3",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "range2",
+    "range1",
+    "range2",
+    "range2",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “South America”. The legend’s word rests on: “This is a widely-spread form of Cuckoo in Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5929ca9fcf99eb452e349c9bb3f6ff1699d957fabe8612dee98a1712d46a48c2",
+   "note": "The book says \"a widely-spread form of Cuckoo in Central and South America\", which names the area as a place where the bird is found. Filling the whole continent, including lands such as Chile or the Falklands that the book may not mean, is allowed by the rule for a part of the area.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “northwestern Mexico”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "0f37a148f85da99532a55cb11a867cd3e91c3d1b34e3a99fbe4000208df1c983",
+   "note": "\"found in wooded […]\" says the bird is found in northwestern Mexico, the start of its range, so Mexico is a place where it lives. The sentence covers only part of Mexico.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Central America” is filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b2adc944323f7575e885aff2b2633f5698298a1408c305b71cca521a67a14f8c",
+   "note": "\"the subspecies from […]\" speaks of eye-ring colour and names Central America only in passing. Whether that carries a 'Lives' fill is unclear, though it implies subspecies live there.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Trinidad”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "94125679c6282b12760441f5c4422c94e7d4db583ae7f07e68923e69687e7168",
+   "note": "\"found in wooded habitats ... and on Trinidad\" names Trinidad plainly as a place where the bird is found, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5d645160a47470da2a8604670e6089df2fbdfe27e154922aa2359915ddf6c1c7",
+   "note": "\"it is considered […]\" states the same status as Wikidata and gives no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cuckoo named for a squirrel",
+   "key_sha256": "fa492056b5910b4969691dc56095cf82cfbaebbc4f2468406a284c6ee199af9e",
+   "note": "\"This species' English […]\" carries the title. The Colombian \"Pajaro ardilla (Squirrel-bird)\" fits it too.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:lead/p1/s1",
+    "voice1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "69929b4db630a98d972ef0c1611a3c64a7d2e07c05a255fcfa5b254f07ceff53",
+   "note": "\"is 40.5–50 […]\" gives the length shown under the row.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length in a book of 1888–89",
+   "key_sha256": "0743867abdee2fe79e53d52622cda5449c98b557dda382bc50d8c7cf219e725a",
+   "note": "The 1888–89 book gives \"length 16·0 inches\", which is about 40.6 cm, and the source kind and year are right.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "7827ba38a6d6efee7b19e6dcfb5f4b84046ec048d1cf43574e73e4d027eb07c2",
+   "note": "Under the title are the length (40.5–50 cm; 16·0 inches), the weight (95–120 g) and the plumage, bill, iris and tail. All of these are size and look, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the words before it say no more than that this is the card's nest entry.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "88c4223985d78b768fae7ff9ecb16be63a2b3e2b2612e659e0593495f721ec60",
+   "note": "Under the title are the kip! and kip […], the whistled song, how bold or shy it is, how it looks when perched, and its joining mixed-species flocks. These are behaviour and voice, and the title adds nothing.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Conservation_status/p1/s2",
+    "habits2",
+    "wp:Conservation_status/p1/s2",
+    "food1",
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "South America is filled whole for the book’s line of range, “Central and South America”. Central America, the other region of that line, is not filled: the book names no single land of it. “About this map” lists what else the book names and the map does not mark.",
+   "key_sha256": "9369fa0f33d64d54d72c8e34e2fbc97156afeff1764335185f72a2835204a074",
+   "note": "The book's line is \"Central and South America\". The map fills South America and not Central America, and its rule lists \"Central\", Tucuman and Misiones as named in the book but not drawn.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A beetle stands for “large insects”. “Large insects” and “caterpillars” are Wikipedia’s words.",
+   "key_sha256": "56435c657dd198d1860f540c129e2086b97bf356a3bdd52b6a0de6be6a1060c3",
+   "note": "Wikipedia's sentence says \"It feeds on […]\", so both words are its own. The beetle picture is held against \"large insects\" as a stand-in, which matches \"stands for\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Central”, and the map does not draw it: Central America, the first of the two regions of the book’s line: the book gives the region’s name and no single land inside it, and leaves open whether Mexico is meant too.",
+   "key_sha256": "4e4a0b7d2057007c145be00bed7ac72e0a8aa1291bd5bfe497fb6659348c121c",
+   "note": "The book says only \"Central and South America\" and names no land inside Central America. Its silence on Mexico makes \"leaves open whether Mexico is meant\" a fair reading.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "South America is filled from a book of 1888–89, and Trinidad for a sentence of Wikipedia’s. The map shows less than the lines below say: Mexico and Central America are not filled. The first line names north-western Mexico as the end where the range begins, and no land between it and South America, so on the map Mexico would stand apart. Central America is named by the book only as a region, with no single land of it, and by the third line only in telling the colour of the eye-ring. South America is filled whole, though the range ends at Uruguay and northern Argentina. The book’s “near Tucuman” and “in Misiones” are not marked by themselves.",
+   "key_sha256": "4ce05344583017f7cd2cb74a389887788d9f147888e7e13ba3e64fe3946f848d",
+   "note": "The book is of 1888–89, and the Trinidad fill rests on \"and on Trinidad\". The range sentence runs \"from northwestern Mexico […] the third line names Central America only for the yellow eye-ring; the map's rule leaves Tucuman and Misiones undrawn.",
+   "rests_on": [
+    "range1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "range2",
+    "range1",
+    "wp:Taxonomy/p3/s1",
+    "wp:Description/p2/s3",
+    "range1",
+    "range2",
+    "range2",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "South America is filled whole for the book’s line of range, “Central and South America”. Central America is not filled: the book names no single land of it. “About this map” lists what else the book names and the map does not mark.",
+   "key_sha256": "9ae022212203b6a6c26b430e6f5aa16228a2135849c2a90ed5d1a264eaf39bce",
+   "note": "The book's line \"Central and South America\" names South America as where this \"widely-spread form\" is found, so the fill under Lives holds. It names Central America only as a region, and the map's list \"Named in the book, not drawn\" carries the rest; that the book's words mean only part of South America is no fault under the rule.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "South America is filled from a book of 1888–89, and Trinidad for a sentence of Wikipedia’s. Mexico and Central America are not filled. The first line below names north-western Mexico as the end where the range begins, and no land between it and South America, so on the map Mexico would stand apart. Central America is named by the book only as a region, and by the third line only for the colour of the eye-ring. South America is filled whole, though the range ends at Uruguay and northern Argentina. The book’s “near Tucuman” and “in Misiones” are not marked by themselves.",
+   "key_sha256": "b2856bff2e25637bbd2eb5d967ba8b799af10da84f844747b6bcf55d858ab862",
+   "note": "The note matches the map rule's own words (\"Lives: South America, Trinidad (main part)\"). It matches the Wikipedia sentence \"from northwestern Mexico […]\", which names no land between, and the eye-ring sentence, which names Central America only for its colour. It also admits that the whole fill runs past the stated southern end, and the Tucuman and Misiones entries are listed as not drawn.",
+   "rests_on": [
+    "range1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "range2",
+    "range1",
+    "wp:Taxonomy/p3/s1",
+    "wp:Description/p2/s3",
+    "range1",
+    "range2",
+    "range2",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "In the dry season this cuckoo is often seen looking for cocoa beans in peace next to small mammals; the common marmoset is one of them.",
+   "key_sha256": "b09887dad232a907551b177a93eb51f8e815e9f6ee2c40428df890ac331028c5",
+   "note": "The grounds say they 'are often observed […]'. The line keeps the hedge 'often', the dry season, the cocoa beans and the marmoset as one example, and adds nothing.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "633",
+   "verdict": "doubt",
+   "line": "In the dry season, when cocoa beans are looked for, this cuckoo is often seen foraging in peace next to small mammals; the common marmoset is one of them.",
+   "key_sha256": "d0014225c3d82016229eae50c34f4043ab93940e79651fd034d5879e08916963",
+   "note": "The ground says the cuckoos 'are often […]'. The hedge 'often' and the marmoset as one example are kept. But the line recasts 'for cocoa beans' as a general time ('the dry season, when cocoa beans are looked for'), a reading the ground's unclear phrase may not carry.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Piaya cayana",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "634",
+   "verdict": "true",
+   "line": "In the dry season, the article says, this cuckoo is often seen foraging for cocoa beans in peace next to small mammals; the common marmoset is one of them.",
+   "key_sha256": "eb6c12950cc72311033a254a99f21ba158a86ab78bc0362a437d2c3abcf0cb52",
+   "note": "The grounds say the cuckoos 'are often […]'. The line keeps 'often', the peace, the dry season, the cocoa beans and the marmoset as one example ('one of them' matches 'such as'), and adds nothing.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "EUDYNAMYS HONORATA. (THE INDIAN KOEL.)"
+  },
+  "size2-1": {
+   "same": true,
+   "words": "Iris crimson; bill pale bluish green, blackish or dusky round the nostrils; legs and feet leaden blue."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "The several species of Koel which inhabit the region to the east of the Bay of Bengal and the Malayan archipelago are closely allied, the males being black, and the chief specific difference lying in the coloration of the females."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Distribution.—The Koel is found all over the low country."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "It is equally common in the northern and southern portions of the island, including the Jaffna peninsula."
+  },
+  "range7-1": {
+   "same": true,
+   "words": "On the continent this noisy bird is very common in most parts of the Indian peninsula."
+  },
+  "range8-1": {
+   "same": true,
+   "words": "It is abundant in Ramisserum Island and on the south coast of India; in the Palani hills it likewise occurs; in the Deccan it is common and widely distributed."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Habits.—This is one of the noisiest birds in Ceylon, making the woods and paddy-fields ring with its"
+  },
+  "voice1-2": {
+   "same": true,
+   "words": "peculiar scale-like call."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "It frequents groves of trees, compounds, wooded knolls in paddy-fields, and jungle near water or bordering open ground."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "It is a skulking bird, loving concealment in thick trees and tangled bushes, and delighting in the shady foliage of trees which are matted at the top with creepers."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "The italic calls 'ku-il, ku-il' and 'koyo koyo' show no marks over their letters in the print.",
+   "words": "It is the male which utters the peculiar note ku-il, ku-il, or koyo koyo, which mounts each time higher and higher and increases in vigour until it fairly rings through the woods; he is usually perched in some thick tree, and when he has finished his vociferation one or two females may be seen issuing from their places of concealment and flying towards him."
+  },
+  "voice3-1": {
+   "same": true,
+   "words": "This cry may often be heard at night."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The print divides 'banyan-' / 'fruit' at a line end, so the hyphen of 'banyan-fruit' cannot be told from a line-end hyphen; 'Kitool-palm' stands hyphenated within its line in the same cut-out.",
+   "words": "The Koel is almost exclusively a fruit-eating species, and feeds greedily on all sorts of luscious seeds and berries; from the stomach of a male I once took two entire nuts of the Kitool-palm: it is fond of the banyan-fruit, but in Ceylon does not much affect localities in which this tree grows."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "Blyth states that it ejects the large seeds of any fruit that it has eaten by the mouth: he syllabizes another note uttered by the male as ho-whu-ho; but I have not heard this."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "Both sexes are much more noisy in May and June than at other times, as this is the breeding-season in Ceylon."
+  },
+  "voice4-1": {
+   "same": true,
+   "words": "Layard remarks that the natives so much admire the note of this bird, that their poets compare it to the voices of their mistresses, which, however, as he aptly continues, cannot be very soft, for the Koel can be heard a mile away!"
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "Nidification.—In the Western Province this parasitic Cuckoo breeds in May and June, laying nearly always in the nest of Corvus levaillanti (the Black Crow), and not in that of the smaller citizen species, as in India, for the simple reason that the latter does not inhabit the jungle to which the Koel resorts to rear its young."
+  },
+  "size14-1": {
+   "same": true,
+   "note": "Raised points in 1·31 and 0·95.",
+   "words": "The average size of these eggs was 1·31 by 0·95 inch."
+  },
+  "size15-1": {
+   "same": true,
+   "note": "All decimal points are raised points in the print, as in the words.",
+   "words": "Adult male. Length 15·0 to 15·3 inches; wing 7·0 to 7·4; tail 7·0 to 7·5; tarsus 1·15 to 1·2; outer anterior toe 1·25, its claw (straight) 0·45; bill to gape 1·55."
+  },
+  "size16-1": {
+   "same": true,
+   "note": "All decimal points are raised points in the print, as in the words.",
+   "words": "Adult female. Length 15·5 to 16·5 inches; wing 7·3 to 7·75; tail 7·8; tarsus 1·25; outer anterior toe 1·3, claw (straight) 0·45."
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals 'DOWNY WOODPECKER.' with full stop; second line '(Dryobates pubescens subspp.)' with the name in italics.",
+   "words": "DOWNY WOODPECKER. (Dryobates pubescens subspp.)"
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "The downy woodpecker (frontispiece) is the smallest member of the family in the United States."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "A very small low speck stands directly after 'British' on the second line. It is much smaller and fainter than the full stops of the same cut-out (after 'States' and 'Alaska') and the space after it is an ordinary word space, so it reads as a paper speck and not a point; it cannot be ruled out with full certainty.",
+   "words": "With its various forms it occupies practically the whole country and extends north into British America and as far as Alaska."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "To the ordinary observer it is but a miniature edition of the hairy, as the plumage is practically the same. It is also a quieter bird and probably the least wary and suspicious member of the family."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'larvæ' has the ligature æ in the print, as given; 'themselves' is divided at the line end (them-selves) and compared as one word.",
+   "words": "When busy in search of food, it pays little attention to human intruders, and often the first intimation of its presence is a gentle tapping on a dead branch or knot only a few yards away, where a colony of ants or some wood-boring larvæ have established themselves."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Like the hairy, it does not migrate, and may be found on its range at any time during the year."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "'company' is divided at the line end (com-pany). A speck stands under the first letter of 'southward'; not a mark of the print. The print goes on after 'kinglets' with a comma, which is outside the words given.",
+   "words": "After the summer visitors have gone southward, the downy has a habit of associating with a mixed company of titmice, creepers, nuthatches, and sometimes a few kinglets"
+  },
+  "food6-1": {
+   "same": true,
+   "note": "Figures 723, 33, 12, 76.05 and 23.95 agree; the decimal points stand on the line as full stops. 'woodpecker', 'regularly' and 'represent' are divided at line ends.",
+   "words": "In the laboratory investigation of the food of the downy woodpecker 723 stomachs were examined. They were collected in 33 States, the District of Columbia, and Canada. They are quite regularly distributed over the 12 months of the year, and probably represent fairly the average annual food. This is made up of 76.05 per cent of animal matter to 23.95 per cent of vegetable."
+  },
+  "food8-1": {
+   "same": true,
+   "note": "Figures 21.55, 14, 289, 40 and 10 agree; 'Animal food.' is in italics, followed by a long dash; 'larvæ' with ligature.",
+   "words": "Animal food.—Beetles taken collectively amount to 21.55 per cent, and are the largest item of the food. Of these, a little less than 14 per cent are wood-boring larvæ, principally cerambycids, with some buprestids. They were found in 289 stomachs, or about 40 per cent of all, and 10 contained no other food. This is only about half the amount found in the stomachs of the hairy woodpecker, and shows that the downy pecks wood much less than the hairy."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Figure 21.36 agrees, decimal point on the line.",
+   "words": "Ants are eaten by the downy to the extent of 21.36 per cent of its diet, and are taken more regularly than any other element of the food."
+  },
+  "food24-1": {
+   "same": true,
+   "note": "Figure 16.50 agrees; 'larvæ' (twice) and 'pupæ' have the ligature æ in the print, as given.",
+   "words": "Caterpillars appear to be a very acceptable food for the downy woodpecker, as they constitute 16.50 per cent of the yearly diet. A large proportion of them are of the wood-boring species, and were evidently dug out of the wood, the same as the beetle larvæ. Others are surface feeders taken from leaves and bark. In this connection the greatest interest attaches to the pupæ and larvæ of the codling moth, generally recognized as the worst pest of the apple orchard."
+  },
+  "food35-1": {
+   "same": true,
+   "note": "Figure 2.80 agrees. The stretch ends at 'dobson'; the print goes on with '(Corydalis cornutas),' outside the words given.",
+   "words": "Miscellaneous insects amount to but 2.80 per cent, but among them is one that deserves particular notice. This is the immature form of the dobson"
+  },
+  "food35-2": {
+   "same": true,
+   "note": "The stretch begins at 'a large aquatic insect'. 'hellgramites' spelt so in the print; figures 1, 4 and 1 agree; 'larvæ' (twice) with ligature.",
+   "words": "a large aquatic insect of nocturnal habits, seldom seen except when it approaches a bright light. The larvæ are commonly known as hellgramites, and are usually found under stones in the beds of streams, though sometimes seen among wet rubbish near water. How a woodpecker could obtain these creatures is a mystery, but 1 stomach of the downy contained the remains of at least 4 of the larvæ, and in another was 1 in the pupal stage."
+  },
+  "food38-1": {
+   "same": true,
+   "note": "Figure 4.09 agrees; 'millepeds' spelt so in the print. A faint speck stands after the comma that follows 'pseudoscorpions'; not a mark of the print.",
+   "words": "Spiders, millepeds, pseudoscorpions, sowbugs, and a few snails aggregate 4.09 per cent, and complete the quota of the animal food."
+  },
+  "food40-1": {
+   "same": true,
+   "note": "Figure 5.85 agrees; 'Vegetable food.' in italics followed by a long dash. The stretch ends at 'whole'; a speck stands low between 'whole' and 'food' on the second line, outside the words given.",
+   "words": "Vegetable food.—Fruit was eaten to the extent of 5.85 per cent of the whole"
+  },
+  "food40-2": {
+   "same": true,
+   "note": "The speck before 'food' on this line stands before the first word given.",
+   "words": "Most of it is of useless wild varieties."
+  },
+  "food41-1": {
+   "same": true,
+   "note": "Figures 86 and 5.93 agree; the 8 of 86 is a little heavy and narrow but reads as 8. The four plant names are in italics. A small speck stands high after 'were' in 'were found'; it reads as a paper speck, not an apostrophe.",
+   "words": "The poison Rhuses (Rhus radicans, R. vernix, R. diversiloba, and R. toxicodendron) seem to afford a favorite winter food for many birds. While the seeds themselves are so thoroughly protected by a hard, horny coating that they are seldom broken in the stomachs, they are overlaid by a white waxy pulp, which easily comes off, and is probably very nutritious. These seeds were found in 86 stomachs of the downy woodpecker, and they amount to 5.93 per cent of the food. Unfortunately they germinate freely after they have been voided, and probably these birds are the most efficient agents in distributing these noxious plants."
+  },
+  "food42-1": {
+   "same": true,
+   "note": "'i. e.,' pointed as given; figure 8.20 agrees. A light stain touches the 'r' of 'per' without hiding it.",
+   "words": "Mast, i. e., acorns, beechnuts, chestnuts, hazelnuts, chinquapins, with a few other smaller seeds, amounts to 8.20 per cent of the food."
+  },
+  "food44-1": {
+   "same": true,
+   "note": "Figure 2.31 agrees. A speck stands between 'and' and 'the least' on the first line, before the first word given.",
+   "words": "A little cambium and some rubbish make up the remainder of the vegetable food, 2.31 per cent. The charge sometimes made that the downy injures trees by eating the inner bark is disproved. It eats cambium rarely and in small quantities."
+  },
+  "food43-1": {
+   "same": true,
+   "note": "'Summary.' in italics followed by a long dash. A short stroke stands low after 'shows' and a small stain near 'useful'; both read as blemishes of the paper, not marks of punctuation.",
+   "words": "Summary.—The foregoing discussion of the food of the downy woodpecker shows it to be one of our most useful species. The only complaint against the bird is on the score of disseminating the poisonous species of Rhus. However, it is fortunate that the bird can live on this food when it is difficult to procure anything else."
+  }
+ }
+}

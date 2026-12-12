@@ -1,0 +1,66 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals (THE AMERICAN BITTERN.); second line in capitals and small capitals as type style (BOTAURUS LENTIGINÓSUS with a large B only), acute accent over the O present, then (Montagu). in ordinary type.",
+   "words": "THE AMERICAN BITTERN. Botaurus lentiginósus (Montagu)."
+  },
+  "name2-1": {
+   "same": true,
+   "words": "It is difficult to refuse a place in the British list to a bird which, although an inhabitant of America, has been obtained on some thirty occasions in our islands, and which was first distinguished as a new species by Montagu, from a specimen killed in Dorsetshire in 1804."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "The final e of the first word 'There' is a slightly odd sort (looks like a small-capital-like e) but reads as e.",
+   "words": "There can be little doubt that many, and probably most of our visitors, have been aided on their passage by being able to rest on the yards of vessels; especially on those of steamers, the square-sails of which are seldom set, so that a bird might easily remain, unobserved and undisturbed, by day as well as by night, while each twenty-four hours would find it, even on cargo-boats, some 300 miles further on its way across."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "It could probably exist without food for far longer than is necessary for such a transit; moreover, if hungry, or dislodged from its ship, its long slender feet would enable it to alight on patches of sargasso and other masses of floating sea-weeds found on the line of the Gulf Stream, and among these it would find small fish, crustaceans, and other sustenance, until another vessel passed by."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "'MacKenzie' is printed with a capital K, as in the words.",
+   "words": "An exhausted example of this species was captured by dogs at Egedesminde in Greenland, in 1869; and in America its range on the MacKenzie River extends to the Arctic Ocean, though the bird is probably rare so far north."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "South of the 58th parallel in the Fur-countries, it is found, as a breeding-species, down to Texas; while on its extended and bold autumnal migration it is a regular and sometimes an abundant visitor to the Bermudas, where it also occurs, though with less frequency, on its passage northward in March."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "In winter it visits the West Indian Islands and Guatemala."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "When situated on dry ground, the nest is a very slight structure of reeds and grass; but in places liable to inundations it is sometimes considerably elevated."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Decimal points in 1·9 and 1·45 are raised points in the print, as in the words; the dash in 4–7 is a short dash.",
+   "words": "The eggs, 4–7 in number, are equally obtuse at either end, and are of a uniform drab colour: measurements 1·9 by 1·45 in."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "This Bittern usually feeds on frogs, lizards, and small mammals, but it is almost omnivorous."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Double curly quotation marks in print and in the words; the hyphen stands inside the closing mark after Stake-, the full stop inside after Post-driver.",
+   "words": "The note of the male in the early part of the breeding-season is a deep choking croak, resembling the noise made by driving a stake in boggy soil, whence its common name of “Stake-” or “Post-driver.”"
+  },
+  "size2-1": {
+   "same": true,
+   "words": "This species resembles our Old World bird in general plumage, but is smaller in size; its bill, legs and feet are more slender; the feathers of the upper parts are more finely vermiculated; and the primaries are uniform leaden-brown."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "Length about 24 in.; wing 11 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length about 24 in."
+  }
+ }
+}

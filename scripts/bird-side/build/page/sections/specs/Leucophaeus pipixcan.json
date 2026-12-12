@@ -1,0 +1,686 @@
+{
+ "bird": "Leucophaeus pipixcan",
+ "slug": "franklins-gull",
+ "name": "Franklin's Gull",
+ "sources": {
+  "wikipedia": "Franklin%27s_gull",
+  "wikidata": "Q756795",
+  "wikidata_status": "Q25264608"
+ },
+ "why": [
+  "Both sources put this gull on inland waters: the article has it breed in colonies beside prairie lakes, with a nest that now and then floats, and the 1903 book adds the name “Prairie Pigeon” and a nest that is often afloat. So the lead is the gull of the prairie lakes. The page has no picture, because the packet names no figure of the book; it opens with its lead and a ruler of the length.",
+  "The article is short (24 sentences), so the page is short too, and it spends the few words of Wikipedia’s that it may show on the figures that matter: the length, the clutch, the weeks on the eggs and the count of 2018. Wikidata’s two weights stand on one ruler. Habitat and Behaviour are left out: what the sources say of them stands in the lead, under Food and among the fun facts. The map is filled from the book for Canada and from two sentences of the article for the other lands."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A gull of the prairie lakes",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Franklin’s gulls nest in colonies, close to prairie lakes. A nest is made on the ground, though now and then one floats.",
+      "on": [
+       "wp:Reproduction/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "32–36",
+         "unit": "cm",
+         "as": "32–36 cm",
+         "on": [
+          "wp:lead/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book gives it another name too, in quotation marks: “Prairie Pigeon”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight of an adult",
+        "stat": {
+         "id": "w-adult",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "Weight at birth",
+        "other": true,
+        "stat": {
+         "id": "w-birth",
+         "wd": "P2067:1"
+        }
+       }
+      ],
+      "note": "Both weights are Wikidata’s."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The body of a summer adult is white. Its bill is red, and its legs are too.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A breeding adult wears a black hood, most of which is lost in winter.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The summer adult’s back and wings are grey, and much darker than those of every other gull of similar size but one: the laughing gull, which is larger.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The wing tips are black, and a white band lies next to them.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young",
+      "say": "Young birds look much like the adult. Their hoods are less developed, and the white band on the wing is missing.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "young-b",
+      "say": "They need three years to mature.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "grasshoppers",
+        "to": "grasshoppers"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour/p1/s4",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Grasshoppers” is a 1903 book’s word; “insects” is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Like most gulls it eats food of many kinds: it is an omnivore. It will scavenge, and it also seeks out small prey that suits it.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In the breeding season it catches swarming insects in the air. It also searches for insects that live on land and in water.",
+      "on": [
+       "wp:Behaviour/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food3",
+      "say": "A 1903 book says it lives largely on insects and feeds much on grasshoppers.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "two or three eggs",
+        "on": [
+         "wp:Reproduction/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "usually 3",
+         "to": "usually 3"
+        }
+       }
+      },
+      {
+       "kicker": "Weeks the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "3",
+        "unit": "weeks",
+        "as": "about three weeks",
+        "on": [
+         "wp:Reproduction/p1/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A 1903 book says it nests on the ground around lakes and along rivers, and also in marshes and sloughs.",
+      "on": [
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "In marshes and sloughs, a 1903 book says, it builds with rushes and grasses among rushes and grass standing in shallow water; the nest is often afloat.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs, says a 1903 book, vary greatly in size, shape and colouring.",
+      "on": [
+       "nest3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The book finds them very like the eggs of the Eskimo Curlew.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "CAN",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest2",
+       "from": "chiefly in British America",
+       "to": "chiefly in British America"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "nest2",
+       "from": "Breeds from southern Minnesota northward",
+       "to": "Breeds from southern Minnesota northward"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest2",
+       "from": "from southern Minnesota northward",
+       "to": "from southern Minnesota northward"
+      },
+      "why": "a limit (“from … northward”): the book says from where northward it breeds, not that it breeds all through that state"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "Winters to South and Central America",
+       "to": "Winters to South and Central America"
+      },
+      "why": "a limit (“to”): the book says how far the bird goes for the winter, not that it winters all through South or Central America"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "in North America migrating through the interior",
+       "to": "to the Arctic regions"
+      },
+      "why": "the way the bird takes when it migrates, not a land where it stays; the book tells it by a river, a range of mountains and a direction"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "has never been observed in the Atlantic States",
+       "to": "has never been observed in the Atlantic States"
+      },
+      "why": "the book says the bird is missing there, and no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book’s “British America” the map fills Canada whole, as a breeding land. Nothing else is filled for the book’s words: not Minnesota, South and Central America, the interior of North America or the Atlantic States, which it also names. “About this map” says why.",
+    "on": [
+     "nest2",
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-USB",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Description/p1/s1",
+      "from": "United States"
+     }
+    },
+    {
+     "area": "ARG",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Description/p1/s2",
+      "from": "Argentina"
+     }
+    },
+    {
+     "area": "sub-caribbean",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Description/p1/s2",
+      "from": "Caribbean"
+     }
+    },
+    {
+     "area": "CHL",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Description/p1/s2",
+      "from": "Chile"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Description/p1/s2",
+      "from": "Peru"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Canada is filled for a 1903 book’s “British America”; the main part of the United States, Argentina, Chile, Peru and the Caribbean are filled for sentences of Wikipedia’s. Each is filled whole, though the first line below gives only Canada’s central provinces and the northern states next to them as breeding lands. The book’s Minnesota, its South and Central America and its way through the interior of North America, told in the small lines below, fill nothing.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in Canada’s central provinces, and in the states next to them in the north of the United States.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book has it breed from southern Minnesota northward, chiefly in British America.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is a migrant: for the winter it goes to Peru, Chile and Argentina, and to the Caribbean.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A 1903 book has it go to South and Central America for the winter, and migrate through the interior of North America, chiefly west of the Mississippi and east of the Rocky Mountains.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "On North America’s coasts it is not a common bird.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "A 1903 book calls it abundant, and says it has never been observed in the Atlantic States.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is wide and its numbers are large, and at present they are going up.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "World population, estimated in 2018",
+       "stat": {
+        "id": "pop",
+        "fig": "1,000,000–1,490,000",
+        "unit": "birds",
+        "as": "1,000,000-1,490,000 individuals",
+        "on": [
+         "wp:Status/p2/s1"
+        ]
+       },
+       "whose": "An estimate by Wetlands International."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "On the Bow River and rivers like it, large groups drift downstream in spring and sip up insects as they hatch.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "They float through one stretch, then come back to the same part again and again.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "As a rare stray, this gull occurs in north-west Europe, in the south and west of Africa, in Australia and in Japan.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "It has been recorded just once in Israel (at Eilat, in 2011) and once in Cyprus (at Larnaca, in July 2006).",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A 1903 book calls it Franklin’s Rosy Gull.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "The book says the white under parts of an adult in breeding plumage are rosy, and that the winter plumage has no rosy tint.",
+      "on": [
+       "look2",
+       "size4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The bird is named after Sir John Franklin, an explorer of the Arctic. The first specimen of this gull was taken on an expedition that he led.",
+      "on": [
+       "wp:Naming/p1/s1",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Wikipedia’s article dates that expedition to 1825 in one sentence and to 1823 in another.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Naming/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Leucophaeus, the first word of its scientific name, is made from two Ancient Greek words: phaios, “dusky”, and leukos, “white”.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Pipixcan, the second word, is what a kind of gull is called in Nahuatl.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata gives a clutch of 3.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "the same number as the 1903 book’s “usually 3”, which stands under the article’s figure; a figure has room for one second figure under it"
+  },
+  {
+   "say": "Early in 2017 one was also seen in southern Romania.",
+   "on": [
+    "wp:Distribution/p1/s2"
+   ],
+   "why": "one more stray; the fun fact names the far lands and the two single records"
+  },
+  {
+   "say": "A 1903 book gives its length as about 14.00 and its extent as 35.00.",
+   "on": [
+    "size6"
+   ],
+   "why": "the passage names no unit, and the page may not add one; a measure without its unit tells a child nothing"
+  },
+  {
+   "say": "A 1903 book says the eggs average 2.05 by 1.45.",
+   "on": [
+    "nest3"
+   ],
+   "why": "no unit in the passage"
+  },
+  {
+   "say": "A 1903 book: the bill of an adult in breeding plumage is red, crossed with black near the end.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the article’s line already says the bill is red; left out for length"
+  },
+  {
+   "say": "A 1903 book: the hood is deep slaty or plumbeous-black and reaches farther down the throat than down the nape.",
+   "on": [
+    "look1"
+   ],
+   "why": "hard words for a reader of ten; the article’s line has the black hood"
+  },
+  {
+   "say": "A 1903 book: in winter plumage the hood is wanting, or shown only by a few slaty feathers about the eyes, the ears and the nape.",
+   "on": [
+    "size4"
+   ],
+   "why": "the article’s line says as much in plainer words: in winter most of the hood is gone"
+  },
+  {
+   "say": "A 1903 book carries the migration on to the Arctic regions.",
+   "on": [
+    "range1"
+   ],
+   "why": "the far end of a route; the small line on the route is long enough"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Franklin’s gull”, the revision of 17 October 2026: its section Description gives a wingspan in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 2, p. 996: an “extent” of 35.00, with no unit named. Wikidata, item Q756795, as it stood on 14 November 2026: one wingspan, whose source is a work that this site links and never copies; it is not shown.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler of one row, the length.",
+  "The lead: the prairie lakes are taken as what the bird is known for. The article’s sentence on breeding and the book’s other name both point there; the long journey to South America stands under Range.",
+  "The year of Franklin’s expedition: the article’s opening says 1825, its section Naming says 1823. The sources in hand cannot rank the two, so the small line under the first line of Its names shows both.",
+  "Length: Wikipedia’s 32–36 cm stands on the ruler. The 1903 book has “Length about 14.00” with no unit in the passage (by the book’s habit its measures are inches, which would make 35.6 cm, inside the span); a measure without its unit is not shown.",
+  "Wingspan: no sentence of the article gives one; its list of measurements has 85–95 cm. The card prints 91 cm. Wikidata’s 91.5 cm cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown. The book’s “extent 35.00” names no unit. So the page shows no wingspan and says so in the sources (a note of the kind wingspan, with “stands”).",
+  "Weight: no sentence of the article gives one; its list of measurements has 230–300 g. Wikidata’s two masses have a reference of their own (a paper on avian body sizes): 280 g, marked adult weight, which lies inside the article’s list, and 35.8 g, marked birth weight. Both stand on one ruler, named as Wikidata’s. “Birth weight” is Wikidata’s word; for a bird it can only mean the chick at hatching, which the page does not say.",
+  "The clutch: the article says two or three eggs, the 1903 book usually 3, Wikidata 3 (from a paper on clutch sizes). The article’s figure stands on the face with the book’s words under it; Wikidata’s is among the candidates.",
+  "The nest: the article has it on the ground or now and then floating, the 1903 book often afloat. Both are shown, each as its source’s (the lead and Nesting).",
+  "Winter lands: the article names Peru, Chile, Argentina and the Caribbean; the 1903 book South and Central America. Both are shown in Range; the map follows the article.",
+  "The coasts: the 1903 book says the bird had never been observed in the Atlantic States; the article counts it as not common on North America’s coasts. Both are shown, the book’s as the book’s.",
+  "Food: “omnivores” is said as food of many kinds, with the word itself after it. The article does not say what an omnivore is.",
+  "Food pictures: “grasshoppers” (the book’s word) under the cricket is a new pair, to be read by the reader of pictures; the same picture was held as fitting “grasshoppers and large crickets”. “insects” under the beetle is a pair read before (a stand-in), and is Wikipedia’s word.",
+  "Wikipedia’s own words: 20, which is all that 5% of this short article (404 words) allows: 13 in four figures, 6 in the map’s legend, 1 under a food picture. The three years to maturity are therefore said in a line, not shown as a figure.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article’s sentence says the same and names no year (status_read). The same sentence carries the first line of Conservation.",
+  "The count of 2018: the sentence says Wetlands International made its estimate “at 2018”; the page reads that as the year of the estimate.",
+  "The map, the book: “chiefly in British America” fills Canada as Breeds (British America is an older name of Canada; the legend’s word rests on the first words of the same clause). Not drawn for the book: “from southern Minnesota northward” (a limit, as the same form was taken on the Trumpeter Swan’s map); “Winters to South and Central America” (a limit, as “S. to Central and South America” was taken on Swainson’s Hawk’s map); the migration through the interior of North America, west of the Mississippi and east of the Rocky Mountains (a route, told by a river, a range of mountains and a direction); the Atlantic States (the book says the bird was never observed there).",
+  "The map, the words on the interior of North America: the list of ruled words has “interior North America” for a bird that lives there (Canada and the United States without Alaska and Hawaii). Here the book tells of a route of migration, which is none of the map’s four kinds; the words are not drawn, and the United States is filled from the article’s sentence instead.",
+  "The map, the sentences: the United States is filled as Breeds by the clause “part” (the sentence gives the northern states next to Canada’s central provinces, a part the map’s set does not have); the area is the main part, without Alaska and Hawaii, since the part named lies inside it. Argentina, Chile, Peru and the Caribbean (a subregion of the set) are filled as Winters, each named outright. Chile is filled whole, with its far islands: the sentence names only the land.",
+  "The map, not filled: Japan, Australia, the south and west of Africa, north-west Europe, Israel, Cyprus and Romania, which the article names for strays and single records (a hedge). Canada is not filled a second time for the article’s sentence: the book’s fill has the same kind.",
+  "The book’s signs for male and female (in three passages) stand in the boxes of the lines that rest on those passages; the build’s fonts hold both signs.",
+  "Length: 56 statements and about 940 words on the face; the map with its legend and lines takes nearly 300 of them."
+ ]
+}

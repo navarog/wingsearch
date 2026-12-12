@@ -1,0 +1,78 @@
+{
+ "bird": "Turdus migratorius",
+ "fills": [
+  {
+   "area": "US-LA",
+   "kind": "winters",
+   "words": "Louisiana, the Floridas, Georgia, and the Carolinas",
+   "fact": "map1"
+  },
+  {
+   "area": "US-FL",
+   "kind": "winters",
+   "words": "Louisiana, the Floridas, Georgia, and the Carolinas",
+   "fact": "map1"
+  },
+  {
+   "area": "US-GA",
+   "kind": "winters",
+   "words": "Louisiana, the Floridas, Georgia, and the Carolinas",
+   "fact": "map1"
+  },
+  {
+   "area": "US-NC",
+   "kind": "winters",
+   "words": "Louisiana, the Floridas, Georgia, and the Carolinas",
+   "fact": "map1"
+  },
+  {
+   "area": "US-SC",
+   "kind": "winters",
+   "words": "Louisiana, the Floridas, Georgia, and the Carolinas",
+   "fact": "map1"
+  },
+  {
+   "area": "US-MA",
+   "kind": "winters",
+   "words": "winters of Massachusetts and Maine",
+   "fact": "map2"
+  },
+  {
+   "area": "US-ME",
+   "kind": "winters",
+   "words": "winters of Massachusetts and Maine",
+   "fact": "map2"
+  },
+  {
+   "area": "US-AK",
+   "kind": "breeds",
+   "words": "Alaska and Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Alaska and Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from North Carolina, on the eastern side of the Alleghany Mountains, to the 56th degree of north latitude",
+   "why": "a limit (“from … to”): the book says between which ends it breeds, east of the mountains, and one end is a line of latitude",
+   "fact": "nd1"
+  },
+  {
+   "words": "from the lower parts of Kentucky to Canada",
+   "why": "a limit (“from … to”): the book says between which two lands it is found all year, west of the mountains",
+   "fact": "nd2"
+  },
+  {
+   "words": "from the Texas to the 56th degree of north latitude, and from the Atlantic coast to the Columbia river",
+   "why": "limits (“from … to”) of the breeding range: a land named as one end, a line of latitude, a coast and a river",
+   "fact": "nd3"
+  }
+ ]
+}

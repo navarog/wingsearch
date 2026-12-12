@@ -1,0 +1,680 @@
+{
+ "bird": "Oreophasis derbianus",
+ "slug": "horned-guan",
+ "name": "Horned Guan",
+ "sources": {
+  "wikipedia": "Horned_guan",
+  "wikidata": "Q147327"
+ },
+ "why": [
+  "The article calls the red horn on the forehead the bird’s most telling mark, and the bird is named for it: so the lead is the horn, whose horn is taller, and which birds the horn recalls.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. Where the article gives numbers the page draws them (the heights it lives at on one ruler, the eggs, the count of grown birds); the male’s humming call is told in two lines and not written out. The map is filled for one sentence only."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The red horn",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "On its forehead stands a tall “horn” of red flesh. Nothing else marks the bird out so well.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A male’s horn is taller than a female’s. A young bird’s horn is smaller than an adult’s.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is no close relative of the other guans: it only looks like them in shape and colour. Its horn is more like that of the helmeted curassows.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "75–85",
+        "unit": "cm",
+        "as": "75 to 85 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is glossy black on its head, neck and upper side, with a bluish shine. Its underside is whitish with black flecks on the throat, the breast and the upper belly, and brown on the lower belly and the flanks.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Near the base of its black tail runs a broad band of white.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The bill is yellow and the iris white. Legs and feet are red, and so is its small dewlap.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Its head is small, its legs long and strong, its tail long and broad.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "Male and female look alike in their feathers, but the male’s wings, tail and legs are longer.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in humid evergreen forest of the subtropical mountains, in cloud forest, and in forest of pine and oak.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Where it lives there is much undergrowth: tree ferns, mosses, vines and epiphytes.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Where it mostly lives",
+        "stat": {
+         "id": "alt-main",
+         "fig": "2,300–3,100",
+         "unit": "m",
+         "as": "between 2,300 and 3,100 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Lowest, in some places",
+        "other": true,
+        "stat": {
+         "id": "alt-low",
+         "fig": "1,200",
+         "unit": "m",
+         "as": "as low as 1,200 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Highest, in some places",
+        "other": true,
+        "stat": {
+         "id": "alt-high",
+         "fig": "3,350",
+         "unit": "m",
+         "as": "as high as 3,350 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s6"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "The heights at which the bird is found."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Fruit is most of what it eats, and it takes a very wide range of kinds.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for fruits of many kinds."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Green leaves matter a lot in what it eats, too. It also eats a little of other things: flowers, and possibly insects.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It feeds at every height of the forest, the ground included, alone or in a small group.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "34–36",
+        "unit": "days",
+        "as": "34 to 36 days",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is oval, built from roots and dry leaves. It sits high up in a tree, usually with running water close by.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The season for breeding seems to run from January to March at the least.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female sits on the eggs.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The chicks are about 3 to 6 days old when they leave the nest.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mate1",
+      "say": "It is thought that one male has three to five mates and stays a few days with every one of them.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Its calls",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Males and females have very different calls.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A female has seven or eight calls; a male has five or more.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The main call of a male is a kind of mooing: soft, slow and very deep. He can repeat it for an hour.",
+      "on": [
+       "wp:Vocalization/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "It has seven notes: one short hum, then six hums in pairs.",
+      "on": [
+       "wp:Vocalization/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "A female’s calls usually come as an answer to a male.",
+      "on": [
+       "wp:Vocalization/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Her calls are throaty, and louder than a male’s.",
+      "on": [
+       "wp:Vocalization/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "MX-CHP",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Chiapas"
+     }
+    },
+    {
+     "area": "GTM",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "southern Guatemala"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Guatemala is filled whole, though the sentence names only its south. Of Mexico, only the state of Chiapas is filled.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s. Guatemala is filled whole, though that sentence says southern Guatemala. Mexico is not filled whole: only its state of Chiapas is, where the sentence places the bird. Oaxaca and Honduras, named in the lines below, are not filled: the bird is only possibly in Oaxaca, and nobody has confirmed the reports from Honduras.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is Chiapas, a state in the south of Mexico, and the south of Guatemala. Possibly it lives in Oaxaca too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It has been reported from Honduras, but nobody has confirmed those reports.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its range is not one unbroken stretch: the bird is very local, found only here and there.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Everywhere in its range it stays the whole year.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In Guatemala the last populations hold on only in cloud forests high on volcanoes; Tajumulco is one such place, and the Atitlán complex another.",
+      "on": [
+       "wp:Status/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The IUCN has rated it Endangered since 2000. Its first rating, in 1988, was Threatened; in 1994 it became Vulnerable.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Grown birds, as estimated",
+       "stat": {
+        "id": "pop",
+        "fig": "600–1,700",
+        "unit": "birds",
+        "as": "600 to 1700 mature individuals",
+        "on": [
+         "wp:Status/p1/s2"
+        ]
+       },
+       "whose": "The number is thought to be going down."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is very small, and it has shrunk. The causes: logging, the gathering of firewood, forest turned into farmland, and hunting for food.",
+      "on": [
+       "wp:Status/p1/s2",
+       "wp:Status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Climate change is expected to make the declines worse, by shifting a range that is already small.",
+      "on": [
+       "wp:Status/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Mexico and Guatemala each have one protected area or more where it lives. But the volcano Tacaná, which stands on the border of the two countries, is not protected, and it holds one of the bird’s largest populations.",
+      "on": [
+       "wp:Status/p1/s6",
+       "wp:Status/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Its populations are cut off from each other, and that puts the bird at special risk of dying out in still more places.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It is the only bird left of a very old branch of its family.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "For 20 million years or more, and possibly for as long as 40 million, that branch has gone its own way, apart from every other living member of the family.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Many seeds come out whole after a trip through the bird.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "That hints that it might be an important spreader of seeds.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "At World Museum in Liverpool lies the holotype specimen of this bird.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "Don Joaquin Quinones collected it about 1843 on Volcán de Fuego in Guatemala.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It is often put in a subfamily of its own, Oreophasinae; other taxonomists have put it in Cracinae or in Penelopinae.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s3",
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ],
+   "why": "a matter of subfamilies is not worth a child’s while; the lead already says that it is no close relative of the other guans"
+  },
+  {
+   "say": "The species is monotypic.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ],
+   "why": "the article does not say what the word means, and a line of ours that explained it would add to the source"
+  },
+  {
+   "say": "Its family, the Cracidae, is related to the megapodes or mound builders of Australasia.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "said of the family, not of this bird alone"
+  },
+  {
+   "say": "Young birds look like adults, but duller.",
+   "on": [
+    "wp:Description/p1/s9"
+   ],
+   "why": "the lead keeps the half of the sentence that is about the horn; left out for length"
+  },
+  {
+   "say": "A female answers with calls that the article writes out in two ways.",
+   "on": [
+    "wp:Vocalization/p1/s5"
+   ],
+   "why": "the article gives them inside quotation marks, as the words of another work; the page tells that she answers and does not write the calls out"
+  },
+  {
+   "say": "The article gives the number under which the museum keeps the specimen.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ],
+   "why": "a museum’s number is of no use to a child"
+  },
+  {
+   "say": "On Guatemala’s volcanoes the hard ground makes it difficult to follow the birds, but helps local people to keep the forest canopy.",
+   "on": [
+    "wp:Status/p2/s1"
+   ],
+   "why": "the sentence is hard to put plainly without adding to it; Range keeps the places it names"
+  },
+  {
+   "say": "The male’s main call has seven notes.",
+   "on": [
+    "wp:Vocalization/p1/s4"
+   ],
+   "why": "weighed as a big figure; it stands in a line instead, since Behaviour already has four tiles"
+  },
+  {
+   "say": "Most of what is known about its breeding comes from Mexico, from a study that came out in 1995.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "where the knowledge comes from is not a fact about the bird; left out for length"
+  },
+  {
+   "say": "The specimen came to Liverpool by way of a collection left to the city’s people, that of an Earl of Derby, the 13th.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ],
+   "why": "left out for length; the fun fact keeps who collected the specimen, when and where"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Horned guan”, the revision of 11 October 2026: nothing in it gives one. Wikidata, item Q147327, revision 2569209611: no mass."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Horned guan”, the revision of 11 October 2026: it says only that a male’s wings are longer than a female’s. Wikidata, item Q147327, revision 2569209611: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The map rests on one sentence of the part on distribution. Filled: Chiapas (lives, named: the word before the name is said of Mexico, whose southern state Chiapas is) and Guatemala (lives, clause “part”: the sentence says southern Guatemala, the set has no area for that south, and it is no small part of the land; so the land is filled whole and the line under the map says which part the source names).",
+  "Mexico: the opening names the land alone, the part on distribution names one of its states, which the set has. By the rule of 6 Dec 2026 the state is filled and the land is not filled whole; the line under the map says so.",
+  "Not filled: Oaxaca (the sentence hedges it with “possibly”) and Honduras (the opening hedges it the same way, and the part on distribution says the reports are not confirmed).",
+  "The legend’s word is “lives” and not “all year”: the sentence that names the lands says only that the bird is found there. Another sentence says that it is resident the year round wherever it lives; a line of Range tells that.",
+  "The status: Wikidata has endangered, from the Red List’s edition 2021.3. The article gives the same status and its history (three ratings, the last from 2000 on): shown beside Wikidata’s as the article’s. The opening’s sentence calls the bird endangered too and names no year. One sentence of the part on status uses the word vulnerable in its plain sense, of a risk; it is named in status_read all the same.",
+  "The count of birds: the article writes the larger number without a comma; the page writes 1,700. The sentence counts mature birds; the figure’s unit is birds and its name says grown birds. The sentence gives no year for the estimate.",
+  "Two sentences of the part on status stand in quotation marks in the article, as the words of a source that the article does not name in its text. The page tells what they say in its own words.",
+  "The wingspan: the card prints 110 cm; the article and the item give none. A page shows only the nest from a card, so no wingspan is shown.",
+  "Food: the card counts invertebrates among the foods; the article says only that insects are possibly eaten in small amounts, and the page keeps that hedge. The build holds no picture of a leaf or of a flower, so leaves and flowers are said in a line, and the one picture is a cherry for fruits (a pair a reader has held as a stand-in).",
+  "The nest: the article’s sentence has a slip of the pen where it says how the nest lies in the tree; the page reads it as “placed”.",
+  "The holotype: the article does not say what a holotype is, and the page does not explain the word. The article does not say that the bird’s scientific name is after the Earl of Derby, so the page does not say it either.",
+  "The heights: “mostly” and “locally” are hedges the generator does not know; the names of the ruler’s rows carry them."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s1",
+   "why": "the same status as Wikidata’s (endangered); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s4",
+   "why": "the word vulnerable stands there in its plain sense, of a risk to cut-off populations; no Red List status and no year"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Bucephala clangula",
+ "files": {
+  "sections/wikipedia/Common_goldeneye.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_goldeneye",
+   "fetched": "2026-12-07T12:55:23Z",
+   "bytes": 237477,
+   "sha256": "eb06c955f41edf2e270401050374a831610a32515dc7b42531fe297b2425fe62",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q29865.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q29865.json",
+   "fetched": "2026-12-05T02:50:56Z",
+   "bytes": 198040,
+   "sha256": "0b41c2ea67faff8b4fcb6892e6c7ec20315c798892809e09ad244172af9aea35",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q29865.html": {
+   "url": "https://www.wikidata.org/wiki/Q29865",
+   "fetched": "2026-12-07T12:56:05Z",
+   "bytes": 725118,
+   "sha256": "f5583eb7c8dfe23d65e237b1881a03052a4e4aa5514b7ea5b4d6a3f9756e959d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

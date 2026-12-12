@@ -1,0 +1,45 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "PICUS LEUCONOTUS, Bechst. White-backed Woodpecker."
+  },
+  "name5-1": {
+   "same": true,
+   "note": "Figures read 1862, 7932, 1869, 1761; single quotation marks round Zoologist are curly as in the words.",
+   "words": "It is doubtless one of the specimens killed from among the great flight of Woodpeckers which visited and dispersed themselves on two recent occasions over the Hebrides (see the ‘Zoologist’ for 1862, p. 7932; the same periodical, second series, 1869, p. 1761, and the extract from it in my account of Picus major)."
+  },
+  "name6-1": {
+   "same": true,
+   "words": "The opinion I have myself formed, after a careful comparison, is that, contrary to Messrs. Sharpe and Dresser’s statement, it really is a young specimen of P. leuconotus."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "I have not the least doubt that most (if not all) other ornithologists will agree with me, and that in all probability the greater number of the individuals that visited the bleak and almost treeless islands above mentioned were of the same species. I have therefore no hesitation in figuring the bird as one of our accidental visitors, as by so doing further information on the subject may be elicited from those who have been so fortunate as to procure other examples, which, if made known, will enable us to come to a definite conclusion."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "A scratch or crease of the paper runs through the space before 'adult'; the letters are not touched.",
+   "words": "It is true that the white rump, so conspicuous a character in the adult P. leuconotus, is absent from Mr. Gurney’s specimen; but if the long black feathers of the back be lifted, a large amount of white will be found beneath."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "The P. leuconotus is a larger bird than P. major; and the male of each may be readily discriminated by the difference which exists in the extent and colouring of the red on the head—the former having the crown and upper part of the nape of a scarlet hue, while the nape only of the latter is crimson."
+  },
+  "size4-1": {
+   "same": true,
+   "note": "'striæ' is set with the ligature in the print, as in the words.",
+   "words": "Characteristic differences are also to be seen in the young of both species, that of P. leuconotus being decorated with somewhat obscure lengthened striæ on the flanks, which are well seen in Mr. Gurney’s specimen, but which do not exist in that of P. major."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "The native home of the P. leuconotus is Sweden, Norway, Finland, and other parts of Scandinavia; it appears to be quite unknown in Denmark, the Low Countries, the greater part of France, Spain, and Italy."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "'Hautes-Pyrénées' shows an acute accent on each of the two é, as in the words; the accents are small in the cut-out.",
+   "words": "According to Meyer it is not uncommon in Livonia, where it visits gardens and places in the neighbourhood of houses; it has been taken in the neighbourhood of Moscow, is tolerably common in Poland, rare in Eastern Germany, has been captured in Bohemia and in Southern Austria, and it is said to breed in the Hautes-Pyrénées."
+  }
+ }
+}

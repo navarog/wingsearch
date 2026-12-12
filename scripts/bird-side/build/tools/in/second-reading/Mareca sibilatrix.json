@@ -1,0 +1,45 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "352. MARECA SIBILATRIX (Poepp.). (CHILOE WIGEON.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The second t of 'velvety' and the w of 'brown' are lightly printed but read as given. Raised points in 20·0, 10·3 and 4·3, as in the words.",
+   "words": "Description.—Above black, on the neck barred across with white; feathers of the back and scapularies margined with white; head above and cheeks pure white; nape and back of the neck shining greenish purple; wings brown, lesser wing-coverts white; secondaries velvety black, white at the base: beneath white, throat and fore neck blackish; upper breast black, with narrow white cross bands; flanks stained with rusty rufous; bill and feet black: whole length 20·0 inches, wing 10·3, tail 4·3."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The words run over a line end ('whole length' / '20·0 inches'); raised point as in the words.",
+   "words": "length 20·0 inches"
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The print has the acute accent on the last i of 'Chiriví', as in the words.",
+   "words": "The Chiloe Wigeon, as this Duck has been usually called since its introduction and acclimatization in England, is the only species of the genus found in South America, and is most abundant on the pampas, where it is called by the country people Pato picaso or Pato overo (piebald duck), or Chiriví from its cry."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "It is resident, and is usually seen in small flocks of from a dozen to twenty birds, but sometimes as many as one or two hundred congregate together."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "A small flock will rise to a vast height, often until they seem mere specks on the sky, or disappear from sight altogether; and at that great altitude they continue hovering or flying, sometimes keeping very nearly in the same place for an hour or more, alternately separating and closing, and every time they close they slap each other on the wing so smartly that the sound may be heard distinctly even when the birds are no longer visible."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "The second t of 'uttered' is lightly printed but reads as given.",
+   "words": "While flying or swimming about they constantly utter their far-sounding cry—three or four long, clear, whistling notes, followed by another uttered with great emphasis and concluding with a kind of flourish."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The nest is made amongst the rushes in the marshes, and the eggs are pure white and eight or nine in number."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Paraguay, Argentina, Chili, and Patagonia."
+  }
+ }
+}

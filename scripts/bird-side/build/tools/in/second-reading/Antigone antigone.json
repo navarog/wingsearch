@@ -1,0 +1,156 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "SHARPE'S CRANE.",
+     "picture_has": "SHARPE’S CRANE.",
+     "class": "quotes"
+    }
+   ],
+   "note": "The print has a typographic (curly) apostrophe in SHARPE’S; the words have a straight one. All letters, figures, capitals and full stops agree.",
+   "words": "130. ANTIGONE SHARPI Blanford. SHARPE'S CRANE.",
+   "then": "corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Two lines: '130. ANTIGONE SHARPI Blanford.' and 'SHARPE’S CRANE.' The apostrophe is the curly printer's form, as in the words. The full stop after CRANE is small and a little faint but is there.",
+    "words": "130. ANTIGONE SHARPI Blanford. SHARPE’S CRANE."
+   }
+  },
+  "p-1": {
+   "same": true,
+   "note": "The running head PREFACE. is followed on the same line by the page figure 3, which is outside the words.",
+   "words": "PREFACE.",
+   "read_again": {
+    "same": true,
+    "note": "Running head 'PREFACE.' with the page figure 3 at the right of the same line, which is outside the words.",
+    "words": "PREFACE."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Every figure read clearly: 1,270; 2,200; 565; 220; 178; 103; 275; 117; 24.",
+   "words": "Length, 1,270; extent, 2,200; wing, 565; tail, 220; culmen from base, 178; bill from front margin of nostril, 103; tarsus, 275; middle toe with claw, 117; hind toe with claw, 24.",
+   "read_again": {
+    "same": true,
+    "note": "All nine figures read clearly: 1,270; 2,200; 565; 220; 178; 103; 275; 117; 24. The print sets a thin space before each semicolon (width of spaces not counted).",
+    "words": "Length, 1,270; extent, 2,200; wing, 565; tail, 220; culmen from base, 178; bill from front margin of nostril, 103; tarsus, 275; middle toe with claw, 117; hind toe with claw, 24."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The apostrophe in Sharpe’s is curly in both.",
+   "words": "Sharpe’s crane is abundant in the vicinity of Cabanatuan, Nueva Ecija Province, Luzon.",
+   "read_again": {
+    "same": true,
+    "note": "Apostrophe in 'Sharpe’s' is curly in the print, as in the words.",
+    "words": "Sharpe’s crane is abundant in the vicinity of Cabanatuan, Nueva Ecija Province, Luzon."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "food1-1": {
+   "same": true,
+   "words": "When I observed them in September, 1908, they were feeding in pairs and frequenting a grassy plain.",
+   "read_again": {
+    "same": true,
+    "words": "When I observed them in September, 1908, they were feeding in pairs and frequenting a grassy plain."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Two badly decayed eggs were taken from a nest which consisted of a little grass arranged on the ground in circular form.",
+   "read_again": {
+    "same": true,
+    "words": "Two badly decayed eggs were taken from a nest which consisted of a little grass arranged on the ground in circular form."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "The eggs are white marked with a few lavender spots and dented with numerous, small, elongated pits.",
+   "read_again": {
+    "same": true,
+    "words": "The eggs are white marked with a few lavender spots and dented with numerous, small, elongated pits."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "The decimal points stand on the line (full stops) in the print, as in the words: 91.5, 63, 97.5, 64.6.",
+   "words": "These eggs measure 91.5 by 63 and 97.5 by 64.6.",
+   "read_again": {
+    "same": true,
+    "note": "The decimal points in 91.5, 97.5 and 64.6 stand on the baseline (full stops, not raised points), as in the words.",
+    "words": "These eggs measure 91.5 by 63 and 97.5 by 64.6."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "This species has been reported from the Candaba Swamp in central Luzon and Worcester found it abundant in northern Luzon.",
+   "read_again": {
+    "same": true,
+    "words": "This species has been reported from the Candaba Swamp in central Luzon and Worcester found it abundant in northern Luzon."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "name1-1": {
+   "same": true,
+   "words": "Tipol, Luzon.",
+   "read_again": {
+    "same": true,
+    "note": "'Tipol' is in italics in the print (type style, not counted).",
+    "words": "Tipol, Luzon."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Luzon (McGregor, Worcester). Burma, Cochin China, and Malay Peninsula.",
+   "read_again": {
+    "same": true,
+    "note": "'McGregor, Worcester' is in italics in the print (type style, not counted).",
+    "words": "Luzon (McGregor, Worcester). Burma, Cochin China, and Malay Peninsula."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "size4-1": {
+   "same": true,
+   "note": "The print divides hair-like at a line end after the hyphen (hair- / like), so the print cannot show whether the hyphen belongs to the word; the words give hair-like.",
+   "words": "Adult.—Nearly uniform pearl-gray, lighter on neck; head and neck nearly naked to 100 mm. or more below anterior border of ear-coverts; a few gray feathers on chin and ear-coverts; a few scattered black hair-like feathers on upper throat and its sides.",
+   "read_again": {
+    "same": true,
+    "note": "Not certain in one place: 'hair-like' is divided at a line end in the print ('hair-' / 'like'), so the cut-out cannot show whether the hyphen belongs to the word or only marks the line division ('hairlike'). The words give 'hair-like'. Everything else agrees, including 'pearl-gray' and 'ear-coverts' (twice), which stand hyphenated inside a line.",
+    "words": "Adult.—Nearly uniform pearl-gray, lighter on neck; head and neck nearly naked to 100 mm. or more below anterior border of ear-coverts; a few gray feathers on chin and ear-coverts; a few scattered black hair-like feathers on upper throat and its sides."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "size5-1": {
+   "same": true,
+   "note": "The print divides ear-coverts at a line end after the hyphen (ear- / coverts), so the print cannot show whether the hyphen belongs to the word; the words give ear-coverts. Septem- / ber is an ordinary division.",
+   "words": "An adult female taken in Nueva Ecija Province, Luzon, in September, yields the following data: Legs rose-pink, brown along the tarsi; nails blackish; most of bill and forehead pale dirty green; tip of bill gray; iris yellow; papillose parts of head and neck red, darker behind the ear-coverts. Weight, 5 kilos.",
+   "read_again": {
+    "same": true,
+    "note": "Two places to mention. (1) 'ear-coverts' is divided at a line end in this cut-out ('ear-' / 'coverts.'); the same word stands hyphenated inside a line in the cut-out size4-1 of the same page, so the hyphen is taken as part of the word. 'Septem-' / 'ber' is an ordinary line division of 'September'. (2) There is a very small dot low between 'brown' and 'along' on the second line; it is smaller and fainter than the printed full stops and has no space of its own, so it looks like a speck on the paper and not a mark of punctuation, but this cannot be told for certain. The words have nothing there.",
+    "words": "An adult female taken in Nueva Ecija Province, Luzon, in September, yields the following data: Legs rose-pink, brown along the tarsi; nails blackish; most of bill and forehead pale dirty green; tip of bill gray; iris yellow; papillose parts of head and neck red, darker behind the ear-coverts. Weight, 5 kilos."
+   },
+   "then": "read again after the correction: the same"
+  },
+  "unit-1": {
+   "same": true,
+   "note": "A small speck stands at the foot of the y of carefully; it is a blot, not a mark of punctuation.",
+   "words": "All measurements are in the metric system. In copied descriptions inches and hundredths have been carefully reduced to millimeters and the English measurements omitted, tenths and hundredths of millimeters being disregarded in most instances.",
+   "read_again": {
+    "same": true,
+    "note": "Not certain in one place: at the foot of the 'y' of 'carefully' there is a dark mark touching the right of the letter's tail, in the place where a comma would stand ('carefully, reduced'). It looks like a blot or stain (brownish, like the stain under 'tenths' on the next line, and less cleanly formed than the comma after 'omitted'), and the space after it is an ordinary word space, but a comma cannot be ruled out from the cut-out. The words have no comma there. All other letters and marks agree.",
+    "words": "All measurements are in the metric system. In copied descriptions inches and hundredths have been carefully reduced to millimeters and the English measurements omitted, tenths and hundredths of millimeters being disregarded in most instances."
+   },
+   "then": "read again after the correction: the same"
+  }
+ }
+}

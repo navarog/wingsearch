@@ -1,0 +1,822 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Corvus cornix",
+ "common": "Hooded Crow",
+ "card": {
+  "id": 147,
+  "common": "Hooded Crow",
+  "set": "european",
+  "points": 3.0,
+  "wingspan_cm": 99,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "wild": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "The hooded crow is associated with fairies in Celtic folklore.",
+  "power": "Choose 1 other player. For each action cube on their [grassland], tuck 1 [card] from your hand behind this bird, then draw an equal number of [card].",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 435,
+   "page": "245",
+   "lines": [
+    [
+     435,
+     2
+    ],
+    [
+     435,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 435,
+     "page": "245",
+     "text_layer": "THE HOODED CROW. CoRVUS coRNix, Linnaeus.",
+     "text": "THE HOODED CROW. Corvus córnix, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "CoRVUS coRNix, Linnaeus",
+       "scan": "Corvus córnix, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Hooded Crow”, Corvus cornix, Linnæus: the card's bird",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n434/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 435,
+   "page": "245",
+   "lines": [
+    [
+     435,
+     4
+    ],
+    [
+     435,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 435,
+     "page": "245",
+     "text_layer": "This bird, often called the Grey or Royston Crow, is a regular and numerous visitor to England, especially the eastern districts, from October onwards; but as a rule it departs in spring, though instances are on record of its having remained to breed, and cases of hybridism with the Carrion-Crow are not infrequent in the north.",
+     "text": "This bird, often called the Grey or Royston Crow, is a regular and numerous visitor to England, especially the eastern districts, from October onwards; but as a rule it departs in spring, though instances are on record of its having remained to breed, and cases of hybridism with the Carrion-Crow are not infrequent in the north.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n434/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n434/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 435,
+   "page": "245",
+   "lines": [
+    [
+     435,
+     9
+    ],
+    [
+     435,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 435,
+     "page": "245",
+     "text_layer": "In Wales it is rare, but in the Isle of Man it nests annually.",
+     "text": "In Wales it is rare, but in the Isle of Man it nests annually.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n434/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n434/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 435,
+   "page": "245",
+   "lines": [
+    [
+     435,
+     10
+    ],
+    [
+     435,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 435,
+     "page": "245",
+     "text_layer": "On the mainland of Scotland it is only too abundant, predominating in the north and west, and becoming the representative form in the Outer Hebrides, Orkneys and Shetlands.",
+     "text": "On the mainland of Scotland it is only too abundant, predominating in the north and west, and becoming the representative form in the Outer Hebrides, Orkneys and Shetlands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n434/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n434/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 435,
+   "page": "245",
+   "lines": [
+    [
+     435,
+     12
+    ],
+    [
+     435,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 435,
+     "page": "245",
+     "text_layer": "In Ireland also it is common, and increasing, especially in the south.",
+     "text": "In Ireland also it is common, and increasing, especially in the south.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n434/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n434/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 435,
+   "page": "245",
+   "lines": [
+    [
+     435,
+     16
+    ],
+    [
+     435,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 435,
+     "page": "245",
+     "text_layer": "In the Faeroes the Hooded Crow is resident, and it occasionally visits Iceland.",
+     "text": "In the Færoes the Hooded Crow is resident, and it occasionally visits Iceland.",
+     "differences": [
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n434/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n434/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 435,
+   "page": "245",
+   "lines": [
+    [
+     435,
+     17
+    ],
+    [
+     435,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 435,
+     "page": "245",
+     "text_layer": "In Scandinavia, Finland, Northern Russia, and East Prussia it is common, migrating from the higher latitudes in autumn, at which season large flocks pass over Heligoland and winter in Northern Germany west of the Elbe.",
+     "text": "In Scandinavia, Finland, Northern Russia, and East Prussia it is common, migrating from the higher latitudes in autumn, at which season large flocks pass over Heligoland and winter in Northern Germany west of the Elbe.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n434/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n434/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 435,
+   "page": "245",
+   "lines": [
+    [
+     435,
+     22
+    ],
+    [
+     436,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 435,
+     "page": "245",
+     "text_layer": "Colonies of the Hooded Crow are dotted about Central Germany, are frequent in Galizia, and extend",
+     "text": "Colonies of the Hooded Crow are dotted about Central Germany, are frequent in Galizia, and extend",
+     "differences": []
+    },
+    {
+     "leaf": 436,
+     "page": "246",
+     "text_layer": "to Slavonia; but in Switzerland, France and Spain, the bird is only a winter-visitor.",
+     "text": "to Slavonia; but in Switzerland, France and Spain, the bird is only a winter-visitor.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n434/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n434/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n435/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 436,
+   "page": "246",
+   "lines": [
+    [
+     436,
+     2
+    ],
+    [
+     436,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 436,
+     "page": "246",
+     "text_layer": "It nests, however, in the islands of Majorca, Corsica and Sardinia; while on the mainland of Italy, Sicily and in the Cyclades, it is resident.",
+     "text": "It nests, however, in the islands of Majorca, Corsica and Sardinia; while on the mainland of Italy, Sicily and in the Cyclades, it is resident.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n435/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n435/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 436,
+   "page": "246",
+   "lines": [
+    [
+     436,
+     4
+    ],
+    [
+     436,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 436,
+     "page": "246",
+     "text_layer": "To North-west Africa it is merely a visitor, but in Egypt it is very abundant where trees exist, breeding in February and March; it is also found in Syria; while eastward it can be traced as far as the Persian Gulf, where it meets with the whiter C. capellamis.",
+     "text": "To North-west Africa it is merely a visitor, but in Egypt it is very abundant where trees exist, breeding in February and March; it is also found in Syria; while eastward it can be traced as far as the Persian Gulf, where it meets with the whiter C. capellanus.",
+     "differences": [
+      {
+       "text_layer": "capellamis",
+       "scan": "capellanus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n435/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n435/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 436,
+   "page": "246",
+   "lines": [
+    [
+     436,
+     8
+    ],
+    [
+     436,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 436,
+     "page": "246",
+     "text_layer": "A third race, drab-grey on the lighter parts (named by Mr. Oates C. sharpii), visits North-west India in winter, and inhabits Afghanistan, Turkestan, and Siberia as far as Tomsk.",
+     "text": "A third race, drab-grey on the lighter parts (named by Mr. Oates C. sharpii), visits North-west India in winter, and inhabits Afghanistan, Turkestan, and Siberia as far as Tomsk.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n435/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n435/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 436,
+   "page": "246",
+   "lines": [
+    [
+     436,
+     17
+    ],
+    [
+     436,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 436,
+     "page": "246",
+     "text_layer": "According to circumstances, the nest is placed on inland rocks, sea-cliffs, tall trees, low bushes, clumps of papyrus, on the ground among heather, or even on the roofs of huts.",
+     "text": "According to circumstances, the nest is placed on inland rocks, sea-cliffs, tall trees, low bushes, clumps of papyrus, on the ground among heather, or even on the roofs of huts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n435/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n435/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 436,
+   "page": "246",
+   "lines": [
+    [
+     436,
+     19
+    ],
+    [
+     436,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 436,
+     "page": "246",
+     "text_layer": "The materials are similar to those used by the Carrion-Crow, and the eggs, 4-5 in number, cannot with certainty be distinguished, but they are often slightly longer, paler, and of a brighter green groundcolour.",
+     "text": "The materials are similar to those used by the Carrion-Crow, and the eggs, 4–5 in number, cannot with certainty be distinguished, but they are often slightly longer, paler, and of a brighter green ground-colour.",
+     "differences": [
+      {
+       "text_layer": "4-5 in number",
+       "scan": "4–5 in number"
+      },
+      {
+       "text_layer": "groundcolour",
+       "scan": "ground-colour"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n435/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n435/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 436,
+   "page": "246",
+   "lines": [
+    [
+     436,
+     23
+    ],
+    [
+     436,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 436,
+     "page": "246",
+     "text_layer": "The habits and food of the two Crows are similar, though perhaps the Hooded Crow is rather the bolder robber; while I have seen a young one greedily devouring the carcase of a recently shot member of the same brood.",
+     "text": "The habits and food of the two Crows are similar, though perhaps the Hooded Crow is rather the bolder robber; while I have seen a young one greedily devouring the carcase of a recently shot member of the same brood.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n435/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n435/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 436,
+   "page": "246",
+   "lines": [
+    [
+     436,
+     26
+    ],
+    [
+     436,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 436,
+     "page": "246",
+     "text_layer": "The call-notes are said to be quite distinguishable by practised ears.",
+     "text": "The call-notes are said to be quite distinguishable by practised ears.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n435/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n435/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 436,
+   "page": "246",
+   "lines": [
+    [
+     436,
+     28
+    ],
+    [
+     436,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 436,
+     "page": "246",
+     "text_layer": "The thoroughbred Hooded Crow has the head, throat, wings, tail and thighs black, glossed with greenish-purple; the rest of the body ashy-grey of varying tint, with a few dark streaks down the centre of the breast-feathers; the remainder as in the Carrion-Crow, the grey colour forming the sole distinction.",
+     "text": "The thoroughbred Hooded Crow has the head, throat, wings, tail and thighs black, glossed with greenish-purple; the rest of the body ashy-grey of varying tint, with a few dark streaks down the centre of the breast-feathers; the remainder as in the Carrion-Crow, the grey colour forming the sole distinction.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n435/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n435/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 436,
+   "page": "246",
+   "lines": [
+    [
+     436,
+     36
+    ],
+    [
+     436,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 436,
+     "page": "246",
+     "text_layer": "Northern examples of the Hooded Crow are rather larger than those resident in the south of Europe, and also, as a rule, than Carrion-Crows from Scotland.",
+     "text": "Northern examples of the Hooded Crow are rather larger than those resident in the south of Europe, and also, as a rule, than Carrion-Crows from Scotland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n435/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n435/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "nest1",
+     "range1",
+     "range2",
+     "range4",
+     "habits1",
+     "range5",
+     "nest2",
+     "nest3",
+     "name1",
+     "nest4",
+     "nest5",
+     "food1",
+     "voice2",
+     "size1",
+     "range7"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range3",
+   "leaf": 435,
+   "parts": [
+    [
+     "The majority of",
+     "from Scandinavia."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 436,
+   "parts": [
+    [
+     "In the south",
+     "in breeding."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 436,
+   "parts": [
+    [
+     "To some extent",
+     "South Kensington."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "nest1",
+  "range1",
+  "range2",
+  "range4",
+  "habits1",
+  "range5",
+  "nest2",
+  "nest3",
+  "name1",
+  "nest4",
+  "nest5",
+  "food1",
+  "voice2",
+  "size1",
+  "range7"
+ ]
+}

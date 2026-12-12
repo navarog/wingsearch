@@ -1,0 +1,13 @@
+{
+ "bird": "Sternula nereis davisae",
+ "fills": [
+  {
+   "area": "NZ-NTL",
+   "kind": "breeds",
+   "words": "Northland",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

@@ -1,0 +1,716 @@
+{
+ "bird": "Cracticus torquatus",
+ "slug": "grey-butcherbird",
+ "name": "Grey Butcherbird",
+ "sources": {
+  "wikipedia": "Grey_butcherbird",
+  "wikidata": "Q974220"
+ },
+ "why": [
+  "The lead is the food store: the article tells that this bird takes more prey than it can use and keeps the rest in a tree, and the 1865 book saw it impale its catch as shrikes do. The page has no picture, because the book has no figure on the leaves of the account.",
+  "The article is short (869 words), so few of Wikipedia’s own words are shown: four figures and one food word. The hunting stands with the food, the song fills Behaviour, and the map is the 1865 book’s two states alone, with a line under it that says how much more the article names."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The food store in a tree",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird tends to catch more than it needs. It has a habit of storing food where a branch forks, to be eaten later.",
+      "on": [
+       "wp:Behaviour_and_diet/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Food too big for it, and food it has left uneaten, may be impaled (spiked) or stored for later as well.",
+      "on": [
+       "wp:Behaviour_and_diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1865 book says that at times it goes to another tree with its catch and impales it there, the way true shrikes do.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "27–30",
+         "unit": "cm",
+         "as": "between 27 and 30 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "37–43",
+         "unit": "cm",
+         "as": "37–43 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its weight",
+        "stat": {
+         "id": "weight",
+         "fig": "90",
+         "unit": "g",
+         "as": "90 grams",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A grown bird, on Wikidata",
+        "other": true,
+        "stat": {
+         "id": "weight-wd",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "At birth, on Wikidata",
+        "other": true,
+        "stat": {
+         "id": "weight-birth",
+         "wd": "P2067:1"
+        }
+       }
+      ],
+      "note": "The top row is Wikipedia’s figure, the other two are Wikidata’s. Wikipedia’s weight is greater than Wikidata’s for a grown bird."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is grey, black and white: black on the head, white on the chin and throat, and mostly dark grey on the upper body.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its beak ends in a slight downward hook.",
+      "on": [
+       "wp:Description/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Male and female look much the same, though she is slightly smaller.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is found in many kinds of country: eucalypt forest and woodland, shrubland of mallee and acacia, rainforest, the plants along rivers, and also urban areas and townships.",
+      "on": [
+       "wp:Breeding_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Inland, it tends to favour forests that are denser.",
+      "on": [
+       "wp:Breeding_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1865 book places it at the edges of brushy lands near the coast, on hillsides, and in the belts of trees of more open country.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "title": "Food and hunting",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_diet/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "mice",
+        "to": "mice"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, Wikipedia’s word, and a rat for “mice”, an 1865 book’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats animals without backbones, insects mainly, and small animals with backbones, such as lizards, small birds and nestlings. Occasionally it takes fruit and small seeds as well.",
+      "on": [
+       "wp:Behaviour_and_diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1865 book counts mice and small birds in its ordinary diet.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hunt1",
+      "say": "It hunts from a perch: it sits on a branch, waits, and pounces on prey on the ground.",
+      "on": [
+       "wp:Behaviour_and_diet/p2/s1",
+       "wp:Behaviour_and_diet/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hunt2",
+      "say": "It can also catch insects and small birds in the air.",
+      "on": [
+       "wp:Behaviour_and_diet/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "hunt2b",
+      "say": "It ambushes birds that are feeding on the ground, usually coming at them from behind.",
+      "on": [
+       "wp:Behaviour_and_diet/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "size1",
+        "from": "generally three in number",
+        "to": "generally three in number"
+       },
+       "whose": "An 1865 book’s words."
+      },
+      {
+       "kicker": "A nest is normally no higher than",
+       "stat": {
+        "id": "nest-h",
+        "fig": "10",
+        "unit": "m",
+        "as": "within 10 m",
+        "on": [
+         "wp:Breeding_and_habitat/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For a nest it builds a shallow bowl out of twigs and sticks, lined with soft fibres such as grasses.",
+      "on": [
+       "wp:Breeding_and_habitat/p1/s4",
+       "wp:Breeding_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1865 book calls the nest large and cup-shaped, neatly formed of sticks, some beautifully lined with Casuarina shoots and fibrous roots.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female sits on the eggs. Both parents feed the young, as nestlings and as fledglings.",
+      "on": [
+       "wp:Breeding_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1865 book found the eggs to differ much in colour: some dark yellowish brown with darker blotches, others much lighter with redder marks.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "breed1",
+      "say": "It usually breeds as single pairs, each holding a territory, from July to January.",
+      "on": [
+       "wp:Breeding_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Its song",
+   "tiles": [
+    {
+     "line": {
+      "id": "song1",
+      "say": "The song is loud and rollicking, partly musical and partly harsh. Every member of the group that holds a territory joins in.",
+      "on": [
+       "wp:Song/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "song1b",
+      "say": "One bird can sing it alone, but more often two sing it as a duet, or a group sings.",
+      "on": [
+       "wp:Song/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song2",
+      "say": "Most songs have more than one part, and the singers take turns: different members of the group sing different parts one after another, though sometimes they overlap.",
+      "on": [
+       "wp:Song/p1/s4",
+       "wp:Song/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "song2b",
+      "say": "In some duets sung in turns, a listener cannot easily tell that two birds or more are singing.",
+      "on": [
+       "wp:Song/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice-book",
+      "say": "An 1865 book says its extraordinary note gives the bird away at all times.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "voice-q",
+      "quote": "voice1",
+      "from": "a jumble of discordant sounds",
+      "to": "impossible to be described"
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "AU-NSW",
+       "AU-SA"
+      ],
+      "kind": "all-year",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "a permanent resident in New South Wales and South Australia",
+       "to": "a permanent resident in New South Wales and South Australia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "Colonists of Swan River",
+       "to": "Colonists of Swan River"
+      },
+      "why": "the book gives here a name that colonists used for the bird, which is a name and not a place; and Swan River is a river, for which the map’s set has no area"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Both states are filled whole, as the book names them. Swan River, which the book gives only in a name for the bird, is not drawn.",
+    "on": [
+     "range2",
+     "habitat1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1865, which names New South Wales and South Australia: Australia is filled in those two parts only. The rest of southern Australia, named in the first line below, is not filled. The five cities of the second line are not drawn, and neither is Swan River, which the book gives in a name for the bird.",
+    "of": [
+     "map1",
+     "nd1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in Australia and nowhere else, and it is widely spread there: across the south. It is missing from the monsoon tropics of the north and from the deserts in the centre of the country.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Many of Australia’s cities have it in their suburbs: Sydney, Melbourne, Brisbane, Perth and Hobart are among them.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is a widely spread bird, and it seems to be taking well to living in cities.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The writer of an 1865 book scarcely knew of any Australian bird so generally dispersed.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The writer of an 1865 book caught a young bird and put it in his pocket. Its cries drew a butcherbird, which followed him through the woods for more than an hour.",
+      "on": [
+       "voice2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "When the little captive got out and flitted away, the butcherbird pounced down within two yards of his face and carried it off.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "People commonly take a young grey butcherbird for a small kingfisher.",
+      "on": [
+       "wp:Description/p4/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A song can be long: some are known to have gone on for up to 15 minutes.",
+      "on": [
+       "wp:Song/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "John Latham, an English ornithologist, was the first to describe it, in 1801. He named it Lanius torquatus.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1865 book heads its account “Collared Crow-Shrike”, and gives “Butcher-Bird” as the name used by the colonists of Swan River.",
+      "on": [
+       "H:s",
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The currawongs, the woodswallows and the Australian magpie are of the same family, and so are the other butcherbirds.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "The pied butcherbird is the larger of the two.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "says little to a child who does not know the other bird; the two rulers give its size"
+  },
+  {
+   "say": "The tail is black above with narrow white tips; much of the grey wing is white, and so is its underside.",
+   "on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ],
+   "why": "the look has two lines already, and the head and the back tell the bird"
+  },
+  {
+   "say": "A young bird’s beak is dark grey all over, and often its hook does not show clearly.",
+   "on": [
+    "wp:Description/p4/s3"
+   ],
+   "why": "a detail of the young bird; its brown head stands under the look, and the kingfisher among the fun facts"
+  },
+  {
+   "say": "It has three subspecies.",
+   "on": [
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "the sentence only opens a list, which the page does not cite; and “subspecies” wants explaining"
+  },
+  {
+   "say": "Two butcherbirds are its close relatives: the one with a silver back and the one with a black back.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "Its names has four tiles; the silver-backed one is told there"
+  },
+  {
+   "say": "An 1865 book gives an egg as one inch and three lines long by eleven lines broad.",
+   "on": [
+    "size1"
+   ],
+   "why": "the book’s measure is in lines, a unit a child does not know, and the passage is no figure the page could turn into metric"
+  },
+  {
+   "say": "An 1865 book calls it very shy and retiring as a rule, but at times just as bold.",
+   "on": [
+    "voice2"
+   ],
+   "why": "the first fun fact shows the boldness; said before it, the line only made the fact longer"
+  },
+  {
+   "say": "The writer of the 1865 book ended the chase by shooting the butcherbird.",
+   "on": [
+    "voice2"
+   ],
+   "why": "the end of the story is not for a child’s page; the fun fact stops where the bird carries off its prey"
+  },
+  {
+   "say": "It preys on small animals with backbones, other birds among them.",
+   "on": [
+    "wp:lead/p1/s6"
+   ],
+   "why": "the first line of Food says the same with more detail"
+  },
+  {
+   "say": "An 1865 book says it usually goes back to the same branch to eat what it has caught.",
+   "on": [
+    "food1"
+   ],
+   "why": "the lead keeps to the store and the impaling; the perch stands under Food and hunting"
+  },
+  {
+   "say": "A young bird has no black head: its head is dark brown, and its chin and throat are off-white.",
+   "on": [
+    "wp:Description/p4/s1"
+   ],
+   "why": "left out for length; the kingfisher among the fun facts tells of the young bird"
+  },
+  {
+   "say": "It lives in arid (very dry) zones, in half-dry ones and in temperate ones.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "left out for length; the first line of Range says where in Australia it lives"
+  },
+  {
+   "say": "An 1865 book saw it sit motionless on a dead or exposed branch and drop straight down on any large insect or lizard that caught its eye.",
+   "on": [
+    "food1"
+   ],
+   "why": "left out for length; the line above it says the same of today, and the lead has the book on the impaling"
+  },
+  {
+   "say": "All year round, the territory and the nest are defended by male and female alike.",
+   "on": [
+    "wp:Breeding_and_habitat/p1/s2"
+   ],
+   "why": "left out for length; and the sentence can be read two ways (see the doubts)"
+  },
+  {
+   "say": "At its meals it may be by itself, with one other, or in a small family group.",
+   "on": [
+    "wp:Behaviour_and_diet/p2/s5"
+   ],
+   "why": "left out for length; the part keeps to the song"
+  },
+  {
+   "say": "An 1865 book calls it a permanent resident. Its writer scarcely knew of any Australian bird so generally dispersed.",
+   "on": [
+    "range2"
+   ],
+   "why": "left out for length: the legend shows the book’s words on the two states, and the remark stands under Conservation"
+  },
+  {
+   "say": "While such a song lasts, the singers and the groups of other territories do not answer one another.",
+   "on": [
+    "wp:Song/p1/s6",
+    "wp:Song/p1/s7"
+   ],
+   "why": "left out for length; the length of the song is the fact a child would repeat"
+  },
+  {
+   "say": "The silver-backed butcherbird was for a time counted among the grey butcherbirds, as one of their subspecies. Recently it has been described anew as a species of its own.",
+   "on": [
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "left out for length, and it is a fact about another bird; “subspecies” wants explaining"
+  },
+  {
+   "say": "An 1865 book also counts large “Phasmiæ” in its ordinary diet.",
+   "on": [
+    "food1"
+   ],
+   "why": "no source in hand says what the old name means, and a child cannot know it; a gloss of the writer’s own was doubted by a second reader"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Grey butcherbird”, the revision of 12 October 2026: no sentence speaks of either. Wikidata, item Q974220, as it stood on 14 November 2026: the status alone. Gould, 1865, vol. 1, pp. 184–186: nothing on either."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The weight: Wikipedia gives 90 grams, Wikidata 79 gram for a grown bird (its source is a paper on avian body sizes). They do not agree and cannot be ranked here, so both stand on one ruler, each named for its source, with Wikidata’s 7.8 gram marked “birth weight” beside them. The article gives no weight at hatching.",
+  "The wingspan: Wikipedia’s 37–43 cm stands alone; the card prints 40 cm, which lies inside it.",
+  "The clutch: only the 1865 book gives one in words a page may show (“generally three in number”). Wikidata’s “litter size” is 3.9, by its look a mean, and may not be shown as a count; the article gives no clutch.",
+  "Days on the eggs: Wikidata’s 21 days cites the Handbook of the Birds of the World, a work this site links and never copies; it is not shown, and the article gives none.",
+  "The nest: the article has a shallow bowl of sticks and twigs lined with grasses, the 1865 book a large cup of sticks sometimes lined with Casuarina shoots and roots, the card “bowl”. Both descriptions are shown, the book’s as the book’s.",
+  "Impaling: the article says only that food may be impaled or stored; the 1865 book says the bird at times impales its victim as the true shrikes do. The page glosses “impaled” as “spiked”, which no source spells out.",
+  "The book’s list of the ordinary diet ends with large “Phasmiæ”. A first wording told them as stick insects; a second reader doubted the gloss, which no source in hand gives, so the page names the mice and the small birds of that list and leaves the third out.",
+  "The sentence on defending territories and nest all year can be read two ways (they defend the nest, or they nest all year). The page takes the first, since the sentence before it gives the breeding months as July to January.",
+  "The map, Australia: the 1865 book names two states that the map’s set has, New South Wales and South Australia, as lands where the bird is a permanent resident; they are filled whole as “All year”. The article names the land alone (endemic to it) and a part the set does not have (its south, without the central deserts and the northern tropics). By the rule of 6 Dec 2026 a land of which a source names parts that the set has is filled in those parts and not whole, also where another sentence names the land alone; and the generator refuses a fill from a sentence that would cover the whole of a book’s fill (tried once with the mainland for the article’s south, and refused). So no place rests on a sentence, and the line under the map says that Australia is filled in two parts only and that the rest of its south is not filled.",
+  "The map, the cities: the article names five cities in whose suburbs the bird can be met. None of the five is an area of the map’s set, so none is drawn; four of the five lie outside the two filled states (this is the writer’s own knowledge, not a source’s), and Hobart is the article’s only word of Tasmania. The line under the map says the cities are not drawn. A wording that gave the reason (the set has no area for them) was doubted, since a reader of the line is not given the set; the line now says only that they are not drawn.",
+  "The map, Swan River: the book gives it in a name for the bird (the colonists’ “Butcher-Bird”), which is a name and not a place, and the map’s set has no area of that name. It is listed among the places not drawn, the two lines under the map say so, and the name is used under Its names.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status, a threat or a trend; a note in the sources says so.",
+  "Food pictures: “insects” under the beetle was read before (a stand-in). “Mice” under the picture of a small rodent is a new pair, to be read by the reader of pictures; earlier readers of that picture wrote that a child would most likely say “mouse”. Lizards and small birds have no picture that plainly shows them and are said in a line.",
+  "The silver-backed butcherbird: the article says where that bird lives (the north and north-west of Australia); the page leaves the places out, since they are another bird’s.",
+  "Length: a first build had 58 statements and 1,193 words on the face; the page now has 51 statements and 997 words. Eight statements were taken out for length and stand among the candidates; the map’s legend and its two lines, two rulers and the status take the fixed words."
+ ]
+}

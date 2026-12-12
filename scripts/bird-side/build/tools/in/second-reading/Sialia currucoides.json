@@ -1,0 +1,50 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three heading lines: 'ARCTIC BLUE-BIRD.' in capitals; 'Sialia arctica,' in small capitals with a larger S, 'Swains.' in italics; 'PLATE CXXXVI.—' in capitals, 'Male and Female.' in small capitals with larger M and F. A faint grey cross (+), lighter than the type and looking like a pencil mark, stands just before 'Sialia'; it is not in the words.",
+   "words": "ARCTIC BLUE-BIRD. Sialia arctica, Swains. PLATE CXXXVI.—Male and Female."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'Richardson' in small capitals (type style).",
+   "words": "This beautiful species, first introduced to the notice of ornithologists by Dr. Richardson, who procured a single specimen at Fort Franklin, in July 1825, is merely a summer visitor to the Fur Countries."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "Bill and feet black; iris brown."
+  },
+  "size4-1": {
+   "same": true,
+   "note": "The fraction after 7 is a small stacked one; it reads 1 over 4. The print goes on '; bill along the ridge ...' after the last word given.",
+   "words": "Length to end of tail 7¼ inches"
+  },
+  "habitat3-1": {
+   "same": true,
+   "note": "'Townsend' in small capitals (type style).",
+   "words": "The above descriptions are taken from skins procured by Mr. Townsend on the Columbia river."
+  },
+  "plate1-1": {
+   "same": true,
+   "words": "Both the male and the female are represented in my plate. The latter I believe has not hitherto been figured."
+  },
+  "looks1-1": {
+   "same": true,
+   "words": "The general colour of the upper parts is light azure blue, approaching to smalt blue; the quills and larger coverts dark greyish-brown, the outer tinged with blue, the primaries broadly margined with light blue, the secondaries with greyish-blue, the inner chiefly with dull white."
+  },
+  "looks2-1": {
+   "same": true,
+   "words": "The sides of the head, the fore part and sides of the neck, and the anterior half of the breast, light greenish-blue; that colour gradually fading on the hind part of the breast; the abdomen and lower tail-coverts greyish-white."
+  },
+  "looks3-1": {
+   "same": true,
+   "note": "'Adult Female.' stands on a line of its own.",
+   "words": "Adult Female. The female differs greatly. The parts which retain the same colour are the rump, wings, and tail, of which, however, the blue edgings are less pure and of less extent, and the outer primary and outer tail-feathers are margined externally with white."
+  },
+  "habitat4-1": {
+   "same": true,
+   "words": "That of the male is from a specimen shot in June 1835; and that of the female from one shot on the 26th of the same month and year."
+  }
+ }
+}

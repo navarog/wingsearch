@@ -1,0 +1,815 @@
+{
+ "bird": "Petroica goodenovii",
+ "slug": "red-capped-robin",
+ "name": "Red-Capped Robin",
+ "sources": {
+  "wikipedia": "Red-capped_robin",
+  "wikidata": "Q1083073"
+ },
+ "why": [
+  "The article and the 1848 book agree on what marks this bird out: the male’s red cap, which together with its small size tells it from its relatives. So the lead is the cap and the colours, with the bird’s length and its spread wings on one ruler; the page has no picture, because the packet names no figure of the book.",
+  "The article is of middle length (103 sentences), so the page keeps what a visitor would ask of a small robin of dry country: its colours and where the red comes from, its scrub, its insects, the nest, the song and the territory. John Gould’s book of 1848 stands beside it where its writer saw the bird himself, and the map is filled from the book’s words alone."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The red cap",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male wears a scarlet cap, with a breast to match. Above he is jet-black, with white bars on the shoulders; below he is white.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "10.5–12.5",
+         "unit": "cm",
+         "as": "10.5–12.5 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "15–19.5",
+         "unit": "cm",
+         "as": "15–19.5 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The female is plain beside him: grey-brown, with a reddish tint on her crown.",
+      "on": [
+       "wp:lead/p1/s7",
+       "wp:Description/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1848 book says the red crown and much smaller size at once tell it from every other species of its genus then discovered.",
+      "on": [
+       "size21"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Its weight",
+       "stat": {
+        "id": "weight",
+        "fig": "7–9",
+        "unit": "g",
+        "as": "around 7–9 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "It is the smallest red robin, and its legs are longer than those of the other robins in its genus.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size3",
+      "say": "An 1848 book gives the male’s forehead, crown and lower breast as “bright scarlet”, and the soles of his feet as yellow.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size4",
+      "say": "A male gets his adult colours only with his second moult, at around a year old.",
+      "on": [
+       "wp:Description/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is a bird of the drier regions, living in scrub and in open woodland.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Best of all it likes dry scrubland or woodland of Acacia or Callitris, with shrubs under the trees.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1848 book’s writer found it seemed to prefer the beds of dry rivulets and thinly timbered plains, and never visited the dense brushes near the coast.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "ants"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "flies"
+       }
+      }
+     ],
+     "tiles_note": "A scarab beetle stands for “beetles”."
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Beetles in the diet, one study",
+       "stat": {
+        "id": "beetles",
+        "fig": "96",
+        "unit": "%",
+        "as": "96%",
+        "on": [
+         "wp:Feeding/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats insects and other arthropods, all small. Spiders, grasshoppers, moths and flies are among the prey on record.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Mostly it pounces on prey that lies on the ground, though it can also swoop and seize a creature in mid-air.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "Two to three dull white eggs",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ]
+       }
+      },
+      {
+       "kicker": "Broods in a season",
+       "stat": {
+        "id": "broods",
+        "fig": "3",
+        "unit": "broods",
+        "as": "up to three broods",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest alone: a deep, tidy cup of bark and soft dry grass, bound or filled with fur, feathers and spider webs.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are dull white with a bluish, greyish or brownish tint and dark grey-brown splotches.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Only the female sits on them; both parents feed the young.",
+      "on": [
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Chicks hatch blind, with only thin down; at two weeks they can fly.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It typically perches low, somewhere prominent, and often flicks its wings and tail.",
+      "on": [
+       "wp:Behaviour/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A territory, as measured",
+       "stat": {
+        "id": "terr",
+        "fig": "0.25–1.2",
+        "unit": "ha",
+        "as": "between 0.25 and 1.2 ha",
+        "on": [
+         "wp:Behaviour/p3/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Farthest dispersal on record",
+       "stat": {
+        "id": "disp",
+        "fig": "36",
+        "unit": "km",
+        "as": "36 km",
+        "on": [
+         "wp:Behaviour/p3/s7"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The male sings loudly from a perch on the boundary of his territory, and scolds harshly at any male that comes in.",
+      "on": [
+       "wp:Behaviour/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "An 1848 book calls its song “peculiarly sweet and plaintive”, very much like the European Robin’s but weaker.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It is generally met alone or in pairs. In autumn and winter a pair and its young may be seen as a group of as many as eight.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "distributed over the whole of the southern portion of Australia",
+       "to": "distributed over the whole of the southern portion of Australia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "one in the York district",
+       "to": "King George’s Sound"
+      },
+      "why": "two single spots where one man met the bird, the second told by its distance from a sound: a district, a place and a sound, not lands"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The main part of Australia is filled whole, though the book speaks of its southern portion and its writer had not yet heard of the bird in the north. Two spots and a sound that it names are not drawn.",
+    "on": [
+     "range1",
+     "range2",
+     "range3"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1848. Tasmania is not filled: the first line below has the bird missing there; its other gaps are not taken out. The York district, Kojenup and King George’s Sound are not drawn: two spots and a sound. Europe is not filled: the book names it for another robin.",
+    "of": [
+     "map1",
+     "nd1",
+     "rng1",
+     "beh2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives across Australia, but with gaps: most of the Kimberley, the Top End, Cape York, and Tasmania.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1848 book’s writer saw it in South Australia and New South Wales, never in plenty; in Western Australia, he says, Mr. Gilbert met it in only two spots.",
+      "on": [
+       "range1",
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It has generally fared badly where people changed the landscape, and has drawn back from some areas.",
+      "on": [
+       "wp:Threats/p1/s1",
+       "wp:lead/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "It is almost gone from the Sydney Basin, and gone from around Rockhampton in Queensland.",
+      "on": [
+       "wp:Threats/p1/s2",
+       "wp:Threats/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Predators are the commonest reason a nest fails.",
+      "on": [
+       "wp:Threats/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It cannot make the red of its feathers: the two red pigments must come from its food.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A robin must be in good shape to spare enough for red feathers, so red plumage is a good advertisement to possible mates.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The male points out places for the nest: he rubs his body over a likely tree fork, trilling all the while.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "One field study saw the robins drive Horsfield’s bronze-cuckoos out of their territories with particular aggression. No nest there was found to hold a cuckoo’s egg.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its genus name, Petroica, is made of Ancient Greek words for “rock” and “home”: the bird, by habit, sits on rocks.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "It is called after the European robin, though the two are not closely related.",
+      "on": [
+       "wp:Taxonomy/p2/s4"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "arandic",
+      "wpq": "wp:Taxonomy/p4/s4",
+      "from": "ak-arl-atwe-rre-ye",
+      "to": "bleeding"
+     },
+     "lead_in": "Its name in the Arandic languages of Central Australia, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1848 book by John Gould heads its account Petroica Goodenovii, and gives “Red-capped Robin” as the colonists’ name.",
+      "on": [
+       "H:s",
+       "name21"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Each of the male’s colours is sharply marked off from the next; in some females the breast too is tinted reddish.",
+   "on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s9"
+   ],
+   "why": "the lead already tells the colours of both; left out for length"
+  },
+  {
+   "say": "Male and female are much the same size; in both the bill is small and black, and eyes and legs are dark brown.",
+   "on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s10"
+   ],
+   "why": "Size and look has its four tiles; the book’s colours of the male say more"
+  },
+  {
+   "say": "An 1848 book also describes the male’s upper surface, neck and wings as “brownish black”, with a broad stripe of white along the wings.",
+   "on": [
+    "size1"
+   ],
+   "why": "the lead gives the article’s colours; of the book’s description the page keeps the scarlet and the yellow soles"
+  },
+  {
+   "say": "Wikidata has an adult at 8.9 g and a weight of 1.35 g marked as a birth weight.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:1"
+   ],
+   "why": "the adult’s figure lies inside the article’s span, which stands as the figure; the article gives no weight at hatching to set beside the other"
+  },
+  {
+   "say": "The oldest bird on record reached an age of 5 years, 7 months; it was banded in 1990 near Beverley in Western Australia.",
+   "on": [
+    "wp:Description/p2/s8"
+   ],
+   "why": "a record by itself is no fun fact, and the age has two units, so it is no figure"
+  },
+  {
+   "say": "In a 2001 field study in Victoria, the males that bred best and were fitter grew brighter plumage at the next moult.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "the fun fact on the red pigments already says what the red shows; one study, left out for length"
+  },
+  {
+   "say": "A male can breed at a year old, even before he has his breeding colours, though with less success.",
+   "on": [
+    "wp:Description/p2/s7"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It likes more arid country than its relatives; where it shares the land with the scarlet robin, that bird has the wetter forests.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "Habitat already says dry country twice; left out for length"
+  },
+  {
+   "say": "From what he saw, the writer of the 1848 book judged that it would seem to be a bird of the interior alone; he generally saw it singly or in pairs.",
+   "on": [
+    "voice1"
+   ],
+   "why": "a guess, told as one; the first half of the passage stands under Habitat, and the article says the same of singles and pairs"
+  },
+  {
+   "say": "An 1848 book says its food is insects of various kinds.",
+   "on": [
+    "food1"
+   ],
+   "why": "the article says the same with more detail"
+  },
+  {
+   "say": "In the one study of droppings, near Kambalda in Western Australia, what was not beetles was ants.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "the figure of the beetles and the picture of the ant say it; left out for length"
+  },
+  {
+   "say": "Less often it picks prey from low plants, nearly always under 3 m up; a low branch may serve as its lookout.",
+   "on": [
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s4"
+   ],
+   "why": "the line on how it hunts has the main way; left out for length"
+  },
+  {
+   "say": "The nest generally sits in a tree fork, sometimes in a mistletoe bush, and may be decked with lichen.",
+   "on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Each egg is 16 mm by 13 mm, and the eggs are laid on days that follow one another.",
+   "on": [
+    "wp:Breeding/p1/s7"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It breeds over five months, August to January.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the figure of the broods rests on the same sentence; another sentence gives December to April in a clause that can be read of the moult or of the breeding season"
+  },
+  {
+   "say": "Of the nestlings, 23% had another father than the male that reared them, and so had 37% of the broods.",
+   "on": [
+    "wp:Breeding/p1/s10"
+   ],
+   "why": "a fact for a grown reader more than for a child; Nesting is full"
+  },
+  {
+   "say": "The parents go on feeding the young for three weeks or more once they are out of the nest; on average a pair fledges only two young in a year.",
+   "on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s7"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "Four kinds of cuckoo are on record as laying eggs in its nests.",
+   "on": [
+    "wp:Breeding/p3/s1"
+   ],
+   "why": "the fun fact tells the one study of the cuckoos; left out for length"
+  },
+  {
+   "say": "It is a very active bird; females are reported to be fairly tame, and males are warier of people.",
+   "on": [
+    "wp:Behaviour/p2/s2",
+    "wp:Behaviour/p2/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It may join mixed flocks of other small insect-eating songbirds, such as the willie wagtail in Queensland and thornbills in Western Australia.",
+   "on": [
+    "wp:Behaviour/p1/s2"
+   ],
+   "why": "Behaviour has its four tiles; a list of other birds’ names"
+  },
+  {
+   "say": "The male also keeps male scarlet robins out, and for his part stays away from their territories when he feeds.",
+   "on": [
+    "wp:Behaviour/p3/s6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Its songs are described as “blurt” and “tinkle” songs; they are alike over the mainland and different on Rottnest Island.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ],
+   "why": "a fourth fun fact; the book’s words on the song stand under Behaviour"
+  },
+  {
+   "say": "Widespread as it is, many areas have few; it is rare near the southern coasts, on the eastern side of the big dividing range, and in the north of its range, seldom met beyond 20°S.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "left out for length; the book’s line under Range says it was never plentiful"
+  },
+  {
+   "say": "Much of the south of its range has it all year; the Nullarbor Plain, the Adelaide region and central Victoria have it in spring and summer, the north of its range in winter.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6"
+   ],
+   "why": "left out for length; the article itself calls its movements poorly known"
+  },
+  {
+   "say": "It lives on Rottnest Island and on Greenly and Pearson Islands, and is missing from Kangaroo Island.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "four small islands that are no places of the map; the line under the map would have to name each"
+  },
+  {
+   "say": "The writer of the 1848 book had not yet heard of it living in the north of the country.",
+   "on": [
+    "range3"
+   ],
+   "why": "the line under the legend says it"
+  },
+  {
+   "say": "Several birds, the Australian raven and the grey butcherbird among them, rob its nests, and feral cats are known to hunt it; its numbers are down in Western Australia’s Wheatbelt and on Rottnest Island, and studies in small leftover patches of bush point to lower survival.",
+   "on": [
+    "wp:Threats/p2/s1",
+    "wp:Threats/p1/s3",
+    "wp:Threats/p1/s4"
+   ],
+   "why": "Conservation keeps the two places where it has gone and the commonest cause of a failed nest; left out for length"
+  },
+  {
+   "say": "Thomas Horsfield and Nicholas Aylward Vigors described it in 1827 as Muscicapa goodenovii, from a bird collected in South Australia; the name honours Samuel Goodenough, a Bishop of Carlisle.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "Its names keeps the three names with a story a child would repeat; left out for length"
+  },
+  {
+   "say": "Redcap, redhead, red-throated robin and robin red-breast are other names it has had; menekedang was its name among indigenous people of the south-west, and Kuburi is used in the Kimberley.",
+   "on": [
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s2",
+    "wp:Taxonomy/p4/s3"
+   ],
+   "why": "the Arandic name, with its story, is the one shown"
+  },
+  {
+   "say": "No subspecies is recognised; DNA tests suggest that the scarlet robin is its closest relative in the genus.",
+   "on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2"
+   ],
+   "why": "left out for length"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The map is the book’s alone (Gould, 1848). Its words on the southern portion of Australia fill Australia’s main part whole: a land of which the source names a part the map’s set lacks is filled whole. The line under the legend says that the book speaks of the south and that its writer had not yet heard of the bird in the north. The main part and not the whole land: the book names no far part by itself, which by the guide’s letter would give the whole land, but the article has the bird missing from Tasmania, and the landed pages that rest on this writer’s books fill the main part for such words.",
+  "South Australia, New South Wales and Western Australia, where the book has the bird seen or killed, lie inside the fill of the main part and get no mark of their own: a second fill of the same kind would change nothing on the map. The York district, Kojenup and King George’s Sound are places no area of the map has; they are not drawn.",
+  "No place of the map rests on a sentence of the article. The article names Australia as a whole (a fill that would lie over the book’s), and its states only in passing: for a study, a place where the bird was collected or has gone, a season’s visit. Tasmania, which the article has the bird missing from, is outside the main part and stays plain. The Top End, Cape York and the Kimberley, which the article also leaves out of the range, are no areas of the map and stay inside the fill; the line under the map says they are not taken out.",
+  "The book and the article differ on the west: the book has the bird very local in Western Australia, met in two spots only; the article has it across Australia. Both are told, each as its source’s.",
+  "Weight: the article’s span of around 7 to 9 g stands as the figure. Wikidata’s adult weight of 8.9 g lies inside it and is not shown; Wikidata’s 1.35 g is marked a birth weight and is not shown either.",
+  "The clutch: the article’s two to three eggs is the figure. Wikidata’s litter size of 2.4 is a number with a fraction, by its look a mean, and may not be shown. Wikidata’s days on the eggs cite a work this site links and never copies.",
+  "The wingspan: the article has 15 to 19.5 cm, the game card 17 cm; they agree, and the article’s span stands.",
+  "One sentence of the article gives a distance between two displaying males as a span that runs from 30 down to 1 with metres as the unit; the figure looks garbled and is not used.",
+  "The moult: one sentence says the bird has one moult a year, once it has bred, and adds a clause with the months December to April; whether the months are the moult’s or the season’s is not clear, and another sentence gives August to January for breeding. Neither span of months is shown.",
+  "The Arandic name stands as a block of Wikipedia’s own words: its meaning is a translation in five words, which a line of this page could neither repeat nor change.",
+  "The farthest dispersal on record (36 km): its sentence speaks first of young birds that must travel and then gives the distance; the name over the figure keeps the sentence’s own word, since a reader doubted “move” as wider than a dispersal.",
+  "Food pictures: the beetle (a stand-in, named under the pictures), the ant and the fly were each read before with the very word used here; no new pair. The article’s main food word, arthropods, has no picture and is said in a line.",
+  "S3: no sentence of the article names the Red List, the IUCN or a status; the lines of Conservation tell declines and predators only.",
+  "Length: the surplus (30 facts) stands under candidates."
+ ]
+}

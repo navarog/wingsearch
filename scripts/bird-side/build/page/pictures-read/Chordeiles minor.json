@@ -1,0 +1,25 @@
+{
+ "bird": "Chordeiles minor",
+ "readings": [
+  {
+   "figure": "coues1903-2-leaf49",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a bird crouched low on a rock, seen from the side with its head to the right. It has a large dark eye, a very small bill, a white patch on the throat and another on its long pointed wing; a small bird flies far off at the right.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white engraving of one bird lying low along a rounded rock, in side view with its head to the right; it has a large round dark eye, a tiny bill, a white patch on the throat and a white patch across the long pointed folded wing, and a small bird with long narrow wings flies in the distance at the lower right. Everything the line says can be seen and it adds nothing that is not there. It leaves out the fan of stiff bristles around the bill (the book's own caption faults them: 'Bill too bristly'), the fine dark barring on the belly and under the tail, the mottled back with pale-edged scalloped feathers on the shoulder, the clawed toes gripping the rock, the long tail slanting down behind the rock, and the grass tufts at the rock's foot.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  },
+  {
+   "figure": "coues1903-2-leaf49",
+   "kind": "credit",
+   "text": "From Coues, 1903, vol. 2, p. 569, in the middle of the page. The caption says “From Brehm”. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed number at the top right of the page is 569, beside the running head 'CAPRIMULGIDAE - CAPRIMULGINAE: TRUE GOATSUCKERS'; the figure stands between two blocks of text, about a dozen lines above and about twenty below, so 'in the middle of the page' holds, though it sits a little above the exact centre. The caption under it reads 'Fig. 386. - Night-hawk, or Bull-bat, [a fraction, it looks like 2/3] nat. size. (From Brehm. Bill too bristly.)', so 'From Brehm' is there as quoted. I searched all four quarters and read no name, initials or title: two spots have letter-like scribbles I could not resolve into letters (a small angular zigzag mark on the right flank of the rock, and a looped scribble at the bottom edge under the left base of the rock), and both look like the zigzag hatching used for rock and grass all over the figure; some faint grey marks in the sky at the right are show-through from the back of the leaf. The author Coues, the year 1903 and 'vol. 2' cannot be seen on any of these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  }
+ ]
+}

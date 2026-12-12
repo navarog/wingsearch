@@ -1,0 +1,40 @@
+{
+ "bird": "Porphyrio martinicus",
+ "files": {
+  "sections/wikipedia/American_purple_gallinule.html": {
+   "url": "https://en.wikipedia.org/wiki/American_purple_gallinule",
+   "fetched": "2026-12-07T20:33:46Z",
+   "bytes": 172381,
+   "sha256": "eb2eff5d84edad065d83f3912267a9bcd7732ec8cd8fd3894cb539c841979630",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27074644.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27074644.json",
+   "fetched": "2026-12-05T03:12:49Z",
+   "bytes": 144713,
+   "sha256": "8d2523927f6cd705957c3b4677e6c9620857bee0920257f3fc42f8143e5cf1bb",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27074644.html": {
+   "url": "https://www.wikidata.org/wiki/Q27074644",
+   "fetched": "2026-12-07T20:33:56Z",
+   "bytes": 519291,
+   "sha256": "45d5c36d15ccec4910fbc10cf07c86a252271732b40e3fcb9629beccf91e5f26",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q81901597.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q81901597.json",
+   "fetched": "2026-12-05T00:42:16Z",
+   "bytes": 27517,
+   "sha256": "2cd0a9664062c7948563b5afa3c9d335236820a7a5343ce00b124f7c7c2cd8ef",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q81901597.html": {
+   "url": "https://www.wikidata.org/wiki/Q81901597",
+   "fetched": "2026-12-07T20:33:51Z",
+   "bytes": 144582,
+   "sha256": "2a34b3493efbf1b45611473c0e5ecc569c0146e212d4dd1afb2a4af1db59dc11",
+   "licence": "CC0 1.0"
+  }
+ }
+}

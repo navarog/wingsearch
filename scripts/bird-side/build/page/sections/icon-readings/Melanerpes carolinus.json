@@ -1,0 +1,14 @@
+{
+ "bird": "Melanerpes carolinus",
+ "readings": [
+  {
+   "icon": "lorc/acorn",
+   "word": "Acorns",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a single acorn lying tilted: smooth pointed nut, hatched cup on top, short stalk (could also be: a hazelnut or other nut in its cup (less likely))",
+   "verdict": "fits",
+   "note": "The picture is plainly an acorn with its hatched cup and stalk, which is exactly what the word names.",
+   "round": "batch-10b"
+  }
+ ]
+}

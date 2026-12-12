@@ -1,0 +1,40 @@
+{
+ "bird": "Picoides borealis",
+ "files": {
+  "sections/wikipedia/Red-cockaded_woodpecker.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-cockaded_woodpecker",
+   "fetched": "2026-12-07T20:34:12Z",
+   "bytes": 260293,
+   "sha256": "01541bff683fd32578705e24e834f7b4fec35c40c9be428cfb514c83b2f736ad",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27074917.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27074917.json",
+   "fetched": "2026-12-05T03:12:59Z",
+   "bytes": 109130,
+   "sha256": "5e27c86597f861c8a3a70d50572fac7e3fea6bb76ca3810bf19ad9f7dbc70ca1",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27074917.html": {
+   "url": "https://www.wikidata.org/wiki/Q27074917",
+   "fetched": "2026-12-07T20:34:22Z",
+   "bytes": 397318,
+   "sha256": "c99b62aa06cca7a0da3320c6eb03cfb21dd0621487d3fbd41bc1811f480d146d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q575963.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q575963.json",
+   "fetched": "2026-12-05T02:45:36Z",
+   "bytes": 25222,
+   "sha256": "6f124b6f1a4e9264fb234d4a8ea9db80f40c2e92b269df2f23686fb610a40375",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q575963.html": {
+   "url": "https://www.wikidata.org/wiki/Q575963",
+   "fetched": "2026-12-07T20:34:17Z",
+   "bytes": 143444,
+   "sha256": "b3f9ada5e0ab4c6dec35c353bad488f2738dae81ad86ee8a873d45ec46050659",
+   "licence": "CC0 1.0"
+  }
+ }
+}

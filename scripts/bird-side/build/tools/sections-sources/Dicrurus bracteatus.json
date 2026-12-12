@@ -1,0 +1,26 @@
+{
+ "bird": "Dicrurus bracteatus",
+ "files": {
+  "sections/wikipedia/Spangled_drongo.html": {
+   "url": "https://en.wikipedia.org/wiki/Spangled_drongo",
+   "fetched": "2026-12-07T16:32:42Z",
+   "bytes": 126233,
+   "sha256": "dd511f3ffd0e83d2b70a5d3a32e537be18ff81b738dd1a2e6cb2d5e6d8b30c43",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1002070.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1002070.json",
+   "fetched": "2026-12-05T03:06:30Z",
+   "bytes": 127312,
+   "sha256": "83f8cd65d09cc9d032995ea30660e7570249ae93526c11bbe4df37e6c16aed21",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1002070.html": {
+   "url": "https://www.wikidata.org/wiki/Q1002070",
+   "fetched": "2026-12-07T16:32:53Z",
+   "bytes": 456670,
+   "sha256": "9aa0db6cbde1eb9eada147ac1300b439a515df0fbd62d2ae3b9aaee986fb6cc1",
+   "licence": "CC0 1.0"
+  }
+ }
+}

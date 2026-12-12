@@ -1,0 +1,677 @@
+{
+ "bird": "Tadorna tadornoides",
+ "slug": "australian-shelduck",
+ "name": "Australian Shelduck",
+ "sources": {
+  "wikipedia": "Australian_shelduck",
+  "wikidata": "Q761809"
+ },
+ "why": [
+  "The lead is the chestnut breast: the article calls it striking, one of the bird’s other names is taken from it, and the 1848 book names the bird for the colour. The page has no picture, so the lead sets the colours out in words and ends with a ruler of the bird’s size against its spread wings.",
+  "The article is short, so the 1848 book carries much of the page: the nest of down, the thirteen eggs, the food, and where the bird was found then. Then and now stand side by side where they differ: nowhere very plentiful in 1848 and fairly common today; no bird from New South Wales in the book, and a favourite moulting lake there in the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The chestnut breast",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its breast is a striking chestnut colour, and its body is black.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "It is a shelduck: one of a group of large ducks that are like geese.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The male is mostly dark, with a breast of chestnut, a dark green head and a white neck collar.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The female looks similar, but she is smaller and has white around her eyes.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1848 book: head and upper neck shining dark green, then a ring of pure white, then pale chestnut or rusty red on the chest, the lower neck and the upper back.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its size",
+        "stat": {
+         "id": "len",
+         "fig": "56–72",
+         "unit": "cm",
+         "as": "56–72 centimetres",
+         "on": [
+          "wp:Description/p4/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "94–132",
+         "unit": "cm",
+         "as": "94–132 cm",
+         "on": [
+          "wp:Description/p4/s1"
+         ]
+        }
+       }
+      ],
+      "note": "The article does not say what its “size range” measures."
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "1.3–1.6",
+        "unit": "kg",
+        "as": "1.3–1.6 kg",
+        "on": [
+         "wp:Description/p4/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "An adult male weighs",
+       "stat": {
+        "id": "w-male",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "An adult female weighs",
+       "stat": {
+        "id": "w-female",
+        "wd": "P2067:3"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In flight some white shows on the wings. In both sexes they are black and chestnut, with a green speculum.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1848 book tells the female by her smaller size, her less pure markings and the ring of white or mottled feathers round the base of the bill.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "A chick in its down is white. Its crown is brown, and brown stripes run from the crown to the tail.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "young1b",
+      "say": "A young male has no white collar and is duller than the adults.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Lakes are its main home, in country that is fairly open.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In Van Diemen’s Land the writer of an 1848 book saw birds freshly shot on the inland lakes, and learnt that the bird used to come to the rivers, bay heads and sea inlets near Hobart Town.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1848 book has it breed every year on the alluvial flats at Gawler, in South Australia.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "crustacea",
+        "to": "crustacea"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, which is Wikipedia’s word. “Crustacea” is an 1848 book’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds in three ways: by grazing, by dabbling and by filtering.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It eats tubers and other parts of plants, samphire and saltbush for example, together with a range of molluscs, insects and crustaceans.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1848 book gives its food as small fish, crustacea, mollusks and the like, which abound in the flats and swampy places.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p1/s2",
+        "from": "Eight to fifteen eggs"
+       },
+       "also": {
+        "label": "An 1848 book reports:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "thirteen eggs from a single nest",
+         "to": "thirteen eggs from a single nest"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is often in a hole: in a tree, lined with down, or in a bank, or in some similar place.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1848 book: it was also said to breed in the hollow spouts and trunks of tall gum-trees.",
+      "on": [
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are sat on for between 30 and 33 days.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A Mr. Strange told an 1848 book’s writer that the eggs were similar in colour to the Teal’s.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest3",
+      "say": "An 1848 book has it breed early in the spring, which in Australia falls at the opposite time of year to the northern hemisphere’s spring.",
+      "on": [
+       "range3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Flocks of as many as 1,000 birds, or more, can be seen.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is extremely wary of people and often calls when they are near. In towns, though, it can grow used to them.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "On land it stands upright as it grazes; on the water it sits high.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "“Zeek, zeek” calls the female, high and piercing. The male has a deep honk, like a goose’s.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "AU-TAS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habits1",
+       "from": "Van Diemen’s Land",
+       "to": "Van Diemen’s Land"
+      }
+     },
+     {
+      "area": "AU-WA",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habits1",
+       "from": "Western Australia",
+       "to": "Western Australia"
+      }
+     },
+     {
+      "area": "AU-SA",
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "range2",
+       "from": "In South Australia it breeds annually at Gawler",
+       "to": "In South Australia it breeds annually at Gawler"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range4",
+       "from": "never received this species from New South Wales",
+       "to": "never received this species from New South Wales"
+      },
+      "why": "the writer says he never got the bird from there; these words place no bird in that land"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "at Gawler",
+       "to": "that district"
+      },
+      "why": "a district of South Australia; no area of the map’s set has its name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "the rivers, heads of the bays",
+       "to": "near Hobart Town"
+      },
+      "why": "waters near a town, to which the book says the bird came formerly; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Tasmania is filled for “Van Diemen’s Land”, the island’s name in the book. Each land is filled whole, though the book has the bird only in the parts that suit it and names one district, Gawler, for its breeding in South Australia.",
+    "on": [
+     "habits1",
+     "range2",
+     "habitat2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1848. Of the mainland it shows only South Australia and Western Australia, which the book names: the south of Australia, of the first line below, is not drawn as a whole. Tasmania is marked “Lives” for the book’s words, though that line has the bird breed there. New South Wales, named below for one lake, is left plain.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds mainly in the south of Australia and on Tasmania.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Many birds spend the winter farther north than the places where they breed.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Like other shelducks it has favourite places to moult, where sizeable numbers gather; Lake George in New South Wales is one.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "An 1848 book’s writer had never received this bird from New South Wales.",
+      "on": [
+       "range4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is still a fairly common bird.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "An 1848 book called it nowhere very plentiful.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The law protects it: an Act of 1974 on national parks and wildlife.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Once out of the nest hollow, the downy young, which cannot fly, often gather in crèches of 20 to 40 birds.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Rarely, a crèche even holds up to 100 birds.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Young birds dive often. A grown bird dives only when it is hurt or scared, or during the moult, when it cannot fly.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A Mr. Strange told the writer of an 1848 book that the bird makes its nest of down plucked from its own breast.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Other names for it are the chestnut-breasted shelduck and the mountain duck.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1848 book gives “Mountain Duck” as the name used by the colonists of Swan River.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1848 book calls it the Chestnut-coloured Shieldrake, with the scientific name Casarca tadornoïdes.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Tadorna, its genus name, means “pied waterfowl”; the name comes from Celtic roots.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "It was described in 1828, by Prideaux John Selby and William Jardine.",
+      "on": [
+       "wp:Taxonomy_and_naming/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1848 book has it spread over every part of Van Diemen’s Land, South Australia and Western Australia that suits its habits.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the page ran past 1000 words; the map’s legend shows the book’s names for the three lands, and the line under it says that the bird is in the parts that suit it"
+  },
+  {
+   "say": "An 1848 book adds: bill black, legs greyish black, the iris of the eye dark brown.",
+   "on": [
+    "size1"
+   ],
+   "why": "the page would have passed 60 statements; the lead gives the book’s main colours"
+  },
+  {
+   "say": "An 1848 book: upper and under surface black, finely freckled and waved with pale chestnut; wing-coverts pure white.",
+   "on": [
+    "size1"
+   ],
+   "why": "a list of feather tracts in the book’s own terms; too much for a child of ten"
+  },
+  {
+   "say": "An 1848 book admits that much was yet to be learnt about the bird’s habits and range.",
+   "on": [
+    "habits3"
+   ],
+   "why": "the page would have passed 60 statements; a remark on what was known in 1848 more than on the bird"
+  },
+  {
+   "say": "Young females have more white on them than young males.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "the sentence breaks off where it should say where the white is; the page keeps to what it says of the young male"
+  },
+  {
+   "say": "It belongs to the bird family Anatidae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "a family’s name says little to a child; the lead says what a shelduck is"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The size: the article gives 56–72 cm as the bird’s size range and does not say what was measured. The page names the row “Its size” and says so under the ruler. The 1848 book gives no measure of the bird.",
+  "The weight: Wikipedia’s 1.3–1.6 kg stands first. Wikidata gives 1.559 kg for an adult male and 1.291 kg for an adult female, from a paper on avian body sizes; the female’s lies a little under Wikipedia’s span. All three are shown, each as its source’s. Wikidata’s 93 gram is marked as a birth weight and is not shown.",
+  "The wingspan: Wikipedia’s 94–132 cm stands alone. Wikidata’s 113 cm names the Handbook of the Birds of the World as its source, a work this site links and never copies; it is not shown. The card prints 113.",
+  "The clutch: Wikipedia has eight to fifteen, shown in its own words because the generator reads no number word above twelve. The 1848 book’s thirteen from one nest, which a Mr. Strange had taken, lies inside that span and stands under it. Wikidata’s “litter size” of 8.9 is by its look a mean and is not shown.",
+  "Days on the eggs: the article’s 30 to 33 days is said in a line, to spare the few words of Wikipedia’s that this short article allows. Wikidata’s 31 days names a link-only work and is not shown.",
+  "The nest: the article has it nest in a hole of a tree, of a bank or of some such place; the card prints “cavity”. The 1848 book has the bird breed on the alluvial flats at Gawler and gives the hollow gum-trees as hearsay (“is also said to”); the page keeps that hedge. What Mr. Strange told the book’s writer (a nest of down from the bird’s own breast, thirteen eggs, the colour of the eggs) is told as his.",
+  "The food: the 1848 book names small fish, which the article does not; the article names plants and insects, which the book does not. Both are shown, each as its source’s.",
+  "How common: the 1848 book calls the bird nowhere very plentiful; the article calls it fairly common today. Both stand under Conservation.",
+  "New South Wales: the 1848 book’s writer had never received the bird from there; the article names a lake there, Lake George, as a favourite place to moult. Both stand under Range, and the map leaves the state plain.",
+  "Who described it: the article names Jardine and Selby and the year 1828. The 1848 book’s heading sets “Eyton” after its scientific name, Casarca tadornoïdes; the page gives the book’s name without it and does not explain the difference.",
+  "Van Diemen’s Land: no source in hand says in words that this is Tasmania. The map’s rule of names fills an area for an older name of the same land, and the book calls the place an island with Hobart Town on it. The page’s lines keep the book’s name; the line under the legend says that Tasmania is filled for it.",
+  "The map, the mainland: the book names South Australia and Western Australia, states the map’s set has, and they are filled as parts. The article speaks of Australia’s south as a whole, for which the set has no area; the mainland is not filled whole for it (by the generator’s rule a sentence’s fill may not paint over the whole of a book’s fill; the fill was not tried). The line under the map says so.",
+  "The map, South Australia: drawn as “Breeds” for the book’s words that the bird breeds every year at Gawler, one district of it; the state is filled whole, and the line under the legend says so. Tasmania and Western Australia are “Lives”: the book says only that the bird is spread over them. The article has the bird breed on Tasmania, and the line under the map says so.",
+  "The map, New South Wales: not filled. The book places no bird there, and the article names it for one lake, a part that is small beside the state.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a Red List status. The article’s sentence on protection names an Act of 1974 and does not say whose Act it is; the page says no more than that.",
+  "Not used from Wikidata: “endemic to Australia”, which names no source; the incubation and the wingspan, whose source is a link-only work; the “litter size”, a number with a fraction.",
+  "The speculum: the article’s word for the green on the wing is kept as it stands; no source in hand explains it, so the page does not.",
+  "The food pictures: the shrimp under the book’s “crustacea” is a new pair that no reader of pictures has read yet. The line under the pictures names only the beetle as a stand-in; if the shrimp is read as a stand-in too, that line should name it and be read again.",
+  "Length: 58 statements and 995 words on the face. A first build had 60 statements and 1094 words; what was cut for length is among the candidates, and the book’s note on the waters near Hobart Town was joined to the line on the lakes under Habitat."
+ ],
+ "status_read": []
+}

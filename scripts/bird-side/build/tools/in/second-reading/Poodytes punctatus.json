@@ -1,0 +1,72 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The heading has the ligature Œ in SPHENŒACUS, as in the words; both lines in capitals, each closed by a full stop.",
+   "words": "SPHENŒACUS PUNCTATUS. (FERN-BIRD.)"
+  },
+  "name2-1": {
+   "same": true,
+   "note": "'Native names.' stands on a line of its own above the list of names.",
+   "words": "Native names. Mata, Matata, Kotata, Nako, and Koroatito."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All decimal points stand raised in the print (6·5, 2·25, 3·25, ·4, ·6, ·75, ·7, ·6), as in the words.",
+   "words": "Total length 6·5 inches; wing, from flexure, 2·25; tail 3·25; bill, along the ridge ·4, along the edge of lower mandible ·6; tarsus ·75; middle toe and claw ·7; hind toe and claw ·6."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Total length 6·5 inches"
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "First word printed with a large initial and small capitals (type style only).",
+   "words": "This recluse little species is one of our commonest birds, but is oftener heard than seen."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "It frequents the dense fern (Pteris aquilina) of the open country, and the beds of raupo (Typha angustifolia) and other tall vegetation that cover our swamps and low-lying flats."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "In these localities it may constantly be heard uttering, at regular intervals, its sharp melancholy call of two notes, u-tick, u-tick, and responsively when there are two or more."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "Large portions of the North Island consist of rolling land covered with stunted brown fern, this being the characteristic feature for twenty miles at a stretch, broken only by little patches of bush in the gullies."
+  },
+  "voice4-1": {
+   "same": true,
+   "note": "Curved double quotation marks around Swamp-Sparrow in the print, the comma standing inside the closing mark, as in the words.",
+   "words": "These beds of rushes, which form blind watercourses during the winter season, are dry in summer and are then a favourite resort for the “Swamp-Sparrow,” as this bird is sometimes called."
+  },
+  "habitat4-1": {
+   "same": true,
+   "words": "But it is never met with in the forest, or at any great elevation from the sea."
+  },
+  "habitat6-1": {
+   "same": true,
+   "words": "Its wings are very feebly developed, and its powers of flight so weak that, in open land where the fern is stunted, it may easily be run down and caught with the hand; but in the swamps it threads its way through the dense reed-beds with wonderful celerity, and eludes the most careful pursuit."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'larvæ' has the ligature in the print, as in the words.",
+   "words": "Its food consists of small insects and their larvæ and the minute seeds of various grasses and other plants."
+  },
+  "nest6-1": {
+   "same": true,
+   "words": "The nest was a small cup-shaped structure, composed of bents and dry grass-leaves, not very compact, but with a smooth and carefully lined interior."
+  },
+  "nest7-1": {
+   "same": true,
+   "words": "It was attached to reed-stems standing together, and contained four young birds, which showed remarkable nimbleness, darting out of the nest and disappearing in the long grass on the first moment of my approach."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Raised points in ·8 and ·6; 'creamy white' is printed as two words without a hyphen, as in the words.",
+   "words": "The eggs are ovoido-conical in form, measuring ·8 of an inch in length by ·6 in breadth, and are creamy white, thickly speckled over the entire surface with purplish brown."
+  }
+ }
+}

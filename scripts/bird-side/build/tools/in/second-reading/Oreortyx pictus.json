@@ -1,0 +1,66 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "pic'tus",
+     "picture_has": "pic′tus",
+     "class": "accent"
+    }
+   ],
+   "note": "The stress mark after 'pic' is printed as a slanting prime-like stroke (′); the words give a straight apostrophe (') in its place. All letters, figures, points and brackets otherwise agree. The English names are set in capitals and small capitals as type style (PLUMED PARTRIDGE. MOUNTAIN QUAIL of the Californians.), read as 'Plumed Partridge. Mountain Quail of the Californians.'; the line runs on with 'Adult' after the words given.",
+   "words": "O. pic'tus. (Lat. picta, pictured, painted. Fig. 511.) Plumed Partridge. Mountain Quail of the Californians.",
+   "then": "kept: the mark after “pic” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+  },
+  "voice1-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "wings, and tail olive-brown",
+     "picture_has": "wings, and' tail olive-brown (a small raised tick close after 'and')",
+     "class": "punctuation"
+    }
+   ],
+   "note": "Not certain. Close after the d of 'and', at the height of an apostrophe, the picture shows a small tick. It is most likely a speck or a risen space that took ink and not a point of the text (an apostrophe makes no sense there), but it cannot be read for certain, so it is reported and not passed. The male and female signs, the colon after them, and all other letters and points agree; 'marbled' is divided at the line end.",
+   "words": "Adult ♂ ♀: Back, wings, and tail olive-brown; inner secondaries and tertials bordered with buff or tawny, forming a lengthwise border in single line when wings are folded; primaries fuscous; tail-feathers fuscous, minutely marbled with color of back.",
+   "then": "kept: enlarged to 400 %, the mark after “and” is a small pale speck at the height of an apostrophe, much smaller and lighter than the marks of the print; it is no point of the text, and the first reading stands"
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Bill dusky, paler below; feet brown."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Decimals with full stops on the line and short dashes between the figures, in print and in the words.",
+   "words": "Length 11.00–12.00; extent 16.00–17.00; wing 5.00–5.50; tail 3.00–3.50; tarsus 1.60; middle toe and claw about the same."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'Vancouver' is divided at the line end.",
+   "words": "An elegant species, much larger and more beautiful than Bob White, inhabiting the mountainous parts of the Pacific coast region from California to Washington; extension in the latter State recent, partly natural, but artificially assisted; lately introduced also on Vancouver Island."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Apostrophe in Grouse’s is curly in print and in the words; long dash after 'size', multiplication signs and the short dash in 6–16 all present.",
+   "words": "Egg a miniature of the Ruffed Grouse’s, only distinguished by smaller size — 1.40 × 1.10 to 1.30 × 1.00; the clutch is 6–16, averaging about a dozen, mostly laid in May and June."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 11.00–12.00"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent 16.00–17.00"
+  },
+  "chicks1-1": {
+   "same": true,
+   "words": "Chicks in down very curiously striped and spotted with black, brown, and chestnut on the head, back, and flanks, dull whitish on the breast and belly."
+  },
+  "grouse1-1": {
+   "same": true,
+   "words": "There is something of a Grouse in the composition of this Partridge."
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three lines: the English name in capitals with a stop; 'MUSCICAPA FORFICATA.' in italic capitals with a stop; 'Plate II. Fig. 1.' in capital and small letters.",
+   "words": "SWALLOW-TAILED FLYCATCHER. MUSCICAPA FORFICATA. Plate II. Fig. 1."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "'twenty-' stands at a line end with 'fourth' on the next line, so the print cannot show whether the hyphen belongs to the word; the words give 'twenty-fourth'.",
+   "words": "The specimen before us, which is a fine adult male, was shot by Mr. Titian Peale, on the twenty-fourth of August, on the Canadian fork of the Arkansaw river."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The Swallow-tailed Flycatcher, when in full plumage, is eleven inches long."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "The external one is five inches and a half long; the second and third gradually decrease in length, but the fourth is disproportionately shorter, and from this feather there is again a gradual decrease to the sixth, which is little more than two inches long."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "The Swallow-tailed Flycatcher is as audacious as the Kingbird, attacking with unhesitating intrepidity, and turning the flight of the most powerful of the feathered tribe."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'tsch, tsch' and 'Arctomys ludoviciana' in italics (type style). The apostrophe in 'Long’s' is the curved printer's form, as in the words. 'approaching' is divided at a line end.",
+   "words": "Its note consists of a chirping, sounding like tsch, tsch, much resembling that of the Prairie Dog (Arctomys ludoviciana, Ord), by which it deceived the members of Long’s party into a belief that they were approaching one of the villages of this animal."
+  },
+  "habitat4-1": {
+   "same": true,
+   "note": "'south-' stands at a line end with 'western' on the next line, so the print cannot show whether the word is 'southwestern' or 'south-western'; by the rule for line ends it is taken as one word, as the words give it. 'interruptions' is likewise divided at a line end.",
+   "words": "The range of the Swallow-tailed Flycatcher appears to be limited to the trans-Mississippian territories, lying on the southwestern frontier of the United States, more especially frequenting the scanty forests, which, with many partial, and often total interruptions, extend along the Arkansaw, Canadian, and Platte rivers, where, in some districts, they do not seem to be very uncommon."
+  }
+ }
+}

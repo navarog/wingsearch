@@ -1,0 +1,52 @@
+{
+ "bird": "Melanerpes erythrocephalus",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "found in all parts of the United States",
+   "fact": "map1"
+  },
+  {
+   "area": "US-KY",
+   "kind": "breeds",
+   "words": "In Louisiana and Kentucky, the Red-headed Woodpecker rears two broods each year",
+   "fact": "map3"
+  },
+  {
+   "area": "US-LA",
+   "kind": "winters",
+   "words": "Great numbers spend the winter in Louisiana",
+   "fact": "map2"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "southern Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from Texas to Nova Scotia",
+   "why": "the two ends of the breeding range (“from … to …”): limits, not lands of their own",
+   "fact": "nd1"
+  },
+  {
+   "words": "throughout the interior to the head waters of the Missouri; thence to Lake Huron",
+   "why": "a part of the land told without a name (“the interior”), then limits set by a river’s head waters and by a lake; no area of the map’s set has these names",
+   "fact": "nd2"
+  },
+  {
+   "words": "the Southern Districts",
+   "why": "a part of the United States told by a direction; no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "the Middle Districts",
+   "why": "a part of the United States; no area of the map’s set has that name",
+   "fact": "nd4"
+  }
+ ]
+}

@@ -1,0 +1,1190 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like every cormorant, this bird has feathers that are not waterproof. When it has spent time in the water, it has to dry them out.",
+   "key_sha256": "34f9150f52adceaaf45fc5a4723c2d87ca5e862ccea269ad3186cd390d8efa7f",
+   "note": "Grounds: \"Its feathers, like […].\" The line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After a dive it stands for long spells with its wings stretched out, so that they can dry.",
+   "key_sha256": "ddcca558347888181fafd65be85b171d510c37bb701ae1789ed3aedc7a0d4aee",
+   "note": "Grounds: \"After diving, it […].\" The line drops the reason (\"not fully waterproofed\"), and leaving things out is allowed.",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s says these cormorants, like other kinds, are fond of sunning themselves with their wings spread out.",
+   "key_sha256": "c7bc186748fca7fd1540f62b64a168af1268238dd10f80f17b2f0145950f253e",
+   "note": "Audubon's Birds of America, vol. 6, 1840–44, says \"Like other species, the Double-crested Cormorants are fond of sunning themselves, with their wings spread out.\" \"A book of the 1840s\" fits that kind of source and date.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "depth",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How deep it can dive: 1.5–7.5 m",
+   "key_sha256": "dad04e551e5cfc34a3f1a3d893d44a3a0c49a54af9c67f80945d821ea5d33861",
+   "note": "Grounds: \"able to dive […]\". The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "dive1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It dives from the surface and drives itself along with its feet. It can stay under for 30–70 seconds.",
+   "key_sha256": "a0fca9906492f9c889c7cf3bca27f136d0ab54825e4fa66d6a305da9e78d842f",
+   "note": "Grounds: \"dives from the surface\", \"uses its feet […] \"dive ... for 30–70 seconds\". \"Stay under for 30–70 seconds\" is a plain restatement of the dive time.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 70–90 cm",
+   "key_sha256": "20837889762b6a02df3726800d95cd059d5e3611b7be37b3a563910a60ba113a",
+   "note": "Grounds: \"body length of […]\". This matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 114–123 cm",
+   "key_sha256": "2197f73a4bd3356ee569f92c44024c62b10ce4a571f5f08f437723be4ea27dec",
+   "note": "Grounds: \"wingspan of between […]\". The line names the wingspan, not the wing, so it matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 1.2–2.5 kg",
+   "key_sha256": "19703f9cbb8854bc62fdcdb41aca35700c746672f8c682f82a2085ae38a3e48a",
+   "note": "Grounds: \"weigh between 1.2 […]\". This matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A big, stocky water bird. Its neck is long, its feet are webbed, and its bill is hooked.",
+   "key_sha256": "d9ab91fd6d2181b7a8207450882dc2d9b074b4b79fb5982065919576193e4f27",
+   "note": "Grounds: \"a large waterbird […]\". The line only leaves details out.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "false",
+   "line": "Its feathers are all black, but a bare patch of skin on the face is orange-yellow.",
+   "key_sha256": "134f15722f8e19ddbe136d260bfec2b46b3be41679d5c57cc68587b52f00652a",
+   "note": "The grounds give a second exception to \"entirely black\": in the breeding season it grows \"a […].\" The line's \"Its feathers are all black\" drops that exception and goes against it.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In breeding time a double crest grows just above its eyes. The crest feathers are black, white, or the two mixed.",
+   "key_sha256": "afc00ec34118df06c667404ecf5b55aa0bbf91015c0c83115a88e94135f943ab",
+   "note": "Grounds say the species 'grows a double […] the breeding season, that the crests are 'located just […]', and that they are 'either white […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Coasts, lakes and rivers are where it is found. It can find food in the sea, in rivers and in freshwater lakes.",
+   "key_sha256": "36850cc00d8b6ccb1c571f6632d7ac5d7ab889fc21cdf1e5c26dae3588d8e31a",
+   "note": "Grounds say 'It is found […].'",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s says the birds enter large bays, rivers and creeks as far up as the tide goes, but are seldom or never seen fishing in fresh water.",
+   "key_sha256": "b8867851c616541a55c71992ba2ff54ef44f77b2159719d158e1bfe6e2bc4850",
+   "note": "Audubon, The Birds of America vol. 6, 1840–44: 'They enter our large bays, rivers and creeks, going up as far as the tide, but are seldom or never seen fishing in fresh-water.' The book and its date are named correctly.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fish are its main food. Now and then it also eats insects, crustaceans and amphibians.",
+   "key_sha256": "8b03355e6458a65e75a1619941f9e281dee62a2bdf0f1c29d068fc4e3b9a3fec",
+   "note": "Grounds say 'It mainly eats […]'. 'Now and then' keeps the hedge 'sometimes'.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It dives under water to catch fish. The smaller ones it may eat down there; a bigger catch is often brought up before the bird eats it.",
+   "key_sha256": "1d0659a5b631c028bba618b4d56dc3690b54adfa5082e66735f0b675e2613ba9",
+   "note": "Grounds say 'Fish are caught […]' and 'Smaller fish may […]'. The hedges 'may' and 'often' are kept.",
+   "rests_on": [
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cormorants bring up pellets that hold what they could not digest of a meal, bones for example. By taking such a pellet apart, biologists can find out what the birds ate.",
+   "key_sha256": "3ed8e6434904e840ef1ddc01ead4a57bf50e6e7f065a57345583fb7dbb17c5c9",
+   "note": "Grounds say 'Cormorants regurgitate pellets […]' and that the pellets 'can be […]'.",
+   "rests_on": [
+    "wp:Diet/p1/s7",
+    "wp:Diet/p1/s8"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s lists shrimps, capelings, codlings and other fishes as its food, and says scarcely any kind comes amiss unless it is too strong or too big.",
+   "key_sha256": "382e16577208fb248b884d311f798a359f3b08725d8fe0eda967342b1a39e1ea",
+   "note": "Audubon, 1840–44: 'shrimps, lents, capelings, codlings, and other fishes, scarcely any kind coming amiss unless too strong or of too great a size'. Leaving out 'lents' is no fault.",
+   "rests_on": [
+    "food8"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is built of sticks. It may stand in a tree, at the edge of a cliff, or on the ground of an island that suits the birds.",
+   "key_sha256": "b73bd09db7d9c768c300b0bc2e4c79de2b787f4da793deb301a820f94b265bbb",
+   "note": "Grounds say 'They build stick […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nests in a book of the 1840s were of sea-weeds, some sticks, moss and clods of earth, piled into a solid mass that was often as high as three feet from the rock.",
+   "key_sha256": "b5090326e9cdfae55907224138d65677be39b20db12f8198f9ec8ec8c998d286",
+   "note": "Audubon, 1840–44: 'sea-weeds, some sticks, moss, and clods of earth... piles up into a solid mass, often as high as three feet from the rock'. The hedge 'often' is kept.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book says the eggs are long in shape, with a chalky coating that is more or less soiled; carefully scraped, it shows a fine light greenish-blue.",
+   "key_sha256": "87be15a26ae2c3a22caa266833d712fb2b917a5b337053f6041945880211b61d",
+   "note": "Audubon, 1840–44: eggs 'have an elongated form' and a 'calcareous coating, which is more or less soiled with filth, but when carefully scraped, shews a fine light greenish-blue tint'.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By an 1840s book the newly hatched young are bluish-black, tinged with purple, and stay blind for several days. For about a fortnight the parents feed them, bringing food up into their open throats.",
+   "key_sha256": "8b8bdf94520825e815b9593616fe307b4136429f4c2b9a94d4f608875c6a5577",
+   "note": "The book (vol. 6, 1840–44) says the young are \"bluish-black colour, tinged with purple\", \"remain blind for several days\" and \"for about a fortnight are fed by the parents… the food being regurgitated into their open throats\". The line keeps the hedge \"about\" and dates the book rightly.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a sociable bird and usually lives in a colony, often with water birds of other kinds.",
+   "key_sha256": "3745c62353a39d75df9787128cad2903b4b2b040dfdc1229eb45ff04e9f6cc5d",
+   "note": "The ground reads \"gregarious birds usually […]\". The line keeps both \"usually\" and \"often\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it swims, its body lies deep in the water: often only the head and neck can be seen.",
+   "key_sha256": "3d83780ee71d021d3696515517268a82c0008e522a4eb802308147ecc5e89e25",
+   "note": "The ground reads \"swims low in […]\". The line's \"body lies deep\" is a plain rewording, and it keeps \"often\".",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s says they sink so as nearly to be covered when swimming.",
+   "key_sha256": "5a9b2a8b62be6d57a775694c7dc24abb0382010756ff8ac1d3f541fb8cca2067",
+   "note": "The book (1840–44) says \"they sink so as nearly to be covered when swimming\". The line quotes this and dates the book rightly.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight it keeps low above the water and holds its bill tilted a little upward. Birds sometimes leave the colony one behind another, in long lines.",
+   "key_sha256": "f2f517502b8be0ab8c40f6824c4bc68bbeca8e8901733923a8acbeebbec11e4b",
+   "note": "The ground reads \"flies low over […]\". The line keeps \"sometimes\".",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is a deep, throaty grunt.",
+   "key_sha256": "db6aefc260fa95b291005a14243eb37c3d07a558d9a4a6aedc894c927384e313",
+   "note": "The ground reads \"a deep, guttural […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Newfoundland and Labrador is filled whole as a breeding land. Nova Scotia is filled whole for the birds that the book has moving south along its shores in August. The book’s winter coasts and their southern limits, its bays, islands and districts and the Saskatchewan are not drawn; “About this map” lists them.",
+   "key_sha256": "0857e60f89bc1b002bcf640047f459758fa945920be683ea616e5b9816f33bc9",
+   "note": "The legend fills Newfoundland and Labrador as Breeds from \"Breeds in Newfoundland and Labrador\", and Nova Scotia as Lives from \"By the middle of August all these birds remove southward… the shores of Nova Scotia\". The not-drawn list holds the eastern coasts and the Capes of North Carolina, Maryland, the Middle Districts, the Seal Islands, the Bay of Fundy, Labrador and Baffin's Bay, Whapatiguan and the Saskatchewan. Only the Bay of Halifax is missing from that list, and it lies inside the filled Nova Scotia.",
+   "rests_on": [
+    "range8",
+    "habitat3",
+    "habitat1",
+    "range10",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America has it far and wide: the Aleutian Islands of Alaska at one end, Florida and Mexico at the other.",
+   "key_sha256": "27a9b8bce7fc3208a19af8274e687d7be2086af07dc501b2431d67a24a618d54",
+   "note": "The ground reads \"widely distributed across […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It stays all year on the Pacific coast, from the Aleutian Islands down as far as Mexico’s Nayarit, though not in parts of British Columbia or in the Southern California Bight. On the Atlantic coast it stays all year around Long Island, in southern New England, in Florida, in Cuba and on the Yucatán Peninsula.",
+   "key_sha256": "02dc8f863ac1194ec59241c4fae67947f74fbb16d9c3d9fc2249adef7df687f6",
+   "note": "The ground reads \"resident on Pacific […]\". The line leaves out the inland reach to the Colorado River, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds over most of the north-centre of North America: from Utah up to Alberta, and eastward by the Great Lakes states as far as Nova Scotia.",
+   "key_sha256": "2b8943b4f4b71d0dccb942df0056335e0c3f7ca606dc45caab63e18e5fae3f3b",
+   "note": "The ground reads \"breeding range extends […]\". The line keeps \"most\" and leaves out the Massachusetts and Alaska parts, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it may be anywhere on the two coasts that is free of ice, up to the south of Alaska in the west and the south of New England in the east. Birds of the coldest breeding lands, eastern Canada for one, migrate.",
+   "key_sha256": "b829a27cb2d1a771aab3436a54a89ff51e24800bc247c4dea54fcadcc3dac581",
+   "note": "Matches \"winters anywhere that […] ... and southern New England\" and \"migrates from the […]\". The line's \"may be\" only softens the claim.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "DDT, a contaminant that is no longer used, made its numbers fall in the 1960s. In recent years they have risen markedly.",
+   "key_sha256": "ba8c8b5a81792c3d2344ec3ef1421a799553c396c868b656cb79167336cbf60b",
+   "note": "Matches \"numbers decreased in […]\" and \"increased markedly in […]\". \"Discontinued use of DDT\" among the \"contaminants\" carries \"a contaminant that is no longer used\".",
+   "rests_on": [
+    "wp:Recovery/p1/s1",
+    "wp:Recovery/p2/s2",
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Some studies conclude that the recovery came because contaminants grew less. Fish ponds in its southern winter lands may have helped too.",
+   "key_sha256": "cdb5116bf3211a14f88778b63add34327084fc36baa31d362e9cbe95b43b4158",
+   "note": "The source says the recovery \"was […]\", which means it was made possible. \"Came because\" asserts a stronger cause. The fish-pond clause keeps the source's \"may have\".",
+   "rests_on": [
+    "wp:Recovery/p2/s2",
+    "wp:Recovery/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and again colonies have been persecuted in places where people think the birds compete with them for fish.",
+   "key_sha256": "7ac6dccb9b2d8da6e0dcf747c896ac10524e91940c8993338662a03702e02e31",
+   "note": "Matches \"persecuted from time […]\".",
+   "rests_on": [
+    "wp:Recovery/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United States the federal agency charged with protecting these birds, the Fish and Wildlife Service, has recently let some other government bodies take measures against their growing numbers. For the general public there is no hunting season.",
+   "key_sha256": "9ac2275b0a8fdf2a6b624535d14075762ac58045e277600fb68e2137979d4ebd",
+   "note": "Matches \"has recently extended […]\" and \"not extended to […])\".",
+   "rests_on": [
+    "wp:Recovery/p5/s1",
+    "wp:Recovery/p5/s2",
+    "wp:Recovery/p5/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To get up from the water, says a book of the 1840s, these birds have to run and beat the surface for many yards before they are fairly on the wing.",
+   "key_sha256": "8f773f69e7396d9d3b80e5607da9d1afa69343ff6c8cabc5d7f6d39b9533f22c",
+   "note": "Matches Audubon's \"In order to arise from the water ... they are obliged to run and beat the surface for many yards, before they get fairly on wing\". The grounds date the book 1840–44.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1840s book sailed past a low, flat island, about a mile long, where the birds were on their nests. The whole rock was white with their droppings, and the smell carried a great distance.",
+   "key_sha256": "f7c0234260d3331cc8b93c34100bdde55c463761737ff9558716a4ce5515a762",
+   "note": "Matches \"a low and flat island about a mile in length\", \"As we sailed past it, we could easily observe the birds on their nests\", \"completely white-washed with their excrement\" and \"a disagreeable odour to a great distance\". The book is dated 1840–44.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book tells of hundreds of young scrambling out of their nests and huddling in packs of fifteen or twenty. When men came close, they opened their bills and squeaked, hissed and puffed.",
+   "key_sha256": "82946babc6eda8043a0d5aad217c658a315ca90b5a0b05454eae1a4e1d531ee5",
+   "note": "Matches \"hundreds of young ones scrambled out of their nests, and huddled together in packs of fifteen or twenty. When the men approached them, they opened their bills, squeaked, hissed, and puffed\". The book is dated 1840–44.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word of its scientific name, auritus, is Latin for “eared”. It points to the crests the bird wears in breeding time; its common name points to the same crests.",
+   "key_sha256": "27c242d0cb340575ba4fd02350099d6f85791c4a6ffda869be9c5a5d305e3e33",
+   "note": "Matches \"from the Latin […]\" and \"Its common name […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p2/s4"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "René Primevère Lesson described the bird in 1831.",
+   "key_sha256": "dceea0f38d5e41c2dd2282aad01990fb1417aa477077ee51ffb63a2b62c9ad3d",
+   "note": "Matches \"described by René […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male of the 1840s book had wider wings than the span Wikipedia gives.",
+   "key_sha256": "8bd1e545eca269fbc6111a289cad30d3d0e8d79226080100a9804bf2e72c08e9",
+   "note": "The book gives \"extent of wings 51\" inches, which is 129.5 cm. That is wider than Wikipedia's \"wingspan of between […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "number1",
+    "number2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on our eastern coasts, but it rarely proceeds farther south than the Capes of North Carolina”, and the map does not draw it: “our eastern coasts” gives no name that an area of the map’s set has, and the capes are a limit: the book says the bird rarely goes farther south.",
+   "key_sha256": "b7d34335b4faf67532bda6b6b5db2d3f774caeef82855217f3d02506c6158006",
+   "note": "\"Our eastern coasts\" names no area of the set. \"Rarely proceeds farther south than the Capes of North Carolina\" is a limit, as the note says.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “along the Middle Districts”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "c938ba85e51b46d90cd9f4b9a97dc5804463cdcc10015f5c33093c9783346c4f",
+   "note": "\"Along the Middle Districts\" names no area of the map's set.",
+   "rests_on": [
+    "range10"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Seal Islands off the Bay of Fundy, but the greater part return to Labrador and Baffin’s Bay”, and the map does not draw it: islands and two bays; no area of the map’s set has their names. Labrador, named between them, is drawn.",
+   "key_sha256": "e45a2ddab927316060619ebc5dbeadaae46d9a7c43ef8386d87e5da238c22371",
+   "note": "The Seal Islands, the Bay of Fundy and Baffin's Bay name no area of the set. Newfoundland and Labrador is filled on the map (under Breeds), so \"Labrador … is drawn\" holds, though by another phrase of the book.",
+   "rests_on": [
+    "range10"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Harbour of Whapatiguan”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "c39f9f6b543fc9f43f89438d639057e6420c7286da98042956cc198451c26253",
+   "note": "\"The Harbour of Whapatiguan\" names no area of the map's set.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far south as the coast of Maryland”, and the map does not draw it: a limit (“as far south as”): the book says how far south the bird is common in winter.",
+   "key_sha256": "62ab714db725bef4803bc03b21a61ee039cdddeec8acfc0ee9b6eaa6ed37d7cc",
+   "note": "\"Common as far south as the coast of Maryland, in winter\" is a southern limit, as the note says.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the Saskatchewan”, and the map does not draw it: the book says “on the Saskatchewan”, as of a river; a river is not filled, though a province of the map’s set has the name.",
+   "key_sha256": "4c9c880c6c0ec22947a8f2d3ca1f9da38e18eef6b4bb8efc5183cd8900da6956",
+   "note": "\"As well as on the Saskatchewan\" reads as of the river, and a river is not filled under the rule.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Newfoundland and Labrador and Nova Scotia are filled from a book of the 1840s, the other lands for sentences of Wikipedia’s. North America, named in the first line below, is filled only in those lands: of the United States, Alaska and Florida alone; of Mexico, the state of Yucatán alone, for the Yucatán Peninsula. Alaska is filled whole for its Aleutian Islands. Utah, the Great Lakes states, New England and Nayarit, named in the lines below, are left plain.",
+   "key_sha256": "32017a656a4f2a94a94b3d06b7b2b0d0768216e5a4f4ed33193c87fc56e8304d",
+   "note": "The note matches the map's own listing: Lives Nova Scotia, Alaska, British Columbia; Breeds Newfoundland and Labrador, Alberta; Winters the Bahamas; All year Florida, Cuba, Yucatán. Utah, the Great Lakes states, New England and Nayarit are not filled, and Nova Scotia and Newfoundland and Labrador rest on the Audubon book.",
+   "rests_on": [
+    "range8",
+    "habitat3",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Newfoundland and Labrador” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Breeds in Newfoundland and Labrador”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "83939740043f9f78a5f4a57f9c5fcc8b5d533eb1169b6c61f41919c5145264a3",
+   "note": "\"Breeds in Newfoundland and Labrador\" names the area and says the bird nests there.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Nova Scotia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “by Cape Breton Island, and the shores of Nova Scotia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cb1fd9e295dd74f4ddeab05ad77ee4f0720b33b199be17de5734352ec927b456",
+   "note": "\"All these birds remove southward, along Newfoundland, by Cape Breton Island, and the shores of Nova Scotia\" describes a passage on migration, close to a route or direction. It is unclear that this carries \"Lives\" (that the bird is found there) rather than mere passing.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Lives”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b5bad475596185f02502b64b15eb92341a2f6bc7b9ea3b4d7a8f0ede1d042a1a",
+   "note": "The sentence says the bird 'is found … from the Aleutian […]', which is a place where it lives. The Aleutians are only a part of Alaska, and the rule lets a part fill the whole.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “British Columbia” is filled and listed under “Lives”, for these words of Wikipedia’s: “British Columbia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c153f8ee800cef2e66cb0c958dae1c9c27bc4f3f1d8c2a6518ca32685bdfcd34",
+   "note": "'range includes … British Columbia' names the land as part of the bird's range on the Pacific Coast, with no hedge, so the general 'Lives' fill is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Alberta” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alberta”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "2e9ee318214a1fb2924b1cf7db0b63e9cb23206b3c9fe0abeddf52ceaf5ec6c2",
+   "note": "'breeding range extends … from Utah north […]' names Alberta only as the end point of a span. It is unclear whether the bird breeds within Alberta or the range merely reaches it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Florida” and “Cuba” are filled and listed under “All year”, for these words of Wikipedia’s: “Florida, Cuba”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7391ac7946015bf8cb67bac74b41a0847a2ba8f79b58d61c22536a34f73ab6d1",
+   "note": "The sentence says 'resident on Atlantic […] … Florida, Cuba', and 'resident' carries the 'All year' fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Yucatán” is filled and listed under “All year”, for these words of Wikipedia’s: “Yucatán Peninsula”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "77aaa68ae909d1f94ab3aea9411cb3e812f4b1567f1a6b09a79b96cd7c479b04",
+   "note": "The sentence says 'resident … in … Yucatán Peninsula'. The peninsula is a larger land than the map's area 'Yucatán' (it also takes in Campeche, Quintana Roo and more), so it is unclear whether the name means the same land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “The Bahamas” is filled and listed under “Winters”, for these words of Wikipedia’s: “the Bahamas”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "cfe3379cfe72dad1df03c1a170c0a6a4846c2670a834270a91850e82f2c3f1ed",
+   "note": "'Its nonbreeding range extends … as well as […]' names the Bahamas as a place where the bird is outside the breeding season, which fits 'Winters'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "4675f2d53700c3fb07cd7d9cc26ac478b8b8c7121273d6c53d32442b365ec77e",
+   "note": "The sentence speaks only of past threat from DDT ('Once threatened by […]') and of rising numbers. It states no Red List status and no year.",
+   "rests_on": [
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread out to dry",
+   "key_sha256": "9a98148322844ff0f81a830347700e3f1eec7549095ea90bf29d7223e4070424",
+   "note": "The grounds say 'spends long periods […]' and that it is 'fond of sunning themselves, with their wings spread out'. The title says no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s6",
+    "wp:Behavior/p1/s3",
+    "habits3",
+    "wp:Behavior/p1/s2",
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "false",
+   "line": "One grown male in an 1840s book",
+   "key_sha256": "a2a68acaa9f937d1e4ba77da8bfc38187af154ed23700a5bd59bca4c380ffe76",
+   "note": "The ground gives only 'Length to end of tail 33 inches' from Audubon (1840–44). Nothing shown says the bird measured was a male or full grown, so the label claims more than its ground.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "That male’s wings, spread",
+   "key_sha256": "83d6abe53a9419122c62e363a0ac8d15fd31b7b59005f5d3b4926ab5b69b0c7c",
+   "note": "'extent of wings 51' inches (129.5 cm) does carry 'wings, spread'. However, 'That male' rests on a sex the grounds do not state.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4042ef5f8fede518508754076dcfe38db2f7a61c6a807f72af49462588463aca",
+   "note": "The title stands over body length, wingspan, weight, shape and plumage ('large waterbird with […]'). All of these are size or look, and it claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "number1",
+    "number2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "00fa141c6108a43dc4a59a7af626c92b9fbb9fd251e32bddbe2db95b953e477d",
+   "note": "Audubon's 'The eggs are three or four' gives the number of eggs laid in a nest, which is what 'Eggs in a clutch' names.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a book of the 1840s.",
+   "key_sha256": "f339936b1130d3ed51cfea0bfc19681705edf67cba13df7fdac607cf15d51357",
+   "note": "The ground is Audubon's 'The Birds of America', vol. 6, dated 1840–44, a book of the 1840s.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints 'nest: platform', which matches the words before it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It is black all over, apart from the orange-yellow of a bare patch of skin on its face and the extra feathers of breeding time.",
+   "key_sha256": "b72b0c6579431da3688126fb6fa843a33b16b9bb338333e896e82305bc7678d5",
+   "note": "\"entirely black except […]\". The line keeps the colour, the skin patch and the breeding-season plumage, and adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Newfoundland and Labrador is filled whole as a breeding land; nothing else is filled for the book. Its winter coasts and their southern limits, the shores the birds pass in August, its bays, islands and districts and the Saskatchewan are not drawn; “About this map” lists them.",
+   "key_sha256": "7889ce9d5f925145c77f4eefbb308be265dc14cd47b66d74788726bbd52e95c0",
+   "note": "Only Newfoundland and Labrador is filled for the book, and the \"Named in the book, not drawn\" list holds the coasts, limits, districts, islands, bays and the Saskatchewan. But the Bay of Halifax, which the book names, is not on that list, although the line says the book's bays are all listed.",
+   "rests_on": [
+    "range8",
+    "habitat3",
+    "habitat1",
+    "range10",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Some studies conclude that fewer contaminants made the recovery possible. Fish ponds in its southern winter lands may have helped too.",
+   "key_sha256": "308791cd679daf176da43991a046d5c564e3a06424abe3616c1947dd13c82bb3",
+   "note": "\"Some studies have […]\" and \"may have also […]\". The hedges \"some\" and \"may\" are kept.",
+   "rests_on": [
+    "wp:Recovery/p2/s2",
+    "wp:Recovery/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The bird of the 1840s book had wider wings than the span Wikipedia gives.",
+   "key_sha256": "762d27668f0ab7522e4a291a99a55c1485ca7167634b3bbca4722507a8c9966e",
+   "note": "The book gives \"extent of wings 51\" inches, which is 129.5 cm. That is more than Wikipedia's wingspan \"between 114 and […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "number1",
+    "number2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “by Cape Breton Island, and the shores of Nova Scotia”, and the map does not draw it: the way the birds take southward in August; the book does not say there that they stay.",
+   "key_sha256": "5888d4ffacd9b17cd25c3ca5dd24b204b37d2d0b08aae90b01d4d14bcbc52c47",
+   "note": "The words \"remove southward ... by Cape Breton Island, and the shores of Nova Scotia\" do describe a route. But the same sentence says \"not many are seen farther east than the Bay of Halifax\" in winter, which implies some do stay in Nova Scotia, so \"does not say there that they stay\" is unclear.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Newfoundland and Labrador is filled from a book of the 1840s, the other lands for sentences of Wikipedia’s. North America, named in the first line below, is filled only in those lands: of the United States, Alaska and Florida alone; of Mexico, Yucatán, Campeche and Quintana Roo, for the Yucatán Peninsula. Alaska is filled whole for its Aleutian Islands, Alberta and Nova Scotia as two ends of the breeding range. Utah, the Great Lakes states, New England and Nayarit, named in the lines below, are left plain.",
+   "key_sha256": "33fc4ed8234784c2044f8e996f5f67f51164d9d82aae4aaf14589eb62382c5a3",
+   "note": "The map fills Newfoundland and Labrador from the book and the other lands from Wikipedia's sentences. Of the US only Alaska and Florida are filled, and of Mexico only Yucatán, Campeche and Quintana Roo. Alberta and Nova Scotia are the ends \"from Utah north […] ... to Nova Scotia\", and Utah, the Great Lakes states, New England and Nayarit are not filled.",
+   "rests_on": [
+    "range8",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Alberta” is filled and listed under “Lives”, for these words of Wikipedia’s: “Alberta”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "f68fb94852fe163b10486eeb89629ac3a0c36df3d14bfbda3a27ca7e7da5a46a",
+   "note": "\"Its breeding range extends ... from Utah north […]\". Alberta is named as a land of the breeding range, which carries \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Nova Scotia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nova Scotia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "ffee355581925799fae5b9716223c3803c36e1fcdaccc097aa72910b40a5b5de",
+   "note": "\"east through the […]\". Nova Scotia is named as an end of the breeding range, which carries \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the areas “Yucatán”, “Campeche” and “Quintana Roo” are filled and listed under “All year”, for these words of Wikipedia’s: “Yucatán Peninsula”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9aa7474b34120461503c6dee6db7f13b71cee70f732006987f9a16b2ae8f0f60",
+   "note": "\"resident on Atlantic […]\". The word resident carries \"All year\", and the three states lie on the peninsula.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "One bird in an 1840s book",
+   "key_sha256": "2b4255f8fc69d0147d287ba578f379fdd9b1050d700b36406c7cb0defb6f6efc",
+   "note": "The ground gives only \"Length to end of tail 33 inches\" from the 1840–44 book. It does not show that the measurement is of one bird, so \"One bird\" may claim more than the words carry.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The same bird’s wings, spread",
+   "key_sha256": "85888f9f8e348c30e5ec7abae67fbb85fc3d991e5d7f67f874edb1563d85c0cb",
+   "note": "Audubon gives 'extent of wings 51' inches, which is the spread wings (about 129.5 cm). It stands in the same set of measurements as the row above it, 'Length to end of tail 33 inches', so 'the same bird' holds.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "335f1b30dee1eb63766fb8e8745bbb6e11b390e40332a47030d0c21159e14d76",
+   "note": "The rows under this title are lengths, wingspans and weight ('70–90 cm', '114–123 cm', '1.2–2.5 kg') and lines on plumage and shape ('large waterbird with […]', 'entirely black', 'double crest'). 'Size and look' claims nothing more than these.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "number1",
+    "number2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Newfoundland and Labrador is filled whole as a breeding land; nothing else is filled for the book. Among the places the book names and the map does not draw are its winter coasts and their southern limits, the shores the birds pass in August, bays, islands, a harbour, the Middle Districts and the Saskatchewan; “About this map” lists them.",
+   "key_sha256": "6800790c0f9f0d993f23f0c53f9d2fa96f5b405bb2c610227dfd1346ead2764d",
+   "note": "The legend fills only Newfoundland and Labrador for the book, under Breeds (\"Breeds in Newfoundland and Labrador\"). The other places the line sums up all stand in the map's \"Named in the book, not drawn\" list: the eastern coasts and the Capes of North Carolina and coast of Maryland as limits, Cape Breton and the shores of Nova Scotia, the bays, the Seal Islands, Whapatiguan harbour, the Middle Districts and the Saskatchewan. The heading \"About this map\" is not shown in the grounds.",
+   "rests_on": [
+    "range8",
+    "habitat3",
+    "habitat1",
+    "range10",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The 1840s book’s figure for the spread wings is larger than the span Wikipedia gives.",
+   "key_sha256": "8de5695de1b5b72d991d51961ac5c1f23f2f50cbe6d909481e573aa5f38a65ea",
+   "note": "\"extent of wings 51\" inches is 129.5 cm, which is larger than Wikipedia's \"wingspan of between […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "number1",
+    "number2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “by Cape Breton Island, and the shores of Nova Scotia, scarcely any remaining on the coast of the first during winter, when indeed not many are seen farther east than the Bay of Halifax”, and the map does not draw it: a way the birds take southward in August, and a bay given as a limit in winter (“not many … farther east than”).",
+   "key_sha256": "05e0725b4328f38249fb2c662d247dd3528bfbaa03fed2842190a5bf5c22e562",
+   "note": "\"By the middle of August all these birds remove southward ... by Cape Breton Island, and the shores of Nova Scotia\" is the way south. \"not many are seen farther east than the Bay of Halifax\" in winter is the limit.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Newfoundland and Labrador is filled from a book of the 1840s, the other lands for sentences of Wikipedia’s. North America, named in the first line below, is filled only in those lands: of the United States, Alaska and Florida alone; of Mexico, Yucatán, Campeche and Quintana Roo, for the Yucatán Peninsula. Alaska is filled whole for its Aleutian Islands, Alberta and Nova Scotia as two ends of the breeding range. Utah, the Great Lakes states, New England and Nayarit, named in the lines below, are left plain.",
+   "key_sha256": "e285d41b095d95420d8155281d7acbc448647d02720162ee5fcc4e448f4f5c6f",
+   "note": "The legend shows Newfoundland and Labrador from the book and the other lands from Wikipedia's sentences. Of the US only Alaska and Florida are filled, and of Mexico only Yucatán, Campeche and Quintana Roo, for \"Yucatán Peninsula\". Alaska rests on \"Aleutian Islands in Alaska\" and Alberta and Nova Scotia on \"from Utah north […] ... to Nova Scotia\". Utah, the Great Lakes states, New England and Nayarit are not on the map.",
+   "rests_on": [
+    "range8",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Length in an 1840s book",
+   "key_sha256": "078d9871bed9262ac469333db6ae9778748928177c46d5fd56cd91f7d1cac3fc",
+   "note": "\"Length to end of tail 33 inches\" is 83.8 cm, from a book of 1840–44.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Wings, spread, in the 1840s book",
+   "key_sha256": "e68ef34d12f099c3645a274d6e3349cf49da6ce28fdaecd8d8ed895a9f4d9a63",
+   "note": "\"extent of wings 51\" inches is 129.5 cm, from the 1840–44 book.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Phalacrocorax auritus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "609",
+   "verdict": "true",
+   "line": "Newfoundland and Labrador is filled from a book of the 1840s, the other lands for sentences of Wikipedia’s. North America, named in the first line below, is filled only in those lands: of the United States, Alaska and Florida alone; of Mexico, Yucatán, Campeche and Quintana Roo, for the Yucatán Peninsula. Alaska is filled whole for its Aleutian Islands, Alberta and Nova Scotia as two ends of the breeding range. Utah, the Great Lakes states, New England and Nayarit, named in the lines below, are left plain. Of eastern Canada, which the last line below names among the breeding lands, only Newfoundland and Labrador and Nova Scotia are filled.",
+   "key_sha256": "371dccc391dabb6c12d23e55801f07ec3466d8e7be6f4aa07a8035c66f763898",
+   "note": "The note matches the map summary. Newfoundland and Labrador is filled from Audubon's 1840–44 book ('Breeds in Newfoundland and Labrador'). Of the US only Alaska and Florida are filled, and of Mexico only Yucatán, Campeche and Quintana Roo, for the 'Yucatán Peninsula'. Alberta and Nova Scotia rest on 'from Utah north […] … to Nova Scotia'. Utah, the Great Lakes states, New England and Nayarit are not among the filled lands, and of 'eastern Canada' only Newfoundland and Labrador and Nova Scotia are filled.",
+   "rests_on": [
+    "range8",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  }
+ ]
+}

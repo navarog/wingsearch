@@ -1,0 +1,883 @@
+{
+ "bird": "Toxostoma rufum",
+ "slug": "brown-thrasher",
+ "name": "Brown Thrasher",
+ "sources": {
+  "wikipedia": "Brown_thrasher",
+  "wikidata": "Q928134"
+ },
+ "why": [
+  "The article’s opening singles out the song: more than a thousand kinds, and perhaps the largest stock of songs among North America’s birds; the old book is at its best on the singing bird too. So the lead is the songs, with the article’s one figure and the book’s own words. The page has no picture, because the packet names no figure of the book.",
+  "Audubon’s account (The Birds of America, 1840–44) is used all through the page: the nest, the eggs, the broods, the winter food, the courtship, the defence of the nest and the yearly journey, each told as an old book’s beside the article’s line. The map is the book’s (the United States, five southern states all year, Texas and Maine as breeding lands), with Canada added from one sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Over a thousand songs",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird is known for its songs. A male may have more of them than any other bird in North America.",
+      "on": [
+       "wp:lead/p2/s4",
+       "wp:Vocal_development/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Songs a male knows",
+       "stat": {
+        "id": "songs",
+        "fig": "1,000",
+        "unit": "songs",
+        "as": "over 1,000 songs",
+        "on": [
+         "wp:Vocal_development/p1/s1"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its songs are phrases, each repeated three times at most; yet the singing may go on for minutes.",
+      "on": [
+       "wp:Vocal_development/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "John James Audubon, in a book of the 1840s, calls the bird the Ferruginous Mocking-bird. He writes that on a fair morning it “mounts the topmost twig of a detached tree, and pours forth its loud, richly varied, and highly melodious song”.",
+      "on": [
+       "H:s",
+       "voice4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "23.5–30.5",
+         "unit": "cm",
+         "as": "around 23.5 to 30.5 cm",
+         "on": [
+          "wp:Description/p2/s2"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "29–33",
+         "unit": "cm",
+         "as": "29 to 33 cm",
+         "on": [
+          "wp:Description/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "The ridge of its bill",
+        "other": true,
+        "stat": {
+         "id": "bill",
+         "fig": "2.2–2.9",
+         "unit": "cm",
+         "as": "2.2 to 2.9 cm",
+         "on": [
+          "wp:Description/p2/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "61–89",
+        "unit": "g",
+        "as": "61 to 89 g",
+        "on": [
+         "wp:Description/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above, it is a bright reddish brown; below, buff with thin dark streaks. Its eyes are bright yellow, and its long bill curves downward.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "It is often mistaken for the wood thrush, a smaller bird with dark eyes, a shorter tail and round dark spots in place of streaks.",
+      "on": [
+       "wp:lead/p2/s3",
+       "wp:Similar_species/p1/s3",
+       "wp:Similar_species/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It likes the edges of woods, thickets and thick brush best, and often hunts for food there on the ground, among dry leaves.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It can live on farmland and near suburbs too, but is less likely than other birds to live near houses.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "lorc/acorn",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s7",
+        "from": "acorns"
+       }
+      }
+     ],
+     "tiles_note": "A scarab beetle stands for “beetles”."
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Animal food",
+        "stat": {
+         "id": "share-a",
+         "fig": "63",
+         "unit": "%",
+         "as": "63%",
+         "on": [
+          "wp:Feeding/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Plant food",
+        "other": true,
+        "stat": {
+         "id": "share-p",
+         "fig": "37",
+         "unit": "%",
+         "as": "37%",
+         "on": [
+          "wp:Feeding/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "From the stomachs of birds, over all seasons and across the range where it breeds."
+     }
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats animals and plants alike. Its main foods while breeding are grasshoppers, beetles and other arthropods (small animals with jointed legs), and seeds, nuts and fruits. By winter it usually lives on fruit and acorns.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s3",
+       "wp:Feeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It usually looks for food on the ground, working with its bill under leaves and litter, and sweeps the floor from side to side.",
+      "on": [
+       "wp:Feeding/p2/s2",
+       "wp:Feeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "An 1840s book: in winter they turn to the berries of dogwood, sumach and holly, and climb to the tops of the tallest trees in search of grapes.",
+      "on": [
+       "food6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "3 to 5 eggs",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Male and female build the nest together: twigs, with a lining of grass, leaves and other dead plants. It usually sits low in a tree or in a thick shrub, now and then on the ground.",
+      "on": [
+       "wp:Breeding/p1/s9",
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4",
+       "wp:Breeding/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1840s book found it large, of dry twigs and briars outside, “thickly lined with fibrous roots, horse hair, and sometimes rags and feathers”.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs usually have a bluish or greenish tint and reddish-brown spots. Rarely, an egg has no spots.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1840s book counts “from four to six” eggs, “of a pale dull buff colour, thickly sprinkled with dots of brown”.",
+      "on": [
+       "nest6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sit1",
+      "say": "Both parents sit on the eggs, mostly the female, and both feed the young. Hatching takes eleven days, or as much as two weeks; nine to thirteen days later the young start to leave the nest.",
+      "on": [
+       "wp:Breeding/p2/s6",
+       "wp:Breeding/p2/s7",
+       "wp:Breeding/p2/s8"
+      ]
+     },
+     "more": {
+      "id": "sit1b",
+      "say": "A pair raises two broods in a year, sometimes even three. An 1840s book: two are usual in the Southern States, but rarely more than one in the Middle and Northern Districts.",
+      "on": [
+       "wp:Breeding/p2/s9",
+       "nest7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is usually hard to catch sight of: it flies low to stay hidden, and spends most of its time on the ground or close to it.",
+      "on": [
+       "wp:Behavior/p1/s2",
+       "wp:Behavior/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It defends its nest fiercely, and is known to strike animals and even people.",
+      "on": [
+       "wp:Breeding/p2/s10",
+       "wp:lead/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "An 1840s book: they attack even a man, with a strong throaty “tchai, tchai” and a plaintive “weō”, until the enemy goes.",
+      "on": [
+       "voice15"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "In courtship, an 1840s book has the male often strut before the female with his tail trailing on the ground, moving round her “in the manner of some pigeons”.",
+      "on": [
+       "voice8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "It is noted as a mimic of other birds, though it is less varied at it than its relative, the northern mockingbird. A breeding male imitates tufted titmice, northern cardinals, wood thrushes and northern flickers, among others.",
+      "on": [
+       "wp:Vocal_development/p2/s5",
+       "wp:Vocal_development/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "a constant resident in the United States",
+       "to": "a constant resident in the United States"
+      }
+     },
+     {
+      "area": [
+       "US-LA",
+       "US-FL",
+       "US-GA",
+       "US-NC",
+       "US-SC"
+      ],
+      "kind": "all-year",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "found all the year round in Louisiana",
+       "to": "the Carolinas"
+      }
+     },
+     {
+      "area": "US-TX",
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "range12",
+       "from": "abundant in the Texas, and breeds there",
+       "to": "abundant in the Texas, and breeds there"
+      }
+     },
+     {
+      "area": "US-ME",
+      "kind": "breeds",
+      "word": {
+       "id": "map4",
+       "word": "nest4",
+       "from": "in Maine, it seldom has it finished before June",
+       "to": "in Maine, it seldom has it finished before June"
+      },
+      "why": {
+       "id": "map4w",
+       "quote": "nest4",
+       "from": "builds its nest",
+       "to": "builds its nest"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "in all our Eastern States",
+       "to": "in all our Eastern States"
+      },
+      "why": "no area of the map’s set has the name “Eastern States”; the United States, where they lie, is filled"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range4",
+       "from": "enter the British provinces",
+       "to": "sometimes seen in Nova Scotia"
+      },
+      "why": "“the British provinces” is a name that no area of the map’s set has; of Nova Scotia the book says only that the bird is sometimes seen there, so the province is not filled for the book’s words"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States is filled without Alaska and Hawaii. The Eastern States, the British provinces and Nova Scotia, which the book names too, are not drawn for its words.",
+    "on": [
+     "range1",
+     "range3",
+     "range4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "Canada"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1840–44; Canada, whole, from a sentence of Wikipedia’s that names only its part east of the Rockies. Nova Scotia lies inside it. The first line below says less than the map shows: in the United States its east and middle, in Canada its south and centre.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is plentiful across the east and middle of the United States, and in Canada’s south and centre. No other thrasher lives mainly east of central Texas and the Rockies.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Only some of the birds migrate: in the southern part of the range they stay the whole year. Birds that do migrate typically go only a short way, and by night.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "An 1840s book: birds that breed in the Middle and Eastern Districts go back south about the beginning of October; more than half of all the birds stay in the south at all seasons.",
+      "on": [
+       "range6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is still common and widespread, though in some areas loss of habitat that suits it has brought its numbers down.",
+      "on": [
+       "wp:Predation_and_threats/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The oldest wild thrasher on record reached 12 years. Cold weather and disease are among the things that cut its life short.",
+      "on": [
+       "wp:Description/p3/s2",
+       "wp:Description/p3/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Survive the first year",
+        "stat": {
+         "id": "surv1",
+         "fig": "35",
+         "unit": "%",
+         "as": "35%",
+         "on": [
+          "wp:Description/p3/s1"
+         ]
+        }
+       },
+       {
+        "label": "Third year to fourth",
+        "other": true,
+        "stat": {
+         "id": "surv3",
+         "fig": "75",
+         "unit": "%",
+         "as": "75%",
+         "on": [
+          "wp:Description/p3/s1"
+         ]
+        }
+       }
+      ],
+      "note": "The share of birds that live through that stretch; between the second year and the third it is 50%. It is not the same every year."
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Cats, snakes and birds of prey are among its chief enemies. Grey catbirds, too, have been watched going into its nests and breaking the eggs.",
+      "on": [
+       "wp:Predation_and_threats/p1/s9",
+       "wp:Predation_and_threats/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its neck has more bones than a giraffe’s or a camel’s. It is noted for how nimbly that lets it catch quick insects.",
+      "on": [
+       "wp:Feeding/p2/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "One was watched as it scooped out a hole some 1.5 cm deep, put an acorn into it and struck the acorn till it cracked. That is counted as a kind of tool use.",
+      "on": [
+       "wp:Feeding/p2/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Georgia has it as its state bird. Atlanta’s former team in the National Hockey League, the Atlanta Thrashers, took its name from the bird.",
+      "on": [
+       "wp:State_bird/p1/s1",
+       "wp:State_bird/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus described it first, in 1758, as Turdus rufus. Toxostoma, the name of its genus, joins two Ancient Greek words: toxon, which is an arch or a bow, and stoma, a mouth.",
+      "on": [
+       "wp:Taxonomy_and_naming/p1/s1",
+       "wp:Taxonomy_and_naming/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It is no thrush, yet it is sometimes wrongly called the brown thrush. The word thrasher itself is believed to come from “thrush”.",
+      "on": [
+       "wp:Taxonomy_and_naming/p2/s1",
+       "wp:Taxonomy_and_naming/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Others trace the name to the thrashing noise it makes as it digs through litter on the ground, or smashes big insects.",
+      "on": [
+       "wp:Behavior/p1/s7",
+       "wp:Behavior/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The 1840s book says the bird was generally known in its day as the Brown Thrush, or Thrasher, and also as the French Mocking-bird.",
+      "on": [
+       "range1",
+       "food5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Predation_and_threats/p1/s2",
+   "why": "says only that the fall in numbers is too small for the category vulnerable: no other status than Wikidata’s, no list named and no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Some sources credit one bird with as many as three thousand phrases of song, and others with more.",
+   "on": [
+    "wp:Vocal_development/p1/s2"
+   ],
+   "why": "phrases are another count than songs, and the sources behind the sentence do not agree on it; the lead shows the one figure given for songs"
+  },
+  {
+   "say": "Its tail measures 10.9 to 14.1 cm, its folded wing 9.5 to 11.5 cm and its lower leg 3.2 to 3.6 cm.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "the ruler has the length, the spread wings and the bill; more rows would pass the page’s length"
+  },
+  {
+   "say": "On average it weighs 68 g.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "the span of the weight stands as the figure"
+  },
+  {
+   "say": "There are two subspecies, an eastern and a western; the western is more cinnamon above, its wing bars whiter and its breast spots darker.",
+   "on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "As more trees grew on the Great Plains in the past century, the bird’s range spread westward.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Birds from east of the Mississippi spend the winter between Arkansas and Georgia.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "the line of Range tells two of the sentence’s three journeys; a third makes it too long for a child"
+  },
+  {
+   "say": "Studies point to where the migrants go: New England’s birds toward Georgia and the Carolinas, those of the Dakotas and central Canada toward Louisiana and eastern Texas. Birds have been recorded wintering in Mexico, and one stray in Britain.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s6"
+   ],
+   "why": "left out for length; the book’s line on the journey south stands, and the map’s line then has no far land to explain"
+  },
+  {
+   "say": "In Illinois over 80% of its food is animal, about half of it beetles; in Iowa grasshoppers make up about 20% in summer; in Texas the winter food shifts from mostly plants in October to mostly animals in March.",
+   "on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5",
+    "wp:Feeding/p1/s8"
+   ],
+   "why": "shares counted in single states; one ruler of shares, for the whole range, is enough"
+  },
+  {
+   "say": "It finds a quarter more food in dry fallen leaves than in damp ones.",
+   "on": [
+    "wp:Feeding/p2/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In a laboratory, one bird told a poisonous newt and its harmless look-alike from salamanders that are good to eat, and refused the first two.",
+   "on": [
+    "wp:Feeding/p2/s8"
+   ],
+   "why": "a fourth fun fact, and long to tell in plain words"
+  },
+  {
+   "say": "A male’s territory can be 0.81 to 4.05 ha.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In courtship a male who sights a female sings more softly, and she brings him a twig or a leaf, flapping her wings and chirping; the two pass each other what is probably nest material.",
+   "on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s8"
+   ],
+   "why": "left out for length; the book’s strutting male tells of courtship"
+  },
+  {
+   "say": "Breeding starts in February and March in the south-east of the United States, in May and June in the north; the 1840s book has nests begun in Louisiana as early as the start of March and seldom finished in Maine before June.",
+   "on": [
+    "wp:Breeding/p1/s3",
+    "nest4"
+   ],
+   "why": "Nesting has its four tiles; the book’s words on Maine stand in the map’s legend"
+  },
+  {
+   "say": "Nests are usually no higher than 2.1 m, and some have been built 6 m up.",
+   "on": [
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "left out for length; the line on the nest says low in a tree or in a shrub"
+  },
+  {
+   "say": "Brown-headed cowbirds are a nuisance to it, but rarely; the thrashers usually throw the cowbirds’ eggs out, and now and then their own by mistake.",
+   "on": [
+    "wp:Predation_and_threats/p1/s3",
+    "wp:Predation_and_threats/p1/s4",
+    "wp:Predation_and_threats/p1/s5"
+   ],
+   "why": "the sentences call the cowbird parasitic and do not say in plain words that it lays its eggs in the thrasher’s nest; a line for a child would have to add that"
+  },
+  {
+   "say": "In Kansas eight or more kinds of snake were named as possibly serious causes of lost nests; nine kinds of hawk, falcon and owl are named as hunters of grown birds.",
+   "on": [
+    "wp:Predation_and_threats/p1/s11",
+    "wp:Predation_and_threats/p1/s12"
+   ],
+   "why": "lists; the line on its enemies is enough"
+  },
+  {
+   "say": "Its alarm calls and other calls are written out in the article, letter by letter.",
+   "on": [
+    "wp:Vocal_development/p2/s3",
+    "wp:Vocal_development/p2/s4"
+   ],
+   "why": "the book’s “tchai, tchai” already gives a call written out; a block of Wikipedia’s own words was not needed"
+  },
+  {
+   "say": "The 1840s book lists its food as “insects, worms, berries, and fruits of all sorts”, and says that both male and female sit on the eggs.",
+   "on": [
+    "food5",
+    "nest11"
+   ],
+   "why": "the article says the same of both, and its lines stand; food5 is used for the name French Mocking-bird"
+  },
+  {
+   "say": "Mark Catesby, a naturalist, had the name fox-coloured thrush for it.",
+   "on": [
+    "wp:Taxonomy_and_naming/p2/s3"
+   ],
+   "why": "one more old name; Its names has three tiles"
+  },
+  {
+   "say": "In Latin, rufum means red, in a wider sense than the English word.",
+   "on": [
+    "wp:Taxonomy_and_naming/p1/s3"
+   ],
+   "why": "left out for length; the meaning of the genus name is the livelier of the two"
+  },
+  {
+   "say": "The game card gives a wingspan of 31 cm.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "only the nest is shown from the card; the figure lies inside the article’s span"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The book is Audubon’s Birds of America in its octavo edition, cited as 1840–44 (seven volumes; the account stands in volume 3). The page calls it a book of the 1840s; the line under the map gives 1840–44.",
+  "The old name: the book heads the account “Ferruginous Mocking-bird”, Orpheus rufus. The lead says so once, where the page first quotes the book; Its names gives the names the book says were in common use.",
+  "The map, the United States: the book says “a constant resident in the United States”. The map fills the area “United States (main part)”, as the build’s other maps do for a book’s “U. S.”, and not the whole land with Alaska and Hawaii. The kind is “Lives”, not “All year”: the book itself goes on to say that the birds of the Middle and Eastern Districts leave for six months, and gives “all the year round” only of five named states, which are drawn as “All year”.",
+  "The map, Texas and Maine: both are “Breeds” for the book’s words (it breeds in Texas; its nest in Maine is seldom finished before June, and the legend gives “builds its nest” as the ground of the word). The article has northern birds heading for eastern Texas for the winter and speaks of birds wintering in Texas; a sentence may not paint over a book’s fill, so Texas stays “Breeds”. The page’s lines do not speak of Texas in winter.",
+  "The map, Canada: the book’s “British provinces” is no name of an area and is not drawn (the build’s map of the Red-shouldered Hawk does the same). Canada is filled whole as “Breeds” for the article’s sentence on the breeding range, which names Canada to the east of the Rockies: clause “part”, and the ruled row on North America east of those mountains. The opening’s south and centre of Canada would give “Lives”; the sentence on the breeding range says more. The book’s “all our Eastern States” (spring and summer) is not drawn either: no area has that name, and by the ruled rows for a part of the United States named as a whole it would draw the United States, which the book’s own “United States” fills already.",
+  "The map, Nova Scotia: the book says the bird is “sometimes seen” there. I was not sure whether these words are of the kind of the ruled row “rare in Egypt” (filled) or a hedge. The province is not filled for the book’s words: the generator refuses a sentence’s fill of Canada that would cover the whole of a book’s fill of Nova Scotia, so that filling it for the book would leave the rest of Canada plain. As drawn, Nova Scotia is coloured with Canada, and the line under the map says that it lies inside it.",
+  "The map, lands left out: Mexico (records of wintering birds) and Britain (one stray) are named in the article with a hedge and are not filled; no line of the page names them, so the line under the map does not either. Arkansas, an end of one winter stretch in the article, is not marked: it lies inside the filled United States, and the page’s lines do not name it.",
+  "The clutch: the article has 3 to 5 eggs, the book four to six. The article’s span is the figure; the book’s words stand in the small line under the line on the eggs.",
+  "The eggs’ colour: the article has a bluish or greenish tint with reddish-brown spots, the book a pale dull buff with brown dots. Both are shown, each as its source’s.",
+  "Broods: the article has two, sometimes three, in a year; the book two in the Southern States and rarely more than one farther north. Both stand in one small line.",
+  "The songs: the opening gives more than a thousand song types and calls the bird’s stock of songs the largest among birds, without a hedge; the body says the male may have the largest in North America, counted at more than a thousand songs, and that some sources speak of three thousand phrases or more. The page keeps the body’s hedge and its one figure for songs.",
+  "The opening’s sentence on repeated notes is unclear as it stands and is not used; the lead’s line on repeating rests on the body’s sentence (three times at most).",
+  "The name thrasher: one sentence derives it from the word thrush, two others from a thrashing sound (digging in litter; smashing insects). All are told as beliefs, as the article tells them.",
+  "The line that it spends most of its time on or near the ground rests on a sentence that says “Thrashers”; it stands in this bird’s article, under its behaviour, and is read of this bird.",
+  "Lifespan: the sentence gives 12 years for the wild and much the same for captivity; the page tells the wild figure only.",
+  "S3: no sentence names the Red List or the IUCN. One sentence says that the decline does not earn the category vulnerable; it is named in status_read, and the page’s line on the decline states no status.",
+  "Food pictures: the three pairs (beetles, berries, acorns) were all read before; the beetle is a stand-in and is named under the pictures.",
+  "The pinned cut of the article sets two sentences on foraging as one (Feeding, paragraph 2, sentence 3); the page uses only its first part, the sweeping from side to side.",
+  "Length: 58 statements and 1,270 words on the face, above the 900 to 1,000 that the guide names for a page with a map and rulers. The legend carries the book’s own words for five places, and nearly every part has a line of the book beside the article’s; twenty-one further facts stand under candidates. A reader may rule that more should go."
+ ]
+}

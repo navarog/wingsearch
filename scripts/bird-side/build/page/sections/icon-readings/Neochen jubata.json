@@ -1,0 +1,14 @@
+{
+ "bird": "Neochen jubata",
+ "readings": [
+  {
+   "icon": "lorc/wheat",
+   "word": "seed heads",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "three stalks of corn (wheat or barley) standing upright, each with an ear of pointed grains at the top, seen from the side (could also be: leafy twigs or sprigs of a plant; ears of grain is likelier)",
+   "verdict": "fits",
+   "note": "The picture shows stalks topped with ears of grain, and an ear of grain is a plain example of a seed head.",
+   "round": "620"
+  }
+ ]
+}

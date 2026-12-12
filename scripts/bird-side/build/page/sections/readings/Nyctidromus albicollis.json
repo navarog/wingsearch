@@ -1,0 +1,980 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a nightjar, the pauraque has long legs. It keeps to the ground more than most related birds do.",
+   "key_sha256": "51e4c0d780f182fb1eff365212c2e1d1eddeb8bf203e04a85a78de18fc572c46",
+   "note": "Matches \"long legs (by […])\" and \"more terrestrial than […]\"; leaving out the bare tarsi is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Startled, it will sometimes run off instead of taking wing.",
+   "key_sha256": "73c65a95b70c6da5f3c64880b337b1529a19b5c1072a0e67ffcc33ed70925f2e",
+   "note": "\"If disturbed, it […]\": the hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Roads and tracks are among its frequent resting places.",
+   "key_sha256": "dc0289d61808ef19ffb183f16f93e9925850aa44debeefeafcffdc0713989d7b",
+   "note": "\"it frequently rests […]\" carries \"frequent resting places\".",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a bird of the night, like other nightjars, and takes to the air when dusk falls.",
+   "key_sha256": "7dff589a071731edd9257d2b090c76b44b35ecb43316f5b7676b1373c5b8684a",
+   "note": "\"nocturnal, like other […]\" matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s5"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 22–28 cm",
+   "key_sha256": "e128c9e539e3b6321feca753759f84eaf3f342b8d2c458b8b3c0a38f20deff5a",
+   "note": "\"(22–28 cm) long\": the number, unit and span are the sentence's, and the figure is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It comes in two colour forms: mottled greyish-brown, or mottled reddish-brown.",
+   "key_sha256": "de39a2c23dd71db4aed189c2bcff4470d1f8b6585acf9f7e3ffe68ec17e6dd60",
+   "note": "\"two colour morphs […]\": \"mottled\" and \"reddish\" are plainer words for the same thing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail is long, and its wings are broad and rounded.",
+   "key_sha256": "307bcc43c09cf72953e75da12188ae2bbb4c2588fbf80f280a347f4896ba30a8",
+   "note": "\"long-tailed and […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A buff ring round the eye and a buff stripe on the face stand out against the face’s reddish sides.",
+   "key_sha256": "f014f4887d4c51f4cd92556c8f94ea33bd743877539ccf40df222823538c0e34",
+   "note": "\"The buff 'eye […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "White marks tell a grown male: a band close to each wing tip, and outer tail feathers that are mostly white.",
+   "key_sha256": "4a4d0f2da1d21b7c0fc0019e4f7274ae7d43651938ae29023c5cd1e9eea24eb2",
+   "note": "The grounds say only that \"The adult male […].\" \"Tell a grown male\" makes these marks diagnostic, which the grounds do not say; the female also has a wing band, only narrower.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "sex1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female has a narrower band on the wing and less white in her tail.",
+   "key_sha256": "68fee3191f5d64bb5b985dc3f6ecbaf309ca3d3489c1f8798ba716861b63fd51",
+   "note": "\"The female's wing […]\" carries \"narrower band\" and \"less white in her tail\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is open woodland and grassland, and scrub and fields of crops as well.",
+   "key_sha256": "dcbecf38ef67a43cf713313649493aac7dd2270467197a0dcc48739beaf49947",
+   "note": "The source says 'open woodland/grassland […]'. The line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule it likes a mix best: thick plants to hide in by day, forest above all, and open country for hunting after dark, maybe even a river or a wetland.",
+   "key_sha256": "aea87b11cbc95401b2c01a6c697ca57d5c20d3c5c927b9c34ee716a28033315d",
+   "note": "'In general, it […]… ideally forest… perhaps even rivers […].' The hedges 'in general', 'ideally' and 'perhaps' are kept as 'as a rule', 'above all' and 'maybe'.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s4"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like the birds related to it, it eats insects that it catches on the wing.",
+   "key_sha256": "6661b5eb4bc394f06fbed62d799546213cbddd64479ccee626cae2a719334444",
+   "note": "'Like its relatives […].' This part of the source has no hedge, and the line adds none.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s6"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually it catches them in flights from a low perch; it also searches for food over open ground.",
+   "key_sha256": "7b5e17f71a8c75e5018e1f6fd443ce26104ff2541ad1e8c89df53ad592cc3369",
+   "note": "'usually by flycatching […]'. The line keeps 'usually' and the 'also'.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s6"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It builds no nest. The eggs are laid straight on bare ground or on fallen leaves.",
+   "key_sha256": "9015e28f642a3c68052c936ed127e58afe8ecb411a7566e363c1d68a2c9570f5",
+   "note": "'No nest is […].' The line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the eggs of the bird’s Texas form laid on the ground, in woods or thickets.",
+   "key_sha256": "2bc25434730e07d70c6ee0add53f199780fd4f651d8fa1ebf348a7eed1de7810",
+   "note": "The 1903 Coues book on the form merrilli says 'Eggs 2, laid on the ground in woods or thickets'. The form's range is given as 'N. E. Mexico into Texas', so 'Texas form' is a fair, if partial, name.",
+   "rests_on": [
+    "nest1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pinkish, long and elliptical. Sometimes there is only one egg.",
+   "key_sha256": "f26405ea4faec6cded8b79fcb7abd5eee10fd02258fab44ded73f240bb144f06",
+   "note": "'elongated and elliptical […]' and 'Sometimes just one […].' The line says both.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p4/s1",
+    "wp:Distribution_and_ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes eggs of the Texas form as “creamy-buff or salmon-color”, splashed and spotted with pinkish, brown and lilac.",
+   "key_sha256": "e8e75f31e61e31ba5665d480a17a4cc64504a44f22887ad736e65cb1b9664f11",
+   "note": "The 1903 Coues book on merrilli says 'creamy-buff or salmon-color, splashed and spotted with pinkish, brown, and lilac'. The quote matches, and the form's range includes Texas.",
+   "rests_on": [
+    "nest1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s song varies a great deal. Among its sounds are soft “puk puk” notes and a whistle like “who-r-you”.",
+   "key_sha256": "c965dde4cf9fc9bbb37af70c455cf92a20328169fc138670ce79b29125b2eda8",
+   "note": "'The male pauraque's […]'. The line says the same.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In his courtship flight he flutters round the female and gives a “whip” note.",
+   "key_sha256": "ac5eab695d2a99f2410ab0949678a3b9080ba3446f82294fcf300952926ca820",
+   "note": "'a whip given […]'. The line says the same.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "voice2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female’s own call: “whip” sounds in quick succession.",
+   "key_sha256": "eeed080768ce4fb1390de03b7945113db5e0bf274bddd0f8fcbb2d47a9454008",
+   "note": "\"Her call is […]\" carries the line; \"quick succession\" is a plainer word for \"rapid succession\".",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Texas and Mexico are each filled whole, though the 1903 book, which describes one form of the bird, names only the north-east of Mexico and, in Texas, the valley of the Lower Rio Grande. Brazil and Bolivia are filled whole too, though the sentence names parts of them.",
+   "key_sha256": "110d053eb73fc0323a24d88b764a49b154cb3ca3833ccd342fa9c8642dced836",
+   "note": "The line rightly says the 1903 book, of the form merrilli, names only \"N. E. Mexico\" and the \"valley of the Lower Rio Grande\" in Texas, and that the sentence names only \"central and southern Brazil\" and \"adjacent parts of Bolivia\", while the legend fills all four whole.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range covers the tropics and subtropics of the Americas, from southern Texas down to the region of the lower Paraná River.",
+   "key_sha256": "2611f23eda610f2532b0e1d350ee7dd2bee563b763c0b105c0fa01ba19dd2d70",
+   "note": "\"breeds in the […] \"breeding range ... extends from southern […]\" carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most pauraques stay in the same place all year. The ones that breed in the United States may fly to eastern Mexico for the winter.",
+   "key_sha256": "69cc94d02bb0cb3ddb7ea884fd245596da30bdb2d646c854bafd34b193da3909",
+   "note": "\"Most populations are […]\" and \"the U.S. breeders ... may winter in […]\"; the hedges \"most\" and \"may\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One form of the bird holds the southern end: Brazil’s centre and south, the parts of Bolivia next to them, Paraguay, and on into Argentina and Uruguay.",
+   "key_sha256": "0745ad7a27c4de5def745d753cb4b61c47edc8a710252d2d0ea29170ee862359",
+   "note": "\"subspecies N. a […]\" matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even there the birds do not seem to migrate. Right at the limit, though, they live only here and there.",
+   "key_sha256": "d294e2a7bf1aada6bebe9c9e35c2161fca092b00d6fcc5868dc9bbe3ac74bc18",
+   "note": "\"Even the southernmost […]\" keeps its hedge as \"do not seem to\", and \"only patchily distributed\" at the limit […] is rendered as \"only here and there\".",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It adapts easily and puts up well with people changing its habitat. A little clearing of forest has in fact helped it.",
+   "key_sha256": "c8edab1659a348f9e6087f34d8f62509736b09c44e1f0260c91f3f20a9dd8814",
+   "note": "\"adaptable species that […]\" and \"actually benefitted from […]\" carry the line; \"a little clearing\" keeps the sense of \"limited\".",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p4/s4"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Logging leaves patches of low, regrowing plants, and there the birds hunt better.",
+   "key_sha256": "25c28ba569beea2eee039eb35af6266cf922cfddf7b7f4c003409da5c18955b8",
+   "note": "\"Logging creates areas […]\" matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p4/s5"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does give up places that are heavily built over or cut completely bare.",
+   "key_sha256": "ab127d47fbfb9b8f3609fd9ceaa8d8bb5916f838a44691534b41dbeb8e90f0ee",
+   "note": "\"it will of […]\" carries the line; leaving out \"of course\" is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p4/s6"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dogs and cats that have gone wild are a great danger to it: where there are many of them, the pauraque disappears.",
+   "key_sha256": "df133f822bcef45f34daf4153bd6027064e3bc86bc8a8b6cc71958e3aec15ed6",
+   "note": "\"very vulnerable to […]\" carries the line in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p4/s6"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus name, Nyctidromus, is built from two Ancient Greek word parts: one meaning “night”, the other “racer”.",
+   "key_sha256": "65e76880aadbd0cf1b6904183354ddd2a99e324cf7509f0f255f836b8c72a159",
+   "note": "The grounds give \"Ancient Greek nukti […]'\", which carries 'night' and 'racer'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1783 an English bird expert described it under the name “white-throated goatsucker”.",
+   "key_sha256": "8b9d7e4bb2039c95ef61f18cfe23f99532e38f2d00893fb2014f08f1e1f1b51f",
+   "note": "The grounds give \"'white-throated goatsucker […]\"; 'English bird expert' is a plainer word for ornithologist.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name still says so: albicollis is made from Latin for “white” and “necked”.",
+   "key_sha256": "9f338beebee6d7f78c5c15dc216d12b2432bd7338d43391ecc27f9d85ade5292",
+   "note": "The grounds give \"Latin albus meaning […]'\". 'Still says so' loosely likens white-necked to white-throated, which is a plain-words reading.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word “pauraque” may simply copy the wailing call that the bird gives.",
+   "key_sha256": "705bff8238de6e4a6e8c2dd87ff0f6c2bf7bbe6406afaf366593aa95e200de07",
+   "note": "The grounds give \"may be an […]\", and the line keeps the hedge 'may'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Common pauraque” is its other name; the first word sets it apart from similar species.",
+   "key_sha256": "9e1e5aa01fe81cd5610a7012b83d092cbd8b99bb53a2406816773f1c40080087",
+   "note": "The grounds give \"also called the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus holds just one other bird, Anthony’s nightjar.",
+   "key_sha256": "c60473456be491f7d7ecb9b7c824726a45bda6e349d68767041b88756c2c2327",
+   "note": "The grounds give \"one of two […]\" and \"placed with Anthony's […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, described it for science in 1789 and named it Caprimulgus albicollis, in one genus with every other nightjar.",
+   "key_sha256": "65e75da4d2e29267e59193cfcdca0cba8236a2ab387f2d44e757241987fadfb5",
+   "note": "The grounds give \"formally described in […]\" and \"placed it with […] ... Caprimulgus albicollis\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus of today, Nyctidromus, was set up in 1838 by John Gould.",
+   "key_sha256": "514a3d18ec25fcfec21e3e437d68b00c3d2ee1fa035b6c3f55b99853c64a50f5",
+   "note": "The grounds give \"genus Nyctidromus that […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book spells the name another way: it calls the bird’s Texas form “Merrill’s Parauque”, after a Dr. J. C. Merrill.",
+   "key_sha256": "152698235941b5f93d581fc8db97aa3a0ffcd5d71019975f808ee60a59cd3843",
+   "note": "Coues, Key to North American Birds, 1903, gives \"N. albicollis merrilli ... To Dr. J. C. Merrill ... Merrill's Parauque\" and says of this form \"N. E. Mexico into Texas\". It is the form found in Texas, though its range also covers NE Mexico.",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The word under the picture is Wikipedia’s.",
+   "key_sha256": "d77f8b3db392f8050df80e76af58d8d385fee7d9ade956b7f503aac02c8f7018",
+   "note": "The page word 'insects' is from \"it feeds on […]\". The picture is a scarab beetle, held as a stand-in for the word.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s6"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the valley of the Lower Rio Grande”, and the map does not draw it: a river’s valley, for which the map’s set has no area; Texas, where the book places it, is filled.",
+   "key_sha256": "cc9ca261de02123c8ac09de96d6aa0b8996a3dbe304f9f50052e2878b211a5c1",
+   "note": "The book says \"into Texas, where common in the valley of the Lower Rio Grande\". The valley is a river's valley, which the map's set lacks, and Texas is where the book places it; the map lists Texas filled and the valley as not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Texas and Mexico are filled from a book of 1903 that describes only the bird’s form there; the five lands of South America are filled from one sentence of Wikipedia’s. Between Mexico and Brazil nothing is filled: the first line below takes the breeding range right through, but no source read names a land there. Of the United States only Texas is filled. The Paraná is a river and is not drawn.",
+   "key_sha256": "9543143b9316ffe736baf57ab5a1806bbb04a451cd582659ac269001d9a61cfc",
+   "note": "Texas and Mexico rest on Coues 1903, which speaks of the form merrilli. The five South American lands (Brazil, Bolivia, Paraguay, Argentina, Uruguay) rest on the one derbyanus sentence. The map's Lives list holds nothing between Mexico and Brazil, and the breeding-range line runs \"from southern Texas down to the region of the lower Paraná River\".",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_ecology/p2/s1",
+    "wp:Distribution_and_ecology/p2/s1",
+    "wp:Distribution_and_ecology/p2/s1",
+    "wp:Distribution_and_ecology/p2/s1",
+    "wp:Distribution_and_ecology/p2/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_ecology/p2/s1",
+    "wp:Distribution_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Texas” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “into Texas, where common”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c893ffb3b92e3c61cfff264cb0e3a7f734a627bff53d7a04ecc87e0d418d5a5c",
+   "note": "The book says \"into Texas, where common\", which names Texas as a place where the bird is found. The book means only the Lower Rio Grande valley, a part of Texas, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “N. E. Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f23064faa8e0c6c1ba08c61df0432d875d94d02b2db2de3a9dbbb89a4977cb3b",
+   "note": "\"N. E. Mexico into Texas\" gives north-east Mexico as part of the range of the form merrilli, so the bird is found there. The book means only a part of Mexico, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “central and southern Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "0658418fded8ec67196453b0393745351aed869eccaba87169588878fa7c4821",
+   "note": "\"subspecies N. a […]\" says the bird lives in part of Brazil; the rule lets a part fill the land.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “adjacent parts of Bolivia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "09c713b59ead2485338f01288eee687db731335a969b92da7ffa53281b33cfa5",
+   "note": "\"into the adjacent […]\" says the bird ranges in part of Bolivia; the rule lets a part fill the land.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “Paraguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "71a8b6c1d611274ffa07c63157a0d35bc4e2b8b0884abc1d1794333c375b358c",
+   "note": "\"and through Paraguay\" names Paraguay as within the range, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” is filled and listed under “Lives”, for these words of Wikipedia’s: “Argentina”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e4e21ed806ce40e7aea403aa35a695a436df99107cf924322456ef47503e2b9e",
+   "note": "\"through Paraguay into Argentina\" names Argentina as within the range, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Uruguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “Uruguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a055ed22d2e69d5eae8be0e5c9a67faef9288ca10ea5d20b9967916ef39f61ac",
+   "note": "\"into Argentina and Uruguay\" names Uruguay as within the range, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "35e380400af948f88f6d9230806c896563b821c4de8caf2ddb56d81c3a8785f7",
+   "note": "The sentence says \"considered a Species […]\" and gives no year, so it states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p4/s3"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The nightjar that runs",
+   "key_sha256": "5ac91d034cda6ea3d3f57291bc36d6ea0ec6ea04c264e2f97ee33e87cded014a",
+   "note": "The grounds say only that it 'will sometimes […]'. 'The nightjar that runs' drops the 'sometimes' and can be read as saying running is its mark among nightjars.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s2",
+    "wp:Distribution_and_ecology/p3/s3",
+    "wp:Distribution_and_ecology/p3/s3",
+    "wp:Distribution_and_ecology/p3/s5"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "b97d95854ec951ab98d6aeab9ae9441d1f96a10d27c16ba1ce492f52d6668b58",
+   "note": "Wikidata gives 'mass: 53 gram' with the role 'adult weight', which 'How heavy' fairly names.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure, for a grown bird.",
+   "key_sha256": "01eb733358314364a7f1d7b83336799c5aaa1f03deda36cedbf4d7aeda1330df",
+   "note": "The figure is Wikidata's ('mass: 53 gram') and is marked 'adult weight', so 'for a grown bird' is carried.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "dc0b7ef66324c0a34d61f16ebb534aa536ddc15091cb0261a47e7144020993ba",
+   "note": "Under the title stand the length (22–28 cm), the weight (53 g), the colour morphs, the tail and wing shape, and the face and wing markings. All are size or look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "0837bb484567f52bdf79112b5f6e95644cba53d7d68ed544a51016c28edb0604",
+   "note": "'the two elongated […]' carries a clutch of two.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "false",
+   "line": "A 1903 book, of the Texas form:",
+   "key_sha256": "2362f7ece47731b91d29fd4e63599df86d70bc423673b344326006d177549085",
+   "note": "The grounds give Coues, Key to North American Birds, 1903, 'of the form merrilli', so the year and the kind of source are right. They nowhere name Texas, so 'the Texas form' adds a place the grounds do not carry.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its voice",
+   "key_sha256": "139eb88461b71e8871862e4432ac52df7c205cbbe73fde831ff71780d9b4ab7b",
+   "note": "What stands under the title is the male's song ('who-r-you', 'puk puk', 'whip') and the female's call ('rapid succession of […]'). All of it is voice.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "On a grown male there is a white band close to each wing tip, and the outer feathers of his tail are mostly white.",
+   "key_sha256": "50735c46325ace70c796140d28429b0f1899d4e23b4986b59de167728730bcdf",
+   "note": "The ground says 'The adult male […].' 'Mostly white' keeps the hedge of 'mainly', and the line says it of the adult male only.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Long legs, for a nightjar",
+   "key_sha256": "2dd89a4cb500274c980a413884f729ffde6f474496a45f8622f91d786c7f6bef",
+   "note": "The ground says 'This species has […])'. The title says no more than that, and it claims nothing against the lines under it (ground-dwelling, running, resting on roads, nocturnal).",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s2",
+    "wp:Distribution_and_ecology/p3/s3",
+    "wp:Distribution_and_ecology/p3/s3",
+    "wp:Distribution_and_ecology/p3/s5"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "88d5b37136e567ed77b3179c701b6e1d0980c9197cd8dfe1b00625a20db110f0",
+   "note": "Everything under the title is size (22–28 cm, 53 g) or appearance (morphs, tail, wings, face, male and female markings). 'Size and look' claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A 1903 book, for one form of the bird:",
+   "key_sha256": "066dc4961eefbafe31ba75dd2201cff1d37ed74666928e89303bde2d87241fb8",
+   "note": "The ground cites 'Elliott Coues, Key to North American Birds, vol. 2, 1903, p. 564.; of the form merrilli'. That carries 'a 1903 book' and 'one form of the bird'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Texas and Mexico are each filled whole, though the 1903 book, which describes one form of the bird, names only the north-east of Mexico and, in Texas, the valley of the Lower Rio Grande.",
+   "key_sha256": "0e796e68a2e20b6acfc65e141f2931a0e69c48da02acfa8b600b91926daf962e",
+   "note": "The 1903 book says only \"N. E. Mexico into Texas, where common in the valley of the Lower Rio Grande\", of the form merrilli. The map's legend fills Texas and Mexico whole, so the line rightly flags that the book names only parts of them.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Texas and Mexico are filled from a book of 1903 that describes only the bird’s form there; the five lands of South America are filled from one sentence of Wikipedia’s. Brazil and Bolivia are filled whole, though that sentence names only the centre and south of Brazil and the parts of Bolivia beside them. Between Mexico and Brazil nothing is filled: the first line below takes the breeding range right through, but no source read names a land there. Of the United States only Texas is filled. The Paraná is a river and is not drawn.",
+   "key_sha256": "9668ffc5f6bd4fcefcdf3981ca077014ba30605a353fde554d6a7f29e4d62801",
+   "note": "Texas and Mexico rest on the 1903 Coues entry \"of the form merrilli\". The five South American lands rest on the single derbyanus sentence, which names only \"central and southern Brazil\" and \"the adjacent parts […]\". The map lists no land between Mexico and Brazil and no other part of the United States, and the Paraná is not drawn.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_ecology/p2/s1",
+    "wp:Distribution_and_ecology/p2/s1",
+    "wp:Distribution_and_ecology/p2/s1",
+    "wp:Distribution_and_ecology/p2/s1",
+    "wp:Distribution_and_ecology/p2/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_ecology/p1/s1",
+    "wp:Distribution_and_ecology/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_ecology/p2/s1",
+    "wp:Distribution_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "The pauraque’s legs are long, as nightjars go, and it keeps to the ground more than most related birds do.",
+   "key_sha256": "627d51a16ed5db215e780e685fbcf09e4c9fc4ba93eff5b5af5e41b0761e6bf9",
+   "note": "The source says \"long legs (by […])\" and \"more terrestrial than […]\". The line restates both without adding anything.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "It comes in two colourings: mottled greyish-brown, or mottled reddish-brown.",
+   "key_sha256": "d5d715f68311ce32d2ce6522417c3f42984a5042175892e72b704a881e4129b7",
+   "note": "The source says \"two colour morphs […]\". 'Mottled' and 'reddish-brown' are just plainer words for this.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "605",
+   "verdict": "true",
+   "line": "Long legs, for a nightjar",
+   "key_sha256": "99d622cdbc9d79846bca5cc56cd5ddccae72998cbb7ad8d28c2d006ddc444eb4",
+   "note": "The title rests on \"long legs (by […])\" and claims nothing beyond it. The lines under it are each carried by their own sentences.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s2",
+    "wp:Distribution_and_ecology/p3/s3",
+    "wp:Distribution_and_ecology/p3/s3",
+    "wp:Distribution_and_ecology/p3/s5"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "605",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8039ace6cbab8dcd36e548eea3f24980c611a54b4fa4ccbb70863b18eda9f4ec",
+   "note": "Everything under the title is length (22–28 cm), adult weight (53 g, from Wikidata) or plumage and shape. 'Size and look' covers all of these and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "A grown bird, by Wikidata",
+   "key_sha256": "d35832cbaa27f9ae72101ce9210eb70a9bae33883ecdcd539d594991f376e475",
+   "note": "Wikidata gives mass 53 gram with the role 'adult weight', so 'A grown bird, by Wikidata' names the row rightly and claims no more.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Nyctidromus albicollis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "At birth, by Wikidata",
+   "key_sha256": "c1273e6e8000efc8e4b1ee7d97577111de026aac5ae79865d40c4571e1533dbd",
+   "note": "Wikidata gives mass 8 gram with the role 'birth weight', so 'At birth, by Wikidata' matches the statement and claims no more.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  }
+ ]
+}

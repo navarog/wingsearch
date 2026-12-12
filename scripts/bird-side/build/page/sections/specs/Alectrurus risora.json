@@ -1,0 +1,750 @@
+{
+ "bird": "Alectrurus risora",
+ "slug": "strange-tailed-tyrant",
+ "name": "Strange-Tailed Tyrant",
+ "sources": {
+  "wikipedia": "Strange-tailed_tyrant",
+  "wikidata": "Q1272664"
+ },
+ "why": [
+  "The bird is named for its tail, and the article and the book of 1888–89 both dwell on it: the male’s two outermost tail feathers are long, with bare bases, and broad further out. So the lead is the tail, with the bird set against the male’s tail on one ruler; the page has no picture, because the packet names no figure of the book.",
+  "The article is short (56 sentences) and says twice that its sources disagree, on the range and on the movements; the page tells both as disagreements. The book of 1888–89 stands beside it where its writers, or the men they cite, saw the bird (a nest on the ground, a feeble flight, a flock of thirty females), and the map is filled from the book’s words alone."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The strange tail",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A grown male in breeding plumage has a very long black tail. Its outermost pair of feathers is highly modified: bare shafts at the base, then inner webs that are very wide.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "These two feathers are turned to the vertical, and carried lower than the tail’s other feathers.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length, not counting the male’s tail",
+        "stat": {
+         "id": "len",
+         "fig": "20",
+         "unit": "cm",
+         "as": "about 20 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "The male’s tail",
+        "other": true,
+        "stat": {
+         "id": "tail",
+         "fig": "10",
+         "unit": "cm",
+         "as": "10 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "look-m",
+      "say": "A grown male in breeding plumage is mostly black on the face and on the back, with white lores, a white supercilium, white scapulars and a grey rump.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look-m2",
+      "say": "Below, males are white, except for a broad band of black over the breast.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "throat",
+      "say": "A breeding male’s throat is bare, and pinkish orange or pinkish red. Males that are not breeding have white feathers there and, usually, a shorter tail.",
+      "on": [
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "female",
+      "say": "Where a male is black, on the head, wings, tail and upperparts, a grown female is mottled brown.",
+      "on": [
+       "wp:Description/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "female-tail",
+      "say": "A female’s outermost tail feathers are long as well; their shafts are mostly bare, with racquets at the tip.",
+      "on": [
+       "wp:Description/p1/s10",
+       "wp:Description/p1/s11"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tail-book",
+      "say": "A book of 1888–89 gives the whole length as 11·0 inches, the outer tail feathers as 8·0 and the middle ones as 2·0. Its 8·0 inches are about 20 cm, twice the 10 cm that Wikipedia gives for the male’s tail.",
+      "on": [
+       "size1",
+       "wp:Description/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives mainly in open country of several kinds, among them marshes, savanna and damp grassland. There it favours places with tall grass.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s10"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high up it is found",
+       "stat": {
+        "id": "elev",
+        "fig": "500",
+        "unit": "m",
+        "as": "up to 500 m",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s12"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It perches in plain view, on a fence post, a shrub or tall grass, and takes its prey in sallies: in mid-air, which is called hawking, and to the grasses.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "two to three white eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "16–18",
+        "unit": "days",
+        "as": "16 to 18 days",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Days from hatching to fledging",
+       "stat": {
+        "id": "fledge",
+        "fig": "12–14",
+        "unit": "days",
+        "as": "12 to 14 days",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a grass cup with a lining of feathers. It is hidden on the ground or close to it.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A book of 1888–89 tells of a nest that a Mr. Gibson found on the ground amongst herbage: neat, of dried grass, with three white eggs faintly tinged with cream.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white. Only the female builds the nest, sits on the eggs, and broods and feeds the nestlings.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A male is polygynous, and his territory takes in several females.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A flying male whips his tail up and down. At times he lets the long feathers point downward.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "When it is not breeding it forms flocks, in which up to 30 birds have been noted.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call1",
+      "say": "Just one call has been described: a faint, gentle whistle. Females give it when they and their young are close together, and its last note falls.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "PRY",
+       "URY"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "It inhabits Paraguay, Uruguay",
+       "to": "It inhabits Paraguay, Uruguay"
+      }
+     },
+     {
+      "area": "ARG",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "the eastern portion of the Argentine Republic",
+       "to": "the eastern portion of the Argentine Republic"
+      }
+     },
+     {
+      "area": "BRA",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range2",
+       "from": "Hab. S. Brazil",
+       "to": "Hab. S. Brazil"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "ranging as far south as the pampas in the neighbourhood of Patagonia",
+       "to": "ranging as far south as the pampas in the neighbourhood of Patagonia"
+      },
+      "why": "the southern end of the range (“as far south as”), not a place of its own"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Argentina is filled whole, though one passage of the book speaks of the eastern portion of the Argentine Republic; Brazil is filled whole, though the book names S. Brazil. The pampas in the neighbourhood of Patagonia, the southern end of the range in the book, are not drawn.",
+    "on": [
+     "range1",
+     "range2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1888–89, each land whole, though the book names only the south of Brazil (“S. Brazil”) and, in one passage, only the eastern portion of Argentina. Uruguay and Brazil stay filled for the book, although the first line below has the bird there as a vagrant. The pampas near Patagonia, the book’s southern end, are not drawn; nor, by themselves, are Presidente Hayes Department and Corrientes Province.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "nd1",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in Paraguay and Argentina. To Uruguay and Brazil it comes as a vagrant.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Sources differ about its range. One account, as of 2020, has it only from the south of Paraguay’s Presidente Hayes Department southward into the north-east of Argentina, down to Corrientes Province.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Once its range went further: southward in Argentina, and eastward into Uruguay and the south of Brazil. Brazil’s last documented record dates from 1974, Uruguay’s from 1986.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The IUCN assessed the bird as Threatened at first, in 1994, and has had it as Vulnerable from 1994 on.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Mature birds, by estimate",
+       "stat": {
+        "id": "pop",
+        "fig": "3,000–6,000",
+        "unit": "birds",
+        "as": "3,000 to 6,000 mature individuals",
+        "on": [
+         "wp:Status/p1/s3"
+        ]
+       },
+       "whose": "Their number is believed to be falling."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range was once large and has shrunk greatly. Within it, the bird is known locally, at fewer than 100 places.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The chief threats to the populations left in Argentina are the turning of natural grassland into farmland and overgrazing by cattle. Of its old range there, only about 10% still has the bird.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "The main threats in Paraguay are grassland lost to plantations of Eucalyptus, cattle ranching, invasive grasses brought in, and too much burning.",
+      "on": [
+       "wp:Status/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A book of 1888–89 says it is usually seen singly or in pairs, but cites Azara, who says he saw a flock of thirty, all of them females.",
+      "on": [
+       "voice2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The book’s writers guess from this that the females may sometimes be gregarious, and the males always solitary.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A Mr. Gibson, cited in a book of 1888–89, says its flight is singularly feeble, like the fluttering passage of a butterfly, while the tail streams out behind.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Louis Pierre Vieillot described it formally in 1824 as Muscicapa risora, wrongly putting it among the Old World flycatchers.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Yet he himself had set up the genus Alectrurus, in 1816; the bird was moved into it afterwards.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A book of 1888–89 lists it as Alectrurus risorius, with “(Vieill.)” after the name, and calls it the “Strange-tailed Tyrant”.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "A book of 1888–89 says Azara named the species Cola estraña (Strange-tail), and mentioned that its Guarani name is ‘guira-yetapá’ (Scissor-tail).",
+      "on": [
+       "name2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s1",
+   "why": "the same status as Wikidata’s, and no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A book of 1888–89 calls it a feeble flier, its wings being very short and its two outer tail feathers abnormally long and peculiar in form.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the second fun fact already tells of the feeble flight, in Mr. Gibson’s words; left out for length"
+  },
+  {
+   "say": "A grown female has a white throat and whitish underparts, with a brown breast band and often some buff.",
+   "on": [
+    "wp:Description/p1/s12"
+   ],
+   "why": "Size and look has three tiles on plumage already; left out for length"
+  },
+  {
+   "say": "Male and female alike have brown irises, a two-coloured bill, dark grey legs and feet, and a hind claw that is unusually long.",
+   "on": [
+    "wp:Description/p1/s13"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The male has black wings; the coverts are tipped with white and the flight feathers edged with it.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A book of 1888–89 says it inhabits Paraguay, Uruguay and the eastern portion of the Argentine Republic, as far south as the pampas near Patagonia; its line of habitat adds S. Brazil.",
+   "on": [
+    "range1",
+    "range2"
+   ],
+   "why": "the legend shows the book’s own words for the four lands, and the two lines that belong to the map tell the rest; said a third time it only made the part longer"
+  },
+  {
+   "say": "One of the article’s sources contradicts itself, on the range (its text has the bird breeding in all four countries) and on the movements (a complete migrant in one place, a resident on its map).",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s8",
+    "wp:Movement/p1/s3",
+    "wp:Movement/p1/s4",
+    "wp:Movement/p1/s5"
+   ],
+   "why": "an account of one source’s inner contradictions, part of it about a map of someone else’s; the page says only that the sources differ"
+  },
+  {
+   "say": "A committee that classifies South America’s birds counts it a vagrant in Uruguay and in Brazil.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s9"
+   ],
+   "why": "the first line of Range says the same from the article’s opening"
+  },
+  {
+   "say": "It is rated rare, or uncommon in places, or fairly common; some private preserves and national parks still have fair numbers.",
+   "on": [
+    "wp:Status/p1/s6",
+    "wp:Status/p1/s7"
+   ],
+   "why": "left out for length; Conservation has its four tiles"
+  },
+  {
+   "say": "It belongs to the tyrant flycatchers, the family Tyrannidae. The cock-tailed tyrant is in its genus, Alectrurus, as well.",
+   "on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ],
+   "why": "left out for length; Its names keeps the first description, the genus of today and the book’s names"
+  },
+  {
+   "say": "It is monotypic.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ],
+   "why": "a word a child does not know, and the sentence does not explain it"
+  },
+  {
+   "say": "Two sound archives held eight recordings of its voice between them in May 2025.",
+   "on": [
+    "wp:Vocalization/p1/s1"
+   ],
+   "why": "a count of recordings, not a fact about the bird; one of the two archives is of a lab whose sites this site only links"
+  },
+  {
+   "say": "A book of 1888–89 gives a yellowish bill and black feet.",
+   "on": [
+    "size1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A book of 1888–89 describes the two outer tail feathers as much elongated, bare at the base, with a broad inner vane and no outer one.",
+   "on": [
+    "size1"
+   ],
+   "why": "the lead’s first line says nearly the same from the article; the book’s measures stand in the lead instead"
+  },
+  {
+   "say": "A book of 1888–89 has the bare skin of the chin, the throat and the sides of the head a bright orange in the breeding season, and says the bird differs in this from all its congeners.",
+   "on": [
+    "nest1"
+   ],
+   "why": "left out for length; the article’s colours of the breeding male’s throat stand on the page"
+  },
+  {
+   "say": "A book of 1888–89 says the Guarani name is a term used for several species that have the same sort of tail.",
+   "on": [
+    "name2"
+   ],
+   "why": "left out for length; the two names stand under Its names"
+  },
+  {
+   "say": "A book of 1888–89 says it frequents open places, such as the borders of marshes, or plains covered with tall grasses, and darts at passing insects from a conspicuous perch, like a Flycatcher.",
+   "on": [
+    "food1"
+   ],
+   "why": "the article’s lines on its haunts and its hunting say the same; left out for length"
+  },
+  {
+   "say": "It turns up in shrubby places as well.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s11"
+   ],
+   "why": "a small addition; left out for length"
+  },
+  {
+   "say": "When it breeds is not fully worked out: from September to December at least.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "left out for length; Nesting keeps the figures, the nest and the eggs"
+  },
+  {
+   "say": "On its movements the sources differ too: one has it resident all year, though perhaps partly migratory in the south of its range.",
+   "on": [
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s2"
+   ],
+   "why": "left out for length; a disagreement the article does not settle"
+  },
+  {
+   "say": "Its former range reached Buenos Aires Province in the south.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "the line on the former range says “southward in Argentina”; one more name of a province only made the line under the map longer"
+  },
+  {
+   "say": "For some time it stood in Yetapa, a monotypic genus.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ],
+   "why": "left out for length; Its names keeps the first description and the genus of today"
+  },
+  {
+   "say": "Its first describer had set up its present genus eight years before he described the bird.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "weighed as a third fun fact; it is told under Its names instead, and a fact is not said twice"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Strange-tailed tyrant”, the revision of 26 November 2026: no sentence, list or caption gives one. Wikidata, item Q1272664, as it stood on 21 August 2026: no wingspan. Sclater and Hudson, 1888–89, p. 123: the folded wing only (“wing 3·0”)."
+  },
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Strange-tailed tyrant”, the revision of 26 November 2026: no sentence, list or caption gives one. Wikidata, item Q1272664, as it stood on 21 August 2026: no mass. Sclater and Hudson, 1888–89, pp. 123–124: none in the passages held."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The map is the book’s alone (Sclater and Hudson, 1888–89). “It inhabits Paraguay, Uruguay” fills both lands; “the eastern portion of the Argentine Republic” fills Argentina whole (the book’s part fills the land); “Hab. S. Brazil” fills Brazil whole, by the same rule and by the ruling of 7 Dec 2026 on a land of which only a part is named that the set does not have. The line under the map says which part the book names of each.",
+  "Brazil whole for “S. Brazil”: the ruling allows leaving a land unfilled where the part is small beside the land. The south of Brazil is a small share of that land, but the ruling itself gives “southern Brazil” as its example of a land filled whole, so Brazil is filled. A reader may rule otherwise.",
+  "Uruguay and Brazil: the article has the bird there as a vagrant (its opening, and a committee’s classing), says it formerly ranged there, and dates the last documented records 1974 and 1986. The book of 1888–89 has it inhabit both. No place rests on a sentence: a land named with a hedge is not filled for a sentence, and “not here” was not tried, because a vagrant is recorded there and the fixed words would say the bird is missing. So both stay filled for the book, and the line under the map says so.",
+  "Argentina and Paraguay: the article names both outright, and the book’s map already shows both as “Lives”, so no place of the map rests on a sentence.",
+  "Patagonia: the book gives “the pampas in the neighbourhood of Patagonia” as the southern end of the range. An end is not a place of its own; it is listed as named and not drawn.",
+  "Presidente Hayes Department and Corrientes Province are named in a line of Range, as the two ends of the present range by one account. They are not drawn by themselves; the line under the map says so. Buenos Aires Province, the southern end of the former range in the article, is not named on the page (see candidates).",
+  "The range: the article says that its sources differ. The page gives the opening’s plain statement first, then the account dated 2020 as one account, then the former range and the last records. The inner contradictions of the other source are not told (see candidates).",
+  "Length: the article has about 20 cm without the male’s tail of 10 cm; the book has a whole length of 11·0 inches, with outer tail feathers of 8·0 and middle ones of 2·0. The article’s two figures stand on a ruler; the book’s stand in a line in its own inches, not turned into another unit (the packet’s number1 would show 27.9 cm and is not used).",
+  "The throat: the article has it pinkish orange or pinkish red in breeding males; the book has the bare skin of chin, throat and sides of the head a bright orange in the breeding season. The article’s colours stand on the page; the book’s are kept under candidates, left out for length.",
+  "The clutch: the article has two to three eggs, Wikidata 3 (with a reference of its own, a paper on clutch size), and the nest that the book’s Mr. Gibson found held three. The article’s span is the figure; Wikidata’s 3 stands under it; the book’s three are told with the nest.",
+  "Flocks: the article has flocks outside the breeding season, of up to 30; the book says the bird is usually seen singly or in pairs and cites Azara’s flock of thirty, all females, with the writers’ guess about it. The guess is told as a guess, under Fun facts.",
+  "Flight: the passage with Mr. Gibson’s words begins by saying he gives a different account; the account he differs from is not among the passages held, so the page tells only what he says.",
+  "S3: the opening of the article calls the bird Vulnerable (the same status as Wikidata’s, no year): named in status_read. The first sentence of the article’s part on status gives two assessments, Threatened and Vulnerable, and the year 1994 for both, as it is written there; that stands beside Wikidata’s status as the article’s. Wikidata’s status is from the Red List’s edition 2021.3.",
+  "The names of the lab and of its works that the article cites for the range and the movements are not written on the page: this site links those sites and names them nowhere else. The line says “one account”.",
+  "Food pictures: the one pair (a beetle as a stand-in for “insects”) was read before this page; no new pair.",
+  "Wingspan and weight: the game card prints a wingspan of 33 cm; the article, the item and the book give none (the book has the folded wing only), and no source in hand gives a weight. Two notes in the sources say so.",
+  "Argentina in the book: one passage has the bird in the eastern portion of the Argentine Republic, the line of habitat names the Argentine Republic without a limit. Round 601 doubted a line under the legend that said the book speaks only of the eastern portion; that line and the line under the map now say “one passage”. The fill shows the passage with the eastern portion, the more exact of the two.",
+  "The title “Size and look”: round 601 read it false while only plumage stood under it. The book’s measures were moved from the lead into that part, and the title was read true in round 602.",
+  "The one described call: the article gives its sound inside quotation marks, with a footnote to another work, so the page does not write the sound out; the line on the call tells in the page’s own words what kind of sound it is, who gives it, when, and that its last note falls.",
+  "Length of the page: 50 statements and 1006 words on the face, above the 900 aimed at. The legend, the two lines that belong to the map and the fixed lines of the status are about a quarter of that; twenty-odd further facts stand under candidates."
+ ]
+}

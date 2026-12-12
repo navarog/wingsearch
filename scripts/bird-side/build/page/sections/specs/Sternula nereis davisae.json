@@ -1,0 +1,740 @@
+{
+ "bird": "Sternula nereis davisae",
+ "slug": "new-zealand-fairy-tern",
+ "name": "New Zealand Fairy Tern",
+ "sources": {
+  "wikipedia": "New_Zealand_fairy_tern",
+  "wikidata": "Q7015357",
+  "wikidata_status": "Q76328"
+ },
+ "why": [
+  "The article opens with how rare the bird is: no native bird that breeds in New Zealand is rarer, and about forty are left. So the lead is that count with the dangers the opening names, and the counts from 1983 to 2019 stand on one ruler under Conservation.",
+  "The bird has no book and no picture: the page rests on the article, on Wikidata’s statements and on the card’s nest. The article gives no measure of the bird itself, so the page has no part on its size; what it tells of behaviour stands under Nesting and Range. The map is filled only for sentences that name a land of the map’s set."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "About forty birds left",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Of all the native birds that breed in New Zealand, this tern is the rarest.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Left in the wild",
+       "stat": {
+        "id": "left",
+        "fig": "40",
+        "unit": "birds",
+        "as": "about 40 individuals",
+        "on": [
+         "wp:lead/p1/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "This tern lives in New Zealand and nowhere else. It is also known as tara-iti.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wd:P183"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "What puts it in danger: predators that people brought in, extreme storms and tides, busy beaches, and building along the waterfront.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Bird flu (H5N1) reached New Zealand in July 2026. Experts on epidemics fear it could make this tern die out if it got into the population.",
+      "on": [
+       "wp:Threats/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It nests on banks of sand and shell, only just above the line that high tide reaches.",
+      "on": [
+       "wp:Threats/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Its beaches are getting narrower, mainly from house building and weeds. So the terns have to nest nearer the water, where a storm can reach the eggs.",
+      "on": [
+       "wp:Breeding/p5/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It can catch prey where the water is extremely shallow, in estuaries and tidal pools for example.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Unlike terns of other kinds that feed out on the open ocean, this one is no plunge diver. It feeds in the topmost layer of the water.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "The top layer it feeds in",
+       "stat": {
+        "id": "depth",
+        "fig": "5–8",
+        "unit": "cm",
+        "as": "5–8 cm",
+        "on": [
+         "wp:Ecology/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Ecology/p1/s2",
+        "from": "shrimps"
+       }
+      }
+     ],
+     "tiles_note": "Grown birds may eat a good many shrimps."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Chicks have been seen getting gobies and flounders from their parents.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–2",
+        "unit": "eggs",
+        "as": "typically lay 1–2 eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "A chick can fledge from this age",
+       "stat": {
+        "id": "fledge",
+        "fig": "30",
+        "unit": "days",
+        "as": "30 days",
+        "on": [
+         "wp:Breeding/p4/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Nests are at least this far apart",
+       "stat": {
+        "id": "apart",
+        "fig": "1",
+        "unit": "km",
+        "as": "at least 1 km",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a small scrape in the sand with no lining.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The birds make it beside bits of shell, orange, grey and white, which helps to hide eggs and chicks.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are laid from late October on, and into early January.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The birds begin courting in September.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chick1",
+      "say": "A chick can move about from the moment it hatches.",
+      "on": [
+       "wp:Breeding/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "chick1b",
+      "say": "The female spends more of the time sitting on the eggs than the male does. The male brings most of the food for the chicks.",
+      "on": [
+       "wp:Breeding/p4/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "NZ-NTL",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s7",
+      "from": "Northland"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Northland is filled whole, though the sentence names only three nesting places in it.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s7"
+    ]
+   },
+   "map_note": {
+    "text": "Filled for one sentence of Wikipedia’s. Of New Zealand and its North Island only Northland is filled: sentences say where in the land the bird nests. Left plain: Auckland, named only as one end of the nesting coast; the Bay of Plenty, in its breeding range only up to 1983; Canterbury, where it was first picked out; Australia and New Caledonia, which have other fairy terns. Harbours, sandspits, streams and towns have no fill of their own.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b",
+     "rng3",
+     "lead2",
+     "nam1",
+     "nam2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its nests are found at four places by the sea, on the North Island between Whangārei and Auckland.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "By 1984 its breeding was down to three sandspits: Papakanui in the Kaipara Harbour, Waipu and Mangawhai. It still breeds there, and since 2012 also at the Te Arai Stream’s mouth.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s7",
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Today its home is limited to the lower part of the Northland Peninsula. Its winter range takes in the Kaipara Harbour.",
+      "on": [
+       "wp:Threats/p1/s4",
+       "wp:Breeding/p6/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Once breeding is over, the terns gather in flocks on that harbour, often near Tapora.",
+      "on": [
+       "wp:Breeding/p6/s1",
+       "wp:Breeding/p6/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Between 1940 and 1983 people knew of several places where it bred, along the North Island’s northern coast from Ruakākā (Northland) to Tauranga (Bay of Plenty).",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "New Zealand’s Department of Conservation ranks it as Nationally Critical: its class for the birds most severely threatened, at risk of dying out very soon.",
+      "on": [
+       "wp:Threats/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Individuals by 1983",
+        "stat": {
+         "id": "n1983",
+         "fig": "11",
+         "unit": "birds",
+         "as": "eleven individuals",
+         "on": [
+          "wp:Conservation/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "In 1998 (rough figure)",
+        "stat": {
+         "id": "n1998",
+         "fig": "25–30",
+         "unit": "birds",
+         "as": "some 25 to 30 birds",
+         "on": [
+          "wp:Conservation/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "By 2006",
+        "stat": {
+         "id": "n2006",
+         "fig": "30–40",
+         "unit": "birds",
+         "as": "30 to 40 individuals",
+         "on": [
+          "wp:Conservation/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Five years later",
+        "stat": {
+         "id": "n2011",
+         "fig": "40–45",
+         "unit": "birds",
+         "as": "40 to 45 individuals",
+         "on": [
+          "wp:Conservation/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "In 2019",
+        "other": true,
+        "stat": {
+         "id": "n2019",
+         "fig": "45",
+         "unit": "birds",
+         "as": "45 individuals",
+         "on": [
+          "wp:Conservation/p1/s6"
+         ]
+        }
+       }
+      ],
+      "note": "By 1983 the count had plunged to eleven birds and three breeding pairs. Intensive work to protect the bird was set up, and the numbers rose."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The Department of Conservation ropes off the nests and keeps watch on them.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The nesting places at Papakanui Spit and Mangawhai have been protected since 1983, the one at Waipu since 1994.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The 2018/19 season was called the worst for breeding in 27 years. By an estimate, the count had fallen to five breeding pairs, and just 3 chicks hatched.",
+      "on": [
+       "wp:Conservation/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Guthrie-Smith described one nest. The shells lying there had been left as camouflage, and twenty or thirty more, marked with purple and pink, had been collected from elsewhere.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "He wrote that the hen went on to lay eggs to match the shells.",
+      "on": [
+       "wp:Breeding/p3/s2",
+       "wp:Breeding/p3/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "At Te Arai, right beside a prime breeding site of the tern, 2,000 homes were once proposed. After opposition the plan was cut down: 46 homes, with a public park of 196 hectares.",
+      "on": [
+       "wp:Threats/p2/s2",
+       "wp:Threats/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "At present it is counted among the fairy terns as a subspecies. Two more subspecies exist: one breeds in the west and south of Australia, the other in New Caledonia.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Genetic studies found that hardly any birds or genes move between New Zealand and Australia.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Thomas Potts, a naturalist from Dunedin, was the first to pick out the New Zealand birds, in the bed of the Rakaia river in Canterbury. They bred in the Rakaia Gorge.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Near where the terns nest there is a golf club that carries the bird’s other name: the Tara Iti Golf Club.",
+   "on": [
+    "wp:Threats/p2/s1",
+    "wp:lead/p1/s1"
+   ],
+   "why": "cut for length; a second reader passed it in round 601. The plan for homes at the same place is the fuller story"
+  },
+  {
+   "say": "The Department of Conservation holds it to be probably the most endangered native bird that breeds in New Zealand.",
+   "on": [
+    "wp:Threats/p1/s2"
+   ],
+   "why": "the first line of the page says as much, from the article’s opening"
+  },
+  {
+   "say": "Some fish have their life cycle disturbed by a dam on the Te Arai Stream. These fish are said to be a key food of the terns.",
+   "on": [
+    "wp:Threats/p2/s5"
+   ],
+   "why": "cut for length; the sentence itself gives it as something said"
+  },
+  {
+   "say": "Birds were seen feeding in the Te Arai Stream, but they seemed to get most of their food somewhere else; after breeding, flocks like to gather where the stream meets the sea.",
+   "on": [
+    "wp:Ecology/p1/s3"
+   ],
+   "why": "cut for length; the page tells of the flocks on the Kaipara Harbour"
+  },
+  {
+   "say": "Reports placed it in Canterbury too, on the South Island.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "a report without a date; Canterbury is told under Its names, where the bird was first picked out"
+  },
+  {
+   "say": "In the late 1800s it was noted as common, but it has been suggested that those records are wrong: the bird can be hard to tell from a little tern.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "the article itself doubts the old records"
+  },
+  {
+   "say": "A group named Forest & Bird is working on another breeding place on the Kaipara Harbour.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "a plan; the article does not tell how it ended"
+  },
+  {
+   "say": "The Department of Conservation built a nest site at Papakanui in August 2018, together with the Defence Force, before the breeding season began.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "one event of one year; Conservation is full"
+  },
+  {
+   "say": "A recovery plan of 2005 was meant to guide the work for 10 years; the group behind it was dissolved before that time was up.",
+   "on": [
+    "wp:Conservation/p2/s1"
+   ],
+   "why": "about committees, not about the bird"
+  },
+  {
+   "say": "At least 11 chicks fledged in the season of 2008; in the ten years after it, never more than 6 in a season.",
+   "on": [
+    "wp:Conservation/p2/s2"
+   ],
+   "why": "cut for length; the worst season stands in its place"
+  },
+  {
+   "say": "A review of 2017 advised setting up a new recovery group; research into why the bird declines has begun.",
+   "on": [
+    "wp:Conservation/p2/s5",
+    "wp:Conservation/p2/s6"
+   ],
+   "why": "the second sentence speaks of March 2019 as still to come: the article is out of date here"
+  },
+  {
+   "say": "Gwenda Pulham, who worked to protect these terns, was given a Queen’s Service Medal in 2006.",
+   "on": [
+    "wp:Conservation/p3/s1"
+   ],
+   "why": "about a person, not about the bird"
+  },
+  {
+   "say": "A trust founded in 2008 gives up to 40,000 dollars a year to pay for trapping predators.",
+   "on": [
+    "wp:Conservation/p3/s2"
+   ],
+   "why": "a sum of money; the page has no figure for it"
+  },
+  {
+   "say": "Scientists studying the terns at Mangawhai suspected in 2019 that the bird’s decline may have to do with mangroves being taken out of the harbour.",
+   "on": [
+    "wp:Threats/p3/s1"
+   ],
+   "why": "hedged twice (suspect, may)"
+  },
+  {
+   "say": "Te Uri o Hau bought Mangawhai Forest land under a Treaty settlement and agreed with the developer to govern it together.",
+   "on": [
+    "wp:Threats/p2/s3"
+   ],
+   "why": "about owners of land, not about the bird"
+  },
+  {
+   "say": "Breeding pairs: three by 1983, 8 to 10 in 1998, 12 by 2006, around 10 five years later, approximately 12 in 2019.",
+   "on": [
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s3",
+    "wp:Conservation/p1/s4",
+    "wp:Conservation/p1/s5",
+    "wp:Conservation/p1/s6"
+   ],
+   "why": "one ruler is enough, and the article’s own pair counts for 2019 and for the 2018/19 season disagree"
+  },
+  {
+   "say": "Pets, walkers and vehicles on the beach are among the dangers to its nests.",
+   "on": [
+    "wp:Threats/p1/s3"
+   ],
+   "why": "the lead lists the dangers from the article’s opening"
+  },
+  {
+   "say": "The Department of Conservation’s suspicion for the bad season fell partly on high winds, and on a mysterious blue substance that turned up on Waipu’s beach.",
+   "on": [
+    "wp:Conservation/p2/s4"
+   ],
+   "why": "cut for length; a curiosity that explains little"
+  },
+  {
+   "say": "It differs from both other subspecies in build and behaviour, and its genes carry a pattern of their own.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ],
+   "why": "cut for length; the line on the genetic studies says how separate the birds are"
+  },
+  {
+   "say": "The first description of a fairy tern dates from 1843 and came from Australia’s Bass Strait.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ],
+   "why": "about fairy terns as a whole, not about the birds of New Zealand"
+  },
+  {
+   "say": "Potts noted that the Canterbury Museum already held two specimens.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s5"
+   ],
+   "why": "a detail for grown-ups"
+  },
+  {
+   "say": "The grounds where it nests are often beaches that people like to visit.",
+   "on": [
+    "wp:Breeding/p5/s2"
+   ],
+   "why": "the lead says busy beaches"
+  },
+  {
+   "say": "Storms, high tides and predators can all strike the nests.",
+   "on": [
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p5/s4"
+   ],
+   "why": "the lead lists the dangers from the article’s opening"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “New Zealand fairy tern”, the revision of 15 November 2026: no sentence, list, table, caption or box gives one; the article has no part on the bird’s size. Wikidata, item Q7015357, as it stood on 30 May 2026: no wingspan among the statements read."
+  },
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the bird’s weight.",
+   "looked": "Wikipedia, “New Zealand fairy tern”, the revision of 15 November 2026: no sentence, list, table, caption or box gives one; the article has no part on the bird’s size. Wikidata, item Q7015357, as it stood on 30 May 2026: no weight among the statements read."
+  }
+ ],
+ "doubts": [
+  "The count: the article’s opening says about 40 birds are left and names no year; its part on conservation gives 45 for 2019. Both are shown, each with its sentence.",
+  "The breeding pairs: one sentence gives about 12 for 2019, another an estimate of five for the 2018/19 season. The page tells the season in a line and draws no pairs.",
+  "The nesting places: the opening has four, between Whangārei and Auckland; the part on distribution has three sites that it places in Northland (one of them in the Kaipara Harbour) and a fourth added in 2012. The page tells both and does not say they are the same four.",
+  "“Five years later” on the ruler is the article’s own wording after 2006; the page does not reckon the year.",
+  "The count of 1998 is given with “some” before it; the ruler shows the span as written, and the row’s name says the figure is a rough one.",
+  "The status: the tile shows Wikidata’s Red List status with its edition; what it is a status of is said in the build’s fixed words. The article gives New Zealand’s own class, Nationally Critical, and names no year: it stands beside the tile as the article’s.",
+  "Sentences that use a status word plainly (open to harm from storms and tides) are not status sentences. The one the generator named, for its words on eggs in storms, is in status_read, with the two that speak of threats and the one on the most endangered bird.",
+  "No measure of the bird: the article has no length, weight or wingspan, and Wikidata’s item no such statement among those read. The card’s wingspan is not shown: a page shows only the card’s nest.",
+  "Guthrie-Smith: the article quotes him at length on one nest; the page tells it in its own words, as his account. The quotation does not say who collected the shells, and the page keeps that open.",
+  "The name tara-iti: the article gives it beside the English name and does not say from which language it comes; the page says only that the bird is also known by it.",
+  "Bird flu: the sentence speaks of the species dying out; the page says this tern.",
+  "The map rests on one sentence. Filled: Northland (breeds, named: by 1984 breeding was down to three sites there). Auckland was first filled too, as an end of the nesting coast (the opening puts the four nesting places between Whangārei and Auckland, and the region of that name joins Northland on the map); in round 601 a second reader would not pass it, taking the name for a limit and not for a place where the bird nests. The fill was taken out, and the line under the map says why Auckland is left plain.",
+  "The count of 1983: the sentence names eleven birds and three pairs side by side and does not say whether the pairs are among the eleven; a second reader doubted the bare count, so the row is named by the sentence’s own word, individuals, and the note under the ruler names the pairs beside the birds.",
+  "The fun fact on the eggs: the quotation’s last words on bright pink shells can be read of the eggs or of the sea shells; a second reader doubted the first wording, and the page now says only that the eggs were laid to match the shells.",
+  "Not filled: New Zealand and the North Island as wholes (sentences name parts that the set has, so the parts are filled, by the ruling of 6 Dec 2026); the Bay of Plenty (an end of a breeding range of the years 1940 to 1983, a past range); Canterbury and the South Island (reportedly found there; first picked out there, with no date); Australia and New Caledonia (other subspecies). The Kaipara Harbour, the sandspits, Te Arai, Whangārei, Ruakākā, Tauranga and the Northland Peninsula are no areas of the set.",
+  "The food picture: a shrimp under the article’s word “shrimps”, a new pair that a reader of pictures has yet to hold. The build has no picture of a fish; the gobies and flounders are said in a line.",
+  "The article’s part on conservation is out of date in places (a recovery group meant to start work by March 2019); those sentences are not used.",
+  "Length: 47 statements and about 920 words on the face, a little above the aim; the map with its legend and the line under it, and the status with its fixed words, take about a third of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Threats/p1/s2",
+   "why": "the Department of Conservation’s own words on how rare the bird is among New Zealand’s breeding birds; it names no Red List status and no year"
+  },
+  {
+   "on": "wp:Breeding/p5/s3",
+   "why": "it tells of a danger to the eggs in storms, in plain words; no status of the bird and no year"
+  },
+  {
+   "on": "wp:lead/p1/s4",
+   "why": "it lists what threatens the bird; no status and no year"
+  },
+  {
+   "on": "wp:Threats/p2/s2",
+   "why": "it tells of one more threat, a plan for houses; no status and no year"
+  }
+ ]
+}

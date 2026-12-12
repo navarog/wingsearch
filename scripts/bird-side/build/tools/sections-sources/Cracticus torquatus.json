@@ -1,0 +1,26 @@
+{
+ "bird": "Cracticus torquatus",
+ "files": {
+  "sections/wikipedia/Grey_butcherbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Grey_butcherbird",
+   "fetched": "2026-12-07T16:35:55Z",
+   "bytes": 160753,
+   "sha256": "64656f0d3051d8d25c4bbb5d3c74f297647e4e81cfa232176c988ced721498f2",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q974220.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q974220.json",
+   "fetched": "2026-12-05T03:02:17Z",
+   "bytes": 118983,
+   "sha256": "e85aed8e181129de37afdfc8850994f859031327648d9862273dd4687885f0d9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q974220.html": {
+   "url": "https://www.wikidata.org/wiki/Q974220",
+   "fetched": "2026-12-07T16:36:00Z",
+   "bytes": 433951,
+   "sha256": "0be642c5d32c82c31521c3da5b70edeefb9926c2de82a4057912d7977942fef9",
+   "licence": "CC0 1.0"
+  }
+ }
+}

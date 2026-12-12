@@ -1,0 +1,57 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals; the mark after CHRYSOCEPHALUS is a heavy dot on the base line which I read as a full stop (no author's name follows it); second line 'Regent Bird.' agrees.",
+   "words": "SERICULUS CHRYSOCEPHALUS. Regent Bird."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The first word is printed as a capital T followed by small capitals (THIS); taken as type style, not counted. Commas around 'is, I believe,' and the semicolon after 'country' agree.",
+   "words": "This beautiful species, one of the finest birds of the Australian Fauna, is, I believe, exclusively confined to the eastern portion of the country; it is occasionally seen in the neighbourhood of Sydney, which appears to be the extent of its range to the southward and westward."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "'Macquarrie' is printed with double r, as in the words; 'inquiry' with i; 'Baker's' with a curly apostrophe; semicolons after 'viridis', 'Bay', 'with' and the colon after 'eastward' agree. A small speck stands above the c of 'crops' (last full line); it is a mark on the paper, the word reads 'crops'.",
+   "words": "I met with it in the brushes at Maitland in company and feeding on the same trees with the Satin and Cat Birds and the Oriolus viridis; it is still more abundant on the Manning, at Port Macquarrie, and at Moreton Bay; I sought for and made every inquiry respecting it at Illawarra, but did not encounter it, and was informed that it is never seen there, yet the district is precisely similar in character to those in which it is abundant about two degrees to the eastward: while encamped on Mosquito Island, near the mouth of the river Hunter, I shot several, and observed it to be numerous on the neighbouring islands, particularly Baker’s Island, where there is a fine garden, and where it is one of the greatest pests the proprietor has to contend with; for during the summer months, when the peaches and other fruits are ripening, it commits serious injury to the crops and their owner."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "'fully-plumaged' and 'gay-coloured' with hyphens within the line; 'velvety' looked at twice, seven letters, reads v-e-l-v-e-t-y; semicolons after 'destruction' and 'trees' agree.",
+   "words": "Although I have spoken of this bird as abundant in the various localities referred to, I must mention that at least fifty out of colour may be observed to one fully-plumaged male, which when adorned in its gorgeous livery of golden yellow and deep velvety black exhibits an extreme shyness of disposition, as if conscious that its beauty, rendering it a conspicuous object, might lead to its destruction; it is usually therefore very quiet in its actions, and mostly resorts to the topmost branches of the trees; but when two gay-coloured males encounter each other, frequent conflicts take place."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'considerable' and 'intruder' are divided at line ends in print (consider-able, in-truder); each one word. Semicolons after 'necessary' and 'intruder' agree.",
+   "words": "To obtain specimens in their full dress, considerable caution is necessary; on the other hand, females and immature males are very tame, and when feeding among the foliage, appear to be so intent upon their occupation as not to heed the approach of an intruder; and I have occasionally stood beneath a low tree, not more than fifteen feet high, with at least ten feeding voraciously above me."
+  },
+  "food3-1": {
+   "same": true,
+   "words": "The stomachs of those dissected contained the remains of wild figs, berries and seeds, but no trace of insects."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "I did not succeed in discovering the nest, or in obtaining any information respecting it."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "In print 'described :—' (colon and dash) ends the first paragraph and 'Head and back' begins a new one; line and paragraph ends not counted. 'gamboge-yellow' twice with a hyphen, a long dash between 'black' and 'the half', 'velvety' reads v-e-l-v-e-t-y, all semicolons agree.",
+   "words": "I believe that the fine plumage represented in the Plate is not assumed until the second or third year, and when once acquired is not afterwards thrown off; it may be thus described:— Head and back of the neck, running in a rounded point towards the breast, rich bright gamboge-yellow tinged with orange, particularly on the centre of the forehead; the remainder of the plumage, with the exception of the secondaries and inner webs of all but the first primary, deep velvety black; the secondaries bright gamboge-yellow, with a narrow edging of black along the inner webs; the first primary is entirely black, the next have the tips and outer webs black—the half of the inner web and that part of the shaft not running through the black tip are yellow; as the primaries approach the secondaries the yellow of the inner web extends across the shaft, leaving only a black edge on the outer web, which gradually narrows until the tips only of both webs remain black; bill yellow; irides pale yellow; legs and feet black."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Two small specks stand high after 'of' (in 'patch of deep') and after 'much' (in 'so much in size'), like faint apostrophes; they look like marks on the paper, not printed marks. 'olive-brown' and 'triangular-shaped' with hyphens, four semicolons agree.",
+   "words": "The female has the head and throat dull brownish white, with a large patch of deep black on the crown; all the upper surface, wings and tail pale olive-brown, the feathers of the back with a triangular-shaped mark of brownish white near the tip; the under surface is similar, but here, except on the breast, the white markings increase so much in size as to become the predominant hue; irides brown; bill and feet black."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "A small speck stands under the 'of' in 'branch of one'; a mark on the paper.",
+   "words": "The Plate represents a male and a female on a branch of one of the wild figs of the brushes of New South Wales, all the size of life."
+  },
+  "young1-1": {
+   "same": true,
+   "words": "The young males at first resemble the females, but their hues are continually changing until they gain the livery of the adult."
+  }
+ }
+}

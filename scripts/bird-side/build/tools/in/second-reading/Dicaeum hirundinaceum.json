@@ -1,0 +1,62 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two heading lines: Sp. 358. and DICÆUM HIRUNDINACEUM. in full capitals with the ligature Æ; SWALLOW DICÆUM. in capitals and small capitals with the ligature. The figures are old-style; the middle one is a 5 of a narrow form but reads as 5.",
+   "words": "Sp. 358. DICÆUM HIRUNDINACEUM. Swallow Dicæum."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The cut-out ends with yet, as the words do; a faint speck follows the comma after are, not a second mark.",
+   "words": "By far the greater number of the Australians are, I believe, unacquainted with this beautiful little bird, yet"
+  },
+  "range2-2": {
+   "same": true,
+   "words": "there is scarcely an estate in either of the colonies in which it may not be found either as a permanent resident or an occasional visitor."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Casuarinæ is in italics with the ligature æ, as in the words. Four semicolons (is; keeps; branches; and none more), commas as in the words.",
+   "words": "Its natural disposition, leading it to confine itself almost exclusively to the topmost branches of the loftiest trees, is doubtless the cause of its not being more generally known than it is; its rich scarlet breast, not even attracting notice at the distance from the ground at which it generally keeps; and, in obtaining specimens, I was more frequently made aware of its presence by its pretty warbling song than by its movements among the branches; so small an object, in fact, is most difficult of detection among the thick foliage of the lofty Casuarinæ, to which trees it is extremely partial, particularly to those growing on the banks of creeks and rivers."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "misseltoe-like is so spelt in the print, as in the words.",
+   "words": "Whether the bird is attracted to this misseltoe-like plant for the purpose of feeding upon its sweet and juicy berries I could not ascertain; its chief food is insects, but in all probability it may occasionally vary its food."
+  },
+  "food3-1": {
+   "same": true,
+   "note": "Dicæum with the ligature; Honey-eaters with a hyphen; ends leaves, &c. as in the words.",
+   "words": "The Swallow Dicæum has neither the actions of the Pardalotes nor of the Honey-eaters; it differs from the former in its quick darting flight, and from the latter in its less prying, clinging, and creeping actions among the leaves, &c."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "The words run over a paragraph break in the print (heard. ends one paragraph, It would appear begins the next); no word differs. A pencil stroke at the right after heard. is not print.",
+   "words": "Its song is a very animated and long-continued strain, but is uttered so inwardly, that it is almost necessary to stand beneath the tree upon which the bird is perched, before its notes can be heard. It would appear that the range of this species extends to all parts of the Australian continent, since I have received"
+  },
+  "voice2-2": {
+   "same": true,
+   "words": "specimens from every locality yet explored."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The c of coast is a little broken at the top but reads as c.",
+   "words": "I found it breeding on the Lower Namoi, which proves that the interior of the country is inhabited by it as well as those portions between the ranges and the coast."
+  },
+  "food4-1": {
+   "same": true,
+   "note": "Casuarina and Acacia pendula are in italics (type style).",
+   "words": "Its beautiful purse-like nest is composed of the white cotton-like substance found in the seed-vessels of many plants, and among other trees is sometimes suspended on a small branch of a Casuarina or an Acacia pendula."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "ground- stands at a line end and colour begins the next line, so the print cannot show whether the hyphen belongs to the word; the words give ground-colour. Not counted.",
+   "words": "The ground-colour of the eggs is dull white, with very minute spots of brown scattered over the surface; they are nine lines long by five and a half lines broad."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The male has the head, all the upper surface, wings, and tail black, glossed with steel-blue; primaries black; throat, breast, and under tail-coverts scarlet; flanks dusky; abdomen white, with a broad patch of black down the centre; irides dark brown; bill blackish brown; feet dark brown."
+  }
+ }
+}

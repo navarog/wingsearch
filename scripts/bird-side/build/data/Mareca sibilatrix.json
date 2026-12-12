@@ -1,0 +1,472 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Mareca sibilatrix",
+ "common": "Chiloé Wigeon",
+ "card": {
+  "id": 618,
+  "common": "Chiloé Wigeon",
+  "set": "americas",
+  "points": 3.0,
+  "wingspan_cm": 81,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "seed": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "The “sibilatrix” in this vocal duck’s scientific name means “she who whistles.”",
+  "power": "If the player to your left has at least 2 [card] in their hand, draw 1 [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-2",
+   "leaf": 177,
+   "page": "135",
+   "lines": [
+    [
+     177,
+     27
+    ],
+    [
+     177,
+     28
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 177,
+     "page": "135",
+     "text_layer": "352. MARECA SIBILATBIX (Poepp.). (CHILOE WIGEON.)",
+     "text": "352. MARECA SIBILATRIX (Poepp.). (CHILOE WIGEON.)",
+     "differences": [
+      {
+       "text_layer": "MARECA SIBILATBIX",
+       "scan": "MARECA SIBILATRIX"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Chiloe Wigeon”, Mareca sibilatrix",
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n176/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 177,
+   "page": "135",
+   "lines": [
+    [
+     177,
+     34
+    ],
+    [
+     177,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 177,
+     "page": "135",
+     "text_layer": "Desertion. — Above black, on the neck barred across with white; feathers of the back and scapularies margined with white; head above and cheeks pure white; nape and back of the neck shining greenish purple; wings brown, lesser wing-coverts white; secondaries velvety black, white at the base: beneath white, throat and fore neck blackish; upper breast black, with narrow white cross bands; flanks stained with rusty rufous; bill and feet black: whole length 20-0 inches, wing 10'3, tail 4-3.",
+     "text": "Description.—Above black, on the neck barred across with white; feathers of the back and scapularies margined with white; head above and cheeks pure white; nape and back of the neck shining greenish purple; wings brown, lesser wing-coverts white; secondaries velvety black, white at the base: beneath white, throat and fore neck blackish; upper breast black, with narrow white cross bands; flanks stained with rusty rufous; bill and feet black: whole length 20·0 inches, wing 10·3, tail 4·3.",
+     "differences": [
+      {
+       "text_layer": "Desertion. — Above black",
+       "scan": "Description.—Above black"
+      },
+      {
+       "text_layer": "length 20-0 inches",
+       "scan": "length 20·0 inches"
+      },
+      {
+       "text_layer": "wing 10'3",
+       "scan": "wing 10·3"
+      },
+      {
+       "text_layer": "tail 4-3",
+       "scan": "tail 4·3"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n176/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n176/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "sclater1888-2",
+   "leaf": 177,
+   "page": "135",
+   "lines": [
+    [
+     177,
+     39
+    ],
+    [
+     177,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 177,
+     "page": "135",
+     "text_layer": "length 20-0 inches",
+     "text": "length 20·0 inches",
+     "differences": [
+      {
+       "text_layer": "length 20-0 inches",
+       "scan": "length 20·0 inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n176/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n176/mode/1up"
+   ],
+   "label": "Length",
+   "value": "20·0",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "50.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 178,
+   "page": "136",
+   "lines": [
+    [
+     178,
+     2
+    ],
+    [
+     178,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "136",
+     "text_layer": "The Chiloe Wigeon, as this Duck has been usually called since its introduction and acclimatization in England, is the only species of the genus found in South America, and is most abundant on the pampas, where it is called by the country people Pato picaso or Pato overo (piebald duck), or Chirivi from its cry.",
+     "text": "The Chiloe Wigeon, as this Duck has been usually called since its introduction and acclimatization in England, is the only species of the genus found in South America, and is most abundant on the pampas, where it is called by the country people Pato picaso or Pato overo (piebald duck), or Chiriví from its cry.",
+     "differences": [
+      {
+       "text_layer": "or Chirivi from",
+       "scan": "or Chiriví from"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 178,
+   "page": "136",
+   "lines": [
+    [
+     178,
+     9
+    ],
+    [
+     178,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "136",
+     "text_layer": "It is resident, and is usually seen in small flocks of from a dozen to twenty birds, but sometimes as many as one or two hundred congregate together.",
+     "text": "It is resident, and is usually seen in small flocks of from a dozen to twenty birds, but sometimes as many as one or two hundred congregate together.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 178,
+   "page": "136",
+   "lines": [
+    [
+     178,
+     12
+    ],
+    [
+     178,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "136",
+     "text_layer": "A small flock will rise to a vast height, often until they seem mere specks on the sky, or disappear from sight altogether; and at that great altitude they continue hovering or flying, sometimes keeping very nearly in the same place for an hour or more, alternately separating and closing, and every time they close they slap each other on the wing so smartly that the sound may be heard distinctly even when the birds are no longer visible.",
+     "text": "A small flock will rise to a vast height, often until they seem mere specks on the sky, or disappear from sight altogether; and at that great altitude they continue hovering or flying, sometimes keeping very nearly in the same place for an hour or more, alternately separating and closing, and every time they close they slap each other on the wing so smartly that the sound may be heard distinctly even when the birds are no longer visible.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 178,
+   "page": "136",
+   "lines": [
+    [
+     178,
+     19
+    ],
+    [
+     178,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "136",
+     "text_layer": "While flying or swimming about they constantly utter their far-sounding cry — three or four long, clear, whistling notes, followed by another uttered with great emphasis and concluding with a kind of flourish.",
+     "text": "While flying or swimming about they constantly utter their far-sounding cry—three or four long, clear, whistling notes, followed by another uttered with great emphasis and concluding with a kind of flourish.",
+     "differences": [
+      {
+       "text_layer": "cry — three",
+       "scan": "cry—three"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 178,
+   "page": "136",
+   "lines": [
+    [
+     178,
+     22
+    ],
+    [
+     178,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "136",
+     "text_layer": "The nest is made amongst the rushes in the marshes, and the eggs are pure white and eight or nine in number.",
+     "text": "The nest is made amongst the rushes in the marshes, and the eggs are pure white and eight or nine in number.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 178,
+   "page": "136",
+   "lines": [
+    [
+     178,
+     1
+    ],
+    [
+     178,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "136",
+     "text_layer": "Paraguay, Argentina, Chili, and Patagonia.",
+     "text": "Paraguay, Argentina, Chili, and Patagonia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "number1",
+     "voice1",
+     "habits1",
+     "habits2",
+     "voice2",
+     "nest1",
+     "range1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 177,
+   "parts": [
+    [
+     "P. Z. S. 1876,",
+     "(Bahia Blanca)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "number1",
+  "voice1",
+  "habits1",
+  "habits2",
+  "voice2",
+  "nest1",
+  "range1"
+ ]
+}
