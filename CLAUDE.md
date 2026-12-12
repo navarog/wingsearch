@@ -2706,6 +2706,10 @@ German and Japanese,
 as the name the tile says,
 hidden from a screen reader and part of what a press opens;
 an Automa card's name in words;
+the sign that asks for hand-made art in its room on the card,
+from 26% to 49% of the card's height,
+with the card's name under the card and without,
+at eight widths;
 the line over the window's foot that says how many of the cards are shown,
 which takes no press,
 is told to no screen reader and goes on with the list;
@@ -11853,6 +11857,13 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   From 660px the name is not drawn (`display: none`).
   **An Automa card's name is said in words**: `Automa: Autwitcher`, by the text `Automa: {name}`, under the card and to a screen reader.
   The card data writes `[automa] Autwitcher`, which the card draws as a symbol and which the tile used to say to a screen reader letter for letter.
+  **A sign on such a card keeps to the card.**
+  The sign that asks for hand-made art is drawn in the card's tile and laid out in shares of the tile (see "The sign that asks for hand-made art"),
+  and under 660px the tile is taller than its card by the name.
+  So there the list's stylesheet measures the sign's room from the tile's top by the tile's width, which is the card's: 26% of the card's height down, and 70% of the width by 23% of the height.
+  By the tile's height the room stood 6px lower on the card under a name of one line and 11px under a name of two,
+  and on a phone 330px wide the sign of the hummingbird card that carries one reached 3.6px past the card's middle,
+  where a press is the card's.
 - **Two lines say how much of the list is shown**, both from `count$` of the component: the cards on the page and the cards found, rulings left out of both.
   `.shown-pill`, "18 of 808 cards", stays 10px over the window's foot, in the middle, while the list's end is further down, and rests under the list's end once that is in view.
   It is `position: sticky` in the list's own box, so it never lies over what stands above the list or under it.
@@ -11952,6 +11963,10 @@ It is shown to a visitor whose display is the historical plates, in the list and
   the card's tile in the list and the card's place on a bird's page are a positioned box where the card is one that hand-made art is asked for (the class `asks-for-art`),
   and the sign's element is laid out in shares of that box:
   from 25% to 95% of its width and from 26% to 49% of its height.
+  In the list under 660px the tile is taller than its card,
+  by the card's name under it,
+  and the list's stylesheet measures the room by the tile's width,
+  so that it is the same share of the card (see "The list on the page's ground").
   Measured on every card of the list,
   in the list and on its page,
   in windows from 320 to 1280px wide:

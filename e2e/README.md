@@ -994,6 +994,10 @@ under 660px every tile must have its name under its card,
 the name its button says,
 hidden from a screen reader and inside what a press opens,
 and from 660px none;
+the sign that asks for hand-made art must keep to its card where a name stands under the card and where none does:
+at eight widths its room is 26% to 49% of the card's height down and never of the tile's,
+the sign ends above the card's middle and a press at the middle is the card's,
+on the bird and on the hummingbird with the longest names of those that carry the sign;
 the line over the window's foot must say how many of the cards are shown,
 and the line after the last card that every card is;
 and while cards are still to come the last row must be whole,
