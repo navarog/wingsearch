@@ -16,6 +16,7 @@ import { WORDS } from '../words.directive'
 import { initialState } from '../store/app.reducer'
 import { AppState, BirdCard, BonusCard, RulingCard } from '../store/app.interfaces'
 import { WayBackService } from '../way-back.service'
+import { artWanted } from '../art-wanted/art-wanted'
 
 // A card's dialog as `MatDialog.open` hands it back: what the list listens to, and nothing more.
 // `closed` is what ends it; `keys` and `backdrop` are what the visitor does to it.
@@ -469,8 +470,10 @@ describe('DisplayComponent, the tiles and the lines under the list', () => {
         show([card])
         const opens = tile(0).querySelector('mat-card')
         // The element that is pressed is the one that was: it leads to the card, takes the keys,
-        // is named after the card and is counted.
-        expect(tile(0).children.length).toBe(1)
+        // is named after the card and is counted. It is the tile's one element, but for the sign
+        // that follows it on a card that hand-made art is asked for.
+        expect([...tile(0).children].map(child => child.localName))
+          .toEqual(card.CardType !== 'Bonus' && artWanted(card.id) ? ['mat-card', 'app-art-wanted'] : ['mat-card'])
         expect(opens.getAttribute('aria-label')).toBe(name)
         expect(opens.getAttribute('appcount')).toBe(counted)
         expect(opens.getAttribute('appanalyticsevent')).toBe(told)

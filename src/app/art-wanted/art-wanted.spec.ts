@@ -55,7 +55,9 @@ const GREBE = byName('Clark\'s Grebe')
 const BONUS = (initialState.bonusCards as BonusCard[])[0]
 
 const state = (more: object = {}) => ({ app: {
-  bonusCards: [], birdCards: [], expansion: {}, translatedContent: {}, language: 'en', assetPack: PLATES, displayedCards: [], ...more,
+  bonusCards: [], birdCards: [], expansion: {}, translatedContent: {}, language: 'en', assetPack: PLATES, displayedCards: [],
+  // The list counts the cards it shows and the cards still to come.
+  displayedCardsHidden: [], ...more,
 } })
 const text = (el: Element) => el.textContent.replace(/\s+/g, ' ').trim()
 const FORM = 'https://github.com/navarog/wingsearch/issues/new?template=bird-art.yml'
@@ -345,8 +347,11 @@ describe('the list', () => {
 
     expect(booby.querySelector('app-art-wanted a').getAttribute('href')).toBe(submitArtUrl('Abbott\'s Booby', 263))
     expect(woodstar.querySelector('app-art-wanted a').getAttribute('href')).toBe(submitArtUrl('Short-Tailed Woodstar', 2005))
-    expect(booby.querySelector('mat-card').children[0].localName).toBe('app-bird-card')
-    expect(woodstar.querySelector('mat-card').children[0].localName).toBe('app-hummingbird-card')
+    // The card is the first thing in its place, which is the first thing in the control.
+    expect(booby.querySelector('mat-card').children[0].className).toBe('card-face')
+    expect(woodstar.querySelector('mat-card').children[0].className).toBe('card-face')
+    expect(booby.querySelector('mat-card .card-face').children[0].localName).toBe('app-bird-card')
+    expect(woodstar.querySelector('mat-card .card-face').children[0].localName).toBe('app-hummingbird-card')
   })
 
   it('makes a positioned box of the tile of a card that hand-made art is asked for, and of no other tile', () => {
@@ -384,7 +389,9 @@ describe('the list', () => {
     it(`draws no sign with ${name} chosen, and draws it when the plates are chosen again`, () => {
       const tiles = draw({ assetPack: chosen })
       expect(fixture.nativeElement.querySelector('a')).toBeNull()
-      expect(tiles.map(tile => text(tile))).toEqual(['', '', '', '', ''])
+      // A tile says its card's name, under the card, and no word of a sign.
+      expect(tiles.map(tile => text(tile)))
+        .toEqual(['Abbott\'s Booby', 'Acorn Woodpecker', 'American Golden-Plover', 'Short-Tailed Woodstar', 'Anatomist'])
 
       store.setState(state({ displayedCards: CARDS, assetPack: PLATES }))
       fixture.detectChanges()
