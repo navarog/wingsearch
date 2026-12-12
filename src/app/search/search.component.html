@@ -7,17 +7,15 @@
 <div class="fieldrow" #fieldRow [class.is-docked]="docked()" [class.filters-open]="filtersOpen()">
   <div class="fieldrow-in">
     <div class="perch" role="search" (keydown)="onKeyDown($event)">
-      <span class="typed">
-        <input #mainInput class="main-field" type="text" autocomplete="off" spellcheck="false" enterkeyhint="search" appCount="search-typed"
-          [attr.placeholder]="words('Search birds and bonus cards')" [attr.aria-label]="words('Search birds and bonus cards')"
-          aria-describedby="main-search-hint" [(ngModel)]='query.main' (ngModelChange)="onQueryChange('field')">
-        @if (query.main) {
-          <button type="button" class="fieldbtn" appLabel="Clear" appCount="search-cleared"
-            (click)="query.main=''; onQueryChange('field'); mainInput.focus()">
-            <mat-icon>close</mat-icon>
-          </button>
-        }
-      </span>
+      <input #mainInput class="main-field" type="text" autocomplete="off" spellcheck="false" enterkeyhint="search" appCount="search-typed"
+        [attr.placeholder]="words('Search birds and bonus cards')" [attr.aria-label]="words('Search birds and bonus cards')"
+        aria-describedby="main-search-hint" [(ngModel)]='query.main' (ngModelChange)="onQueryChange('field')">
+      @if (query.main) {
+        <button type="button" class="fieldbtn" appLabel="Clear" appCount="search-cleared"
+          (click)="query.main=''; onQueryChange('field'); mainInput.focus()">
+          <mat-icon>close</mat-icon>
+        </button>
+      }
       <!-- Always in the page, and drawn only while it has something to do, so that the keyboard can
            be handed back to it when the filters it opened are closed again. -->
       <button #dockToggle type="button" class="dockbtn" aria-controls="site-filters" aria-expanded="false"

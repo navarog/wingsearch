@@ -93,12 +93,6 @@
     color: var(--ws-band-edge);
 }
 
-// The field and the button that clears it are one thing to Analytics, as they were; to the layout
-// they are the pill's own children.
-.typed {
-    display: contents;
-}
-
 .main-field {
     flex: 1;
     min-width: 0;

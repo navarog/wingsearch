@@ -1247,7 +1247,7 @@ describe('SearchComponent template', () => {
 
     // The row is no button. Only the two buttons that say "Filters" show and hide the filters.
     it('shows and hides nothing on a click, on Enter or on Space in the row itself, around the field or on it', () => {
-      const places = ['.fieldrow', '.fieldrow-in', '.perch', '.typed', 'input.main-field', '.hintrow', '.hint']
+      const places = ['.fieldrow', '.fieldrow-in', '.perch', 'input.main-field', '.hintrow', '.hint']
         .map(place => fixture.nativeElement.querySelector(place) as HTMLElement)
       expect(places.every(Boolean)).toBe(true)
       expect(fixture.nativeElement.querySelector('.fieldrow').closest('button, [role="button"], [tabindex]')).toBeNull()
