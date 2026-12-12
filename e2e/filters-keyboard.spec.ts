@@ -1,32 +1,37 @@
 import { Locator, Page } from '@playwright/test'
 import { PNG } from 'pngjs'
-import { test, expect, tiles, pressesMissed, languageButton } from './fixtures'
+import { test, expect, tiles, pressesMissed, languageButton, filtersButton, filtersFrame, filtersOpen, showList } from './fixtures'
 import { contrast } from './contrast'
 import { QUESTION } from './count-lines'
 import { THREE_STATES } from '../src/app/search/three-states'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
-import { STATS_IN_THE_ROW } from '../src/app/search/stats-in-the-row'
+import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 import { faults, row } from './search-row'
 
-// The search bar and the filter panel with the keyboard alone. Seven controls of the panel were
+// The search row and the filters with the keyboard alone. Seven controls of the filters were
 // elements with a click on them: the six counts of the list and the rulings switch. Tab passed
-// them by, and a screen reader was told a number. These tests walk the panel as a visitor without
+// them by, and a screen reader was told a number. These tests walk the form as a visitor without
 // a mouse does: Tab to every control, in the order of the screen; Space and Enter on it; and the
 // list's counts read before and after. Each walk is made twice, on a first visit, with the cookie
 // question unanswered, and with the question answered.
+//
+// The search field stands in a row of its own, which stays at the window's top. Under it is the
+// row of the button that shows and hides the filters and of "Reset", and under that the filters:
+// beside the list in a window from 1080px wide (src/app/search/filters-beside.ts), where they are
+// open when the page opens, and in the list's place in a narrower one, where they are closed then
+// and take the keyboard when they open.
 //
 // The language picker's button stands among the filters, after the beaks and before the list of
 // expansions, and is a stop of the walk: these tests hold it to its place among the others and to
 // showing the keyboard, and nothing else of it (e2e/language-picker.spec.ts and
 // e2e/language-in-filters.spec.ts are the picker's own).
 //
-// The "Bird display" list stands at the panel's foot, after the promo packs and before Reset, for
-// every visitor, and is a stop of the walk like the list of expansions.
+// The "Bird display" list stands at the form's foot, after the promo packs, for every visitor, and
+// is a stop of the walk like the list of expansions. The foot of the filters follows it: the button
+// that shows the list again, where the filters stand in the list's place, and the form's Reset.
 //
-// The six counts stand in the search row in a window wide enough for the row to hold them
-// (src/app/search/stats-in-the-row.ts) and inside the open filters in a narrower one. They are the
-// stops after the search field either way, and the walk holds each to standing where the window's
-// width says.
+// The six counts are one row at the head of the form, at every width of window. They are the first
+// stops inside the filters, and the walk holds each to standing there.
 //
 // A control of three states (a food, a habitat's count) is held to saying its state and what the
 // next press does, and to telling a press when it happens.
@@ -46,10 +51,13 @@ const SLIDERS = ['Fewest eggs', 'Most eggs', 'Fewest points', 'Most points', 'Sm
   'Lowest food cost', 'Highest food cost']
 const KINDS = ['bonus cards', 'hummingbirds', 'birds']
 const HABITATS = ['forest birds', 'grassland birds', 'wetland birds']
-/** Widths of window on either side of the one from which the counts stand in the search row, each once and in their order. */
-const NARROW_END = [...new Set([600, 660, 700, STATS_IN_THE_ROW - 1, STATS_IN_THE_ROW, 720])].sort((a, b) => a - b)
+/**
+ * Widths of window between a phone's and the one the filters come to stand beside the list at. The
+ * counts used to stand in the search row from 706px of window and inside the filters below that,
+ * and these are widths on either side of it: they stand at the head of the filters at each.
+ */
+const NARROW_END = [600, 660, 700, 705, 706, 720]
 
-const header = (page: Page) => page.locator('mat-expansion-panel-header')
 const button = (page: Page, name: string) => page.getByRole('button', { name, exact: true })
 /**
  * A count of the list: its name is its number and what it counts. While its birds are left out its
@@ -58,7 +66,7 @@ const button = (page: Page, name: string) => page.getByRole('button', { name, ex
  */
 const count = (page: Page, of: string) => page.getByRole('button', { name: new RegExp(`^(\\d+ ${of}|${of} excluded)$`) })
 const rulings = (page: Page) => page.getByRole('switch', { name: /^\d+ Official rulings$/ })
-/** The Fan Art Pack's switch, which the panel has only while the site has that filter. */
+/** The Fan Art Pack's switch, which the filters have only while the site has that filter. */
 const fanArt = (page: Page) => page.getByRole('button', { name: /^Fan Art Pack \d+$/ })
 const slider = (page: Page, name: string) => page.getByRole('slider', { name, exact: true })
 const select = (page: Page, name: string) => page.getByRole('combobox', { name, exact: true })
@@ -66,7 +74,13 @@ const searchField = (page: Page) => page.getByRole('textbox', { name: 'Search bi
 const bonusField = (page: Page) => select(page, 'Search birds by applicable bonus cards')
 /** The "Bird display" list: its name is its label and, after it, the display that is chosen. */
 const display = (page: Page) => page.getByRole('combobox', { name: /^Bird display( |$)/ })
+/** The form's Reset, at the foot of the filters, and the one of the row under the search row, which is named by its word alone. */
 const reset = (page: Page) => button(page, 'Reset all filters')
+const rowReset = (page: Page) => button(page, 'Reset')
+/** The button at the foot of the filters that shows the list again, where the filters stand in the list's place. */
+const showCards = (page: Page) => page.getByRole('button', { name: /^Show \d+ cards?$/ })
+/** The button that clears the search field, which is there while the field holds a text. */
+const clearSearch = (page: Page) => page.locator('app-search .fieldrow').getByRole('button', { name: 'Clear', exact: true })
 const question = (page: Page) => page.getByRole('region', { name: QUESTION })
 /** What a press on a button of three states told a screen reader. */
 const told = (page: Page) => page.locator('.three-state-told')
@@ -76,40 +90,48 @@ type State = [attribute: string, values: RegExp] | null
 const PRESSED: State = ['aria-pressed', /^(true|false)$/]
 const OPEN: State = ['aria-expanded', /^(true|false)$/]
 
-/** The search row, which is the panel's header, and the open filters under it: where a control can be held to standing. */
-const ROW = 'mat-expansion-panel-header'
-const FILTERS = '.mat-expansion-panel-body'
+/** The search row, the row under it, and the filters: where a control can be held to standing. */
+const ROW = 'app-search .fieldrow'
+const UNDER = 'app-search .found'
+const FILTERS = 'app-search aside.filters'
 
-type Control = { name: string, at: Locator, state: State, field?: boolean, within?: string }
+/** Whether the filters stand beside the list in this window, where they are open when the page opens, or in the list's place. */
+const beside = (page: Page) => page.viewportSize().width >= FILTERS_BESIDE
+
+type Control = { name: string, at: Locator, state: State, field?: boolean, within: string }
 
 /**
- * Every control of the search bar and of the open panel, in the order of the screen, with the way it
- * says its state. The Fan Art Pack's switch is one of them while the site has that filter
- * (src/app/store/fan-art-filter.ts), and no test here names how many controls there are: a build
- * with the flag set is held to its own panel by the same tests.
+ * Every control of the search row, of the row under it and of the open filters, in the order of the
+ * screen, with the way it says its state and where it stands. The Fan Art Pack's switch is one of
+ * them while the site has that filter (src/app/store/fan-art-filter.ts), and no test here names how
+ * many controls there are: a build with the flag set is held to its own form by the same tests.
  *
- * The six counts are the stops after the search field: in the search row from the width of window
- * at which the row holds them, and inside the open filters, above the bonus cards field, in a
- * narrower window. The list says which for the window the page has (`within`), and the walk holds
- * each count to standing there.
+ * The button that clears the search field is not in the list: it is there only while the field holds
+ * a text, and the test that types a search holds it to being the stop after the field. The button
+ * that shows the list again is in it where the filters stand in the list's place, which is where it
+ * is drawn. `field` is a field of Material's, which shows the keyboard by a line under itself.
  */
 function controls(page: Page): Control[] {
-  const within = page.viewportSize().width >= STATS_IN_THE_ROW ? ROW : FILTERS
+  const inFilters = (all: Omit<Control, 'within'>[]) => all.map(control => ({ ...control, within: FILTERS }))
   return [
-    { name: 'the panel\'s header', at: header(page), state: OPEN },
-    { name: 'the search field', at: searchField(page), state: null, field: true, within: ROW },
-    ...[...KINDS, ...HABITATS].map(of => ({ name: `the count of ${of}`, at: count(page, of), state: PRESSED, within })),
-    { name: 'the bonus cards field', at: bonusField(page), state: OPEN, field: true, within: FILTERS },
-    ...[...POWERS, ...FOODS, ...NESTS].map(name => ({ name, at: button(page, name), state: PRESSED })),
-    ...SLIDERS.map(name => ({ name, at: slider(page, name), state: ['aria-valuenow', /^\d+$/] as State })),
-    { name: 'the rulings switch', at: rulings(page), state: ['aria-checked', /^(true|false)$/] },
-    ...BEAKS.map(name => ({ name, at: button(page, name), state: PRESSED })),
-    { name: 'the language\'s button', at: languageButton(page), state: OPEN, within: FILTERS },
-    { name: 'the expansions', at: select(page, 'Expansions'), state: OPEN, field: true },
-    ...PACKS.map(name => ({ name, at: button(page, name), state: PRESSED })),
-    ...(FAN_ART_FILTER ? [{ name: 'the Fan Art Pack switch', at: fanArt(page), state: PRESSED }] : []),
-    { name: 'the bird display', at: display(page), state: OPEN, field: true, within: FILTERS },
-    { name: 'Reset', at: reset(page), state: null },
+    { name: 'the search field', at: searchField(page), state: null, within: ROW },
+    { name: 'the button that shows and hides the filters', at: filtersButton(page), state: OPEN, within: UNDER },
+    { name: 'Reset, in the row under the search row', at: rowReset(page), state: null, within: UNDER },
+    ...inFilters([
+      ...[...KINDS, ...HABITATS].map(of => ({ name: `the count of ${of}`, at: count(page, of), state: PRESSED })),
+      { name: 'the bonus cards field', at: bonusField(page), state: OPEN, field: true },
+      ...[...POWERS, ...FOODS, ...NESTS].map(name => ({ name, at: button(page, name), state: PRESSED })),
+      ...SLIDERS.map(name => ({ name, at: slider(page, name), state: ['aria-valuenow', /^\d+$/] as State })),
+      { name: 'the rulings switch', at: rulings(page), state: ['aria-checked', /^(true|false)$/] as State },
+      ...BEAKS.map(name => ({ name, at: button(page, name), state: PRESSED })),
+      { name: 'the language\'s button', at: languageButton(page), state: OPEN },
+      { name: 'the expansions', at: select(page, 'Expansions'), state: OPEN, field: true },
+      ...PACKS.map(name => ({ name, at: button(page, name), state: PRESSED })),
+      ...(FAN_ART_FILTER ? [{ name: 'the Fan Art Pack switch', at: fanArt(page), state: PRESSED }] : []),
+      { name: 'the bird display', at: display(page), state: OPEN, field: true },
+      ...(beside(page) ? [] : [{ name: 'the button that shows the list again', at: showCards(page), state: null }]),
+      { name: 'Reset', at: reset(page), state: null },
+    ]),
   ]
 }
 
@@ -145,15 +167,44 @@ async function tabTo(page: Page, target: Locator, key: 'Tab' | 'Shift+Tab' = 'Ta
   await expect(target, `reached with ${key}`).toBeFocused()
 }
 
-/** The panel opened from the keyboard: Tab to its header, and Enter. */
+/** The page has drawn what the last key changed: two frames, which its next pass comes before. */
+const drawn = (page: Page) =>
+  page.evaluate(() => new Promise<void>(done => requestAnimationFrame(() => requestAnimationFrame(() => done()))))
+
+/**
+ * The filters opened from the keyboard: Tab to their button, and Enter where they are closed. Beside
+ * the list they are open when the page opens, and the keyboard stays on the button. In the list's
+ * place they take the keyboard when they open: the next Tab is their first control.
+ */
 async function openWithKeys(page: Page) {
-  await tabTo(page, header(page))
-  await page.keyboard.press('Enter')
-  await expect(header(page)).toHaveAttribute('aria-expanded', 'true')
-  // The body grows and turns visible for a moment after that; a control in it takes the keyboard once it has.
-  await expect.poll(() => page.locator('.mat-expansion-panel-content-wrapper, .mat-expansion-panel-content')
-    .evaluateAll(els => els.reduce((n, el) => n + el.getAnimations().length, 0))).toBe(0)
+  await tabTo(page, filtersButton(page))
+  if (!await filtersOpen(page)) await page.keyboard.press('Enter')
+  await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'true')
+  await expect(filtersFrame(page)).toBeVisible()
+  await expect(beside(page) ? filtersButton(page) : filtersFrame(page), 'where the keyboard is with the filters open').toBeFocused()
+  await drawn(page)
 }
+
+/**
+ * What hides the control, or a part of it: the window's edge, the search row, which lies over the
+ * page's top, the foot of the filters, which lies over their end, or the edge of the filters where
+ * they scroll by themselves. Nothing where the control is whole and in sight.
+ */
+const hiddenBy = (at: Locator) => at.evaluate(el => {
+  const box = el.getBoundingClientRect()
+  const search = document.querySelector('app-search .fieldrow').getBoundingClientRect()
+  const filters = document.querySelector('app-search aside.filters')
+  const hides: string[] = []
+  const wide = document.documentElement.clientWidth
+  if (box.left < 0 || box.right > wide || box.top < 0 || box.bottom > innerHeight) hides.push('the window\'s edge')
+  if (!el.closest('.fieldrow') && box.top < search.bottom - 0.5) hides.push('the search row')
+  if (filters.contains(el)) {
+    const [within, foot] = [filters.getBoundingClientRect(), filters.querySelector('.dock').getBoundingClientRect()]
+    if (box.top < within.top - 0.5 || box.bottom > within.bottom + 0.5) hides.push('the edge of the filters')
+    if (!el.closest('.dock') && box.bottom > foot.top + 0.5 && box.top < foot.bottom - 0.5) hides.push('the foot of the filters')
+  }
+  return hides
+})
 
 /** The counts of the list as the page shows them: the six of the bar, and the rulings switch's. */
 const counts = (page: Page) => page.evaluate(() =>
@@ -179,13 +230,16 @@ const turns = (index: number, presses: number) =>
 
 for (const { name, answered } of VISITS) {
   test.describe(name, () => {
-    test('Tab reaches every control of the search bar and the open panel, in the order of the screen, and each says what it is',
+    test('Tab reaches every control of the search row, of the row under it and of the open filters, in the order of the screen, and each says what it is',
       async ({ page, baseURL }) => {
         await visit(page, baseURL, answered)
         await openWithKeys(page)
 
         const all = controls(page)
-        await expect(all[0].at).toBeFocused()
+        // Back to the search field, the first of them: the keyboard is on the filters' button, or in
+        // the filters that took the list's place.
+        await tabTo(page, all[0].at, 'Shift+Tab')
+        const hidden: string[] = []
         for (const [index, { name: what, at, state, within }] of all.entries()) {
           if (index) {
             await suggestionsHear(page)
@@ -196,37 +250,43 @@ for (const { name, answered } of VISITS) {
           await expect(at, `${what} is stop ${index + 1} of Tab`).toBeFocused()
           expect(await at.evaluate(el => el.matches(':focus-visible')), `${what} shows where the keyboard is`).toBe(true)
           if (state) await expect(at, `${what} says its state`).toHaveAttribute(state[0], state[1])
-          if (within) expect(await at.evaluate((el, where) => !!el.closest(where), within), `${what} stands in ${within}`).toBe(true)
+          expect(await at.evaluate((el, where) => !!el.closest(where), within), `${what} stands in ${within}`).toBe(true)
+          // The browser brings a control that takes the keyboard into the window, inside the key's own
+          // press. The search row and the foot of the filters stay in the window and lie over what
+          // is under them: a control that is brought under one of them has the keyboard out of sight.
+          const hides = await hiddenBy(at)
+          if (hides.length) hidden.push(`${what}: ${hides.join(' and ')}`)
         }
-        // Reset is the last: the next stop is outside the panel.
+        // The form's Reset is the last: the next stop is outside the filters.
         await page.keyboard.press('Tab')
-        expect(await page.evaluate(() => !!document.activeElement.closest('mat-expansion-panel'))).toBe(false)
+        expect(await page.evaluate(() => !!document.activeElement.closest('app-search aside.filters'))).toBe(false)
+        expect(hidden, 'controls that were not whole and in sight with the keyboard on them, and what hid each').toEqual([])
       })
 
-    // The counts at the search row's narrow end. They stand in the row from the width at which it
-    // holds them, and inside the open filters in a narrower window. While they stood in the row
-    // from 600px, a part of each habitat's count was cut off at the row's end in a window up to
-    // 671px wide, and a count that is a button is a stop of Tab whether it can be seen or not. So
-    // on either side of that width every count Tab stops on is whole in the window, nothing cuts
-    // it, a press at its middle is its own, and the search field stands where it stood: a browser
-    // moves a row sideways when the keyboard comes to a control that the row cuts off.
+    // The counts between a phone's width and a desk's. They are one row at the head of the filters
+    // at every width. While they stood in the search row from 600px, a part of each habitat's
+    // count was cut off at the row's end in a window up to 671px wide, and a count that is a button
+    // is a stop of Tab whether it can be seen or not. So at each of these widths every count Tab
+    // stops on is whole in the window, nothing cuts it, a press at its middle is its own, and the
+    // search field stands where it stood: a browser moves a row sideways when the keyboard comes
+    // to a control that the row cuts off.
     // No tooltip is hidden for it: one that stayed on a count's middle would be found. The tooltip
-    // of the stop before is on its way out as Tab arrives, and inside the filters it can lie for
-    // a moment on the count under its own, so each look is taken again until the count rests.
+    // of the stop before is on its way out as Tab arrives, and it can lie for a moment on the count
+    // under its own, so each look is taken again until the count rests.
     for (const width of NARROW_END) {
-      const where = width < STATS_IN_THE_ROW ? FILTERS : ROW
-      test(`at ${width}px of window Tab comes to six counts ${where === ROW ? 'in the search row' : 'inside the open filters'}, each whole in the window and taking a press at its middle`,
+      test(`at ${width}px of window Tab comes to six counts at the head of the open filters, each whole in the window and taking a press at its middle`,
         async ({ page, baseURL, isMobile }) => {
           test.skip(isMobile, 'a window of this width is tried once, in the desktop project')
           await page.setViewportSize({ width, height: 800 })
           await visit(page, baseURL, answered)
           await openWithKeys(page)
           const sixCounts = controls(page).filter(({ name: what }) => what.startsWith('the count of '))
-          expect(sixCounts.map(({ within }) => within), 'where the list says the six counts stand').toEqual(Array(6).fill(where))
+          expect(sixCounts.map(({ within }) => within), 'where the list says the six counts stand').toEqual(Array(6).fill(FILTERS))
           const fieldAt = () => searchField(page).evaluate(el => el.getBoundingClientRect().left)
           const stood = await fieldAt()
 
-          await tabTo(page, searchField(page))
+          // The counts are the stops after the two buttons of the row under the search row.
+          await tabTo(page, rowReset(page), 'Shift+Tab')
           for (const { name: what, at } of sixCounts) {
             await page.keyboard.press('Tab')
             await expect(at, `${what} is the next stop of Tab`).toBeFocused()
@@ -250,13 +310,13 @@ for (const { name, answered } of VISITS) {
                 pressAtItsMiddleIsItsOwn: !!hit && el.contains(hit),
                 pageWiderThanItsWindow: document.documentElement.scrollWidth - layout,
               }
-            }, where)
+            }, FILTERS)
             await expect.poll(look, `${what}, with the keyboard on it`).toEqual({
               standsThere: true, showsTheKeyboard: true, wholeInTheWindow: true, cutOff: 0, pressAtItsMiddleIsItsOwn: true, pageWiderThanItsWindow: 0,
             })
             expect(await fieldAt(), `where the search field stands with the keyboard on ${what}`).toBe(stood)
           }
-          // The row as its own tests read it (search-row.ts), with the keyboard on its last count.
+          // The search row and the counts as their own tests read them (search-row.ts), with the keyboard on the last count.
           await expect.poll(async () => faults(await row(page)), 'the search row and the counts').toEqual([])
           await page.keyboard.press('Tab')
           await expect(bonusField(page), 'the stop after the counts').toBeFocused()
@@ -276,14 +336,14 @@ for (const { name, answered } of VISITS) {
         await expect(count(page, of), `${of} after ${first}`).toHaveAttribute('aria-pressed', 'false')
         await expect(count(page, of), `${of} are out of the list`).toHaveAccessibleName(`0 ${of}`)
         await expect(count(page, of), 'the keyboard stays on the count').toBeFocused()
-        // On a wide screen the counts are in the panel's header, which is a button itself: a press on
-        // a count is the count's, and does not close the panel as well.
-        await expect(header(page), `the panel after ${first} on ${of}`).toHaveAttribute('aria-expanded', 'true')
+        // A press on a count is the count's: it does not show or hide the filters as well. (The counts
+        // stood in the header of a panel that was a button itself, where it could.)
+        await expect(filtersButton(page), `the filters after ${first} on ${of}`).toHaveAttribute('aria-expanded', 'true')
 
         await page.keyboard.press(second)
         await expect(count(page, of), `${of} after ${second}`).toHaveAttribute('aria-pressed', 'true')
         await expect(count(page, of)).not.toHaveAccessibleName(`0 ${of}`)
-        await expect(header(page), `the panel after ${second} on ${of}`).toHaveAttribute('aria-expanded', 'true')
+        await expect(filtersButton(page), `the filters after ${second} on ${of}`).toHaveAttribute('aria-expanded', 'true')
       }
     })
 
@@ -429,16 +489,32 @@ for (const { name, answered } of VISITS) {
       await expect(rulings(page)).toHaveAttribute('aria-checked', 'false')
       await expect(rulings(page)).toHaveAccessibleName('0 Official rulings')
       await expect(rulings(page)).toHaveAccessibleDescription('Show official rulings')
+      // Beside the filters the list shows the rulings as they come. Where the filters stand in the
+      // list's place the list is not drawn meanwhile: the rulings are in it, and are seen once the
+      // list is shown again.
+      const inTheList = page.locator('app-ruling-card').first()
       for (const key of ['Space', 'Enter']) {
         await page.keyboard.press(key)
         await expect(rulings(page), `on after ${key}`).toHaveAttribute('aria-checked', 'true')
         await expect(rulings(page)).not.toHaveAccessibleName('0 Official rulings')
         await expect(rulings(page)).toHaveAccessibleDescription('Hide official rulings')
-        await expect(page.locator('app-ruling-card').first()).toBeVisible()
+        if (beside(page)) await expect(inTheList).toBeVisible()
+        else await expect(inTheList).toBeAttached()
         await page.keyboard.press(key)
         await expect(rulings(page), `off after ${key} again`).toHaveAttribute('aria-checked', 'false')
         await expect(page.locator('app-ruling-card')).toHaveCount(0)
         await expect(rulings(page)).toBeFocused()
+      }
+      if (!beside(page)) {
+        // Switched on, and the list shown again by the button at the foot of the filters: the rulings head it.
+        await page.keyboard.press('Space')
+        await expect(rulings(page)).toHaveAttribute('aria-checked', 'true')
+        await tabTo(page, showCards(page))
+        await page.keyboard.press('Enter')
+        await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'false')
+        await expect(inTheList).toBeVisible()
+        // The keyboard is back on the button that opened the filters.
+        await expect(filtersButton(page)).toBeFocused()
       }
     })
 
@@ -491,8 +567,8 @@ for (const { name, answered } of VISITS) {
       await page.keyboard.press('Escape')
       await expect(expansions).toHaveAttribute('aria-expanded', 'false')
       await expect(expansions).toBeFocused()
-      // Escape put the list away and nothing else: the panel is still open.
-      await expect(header(page)).toHaveAttribute('aria-expanded', 'true')
+      // Escape put the list away and nothing else: the filters are still open.
+      await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'true')
 
       // The "Bird display" list is a list of the form too. It opens on the display that is chosen,
       // the ring goes with the arrows, and Escape puts it away with nothing chosen.
@@ -511,33 +587,43 @@ for (const { name, answered } of VISITS) {
       await expect(displays).toHaveAttribute('aria-expanded', 'false')
       await expect(displays).toBeFocused()
       await expect(displays, 'the display after Escape').toHaveText(chosen)
-      await expect(header(page)).toHaveAttribute('aria-expanded', 'true')
+      await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'true')
     })
 
-    test('the keyboard types a search and a bonus card, takes each away again, and opens and closes the panel',
+    test('the keyboard types a search and a bonus card, takes each away again, and shows and hides the filters',
       async ({ page, baseURL }) => {
       await visit(page, baseURL, answered)
-      await tabTo(page, header(page))
-      await expect(header(page)).toHaveAttribute('aria-expanded', 'false')
+      // The filters' button: Enter and Space each press it. Beside the list the filters are open
+      // when the page opens, and in the list's place closed.
+      const toggle = filtersButton(page)
+      const opened = beside(page)
+      await tabTo(page, toggle)
+      await expect(toggle).toHaveAttribute('aria-expanded', String(opened))
+      await expect(toggle).toHaveAccessibleName(opened ? 'Hide filters' : 'Filters')
       await page.keyboard.press('Enter')
-      await expect(header(page)).toHaveAttribute('aria-expanded', 'true')
+      await expect(toggle).toHaveAttribute('aria-expanded', String(!opened))
+      await expect(toggle).toHaveAccessibleName(opened ? 'Filters' : 'Hide filters')
+      // Filters that open in the list's place take the keyboard, and Shift+Tab leads back to their button.
+      if (!opened) await expect(filtersFrame(page)).toBeFocused()
+      await tabTo(page, toggle, 'Shift+Tab')
       await page.keyboard.press('Space')
-      await expect(header(page)).toHaveAttribute('aria-expanded', 'false')
+      await expect(toggle).toHaveAttribute('aria-expanded', String(opened))
+      await expect(toggle, 'the keyboard stays on the button that was pressed').toBeFocused()
       await openWithKeys(page)
 
       const everything = await counts(page)
-      await tabTo(page, searchField(page))
+      await tabTo(page, searchField(page), 'Shift+Tab')
       await page.keyboard.type('heron')
       await expect.poll(() => counts(page), 'the herons').not.toEqual(everything)
       // The cross that clears the field is the next stop.
       await page.keyboard.press('Tab')
-      await expect(page.locator('mat-panel-title').getByRole('button', { name: 'Clear', exact: true })).toBeFocused()
+      await expect(clearSearch(page)).toBeFocused()
       await page.keyboard.press('Enter')
       await expect(searchField(page)).toHaveValue('')
       await expect.poll(() => counts(page), 'the whole list again').toEqual(everything)
-      await expect(header(page), 'the cross did not close the panel').toHaveAttribute('aria-expanded', 'true')
-      // The cross is gone with the text, and the keyboard is in the field it cleared, where
-      // Material's field puts it at a click inside the field.
+      await expect(toggle, 'the cross did not hide the filters').toHaveAttribute('aria-expanded', 'true')
+      // The cross is gone with the text, and the keyboard is in the field it cleared.
+      await expect(clearSearch(page)).toHaveCount(0)
       await expect(searchField(page), 'the keyboard after the cross').toBeFocused()
 
       await tabTo(page, bonusField(page))
@@ -642,7 +728,7 @@ for (const { name, answered } of VISITS) {
       })
     }
 
-    test('the keyboard reaches the way back of every row, and Reset, and each puts the list back', async ({ page, baseURL }) => {
+    test('the keyboard reaches the way back of every row, and the Reset at the foot of the filters, and each puts the list back', async ({ page, baseURL }) => {
       await visit(page, baseURL, answered)
       await openWithKeys(page)
       const everything = await counts(page)
@@ -677,14 +763,34 @@ for (const { name, answered } of VISITS) {
       }
     })
 
+    // The Reset of the row under the search row does the same from above the filters. It stands
+    // before them, so Tab goes on from it to the counts, the bonus cards field and the power colours.
+    test('the keyboard reaches the Reset of the row under the search row, which puts the list back and keeps the keyboard', async ({ page, baseURL }) => {
+      await visit(page, baseURL, answered)
+      await openWithKeys(page)
+      const everything = await counts(page)
+
+      for (const key of ['Space', 'Enter']) {
+        await tabTo(page, button(page, 'brown power'))
+        await page.keyboard.press('Space')
+        await expect.poll(() => counts(page), 'a power colour: the list is shorter').not.toEqual(everything)
+        await tabTo(page, rowReset(page), 'Shift+Tab')
+        await page.keyboard.press(key)
+        await expect.poll(() => counts(page), `Reset of the row by ${key}: the whole list again`).toEqual(everything)
+        await expect(rowReset(page)).toBeFocused()
+        await expect(button(page, 'Show all power colors'), 'the way back of the row of power colours').toHaveCount(0)
+      }
+    })
+
     // The ring is read from the pixels: a picture of the control with the keyboard on it and one
     // without, and the pixels that differ between the two by 3 to 1 or more. What lay there before
     // is what lies around the ring. A control with a ring has such pixels on all four sides of its
     // middle, two or more deep, and enough of them for a line around seven tenths of its box. A
-    // text field and a list keep the line Material draws under them, which is as wide as the field.
-    // Two tests, so that neither is long: the header to the foods, and the nests to Reset, which is
-    // the last control however many the panel has and wherever a control stands before the nests.
-    for (const [part, first] of [['from the header to the foods', true], ['from the nests to Reset', false]] as const) {
+    // field of Material's and a list keep the line Material draws under them, which is as wide as the
+    // field. The search field is no field of Material's: it has a ring, inside its edge.
+    // Two tests, so that neither is long: the search field to the foods, and the nests to Reset, which
+    // is the last control however many the form has and wherever a control stands before the nests.
+    for (const [part, first] of [['from the search field to the foods', true], ['from the nests to Reset', false]] as const) {
       test(`every control ${part} shows where the keyboard is, by a ring or a line that is 3 to 1 against what was there`,
         async ({ page, baseURL }) => {
           await visit(page, baseURL, answered)
@@ -698,7 +804,8 @@ for (const { name, answered } of VISITS) {
           expect(nests, 'the nests are in the list, after the foods').toBeGreaterThan(0)
           expect(all[all.length - 1].name, 'and the second ends at the last control').toBe('Reset')
           const walked = first ? all.slice(0, nests) : all.slice(nests)
-          await tabTo(page, walked[0].at)
+          // The search field is back from where the open filters left the keyboard, and the nests are on from there.
+          await tabTo(page, walked[0].at, first ? 'Shift+Tab' : 'Tab')
           for (const [index, { name: what, at, field }] of walked.entries()) {
             if (index) {
               await suggestionsHear(page)
@@ -847,8 +954,8 @@ async function ringOf(page: Page, target: Locator) {
 }
 
 // The buttons that were no buttons take a tap at their middle and just inside either end, with the
-// question still unanswered: at the two usual sizes and at a width between, where the question stands
-// beside the panel's column.
+// question still unanswered: at the two usual sizes and at a width between, where the filters stand
+// in the list's place as they do on a phone.
 test.describe('on a first visit, the counts and the rulings switch take their own presses', () => {
   const BUTTONS = '.stats-entry, .rulings-toggle'
 
@@ -856,16 +963,14 @@ test.describe('on a first visit, the counts and the rulings switch take their ow
     await page.goto('./')
     await expect(tiles(page).first()).toBeVisible()
     await expect(question(page)).toBeVisible()
-    // The counts are in the header on a wide screen, and are pressed there with the panel closed.
-    if (await page.locator('mat-panel-title app-stats').count())
-      expect(await pressesMissed(page, '.stats-entry'), 'the counts, with the panel closed').toEqual({ tried: 18, missed: [] })
-    await header(page).focus()
-    await page.keyboard.press('Enter')
-    await expect(header(page)).toHaveAttribute('aria-expanded', 'true')
-    await expect.poll(() => page.locator('.mat-expansion-panel-content-wrapper, .mat-expansion-panel-content')
-      .evaluateAll(els => els.reduce((n, el) => n + el.getAnimations().length, 0))).toBe(0)
+    // The counts stand among the filters at every width, and are drawn while the filters are open.
+    await openWithKeys(page)
 
-    expect(await pressesMissed(page, BUTTONS), 'with the panel open').toEqual({ tried: 21, missed: [] })
+    expect(await pressesMissed(page, BUTTONS), 'with the filters open').toEqual({ tried: 21, missed: [] })
+    // Beside the filters the question is in sight all the while. Where the filters stand in the
+    // list's place it is out of sight with the list, and back, unanswered, when the list is.
+    await showList(page)
+    await expect(question(page)).toBeVisible()
     await expect(question(page)).toHaveCount(1)
   }
 

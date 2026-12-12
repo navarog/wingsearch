@@ -48,8 +48,9 @@ test('the page says which language it is shown in, and marks what is English ins
   expect(says).toEqual(english.map(sentence => [sentence, 'en', 'ltr']))
   await expect(tiles(page).first().locator('app-bird-card .title')).not.toBeEmpty()
   await expect(tiles(page).first().locator('app-bird-card .title [lang]')).toHaveCount(0)
-  // What it has not is shown in English, and says so.
-  await expect(page.locator('[lang="en"][dir="ltr"]', { hasText: /^\s*Search birds and bonus cards\s*$/ }).first()).toBeAttached()
+  // What it has not is shown in English, and says so: the line under the search field. The field's
+  // own words are its name and what it shows while it is empty, which no element says.
+  await expect(page.locator('app-search .hintrow [lang="en"][dir="ltr"]', { hasText: /^\s*Name, scientific name or power text\.\s*$/ })).toBeVisible()
 
   await pickLanguage(page, 'English')
   await expect(html).toHaveAttribute('lang', 'en')
