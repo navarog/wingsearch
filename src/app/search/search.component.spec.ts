@@ -2346,11 +2346,8 @@ describe('SearchComponent template', () => {
       expect(chips()[0].offsetParent).toBeNull()
       // The number stays on the button, which now hides the filters.
       expect(number('.filters-toggle')).toEqual(['1', 'true', '1 set'])
-
-      // Beside the list they are drawn with the filters open.
-      width.becomes(true)
-      fixture.detectChanges()
-      expect(chips()[0].offsetParent).not.toBeNull()
+      // Beside the list they are drawn with the filters open: the stylesheet goes by the window's
+      // own width there, which a spec cannot change, and e2e/look-filter-controls.spec.ts holds it.
     })
 
     it('says of a group with nothing kept that it holds none, in one chip that shows everything of the group again', () => {
@@ -3048,8 +3045,8 @@ describe('SearchComponent template', () => {
       expect(below).toBeTruthy()
       expect(Array.from(below.children).map(el => el.tagName.toLowerCase())).toEqual(['app-understood', 'app-consent'])
       expect(below.querySelector('app-consent').textContent).toBe('May we count your visit?')
-      // The list follows the box, as the last thing of the results.
-      expect(Array.from(below.parentElement.children).map(el => el.tagName.toLowerCase())).toEqual(['div', 'app-display'])
+      // The list follows the box, as the last thing of the results, which begin with the chips of what is set.
+      expect(Array.from(below.parentElement.children).map(el => el.tagName.toLowerCase())).toEqual(['app-filter-chips', 'div', 'app-display'])
       expect(page.nativeElement.querySelectorAll('app-consent, app-display').length).toBe(2)
     })
 
