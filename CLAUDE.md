@@ -11936,7 +11936,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     The import refuses a larger picture without an entry, an entry without its picture, a picture that is not the one pinned, a scale above 1 and a size that is not what the rule gives.
     A plate's credit in `plates.json` says `large` (`scan` or `upscaled`), which is how the page knows that there is one.
   - **Where the scan is small an upscaler may enlarge the cut-out**: where the scan has less than two thirds of `PAGE_BOX` (`UPSCALE_BELOW`), or too little for a larger picture of its own pixels.
-    52 plates are of that kind, and **none of them has an enlarged picture today**: every one that was made failed one of the checks below.
+    52 plates were of that kind when an enlarged picture was made of each, and **none of them has an enlarged picture today**: every one that was made failed one of the checks below.
     The script, the rule and the credit's line are there for an upscaler that passes them.
     `scripts/plates/upscale-plate.py` enlarges the cut-out twice with Swin2SR's network for "classical image super-resolution" (github.com/mv-lab/swin2sr,
     release `v0.0.1`,

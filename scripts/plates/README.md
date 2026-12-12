@@ -1959,7 +1959,7 @@ Some scans are small: the bird has fewer pixels in them than a phone draws, and 
 the scan's own pixels is then still drawn enlarged, or is not worth a file at all. Where the scan
 has less than two thirds of `PAGE_BOX` (`UPSCALE_BELOW`, 0.67), or too little for a larger picture
 of its own (`WORTH`), `upscale-plate.py` may enlarge the cut-out with a network that was trained to
-enlarge photographs. 52 plates of the pack are of that kind. **None of them has such a picture
+enlarge photographs. 52 plates of the pack were of that kind when an enlarged picture was made of each. **None of them has such a picture
 today**: every one that was made failed one of the checks below, the last sixteen at a closer look
 ("What was kept out"). The script, the rule and the credit's line are here for an upscaler that
 passes them. **It would be the one place in the pack where a picture holds pixels that are not the
