@@ -15,9 +15,11 @@ the map: each is tied to what it rests on, and a visitor finds that behind the s
 - **Old books** in the public domain give passages, figures and pictures: the words given as a book's
   are the book's own, proved letter for letter against the scan.
 - **The card** gives what the game prints.
+- **An open data set** (AnAge, CC BY 3.0) gives the number of one cell of a bird's row, set into a fixed
+  pattern of this site's words that names the data set; no page has such a line yet.
 
 A bird's page can also show a **map of recorded sightings**, in one frame with the range map of this
-part. That map rests on a fifth kind of source, counts of records that GBIF gives out as a download, and
+part. That map rests on a sixth kind of source, counts of records that GBIF gives out as a download, and
 it is not made with the pages: it has a tool, a way in, a check, a record and rules of its own, in
 [sightings/](sightings/README.md). Its record keeps the DOI of the download, its date, its licence, the
 SHA-256 of the file of counts and the bird's key at GBIF; the licence to expect is non-commercial, the
