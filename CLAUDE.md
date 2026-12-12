@@ -11471,7 +11471,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `species` in `decisions.json` has a line that says which name ties the plate to the bird and where it stands;
   for 31 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume,
   the volume's own list of illustrations for card 65,
-  and a second book for ten cards).
+  and a second book for eleven cards).
   Cassin's Finch's plate (65) prints no name of a bird,
   only its number and `Fig. I`:
   the list of illustrations gives that figure as *Carpodacus cassinii*,
@@ -11480,9 +11480,12 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the scan and the card's names cannot have such a tie and may hold the plate for its name alone;
   the tie in print that the record quotes answers that,
   and the look at a cut is about the cut and the picture.
-  The ten are cards 305 and 466 and the eight whose plate the British Museum's *Catalogue of the Birds* enters by book, volume and plate number (55, 70, 98, 119, 138, 316, 665 and 673).
-  Five of the eight stand there under the card's scientific name.
+  The eleven are cards 305 and 466 and the nine whose plate the British Museum's *Catalogue of the Birds* enters by book, volume and plate number (55, 70, 98, 119, 138, 316, 665, 673 and 708).
+  Five of the nine stand there under the card's scientific name.
   The Savanna Hawk's (673), which Temminck's book heads *Falco rutilans*, stands in an account whose list of names has the card's *Buteogallus meridionalis*.
+  The Yellow-Headed Caracara's (708),
+  whose plate in Spix is lettered *Milvago ochrocephalus*,
+  stands in an account whose list of names has the species word of the card's *Daptrius chimachima* under two other genera.
   The Bullfinch's (55) stands under *Pyrrhula europaea*, which is read as the western race of the card's *Pyrrhula pyrrhula*: that tie is a reading, and its line says what it rests on.
   The line of card 316 says that the last step of its tie rests on Wikispecies,
   which volunteers write:
