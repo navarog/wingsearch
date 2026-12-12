@@ -807,11 +807,11 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
 
 // A bird for which no free painted plate was found carries a sign on its silhouette, for a visitor
 // whose display is the historical plates (see art-wanted.spec.ts): a link of its own, laid over the
-// card in a room between the card's name and the card's middle. The beak mark stands under that
-// room, under the eggs or beside their last row. Here on the bird with the most eggs that carries
-// the sign and faces left or right, by the list of those birds and the card data, so that no bird
-// is named: in the list with a beak filter on, on the bird's page in the project's window, and on
-// that page in a window whose card is low.
+// card in a room between the card's name and the card's middle, right of the left column. The beak
+// mark stands in that column, or beside the last row of eggs, which is under the room. Here on the
+// bird with the most eggs that carries the sign and faces left or right, by the list of those
+// birds and the card data, so that no bird is named: in the list with a beak filter on, on the
+// bird's page in the project's window, and on that page in a window whose card is low.
 const ASKED_FOR: number[] = JSON.parse(readFileSync(join(__dirname, '..', 'src', 'app', 'art-wanted', 'art-wanted.json'), 'utf8')).ids
 const WITH_SIGN = BIRDS.filter(card => ASKED_FOR.includes(card.id) && !WITH_PLATE[card.id] && !facesNeither(card))
   .reduce<Card | undefined>((most, card) => !most || card['Egg limit'] > most['Egg limit'] ? card : most, undefined)
@@ -829,7 +829,6 @@ async function clearOfTheSign(card: Locator, sign: Locator, where: string) {
   // With the ring the keyboard draws round the sign: 3px wide, 2px from it.
   const ring = { left: link.x - 5, right: link.x + link.width + 5, top: link.y - 5, bottom: link.y + link.height + 5 }
   expect(touch(mark, ring), `${where}: the sign, with its ring, lies on the beak mark`).toBe(false)
-  expect(mark.top, `${where}: the mark stands under the sign`).toBeGreaterThan(ring.bottom)
   const own = await card.evaluate((root, [x, y]) => root.contains(document.elementFromPoint(x, y)),
     [(mark.left + mark.right) / 2, (mark.top + mark.bottom) / 2])
   expect(own, `${where}: a press at the mark's middle is the card's`).toBe(true)
@@ -864,7 +863,13 @@ test('a card that asks for hand-made art has its sign clear of its beak mark, in
   await expect.poll(async () => (await places(pageCard(page))).card.bottom, 'the height of the page\'s card in the smaller window').toBeLessThanOrEqual(LOW_CARD)
   await passed(page)
   const at = await places(pageCard(page))
-  if (WITH_SIGN['Egg limit'] > 4) expect(around(at.icons).left, 'the mark stands right of the left column on a low card').toBeGreaterThanOrEqual(at.column.right)
+  if (WITH_SIGN['Egg limit'] > 4) {
+    // Beside the last row of eggs, which is where a mark comes nearest to the sign's room: under it.
+    expect(around(at.icons).left, 'the mark stands right of the left column on a low card').toBeGreaterThanOrEqual(at.column.right)
+    const link = await sign.boundingBox()
+    const top = await pageCard(page).locator('.beak img').first().boundingBox()
+    expect(top.y, 'the mark beside the eggs stands under the sign').toBeGreaterThan(link.y + link.height + 5)
+  }
   await clearOfTheSign(pageCard(page), sign, 'on the page, on a low card')
 })
 

@@ -2728,7 +2728,9 @@ For each count of eggs from none to six the mark of a card of the list is measur
 on a bird with a plate for both visitors:
 one mark,
 the last thing of the left column,
-its height the share of the card's height that the page's mark has of the page's card at 1280x800 (2.7%, to half a pixel),
+its height 2.7% of the card's height,
+to half a pixel,
+which is the share the page's mark had of the page's card at 1280x800 when the size was settled,
 under the eggs for up to four eggs (under the points on a bird without an egg) and beside the last row of eggs for five and six,
 clear of the eggs,
 the nest,
@@ -2737,7 +2739,7 @@ the wingspan and the power band,
 and in the same box with a plate and with a silhouette.
 (In a list of one column,
 a window 320 to 329px wide,
-the mark of a bird without an egg and the box of the line its points stand on share 0.2 to 0.6px,
+the mark of a bird without an egg and the box of the line its points stand on share 0.2 to 0.7px,
 where nothing drawn touches:
 the test's two sizes have no such list.)
 On a bird's page the mark must stand where the page's card of a silhouette had it before a card of the list had such a mark,
@@ -2746,10 +2748,15 @@ and be as large:
 at the left column's edge,
 9.6px under the lowest egg at 1280x800 and 8.42px on the tests' phone,
 two icons 36.46px wide.
-Those numbers were measured on the build before, which the test's comment says, and on that build the test fails only at the mark's title, which is checked last and softly for that reason.
-The page's card is 395 to 593px high by the window's width and its mark is 16px on each, so the two sizes of that test say nothing of the cards between them.
+Those numbers were measured on the build before,
+on the page as it is since a card's page is a bar,
+a head and its containers,
+which the test's comment says,
+and on that build the test fails only at the mark's title,
+which is checked last and softly for that reason.
+The page's card is 395 to 624px high by the window's width and its mark is 16px on each, so the two sizes of that test say nothing of the cards between them.
 At eight widths of window,
-a test a width and a visitor (320, 360, 380 and 385px on the phone, 761, 800, 960 and 980px on the desktop),
+a test a width and a visitor (320, 360, 380 and 385px on the phone, 761, 860, 920 and 935px on the desktop),
 five marks are measured on their pages:
 of a bird with five eggs and of one with six,
 each with a plate,
@@ -2763,9 +2770,12 @@ on the line of the last row of eggs:
 its foot 1.6px under the eggs' feet,
 which is how an icon of a text hangs under its line.
 On a higher card, and for a bird with fewer eggs on every card, it must stand in the column's place under the eggs.
-The windows of 380 and 385px, and of 960 and 980px, are on either side of that height, with cards of 478 and 485px and of 474 and 485px, and the test says which windows have a low card.
+The page's card is low in a window up to 381px wide and in one of 860 to 925px, where it stands beside what the card says.
+The windows of 380 and 385px, and of 920 and 935px, are on either side of that height, with cards of 478 and 485px and of 477 and 486px.
+At 761px the card stands alone and is as large as it gets, 624px high, and 860px is the narrowest window in which it stands beside what it says, 441px high.
+The test says which windows have a low card.
 Before a low card had its rule the mark of such a bird ended 4px inside the band at 320px wide,
-and the two icons of a bird that faces both ways stood on two lines in a window under 351px wide or one of 761 to 895px,
+and the two icons of a bird that faces both ways stood on two lines in a window under 351px wide,
 the second of them in the band.
 The page of a bird that faces neither way must draw both icons under a stroke with a plate and with a silhouette,
 a hummingbird's page its mark with either,
@@ -2773,6 +2783,16 @@ and a page's card its mark whatever filter the list behind it has:
 a test for each of the two visitors.
 The card the daily puzzle reveals must draw no mark, after a visit to the list with a beak filter on and on a visit that begins at the puzzle, and the page that card opens must draw one.
 On a first visit, at 1280x800, 1000x800 and 390x844, a press at the middle of a mark must land on its card and open the card's page, and Tab through the list must stop on no mark.
+After a card Tab must come to the next card, or first to the card's own sign that asks for hand-made art, which is a link after the card in its tile.
+A card that carries that sign is tried by itself: the bird with the most eggs of those that carry it and face left or right, by the list of those birds and the card data.
+Its sign,
+with the ring the keyboard draws round it,
+must lie clear of its beak mark,
+and a press at the mark's middle must be the card's:
+in the list with a beak filter on,
+on the bird's page,
+and on that page in a window whose card is low (860x800 on the desktop, 320x568 on the phone),
+where a mark that stands beside the eggs must stand under the sign.
 And with a beak filter on, at 320x568, 390x844 and 1280x800, every card of the list must be the size it is without the filter, every mark whole inside its card, and the page no wider than its window.
 
 [art-wanted.spec.ts](art-wanted.spec.ts) is about the sign that asks for hand-made art (`src/app/art-wanted`):
