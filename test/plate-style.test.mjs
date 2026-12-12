@@ -837,20 +837,21 @@ W, H = 620, 820
 BLOCK = (60, 60, 560, 760)      # the painted scene: a block with straight sides, on the page's paper
 
 
-def draw(folder, lower=BLOCK[3]):
-    """The plate. lower: where the scene's lower side lies. At 820 the scene runs to the scan's own lower side."""
+def draw(folder, lower=BLOCK[3], tilt=0):
+    """The plate. lower: where the scene's lower side lies. At 820 the scene runs to the scan's own lower side.
+    tilt: by how many degrees that side is turned about its middle, as on a page that lay askew on the scanner."""
     folder = Path(folder)
     rng = np.random.default_rng(11)
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
     img = np.ones((H, W, 3), np.float32) * np.array([236, 228, 205], np.float32) + rng.normal(0, 1.5, (H, W, 3))
     x0, y0, x1, y1 = BLOCK[:3] + (int(lower),)
-    block = (xx >= x0) & (xx < x1) & (yy >= y0) & (yy < y1)
+    block = (xx >= x0) & (xx < x1) & (yy >= y0) & (yy < y1 + np.tan(np.radians(float(tilt))) * (xx - (x0 + x1) / 2))
     sky = block & (yy < 470)
     img[sky] = np.array([120, 160, 170]) + rng.normal(0, 4, (int(sky.sum()), 3))
     water = block & (yy >= 470)
     img[water] = np.array([70, 105, 120]) + 12 * np.sin(yy[water] / 5)[:, None] + rng.normal(0, 4, (int(water.sum()), 3))
     # a post in the water, on which the bird stands: it runs down to 3 px above the block's lower side
-    post = (np.abs(xx - 300) < 16) & (yy >= 540) & (yy < y1 - 3)
+    post = (np.abs(xx - 300) < 16) & (yy >= 540) & (yy < y1 - 3) & block
     img[post] = np.array([120, 90, 60]) + rng.normal(0, 8, (int(post.sum()), 3))
     bird = ((xx - 300) / 105) ** 2 + ((yy - 400) / 150) ** 2 < 1
     img[bird] = np.array([70, 50, 40]) + 25 * np.sin(xx[bird] / 9)[:, None] + rng.normal(0, 6, (int(bird.sum()), 3))
@@ -898,13 +899,13 @@ const quiet = { cwd: root, encoding: 'utf8', env: { ...process.env, PYTHONDONTWR
 const tool = (...args) => spawnSync(python, ['-B', `${styleDir}/plate_style.py`, ...args], quiet)
 
 // The limits the oval is held to, as the tool has them and as the rules state them.
-const OVAL_LIMITS = { rim: 3, run: 34, shows: 0.05, step: 3 }
+const OVAL_LIMITS = { rim: 3, run: 34, shows: 0.05, step: 3, tilt: 15 }
 // The scene's block is 60 to 560 by 60 to 760 px of the made-up scan, the bird 195 to 405 by 250 to 550, and
 // the cutter's window 13 to 607 by 16 to 804. This oval lies 10 px inside the block all round.
 const BOX = [70, 70, 550, 750]
 const oval = (box = BOX, more = {}) => ({ op: 'remove-background', keep: ['bird'], ground: { box, kind: 'oval' }, ...more })
 
-/** The made-up plate in a folder of its own. `lower`: where the scene's lower side lies, if not at 760. */
+/** The made-up plate in a folder of its own. `lower`: where the scene's lower side lies, if not at 760, and by how many degrees it is tilted. */
 const madeUpPlate = (...lower) => {
     const folder = mkdtempSync(join(tmpdir(), 'plate-style-oval-'))
     const record = join(folder, 'work', '7.json'), scan = join(folder, 'scan.png')
@@ -938,6 +939,7 @@ test('the oval\'s limits are the tool\'s, and the rules state them', () => {
     assert.match(style, /^OVAL = "oval" /m)
     assert.match(style, new RegExp(`^OVAL_RIM_MAX = ${OVAL_LIMITS.rim} `, 'm'))
     assert.match(style, new RegExp(`^OVAL_SHOWS = ${OVAL_LIMITS.shows} `, 'm'))
+    assert.match(style, new RegExp(`^OVAL_TILT_MAX = ${OVAL_LIMITS.tilt} `, 'm'))
     assert.match(style, new RegExp(`^OVAL_BIRD_STEP = ${OVAL_LIMITS.step} `, 'm'))
     assert.match(style, new RegExp(`^HARD_RUN_MAX = ${OVAL_LIMITS.run} `, 'm'))
     // The limits of a patch are what they were, and so is the limit on what shows beside a bird.
@@ -949,6 +951,7 @@ test('the oval\'s limits are the tool\'s, and the rules state them', () => {
     assert.ok(row, 'RULES.md, the table of checks: the row "ground"')
     assert.match(row[2], /^ 1\.0; 0\.25\. For an oval: 1; inside; 3 levels of 255; 34 card px; 0 $/)
     assert.match(row[1], /where the oval's own opacity is above a twentieth/)
+    assert.match(row[1], /followed along its own line up to a tilt of 15 degrees/)
     assert.match(row[1], /made clearer by more than 3 levels/)
 })
 
@@ -1081,6 +1084,34 @@ test('an oval that a side of the picture cuts is red: the scene\'s lower side, a
     }
 })
 
+test('an oval that a side of the scene cuts is red also where that side is not level: it is followed along its own line', withTheTool, () => {
+    // A page does not have to lie square on the scanner. Here the scene's lower side is turned about its middle,
+    // by 3 degrees and by 10, and the same oval reaches below it. In one row of the picture such a side is a
+    // stair of short runs, each well under the limit (24 card px at 3 degrees, 7 at 10): read that way the oval
+    // was green and ended in a plain slanted line. Along the side's own line it is as long as the level one.
+    for (const tilt of ['3', '10']) {
+        const plate = madeUpPlate('760', tilt)
+        try {
+            const below = plate.measure([oval([70, 200, 550, 800])])
+            assert.deepEqual(below.red, ['ground'], `a lower side tilted by ${tilt} degrees`)
+            assert.ok(below.ground.cut_by_a_side.bottom > 2 * OVAL_LIMITS.run, `tilted by ${tilt} degrees, the run at the bottom reads ${below.ground.cut_by_a_side.bottom}`)
+            assert.deepEqual({ ...below.ground.cut_by_a_side, bottom: 0 }, { bottom: 0, top: 0, right: 0, left: 0 })
+            assert.deepEqual([below.ground.inside_the_window, below.ground.rim, below.ground.birds_lowered], [true, 0, 0])
+            if (tilt !== '3') continue
+            // pin writes no such edit.
+            const refused = plate.pin(plate.apply([oval([70, 200, 550, 800])], 'tilted').picture)
+            assert.notEqual(refused.status, 0)
+            assert.match(refused.stderr, /^7 Made-up Bird: red: ground\nnothing pinned\.$/m)
+            // An oval that ends above the tilted side is green: it is the side under the oval that counts, not the tilt.
+            const above = plate.measure([oval([70, 200, 550, 740])])
+            assert.deepEqual(above.red, [])
+            assert.deepEqual(above.ground.cut_by_a_side, { bottom: 0, top: 0, right: 0, left: 0 })
+        } finally {
+            plate.close()
+        }
+    }
+})
+
 test('an oval that lowers a bird\'s pixels is red, also where the whole-bird check does not see it', withTheTool, () => {
     const plate = madeUpPlate()
     try {
@@ -1123,6 +1154,41 @@ test('a record with two ovals, or with an oval and a patch, is red: what is kept
         assert.deepEqual(patches.ground, { width_to_birds: 0.48, height_to_birds: 0.23, ok: true })
     } finally {
         plate.close()
+    }
+})
+
+test('a ground whose box is written backwards is refused, with the kind and without: it would read as under every limit', withTheTool, () => {
+    const plate = madeUpPlate()
+    try {
+        // The scene's size, as a patch: red by both limits. Written from its far corner to its near one the same
+        // ellipse would be drawn, and its width and height would read as less than nothing.
+        assert.deepEqual(plate.measure([{ op: 'remove-background', keep: ['bird'], ground: { box: BOX } }]).ground,
+            { width_to_birds: 2.3, height_to_birds: 2.27, ok: false })
+        const [x0, y0, x1, y1] = BOX
+        for (const box of [[x1, y1, x0, y0], [x1, y0, x0, y1], [x0, y1, x1, y0], [x0, y0, x0, y1]]) {
+            for (const ground of [{ box }, { box, kind: 'oval' }]) {
+                plate.withOps([{ op: 'remove-background', keep: ['bird'], ground }])
+                for (const command of ['measure', 'apply']) {
+                    const refused = tool(command, '--record', plate.record, '--scan', plate.scan, ...(command === 'apply' ? ['--out', join(plate.folder, 'backwards'), '--write'] : []))
+                    assert.notEqual(refused.status, 0, `${command} took the ground ${JSON.stringify(ground)}`)
+                    assert.equal(refused.stdout, '')
+                    assert.ok(refused.stderr.includes(`[${box.join(', ')}]: a ground's box has a width and a height`), refused.stderr)
+                }
+            }
+        }
+        assert.equal(existsSync(join(plate.folder, 'backwards')), false, 'a picture was made of a ground that was refused')
+    } finally {
+        plate.close()
+    }
+})
+
+// The refusal above moves no plate: no ground of the pack is written that way. (No Python is needed for this one.)
+test('every ground an edited plate of the pack keeps has a box with a width and a height', () => {
+    const grounds = edited.flatMap(key => now.records[key].edit.ops.filter(op => op.ground).map(op => [key, op.ground]))
+    assert.ok(grounds.length > 0, 'no edited plate of the pack keeps a ground')
+    for (const [key, { box }] of grounds) {
+        assert.ok(Array.isArray(box) && box.length === 4 && box.every(Number.isFinite), `plate ${key}: its ground's box is ${JSON.stringify(box)}`)
+        assert.ok(box[0] < box[2] && box[1] < box[3], `plate ${key}: its ground's box ${JSON.stringify(box)} is written backwards`)
     }
 })
 
