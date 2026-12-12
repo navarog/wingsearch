@@ -2817,9 +2817,9 @@ with letters of 11px or more and none of its words cut off.
 **The phone project's 990x800 is a finger in a wide window**,
 as on a tablet:
 the list draws six cards in a row there,
-150px wide,
+151.7px wide,
 and the sign is a finger's 44px tall all the same,
-so that is the size at which a sign comes nearest to its card's middle (2.1px above it on a hummingbird card, measured on 11 Dec 2026).
+so that is the size at which a sign comes nearest to its card's middle (2.6px above it on a hummingbird card, measured on 12 Dec 2026).
 A test of that size says "under a finger" in its title, because the desktop project has a test of the same size.
 The cards are gone through in halves,
 a test a half:

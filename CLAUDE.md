@@ -11991,10 +11991,10 @@ It is shown to a visitor whose display is the historical plates, in the list and
   2px away,
   with white inside it;
   the room's edges keep that ring off the card's marks,
-  by 2.6px on the smallest bird card the list draws (150px wide) and by 0.7px on a hummingbird card of that size.
-  The sign ends 11.3px or more above the middle of a bird card and 2.1px or more above the middle of a hummingbird card.
-  Both numbers are of the smallest cards the list draws, 150px wide, under a finger in a window 990px wide, where the sign is a finger's 44px tall.
-  On a phone 330px wide, where a card is 152px wide, they are 12 and 2.7px, and under a mouse on a card 150px wide, where the sign is 36px tall, 19.2 and 10px.
+  by 3.3px on the smallest bird card the list draws (151.7px wide) and by 1.3px on a hummingbird card of that size.
+  The sign ends 11.9px or more above the middle of a bird card and 2.6px or more above the middle of a hummingbird card.
+  Both numbers are of the smallest cards the list draws, 151.7px wide, under a finger in a window 990px wide, where the sign is a finger's 44px tall.
+  On a phone 330px wide, where a card is 155px wide, they are 13.1 and 3.6px, and under a mouse on a card 151.7px wide, where the sign is 36px tall, 19.8 and 10.5px.
   **A mark that is added to a card,
   or moved,
   and reaches into the room fails `e2e/art-wanted.spec.ts`**,
@@ -12011,13 +12011,22 @@ It is shown to a visitor whose display is the historical plates, in the list and
   So the class `asks-for-art` is on the tile and on the card's place of a card that hand-made art is asked for and on no other, and a card without the sign is laid out and painted as it was.
   The same file's rule for a page that waits (`:host:has(> .arriving)`) tells of a like effect of a positioned box on a phone's browser.
   Measured on 11 Dec 2026 against a build without the sign,
+  on the page and the list as they then were,
   with no threshold:
   the page of a bird that is not on the list,
   with a plate and without,
   at 1280x800 and on a phone 390px wide,
   and the list with the silhouettes and with Robbie's birds chosen,
   differ in no pixel.
-  The page of a bird of the list keeps its positioned box whatever the display: with the silhouettes chosen it has no sign, and 40 pixels of that strip differ at 1280x800, by 2 of 255 at the most.
+  The page of a bird of the list keeps its positioned box whatever the display: with the silhouettes chosen it has no sign, and 40 pixels of that strip differed at 1280x800, by 2 of 255 at the most.
+  On a card's page as it looks since,
+  where the card is 400px wide at 1280x800,
+  the strip was read again on 12 Dec 2026,
+  with the class taken off the card's place by hand:
+  824 pixels differ at 1280x800,
+  by 6 of 255 at the most,
+  and 689 on a phone 390px wide,
+  by 4.
 - **The list follows the list alone; a bird's page follows what the page knows.**
   The list asks for no file to learn whether a player has sent a picture of a bird.
   A bird's page has the players' file (see "The Fan art part of a bird's page"),
@@ -12027,13 +12036,13 @@ It is shown to a visitor whose display is the historical plates, in the list and
 - **The page's "Fan art" part is as it was.**
   It says that there is no fan art of the bird yet, and has the link "Submit your art" to the same address.
   At 1280x800 and at 390x844 the two do not stand in one window:
-  on every page that carried the sign when that was measured (12 Dec 2026),
-  the part's link ends 1053px or more below the sign's top at 390x844,
-  and 1129px or more at 1280x800.
-  At 1920x1080 they stand in one window on none of those pages either.
+  on every page that carried the sign when that was measured (12 Dec 2026, on a card's page with its bar and its two containers),
+  the part's link ends 1261px or more below the sign's top at 390x844,
+  and 1039px or more at 1280x800.
+  At 1920x1080 and at 768x1024 they stand in one window on none of those pages either.
   In a taller window they can.
-  At 2560x1440 the sign and the link are both in sight as the page opens on two of the 42 pages, and a scroll brings both into sight on eight.
-  At 1920x1200 a scroll brings both into sight on two pages, and at 768x1024 on one.
+  At 2560x1440 a scroll brings the sign and the link into sight together, under the page's bar, on six of the 41 pages, and they are both in sight as the page opens on none.
+  At 1920x1200 a scroll brings both into sight on one page.
   Those counts go up as birds of the list get the part "The bird": a page that has the part has no block above its fan art that offers to propose one, and its link is that much nearer to the sign.
 - **Its words are one row of the `Other` sheet**, `Draw this bird for Wingsearch?`, which `scripts/art-wanted/add-strings.py` adds to the template and to every workbook.
   No language has the row translated,
