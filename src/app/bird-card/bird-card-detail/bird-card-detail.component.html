@@ -1,152 +1,173 @@
-<!-- The page of a bird or a hummingbird card. The whole of it scrolls: the bar stays at the top, and around
-     the sheet the site's background shows, where a click leaves the card. -->
+<!-- The page of a bird or a hummingbird card. The whole of it scrolls: the bar stays at the top, and
+     beside the page the ground shows, where a click leaves the card. -->
 @let plate = plate$ | async;
-<!-- `arriving`: what the sheet holds is laid out at once and shown when the card's symbols and the
+<!-- `arriving`: what the page holds is laid out at once and shown when the card's symbols and the
      page's fonts are here, so that the page is seen once, as it will stay (`holdUntilWhole()` in the
-     component). The bar is not held back: its cross is there with it. -->
+     component). The bar is not held back: "Back" is there with it. -->
 <div #content matDialogContent class="detail-container card-page" [class.phone]="phone" [class.with-plate]="!!plate"
   [class.arriving]="arriving()" (mousedown)="onPress($event)" (mouseup)="onRelease($event)" (click)="onClick($event)">
-  <!-- The name is in the bar only while the page's own heading is out of view. -->
+  <!-- The name is in the bar only while the page's own heading is out of view. A bird's page has the
+       pair "Card" and "Bird" in its bar, which lead to its two containers. -->
   <app-card-page-bar class="page-bar" [name]="data.card['Common name']" [named]="nameInBar()"
-    [english]="englishOnly(data.card, 'Common name')" (left)="leave($event)"></app-card-page-bar>
+    [english]="englishOnly(data.card, 'Common name')" [pair]="paired" [at]="at()"
+    (left)="leave($event)" (jump)="jump($event)"></app-card-page-bar>
 
-  <article class="sheet" [class.hummingbird]="hummingbird" [attr.aria-busy]="arriving() ? 'true' : null"
+  <article class="sheet" [class.hummingbird]="hummingbird" [class.paired]="paired" [attr.aria-busy]="arriving() ? 'true' : null"
     [attr.data-names]="names() || null">
-    <!-- The card as the app draws it. What stands under the picture is a line each, inside the card's
-         wrapper: the links to the species, and room for more lines above them. The links' place is
-         held until they are known, and for a card that was drawn before they were. -->
-    <div class="rail" [class.links-pending]="links() === 'pending'" [class.links-late]="links() === 'late'">
-      <mat-card class="card-wrapper">
-        <div class="card-content">
-          @for (card of cards; track card.id) {
-            @if (hummingbird) {
-              <app-hummingbird-card [card]="card" [showBeakDirection]="true"></app-hummingbird-card>
+    <!-- The head: the kind of card and its set, and the name, which is also the dialog's name
+         (DisplayComponent opens it with aria-labelledby on this id). -->
+    <app-card-page-head class="head" [card]="data.card" titleId="bird-dialog-title"></app-card-page-head>
+
+    <!-- The container "Card": the card as the app draws it, and everything the page says of the card. -->
+    <section id="page-card" class="box card-box" tabindex="-1" aria-labelledby="page-card-title">
+      <h2 id="page-card-title" class="box-title" appWords="Card"></h2>
+      <div class="cols">
+        <!-- What stands under the picture is a line each, inside the card's wrapper: the links to the
+             species, and room for more lines above them. The links' place is held until they are
+             known, and for a card that was drawn before they were. -->
+        <div class="rail" [class.links-pending]="links() === 'pending'" [class.links-late]="links() === 'late'">
+          <mat-card class="card-wrapper">
+            <div class="card-content" [class.asks-for-art]="asksForArt(data.card)">
+              @for (card of cards; track card.id) {
+                @if (hummingbird) {
+                  <app-hummingbird-card [card]="card" [showBeakDirection]="true"></app-hummingbird-card>
+                } @else {
+                  <app-bird-card [card]="card" [showBeakDirection]="true"></app-bird-card>
+                }
+                <!-- A bird for which no free painted plate was found: the sign that asks for a hand-made
+                     picture of it, over the silhouette as in the list. After the card: the card stays
+                     the first thing in its place. Not while the page knows of a picture a player sent. -->
+                @if (asksForArt(card)) {
+                  <app-art-wanted [card]="card" [sent]="sentByPlayer(card)"></app-art-wanted>
+                }
+              }
+            </div>
+            <app-species-links [scientificName]="data.card['Scientific name']"></app-species-links>
+          </mat-card>
+        </div>
+
+        <!-- Beside the card, and under it in a narrow window: what the card says in words, open, a
+             label over every value; the one thing the drawn card does not show, the beak of the
+             bird's Fan Art Pack card where it faces another way; and the appendix entry. -->
+        <div class="rest">
+          @if (!hummingbird) {
+            <div class="in-words">
+              <h3 appWords="The card in words"></h3>
+              <app-card-tiles [card]="data.card"></app-card-tiles>
+              <app-pack-beak [card]="data.card"></app-pack-beak>
+            </div>
+          }
+          @if (data.card.Note || hasNote) {
+            <div class="how">
+              @if (data.card.Note) {
+                <div class="note">
+                  <h3 appWords="Appendix entry"></h3>
+                  <div [innerHTML]="data.card.Note | iconize | safe" appLinkWatcher [appEnglish]="englishOnly(data.card, 'Note')"></div>
+                </div>
+              }
+              <!-- The last line of what the card says: the note on the texts that are not a printed
+                   edition's. Its box opens downward from here, over what follows the card's texts and
+                   over none of them. A card that is printed throughout has no such line. -->
+              @if (hasNote) {
+                <app-translation-note [card]="noted" [english]="showsEnglish" (englishChange)="showEnglish($event)"
+                  (names)="names.set($event)"></app-translation-note>
+              }
+            </div>
+          }
+          <!-- A hummingbird card has no numbers, no power and no appendix entry: its bonus cards stand
+               beside the card. -->
+          @if (hummingbird) {
+            <ng-container [ngTemplateOutlet]="bonuses"></ng-container>
+          }
+        </div>
+      </div>
+
+      @if (!hummingbird) {
+        <ng-container [ngTemplateOutlet]="bonuses"></ng-container>
+      }
+
+      @if (data.card.rulings?.length || data.card.additionalRulings?.length) {
+        <div class="rulings">
+          @if (data.card.rulings?.length) {
+            <h3 appWords="Official rulings"></h3>
+            <div class="rules" [class.alone]="data.card.rulings.length === 1"
+              [style.column-count]="columns(data.card.rulings.length)">
+              @for (ruling of data.card.rulings; track $index) {
+                <ng-container [ngTemplateOutlet]="rule" [ngTemplateOutletContext]="{ $implicit: ruling }"></ng-container>
+              }
+            </div>
+          }
+          @if (data.card.additionalRulings?.length) {
+            <!-- The rulings a card shares with others. On a phone they are folded under their own
+                 heading and their number, so that what is about this card alone comes first. -->
+            @if (phone) {
+              <details class="related">
+                <summary appCount="related-rulings-fold"><h3 [appWords]="relatedHeading"></h3> ({{data.card.additionalRulings.length}})</summary>
+                <ng-container [ngTemplateOutlet]="related"></ng-container>
+              </details>
             } @else {
-              <app-bird-card [card]="card" [showBeakDirection]="true"></app-bird-card>
+              <h3 [appWords]="relatedHeading"></h3>
+              <ng-container [ngTemplateOutlet]="related"></ng-container>
             }
           }
         </div>
-        <app-species-links [scientificName]="data.card['Scientific name']"></app-species-links>
-      </mat-card>
-    </div>
-
-    <!-- The name, which is also the dialog's name (DisplayComponent opens it with aria-labelledby on
-         this id). On a phone the card above carries the name, so the heading is for screen readers
-         only there. Under it, what the card says: its numbers and, last, its power in words. The
-         card itself shows all of that, so it is under one line, closed when the page opens, at
-         every width, and the page says nothing of the card twice. Under that line, in sight, the
-         one thing the drawn card does not show: the beak of the bird's Fan Art Pack card, where it
-         faces another way. -->
-    <div class="head">
-      <h1 id="bird-dialog-title" class="name" [class.visually-hidden]="phone"
-        [appEnglish]="englishOnly(data.card, 'Common name')">{{data.card['Common name']}}</h1>
-      @if (data.card['Native name']) {
-        <div class="native">{{data.card['Native name']}}</div>
       }
-      <div class="scientific">{{data.card['Scientific name']}}</div>
-      @if (!hummingbird) {
-        <details class="fold">
-          <summary appWords="The card in words" appCount="card-words-fold"></summary>
-          <app-card-tiles [card]="data.card"></app-card-tiles>
-        </details>
-        <app-pack-beak [card]="data.card"></app-pack-beak>
+    </section>
+
+    <!-- The container "Bird": everything the page has of the bird itself. -->
+    <section id="page-bird" class="box bird-box" tabindex="-1" aria-labelledby="page-bird-title">
+      <h2 id="page-bird-title" class="box-title" appWords="Bird"></h2>
+
+      <!-- A bird the site has no part "The bird" for: that part's heading, the sentence that there is
+           no page about the bird yet, and the way to propose one. Before the fan art: everything from
+           the fan art on can move under a reader (the fan art when the players' file comes late with
+           a picture of the bird, the plate's credit when it arrives). -->
+      @if (proposable) {
+        <app-propose-page class="propose-part" [card]="data.card"></app-propose-page>
       }
-      <!-- A hummingbird's page has no texts beside its card but these, and the note on them ends them. -->
-      @if (hummingbird && hasNote) {
-        <ng-container [ngTemplateOutlet]="about"></ng-container>
+
+      <!-- Fan art: on every card's page, and the same whatever "Bird display" is set to. It holds the
+           pictures the site has of the bird, or the sentence that it has none, and the way to send a
+           picture. -->
+      <app-fan-art class="fan-art-part" [card]="data.card"></app-fan-art>
+
+      <!-- The plate, where the site has one for this card: beside the fan art in a wide window, after
+           it in a narrower one. Without one the part is left out. -->
+      @if (plate) {
+        <app-page-plate class="hero" [plate]="plate" [name]="data.card['Common name']" [beakNote]="!hummingbird"></app-page-plate>
       }
-    </div>
 
-    @if (data.card.Note || (hasNote && !hummingbird)) {
-      <div class="how">
-        @if (data.card.Note) {
-          <div class="note">
-            <h2 appWords="Appendix entry"></h2>
-            <div [innerHTML]="data.card.Note | iconize | safe" appLinkWatcher [appEnglish]="englishOnly(data.card, 'Note')"></div>
-          </div>
-        }
-        <!-- The last line of what the card says: the note on the texts that are not a printed
-             edition's. Its box opens downward from here, over what follows the card's texts and
-             over none of them. A card that is printed throughout has no such line. -->
-        @if (hasNote) {
-          <ng-container [ngTemplateOutlet]="about"></ng-container>
-        }
-      </div>
-    }
-
-    @if (bonusCards$ | async; as bonusCards) {
-      @if (bonusCards.length) {
-        <app-bonus-strip class="bonus" [cards]="bonusCards" [scrolls]="phone"></app-bonus-strip>
+      <!-- The bird side: the bird itself, in sections, after everything else: what Wikipedia,
+           Wikidata and old books say of it, each statement with its source, and the bird's map of
+           recorded sightings, in a frame with the part's own map or, for a bird without the part, alone.
+           Only the birds the site has one of the two for have this part; for every other the page ends
+           above. -->
+      @if (side$ | async; as bird) {
+        <app-bird-side class="bird-side" [side]="bird.side" [seen]="bird.seen" [card]="data.card.id" [after]="correct"></app-bird-side>
       }
-    }
-
-    @if (data.card.rulings?.length || data.card.additionalRulings?.length) {
-      <div class="rulings">
-        @if (data.card.rulings?.length) {
-          <h2 appWords="Official rulings"></h2>
-          <div class="rules" [class.alone]="data.card.rulings.length === 1"
-            [style.column-count]="columns(data.card.rulings.length)">
-            @for (ruling of data.card.rulings; track $index) {
-              <ng-container [ngTemplateOutlet]="rule" [ngTemplateOutletContext]="{ $implicit: ruling }"></ng-container>
-            }
-          </div>
-        }
-        @if (data.card.additionalRulings?.length) {
-          <!-- The rulings a card shares with others. On a phone they are folded under their own
-               heading and their number, so that what is about this card alone comes first. -->
-          @if (phone) {
-            <details class="related">
-              <summary appCount="related-rulings-fold"><h2 [appWords]="relatedHeading"></h2> ({{data.card.additionalRulings.length}})</summary>
-              <ng-container [ngTemplateOutlet]="related"></ng-container>
-            </details>
-          } @else {
-            <h2 [appWords]="relatedHeading"></h2>
-            <ng-container [ngTemplateOutlet]="related"></ng-container>
-          }
-        }
-      </div>
-    }
-
-    <!-- A bird the site has no part "The bird" for: that part's heading, the sentence that there is
-         no page about the bird yet, and the way to propose one. After what the card says and before
-         the fan art: everything from the fan art on can move under a reader (the fan art when the
-         players' file comes late with a picture of the bird, the plate's credit when it arrives). -->
-    @if (proposable) {
-      <app-propose-page class="propose-part" [card]="data.card"></app-propose-page>
-    }
-
-    <!-- Fan art: on every card's page, and the same whatever "Bird display" is set to. It holds the
-         pictures the site has of the bird, or the sentence that it has none, and the way to send a
-         picture. -->
-    <app-fan-art class="fan-art-part" [card]="data.card"></app-fan-art>
-
-    <!-- The plate, where the site has one for this card: beside the name on a wide screen, after
-         everything the card says on a narrower one. Without one the part is left out and the sheet
-         is narrower. -->
-    @if (plate) {
-      <app-page-plate class="hero" [plate]="plate" [name]="data.card['Common name']" [beakNote]="!hummingbird"></app-page-plate>
-    }
-
-    <!-- The bird side: the bird itself, in sections, after everything the card says: what Wikipedia,
-         Wikidata and old books say of it, each statement with its source, and the bird's map of
-         recorded sightings, in a frame with the part's own map or, for a bird without the part, alone.
-         Only the birds the site has one of the two for have this part; for every other the page ends
-         above. -->
-    @if (side$ | async; as bird) {
-      <app-bird-side class="bird-side" [side]="bird.side" [seen]="bird.seen" [card]="data.card.id" [after]="correct"></app-bird-side>
-    }
-    <!-- What the frame of the part puts after the part: the way to correct or add to it. -->
-    <ng-template #correct>
-      <app-correct-page [card]="data.card"></app-correct-page>
-    </ng-template>
+      <!-- What the frame of the part puts after the part: the way to correct or add to it. -->
+      <ng-template #correct>
+        <app-correct-page [card]="data.card"></app-correct-page>
+      </ng-template>
+    </section>
   </article>
 </div>
 
-<!-- While the sheet is held back: what it says once it has been empty for half a second. It lies over
+<!-- While the page is held back: what it says once it has been empty for half a second. It lies over
      the page and takes no room, and goes when the page is shown. -->
 @if (arriving()) {
   <app-card-page-sign [name]="data.card['Common name']" [english]="englishOnly(data.card, 'Common name')"></app-card-page-sign>
 }
+
+<!-- The bonus cards the bird fits: under the card and what it says, as wide as the container; beside
+     the card on a hummingbird's page. -->
+<ng-template #bonuses>
+  @if (bonusCards$ | async; as bonusCards) {
+    @if (bonusCards.length) {
+      <app-bonus-strip class="bonus" [cards]="bonusCards" [scrolls]="phone"></app-bonus-strip>
+    }
+  }
+</ng-template>
 
 <ng-template #related>
   <div class="rules" [class.alone]="data.card.additionalRulings.length === 1"
@@ -162,7 +183,7 @@
 <ng-template #rule let-ruling>
   <div class="ruling">
     @if (ruling.name) {
-      <h3 [appEnglish]="rulingTexts.headingInEnglish(ruling.name)" [innerHTML]="rulingTexts.heading(ruling.name) | iconize"></h3>
+      <h4 [appEnglish]="rulingTexts.headingInEnglish(ruling.name)" [innerHTML]="rulingTexts.heading(ruling.name) | iconize"></h4>
     }
     <span [appEnglish]="rulingTexts.inEnglish(ruling.text)" [innerHTML]="rulingTexts.text(ruling.text) | iconize | safe" appLinkWatcher></span>
     <!-- The source's icon and the mark of the note keep to one line: the mark is what the text is,
@@ -186,11 +207,4 @@
       <app-ruling-original [text]="ruling.text"></app-ruling-original>
     }
   </div>
-</ng-template>
-
-<!-- The note on the card's texts that are not a printed edition's. It is handed the card as the
-     language has it, also while the page shows those texts in English. -->
-<ng-template #about>
-  <app-translation-note [card]="noted" [english]="showsEnglish" (englishChange)="showEnglish($event)"
-    (names)="names.set($event)"></app-translation-note>
 </ng-template>

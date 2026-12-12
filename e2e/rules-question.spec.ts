@@ -1,6 +1,6 @@
 import { Locator, Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
-import { test, expect, searchBox, tiles, birdTile } from './fixtures'
+import { test, expect, searchBox, tiles, birdTile, firstPage } from './fixtures'
 
 // The rules question page: a question in plain words, and the closest rulings the site holds, each
 // with its cards and its source. It is a dialog over the list at /rulings, with the question in the
@@ -65,7 +65,7 @@ test('the list links to the rules question page, which opens over it', async ({ 
 // into the room the panel keeps free.
 async function expectLinkBetweenPanelAndCards(page: Page) {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(entry(page)).toBeInViewport({ ratio: 1 })
   const panel = await page.locator('mat-expansion-panel').boundingBox()
   const link = await entry(page).boundingBox()
@@ -115,7 +115,7 @@ const PAGE_CONTROLS = ['mat-form-field', 'button', 'a'].map(s => `app-ruling-fin
 // of the page the link opens, empty and with a question's rulings.
 async function expectEveryControlTakesItsPress(page: Page) {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await page.evaluate(() => document.fonts.ready)
 
   const onTheList = await misses(page, 'app-ruling-finder-link a')

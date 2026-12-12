@@ -4,7 +4,7 @@ What the plates of old bird books on Wingsearch are, where they come from and wh
 
 ## What a visitor sees
 
-A bird's page shows a plate from an old bird book where the site has one for the bird: the plate whole, with its credit under it, beside the card on a wide screen and after everything the card says on a narrower one.
+A bird's page shows a plate from an old bird book where the site has one for the bird: the plate whole, with its credit under it, after everything the card says, in the part of the page that is about the bird.
 The cards themselves are painted with the plates as well: a card whose bird has a plate shows it, cut to the card, and every other card keeps its silhouette.
 That is the display "Historical plates", which a visitor has until they choose another in the "Bird display" list at the foot of the filter panel.
 

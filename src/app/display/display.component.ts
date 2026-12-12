@@ -1,12 +1,13 @@
-import { Component, DestroyRef, OnInit, inject } from '@angular/core'
+import { AfterViewInit, Component, DestroyRef, ElementRef, OnInit, ViewChild, inject } from '@angular/core'
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { Store } from '@ngrx/store'
 import {
-  BirdCard, BonusCard, RulingCard, beakFilterOn, isBirdCard, isHummingbirdCard, isBonusCard, isRulingCard
+  BirdCard, BonusCard, RulingCard, beakFilterOn, englishOnly, isBirdCard, isHummingbirdCard, isBonusCard, isRulingCard
 } from '../store/app.interfaces'
 import { isRulingsUrl, selectCard, State } from '../store/router'
+import { artWanted } from '../art-wanted/art-wanted'
 import { Observable } from 'rxjs'
-import { filter } from 'rxjs/operators'
+import { distinctUntilChanged, filter, map } from 'rxjs/operators'
 import { MatDialog, MatDialogRef } from '@angular/material/dialog'
 import { scroll } from '../store/app.actions'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
@@ -21,13 +22,18 @@ import { TranslatePipe } from '../translate.pipe'
 // title instead; once the person moves off the card they landed on, the tab goes back to this.
 export const HOME_TITLE = 'Wingsearch - Wingspan cards search'
 
+/** The mark a bonus card of the Automa's own carries before its name. */
+const AUTOMA = /^\[automa\]\s*(.*)$/
+
+interface ListCount { shown: number, found: number }
+
 @Component({
   standalone: false,
   selector: 'app-display',
   templateUrl: './display.component.html',
   styleUrls: ['./display.component.scss']
 })
-export class DisplayComponent implements OnInit {
+export class DisplayComponent implements OnInit, AfterViewInit {
   private store = inject<Store<State>>(Store)
   dialog = inject(MatDialog)
   private router = inject(Router)
@@ -43,6 +49,32 @@ export class DisplayComponent implements OnInit {
   suggestionsFor$: Observable<string | null>
   /** Whether a beak filter is on, which is when the list's bird and hummingbird cards draw their beak mark. */
   beakFilterOn$: Observable<boolean>
+  /**
+   * How many cards the list shows and how many were found: cards, not rulings, which span the list
+   * and stand before the cards. Null where no card was found.
+   */
+  count$: Observable<ListCount | null>
+
+  @ViewChild('grid', { static: true })
+  private grid?: ElementRef<HTMLElement>
+  private count: ListCount | null = null
+
+  /**
+   * A card's name as its tile says it: to a screen reader, and under the card on a narrow screen.
+   * A bonus card of the Automa's own carries a mark in its name (`[automa]`), which the card draws
+   * as a picture: here it is a word.
+   */
+  name(card: BirdCard | BonusCard): string {
+    const name = isBonusCard(card) ? card['Bonus card'] : card['Common name']
+    const own = AUTOMA.exec(name)
+    return own ? this.translate.transform('Automa: {name}', { name: own[1] }) : name
+  }
+
+  /** Whether that name is English shown in another language: every part of it is. */
+  nameInEnglish(card: BirdCard | BonusCard): boolean {
+    const field = isBonusCard(card) ? 'Bonus card' : 'Common name'
+    return englishOnly(card, field) && (!AUTOMA.test(card[field]) || this.translate.inEnglish('Automa: {name}'))
+  }
 
   /**
    * The note above cards that are a guess at what was typed: two texts of the translators' sheet
@@ -54,6 +86,15 @@ export class DisplayComponent implements OnInit {
 
   get noteInEnglish(): boolean {
     return this.translate.inEnglish('No card matches') && this.translate.inEnglish('Showing the closest names instead.')
+  }
+
+  /**
+   * Whether a card of the list is one that hand-made art is asked for: a bird or a hummingbird for
+   * which no free painted plate was found and that has no plate. Such a card's tile holds the sign
+   * (`app-art-wanted`), which shows itself while the cards are painted with the plates.
+   */
+  asksForArt(card: BirdCard | BonusCard | RulingCard): boolean {
+    return (isBirdCard(card) || isHummingbirdCard(card)) && artWanted(card.id)
   }
 
   private readonly BIRD_DIALOG_ID = '0'
@@ -70,6 +111,14 @@ export class DisplayComponent implements OnInit {
     this.scrollDisabled$ = this.store.select(({ app }) => app.scrollDisabled)
     this.suggestionsFor$ = this.store.select(({ app }) => app.suggestionsFor)
     this.beakFilterOn$ = this.store.select(({ app }) => beakFilterOn(app))
+    this.count$ = this.store.select(({ app }) => app).pipe(
+      map(({ displayedCards, displayedCardsHidden }) => {
+        const shown = displayedCards.filter(card => !isRulingCard(card)).length
+        const found = shown + displayedCardsHidden.filter(card => !isRulingCard(card)).length
+        return found ? { shown, found } : null
+      }),
+      distinctUntilChanged((before, now) => before?.shown === now?.shown && before?.found === now?.found),
+    )
     this.selectedCard$ = this.store.select(selectCard)
     // While a dialog is open the page is pinned (MatDialog's block scroll strategy) and reads as
     // scrolled to the top, so the browser saves 0 for every card entry in the history. Left to
@@ -177,14 +226,14 @@ export class DisplayComponent implements OnInit {
     this.openPage(card, this.HUMMINGBIRD_DIALOG_ID)
   }
 
-  // A bird's or a hummingbird's page: the dialog, the size of the window, with the site's background
-  // behind it in place of the dimmed list (`cardPageDialog`, which the daily puzzle opens a card with
-  // as well).
-  private openPage(card: BirdCard, id: string) {
-    const pages = [this.BIRD_DIALOG_ID, this.HUMMINGBIRD_DIALOG_ID]
+  // A card's page: the dialog, the size of the window, with the page's ground behind it in place of
+  // the dimmed list (`cardPageDialog`, which the daily puzzle opens a card with as well).
+  private openPage(card: BirdCard | BonusCard, id: string, title?: string) {
+    const pages = [this.BIRD_DIALOG_ID, this.HUMMINGBIRD_DIALOG_ID, this.BONUS_DIALOG_ID]
     this.holdListWidth()
     // The list's page does not close itself (`leftByTheVisitor`): the address closes it.
-    const page = this.dialog.open(BirdCardDetailComponent, { ...cardPageDialog(id, { card }), disableClose: true })
+    const page = this.dialog.open<unknown>(id === this.BONUS_DIALOG_ID ? BonusCardDetailComponent : BirdCardDetailComponent,
+      { ...cardPageDialog(id, { card }, title), disableClose: true })
     this.leftByTheVisitor(page)
     page.afterClosed().subscribe(() => {
       if (pages.every(other => other === id || !this.dialog.getDialogById(other)))
@@ -209,22 +258,43 @@ export class DisplayComponent implements OnInit {
     releaseWidthBehind(document)
   }
 
+  // A bonus card's page: the same dialog, named by its own heading.
   openBonusDialog(card: BonusCard) {
-    this.leftByTheVisitor(this.dialog.open(BonusCardDetailComponent, {
-      data: { card },
-      panelClass: 'card-detail-panel',
-      closeOnNavigation: false,
-      disableClose: true,
-      height: '100vh',
-      width: '80vw',
-      maxWidth: '80vw',
-      id: this.BONUS_DIALOG_ID,
-      autoFocus: 'dialog',
-      ariaLabelledBy: 'bonus-dialog-title',
-    }))
+    this.openPage(card, this.BONUS_DIALOG_ID, 'bonus-dialog-title')
+  }
+
+  // While cards are still to come, the list's last row is whole: a short row would read as the
+  // list's end. The store shows a page of cards without knowing how many stand in a row, so the
+  // list looks whenever its cards or its columns change, and asks for what the last row lacks.
+  // The columns change with the window's width and with the filters beside the list, each of
+  // which changes the grid's box.
+  ngAfterViewInit(): void {
+    // Not while the view is first drawn, when the store answers at once: the watcher looks then.
+    let drawn = false
+    this.count$.pipe(takeUntilDestroyed(this.destroyRef)).subscribe(count => {
+      this.count = count
+      if (drawn) this.wholeRow()
+    })
+    drawn = true
+    if (typeof ResizeObserver === 'undefined') return
+    const rows = new ResizeObserver(() => this.wholeRow())
+    rows.observe(this.grid.nativeElement)
+    this.destroyRef.onDestroy(() => rows.disconnect())
+  }
+
+  /** How many cards stand in a row of the list: the columns its stylesheet gives it now (0 while it is not laid out). */
+  private across(): number {
+    const columns = getComputedStyle(this.grid.nativeElement).gridTemplateColumns.split(' ')
+    return columns.every(column => column.endsWith('px')) ? columns.length : 0
+  }
+
+  private wholeRow() {
+    const across = this.across()
+    if (this.count && across && this.count.shown < this.count.found && this.count.shown % across)
+      this.store.dispatch(scroll({ across, rowOnly: true }))
   }
 
   onScroll() {
-    this.store.dispatch(scroll())
+    this.store.dispatch(scroll({ across: this.across() || 1 }))
   }
 }
