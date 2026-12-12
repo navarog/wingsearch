@@ -20,7 +20,7 @@ and `npm run test:data` holds the pack to that where the scans are at hand (`PLA
 | `plate_view.py` | the pictures a person or an agent looks at: the scan with a grid, the plate as the site draws it, before and after, the closer look, the larger picture as a phone draws it. Changes nothing. |
 | `make_masks.py` | the one step that runs a model: boxes and points in, 1-bit masks out, saved with their SHA-256. Run by hand, on a machine that has the weights; nothing else needs it. |
 | `masks/` | the masks of the pack's edited plates, `<card id>.<name>.png`: 1-bit PNGs the size of the scan after its quarter turn. The pack's record pins each by SHA-256. |
-| `test_plate_style.py` | tests on plates the test draws itself; each check has a planted fault that must turn it red. |
+| `test_plate_style.py` | tests on plates the test draws itself; each check has a planted fault that must turn it red. The five ways an oval is held are tried in `test/plate-style.test.mjs`, at the repository's root, on a plate that test draws itself, through this tool's own commands. |
 | `requirements-mask.txt` | what `make_masks.py` needs on top of `../requirements.txt`. |
 | `RULES.md` | the rules, the outcomes, the checks with their limits, and where each number comes from. |
 
@@ -240,6 +240,21 @@ No mask, operation or prompt is changed for a larger picture.
 The operations and their numbers are listed at the top of `plate_style.py`: `recut`, `remove-frame`,
 `remove-background` (`keep`, `region`, `choke`, `feather`, `seam`, `reach`, `soft`, `ground`, `take`), `fade` (`edge`,
 `width`, `span`), `levels` (`white`).
+A `ground` is an ellipse inside its `box`, solid in its middle and faded to nothing at its rim.
+Without a kind it is a patch of ground under the feet.
+With `"kind": "oval"` it is the same ellipse, drawn the same way, for a painted scene that has to
+stay behind the bird or for the water a swimming bird sits on (answered on 12 December 2026;
+rules 3 and 7 of [RULES.md](RULES.md)):
+
+```json
+{"op": "remove-background", "keep": ["bird"], "ground": {"box": [x0, y0, x1, y1], "kind": "oval"}}
+```
+
+Keep the oval's box inside the scene and inside the cutter's window (`measure` prints the window
+beside the box), and keep the bird's mask in the operation's `keep`: a bird may reach out of the
+oval, kept by its mask.
+A perch does not cross the oval's rim: it ends inside the oval, or it is left out of `keep` and
+fades with the scene.
 No operation paints: each changes opacity, or is the one `levels` factor (one number for all
 pixels and all three channels), which the pack does not take.
 An unknown operation is refused.
@@ -252,7 +267,7 @@ An unknown operation is refused.
 |---|---|
 | `whole_bird` | no mask pixel at the scan's edge; the edit took nothing of the bird; the picture shows the bird its mask outlines; nothing shows outside the card's picture box; the bird's mask was not cut at its prompt box |
 | `size` | the bird's longer side in its range; not too much beside the bird |
-| `ground` | a ground patch no wider than the birds together and no taller than a quarter of their height (only when the record has one) |
+| `ground` | a ground patch no wider than the birds together and no taller than a quarter of their height (only when the record has one). An oval (`"kind": "oval"`) is held in another way, in their place: it is the record's one ground; its box lies inside the cutter's window; the picture is clear on its rim and just outside it, away from the bird's mask; no straight side of what the cut shows crosses it where it still shows; it lowers no pixel of the bird. A ground of any other kind is refused. |
 | `colours` | inside the bird's opaque core: the picture's colours are the scan file's own pixels (times the `levels` factor the record states, if any), scaled the picture's own way under the record's opacity |
 | `paint` | every pixel that shows at all, half-clear ones too: its opacity is the one the record's operations give, and its colour times its opacity is the scan file's own under that opacity. A paper tone mixed into a fade turns it red, whether the fault sits in the scaling or inside the operation (a test plants each). |
 | `halo` | no rim of removed paint |
@@ -384,4 +399,9 @@ torch brings its own dependencies (among them CUDA libraries that are not used h
   what the bird is. That is for the verifier's eye.
 - The ground check measures the patch's box against the birds' box. Whether the patch lies under
   the feet is for the eye.
-- It does not take a swimming bird out of its water: such a plate is held (rule 7 of the rules).
+- The ground check holds an oval's rim, its box and what shows under it. Whether the scene that an
+  oval keeps could have come away, and whether the bird sits well in the oval's middle, is for the
+  eye; so is a straight line that the scene itself draws inside the oval (a horizon, a frame line
+  of the print), which is colour and not a cut.
+- It does not take a swimming bird out of its water: the bird keeps the water it sits on, inside
+  an oval (rule 7 of the rules). Until 12 December 2026 such a plate was held.
