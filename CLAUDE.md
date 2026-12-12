@@ -10543,9 +10543,8 @@ So:
   and it is there to be noticed:
   the list was 768,777 bytes when it was written,
   which left room for one more expansion's two symbols at the Americas' sizes (28 kB) and not for two,
-  and it is 789,895 bytes since the cards' symbols are drawn exactly,
-  all but the five nests,
-  which leaves 10,105 bytes:
+  and it is 790,473 bytes since the cards' symbols are drawn exactly,
+  which leaves 9,527 bytes:
   less than one more expansion's two symbols need at those sizes,
   and room for the smaller of the two (6 kB) alone.
   A symbol that is drawn cannot be left out of the list, so past the cap either raise it on purpose or move a large picture that is not a symbol (the footer's) to `LEFT_TO_THE_VISIT`.
