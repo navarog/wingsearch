@@ -11184,8 +11184,9 @@ They are the colours of the band, of the page and of the cards' print, two lists
 The build also writes the list's rule into the styles it puts into each page's own file.
 With the 54 tokens the list began with, the stylesheet was 1,320 bytes larger for it and every page of the build 1,266 bytes (about 0.5 kB gzipped).
 A token that is added is paid for once in each page.
-**No rule of the site uses a token yet, and no page looks different for the list.**
-It is there first, so that each change that draws a part of the new look brings rules and none brings a list of its own.
+**The list by itself changes no look: a part looks new once its rules take from it.**
+The list of cards and a card's page do (see "The list on the page's ground" and "The look of a card's page"), and a part that is not drawn anew looks as it did.
+It is one list, so that each change that draws a part of the new look brings rules and none brings a list of its own.
 
 - **Every name begins with `--ws-`**, so that it meets no custom property a part of the site has already.
   `--ink`, `--line`, `--text` and `--soft` are the part about the bird's own, and Material's begin with `--mat-`.
@@ -11218,8 +11219,8 @@ It is there first, so that each change that draws a part of the new look brings 
 `scripts/look/add-strings.py` adds the ones a workbook lacks to the `Other` sheet of the template and of every language's workbook and makes the language files again.
 It is the plates' script with the strings of its own folder, as the count's is, and can be run again.
 On a newer `master`, take the workbooks, the memories and the language files as `master` has them and run it once more.
-No page shows any of these texts yet and none is translated.
-So each note begins by saying that no page shows its text at present, and the change that first shows a text takes that sentence off its note.
+The list of cards and a card's page show the texts they say, no page shows the others yet, and none is translated.
+So the note of a text that no page shows begins by saying so, and the change that first shows a text takes that sentence off its note.
 
 - **A part of the new look says its texts by these keys, letter for letter, and adds no row where the list has one.**
   A workbook cannot be merged, so two changes that each add rows collide; with the rows there first, a part's change touches no workbook.
@@ -11244,7 +11245,7 @@ That was in the list and on a card's page, at 1280×800, 390×844, 360×640, 844
 `e2e/egg-rows.spec.ts` holds the card to it where a browser draws it (see "Tests"), and a rule that gives an egg a smaller share turns it red.
 **No other place lays eggs side by side.**
 Birdle's tile shows one egg over the number (`.eggs .icons img` in `daily-tile.component.scss`).
-The tile of the egg limit under the fold of a card's page shows the number and one egg, and the filter panel one egg beside the eggs slider.
+The tile of the egg limit in the card in words of a card's page shows the number and one egg, and the filter panel one egg beside the eggs slider.
 Birdle's reveal and a link's preview picture draw the card itself, and so its eggs by the card's rule.
 
 ### A script that the text families do not hold has a font of its own
