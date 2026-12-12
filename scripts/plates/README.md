@@ -113,7 +113,8 @@ One entry per plate, by card id:
 | `also` | other species plainly visible on the plate, by scientific name |
 | `cut` | the settings the picture was cut with, where it was not cut with none ("The cut" and "Painted scenes", below) |
 | `scene` | `"removed"` where the plate's painted scene was left out of the cut, and only there. The credit then says "Edited for Wingsearch: painted scene removed." ("Painted scenes", below) |
-| `shows` | `"female"` where the plate shows the female alone and its sheet has no other figure of the bird, with the words that rests on under `read.shows`. The credit then says so: in the sentence about the name the plate prints where the sheet letters a word for the female, and in a sentence of its own where it letters none ("Four answers of 11 December 2026", below) |
+| `shows` | `"female"` where the plate shows the female alone and its sheet has no other figure of the bird, with the words that rests on under `read.shows` or, where nothing says it, the note `sex-from-plumage` in their place. The credit then says so: in the sentence about the name the plate prints where the sheet letters a word for the female, and in a sentence of its own where it letters none ("Four answers of 11 December 2026", below) |
+| `notes` | only where something is not known of the plate, or is so of it and has to be said: a list of notes, each with its `kind` and what the kind rests on. The credit says each in a sentence of its own ("A credit says what is not known", below) |
 | `picture` | size and SHA-256 of the picture the cutter makes from the scan. Where the plate has no `edit`, that is `src/assets/cards/birds-plates/<id>.webp` |
 | `edit` | only where the plate was edited after the cut ("The edit", below): the outcome, one sentence on why, the operations, the masks with their hashes, the model the masks were made with and its prompts, the words the credit adds, and under `edit.picture` the size and SHA-256 of the edited picture, which is then the pack's file |
 | `large` | where the plate has a larger picture for a card's page: the size, the bytes and the SHA-256 of `src/assets/cards/birds-plates/large/<id>.webp`, the size of the bird in the scan (`scan`) and, where an upscaler enlarged it, the upscaler under `upscaled` ("The larger picture on a card's page", below). Of a plate with an `edit` it is the larger picture of the edit, which `style/plate_style.py large` writes and pins, and never an upscaler's |
@@ -2384,6 +2385,143 @@ The plate went through the three steps of "The edit" (above) before it came in. 
 - the Peregrine Falcon (card 186), [the plate](https://commons.wikimedia.org/wiki/File:BirdsAsiaJohnGoIGoul_0036.jpg): the print (a file of Wikimedia Commons of the first import) is not in the pack.
 - the Major Mitchell's Cockatoo (card 309), [the plate](https://commons.wikimedia.org/wiki/File:Keulemans_Onze_vogels_3_06.jpg): the print (a file of Wikimedia Commons of the first import) is not in the pack, and what keeps it out is the picture. Its page says that the file was changed after the scan was made, which holds no plate back any more ("Four answers of 11 December 2026", above). The print's painted scene (a grey-green wash with foliage round the bird) can be taken away, and the bird stays whole on its mossy stub. But the mask that keeps the bird had to be mended twice, at three places (where the stub goes on under the bird, along the bill's drawn front edge with its white band, under the lower mandible), and a closer look after the last mend still found it open at two small places inside the bird: a few pixels in the black of the bill, where the page shows through as a pale dot in the larger picture, and a like place in the pale base of the crest. The plate waits for a mask that is whole and for a closer look that finds nothing. The line under `held` still gives the reason it was written with, the changed file.
 
+## A credit says what is not known
+
+Asked and answered on 12 December 2026: a credit is done as well as what was found allows, and
+says on the page exactly what is known and what is not. So a record can hold notes: what is not
+known of its plate, or is so of it and has to be said. A plate that was kept out because its
+credit could not say such a thing can come in with a credit that says it. No plate came in with
+the rule itself: the plates that were held back for these things were still held back then.
+
+**A note** is an entry of the record's list `notes`. It has its `kind` and what the kind rests
+on, and nothing else: no sentence is typed into a record. A record may hold more than one, and
+one of a kind at the most. The import writes each into the plate's credit (`notes` in
+`plates.json`: the kind, and the one thing of the note that the site's sentence gives), and the
+site says each in one sentence, after everything else the credit says of the ground and of the
+bird's name, in the record's order, under the plate and in the bird's row of the list
+(`groundFacts()` in `src/app/plates/plates.service.ts`). The sentences are rows of the
+translators' sheets that no language has translated, so every other language shows them in
+English and says so. What a sentence puts in its place (the other bird, the part of the bird,
+what the page says a person is) is the record's own, and is English in every language.
+
+Words that a note quotes from a fetched page stand under `quotes`, each with the field of the
+plate's own page (`field`) or the address of another fetched page (`in`), as the words under
+`read` do, and `check-fetched.py` finds them there. A note quotes no words read on the plate.
+
+| Kind | What it says of the plate | What it rests on | What the credit says |
+| --- | --- | --- | --- |
+| `another-bird` | its own page says that it shows another bird than the card's | the page's words, quoted | "The page of this plate says that it shows another bird than this card's: …", with the other bird in the page's words |
+| `scan-cuts-figure` | the scan ends before the figure does | a measure: the size of the scan and the box of the figure in it, which touches the scan's edge | "The scan ends before the bird does, and what is beyond its edge is not shown: …", with the part of the bird |
+| `sex-from-plumage` | it shows the female alone, and neither the sheet nor a fetched page says so | what the figure shows, in plain words, and a description of the two sexes where one was found, quoted | "The plate shows the female alone, which was read from her plumage because neither the plate nor its page says so." |
+| `maker-unsure` | the print letters who made it, in a line that could not be read for certain | the two readings of that line, piece by piece, and the page's words for the one the credit names | "The print names its maker in a line that could not be read for certain, so the credit names the … its page gives.", with what the page says that one is |
+| `year-not-known` | no fetched page and no lettering gives its year | what was read for the year, named | "year not known", where the year stands in the credit's first line; no sentence |
+
+The import refuses a kind it does not know, a second note of one kind, a note without what its
+kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
+of the site and of its own list to each other, and holds the import's check of the credits file
+to failing on a credit that has lost a note of its record.
+
+**`another-bird`: the plate's own page says that it shows another bird than the card's.**
+
+```json
+"notes": [{ "kind": "another-bird", "bird": "Kangaroo Island Emu (Dromaius baudinianus)",
+            "quotes": [{ "field": "Description", "words": "<the page's words on which bird the plate shows>" }] }]
+```
+
+`bird` is the other bird as the page names it: a piece of the quoted words, which the credit
+prints. The import refuses the note without quoted words, with words read on the plate, and with
+a `bird` that the quoted words do not hold. One card may have the note, the Emu's (card 286):
+`test/plates.test.mjs` types that list (`ANOTHER_BIRD_CARDS`), fails on the note on any other
+card, and fails on card 286's plate in the pack without the note or with a credit that does not
+say it. Every other plate is tied to its card's name as before.
+
+**`scan-cuts-figure`: the scan ends before the figure does.**
+
+```json
+"notes": [{ "kind": "scan-cuts-figure", "edge": "right", "part": "the tip of the tail",
+            "measure": { "scan": [960, 1200], "figure": [212, 300, 960, 1011] } }]
+```
+
+`measure.scan` is the width and the height of the fetched scan in pixels. `measure.figure` is the
+box of the figure in it: left, top, right and bottom, counted from the scan's upper left corner,
+the right and the bottom one past the box's last pixel, so that a box that reaches the scan's
+right edge has the scan's width as its right. `edge` is `left`, `top`, `right` or `bottom`, and
+`part` says in plain words which part of the bird lies beyond it. The import refuses a box that
+does not touch the edge the note names. It reads no file, so `check-fetched.py` reads the size of
+the fetched scan from the file's own header and refuses a measure of a scan of another size.
+
+**A sheet with a second figure that the page names.** A sheet with the card's bird and another
+figure is taken where the sheet's own caption names the card's figure, and also where the sheet
+has no such caption and the file's page says in its own words which figure is which ("A sheet
+with a second figure", below). The record names the other species under `also` and quotes the
+words under `read.also`: the caption, marked `"on": "plate"`, or the page's field. The import
+refuses `also` without quoted words and with words that do not name the species, as it always
+did. The Willow Tit's record (card 445) is of the second kind: its sheet prints one title over
+both figures, and its page says "Items depicted on plate: On top: Coal tit [Periparus ater
+(Linnaeus, 1758)]; below: Willow tit".
+
+**`sex-from-plumage`: the female alone, read from her plumage.**
+
+```json
+"shows": "female",
+"notes": [{ "kind": "sex-from-plumage", "figure": "<what the figure shows of the plumage, in plain words>",
+            "quotes": [{ "in": "<the address of the fetched page>", "words": "<its description of the two sexes>" }] }]
+```
+
+The note stands in the place of the words under `read.shows` ("Four answers of 11 December
+2026", above): a record with `shows` has those words, or this note, and never both, because a
+plate that says it needs no note. `quotes` is there where a description of the two sexes was
+found on a fetched page, and is left out otherwise. The credit has no `shows` then: the note's
+one sentence says that the plate shows the female alone and how that was read. The import
+refuses `shows` with neither the words nor the note, both at once, and the note on a record
+without `shows`.
+
+**`maker-unsure`: the print's own line on its maker could not be read for certain.** A credit
+names the one the plate prints as its maker (the hand review's line for card 603, under `credit`
+in `decisions.json`). The import holds that: where a record quotes a line of the print that says
+who made it (`read.artist`, marked `"on": "plate"`, with a word such as del., pinx., lith., sc.
+or fec.), one of those the credit names is in that line, whatever marks the print sets over a
+letter, and a credit that names somebody else, the author of the plate's book for one, is
+refused. Where the line could not be read for certain, the record quotes no such line and says
+so:
+
+```json
+"artist": "Ann Example",
+"notes": [{ "kind": "maker-unsure", "readings": [["del.", "sc."], ["del. et sc.", "del."]], "role": "author",
+            "quotes": [{ "field": "Author", "words": "<the page's words that name Ann Example>" }] }]
+```
+
+`readings` are the pieces of the line that each of two readers read for certain: the print's
+words for who did what, and never a name, because a name that was not read for certain is not
+given. The two readings have a piece alike. `role` is what the page says the one the credit
+names is (`author`, `artist`, `creator`, `illustrator`, `engraver`, `lithographer` or
+`publisher`), and the quoted words name that one, in a field of that name or with that word. The
+import refuses a name in a reading, two readings with no piece alike, quoted words that do not
+name the one the credit names as what `role` says, and the note beside a quoted line of the
+print that says who made it. No plate of the pack has the note: the one that needs it, the
+Laughing Kookaburra's (card 303), stays held back, and the rule is shown on a made-up record.
+
+**`year-not-known`: no fetched page and no lettering gives the plate's year.**
+
+```json
+"date": "year not known",
+"notes": [{ "kind": "year-not-known", "read": ["the page's Date field", "the lettering under the picture"] }]
+```
+
+`read` names where a year was looked for and not found. The record quotes nothing under
+`read.date`, and the credit says "year not known" where the year stands. Such a plate stands on
+a ground that does not rest on its year, `artist` or `cc0`, or on a licence alone: the import
+refuses the note beside any other ground, beside a year, and a record that says "year not known"
+without it. A record with no word at all where the year stands is refused as before. No plate of
+the pack has the note, and the rule is shown on a made-up record.
+
+**A reason can lose its last plate.** The plates that were held back for what a note now says
+leave the held list as they come in. Every sentence that counts or names a reason a plate is
+held back for (the list of all credits, the paragraph of numbers and the list of the reasons in
+this file, the project notes) names a reason exactly while a plate is held back for it, and
+`test/plates.test.mjs` fails both ways: on a clause without a plate and on a plate without a
+clause.
+
 ## Holding a plate back, and bringing it back
 
 A plate that should not be shown for now keeps its record. It gets one line under `held` in
@@ -2885,8 +3023,10 @@ on 10 December by `cut-plate.py` with the cutter's own numbers, and each was gon
 edit ("The edit", above): an examiner, the tool, and a verifier who had not made the masks.
 
 **A sheet with a second figure.** Where a sheet holds the card's bird and another figure, the
-plate is taken only where the sheet's own caption names the card's figure and that figure stands
-apart from the other. The edit then keeps the card's figure by its mask, and the other figure is
+plate is taken only where that figure stands apart from the other and the sheet's own caption
+names the card's figure or, where the sheet has no such caption, the file's page names the
+figures in its own words and the record quotes them under `read.also` ("A credit says what is
+not known", above). The edit then keeps the card's figure by its mask, and the other figure is
 left out with the scene: the plate's row of the table of edited plates says so, and where the other
 figure is another species the record's `also` still names it, because the plate holds it.
 

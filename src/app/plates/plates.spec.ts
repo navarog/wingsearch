@@ -21,6 +21,7 @@ import { ABOUT_A_SCENE, ABOUT_THE_PICTURES, PlateCreditsDialogComponent } from '
 import {
   ARTIST_DIED, CUT_TO_THE_CARD, EDITED_LINE, EDITED_WORDS, GROUND_TEXT, LICENCE_LINES, NAME_OF_ANOTHER, OFFERED_UNDER, PRINTED_NAME,
   SHOWS_FEMALE,
+  NOTE_ANOTHER_BIRD, NOTE_MAKER_UNSURE, NOTE_SCAN_CUTS_FIGURE, NOTE_SEX_FROM_PLUMAGE, PlateNote,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
   licenceInEnglish, licenceKey, licenceName, licenceWords,
@@ -513,6 +514,102 @@ describe('historical plates', () => {
       expect(shownGroundFacts(hen, english, false)).toEqual([{ words: sentence, english: false }])
     })
 
+    // A credit says what is not known of its plate, or is so of it and has to be said: its notes,
+    // each in one sentence, last and in the credit's order. A made-up credit of each kind: the
+    // plate's page names another bird, the scan ends before the bird does, the female was told by
+    // her plumage, and the print's own line on its maker could not be read for certain.
+    describe('the notes of a credit', () => {
+      const another: PlateNote = { kind: 'another-bird', bird: 'Kangaroo Island Emu (Dromaius baudinianus)' }
+      const cut: PlateNote = { kind: 'scan-cuts-figure', part: 'the tip of the tail' }
+      const plumage: PlateNote = { kind: 'sex-from-plumage' }
+      const maker: PlateNote = { kind: 'maker-unsure', role: 'author' }
+      const noted = (...notes: PlateNote[]): PlateCredit => ({ ...published, notes })
+      const says = {
+        another: 'The page of this plate says that it shows another bird than this card\'s: '
+          + 'Kangaroo Island Emu (Dromaius baudinianus).',
+        cut: 'The scan ends before the bird does, and what is beyond its edge is not shown: the tip of the tail.',
+        plumage: 'The plate shows the female alone, which was read from her plumage because neither the plate nor its page says so.',
+        maker: 'The print names its maker in a line that could not be read for certain, so the credit names the author its page gives.',
+      }
+
+      it('says that the plate\'s page names another bird, and which, in the page\'s words', () => {
+        expect(groundFacts(noted(another), english)).toEqual([says.another])
+        // The bird is printed as the page writes it, whatever is in it.
+        expect(groundFacts(noted({ kind: 'another-bird', bird: '$& $1' }), english))
+          .toEqual(['The page of this plate says that it shows another bird than this card\'s: $& $1.'])
+      })
+
+      it('says that the scan ends before the bird does, and which part of the bird is beyond its edge', () => {
+        expect(groundFacts(noted(cut), english)).toEqual([says.cut])
+      })
+
+      it('says that the plate shows the female alone and that this was read from her plumage, in one sentence', () => {
+        expect(groundFacts(noted(plumage), english)).toEqual([says.plumage])
+        // Such a credit has no `shows`: the sentence of a plate whose page says it is not said beside this one.
+        expect(groundFacts(noted(plumage), english)).not.toContain('The plate shows the female.')
+      })
+
+      it('says that the print\'s line on its maker could not be read for certain, and what the page says the named one is', () => {
+        expect(groundFacts(noted(maker), english)).toEqual([says.maker])
+        expect(groundFacts(noted({ kind: 'maker-unsure', role: 'creator' }), english)[0]).toMatch(/so the credit names the creator its page gives\.$/)
+      })
+
+      it('says that the year is not known where the year stands, and has no sentence for that note', () => {
+        const undated: PlateCredit = {
+          ...noted({ kind: 'year-not-known' }), ground: 'artist', last: 'Ben Example', died: 1890, year: 'year not known',
+        }
+
+        expect(creditLine(undated)).toBe('Ben Example · A Made-Up Book of Marsh Birds · year not known')
+        expect(groundFacts(undated, english)).toEqual([])
+      })
+
+      it('says every note, after everything else and in the credit\'s order', () => {
+        expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
+          'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
+        ])
+        expect(groundFacts(noted(another, cut, plumage, maker), english)).toEqual([says.another, says.cut, says.plumage, says.maker])
+        expect(groundFacts(noted(), english)).toEqual([])
+        expect(groundFacts({ ...published, notes: undefined }, english)).toEqual([])
+      })
+
+      it('puts what a note gives where a language wants it, and does not use a translation that has lost its place', () => {
+        const into = (text: string, translated: string, note: PlateNote) =>
+          groundFacts(noted(note), words => words === text ? translated : words)
+
+        expect(into(NOTE_ANOTHER_BIRD, 'Laut der Seite dieser Tafel zeigt sie {bird} und nicht den Vogel dieser Karte.', another)).toEqual([
+          'Laut der Seite dieser Tafel zeigt sie Kangaroo Island Emu (Dromaius baudinianus) und nicht den Vogel dieser Karte.',
+        ])
+        expect(into(NOTE_ANOTHER_BIRD, 'Die Seite dieser Tafel nennt einen anderen Vogel.', another)).toEqual([says.another])
+        expect(into(NOTE_SCAN_CUTS_FIGURE, 'Der Scan endet vor dem Vogel; es fehlt: {part}.', cut))
+          .toEqual(['Der Scan endet vor dem Vogel; es fehlt: the tip of the tail.'])
+        expect(into(NOTE_SCAN_CUTS_FIGURE, 'Der Scan endet vor dem Vogel.', cut)).toEqual([says.cut])
+        expect(into(NOTE_MAKER_UNSURE, 'Als {role} nennt die Seite die Person, die hier steht; die Zeile des Drucks blieb unklar.', maker))
+          .toEqual(['Als author nennt die Seite die Person, die hier steht; die Zeile des Drucks blieb unklar.'])
+        expect(into(NOTE_MAKER_UNSURE, 'Die Zeile des Drucks war nicht sicher zu lesen.', maker)).toEqual([says.maker])
+        // A place written twice is no place either.
+        expect(into(NOTE_ANOTHER_BIRD, '{bird} und {bird}.', another)).toEqual([says.another])
+        // The sentence without a place is the language's as it is.
+        expect(into(NOTE_SEX_FROM_PLUMAGE, 'Die Tafel zeigt nur das Weibchen, was an seinem Gefieder abgelesen wurde.', plumage))
+          .toEqual(['Die Tafel zeigt nur das Weibchen, was an seinem Gefieder abgelesen wurde.'])
+      })
+
+      it('says of a note\'s sentence too whether it is English inside another language', () => {
+        const german = (words: string) => words === NOTE_ANOTHER_BIRD ? 'Laut der Seite dieser Tafel zeigt sie {bird}.' : words
+
+        expect(shownGroundFacts(noted(another, plumage), english, false))
+          .toEqual([{ words: says.another, english: false }, { words: says.plumage, english: false }])
+        expect(shownGroundFacts(noted(another, plumage), english, true))
+          .toEqual([{ words: says.another, english: true }, { words: says.plumage, english: true }])
+        expect(shownGroundFacts(noted(another, plumage), german, true)).toEqual([
+          { words: 'Laut der Seite dieser Tafel zeigt sie Kangaroo Island Emu (Dromaius baudinianus).', english: false },
+          { words: says.plumage, english: true },
+        ])
+        // A translation that lost the place is not used, and the sentence says that it is English.
+        const lost = (words: string) => words === NOTE_ANOTHER_BIRD ? 'Die Seite nennt einen anderen Vogel.' : words
+        expect(shownGroundFacts(noted(another), lost, true)).toEqual([{ words: says.another, english: true }])
+      })
+    })
+
     it('says that the source states no rights, where the credit says so', () => {
       expect(groundFacts({ ...published, rights: 'none' }, english)).toEqual(['The source states no rights in its record of the book.'])
     })
@@ -638,20 +735,35 @@ describe('historical plates', () => {
 
       expect(withFact.length).toBeGreaterThan(0)
       const diedLately = (id: string) => !['artist', 'died-by-1955'].includes(credits[id].ground) && credits[id].died
-      const saysSo = (id: string) => credits[id].rights || credits[id].nameOfAnother || credits[id].printedName || credits[id].shows
+      // A note has a sentence, but for the note that the year is not known, which the year's place says.
+      const noteSays = (id: string) => (credits[id].notes ?? []).some(note => note.kind !== 'year-not-known')
+      const saysSo = (id: string) =>
+        credits[id].rights || credits[id].nameOfAnother || credits[id].printedName || credits[id].shows || noteSays(id)
       expect(withFact.filter(id => !saysSo(id) && !diedLately(id))).toEqual([])
       expect(Object.keys(credits).filter(id => saysSo(id) && !withFact.includes(id))).toEqual([])
-      // The name the plate prints is the last sentence but for the one about what the plate shows.
+      // The name the plate prints is the last sentence but for the one about what the plate shows
+      // and the sentences of the credit's notes, which come after everything else.
       for (const id of Object.keys(credits).filter(key => credits[key].printedName))
-        expect(groundFacts({ ...credits[id], shows: undefined }, english).pop()).withContext(id)
+        expect(groundFacts({ ...credits[id], shows: undefined, notes: undefined }, english).pop()).withContext(id)
           .toBe(`The plate names this bird ${credits[id].printedName}.`)
       for (const id of Object.keys(credits).filter(key => credits[key].shows))
-        expect(groundFacts(credits[id], english).pop()).withContext(id).toBe('The plate shows the female.')
+        expect(groundFacts({ ...credits[id], notes: undefined }, english).pop()).withContext(id).toBe('The plate shows the female.')
       const named = Object.keys(credits).filter(id => credits[id].nameOfAnother)
       expect(named.length).toBeGreaterThan(0)
       for (const id of named)
-        expect(groundFacts(credits[id], english).pop()).withContext(id)
+        expect(groundFacts({ ...credits[id], notes: undefined }, english).pop()).withContext(id)
           .toBe(`The book names this bird ${credits[id].nameOfAnother}, a name that was first given to another bird.`)
+      // Every note of a shipped credit is of a kind the site has words for, and the credit says each:
+      // as many sentences more as it has notes with a sentence.
+      for (const id of Object.keys(credits).filter(key => credits[key].notes)) {
+        const kinds = credits[id].notes.map(note => note.kind)
+        const known = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'maker-unsure', 'year-not-known']
+        expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
+        const without = groundFacts({ ...credits[id], notes: undefined }, english)
+        expect(groundFacts(credits[id], english).length - without.length).withContext(id)
+          .toBe(kinds.filter(kind => kind !== 'year-not-known').length)
+        expect(credits[id].year === 'year not known').withContext(id).toBe(kinds.includes('year-not-known'))
+      }
       // Nothing stated about rights, or a notice alone, is said only of a plate that stands on
       // years that were read; a notice only beside a year of publication in the United States,
       // where a copyright of a year before 1929 has run out.

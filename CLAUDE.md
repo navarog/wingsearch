@@ -588,6 +588,11 @@ with the name and the year where a language puts them and after a late language 
 the line of the ground that rests on two years,
 which is the English one and says so where its translation has lost one of its three places,
 under the plate and in the bird's row of the list;
+the sentences of a credit's notes,
+which say what is not known of a plate,
+each against a made-up credit of its kind,
+last and in the credit's order,
+with what the note gives where a language puts it;
 the sentence about the beak on a bird's page and not on a hummingbird's),
 the credits list,
 whose rows say the same,
@@ -1503,11 +1508,28 @@ which passes with the sheet's word for her in its credit,
 and with the credit's own sentence where the sheet letters no word for her,
 and is refused without quoted words,
 with quoted words that say nothing of a female and without the sheet's word where the sheet letters one.
+It runs the import on a made-up plate with a note of each kind of thing that is not known (see "The historical plates"):
+each in its form,
+which passes with the note in its credit,
+and refused as a kind the pack does not know,
+without what its kind rests on,
+twice in one record and with a sentence typed into it;
+the note that a plate's page names another bird on a card that is not the one card the test types for it;
+a figure's box that does not touch the edge of the scan that its note names;
+a second figure with neither a caption nor quoted words of its page;
+a plate that shows the female alone with neither quoted words nor the note that she was told by her plumage,
+and with both;
+a credit that names the author of a book where the print letters another as its maker;
+a name in the note on a maker's line that was not read for certain;
+and a year that is not known on a ground that rests on the year,
+beside a year and without its note.
+It holds the import's check of the credits file to failing on a credit that has lost a note of its record.
 It runs `scripts/plates/check-fetched.py` on a folder it makes,
 with the record of a made-up book:
 a plate's record that says the source states no rights passes while the fetched record says nothing of rights,
 and is refused when a copyright notice stands in the words of any of its fields,
 until the plate's record quotes it.
+On such a folder a note that quotes words the fetched record does not hold is refused, and so is a note on a figure that the scan cuts whose measure gives another size than the fetched scan has.
 It runs it again with a made-up file page of Wikimedia Commons: a record that says nothing of a second version of its file is refused when the page's file history lists two.
 A record that quotes what the page says was changed passes where the words stand in the file history's entry for the current version or in the page's field "Other versions",
 and is refused with other words,
@@ -12369,7 +12391,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   "The plate shows the female."
   (`SHOWS_FEMALE` in `plates.service.ts`, the sixth sentence of `groundFacts()`).
   That sentence is a row of the translators' sheets that no language has translated, so every other language shows it in English and says so.
-  The import refuses the field without quoted words,
+  The import refuses the field with neither quoted words nor the note that the female was told by her plumage (next paragraph),
   with quoted words that have no word for the female,
   a printed name without the sheet's word for the female where the sheet letters one,
   and a printed name with such a word where the sheet letters none.
@@ -12377,6 +12399,48 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the Barred Antshrike's (card 607) and the Red Avadavat's (card 416),
   have no such field:
   no record that was in the pack was changed for this.
+  **A credit says what is not known** (answered on 12 December 2026).
+  A record can hold notes (`notes`): what is not known of its plate, or is so of it and has to be said, each with its kind and what the kind rests on, and no typed sentence.
+  The import writes each note into the plate's credit,
+  and the credit says each in one sentence after everything it says of the ground and of the bird's name,
+  under the plate and in the bird's row of the list (`groundFacts()` and the `NOTE_` constants of `plates.service.ts`).
+  `another-bird`:
+  the plate's own page says that it shows another bird than the card's;
+  the note quotes the page,
+  the credit names the other bird in the page's words,
+  and one card may have it,
+  the Emu's (card 286),
+  by a list that `test/plates.test.mjs` types.
+  `scan-cuts-figure`:
+  the scan ends before the figure does;
+  the note names the edge and the part of the bird beyond it and gives a measure,
+  the size of the scan and the box of the figure in it,
+  which touches that edge,
+  and `check-fetched.py` holds that size to the fetched scan.
+  `sex-from-plumage`:
+  the plate shows the female alone and neither the sheet nor a fetched page says so;
+  the note stands in the place of the words under `read.shows`,
+  says what the figure shows and quotes a description of the two sexes where one was found,
+  and the credit's one sentence says that this was read from her plumage.
+  `maker-unsure`:
+  the print letters who made it in a line that could not be read for certain;
+  the note has the pieces of that line that each of two readers read for certain,
+  and no name,
+  and quotes the page's words for the one the credit names,
+  with what the page says that one is.
+  `year-not-known`:
+  no fetched page and no lettering gives the plate's year;
+  the credit says "year not known" where the year stands,
+  the note names what was read,
+  and the plate stands on a ground that does not rest on its year (`artist` or `cc0`) or on a licence alone.
+  A credit names the one the plate prints as its maker:
+  where a record quotes a line of the print that says who made it,
+  the import refuses a credit that names somebody else,
+  the author of the plate's book for one.
+  A sheet with a second figure is taken where the sheet's own caption names the card's figure or the file's page names the figures in its own words, quoted under `read.also`, and refused with neither.
+  The import refuses a kind it does not know, a note without what its kind rests on and anything else in a note; `check-fetched.py` finds the words a note quotes on their fetched page.
+  The notes' sentences are rows of the translators' sheets that no language has translated, so every other language shows them in English and says so.
+  No plate came in with the rule itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,
