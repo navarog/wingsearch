@@ -2,15 +2,17 @@ import { Page } from '@playwright/test'
 import { test, expect, tiles, openFilters, birdCount } from './fixtures'
 import { QUESTION } from './count-lines'
 import { faults, row, start, toggle, widen, widestNumbers } from './search-row'
+import { tile } from './filter-controls'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 
 // The search row holds the search field and stays at the window's top. The six counts of the list
-// are one row at the head of the filters' form, at every width of window: the three kinds of card,
-// and at the row's end the three habitats, one under the other. The form's inside is 288px wide
-// while the filters stand beside the list, which they do in a window from 1080px
-// (src/app/search/filters-beside.ts), and in a narrower window it is as wide as the page leaves it.
-// The counts used to stand in the header of a filter panel where that header had room for them,
-// and inside the panel, in two lines, where it had not.
+// are the tiles of the first two groups at the head of the filters' form, at every width of window:
+// the three kinds of card side by side, and under them the three habitats side by side, each with
+// its number as a small line under its word. The form's inside is 288px wide while the filters
+// stand beside the list, which they do in a window from 1080px (src/app/search/filters-beside.ts),
+// and in a narrower window it is as wide as the page leaves it. The counts used to be a row of
+// numbers with pictures at the form's head, and before that they stood in the header of a filter
+// panel where that header had room for them.
 
 /** A width once, whatever the number is: a test's name has the width in it, and two tests of a file cannot have one name. */
 const each = (...widths: number[]) => [...new Set(widths)].sort((a, b) => a - b)
@@ -40,7 +42,7 @@ test.describe('for a visitor who has answered the cookie question', () => {
   test.beforeEach(answered)
 
   for (const width of WIDTHS) {
-    test(`at ${width}px of window the six counts are one row at the head of the filters with none cut off or outside the form, the search row holds its field, the page is no wider than its window, and a press at the button shows and hides the filters`, async ({ page, isMobile }) => {
+    test(`at ${width}px of window the six counts are the tiles of the first two groups at the head of the filters, three in a row, with none cut off or outside the form, the search row holds its field, the page is no wider than its window, and a press at the button shows and hides the filters`, async ({ page, isMobile }) => {
       test.skip(isMobile && width >= 850, 'a window this wide is tried once, in the desktop project')
       await page.setViewportSize({ width, height: 800 })
       await start(page)
@@ -65,7 +67,7 @@ test.describe('for a visitor who has answered the cookie question', () => {
     })
   }
 
-  test('the counts are one row at the head of the filters on a page that is loaded at any width and on one whose window changes', async ({ page }) => {
+  test('the counts are two rows of three at the head of the filters on a page that is loaded at any width and on one whose window changes', async ({ page }) => {
     await page.setViewportSize({ width: FILTERS_BESIDE - 1, height: 800 })
     await start(page)
     const where = async () => { const now = await row(page); return { open: now.open, beside: now.beside, counts: now.counts.length, faults: faults(now) } }
@@ -87,9 +89,10 @@ test.describe('for a visitor who has answered the cookie question', () => {
     expect(await where(), `loaded at ${FILTERS_BESIDE}px`).toEqual({ open: true, beside: true, counts: 6, faults: [] })
   })
 
-  // The numbers of the whole list are not the widest the counts can show: the counts' face draws 20
+  // The numbers of the whole list need not be the widest the counts can show: a face can draw 20
   // wider than 61 and 200 wider than 707, so a list that a search has made shorter can need more of
-  // the row. Beside the list the form's inside is 288px wide, whatever the window.
+  // a tile. Beside the list the form's inside is 288px wide, whatever the window, and a tile a third
+  // of that less the gaps.
   for (const width of each(320, 360, 390, FILTERS_BESIDE, 1280)) {
     test(`at ${width}px the head of the filters holds the counts with the widest numbers each of them can show`, async ({ page, isMobile }) => {
       test.skip(isMobile && width >= 850, 'a window this wide is tried once, in the desktop project')
@@ -102,16 +105,17 @@ test.describe('for a visitor who has answered the cookie question', () => {
       const widest = await widestNumbers(page)
       const now = await row(page)
       expect(now.counts.map(count => count.text)).toEqual(widest)
-      const wide = (counts: { left: number, right: number }[]) => counts.reduce((sum, count) => sum + count.right - count.left, 0)
+      const wide = (counts: { numberWide: number }[]) => counts.reduce((sum, count) => sum + count.numberWide, 0)
       // The numbers that were put there are no narrower than the list's own, or this test tries nothing.
       expect(wide(now.counts), 'the counts with the widest numbers').toBeGreaterThanOrEqual(wide(asLoaded.counts))
       expect(faults(now), `with ${widest.join(', ')}`).toEqual([])
     })
   }
 
-  // The counts take the same room whatever the list holds, so that no click moves the buttons under
-  // them: filter-buttons.spec.ts holds that from 320 to 599px. These are a width between a phone's
-  // and a desk's, where the filters stand in the list's place, and a desk, where they stand beside it.
+  // The counts take the same room whatever the list holds, so that no click moves the tiles, the
+  // steps and the pills under them: filter-buttons.spec.ts holds that from 320 to 599px. These are a
+  // width between a phone's and a desk's, where the filters stand in the list's place, and a desk,
+  // where they stand beside it.
   for (const width of each(640, 1280)) {
     test(`at ${width}px the counts take the same room under the whole list, a short one and one without a bird`, async ({ page, isMobile }) => {
       test.skip(isMobile && width >= 850, 'a window this wide is tried once, in the desktop project')
@@ -119,24 +123,26 @@ test.describe('for a visitor who has answered the cookie question', () => {
       await start(page)
       await openFilters(page)
       await page.evaluate(() => document.fonts.ready)
-      const button = (name: string) => page.getByRole('button', { name, exact: true })
+      // A tile, a step and a pill by its place among them: a tile's name says its state and its number, which a press changes.
       const places = () => page.locator('app-search aside.filters').evaluate(filters =>
-        Array.from(filters.querySelectorAll('.filter-row [role="button"], .packs [role="button"]')).map(el => {
+        Array.from(filters.querySelectorAll('button.tile, button.step, button.pill')).map((el, i) => {
           const box = el.getBoundingClientRect()
           // Where a button stands in what scrolls it: the filters beside the list scroll by themselves.
-          return `${el.getAttribute('aria-label')} ${box.left} ${box.top + scrollY + filters.scrollTop}`
+          return `${i} ${el.className.split(' ')[0]} ${box.left} ${box.top + scrollY + filters.scrollTop}`
         }))
-      const room = () => page.locator('app-search .counts-row .stats-container').evaluate(el => el.getBoundingClientRect().height)
+      // The room of the counts: the two groups whose tiles they are, each with its heading.
+      const room = () => page.locator('app-search aside.filters').evaluate(filters =>
+        ['fg-kind', 'fg-habitat'].map(id => filters.querySelector(`section[aria-labelledby="${id}"]`).getBoundingClientRect().height))
       const [before, height, whole] = [await places(), await room(), await birdCount(page)]
       expect(before.length).toBeGreaterThan(20)
 
-      await button('yellow power').click()
+      await tile(page, 'yellow power').click()
       await expect.poll(() => birdCount(page)).toBeLessThan(whole)
-      expect(await room(), 'the counts over a short list').toBe(height)
+      expect(await room(), 'the counts over a short list').toEqual(height)
       expect(await places(), 'the buttons under a short list').toEqual(before)
-      await button('no nest').click()
+      await tile(page, 'no nest').click()
       await expect.poll(() => birdCount(page)).toBe(0)
-      expect(await room(), 'the counts over a list without a bird').toBe(height)
+      expect(await room(), 'the counts over a list without a bird').toEqual(height)
       expect(await places(), 'the buttons under a list without a bird').toEqual(before)
       expect(faults(await row(page))).toEqual([])
     })
@@ -147,10 +153,8 @@ test.describe('for a visitor who has answered the cookie question', () => {
     await openFilters(page)
     const counts = page.locator('app-search aside.filters .stats-entry')
     await expect(counts).toHaveCount(6)
-    // A count's state is in its classes. A count is a button, and the one that was pressed has the
-    // focus, which the CDK marks with classes of its own: those say nothing of the count's state.
-    const states = () => counts.evaluateAll(els => els.map(el =>
-      Array.from(el.classList).filter(name => name !== 'stats-entry' && !/^cdk-(\w+-)?focused$/.test(name)).join(' ')))
+    // A count's state is what its tile says of itself: whether it is pressed, and which of its states it is in.
+    const states = () => counts.evaluateAll(els => els.map(el => `${el.getAttribute('aria-pressed')} ${el.getAttribute('data-state')}`))
     // A press is not drawn inside its click. The click's handler writes the address, and the page
     // draws what the press changed in its next pass, which after a press came with the page's next
     // frame every time it was measured. One read straight after the press can come before that frame
@@ -161,7 +165,7 @@ test.describe('for a visitor who has answered the cookie question', () => {
     for (let i = 0; i < 6; i++) {
       const box = await counts.nth(i).boundingBox()
       await press(page, isMobile, box.x + box.width / 2, box.y + box.height / 2)
-      // The pressed count has changed, and it alone but for the habitats, which a kind of card switches off with itself.
+      // The pressed count has changed.
       await changes(i, before[i], `count ${i + 1} after a press at its middle`)
       await expect(toggle(page)).toHaveAttribute('aria-expanded', 'true')
       // Back to what it was: a kind of card with one more press, a habitat with two.
@@ -193,11 +197,11 @@ for (const width of [620, 700, 1280]) {
     const open = await row(page)
     expect(open.counts).toHaveLength(6)
     expect(faults(open)).toEqual([])
-    // A real press on the first of them: the bonus cards are switched off, and the filters stay open.
-    const bonuses = page.locator('app-search aside.filters .stats-entry').first()
-    await expect(bonuses).not.toHaveClass(/inactive/)
+    // A real press on the first of them: that kind of card is switched off, and the filters stay open.
+    const first = page.locator('app-search aside.filters .stats-entry').first()
+    await expect(first).toHaveAttribute('aria-pressed', 'true')
     await press(page, isMobile, (open.counts[0].left + open.counts[0].right) / 2, (open.counts[0].top + open.counts[0].bottom) / 2)
-    await expect(bonuses).toHaveClass(/inactive/)
+    await expect(first).toHaveAttribute('aria-pressed', 'false')
     await expect(toggle(page)).toHaveAttribute('aria-expanded', 'true')
     // In the list's place the filters are all there is under the row: the question is back with the list.
     if (!open.beside) {
