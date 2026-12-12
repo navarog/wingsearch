@@ -9173,6 +9173,11 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   and is asked of the tests' own server by its local address,
   because the page is shown under the published name.
   `e2e/count-more.ts` lists the names that file sends, for the two tests that hold every name of the service's lists to being sent by some test.
+  `e2e/count-usage.spec.ts` follows a ruling's link in a card over Birdle with Back and Forward,
+  and waits at each step for the card that the step ends at,
+  the puzzle's own or the list's:
+  the card a step leaves stands in the page a moment longer,
+  and where the link led to the guessed bird itself it has the same name.
 - **What a number of the counter is.**
   The counter counts a name once for one browser name behind one internet address in eight hours ("Sessions").
   So the number beside a name is how many such visitors sent it in a day, and never how often a thing was used.
