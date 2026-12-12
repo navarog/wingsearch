@@ -71,7 +71,7 @@ The build needs Chromium too, to draw each card page's link-preview picture.
 
 ## Pictures made by an AI model
 
-Bastian's pictures were made with Stable Diffusion, an AI model. Stonemaier Games' [page of fan projects](https://stonemaiergames.com/games/wingspan/wingspan-fan-creations/), which lists this site, says: "No AI-generated content of any kind is allowed."
+Bastian's pictures are an asset pack: a set of bird pictures like those a visitor chooses among in the "Bird display" list (see [Bird pictures](#bird-pictures)). Bastian's pictures were made with Stable Diffusion, an AI model. Stonemaier Games' [page of fan projects](https://stonemaiergames.com/games/wingspan/wingspan-fan-creations/), which lists this site, says: "No AI-generated content of any kind is allowed."
 So the public site does not have them: no picture of that pack is in what is published, and the choice is not offered. The pictures and the scripts that made them stay in this repository for a local build only (`npm run start:ai-pack`, see [CONTRIBUTING.md](CONTRIBUTING.md#bird-pictures)).
 
 One picture of the public site was made by an AI model, and it is the only one: the site's logo, which is the tab's icon and the icon of the installed app, and stands in the picture that a shared link to the site shows.
