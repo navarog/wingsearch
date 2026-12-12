@@ -1,0 +1,537 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "White-Bellied Sea-Eagle",
+ "box": [
+  0.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  6,
+  4,
+  22,
+  21,
+  8
+ ],
+ "card": 353,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   28,
+   -4,
+   26
+  ],
+  [
+   15,
+   -3,
+   847
+  ],
+  [
+   19,
+   -3,
+   1489
+  ],
+  [
+   21,
+   -3,
+   36
+  ],
+  [
+   23,
+   -3,
+   7
+  ],
+  [
+   25,
+   -3,
+   2569
+  ],
+  [
+   27,
+   -3,
+   169
+  ],
+  [
+   16,
+   -2,
+   11470
+  ],
+  [
+   18,
+   -2,
+   855
+  ],
+  [
+   20,
+   -2,
+   7918
+  ],
+  [
+   22,
+   -2,
+   1806
+  ],
+  [
+   24,
+   -2,
+   261
+  ],
+  [
+   28,
+   -2,
+   479
+  ],
+  [
+   17,
+   -1,
+   12934
+  ],
+  [
+   21,
+   -1,
+   3374
+  ],
+  [
+   23,
+   -1,
+   7626
+  ],
+  [
+   25,
+   -1,
+   222
+  ],
+  [
+   27,
+   -1,
+   6493
+  ],
+  [
+   29,
+   -1,
+   111
+  ],
+  [
+   22,
+   0,
+   1693
+  ],
+  [
+   24,
+   0,
+   26369
+  ],
+  [
+   26,
+   0,
+   153
+  ],
+  [
+   28,
+   0,
+   520
+  ],
+  [
+   30,
+   0,
+   1118
+  ],
+  [
+   32,
+   0,
+   132
+  ],
+  [
+   34,
+   0,
+   29
+  ],
+  [
+   36,
+   0,
+   4
+  ],
+  [
+   23,
+   1,
+   374
+  ],
+  [
+   25,
+   1,
+   452
+  ],
+  [
+   27,
+   1,
+   1587
+  ],
+  [
+   29,
+   1,
+   214
+  ],
+  [
+   31,
+   1,
+   122
+  ],
+  [
+   33,
+   1,
+   1225
+  ],
+  [
+   35,
+   1,
+   336
+  ],
+  [
+   26,
+   2,
+   1
+  ],
+  [
+   28,
+   2,
+   9374
+  ],
+  [
+   30,
+   2,
+   10939
+  ],
+  [
+   32,
+   2,
+   2194
+  ],
+  [
+   34,
+   2,
+   11010
+  ],
+  [
+   36,
+   2,
+   10
+  ],
+  [
+   25,
+   3,
+   498
+  ],
+  [
+   27,
+   3,
+   1135
+  ],
+  [
+   29,
+   3,
+   199
+  ],
+  [
+   31,
+   3,
+   182
+  ],
+  [
+   33,
+   3,
+   7823
+  ],
+  [
+   35,
+   3,
+   5435
+  ],
+  [
+   26,
+   4,
+   997
+  ],
+  [
+   30,
+   4,
+   2
+  ],
+  [
+   32,
+   4,
+   7
+  ],
+  [
+   34,
+   4,
+   1026
+  ],
+  [
+   36,
+   4,
+   54757
+  ],
+  [
+   25,
+   5,
+   7
+  ],
+  [
+   27,
+   5,
+   5109
+  ],
+  [
+   29,
+   5,
+   388
+  ],
+  [
+   31,
+   5,
+   2611
+  ],
+  [
+   33,
+   5,
+   4560
+  ],
+  [
+   35,
+   5,
+   68067
+  ],
+  [
+   32,
+   6,
+   855
+  ],
+  [
+   34,
+   6,
+   31157
+  ],
+  [
+   33,
+   7,
+   447
+  ],
+  [
+   35,
+   7,
+   4224
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world-pacific",
+ "hexagon_width": 80,
+ "hexagons": 61,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 3,
+ "keys": [
+  "CV8KM"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  1
+ ],
+ "made_up": false,
+ "names": [
+  "Icthyophaga leucogaster"
+ ],
+ "records": 316034,
+ "records_beyond": 0,
+ "records_left_out": 3,
+ "scientific": "Haliaeetus leucogaster",
+ "slug": "white-bellied-sea-eagle",
+ "where": {
+  "countries": [
+   [
+    "Australia",
+    150905
+   ],
+   [
+    "India",
+    15574
+   ],
+   [
+    "Sri Lanka",
+    8998
+   ],
+   [
+    "Malaysia",
+    7994
+   ],
+   [
+    "Thailand",
+    2708
+   ],
+   [
+    "Indonesia",
+    1339
+   ],
+   [
+    "Papua New Guinea (main part)",
+    708
+   ],
+   [
+    "Philippines",
+    503
+   ],
+   [
+    "Cambodia",
+    210
+   ],
+   [
+    "Vietnam",
+    199
+   ],
+   [
+    "Bangladesh",
+    94
+   ],
+   [
+    "Brunei",
+    88
+   ],
+   [
+    "People's Republic of China",
+    82
+   ],
+   [
+    "Taiwan",
+    76
+   ],
+   [
+    "Myanmar",
+    36
+   ],
+   [
+    "East Timor (main part)",
+    33
+   ]
+  ],
+  "records": 316034,
+  "sea": 126487,
+  "states": [
+   [
+    "New South Wales",
+    56961
+   ],
+   [
+    "Queensland",
+    44301
+   ],
+   [
+    "Victoria",
+    16231
+   ],
+   [
+    "Western Australia",
+    16119
+   ],
+   [
+    "Tasmania",
+    7556
+   ],
+   [
+    "Northern Territory",
+    7156
+   ],
+   [
+    "South Australia",
+    1624
+   ],
+   [
+    "Australian Capital Territory",
+    957
+   ]
+  ],
+  "states_of": "Australia"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 61 hexagons hold 316,034 records. Most records lie in Australia (48%), India (5%) and Sri Lanka (3%). In Australia most lie in New South Wales, Queensland and Victoria. 40% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 3 records in 3 hexagons. The picture shows: The world, the Pacific in the middle (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.32qqzb. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.32qqzb. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 3 records in 3 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 3 records in 3 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Australia (48%), India (5%) and Sri Lanka (3%). In Australia most lie in New South Wales, Queensland and Victoria. 40% lie at sea or on small islands the map does not name."
+ }
+}

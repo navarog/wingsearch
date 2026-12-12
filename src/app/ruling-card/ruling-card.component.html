@@ -10,7 +10,7 @@
     <!-- The two names are bound and not said with appLabel: this panel is also drawn where the
          site's directives are not at hand. -->
     @if (card.source.startsWith('http')) {
-      <a appAnalyticsEvent="Ruling source" [eventLabel]="card.id" appCount="link-source"
+      <a appAnalyticsEvent="Ruling source" [eventLabel]="card.id" appCount="link-source" countOf="ruling"
         [href]="card.source" target="_blank" rel="noopener noreferrer"
         [attr.aria-label]="words('Ruling source: {source}', { source: card.source | rulingSource })"
         [appEnglish]="english('Ruling source: {source}')">

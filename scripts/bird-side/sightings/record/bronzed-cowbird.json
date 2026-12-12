@@ -1,0 +1,577 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Bronzed Cowbird",
+ "box": [
+  -1884.9,
+  -1198.7,
+  1754.6,
+  1159.9
+ ],
+ "by_step": [
+  10,
+  9,
+  16,
+  21,
+  9
+ ],
+ "card": 52,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -64,
+   -12,
+   1
+  ],
+  [
+   -65,
+   -11,
+   10
+  ],
+  [
+   -63,
+   -11,
+   197
+  ],
+  [
+   -61,
+   -11,
+   16
+  ],
+  [
+   -59,
+   -11,
+   66
+  ],
+  [
+   -57,
+   -11,
+   198
+  ],
+  [
+   -55,
+   -11,
+   43
+  ],
+  [
+   -53,
+   -11,
+   1
+  ],
+  [
+   -51,
+   -11,
+   2
+  ],
+  [
+   -43,
+   -11,
+   2
+  ],
+  [
+   -64,
+   -10,
+   638
+  ],
+  [
+   -62,
+   -10,
+   10822
+  ],
+  [
+   -60,
+   -10,
+   7772
+  ],
+  [
+   -58,
+   -10,
+   1789
+  ],
+  [
+   -56,
+   -10,
+   1644
+  ],
+  [
+   -54,
+   -10,
+   122
+  ],
+  [
+   -52,
+   -10,
+   1
+  ],
+  [
+   -48,
+   -10,
+   1
+  ],
+  [
+   -46,
+   -10,
+   8
+  ],
+  [
+   -44,
+   -10,
+   35
+  ],
+  [
+   -63,
+   -9,
+   13
+  ],
+  [
+   -61,
+   -9,
+   15977
+  ],
+  [
+   -59,
+   -9,
+   677
+  ],
+  [
+   -57,
+   -9,
+   3862
+  ],
+  [
+   -55,
+   -9,
+   11170
+  ],
+  [
+   -53,
+   -9,
+   8757
+  ],
+  [
+   -51,
+   -9,
+   5201
+  ],
+  [
+   -49,
+   -9,
+   671
+  ],
+  [
+   -47,
+   -9,
+   174
+  ],
+  [
+   -62,
+   -8,
+   139
+  ],
+  [
+   -60,
+   -8,
+   1262
+  ],
+  [
+   -58,
+   -8,
+   209
+  ],
+  [
+   -56,
+   -8,
+   5578
+  ],
+  [
+   -54,
+   -8,
+   54960
+  ],
+  [
+   -46,
+   -8,
+   6441
+  ],
+  [
+   -61,
+   -7,
+   15
+  ],
+  [
+   -59,
+   -7,
+   1367
+  ],
+  [
+   -57,
+   -7,
+   566
+  ],
+  [
+   -55,
+   -7,
+   1885
+  ],
+  [
+   -49,
+   -7,
+   297
+  ],
+  [
+   -47,
+   -7,
+   5
+  ],
+  [
+   -45,
+   -7,
+   264
+  ],
+  [
+   -58,
+   -6,
+   14368
+  ],
+  [
+   -56,
+   -6,
+   17414
+  ],
+  [
+   -54,
+   -6,
+   9271
+  ],
+  [
+   -52,
+   -6,
+   15
+  ],
+  [
+   -50,
+   -6,
+   13893
+  ],
+  [
+   -48,
+   -6,
+   2039
+  ],
+  [
+   -57,
+   -5,
+   364
+  ],
+  [
+   -55,
+   -5,
+   3331
+  ],
+  [
+   -53,
+   -5,
+   8930
+  ],
+  [
+   -51,
+   -5,
+   8782
+  ],
+  [
+   -49,
+   -5,
+   9333
+  ],
+  [
+   -47,
+   -5,
+   1
+  ],
+  [
+   -54,
+   -4,
+   591
+  ],
+  [
+   -52,
+   -4,
+   7290
+  ],
+  [
+   -50,
+   -4,
+   18325
+  ],
+  [
+   -48,
+   -4,
+   3203
+  ],
+  [
+   -49,
+   -3,
+   2209
+  ],
+  [
+   -47,
+   -3,
+   31197
+  ],
+  [
+   -45,
+   -3,
+   518
+  ],
+  [
+   -43,
+   -3,
+   710
+  ],
+  [
+   -48,
+   -2,
+   14
+  ],
+  [
+   -46,
+   -2,
+   1170
+  ],
+  [
+   -44,
+   -2,
+   7
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-caribbean-sub-northern-america",
+ "hexagon_width": 40,
+ "hexagons": 65,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 5,
+ "keys": [
+  "43YJF"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Molothrus aeneus"
+ ],
+ "records": 295833,
+ "records_beyond": 0,
+ "records_left_out": 12,
+ "scientific": "Molothrus aeneus",
+ "slug": "bronzed-cowbird",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    103403
+   ],
+   [
+    "Mexico",
+    88529
+   ],
+   [
+    "Costa Rica",
+    25105
+   ],
+   [
+    "Guatemala",
+    20421
+   ],
+   [
+    "Honduras",
+    7043
+   ],
+   [
+    "Panama",
+    5880
+   ],
+   [
+    "Belize",
+    5877
+   ],
+   [
+    "El Salvador",
+    3670
+   ],
+   [
+    "Nicaragua",
+    3580
+   ],
+   [
+    "Colombia",
+    329
+   ]
+  ],
+  "records": 295833,
+  "sea": 31996,
+  "states": [
+   [
+    "Texas",
+    61267
+   ],
+   [
+    "Arizona",
+    29146
+   ],
+   [
+    "Florida",
+    6529
+   ],
+   [
+    "Louisiana",
+    3185
+   ],
+   [
+    "New Mexico",
+    2209
+   ],
+   [
+    "California",
+    819
+   ],
+   [
+    "Nevada",
+    88
+   ],
+   [
+    "Oklahoma",
+    42
+   ],
+   [
+    "Kansas",
+    36
+   ],
+   [
+    "North Carolina",
+    36
+   ],
+   [
+    "Alabama",
+    16
+   ],
+   [
+    "Mississippi",
+    12
+   ],
+   [
+    "Utah",
+    7
+   ],
+   [
+    "South Carolina",
+    5
+   ],
+   [
+    "Colorado",
+    2
+   ],
+   [
+    "Arkansas",
+    1
+   ],
+   [
+    "Georgia",
+    1
+   ],
+   [
+    "Tennessee",
+    1
+   ],
+   [
+    "Virginia",
+    1
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 65 hexagons hold 295,833 records. Most records lie in the United States of America (35%), Mexico (30%) and Costa Rica (8%). In the United States of America most lie in Texas, Arizona and Florida. 11% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 12 records in 5 hexagons. The picture shows: 177° W to 2° W, 86° N to 4° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 12 records in 5 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 320 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 12 records in 5 hexagons. A hexagon is about 320 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (35%), Mexico (30%) and Costa Rica (8%). In the United States of America most lie in Texas, Arizona and Florida. 11% lie at sea or on small islands the map does not name."
+ }
+}

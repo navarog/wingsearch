@@ -1,0 +1,564 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "White-Tipped Sicklebill",
+ "box": [
+  -1025.0,
+  -143.6,
+  347.8,
+  347.8
+ ],
+ "by_step": [
+  31,
+  34,
+  12,
+  4,
+  0
+ ],
+ "card": 2039,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -193,
+   -13,
+   2
+  ],
+  [
+   -192,
+   -12,
+   1032
+  ],
+  [
+   -190,
+   -12,
+   1084
+  ],
+  [
+   -188,
+   -12,
+   6
+  ],
+  [
+   -191,
+   -11,
+   369
+  ],
+  [
+   -189,
+   -11,
+   527
+  ],
+  [
+   -187,
+   -11,
+   5
+  ],
+  [
+   -181,
+   -11,
+   108
+  ],
+  [
+   -179,
+   -11,
+   29
+  ],
+  [
+   -190,
+   -10,
+   49
+  ],
+  [
+   -188,
+   -10,
+   379
+  ],
+  [
+   -186,
+   -10,
+   15
+  ],
+  [
+   -184,
+   -10,
+   44
+  ],
+  [
+   -182,
+   -10,
+   1104
+  ],
+  [
+   -180,
+   -10,
+   1
+  ],
+  [
+   -178,
+   -10,
+   24
+  ],
+  [
+   -176,
+   -10,
+   24
+  ],
+  [
+   -174,
+   -10,
+   11
+  ],
+  [
+   -179,
+   -9,
+   1
+  ],
+  [
+   -177,
+   -9,
+   23
+  ],
+  [
+   -175,
+   -9,
+   9
+  ],
+  [
+   -173,
+   -9,
+   3
+  ],
+  [
+   -178,
+   -8,
+   1
+  ],
+  [
+   -174,
+   -8,
+   36
+  ],
+  [
+   -172,
+   -8,
+   130
+  ],
+  [
+   -170,
+   -8,
+   3
+  ],
+  [
+   -168,
+   -8,
+   53
+  ],
+  [
+   -177,
+   -7,
+   33
+  ],
+  [
+   -175,
+   -7,
+   43
+  ],
+  [
+   -173,
+   -7,
+   108
+  ],
+  [
+   -171,
+   -7,
+   51
+  ],
+  [
+   -169,
+   -7,
+   5
+  ],
+  [
+   -167,
+   -7,
+   1
+  ],
+  [
+   -176,
+   -6,
+   2
+  ],
+  [
+   -174,
+   -6,
+   475
+  ],
+  [
+   -172,
+   -6,
+   83
+  ],
+  [
+   -170,
+   -6,
+   9
+  ],
+  [
+   -168,
+   -6,
+   2
+  ],
+  [
+   -175,
+   -5,
+   37
+  ],
+  [
+   -173,
+   -5,
+   265
+  ],
+  [
+   -171,
+   -5,
+   33
+  ],
+  [
+   -169,
+   -5,
+   96
+  ],
+  [
+   -176,
+   -4,
+   622
+  ],
+  [
+   -174,
+   -4,
+   13
+  ],
+  [
+   -172,
+   -4,
+   10
+  ],
+  [
+   -170,
+   -4,
+   6
+  ],
+  [
+   -179,
+   -3,
+   1
+  ],
+  [
+   -177,
+   -3,
+   1
+  ],
+  [
+   -175,
+   -3,
+   11
+  ],
+  [
+   -173,
+   -3,
+   27
+  ],
+  [
+   -178,
+   -2,
+   8
+  ],
+  [
+   -176,
+   -2,
+   1
+  ],
+  [
+   -174,
+   -2,
+   87
+  ],
+  [
+   -183,
+   -1,
+   2
+  ],
+  [
+   -181,
+   -1,
+   77
+  ],
+  [
+   -179,
+   -1,
+   231
+  ],
+  [
+   -177,
+   -1,
+   12
+  ],
+  [
+   -175,
+   -1,
+   19
+  ],
+  [
+   -182,
+   0,
+   98
+  ],
+  [
+   -180,
+   0,
+   1244
+  ],
+  [
+   -178,
+   0,
+   80
+  ],
+  [
+   -176,
+   0,
+   2
+  ],
+  [
+   -183,
+   1,
+   1
+  ],
+  [
+   -181,
+   1,
+   8
+  ],
+  [
+   -179,
+   1,
+   41
+  ],
+  [
+   -177,
+   1,
+   460
+  ],
+  [
+   -184,
+   2,
+   2
+  ],
+  [
+   -183,
+   3,
+   1
+  ],
+  [
+   -181,
+   3,
+   28
+  ],
+  [
+   -179,
+   3,
+   8
+  ],
+  [
+   -177,
+   3,
+   2
+  ],
+  [
+   -182,
+   4,
+   327
+  ],
+  [
+   -180,
+   4,
+   30
+  ],
+  [
+   -178,
+   4,
+   3
+  ],
+  [
+   -181,
+   5,
+   16
+  ],
+  [
+   -179,
+   5,
+   85
+  ],
+  [
+   -180,
+   6,
+   7
+  ],
+  [
+   -177,
+   7,
+   64
+  ],
+  [
+   -175,
+   7,
+   8
+  ],
+  [
+   -178,
+   8,
+   1
+  ],
+  [
+   -174,
+   8,
+   11
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-COL-PER",
+ "hexagon_width": 10,
+ "hexagons": 81,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 3,
+ "keys": [
+  "6HJ5N"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Eutoxeres aquila"
+ ],
+ "records": 9970,
+ "records_beyond": 0,
+ "records_left_out": 4,
+ "scientific": "Eutoxeres aquila",
+ "slug": "white-tipped-sicklebill",
+ "where": {
+  "countries": [
+   [
+    "Costa Rica",
+    2888
+   ],
+   [
+    "Ecuador (main part)",
+    2529
+   ],
+   [
+    "Colombia",
+    2520
+   ],
+   [
+    "Panama",
+    1472
+   ],
+   [
+    "Peru",
+    96
+   ],
+   [
+    "Nicaragua",
+    2
+   ]
+  ],
+  "records": 9970,
+  "sea": 463,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 81 hexagons hold 9,970 records. Most records lie in Costa Rica (29%), Ecuador (main part) (25%) and Colombia (25%). 5% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 4 records in 3 hexagons. The picture shows: 92° W to 57° W, 14° N to 20° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 4 records in 3 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 110 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 4 records in 3 hexagons. A hexagon is about 110 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Costa Rica (29%), Ecuador (main part) (25%) and Colombia (25%). 5% lie at sea or on small islands the map does not name."
+ }
+}

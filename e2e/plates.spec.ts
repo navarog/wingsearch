@@ -238,7 +238,7 @@ const LIST_ABOUT = [
     + 'the credit of such a plate says so. Where a background was taken away, a program marked the bird\'s outline and plain code '
     + 'removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored. '
     + 'Where a credit says "painted scene removed", the bird stood in a painted scene and the scene around it was left out '
-    + 'as the plate was cut to the card; no outline was marked for it.',
+    + 'as the plate was cut to the card.',
   'The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names '
     + 'the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet '
     + 'Archive it is the library that the record of the book there names as its contributor. The repository of this '
@@ -1112,14 +1112,15 @@ test('a plate whose painted scene was left out says that it was edited, on its p
 }) => {
   test.setTimeout(90_000)
   const manifest = (await (await request.get('assets/data/plates.json')).json()).plates as
-    Record<string, { page: string, scene?: string, edited?: string[] }>
+    Record<string, { page: string, scene?: string, edited?: string[], licence?: unknown }>
   const without = Object.values(manifest).filter(plate => plate.scene)
   expect(without.length, 'plates whose painted scene was left out').toBeGreaterThan(0)
   expect(without.map(plate => plate.scene), 'what was left out of them').toEqual(without.map(() => 'removed'))
   expect(manifest[COOT.id].scene).toBe('removed')
   expect(manifest[WOODPECKER.id].scene).toBeUndefined()
-  // No plate has both lines: one whose scene was left out by the cut was not edited after it.
-  expect(without.filter(plate => plate.edited)).toEqual([])
+  // A plate whose scene was left out by the cut can be edited after it (since 11 December 2026). Its credit then has
+  // both lines, the scene's and the edit's; where its scan is under a licence, the licence's line says what the edit did.
+  const both = without.filter(plate => plate.edited && !plate.licence)
   const seen = watch(context)
   await withPlates(context, baseURL)
 
@@ -1156,7 +1157,8 @@ test('a plate whose painted scene was left out says that it was edited, on its p
     })))
   expect(said.map(item => item.page).sort()).toEqual(without.map(plate => plate.page).sort())
   expect(said.filter(item => item.words !== SCENE_REMOVED)).toEqual([])
-  expect(said.filter(item => item.after), 'rows that say "Edited for Wingsearch" twice').toEqual([])
+  expect(said.filter(item => item.after).map(item => item.page).sort(), 'rows that say "Edited for Wingsearch" twice: the plates that were edited after such a cut, and no other')
+    .toEqual(both.map(plate => plate.page).sort())
   await creditsList(page).getByRole('button', { name: 'Close' }).click()
   await expect(creditsList(page)).toHaveCount(0)
 

@@ -1,0 +1,554 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Red-Vented Bulbul",
+ "box": [
+  0.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  21,
+  9,
+  5,
+  9,
+  14
+ ],
+ "card": 419,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -2,
+   -8,
+   16
+  ],
+  [
+   -1,
+   -7,
+   1
+  ],
+  [
+   -4,
+   -6,
+   1
+  ],
+  [
+   -2,
+   -6,
+   2
+  ],
+  [
+   -33,
+   -5,
+   12
+  ],
+  [
+   -27,
+   -5,
+   3
+  ],
+  [
+   9,
+   -5,
+   16
+  ],
+  [
+   13,
+   -5,
+   1
+  ],
+  [
+   15,
+   -5,
+   8584
+  ],
+  [
+   17,
+   -5,
+   58018
+  ],
+  [
+   21,
+   -5,
+   12
+  ],
+  [
+   -26,
+   -4,
+   9542
+  ],
+  [
+   -6,
+   -4,
+   1235
+  ],
+  [
+   6,
+   -4,
+   3
+  ],
+  [
+   8,
+   -4,
+   8
+  ],
+  [
+   10,
+   -4,
+   3598
+  ],
+  [
+   12,
+   -4,
+   12577
+  ],
+  [
+   14,
+   -4,
+   3198
+  ],
+  [
+   16,
+   -4,
+   105147
+  ],
+  [
+   18,
+   -4,
+   69723
+  ],
+  [
+   20,
+   -4,
+   90414
+  ],
+  [
+   22,
+   -4,
+   13834
+  ],
+  [
+   -43,
+   -3,
+   43236
+  ],
+  [
+   -41,
+   -3,
+   8
+  ],
+  [
+   7,
+   -3,
+   50
+  ],
+  [
+   9,
+   -3,
+   136
+  ],
+  [
+   11,
+   -3,
+   11976
+  ],
+  [
+   13,
+   -3,
+   11
+  ],
+  [
+   15,
+   -3,
+   165866
+  ],
+  [
+   17,
+   -3,
+   158044
+  ],
+  [
+   19,
+   -3,
+   61506
+  ],
+  [
+   21,
+   -3,
+   5450
+  ],
+  [
+   23,
+   -3,
+   3
+  ],
+  [
+   25,
+   -3,
+   3
+  ],
+  [
+   8,
+   -2,
+   1
+  ],
+  [
+   10,
+   -2,
+   1
+  ],
+  [
+   16,
+   -2,
+   314998
+  ],
+  [
+   18,
+   -2,
+   50132
+  ],
+  [
+   20,
+   -2,
+   14
+  ],
+  [
+   22,
+   -2,
+   217
+  ],
+  [
+   17,
+   -1,
+   119252
+  ],
+  [
+   23,
+   -1,
+   1
+  ],
+  [
+   39,
+   -1,
+   1
+  ],
+  [
+   41,
+   -1,
+   88
+  ],
+  [
+   24,
+   0,
+   1
+  ],
+  [
+   -40,
+   2,
+   3152
+  ],
+  [
+   40,
+   2,
+   1
+  ],
+  [
+   42,
+   2,
+   706
+  ],
+  [
+   44,
+   2,
+   1225
+  ],
+  [
+   -45,
+   3,
+   1
+  ],
+  [
+   -41,
+   3,
+   26
+  ],
+  [
+   39,
+   3,
+   848
+  ],
+  [
+   41,
+   3,
+   5402
+  ],
+  [
+   43,
+   3,
+   241
+  ],
+  [
+   -40,
+   4,
+   1
+  ],
+  [
+   35,
+   5,
+   3
+  ],
+  [
+   41,
+   5,
+   6
+  ],
+  [
+   42,
+   6,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world-pacific",
+ "hexagon_width": 80,
+ "hexagons": 58,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "4QMM8"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Pycnonotus cafer"
+ ],
+ "records": 1318553,
+ "records_beyond": 0,
+ "records_left_out": 2,
+ "scientific": "Pycnonotus cafer",
+ "slug": "red-vented-bulbul",
+ "where": {
+  "countries": [
+   [
+    "India",
+    997502
+   ],
+   [
+    "Sri Lanka",
+    38348
+   ],
+   [
+    "Nepal",
+    37060
+   ],
+   [
+    "Bangladesh",
+    18988
+   ],
+   [
+    "United States of America",
+    9561
+   ],
+   [
+    "United Arab Emirates",
+    7915
+   ],
+   [
+    "Pakistan",
+    7750
+   ],
+   [
+    "Bhutan",
+    6757
+   ],
+   [
+    "Arunachal Pradesh",
+    5756
+   ],
+   [
+    "Myanmar",
+    4591
+   ],
+   [
+    "People's Republic of China",
+    4376
+   ],
+   [
+    "Jammu and Kashmir",
+    2053
+   ],
+   [
+    "Oman",
+    622
+   ],
+   [
+    "Qatar",
+    522
+   ],
+   [
+    "Fiji",
+    371
+   ],
+   [
+    "French Polynesia",
+    366
+   ],
+   [
+    "Iran",
+    250
+   ],
+   [
+    "Saudi Arabia",
+    229
+   ],
+   [
+    "Kuwait",
+    218
+   ],
+   [
+    "New Caledonia",
+    176
+   ],
+   [
+    "Samoa",
+    103
+   ],
+   [
+    "Afghanistan",
+    14
+   ],
+   [
+    "Thailand",
+    11
+   ],
+   [
+    "Netherlands (main part)",
+    7
+   ],
+   [
+    "Belgium",
+    6
+   ],
+   [
+    "Australia",
+    3
+   ],
+   [
+    "Spain (main part)",
+    3
+   ],
+   [
+    "France (main part)",
+    2
+   ],
+   [
+    "Germany",
+    1
+   ],
+   [
+    "Luxembourg",
+    1
+   ],
+   [
+    "New Zealand",
+    1
+   ]
+  ],
+  "records": 1318553,
+  "sea": 174990,
+  "states": [
+   [
+    "India (main part)",
+    997502
+   ]
+  ],
+  "states_of": "India"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 58 hexagons hold 1,318,553 records. Most records lie in India (76%), Sri Lanka (3%) and Nepal (3%). 13% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 2 records in 2 hexagons. The picture shows: The world, the Pacific in the middle (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 2 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 2 records in 2 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in India (76%), Sri Lanka (3%) and Nepal (3%). 13% lie at sea or on small islands the map does not name."
+ }
+}

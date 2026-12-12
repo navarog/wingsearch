@@ -26,7 +26,7 @@
   </p>
   @if (address) {
     <p class="origin" [appEnglish]="english(WORDS.original)">{{ words(WORDS.original) }}:
-      <a class="original" [href]="ruling.source" target="_blank" rel="noopener noreferrer" appCount="link-source"
+      <a class="original" [href]="ruling.source" target="_blank" rel="noopener noreferrer" appCount="link-source" countOf="ruling"
         (click)="sourceFollowed()">{{ site }}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>
     </p>
   } @else {

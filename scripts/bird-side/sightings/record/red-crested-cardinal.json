@@ -1,0 +1,390 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Red-Crested Cardinal",
+ "box": [
+  0.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  16,
+  4,
+  7,
+  6,
+  6
+ ],
+ "card": 663,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -2,
+   -8,
+   8
+  ],
+  [
+   -3,
+   -7,
+   2
+  ],
+  [
+   -34,
+   -6,
+   2
+  ],
+  [
+   -22,
+   -6,
+   1
+  ],
+  [
+   -2,
+   -6,
+   1
+  ],
+  [
+   -33,
+   -5,
+   5
+  ],
+  [
+   -23,
+   -5,
+   2
+  ],
+  [
+   -44,
+   -4,
+   1
+  ],
+  [
+   -22,
+   -4,
+   1
+  ],
+  [
+   28,
+   -4,
+   70
+  ],
+  [
+   -43,
+   -3,
+   65803
+  ],
+  [
+   -41,
+   -3,
+   12667
+  ],
+  [
+   27,
+   -3,
+   5
+  ],
+  [
+   -22,
+   0,
+   218
+  ],
+  [
+   -23,
+   1,
+   2
+  ],
+  [
+   -17,
+   1,
+   5
+  ],
+  [
+   -13,
+   1,
+   1
+  ],
+  [
+   -22,
+   2,
+   619
+  ],
+  [
+   -20,
+   2,
+   535
+  ],
+  [
+   -18,
+   2,
+   1271
+  ],
+  [
+   -16,
+   2,
+   88
+  ],
+  [
+   -12,
+   2,
+   1
+  ],
+  [
+   -19,
+   3,
+   3384
+  ],
+  [
+   -17,
+   3,
+   6568
+  ],
+  [
+   -15,
+   3,
+   1316
+  ],
+  [
+   -13,
+   3,
+   13
+  ],
+  [
+   -20,
+   4,
+   551
+  ],
+  [
+   -18,
+   4,
+   28479
+  ],
+  [
+   -16,
+   4,
+   11751
+  ],
+  [
+   -14,
+   4,
+   958
+  ],
+  [
+   -21,
+   5,
+   79
+  ],
+  [
+   -19,
+   5,
+   10937
+  ],
+  [
+   -17,
+   5,
+   64267
+  ],
+  [
+   -15,
+   5,
+   4227
+  ],
+  [
+   -20,
+   6,
+   2361
+  ],
+  [
+   -18,
+   6,
+   836
+  ],
+  [
+   -21,
+   7,
+   1
+  ],
+  [
+   -19,
+   7,
+   504
+  ],
+  [
+   -20,
+   8,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world-pacific",
+ "hexagon_width": 80,
+ "hexagons": 39,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 4,
+ "keys": [
+  "4DQDH"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Paroaria coronata"
+ ],
+ "records": 217541,
+ "records_beyond": 0,
+ "records_left_out": 4,
+ "scientific": "Paroaria coronata",
+ "slug": "red-crested-cardinal",
+ "where": {
+  "countries": [
+   [
+    "Argentina",
+    82697
+   ],
+   [
+    "Uruguay",
+    20977
+   ],
+   [
+    "Brazil",
+    16698
+   ],
+   [
+    "United States of America",
+    7385
+   ],
+   [
+    "Paraguay",
+    6932
+   ],
+   [
+    "Bolivia",
+    3981
+   ],
+   [
+    "Ecuador (main part)",
+    220
+   ],
+   [
+    "Chile (main part)",
+    94
+   ],
+   [
+    "Peru",
+    45
+   ],
+   [
+    "Taiwan",
+    15
+   ],
+   [
+    "Netherlands (main part)",
+    5
+   ],
+   [
+    "Spain (main part)",
+    2
+   ],
+   [
+    "Belgium",
+    1
+   ],
+   [
+    "Germany",
+    1
+   ],
+   [
+    "United Kingdom",
+    1
+   ]
+  ],
+  "records": 217541,
+  "sea": 78487,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 39 hexagons hold 217,541 records. Most records lie in Argentina (38%), Uruguay (10%) and Brazil (8%). 36% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 4 records in 4 hexagons. The picture shows: The world, the Pacific in the middle (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 4 records in 4 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 4 records in 4 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Argentina (38%), Uruguay (10%) and Brazil (8%). 36% lie at sea or on small islands the map does not name."
+ }
+}

@@ -58,8 +58,8 @@ const WORDS = [...new Set([...TEMPLATES.flatMap(wordsOf), ...powerTitles, signLi
 const plateService = read('src/app/plates/plates.service.ts');
 const grounds = [...plateService.match(/GROUND_TEXT[^=]*=\s*\{([\s\S]+?)\n\}/)[1].matchAll(/:\s*(?:phrase\()?((?:'(?:[^'\\]|\\.)*'\s*\+?\s*)+)/g)]
   .map(([, joined]) => [...joined.matchAll(/'((?:[^'\\]|\\.)*)'/g)].map(([, part]) => part).join(''));
-// And the five sentences a ground can have after it, which the credit takes from five constants.
-const facts = [...plateService.matchAll(/export const (?:RIGHTS_NONE|RIGHTS_NOTICE|ARTIST_DIED|NAME_OF_ANOTHER|PRINTED_NAME) = (?:phrase\()?'((?:[^'\\]|\\.)+)'/g)]
+// And the six sentences a ground can have after it, which the credit takes from six constants.
+const facts = [...plateService.matchAll(/export const (?:RIGHTS_NONE|RIGHTS_NOTICE|ARTIST_DIED|NAME_OF_ANOTHER|PRINTED_NAME|SHOWS_FEMALE) = (?:phrase\()?'((?:[^'\\]|\\.)+)'/g)]
   .map(([, text]) => text);
 const PLATE_WORDS = [...new Set([...wordsOf(PLATE_TEMPLATE), ...grounds, ...facts])];
 // Whether the site has plates: the entry of extra-assets.json the page reads.
@@ -76,8 +76,9 @@ test('the page takes its words from the translation, and the test finds them', (
   assert.equal(grounds.length, 7, `the seven grounds: ${grounds.join(' | ')}`);
   assert.deepEqual(facts, ['The source states no rights in its record of the book.',
     'The source notes a copyright of {year} in its record of the book and says nothing else about rights.', '{artist} died in {year}.',
-    'The book names this bird {name}, a name that was first given to another bird.', 'The plate names this bird {name}.'],
-    'the five sentences a ground can have after it');
+    'The book names this bird {name}, a name that was first given to another bird.', 'The plate names this bird {name}.',
+    'The plate shows the female.'],
+    'the six sentences a ground can have after it');
   // A word written into a template as plain text would be English for everyone
   // (test/interface-words.test.mjs holds every template to that; this holds the page's to the pipe).
   for (const file of [...TEMPLATES, PLATE_TEMPLATE]) {

@@ -9,8 +9,10 @@ holds the repository to it, and the maps' records. [RULES.md](RULES.md) says wha
 it may say. The page's side of it, one frame for a bird's two maps, is in `src/app/bird-sightings/`, and
 `CLAUDE.md` has a section on it ("The map of recorded sightings").
 
-**No bird has such a map yet**: no download has been taken in. The tool, the way in and the frame are
-built and tested on made-up counts, which never come in.
+**724 of the 747 cards have such a map**, from the downloads of 9 and 10 December 2026: three files of
+counts, read as one by one run over every card. 18 cards fall back by the rule, 3 have lines only under a
+name that waits for a person's yes, and 2 are a race of a species. The tool's own tests, and the frame's,
+are made on made-up counts, which never come in.
 
 Standard library of Python 3.9 or later. No package. Nothing here asks GBIF, `doi.org` or any other host
 for anything, in a command, a test or a check.
@@ -26,7 +28,9 @@ A person sends it; the tool sends nothing. The request asks for every bird **by 
 (…)`): the names are the ones the table of names marks as asked ("How a line finds its card" below). The
 full request asks every card's own name and a few beside; the request that follows it asks the names GBIF
 files a card's bird under that are not the card's own, and no name of the full one. `--cards 95,99` writes
-either request for those cards alone. The text is the request the tool's first download was made from, with
+either request for those cards alone, which is how a name that is marked later is asked: the first two
+downloads are the full request's and the one that follows it as the table stood then, and the third is
+`--cards 22,707,526 --other-names`, the three names that were marked or left unasked after them. The text is the request the tool's first download was made from, with
 two changes. It asked for records whose status is `PRESENT`; in a download a record's status is `DETECTED`
 or `NOT_DETECTED` (the two words were read in a download that counted its records by their status), so
 the word is `DETECTED`. And it asked for the birds by the numbers of the table of keys, which a download's
@@ -48,6 +52,9 @@ lies beside its file under the download's own name):
     python3 -I -B scripts/bird-side/sightings/sightings.py gbif-<key>.zip gbif-<second key>.zip \
         --keys scripts/bird-side/sightings/keys.tsv --map scripts/bird-side/map \
         --index src/assets/data/bird-side/index.json --cards all --out <run>
+
+The file of a later request that follows is named after them, in the order the downloads were made: the
+run of 10 December 2026 read three files as one.
 
 The files have to be of one shape. **A name's lines are read from one file**: the tool refuses two files
 that both hold lines of one name, in a sentence that names the name and both files, because a square's
@@ -116,6 +123,8 @@ It refuses the run whole, saying why bird by bird, when
 - a record says that its counts are made up, or does not name the SHA-256 of the file of counts, the DOI,
   the date or the licence, of its first file or of a further one, or does not say which keys the file gave
   for the bird's lines and which names they came under;
+- a record has a field that a record does not keep: it names a download by its DOI and a file of counts by
+  its SHA-256, never by the download's key at GBIF or by a file's name;
 - a record's lines came under a name that the table of names joins for a region alone and the record does
   not say so, or the other way round;
 - a bird is no card of the site;
@@ -127,14 +136,39 @@ It refuses the run whole, saying why bird by bird, when
 - a bird with fewer than eight drawn hexagons has a map;
 - the run's table and its records do not fit, or the records do not all name the same file or files.
 
-**3. Look**, then commit. `npm run test:data` holds every file to its hash and to the rule
-(`sightings_check.py`, through `test/bird-sightings.test.mjs`).
+**3. Look at every map, then commit.** No test knows a bird's range: a map that draws another bird under
+the card's name passes every check. For the downloads of 9 and 10 December 2026 the look was this, made on
+the run's own pictures (`<run>/<bird>.svg`) before the run was taken in:
 
-**4. The browser tests.** The frame's own tests answer their pages with made-up maps and do not change.
-Some tests of other files speak of a bird's page as it is while no bird has a map: of a part that is its
+- every picture on sheets of 24, each under its card's number, its bird's name and its hexagons and records;
+- first the maps whose records lie furthest from the lands that the bird's range map fills (a share by
+  numbers, from the map base's lands: it decides nothing, it is the order of the look), and the maps whose
+  frame a small far group of hexagons decides, which the run's report lists;
+- where a picture raised a question, the lands the bird's records lie in, read from its record (`where`);
+- each map of a name that the table joins by a person's yes or for a region, by itself and large, against
+  what `scripts/species/overrides.json` says of the bird.
+
+A map that plainly draws another card's bird waits: its name's cell in `names.tsv` is set to
+`to be confirmed` with a source that says which look found what, the tool's tests follow, and the run is
+made again. One map did (the American Flamingo's, above). A few light hexagons far from a range (a stray
+bird, a zoo, a cage bird that got out, a name that older lists used more widely) are what recorded sightings
+look like, and such a map was kept. The look was made by a language model, from pictures and tables, and by
+no person.
+
+`npm run test:data` holds every file to its hash and to the rule (`sightings_check.py`, through
+`test/bird-sightings.test.mjs`), and reads the records and the served files as plain data: which birds they
+name, what a record may say, every hexagon inside its frame, the credit, no map from a name that waits, the
+legend's line of a name joined for a region, and no stroke but the coast's.
+
+**4. The browser tests.** The frame's own tests (`e2e/map-two-views.spec.ts`) answer their pages with
+made-up maps, whatever the build holds. `e2e/sightings-maps.spec.ts` holds the build's own pages, on birds it
+chooses by rule from the build's lists, so that another download changes the birds and no line of it.
+Some tests of other files spoke of a bird's page as it was while no bird had a map: of a part that is its
 record's texts and no other, of a part that is the passed page element for element, of a page without the
-part that has no `app-bird-side`. They go red with the first maps and have to say what is so then;
-`e2e/README.md` names them, under the frame's tests.
+part that has no `app-bird-side`. Each says what is so with a map since the first maps came in, and
+`e2e/README.md` names them, under the frame's tests. They go by the lists, so a later download that gives a
+bird a map, or takes one away, should change none of them; a test that is added and needs a page without a
+map answers the request for the list with an empty list.
 
 **When the map base changes** (a later hand-over of the bird pages can bring another), the pieces no
 longer are what their records make, and the check says so. The records do not change:
@@ -237,15 +271,25 @@ Which names are asked and joined:
   printed name is another bird's today, or names a species as it was before a split, and GBIF's list of
   names holds another name of that split, the card's own name waits for a person's yes**: its lines would
   draw another bird, or a part of the card's bird. Its cell says `to be confirmed`, its lines are read and
-  counted apart, and the card gets no square and no map until the cell says `confirmed on` and the day.
+  counted apart, and they give the card no square until the cell says `confirmed on` and the day. Such a card
+  has a map only from another name of its bird that the table joins.
   Four names wait: `Tyto alba` (the Barn Owl, card 22), `Setophaga petechia` (the Yellow Warbler, 707),
   `Anthus novaeseelandiae` (the Australasian Pipit, 264) and `Campylorhynchus rufinucha` (the Rufous-Naped
   Wren, 672). Each row's source quotes the review's words and says which other names of the split GBIF's
   list holds. For the first two the review names the card's bird of today (`Tyto furcata`, `Setophaga
-  aestiva`); that name is a row of the kind `ebird`, asked by no request yet, and waits for its own yes.
+  aestiva`); that name is a row of the kind `ebird`, and it has its own yes, answered on 10 December 2026:
+  its cell says `confirmed on 2026-12-10`, a request that follows the full one asks for it, and the card's
+  map is drawn from its lines. The card's own name goes on waiting beside it: its lines stay counted apart,
+  and no square of them is drawn. For the other two cards nothing was confirmed, and they have no map.
   A fifth name the review speaks of, `Cinnyris jugularis` (the Olive-Backed Sunbird, 410), is joined: GBIF's
   list holds neither of the two names that were split from it, so the name is the card's whole bird there,
   and the row's source says so.
+  **A card's own name also waits where the look at its map found another card's bird under it.** One does:
+  `Phoenicopterus ruber` (the American Flamingo, 601). The maps of the first downloads had its hexagons in
+  Africa and Europe as well as in the Americas, and the flamingo of Africa and Europe is another card's bird
+  (the Greater Flamingo, 138, `Phoenicopterus roseus`): GBIF files birds of both cards under the one name.
+  The review of the species says nothing of it. The row's source says which look, where the hexagons lay
+  and which card the other bird is, and holds no count of a download.
   The request asks for a name that waits as for any card's own name: it is the request that ran.
 - A name of the card's Wikidata item is joined. It is asked, in a request that follows the full one, where
   GBIF's list of names holds it (the row's source says so, with the day of the list); the others are not
@@ -357,7 +401,8 @@ GBIF files under a name the table lacks is not seen by anything here: the map is
 the names the table joins, whatever they hold. `joined.tsv` has, for every card, the lines and the records
 that came under each name, and `sightings_names.py` proposes names for the cards that got no map for want
 of lines of their own; nothing compares a map with where the bird lives. That look is a person's, map by
-map, before a map is taken in.
+map, before a map is taken in, and what it finds is one changed cell of the table: the American Flamingo's
+own name waits by it (above).
 
 **A line without a name goes by its key, whatever the table says of the card's name.** A name that waits
 for a yes is held back by the name. A file without the column `species`, or a line whose cell there is

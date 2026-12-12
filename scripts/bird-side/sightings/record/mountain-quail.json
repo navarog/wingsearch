@@ -1,0 +1,404 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Mountain Quail",
+ "box": [
+  -1391.7,
+  -559.1,
+  646.5,
+  323.2
+ ],
+ "by_step": [
+  9,
+  10,
+  14,
+  15,
+  0
+ ],
+ "card": 588,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -131,
+   -31,
+   1
+  ],
+  [
+   -134,
+   -30,
+   1168
+  ],
+  [
+   -130,
+   -30,
+   4
+  ],
+  [
+   -128,
+   -30,
+   10
+  ],
+  [
+   -135,
+   -29,
+   360
+  ],
+  [
+   -133,
+   -29,
+   37
+  ],
+  [
+   -131,
+   -29,
+   4
+  ],
+  [
+   -129,
+   -29,
+   12
+  ],
+  [
+   -127,
+   -29,
+   53
+  ],
+  [
+   -136,
+   -28,
+   63
+  ],
+  [
+   -134,
+   -28,
+   3702
+  ],
+  [
+   -132,
+   -28,
+   355
+  ],
+  [
+   -130,
+   -28,
+   106
+  ],
+  [
+   -128,
+   -28,
+   135
+  ],
+  [
+   -126,
+   -28,
+   1
+  ],
+  [
+   -135,
+   -27,
+   1936
+  ],
+  [
+   -133,
+   -27,
+   801
+  ],
+  [
+   -131,
+   -27,
+   285
+  ],
+  [
+   -129,
+   -27,
+   47
+  ],
+  [
+   -127,
+   -27,
+   1
+  ],
+  [
+   -136,
+   -26,
+   239
+  ],
+  [
+   -134,
+   -26,
+   5245
+  ],
+  [
+   -132,
+   -26,
+   592
+  ],
+  [
+   -130,
+   -26,
+   15
+  ],
+  [
+   -128,
+   -26,
+   1
+  ],
+  [
+   -126,
+   -26,
+   4
+  ],
+  [
+   -135,
+   -25,
+   2216
+  ],
+  [
+   -133,
+   -25,
+   1922
+  ],
+  [
+   -131,
+   -25,
+   260
+  ],
+  [
+   -134,
+   -24,
+   4108
+  ],
+  [
+   -132,
+   -24,
+   8970
+  ],
+  [
+   -130,
+   -24,
+   498
+  ],
+  [
+   -128,
+   -24,
+   6
+  ],
+  [
+   -135,
+   -23,
+   54
+  ],
+  [
+   -133,
+   -23,
+   1292
+  ],
+  [
+   -131,
+   -23,
+   8936
+  ],
+  [
+   -129,
+   -23,
+   381
+  ],
+  [
+   -132,
+   -22,
+   1342
+  ],
+  [
+   -130,
+   -22,
+   5731
+  ],
+  [
+   -128,
+   -22,
+   54
+  ],
+  [
+   -126,
+   -22,
+   1
+  ],
+  [
+   -131,
+   -21,
+   3742
+  ],
+  [
+   -129,
+   -21,
+   8009
+  ],
+  [
+   -127,
+   -21,
+   52
+  ],
+  [
+   -130,
+   -20,
+   423
+  ],
+  [
+   -128,
+   -20,
+   8893
+  ],
+  [
+   -127,
+   -19,
+   121
+  ],
+  [
+   -126,
+   -18,
+   115
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "su-USB",
+ "hexagon_width": 20,
+ "hexagons": 48,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "7569D"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Oreortyx pictus"
+ ],
+ "records": 72303,
+ "records_beyond": 0,
+ "records_left_out": 2,
+ "scientific": "Oreortyx pictus",
+ "slug": "mountain-quail",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    70716
+   ],
+   [
+    "Mexico",
+    236
+   ]
+  ],
+  "records": 72303,
+  "sea": 1351,
+  "states": [
+   [
+    "California",
+    57259
+   ],
+   [
+    "Oregon",
+    12197
+   ],
+   [
+    "Washington",
+    579
+   ],
+   [
+    "Nevada",
+    558
+   ],
+   [
+    "Idaho",
+    123
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 48 hexagons hold 72,303 records. Most records lie in the United States of America (98%). In the United States of America most lie in California, Oregon and Washington. 2% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 2 records in 2 hexagons. The picture shows: 128° W to 64° W, 51° N to 23° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 2 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 180 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 2 records in 2 hexagons. A hexagon is about 180 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (98%). In the United States of America most lie in California, Oregon and Washington. 2% lie at sea or on small islands the map does not name."
+ }
+}
