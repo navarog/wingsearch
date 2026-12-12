@@ -3457,6 +3457,93 @@ the list's class set while the filters are closed,
 the cookie question back inside the filters' form,
 and the door to the rules question page drawn with the page switched off.
 
+[look-filter-controls.spec.ts](look-filter-controls.spec.ts) is about the controls inside the filters' frame (`src/app/search`),
+on both screens:
+tiles,
+steps,
+typed ranges,
+and the chips and the number of what is set.
+[filter-controls.ts](filter-controls.ts) is how the browser tests find them:
+a group by the id its heading ends with,
+a tile by the words its name begins with,
+whatever it is set to,
+a step by its number,
+a field and a pill of a range,
+the line at a group's head,
+a chip by what it says and the number on the button that shows the filters.
+What a list has to hold is reckoned from the card data of the build under test.
+The groups are sections named by their headings, in the order of the screen, and after them stand the rulings switch and the "Bird display" list.
+A tile says what it is set to three ways at once:
+as pressed,
+in its name,
+and in a word on its picture ("on", "not"),
+whose letters are held to their line against their ground,
+while the picture stays the same picture.
+Only a food and a habitat can be left out.
+A tile of a kind of card and of a habitat carries the number of such cards in the list, and its name begins with it.
+An expansion's tile is a switch: the list loses its cards, and a chip stands for each set that is still on.
+The beak is left,
+right or neither,
+never two;
+the third tile is the birds whose beak points neither way,
+at the address that always said them;
+the group has one chip exactly while a tile is on,
+and an address of before that asks for one way or for neither opens with that tile on.
+The steps of the eggs and of the food cost are a button for each number, each pressed by itself, and an address of before with a range opens with the numbers of that range on.
+A typed range of wingspan keeps the flightless birds in the list,
+and "* flightless" takes them out of it,
+or shows them alone where no range is typed;
+a pill fills both fields and a second press on it empties them,
+one end may stay open,
+and the line under the fields says what is wrong with what was typed,
+with a button that swaps two numbers.
+Reset takes everything off but the expansions and the promo packs, and the line under "Expansions" says so.
+What is set is a chip for each set filter under the row with the count,
+at the head of the list's column,
+with their number on the button that shows the filters,
+which a screen reader is told as "3 set",
+through ten states;
+a press on a chip takes its filter off and the list is what it was;
+an address without a power colour opens with one chip for the group,
+which shows everything again;
+a filter that only a search read as a sentence has set has no chip;
+and no chip is drawn while the filters stand in the list's place,
+where the number stays on the button.
+**A filter that is set moves no control**:
+beside the list,
+with seven chips in the list's column,
+every tile,
+step and pill stands where it stood and the row with the count is as tall;
+on a phone 320px wide the number stands on the button's corner,
+inside the window,
+and the row is as tall as without it;
+and a group's head is as tall with five foods named as with none.
+Twenty-one addresses that the site wrote before the filters were tiles open to the lists they opened to, four a test, and each is left as it was written.
+The count is told a step, a field, a pill, the flightless birds and a chip by their names, under the published name with the count's stand-in, and no request holds a number that was typed.
+Every text of the open filters and of the chips is held to its line against its ground,
+with tiles on and left out,
+steps and a pill on and a range typed,
+and the edge and the ring of a tile,
+a step,
+a field,
+a pill,
+a switch and a chip to 3 to 1 on the ground round them.
+And on a first visit at 1280x800,
+1000x800 and 390x844,
+with the cookie question unanswered,
+every tile,
+step,
+field,
+pill and switch takes a press at its middle and is a finger's height,
+and so do the chips and the two buttons with the number.
+The file was run against five builds with one fault each,
+which each has to find:
+a tile that says its state by its colours alone,
+a typed range of wingspan that drops the flightless birds,
+a Reset that switches an expansion off,
+a typed number in what the count is told,
+and a range of steps of an address of before read without its last number.
+
 [first-visit.spec.ts](first-visit.spec.ts) is about the language of a first visit and what is kept of a choice.
 No language of the site but English has shipped,
 so these tests bring a list of their own as well:
