@@ -1,0 +1,661 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Orinoco Goose",
+ "box": [
+  -1103.8,
+  -169.3,
+  826.0,
+  826.0
+ ],
+ "by_step": [
+  56,
+  29,
+  11,
+  2,
+  0
+ ],
+ "card": 657,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -79,
+   -7,
+   2
+  ],
+  [
+   -96,
+   -6,
+   41
+  ],
+  [
+   -78,
+   -6,
+   41
+  ],
+  [
+   -81,
+   -5,
+   18
+  ],
+  [
+   -79,
+   -5,
+   6
+  ],
+  [
+   -75,
+   -5,
+   1
+  ],
+  [
+   -73,
+   -5,
+   2
+  ],
+  [
+   -71,
+   -5,
+   1
+  ],
+  [
+   -86,
+   -4,
+   17
+  ],
+  [
+   -84,
+   -4,
+   2
+  ],
+  [
+   -82,
+   -4,
+   687
+  ],
+  [
+   -80,
+   -4,
+   359
+  ],
+  [
+   -78,
+   -4,
+   82
+  ],
+  [
+   -76,
+   -4,
+   2
+  ],
+  [
+   -72,
+   -4,
+   1
+  ],
+  [
+   -87,
+   -3,
+   31
+  ],
+  [
+   -85,
+   -3,
+   67
+  ],
+  [
+   -83,
+   -3,
+   1637
+  ],
+  [
+   -81,
+   -3,
+   649
+  ],
+  [
+   -79,
+   -3,
+   51
+  ],
+  [
+   -73,
+   -3,
+   1
+  ],
+  [
+   -88,
+   -2,
+   47
+  ],
+  [
+   -86,
+   -2,
+   7
+  ],
+  [
+   -84,
+   -2,
+   451
+  ],
+  [
+   -82,
+   -2,
+   26
+  ],
+  [
+   -80,
+   -2,
+   2
+  ],
+  [
+   -78,
+   -2,
+   37
+  ],
+  [
+   -72,
+   -2,
+   11
+  ],
+  [
+   -70,
+   -2,
+   5
+  ],
+  [
+   -89,
+   -1,
+   1
+  ],
+  [
+   -85,
+   -1,
+   6
+  ],
+  [
+   -83,
+   -1,
+   2
+  ],
+  [
+   -81,
+   -1,
+   1
+  ],
+  [
+   -73,
+   -1,
+   25
+  ],
+  [
+   -71,
+   -1,
+   4
+  ],
+  [
+   -88,
+   0,
+   7
+  ],
+  [
+   -74,
+   0,
+   1
+  ],
+  [
+   -72,
+   0,
+   12
+  ],
+  [
+   -89,
+   1,
+   1
+  ],
+  [
+   -87,
+   1,
+   4
+  ],
+  [
+   -73,
+   1,
+   9
+  ],
+  [
+   -71,
+   1,
+   7
+  ],
+  [
+   -88,
+   2,
+   8
+  ],
+  [
+   -84,
+   2,
+   2
+  ],
+  [
+   -82,
+   2,
+   2
+  ],
+  [
+   -78,
+   2,
+   1
+  ],
+  [
+   -76,
+   2,
+   6
+  ],
+  [
+   -72,
+   2,
+   4
+  ],
+  [
+   -70,
+   2,
+   1
+  ],
+  [
+   -81,
+   3,
+   6
+  ],
+  [
+   -79,
+   3,
+   21
+  ],
+  [
+   -77,
+   3,
+   1
+  ],
+  [
+   -75,
+   3,
+   2
+  ],
+  [
+   -78,
+   4,
+   1
+  ],
+  [
+   -76,
+   4,
+   1
+  ],
+  [
+   -75,
+   5,
+   62
+  ],
+  [
+   -61,
+   5,
+   104
+  ],
+  [
+   -78,
+   6,
+   41
+  ],
+  [
+   -76,
+   6,
+   36
+  ],
+  [
+   -62,
+   6,
+   189
+  ],
+  [
+   -60,
+   6,
+   27
+  ],
+  [
+   -83,
+   7,
+   411
+  ],
+  [
+   -81,
+   7,
+   1336
+  ],
+  [
+   -79,
+   7,
+   62
+  ],
+  [
+   -77,
+   7,
+   44
+  ],
+  [
+   -75,
+   7,
+   10
+  ],
+  [
+   -65,
+   7,
+   1
+  ],
+  [
+   -63,
+   7,
+   12
+  ],
+  [
+   -61,
+   7,
+   20
+  ],
+  [
+   -82,
+   8,
+   1
+  ],
+  [
+   -80,
+   8,
+   555
+  ],
+  [
+   -78,
+   8,
+   603
+  ],
+  [
+   -76,
+   8,
+   250
+  ],
+  [
+   -74,
+   8,
+   5
+  ],
+  [
+   -72,
+   8,
+   19
+  ],
+  [
+   -68,
+   8,
+   2
+  ],
+  [
+   -62,
+   8,
+   117
+  ],
+  [
+   -79,
+   9,
+   88
+  ],
+  [
+   -77,
+   9,
+   7
+  ],
+  [
+   -75,
+   9,
+   44
+  ],
+  [
+   -69,
+   9,
+   1
+  ],
+  [
+   -65,
+   9,
+   1
+  ],
+  [
+   -63,
+   9,
+   9
+  ],
+  [
+   -61,
+   9,
+   2
+  ],
+  [
+   -76,
+   10,
+   9
+  ],
+  [
+   -74,
+   10,
+   2
+  ],
+  [
+   -68,
+   10,
+   3
+  ],
+  [
+   -60,
+   10,
+   2
+  ],
+  [
+   -75,
+   11,
+   6
+  ],
+  [
+   -67,
+   11,
+   5
+  ],
+  [
+   -74,
+   12,
+   1
+  ],
+  [
+   -68,
+   12,
+   2
+  ],
+  [
+   -71,
+   13,
+   1
+  ],
+  [
+   -76,
+   14,
+   1
+  ],
+  [
+   -74,
+   14,
+   25
+  ],
+  [
+   -72,
+   14,
+   10
+  ],
+  [
+   -77,
+   15,
+   7
+  ],
+  [
+   -75,
+   15,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "con-south-america",
+ "hexagon_width": 20,
+ "hexagons": 98,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 26,
+ "keys": [
+  "46CRT"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Neochen jubata"
+ ],
+ "records": 8554,
+ "records_beyond": 0,
+ "records_left_out": 43,
+ "scientific": "Neochen jubata",
+ "slug": "orinoco-goose",
+ "where": {
+  "countries": [
+   [
+    "Colombia",
+    3737
+   ],
+   [
+    "Peru",
+    2299
+   ],
+   [
+    "Bolivia",
+    1209
+   ],
+   [
+    "Brazil",
+    705
+   ],
+   [
+    "Venezuela",
+    497
+   ],
+   [
+    "Argentina",
+    44
+   ],
+   [
+    "Ecuador (main part)",
+    12
+   ],
+   [
+    "Guyana",
+    4
+   ],
+   [
+    "Paraguay",
+    1
+   ]
+  ],
+  "records": 8554,
+  "sea": 46,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 98 hexagons hold 8,554 records. Most records lie in Colombia (44%), Peru (27%) and Bolivia (14%). 1% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 43 records in 26 hexagons. The picture shows: 99° W to 17° W, 17° N to 58° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 43 records in 26 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 210 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 43 records in 26 hexagons. A hexagon is about 210 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Colombia (44%), Peru (27%) and Bolivia (14%). 1% lie at sea or on small islands the map does not name."
+ }
+}

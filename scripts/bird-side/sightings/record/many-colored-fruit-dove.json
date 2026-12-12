@@ -1,0 +1,203 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Many-Colored Fruit-Dove",
+ "box": [
+  1639.1,
+  -256.2,
+  801.7,
+  564.9
+ ],
+ "by_step": [
+  3,
+  4,
+  5,
+  0,
+  0
+ ],
+ "card": 312,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -180,
+   8,
+   24
+  ],
+  [
+   176,
+   8,
+   73
+  ],
+  [
+   178,
+   8,
+   288
+  ],
+  [
+   169,
+   9,
+   5
+  ],
+  [
+   166,
+   10,
+   100
+  ],
+  [
+   168,
+   10,
+   229
+  ],
+  [
+   170,
+   10,
+   137
+  ],
+  [
+   167,
+   11,
+   361
+  ],
+  [
+   169,
+   11,
+   1
+  ],
+  [
+   171,
+   11,
+   7
+  ],
+  [
+   175,
+   11,
+   15
+  ],
+  [
+   174,
+   12,
+   17
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "sub-polynesia",
+ "hexagon_width": 20,
+ "hexagons": 12,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "4Q7P3"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Ptilinopus perousii"
+ ],
+ "records": 1257,
+ "records_beyond": 0,
+ "records_left_out": 1,
+ "scientific": "Ptilinopus perousii",
+ "slug": "many-colored-fruit-dove",
+ "where": {
+  "countries": [
+   [
+    "Fiji",
+    250
+   ],
+   [
+    "Samoa",
+    26
+   ]
+  ],
+  "records": 1257,
+  "sea": 981,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 12 hexagons hold 1,257 records. Most records lie in Fiji (20%) and Samoa (2%). 78% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 1 record in 1 hexagon. The picture shows: 175° E to 105° W, 25° N to 30° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 1 record in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 220 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 1 record in 1 hexagon. A hexagon is about 220 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Fiji (20%) and Samoa (2%). 78% lie at sea or on small islands the map does not name."
+ }
+}

@@ -1,0 +1,922 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Forster's Tern",
+ "box": [
+  -2015.7,
+  -1244.6,
+  2016.1,
+  2016.1
+ ],
+ "by_step": [
+  12,
+  21,
+  16,
+  31,
+  22
+ ],
+ "card": 126,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -43,
+   -13,
+   1
+  ],
+  [
+   -41,
+   -13,
+   14
+  ],
+  [
+   -44,
+   -12,
+   188
+  ],
+  [
+   -42,
+   -12,
+   2011
+  ],
+  [
+   -40,
+   -12,
+   1062
+  ],
+  [
+   -38,
+   -12,
+   30
+  ],
+  [
+   -36,
+   -12,
+   1
+  ],
+  [
+   -6,
+   -12,
+   42
+  ],
+  [
+   -4,
+   -12,
+   1
+  ],
+  [
+   -45,
+   -11,
+   7
+  ],
+  [
+   -43,
+   -11,
+   59
+  ],
+  [
+   -41,
+   -11,
+   12452
+  ],
+  [
+   -39,
+   -11,
+   3816
+  ],
+  [
+   -37,
+   -11,
+   2587
+  ],
+  [
+   -35,
+   -11,
+   556
+  ],
+  [
+   -31,
+   -11,
+   2
+  ],
+  [
+   -7,
+   -11,
+   83
+  ],
+  [
+   -5,
+   -11,
+   351
+  ],
+  [
+   -3,
+   -11,
+   587
+  ],
+  [
+   -46,
+   -10,
+   1
+  ],
+  [
+   -44,
+   -10,
+   3897
+  ],
+  [
+   -42,
+   -10,
+   2368
+  ],
+  [
+   -40,
+   -10,
+   2503
+  ],
+  [
+   -38,
+   -10,
+   4666
+  ],
+  [
+   -36,
+   -10,
+   9635
+  ],
+  [
+   -34,
+   -10,
+   1371
+  ],
+  [
+   -32,
+   -10,
+   235
+  ],
+  [
+   -28,
+   -10,
+   56
+  ],
+  [
+   -26,
+   -10,
+   12
+  ],
+  [
+   -24,
+   -10,
+   33
+  ],
+  [
+   -22,
+   -10,
+   83
+  ],
+  [
+   -6,
+   -10,
+   66
+  ],
+  [
+   -4,
+   -10,
+   38
+  ],
+  [
+   -45,
+   -9,
+   4307
+  ],
+  [
+   -43,
+   -9,
+   8995
+  ],
+  [
+   -41,
+   -9,
+   11865
+  ],
+  [
+   -39,
+   -9,
+   1819
+  ],
+  [
+   -37,
+   -9,
+   3481
+  ],
+  [
+   -35,
+   -9,
+   11587
+  ],
+  [
+   -33,
+   -9,
+   31699
+  ],
+  [
+   -31,
+   -9,
+   54575
+  ],
+  [
+   -29,
+   -9,
+   2255
+  ],
+  [
+   -27,
+   -9,
+   14527
+  ],
+  [
+   -25,
+   -9,
+   331
+  ],
+  [
+   -7,
+   -9,
+   24
+  ],
+  [
+   -3,
+   -9,
+   1
+  ],
+  [
+   -46,
+   -8,
+   1976
+  ],
+  [
+   -44,
+   -8,
+   100247
+  ],
+  [
+   -42,
+   -8,
+   3675
+  ],
+  [
+   -40,
+   -8,
+   11851
+  ],
+  [
+   -38,
+   -8,
+   9880
+  ],
+  [
+   -36,
+   -8,
+   14345
+  ],
+  [
+   -34,
+   -8,
+   9616
+  ],
+  [
+   -32,
+   -8,
+   7125
+  ],
+  [
+   -30,
+   -8,
+   44675
+  ],
+  [
+   -28,
+   -8,
+   279182
+  ],
+  [
+   -26,
+   -8,
+   1
+  ],
+  [
+   -14,
+   -8,
+   20
+  ],
+  [
+   -12,
+   -8,
+   34
+  ],
+  [
+   -6,
+   -8,
+   12
+  ],
+  [
+   -45,
+   -7,
+   11964
+  ],
+  [
+   -43,
+   -7,
+   98737
+  ],
+  [
+   -41,
+   -7,
+   3019
+  ],
+  [
+   -39,
+   -7,
+   1934
+  ],
+  [
+   -37,
+   -7,
+   8984
+  ],
+  [
+   -35,
+   -7,
+   18765
+  ],
+  [
+   -33,
+   -7,
+   9120
+  ],
+  [
+   -31,
+   -7,
+   27022
+  ],
+  [
+   -29,
+   -7,
+   77777
+  ],
+  [
+   -25,
+   -7,
+   163
+  ],
+  [
+   -5,
+   -7,
+   12
+  ],
+  [
+   -42,
+   -6,
+   4657
+  ],
+  [
+   -40,
+   -6,
+   1758
+  ],
+  [
+   -38,
+   -6,
+   1202
+  ],
+  [
+   -36,
+   -6,
+   144290
+  ],
+  [
+   -34,
+   -6,
+   51938
+  ],
+  [
+   -32,
+   -6,
+   63084
+  ],
+  [
+   -30,
+   -6,
+   110191
+  ],
+  [
+   -41,
+   -5,
+   1878
+  ],
+  [
+   -39,
+   -5,
+   400
+  ],
+  [
+   -37,
+   -5,
+   26895
+  ],
+  [
+   -35,
+   -5,
+   30
+  ],
+  [
+   -31,
+   -5,
+   73913
+  ],
+  [
+   -29,
+   -5,
+   114
+  ],
+  [
+   -40,
+   -4,
+   181
+  ],
+  [
+   -38,
+   -4,
+   1564
+  ],
+  [
+   -36,
+   -4,
+   1574
+  ],
+  [
+   -34,
+   -4,
+   1710
+  ],
+  [
+   -32,
+   -4,
+   345
+  ],
+  [
+   -30,
+   -4,
+   262
+  ],
+  [
+   -28,
+   -4,
+   14
+  ],
+  [
+   -26,
+   -4,
+   116
+  ],
+  [
+   -37,
+   -3,
+   66
+  ],
+  [
+   -35,
+   -3,
+   266
+  ],
+  [
+   -33,
+   -3,
+   467
+  ],
+  [
+   -31,
+   -3,
+   9
+  ],
+  [
+   -29,
+   -3,
+   22
+  ],
+  [
+   -27,
+   -3,
+   5
+  ],
+  [
+   -25,
+   -3,
+   7
+  ],
+  [
+   -32,
+   -2,
+   226
+  ],
+  [
+   -30,
+   -2,
+   33
+  ],
+  [
+   -31,
+   -1,
+   7
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "un-americas",
+ "hexagon_width": 60,
+ "hexagons": 102,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "6ZSCV"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Sterna forsteri"
+ ],
+ "records": 1421640,
+ "records_beyond": 0,
+ "records_left_out": 2,
+ "scientific": "Sterna forsteri",
+ "slug": "forsters-tern",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    887546
+   ],
+   [
+    "Canada",
+    49173
+   ],
+   [
+    "Mexico",
+    11478
+   ],
+   [
+    "United Kingdom",
+    377
+   ],
+   [
+    "Belize",
+    227
+   ],
+   [
+    "Cuba",
+    157
+   ],
+   [
+    "Nicaragua",
+    156
+   ],
+   [
+    "Ireland",
+    84
+   ],
+   [
+    "Honduras",
+    58
+   ],
+   [
+    "Belgium",
+    47
+   ],
+   [
+    "Costa Rica",
+    36
+   ],
+   [
+    "Spain (main part)",
+    31
+   ],
+   [
+    "Guatemala",
+    29
+   ],
+   [
+    "Azores",
+    27
+   ],
+   [
+    "France (main part)",
+    21
+   ],
+   [
+    "Puerto Rico",
+    19
+   ],
+   [
+    "Panama",
+    18
+   ],
+   [
+    "Portugal (main part)",
+    12
+   ],
+   [
+    "Guadeloupe",
+    4
+   ],
+   [
+    "Jamaica",
+    4
+   ],
+   [
+    "El Salvador",
+    3
+   ],
+   [
+    "Haiti",
+    1
+   ]
+  ],
+  "records": 1421640,
+  "sea": 472132,
+  "states": [
+   [
+    "California",
+    180934
+   ],
+   [
+    "Florida",
+    123917
+   ],
+   [
+    "Texas",
+    93345
+   ],
+   [
+    "New Jersey",
+    58999
+   ],
+   [
+    "New York",
+    47664
+   ],
+   [
+    "South Carolina",
+    34270
+   ],
+   [
+    "Maryland",
+    26252
+   ],
+   [
+    "Delaware",
+    25498
+   ],
+   [
+    "Wisconsin",
+    23465
+   ],
+   [
+    "Utah",
+    21415
+   ],
+   [
+    "Michigan",
+    20049
+   ],
+   [
+    "Ohio",
+    19320
+   ],
+   [
+    "Virginia",
+    17323
+   ],
+   [
+    "North Carolina",
+    17298
+   ],
+   [
+    "Louisiana",
+    16733
+   ],
+   [
+    "Alabama",
+    15131
+   ],
+   [
+    "Oregon",
+    12038
+   ],
+   [
+    "Illinois",
+    11170
+   ],
+   [
+    "Colorado",
+    10229
+   ],
+   [
+    "Kansas",
+    9893
+   ],
+   [
+    "Minnesota",
+    9602
+   ],
+   [
+    "Oklahoma",
+    8275
+   ],
+   [
+    "Georgia",
+    7822
+   ],
+   [
+    "Pennsylvania",
+    7627
+   ],
+   [
+    "North Dakota",
+    7268
+   ],
+   [
+    "Missouri",
+    6502
+   ],
+   [
+    "Indiana",
+    5425
+   ],
+   [
+    "Nebraska",
+    5306
+   ],
+   [
+    "Montana",
+    4921
+   ],
+   [
+    "Iowa",
+    4494
+   ],
+   [
+    "Idaho",
+    4187
+   ],
+   [
+    "Tennessee",
+    3811
+   ],
+   [
+    "Washington",
+    3695
+   ],
+   [
+    "South Dakota",
+    3580
+   ],
+   [
+    "Mississippi",
+    3506
+   ],
+   [
+    "Nevada",
+    2654
+   ],
+   [
+    "Arizona",
+    2505
+   ],
+   [
+    "Kentucky",
+    2383
+   ],
+   [
+    "Wyoming",
+    2156
+   ],
+   [
+    "Arkansas",
+    2074
+   ],
+   [
+    "New Mexico",
+    1911
+   ],
+   [
+    "Massachusetts",
+    1304
+   ],
+   [
+    "Connecticut",
+    926
+   ],
+   [
+    "Maine",
+    324
+   ],
+   [
+    "West Virginia",
+    263
+   ],
+   [
+    "New Hampshire",
+    74
+   ],
+   [
+    "Vermont",
+    8
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 102 hexagons hold 1,421,640 records. Most records lie in the United States of America (62%), Canada (3%) and Mexico (1%). In the United States of America most lie in California, Florida and Texas. 33% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 2 records in 2 hexagons. The picture shows: 169° E to 11° E, 88° N to 65° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 2 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 660 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 2 records in 2 hexagons. A hexagon is about 660 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (62%), Canada (3%) and Mexico (1%). In the United States of America most lie in California, Florida and Texas. 33% lie at sea or on small islands the map does not name."
+ }
+}

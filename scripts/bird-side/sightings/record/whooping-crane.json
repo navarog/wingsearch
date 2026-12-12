@@ -1,0 +1,750 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Whooping Crane",
+ "box": [
+  -1851.6,
+  -911.4,
+  1132.3,
+  691.7
+ ],
+ "by_step": [
+  38,
+  38,
+  15,
+  6,
+  1
+ ],
+ "card": 250,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -83,
+   -27,
+   5
+  ],
+  [
+   -84,
+   -26,
+   1
+  ],
+  [
+   -82,
+   -26,
+   36
+  ],
+  [
+   -81,
+   -25,
+   7
+  ],
+  [
+   -86,
+   -24,
+   11
+  ],
+  [
+   -85,
+   -23,
+   1
+  ],
+  [
+   -83,
+   -23,
+   98
+  ],
+  [
+   -81,
+   -23,
+   2
+  ],
+  [
+   -79,
+   -23,
+   87
+  ],
+  [
+   -77,
+   -23,
+   6
+  ],
+  [
+   -84,
+   -22,
+   301
+  ],
+  [
+   -82,
+   -22,
+   19
+  ],
+  [
+   -80,
+   -22,
+   15
+  ],
+  [
+   -78,
+   -22,
+   1099
+  ],
+  [
+   -76,
+   -22,
+   9
+  ],
+  [
+   -83,
+   -21,
+   41
+  ],
+  [
+   -79,
+   -21,
+   10
+  ],
+  [
+   -77,
+   -21,
+   44
+  ],
+  [
+   -75,
+   -21,
+   12
+  ],
+  [
+   -73,
+   -21,
+   24
+  ],
+  [
+   -71,
+   -21,
+   2
+  ],
+  [
+   -82,
+   -20,
+   61
+  ],
+  [
+   -78,
+   -20,
+   1
+  ],
+  [
+   -76,
+   -20,
+   45
+  ],
+  [
+   -74,
+   -20,
+   40
+  ],
+  [
+   -72,
+   -20,
+   2
+  ],
+  [
+   -81,
+   -19,
+   2
+  ],
+  [
+   -77,
+   -19,
+   1
+  ],
+  [
+   -75,
+   -19,
+   76
+  ],
+  [
+   -73,
+   -19,
+   74
+  ],
+  [
+   -71,
+   -19,
+   50
+  ],
+  [
+   -69,
+   -19,
+   70
+  ],
+  [
+   -67,
+   -19,
+   1
+  ],
+  [
+   -65,
+   -19,
+   1
+  ],
+  [
+   -63,
+   -19,
+   8
+  ],
+  [
+   -82,
+   -18,
+   4
+  ],
+  [
+   -78,
+   -18,
+   1
+  ],
+  [
+   -76,
+   -18,
+   3
+  ],
+  [
+   -74,
+   -18,
+   70
+  ],
+  [
+   -72,
+   -18,
+   21
+  ],
+  [
+   -70,
+   -18,
+   215
+  ],
+  [
+   -68,
+   -18,
+   278
+  ],
+  [
+   -66,
+   -18,
+   94
+  ],
+  [
+   -64,
+   -18,
+   255
+  ],
+  [
+   -62,
+   -18,
+   2
+  ],
+  [
+   -81,
+   -17,
+   1
+  ],
+  [
+   -75,
+   -17,
+   5
+  ],
+  [
+   -73,
+   -17,
+   39
+  ],
+  [
+   -71,
+   -17,
+   1
+  ],
+  [
+   -69,
+   -17,
+   2
+  ],
+  [
+   -67,
+   -17,
+   688
+  ],
+  [
+   -65,
+   -17,
+   205
+  ],
+  [
+   -63,
+   -17,
+   846
+  ],
+  [
+   -76,
+   -16,
+   6
+  ],
+  [
+   -74,
+   -16,
+   51
+  ],
+  [
+   -72,
+   -16,
+   45
+  ],
+  [
+   -68,
+   -16,
+   24
+  ],
+  [
+   -66,
+   -16,
+   238
+  ],
+  [
+   -64,
+   -16,
+   11
+  ],
+  [
+   -79,
+   -15,
+   3
+  ],
+  [
+   -75,
+   -15,
+   2
+  ],
+  [
+   -73,
+   -15,
+   1039
+  ],
+  [
+   -71,
+   -15,
+   5
+  ],
+  [
+   -69,
+   -15,
+   1
+  ],
+  [
+   -67,
+   -15,
+   403
+  ],
+  [
+   -65,
+   -15,
+   42
+  ],
+  [
+   -63,
+   -15,
+   34
+  ],
+  [
+   -78,
+   -14,
+   1
+  ],
+  [
+   -76,
+   -14,
+   2
+  ],
+  [
+   -74,
+   -14,
+   23
+  ],
+  [
+   -72,
+   -14,
+   61
+  ],
+  [
+   -70,
+   -14,
+   99
+  ],
+  [
+   -68,
+   -14,
+   51
+  ],
+  [
+   -66,
+   -14,
+   2868
+  ],
+  [
+   -64,
+   -14,
+   669
+  ],
+  [
+   -62,
+   -14,
+   1
+  ],
+  [
+   -60,
+   -14,
+   2
+  ],
+  [
+   -58,
+   -14,
+   1
+  ],
+  [
+   -79,
+   -13,
+   19
+  ],
+  [
+   -75,
+   -13,
+   83
+  ],
+  [
+   -73,
+   -13,
+   112
+  ],
+  [
+   -71,
+   -13,
+   6
+  ],
+  [
+   -69,
+   -13,
+   1
+  ],
+  [
+   -65,
+   -13,
+   4
+  ],
+  [
+   -61,
+   -13,
+   26
+  ],
+  [
+   -72,
+   -12,
+   617
+  ],
+  [
+   -70,
+   -12,
+   284
+  ],
+  [
+   -68,
+   -12,
+   22
+  ],
+  [
+   -66,
+   -12,
+   1
+  ],
+  [
+   -64,
+   -12,
+   168
+  ],
+  [
+   -62,
+   -12,
+   2175
+  ],
+  [
+   -73,
+   -11,
+   3085
+  ],
+  [
+   -71,
+   -11,
+   27535
+  ],
+  [
+   -63,
+   -11,
+   168
+  ],
+  [
+   -61,
+   -11,
+   2076
+  ],
+  [
+   -72,
+   -10,
+   25
+  ],
+  [
+   -62,
+   -10,
+   3
+  ],
+  [
+   -60,
+   -10,
+   11
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "USA",
+ "hexagon_width": 30,
+ "hexagons": 98,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 7,
+ "keys": [
+  "3HFDB"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Grus americana"
+ ],
+ "records": 47095,
+ "records_beyond": 0,
+ "records_left_out": 18,
+ "scientific": "Grus americana",
+ "slug": "whooping-crane",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    15376
+   ],
+   [
+    "Canada",
+    1836
+   ],
+   [
+    "Mexico",
+    1
+   ]
+  ],
+  "records": 47095,
+  "sea": 29882,
+  "states": [
+   [
+    "Florida",
+    4547
+   ],
+   [
+    "Alabama",
+    2878
+   ],
+   [
+    "Texas",
+    1914
+   ],
+   [
+    "Michigan",
+    1133
+   ],
+   [
+    "Illinois",
+    1084
+   ],
+   [
+    "Kansas",
+    861
+   ],
+   [
+    "Tennessee",
+    733
+   ],
+   [
+    "Wisconsin",
+    391
+   ],
+   [
+    "Missouri",
+    385
+   ],
+   [
+    "Oklahoma",
+    340
+   ],
+   [
+    "Minnesota",
+    302
+   ],
+   [
+    "North Dakota",
+    186
+   ],
+   [
+    "South Dakota",
+    140
+   ],
+   [
+    "Arkansas",
+    139
+   ],
+   [
+    "Montana",
+    67
+   ],
+   [
+    "Indiana",
+    63
+   ],
+   [
+    "Louisiana",
+    56
+   ],
+   [
+    "Nebraska",
+    49
+   ],
+   [
+    "South Carolina",
+    25
+   ],
+   [
+    "Iowa",
+    20
+   ],
+   [
+    "New Mexico",
+    20
+   ],
+   [
+    "Colorado",
+    9
+   ],
+   [
+    "Ohio",
+    8
+   ],
+   [
+    "Georgia",
+    7
+   ],
+   [
+    "Kentucky",
+    7
+   ],
+   [
+    "North Carolina",
+    6
+   ],
+   [
+    "Idaho",
+    3
+   ],
+   [
+    "Wyoming",
+    3
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 98 hexagons hold 47,095 records. Most records lie in the United States of America (33%) and Canada (4%). In the United States of America most lie in Florida, Alabama and Texas. 63% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 18 records in 7 hexagons. The picture shows: 174° W to 61° W, 73° N to 22° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 18 records in 7 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 230 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 18 records in 7 hexagons. A hexagon is about 230 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (33%) and Canada (4%). In the United States of America most lie in Florida, Alabama and Texas. 63% lie at sea or on small islands the map does not name."
+ }
+}

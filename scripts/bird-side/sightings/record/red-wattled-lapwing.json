@@ -1,0 +1,492 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Red-Wattled Lapwing",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  12,
+  4,
+  3,
+  12,
+  13
+ ],
+ "card": 420,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -1,
+   -9,
+   10
+  ],
+  [
+   -2,
+   -8,
+   504
+  ],
+  [
+   0,
+   -8,
+   1
+  ],
+  [
+   1,
+   -7,
+   1
+  ],
+  [
+   6,
+   -6,
+   15
+  ],
+  [
+   8,
+   -6,
+   342
+  ],
+  [
+   12,
+   -6,
+   26
+  ],
+  [
+   7,
+   -5,
+   298
+  ],
+  [
+   9,
+   -5,
+   1708
+  ],
+  [
+   11,
+   -5,
+   9
+  ],
+  [
+   13,
+   -5,
+   7
+  ],
+  [
+   15,
+   -5,
+   4246
+  ],
+  [
+   17,
+   -5,
+   31226
+  ],
+  [
+   21,
+   -5,
+   1
+  ],
+  [
+   6,
+   -4,
+   4
+  ],
+  [
+   8,
+   -4,
+   8
+  ],
+  [
+   10,
+   -4,
+   4958
+  ],
+  [
+   12,
+   -4,
+   20940
+  ],
+  [
+   14,
+   -4,
+   3007
+  ],
+  [
+   16,
+   -4,
+   98778
+  ],
+  [
+   18,
+   -4,
+   32741
+  ],
+  [
+   20,
+   -4,
+   24118
+  ],
+  [
+   22,
+   -4,
+   3349
+  ],
+  [
+   7,
+   -3,
+   1
+  ],
+  [
+   9,
+   -3,
+   1
+  ],
+  [
+   11,
+   -3,
+   24192
+  ],
+  [
+   13,
+   -3,
+   80
+  ],
+  [
+   15,
+   -3,
+   105914
+  ],
+  [
+   17,
+   -3,
+   104641
+  ],
+  [
+   19,
+   -3,
+   21979
+  ],
+  [
+   21,
+   -3,
+   5134
+  ],
+  [
+   23,
+   -3,
+   2385
+  ],
+  [
+   25,
+   -3,
+   1
+  ],
+  [
+   8,
+   -2,
+   1
+  ],
+  [
+   16,
+   -2,
+   214977
+  ],
+  [
+   18,
+   -2,
+   33738
+  ],
+  [
+   20,
+   -2,
+   4
+  ],
+  [
+   22,
+   -2,
+   46758
+  ],
+  [
+   24,
+   -2,
+   4072
+  ],
+  [
+   17,
+   -1,
+   69538
+  ],
+  [
+   21,
+   -1,
+   2496
+  ],
+  [
+   23,
+   -1,
+   5309
+  ],
+  [
+   22,
+   0,
+   2422
+  ],
+  [
+   24,
+   0,
+   5685
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 44,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "7FFJ3"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Vanellus indicus"
+ ],
+ "records": 875625,
+ "records_beyond": 0,
+ "records_left_out": 2,
+ "scientific": "Vanellus indicus",
+ "slug": "red-wattled-lapwing",
+ "where": {
+  "countries": [
+   [
+    "India",
+    637511
+   ],
+   [
+    "Thailand",
+    52764
+   ],
+   [
+    "United Arab Emirates",
+    18611
+   ],
+   [
+    "Sri Lanka",
+    17489
+   ],
+   [
+    "Nepal",
+    9636
+   ],
+   [
+    "Oman",
+    4917
+   ],
+   [
+    "Malaysia",
+    3748
+   ],
+   [
+    "Pakistan",
+    3726
+   ],
+   [
+    "Bangladesh",
+    3010
+   ],
+   [
+    "Cambodia",
+    2297
+   ],
+   [
+    "Jammu and Kashmir",
+    1949
+   ],
+   [
+    "Iran",
+    1645
+   ],
+   [
+    "Vietnam",
+    1329
+   ],
+   [
+    "Iraq",
+    1178
+   ],
+   [
+    "Myanmar",
+    1092
+   ],
+   [
+    "Qatar",
+    818
+   ],
+   [
+    "Bhutan",
+    718
+   ],
+   [
+    "Arunachal Pradesh",
+    545
+   ],
+   [
+    "Kuwait",
+    522
+   ],
+   [
+    "People's Republic of China",
+    318
+   ],
+   [
+    "Turkey",
+    282
+   ],
+   [
+    "Laos",
+    119
+   ],
+   [
+    "Syria",
+    103
+   ],
+   [
+    "Saudi Arabia",
+    69
+   ],
+   [
+    "Israel",
+    34
+   ],
+   [
+    "Turkmenistan",
+    20
+   ],
+   [
+    "Indonesia",
+    13
+   ],
+   [
+    "Netherlands (main part)",
+    8
+   ],
+   [
+    "Afghanistan",
+    7
+   ],
+   [
+    "Egypt",
+    4
+   ],
+   [
+    "Croatia",
+    1
+   ],
+   [
+    "Germany",
+    1
+   ],
+   [
+    "Jordan",
+    1
+   ]
+  ],
+  "records": 875625,
+  "sea": 111140,
+  "states": [
+   [
+    "India (main part)",
+    637511
+   ]
+  ],
+  "states_of": "India"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 44 hexagons hold 875,625 records. Most records lie in India (73%), Thailand (6%) and the United Arab Emirates (2%). 13% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 2 records in 2 hexagons. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 2 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 2 records in 2 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in India (73%), Thailand (6%) and the United Arab Emirates (2%). 13% lie at sea or on small islands the map does not name."
+ }
+}

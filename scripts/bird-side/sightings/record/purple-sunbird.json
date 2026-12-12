@@ -1,0 +1,819 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Purple Sunbird",
+ "box": [
+  272.0,
+  -451.5,
+  1086.0,
+  589.0
+ ],
+ "by_step": [
+  16,
+  19,
+  30,
+  33,
+  21
+ ],
+ "card": 468,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   40,
+   -14,
+   40
+  ],
+  [
+   42,
+   -14,
+   33
+  ],
+  [
+   25,
+   -13,
+   111
+  ],
+  [
+   29,
+   -13,
+   1
+  ],
+  [
+   39,
+   -13,
+   2
+  ],
+  [
+   41,
+   -13,
+   2263
+  ],
+  [
+   43,
+   -13,
+   5344
+  ],
+  [
+   45,
+   -13,
+   58
+  ],
+  [
+   24,
+   -12,
+   34
+  ],
+  [
+   26,
+   -12,
+   25
+  ],
+  [
+   28,
+   -12,
+   84
+  ],
+  [
+   32,
+   -12,
+   7
+  ],
+  [
+   40,
+   -12,
+   29
+  ],
+  [
+   42,
+   -12,
+   1030
+  ],
+  [
+   44,
+   -12,
+   18852
+  ],
+  [
+   46,
+   -12,
+   7399
+  ],
+  [
+   48,
+   -12,
+   2
+  ],
+  [
+   25,
+   -11,
+   49
+  ],
+  [
+   27,
+   -11,
+   229
+  ],
+  [
+   29,
+   -11,
+   290
+  ],
+  [
+   31,
+   -11,
+   686
+  ],
+  [
+   33,
+   -11,
+   14
+  ],
+  [
+   37,
+   -11,
+   4
+  ],
+  [
+   39,
+   -11,
+   307
+  ],
+  [
+   41,
+   -11,
+   872
+  ],
+  [
+   43,
+   -11,
+   11778
+  ],
+  [
+   45,
+   -11,
+   37416
+  ],
+  [
+   47,
+   -11,
+   5398
+  ],
+  [
+   49,
+   -11,
+   2279
+  ],
+  [
+   51,
+   -11,
+   1025
+  ],
+  [
+   53,
+   -11,
+   552
+  ],
+  [
+   55,
+   -11,
+   584
+  ],
+  [
+   57,
+   -11,
+   5
+  ],
+  [
+   59,
+   -11,
+   1
+  ],
+  [
+   26,
+   -10,
+   11
+  ],
+  [
+   28,
+   -10,
+   1864
+  ],
+  [
+   30,
+   -10,
+   28405
+  ],
+  [
+   32,
+   -10,
+   63
+  ],
+  [
+   34,
+   -10,
+   128
+  ],
+  [
+   36,
+   -10,
+   5
+  ],
+  [
+   38,
+   -10,
+   984
+  ],
+  [
+   40,
+   -10,
+   1646
+  ],
+  [
+   42,
+   -10,
+   10156
+  ],
+  [
+   44,
+   -10,
+   4920
+  ],
+  [
+   46,
+   -10,
+   2557
+  ],
+  [
+   48,
+   -10,
+   3329
+  ],
+  [
+   50,
+   -10,
+   2881
+  ],
+  [
+   52,
+   -10,
+   3695
+  ],
+  [
+   54,
+   -10,
+   4199
+  ],
+  [
+   56,
+   -10,
+   382
+  ],
+  [
+   58,
+   -10,
+   268
+  ],
+  [
+   27,
+   -9,
+   152
+  ],
+  [
+   29,
+   -9,
+   5063
+  ],
+  [
+   31,
+   -9,
+   3790
+  ],
+  [
+   33,
+   -9,
+   191
+  ],
+  [
+   39,
+   -9,
+   11626
+  ],
+  [
+   41,
+   -9,
+   35081
+  ],
+  [
+   43,
+   -9,
+   7116
+  ],
+  [
+   45,
+   -9,
+   11523
+  ],
+  [
+   47,
+   -9,
+   16758
+  ],
+  [
+   49,
+   -9,
+   1963
+  ],
+  [
+   51,
+   -9,
+   23420
+  ],
+  [
+   53,
+   -9,
+   6770
+  ],
+  [
+   55,
+   -9,
+   137
+  ],
+  [
+   57,
+   -9,
+   156
+  ],
+  [
+   59,
+   -9,
+   11
+  ],
+  [
+   30,
+   -8,
+   1
+  ],
+  [
+   32,
+   -8,
+   12
+  ],
+  [
+   40,
+   -8,
+   3438
+  ],
+  [
+   42,
+   -8,
+   15357
+  ],
+  [
+   44,
+   -8,
+   16377
+  ],
+  [
+   46,
+   -8,
+   13403
+  ],
+  [
+   48,
+   -8,
+   13629
+  ],
+  [
+   50,
+   -8,
+   3270
+  ],
+  [
+   52,
+   -8,
+   123
+  ],
+  [
+   54,
+   -8,
+   127
+  ],
+  [
+   56,
+   -8,
+   500
+  ],
+  [
+   58,
+   -8,
+   762
+  ],
+  [
+   60,
+   -8,
+   941
+  ],
+  [
+   62,
+   -8,
+   2
+  ],
+  [
+   64,
+   -8,
+   4
+  ],
+  [
+   29,
+   -7,
+   2
+  ],
+  [
+   41,
+   -7,
+   45248
+  ],
+  [
+   43,
+   -7,
+   10693
+  ],
+  [
+   45,
+   -7,
+   24163
+  ],
+  [
+   47,
+   -7,
+   3123
+  ],
+  [
+   49,
+   -7,
+   770
+  ],
+  [
+   55,
+   -7,
+   13
+  ],
+  [
+   57,
+   -7,
+   125
+  ],
+  [
+   59,
+   -7,
+   5929
+  ],
+  [
+   61,
+   -7,
+   209
+  ],
+  [
+   63,
+   -7,
+   23
+  ],
+  [
+   42,
+   -6,
+   18022
+  ],
+  [
+   44,
+   -6,
+   5993
+  ],
+  [
+   46,
+   -6,
+   2190
+  ],
+  [
+   48,
+   -6,
+   30
+  ],
+  [
+   56,
+   -6,
+   16
+  ],
+  [
+   58,
+   -6,
+   182
+  ],
+  [
+   60,
+   -6,
+   400
+  ],
+  [
+   62,
+   -6,
+   883
+  ],
+  [
+   64,
+   -6,
+   93
+  ],
+  [
+   43,
+   -5,
+   32478
+  ],
+  [
+   45,
+   -5,
+   92235
+  ],
+  [
+   47,
+   -5,
+   9703
+  ],
+  [
+   55,
+   -5,
+   1
+  ],
+  [
+   59,
+   -5,
+   358
+  ],
+  [
+   61,
+   -5,
+   460
+  ],
+  [
+   63,
+   -5,
+   1860
+  ],
+  [
+   65,
+   -5,
+   284
+  ],
+  [
+   44,
+   -4,
+   66181
+  ],
+  [
+   46,
+   -4,
+   9239
+  ],
+  [
+   58,
+   -4,
+   1
+  ],
+  [
+   60,
+   -4,
+   3
+  ],
+  [
+   62,
+   -4,
+   39
+  ],
+  [
+   43,
+   -3,
+   1344
+  ],
+  [
+   45,
+   -3,
+   5241
+  ],
+  [
+   47,
+   -3,
+   5379
+  ],
+  [
+   59,
+   -3,
+   5
+  ],
+  [
+   46,
+   -2,
+   1933
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-south-eastern-asia-sub-southern-asia",
+ "hexagon_width": 30,
+ "hexagons": 119,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "5Z766"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Cinnyris asiaticus"
+ ],
+ "records": 698850,
+ "records_beyond": 0,
+ "records_left_out": 59,
+ "scientific": "Cinnyris asiaticus",
+ "slug": "purple-sunbird",
+ "where": {
+  "countries": [
+   [
+    "India",
+    590184
+   ],
+   [
+    "United Arab Emirates",
+    12177
+   ],
+   [
+    "Thailand",
+    9398
+   ],
+   [
+    "Bangladesh",
+    7133
+   ],
+   [
+    "Sri Lanka",
+    6714
+   ],
+   [
+    "Oman",
+    6212
+   ],
+   [
+    "Nepal",
+    4040
+   ],
+   [
+    "Pakistan",
+    3669
+   ],
+   [
+    "Cambodia",
+    2322
+   ],
+   [
+    "Iran",
+    1587
+   ],
+   [
+    "Myanmar",
+    1131
+   ],
+   [
+    "Jammu and Kashmir",
+    808
+   ],
+   [
+    "People's Republic of China",
+    282
+   ],
+   [
+    "Vietnam",
+    260
+   ],
+   [
+    "Laos",
+    196
+   ],
+   [
+    "Bhutan",
+    57
+   ],
+   [
+    "Kuwait",
+    57
+   ],
+   [
+    "Qatar",
+    8
+   ],
+   [
+    "Arunachal Pradesh",
+    7
+   ],
+   [
+    "Saudi Arabia",
+    5
+   ]
+  ],
+  "records": 698850,
+  "sea": 52603,
+  "states": [
+   [
+    "India (main part)",
+    590183
+   ],
+   [
+    "Andaman and Nicobar",
+    1
+   ]
+  ],
+  "states_of": "India"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 119 hexagons hold 698,850 records. Most records lie in India (84%), the United Arab Emirates (2%) and Thailand (1%). In India most lie in India (main part) and Andaman and Nicobar. 8% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 59 records in 1 hexagon. The picture shows: 38° E to 147° E, 42° N to 14° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 59 records in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 320 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 59 records in 1 hexagon. A hexagon is about 320 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in India (84%), the United Arab Emirates (2%) and Thailand (1%). In India most lie in India (main part) and Andaman and Nicobar. 8% lie at sea or on small islands the map does not name."
+ }
+}

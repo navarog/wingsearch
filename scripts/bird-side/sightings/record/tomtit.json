@@ -1,0 +1,356 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Tomtit",
+ "box": [
+  979.4,
+  -7.2,
+  791.8,
+  620.9
+ ],
+ "by_step": [
+  2,
+  4,
+  9,
+  17,
+  0
+ ],
+ "card": 543,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   162,
+   20,
+   29
+  ],
+  [
+   161,
+   21,
+   5
+  ],
+  [
+   163,
+   21,
+   1212
+  ],
+  [
+   162,
+   22,
+   13
+  ],
+  [
+   164,
+   22,
+   3078
+  ],
+  [
+   163,
+   23,
+   149
+  ],
+  [
+   165,
+   23,
+   3692
+  ],
+  [
+   167,
+   23,
+   481
+  ],
+  [
+   162,
+   24,
+   128
+  ],
+  [
+   164,
+   24,
+   3909
+  ],
+  [
+   166,
+   24,
+   2769
+  ],
+  [
+   161,
+   25,
+   4197
+  ],
+  [
+   163,
+   25,
+   4080
+  ],
+  [
+   165,
+   25,
+   7020
+  ],
+  [
+   160,
+   26,
+   4819
+  ],
+  [
+   162,
+   26,
+   3602
+  ],
+  [
+   164,
+   26,
+   42
+  ],
+  [
+   157,
+   27,
+   758
+  ],
+  [
+   159,
+   27,
+   7120
+  ],
+  [
+   161,
+   27,
+   1772
+  ],
+  [
+   163,
+   27,
+   382
+  ],
+  [
+   173,
+   27,
+   755
+  ],
+  [
+   156,
+   28,
+   5461
+  ],
+  [
+   158,
+   28,
+   4204
+  ],
+  [
+   160,
+   28,
+   1044
+  ],
+  [
+   155,
+   29,
+   189
+  ],
+  [
+   157,
+   29,
+   5619
+  ],
+  [
+   159,
+   29,
+   1499
+  ],
+  [
+   156,
+   30,
+   365
+  ],
+  [
+   155,
+   31,
+   1
+  ],
+  [
+   154,
+   32,
+   13
+  ],
+  [
+   156,
+   32,
+   565
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-australia-and-new-zealand-sub-melanesia",
+ "hexagon_width": 20,
+ "hexagons": 32,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 0,
+ "keys": [
+  "6V6C5"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Petroica macrocephala"
+ ],
+ "records": 68972,
+ "records_beyond": 0,
+ "records_left_out": 0,
+ "scientific": "Petroica macrocephala",
+ "slug": "tomtit",
+ "where": {
+  "countries": [
+   [
+    "New Zealand",
+    52703
+   ]
+  ],
+  "records": 68972,
+  "sea": 16269,
+  "states": [
+   [
+    "West Coast",
+    9905
+   ],
+   [
+    "Southland",
+    5950
+   ],
+   [
+    "Otago",
+    5885
+   ],
+   [
+    "Wellington",
+    5398
+   ],
+   [
+    "Waikato",
+    5106
+   ],
+   [
+    "Tasman District",
+    4888
+   ],
+   [
+    "Manawatu-Wanganui",
+    3882
+   ],
+   [
+    "Canterbury",
+    3645
+   ],
+   [
+    "Hawke's Bay",
+    2761
+   ],
+   [
+    "Taranaki",
+    1897
+   ],
+   [
+    "Marlborough District",
+    1768
+   ],
+   [
+    "Northland",
+    792
+   ],
+   [
+    "Bay of Plenty",
+    478
+   ],
+   [
+    "Auckland",
+    177
+   ],
+   [
+    "Gisborne District",
+    171
+   ]
+  ],
+  "states_of": "New Zealand"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 32 hexagons hold 68,972 records. Most records lie in New Zealand (76%). In New Zealand most lie in the West Coast, Southland and Otago. 24% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. The picture shows: 109° E to 172° W, 1° N to 55° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 200 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. A hexagon is about 200 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in New Zealand (76%). In New Zealand most lie in the West Coast, Southland and Otago. 24% lie at sea or on small islands the map does not name."
+ }
+}

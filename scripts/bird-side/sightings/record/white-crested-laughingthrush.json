@@ -1,0 +1,451 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "White-Crested Laughingthrush",
+ "box": [
+  272.0,
+  -451.5,
+  1086.0,
+  589.0
+ ],
+ "by_step": [
+  14,
+  7,
+  16,
+  14,
+  0
+ ],
+ "card": 442,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   43,
+   -13,
+   6
+  ],
+  [
+   44,
+   -12,
+   3303
+  ],
+  [
+   46,
+   -12,
+   7890
+  ],
+  [
+   56,
+   -12,
+   191
+  ],
+  [
+   45,
+   -11,
+   318
+  ],
+  [
+   47,
+   -11,
+   23
+  ],
+  [
+   49,
+   -11,
+   3725
+  ],
+  [
+   51,
+   -11,
+   2210
+  ],
+  [
+   53,
+   -11,
+   2094
+  ],
+  [
+   55,
+   -11,
+   1440
+  ],
+  [
+   57,
+   -11,
+   2349
+  ],
+  [
+   30,
+   -10,
+   5
+  ],
+  [
+   52,
+   -10,
+   291
+  ],
+  [
+   54,
+   -10,
+   122
+  ],
+  [
+   56,
+   -10,
+   133
+  ],
+  [
+   58,
+   -10,
+   958
+  ],
+  [
+   53,
+   -9,
+   2
+  ],
+  [
+   55,
+   -9,
+   266
+  ],
+  [
+   57,
+   -9,
+   2
+  ],
+  [
+   59,
+   -9,
+   6
+  ],
+  [
+   61,
+   -9,
+   9
+  ],
+  [
+   63,
+   -9,
+   1
+  ],
+  [
+   54,
+   -8,
+   30
+  ],
+  [
+   56,
+   -8,
+   23
+  ],
+  [
+   58,
+   -8,
+   164
+  ],
+  [
+   60,
+   -8,
+   73
+  ],
+  [
+   62,
+   -8,
+   36
+  ],
+  [
+   64,
+   -8,
+   4
+  ],
+  [
+   55,
+   -7,
+   17
+  ],
+  [
+   57,
+   -7,
+   140
+  ],
+  [
+   59,
+   -7,
+   2434
+  ],
+  [
+   61,
+   -7,
+   1026
+  ],
+  [
+   63,
+   -7,
+   110
+  ],
+  [
+   56,
+   -6,
+   9
+  ],
+  [
+   58,
+   -6,
+   491
+  ],
+  [
+   60,
+   -6,
+   3628
+  ],
+  [
+   62,
+   -6,
+   112
+  ],
+  [
+   64,
+   -6,
+   145
+  ],
+  [
+   59,
+   -5,
+   1947
+  ],
+  [
+   61,
+   -5,
+   1753
+  ],
+  [
+   63,
+   -5,
+   1873
+  ],
+  [
+   65,
+   -5,
+   613
+  ],
+  [
+   58,
+   -4,
+   1
+  ],
+  [
+   60,
+   -4,
+   4
+  ],
+  [
+   62,
+   -4,
+   278
+  ],
+  [
+   64,
+   -4,
+   128
+  ],
+  [
+   59,
+   -3,
+   1
+  ],
+  [
+   60,
+   -2,
+   22
+  ],
+  [
+   59,
+   -1,
+   1
+  ],
+  [
+   61,
+   -1,
+   5
+  ],
+  [
+   62,
+   0,
+   6167
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-south-eastern-asia-sub-southern-asia",
+ "hexagon_width": 30,
+ "hexagons": 51,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "3FBR8"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Garrulax leucolophus"
+ ],
+ "records": 46579,
+ "records_beyond": 0,
+ "records_left_out": 4,
+ "scientific": "Garrulax leucolophus",
+ "slug": "white-crested-laughingthrush",
+ "where": {
+  "countries": [
+   [
+    "India",
+    15867
+   ],
+   [
+    "Thailand",
+    10413
+   ],
+   [
+    "Nepal",
+    3863
+   ],
+   [
+    "Cambodia",
+    2878
+   ],
+   [
+    "Arunachal Pradesh",
+    2219
+   ],
+   [
+    "Bhutan",
+    1630
+   ],
+   [
+    "People's Republic of China",
+    1158
+   ],
+   [
+    "Myanmar",
+    809
+   ],
+   [
+    "Vietnam",
+    727
+   ],
+   [
+    "Laos",
+    458
+   ],
+   [
+    "Bangladesh",
+    19
+   ],
+   [
+    "Malaysia",
+    9
+   ],
+   [
+    "Jammu and Kashmir",
+    6
+   ],
+   [
+    "Indonesia",
+    1
+   ]
+  ],
+  "records": 46579,
+  "sea": 6522,
+  "states": [
+   [
+    "India (main part)",
+    15867
+   ]
+  ],
+  "states_of": "India"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 51 hexagons hold 46,579 records. Most records lie in India (34%), Thailand (22%) and Nepal (8%). 14% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 4 records in 2 hexagons. The picture shows: 38° E to 147° E, 42° N to 14° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 4 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 320 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 4 records in 2 hexagons. A hexagon is about 320 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in India (34%), Thailand (22%) and Nepal (8%). 14% lie at sea or on small islands the map does not name."
+ }
+}

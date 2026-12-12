@@ -1,0 +1,468 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Red-Legged Partridge",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  17,
+  7,
+  8,
+  6,
+  7
+ ],
+ "card": 204,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   1,
+   -11,
+   1
+  ],
+  [
+   3,
+   -11,
+   4
+  ],
+  [
+   -4,
+   -10,
+   120
+  ],
+  [
+   -2,
+   -10,
+   1
+  ],
+  [
+   0,
+   -10,
+   20
+  ],
+  [
+   2,
+   -10,
+   31
+  ],
+  [
+   -5,
+   -9,
+   206
+  ],
+  [
+   -3,
+   -9,
+   34963
+  ],
+  [
+   -1,
+   -9,
+   68
+  ],
+  [
+   1,
+   -9,
+   367
+  ],
+  [
+   -6,
+   -8,
+   1
+  ],
+  [
+   -4,
+   -8,
+   16847
+  ],
+  [
+   -2,
+   -8,
+   49011
+  ],
+  [
+   0,
+   -8,
+   15
+  ],
+  [
+   2,
+   -8,
+   7
+  ],
+  [
+   -33,
+   -7,
+   2
+  ],
+  [
+   -31,
+   -7,
+   10
+  ],
+  [
+   -21,
+   -7,
+   36
+  ],
+  [
+   -5,
+   -7,
+   3469
+  ],
+  [
+   -3,
+   -7,
+   39873
+  ],
+  [
+   -1,
+   -7,
+   45404
+  ],
+  [
+   1,
+   -7,
+   306
+  ],
+  [
+   3,
+   -7,
+   4
+  ],
+  [
+   5,
+   -7,
+   1
+  ],
+  [
+   -22,
+   -6,
+   4
+  ],
+  [
+   -10,
+   -6,
+   2011
+  ],
+  [
+   -6,
+   -6,
+   6539
+  ],
+  [
+   -4,
+   -6,
+   161206
+  ],
+  [
+   -2,
+   -6,
+   39680
+  ],
+  [
+   0,
+   -6,
+   559
+  ],
+  [
+   4,
+   -6,
+   8
+  ],
+  [
+   -9,
+   -5,
+   1
+  ],
+  [
+   -7,
+   -5,
+   2002
+  ],
+  [
+   -5,
+   -5,
+   6234
+  ],
+  [
+   -3,
+   -5,
+   882
+  ],
+  [
+   1,
+   -5,
+   329
+  ],
+  [
+   -24,
+   -4,
+   2
+  ],
+  [
+   -22,
+   -4,
+   111
+  ],
+  [
+   -6,
+   -4,
+   1903
+  ],
+  [
+   11,
+   3,
+   3
+  ],
+  [
+   41,
+   5,
+   7
+  ],
+  [
+   40,
+   6,
+   1
+  ],
+  [
+   42,
+   6,
+   11
+  ],
+  [
+   39,
+   7,
+   3
+  ],
+  [
+   41,
+   7,
+   7
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 45,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 5,
+ "keys": [
+  "BLSJ"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Alectoris rufa"
+ ],
+ "records": 412270,
+ "records_beyond": 0,
+ "records_left_out": 6,
+ "scientific": "Alectoris rufa",
+ "slug": "red-legged-partridge",
+ "where": {
+  "countries": [
+   [
+    "Spain (main part)",
+    159772
+   ],
+   [
+    "United Kingdom",
+    82466
+   ],
+   [
+    "France (main part)",
+    71212
+   ],
+   [
+    "Portugal (main part)",
+    49300
+   ],
+   [
+    "Balearic Islands",
+    4371
+   ],
+   [
+    "Madeira",
+    1541
+   ],
+   [
+    "Italy (main part)",
+    1290
+   ],
+   [
+    "Azores",
+    710
+   ],
+   [
+    "Corsica",
+    560
+   ],
+   [
+    "Sweden",
+    306
+   ],
+   [
+    "Belgium",
+    219
+   ],
+   [
+    "United States of America",
+    130
+   ],
+   [
+    "Denmark (main part)",
+    87
+   ],
+   [
+    "Netherlands (main part)",
+    69
+   ],
+   [
+    "Canada",
+    35
+   ],
+   [
+    "Ireland",
+    34
+   ],
+   [
+    "New Zealand",
+    25
+   ],
+   [
+    "Germany",
+    19
+   ],
+   [
+    "Czech Republic",
+    13
+   ],
+   [
+    "Switzerland",
+    7
+   ],
+   [
+    "Hungary",
+    6
+   ],
+   [
+    "Canary Islands",
+    4
+   ],
+   [
+    "Poland",
+    4
+   ],
+   [
+    "Norway (main part)",
+    3
+   ],
+   [
+    "Slovenia",
+    2
+   ],
+   [
+    "Bornholm",
+    1
+   ],
+   [
+    "Réunion",
+    1
+   ]
+  ],
+  "records": 412270,
+  "sea": 40083,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 45 hexagons hold 412,270 records. Most records lie in Spain (main part) (39%), the United Kingdom (20%) and France (main part) (17%). 10% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 6 records in 5 hexagons. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 6 records in 5 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 6 records in 5 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Spain (main part) (39%), the United Kingdom (20%) and France (main part) (17%). 10% lie at sea or on small islands the map does not name."
+ }
+}

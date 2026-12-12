@@ -1,0 +1,733 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "White-Throated Kingfisher",
+ "box": [
+  51.9,
+  -1066.0,
+  1839.4,
+  1238.4
+ ],
+ "by_step": [
+  18,
+  17,
+  14,
+  19,
+  21
+ ],
+ "card": 444,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   5,
+   -9,
+   1
+  ],
+  [
+   6,
+   -8,
+   382
+  ],
+  [
+   8,
+   -8,
+   1243
+  ],
+  [
+   10,
+   -8,
+   48
+  ],
+  [
+   5,
+   -7,
+   5
+  ],
+  [
+   7,
+   -7,
+   1209
+  ],
+  [
+   9,
+   -7,
+   5710
+  ],
+  [
+   11,
+   -7,
+   436
+  ],
+  [
+   13,
+   -7,
+   18
+  ],
+  [
+   19,
+   -7,
+   2
+  ],
+  [
+   21,
+   -7,
+   4326
+  ],
+  [
+   37,
+   -7,
+   6
+  ],
+  [
+   6,
+   -6,
+   890
+  ],
+  [
+   8,
+   -6,
+   78192
+  ],
+  [
+   10,
+   -6,
+   8
+  ],
+  [
+   12,
+   -6,
+   3658
+  ],
+  [
+   14,
+   -6,
+   79
+  ],
+  [
+   16,
+   -6,
+   9
+  ],
+  [
+   20,
+   -6,
+   504
+  ],
+  [
+   22,
+   -6,
+   66119
+  ],
+  [
+   24,
+   -6,
+   9918
+  ],
+  [
+   26,
+   -6,
+   835
+  ],
+  [
+   28,
+   -6,
+   4705
+  ],
+  [
+   30,
+   -6,
+   31
+  ],
+  [
+   32,
+   -6,
+   1
+  ],
+  [
+   34,
+   -6,
+   742
+  ],
+  [
+   36,
+   -6,
+   1034
+  ],
+  [
+   38,
+   -6,
+   9
+  ],
+  [
+   5,
+   -5,
+   1
+  ],
+  [
+   7,
+   -5,
+   1222
+  ],
+  [
+   9,
+   -5,
+   14
+  ],
+  [
+   11,
+   -5,
+   341
+  ],
+  [
+   13,
+   -5,
+   52
+  ],
+  [
+   15,
+   -5,
+   541
+  ],
+  [
+   17,
+   -5,
+   55
+  ],
+  [
+   19,
+   -5,
+   5038
+  ],
+  [
+   21,
+   -5,
+   30144
+  ],
+  [
+   23,
+   -5,
+   26088
+  ],
+  [
+   25,
+   -5,
+   33271
+  ],
+  [
+   27,
+   -5,
+   37874
+  ],
+  [
+   29,
+   -5,
+   1697
+  ],
+  [
+   31,
+   -5,
+   354
+  ],
+  [
+   33,
+   -5,
+   28
+  ],
+  [
+   35,
+   -5,
+   11371
+  ],
+  [
+   37,
+   -5,
+   286
+  ],
+  [
+   6,
+   -4,
+   27
+  ],
+  [
+   10,
+   -4,
+   30
+  ],
+  [
+   16,
+   -4,
+   12
+  ],
+  [
+   20,
+   -4,
+   77498
+  ],
+  [
+   22,
+   -4,
+   53781
+  ],
+  [
+   24,
+   -4,
+   56358
+  ],
+  [
+   26,
+   -4,
+   32172
+  ],
+  [
+   28,
+   -4,
+   1422
+  ],
+  [
+   30,
+   -4,
+   6877
+  ],
+  [
+   32,
+   -4,
+   1921
+  ],
+  [
+   34,
+   -4,
+   16535
+  ],
+  [
+   36,
+   -4,
+   1
+  ],
+  [
+   21,
+   -3,
+   92822
+  ],
+  [
+   23,
+   -3,
+   63340
+  ],
+  [
+   25,
+   -3,
+   1
+  ],
+  [
+   27,
+   -3,
+   936
+  ],
+  [
+   29,
+   -3,
+   21745
+  ],
+  [
+   31,
+   -3,
+   8953
+  ],
+  [
+   33,
+   -3,
+   1664
+  ],
+  [
+   37,
+   -3,
+   3
+  ],
+  [
+   20,
+   -2,
+   3
+  ],
+  [
+   22,
+   -2,
+   344459
+  ],
+  [
+   24,
+   -2,
+   2268
+  ],
+  [
+   28,
+   -2,
+   12064
+  ],
+  [
+   30,
+   -2,
+   14544
+  ],
+  [
+   32,
+   -2,
+   5733
+  ],
+  [
+   23,
+   -1,
+   48326
+  ],
+  [
+   27,
+   -1,
+   45
+  ],
+  [
+   29,
+   -1,
+   9709
+  ],
+  [
+   31,
+   -1,
+   10244
+  ],
+  [
+   35,
+   -1,
+   18
+  ],
+  [
+   39,
+   -1,
+   1
+  ],
+  [
+   28,
+   0,
+   13
+  ],
+  [
+   30,
+   0,
+   32425
+  ],
+  [
+   32,
+   0,
+   388
+  ],
+  [
+   34,
+   0,
+   27
+  ],
+  [
+   36,
+   0,
+   23
+  ],
+  [
+   38,
+   0,
+   4
+  ],
+  [
+   31,
+   1,
+   453
+  ],
+  [
+   33,
+   1,
+   128
+  ],
+  [
+   35,
+   1,
+   27
+  ],
+  [
+   37,
+   1,
+   1
+  ],
+  [
+   32,
+   2,
+   2
+  ],
+  [
+   34,
+   2,
+   4
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "con-asia",
+ "hexagon_width": 60,
+ "hexagons": 89,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "6KY3J"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Halcyon smyrnensis"
+ ],
+ "records": 1245504,
+ "records_beyond": 0,
+ "records_left_out": 1,
+ "scientific": "Halcyon smyrnensis",
+ "slug": "white-throated-kingfisher",
+ "where": {
+  "countries": [
+   [
+    "India",
+    800866
+   ],
+   [
+    "Thailand",
+    44757
+   ],
+   [
+    "Israel",
+    35232
+   ],
+   [
+    "Sri Lanka",
+    28045
+   ],
+   [
+    "Nepal",
+    22599
+   ],
+   [
+    "Malaysia",
+    15702
+   ],
+   [
+    "West Bank",
+    14624
+   ],
+   [
+    "Bangladesh",
+    11701
+   ],
+   [
+    "People's Republic of China",
+    10602
+   ],
+   [
+    "Vietnam",
+    6432
+   ],
+   [
+    "Jordan",
+    5821
+   ],
+   [
+    "Egypt",
+    4406
+   ],
+   [
+    "Cambodia",
+    4094
+   ],
+   [
+    "Myanmar",
+    3139
+   ],
+   [
+    "Pakistan",
+    3022
+   ],
+   [
+    "Kuwait",
+    2953
+   ],
+   [
+    "Turkey",
+    2518
+   ],
+   [
+    "Jammu and Kashmir",
+    2517
+   ],
+   [
+    "Indonesia",
+    2098
+   ],
+   [
+    "Bhutan",
+    1497
+   ],
+   [
+    "Iran",
+    1127
+   ],
+   [
+    "Arunachal Pradesh",
+    663
+   ],
+   [
+    "Iraq",
+    519
+   ],
+   [
+    "Saudi Arabia",
+    432
+   ],
+   [
+    "Lebanon",
+    378
+   ],
+   [
+    "Laos",
+    364
+   ],
+   [
+    "Gaza",
+    252
+   ],
+   [
+    "Cyprus",
+    80
+   ],
+   [
+    "Syria",
+    56
+   ],
+   [
+    "Oman",
+    34
+   ],
+   [
+    "United Arab Emirates",
+    12
+   ],
+   [
+    "Taiwan",
+    6
+   ],
+   [
+    "Greece",
+    3
+   ],
+   [
+    "Afghanistan",
+    2
+   ],
+   [
+    "Philippines",
+    2
+   ],
+   [
+    "Qatar",
+    1
+   ]
+  ],
+  "records": 1245504,
+  "sea": 218948,
+  "states": [
+   [
+    "India (main part)",
+    789012
+   ],
+   [
+    "Andaman and Nicobar",
+    11854
+   ]
+  ],
+  "states_of": "India"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 89 hexagons hold 1,245,504 records. Most records lie in India (64%), Thailand (4%) and Israel (3%). In India most lie in India (main part) and Andaman and Nicobar. 18% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 1 record in 1 hexagon. The picture shows: 16° E to 160° W, 81° N to 17° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 1 record in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 570 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 1 record in 1 hexagon. A hexagon is about 570 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in India (64%), Thailand (4%) and Israel (3%). In India most lie in India (main part) and Andaman and Nicobar. 18% lie at sea or on small islands the map does not name."
+ }
+}
