@@ -1,0 +1,350 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Grey Warbler",
+ "box": [
+  982.6,
+  79.1,
+  732.0,
+  529.8
+ ],
+ "by_step": [
+  2,
+  2,
+  6,
+  14,
+  6
+ ],
+ "card": 294,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   162,
+   20,
+   148
+  ],
+  [
+   161,
+   21,
+   32
+  ],
+  [
+   163,
+   21,
+   5311
+  ],
+  [
+   162,
+   22,
+   119
+  ],
+  [
+   164,
+   22,
+   38183
+  ],
+  [
+   166,
+   22,
+   1
+  ],
+  [
+   163,
+   23,
+   1127
+  ],
+  [
+   165,
+   23,
+   16587
+  ],
+  [
+   167,
+   23,
+   1778
+  ],
+  [
+   162,
+   24,
+   1161
+  ],
+  [
+   164,
+   24,
+   11975
+  ],
+  [
+   166,
+   24,
+   5964
+  ],
+  [
+   168,
+   24,
+   1
+  ],
+  [
+   161,
+   25,
+   4696
+  ],
+  [
+   163,
+   25,
+   31295
+  ],
+  [
+   165,
+   25,
+   26185
+  ],
+  [
+   160,
+   26,
+   5058
+  ],
+  [
+   162,
+   26,
+   8437
+  ],
+  [
+   164,
+   26,
+   786
+  ],
+  [
+   157,
+   27,
+   574
+  ],
+  [
+   159,
+   27,
+   6616
+  ],
+  [
+   161,
+   27,
+   19342
+  ],
+  [
+   163,
+   27,
+   527
+  ],
+  [
+   156,
+   28,
+   4193
+  ],
+  [
+   158,
+   28,
+   6365
+  ],
+  [
+   160,
+   28,
+   5372
+  ],
+  [
+   155,
+   29,
+   142
+  ],
+  [
+   157,
+   29,
+   9594
+  ],
+  [
+   159,
+   29,
+   6211
+  ],
+  [
+   156,
+   30,
+   13
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "sub-australia-and-new-zealand",
+ "hexagon_width": 20,
+ "hexagons": 30,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "3FXNB"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Gerygone igata"
+ ],
+ "records": 217793,
+ "records_beyond": 0,
+ "records_left_out": 1,
+ "scientific": "Gerygone igata",
+ "slug": "grey-warbler",
+ "where": {
+  "countries": [
+   [
+    "New Zealand",
+    160354
+   ]
+  ],
+  "records": 217793,
+  "sea": 57439,
+  "states": [
+   [
+    "Wellington",
+    27520
+   ],
+   [
+    "Waikato",
+    25561
+   ],
+   [
+    "Manawatu-Wanganui",
+    22059
+   ],
+   [
+    "Canterbury",
+    20843
+   ],
+   [
+    "Otago",
+    12697
+   ],
+   [
+    "Marlborough District",
+    9225
+   ],
+   [
+    "West Coast",
+    8126
+   ],
+   [
+    "Southland",
+    7680
+   ],
+   [
+    "Hawke's Bay",
+    5675
+   ],
+   [
+    "Tasman District",
+    5532
+   ],
+   [
+    "Taranaki",
+    5220
+   ],
+   [
+    "Northland",
+    3596
+   ],
+   [
+    "Auckland",
+    3533
+   ],
+   [
+    "Bay of Plenty",
+    2260
+   ],
+   [
+    "Gisborne District",
+    827
+   ]
+  ],
+  "states_of": "New Zealand"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 30 hexagons hold 217,793 records. Most records lie in New Zealand (74%). In New Zealand most lie in Wellington, Waikato and Manawatu-Wanganui. 26% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 1 record in 1 hexagon. The picture shows: 109° E to 178° W, 8° S to 55° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 1 record in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 190 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 1 record in 1 hexagon. A hexagon is about 190 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in New Zealand (74%). In New Zealand most lie in Wellington, Waikato and Manawatu-Wanganui. 26% lie at sea or on small islands the map does not name."
+ }
+}

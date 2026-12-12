@@ -1,0 +1,643 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Chihuahuan Raven",
+ "box": [
+  -1391.7,
+  -561.7,
+  646.5,
+  438.7
+ ],
+ "by_step": [
+  24,
+  22,
+  23,
+  24,
+  2
+ ],
+ "card": 71,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -116,
+   -24,
+   255
+  ],
+  [
+   -114,
+   -24,
+   66
+  ],
+  [
+   -112,
+   -24,
+   1
+  ],
+  [
+   -117,
+   -23,
+   216
+  ],
+  [
+   -115,
+   -23,
+   1675
+  ],
+  [
+   -113,
+   -23,
+   1898
+  ],
+  [
+   -111,
+   -23,
+   5
+  ],
+  [
+   -118,
+   -22,
+   2
+  ],
+  [
+   -116,
+   -22,
+   705
+  ],
+  [
+   -114,
+   -22,
+   3574
+  ],
+  [
+   -112,
+   -22,
+   368
+  ],
+  [
+   -110,
+   -22,
+   1
+  ],
+  [
+   -123,
+   -21,
+   1
+  ],
+  [
+   -119,
+   -21,
+   60
+  ],
+  [
+   -117,
+   -21,
+   3707
+  ],
+  [
+   -115,
+   -21,
+   2533
+  ],
+  [
+   -113,
+   -21,
+   4168
+  ],
+  [
+   -111,
+   -21,
+   805
+  ],
+  [
+   -109,
+   -21,
+   2
+  ],
+  [
+   -124,
+   -20,
+   1
+  ],
+  [
+   -122,
+   -20,
+   231
+  ],
+  [
+   -120,
+   -20,
+   2821
+  ],
+  [
+   -118,
+   -20,
+   10304
+  ],
+  [
+   -116,
+   -20,
+   2576
+  ],
+  [
+   -114,
+   -20,
+   4738
+  ],
+  [
+   -112,
+   -20,
+   4099
+  ],
+  [
+   -110,
+   -20,
+   861
+  ],
+  [
+   -108,
+   -20,
+   11
+  ],
+  [
+   -125,
+   -19,
+   19
+  ],
+  [
+   -123,
+   -19,
+   4464
+  ],
+  [
+   -121,
+   -19,
+   29107
+  ],
+  [
+   -119,
+   -19,
+   3475
+  ],
+  [
+   -117,
+   -19,
+   4836
+  ],
+  [
+   -115,
+   -19,
+   1638
+  ],
+  [
+   -113,
+   -19,
+   1109
+  ],
+  [
+   -111,
+   -19,
+   1056
+  ],
+  [
+   -109,
+   -19,
+   52
+  ],
+  [
+   -107,
+   -19,
+   1
+  ],
+  [
+   -124,
+   -18,
+   1
+  ],
+  [
+   -122,
+   -18,
+   51
+  ],
+  [
+   -120,
+   -18,
+   225
+  ],
+  [
+   -118,
+   -18,
+   158
+  ],
+  [
+   -116,
+   -18,
+   1086
+  ],
+  [
+   -114,
+   -18,
+   1371
+  ],
+  [
+   -112,
+   -18,
+   584
+  ],
+  [
+   -110,
+   -18,
+   384
+  ],
+  [
+   -108,
+   -18,
+   3
+  ],
+  [
+   -106,
+   -18,
+   5
+  ],
+  [
+   -104,
+   -18,
+   3
+  ],
+  [
+   -123,
+   -17,
+   18
+  ],
+  [
+   -121,
+   -17,
+   23
+  ],
+  [
+   -119,
+   -17,
+   126
+  ],
+  [
+   -117,
+   -17,
+   116
+  ],
+  [
+   -115,
+   -17,
+   97
+  ],
+  [
+   -113,
+   -17,
+   100
+  ],
+  [
+   -111,
+   -17,
+   1888
+  ],
+  [
+   -109,
+   -17,
+   300
+  ],
+  [
+   -107,
+   -17,
+   18
+  ],
+  [
+   -122,
+   -16,
+   28
+  ],
+  [
+   -120,
+   -16,
+   62
+  ],
+  [
+   -118,
+   -16,
+   13
+  ],
+  [
+   -116,
+   -16,
+   94
+  ],
+  [
+   -114,
+   -16,
+   91
+  ],
+  [
+   -112,
+   -16,
+   198
+  ],
+  [
+   -110,
+   -16,
+   4350
+  ],
+  [
+   -108,
+   -16,
+   3012
+  ],
+  [
+   -121,
+   -15,
+   1
+  ],
+  [
+   -119,
+   -15,
+   2
+  ],
+  [
+   -117,
+   -15,
+   19
+  ],
+  [
+   -115,
+   -15,
+   114
+  ],
+  [
+   -113,
+   -15,
+   152
+  ],
+  [
+   -111,
+   -15,
+   1390
+  ],
+  [
+   -109,
+   -15,
+   3175
+  ],
+  [
+   -107,
+   -15,
+   1
+  ],
+  [
+   -120,
+   -14,
+   1
+  ],
+  [
+   -118,
+   -14,
+   33
+  ],
+  [
+   -116,
+   -14,
+   414
+  ],
+  [
+   -114,
+   -14,
+   38
+  ],
+  [
+   -112,
+   -14,
+   127
+  ],
+  [
+   -110,
+   -14,
+   284
+  ],
+  [
+   -108,
+   -14,
+   17
+  ],
+  [
+   -117,
+   -13,
+   1
+  ],
+  [
+   -115,
+   -13,
+   12
+  ],
+  [
+   -113,
+   -13,
+   499
+  ],
+  [
+   -111,
+   -13,
+   117
+  ],
+  [
+   -109,
+   -13,
+   18
+  ],
+  [
+   -116,
+   -12,
+   5
+  ],
+  [
+   -114,
+   -12,
+   9
+  ],
+  [
+   -112,
+   -12,
+   1700
+  ],
+  [
+   -110,
+   -12,
+   78
+  ],
+  [
+   -115,
+   -11,
+   3
+  ],
+  [
+   -113,
+   -11,
+   7
+  ],
+  [
+   -111,
+   -11,
+   2
+  ],
+  [
+   -109,
+   -11,
+   1
+  ],
+  [
+   -107,
+   -11,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-MEX-su-USB",
+ "hexagon_width": 20,
+ "hexagons": 95,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "YNHM"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Corvus cryptoleucus"
+ ],
+ "records": 114067,
+ "records_beyond": 0,
+ "records_left_out": 2,
+ "scientific": "Corvus cryptoleucus",
+ "slug": "chihuahuan-raven",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    94474
+   ],
+   [
+    "Mexico",
+    16596
+   ]
+  ],
+  "records": 114067,
+  "sea": 2997,
+  "states": [
+   [
+    "New Mexico",
+    32967
+   ],
+   [
+    "Arizona",
+    29989
+   ],
+   [
+    "Texas",
+    24821
+   ],
+   [
+    "Colorado",
+    4917
+   ],
+   [
+    "Oklahoma",
+    1589
+   ],
+   [
+    "Kansas",
+    191
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 95 hexagons hold 114,067 records. Most records lie in the United States of America (83%) and Mexico (15%). In the United States of America most lie in New Mexico, Arizona and Texas. 3% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 2 records in 2 hexagons. The picture shows: 128° W to 64° W, 51° N to 12° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 2 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 190 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 2 records in 2 hexagons. A hexagon is about 190 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (83%) and Mexico (15%). In the United States of America most lie in New Mexico, Arizona and Texas. 3% lie at sea or on small islands the map does not name."
+ }
+}

@@ -1,0 +1,850 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Savi's Warbler",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  20,
+  28,
+  17,
+  16,
+  6
+ ],
+ "card": 217,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   0,
+   -12,
+   5
+  ],
+  [
+   -1,
+   -11,
+   81
+  ],
+  [
+   3,
+   -11,
+   18
+  ],
+  [
+   5,
+   -11,
+   12
+  ],
+  [
+   -4,
+   -10,
+   8
+  ],
+  [
+   -2,
+   -10,
+   220
+  ],
+  [
+   0,
+   -10,
+   2158
+  ],
+  [
+   2,
+   -10,
+   16527
+  ],
+  [
+   4,
+   -10,
+   3555
+  ],
+  [
+   6,
+   -10,
+   2
+  ],
+  [
+   10,
+   -10,
+   18
+  ],
+  [
+   12,
+   -10,
+   1
+  ],
+  [
+   -5,
+   -9,
+   22
+  ],
+  [
+   -3,
+   -9,
+   49
+  ],
+  [
+   -1,
+   -9,
+   7151
+  ],
+  [
+   1,
+   -9,
+   11071
+  ],
+  [
+   3,
+   -9,
+   6757
+  ],
+  [
+   5,
+   -9,
+   230
+  ],
+  [
+   7,
+   -9,
+   687
+  ],
+  [
+   9,
+   -9,
+   249
+  ],
+  [
+   11,
+   -9,
+   34
+  ],
+  [
+   13,
+   -9,
+   76
+  ],
+  [
+   15,
+   -9,
+   8
+  ],
+  [
+   17,
+   -9,
+   77
+  ],
+  [
+   -4,
+   -8,
+   1402
+  ],
+  [
+   -2,
+   -8,
+   29843
+  ],
+  [
+   0,
+   -8,
+   9682
+  ],
+  [
+   2,
+   -8,
+   14598
+  ],
+  [
+   4,
+   -8,
+   1930
+  ],
+  [
+   6,
+   -8,
+   1186
+  ],
+  [
+   8,
+   -8,
+   108
+  ],
+  [
+   10,
+   -8,
+   14
+  ],
+  [
+   12,
+   -8,
+   8
+  ],
+  [
+   14,
+   -8,
+   37
+  ],
+  [
+   16,
+   -8,
+   41
+  ],
+  [
+   18,
+   -8,
+   25
+  ],
+  [
+   20,
+   -8,
+   34
+  ],
+  [
+   -5,
+   -7,
+   98
+  ],
+  [
+   -3,
+   -7,
+   6208
+  ],
+  [
+   -1,
+   -7,
+   24079
+  ],
+  [
+   1,
+   -7,
+   2916
+  ],
+  [
+   3,
+   -7,
+   4857
+  ],
+  [
+   5,
+   -7,
+   1978
+  ],
+  [
+   7,
+   -7,
+   521
+  ],
+  [
+   9,
+   -7,
+   173
+  ],
+  [
+   11,
+   -7,
+   21
+  ],
+  [
+   15,
+   -7,
+   44
+  ],
+  [
+   17,
+   -7,
+   71
+  ],
+  [
+   19,
+   -7,
+   120
+  ],
+  [
+   21,
+   -7,
+   52
+  ],
+  [
+   23,
+   -7,
+   7
+  ],
+  [
+   -6,
+   -6,
+   214
+  ],
+  [
+   -4,
+   -6,
+   14303
+  ],
+  [
+   -2,
+   -6,
+   5827
+  ],
+  [
+   0,
+   -6,
+   47
+  ],
+  [
+   2,
+   -6,
+   181
+  ],
+  [
+   4,
+   -6,
+   809
+  ],
+  [
+   6,
+   -6,
+   567
+  ],
+  [
+   8,
+   -6,
+   623
+  ],
+  [
+   10,
+   -6,
+   52
+  ],
+  [
+   12,
+   -6,
+   2
+  ],
+  [
+   14,
+   -6,
+   74
+  ],
+  [
+   16,
+   -6,
+   3
+  ],
+  [
+   -5,
+   -5,
+   228
+  ],
+  [
+   -3,
+   -5,
+   13
+  ],
+  [
+   -1,
+   -5,
+   20
+  ],
+  [
+   1,
+   -5,
+   5
+  ],
+  [
+   3,
+   -5,
+   111
+  ],
+  [
+   5,
+   -5,
+   4332
+  ],
+  [
+   7,
+   -5,
+   3147
+  ],
+  [
+   9,
+   -5,
+   66
+  ],
+  [
+   11,
+   -5,
+   5
+  ],
+  [
+   -6,
+   -4,
+   2
+  ],
+  [
+   4,
+   -4,
+   3
+  ],
+  [
+   6,
+   -4,
+   3125
+  ],
+  [
+   8,
+   -4,
+   13
+  ],
+  [
+   10,
+   -4,
+   162
+  ],
+  [
+   12,
+   -4,
+   21
+  ],
+  [
+   -7,
+   -3,
+   3
+  ],
+  [
+   5,
+   -3,
+   7
+  ],
+  [
+   7,
+   -3,
+   2
+  ],
+  [
+   9,
+   -3,
+   1
+  ],
+  [
+   11,
+   -3,
+   104
+  ],
+  [
+   -6,
+   -2,
+   18
+  ],
+  [
+   6,
+   -2,
+   1
+  ],
+  [
+   8,
+   -2,
+   3
+  ],
+  [
+   7,
+   -1,
+   4
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 87,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 0,
+ "keys": [
+  "6QLJV"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Locustella luscinioides"
+ ],
+ "records": 183167,
+ "records_beyond": 0,
+ "records_left_out": 0,
+ "scientific": "Locustella luscinioides",
+ "slug": "savis-warbler",
+ "where": {
+  "countries": [
+   [
+    "Sweden",
+    22051
+   ],
+   [
+    "Netherlands (main part)",
+    19488
+   ],
+   [
+    "Switzerland",
+    17590
+   ],
+   [
+    "Germany",
+    16061
+   ],
+   [
+    "Poland",
+    14018
+   ],
+   [
+    "Spain (main part)",
+    13753
+   ],
+   [
+    "France (main part)",
+    11403
+   ],
+   [
+    "Belgium",
+    5070
+   ],
+   [
+    "Czech Republic",
+    4458
+   ],
+   [
+    "Israel",
+    4295
+   ],
+   [
+    "Hungary",
+    3863
+   ],
+   [
+    "Ukraine",
+    2936
+   ],
+   [
+    "Portugal (main part)",
+    2852
+   ],
+   [
+    "Estonia",
+    2789
+   ],
+   [
+    "Denmark (main part)",
+    2788
+   ],
+   [
+    "Austria",
+    2351
+   ],
+   [
+    "Russia",
+    2345
+   ],
+   [
+    "Egypt",
+    2297
+   ],
+   [
+    "Slovakia",
+    1543
+   ],
+   [
+    "Romania",
+    1160
+   ],
+   [
+    "Serbia",
+    1068
+   ],
+   [
+    "Bulgaria",
+    1032
+   ],
+   [
+    "Jordan",
+    999
+   ],
+   [
+    "West Bank",
+    956
+   ],
+   [
+    "Norway (main part)",
+    894
+   ],
+   [
+    "Finland",
+    700
+   ],
+   [
+    "Turkey",
+    670
+   ],
+   [
+    "Belarus",
+    618
+   ],
+   [
+    "Croatia",
+    551
+   ],
+   [
+    "Lithuania",
+    547
+   ],
+   [
+    "Luxembourg",
+    453
+   ],
+   [
+    "Armenia",
+    391
+   ],
+   [
+    "Latvia",
+    363
+   ],
+   [
+    "Greece",
+    316
+   ],
+   [
+    "Italy (main part)",
+    246
+   ],
+   [
+    "Slovenia",
+    243
+   ],
+   [
+    "Moldova",
+    190
+   ],
+   [
+    "Kazakhstan",
+    185
+   ],
+   [
+    "Kuwait",
+    158
+   ],
+   [
+    "People's Republic of China",
+    148
+   ],
+   [
+    "Georgia",
+    131
+   ],
+   [
+    "United Kingdom",
+    104
+   ],
+   [
+    "Mongolia",
+    93
+   ],
+   [
+    "Balearic Islands",
+    79
+   ],
+   [
+    "Uzbekistan",
+    73
+   ],
+   [
+    "Iran",
+    60
+   ],
+   [
+    "Cyprus",
+    57
+   ],
+   [
+    "Azerbaijan",
+    48
+   ],
+   [
+    "Lebanon",
+    44
+   ],
+   [
+    "United Arab Emirates",
+    44
+   ],
+   [
+    "Ireland",
+    35
+   ],
+   [
+    "Morocco",
+    30
+   ],
+   [
+    "Bosnia and Herzegovina",
+    22
+   ],
+   [
+    "Oman",
+    21
+   ],
+   [
+    "Algeria",
+    20
+   ],
+   [
+    "Senegal",
+    18
+   ],
+   [
+    "Saudi Arabia",
+    17
+   ],
+   [
+    "Qatar",
+    16
+   ],
+   [
+    "Syria",
+    16
+   ],
+   [
+    "Tunisia",
+    12
+   ],
+   [
+    "Kyrgyzstan",
+    10
+   ],
+   [
+    "Ethiopia",
+    5
+   ],
+   [
+    "Gaza",
+    5
+   ],
+   [
+    "North Macedonia",
+    5
+   ],
+   [
+    "Åland",
+    5
+   ],
+   [
+    "Bornholm",
+    4
+   ],
+   [
+    "Montenegro",
+    4
+   ],
+   [
+    "Albania",
+    2
+   ],
+   [
+    "Mauritania",
+    2
+   ],
+   [
+    "Turkmenistan",
+    2
+   ],
+   [
+    "Tajikistan",
+    1
+   ]
+  ],
+  "records": 183167,
+  "sea": 18343,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 87 hexagons hold 183,167 records. Most records lie in Sweden (12%), the Netherlands (main part) (11%) and Switzerland (10%). 10% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Sweden (12%), the Netherlands (main part) (11%) and Switzerland (10%). 10% lie at sea or on small islands the map does not name."
+ }
+}

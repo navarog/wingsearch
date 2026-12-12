@@ -1,0 +1,371 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Great Argus",
+ "box": [
+  805.6,
+  -144.8,
+  680.4,
+  340.2
+ ],
+ "by_step": [
+  19,
+  12,
+  11,
+  2,
+  0
+ ],
+ "card": 458,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   89,
+   -7,
+   2
+  ],
+  [
+   88,
+   -6,
+   4
+  ],
+  [
+   87,
+   -5,
+   122
+  ],
+  [
+   89,
+   -5,
+   135
+  ],
+  [
+   88,
+   -4,
+   1
+  ],
+  [
+   90,
+   -4,
+   755
+  ],
+  [
+   106,
+   -4,
+   118
+  ],
+  [
+   85,
+   -3,
+   6
+  ],
+  [
+   87,
+   -3,
+   1
+  ],
+  [
+   89,
+   -3,
+   138
+  ],
+  [
+   91,
+   -3,
+   1482
+  ],
+  [
+   103,
+   -3,
+   24
+  ],
+  [
+   105,
+   -3,
+   345
+  ],
+  [
+   107,
+   -3,
+   2311
+  ],
+  [
+   86,
+   -2,
+   82
+  ],
+  [
+   88,
+   -2,
+   151
+  ],
+  [
+   90,
+   -2,
+   137
+  ],
+  [
+   92,
+   -2,
+   205
+  ],
+  [
+   102,
+   -2,
+   11
+  ],
+  [
+   104,
+   -2,
+   86
+  ],
+  [
+   106,
+   -2,
+   3
+  ],
+  [
+   89,
+   -1,
+   4
+  ],
+  [
+   91,
+   -1,
+   1
+  ],
+  [
+   93,
+   -1,
+   318
+  ],
+  [
+   99,
+   -1,
+   101
+  ],
+  [
+   101,
+   -1,
+   81
+  ],
+  [
+   103,
+   -1,
+   12
+  ],
+  [
+   105,
+   -1,
+   4
+  ],
+  [
+   107,
+   -1,
+   91
+  ],
+  [
+   90,
+   0,
+   4
+  ],
+  [
+   100,
+   0,
+   1
+  ],
+  [
+   102,
+   0,
+   3
+  ],
+  [
+   104,
+   0,
+   11
+  ],
+  [
+   89,
+   1,
+   2
+  ],
+  [
+   91,
+   1,
+   25
+  ],
+  [
+   93,
+   1,
+   5
+  ],
+  [
+   99,
+   1,
+   2
+  ],
+  [
+   103,
+   1,
+   1
+  ],
+  [
+   105,
+   1,
+   46
+  ],
+  [
+   92,
+   2,
+   2
+  ],
+  [
+   100,
+   2,
+   2
+  ],
+  [
+   104,
+   2,
+   4
+  ],
+  [
+   93,
+   3,
+   11
+  ],
+  [
+   95,
+   3,
+   40
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-IDN-PNG",
+ "hexagon_width": 20,
+ "hexagons": 44,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 0,
+ "keys": [
+  "5VR5Z"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Argusianus argus"
+ ],
+ "records": 6890,
+ "records_beyond": 0,
+ "records_left_out": 0,
+ "scientific": "Argusianus argus",
+ "slug": "great-argus",
+ "where": {
+  "countries": [
+   [
+    "Malaysia",
+    5530
+   ],
+   [
+    "Indonesia",
+    703
+   ],
+   [
+    "Thailand",
+    342
+   ],
+   [
+    "Brunei",
+    15
+   ],
+   [
+    "Myanmar",
+    5
+   ]
+  ],
+  "records": 6890,
+  "sea": 295,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 44 hexagons hold 6,890 records. Most records lie in Malaysia (80%), Indonesia (10%) and Thailand (5%). 4% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. The picture shows: 92° E to 160° E, 14° N to 19° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 220 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. A hexagon is about 220 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Malaysia (80%), Indonesia (10%) and Thailand (5%). 4% lie at sea or on small islands the map does not name."
+ }
+}

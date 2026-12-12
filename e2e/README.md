@@ -1314,6 +1314,13 @@ it must open a tab of its own,
 tell the other site nothing of the page,
 and be named for a screen reader with what it does.
 The block must stand inside the sheet's margins and clear of the plate, the page must not scroll sideways, and the link must be 44px tall.
+After the block come the fan art,
+the plate where the page has one,
+and where the bird has a map of recorded sightings the map alone,
+under its own heading,
+in the element a part would stand in,
+with none of a part's sources;
+the test reads the build's list of sightings for that (`hasMap()`).
 A bird with the part,
 with a plate and without,
 must have one line as the last thing in the part's element,
@@ -1321,13 +1328,15 @@ after the part's own markup and under its sources,
 with the link to the correcting form read the same way,
 and no block.
 The line must bring no id into the part, and no id of the part may stand twice in the page.
-The block must be in every frame of the shown page, at one place, and the page must ask for no file of the part; the line must come in the frame the part comes in.
+The block must be in every frame of the shown page, at one place, and the page must ask for no bird's file of the part; the line must come in the frame the part comes in.
+A bird with a map asks for the part's style sheet and the lands of the world, which its map is drawn with, and a bird without a map for neither.
 In a German that the test gives two of the rows,
 the texts the language lacks must be English and say so,
 the ones it has must say nothing in the block and German in the line,
 which stands inside a part that says English,
 and the addresses must be the ones of the English site.
 In every other language of the site, as the build has it, each text of the block must be the language's where its file has it and English, saying so, where it has not.
+That is a test a language, made from `i18n/languages.json` when the tests are listed, so that a language more is a test more and no test gets longer.
 The link that proposes a page must be the keyboard's stop before the first link of the fan art,
 and Tab must go on from it to that link,
 and Tab must go from the last control of the part to the line's link;
@@ -4058,13 +4067,16 @@ because a test that has just opened a page has it at its top,
 where nothing of the part has come near.
 It names no bird: a bird without sightings has no frame, and nothing is pressed.
 A locator that means the range map says `svg.rangemap:not(.seenmap)`, because the map of sightings is drawn on the same base and carries both classes.
-No bird has sightings in the build today,
-so the tests of the record and of the passed page were not tried on a bird that has:
-with a frame in the Range section they will need to say what of it they compare.
+Most birds that have the part have a map of sightings in the build,
+since the downloads of December 2026,
+so nearly every test of this file is tried on a bird that has both;
+what the tests of the record,
+of the passed page and of the part's layout compare on such a bird is said after the frame's own tests,
+below.
 
 [map-two-views.spec.ts](map-two-views.spec.ts) is about the frame that a bird's two maps share:
 the map of recorded sightings and the range map (see [scripts/bird-side/sightings](../scripts/bird-side/sightings/README.md)).
-No bird of the build has a map of sightings, and the way into the repository refuses made-up counts.
+What the frame does has to be held on birds whose hexagons a test knows, whatever a download gives, and the way into the repository refuses made-up counts.
 So the tests answer the page's requests for the sightings' files themselves ([made-up-sightings.ts](made-up-sightings.ts)),
 with files that `scripts/bird-side/sightings/made_up_site.py` makes when a test first asks,
 once for each worker,
@@ -4075,6 +4087,10 @@ which the site's lists do not hold,
 so the files have the piece without it;
 the words stay in the piece's heading and in its picture's description.
 A test that draws a made-up map without `serveMadeUp()` has a map without the words, and `withoutBand()` is the look that says so; one test tries that look on a map whose band it takes away.
+Most birds of the build have a map of their own since the downloads of December 2026, the file's birds among them.
+So a test that holds a page of made-up maps against the page without sightings opens that page with the request for the list answered by an empty list (`openWithoutSightings()`),
+for that one load:
+the build's own page of such a bird has the bird's real map.
 The made-up birds are eight:
 four with both maps (the Acorn Woodpecker, the Red Crossbill, the Sri Lanka Frogmouth and Swainson's Hawk),
 the Trumpeter Swan with exactly eight hexagons and the Red Junglefowl with seven,
@@ -4101,7 +4117,15 @@ that the map of either view stands at one place and the chips stay where they we
 that a switch makes the Range section as tall as the view that is on and moves what stands under it by that much and nothing else,
 that every small "i" of the range view is there and opens its box,
 and that the page is the same again after a switch there and back;
-that the range view's markup is the bird's file's and the part around the frame the part of today;
+that the page is the one box that scrolls,
+on a bird with both maps and on one with the map alone,
+as the page opens,
+at the frame,
+in either view and at the page's end:
+no box of the dialog around the page may hold more than it shows,
+which it did while the frame's line for a screen reader was laid out against the dialog,
+and the look has to name the dialog when the frame is made a box like any other;
+that the range view's markup is the bird's file's and the part around the frame the part of a page without sightings;
 the arrows at 1440,
 1280,
 1000 and 761px,
@@ -4144,7 +4168,7 @@ and without it once the sightings have not answered in the page's three seconds;
 that a bird opened later in a visit is waited for as the first is,
 with its three seconds counted from when its own file was asked for;
 a list or a file that fails,
-after which the page is today's and the next page asks again;
+after which the page is the page without sightings and the next page asks again;
 a piece with a script,
 a handler,
 a link,
@@ -4166,30 +4190,100 @@ and on the build as it is,
 for birds the list does not name,
 no frame,
 and at the list no request for anything of the sightings.
+Those birds are the file's own where the list does not name them,
+and,
+because it names them all today,
+the first card with the part "The bird" that the list does not name and the first without the part.
 The file takes its `test` from `fixtures.ts`, so an uncaught error, a console error, a failed request or a request to another host fails a test of it like any other.
 
-**Some tests of other files speak of a page as it is today, and will have to say what is so once birds have maps.**
-`bird-side.spec.ts` was run once, on the desktop screen, with the made-up maps answered to its pages too (one line in its `visitor()`, not kept).
-Its tests of the range map held, as did every test of a bird without a made-up map.
-These went red,
-each on a bird that has both maps or on what such a bird changes:
-the test of every bird's page against its record,
-because the page then has one text more than the record of the part,
-the words of the map of sightings;
+**The tests of other files that spoke of a page as it was without a map say what is so with one.**
+Since the downloads of December 2026 most birds have a map of recorded sightings, and the pages those files open have it.
+Each was changed where it stands, and as little as makes it true.
+In `bird-side.spec.ts`,
+the test of every bird's page against its record reads the words of the range map (`svg.rangemap:not(.seenmap) > title`) and counts the range maps,
+because the map of sightings is drawn on the same base and its words are no text of the part's record (the tool's check holds them to their own);
+`layoutFaults()` holds an arrow of the frame and its sign to the sheet itself,
+because from 761px the arrows stand in the sheet's margin,
+and does not take the frame's line for a screen reader,
+which is drawn in one pixel,
+for a text that is cut;
 the comparisons with the passed page,
 element for element,
-because the frame stands where the range map's element stood and its chips make the Range section taller;
-`layoutFaults()`,
-because from 761px the frame's arrows stand in the sheet's padding,
-which that look takes for reaching past the sheet;
-and the test of the part's fonts,
-because it takes a bird without the part for a page without `app-bird-side`,
-and a bird with a map and no part has one.
-Not tried,
-and of the same kind:
-a test that takes a bird without the part for a page that asks for nothing of the part and ends with the fan art (`bird-side.spec.ts`, `fan-art-section.spec.ts`),
-and the tests that go by the part's list to know which pages end with `app-bird-side`,
-wait for it or go to paper whole (`every-card.spec.ts`, `plate-large.spec.ts`).
+open their pages for a visitor to a site whose list of sightings names no bird (`withoutSightings()`),
+because a passed page has no frame,
+and `sightings-maps.spec.ts` holds what a frame changes around the range map,
+which is nothing;
+the test of the first visit's presses leaves an arrow that is not drawn out of the part's controls,
+because a narrow screen has none;
+the test of the part's fonts counts what the part asks for from a page that has neither the part nor a map,
+so that the frame's faces are counted with the part;
+and the test of a bird without the part takes a bird that has no map either,
+because a bird with a map and no part ends its page with the map,
+in the part's element,
+and asks for the part's style sheet and the lands.
+In `fan-art-section.spec.ts` a page goes on after the fan art when the bird has the part or a map (`goesOn()`),
+and the three tests that compare every element of a page that ends with the fan art open it without sightings (`withoutSightings()`):
+the map's lands arrive when it comes near,
+and a picture of the fan art that comes late pushes the map down,
+as it pushes down whatever stands under the part.
+In `display-and-plate.spec.ts` the page that ends with its plate (`ENDS_WITH_ITS_PLATE`) is the page of a card with a plate, without the part and without a map.
+In `bird-page-forms.spec.ts` the page of a bird without the part goes on after its fan art and its plate with the map where the bird has one (`hasMap()`),
+and the test of what the block asks for leaves the part's style sheet and the lands to such a bird's map.
+In `map-two-views.spec.ts` the page that a page of made-up maps is held against is opened without sightings, and the test of a bird the list does not name takes such birds from the lists.
+In `every-card.spec.ts` a page is looked at with its map:
+on a card the list of sightings names,
+the test waits for the map,
+as it waits for the part about the bird,
+and a shape in a map is held to the map and not to the sheet,
+because a map is a drawing that cuts what reaches out of its box and its lands are the whole world's (the map itself is held to the sheet like every other box,
+and a drawing that cuts nothing has every shape held).
+Without that the lands of a map that had come near the screen were named as reaching past the sheet, on the pages that are short enough for it.
+In `count-usage.spec.ts` the test of the part's sections presses,
+in each section,
+the first small "i" that the page shows:
+the frame of a bird's two maps opens with the sightings,
+and the small "i" of the range map,
+which are the first of the Range section,
+are not drawn until the frame is turned.
+That test does not turn the frame, because a turn is told to the count; `count-controls.spec.ts` holds a turn, with a map of its own making.
+In `bird-texts.spec.ts` the test of the two readers reads every marked text of a bird's page but for the frame's view of sightings.
+That view is a piece of its own, whose marked words are the site's fixed words, and no builder of a bird's texts reads it; the range view is the part's own and is read whichever view is on.
+**A test that needs a page without a map answers the request for the list of sightings with an empty list**, for the loads it needs it for, and says so where it does.
+**A test that goes by the part's list to know how a page ends has to go by the list of sightings too.**
+
+[sightings-maps.spec.ts](sightings-maps.spec.ts) is about the maps of recorded sightings that were taken in: the build as it is, with nothing answered in its place.
+It chooses its birds by rule from the build's own lists,
+of the bird and hummingbird cards in the order of their scientific names,
+so that another download changes the birds and no line of the file:
+the first and the last bird that have a map and the part "The bird",
+the first and the last that have a map and no part,
+the first with the part and no map,
+the first with neither,
+every card whose records are filed under a name that the table of names joins for one region alone,
+and every card that has a map while its own name waits for a person's yes in that table (its map is drawn from another name of its bird).
+A kind the lists have no bird of has no test, and the last test notes which kinds there are and which birds.
+For a bird with both maps it first opens the page without sightings (the list answered by an empty one, for that load) and then the build's own:
+the frame must stand in the Range section right after the heading,
+with the sightings on and the range map nowhere;
+the view of sightings must be the markup of the file the build serves for the bird,
+read by the browser as the page reads it,
+and the range view the markup the range map had on the page without sightings;
+the part with the frame taken out and the range view put back must be that page's part,
+to the letter;
+after a press on "Range (books)" every element around the frame must be as wide,
+and as far from the part's left edge,
+as on the page without sightings,
+and the range view as large as the range map was alone;
+a press on "Sightings" must bring the first state back.
+The lands of the world must be in the map that is shown and in no other.
+The credit must be text with no link in it, name each download in the words GBIF asks for, with its licence, and end with the sentence that the site uses the counts for no commercial purpose.
+In either view, and on a bird with the map alone, the page must be the one box that scrolls: no box of the dialog around it may hold more than it shows.
+The page must ask for the list and the bird's file once each and for nothing of another host.
+A bird without the part must end with the map alone, under the heading "Sightings", with no chip, no arrow and no range map, and ask of the part for its style sheet and the lands only.
+A bird whose sightings give no map must have the part of the page without sightings, to the letter, and ask for the list alone.
+A card with neither must have the sheet it had, read down to its end, and ask for the same files (each counted once: a browser can ask for a font twice when two texts want it at one moment).
+The legend's line of a name that is joined for a region ("records filed under T. guttata, Australia only") must stand on that card's map, whole inside the window, and on no other bird's.
+On one machine the file took 26 s with four workers, both screens.
 
 [bird-texts.spec.ts](bird-texts.spec.ts) is about the part "The bird" in a language that has its texts (see "The part's texts in a language" in [CLAUDE.md](../CLAUDE.md)).
 No language of the build has such texts: a language gets them with a pages memory, and the repository has none.
@@ -4527,7 +4621,8 @@ Run it when a shard has become slow, after a pull request that adds a test with 
 
 ### In CI: shards, side by side
 
-In CI the tests run in a job of their own, `browser-tests`, once the build job has passed.
+In CI the tests run in a job of their own, `browser-tests`, once the build job has passed, on every pull request and on a run of the workflow that is started by hand.
+A push to master runs none of them (below).
 The job runs as several copies at the same time,
 the shards (the `shard` list of the job in `.github/workflows/ci.yml` says how many:
 a hundred and forty for the list of 10 Dec 2026 with 568 birds,
@@ -4540,8 +4635,22 @@ npm run test:e2e -- --shard=2/140   # the second of a hundred and forty parts, a
 ```
 
 Playwright cuts the list of tests into parts of about the same number of tests, so every test is in exactly one shard; a shard runs its tests two at a time, as the whole suite did.
-The deploy job needs the build job and every shard, so it cannot start when a browser test fails.
 A red shard does not stop the others, and uploads its report as `playwright-report-shard-<its number>`.
+**The browser tests of a change are those of its pull request.**
+The job has `if: github.event_name != 'push'`,
+so a push to master skips it,
+and the deploy job needs the build job and the job `bird-pages` and no shard:
+a red browser test is red in the checks of its pull request,
+and nothing runs it again after the merge,
+so a pull request that is merged with a red shard,
+or before its shards have ended,
+is deployed all the same.
+A pull request's checks run on its head merged with master,
+and the repository squashes,
+so the tree that lands is the tree the shards ran on when the pull request is merged on a head that holds master as it then stands.
+A push straight to master deploys a tree that no browser test ran on, and so can a pull request that is merged on a head that does not hold master.
+Then run the suite on the tree that landed, as above, or start the workflow by hand on master: such a run has the shards, which run beside its deploy and hold nothing (CLAUDE.md, "Deployment").
+It keeps the run of a push that lands meanwhile, and that push's deploy, waiting until its last shard has ended (not tried).
 
 To see that the shards together are the whole suite, list the tests of each and compare with the list of all (after a build; the lists are made from it):
 
@@ -4674,7 +4783,7 @@ A shard has about a minute's set-up, so a hundred and forty shards take about a 
 With twenty machines at once the last of a hundred and forty would end about 31 minutes after the build job and the last of thirty-eight about 34;
 with a machine for each,
 about 10 and a half minutes after it and about 26.
-Whether GitHub gives the repository that many machines at once was not checked.
+On the two runs of the workflow of 11 Dec 2026 that were read, the checks of a pull request and the push that merged it, which still ran the shards, at most 40 jobs were at work at once.
 The list of 11 Dec 2026 is about a twentieth longer again,
 by a cut of tests of `bird-side.spec.ts` (the maps at the phone's size to a test for every four birds, and the reader's text at 20px and the contrast to a test a bird).
 The maps' tests of both sizes are in the list of each screen, where those of the phone's size are skipped on the desktop and those of the desktop's size on the phone.
@@ -4685,16 +4794,26 @@ a shard of this file's tests on the phone:
 two more shards are over 8 by that most (one more of this file's tests on the phone, with 8.4, and one of `every-card.spec.ts` on the desktop, just over 8),
 and sixty-six are under 3.
 Cut plainly, the same times make the slowest of thirty-eight about 21 minutes by that most, of a hundred 12, of a hundred and twenty 10 and of a hundred and thirty 9.
-No run of the workflow has timed that list either.
+No run of the workflow had timed that list when it was reckoned; the two runs of 11 Dec 2026 below ran it.
 By those times a hundred and forty shards take about 596 minutes of machines by that most and thirty-eight 487;
 with twenty machines at once the last of a hundred and forty would end about 34 minutes after the build job and the last of thirty-eight about 35,
 and with a machine for each about 10 minutes after it and about 22.
+Two runs of the workflow with a hundred and forty shards were read, both of 11 Dec 2026.
+On the checks of a pull request the slowest shard's job took 6 min 33 s,
+and the hundred and forty jobs took 422 min 23 s of machines together:
+262 min 42 s of them their tests,
+and 159 min 41 s everything before and after the tests,
+which is 1 min 52 s and 1 min 8 s a job on average.
+On the push that merged it, which still ran the shards, the slowest shard's job took 7 min 28 s.
+The last shard ended 21 min 38 s after the first job of the pull request's run began, and 21 min 12 s after the push's.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
-`test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out,
-the deploy needs them all,
-and they test the build job's build) and to a red shard staying red:
-nothing in the workflow may let the deploy run after one,
-or let a shard pass without running its tests.
+`test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out, and they test the build job's build),
+to the shards running on every pull request (the job has the one `if` that skips it on a push and no other,
+`pull_request` has no filter beneath it,
+and no job with an `if` of its own stands before the shards),
+and to a red shard staying red:
+nothing in the workflow may let a shard pass without running its tests.
+It holds the deploy to waiting for the build job and the job `bird-pages`, and for no job that has an `if`, which the job of the shards has.
 
 [pages-server.mjs](pages-server.mjs) is the server:
 files under `/wingsearch/` only,

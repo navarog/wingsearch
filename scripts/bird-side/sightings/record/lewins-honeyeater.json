@@ -1,0 +1,434 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Lewin's Honeyeater",
+ "box": [
+  997.5,
+  89.2,
+  452.9,
+  341.6
+ ],
+ "by_step": [
+  11,
+  15,
+  7,
+  13,
+  8
+ ],
+ "card": 305,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   133,
+   7,
+   1
+  ],
+  [
+   134,
+   8,
+   1
+  ],
+  [
+   133,
+   9,
+   1
+  ],
+  [
+   135,
+   9,
+   97
+  ],
+  [
+   134,
+   10,
+   30130
+  ],
+  [
+   136,
+   10,
+   92
+  ],
+  [
+   133,
+   11,
+   397
+  ],
+  [
+   135,
+   11,
+   3216
+  ],
+  [
+   137,
+   11,
+   32
+  ],
+  [
+   136,
+   12,
+   255
+  ],
+  [
+   138,
+   12,
+   4957
+  ],
+  [
+   137,
+   13,
+   1001
+  ],
+  [
+   139,
+   13,
+   560
+  ],
+  [
+   136,
+   14,
+   9
+  ],
+  [
+   138,
+   14,
+   72
+  ],
+  [
+   140,
+   14,
+   3732
+  ],
+  [
+   142,
+   14,
+   51
+  ],
+  [
+   137,
+   15,
+   491
+  ],
+  [
+   139,
+   15,
+   75
+  ],
+  [
+   141,
+   15,
+   7676
+  ],
+  [
+   143,
+   15,
+   2886
+  ],
+  [
+   138,
+   16,
+   10
+  ],
+  [
+   140,
+   16,
+   6029
+  ],
+  [
+   142,
+   16,
+   139319
+  ],
+  [
+   127,
+   17,
+   4
+  ],
+  [
+   137,
+   17,
+   1
+  ],
+  [
+   139,
+   17,
+   9
+  ],
+  [
+   141,
+   17,
+   12047
+  ],
+  [
+   143,
+   17,
+   54687
+  ],
+  [
+   138,
+   18,
+   12
+  ],
+  [
+   140,
+   18,
+   389
+  ],
+  [
+   142,
+   18,
+   26529
+  ],
+  [
+   105,
+   19,
+   20
+  ],
+  [
+   139,
+   19,
+   203
+  ],
+  [
+   141,
+   19,
+   45954
+  ],
+  [
+   143,
+   19,
+   358
+  ],
+  [
+   138,
+   20,
+   40
+  ],
+  [
+   140,
+   20,
+   84573
+  ],
+  [
+   142,
+   20,
+   2400
+  ],
+  [
+   133,
+   21,
+   1
+  ],
+  [
+   135,
+   21,
+   1
+  ],
+  [
+   137,
+   21,
+   55
+  ],
+  [
+   139,
+   21,
+   25449
+  ],
+  [
+   141,
+   21,
+   10
+  ],
+  [
+   134,
+   22,
+   29
+  ],
+  [
+   136,
+   22,
+   20
+  ],
+  [
+   138,
+   22,
+   1715
+  ],
+  [
+   140,
+   22,
+   2636
+  ],
+  [
+   131,
+   23,
+   1
+  ],
+  [
+   133,
+   23,
+   2
+  ],
+  [
+   135,
+   23,
+   8716
+  ],
+  [
+   137,
+   23,
+   3729
+  ],
+  [
+   139,
+   23,
+   4118
+  ],
+  [
+   136,
+   24,
+   36
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "AUS",
+ "hexagon_width": 20,
+ "hexagons": 54,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 6,
+ "keys": [
+  "6QYDS"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Meliphaga lewinii"
+ ],
+ "records": 474834,
+ "records_beyond": 0,
+ "records_left_out": 8,
+ "scientific": "Meliphaga lewinii",
+ "slug": "lewins-honeyeater",
+ "where": {
+  "countries": [
+   [
+    "Australia",
+    387639
+   ]
+  ],
+  "records": 474834,
+  "sea": 87195,
+  "states": [
+   [
+    "Queensland",
+    199907
+   ],
+   [
+    "New South Wales",
+    174941
+   ],
+   [
+    "Victoria",
+    12726
+   ],
+   [
+    "Australian Capital Territory",
+    41
+   ],
+   [
+    "Western Australia",
+    20
+   ],
+   [
+    "South Australia",
+    4
+   ]
+  ],
+  "states_of": "Australia"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 54 hexagons hold 474,834 records. Most records lie in Australia (82%). In Australia most lie in Queensland, New South Wales and Victoria. 18% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 8 records in 6 hexagons. The picture shows: 111° E to 156° E, 9° S to 41° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 8 records in 6 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 200 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 8 records in 6 hexagons. A hexagon is about 200 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Australia (82%). In Australia most lie in Queensland, New South Wales and Victoria. 18% lie at sea or on small islands the map does not name."
+ }
+}

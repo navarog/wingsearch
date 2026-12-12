@@ -1,0 +1,706 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Eastern Screech-Owl",
+ "box": [
+  -1884.9,
+  -1198.7,
+  1754.6,
+  1159.9
+ ],
+ "by_step": [
+  11,
+  8,
+  15,
+  28,
+  16
+ ],
+ "card": 106,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -62,
+   -16,
+   6
+  ],
+  [
+   -60,
+   -16,
+   281
+  ],
+  [
+   -58,
+   -16,
+   2
+  ],
+  [
+   -56,
+   -16,
+   72
+  ],
+  [
+   -54,
+   -16,
+   1459
+  ],
+  [
+   -52,
+   -16,
+   1
+  ],
+  [
+   -63,
+   -15,
+   1
+  ],
+  [
+   -61,
+   -15,
+   45
+  ],
+  [
+   -59,
+   -15,
+   161
+  ],
+  [
+   -57,
+   -15,
+   161
+  ],
+  [
+   -55,
+   -15,
+   191
+  ],
+  [
+   -53,
+   -15,
+   20
+  ],
+  [
+   -51,
+   -15,
+   127
+  ],
+  [
+   -47,
+   -15,
+   1
+  ],
+  [
+   -43,
+   -15,
+   1
+  ],
+  [
+   -41,
+   -15,
+   45
+  ],
+  [
+   -60,
+   -14,
+   357
+  ],
+  [
+   -58,
+   -14,
+   184
+  ],
+  [
+   -56,
+   -14,
+   344
+  ],
+  [
+   -54,
+   -14,
+   648
+  ],
+  [
+   -52,
+   -14,
+   2882
+  ],
+  [
+   -50,
+   -14,
+   3489
+  ],
+  [
+   -48,
+   -14,
+   1536
+  ],
+  [
+   -46,
+   -14,
+   3696
+  ],
+  [
+   -44,
+   -14,
+   6805
+  ],
+  [
+   -42,
+   -14,
+   13286
+  ],
+  [
+   -40,
+   -14,
+   5
+  ],
+  [
+   -63,
+   -13,
+   2
+  ],
+  [
+   -59,
+   -13,
+   66
+  ],
+  [
+   -57,
+   -13,
+   1091
+  ],
+  [
+   -55,
+   -13,
+   799
+  ],
+  [
+   -53,
+   -13,
+   1545
+  ],
+  [
+   -51,
+   -13,
+   4219
+  ],
+  [
+   -49,
+   -13,
+   15276
+  ],
+  [
+   -47,
+   -13,
+   49826
+  ],
+  [
+   -45,
+   -13,
+   26391
+  ],
+  [
+   -43,
+   -13,
+   23764
+  ],
+  [
+   -41,
+   -13,
+   29833
+  ],
+  [
+   -58,
+   -12,
+   5129
+  ],
+  [
+   -56,
+   -12,
+   944
+  ],
+  [
+   -54,
+   -12,
+   2352
+  ],
+  [
+   -52,
+   -12,
+   1728
+  ],
+  [
+   -50,
+   -12,
+   3896
+  ],
+  [
+   -48,
+   -12,
+   12831
+  ],
+  [
+   -46,
+   -12,
+   11280
+  ],
+  [
+   -44,
+   -12,
+   47803
+  ],
+  [
+   -42,
+   -12,
+   16187
+  ],
+  [
+   -57,
+   -11,
+   132
+  ],
+  [
+   -55,
+   -11,
+   1088
+  ],
+  [
+   -53,
+   -11,
+   1708
+  ],
+  [
+   -51,
+   -11,
+   2533
+  ],
+  [
+   -49,
+   -11,
+   5337
+  ],
+  [
+   -47,
+   -11,
+   14004
+  ],
+  [
+   -45,
+   -11,
+   10373
+  ],
+  [
+   -43,
+   -11,
+   7071
+  ],
+  [
+   -58,
+   -10,
+   12
+  ],
+  [
+   -56,
+   -10,
+   831
+  ],
+  [
+   -54,
+   -10,
+   7065
+  ],
+  [
+   -52,
+   -10,
+   2835
+  ],
+  [
+   -50,
+   -10,
+   1048
+  ],
+  [
+   -48,
+   -10,
+   5531
+  ],
+  [
+   -46,
+   -10,
+   4634
+  ],
+  [
+   -44,
+   -10,
+   1501
+  ],
+  [
+   -59,
+   -9,
+   1
+  ],
+  [
+   -57,
+   -9,
+   87
+  ],
+  [
+   -55,
+   -9,
+   14024
+  ],
+  [
+   -53,
+   -9,
+   11639
+  ],
+  [
+   -51,
+   -9,
+   6172
+  ],
+  [
+   -49,
+   -9,
+   1436
+  ],
+  [
+   -47,
+   -9,
+   6764
+  ],
+  [
+   -45,
+   -9,
+   86
+  ],
+  [
+   -56,
+   -8,
+   1782
+  ],
+  [
+   -54,
+   -8,
+   19385
+  ],
+  [
+   -46,
+   -8,
+   24438
+  ],
+  [
+   -55,
+   -7,
+   131
+  ],
+  [
+   -47,
+   -7,
+   7
+  ],
+  [
+   -45,
+   -7,
+   395
+  ],
+  [
+   -56,
+   -6,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-caribbean-sub-northern-america",
+ "hexagon_width": 40,
+ "hexagons": 78,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "3YXDW"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Megascops asio"
+ ],
+ "records": 442819,
+ "records_beyond": 0,
+ "records_left_out": 1,
+ "scientific": "Megascops asio",
+ "slug": "eastern-screech-owl",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    356587
+   ],
+   [
+    "Canada",
+    47433
+   ],
+   [
+    "Mexico",
+    2323
+   ]
+  ],
+  "records": 442819,
+  "sea": 36476,
+  "states": [
+   [
+    "Texas",
+    51770
+   ],
+   [
+    "Pennsylvania",
+    38693
+   ],
+   [
+    "Ohio",
+    33352
+   ],
+   [
+    "New York",
+    29026
+   ],
+   [
+    "Florida",
+    23444
+   ],
+   [
+    "Michigan",
+    18592
+   ],
+   [
+    "Virginia",
+    16798
+   ],
+   [
+    "New Jersey",
+    15262
+   ],
+   [
+    "Massachusetts",
+    13376
+   ],
+   [
+    "North Carolina",
+    11353
+   ],
+   [
+    "Wisconsin",
+    11038
+   ],
+   [
+    "Indiana",
+    9355
+   ],
+   [
+    "Illinois",
+    8720
+   ],
+   [
+    "Tennessee",
+    8387
+   ],
+   [
+    "Maryland",
+    7055
+   ],
+   [
+    "Louisiana",
+    6738
+   ],
+   [
+    "Georgia",
+    5679
+   ],
+   [
+    "Kentucky",
+    5679
+   ],
+   [
+    "Colorado",
+    5669
+   ],
+   [
+    "Kansas",
+    3474
+   ],
+   [
+    "Missouri",
+    3441
+   ],
+   [
+    "South Carolina",
+    3276
+   ],
+   [
+    "Arkansas",
+    2746
+   ],
+   [
+    "Minnesota",
+    2725
+   ],
+   [
+    "Nebraska",
+    2468
+   ],
+   [
+    "Alabama",
+    2396
+   ],
+   [
+    "West Virginia",
+    2290
+   ],
+   [
+    "Connecticut",
+    2238
+   ],
+   [
+    "Delaware",
+    1960
+   ],
+   [
+    "Vermont",
+    1660
+   ],
+   [
+    "Iowa",
+    1498
+   ],
+   [
+    "Oklahoma",
+    1052
+   ],
+   [
+    "New Hampshire",
+    989
+   ],
+   [
+    "Maine",
+    945
+   ],
+   [
+    "South Dakota",
+    903
+   ],
+   [
+    "Mississippi",
+    893
+   ],
+   [
+    "Montana",
+    582
+   ],
+   [
+    "Wyoming",
+    488
+   ],
+   [
+    "North Dakota",
+    395
+   ],
+   [
+    "Rhode Island",
+    168
+   ],
+   [
+    "New Mexico",
+    12
+   ],
+   [
+    "Idaho",
+    2
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 78 hexagons hold 442,819 records. Most records lie in the United States of America (81%), Canada (11%) and Mexico (1%). In the United States of America most lie in Texas, Pennsylvania and Ohio. 8% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 1 record in 1 hexagon. The picture shows: 177° W to 2° W, 86° N to 4° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 1 record in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 320 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 1 record in 1 hexagon. A hexagon is about 320 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (81%), Canada (11%) and Mexico (1%). In the United States of America most lie in Texas, Pennsylvania and Ohio. 8% lie at sea or on small islands the map does not name."
+ }
+}

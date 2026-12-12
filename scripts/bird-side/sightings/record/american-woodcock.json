@@ -1,0 +1,826 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "American Woodcock",
+ "box": [
+  -1884.9,
+  -1189.4,
+  1754.6,
+  985.5
+ ],
+ "by_step": [
+  22,
+  16,
+  20,
+  35,
+  9
+ ],
+ "card": 13,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -56,
+   -18,
+   2
+  ],
+  [
+   -54,
+   -18,
+   1
+  ],
+  [
+   -52,
+   -18,
+   1
+  ],
+  [
+   -59,
+   -17,
+   21
+  ],
+  [
+   -57,
+   -17,
+   26
+  ],
+  [
+   -55,
+   -17,
+   6
+  ],
+  [
+   -45,
+   -17,
+   4
+  ],
+  [
+   -43,
+   -17,
+   2
+  ],
+  [
+   -39,
+   -17,
+   1
+  ],
+  [
+   -62,
+   -16,
+   3
+  ],
+  [
+   -60,
+   -16,
+   1
+  ],
+  [
+   -56,
+   -16,
+   68
+  ],
+  [
+   -54,
+   -16,
+   1550
+  ],
+  [
+   -52,
+   -16,
+   142
+  ],
+  [
+   -50,
+   -16,
+   13
+  ],
+  [
+   -48,
+   -16,
+   31
+  ],
+  [
+   -46,
+   -16,
+   92
+  ],
+  [
+   -44,
+   -16,
+   33
+  ],
+  [
+   -42,
+   -16,
+   130
+  ],
+  [
+   -40,
+   -16,
+   254
+  ],
+  [
+   -38,
+   -16,
+   728
+  ],
+  [
+   -36,
+   -16,
+   11
+  ],
+  [
+   -34,
+   -16,
+   41
+  ],
+  [
+   -61,
+   -15,
+   1
+  ],
+  [
+   -57,
+   -15,
+   6
+  ],
+  [
+   -55,
+   -15,
+   237
+  ],
+  [
+   -53,
+   -15,
+   1430
+  ],
+  [
+   -51,
+   -15,
+   3281
+  ],
+  [
+   -49,
+   -15,
+   792
+  ],
+  [
+   -47,
+   -15,
+   685
+  ],
+  [
+   -45,
+   -15,
+   2238
+  ],
+  [
+   -43,
+   -15,
+   1169
+  ],
+  [
+   -41,
+   -15,
+   6438
+  ],
+  [
+   -39,
+   -15,
+   2203
+  ],
+  [
+   -37,
+   -15,
+   951
+  ],
+  [
+   -35,
+   -15,
+   107
+  ],
+  [
+   -33,
+   -15,
+   8
+  ],
+  [
+   -31,
+   -15,
+   9
+  ],
+  [
+   -62,
+   -14,
+   1
+  ],
+  [
+   -56,
+   -14,
+   84
+  ],
+  [
+   -54,
+   -14,
+   614
+  ],
+  [
+   -52,
+   -14,
+   7487
+  ],
+  [
+   -50,
+   -14,
+   8124
+  ],
+  [
+   -48,
+   -14,
+   7699
+  ],
+  [
+   -46,
+   -14,
+   7594
+  ],
+  [
+   -44,
+   -14,
+   17189
+  ],
+  [
+   -42,
+   -14,
+   20162
+  ],
+  [
+   -40,
+   -14,
+   8547
+  ],
+  [
+   -38,
+   -14,
+   3857
+  ],
+  [
+   -36,
+   -14,
+   979
+  ],
+  [
+   -32,
+   -14,
+   1
+  ],
+  [
+   -59,
+   -13,
+   3
+  ],
+  [
+   -57,
+   -13,
+   6
+  ],
+  [
+   -55,
+   -13,
+   157
+  ],
+  [
+   -53,
+   -13,
+   1222
+  ],
+  [
+   -51,
+   -13,
+   6339
+  ],
+  [
+   -49,
+   -13,
+   22293
+  ],
+  [
+   -47,
+   -13,
+   35628
+  ],
+  [
+   -45,
+   -13,
+   22193
+  ],
+  [
+   -43,
+   -13,
+   27301
+  ],
+  [
+   -41,
+   -13,
+   39313
+  ],
+  [
+   -39,
+   -13,
+   81
+  ],
+  [
+   -58,
+   -12,
+   304
+  ],
+  [
+   -56,
+   -12,
+   6
+  ],
+  [
+   -54,
+   -12,
+   1093
+  ],
+  [
+   -52,
+   -12,
+   2908
+  ],
+  [
+   -50,
+   -12,
+   4835
+  ],
+  [
+   -48,
+   -12,
+   9899
+  ],
+  [
+   -46,
+   -12,
+   7943
+  ],
+  [
+   -44,
+   -12,
+   23968
+  ],
+  [
+   -42,
+   -12,
+   20600
+  ],
+  [
+   -59,
+   -11,
+   114
+  ],
+  [
+   -57,
+   -11,
+   7
+  ],
+  [
+   -55,
+   -11,
+   302
+  ],
+  [
+   -53,
+   -11,
+   1397
+  ],
+  [
+   -51,
+   -11,
+   1945
+  ],
+  [
+   -49,
+   -11,
+   3385
+  ],
+  [
+   -47,
+   -11,
+   4053
+  ],
+  [
+   -45,
+   -11,
+   6639
+  ],
+  [
+   -43,
+   -11,
+   3613
+  ],
+  [
+   -60,
+   -10,
+   49
+  ],
+  [
+   -58,
+   -10,
+   8
+  ],
+  [
+   -56,
+   -10,
+   16
+  ],
+  [
+   -54,
+   -10,
+   1336
+  ],
+  [
+   -52,
+   -10,
+   1207
+  ],
+  [
+   -50,
+   -10,
+   598
+  ],
+  [
+   -48,
+   -10,
+   3721
+  ],
+  [
+   -46,
+   -10,
+   2624
+  ],
+  [
+   -44,
+   -10,
+   711
+  ],
+  [
+   -38,
+   -10,
+   5
+  ],
+  [
+   -61,
+   -9,
+   206
+  ],
+  [
+   -57,
+   -9,
+   43
+  ],
+  [
+   -55,
+   -9,
+   1730
+  ],
+  [
+   -53,
+   -9,
+   2367
+  ],
+  [
+   -51,
+   -9,
+   1057
+  ],
+  [
+   -49,
+   -9,
+   617
+  ],
+  [
+   -47,
+   -9,
+   1489
+  ],
+  [
+   -45,
+   -9,
+   1
+  ],
+  [
+   -56,
+   -8,
+   15
+  ],
+  [
+   -54,
+   -8,
+   412
+  ],
+  [
+   -46,
+   -8,
+   1024
+  ],
+  [
+   -55,
+   -7,
+   22
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "sub-northern-america",
+ "hexagon_width": 40,
+ "hexagons": 102,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 7,
+ "keys": [
+  "6XXHP"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Scolopax minor"
+ ],
+ "records": 371859,
+ "records_beyond": 0,
+ "records_left_out": 13,
+ "scientific": "Scolopax minor",
+ "slug": "american-woodcock",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    272963
+   ],
+   [
+    "Canada",
+    72641
+   ],
+   [
+    "Mexico",
+    36
+   ]
+  ],
+  "records": 371859,
+  "sea": 26219,
+  "states": [
+   [
+    "New York",
+    33766
+   ],
+   [
+    "Ohio",
+    28196
+   ],
+   [
+    "Wisconsin",
+    22008
+   ],
+   [
+    "Pennsylvania",
+    20257
+   ],
+   [
+    "Michigan",
+    19883
+   ],
+   [
+    "Massachusetts",
+    15075
+   ],
+   [
+    "Illinois",
+    13831
+   ],
+   [
+    "New Jersey",
+    12758
+   ],
+   [
+    "Maine",
+    9626
+   ],
+   [
+    "Vermont",
+    9168
+   ],
+   [
+    "Virginia",
+    8507
+   ],
+   [
+    "New Hampshire",
+    8385
+   ],
+   [
+    "Indiana",
+    8296
+   ],
+   [
+    "Minnesota",
+    6996
+   ],
+   [
+    "North Carolina",
+    6570
+   ],
+   [
+    "Maryland",
+    5350
+   ],
+   [
+    "Texas",
+    5300
+   ],
+   [
+    "Connecticut",
+    4692
+   ],
+   [
+    "Missouri",
+    4543
+   ],
+   [
+    "Tennessee",
+    3624
+   ],
+   [
+    "Georgia",
+    3464
+   ],
+   [
+    "Kentucky",
+    2497
+   ],
+   [
+    "Iowa",
+    2413
+   ],
+   [
+    "South Carolina",
+    2105
+   ],
+   [
+    "Florida",
+    2067
+   ],
+   [
+    "West Virginia",
+    1911
+   ],
+   [
+    "Rhode Island",
+    1727
+   ],
+   [
+    "Kansas",
+    1614
+   ],
+   [
+    "Arkansas",
+    1589
+   ],
+   [
+    "Louisiana",
+    1495
+   ],
+   [
+    "Alabama",
+    1156
+   ],
+   [
+    "Oklahoma",
+    1006
+   ],
+   [
+    "Delaware",
+    718
+   ],
+   [
+    "Nebraska",
+    536
+   ],
+   [
+    "Mississippi",
+    515
+   ],
+   [
+    "South Dakota",
+    331
+   ],
+   [
+    "Colorado",
+    314
+   ],
+   [
+    "North Dakota",
+    289
+   ],
+   [
+    "Arizona",
+    253
+   ],
+   [
+    "New Mexico",
+    124
+   ],
+   [
+    "Wyoming",
+    6
+   ],
+   [
+    "Montana",
+    2
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 102 hexagons hold 371,859 records. Most records lie in the United States of America (73%) and Canada (20%). In the United States of America most lie in New York, Ohio and Wisconsin. 7% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 13 records in 7 hexagons. The picture shows: 177° W to 2° W, 86° N to 20° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 13 records in 7 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 270 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 13 records in 7 hexagons. A hexagon is about 270 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (73%) and Canada (20%). In the United States of America most lie in New York, Ohio and Wisconsin. 7% lie at sea or on small islands the map does not name."
+ }
+}

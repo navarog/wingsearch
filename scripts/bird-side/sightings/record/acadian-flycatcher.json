@@ -1,0 +1,609 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Acadian Flycatcher",
+ "box": [
+  -2015.7,
+  -1244.6,
+  2016.1,
+  2016.1
+ ],
+ "by_step": [
+  9,
+  14,
+  4,
+  12,
+  14
+ ],
+ "card": 573,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -36,
+   -10,
+   19
+  ],
+  [
+   -34,
+   -10,
+   9
+  ],
+  [
+   -32,
+   -10,
+   4
+  ],
+  [
+   -30,
+   -10,
+   31
+  ],
+  [
+   -28,
+   -10,
+   43
+  ],
+  [
+   -26,
+   -10,
+   1
+  ],
+  [
+   -37,
+   -9,
+   1
+  ],
+  [
+   -35,
+   -9,
+   5277
+  ],
+  [
+   -33,
+   -9,
+   25321
+  ],
+  [
+   -31,
+   -9,
+   33777
+  ],
+  [
+   -29,
+   -9,
+   6732
+  ],
+  [
+   -27,
+   -9,
+   2834
+  ],
+  [
+   -25,
+   -9,
+   11
+  ],
+  [
+   -38,
+   -8,
+   30
+  ],
+  [
+   -36,
+   -8,
+   7427
+  ],
+  [
+   -34,
+   -8,
+   30633
+  ],
+  [
+   -32,
+   -8,
+   75820
+  ],
+  [
+   -30,
+   -8,
+   201322
+  ],
+  [
+   -28,
+   -8,
+   48025
+  ],
+  [
+   -39,
+   -7,
+   7
+  ],
+  [
+   -37,
+   -7,
+   92
+  ],
+  [
+   -35,
+   -7,
+   18495
+  ],
+  [
+   -33,
+   -7,
+   47041
+  ],
+  [
+   -31,
+   -7,
+   88869
+  ],
+  [
+   -29,
+   -7,
+   38174
+  ],
+  [
+   -25,
+   -7,
+   23
+  ],
+  [
+   -38,
+   -6,
+   52
+  ],
+  [
+   -36,
+   -6,
+   20215
+  ],
+  [
+   -34,
+   -6,
+   16777
+  ],
+  [
+   -32,
+   -6,
+   23452
+  ],
+  [
+   -30,
+   -6,
+   4518
+  ],
+  [
+   -37,
+   -5,
+   2563
+  ],
+  [
+   -31,
+   -5,
+   3834
+  ],
+  [
+   -29,
+   -5,
+   3
+  ],
+  [
+   -36,
+   -4,
+   130
+  ],
+  [
+   -34,
+   -4,
+   107
+  ],
+  [
+   -32,
+   -4,
+   42
+  ],
+  [
+   -30,
+   -4,
+   63
+  ],
+  [
+   -26,
+   -4,
+   8
+  ],
+  [
+   -35,
+   -3,
+   256
+  ],
+  [
+   -33,
+   -3,
+   2104
+  ],
+  [
+   -31,
+   -3,
+   141
+  ],
+  [
+   -32,
+   -2,
+   6800
+  ],
+  [
+   -30,
+   -2,
+   5700
+  ],
+  [
+   -28,
+   -2,
+   1399
+  ],
+  [
+   -26,
+   -2,
+   2
+  ],
+  [
+   -31,
+   -1,
+   88
+  ],
+  [
+   -29,
+   -1,
+   17888
+  ],
+  [
+   -27,
+   -1,
+   22
+  ],
+  [
+   -30,
+   0,
+   2230
+  ],
+  [
+   -28,
+   0,
+   42
+  ],
+  [
+   -31,
+   1,
+   31
+  ],
+  [
+   -29,
+   1,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "un-americas",
+ "hexagon_width": 60,
+ "hexagons": 53,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "39HWP"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Empidonax virescens"
+ ],
+ "records": 738486,
+ "records_beyond": 0,
+ "records_left_out": 34,
+ "scientific": "Empidonax virescens",
+ "slug": "acadian-flycatcher",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    661481
+   ],
+   [
+    "Colombia",
+    18709
+   ],
+   [
+    "Panama",
+    5370
+   ],
+   [
+    "Costa Rica",
+    5167
+   ],
+   [
+    "Canada",
+    3481
+   ],
+   [
+    "Ecuador (main part)",
+    2066
+   ],
+   [
+    "Belize",
+    708
+   ],
+   [
+    "Guatemala",
+    672
+   ],
+   [
+    "Venezuela",
+    587
+   ],
+   [
+    "Mexico",
+    542
+   ],
+   [
+    "Honduras",
+    430
+   ],
+   [
+    "Nicaragua",
+    359
+   ],
+   [
+    "El Salvador",
+    33
+   ],
+   [
+    "Puerto Rico",
+    7
+   ],
+   [
+    "Cuba",
+    2
+   ]
+  ],
+  "records": 738486,
+  "sea": 38872,
+  "states": [
+   [
+    "Virginia",
+    82934
+   ],
+   [
+    "Pennsylvania",
+    65885
+   ],
+   [
+    "Ohio",
+    65506
+   ],
+   [
+    "Maryland",
+    63138
+   ],
+   [
+    "North Carolina",
+    57446
+   ],
+   [
+    "Indiana",
+    32777
+   ],
+   [
+    "Georgia",
+    27900
+   ],
+   [
+    "Tennessee",
+    25891
+   ],
+   [
+    "Missouri",
+    25254
+   ],
+   [
+    "Illinois",
+    21261
+   ],
+   [
+    "South Carolina",
+    19183
+   ],
+   [
+    "Texas",
+    18095
+   ],
+   [
+    "Michigan",
+    17836
+   ],
+   [
+    "Florida",
+    17376
+   ],
+   [
+    "Kentucky",
+    17039
+   ],
+   [
+    "Alabama",
+    15236
+   ],
+   [
+    "New Jersey",
+    14266
+   ],
+   [
+    "Arkansas",
+    12531
+   ],
+   [
+    "Louisiana",
+    9500
+   ],
+   [
+    "New York",
+    8667
+   ],
+   [
+    "West Virginia",
+    7979
+   ],
+   [
+    "Wisconsin",
+    7500
+   ],
+   [
+    "Mississippi",
+    7253
+   ],
+   [
+    "Iowa",
+    4556
+   ],
+   [
+    "Delaware",
+    3929
+   ],
+   [
+    "Kansas",
+    3591
+   ],
+   [
+    "Oklahoma",
+    2772
+   ],
+   [
+    "Connecticut",
+    1986
+   ],
+   [
+    "Massachusetts",
+    1790
+   ],
+   [
+    "Minnesota",
+    1484
+   ],
+   [
+    "Rhode Island",
+    281
+   ],
+   [
+    "Nebraska",
+    275
+   ],
+   [
+    "New Hampshire",
+    170
+   ],
+   [
+    "Maine",
+    93
+   ],
+   [
+    "Vermont",
+    64
+   ],
+   [
+    "Colorado",
+    30
+   ],
+   [
+    "New Mexico",
+    7
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 53 hexagons hold 738,486 records. Most records lie in the United States of America (90%), Colombia (3%) and Panama (1%). In the United States of America most lie in Virginia, Pennsylvania and Ohio. 5% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 34 records in 1 hexagon. The picture shows: 169° E to 11° E, 88° N to 65° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 34 records in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 660 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 34 records in 1 hexagon. A hexagon is about 660 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (90%), Colombia (3%) and Panama (1%). In the United States of America most lie in Virginia, Pennsylvania and Ohio. 5% lie at sea or on small islands the map does not name."
+ }
+}

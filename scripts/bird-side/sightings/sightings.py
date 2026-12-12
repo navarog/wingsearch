@@ -630,14 +630,15 @@ def main(argv):
                     f.write(svg + '\n')
                 with open(os.path.join(args.out, slug + '.html'), 'w', encoding='utf-8', newline='') as f:
                     f.write(sightings_draw.block(plan, land, slug, w) + '\n')
-                # what the map rests on: the file of counts by its SHA-256, the download by its DOI, its date, its
-                # licence and its key, and the bird by the keys the file gave for its lines and the names they came under
+                # what the map rests on: the file of counts by its SHA-256, the download by its DOI, its date and its
+                # licence, and the bird by the keys the file gave for its lines and the names they came under. Not the
+                # download's key at GBIF and not a file's name: the DOI names the download, and the report says the key
                 numbers = {'card': card, 'bird': c['name'], 'scientific': c['scientific'], 'slug': slug, 'made_up': got['made_up'],
                            'file_sha256': got['sha256'],
                            'keys': sorted({key for _, key in came if key is not None}, key=keys_first),
                            'names': sorted({name for name, _ in came if name}),
                            'doi': download['doi'], 'date': download['date'], 'licence': download['licence'],
-                           'licence_address': download['licence_address'], 'download_key': download['key'],
+                           'licence_address': download['licence_address'],
                            'drawn': [[h[0], h[1], plan['drawn'][h][0]] for h in sorted(plan['drawn'], key=lambda h: (h[1], h[0]))],
                            'frame': plan['frame']['id'], 'box': plan['frame']['box'], 'hexagon_width': plan['width'],
                            'hexagons': len(plan['drawn']), 'records': plan['records'],
@@ -647,7 +648,7 @@ def main(argv):
                            'where': sightings_words.where(plan, land, squares), 'words': w}
                 if several:                              # the further files, each with its download, and which gave the bird's lines
                     numbers['also'] = [{'file_sha256': each['sha256'], 'doi': d['doi'], 'date': d['date'], 'licence': d['licence'],
-                                        'licence_address': d['licence_address'], 'download_key': d['key']}
+                                        'licence_address': d['licence_address']}
                                        for each, d in list(zip(got['files'], downloads))[1:]]
                     numbers['lines_from'] = lines_from
                 if filed_under:                          # a name the bird's lines came under that is the bird's in one region alone

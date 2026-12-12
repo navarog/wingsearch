@@ -1,0 +1,261 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "California Condor",
+ "box": [
+  -1391.7,
+  -559.1,
+  646.5,
+  323.2
+ ],
+ "by_step": [
+  6,
+  5,
+  5,
+  4,
+  1
+ ],
+ "card": 58,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -135,
+   -25,
+   367
+  ],
+  [
+   -132,
+   -24,
+   1
+  ],
+  [
+   -122,
+   -24,
+   1
+  ],
+  [
+   -120,
+   -24,
+   1
+  ],
+  [
+   -133,
+   -23,
+   146
+  ],
+  [
+   -125,
+   -23,
+   28
+  ],
+  [
+   -123,
+   -23,
+   88
+  ],
+  [
+   -121,
+   -23,
+   4
+  ],
+  [
+   -132,
+   -22,
+   12379
+  ],
+  [
+   -130,
+   -22,
+   36
+  ],
+  [
+   -124,
+   -22,
+   8568
+  ],
+  [
+   -122,
+   -22,
+   4246
+  ],
+  [
+   -133,
+   -21,
+   14
+  ],
+  [
+   -131,
+   -21,
+   1234
+  ],
+  [
+   -129,
+   -21,
+   1170
+  ],
+  [
+   -125,
+   -21,
+   3
+  ],
+  [
+   -123,
+   -21,
+   81
+  ],
+  [
+   -130,
+   -20,
+   967
+  ],
+  [
+   -128,
+   -20,
+   4
+  ],
+  [
+   -127,
+   -19,
+   154
+  ],
+  [
+   -126,
+   -18,
+   200
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "su-USB",
+ "hexagon_width": 20,
+ "hexagons": 21,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 5,
+ "keys": [
+  "3HSM2"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Gymnogyps californianus"
+ ],
+ "records": 29692,
+ "records_beyond": 0,
+ "records_left_out": 14,
+ "scientific": "Gymnogyps californianus",
+ "slug": "california-condor",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    29278
+   ],
+   [
+    "Mexico",
+    354
+   ]
+  ],
+  "records": 29692,
+  "sea": 60,
+  "states": [
+   [
+    "California",
+    16258
+   ],
+   [
+    "Arizona",
+    9761
+   ],
+   [
+    "Utah",
+    3259
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 21 hexagons hold 29,692 records. Most records lie in the United States of America (99%) and Mexico (1%). In the United States of America most lie in California, Arizona and Utah. The darker a hexagon, the more records it holds. Not drawn: 14 records in 5 hexagons. The picture shows: 128° W to 64° W, 51° N to 23° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 14 records in 5 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 180 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 14 records in 5 hexagons. A hexagon is about 180 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (99%) and Mexico (1%). In the United States of America most lie in California, Arizona and Utah."
+ }
+}

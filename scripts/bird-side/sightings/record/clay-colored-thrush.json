@@ -1,0 +1,419 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Clay-Colored Thrush",
+ "box": [
+  -1402.7,
+  -396.3,
+  1065.9,
+  1065.9
+ ],
+ "by_step": [
+  7,
+  5,
+  7,
+  11,
+  18
+ ],
+ "card": 619,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -73,
+   -13,
+   1
+  ],
+  [
+   -71,
+   -13,
+   1
+  ],
+  [
+   -76,
+   -12,
+   13
+  ],
+  [
+   -74,
+   -12,
+   233
+  ],
+  [
+   -72,
+   -12,
+   10
+  ],
+  [
+   -75,
+   -11,
+   141
+  ],
+  [
+   -73,
+   -11,
+   5419
+  ],
+  [
+   -71,
+   -11,
+   36
+  ],
+  [
+   -76,
+   -10,
+   4
+  ],
+  [
+   -74,
+   -10,
+   12281
+  ],
+  [
+   -72,
+   -10,
+   55201
+  ],
+  [
+   -75,
+   -9,
+   160
+  ],
+  [
+   -73,
+   -9,
+   3039
+  ],
+  [
+   -65,
+   -9,
+   41
+  ],
+  [
+   -76,
+   -8,
+   7
+  ],
+  [
+   -74,
+   -8,
+   1592
+  ],
+  [
+   -72,
+   -8,
+   15971
+  ],
+  [
+   -68,
+   -8,
+   13939
+  ],
+  [
+   -66,
+   -8,
+   20676
+  ],
+  [
+   -73,
+   -7,
+   1411
+  ],
+  [
+   -71,
+   -7,
+   13511
+  ],
+  [
+   -69,
+   -7,
+   14819
+  ],
+  [
+   -67,
+   -7,
+   73680
+  ],
+  [
+   -65,
+   -7,
+   51
+  ],
+  [
+   -72,
+   -6,
+   1300
+  ],
+  [
+   -70,
+   -6,
+   5008
+  ],
+  [
+   -68,
+   -6,
+   67803
+  ],
+  [
+   -66,
+   -6,
+   64309
+  ],
+  [
+   -64,
+   -6,
+   1843
+  ],
+  [
+   -69,
+   -5,
+   199
+  ],
+  [
+   -67,
+   -5,
+   33698
+  ],
+  [
+   -65,
+   -5,
+   37626
+  ],
+  [
+   -63,
+   -5,
+   587
+  ],
+  [
+   -55,
+   -5,
+   1
+  ],
+  [
+   -64,
+   -4,
+   314767
+  ],
+  [
+   -62,
+   -4,
+   10494
+  ],
+  [
+   -60,
+   -4,
+   31865
+  ],
+  [
+   -58,
+   -4,
+   2800
+  ],
+  [
+   -56,
+   -4,
+   2842
+  ],
+  [
+   -63,
+   -3,
+   65407
+  ],
+  [
+   -61,
+   -3,
+   45230
+  ],
+  [
+   -59,
+   -3,
+   4262
+  ],
+  [
+   -57,
+   -3,
+   2145
+  ],
+  [
+   -58,
+   -2,
+   11914
+  ],
+  [
+   -56,
+   -2,
+   325
+  ],
+  [
+   -59,
+   -1,
+   175
+  ],
+  [
+   -57,
+   -1,
+   8
+  ],
+  [
+   -60,
+   0,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-central-america-sub-south-america",
+ "hexagon_width": 30,
+ "hexagons": 48,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "59PLL"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Turdus grayi"
+ ],
+ "records": 936846,
+ "records_beyond": 0,
+ "records_left_out": 133,
+ "scientific": "Turdus grayi",
+ "slug": "clay-colored-thrush",
+ "where": {
+  "countries": [
+   [
+    "Costa Rica",
+    312085
+   ],
+   [
+    "Mexico",
+    109999
+   ],
+   [
+    "Guatemala",
+    101159
+   ],
+   [
+    "Panama",
+    88074
+   ],
+   [
+    "Honduras",
+    53877
+   ],
+   [
+    "United States of America",
+    53025
+   ],
+   [
+    "Belize",
+    39366
+   ],
+   [
+    "Nicaragua",
+    32142
+   ],
+   [
+    "El Salvador",
+    31013
+   ],
+   [
+    "Colombia",
+    18717
+   ],
+   [
+    "Venezuela",
+    39
+   ]
+  ],
+  "records": 936846,
+  "sea": 97350,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 48 hexagons hold 936,846 records. Most records lie in Costa Rica (33%), Mexico (12%) and Guatemala (11%). 10% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 133 records in 2 hexagons. The picture shows: 129° W to 23° W, 38° N to 59° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 133 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 330 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 133 records in 2 hexagons. A hexagon is about 330 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Costa Rica (33%), Mexico (12%) and Guatemala (11%). 10% lie at sea or on small islands the map does not name."
+ }
+}

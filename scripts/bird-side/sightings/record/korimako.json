@@ -1,0 +1,356 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Korimako",
+ "box": [
+  982.6,
+  79.1,
+  732.0,
+  529.8
+ ],
+ "by_step": [
+  5,
+  2,
+  8,
+  11,
+  6
+ ],
+ "card": 301,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   161,
+   21,
+   4
+  ],
+  [
+   163,
+   21,
+   164
+  ],
+  [
+   165,
+   21,
+   1
+  ],
+  [
+   164,
+   22,
+   11598
+  ],
+  [
+   166,
+   22,
+   2
+  ],
+  [
+   163,
+   23,
+   164
+  ],
+  [
+   165,
+   23,
+   5761
+  ],
+  [
+   167,
+   23,
+   1318
+  ],
+  [
+   162,
+   24,
+   170
+  ],
+  [
+   164,
+   24,
+   4959
+  ],
+  [
+   166,
+   24,
+   2977
+  ],
+  [
+   161,
+   25,
+   7361
+  ],
+  [
+   163,
+   25,
+   31941
+  ],
+  [
+   165,
+   25,
+   12523
+  ],
+  [
+   160,
+   26,
+   6181
+  ],
+  [
+   162,
+   26,
+   13122
+  ],
+  [
+   164,
+   26,
+   365
+  ],
+  [
+   157,
+   27,
+   790
+  ],
+  [
+   159,
+   27,
+   7051
+  ],
+  [
+   161,
+   27,
+   19649
+  ],
+  [
+   163,
+   27,
+   736
+  ],
+  [
+   156,
+   28,
+   6139
+  ],
+  [
+   158,
+   28,
+   7026
+  ],
+  [
+   160,
+   28,
+   7666
+  ],
+  [
+   155,
+   29,
+   279
+  ],
+  [
+   157,
+   29,
+   13504
+  ],
+  [
+   159,
+   29,
+   9013
+  ],
+  [
+   161,
+   29,
+   2
+  ],
+  [
+   163,
+   29,
+   1
+  ],
+  [
+   156,
+   30,
+   23
+  ],
+  [
+   154,
+   32,
+   32
+  ],
+  [
+   156,
+   32,
+   574
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "sub-australia-and-new-zealand",
+ "hexagon_width": 20,
+ "hexagons": 32,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 0,
+ "keys": [
+  "67FLN"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Anthornis melanura"
+ ],
+ "records": 171096,
+ "records_beyond": 0,
+ "records_left_out": 0,
+ "scientific": "Anthornis melanura",
+ "slug": "korimako",
+ "where": {
+  "countries": [
+   [
+    "New Zealand",
+    119279
+   ]
+  ],
+  "records": 171096,
+  "sea": 51817,
+  "states": [
+   [
+    "Canterbury",
+    23343
+   ],
+   [
+    "Otago",
+    15440
+   ],
+   [
+    "Marlborough District",
+    12409
+   ],
+   [
+    "West Coast",
+    11310
+   ],
+   [
+    "Wellington",
+    10952
+   ],
+   [
+    "Manawatu-Wanganui",
+    10656
+   ],
+   [
+    "Southland",
+    10068
+   ],
+   [
+    "Tasman District",
+    9746
+   ],
+   [
+    "Waikato",
+    7493
+   ],
+   [
+    "Hawke's Bay",
+    2823
+   ],
+   [
+    "Taranaki",
+    1970
+   ],
+   [
+    "Auckland",
+    1812
+   ],
+   [
+    "Bay of Plenty",
+    794
+   ],
+   [
+    "Gisborne District",
+    431
+   ],
+   [
+    "Northland",
+    32
+   ]
+  ],
+  "states_of": "New Zealand"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 32 hexagons hold 171,096 records. Most records lie in New Zealand (70%). In New Zealand most lie in Canterbury, Otago and Marlborough District. 30% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. The picture shows: 109° E to 178° W, 8° S to 55° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 190 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. A hexagon is about 190 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in New Zealand (70%). In New Zealand most lie in Canterbury, Otago and Marlborough District. 30% lie at sea or on small islands the map does not name."
+ }
+}

@@ -1,0 +1,395 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Galah",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  12,
+  2,
+  2,
+  10,
+  13
+ ],
+ "card": 287,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -3,
+   -9,
+   1
+  ],
+  [
+   -1,
+   -9,
+   4
+  ],
+  [
+   -4,
+   -8,
+   4
+  ],
+  [
+   -2,
+   -8,
+   72
+  ],
+  [
+   0,
+   -8,
+   1
+  ],
+  [
+   2,
+   -8,
+   1
+  ],
+  [
+   -1,
+   -7,
+   1
+  ],
+  [
+   29,
+   1,
+   1
+  ],
+  [
+   33,
+   1,
+   2
+  ],
+  [
+   28,
+   2,
+   2634
+  ],
+  [
+   30,
+   2,
+   17084
+  ],
+  [
+   32,
+   2,
+   1733
+  ],
+  [
+   34,
+   2,
+   4620
+  ],
+  [
+   25,
+   3,
+   1200
+  ],
+  [
+   27,
+   3,
+   4210
+  ],
+  [
+   29,
+   3,
+   2058
+  ],
+  [
+   31,
+   3,
+   13708
+  ],
+  [
+   33,
+   3,
+   18587
+  ],
+  [
+   35,
+   3,
+   7291
+  ],
+  [
+   26,
+   4,
+   11112
+  ],
+  [
+   28,
+   4,
+   1659
+  ],
+  [
+   30,
+   4,
+   3817
+  ],
+  [
+   32,
+   4,
+   11159
+  ],
+  [
+   34,
+   4,
+   29520
+  ],
+  [
+   36,
+   4,
+   139259
+  ],
+  [
+   25,
+   5,
+   126
+  ],
+  [
+   27,
+   5,
+   104203
+  ],
+  [
+   29,
+   5,
+   772
+  ],
+  [
+   31,
+   5,
+   78072
+  ],
+  [
+   33,
+   5,
+   163440
+  ],
+  [
+   35,
+   5,
+   428525
+  ],
+  [
+   41,
+   5,
+   72
+  ],
+  [
+   32,
+   6,
+   20947
+  ],
+  [
+   34,
+   6,
+   287674
+  ],
+  [
+   42,
+   6,
+   5
+  ],
+  [
+   33,
+   7,
+   2
+  ],
+  [
+   35,
+   7,
+   1795
+  ],
+  [
+   39,
+   7,
+   1
+  ],
+  [
+   41,
+   7,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 39,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 8,
+ "keys": [
+  "6FJCY"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Eolophus roseicapilla"
+ ],
+ "records": 1355373,
+ "records_beyond": 0,
+ "records_left_out": 8,
+ "scientific": "Eolophus roseicapilla",
+ "slug": "galah",
+ "where": {
+  "countries": [
+   [
+    "Australia",
+    1253394
+   ],
+   [
+    "New Zealand",
+    62
+   ],
+   [
+    "Belgium",
+    32
+   ],
+   [
+    "Netherlands (main part)",
+    30
+   ],
+   [
+    "Germany",
+    5
+   ],
+   [
+    "United Kingdom",
+    2
+   ],
+   [
+    "France (main part)",
+    1
+   ],
+   [
+    "Slovakia",
+    1
+   ]
+  ],
+  "records": 1355373,
+  "sea": 101846,
+  "states": [
+   [
+    "Victoria",
+    344469
+   ],
+   [
+    "New South Wales",
+    333683
+   ],
+   [
+    "Queensland",
+    154549
+   ],
+   [
+    "Australian Capital Territory",
+    144414
+   ],
+   [
+    "Western Australia",
+    123904
+   ],
+   [
+    "South Australia",
+    110201
+   ],
+   [
+    "Northern Territory",
+    28345
+   ],
+   [
+    "Tasmania",
+    13829
+   ]
+  ],
+  "states_of": "Australia"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 39 hexagons hold 1,355,373 records. Most records lie in Australia (92%). In Australia most lie in Victoria, New South Wales and Queensland. 8% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 8 records in 8 hexagons. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 8 records in 8 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 8 records in 8 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Australia (92%). In Australia most lie in Victoria, New South Wales and Queensland. 8% lie at sea or on small islands the map does not name."
+ }
+}

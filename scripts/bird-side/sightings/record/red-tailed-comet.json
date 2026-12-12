@@ -1,0 +1,356 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Red-Tailed Comet",
+ "box": [
+  -1015.2,
+  68.6,
+  537.8,
+  537.8
+ ],
+ "by_step": [
+  9,
+  11,
+  15,
+  6,
+  0
+ ],
+ "card": 2010,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -79,
+   9,
+   37
+  ],
+  [
+   -80,
+   10,
+   745
+  ],
+  [
+   -78,
+   10,
+   552
+  ],
+  [
+   -76,
+   10,
+   360
+  ],
+  [
+   -74,
+   10,
+   1
+  ],
+  [
+   -77,
+   11,
+   240
+  ],
+  [
+   -75,
+   11,
+   279
+  ],
+  [
+   -76,
+   12,
+   37
+  ],
+  [
+   -74,
+   12,
+   4
+  ],
+  [
+   -77,
+   13,
+   264
+  ],
+  [
+   -75,
+   13,
+   167
+  ],
+  [
+   -78,
+   14,
+   3
+  ],
+  [
+   -76,
+   14,
+   3455
+  ],
+  [
+   -77,
+   15,
+   1585
+  ],
+  [
+   -75,
+   15,
+   22
+  ],
+  [
+   -78,
+   16,
+   158
+  ],
+  [
+   -76,
+   16,
+   1325
+  ],
+  [
+   -79,
+   17,
+   209
+  ],
+  [
+   -77,
+   17,
+   968
+  ],
+  [
+   -75,
+   17,
+   43
+  ],
+  [
+   -73,
+   17,
+   1
+  ],
+  [
+   -80,
+   18,
+   30
+  ],
+  [
+   -78,
+   18,
+   92
+  ],
+  [
+   -76,
+   18,
+   1135
+  ],
+  [
+   -74,
+   18,
+   91
+  ],
+  [
+   -70,
+   18,
+   1
+  ],
+  [
+   -81,
+   19,
+   13
+  ],
+  [
+   -79,
+   19,
+   116
+  ],
+  [
+   -77,
+   19,
+   955
+  ],
+  [
+   -75,
+   19,
+   7463
+  ],
+  [
+   -73,
+   19,
+   4
+  ],
+  [
+   -71,
+   19,
+   5
+  ],
+  [
+   -82,
+   20,
+   41
+  ],
+  [
+   -80,
+   20,
+   1517
+  ],
+  [
+   -78,
+   20,
+   218
+  ],
+  [
+   -76,
+   20,
+   193
+  ],
+  [
+   -72,
+   20,
+   24
+  ],
+  [
+   -81,
+   21,
+   7
+  ],
+  [
+   -79,
+   21,
+   193
+  ],
+  [
+   -80,
+   22,
+   1
+  ],
+  [
+   -83,
+   25,
+   19
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-ARG-BOL",
+ "hexagon_width": 20,
+ "hexagons": 41,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "79KX7"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Sappho sparganurus"
+ ],
+ "records": 22573,
+ "records_beyond": 0,
+ "records_left_out": 1,
+ "scientific": "Sappho sparganurus",
+ "slug": "red-tailed-comet",
+ "where": {
+  "countries": [
+   [
+    "Argentina",
+    20212
+   ],
+   [
+    "Bolivia",
+    2319
+   ],
+   [
+    "Chile (main part)",
+    41
+   ],
+   [
+    "Peru",
+    1
+   ]
+  ],
+  "records": 22573,
+  "sea": 0,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 41 hexagons hold 22,573 records. Most records lie in Argentina (90%) and Bolivia (10%). The darker a hexagon, the more records it holds. Not drawn: 1 record in 1 hexagon. The picture shows: 91° W to 37° W, 7° S to 54° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 1 record in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 190 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 1 record in 1 hexagon. A hexagon is about 190 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Argentina (90%) and Bolivia (10%)."
+ }
+}

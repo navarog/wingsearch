@@ -1,0 +1,510 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Bushtit",
+ "box": [
+  -1884.9,
+  -1198.7,
+  1754.6,
+  1159.9
+ ],
+ "by_step": [
+  9,
+  5,
+  12,
+  18,
+  18
+ ],
+ "card": 57,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -67,
+   -17,
+   1
+  ],
+  [
+   -70,
+   -16,
+   9
+  ],
+  [
+   -68,
+   -16,
+   10571
+  ],
+  [
+   -66,
+   -16,
+   2324
+  ],
+  [
+   -69,
+   -15,
+   9
+  ],
+  [
+   -67,
+   -15,
+   361099
+  ],
+  [
+   -65,
+   -15,
+   643
+  ],
+  [
+   -68,
+   -14,
+   83764
+  ],
+  [
+   -66,
+   -14,
+   127094
+  ],
+  [
+   -64,
+   -14,
+   354
+  ],
+  [
+   -62,
+   -14,
+   5
+  ],
+  [
+   -60,
+   -14,
+   1
+  ],
+  [
+   -67,
+   -13,
+   23778
+  ],
+  [
+   -65,
+   -13,
+   2934
+  ],
+  [
+   -63,
+   -13,
+   1949
+  ],
+  [
+   -61,
+   -13,
+   594
+  ],
+  [
+   -59,
+   -13,
+   71
+  ],
+  [
+   -57,
+   -13,
+   11
+  ],
+  [
+   -68,
+   -12,
+   15663
+  ],
+  [
+   -66,
+   -12,
+   212079
+  ],
+  [
+   -64,
+   -12,
+   1610
+  ],
+  [
+   -62,
+   -12,
+   3479
+  ],
+  [
+   -60,
+   -12,
+   9722
+  ],
+  [
+   -58,
+   -12,
+   97619
+  ],
+  [
+   -56,
+   -12,
+   10
+  ],
+  [
+   -67,
+   -11,
+   443572
+  ],
+  [
+   -65,
+   -11,
+   42762
+  ],
+  [
+   -63,
+   -11,
+   8068
+  ],
+  [
+   -61,
+   -11,
+   11394
+  ],
+  [
+   -59,
+   -11,
+   82934
+  ],
+  [
+   -57,
+   -11,
+   1684
+  ],
+  [
+   -55,
+   -11,
+   2
+  ],
+  [
+   -66,
+   -10,
+   108814
+  ],
+  [
+   -64,
+   -10,
+   529276
+  ],
+  [
+   -62,
+   -10,
+   24762
+  ],
+  [
+   -60,
+   -10,
+   25781
+  ],
+  [
+   -58,
+   -10,
+   6634
+  ],
+  [
+   -56,
+   -10,
+   657
+  ],
+  [
+   -54,
+   -10,
+   19
+  ],
+  [
+   -63,
+   -9,
+   298
+  ],
+  [
+   -61,
+   -9,
+   25930
+  ],
+  [
+   -59,
+   -9,
+   552
+  ],
+  [
+   -57,
+   -9,
+   9913
+  ],
+  [
+   -55,
+   -9,
+   2012
+  ],
+  [
+   -53,
+   -9,
+   1
+  ],
+  [
+   -60,
+   -8,
+   540
+  ],
+  [
+   -58,
+   -8,
+   54
+  ],
+  [
+   -56,
+   -8,
+   919
+  ],
+  [
+   -61,
+   -7,
+   221
+  ],
+  [
+   -59,
+   -7,
+   232
+  ],
+  [
+   -57,
+   -7,
+   1073
+  ],
+  [
+   -55,
+   -7,
+   408
+  ],
+  [
+   -58,
+   -6,
+   2151
+  ],
+  [
+   -56,
+   -6,
+   33085
+  ],
+  [
+   -54,
+   -6,
+   4266
+  ],
+  [
+   -57,
+   -5,
+   6
+  ],
+  [
+   -55,
+   -5,
+   879
+  ],
+  [
+   -53,
+   -5,
+   4208
+  ],
+  [
+   -51,
+   -5,
+   4016
+  ],
+  [
+   -54,
+   -4,
+   2
+  ],
+  [
+   -52,
+   -4,
+   3873
+  ],
+  [
+   -50,
+   -4,
+   5396
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-caribbean-sub-northern-america",
+ "hexagon_width": 40,
+ "hexagons": 62,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 0,
+ "keys": [
+  "4NB5F"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Psaltriparus minimus"
+ ],
+ "records": 2341787,
+ "records_beyond": 0,
+ "records_left_out": 0,
+ "scientific": "Psaltriparus minimus",
+ "slug": "bushtit",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    1857793
+   ],
+   [
+    "Mexico",
+    71292
+   ],
+   [
+    "Canada",
+    39966
+   ],
+   [
+    "Guatemala",
+    10152
+   ]
+  ],
+  "records": 2341787,
+  "sea": 362584,
+  "states": [
+   [
+    "California",
+    1166953
+   ],
+   [
+    "Washington",
+    227109
+   ],
+   [
+    "Oregon",
+    157234
+   ],
+   [
+    "Colorado",
+    109793
+   ],
+   [
+    "New Mexico",
+    91290
+   ],
+   [
+    "Arizona",
+    60048
+   ],
+   [
+    "Nevada",
+    16911
+   ],
+   [
+    "Texas",
+    13518
+   ],
+   [
+    "Utah",
+    12260
+   ],
+   [
+    "Idaho",
+    2234
+   ],
+   [
+    "Oklahoma",
+    320
+   ],
+   [
+    "Wyoming",
+    108
+   ],
+   [
+    "Kansas",
+    15
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 62 hexagons hold 2,341,787 records. Most records lie in the United States of America (79%), Mexico (3%) and Canada (2%). In the United States of America most lie in California, Washington and Oregon. 15% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. The picture shows: 177° W to 2° W, 86° N to 4° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 320 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. A hexagon is about 320 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (79%), Mexico (3%) and Canada (2%). In the United States of America most lie in California, Washington and Oregon. 15% lie at sea or on small islands the map does not name."
+ }
+}

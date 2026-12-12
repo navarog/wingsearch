@@ -1,0 +1,479 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Black Rosy Finch",
+ "box": [
+  -1391.7,
+  -559.1,
+  646.5,
+  323.2
+ ],
+ "by_step": [
+  21,
+  18,
+  13,
+  7,
+  0
+ ],
+ "card": 576,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -125,
+   -29,
+   10
+  ],
+  [
+   -123,
+   -29,
+   8
+  ],
+  [
+   -121,
+   -29,
+   7
+  ],
+  [
+   -128,
+   -28,
+   1
+  ],
+  [
+   -126,
+   -28,
+   40
+  ],
+  [
+   -124,
+   -28,
+   24
+  ],
+  [
+   -122,
+   -28,
+   289
+  ],
+  [
+   -120,
+   -28,
+   1031
+  ],
+  [
+   -118,
+   -28,
+   21
+  ],
+  [
+   -129,
+   -27,
+   6
+  ],
+  [
+   -127,
+   -27,
+   176
+  ],
+  [
+   -125,
+   -27,
+   413
+  ],
+  [
+   -123,
+   -27,
+   116
+  ],
+  [
+   -121,
+   -27,
+   1078
+  ],
+  [
+   -119,
+   -27,
+   94
+  ],
+  [
+   -117,
+   -27,
+   16
+  ],
+  [
+   -115,
+   -27,
+   3
+  ],
+  [
+   -130,
+   -26,
+   307
+  ],
+  [
+   -128,
+   -26,
+   1
+  ],
+  [
+   -126,
+   -26,
+   6
+  ],
+  [
+   -124,
+   -26,
+   11
+  ],
+  [
+   -122,
+   -26,
+   26
+  ],
+  [
+   -120,
+   -26,
+   1050
+  ],
+  [
+   -118,
+   -26,
+   9
+  ],
+  [
+   -116,
+   -26,
+   5
+  ],
+  [
+   -114,
+   -26,
+   6
+  ],
+  [
+   -127,
+   -25,
+   451
+  ],
+  [
+   -125,
+   -25,
+   18
+  ],
+  [
+   -123,
+   -25,
+   1717
+  ],
+  [
+   -121,
+   -25,
+   478
+  ],
+  [
+   -119,
+   -25,
+   16
+  ],
+  [
+   -117,
+   -25,
+   768
+  ],
+  [
+   -115,
+   -25,
+   33
+  ],
+  [
+   -130,
+   -24,
+   3
+  ],
+  [
+   -128,
+   -24,
+   1
+  ],
+  [
+   -126,
+   -24,
+   93
+  ],
+  [
+   -124,
+   -24,
+   1
+  ],
+  [
+   -122,
+   -24,
+   65
+  ],
+  [
+   -120,
+   -24,
+   329
+  ],
+  [
+   -118,
+   -24,
+   1097
+  ],
+  [
+   -116,
+   -24,
+   1555
+  ],
+  [
+   -131,
+   -23,
+   2
+  ],
+  [
+   -129,
+   -23,
+   6
+  ],
+  [
+   -125,
+   -23,
+   60
+  ],
+  [
+   -123,
+   -23,
+   92
+  ],
+  [
+   -121,
+   -23,
+   85
+  ],
+  [
+   -119,
+   -23,
+   229
+  ],
+  [
+   -117,
+   -23,
+   270
+  ],
+  [
+   -115,
+   -23,
+   3
+  ],
+  [
+   -130,
+   -22,
+   11
+  ],
+  [
+   -128,
+   -22,
+   1
+  ],
+  [
+   -124,
+   -22,
+   7
+  ],
+  [
+   -122,
+   -22,
+   154
+  ],
+  [
+   -120,
+   -22,
+   1
+  ],
+  [
+   -118,
+   -22,
+   22
+  ],
+  [
+   -116,
+   -22,
+   151
+  ],
+  [
+   -125,
+   -21,
+   1
+  ],
+  [
+   -119,
+   -21,
+   3
+  ],
+  [
+   -117,
+   -21,
+   3547
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "su-USB",
+ "hexagon_width": 20,
+ "hexagons": 59,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 3,
+ "keys": [
+  "72668"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Leucosticte atrata"
+ ],
+ "records": 16024,
+ "records_beyond": 0,
+ "records_left_out": 30,
+ "scientific": "Leucosticte atrata",
+ "slug": "black-rosy-finch",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    16024
+   ]
+  ],
+  "records": 16024,
+  "sea": 0,
+  "states": [
+   [
+    "Colorado",
+    4136
+   ],
+   [
+    "New Mexico",
+    3700
+   ],
+   [
+    "Wyoming",
+    3050
+   ],
+   [
+    "Utah",
+    2570
+   ],
+   [
+    "Idaho",
+    775
+   ],
+   [
+    "Montana",
+    670
+   ],
+   [
+    "Nevada",
+    634
+   ],
+   [
+    "Oregon",
+    314
+   ],
+   [
+    "Arizona",
+    154
+   ],
+   [
+    "California",
+    15
+   ],
+   [
+    "Nebraska",
+    6
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 59 hexagons hold 16,024 records. Most records lie in the United States of America (100%). In the United States of America most lie in Colorado, New Mexico and Wyoming. The darker a hexagon, the more records it holds. Not drawn: 30 records in 3 hexagons. The picture shows: 128° W to 64° W, 51° N to 23° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 30 records in 3 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 180 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 30 records in 3 hexagons. A hexagon is about 180 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (100%). In the United States of America most lie in Colorado, New Mexico and Wyoming."
+ }
+}
