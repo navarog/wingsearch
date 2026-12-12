@@ -11,8 +11,14 @@
 }
 
 // A tile: a label, and under it the card's own symbols and numbers.
+// A tile is a positioned box. A word that is said and not drawn ("Neither", for a beak that faces
+// neither way) is taken out of the flow, and what is taken out of the flow is laid out against the
+// nearest positioned box above it. With none inside the page that was the dialog around the page:
+// the word stood as far down the dialog as the tile stands down the page, and in a window lower
+// than that the dialog held more than it showed and scrolled beside the page.
 .tile {
     --symbol: 24px;
+    position: relative;
     min-width: 0;
     padding: var(--ws-s2) 10px;
     border: 1.5px solid var(--ws-line);

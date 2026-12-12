@@ -1012,6 +1012,8 @@ The cards are found by what the build has of them:
 a bird with the part about the bird and a plate,
 a bird with neither,
 a bird of a fan-designed pack with a native name,
+a bird whose beak faces neither way,
+whose tile of the beak says "Neither" in a word that is not drawn,
 a hummingbird and a bonus card,
 each opened by its address and from the list,
 where "Back" must lead to the list as it was.
@@ -1043,7 +1045,12 @@ a button of the pair that is marked when the page opens,
 the fan art taken out,
 the card in words taken out,
 a cross beside "Back",
-and a picture behind the page.
+a picture behind the page,
+and a word of a tile that is taken out of the flow and laid out against the dialog around the page,
+which then holds more than it shows.
+A bird that has a map of its recorded sightings and no part about the bird has the part's element for the map alone,
+the last of the container "Bird";
+the look reads the build's list of sightings for that.
 
 [way-back.spec.ts](way-back.spec.ts) holds where a card leads when the visitor leaves it: back to where they came from.
 There is one test for each place a card is opened from,

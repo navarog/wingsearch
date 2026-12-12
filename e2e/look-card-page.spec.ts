@@ -8,10 +8,11 @@ import { test, expect, expectPath, searchBox, tabToBack, tiles } from './fixture
 // of the bird. Behind the page is the ground and no picture.
 //
 // The page is read by one look (`look`), which names what is not so, on a bird with the part about
-// the bird and a plate, on a bird with neither, on a hummingbird and on a bonus card, opened from
-// the list and by the card's address. The look is tried on planted faults in the last test: a
-// button of the pair that is marked when the page opens, a part that is gone, a cross beside
-// "Back", and a picture behind the page.
+// the bird and a plate, on a bird with neither, on a bird whose beak faces neither way, on a
+// hummingbird and on a bonus card, opened from the list and by the card's address. The look is
+// tried on planted faults in the last test: a button of the pair that is marked when the page
+// opens, a part that is gone, a cross beside "Back", a picture behind the page, and a word of the
+// page that is laid out against the dialog around the page.
 //
 // card-page.spec.ts holds how the page behaves while it loads, way-back.spec.ts where "Back" leads
 // from every place a card is opened from, and bird-side.spec.ts the part about the bird.
@@ -19,12 +20,15 @@ import { test, expect, expectPath, searchBox, tabToBack, tiles } from './fixture
 const SITE = process.env.E2E_SITE || 'dist/wingsearch'
 const data = (file: string) => JSON.parse(readFileSync(`${SITE}/assets/data/${file}`, 'utf8'))
 type Row = { id: number, 'Common name'?: string, 'Bonus card'?: string, 'Scientific name'?: string, 'Native name'?: string, Set: string,
-  'Power text'?: string, Note?: string, rulings?: { text: string }[] }
+  'Power text'?: string, 'Beak direction'?: string, Note?: string, rulings?: { text: string }[] }
 const BIRDS: Row[] = data('master.json')
 const HUMMINGBIRDS: Row[] = data('hummingbirds.json')
 const BONUSES: Row[] = data('bonus.json')
 const PLATES: Record<string, unknown> = data('extra-assets.json').plates
 const SIDES: Record<string, string> = data('bird-side/index.json').birds
+// The birds that have a map of their recorded sightings. Without the part about the bird such a page
+// ends with the map alone, in the element a part would stand in.
+const SEEN: Record<string, string> = data('bird-sightings/index.json').birds
 
 /** The set's name as the head says it: the name the filters give the set. */
 const SETS: Record<string, string> = {
@@ -34,6 +38,7 @@ const SETS: Record<string, string> = {
 }
 const hasSide = (card: Row) => card['Scientific name'] in SIDES
 const hasPlate = (card: Row) => String(card.id) in PLATES
+const hasMap = (card: Row) => card['Scientific name'] in SEEN
 
 interface Kind { what: string, card: Row, kind: 'bird' | 'hummingbird' | 'bonus' }
 // The cards are found by what the build has of them, so that none is named: a bird that gets the
@@ -42,6 +47,8 @@ const KINDS: Kind[] = [
   { what: 'a bird with the part about the bird and a plate', kind: 'bird', card: BIRDS.find(card => hasSide(card) && hasPlate(card)) },
   { what: 'a bird with neither', kind: 'bird', card: BIRDS.find(card => !hasSide(card) && !hasPlate(card) && card['Power text']) },
   { what: 'a bird of a promo pack with a native name', kind: 'bird', card: BIRDS.find(card => card['Native name'] && /^promo/.test(card.Set)) },
+  // Its tile of the beak says "Neither" in a word that is not drawn, which is laid out inside the tile.
+  { what: 'a bird whose beak faces neither way', kind: 'bird', card: BIRDS.find(card => card['Beak direction'] === 'N') },
   { what: 'a hummingbird', kind: 'hummingbird', card: HUMMINGBIRDS[0] },
   { what: 'a bonus card', kind: 'bonus', card: BONUSES[0] },
 ]
@@ -51,7 +58,7 @@ const nameOf = (card: Row) => card['Common name'] ?? card['Bonus card']
 const wanted = (page: Page, { card, kind }: Kind, atOpening: boolean) => ({
   kind, atOpening, name: nameOf(card), scientific: card['Scientific name'] ?? '', native: card['Native name'] ?? '',
   set: SETS[card.Set], pack: /^promo/.test(card.Set), power: !!card['Power text'],
-  plate: kind !== 'bonus' && hasPlate(card), side: kind !== 'bonus' && hasSide(card),
+  plate: kind !== 'bonus' && hasPlate(card), side: kind !== 'bonus' && hasSide(card), map: kind !== 'bonus' && hasMap(card),
   wide: page.viewportSize().width >= 860, named: page.viewportSize().width >= 560,
 })
 type Wanted = ReturnType<typeof wanted>
@@ -71,6 +78,7 @@ async function shown(page: Page, { card, kind }: Kind) {
   await expect(page.locator('.card-page .rail.links-pending')).toHaveCount(0)
   await expect(page.locator('.mat-mdc-dialog-surface', { has: scroller(page) })).toHaveCSS('transform', 'none')
   if (kind !== 'bonus' && hasSide(card)) await expect(page.locator('.card-page app-bird-side #sources')).toBeAttached()
+  if (kind !== 'bonus' && hasMap(card)) await expect(page.locator('.card-page app-bird-side .map-frame')).toBeAttached()
   if (kind !== 'bonus' && hasPlate(card)) await expect(page.locator('.card-page app-page-plate figcaption .credit')).not.toBeEmpty()
   await page.evaluate(() => document.fonts.ready)
   await twoFrames(page)
@@ -104,6 +112,10 @@ const look = (page: Page, want: Wanted) => page.evaluate(want => {
     + '.card-page-panel .mat-mdc-dialog-surface', document)]
   for (const el of behind) say(style(el).backgroundImage !== 'none', `a picture behind the page, on ${el.localName}.${el.classList[0]}`)
   say(style(page).backgroundColor !== ground, `the page stands on ${style(page).backgroundColor}, and the ground is ${ground}`)
+  // The page is the one box that scrolls. A box of the dialog around it that holds more than it shows scrolls
+  // beside the page: something of the page is then laid out against that box and not against a box of the page.
+  for (let up = page.parentElement; up && !up.matches('.cdk-overlay-container'); up = up.parentElement)
+    say(up.scrollHeight > up.clientHeight + 1, `a box around the page holds more than it shows: ${up.localName}.${up.classList[0]}`)
   const backdrop = document.querySelector('.card-page-backdrop')
   say(backdrop && style(backdrop).backgroundColor !== ground, 'the backdrop is not the ground')
   const sheet = page.querySelector<HTMLElement>(':scope > .sheet')
@@ -234,12 +246,15 @@ const look = (page: Page, want: Wanted) => page.evaluate(want => {
   say(labelled(bird) !== 'Bird' || !bird.querySelector(':scope > h2'), `the container "Bird" is named "${labelled(bird)}"`)
   say(want.kind === 'bird' && bird.getAttribute('tabindex') !== '-1', 'the container "Bird" cannot take the focus')
   const holds = Array.from(bird.children).map(el => el.localName)
+  // The part's element is the last: for the part about the bird, or for the map of the bird's recorded
+  // sightings alone on a bird that has a map and no part.
   const expected = ['h2', ...(want.side ? [] : ['app-propose-page']), 'app-fan-art', ...(want.plate ? ['app-page-plate'] : []),
-    ...(want.side ? ['app-bird-side'] : [])]
+    ...(want.side || want.map ? ['app-bird-side'] : [])]
   say(holds.join() !== expected.join(), `the container "Bird" holds ${holds.join(', ')}; expected ${expected.join(', ')}`)
   once('app-fan-art', 'the fan art')
   once('app-page-plate', 'the plate', want.plate ? 1 : 0)
-  once('app-bird-side', 'the part about the bird', want.side ? 1 : 0)
+  once('app-bird-side', 'the part about the bird', want.side || want.map ? 1 : 0)
+  say(!want.side && bird.querySelector('app-bird-side #sources'), 'the page has a part about the bird, and the site has none for it')
   once('app-propose-page', 'the way to propose a page about the bird', want.side ? 0 : 1)
   // A page with a pair: the container is as tall as the window under the bar, so that its head can reach the bar.
   if (pair) say(box(bird).height < innerHeight - box(bar).height - 40, `the container "Bird" is ${box(bird).height}px tall`)
@@ -540,4 +555,16 @@ test('the look names a marked button, a part that is gone, a cross beside "Back"
     behind.style.backgroundImage = 'url(assets/background.webp)'
     return () => { behind.style.backgroundImage = '' }
   }), 'a picture behind the page').toEqual(['a picture behind the page, on div.cdk-overlay-backdrop'])
+
+  // A word that is taken out of the flow in a tile that is a box like any other: it is laid out against the
+  // dialog, as far down it as the tile stands down the page, which here is made further than the window is tall.
+  expect(await planted(() => {
+    const tile = document.querySelector<HTMLElement>('.card-page app-card-tiles .tile')
+    const word = tile.querySelector('dd').appendChild(document.createElement('span'))
+    word.className = 'visually-hidden'
+    word.textContent = 'Neither'
+    tile.style.position = 'static'
+    tile.style.marginTop = '2000px'
+    return () => { word.remove(); tile.style.position = ''; tile.style.marginTop = '' }
+  }), 'a word of the page laid out against the dialog around it').toEqual(expect.arrayContaining(['a box around the page holds more than it shows: div.mat-mdc-dialog-surface']))
 })

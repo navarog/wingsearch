@@ -2134,9 +2134,11 @@ by one look that names what is not so,
 on a bird with the part about the bird and a plate,
 a bird with neither,
 a bird of a promo pack,
+a bird whose beak faces neither way,
 a hummingbird and a bonus card,
 each opened by its address and from the list:
 the ground and no picture behind the page,
+no box around the page that holds more than it shows,
 the bar,
 the head,
 the two containers with their parts in their order;
@@ -6170,6 +6172,7 @@ What "Routing and card detail" says of the address, of Back and Forward, of the 
 `e2e/look-card-page.spec.ts` reads the page of a bird with the part about the bird and a plate,
 of a bird with neither,
 of a bird of a promo pack,
+of a bird whose beak faces neither way,
 of a hummingbird and of a bonus card by one look,
 which names what is not so,
 and tries that look on planted faults.
@@ -6385,6 +6388,12 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
 - **The tiles** (`app-card-tiles`): points, habitat, food cost, nest, egg limit, wingspan, beak direction, continents.
   Each is a label, a row of the `Other` sheet, over the card's own symbols and numbers (a `dt` and a `dd` of one `dl`).
   The wingspan is the number beside the card's arrow, and a beak that faces neither way is both beak symbols drawn faint, with "Neither" (a row the sheets had) for a screen reader.
+  **A tile is a positioned box**, because that word is said and not drawn: it is taken out of the flow, and what is taken out of the flow is laid out against the nearest positioned box above it.
+  With none inside the page that was the dialog around the page:
+  the word stood as far down the dialog as the tile stands down the page,
+  and in a window lower than that the dialog held more than it showed and scrolled beside the page.
+  Under the closed fold the word was not laid out at all; the tiles stand open, so on the 29 birds that face neither way it is.
+  **Whatever else of a card's page is taken out of the flow needs a positioned box of the page above it**: `e2e/look-card-page.spec.ts` fails on a box around the page that holds more than it shows.
   The label of the last of the eight says how many continents the card's map colours in.
   [src/app/store/card-words.ts](src/app/store/card-words.ts) writes the values as text with `[icon]` markers for `IconizePipe`,
   and `card-words.spec.ts` checks every bird's food cost against the way the card component writes it.
