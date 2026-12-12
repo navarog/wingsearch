@@ -8257,10 +8257,10 @@ Birdle's page has no band and is as it was.
   **The count of cards the list holds is the page's one `h1`**, "{n} cards" or "1 card", told politely to a screen reader when it changes (`aria-live="polite"`, `aria-atomic`).
   The count is the list's birds, hummingbirds and bonus cards; a ruling among them is no card.
   "Reset" is the form's Reset, with the icon font's `filter_alt` after the word, and does and counts what the Reset inside the filters does.
-  After its three things the row holds the chips of what is set (see "The filters: tiles, steps, typed ranges and what is set"):
-  in the row's own line where the filters stand beside the list,
-  under it in a narrower window,
-  and nothing while nothing is set.
+  What is set stands under the row,
+  at the head of the list's column,
+  and the number of it on the corner of the button that shows the filters (see "The filters: tiles, steps, typed ranges and what is set").
+  The row is as tall and its things as wide with a filter set as without.
 - **The filters are a region of the page and no dialog**: an `aside` named "Filters" with that word as its heading (`id="site-filters"`), which nothing holds the Tab key in.
   It is in the page while it is closed too, and not drawn then.
   **Whether the filters are open is kept nowhere**: not in a cookie, not in a store and not in the address.
@@ -8567,11 +8567,12 @@ Two things are new: a number of the eggs or of the food cost is pressed by itsel
   A range whose first number is the higher fits no bird, a flightless one neither.
   The letters of one range are one step back in the history, as the letters of a search are; a press on a pill, on the star or on the cross that empties the fields is a step of its own.
 - **What is set is one list** ([src/app/search/what-is-set.ts](src/app/search/what-is-set.ts), `whatIsSet`), made from the form's query, and three things are drawn from it.
-  **A chip for each set filter stands in the row with the count of cards**,
-  after Reset (`app-filter-chips`, [src/app/search/filter-chips/](src/app/search/filter-chips/)):
-  in the row's own line beside the filters,
-  under the row in a narrower window,
-  and not drawn while the filters stand in the list's place.
+  **A chip for each set filter stands under the row with the count of cards**,
+  at the head of the list's column (`app-filter-chips`, [src/app/search/filter-chips/](src/app/search/filter-chips/)):
+  above the list and beside the filters in a wide window,
+  and not drawn,
+  with the list,
+  while the filters stand in the list's place.
   A press on a chip takes its filter off, and the keyboard goes to the chip that then stands in its place, to the last one, or with none left to the button that shows the filters.
   A range is one chip, the flightless birds alone are one, a set of steps is one, the way the beak points is one, and each chosen bonus card is one.
   The beak's chip stands exactly while the beak's group is not "both", and its press does what a press on the tile that is on does.
@@ -8579,13 +8580,26 @@ Two things are new: a number of the eggs or of the food cost is pressed by itsel
   the expansions and the promo packs have chips only while such a group narrows the list,
   and then one for each switch that is on;
   the last such chip pressed switches every one on again.
+  **A group of which nothing is kept is one chip**: "not" and the group's name ("not Promo packs"), and "not any" at the group's head.
+  A visitor's presses leave the kinds of card, the expansions and the promo packs so, and an address can say it of the nests and the power colours (`?power=`).
+  The list has no card of the group then, and a press on the chip shows everything of the group again.
   The language has no chip,
   and neither has a filter that only a search read as a sentence has set:
   that search has chips of its own (`app-understood`),
   which name what was understood and stand above the list.
   The chips of what is set are a group named "What is set", which is in the page only while something is set.
   **The line at the head of each group** is the same entries in words.
+  It is one line whatever is set, and ends in an ellipsis where the head has no room for all of it.
   **The number on the two buttons that show the filters** is the number of chips, said to a screen reader as "3 set"; it is not drawn while nothing is set.
+  It stands on the button's corner and takes no room of the row.
+  **A filter that is set moves nothing that a visitor is pressing.**
+  The chips stand in the list's column, so however many lines they take, the list starts lower and the filters beside it stand where they stood.
+  The row with the count is as it is without a number, and a group's head is as tall with five values named as with none.
+  While the chips stood in the row,
+  the sixth chip took the row to a second line at 1280px and every tile stood 50px lower under the pointer;
+  while the number stood in the button's own line,
+  the first filter did the same on a phone 320px wide;
+  and a head that named three power colours was a line taller than one that named two.
 - **Reset takes everything off but the expansions and the promo packs**, as it always did, and the line under "Expansions" says so.
 - **The address says a set of steps and the flightless birds the least new way** (see "View in the address").
   A whole run of steps is written as the range it always was (`eggs=2-4`), and any other set as its numbers (`eggs=0,2,5`).
@@ -10815,11 +10829,8 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   (1) `ngsw-config.json` has a `first-screen-fonts` group,
   `prefetch`,
   placed before the lazy `/media/**` group,
-  naming the six fonts the first screen of the English home page loads (125 kB),
-  the one a card's dialog adds,
-  Jost italic (31 kB),
-  and the one a bonus card adds,
-  Pangolin (75 kB).
+  naming the six fonts the first screen of the English home page loads (125 kB) and the two a card's page adds,
+  Jost italic (31 kB) and Pangolin (75 kB).
   The worker fetches those itself with every version of the site.
   That is what a visitor who already has the worker needs:
   the first visit after a deploy still runs the old version while the worker downloads the new one,
@@ -10828,13 +10839,14 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   if it was offline,
   had the new stylesheet and none of the fonts it asks for.
   A new visitor's browser already has the first six in its cache when the worker installs, so those cost them nothing.
-  The other two are downloads the worker adds to a first visit, so that a card opened without a connection has its notes in the site's face and not in the device's, and a bonus card its name.
-  **Pangolin is the worker's download on every first visit**: it is the face of a bonus card's name and of the suggestions of the bonus cards field, and the list's first cards are birds.
-  Until December 2026 it was the face of the six counts and of the filters' labels as well,
-  and a first screen that showed the filters asked for it;
-  the filters are set in the faces of the list's page now.
-  `e2e/offline-fonts.spec.ts` fails if the first screen,
-  the first card's dialog or a bonus card starts to load a font the group lacks,
+  The other two are downloads the worker adds to a first visit,
+  so that a card opened without a connection has its notes,
+  and the names of the bonus cards it fits,
+  in the site's faces and not in the device's.
+  **Pangolin is one of those two since December 2026.**
+  It is the face of a bonus card's name: on the card, in the row of bonus cards on a bird's page and in the suggestions of the bonus cards field, and the list's first cards are birds.
+  Until then it was the face of the six counts and of the filters' labels as well, and a first screen that showed the filters asked for it; the filters are set in the faces of the list's page now.
+  `e2e/offline-fonts.spec.ts` fails if the first screen or the first card's dialog starts to load a font the group lacks,
   or the group names one they no longer load;
   it shows the filters before it reads the first screen's fonts.
   It also holds what a page shows of a letter whose file the group does not name: Jost's long vowels are such letters (see "What it costs" above).
