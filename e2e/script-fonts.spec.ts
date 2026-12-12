@@ -49,13 +49,13 @@ const IN_NO_TEXT = TYPED.filter(letter => !IN_TEXTS.has(letter))
 
 // What an English visit asked for before the site had a font of another script, at both sizes:
 // measured on the build before it. The first is the list with its filters, the second what a card's page adds.
+// The filters are set in the faces of the list's page, so they add no file: the face their counts
+// and labels had, Pangolin, is a bonus card's now, and the list as it opens holds no bonus card.
 const ENGLISH_LIST = [
   'CardenioModern-Bold.otf', 'Yellowtail-Regular.woff2', 'jost-latin-wght-normal.woff2', 'material-icons.woff2',
-  'open-sans-latin-wdth75-400-italic.woff2', 'open-sans-latin-wdth75-400-normal.woff2', 'pangolin-latin-400-normal.woff2',
+  'open-sans-latin-wdth75-400-italic.woff2', 'open-sans-latin-wdth75-400-normal.woff2',
 ]
 const ENGLISH_CARD = 'jost-latin-wght-italic.woff2'
-// The face of the six counts at the head of the filters, which nothing else of the list as it opens is set in.
-const COUNTS_FACE = 'pangolin-latin-400-normal.woff2'
 // A bird of the Asia expansion, whose card has a Japanese name, power text and a plate with a credit.
 const CARD = 358
 const NAME = 'キンバト'
@@ -291,10 +291,10 @@ test.describe('loading', () => {
     await settled(page)
     // The filters are a part of the list's page: shown beside the list in a wide window, and hidden
     // in a narrower one, where they are not laid out until they are shown. A browser asks for a face
-    // when a text set in it is laid out, so the face of the filters' counts is asked for with the
-    // list where the filters stand beside it, and when they are first shown where they do not.
+    // when a text set in it is laid out; the filters are set in the faces the list has, so the files
+    // are the same before they are shown and after.
     if (page.viewportSize().width < FILTERS_BESIDE)
-      expect(fontFiles(guard), 'the font files of the list while its filters are hidden').toEqual(ENGLISH_LIST.filter(file => file !== COUNTS_FACE))
+      expect(fontFiles(guard), 'the font files of the list while its filters are hidden').toEqual(ENGLISH_LIST)
     await openFilters(page)
     await settled(page)
     expect(fontFiles(guard), 'the font files of the list with its filters').toEqual(ENGLISH_LIST)

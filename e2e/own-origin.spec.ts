@@ -1,6 +1,6 @@
 import { Page } from '@playwright/test'
 import { LIVE, LIVE_ORIGIN, counted, leave } from './count-stand-in'
-import { test, expect, tiles, openFilters, showList } from './fixtures'
+import { test, expect, tiles, openFilters, showList, searchBox } from './fixtures'
 import { COUNTER_ORIGINS, QUESTION, loads, uses } from './count-lines'
 import { cardOf } from './count-names'
 
@@ -177,6 +177,13 @@ test('Jost, Open Sans, Pangolin and Material Icons are drawn from files the site
     await settled(page)
     looks.push({ fonts: await drawnFonts(page), icons: await icons() })
   }
+  // Pangolin is the face of a bonus card's name, and the list's first cards are birds: a bonus card
+  // is found by its name, and what the page draws then is one look more.
+  await searchBox(page).fill('Anatomist')
+  await expect(tiles(page)).toHaveCount(1)
+  await expect(tiles(page).locator('app-bonus-card')).toBeVisible()
+  await settled(page)
+  looks.push({ fonts: await drawnFonts(page), icons: await icons() })
   const drawn: Record<string, { web: number, system: number }> = {}
   for (const { fonts } of looks) {
     for (const [family, { web, system }] of Object.entries(fonts))
