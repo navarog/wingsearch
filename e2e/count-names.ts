@@ -103,10 +103,26 @@ export const isLanguage = (name: string) => MEMBERS.get(name) === 'language-show
  * part about the bird. And what the page of a bird or a hummingbird meets without a press: a
  * historical plate or none, a picture in its "Fan art" part (Robbie's drawing or a player's), and
  * which maps it has (the range map of the part about the bird, the map of recorded sightings).
+ *
+ * Everything of it is read from the files the app reads, so a test takes a bird by what the
+ * data says of it today (`cardsOf('bird').find(...)`) and never by its name: the next bird that
+ * gets a plate, a map or the part changes which bird a test takes, and no test.
  */
 export interface Drawn {
   kind: 'bird' | 'hummingbird' | 'bonus', number: number, part: boolean
   plate: boolean, fanArt: boolean, maps: 'both' | 'range' | 'sightings' | 'none'
+  /** Its scientific name, by which the list of the parts and the list of the sightings name a bird (none for a bonus card). */
+  scientific: string
+  /** The two maps one by one: the range map of its part, and its map of recorded sightings. */
+  range: boolean, seen: boolean
+  /** Whether Robbie drew it: the one picture of fan art that is there without the players' file. */
+  drawing: boolean
+  /** Whether the credit of its plate has the line of a licence, with the link to the licence's text. */
+  licensed: boolean
+  /** Whether its page shows a ruling whose source is an address, which is a link. */
+  ruled: boolean
+  /** On how many other sites the bird is linked under its card, in English. */
+  sites: number
 }
 const withPart: Record<string, string> = json('src/assets/data/bird-side/index.json').birds
 /** The name of the files of the part about the bird with this scientific name, or nothing for a bird the list in the bundle does not name. */
@@ -115,19 +131,32 @@ export const partFilesOf = (scientific: string): string | undefined => Object.ha
 const packs: Record<string, Record<string, boolean>> = json('src/assets/data/extra-assets.json')
 const players = Object.keys(json('src/assets/data/community-art.json').pictures).map(Number)
 const sightings: Record<string, unknown> = json('src/assets/data/bird-sightings/index.json').birds ?? {}
+/** The plates' credits, by the card's number (src/app/plates/plates.service.ts reads the file the same way). */
+const credits: Record<string, { licence?: unknown }> = json('src/assets/data/plates.json').plates
+/** The species links, by scientific name: a key for each site the bird is linked on (src/app/species-links/species-links.service.ts). */
+const species: Record<string, Record<string, string>> = json('src/assets/data/species/en.json')
+/** The general rulings, which a bird's card names by their rows (src/app/store/card-data.ts). */
+const general: Record<string, { source?: string }> = json('src/assets/data/general.json')
 /** Whether the part about that bird has a range map, as the page reads it from the part's own markup (src/app/count-part.ts). */
 const rangeMap = (scientific: string) => Object.hasOwn(withPart, scientific)
   && (json(`src/assets/data/bird-side/${withPart[scientific]}.json`).part as string).includes('<div class="sx-map"')
-const mapsOf = (range: boolean, seen: boolean): Drawn['maps'] => range && seen ? 'both' : range ? 'range' : seen ? 'sightings' : 'none'
+/** The name of a page's maps, of the family `view-bird-maps`, by which of the two maps the page draws. */
+export const mapsOf = (range: boolean, seen: boolean): Drawn['maps'] => range && seen ? 'both' : range ? 'range' : seen ? 'sightings' : 'none'
+interface Card { id: number, 'Scientific name'?: string, rulings?: { source?: string }[], additionalRulings?: number[] }
 const CARDS = new Map<number, Drawn>((['bird', 'hummingbird', 'bonus'] as const).flatMap(kind =>
   json(`src/assets/data/${{ bird: 'master', hummingbird: 'hummingbirds', bonus: 'bonus' }[kind]}.json`)
-    .map((card: { id: number, 'Scientific name'?: string }) => {
-      const scientific = card['Scientific name']
+    .map((card: Card) => {
+      const scientific = kind === 'bonus' ? '' : card['Scientific name']
+      const [range, seen] = kind === 'bonus' ? [false, false] : [rangeMap(scientific), Object.hasOwn(sightings, scientific)]
+      const plate = kind !== 'bonus' && !!packs.plates?.[card.id]
+      const drawing = kind !== 'bonus' && !!packs.robbie?.[card.id]
+      const sources = [...(card.rulings ?? []), ...(card.additionalRulings ?? []).map(row => general[row])].map(ruling => ruling?.source ?? '')
       const drawn: Drawn = {
         kind, number: card.id, part: kind !== 'bonus' && Object.hasOwn(withPart, scientific),
-        plate: kind !== 'bonus' && !!packs.plates?.[card.id],
-        fanArt: kind !== 'bonus' && (!!packs.robbie?.[card.id] || players.includes(card.id)),
-        maps: kind === 'bonus' ? 'none' : mapsOf(rangeMap(scientific), Object.hasOwn(sightings, scientific)),
+        plate, fanArt: drawing || (kind !== 'bonus' && players.includes(card.id)), maps: mapsOf(range, seen),
+        scientific, range, seen, drawing, licensed: plate && !!credits[card.id]?.licence,
+        ruled: sources.some(source => /^https?:\/\//.test(source)),
+        sites: kind === 'bonus' || !Object.hasOwn(species, scientific) ? 0 : ['e', 'a', 'w'].filter(site => species[scientific][site]).length,
       }
       return [card.id, drawn] as const
     })))
@@ -143,6 +172,17 @@ export const cardOf = (number: number): Drawn => {
  */
 export const metBy = (card: Drawn): string[] => card.kind === 'bonus' ? []
   : [card.plate ? 'view-plate' : 'view-no-plate', ...(card.fanArt ? ['view-fan-art'] : []), `view-bird-maps-${card.maps}`]
+/**
+ * The same of a page for which a file of that kind did not arrive (a member of `error-file`). The name of the maps says which
+ * maps the page drew: without the bird's file of the part no range map, and without the list of the sightings no map of
+ * sightings. Without the players' file the one picture of fan art is Robbie's drawing. A plate is told from the pack's list in
+ * the bundle, so the plates' files change nothing.
+ */
+export const metWithout = (card: Drawn, kind: string): string[] => metBy({
+  ...card,
+  fanArt: kind === 'fan-art' ? card.drawing : card.fanArt,
+  maps: mapsOf(card.range && kind !== 'bird-part', card.seen && kind !== 'sightings'),
+})
 /** Every card of a kind, in the data's order. */
 export const cardsOf = (kind: Drawn['kind']): Drawn[] => [...CARDS.values()].filter(card => card.kind === kind)
 

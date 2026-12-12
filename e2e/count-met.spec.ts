@@ -2,19 +2,19 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
-import { ANATOMIST, AVOCET, staysHere } from './controls-walk'
+import { ANATOMIST, staysHere } from './controls-walk'
 import { FORM_ADDRESS, noTabs, tabs } from './correction-form'
 import { FAMILIES_NOT_ON_THE_SITE, MORE_CONTROLS, MORE_FAMILIES, NOT_ON_THE_SITE } from './count-more'
 import {
-  CONTROL_NAMES, FAMILIES, MET_FAMILIES, STATE_NAMES, cardOf, cardsOf, isCard, isLanguage, isMember, isMet, isUse, member, membersOf, metBy,
-  partFilesOf,
+  CONTROL_NAMES, Drawn, FAMILIES, MET_FAMILIES, STATE_NAMES, cardOf, cardsOf, isCard, isLanguage, isMember, isMet, isUse, mapsOf, member, membersOf,
+  metBy, metWithout, partFilesOf,
 } from './count-names'
 import { Counted, LIVE, VIEWS, VISITS, counted, leave } from './count-stand-in'
 import { ZONE, answerOf, guess, openDaily, reveal, rows, wrongGuessThat, wrongGuesses } from './daily'
 import { test, expect, languagePanel, languageRow, openFilters, searchBox, tiles } from './fixtures'
 import { IN_PLACE_OF, MadeUp, madeUp as madeUpTexts, reads } from './made-up-bird-texts'
 import { languageFile, manyLanguages, withLanguages } from './made-up-languages'
-import { madeUp, madeUpBird, serveMadeUp } from './made-up-sightings'
+import { madeUp, serveMadeUp } from './made-up-sightings'
 import { fromOwnServer } from './own-server'
 import { LIST as GERMAN_SHIPPED, OWL, change } from './translated-cards'
 
@@ -111,9 +111,77 @@ const FOOTER_LINKS: [string, string][] = [
   ['what-is-counted', 'https://github.com/navarog/wingsearch#what-is-counted'],
 ]
 
-/** A bird that has neither a plate, nor the part about the bird, nor a picture of fan art: its page meets the least. */
-const BARE = cardsOf('bird').find(card => !card.plate && !card.part && !card.fanArt)
+// The birds of this file. A test takes a bird by what the repository's data says of it today and never by its
+// name: count-names.ts reads the files the app reads (the cards, the list of the parts and each part's markup, the
+// packs' index, the plates' credits, the list of the sightings, the species links). So the next bird that gets a
+// plate, a map or the part changes which bird a test takes, and what its page is expected to say (`metBy`,
+// `metWithout`), and no line of a test. Where the data has no bird of a kind, the page is made up with files of
+// the test's own (the made-up maps of sightings, a card shown without its part) or the file says which kind it lacks.
+
+/** The first bird of the card data that is so, or an error that names the kind of bird the data no longer has. */
+const aBird = (what: string, is: (card: Drawn) => boolean): Drawn => {
+  const bird = cardsOf('bird').find(is)
+  if (!bird) throw new Error(`the card data has no bird ${what}: e2e/count-met.spec.ts opens the page of such a bird`)
+  return bird
+}
+/**
+ * Whether a bird's page has everything a test presses there: a plate, with the line of a licence in its credit, Robbie's
+ * drawing with its credit, a ruling with a source, the bird on three other sites, and the part about the bird with its sources.
+ */
+const whole = (card: Drawn) => card.plate && card.licensed && card.drawing && card.ruled && card.sites === 3 && card.part
+/** The bird with all of that. Which maps its page has is the data's to say. */
+const WHOLE = aBird('with a plate under a licence, Robbie\'s drawing, a ruling with a source, three species links and the part', whole)
 const HUMMINGBIRD = cardsOf('hummingbird')[0]
+
+/**
+ * Shows cards that have the part "The bird" as cards without it are shown. Which cards have the part is a list in
+ * the site's script, and the build has no door for it, so the request for that script is answered with the script
+ * as the build made it but for these cards' entries of the list, as made-up-sightings.ts does for the tests of the
+ * frame (`withoutItsPart`). The pages of this file are shown under the published name, so the script is asked of
+ * the tests' own server by that server's local address, as count-stand-in.ts asks for every file of the site: by
+ * the request's own address it would be asked of the published site. `times` says how often an entry was taken
+ * out, and `needed` how often a page load needs one: not at all for a card the list does not name.
+ * Call it before the page is loaded.
+ */
+async function shownWithoutItsPart(told: Counted, local: string, scientific: string[]) {
+  let times = 0
+  const entries = scientific.filter(name => partFilesOf(name) !== undefined).map(name => `${JSON.stringify(name)}:${JSON.stringify(partFilesOf(name))}`)
+  if (entries.length)
+    await told.context.route(/\/wingsearch\/[^/?]+\.js(\?|$)/, async route => {
+      const asked = new URL(route.request().url())
+      const response = await fromOwnServer(route, { url: new URL(local).origin + asked.pathname + asked.search, maxRedirects: 0 })
+      if (!response) return
+      let script = await response.text()
+      for (const entry of entries) {
+        const start = script.indexOf(entry)
+        if (start < 0) continue
+        if (script.indexOf(entry, start + 1) >= 0) throw new Error(`${asked.pathname} holds the entry ${entry} twice`)
+        times++
+        // The entry with the comma after it, or with the one before it where it is the last of the list.
+        const end = start + entry.length
+        const [from, to] = script[end] === ',' ? [start, end + 1] : script[start - 1] === ',' ? [start - 1, end] : [start, end]
+        script = script.slice(0, from) + script.slice(to)
+      }
+      await route.fulfill({ response, body: script })
+    })
+  return { times: () => times, needed: entries.length }
+}
+/** A card as it is shown without its part: no part, no range map, and of its maps what is left. */
+const partless = (card: Drawn): Drawn => ({ ...card, part: false, range: false, maps: mapsOf(false, card.seen) })
+
+/**
+ * A bird whose page meets the least: no plate, no picture of fan art and no part about the bird, so that its page has
+ * the way to propose the part. Where every bird without a plate and a picture has the part by now, the first of them
+ * is shown without its part, and what its page says is what the data says of it but for the part.
+ * Call it before the page is loaded.
+ */
+async function leastBird(told: Counted, local: string): Promise<Drawn> {
+  const bare = cardsOf('bird').find(card => !card.plate && !card.fanArt && !card.part)
+  if (bare) return bare
+  const made = aBird('without a plate and a picture of fan art', card => !card.plate && !card.fanArt)
+  await shownWithoutItsPart(told, local, [made.scientific])
+  return partless(made)
+}
 
 // Each of these is the same for a visitor who has not answered the cookie question, one who
 // declined and one who accepted. With a views address set (the visitor who declined), nothing of
@@ -288,13 +356,13 @@ for (const [consent, who] of WHO) {
       const told = await visitor(browser, baseURL)
       const { page } = told
       await staysHere(told.context)
+      const bare = await leastBird(told, baseURL)
 
-      // A bird with a plate, a picture of fan art and the part about the bird, whose range map is the one map it has.
-      const avocet = cardOf(AVOCET)
-      expect(metBy(avocet)).toEqual(['view-plate', 'view-fan-art', 'view-bird-maps-range'])
-      await page.goto(`./card/${AVOCET}`)
+      // A bird with a plate, a picture of fan art and the part about the bird: a plate, a picture, and the maps the data says its page has.
+      expect(metBy(WHOLE)).toEqual(['view-plate', 'view-fan-art', member('view-bird-maps', mapsOf(WHOLE.range, WHOLE.seen))])
+      await page.goto(`./card/${WHOLE.number}`)
       await expect(sheet(page).locator('.sheet')).toBeVisible()
-      await expect.poll(() => sorted(met(told)), soon).toEqual(sorted(metBy(avocet)))
+      await expect.poll(() => sorted(met(told)), soon).toEqual(sorted(metBy(WHOLE)))
 
       // "Plate credits" under the plate: the name the footer's button has.
       const credit = sheet(page).locator('app-page-plate figcaption')
@@ -329,13 +397,14 @@ for (const [consent, who] of WHO) {
       expect(sorted(kinds.filter(name => name.startsWith('link-source-'))), 'the kinds of source this test presses are the family\'s').toEqual(sorted(membersOf('link-source')))
       await expect.poll(() => which(told), soon).toEqual(kinds)
       await page.waitForTimeout(1500)
-      expect(sorted(met(told)), 'each once, however much was pressed').toEqual(sorted(metBy(avocet)))
+      expect(sorted(met(told)), 'each once, however much was pressed').toEqual(sorted(metBy(WHOLE)))
 
-      // A bird without a plate, a picture or the part: no plate, no map, and the way to propose the part.
-      expect(metBy(BARE)).toEqual(['view-no-plate', 'view-bird-maps-none'])
-      await page.goto(`./card/${BARE.number}`)
+      // A bird without a plate, a picture or the part: no plate, no picture, the map of sightings where the data
+      // says the bird has one and no map where not, and the way to propose the part.
+      expect(metBy(bare)).toEqual(['view-no-plate', member('view-bird-maps', bare.seen ? 'sightings' : 'none')])
+      await page.goto(`./card/${bare.number}`)
       await expect(sheet(page).locator('.sheet')).toBeVisible()
-      await expect.poll(() => sorted(met(told)), soon).toEqual(sorted(metBy(BARE)))
+      await expect.poll(() => sorted(met(told)), soon).toEqual(sorted(metBy(bare)))
       await expect(page.locator('app-propose-page a')).toHaveCount(1)
       await page.locator('app-propose-page a').click()
       await expect.poll(() => pressed(told), soon).toEqual(MORE_CONTROLS.page)
@@ -524,6 +593,7 @@ for (const [consent, who] of WHO) {
       const told = await visitor(browser, baseURL)
       const { page } = told
       await asInstalled(told)
+      const bare = await leastBird(told, baseURL)
       await loaded(told, './')
       await expect.poll(() => met(told), soon).toEqual(['visit-installed'])
       // The installing, as the browser says it to the page.
@@ -533,9 +603,9 @@ for (const [consent, who] of WHO) {
       await page.waitForTimeout(1500)
       expect(met(told)).toEqual(['visit-installed', 'app-installed'])
       // The page of a card in the installed app says it with what the card's page meets.
-      await page.goto(`./card/${BARE.number}`)
+      await page.goto(`./card/${bare.number}`)
       await expect(sheet(page).locator('.sheet')).toBeVisible()
-      await expect.poll(() => sorted(met(told)), soon).toEqual(sorted(['visit-installed', ...metBy(BARE)]))
+      await expect.poll(() => sorted(met(told)), soon).toEqual(sorted(['visit-installed', ...metBy(bare)]))
       expect(told.controls()).toEqual([])
       await over(told)
     })
@@ -547,15 +617,15 @@ for (const [consent, who] of WHO) {
 // is no file of that kind. Nothing is asked again for the count, and nothing is kept to be told.
 test.describe('a file that does not arrive is told by its kind', () => {
   const failing: [string, string, string, (told: Counted) => Promise<unknown>][] = [
-    ['bird-part', 'the file of the part about the bird', `./card/${AVOCET}`,
+    ['bird-part', 'the file of the part about the bird', `./card/${WHOLE.number}`,
       told => told.context.route('**/assets/data/bird-side/*.json', route => route.abort('connectionrefused'))],
-    ['sightings', 'the list of the birds that have a map of sightings', `./card/${AVOCET}`,
+    ['sightings', 'the list of the birds that have a map of sightings', `./card/${WHOLE.number}`,
       told => told.context.route('**/assets/data/bird-sightings/index.json', route => route.fulfill({ status: 404, body: 'Not Found' }))],
-    ['plates', 'the credits of the plates', `./card/${AVOCET}`,
+    ['plates', 'the credits of the plates', `./card/${WHOLE.number}`,
       told => told.context.route('**/assets/data/plates.json', route => route.fulfill({ status: 500, body: '' }))],
-    ['fan-art', 'the players\' pictures', `./card/${AVOCET}`,
+    ['fan-art', 'the players\' pictures', `./card/${WHOLE.number}`,
       told => told.context.route('**/assets/data/community-art.json', route => route.abort('connectionrefused'))],
-    ['species', 'the species links', `./card/${AVOCET}`,
+    ['species', 'the species links', `./card/${WHOLE.number}`,
       told => told.context.route('**/assets/data/species/en.json', route => route.abort('connectionrefused'))],
     // A page in the place of the file, as a server answers that has no such file: what arrives is no language file.
     ['language', 'a language file that is a page', './?lang=pl',
@@ -570,8 +640,9 @@ test.describe('a file that does not arrive is told by its kind', () => {
       await page.waitForLoadState('load')
       await expect.poll(() => met(told), soon).toContain(member('error-file', kind))
       await page.waitForTimeout(2500)
-      // What the page of the bird meets beside it is what it always meets, but for the maps of a page whose part did not arrive.
-      const page_ = address.includes('/card/') ? metBy(cardOf(AVOCET)).map(name => kind === 'bird-part' ? name.replace(/-range$/, '-none') : name) : []
+      // What the page of the bird meets beside it is what it always meets, but for its maps: their name says which maps the
+      // page drew, so without the bird's file of the part it has no range map, and without the list of the sightings no map of sightings.
+      const page_ = address.includes('/card/') ? metWithout(WHOLE, kind) : []
       expect(sorted(met(told))).toEqual(sorted([member('error-file', kind), ...page_]))
       // The file is not asked for again for the count's sake, and no error of the app is counted for it.
       expect(met(told)).not.toContain('error-app')
@@ -631,7 +702,7 @@ test.describe('a file that does not arrive is told by its kind', () => {
 // stand a link to its scan and "Plate credits", which a card without a plate does not have.
 test.describe('a card that is open over Birdle says nothing of its bird', () => {
   /** A bird that can be guessed and whose page has a plate with a licence's line, a picture of fan art, rulings and the part. */
-  const guessed = wrongGuessThat(bird => bird.id === AVOCET)
+  const guessed = wrongGuessThat(bird => whole(cardOf(bird.id)))
   /** What the page of a card asks for after it has loaded, each kind of it. */
   const CARDS_FILES = [
     '**/assets/data/plates.json', '**/assets/data/plate-boxes.json', '**/assets/data/bird-side/*.json', '**/assets/data/bird-sightings/**',
@@ -653,7 +724,7 @@ test.describe('a card that is open over Birdle says nothing of its bird', () => 
     + 'it fails once the list is on the screen; the same bird\'s card from the list then says each', async ({ browser, baseURL }) => {
     const told = await counted(browser, baseURL, { views: VIEWS, more: ZONE })
     const { page } = told
-    expect(cardOf(AVOCET), 'the guessed bird has a plate and the part').toMatchObject({ plate: true, part: true })
+    expect(guessed, 'a bird that can be guessed has a plate and the part').toBeTruthy()
     // Every file of a card's page is refused. The plates' credits are held the second time they
     // are asked for, by the day's bird's card, and refused only once the list is on the screen.
     const failed: string[] = []
@@ -776,7 +847,7 @@ test('a page that is loaded says no more than four names of what it met before a
   await asInstalled(told)
   for (const file of ['bird-side/*.json', 'bird-sightings/index.json', 'plates.json', 'community-art.json', 'species/en.json'])
     await context.route(`**/assets/data/${file}`, route => route.abort('connectionrefused'))
-  await page.goto(`./card/${AVOCET}`)
+  await page.goto(`./card/${WHOLE.number}`)
   await expect(sheet(page).locator('.sheet')).toBeVisible()
   await expect.poll(() => met(told).length, soon).toBe(4)
   await page.waitForTimeout(4000)
@@ -979,65 +1050,75 @@ test('Share says how the result went out: by the share sheet, copied, or not at 
   await leave(told)
 })
 
-// A bird with a map of recorded sightings: no bird of the build has one yet, so the page is
-// answered with made-up maps (made-up-sightings.ts), each under the words "Made-up counts, not
-// data". A bird with the part and such a map has both maps, and one without the part the map of
-// sightings alone.
-/**
- * Shows a card that has the part "The bird" as a card without it is shown. Which cards have the part is a list in
- * the site's script, and the build has no door for it, so the request for that script is answered with the script
- * as the build made it but for this card's entry of the list, as made-up-sightings.ts does for the tests of the
- * frame (`withoutItsPart`). The pages of this file are shown under the published name, so the script is asked of
- * the tests' own server by that server's local address, as count-stand-in.ts asks for every file of the site: by
- * the request's own address it would be asked of the published site. `times` says how often the entry was taken
- * out, and `needed` how often a page load needs it: not at all for a card the list does not name.
- */
-async function shownWithoutItsPart(told: Counted, local: string, scientific: string) {
-  let times = 0
-  const files = partFilesOf(scientific)
-  if (files !== undefined) {
-    const entry = `${JSON.stringify(scientific)}:${JSON.stringify(files)}`
-    await told.context.route(/\/wingsearch\/[^/?]+\.js(\?|$)/, async route => {
-      const asked = new URL(route.request().url())
-      const response = await fromOwnServer(route, { url: new URL(local).origin + asked.pathname + asked.search, maxRedirects: 0 })
-      if (!response) return
-      const script = await response.text()
-      const start = script.indexOf(entry)
-      if (start < 0) return route.fulfill({ response, body: script })
-      if (script.indexOf(entry, start + 1) >= 0) throw new Error(`${asked.pathname} holds the entry ${entry} twice`)
-      times++
-      // The entry with the comma after it, or with the one before it where it is the last of the list.
-      const end = start + entry.length
-      const [from, to] = script[end] === ',' ? [start, end + 1] : script[start - 1] === ',' ? [start - 1, end] : [start, end]
-      await route.fulfill({ response, body: script.slice(0, from) + script.slice(to) })
-    })
-  }
-  return { times: () => times, needed: files === undefined ? 0 : 1 }
-}
+// Which maps a bird's page has: the range map of its part, the map of recorded sightings, both or neither, each a
+// member of `view-bird-maps`. The first test takes a bird of each kind from the build as it is, by what the data
+// says of the bird (count-names.ts), and leaves a kind that the data has no bird of to the second. The second makes
+// every kind up, whatever the data holds: the sightings' files are answered with made-up maps (made-up-sightings.ts),
+// each under the words "Made-up counts, not data", so a bird has a map of sightings there exactly when the made-up
+// list names it, and a bird that is to have no part is shown without it (`shownWithoutItsPart`).
+const MAPS = ['both', 'range', 'sightings', 'none'] as const
+/** The names of a page load that say which maps the page has, and whether it ends with the part. */
+const mapsTold = (told: Counted) => met(told).filter(name => name.startsWith('view-bird-maps-'))
+const partTold = (told: Counted) => sinceLoad(told).filter(name => /^view-(no-)?bird-part$/.test(name))
 
-// The made-up counts name one card for the sightings alone, the American Robin, and the part "The bird" comes to
-// more cards batch by batch: it has come to that card too. So its page is shown as the page of a card without the
-// part is, and says so by its screen's name. The bird with both maps is one whose part has a range map.
-test('the maps a bird\'s page has, with made-up maps of sightings: both for a bird with the part, the sightings alone for one without', async ({ browser, baseURL }) => {
+test('the maps a bird\'s page has, on the build as it is: a bird of each kind the data has, taken by what the data says of it', async ({ browser, baseURL }) => {
+  const told = await counted(browser, baseURL)
+  const { page } = told
+  const birds = MAPS.map(maps => [maps, cardsOf('bird').find(card => card.maps === maps)] as const)
+  expect(birds.filter(([, bird]) => bird).length, 'the data has birds').toBeGreaterThan(0)
+  for (const [maps, bird] of birds) {
+    if (!bird) {
+      test.info().annotations.push({ type: 'no bird of the data', description: `${maps}: the test with made-up maps holds it` })
+      continue
+    }
+    const which = `card ${bird.number}, whose page has by the data: ${maps}`
+    await page.goto(`./card/${bird.number}`)
+    await expect(sheet(page).locator('.sheet')).toBeVisible()
+    await expect.poll(() => mapsTold(told), { message: which, ...soon }).toEqual([member('view-bird-maps', maps)])
+    await page.waitForTimeout(1500)
+    expect(sorted(met(told)), which).toEqual(sorted(metBy(bird)))
+    expect(partTold(told), which).toEqual([bird.part ? 'view-bird-part' : 'view-no-bird-part'])
+  }
+  expect(told.others, 'no other host was asked for anything').toEqual([])
+  expect(told.controls()).toEqual([])
+  await expectOnlyNames(told)
+  await leave(told)
+})
+
+test('the maps a bird\'s page has, with made-up maps of sightings: each of the four kinds, whatever the data holds', async ({ browser, baseURL }) => {
   const told = await counted(browser, baseURL)
   const { page, context } = told
   await serveMadeUp(context)
-  const alone = madeUpBird('American Robin')
-  const both = madeUp().birds.find(bird => bird.view && bird !== alone && cardOf(bird.card).maps === 'range')
-  expect(alone?.view && both, 'a made-up bird of each kind').toBeTruthy()
-  const partless = await shownWithoutItsPart(told, baseURL, alone.scientific)
+  // On a page that is answered with the made-up files a bird has a map of sightings exactly when the made-up list names it.
+  const listed = madeUp().birds.filter(bird => bird.view).map(bird => cardOf(bird.card))
+  const inList = (card: Drawn) => listed.some(each => each.number === card.number)
+  const seen = (card: Drawn): Drawn => ({ ...card, seen: inList(card), maps: mapsOf(card.range, inList(card)) })
+  const unlisted = cardsOf('bird').filter(card => !inList(card))
+  // A bird for each kind: one of the made-up list whose part has a range map; one outside the list whose part has
+  // one; one more of the list, shown without its part where it has one; and one outside the list without the part,
+  // or shown without it where every bird has the part by now.
+  const both = listed.find(card => card.range)
+  const range = unlisted.find(card => card.range)
+  const alone = listed.find(card => card !== both && !card.part) ?? listed.find(card => card !== both)
+  const neither = unlisted.find(card => !card.part) ?? unlisted.find(card => card !== range)
+  expect(both && range && alone && neither, 'a bird for each of the four kinds').toBeTruthy()
+  const without = await shownWithoutItsPart(told, baseURL, [alone, neither].map(card => card.scientific))
+  const shown = { both: seen(both), range: seen(range), sightings: seen(partless(alone)), none: seen(partless(neither)) }
   let loads = 0
-  for (const [bird, maps, part] of [[both, 'both', 'view-bird-part'], [alone, 'sightings', 'view-no-bird-part']] as const) {
-    await page.goto(`./card/${bird.card}`)
+  for (const maps of MAPS) {
+    const bird = shown[maps]
+    const which = `card ${bird.number}, made up to have: ${maps}`
+    expect(bird.maps, which).toBe(maps)
+    await page.goto(`./card/${bird.number}`)
     loads++
     await expect(sheet(page).locator('.sheet')).toBeVisible()
-    await expect.poll(() => met(told).filter(name => name.startsWith('view-bird-maps-')), { message: bird.bird, ...soon }).toEqual([member('view-bird-maps', maps)])
+    await expect.poll(() => mapsTold(told), { message: which, ...soon }).toEqual([member('view-bird-maps', maps)])
     await page.waitForTimeout(1500)
-    expect(sorted(met(told)), bird.bird).toEqual(sorted(metBy({ ...cardOf(bird.card), maps })))
-    expect(sinceLoad(told).filter(name => /^view-(no-)?bird-part$/.test(name)), bird.bird).toEqual([part])
+    expect(sorted(met(told)), which).toEqual(sorted(metBy(bird)))
+    expect(partTold(told), which).toEqual([bird.part ? 'view-bird-part' : 'view-no-bird-part'])
   }
-  expect(partless.times(), 'the entry of the card that is shown without its part, taken out of the site\'s script once for each page load')
-    .toBe(partless.needed * loads)
+  expect(without.times(), 'the entries of the cards that are shown without their part, taken out of the site\'s script once for each page load')
+    .toBe(without.needed * loads)
   expect(told.others, 'no other host was asked for anything').toEqual([])
   expect(told.controls()).toEqual([])
   await expectOnlyNames(told)
@@ -1145,7 +1226,7 @@ test.describe('what a page meets is told only where a visit is, and not before i
       Object.assign(window, { comeToFront: () => { hidden = false; document.dispatchEvent(new Event('visibilitychange')) } })
     })
     await told.context.route('**/assets/data/species/en.json', route => route.abort('connectionrefused'))
-    await page.goto(`./card/${AVOCET}`)
+    await page.goto(`./card/${WHOLE.number}`)
     await expect(sheet(page).locator('.sheet')).toBeVisible()
     await page.evaluate(word => { setTimeout(() => { throw new Error(word) }) }, WORD)
     await page.waitForTimeout(3000)
@@ -1155,7 +1236,7 @@ test.describe('what a page meets is told only where a visit is, and not before i
     // The page's own three and, of what it met while nobody looked, as much as a page load says before a press: four in all.
     await expect.poll(() => met(told).length, soon).toBe(4)
     await page.waitForTimeout(2500)
-    expect(sorted(met(told)).slice(0, 4).every(name => [...metBy(cardOf(AVOCET)), 'error-file-species', 'error-app'].includes(name))).toBe(true)
+    expect(sorted(met(told)).slice(0, 4).every(name => [...metBy(WHOLE), 'error-file-species', 'error-app'].includes(name))).toBe(true)
     expect(new Set(met(told)).size).toBe(4)
     expect(told.errors).toEqual([WORD])
     told.errors.length = 0
@@ -1168,7 +1249,7 @@ test.describe('what a page meets is told only where a visit is, and not before i
       const told = await counted(browser, baseURL, { shownAt, views: VIEWS })
       const { page } = told
       await told.context.route('**/assets/data/species/en.json', route => route.abort('connectionrefused'))
-      await page.goto(`./card/${AVOCET}`)
+      await page.goto(`./card/${WHOLE.number}`)
       await expect(sheet(page).locator('.sheet')).toBeVisible()
       await page.evaluate(word => { setTimeout(() => { throw new Error(word) }) }, WORD)
       await page.evaluate(() => window.dispatchEvent(new Event('appinstalled')))
@@ -1182,7 +1263,7 @@ test.describe('what a page meets is told only where a visit is, and not before i
     })
 
   test('inside a frame of another site: no request to the counter, whatever the framed page meets', async ({ browser, baseURL }) => {
-    const frame = `<!doctype html><title>A page that frames the site</title><iframe src="${LIVE}card/${AVOCET}" style="width:900px;height:700px"></iframe>`
+    const frame = `<!doctype html><title>A page that frames the site</title><iframe src="${LIVE}card/${WHOLE.number}" style="width:900px;height:700px"></iframe>`
     const told = await counted(browser, baseURL, { views: VIEWS, pages: { 'https://frames.example/page': frame } })
     await told.context.route('**/assets/data/species/en.json', route => route.abort('connectionrefused'))
     await told.page.goto('https://frames.example/page')
