@@ -1562,7 +1562,9 @@ the tool,
 the import and the site have the same words in the same order,
 what the list of credits says about the edited plates is true of them,
 and the folder's README names the plates that were edited,
-while the front README says that some were and gives no number.
+while `docs/plates.md`,
+the page about the plates that the front README links to,
+says that some were and gives no number.
 It plants each of those faults in a copy of the pack's state and fails on one that is not found, and runs the import on one edited plate, as it is and broken.
 It holds the number that the folder's README and this file give of plates whose painted scene was taken away to the records:
 the edited plates from Wikimedia Commons from which a background was taken away.
