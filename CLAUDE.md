@@ -12124,7 +12124,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   1 whose cut loses a pale bird with the paper,
   2 whose bird cannot be taken out of its painted scene whole,
   and 1 whose cut with the painted scene left out is not in the pack yet (the California Scrub-Jay's, card 583).
-  The last three are plates from books that had a record before the painted scenes were gone through:
+  The three that are held back for their painted scene are plates from books that had a record before the painted scenes were gone through:
   the plain cut,
   which the record pins,
   keeps the scene as a block;

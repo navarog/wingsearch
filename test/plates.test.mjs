@@ -2136,6 +2136,61 @@ test('the Masked Lapwing\'s credit names the one its print is signed by, and its
     assert.match(run.stderr, /"read\.artist": the words quoted do not name Martinet, whom the credit names/)
 })
 
+// The guide's lists of the plates that were looked at with a batch and not taken say what was so then. A plate of
+// such a list that came into the pack since is named in the list's first sentence as one that came in later, and no
+// other plate is: it is in the pack, or it is held back to be looked at again, which only a plate of the pack is.
+const IN_WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve']
+const notTakenProblems = (guide, records = everything, lines = held) => {
+    const cameIn = id => id in records && (!(id in lines) || /^The plate is to be looked at again\./.test(lines[id].why))
+    const lists = [...guide.matchAll(/\*\*What was not taken\.\*\*((?:[^\n]+\n)+)\n((?:- the [^\n]+\n)+)/g)]
+    return lists.flatMap(([, head, list]) => {
+        const later = [...list.matchAll(/^- the ([^(\n]+?) \(card (\d+)\)/gm)].filter(([, , id]) => cameIn(id)).map(([, bird]) => bird).sort()
+        const said = head.replace(/\s+/g, ' ').match(/\((\w+) of them, ([^()]*?), came into the pack later/)
+        const named = said ? [...said[2].matchAll(/the (.+?)'s(?:,| and|$)/g)].map(([, bird]) => bird).sort() : []
+        const start = head.replace(/\s+/g, ' ').trim().slice(0, 50)
+        return [
+            ...difference(later, named).map(bird => `"${start} …": the ${bird}'s plate is in the list and came into the pack later, and the sentence does not say so`),
+            ...difference(named, later).map(bird => `"${start} …": the sentence says that the ${bird}'s plate came into the pack later, and it did not`),
+            ...(said && said[1] !== IN_WORDS[later.length] ? [`"${start} …": "${said[1]} of them" came into the pack later, and ${later.length} did`] : []),
+        ]
+    }).concat(lists.length >= 2 ? [] : [`the guide has ${lists.length} lists of plates that were not taken with their batch, and it had two`])
+}
+test('the guide says of every plate that was not taken with its batch and came in later that it did', () => {
+    const guide = readFileSync(join(root, 'scripts/plates/README.md'), 'utf8')
+    assert.deepEqual(notTakenProblems(guide), [])
+    // The check is tried on the guide as it was: with the sentence that said of all fifteen that they are not in the
+    // pack, with a bird less in a sentence, with a bird that did not come in, and with another count.
+    const stale = guide.replace(/were not taken then \(five of them, [^()]*, came into the pack later, [^()]*\)\. None of them gets a record or a picture with this batch\./,
+        'are not in the pack; none of them gets a record or a picture.')
+    assert.notEqual(stale, guide)
+    assert.equal(notTakenProblems(stale).length, 5)
+    assert.match(notTakenProblems(stale).join('\n'), /the Masked Lapwing's plate is in the list and came into the pack later, and the sentence does not say so/)
+    assert.match(notTakenProblems(guide.replace("the Plains-Wanderer's and the Purple Heron's, came", "the Purple Heron's, came")).join('\n'),
+        /the Plains-Wanderer's plate is in the list and came into the pack later, and the sentence does not say so$/)
+    assert.match(notTakenProblems(guide.replace("the Plains-Wanderer's and the Purple Heron's, came", "the Plains-Wanderer's, the Greylag Goose's and the Purple Heron's, came")).join('\n'),
+        /the sentence says that the Greylag Goose's plate came into the pack later, and it did not/)
+    assert.match(notTakenProblems(guide.replace('(two of them, the Plains-Wanderer', '(three of them, the Plains-Wanderer')).join('\n'), /"three of them" came into the pack later, and 2 did/)
+    // A plate of the pack that is held back to be looked at again came in all the same; one that is held back for
+    // another reason did not.
+    const again = { ...held, 325: { bird: 'Plains-Wanderer', why: 'The plate is to be looked at again. Its ground.' } }
+    assert.deepEqual(notTakenProblems(guide, everything, again), [])
+    const other = { ...held, 325: { bird: 'Plains-Wanderer', why: 'The cut loses the bird. Its ground.' } }
+    assert.match(notTakenProblems(guide, everything, other).join('\n'), /the sentence says that the Plains-Wanderer's plate came into the pack later, and it did not/)
+})
+
+// The notes count the plates that are held back for their painted scene, in the sentence after the one that counts
+// every reason. The count is the held list's, and the sentence names those plates by what holds them back and not by
+// where their clauses stand: a clause can follow them (a plate of the pack that is held back to be looked at again).
+test('the notes count the plates that are held back for their painted scene from the held list', () => {
+    const notes = readFileSync(join(root, 'CLAUDE.md'), 'utf8').replace(/\s+/g, ' ')
+    const forTheScene = Object.values(held).filter(line =>
+        /^The plate is a painted scene, and (?:its bird cannot be taken out of it whole\.|the cut that leaves its scene out)/.test(line.why)).length
+    const said = notes.match(/\. The (\w+) that (?:are|is) held back for (?:their|its) painted scene (?:are plates|is a plate) from books that had a record before the painted scenes were gone through/)
+    assert.ok(said, 'CLAUDE.md says which plates of the held list are plates from books whose record is older than the painted scenes')
+    assert.equal(said[1], IN_WORDS[forTheScene], `${forTheScene} plates are held back for their painted scene`)
+    assert.doesNotMatch(notes, /The last (?:\w+) are plates from books that had a record before the painted scenes/, 'the sentence does not count from the end of the one before it')
+})
+
 // A file of Wikimedia Commons can be offered under several versions of one licence at once, which its
 // page states with one tag and one sentence, or with two tags. Such a page states one of them, by a
 // rule and not by the record's choice: 4.0 where it is among them, and the newest of them otherwise.
