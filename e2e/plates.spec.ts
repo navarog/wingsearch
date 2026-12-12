@@ -1928,8 +1928,9 @@ for (const [width, height] of [[1280, 800], [900, 800], [390, 844]]) {
       // Enough parts were on screen as they stood for that half of the walk to mean something.
       expect(checked.asItStands, 'parts with a point on screen as they stood').toBeGreaterThanOrEqual(15)
       expect(checked.atTheLowerEdge, 'parts tried at the lower edge of the window').toBeGreaterThanOrEqual(40)
-      // One of the presses is the Fan Art toggle's, while the site has that filter.
-      expect(checked.pressed, 'real presses').toBeGreaterThanOrEqual(FAN_ART_FILTER ? 20 : 19)
+      // One of the presses is the Fan Art toggle's, while the site has that filter. The walk made two
+      // presses more while the site asked a cookie question: the question's two buttons.
+      expect(checked.pressed, 'real presses').toBeGreaterThanOrEqual(FAN_ART_FILTER ? 18 : 17)
     })
 }
 

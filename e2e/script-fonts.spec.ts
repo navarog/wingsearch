@@ -230,10 +230,12 @@ const pastItsBox = (page: Page, scope: string) => page.evaluate(scope => {
 }, scope)
 
 /** The list in Japanese with one card, the page of that card, and the open filter panel. */
-const VIEWS: { name: string, scope: string, open: (page: Page) => Promise<void> }[] = [
+/** A view in Japanese, and how many Japanese characters it has at the least: enough for the look at its fonts to mean something. */
+const VIEWS: { name: string, scope: string, least: number, open: (page: Page) => Promise<void> }[] = [
   {
     name: 'a tile of the list',
     scope: '.card-grid .card-tile',
+    least: 20,
     open: async page => {
       await page.goto(`./?lang=ja&find=${encodeURIComponent(NAME)}`)
       await expect(tiles(page)).toHaveCount(1)
@@ -243,6 +245,7 @@ const VIEWS: { name: string, scope: string, open: (page: Page) => Promise<void> 
   {
     name: 'a card\'s page',
     scope: '.card-page .sheet',
+    least: 20,
     open: async page => {
       await page.goto(`card/${CARD}?lang=ja`)
       await expect(page.locator('.card-page h1')).toHaveText(NAME)
@@ -255,10 +258,13 @@ const VIEWS: { name: string, scope: string, open: (page: Page) => Promise<void> 
     },
   },
   {
-    // The panel's own labels are English in Japanese today. Its Japanese is the name of a bonus card
-    // that is chosen as a filter, on the chip in the panel.
+    // The panel's own labels are English in Japanese today. Its Japanese is little: the name of a
+    // bonus card that is chosen as a filter, on the chip in the panel, among it. Fourteen characters
+    // were counted on 12 Dec 2026. (Until the site stopped asking its cookie question, the question
+    // stood under the panel with a Japanese line and two Japanese choices, and made them over twenty.)
     name: 'the open filter panel',
     scope: 'app-search',
+    least: 10,
     open: async page => {
       await page.goto(`./?lang=ja&bonus=${BONUS}`)
       await expect(page.locator('html')).toHaveAttribute('lang', 'ja')
@@ -397,7 +403,7 @@ test.describe('drawing', () => {
       await settled(page)
       const pieces = await drawn(page, view.scope)
       const ofScript = pieces.reduce((sum, piece) => sum + [...piece.text].filter(inScript).length, 0)
-      expect(ofScript, `the Japanese characters of ${view.name}`).toBeGreaterThan(20)
+      expect(ofScript, `the Japanese characters of ${view.name}`).toBeGreaterThan(view.least)
       expect(leftToTheDevice(pieces)).toEqual([])
       expect(await pastItsBox(page, view.scope)).toEqual([])
     })

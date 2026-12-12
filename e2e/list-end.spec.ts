@@ -108,6 +108,11 @@ for (const { width, height } of WINDOWS) {
 
 // A list that shows every card it has takes nothing, so it does not listen for a scroll. With the
 // whole list back, the same scroll takes the next cards: that is the control.
+/**
+ * How far, in px, a page has to scroll at the least for these tests' scrolls to be scrolls. It was
+ * 100 while the footer had a line more, "Cookie settings", under its line about the count.
+ */
+const SCROLLS = 60
 for (const { finds, text, cards } of [
   { finds: 'one card', text: 'Belted Kingfisher', cards: 1 },
   { finds: 'no card', text: 'qqqqxxzz', cards: 0 },
@@ -120,14 +125,16 @@ for (const { finds, text, cards } of [
     await expect(tiles(page)).toHaveCount(cards)
     // Nothing stands in for the cards either: no note that says the closest names are shown.
     await expect(page.locator('.card-grid .suggestion-note')).toHaveCount(0)
-    expect((await stands(page)).end, 'how far the page with that list scrolls').toBeGreaterThan(100)
+    // The page has to scroll for a scroll to be heard. With no card in the list a phone's page
+    // scrolls by the footer's lower part alone: 96px at 390x844.
+    expect((await stands(page)).end, 'how far the page with that list scrolls').toBeGreaterThan(SCROLLS)
 
     // Down to the end, up again and down once more, with the page left to go on after each.
     for (const to of ['end', 'top', 'end'] as const) {
       const before = (await stands(page)).at
       if (to === 'end') await toTheEnd(page)
       else await page.evaluate(() => window.scrollTo(0, 0))
-      expect(Math.abs((await stands(page)).at - before), `how far the scroll to the ${to} moved the page`).toBeGreaterThan(100)
+      expect(Math.abs((await stands(page)).at - before), `how far the scroll to the ${to} moved the page`).toBeGreaterThan(SCROLLS)
       await goesOn(page, 500)
     }
     expect(await tiles(page).count(), 'cards in the list after the scrolls').toBe(cards)
