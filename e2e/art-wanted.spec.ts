@@ -1,10 +1,10 @@
 import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Locator, Page } from '@playwright/test'
-import { events, leave, visitor } from './analytics-stand-in'
 import { paintedTexts } from './contrast'
+import { CONTROL_NAMES, counted, leave } from './count-stand-in'
 import { ZONE, answerOf, at, guess, openDaily, reveal, rows } from './daily'
-import { ANALYTICS, COUNTER, test, expect, expectPath, openFilters, pressesMissed, searchBox, tiles } from './fixtures'
+import { COUNTER, test, expect, expectPath, openFilters, pressesMissed, searchBox, tiles } from './fixtures'
 import { languageFile } from './made-up-languages'
 import { flatPicture } from './made-up-plate.mjs'
 import { goOnTo, shows } from './open-page'
@@ -80,9 +80,9 @@ const sign = (within: Locator | Page) => within.locator('app-art-wanted a.art-wa
 /** The card's place on its page: the card, and the sign over it. */
 const place = (page: Page) => page.locator('.card-page .sheet .card-content')
 
-/** A visitor who has answered the cookie question, with whatever else they have stored. */
+/** A visitor who comes back with what they have stored. */
 const returning = (context: BrowserContext, baseURL: string, more: Record<string, string> = {}) =>
-  context.addCookies(Object.entries({ consent: 'denied', ...more }).map(([name, value]) => ({ name, value, url: baseURL })))
+  context.addCookies(Object.entries(more).map(([name, value]) => ({ name, value, url: baseURL })))
 
 const frames = (page: Page) => page.evaluate(() => new Promise<void>(done => requestAnimationFrame(() => requestAnimationFrame(() => done()))))
 
@@ -375,7 +375,7 @@ test('a press and Enter on the sign open the form in a tab of its own and leave 
   const context = await browser.newContext({ viewport, deviceScaleFactor, isMobile, hasTouch, serviceWorkers: 'block', baseURL })
   const leaves = (url: string) => /^https?:/.test(url) && !url.startsWith(new URL(baseURL).origin)
   const left: string[] = []
-  await context.route(url => leaves(url.href), route => ANALYTICS.test(route.request().url()) || COUNTER.test(route.request().url())
+  await context.route(url => leaves(url.href), route => COUNTER.test(route.request().url())
     ? route.abort('blockedbyclient')
     : route.fulfill({ contentType: 'text/html', body: '<!doctype html><title>A stand-in for the form</title>' }))
   context.on('request', request => {
@@ -639,8 +639,8 @@ for (const [project, sizes] of Object.entries({ desktop: [[1280, 800], [990, 800
 
 // ---- a first visit ----
 
-// With the cookie question unanswered. The sign is a control like any other: it has to take a
-// press at its middle and just inside both ends, in the list and on a bird's page.
+// On a first visit the sign is a control like any other: it has to take a press at its middle and
+// just inside both ends, in the list and on a bird's page.
 for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
   test(`on a first visit at ${width}x${height} the sign takes its own presses, in the list and on a bird's page`, async ({ page, context, isMobile }) => {
     test.skip(isMobile !== (width === 390), 'this size is the other project\'s')
@@ -648,8 +648,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
     await page.goto('./')
     await expect(tiles(page)).toHaveCount(18)
     await page.evaluate(() => document.fonts.ready)
-    // The question is unanswered, and a card of the first cards carries the sign.
-    await expect(page.getByRole('button', { name: 'Accept' })).toHaveCount(1)
+    // A card of the first cards carries the sign.
     const signs = await sign(page).count()
     expect(signs).toBeGreaterThan(0)
 
@@ -659,14 +658,12 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
     expect(inList.tried).toBe(3 * signs)
 
     await open(page, BIRD)
-    await expect(page.getByRole('button', { name: 'Accept', includeHidden: true })).toHaveCount(1)
     const onPage = await pressesMissed(page, '.card-page app-art-wanted a.art-wanted')
     expect(onPage.missed).toEqual([])
     expect(onPage.tried).toBe(3)
 
-    // Nothing was stored, and the question is still there.
+    // Nothing was stored.
     expect((await context.cookies()).map(cookie => cookie.name)).toEqual([])
-    await expect(page.getByRole('button', { name: 'Accept', includeHidden: true })).toHaveCount(1)
   })
 }
 
@@ -707,16 +704,19 @@ test('the build has no file of the list: the list travels in the site\'s script'
 
 // ---- nothing is counted ----
 
-// The sign leaves the site, and the site counts nothing for it: no event when it is pressed.
-// Pressed here with the press kept from going anywhere.
-test('pressing the sign tells Analytics nothing', async ({ browser, baseURL }) => {
-  const told = await visitor(browser, baseURL, 'granted')
+// The sign leaves the site, and the site counts nothing for it. Shown under the published name,
+// where alone anything is counted, with the counter answered by a stand-in: the sign is pressed,
+// with the press kept from going anywhere, and then the card beside it, whose own press is counted.
+test('pressing the sign tells the count without cookies nothing, beside a card whose own press is counted', async ({ browser, baseURL }) => {
+  const told = await counted(browser, baseURL)
   const { page } = told
+  /** The names of controls that were sent since the page was loaded. */
+  const pressed = () => {
+    const all = told.arrived.map(address => new URL(address).searchParams.get('p'))
+    return all.slice(all.lastIndexOf('/') + 1).filter(name => CONTROL_NAMES.includes(name))
+  }
+  // The card is brought by the address, which is no use of a control: nothing was pressed yet.
   const tile = await find(page, BIRD)
-  await expect.poll(() => events(told).length).toBeGreaterThan(0)
-  await page.waitForLoadState('networkidle')
-  const before = events(told)
-  const attempts = told.attempts.length
 
   // Whatever listens on the link hears the press; the browser is kept from following it.
   await page.evaluate(() => addEventListener('click', event => {
@@ -724,15 +724,22 @@ test('pressing the sign tells Analytics nothing', async ({ browser, baseURL }) =
   }))
   await sign(tile).click()
   await sign(tile).press('Enter')
-  // An event the site sends is with the stand-in in the same task as the press. This waits all the same.
-  await page.waitForTimeout(500)
-
-  expect(events(told), 'what Analytics was told of').toEqual(before)
-  expect(told.attempts.length, 'requests to an analytics host').toBe(attempts)
-  expect(told.attempts.filter(url => /github|issues|bird-art|art-wanted/i.test(url))).toEqual([])
-  // The press opened nothing in this page, and the list is where it was.
+  // The press opened nothing, and the list is where it was.
   expect(page.context().pages()).toHaveLength(1)
-  await expectPath(page, '')
+  await expect(tileOf(page, BIRD)).toHaveCount(1)
+
+  // The control beside the sign is heard, so the count is listening in this tile. The names of
+  // controls leave in the order of their use: a name for the sign would stand before the card's.
+  await control(tile).click()
+  await expect.poll(pressed, { timeout: 10_000 }).toEqual(['card-opened-bird'])
+  // The card's page says its own names after that, the card's number last of them: by then
+  // everything a press before it had to say has left.
+  await expect.poll(() => told.cards(), { timeout: 15_000 }).toEqual([`view-card-bird-${BIRD.id}`])
+  expect(pressed(), 'the controls the count was told of').toEqual(['card-opened-bird'])
+  // A name is sent only where it is a name of the count's list, so the list above is everything a
+  // press said. And nothing of the form's address is in anything that was sent.
+  expect(told.arrived.filter(address => /github|issues|bird-art|art-wanted/i.test(address))).toEqual([])
+  expect(told.others).toEqual([])
   await leave(told)
 })
 

@@ -7,7 +7,6 @@ import { Router } from '@angular/router'
 import { RouterTestingModule } from '@angular/router/testing'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { Observable, Subject, of } from 'rxjs'
-import { AnalyticsService } from '../analytics.service'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
 import { BirdCardComponent } from '../bird-card/bird-card.component'
 import { CardPageData } from '../bird-card/card-page-dialog'
@@ -191,7 +190,7 @@ describe('ArtWantedComponent', () => {
 
     expect(el.querySelector('img, picture, svg, mat-icon, button, input')).toBeNull()
     expect(Array.from(el.querySelectorAll('*')).map(part => part.localName)).toEqual(['a', 'span'])
-    expect(el.querySelector('[appAnalyticsEvent], [appanalyticsevent], [appCount], [appcount]')).toBeNull()
+    expect(el.querySelector('[appCount], [appcount]')).toBeNull()
     // On the English site nothing says a language.
     expect(el.querySelector('[lang], [dir]')).toBeNull()
   })
@@ -313,7 +312,6 @@ describe('the list', () => {
       providers: [
         TranslatePipe,
         provideMockStore({ initialState: state() }),
-        { provide: AnalyticsService, useValue: jasmine.createSpyObj('AnalyticsService', ['sendEvent']) },
         { provide: CountService, useValue: jasmine.createSpyObj('CountService', ['used']) },
         { provide: CountSearch, useValue: jasmine.createSpyObj('CountSearch', ['typed']) },
         { provide: MatDialog, useValue: jasmine.createSpyObj('MatDialog', ['open', 'closeAll', 'getDialogById']) },
@@ -398,19 +396,6 @@ describe('the list', () => {
       expect(fixture.nativeElement.querySelectorAll('a.art-wanted').length).toBe(2)
     })
   }
-
-  it('tells Analytics nothing of the sign', () => {
-    const [booby] = draw()
-    const told = TestBed.inject(AnalyticsService).sendEvent as jasmine.Spy
-    const link = booby.querySelector<HTMLAnchorElement>('app-art-wanted a')
-    // The press is the link's own: it is kept from leaving the specs' page, and nothing else hears it.
-    link.addEventListener('click', event => event.preventDefault())
-
-    link.click()
-
-    expect(told).not.toHaveBeenCalled()
-    expect(booby.querySelector('app-art-wanted [appAnalyticsEvent], app-art-wanted[appAnalyticsEvent]')).toBeNull()
-  })
 
   it('tells the count without cookies nothing of the sign, beside a card whose own press is counted', () => {
     const [booby] = draw()

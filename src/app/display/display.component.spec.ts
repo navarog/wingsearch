@@ -417,7 +417,6 @@ describe('DisplayComponent suggestion note', () => {
 describe('DisplayComponent, the tiles and the lines under the list', () => {
   let fixture: ComponentFixture<DisplayComponent>
   let store: MockStore
-  let analytics: jasmine.SpyObj<AnalyticsService>
   const all = [...initialState.displayedCards, ...initialState.displayedCardsHidden] as (BirdCard | BonusCard)[]
   const bird = all.find(card => card.CardType === 'Bird') as BirdCard
   const hummingbird = all.find(card => card.CardType === 'Hummingbird') as BirdCard
@@ -438,14 +437,12 @@ describe('DisplayComponent, the tiles and the lines under the list', () => {
   const tile = (n: number) => element().querySelectorAll<HTMLElement>('.card-grid .card-tile')[n]
 
   beforeEach(() => {
-    analytics = jasmine.createSpyObj('AnalyticsService', ['sendEvent'])
     TestBed.configureTestingModule({
       imports: [RouterTestingModule],
       declarations: [DisplayComponent, ...WORDS],
       providers: [
         TranslatePipe,
         provideMockStore({ initialState: { app: initialState } }),
-        { provide: AnalyticsService, useValue: analytics },
         { provide: MatDialog, useValue: jasmine.createSpyObj('MatDialog', ['open', 'closeAll', 'getDialogById']) },
       ],
       schemas: [NO_ERRORS_SCHEMA],
@@ -456,10 +453,10 @@ describe('DisplayComponent, the tiles and the lines under the list', () => {
   })
 
   describe('a tile', () => {
-    for (const [kind, card, name, counted, told] of [
-      ['a bird', bird, bird['Common name'], 'card-opened-bird', 'Bird detail'],
-      ['a hummingbird', hummingbird, hummingbird['Common name'], 'card-opened-hummingbird', 'Hummingbird detail'],
-      ['a bonus card', bonus, bonus['Bonus card'], 'card-opened-bonus', 'Bonus detail'],
+    for (const [kind, card, name, counted] of [
+      ['a bird', bird, bird['Common name'], 'card-opened-bird'],
+      ['a hummingbird', hummingbird, hummingbird['Common name'], 'card-opened-hummingbird'],
+      ['a bonus card', bonus, bonus['Bonus card'], 'card-opened-bonus'],
     ] as const) {
       it(`of ${kind} is what a press opens: the card in its place and the card's name under it, said once`, () => {
         show([card])
@@ -471,7 +468,6 @@ describe('DisplayComponent, the tiles and the lines under the list', () => {
           .toEqual(card.CardType !== 'Bonus' && artWanted(card.id) ? ['mat-card', 'app-art-wanted'] : ['mat-card'])
         expect(opens.getAttribute('aria-label')).toBe(name)
         expect(opens.getAttribute('appcount')).toBe(counted)
-        expect(opens.getAttribute('appanalyticsevent')).toBe(told)
         expect(opens.hasAttribute('apppresstoopen')).toBe(true)
         expect(opens.getAttribute('tabindex')).toBe('0')
         // In it: the card's place with the card, and then the name, which a screen reader is not told twice.
@@ -615,8 +611,6 @@ describe('DisplayComponent, the tiles and the lines under the list', () => {
       fixture.componentInstance.onScroll()
       expect(scrolls(dispatch)).toEqual([jasmine.objectContaining({ across: 4 })])
       expect(scrolls(dispatch)[0].rowOnly).toBeUndefined()
-      // A scroll the list hears is told to Analytics, as it was; a row made whole is not.
-      expect(analytics.sendEvent).toHaveBeenCalledOnceWith('Scroll cards', { event_category: 'engagement' })
     })
   })
 })

@@ -397,10 +397,9 @@ test('the sign is drawn by the list and by a bird\'s page, beside the card and n
   assert.ok(place.indexOf('<app-art-wanted') > place.indexOf('<app-hummingbird-card') && place.indexOf('<app-hummingbird-card') > 0)
 })
 
-// The elements of a template that hold a sign and say something to a counter: an element counts a
-// press on anything inside it (`appAnalyticsEvent` for Google Analytics, `appCount` for the count
-// without cookies), so the sign stands inside none.
-const COUNTS = /\bappAnalyticsEvent\b|\bappCount\b|\bcountOf\b/
+// The elements of a template that hold a sign and say something to the count without cookies: an
+// element that says `appCount` counts a press on anything inside it, so the sign stands inside none.
+const COUNTS = /\bappCount\b|\bcountOf\b/
 const VOID = new Set(['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr'])
 const countingHolders = template => {
   const open = []
@@ -421,7 +420,7 @@ const countingHolders = template => {
 test('nothing of the sign is counted', () => {
   for (const file of filesUnder('src/app/art-wanted').filter(file => /\.(ts|html)$/.test(file) && !/\.spec\.ts$/.test(file))) {
     const text = file.endsWith('.html') ? markup(read(file)) : code(read(file))
-    assert.doesNotMatch(text, /appAnalyticsEvent|appCount|countOf|AnalyticsService|CountService|sendEvent|gtag/, `${file} tells a counter something`)
+    assert.doesNotMatch(text, /appCount|countOf|CountService/, `${file} tells the count something`)
   }
   // Where the sign is drawn, no element that counts a press holds it and it carries no name for a counter.
   for (const file of ['src/app/display/display.component.html', 'src/app/bird-card/bird-card-detail/bird-card-detail.component.html']) {
@@ -432,7 +431,7 @@ test('nothing of the sign is counted', () => {
   // The reading, tried: a sign inside a control that counts, a sign that counts itself, and a sign beside such a control.
   assert.deepEqual(countingHolders('<div appCount="card-opened-bird" class="a > b"><img src="x"><app-art-wanted [card]="card"></app-art-wanted></div>'),
     ['<div appCount="card-opened-bird" class="a > b">'])
-  assert.deepEqual(countingHolders('<p><app-art-wanted appAnalyticsEvent="Sign"></app-art-wanted></p>'), ['<app-art-wanted appAnalyticsEvent="Sign">'])
+  assert.deepEqual(countingHolders('<p><app-art-wanted appCount="card-link"></app-art-wanted></p>'), ['<app-art-wanted appCount="card-link">'])
   assert.deepEqual(countingHolders('<div><mat-card appCount="card-opened-bird"><b>x</b></mat-card><app-art-wanted></app-art-wanted></div>'), [])
 })
 
