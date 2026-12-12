@@ -8798,7 +8798,9 @@ Tab passed them by, and a screen reader was told a number and nothing else.
   the value and that line (`.mat-mdc-text-field-wrapper`; the rule is in `keyboard.scss`, under `::ng-deep`, because the box is a part inside Material's field).
   The ring is not drawn on the input or on the list itself: that box cuts off what is drawn inside it, and a ring there lost its sides.
   The bonus cards field shows the ring however the focus came to it, as a text field does, and the list only while the keyboard is on it.
-  While the bonus cards field's suggestions are open they hang from that box and lie over the ring's lower side, and the suggestion the keyboard is on has the ring.
+  While the bonus cards field's suggestions are open they hang from that box and lie over one side of the ring,
+  the lower side or the upper one where they open above the field,
+  and the suggestion the keyboard is on has the ring.
   Until December 2026 the two showed Material's line alone.
   `e2e/look-filter-controls.spec.ts` holds the ring of a tile, a step, a field, a pill, a switch and a chip to 3 to 1 on the ground around it.
   The ring was 2px of `#555555` while the controls were rows of buttons,

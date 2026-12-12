@@ -1930,7 +1930,7 @@ their ring goes round the field's own box,
 which holds the label,
 the value and the line Material draws under them,
 and is measured there.
-The bonus cards field's suggestions hang from that box and lie over the ring's lower side while they are open,
+The bonus cards field's suggestions hang from that box and lie over one side of the ring while they are open (the lower side, or the upper one where they open above the field),
 so the test puts them away with Escape,
 which leaves the keyboard in the field,
 before it measures.

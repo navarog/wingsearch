@@ -1198,8 +1198,9 @@ async function showsTheKeyboard(page: Page, { name: what, at, field }: Pick<Cont
     // The ring is the look's, as a stylesheet says it, on the box it goes round.
     expect(await ringAround(fieldBox(at)), `${what}: the ring round the field's own box`).toEqual(RING)
     // The suggestions of the bonus cards field are open while the keyboard is in it. They hang from
-    // the field's box and lie over the lower side of its ring, and the suggestion the keyboard is on
-    // has the ring then. Escape puts them away and leaves the keyboard in the field, with its ring whole.
+    // the field's box and lie over one side of its ring (the lower one, or the upper one where they
+    // open above the field), and the suggestion the keyboard is on has the ring then. Escape puts
+    // them away and leaves the keyboard in the field, with its ring whole.
     if (await at.getAttribute('aria-expanded') === 'true') {
       await page.keyboard.press('Escape')
       await expect(at, `${what}: Escape puts the suggestions away`).toHaveAttribute('aria-expanded', 'false')
