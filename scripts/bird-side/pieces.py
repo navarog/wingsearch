@@ -73,6 +73,9 @@ def served_font(rel):
 
 
 BASE_FROM, BASE_TO = '<!--base-->', '<!--/base-->'
+# The map of a part: one drawing, with the base in it. A page whose article names no land that the map has shows a
+# note in the map's place, in its Range, and has no map: no drawing, no base, and no list for the map beside it.
+A_MAP = re.compile(r'<svg id="map-[a-z0-9-]+" class="rangemap"')
 PART_PLACE, BOXES_PLACE = '{{part}}', '{{boxes}}'
 PICTURE_IN = re.compile(r'<img src="data:image/webp;base64,([A-Za-z0-9+/=]+)" (width="\d+" height="\d+" data-figure="([^"]+)")')
 PICTURE_OUT = re.compile(r'<img (width="\d+" height="\d+" data-figure="([^"]+)")')
@@ -106,6 +109,11 @@ def base_block(base_svg):
     if base_svg.count(BASE_FROM) != 1 or base_svg.count(BASE_TO) != 1:
         raise Refused('the map base does not have its two marks once each')
     return base_svg[base_svg.index(BASE_FROM):base_svg.index(BASE_TO) + len(BASE_TO)]
+
+
+def has_map(part):
+    """Whether a part draws a map. A part without one holds neither the base nor the place the base is cut out of."""
+    return A_MAP.search(part) is not None
 
 
 def cut(page, fonts, sheets, figures, block):
@@ -155,8 +163,11 @@ def cut(page, fonts, sheets, figures, block):
     part, boxes = PICTURE_IN.sub(out, part), PICTURE_IN.sub(out, boxes)
     if 'base64,' in part or 'base64,' in boxes or 'src=' in part or 'src=' in boxes:
         raise Refused('the part holds a file that is no picture of the build’s')
-    if part.count(block) != 1 or block in boxes:
-        raise Refused('the map base does not stand in the part once, byte for byte')
+    if block in boxes or part.count(block) != (1 if has_map(part) else 0):
+        raise Refused('the map base does not stand in the part once, byte for byte' if has_map(part) else
+                      'the part draws no map, and the map base stands in it')
+    if BASE_FROM in part.replace(block, '') or BASE_TO in part.replace(block, ''):
+        raise Refused('the part holds the marks of the map base where the base does not stand')
     part = part.replace(block, BASE_FROM + BASE_TO)
     skeleton = head + '<body>\n' + frame + PART_PLACE + '\n</article>\n' + BOXES_PLACE + end
     return skeleton, part, boxes, used, pictures
@@ -166,8 +177,9 @@ def rebuild(skeleton, part, boxes, fonts, sheets, figures, block):
     """The handed-over page, from its pieces."""
     def back(m):
         return '<img src="data:image/webp;base64,%s" %s' % (base64.b64encode(figures[m.group(2)]).decode('ascii'), m.group(1))
-    if part.count(BASE_FROM + BASE_TO) != 1:
-        raise Refused('the part does not have the place of the map base once')
+    if part.count(BASE_FROM + BASE_TO) != (1 if has_map(part) else 0) or part.count(BASE_FROM) != part.count(BASE_FROM + BASE_TO):
+        raise Refused('the part does not have the place of the map base once' if has_map(part) else
+                      'the part draws no map, and has the place of the map base')
     part = PICTURE_OUT.sub(back, part).replace(BASE_FROM + BASE_TO, block)
     boxes = PICTURE_OUT.sub(back, boxes)
     page = re.sub(r'\{\{font:([^}]+)\}\}', lambda m: base64.b64encode(fonts[m.group(1)]).decode('ascii'), skeleton)

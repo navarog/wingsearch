@@ -48,6 +48,9 @@ const BIRDS = Object.entries(JSON.parse(repo('src/assets/data/bird-side/index.js
   const card = CARDS.find(c => c['Scientific name'] === bird)
   return { bird, slug, id: card.id, name: card['Common name'], hummingbird: card.hummingbird }
 })
+// The birds whose page draws a map: those that have a list for the map in the record. A page without a map shows a
+// note in the map's place, in its Range (see the tests of the maps); no page was such a page on 12 Dec 2026.
+const WITH_A_MAP = BIRDS.filter(({ bird }) => existsSync(join(ROOT, 'scripts/bird-side/record/map', `${bird}.json`)))
 const the = (slug: string) => BIRDS.find(bird => bird.slug === slug)
 const THREE = [the('trumpeter-swan'), the('red-junglefowl'), the('sri-lanka-frogmouth')]
 const PLATES: Record<string, unknown> = JSON.parse(repo('src/assets/data/plates.json')).plates
@@ -109,13 +112,13 @@ async function openFromList(page: Page, path: string) {
   await rangeFirst(page)
 }
 
-/** Every picture of the part and the lands of its map, without scrolling to them: as for paper. */
+/** Every picture of the part and the lands of its map, where it draws one, without scrolling to them: as for paper. */
 async function allArrives(page: Page) {
   await page.evaluate(() => window.dispatchEvent(new Event('beforeprint')))
   await page.waitForFunction(() => {
     const part = document.querySelector('app-bird-side')
     return Array.from(part.querySelectorAll<HTMLImageElement>('img[data-figure]')).every(picture => picture.complete && picture.naturalWidth > 0)
-      && part.querySelectorAll('svg.rangemap g.rm-b path').length > 0
+      && (!part.querySelector('svg.rangemap') || part.querySelectorAll('svg.rangemap g.rm-b path').length > 0)
   })
   await page.evaluate(() => document.fonts.ready)
   await twoFrames(page)
@@ -235,13 +238,14 @@ const HOME = repo('src/index.html').match(/<title>([^<]*)<\/title>/)[1]
 
 /**
  * The pictures of the part that did not arrive, once each of them has arrived or failed and the lands of the map
- * are there. All of them are asked for, without scrolling to them: as for paper.
+ * are there (of a part that draws a map). All of them are asked for, without scrolling to them: as for paper.
  */
 async function picturesLost(page: Page) {
   await page.evaluate(() => window.dispatchEvent(new Event('beforeprint')))
   await page.waitForFunction(() => {
     const part = document.querySelector('app-bird-side')
-    return Array.from(part.querySelectorAll('img')).every(picture => picture.complete) && part.querySelectorAll('svg.rangemap g.rm-b path').length > 0
+    return Array.from(part.querySelectorAll('img')).every(picture => picture.complete)
+      && (!part.querySelector('svg.rangemap') || part.querySelectorAll('svg.rangemap g.rm-b path').length > 0)
   })
   await page.evaluate(() => document.fonts.ready)
   await twoFrames(page)
@@ -464,7 +468,7 @@ for (const [index, { slug, id, name }] of BIRDS.entries()) {
     const parts = PARTS.filter(part => lines.some(row => row.part === part))
     expect(on.tops, `${where}: the parts the record has statements of, in the page’s order`).toEqual(['bird', ...parts, 'sources'])
     expect(on.jumps, `${where}: the row of names leads to the parts`).toEqual(parts)
-    expect(on.maps, where).toBe(1)
+    expect(on.maps, `${where}: one map, or none on a page whose Range shows a note in the map’s place`).toBe(WITH_A_MAP.some(bird => bird.slug === slug) ? 1 : 0)
     expect(on.last, `${where}: the part is the last of the sheet`).toBe(true)
     expect(on.language, `${where}: the part says that it is English`).toBe('en')
     // Each small "i" is named after its statement, and so is the box it opens. (The names are the page's own,
@@ -1190,12 +1194,20 @@ const mapLines = (page: Page) => side(page).locator('svg.rangemap:not(.seenmap)'
 // A test loads its first bird from the card's address, and the page then goes on to each next bird
 // (e2e/open-page.ts). The pictures of all the maps were the same, byte for byte, taken either way
 // (7 Dec 2026, at both sizes of the window).
+//
+// A bird whose page draws no map is in none of these tests. Where no sentence of a bird's article names
+// a land that the map has, the Range shows a note in the map's place, and no list for the map lies
+// beside the page in the record (scripts/bird-side/take-in.py takes a page and its list only together,
+// and check.py holds such a page to its note). So the tests go by the birds of the index that have a
+// list (WITH_A_MAP): there is no map of the others to hold, and a test that waited for one would wait
+// its time out. Every bird of the index had its map on 12 Dec 2026, so the rule was tried on a made-up
+// entry: a bird's file with the note in its map's place, and its list taken away.
 const MAPS_A_TEST = { desktop: 5, phone: 4 }
 const MAPS_TESTS = Object.entries(MAPS_A_TEST).flatMap(([screen, aTest]) => {
-  const tests = Math.ceil(BIRDS.length / aTest)
+  const tests = Math.ceil(WITH_A_MAP.length / aTest)
   return Array.from({ length: tests }, (_, k) => ({
     onPhone: screen === 'phone',
-    birds: BIRDS.slice(Math.floor(k * BIRDS.length / tests), Math.floor((k + 1) * BIRDS.length / tests)),
+    birds: WITH_A_MAP.slice(Math.floor(k * WITH_A_MAP.length / tests), Math.floor((k + 1) * WITH_A_MAP.length / tests)),
   }))
 })
 for (const { onPhone, birds } of MAPS_TESTS) {

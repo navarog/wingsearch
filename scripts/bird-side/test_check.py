@@ -28,6 +28,7 @@ import json
 import os
 import re
 import sys
+import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -684,6 +685,8 @@ def the_data_sets_own_list_approves_its_words():
 
 def a_map(pick=lambda bm: True):
     for slug in BIRDS:
+        if not REPO.has('%s/map/%s.json' % (pieces.RECORD, NAME[slug])):         # a page whose Range draws no map
+            continue
         bm = REPO.json('%s/map/%s.json' % (pieces.RECORD, NAME[slug]))
         if pick(bm):
             return slug, bm
@@ -742,6 +745,181 @@ def f_maps_reading_turned_to_doubt():
 
 
 BOOK_FILLS = lambda bm: any(f.get('source') != 'wikipedia' for f in bm.get('fills', []))
+
+
+# ---- a Range without a map ----
+# Where no sentence of a bird's article names a land that the map has, the build draws no map: the Range has its lines
+# and, in the map's place, one note that a land for the map was looked for and not found, and no list for the map lies
+# beside the page. Such a page is made here, in memory, of a page that has a map: the map gives way to the note as
+# the build writes it, with the note's line of the record, its box and a reading of it, the map's credit leaves the
+# sources and the list leaves the record. The lines of the record whose statement or text went with the map are taken
+# out with it, read by the build's own reader of a page, so that what is left is a page and its record as a hand-over
+# would bring them.
+
+A_RANGE = r'<section class="part[^"]*" id="range"[^>]*>.*?</section>'
+THE_MAP = r'<div class="sx-map">.*?</div>(?=<div class="sx-tile|</section>)'
+THE_MAPS_CREDIT = r'<li data-source="naturalearth">[^<]*</li>'
+NO_LAND = ('nomap', 'a land that the map can fill.', 'Made up for this test: the article’s sentences name no land of the map’s set.')
+A_ROUND_OF_THIS_TEST = '9000'
+
+
+def the_note(slug, lead):
+    """The note in the map's place as the build writes it (page/sections.py, no_map), and its box."""
+    fact, shown, looked = NO_LAND
+    box_id, where_from = 'p-%s-%s' % (slug, fact), html.escape('Where this is from: %s' % shown)
+    tile = ('<div class="sx-tile sx-l"><p class="sx-more"><span data-label>%s</span> <span class="st" data-fact="%s">%s</span><span class="tie"> '
+            '<button type="button" class="i" popovertarget="%s" aria-label="%s"><span aria-hidden="true" data-label>i</span></button></span></p></div>'
+            % (html.escape(lead), fact, html.escape(shown), box_id, where_from))
+    box = ('<div popover id="%s" class="pop" aria-label="%s"><button type="button" class="shut" popovertarget="%s" popovertargetaction="hide" data-label>Close</button>'
+           '<p class="kicker" data-label>%s</p><p class="looked" data-looked="%s">%s</p></div>'
+           % (box_id, where_from, box_id, html.escape(check.build().sections.READ_NOT_FOUND), fact, html.escape(looked)))
+    return tile, box
+
+
+def the_notes_record(slug, d, f_head, t_head, lead):
+    """The note's line of the record, its text and its reading, as the build records a note of the kind."""
+    fact, shown, looked = NO_LAND
+    title = re.search(r'<h2 data-label>([^<]*)</h2>', re.search(A_RANGE, d['part'], re.S).group(0))
+    line = dict.fromkeys(f_head, '')
+    line.update(bird=NAME[slug], page='sections/%s.html' % slug, section=html.unescape(title.group(1)), fact=fact, kind='none', shown=shown,
+                note='nothing was found; read for it: %s' % looked, part='range', source_kind='none', second_reader='true (round %s)' % A_ROUND_OF_THIS_TEST)
+    text = dict(zip(t_head, ('sections/%s.html' % slug, 'data-looked', fact, looked, 'made up for this test')))
+    reading = {'bird': NAME[slug], 'fact': fact, 'kind': 'none', 'round': A_ROUND_OF_THIS_TEST, 'verdict': 'true',
+               'line': '%s %s Read for it: %s' % (lead, shown, looked), 'key_sha256': '0' * 64, 'note': 'made up for this test'}
+    return line, text, reading
+
+
+def with_a_reading(slug, reading):
+    """The readings of a bird with one more, in the file that holds the bird's."""
+    own = '%s/%s.json' % (check.READINGS_FOLDER, NAME[slug])
+    rel = own if REPO.has(own) else check.READINGS
+    data = REPO.json(rel)
+    data['readings'].append(reading)
+    return {rel: as_file(data)}
+
+
+def pruned_to_the_page(slug, changed):
+    """The record of a page that was changed in memory, without the lines whose statement, text or title the page no
+    longer has: what the build's own reader of a page finds on the page is what the record keeps."""
+    theirs = check.build()
+    _, page = check.Check(REPO.with_(changed)).page(slug)
+    with tempfile.TemporaryDirectory(prefix='bird-side-test-') as folder:
+        path = os.path.join(folder, slug + '.html')
+        with open(path, 'w', encoding='utf-8', newline='') as f:
+            f.write(page)
+        p = theirs.first.Page(path)
+    norm = theirs.first.norm
+    stated = {i for i, _ in p.of('data-fact')}
+    marked = {(m, v, t) for m, v, t in p.marked if m in theirs.TEXT_MARKS} | {('alt', fig, alt) for fig, alt in p.alts}
+    marked |= {('map-words', i[:-2], t) for i, t in p.svg_titles if i == 'map-%s-t' % slug}
+    words = {t for _, t in p.of('data-label')} | set(p.names)
+    files = dict(changed)
+    for rel, keeps in ((facts(slug), lambda r: r['fact'] in stated),
+                       (texts(slug), lambda r: norm(r['text']) in words if r['mark'] == 'name' else (r['mark'], r['key'], norm(r['text'])) in marked)):
+        head = files[rel].split('\n')[0].split('\t') if rel in files else rows(rel)[0]
+        lines = [dict(zip(head, line.split('\t'))) for line in files[rel].split('\n')[1:] if line] if rel in files else rows(rel)[1]
+        files[rel] = as_tsv(head, [r for r in lines if keeps(r)])
+    return files
+
+
+def a_page_without_a_map(says_so=True, keeps_the_list=False, keeps_the_credit=False, keeps_a_piece=False):
+    """(slug, the changed files) of a page whose Range draws no map, made in memory as said above. The other names are
+    the faults: a page that does not say that no land was found, one that keeps its list for the map, one whose
+    sources still credit a map, and one that keeps a piece of a map (an empty legend)."""
+    lead = check.build().sections.NOT_FOUND
+    for slug in BIRDS:
+        d = doc(slug)
+        the_range = re.search(A_RANGE, d['part'], re.S)
+        maps = re.findall(THE_MAP, the_range.group(0), re.S) if the_range else []
+        f_head, f_rows = rows(facts(slug))
+        if (len(maps) != 1 or not pieces.has_map(maps[0]) or d['part'].count(maps[0]) != 1 or len(re.findall(THE_MAPS_CREDIT, d['part'])) != 1
+                or not REPO.has('%s/map/%s.json' % (pieces.RECORD, NAME[slug])) or any(r['fact'] == NO_LAND[0] or (r['kind'] == 'none' and r['part'] == 'range') for r in f_rows)):
+            continue
+        beside = set(re.findall(r'data-fact="([^"]+)"', the_range.group(0).replace(maps[0], '')))
+        if any(r['kind'] == 'say' and r['part'] == 'range' and r['fact'] in beside for r in f_rows):          # a Range without a map has lines
+            break
+    else:
+        raise CannotPlant('no page has a Range with a map and with lines beside it, to make a page without a map of')
+    tile, box = the_note(slug, lead)
+    gone = set(re.findall(r'popovertarget="([^"]+)"', maps[0]))
+    d['part'] = d['part'].replace(maps[0], (tile if says_so else '') + ('<ul class="legend"></ul>' if keeps_a_piece else ''))
+    if not keeps_the_credit:
+        d['part'] = re.sub(THE_MAPS_CREDIT, '', d['part'])
+    boxes = [b for b in re.split(r'(?=<div popover id=")', d['boxes']) if b]
+    d['boxes'] = ''.join(b for b in boxes if re.match(r'<div popover id="([^"]+)"', b).group(1) not in gone) + (box if says_so else '')
+    d['labels'] = pieces.fixed_words(REPO.approved_words(), d['part'], d['boxes'])
+    t_head, t_rows = rows(texts(slug))
+    line, text, reading = the_notes_record(slug, d, f_head, t_head, lead)
+    changed = {app(slug): as_file(d)}
+    if says_so:
+        changed.update({facts(slug): as_tsv(f_head, f_rows + [line]), texts(slug): as_tsv(t_head, t_rows + [text])})
+        changed.update(with_a_reading(slug, reading))
+    if not keeps_the_list:
+        changed['%s/map/%s.json' % (pieces.RECORD, NAME[slug])] = None
+    return slug, pruned_to_the_page(slug, changed)
+
+
+def f_no_map_and_a_list_beside_it():
+    slug, changed = a_page_without_a_map(keeps_the_list=True)
+    return slug, changed, 'a list for the map lies beside it'
+
+
+def f_no_map_and_no_note():
+    slug, changed = a_page_without_a_map(says_so=False)
+    return slug, changed, 'does not say once that a land for the map was looked for and not found'
+
+
+def f_no_map_and_the_note_twice():
+    """The note stands in the Range a second time, with a second line of the record, as a statement of its own."""
+    slug, changed = a_page_without_a_map()
+    d = json.loads(changed[app(slug)])
+    tile, _ = the_note(slug, check.build().sections.NOT_FOUND)
+    again = tile.replace('data-fact="%s"' % NO_LAND[0], 'data-fact="%s-again"' % NO_LAND[0])
+    if d['part'].count(tile) != 1:
+        raise CannotPlant('the note does not stand once in the made-up page')
+    d['part'] = d['part'].replace(tile, tile + again)
+    head = changed[facts(slug)].split('\n')[0].split('\t')
+    lines = [dict(zip(head, l.split('\t'))) for l in changed[facts(slug)].split('\n')[1:] if l]
+    lines.append(dict(next(r for r in lines if r['fact'] == NO_LAND[0]), fact=NO_LAND[0] + '-again'))
+    changed.update({app(slug): as_file(d), facts(slug): as_tsv(head, lines)})
+    return slug, changed, 'does not say once that a land for the map was looked for and not found'
+
+
+def f_no_map_and_the_maps_credit():
+    slug, changed = a_page_without_a_map(keeps_the_credit=True)
+    return slug, changed, 'its sources credit one'
+
+
+def f_no_map_and_a_piece_of_one():
+    slug, changed = a_page_without_a_map(keeps_a_piece=True)
+    return slug, changed, 'holds a piece of one: class="legend"'
+
+
+def f_a_map_and_the_note_that_no_land_was_found():
+    """A page that draws its map, and whose Range says as well that no land was found for one."""
+    slug, _ = a_map()
+    d = doc(slug)
+    lead = check.build().sections.NOT_FOUND
+    the_range = re.search(A_RANGE, d['part'], re.S)
+    f_head, f_rows = rows(facts(slug))
+    t_head, t_rows = rows(texts(slug))
+    if not the_range or d['part'].count(the_range.group(0)) != 1 or any(r['fact'] == NO_LAND[0] for r in f_rows):
+        raise CannotPlant('the Range of %s is not written as this test knows it' % slug)
+    tile, box = the_note(slug, lead)
+    d['part'] = d['part'].replace(the_range.group(0), the_range.group(0)[:-len('</section>')] + tile + '</section>')
+    d['boxes'] += box
+    d['labels'] = pieces.fixed_words(REPO.approved_words(), d['part'], d['boxes'])
+    line, text, reading = the_notes_record(slug, d, f_head, t_head, lead)
+    changed = {app(slug): as_file(d), facts(slug): as_tsv(f_head, f_rows + [line]), texts(slug): as_tsv(t_head, t_rows + [text])}
+    changed.update(with_a_reading(slug, reading))
+    return slug, changed, 'the Range has a map, and a line of the record says that no land was found for one'
+
+
+def a_page_without_a_map_is_taken():
+    """The other side of the faults above: a page whose Range shows the note in the map's place, with the note's line
+    of the record and no list for the map, is named for nothing but its hashes and the list that is no longer there."""
+    slug, changed = a_page_without_a_map()
+    return not beyond_the_hashes(check.problems(REPO.with_(changed), only=[slug]))
 
 
 def fixed_words_changed(slug, was, now):
@@ -999,6 +1177,12 @@ FAULTS = (
     ('a name in the row of names for a part that is not written and shows the fixed line', ('order',), f_row_names_a_part_that_is_not_written),
     ('a name of a part that stands taken out of the row, on a page that shows the fixed line in another part', ('order',),
      f_row_lacks_a_part_that_stands_beside_one_that_is_not_written),
+    ('a page without a map: a list for the map lies beside it', ('map',), f_no_map_and_a_list_beside_it),
+    ('a page without a map: its Range does not say that a land for the map was looked for and not found', ('map',), f_no_map_and_no_note),
+    ('a page without a map: its Range says so twice', ('map',), f_no_map_and_the_note_twice),
+    ('a page without a map: its sources still credit a map', ('map',), f_no_map_and_the_maps_credit),
+    ('a page without a map: a piece of a map is left on it', ('map',), f_no_map_and_a_piece_of_one),
+    ('a page with its map: its Range says as well that no land was found for one', ('map',), f_a_map_and_the_note_that_no_land_was_found),
     ('the frame names another bird than the card', ('card',), f_another_birds_name),
     ('the style sheet the site serves given a rule for the site’s own page', ('markup',), f_style_sheet_reaches_the_site),
     ('the style sheet the site serves given the dark theme’s rules', ('markup',), f_dark_rules_served),
@@ -1044,6 +1228,8 @@ MEASURES = (
     ('a page with a line of an open data set, as the build’s rule makes one, is named for nothing but its hashes, and its file names the words of the '
      'line’s box for the translation', a_line_of_the_data_set_is_taken),
     ('with the data set’s own list of approved words emptied, such a page is named for the fixed words of the line’s box', the_data_sets_own_list_approves_its_words),
+    ('a page whose Range shows, in the map’s place, the note that no land was found for the map, with the note’s line of the record and no list '
+     'for the map beside it, is named for nothing but its hashes', a_page_without_a_map_is_taken),
 )
 
 

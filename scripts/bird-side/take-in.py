@@ -7,8 +7,9 @@
 A hand-over is a folder: the build (the generator, its checker, the specs, the readings, the proved data, the
 labels, the icons, the pictures), the map base, and what the generator made of them where the pinned sources are:
 one page for each bird (sections/<slug>.html), each bird's list for the map (sections/map/), and the record
-(FACTS.tsv, PAGE-TEXTS.tsv). The pages are made and checked there, not here: this tool decides nothing about a
-bird. It
+(FACTS.tsv, PAGE-TEXTS.tsv). A page whose Range draws no map, and shows a note in the map's place, has no list:
+a page and its list are taken only together. The pages are made and checked there, not here: this tool decides
+nothing about a bird. It
 
   1. copies the files of the build that the repository keeps (TAKE below), unchanged, to scripts/bird-side/;
   2. cuts the record into one file for each bird (scripts/bird-side/record/);
@@ -268,8 +269,8 @@ def plan(handover):
         raise Refused('the pages of the hand-over are not the pages its record names: %s'
                       % ', '.join(sorted(set(pages_at_hand) ^ set(slug_of.values()))))
     lists_at_hand = sorted(os.path.basename(rel)[:-5] for rel in cut if matches(rel, 'sections/map/*.json'))
-    if lists_at_hand != sorted(order):
-        raise Refused('the lists for the map are not those of the birds the record names')
+    if set(lists_at_hand) - set(order):
+        raise Refused('a list for the map is of no bird the record names: %s' % ', '.join(sorted(set(lists_at_hand) - set(order))))
 
     cuts, used_by_page = {}, []
     for name in order:
@@ -284,6 +285,13 @@ def plan(handover):
             raise Refused('%s: the page does not come back byte for byte from its pieces' % slug)
         cuts[slug] = (skeleton, part, boxes, used, pictures, page)
         used_by_page.append(used)
+    # A page that draws a map has its list for the map, and a page that draws none has none: its Range shows a note in
+    # the map's place (what such a page must say, and that its record says it once, is the check's to hold).
+    with_a_map = sorted(n for n in order if pieces.has_map(cuts[slug_of[n]][1]))
+    if lists_at_hand != with_a_map:
+        raise Refused('the lists for the map are not those of the birds whose page draws a map: %s'
+                      % ', '.join('%s (%s)' % (n, 'a map and no list' if n in with_a_map else 'a list and no map')
+                                  for n in sorted(set(lists_at_hand) ^ set(with_a_map))))
     css = pieces.site_css(sheets, used_by_page)
     always = [n for n in pieces.order_of(used_by_page) if all(n in u for u in used_by_page)]
     approved = pieces.approved_words(lambda rel: files[rel].decode('utf-8') if rel in files else None)
@@ -295,7 +303,8 @@ def plan(handover):
         files['%s/facts/%s.tsv' % (pieces.RECORD, slug)] = (fact_head + '\n' + ''.join(l + '\n' for l in facts_of[slug])).encode('utf-8')
         files['%s/texts/%s.tsv' % (pieces.RECORD, slug)] = (text_head + '\n' + ''.join(l + '\n' for l in texts_of[slug])).encode('utf-8')
         files['%s/pages/%s.html' % (pieces.RECORD, slug)] = skeleton.encode('utf-8')
-        files['%s/map/%s.json' % (pieces.RECORD, name)] = read(os.path.join(handover, 'sections', 'map', name + '.json'))
+        if name in with_a_map:
+            files['%s/map/%s.json' % (pieces.RECORD, name)] = read(os.path.join(handover, 'sections', 'map', name + '.json'))
         files['%s/%s.json' % (pieces.APP_DATA, slug)] = pieces.app_json(name, slug, used, always, part, boxes, approved).encode('utf-8')
         for figure in pictures:
             files['%s/%s.webp' % (pieces.APP_FILES, figure)] = figures[figure]
@@ -389,7 +398,9 @@ def what_changed(repo, files, info):
         for mark, key, text in sorted(t_old - t_new):
             if not any((mark, key) == (m, k) for m, k, _ in t_new):
                 mine.append('another text of the page is gone (%s %s): “%s”' % (mark, key, text[:120]))
-        m_new, m_old = files['%s/map/%s.json' % (pieces.RECORD, name)], old('%s/map/%s.json' % (pieces.RECORD, name))
+        m_new, m_old = files.get('%s/map/%s.json' % (pieces.RECORD, name)), old('%s/map/%s.json' % (pieces.RECORD, name))
+        if (m_new is None) != (m_old is None):
+            mine.append('the page has a map now, and had none' if m_old is None else 'the page has no map any more: its Range shows a note in the map’s place')
         if m_new != m_old:
             places = lambda data: {(str(f.get('area')), f.get('kind'), f.get('source', 'book')) for f in json.loads(data.decode('utf-8')).get('fills', [])} | \
                 {(str(f.get('area')), 'not here', f.get('source', 'book')) for f in json.loads(data.decode('utf-8')).get('not_here', [])} if data else set()

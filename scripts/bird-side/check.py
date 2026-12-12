@@ -25,7 +25,8 @@ take-in.py wrote and nothing else, and says of every bird's page:
                 true, stands in the part of its fact, writes out no person, and has in brackets the fixed sum;
   the map       the drawing is what the rule makes of the list beside the page, on the base that draws no border;
                 nothing but the coast and the rings round small areas can get a stroke; a place that rests on
-                Wikipedia is marked so;
+                Wikipedia is marked so; a page whose Range draws no map has no list beside it, and says once, in
+                the map's place, that a land for the map was looked for and not found;
   the markup    what the site puts into its page holds no script, no handler, no link but to the listed hosts, no
                 file of its own, and no element or attribute but those the pages are made of; a map's own style
                 sheet has no rule that begins anywhere but at a map, and sets nothing but a fill, a stroke and
@@ -658,16 +659,51 @@ class Check:
                 wrong('source', '%s: after the figure of the cell %s the line has %s in brackets, and the fixed sum gives %s' % (
                     who, cell, '“%s”' % has if has else 'nothing', 'no number' if sum_of is None else '“%s”' % sum_of if sum_of else 'nothing'))
 
+    def no_map(self, name, part, facts, wrong):
+        """A page that draws no map. Where no sentence of the article names a land that the map has, the Range has its
+        lines and, in the map's place, one note that a land for the map was looked for and not found. What the build's
+        own checker holds of such a page is held here from the page and its record: no list for the map lies beside
+        it; nothing of a map is on the page, and its sources credit none; the Range says so once (in the record one
+        line of the kind `none` in the part `range`, on the page the build's fixed words for such a note before its
+        statement, in the Range); and the Range has lines. A page whose Range is not written has neither a map nor
+        the note: its Range shows the fixed line of a part that is not written. Any other page without a map is a
+        page that lost its map."""
+        sections = self.sections
+        if self.repo.has('%s/map/%s.json' % (pieces.RECORD, name)):
+            wrong('map', 'the page has no map, and a list for the map lies beside it')
+        for piece in ('class="rangemap"', pieces.BASE_FROM, 'About this map', 'class="legend"', 'sx-mapnote', 'class="which"'):
+            if piece in part:
+                wrong('map', 'the page has no map, and holds a piece of one: %s' % piece)
+        if 'data-source="naturalearth"' in part:
+            wrong('map', 'the page has no map, and its sources credit one')
+        notes = [r for r in facts if r['kind'] == 'none' and r['part'] == 'range']
+        the_range = re.search(r'<section class="part[^"]*" id="range"([^>]*)>(.*?)</section>', part, re.S)
+        if the_range is None or NOT_WRITTEN.search(the_range.group(1)):
+            if notes:
+                wrong('map', 'the page has no Range, and a line of the record says that no land was found for its map')
+            if the_range is None:
+                wrong('map', 'the page has no map, and no Range that says why')
+            return
+        said = [fid for lead, fid in re.findall(r'<span data-label>([^<]*)</span> <span class="st" data-fact="([^"]+)">', the_range.group(2))
+                if html.unescape(lead) in (sections.NOT_FOUND, sections.NOT_SHOWN)]
+        if len(notes) != 1 or said != [notes[0]['fact']]:
+            wrong('map', 'the page has no map, and its Range does not say once that a land for the map was looked for and not found '
+                         '(%d such lines in the record, %d such notes in the Range)' % (len(notes), len(said)))
+        if not any(r['kind'] == 'say' and r['part'] == 'range' for r in facts):
+            wrong('map', 'a Range without a map and without lines')
+
     def map(self, slug, name, page, part, the_boxes, facts, readings, wrong):
         sections, map_rule, repo = self.sections, self.map_rule, self.repo
+        m = re.search(r'<svg id="map-%s" class="rangemap".*?</svg>' % re.escape(slug), page, re.S)
+        if not m:
+            self.no_map(name, part, facts, wrong)
+            return
+        if any(r['kind'] == 'none' and r['part'] == 'range' for r in facts):
+            wrong('map', 'the Range has a map, and a line of the record says that no land was found for one')
         try:
             bm = repo.json('%s/map/%s.json' % (pieces.RECORD, name))
         except (FileNotFoundError, ValueError):
             wrong('map', 'the list of the map is missing')
-            return
-        m = re.search(r'<svg id="map-%s" class="rangemap".*?</svg>' % re.escape(slug), page, re.S)
-        if not m:
-            wrong('map', 'the page has no map')
             return
         svg = m.group(0)
         try:
@@ -759,7 +795,7 @@ class Check:
         # every list and text that was taken in, the build's working lists among them (the tools' own code names folders
         # of a machine where it says what it refuses, and is not read for this)
         for rel in sorted(manifest['files']):
-            if rel.endswith(('.json', '.tsv', '.txt', '.md', '.html', '.css', '.svg', '.sha256')):
+            if rel.endswith(('.json', '.tsv', '.txt', '.md', '.html', '.css', '.svg', '.sha256')) and repo.has(rel):    # one that is missing is named above
                 m = MACHINE.search(repo.text(rel))
                 if m and rel not in (pieces.BUILD + '/README.md', pieces.BUILD + '/README-SECTIONS.md'):
                     text = repo.text(rel)

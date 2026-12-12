@@ -95,6 +95,9 @@ test('every planted fault is named by the check', needsPython, () => {
     'the card that prints no nest type, in other words': /the card: other words in their place on the page of a card that prints no nest type/,
     'a name in the row for a part that is not written': /a name in the row of names for a part that is not written and shows the fixed line/,
     'a part that stands without its name in the row': /a name of a part that stands taken out of the row, on a page that shows the fixed line in another part/,
+    'a page without a map, with a list for the map beside it': /a page without a map: a list for the map lies beside it/,
+    'a page without a map that does not say so': /a page without a map: its Range does not say that a land for the map was looked for and not found/,
+    'a page with its map that says no land was found for one': /a page with its map: its Range says as well that no land was found for one/,
     'the map’s mark': /the map: the mark “Wikipedia” taken off/,
     'a stroke on the map': /the map: a stroke in the bird’s own rules/,
     'a border in the base': /the map: a stroke on the lands in the base the site serves/,
@@ -142,7 +145,9 @@ test('the way in takes a hand-over of the repository’s own pages as it is, and
   assert.doesNotMatch(done.stdout, /^NOT SO/m)
   const cases = done.stdout.split('\n').filter(line => line.startsWith('ok '))
   for (const kind of [/as the repository gives it out: nothing to change/, /a word of a statement changed on a page and in the record/,
-    /a page changed in its markup alone/, /a bird less/, /a file that is on neither list/, /a new kind of file in a folder of its own/,
+    /a page changed in its markup alone/, /a bird less/, /a page whose Range shows a note in the map’s place, without a list for the map: taken/,
+    /such a page with a list for the map beside it: refused/, /a page that draws a map, without its list for the map: refused/,
+    /a file that is on neither list/, /a new kind of file in a folder of its own/,
     /a book’s text layer/, /a scan’s record, a picture of a book’s page, a file in a folder of sources and a layer of the map’s source/,
     /a picture of a book’s page among the records of the scans/, /a folder of pinned sources at the top/, /a page that the record does not name/])
     assert.ok(cases.some(line => kind.test(line)), `no case of: ${kind}`)
