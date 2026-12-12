@@ -2956,6 +2956,18 @@ version, and it has a `grade` and none of the survey's readings. Their file page
 or 10 December 2026, each once. The pictures were cut on 10 December 2026 by `cut-plate.py` with the
 cutter's own numbers, and the edits were made on 10 and 11 December 2026 by `plate_style.py`.
 
+**The Masked Lapwing's credit names the one its print is signed by.** The file's page has no artist
+or author field, and one line of the sheet names somebody: a printed signature in the lower border
+of the large print's frame, at the left, "Martinet.", in slanted letters less than ten pixels tall in
+the fetched picture. The record quotes it by itself under `read.artist`, as read on the plate, and the
+credit names Martinet in the signature's own word: the signature does not say what he did on the
+print, and no fetched page says which Martinet he is, so the credit gives no first name. The plate's
+ground, `old-publication`, asks for no year of his. The record first said "artist not named", because
+the two readings it was written from did not give every letter of the signature; two more readings of
+the scan, made apart, each give the word whole, and the four give one name. "A plate can name nobody"
+(above) is for a sheet that has no such line, and `test/plates.test.mjs` holds this credit to the
+quoted signature.
+
 The other two had a record that was held back, because the cut loses a pale bird with the paper: the
 Ibisbill (402) and the Ivory Gull (484), leaves of books at the Internet Archive. Their pictures
 were cut on 7 December 2026 and the edits were made on 7 December 2026: the bird's own mask stands

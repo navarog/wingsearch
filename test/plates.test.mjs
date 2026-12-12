@@ -2115,6 +2115,27 @@ test('the import takes the credit "artist not named" where the record quotes the
     assert.match(run.stderr, /^1 plates pass: /m)
 })
 
+// A print that is signed names somebody. The Masked Lapwing's sheet (card 313) has one line that does: a small printed
+// signature in the lower border of the print's frame, which the record first left unquoted, beside the credit "artist
+// not named". The record quotes it by itself, as read on the plate, and the credit names the one it names, in the
+// signature's own word: no fetched page says which Martinet he is. The import refuses the record without the quoted
+// signature. No script can read a signature, so this holds the one plate where one was passed over, by name.
+test('the Masked Lapwing\'s credit names the one its print is signed by, and its record quotes the signature', needsPython, async () => {
+    const [id, signed] = ['313', 'Martinet']
+    const plate = everything[id]
+    assert.equal(plate.artist, signed, 'the credit names the one the print is signed by')
+    assert.equal(manifest[id].artist, signed, 'and so does the credit the site shows')
+    const signature = plate.read.artist.filter(entry => entry.on === 'plate' && entry.words === `${signed}.`)
+    assert.equal(signature.length, 1, 'the record quotes the signature by itself, as read on the plate')
+    assert.match(signature[0].note, /signature/, 'and says what the quoted word is')
+    const control = await runImport({ [id]: plate })
+    assert.equal(control.code, 0, control.stderr)
+    const unquoted = changed(id, copy => { copy.read.artist = copy.read.artist.filter(entry => entry.words !== `${signed}.`) })
+    const run = await runImport(unquoted)
+    assert.notEqual(run.code, 0, 'a credit that names him without the quoted signature is refused')
+    assert.match(run.stderr, /"read\.artist": the words quoted do not name Martinet, whom the credit names/)
+})
+
 // A file of Wikimedia Commons can be offered under several versions of one licence at once, which its
 // page states with one tag and one sentence, or with two tags. Such a page states one of them, by a
 // rule and not by the record's choice: 4.0 where it is among them, and the newest of them otherwise.

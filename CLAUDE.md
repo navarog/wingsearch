@@ -11343,6 +11343,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the captions of its two prints and a line written by hand:
   words read on the plate are quoted for a file of Wikimedia Commons only where it was found by the bird's name,
   and only for the artist's line and the bird's name.
+  **A print that is signed names somebody.**
+  The Masked Lapwing's page (card 313) has no artist or author field,
+  and its print has a small printed signature in the lower border of its frame,
+  "Martinet.",
+  which its record first left unquoted beside the credit "artist not named".
+  The record quotes the signature by itself, as read on the plate, and the credit names Martinet in the signature's own word, with no first name: no fetched page says which Martinet he is.
+  No script can read a signature, so `test/plates.test.mjs` holds that one credit to the quoted signature, by name.
   One record is of neither kind:
   the American Bittern's (card 4) was of the first import and is now of a wider scan of the same plate,
   because the survey's file ended through the tip of a claw and its cut lost the legs.
