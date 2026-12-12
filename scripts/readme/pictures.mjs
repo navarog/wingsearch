@@ -123,8 +123,10 @@ try {
   const shown = (await page.locator('.map-frame .mf-chip[aria-pressed="true"]').innerText()).trim()
   if (shown !== 'Sightings') fail(`the frame of the two maps opened with "${shown}", not with the sightings`)
   const heading = await boxOf('app-bird-side section:has(.map-frame) :is(h2, h3)')
-  const map = await boxOf('app-bird-side .map-frame')
-  await save('sightings-map.png', heading.y, map.y + map.height)
+  // The picture ends under the map's own credit, the last line of the view of sightings: what
+  // follows the frame on the page, the section's tiles of text, begins with a rule a few pixels on.
+  const mapCredit = await boxOf('app-bird-side .map-frame .seen-credit')
+  await save('sightings-map.png', heading.y, mapCredit.y + mapCredit.height)
 } finally {
   await browser.close()
   await new Promise(done => server.close(done))
