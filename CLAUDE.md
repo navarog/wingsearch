@@ -2656,14 +2656,14 @@ the way to the dialog about helping with a language,
 the panel inside the window at eighteen sizes of the window,
 above its button where the room is there and under it where it is there,
 and with the cookie question unanswered the button,
-the beaks and the Expansions field beside it and every part of the open picker taking a press at its middle at three sizes.
+the field of the bonus cards and the expansions' tiles beside it and every part of the open picker taking a press at its middle at three sizes.
 `e2e/language-in-filters.spec.ts` holds the build as it is to the picker's place (see "The language picker"):
 the search row holding the search field with that field's own button,
 the row under it the filters' button and Reset,
 and neither they nor the band anything of the language,
 twenty presses in a row at each of four places of the filters' button each showing or hiding the filters,
 with a mouse and with a finger,
-the picker after the beaks and before the Expansions field,
+the picker in a group of its own after the bonus cards and before the expansions,
 no page wider than its window with the filters closed,
 open and with the picker open,
 at 1280x800,
@@ -5624,21 +5624,11 @@ and on 98px without the button (a tap every 2px across the row's middle in the t
 So the button went among the filters, and the search row holds nothing of the language (see "The band, the search row and the filters' frame").
 A visitor who does not read English finds the button in the open filters, as they found the select.
 
-- **The button** stands in the filters' right-hand column, after the beaks and before the Expansions field, at every width (`search.component.html`).
-  It is drawn as a field of the filters,
-  like the Expansions field under it:
-  the word "Language" (the row the picker's panel is named by),
-  under it the flag of the language in use and the language's own name,
-  whole at every width,
-  and a line under them.
+- **The button** stands in a group of its own among the filters, under the heading "Language", after the bonus cards and before the expansions, at every width (`search.component.html`).
+  It is drawn as a field: the word "Language" (the row the picker's panel is named by), under it the flag of the language in use and the language's own name, whole at every width, and a line under them.
   It is a button and no `mat-select`.
-  Its box is 50px high, as the select's field was, so the open filters are as tall as they were with the select (measured at 1280x800 and at 390x844).
-  In a form wider than 412px it is at least 144px wide,
-  as wide as the Expansions field under it;
-  in a narrower form,
-  which the form of the sidebar and of a phone is,
-  that column is a row that wraps,
-  and the button takes the room of its words.
+  Its box is 50px high, as the select's field was.
+  In a window from 461px wide it is at least 144px wide, and in a narrower one it takes the room of its words.
   A finger has its 44 by 44px on it at every width.
   Its name for a screen reader is one sentence, `Language: Deutsch` (a row with the place `{name}`), so its label and its name are not read, and its flag has an empty `alt`.
   The name on the button says its own language (`lang`, `dir`) only while the page is not in it yet: its file is on the way, or could not be fetched.
@@ -5670,10 +5660,11 @@ A visitor who does not read English finds the button in the open filters, as the
   In a window narrower than 656px it is as wide as its two margins leave the window.
   It is no taller than the window has room on its side of the button, and 600px at the most, so it scrolls by itself and not with the page.
   Where less than 320px are free under the button and more above, it stands above.
-  The button stands at the foot of the open filters,
-  so that is where the panel stands in a window 800px tall with the page at its top;
+  The button stands low in the open filters,
+  with the expansions and the promo packs after it,
+  so the panel stands above it where the button is low in the window;
   with the page scrolled until the button is near the window's top it hangs under the button,
-  and it goes with the button when the page is scrolled under it.
+  and it goes with the button when the page or the filters are scrolled under it.
   It is never nearer than 8px to an edge of the window.
   In a narrower window,
   and in one too low for a panel on either side of the button,
@@ -8266,13 +8257,12 @@ Birdle's page has no band and is as it was.
   **The count of cards the list holds is the page's one `h1`**, "{n} cards" or "1 card", told politely to a screen reader when it changes (`aria-live="polite"`, `aria-atomic`).
   The count is the list's birds, hummingbirds and bonus cards; a ruling among them is no card.
   "Reset" is the form's Reset, with the icon font's `filter_alt` after the word, and does and counts what the Reset inside the filters does.
-  The row has room after the heading for what is set, which is not drawn yet: no box stands there.
+  After its three things the row holds the chips of what is set (see "The filters: tiles, steps, typed ranges and what is set"):
+  in the row's own line where the filters stand beside the list,
+  under it in a narrower window,
+  and nothing while nothing is set.
 - **The filters are a region of the page and no dialog**: an `aside` named "Filters" with that word as its heading (`id="site-filters"`), which nothing holds the Tab key in.
   It is in the page while it is closed too, and not drawn then.
-  **A slider's handles go to their places at once when the filters are shown.**
-  The filters are not laid out while they are hidden, so a slider learns its width when they are shown.
-  Its own slide, which is for a press on its track, then took the upper handle of each slider from the start of the track to its place in 0.3 to 0.4 s, every time the filters were shown.
-  So the form says for a fifth of a second that the filters were just shown (`settling`), and a slider has no slide meanwhile.
   **Whether the filters are open is kept nowhere**: not in a cookie, not in a store and not in the address.
   - **From 1080px of window** (`FILTERS_BESIDE` in `src/app/search/filters-beside.ts`,
     a file that imports nothing,
@@ -8297,7 +8287,7 @@ Birdle's page has no band and is as it was.
     and the page is brought to the row with the count.
     Their foot stays at the window's lower edge (`.dock`, `position: sticky`) with "Show {n} cards", which closes the filters and shows the list, and Reset.
     Opened there, the keyboard is handed to the region; Escape closes the filters and hands the keyboard back to the button that opened them.
-    An open list of the form (the Expansions list, the bonus cards' suggestions) takes Escape for itself first.
+    An open list of the form (the list of "Bird display", the bonus cards' suggestions) takes Escape for itself first.
     **A list that is not drawn takes no cards**:
     to the library that tells of a scroll near the list's end a list without a box always ends in view,
     so `DisplayComponent.onScroll` does nothing while the list has no box,
@@ -8318,7 +8308,8 @@ Birdle's page has no band and is as it was.
     So with the filters closed a tile is 3 to 7.5px narrower than it was in a window narrower than 1440px (175px where it was 182px at 390px, 193px where it was 198px at 1280px),
     and as wide as it was from 1440px,
     where the list is 1400px wide.
-- **Inside the frame is the form as it was**, with the six counts of the list in one row at its head (`.counts-row`): the three kinds of card side by side and the three habitats one under the other.
+- **Inside the frame is the form**, a column of groups of tiles, steps and typed ranges (see "The filters: tiles, steps, typed ranges and what is set").
+  The six counts of the list are the tiles of its first two groups: the three kinds of card and the three habitats.
   The counts stood in the panel's header where it had room for them,
   from 706px of window,
   and inside the open panel below that;
@@ -8326,17 +8317,15 @@ Birdle's page has no band and is as it was.
   and the number that said which (`STATS_IN_THE_ROW`) is gone.
   **The form's layout goes by the form's own width and not by the window's** (`container: filters / inline-size` on `.filters-form`).
   The form is 288px wide inside the sidebar, whatever the window, and as wide as the page leaves it in the list's place, up to 700px.
-  The steps of its stylesheets that went by the window (460px and 620px) go by the form now,
-  at the widths the form had at those windows:
-  `@container filters (max-width: 412px)` and `(max-width: 572px)`.
+  The steps of its stylesheets go by the form:
+  `@container filters (max-width: 359px)`,
+  under which every group of tiles is three across,
+  and `(max-width: 400px)`,
+  under which the seven steps of the eggs are four across.
   Every control of the form is whole inside the frame at 288px and in a window 360px wide.
-  **Other sections of this guide still call the filters "the filter panel" or "the panel"**,
-  and give a window's width for a step of the form's layout (up to 460px, from 461px, up to 620px):
-  they speak of the form inside this frame,
-  and the widths are the form's own now,
-  48px less.
+  **Other sections of this guide still call the filters "the filter panel" or "the panel"**: they speak of the form inside this frame.
   A place or a height that such a section gives for the open panel at a window's size was measured while the form stood in the panel, and was not measured again in the frame.
-  In a window narrower than 360px the page keeps 8px at its sides and not 12px, so that the form is as wide as the six counts with the widest numbers they can show.
+  In a window narrower than 360px the page keeps 8px at its sides and not 12px: the room was given for the six counts in one row with the widest numbers they can show, and the tiles have kept it.
   The row under the search row has 8px between its three things there,
   and not 14px,
   so that it is one line with the longest count the list has:
@@ -8376,7 +8365,7 @@ Birdle's page has no band and is as it was.
   Analytics hears what it heard: `Main search` and `Reset filter`, and nothing of the band or of the filters being shown.
 - **Every colour, face, type size and corner of the band, the two rows and the frame is a token of the new look** (`src/_tokens.scss`); the widths and the steps of the window are their own.
   The one type size that no token has is the site's name in the band.
-  The controls inside the form keep the look they had.
+  The controls inside the form have the new look as well (see "The filters: tiles, steps, typed ranges and what is set").
 - **Not done.**
   A browser without `:has()` (Firefox before 121) draws the site's old title above the band in a window from 850px wide,
   and keeps no room at the page's foot for the filters' foot;
