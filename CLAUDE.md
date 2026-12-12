@@ -1157,7 +1157,7 @@ once,
 and a key of every language file;
 and none is also the English name of a row of another sheet.
 `test/data-corrections.test.mjs` holds the points of the bonus cards that were read on a printed card to that card,
-and five birds to a value that was read on no printed card (the points of one, and a habitat, a food cost or a facing of four others),
+and six birds to a value that was read on no printed card (the points of one, a habitat, a food cost or a facing of four others, and the facing of a sixth),
 and the appendix entry about caching food to Mountain Chickadee,
 for which the publisher's appendix was not read,
 and the appendix entries of 44 birds to the words of the printed appendix,
@@ -1199,6 +1199,11 @@ the Purple Martin (card 192) faces left,
 and Gould's Finch (card 289) faces right.
 The data said the other value of each from October 2025 to December 2026.
 No printed card was read for any of the four, and the test's comments say so.
+The sixth is the Inca Tern (card 638, Americas expansion), which the test holds to facing neither way.
+It was reported on 12 December 2026 by a visitor, asked how the printed card shows the bird, that the bird faces straight ahead (issue 114).
+By the printed rules of the Oceania expansion (p. 11) a beak that points straight ahead counts for neither side.
+The data said right from January 2026, when the card came, to December 2026.
+The printed card itself was not read, and the test's comment says so.
 The appendix entry about caching food stands on Mountain Chickadee (card 171),
 which caches a seed,
 and not on Mourning Dove (card 172),
