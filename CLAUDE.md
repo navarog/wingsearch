@@ -2681,6 +2681,10 @@ with a plate and with a silhouette,
 both icons under a stroke for a bird that faces neither way,
 a hummingbird's mark with either,
 and a page's mark whatever filter the list behind it has;
+on a bird's page at eight widths of window from 320 to 980px,
+the mark of a bird with five or six eggs ending above the power band,
+beside the last row of eggs on a card of at most 480px and under the eggs on a higher one,
+and the two icons of a bird that faces both ways on one line;
 no mark on the card the daily puzzle reveals,
 and one on the page that card opens;
 on a first visit at 1280x800,
@@ -11721,7 +11725,24 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   wherever the card is at most 400px high,
   which it is in every window from 330px wide.
   In a window 320 to 329px wide the list is one column of cards over 470px high, and the mark has its room under the eggs there.
-  On a page it stands under the eggs for every bird.
+  **A page's card is 395 to 593px high, and its mark is 16px on every one of them.**
+  Under three rows of eggs that mark ends above the power band only on a card over 480px high:
+  by 0.57px at 480.2px,
+  by 1.18px on the 491px card of a phone 390px wide and by 10.4px on the 593px card of a wide window.
+  On a lower card it would end inside the band, by 0.3px at 464px and by 4px at 395px.
+  So on a page's card of at most 480px (`:host-context(.card-page)`),
+  which is a window under 382px wide or one of 761 to 970px,
+  the mark of a bird with five or six eggs stands beside the last row of eggs as well:
+  one row of eggs higher,
+  on that row's line,
+  and right of the column,
+  15 to 24px above the band.
+  On every higher card of a page it stands under the eggs, as it does for every other bird on every card of a page.
+  The two sizes of the browser tests have page cards of 491 to 593px, and a link's preview picture copies a card of 570px.
+  **The two icons of a bird that faces both ways stay on one line** (`white-space: nowrap`).
+  They are 36.5px wide at the page's size and the left column of a card under 281px wide is narrower:
+  on a second line they reached up to 9px into the band,
+  on such a bird's page in a window under 351px wide or one of 761 to 895px.
   The strip beside the eggs is free on every plate because the cutter lays each one out in the same box of the card canvas,
   which the card paints down to 62.3% of its height while the row ends at 69.7%;
   a plate drawn outside that box would run under the mark.
@@ -11730,6 +11751,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the soft edge of the Stubble Quail's,
   the Orange-Footed Scrubfowl's and the Bearded Reedling's shadow reaches under the mark there (read from the pictures on 12 Dec 2026, for every picture a card can be painted with at fourteen widths).
   All three birds have a plate, so it shows only to a visitor who chose the silhouettes or Robbie's birds, in the list, while a beak filter is on.
+  On a low card of a page the place beside the eggs is free under every plate and under both drawings too,
+  and not under those three silhouettes (read the same day at eighteen sizes of card);
+  on the lowest cards a few pixels of the Carolina Wren's shadow lie there as well,
+  under less than a fiftieth of the mark's box.
   Under the eggs the mark's place is free of the picture on every card, in the list and on a page.
   **The mark is no control.**
   It takes a press as the card around it does, Tab does not stop on it, and its title is "Beak direction", a row the sheets had.
