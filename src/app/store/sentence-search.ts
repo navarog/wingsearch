@@ -852,9 +852,10 @@ export const narrowQuery = (form: SearchQuery, phrases: Phrase[], text: string):
         }), {} as T)
     }
 
-    const range = (formState: { min: number, max: number }, kind: RangeKind) =>
+    // What else the form says of a range (the numbers of a set of steps, the flightless birds) stays as it is.
+    const range = <T extends { min: number, max: number }>(formState: T, kind: RangeKind): T =>
         filters.filter(filter => filter.range === kind).reduce((acc, filter) => ({
-            min: Math.max(acc.min, filter.min), max: Math.min(acc.max, filter.max),
+            ...acc, min: Math.max(acc.min, filter.min), max: Math.min(acc.max, filter.max),
         }), formState)
 
     const namesExpansion = filters.some(filter => filter.expansion && !filter.not)

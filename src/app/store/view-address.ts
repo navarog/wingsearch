@@ -1,4 +1,4 @@
-import { Expansion, PromoPack, SearchQuery } from './app.interfaces'
+import { Expansion, PromoPack, SearchQuery, Steps } from './app.interfaces'
 import { fanArtFilter } from './fan-art-filter'
 import { DEFAULT_LANGUAGE, languageCode } from './languages'
 import { stillTyped } from './sentence-search'
@@ -124,13 +124,35 @@ export const defaultQuery = (): SearchQuery => ({
     asText: []
 })
 
-/** The values each slider can stand on, as the sliders in SearchComponent have them. */
+/**
+ * The numbers the two filters of steps have a button for: the eggs a bird can hold and what a bird
+ * costs. Each is pressed by itself, so the query holds a set of them: `min` and `max` are its lowest
+ * and its highest number, and `only` lists the numbers where the set is not every number between the
+ * two. A number an address names that has no button goes to the closest one.
+ */
 export const RANGE_STEPS = {
     eggs: [0, 1, 2, 3, 4, 5, 6],
-    points: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
-    wingspan: [0, 30, 40, 50, 65, 75, 100, 500],
     foodCost: [0, 1, 2, 3],
 }
+
+/**
+ * The two filters of a lowest and a highest number, which a visitor types: the ends an empty field
+ * leaves open. No bird has fewer than 0 points or more than 9, and none a wingspan under 0 cm or
+ * over 500, so a range from one of these ends is open at that end. Any other number is taken as it
+ * is, also one that no card holds.
+ */
+export const RANGE_ENDS = {
+    points: { min: 0, max: 9 },
+    wingspan: { min: 0, max: 500 },
+}
+
+/**
+ * The word of the address for the birds whose wingspan is printed as `*`, the flightless ones. They
+ * pass every range of wingspans, as they always did, so an address says them only where the view
+ * says otherwise: `wingspan=flightless` shows them alone, and `-flightless` after a range, as a food
+ * that must not be there is written, takes them out of it.
+ */
+const FLIGHTLESS = 'flightless'
 
 type Names = { [key: string]: string }
 
@@ -176,12 +198,15 @@ const TRISTATES: { param: string, where: (query: SearchQuery) => { [key: string]
     },
 ]
 
-const RANGES: { param: string, field: keyof typeof RANGE_STEPS }[] = [
+// The four filters of numbers, in the order they are written: two of steps and two of typed ranges.
+const RANGES: { param: string, field: 'eggs' | 'points' | 'wingspan' | 'foodCost' }[] = [
     { param: 'eggs', field: 'eggs' },
     { param: 'points', field: 'points' },
     { param: 'wingspan', field: 'wingspan' },
     { param: 'cost', field: 'foodCost' },
 ]
+
+const isSteps = (field: string): field is keyof typeof RANGE_STEPS => Object.hasOwn(RANGE_STEPS, field)
 
 // The search text. Not `q`: Google's tag, where the Analytics property has "Site search" switched on, looks
 // in the address bar itself for `q`, `s`, `search`, `query` and `keyword` and sends what it finds there as
@@ -257,6 +282,16 @@ const switchedOn = (names: Names, values: { [key: string]: any }) =>
 
 const range = ({ min, max }: { min: number, max: number }) => min === max ? `${min}` : `${min}-${max}`
 
+/** A set of steps: a whole run as a range, as it always was, and any other set as its numbers. */
+const steps = (set: Steps) => set.only ? set.only.join(',') : range(set)
+
+/** A typed range, and after it what the view says of the flightless birds where it says anything. */
+const typedRange = (field: keyof typeof RANGE_ENDS, value: { min: number, max: number, flightless?: 'only' | 'out' }) => {
+    const whole = value.min === RANGE_ENDS[field].min && value.max === RANGE_ENDS[field].max
+    const said = value.flightless === 'only' ? FLIGHTLESS : value.flightless === 'out' ? `-${FLIGHTLESS}` : ''
+    return [...(whole && said ? [] : [range(value)]), ...(said ? [said] : [])].join(',')
+}
+
 /** The removed chips that still count: a phrase is plain text only while its words are in the search text. */
 const removedChips = (query: SearchQuery, phrases: string[] = query.asText ?? []) =>
     query.main && phrases.length ? stillTyped(query.main, Array.from(new Set(phrases))) : []
@@ -294,7 +329,7 @@ export const toParams = (asked: AddressView, home: Home): [string, string][] => 
     }
     for (const { param, field } of RANGES) {
         if (!same(query[field], defaults[field]))
-            params.set(param, range(query[field]))
+            params.set(param, isSteps(field) ? steps(query[field]) : typedRange(field, query[field]))
     }
     if (query.bonus.length)
         params.set(BONUS, query.bonus.join(','))
@@ -325,8 +360,9 @@ const closestStep = (value: number, steps: number[], preferHigher: boolean) =>
     })
 
 /**
- * `2-4`, or `3` for 3 to 3. A value the slider does not have goes to the closest one it has, so a number
- * past either end is held at that end; the two may come in either order. Anything else is not a range.
+ * `2-4`, or `3` for 3 to 3, of a filter of steps. A number that has no button goes to the closest one
+ * that has, so a number past either end is held at that end; the two may come in either order.
+ * Anything else is not a range.
  */
 const parseRange = (value: string, steps: number[]): { min: number, max: number } | null => {
     const match = /^\s*(\d+(?:\.\d+)?)\s*(?:-\s*(\d+(?:\.\d+)?)\s*)?$/.exec(value)
@@ -334,6 +370,67 @@ const parseRange = (value: string, steps: number[]): { min: number, max: number 
         return null
     const numbers = [Number(match[1]), Number(match[2] ?? match[1])].sort((a, b) => a - b)
     return { min: closestStep(numbers[0], steps, false), max: closestStep(numbers[1], steps, true) }
+}
+
+/** The steps a set holds, lowest first: every number from `min` to `max`, or the ones `only` lists. */
+export const stepsOf = (set: Steps, all: number[]): number[] =>
+    all.filter(step => step >= set.min && step <= set.max && (!set.only || set.only.includes(step)))
+
+/** The set that holds `numbers` of the steps `all`: as a range where it is a whole run, and with its numbers listed where not. */
+export const stepsSet = (numbers: number[], all: number[]): Steps => {
+    const held = all.filter(step => numbers.includes(step))
+    if (!held.length)
+        return { min: all[0], max: all[all.length - 1] }
+    const [min, max] = [held[0], held[held.length - 1]]
+    return held.length === all.filter(step => step >= min && step <= max).length ? { min, max } : { min, max, only: held }
+}
+
+/**
+ * A set of steps as an address says it: one range, as an address always said it (`2-4`), or several
+ * numbers and ranges between commas (`0,2,5`, `0-1,4`). A part that cannot be read is left out; with
+ * no part that can be read the parameter says nothing.
+ */
+const parseSteps = (value: string, all: number[]): Steps | null => {
+    const parts = value.split(',').map(part => parseRange(part, all)).filter(part => part)
+    if (!parts.length)
+        return null
+    return stepsSet(all.filter(step => parts.some(part => step >= part.min && step <= part.max)), all)
+}
+
+// A number of a typed range is kept to three places after its point and to a hundred thousand either
+// way, which is far past what any card holds: so every number is written as plain digits.
+const NUMBER_LIMIT = 100000
+
+/**
+ * A typed range as an address says it: `3-5`, or `4` for 4 to 4, read as it is written. No number
+ * goes to another, and the two keep their order: a range whose first number is the higher is the
+ * range a visitor typed that way, which no bird fits. A number may be below 0 (`-3-9`). After the
+ * range, or alone, the word for the flightless birds says them the other way round than a range
+ * does by itself. Anything else is not a range.
+ */
+/** A typed number as the query keeps it. */
+export const heldNumber = (value: number): number => Math.max(-NUMBER_LIMIT, Math.min(NUMBER_LIMIT, Math.round(value * 1000) / 1000))
+
+const parseTyped = (value: string, field: keyof typeof RANGE_ENDS): { min: number, max: number, flightless?: 'only' | 'out' } | null => {
+    const number = '(-?\\d+(?:\\.\\d+)?)'
+    const words = listed(value)
+    const ranges = words.map(word => new RegExp(`^${number}\\s*(?:-\\s*${number})?$`).exec(word)).filter(match => match)
+    const flightless = field !== 'wingspan' ? undefined
+        : words.includes(`-${FLIGHTLESS}`) ? 'out' : words.includes(FLIGHTLESS) ? 'only' : undefined
+    if (!ranges.length && !flightless)
+        return null
+    const typed = ranges.length
+        ? { min: heldNumber(Number(ranges[0][1])), max: heldNumber(Number(ranges[0][2] ?? ranges[0][1])) }
+        : { ...RANGE_ENDS[field] }
+    const whole = typed.min === RANGE_ENDS[field].min && typed.max === RANGE_ENDS[field].max
+    // The flightless birds alone are a view of their own, without a range. Beside a range the word
+    // says nothing: a range keeps those birds by itself. A range whose first number is the higher
+    // fits no bird, so not a flightless one either.
+    if (field !== 'wingspan')
+        return typed
+    if (flightless === 'out' || typed.min > typed.max)
+        return { ...typed, flightless: 'out' }
+    return flightless === 'only' && whole ? { ...typed, flightless: 'only' } : typed
 }
 
 /**
@@ -379,8 +476,11 @@ export const fromParams = (params: string | URLSearchParams, home: Home): Addres
         }
     }
     for (const { param, field } of RANGES) {
-        const read = given.has(param) && parseRange(given.get(param), RANGE_STEPS[field])
+        if (!given.has(param))
+            continue
+        const read = isSteps(field) ? parseSteps(given.get(param), RANGE_STEPS[field]) : parseTyped(given.get(param), field)
         if (read) {
+            // @ts-ignore: each of the four takes the value its own reader gives.
             query[field] = read
             said = true
         }

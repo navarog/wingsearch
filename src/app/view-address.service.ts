@@ -78,8 +78,8 @@ export const ADDRESS_BAR = new InjectionToken<AddressBar>('ADDRESS_BAR', {
   },
 })
 
-// Controls that are moved in many small changes: the letters of a search, the ticks of a slider.
-const CONTINUOUS = ['main', 'eggs', 'points', 'wingspan', 'foodCost']
+// Controls that are changed in many small steps: the letters of a search, the digits of a typed range.
+const CONTINUOUS = ['main', 'points', 'wingspan']
 
 const copy = (view: AddressView): AddressView => structuredClone(view)
 
@@ -90,7 +90,7 @@ const copy = (view: AddressView): AddressView => structuredClone(view)
  *
  * - **Steps.** Every change of a filter is a history entry of its own. A run of changes to one
  *   continuous control is one: the first letter of a search adds an entry and the following letters
- *   replace it, and so do consecutive moves of the same slider. Back and Forward end a run, and so
+ *   replace it, and so do consecutive changes of the same typed range. Back and Forward end a run, and so
  *   does opening or closing a card.
  * - **Cards.** The router knows nothing of the view (ViewUrlStrategy) and writes `/card/<id>` and
  *   `/` without it; after every navigation the view is put back on the entry the router made.
