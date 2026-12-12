@@ -1134,9 +1134,9 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   the Kākāpō (302) and the Common Tailorbird (374);
   the Kākāpō had a painted scene, and the Common Tailorbird had none and is counted for its credit's words: what
   was taken away there is told in its row of the table;
-  whether the Kākāpō was among the 22 was not written down either; and six files told under "The plates that were edited on 11 and 12 December 2026", below, each a row of that table as well:
-  the Horsfield's Bronze-Cuckoo (296), the Ruddy Ground Dove (668), the Southern Lapwing (680), the Spotted Nothura (684), the Stork-Billed Kingfisher (436) and the Strange-Tailed Tyrant (687);
-  five of these six had no painted scene either and are counted for their credits' words: what
+  whether the Kākāpō was among the 22 was not written down either; and four files told under "The plates that were edited on 11 and 12 December 2026", below, each a row of that table as well:
+  the Horsfield's Bronze-Cuckoo (296), the Ruddy Ground Dove (668), the Southern Lapwing (680) and the Stork-Billed Kingfisher (436);
+  three of these four had no painted scene either and are counted for their credits' words: what
   was taken away there is told in each row of the table;
   and one more file of Wikimedia Commons, whose picture was cut on
   11 December 2026 ("The plates that were cut on 11 December 2026", below), a row of that table too:
@@ -1171,7 +1171,7 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   fifty of the first import that are not among the
   seven, and the first three, were among the 22 was not written down; the fourteen found later, the sixteen of
   9 December, the eight of 10 December, the seven more of that day,
-  the six told under "The plates that were edited on 11 and 12 December 2026" and
+  the four told under "The plates that were edited on 11 and 12 December 2026" and
   the one told under "The plate that was edited on 12 December 2026: card 321" were not of that import.
   Eight plates from books had their scene taken away
   the same way: the Red-Breasted Merganser (199), whose plain cut had kept a bank, reeds and
