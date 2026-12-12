@@ -75,10 +75,10 @@ const KNOWN: { family: string, letter: string, where: string, state: Place['stat
  */
 const IN_A_WORD_ONLY: { family: string, letters: string, why: string }[] = [
   // Cardenio Modern is looked at since it has a second file, Open Sans' Greek letters. Its own
-  // file has none of these three. No text of the site sets one in it: they stand in calls that
-  // old books write out, in three pages of the part about the bird, whose words are set in Jost.
+  // file has none of these four. No text of the site sets one in it: they stand in calls that
+  // old books write out, in pages of the part about the bird, whose words are set in Jost.
   {
-    family: 'CardenioModernBold', letters: 'ĕĭŭ',
+    family: 'CardenioModernBold', letters: 'ĕĭŏŭ',
     why: 'its file has the plain letter and the breve and not the letter; no text of the site sets one in this family',
   },
 ]
