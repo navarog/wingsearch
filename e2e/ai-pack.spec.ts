@@ -93,8 +93,8 @@ test.describe('the public site', () => {
     await dialog.getByRole('button', { name: 'Close' }).click()
     // The list is there, in whole pages of cards: its first, and those it took while the page was
     // brought to the field and back. Beside the filters the list takes a page at a small scroll.
-    await expect.poll(() => tiles(page).count()).toBeGreaterThanOrEqual(18)
-    expect(await tiles(page).count() % 18, 'cards in the list beyond whole pages of eighteen').toBe(0)
+    await expect.poll(() => tiles(page).count()).toBeGreaterThanOrEqual(firstPage(page))
+    expect(await tiles(page).count() % firstPage(page), 'cards in the list beyond whole pages of cards').toBe(0)
     await expect.poll(async () => (await pictures(page)).filter(picture => /\/assets\/cards\/birds-robbie\//.test(picture)).length)
       .toBeGreaterThan(0)
   })

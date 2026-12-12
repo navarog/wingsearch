@@ -177,9 +177,9 @@ export const tiles = (page: Page) => page.locator('.card-grid .card-tile')
  * 1400px. A list of six across, which a wide window's is once the filters are hidden, holds
  * eighteen, as a list of one, two or three across does.
  */
-export const firstPage = (page: Page) => {
+export const firstPage = (page: Page, filters: 'as the page opens' | 'hidden' = 'as the page opens') => {
   const { width } = page.viewportSize()
-  return (width >= 660 && width < 990) || width >= FILTERS_BESIDE ? 20 : 18
+  return (width >= 660 && width < 990) || (filters !== 'hidden' && width >= FILTERS_BESIDE) ? 20 : 18
 }
 
 /** A bird tile by the name printed on it. */

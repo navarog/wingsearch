@@ -132,7 +132,8 @@ for (const key of ['Enter', 'Space']) {
       await page.keyboard.press(key)
 
       await expect(searchBox(page)).toHaveValue('')
-      await expect(tiles(page)).toHaveCount(firstPage(page))
+      // A first page of cards: 20 beside the filters, and 18 across the page where they are hidden.
+      await expect(tiles(page)).toHaveCount(firstPage(page, shown ? 'as the page opens' : 'hidden'))
       // The button is gone with the text, and the keyboard is in the field it cleared.
       await expect(clearButton(page)).toHaveCount(0)
       await expect(searchBox(page)).toBeFocused()

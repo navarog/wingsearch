@@ -156,7 +156,7 @@ test('a Japanese name is found by its start and by letters inside it, and a text
   expect(names.length).toBeGreaterThan(FIRST_SCREEN)
   await ask(page, 'この鳥', { birds: names.length, hummingbirds: 0, bonus: 0 })
   const listed = await shown(page)
-  expect(listed.length).toBe(FIRST_SCREEN)
+  expect(listed.length).toBe(firstPage(page))
   expect(listed.filter(name => !names.includes(name)), 'cards on screen whose text does not have the characters').toEqual([])
 })
 
@@ -170,7 +170,7 @@ test('an English word finds the cards it found, in their order', async ({ page }
   const hummingbirds = named('hummingbirds.json', 'Common name')
   const bonus = named('bonus.json', 'Bonus card')
   const nameOf = (id: number) => birds.get(id) || hummingbirds.get(id) || bonus.get(id)
-  expect(ids.length).toBeGreaterThan(18)
+  expect(ids.length).toBeGreaterThan(firstPage(page))
   expect(ids.map(nameOf).filter(name => !name)).toEqual([])
 
   await page.goto('./')
@@ -181,8 +181,8 @@ test('an English word finds the cards it found, in their order', async ({ page }
     hummingbirds: ids.filter(id => hummingbirds.has(id)).length,
     bonus: ids.filter(id => bonus.has(id)).length,
   })
-  // The first screen of the list: the first eighteen, as they were.
-  expect(await shown(page)).toEqual(ids.slice(0, 18).map(nameOf))
+  // The first page of the list, as its cards were and in their order.
+  expect(await shown(page)).toEqual(ids.slice(0, firstPage(page)).map(nameOf))
 })
 
 test('a Cyrillic word finds nothing among the English cards', async ({ page }) => {

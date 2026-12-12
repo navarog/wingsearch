@@ -504,7 +504,8 @@ test('with the silhouettes chosen, the list asks for nothing of the pack; a bird
 
   // More than the first screen: three more pages of the grid. No card of them is painted with a
   // plate, and nothing of the pack is asked for.
-  for (const count of [36, 54, 72]) {
+  // Three pages of cards more, each made up to whole rows as the first is.
+  for (const count of [2, 3, 4].map(pages => pages * firstPage(page))) {
     await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight))
     await expect(tiles(page)).toHaveCount(count)
   }
@@ -2002,9 +2003,9 @@ test('choosing another display changes no search result, and Reset leaves the ch
   // a scroll near the list's end: the list may take its second page with it. So the list is held to
   // being the whole list from its first card, in whole pages, and not to its first page alone.
   await page.getByRole('button', { name: 'Reset all filters' }).click()
-  await expect.poll(async () => (await titles()).slice(0, 18), 'the list\'s first page after Reset').toEqual(before.titles)
+  await expect.poll(async () => (await titles()).slice(0, before.titles.length), 'the list\'s first page after Reset').toEqual(before.titles)
   expect(await birdCount(page), 'birds in the list after Reset').toBe(before.birds)
-  expect([18, 36], 'cards in the list after Reset: one page, or two').toContain(await tiles(page).count())
+  expect([firstPage(page), 2 * firstPage(page)], 'cards in the list after Reset: one page, or two').toContain(await tiles(page).count())
   await expect(platesInGrid(page)).toHaveCount(0)
   await expect(packField(page)).toHaveText('Silhouettes')
   await openPackList(page)

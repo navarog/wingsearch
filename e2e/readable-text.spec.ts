@@ -57,7 +57,7 @@ async function settled(page: Page) {
  * The list with the cookie question answered, so that the question is not what a test reads.
  * `cards`: the list's first page, which is eighteen cards made up to whole rows.
  */
-async function openList(page: Page, baseURL: string, cards = 18) {
+async function openList(page: Page, baseURL: string, cards = firstPage(page)) {
   await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(cards)

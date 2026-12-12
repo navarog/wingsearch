@@ -113,7 +113,7 @@ test('the address copied from one browser opens the same list in the same order 
   await settled(page, '?power=brown&nest=wild&points=0-5&promo=asia,ca,europe,nz,us')
   const copied = page.url()
   const mine = await list(page)
-  expect(mine.names.length).toBe(18)
+  expect(mine.names.length).toBe(firstPage(page))
 
   const other = await freshVisitor(browser, baseURL)
   const theirs = await other.newPage()
