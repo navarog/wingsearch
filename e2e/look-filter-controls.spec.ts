@@ -400,6 +400,68 @@ test.describe('a typed range', () => {
     await expect.poll(() => setNumber(page)).toBe(1)
   })
 
+  // The form that looks as it does when it opens is that form. Pressed on and off with nothing
+  // typed, the button for the flightless birds leaves no chip, "any" at the group's head and
+  // nothing in the address, and it keeps nothing either: a range typed then lists those birds, as
+  // the note under the fields says and as a page that was just opened does.
+  for (const reset of [false, true]) {
+    test(`of wingspan keeps the flightless birds when it is typed after "* flightless" was pressed on and off with nothing typed${reset ? ', and after Reset' : ''}`, async ({ page }) => {
+      await start(page)
+      await star(page).click()
+      await addressIs(page, '?wingspan=flightless')
+      await star(page).click()
+      await addressIs(page, '')
+      await lists(page, everything, 'every card again')
+      await expect(star(page)).toHaveAttribute('aria-pressed', 'false')
+      await expect(groupSays(page, 'wingspan')).toHaveText('any')
+      await expect(group(page, 'wingspan').getByRole('button', { name: 'Clear', exact: true })).toHaveCount(0)
+      await expect.poll(() => setNumber(page), 'the number on the button that shows the filters').toBe(0)
+
+      if (reset) {
+        // Something that Reset takes off, so that the press can be waited for.
+        await tile(page, 'fish').click()
+        await expect(tile(page, 'fish')).toHaveAttribute('aria-pressed', 'true')
+        await page.locator('app-search aside.filters .dock').getByRole('button', { name: 'Reset all filters', exact: true }).click()
+        await expect(tile(page, 'fish')).toHaveAttribute('aria-pressed', 'false')
+        await addressIs(page, '')
+      }
+
+      await rangeField(page, 'wingspan', 'from').fill('41')
+      await rangeField(page, 'wingspan', 'to').fill('50')
+      await addressIs(page, '?wingspan=41-50')
+      await lists(page, either(wingspanIn(41, 50), starred), 'the birds of 41 to 50 cm and the flightless birds')
+      await expect(star(page)).toHaveAttribute('aria-pressed', 'true')
+      await expect(groupSays(page, 'wingspan')).toHaveText('41 to 50 cm, and *')
+    })
+  }
+
+  test('reads the digits of a full-width keyboard as the plain ones, and Reset empties a field that holds no number', async ({ page }) => {
+    await start(page)
+    const says = (key: 'points' | 'wingspan') => group(page, key).locator('.rng-say')
+
+    // A Japanese keyboard types digits as wide as a kana: they are the numbers they say.
+    await rangeField(page, 'wingspan', 'from').fill('４１')
+    await rangeField(page, 'wingspan', 'to').fill('５０')
+    await addressIs(page, '?wingspan=41-50')
+    await lists(page, either(wingspanIn(41, 50), starred), 'the birds of 41 to 50 cm and the flightless birds')
+    await expect(pill(page, 'wingspan', '41–50')).toHaveAttribute('aria-pressed', 'true')
+    await expect(says('wingspan')).toHaveText('')
+    // The field keeps what was typed, letter for letter.
+    await expect(rangeField(page, 'wingspan', 'from')).toHaveValue('４１')
+
+    // A text that is no number is no filter: the address says nothing of it, and Reset takes it away all the same.
+    await rangeField(page, 'points', 'from').fill('abc')
+    await expect(says('points')).toHaveText('“abc” is no number: that end is left open.')
+    await addressIs(page, '?wingspan=41-50')
+    await page.locator('app-search aside.filters .dock').getByRole('button', { name: 'Reset all filters', exact: true }).click()
+    await addressIs(page, '')
+    await lists(page, everything, 'every card again')
+    for (const [key, end] of [['points', 'from'], ['points', 'to'], ['wingspan', 'from'], ['wingspan', 'to']] as const)
+      await expect(rangeField(page, key, end)).toHaveValue('')
+    await expect(says('points')).toHaveText('')
+    await expect(group(page, 'points').getByRole('button', { name: 'Clear', exact: true })).toHaveCount(0)
+  })
+
   test('of points is filled by a pill and emptied by a second press on it, and one end may stay open', async ({ page }) => {
     await start(page)
     await pill(page, 'points', '3–4').click()
