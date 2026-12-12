@@ -386,7 +386,8 @@ test('the marks go when the chip of a sentence\'s beak is removed and when "Back
 
 interface Box { left: number, right: number, top: number, bottom: number }
 interface Places {
-  card: Box, column: Box, power: Box, wingspan: Box[], nest: Box | null, eggs: Box[], icons: Box[], marks: number, last: boolean, beside: boolean
+  card: Box, column: Box, power: Box, wingspan: Box[], nest: Box | null, points: Box | null, eggs: Box[], icons: Box[],
+  marks: number, last: boolean, beside: boolean
 }
 /** Where a card's mark and what stands round it are, from the card's own top left corner. */
 const places = (card: Locator): Promise<Places> => card.evaluate(root => {
@@ -404,6 +405,7 @@ const places = (card: Locator): Promise<Places> => card.evaluate(root => {
     power: box(root.querySelector('.power-row')),
     wingspan: all('.wingspan-value, .wingspan-icon'),
     nest: root.querySelector('picture.nest img') ? box(root.querySelector('picture.nest img')) : null,
+    points: root.querySelector('.points') ? box(root.querySelector('.points')) : null,
     eggs: all('.egg img'),
     icons: all('.beak img'),
     marks: root.querySelectorAll('.beak').length,
@@ -447,9 +449,11 @@ for (const eggs of [0, 1, 2, 3, 4, 5, 6]) {
       // Small: the share of the card's height that the page's mark has of the page's card.
       expect(Math.abs(icons.bottom - icons.top - SHARE * height), `${where}: its height against ${SHARE * 100}% of the card's`).toBeLessThan(0.5)
       expect(icons.right - icons.left, `${where}: its width`).toBeCloseTo(icons.bottom - icons.top, 1)
-      // Clear of the eggs, the nest, the wingspan and the power band.
+      // Clear of the eggs, the nest, the points, the wingspan and the power band.
       for (const egg of at.eggs) expect(touch(icons, egg), `${where} sits on an egg`).toBe(false)
       if (at.nest) expect(touch(icons, at.nest), `${where} sits on the nest`).toBe(false)
+      expect(at.points, `${where}: the card's points`).toBeTruthy()
+      expect(touch(icons, at.points), `${where} sits on the points`).toBe(false)
       for (const part of at.wingspan) expect(touch(icons, part), `${where} sits on the wingspan`).toBe(false)
       expect(icons.bottom, `${where} reaches into the power band`).toBeLessThanOrEqual(at.power.top + 0.5)
       expect(icons.top, `${where} stands above the middle row`).toBeGreaterThan(at.column.top)
@@ -471,6 +475,9 @@ for (const eggs of [0, 1, 2, 3, 4, 5, 6]) {
           const lowest = Math.max(...at.eggs.map(egg => egg.bottom))
           expect(icons.top, `${where} stands under the eggs`).toBeGreaterThan(lowest)
           expect(icons.top - lowest, `${where}: how far under the eggs, as a share of the card's height`).toBeLessThan(0.03 * height)
+        } else {
+          expect(icons.top, `${where} stands under the points`).toBeGreaterThanOrEqual(at.points.bottom)
+          expect(icons.top - at.points.bottom, `${where}: how far under the points, as a share of the card's height`).toBeLessThan(0.03 * height)
         }
       }
     }
@@ -549,13 +556,13 @@ for (const [who, kept] of VISITORS) {
     })
 }
 
-test('the page of a bird that faces neither way draws both icons, faint, under a stroke, with a plate and with a silhouette; '
-  + 'a hummingbird\'s page draws its mark with either; and a filter behind the page changes nothing', async ({ page, context, baseURL }) => {
-  const owl = BIRDS.find(card => facesNeither(card) && WITH_PLATE[card.id])
-  const hummingbirds = [HUMMINGBIRDS.find(card => WITH_PLATE[card.id]), HUMMINGBIRDS.find(card => !WITH_PLATE[card.id]) ?? HUMMINGBIRDS[0]]
-  const left = BIRDS.find(card => card['Beak direction'] === 'L' && WITH_PLATE[card.id])
-  for (const [who, kept] of VISITORS) {
-    await context.clearCookies()
+// With a plate and with a silhouette: a test for each of the two visitors.
+for (const [who, kept] of VISITORS) {
+  test('the page of a bird that faces neither way draws both icons, faint, under a stroke; a hummingbird\'s page draws its mark; '
+    + `and a filter behind the page changes nothing, for a visitor ${who}`, async ({ page, context, baseURL }) => {
+    const owl = BIRDS.find(card => facesNeither(card) && WITH_PLATE[card.id])
+    const hummingbirds = [HUMMINGBIRDS.find(card => WITH_PLATE[card.id]), HUMMINGBIRDS.find(card => !WITH_PLATE[card.id]) ?? HUMMINGBIRDS[0]]
+    const left = BIRDS.find(card => card['Beak direction'] === 'L' && WITH_PLATE[card.id])
     await returning(context, baseURL, kept)
     // Neither way: where a bird that faces one way has its icon, in the left column, under the eggs.
     await page.goto(`card/${owl.id}`)
@@ -608,8 +615,88 @@ test('the page of a bird that faces neither way draws both icons, faint, under a
     await expect(pageCard(page).locator('.beak img')).toHaveAttribute('alt', LEFT)
     // The list behind the page draws no mark without a filter.
     expect((await seen(page)).filter(card => card.marks).map(card => card.name), 'marks in the list behind the page').toEqual([])
+  })
+}
+
+// The page's card is 395 to 593px high, by the window's width, and its mark is 16px on every one
+// of them. Under three rows of eggs the mark has its room above the power band only on a card over
+// 480px high, so on a lower card the mark of a bird with five or six eggs stands beside the last
+// row of eggs, as on a card of the list; at the two sizes of the tests the cards are 491 to 593px
+// high and the mark stands under the eggs, where the test above holds it. And the two icons of a
+// bird that faces both ways are wider than the left column of a card under 281px wide: they stay
+// on one line. The windows here are a small phone's, a phone 360px wide, the two on either side
+// of the height at which the place changes (cards of 478 and 485px), the narrowest window with
+// two columns, a tablet's, and the two on either side of that height there (474 and 485px). Which
+// place a mark must have is asked of the card's own height.
+const LOW_CARD = 480
+const PAGE_WINDOWS = [[320, 568], [360, 740], [380, 800], [385, 800], [761, 800], [800, 800], [960, 800], [980, 800]]
+
+for (const [width, height] of PAGE_WINDOWS) {
+  for (const [who, kept] of VISITORS) {
+    test(`on a bird's page in a window ${width}px wide the mark ends above the power band under or beside three rows of eggs, `
+      + `and two icons stand on one line, for a visitor ${who}`, async ({ page, context, baseURL, isMobile }) => {
+      test.skip(isMobile !== (width < 600), 'a phone\'s widths in the phone project, the others in the desktop project')
+      await returning(context, baseURL, kept)
+      await page.setViewportSize({ width, height })
+      const oneWay = (card: Card) => ['L', 'R'].includes(card['Beak direction'])
+      const bothWays = BIRDS.filter(card => card['Beak direction'] === 'LR')
+      const mostEggs = (cards: Card[]) => cards.reduce<Card | undefined>((most, card) => !most || card['Egg limit'] > most['Egg limit'] ? card : most, undefined)
+      // A bird with five eggs and one with six that face one way, each with a plate; a bird with
+      // three rows of eggs that faces neither way; and of the birds that face both ways one with
+      // three rows of eggs and the one with the most eggs of the others.
+      const full = [5, 6].map(eggs => BIRDS.find(card => card['Egg limit'] === eggs && oneWay(card) && WITH_PLATE[card.id]))
+      for (const bird of full) expect(bird, 'a bird with five eggs and one with six that have a plate').toBeTruthy()
+      const birds = [...full, BIRDS.find(card => card['Egg limit'] > 4 && facesNeither(card)),
+        mostEggs(bothWays.filter(card => card['Egg limit'] > 4)), mostEggs(bothWays.filter(card => card['Egg limit'] <= 4))].filter(Boolean)
+      let beside = 0
+      for (const bird of birds) {
+        await page.goto(`card/${bird.id}`)
+        await shown(page, bird)
+        const card = pageCard(page)
+        const at = await places(card)
+        const icons = around(at.icons)
+        const high = at.card.bottom - at.card.top
+        const two = SHOWN[bird['Beak direction']].length === 2
+        const where = `the mark on the page's card of the ${bird['Common name']}, a card ${Math.round(high * 10) / 10}px high`
+        expect(at.marks, `${where}: marks`).toBe(1)
+        expect(at.last, `${where} is the last thing of the left column`).toBe(true)
+        expect(at.eggs.length).toBe(bird['Egg limit'])
+        // As large as on every page, and on one line.
+        expect(Math.abs(icons.bottom - icons.top - ON_THE_PAGE.size), `${where}: its height against 16px`).toBeLessThan(0.5)
+        const wide = two ? ON_THE_PAGE.bothWide : ON_THE_PAGE.size
+        expect(Math.abs(icons.right - icons.left - wide), `${where}: its width against ${wide}px`).toBeLessThan(0.75)
+        // Above the power band, and on nothing else of the card.
+        expect(icons.bottom, `${where} reaches into the power band`).toBeLessThanOrEqual(at.power.top + 0.5)
+        for (const egg of at.eggs) expect(touch(icons, egg), `${where} sits on an egg`).toBe(false)
+        if (at.nest) expect(touch(icons, at.nest), `${where} sits on the nest`).toBe(false)
+        for (const part of at.wingspan) expect(touch(icons, part), `${where} sits on the wingspan`).toBe(false)
+        expect(icons.right, `${where} ends inside the card`).toBeLessThan(at.card.right)
+
+        const row = around(at.eggs.filter(egg => Math.abs(egg.bottom - Math.max(...at.eggs.map(other => other.bottom))) < 1))
+        if (bird['Egg limit'] > 4 && high <= LOW_CARD) {
+          // A low card: right of the column, on the line of the last row of eggs.
+          beside++
+          expect(icons.left, `${where} stands right of the left column`).toBeGreaterThanOrEqual(at.column.right)
+          expect(icons.left - at.column.right, `${where}: how far right of the column, as a share of the card's width`)
+            .toBeLessThan(0.05 * (at.card.right - at.card.left))
+          // An icon of a text hangs a tenth of its size under its line: 1.6px under the eggs' feet.
+          expect(Math.abs(icons.bottom - row.bottom - 1.6), `${where}: its foot against the line of the last row of eggs`).toBeLessThan(0.75)
+          expect(icons.top, `${where} stands level with the last row of eggs`).toBeGreaterThan(row.top - 3)
+        } else {
+          // In the column's place, under the last row of eggs and close to it.
+          expect(Math.abs(icons.left - at.column.left), `${where}: its left edge against the left column's`).toBeLessThan(0.5)
+          expect(icons.top, `${where} stands under the eggs`).toBeGreaterThan(row.bottom)
+          expect(icons.top - row.bottom, `${where}: how far under the eggs`).toBeLessThan(11)
+        }
+      }
+      // The window is one whose card is low, or one whose card is not: said here, so that a page
+      // whose card grew does not pass with nothing tried beside the eggs.
+      const low = await pageCard(page).evaluate(root => root.querySelector('.content-wrapper').getBoundingClientRect().height) <= LOW_CARD
+      expect(beside, 'marks that stood beside the eggs').toBe(low ? birds.filter(bird => bird['Egg limit'] > 4).length : 0)
+      expect(low, `a window ${width}px wide has a low card`).toBe(![385, 980].includes(width))
+    })
   }
-})
+}
 
 // ---- 6. The daily puzzle's reveal ----
 
