@@ -37,7 +37,13 @@ export const ALPHABETS = Object.keys(LETTERS) as (keyof typeof LETTERS)[]
  * (bird-texts.spec.ts measures it). This is the one place that says which they are: a language whose
  * alphabet is not here has letters of the part that a font of the visitor's device draws.
  */
-export const READY_ALPHABETS: (keyof typeof LETTERS)[] = ['latin', 'cyrillic']
+export const READY_ALPHABETS: (keyof typeof LETTERS)[] = ['latin', 'cyrillic', 'greek']
+/**
+ * Words in a script that no face of the site has. They stand in no made-up text. The test of the letters
+ * sets them beside the alphabets' letters, so that its look is held to finding a letter that the device
+ * draws now that every alphabet of the made-up texts is ready.
+ */
+export const NO_FACE = { armenian: ['թռչուն', 'ծառ'] }
 const WORDS = [0, 1, 2, 3, 4, 5, 6].flatMap(k => [LETTERS.latin[k], LETTERS.cyrillic[k], LETTERS.greek[k % LETTERS.greek.length]])
 
 /** A text of a bird's page that can have a line, as the builder lists it. */

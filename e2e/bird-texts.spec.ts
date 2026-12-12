@@ -5,7 +5,7 @@ import { test, expect } from './fixtures'
 import { visitor, leave, events, heard } from './analytics-stand-in'
 import { FORM_ADDRESS, form, noTabs, tabs, takesPress } from './correction-form'
 import {
-  ALPHABETS, ANY_TEXTS_FILE, IN_PLACE_OF, LETTERS, MadeUp, READY_ALPHABETS, TEXTS_FILE, madeUp, markedTexts, reads,
+  ALPHABETS, ANY_TEXTS_FILE, IN_PLACE_OF, LETTERS, MadeUp, NO_FACE, READY_ALPHABETS, TEXTS_FILE, madeUp, markedTexts, reads,
 } from './made-up-bird-texts'
 import { goOnTo } from './open-page'
 import { layoutFaults } from './part-layout'
@@ -702,7 +702,7 @@ test('which face draws the letters of each alphabet, in a statement and in a hea
         }
       }
     }
-  }, { places: PLACES, letters: LETTERS })
+  }, { places: PLACES, letters: { ...LETTERS, ...NO_FACE } })
   await twoFrames(page)
   await page.evaluate(() => document.fonts.ready)
   await twoFrames(page)
@@ -740,6 +740,9 @@ test('which face draws the letters of each alphabet, in a statement and in a hea
   expect(READY_ALPHABETS[0]).toBe('latin')
   expect(drawn.filter(letter => 'äöüßÄÖÜ'.includes(letter.sign) && !letter.device.length).length).toBe(14)
   // The look finds a letter that no face of the site has: a letter of another script, in the statement.
+  // Every alphabet of the made-up texts is ready, so those letters are the words of NO_FACE.
+  expect(drawn.filter(letter => letter.alphabet in NO_FACE && !letter.device.length).map(letter => `${letter.place}: ${letter.code}`),
+    'letters of a script that no face of the site has, which a face of the site drew').toEqual([])
   expect(drawn.some(letter => letter.device.length) || !ALPHABETS.every(alphabet => READY_ALPHABETS.includes(alphabet))).toBe(true)
 })
 

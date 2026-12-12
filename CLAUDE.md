@@ -7512,7 +7512,11 @@ On the English site nothing is different: the part's files are the same byte for
   are drawn by Jost and its two `ukrainian` files in a statement and by Amatic SC in a heading;
   `ґ` alone is no letter of Jost's files and is drawn by Open Sans,
   in another shape among its neighbours.
-  **Greek is not on the list**: a statement's Greek letters are drawn by Open Sans, and a heading's by a font of the visitor's device, because neither face for headings has them.
+  **Greek is on the list**: a statement's Greek letters and a heading's are drawn by Open Sans' Greek file, of which Jost and Cardenio Modern each have a face (see "Fonts are files of the site").
+  Every alphabet of the made-up texts is then on the list,
+  so the test's look is held to a script that no face of the site has:
+  two words in Armenian letters (`NO_FACE`),
+  which stand in no made-up text and which a font of the device has to draw.
   `e2e/bird-texts.spec.ts` asks the browser which face drew each letter of the made-up texts,
   fails on a letter of a listed alphabet that the device draws,
   and fails as well when the site's faces have come to draw an alphabet that is not listed,

@@ -4242,6 +4242,10 @@ They stand together in the list, so in the workflow one shard or two hold them a
 The test of the letters asks the browser which face drew each letter of the made-up words, in a statement and in a heading (`CSS.getPlatformFontsForNode`, as the part's own test of its fonts does).
 `READY_ALPHABETS` in `made-up-bird-texts.ts` is the list of the alphabets that the site's own faces draw in both places,
 and the test fails where the list says more than the browser and where it says less.
+The three alphabets of the made-up texts are all on it,
+so the test sets two words in Armenian letters beside them (`NO_FACE`),
+which no face of the site has:
+its look has to find them as letters that a font of the device draws.
 The last test draws,
 on one page,
 every character that any bird's English part sets in the headings' faces,
