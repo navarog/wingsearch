@@ -7954,6 +7954,10 @@ Birdle's page has no band and is as it was.
   The row has room after the heading for what is set, which is not drawn yet: no box stands there.
 - **The filters are a region of the page and no dialog**: an `aside` named "Filters" with that word as its heading (`id="site-filters"`), which nothing holds the Tab key in.
   It is in the page while it is closed too, and not drawn then.
+  **A slider's handles go to their places at once when the filters are shown.**
+  The filters are not laid out while they are hidden, so a slider learns its width when they are shown.
+  Its own slide, which is for a press on its track, then took the upper handle of each slider from the start of the track to its place in 0.3 to 0.4 s, every time the filters were shown.
+  So the form says for a fifth of a second that the filters were just shown (`settling`), and a slider has no slide meanwhile.
   **Whether the filters are open is kept nowhere**: not in a cookie, not in a store and not in the address.
   - **From 1080px of window** (`FILTERS_BESIDE` in `src/app/search/filters-beside.ts`,
     a file that imports nothing,
