@@ -336,7 +336,12 @@ test.describe('on the list\'s page', () => {
     await expect(filtersButton(page)).toHaveText('Filters')
     await expect(filtersFrame(page)).toBeHidden()
     await expect(list(page)).not.toHaveClass(/beside-filters/)
-    await expect.poll(async () => (await box(list(page))).x, 'the list begins where the sidebar began').toBeCloseTo(frame.x, 0)
+    // The list's column begins where the sidebar began. The list keeps its own sides, 5px from the
+    // window's, so its box reaches out of the frame to the window's side.
+    await expect.poll(async () => (await box(page.locator('app-search section.results'))).x, 'the list\'s column begins where the sidebar began')
+      .toBeCloseTo(frame.x, 0)
+    expect((await box(list(page))).x, 'the list\'s box begins at the window\'s side').toBeCloseTo(0, 0)
+    expect(await sideways(page), 'the page scrolls sideways by').toBe(0)
     await filtersButton(page).click()
     await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'true')
     await expect(filtersFrame(page)).toBeVisible()
@@ -620,6 +625,51 @@ test.describe('on the list\'s page', () => {
       expect(await sideways(page), 'the page scrolls sideways by').toBe(0)
     })
   }
+
+  // Beside the list the eight foods have 33.75px each, which is less than a food's picture and the 8px
+  // beside it ask for. A picture that kept both reached out of its button at the right, by 4px, to where
+  // the keyboard's ring is drawn round the button, 2px away from it and 2px wide, and the ring lay on
+  // the picture. So a picture stands inside its button there, with the ring's reach free on either side.
+  test('beside the list a food\'s picture stands inside its button, with the reach of the keyboard\'s ring free on either side, and the strike of a food that must not be there lies across the picture', async ({ page, isMobile }) => {
+    test.skip(isMobile, 'the filters stand beside the list in a wide window')
+    const REACH = 4
+    await open(page)
+    await openFilters(page)
+    expect((await box(filtersFrame(page).locator('.filters-form'))).width, 'how wide the form is inside the sidebar').toBeCloseTo(288, 0)
+    const foods = filtersFrame(page).getByRole('group', { name: 'Toggle birds with a specific food cost' }).getByRole('button')
+    const places = await foods.evaluateAll(buttons => buttons.map(button => {
+      const [own, picture] = [button.getBoundingClientRect(), button.querySelector('img').getBoundingClientRect()]
+      return {
+        food: button.getAttribute('aria-label'), wide: picture.width,
+        left: picture.left - own.left, right: own.right - picture.right, above: picture.top - own.top, below: own.bottom - picture.bottom,
+      }
+    }))
+    expect(places.length, 'the foods of the row').toBeGreaterThanOrEqual(7)
+    expect(places.filter(at => at.wide < 24).map(at => `${at.food}: ${at.wide}px wide`), 'pictures that are too small to tell').toEqual([])
+    expect(places.filter(at => Math.min(at.left, at.right) < REACH - 0.1 || Math.min(at.above, at.below) < -0.1)
+      .map(at => `${at.food}: ${at.left.toFixed(2)}px from its button's left, ${at.right.toFixed(2)}px from its right, ${at.above.toFixed(2)}px under its top, ${at.below.toFixed(2)}px over its foot`),
+    'pictures that do not leave a ring\'s reach free inside their button').toEqual([])
+
+    // Two presses make a food one that must not be there: its strike is as long as the picture is
+    // across, and lies across the picture's middle.
+    const fish = foods.filter({ has: page.locator('img[src$="/fish.webp"]') })
+    await fish.click()
+    await expect(fish).toHaveAttribute('aria-label', 'fish')
+    await expect(fish).toHaveAttribute('aria-pressed', 'true')
+    await fish.click()
+    await expect(fish).toHaveAttribute('aria-label', 'fish excluded')
+    const strike = await fish.evaluate(button => {
+      const [own, picture, line] = [button.getBoundingClientRect(), button.querySelector('img').getBoundingClientRect(), getComputedStyle(button, '::before')]
+      return {
+        middle: [parseFloat(line.left), parseFloat(line.top)], long: parseFloat(line.width),
+        of: [picture.left + picture.width / 2 - own.left, picture.top + picture.height / 2 - own.top], across: Math.hypot(picture.width, picture.height),
+      }
+    })
+    expect(Math.abs(strike.middle[0] - strike.of[0]), `the strike's middle, sideways (${JSON.stringify(strike)})`).toBeLessThanOrEqual(1)
+    expect(Math.abs(strike.middle[1] - strike.of[1]), `the strike's middle, up and down (${JSON.stringify(strike)})`).toBeLessThanOrEqual(2)
+    expect(strike.long, `the strike is no longer than the picture is across (${JSON.stringify(strike)})`).toBeLessThanOrEqual(strike.across + 1)
+    expect(strike.long, `and reaches across it (${JSON.stringify(strike)})`).toBeGreaterThanOrEqual(strike.across - 4)
+  })
 
   test('Tab goes from the band to the search field, the button that clears it, the row\'s two buttons, the filters while they are open, and the list', async ({ page }) => {
     await open(page, './?find=heron')

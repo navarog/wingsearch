@@ -148,7 +148,7 @@
         </div>
         <div class="flex-mgt20 justify-content-unset filter-row" appTip="Toggle birds with a specific food cost"
           #foodTip="matTooltip">
-          <div class="choices" role="group" [attr.aria-label]="words('Toggle birds with a specific food cost')">
+          <div class="choices foods" role="group" [attr.aria-label]="words('Toggle birds with a specific food cost')">
             @for (button of offeredFoods(); track button.food) {
               <span class="pointer shrink" role="button" tabindex="0" appCount="filter-food" [countOf]="button.food"
                 [appLabel]="query.food[button.food] === 2 ? '{food} excluded' : button.name" [fill]="{ food: words(button.name) }"
