@@ -92,6 +92,8 @@ interface Look {
   under: string[]
   /** Where the list starts, down the page. */
   list: number
+  /** How tall the box of the chips is: nothing while nothing is typed. */
+  row: number
   /** Where the first card starts, when a card is shown. */
   card: number | null
   /** The doors, each as `top..bottom` down the page. */
@@ -140,12 +142,12 @@ function look(page: Page): Promise<Look> {
 
     const missed: string[] = []
     let tried = 0
-    const press = (target: Element, x: number, y: number, what: string, within: Element = target) => {
+    const press = (target: Element, x: number, y: number, what: string, own = (hit: Element) => target.contains(hit)) => {
       tried++
       if (x < 0 || y < 0 || x >= innerWidth || y >= innerHeight)
         return missed.push(`${what} of "${name(target)}" is off the screen at ${Math.round(x)}, ${Math.round(y)}`)
       const hit = document.elementFromPoint(x, y)
-      if (!hit || !within.contains(hit))
+      if (!hit || !own(hit))
         missed.push(`${what} of "${name(target)}" at ${Math.round(x)}, ${Math.round(y)} would hit `
           + (hit ? `<${hit.tagName.toLowerCase()} class="${hit.className}">` : 'nothing'))
     }
@@ -173,7 +175,10 @@ function look(page: Page): Promise<Look> {
       // Where the rounding of a corner comes nearest to the corner of the box, and a pixel inside.
       const radius = Math.min(parseFloat(getComputedStyle(link).borderTopLeftRadius) || 0, box.height / 2)
       const round = radius * (1 - Math.SQRT1_2) + 1
-      const own = link.closest('header')
+      // Outside the rounding the corner of a door's box is the door's, the doors' own ground or the
+      // band's, and never another door or anything that lies over the band.
+      const band = link.closest('header')
+      const own = (hit: Element) => band.contains(hit) && [null, link].includes(hit.closest('a'))
       for (const [across, down, corner] of [[0, 0, 'upper left'], [1, 0, 'upper right'], [0, 1, 'lower left'], [1, 1, 'lower right']] as const) {
         const cx = (inset: number) => across ? box.right - inset : box.left + inset
         const cy = (inset: number) => down ? box.bottom - inset : box.top + inset
@@ -199,6 +204,8 @@ function look(page: Page): Promise<Look> {
     return {
       parts: parts.length, over, missed, tried, under,
       list: tenths(list),
+      // How tall the box of the chips is: nothing while nothing is typed.
+      row: tenths(document.querySelector('app-understood').getBoundingClientRect().height),
       card: card === null ? null : tenths(card),
       links: links.map(link => `${Math.round(place(link).top)}..${Math.round(place(link).bottom)}`),
     }
@@ -243,8 +250,9 @@ for (const width of ON_A_DESK) {
         await type(page, sentence)
         const seen = await look(page)
         expect.soft(seen.links, `${THE_LINKS} with ${sentence.name}`).toEqual(before.links)
-        // The chips are in the flow above the list: they push it down by their own height.
-        expect.soft(seen.list, `where the list starts with ${sentence.name}`).toBeGreaterThan(before.list)
+        // The chips are in the flow above the list: they push it down by their own height, and no further.
+        expect.soft(seen.row, `how tall the row of chips is with ${sentence.name}`).toBeGreaterThan(before.row)
+        expect.soft(seen.list - before.list, `how far down the list starts with ${sentence.name}`).toBeCloseTo(seen.row - before.row, 1)
         expect.soft(seen.under, `what reaches under the list with ${sentence.name}`).toEqual([])
       }
       // And back: the sentence deleted, everything is where it was.
@@ -270,6 +278,25 @@ for (const width of ON_A_DESK) {
         expect.soft(again.missed, 'presses that would miss once the filters are closed again').toEqual([])
         expect.soft([again.links, again.list, again.card], 'the doors, the list and the first card once the filters are closed again')
           .toEqual([closed.links, closed.list, closed.card])
+      } else {
+        // From 1080px the filters stand beside the list and can be hidden. The chips, the question
+        // and the list then have the page's width: each still has a place of its own, the doors
+        // stay, and all is where it was when the filters are shown again.
+        await type(page, SIX)
+        const beside = await look(page)
+        await closeFilters(page)
+        await settled(page)
+        const hidden = await look(page)
+        expect.soft(hidden.parts, 'chips, notes, buttons and doors looked at with the filters hidden').toBe(beside.parts)
+        expect.soft(hidden.over, 'what lies over something else with the filters hidden').toEqual([])
+        expect.soft(hidden.missed, 'presses that would miss with the filters hidden').toEqual([])
+        expect.soft(hidden.under, 'what reaches under the list with the filters hidden').toEqual([])
+        expect.soft(hidden.links, `${THE_LINKS} with the filters hidden`).toEqual(beside.links)
+        await openFilters(page)
+        await settled(page)
+        const again = await look(page)
+        expect.soft([again.links, again.list, again.card], 'the doors, the list and the first card once the filters are shown again')
+          .toEqual([beside.links, beside.list, beside.card])
       }
     })
   }

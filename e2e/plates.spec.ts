@@ -1645,8 +1645,10 @@ test('before the cookie question is answered, the choice lasts for the visit onl
   await expect(platesInGrid(page).first()).toBeVisible()
   await choosePack(page, 'Silhouettes')
   await expect(page.getByRole('dialog')).toHaveCount(0)
-  // The first cards and whatever the list took while the page was brought to the field: none is a plate.
-  await expect(tiles(page).nth(17)).toBeAttached()
+  // The list in whole pages of cards: its first, and those it took while the page was brought to
+  // the field. Beside the filters the list takes a page at a small scroll. None is a plate.
+  await expect.poll(() => tiles(page).count()).toBeGreaterThanOrEqual(18)
+  expect(await tiles(page).count() % 18, 'cards in the list beyond whole pages of eighteen').toBe(0)
   await expect(platesInGrid(page)).toHaveCount(0)
   expect(await context.cookies()).toEqual([])
 

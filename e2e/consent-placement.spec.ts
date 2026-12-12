@@ -1,5 +1,6 @@
 import { Page } from '@playwright/test'
-import { test, expect, tiles, openFilters, closeFilters, filtersOpen } from './fixtures'
+import { test, expect, tiles, openFilters, closeFilters } from './fixtures'
+import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 import { QUESTION } from './count-lines'
 
 // The visit-counting question used to float in the bottom corner. On a first visit it lay over
@@ -107,7 +108,11 @@ test('the question can be answered after the filters were open: beside them, and
   await openPanelOnFirstVisit(page)
   // In a window too narrow for the filters beside the list the question is out of sight with the
   // list while they are open, and back with the list when they close.
-  if (await filtersOpen(page) && !(await banner(page).isVisible())) await closeFilters(page)
+  if (page.viewportSize().width < FILTERS_BESIDE) {
+    await expect(banner(page)).toBeHidden()
+    await closeFilters(page)
+  }
+  await expect(banner(page)).toBeVisible()
   const decline = banner(page).getByRole('button', { name: 'Decline' })
   await decline.scrollIntoViewIfNeeded()
   await expect(decline).toBeInViewport()

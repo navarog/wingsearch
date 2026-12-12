@@ -91,8 +91,10 @@ test.describe('the public site', () => {
     await expect(dialog).toContainText('This fan art is drawn by Robbie')
     await expect(dialog).not.toContainText(/AI-made|diffusion/i)
     await dialog.getByRole('button', { name: 'Close' }).click()
-    // The list is there, with its first cards and whatever it took while the page was brought to the field.
-    await expect(tiles(page).nth(17)).toBeAttached()
+    // The list is there, in whole pages of cards: its first, and those it took while the page was
+    // brought to the field and back. Beside the filters the list takes a page at a small scroll.
+    await expect.poll(() => tiles(page).count()).toBeGreaterThanOrEqual(18)
+    expect(await tiles(page).count() % 18, 'cards in the list beyond whole pages of eighteen').toBe(0)
     await expect.poll(async () => (await pictures(page)).filter(picture => /\/assets\/cards\/birds-robbie\//.test(picture)).length)
       .toBeGreaterThan(0)
   })

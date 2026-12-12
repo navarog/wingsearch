@@ -388,8 +388,8 @@ for (const answered of [false, true]) {
     await expect(line(page)).toHaveCount(0)
     await expect.poll(top, 'the list once the line has gone').toBeLessThan(before)
     const up = before - await top()
-    expect(up, 'how far up the list went: by the line and what it kept free around itself').toBeGreaterThanOrEqual(took)
-    expect(up, 'how far up the list went: by the line and what it kept free around itself').toBeLessThanOrEqual(took + 24)
+    // The line keeps nothing free around itself: the list goes up by the line's own height.
+    expect(up, 'how far up the list went: by the line').toBeCloseTo(took, 1)
     if (!answered) await expect(banner(page), 'the question is still there to answer').toBeVisible()
   })
 }

@@ -32,8 +32,12 @@ import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 const WIDE = [[1280, 800], [1024, 768], [1920, 1080]]
 /** The most a question of one row is tall. */
 const ONE_ROW = 72
-/** The most the question keeps free above and below itself, together, in px. */
-const MARGINS = 40
+/** What the question keeps free above and below itself, together, in px: 5px and 16px (app.component.scss). */
+const AROUND = 21
+/** How far under the row with the count of cards the list starts when nothing stands above it, in px. */
+const UNDER_ROW = 14
+/** How far under the box that holds the chips and the question the list starts, in px. */
+const UNDER_BOX = 2
 const PHONE = [390, 844]
 const SIX_CHIPS = 'cheap forest birds with a bowl nest worth at least 5 points under 50cm that don\'t eat fish'
 
@@ -96,6 +100,20 @@ const questionInPage = (page: Page) => question(page).evaluate(card => {
 const underRow = (page: Page) => page.locator('app-search .found')
   .evaluate(row => Math.round((row.getBoundingClientRect().bottom + scrollY) * 10) / 10)
 
+/** Where the box ends that holds what stands above the list (the chips and the question), on the same scale. */
+const underBox = (page: Page) => page.locator('app-search .below-panel')
+  .evaluate(box => Math.round((box.getBoundingClientRect().bottom + scrollY) * 10) / 10)
+
+/**
+ * The list at rest stands directly under what is above it: under the chips where there are any, and
+ * otherwise under the row with the count of cards, at the one place the layout gives it.
+ */
+async function expectAtItsPlace(page: Page, rest: number, typed: string) {
+  expect(rest, 'the list, under the box that holds what stands above it').toBe(Math.round((await underBox(page) + UNDER_BOX) * 10) / 10)
+  if (!typed) expect(rest, 'the list, under the row with the count of cards').toBe(Math.round((await underRow(page) + UNDER_ROW) * 10) / 10)
+  else expect(rest, 'the list, under the chips').toBeGreaterThan(await underRow(page) + UNDER_ROW)
+}
+
 /** Reads where the list starts once a frame, from the next click on. */
 const watch = (page: Page) => page.evaluate(() => {
   const top = () => Math.round((document.querySelector('app-display').getBoundingClientRect().top + scrollY) * 10) / 10
@@ -146,14 +164,14 @@ async function answeredVisitor(page: Page, typed: string) {
   return listTop(page)
 }
 
-/** One step up, by the room the question took and no more, and nothing sliding. */
+/** One step up, by exactly the room the question took, and nothing sliding. Answers where the list rests. */
 function expectOneStepUp(seen: Seen, tall: number) {
   const rest = seen.after[seen.after.length - 1]
   expect(between(seen), `where the list started on the way from ${seen.before} to ${rest}px`).toEqual([])
   expect(seen.sliding, 'what slid above the list').toEqual([])
-  const up = Math.round((seen.before - rest) * 10) / 10
-  expect(up, 'how far up the list went: by the question and what it kept free around itself').toBeGreaterThanOrEqual(tall)
-  expect(up, 'how far up the list went: by the question and what it kept free around itself').toBeLessThanOrEqual(tall + MARGINS)
+  expect(Math.round((seen.before - rest) * 10) / 10, 'how far up the list went: by the question and what it kept free around itself')
+    .toBe(Math.round((tall + AROUND) * 10) / 10)
+  return rest
 }
 
 for (const [width, height] of WIDE) {
@@ -172,13 +190,11 @@ for (const [width, height] of WIDE) {
           await watch(page)
           await banner(page).getByRole('button', { name: answer }).click()
           await expect(banner(page)).toHaveCount(0)
-          const seen = await rested(page)
-          const rest = seen.after[seen.after.length - 1]
-          expectOneStepUp(seen, tall)
+          const rest = expectOneStepUp(await rested(page), tall)
 
           // At rest it is under the row with the count of cards, and under the chips where there
           // are any, where a visitor who has answered finds it.
-          expect(rest, 'the list, under the row').toBeGreaterThanOrEqual(await underRow(page))
+          await expectAtItsPlace(page, rest, typed)
           expect(await answeredVisitor(page, typed), 'the list of a visitor who has answered').toBe(rest)
         })
       }
@@ -190,10 +206,8 @@ for (const [width, height] of WIDE) {
         await cookieSettings(page)
         await expect(page.locator('app-consent.floating')).toBeVisible()
         await expect(page.locator('app-search app-consent')).toHaveCount(0)
-        const seen = await rested(page)
-        const rest = seen.after[seen.after.length - 1]
-        expectOneStepUp(seen, tall)
-        expect(rest, 'the list, under the row').toBeGreaterThanOrEqual(await underRow(page))
+        const rest = expectOneStepUp(await rested(page), tall)
+        await expectAtItsPlace(page, rest, typed)
 
         // The question floats now, and answering it is no business of the form's.
         await watch(page)
@@ -229,7 +243,9 @@ test.describe('a first visit on the German site at 1280x800, where the question 
     await watch(page)
     await question(page).getByRole('button').last().click()
     await expect(page.locator('app-consent')).toHaveCount(0)
-    expectOneStepUp(await rested(page), tall)
+    const rest = expectOneStepUp(await rested(page), tall)
+    await expectAtItsPlace(page, rest, '')
+    expect(await answeredVisitor(page, ''), 'the list of a visitor who has answered').toBe(rest)
   })
 
   test('"Cookie settings" before an answer: the same', async ({ page }) => {
@@ -241,7 +257,7 @@ test.describe('a first visit on the German site at 1280x800, where the question 
     })
     await expect(page.locator('app-consent.floating')).toBeVisible()
     await expect(page.locator('app-search app-consent')).toHaveCount(0)
-    expectOneStepUp(await rested(page), tall)
+    await expectAtItsPlace(page, expectOneStepUp(await rested(page), tall), '')
   })
 })
 

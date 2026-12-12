@@ -1287,7 +1287,8 @@ test.describe('with no visits address the question is the same box with the line
       await question(page).getByRole('button', { name: 'Decline' }).click()
       await expect(question(page)).toHaveCount(0)
       // The question stood above the list, in the flow: the list is higher by the room the question took.
-      expect(before.room, 'the room the question took').toBeGreaterThanOrEqual(before.tall)
+      // The question keeps 5px free above itself and 16px under itself (app.component.scss).
+      expect(before.room, 'the room the question took').toBeCloseTo(before.tall + 21, 1)
       await expect.poll(async () => (await box()).list, 'where the list starts once the question has left').toBeCloseTo(before.list - before.room, 0)
       await settled(told)
       expect(told.counts, 'requests to the counter').toEqual([])

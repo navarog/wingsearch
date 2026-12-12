@@ -83,7 +83,11 @@ async function expectDoorAboveTheList(page: Page, when: string) {
   const row = await drawn(page.locator(ROW))
   const question = await drawn(page.locator('app-consent mat-card'))
   const list = await drawn(page.locator('app-display'))
-  if (!row || !question || !list) return
+  // Each of the three is drawn, but while the filters stand in the list's place, where none is.
+  const inTheirPlace = page.viewportSize().width < FILTERS_BESIDE && await filtersOpen(page)
+  expect([!!row, !!question, !!list], `whether the row, the question and the list are drawn ${when}`)
+    .toEqual(inTheirPlace ? [false, false, false] : [true, true, true])
+  if (inTheirPlace) return
   expect(row.y, `the row starts below the door ${when}`).toBeGreaterThanOrEqual(link.y + link.height)
   expect(question.y, `the question starts below the row ${when}`).toBeGreaterThanOrEqual(row.y + row.height)
   expect(list.y, `the list starts below the question ${when}`).toBeGreaterThanOrEqual(question.y + question.height)
@@ -199,14 +203,23 @@ for (const [width, height] of SIZES) {
         await expect(banner(page)).toBeVisible()
         await settled(page)
       }
-      const seen = await look(page, true)
-      expect(seen.tried).toBe(2 * SENTENCES[0].chips + 2)
-      expect(seen.missed, 'clicks that would miss once each is scrolled to').toEqual([])
-      expect(seen.shared, 'what the row and the question share').toBe('nothing')
-      expect(seen.out).toEqual([])
-      const row = await page.locator('app-understood .understood').boundingBox()
-      const question = await banner(page).boundingBox()
-      expect(question.y, 'the question starts below the row').toBeGreaterThanOrEqual(row.y + row.height)
+      const clear = async (when: string) => {
+        const seen = await look(page, true)
+        expect(seen.tried, `points tried ${when}`).toBe(2 * SENTENCES[0].chips + 2)
+        expect(seen.missed, `clicks that would miss once each is scrolled to, ${when}`).toEqual([])
+        expect(seen.shared, `what the row and the question share ${when}`).toBe('nothing')
+        expect(seen.out, `what reaches out of the row or the window ${when}`).toEqual([])
+        const row = await page.locator('app-understood .understood').boundingBox()
+        const question = await banner(page).boundingBox()
+        expect(question.y, `the question starts below the row ${when}`).toBeGreaterThanOrEqual(row.y + row.height)
+      }
+      await clear(width < FILTERS_BESIDE ? 'once the filters are closed again' : 'beside the open filters')
+      // From 1080px the filters can be hidden as well: the row and the question then have the page's width.
+      if (width >= FILTERS_BESIDE) {
+        await closeFilters(page)
+        await settled(page)
+        await clear('with the filters hidden')
+      }
     })
 
     test('the first door of the band after "Cards" takes its own presses, above the row of chips and the question, whatever the row holds', async ({ page }) => {
