@@ -840,7 +840,7 @@ Then the whole list is brought back and the same scroll must be told as `Scroll 
 It reads each colour from the page: a rule of the list names a token of `src/_tokens.scss`, and a test asks the browser what that token comes to, so no colour is written in the tests a second time.
 The page must stand on that ground and on no picture;
 a card's name and the line after the last card must stand on the ground itself:
-the band's bird is drawn as large as the window lets it and reaches down behind the list,
+the bird's picture behind the page's head is drawn as large as the window lets it and reaches down behind the list,
 so the test makes the letters clear,
 takes the pixels a browser paints inside the boxes of their lines,
 and fails on a pixel that the text's colour is under 4.5 to 1 on,

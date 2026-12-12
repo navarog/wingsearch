@@ -2475,7 +2475,7 @@ and a page on its way to paper painting every card that still waits.
 the page on a plain ground in the page's ink and on no picture;
 a card's name and the line after the last card standing on the ground itself,
 read from the pixels a browser paints behind them,
-where the band's picture reaches down behind the list (under the first rows at 640x900 and 560x900, and in a list of one card at 600x960, 560x900 and 1024x1366);
+where the bird's picture behind the page's head reaches down behind the list (under the first rows at 640x900 and 560x900, and in a list of one card at 600x960, 560x900 and 1024x1366);
 a card with its edge on that ground and a tile with no fill and no shadow of its own;
 a tile's name,
 its ring for the keyboard,
@@ -10942,7 +10942,7 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   The keyboard's ring is `3px solid var(--ws-focus)`, 2px off the tile, under `:focus-visible` alone.
   It was drawn inside the card, in a blue of its own, while the tile cut off what reached out of it.
 - **The list has the ground as its own fill, from its first row down.**
-  The band above the list draws its bird as large as the window lets it (`.flycatcher` in `src/styles.scss`, which is the band's and not the list's), and that picture reaches down behind the list.
+  The page draws a bird's picture behind its head, as large as the window lets it (`.flycatcher` in `src/styles.scss`, which is not the list's), and that picture reaches down behind the list.
   A tile has no fill, so without one a card's name and the line after the last card stood on the picture, and could not be read where it is dark.
   In a window 495 to 659px wide,
   where three cards stand in a row with their names,
@@ -10950,16 +10950,16 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   8 to 15% of what was painted behind such a name was under 4.5 to 1,
   and the darkest of it 1 to 1.
   The line after a short list lay on it there too, and in a tall or a wide window (measured at 900x1200, 1024x1366, 1920x1200 and 2560x1440).
-  So `app-display` paints `--ws-ground` behind everything it holds, and the band's picture ends at the top edge of the first row.
+  So `app-display` paints `--ws-ground` behind everything it holds, and the bird's picture ends at the top edge of the first row.
   The fill begins 20px under the top of the list's box: the list is an item of the shell's column, so the grid's margin above the first row lies inside its box.
   It is written as a picture of one colour (`linear-gradient`), because a plain colour cannot begin part of the way down a box.
   The box itself is where it was: `e2e/question-leaves.spec.ts` holds its top to its place under the links.
   A list that holds nothing paints nothing (`:host:has(.card-grid > *)`).
   **A text that is added to the list stands on that fill.**
-  **A text put under the band in another way, outside `app-display`, stands on whatever the band paints there**, and is measured by its pixels as these are.
-  The site's name is such a text, and the band's.
+  **A text put on the page in another way, outside `app-display`, stands on whatever is painted there**, and is measured by its pixels as these are.
+  The site's name is such a text, and not the list's.
   In a window 850 to about 950px wide and taller than about 830px the tips of the bird's wing feathers reach the foot of its first letter.
-  Under 1% of the name's box is under 4.5 to 1 there, and the name reads whole; that was left to the band.
+  Under 1% of the name's box is under 4.5 to 1 there, and the name reads whole; the picture and the name's place were left as they are.
 - **How many cards stand in a row goes by the window's width,
   as it did**:
   one under 330px,

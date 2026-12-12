@@ -7,7 +7,7 @@ import { test, expect, tiles, drawsCard, expectPath, pressesMissed } from './fix
 import { manyLanguages, withLanguages } from './made-up-languages'
 
 // The list of cards as it looks (src/app/display/): the page's plain ground, which the list has as
-// its own fill, so that its names and its last line stand on it and not on the band's picture; a
+// its own fill, so that its names and its last line stand on it and not on the bird's picture; a
 // card on that ground with a fine edge and no fill or shadow of a tile's own; how many cards stand
 // in a row at each width of window, and with the class that says the filters stand beside the
 // list; the card's name under the card on a narrow screen; the small line over the window's foot
@@ -159,11 +159,12 @@ async function behind(page: Page, selector: string) {
   return read
 }
 
-// The band above the list draws its bird as large as the window lets it, and that picture reaches
-// down behind the list: behind the names of the first row in a window 495 to 659px wide, where
-// three cards stand in a row, and behind the end of a short list there and in a tall window. The
-// list has the page's ground as its own fill, so its names and its last line stand on the ground
-// and not on the picture. The cookie question is answered, which is where the list stands highest.
+// The page draws a bird's picture behind its head, as large as the window lets it, and that
+// picture reaches down behind the list: behind the names of the first row in a window 495 to 659px
+// wide, where three cards stand in a row, and behind the end of a short list there and in a tall
+// window. The list has the page's ground as its own fill, so its names and its last line stand on
+// the ground and not on the picture. The cookie question is answered, which is where the list
+// stands highest.
 for (const [width, height, at, texts] of [
   [640, 900, './', 3],
   [560, 900, './', 3],
