@@ -1,45 +1,82 @@
-# Wingsearch
-Web app for searching throughout the Wingspan card collection.
+<p align="center"><a href="https://navarog.github.io/wingsearch/"><img src="src/assets/icons/pwa/192-any-perch.png" alt="The Wingsearch logo: a round bird sitting on a search field" width="96"></a></p>
+<h1 align="center">Wingsearch</h1>
+<p align="center">Search every Wingspan card.<br>An unofficial fan site, free to use.</p>
+<p align="center"><b><a href="https://navarog.github.io/wingsearch/">Open Wingsearch</a></b> · <a href="https://github.com/navarog/wingsearch/issues">Report a bug or ask for a feature</a> · <a href="i18n">Help translate</a> · <a href="docs/credits.md">Credits</a></p>
 
-The app is published and free to use at https://navarog.github.io/wingsearch/
+Wingsearch is a web app for searching the cards of the board game Wingspan: its birds, hummingbirds and bonus cards, by name, by a word of their text or with filters. It is published and free to use at [navarog.github.io/wingsearch](https://navarog.github.io/wingsearch/).
 
-## Feature request and bug report
-If you have anything you think the app is missing or you have found a bug, do not hesitate to open a GitHub issue.
+**Contents:** [At a glance](#at-a-glance) · [Bird pictures](#bird-pictures) · [The bird behind the card](#the-bird-behind-the-card) · [Help out](#help-out) · [For developers](#for-developers) · [Thanks](#thanks) · [Pictures made by an AI model](#pictures-made-by-an-ai-model) · [What is counted](#what-is-counted) · [License](#license)
 
-## Contributing to supporting other languages
+<p align="center"><img src="docs/readme/card-and-plate.png" alt="The page of the American Crow on Wingsearch. On the left the bird's card, painted with its plate; in the middle the bird's name and what the card says; on the right the plate whole, with its credit under it." width="672"></p>
+<p align="center"><sub>The American Crow's page: the card, and John James Audubon's plate of the bird with its credit. <a href="docs/credits.md#the-pictures-on-the-front-page">About these pictures</a></sub></p>
 
-If you own the game in another language that is not translated and want to contribute, I'd really appreciate that. Please, follow the steps described in [i18n folder](i18n). You can also add new features (read [CONTRIBUTING.md](CONTRIBUTING.md)).
+## At a glance
 
-## Running the tests
-
-`npm run test:ci` runs the unit specs. `npm run build-pages && npm run test:e2e` builds the site and runs the browser smoke tests against it in Chromium (install it once with `npx playwright install chromium`; the build needs it too, to draw each card page's link-preview picture). [e2e/README.md](e2e/README.md) also explains how to compare two builds screenshot by screenshot.
-
-## Special thanks
-The app is using [data](https://boardgamegeek.com/filepage/193164/wingspan-bird-card-spreadsheet) made by TawnyFrogmouth.
-
-Thanks, Robbie, nightpool, and Bastian for all the work on the asset packs 🥚
-
-The public site shows a bird as a plate from an old bird book where it has one for the bird (see below) and as a silhouette otherwise. In the "Bird display" list at the foot of the filter panel a visitor can choose the silhouettes for every bird, or Robbie's hand-drawn pictures. Bastian's pictures were made with Stable Diffusion, an AI model. Stonemaier Games' [page of fan projects](https://stonemaiergames.com/games/wingspan/wingspan-fan-creations/), which lists this site, says: "No AI-generated content of any kind is allowed." So the public site does not have them: no picture of that pack is in what is published, and the choice is not offered. The pictures and the scripts that made them stay in this repository for a local build only (`npm run start:ai-pack`, see [CONTRIBUTING.md](CONTRIBUTING.md#bird-pictures)). One picture of the public site was made by an AI model, and it is the only one: the site's logo, which is the tab's icon and the icon of the installed app, and stands in the picture that a shared link to the site shows. The logo was drawn as code by an AI model for this site in December 2026; it is original work, not modelled on the game's art or logo or on another brand; the site's owner chose it on 9 Dec 2026.
-
-Special thanks to gspindles for bringing additional fan promo packs to life. 
-
-The links from each card to the real bird use the species codes of the [eBird/Clements Checklist of Birds of the World](https://www.birds.cornell.edu/clementschecklist/) (Cornell Lab of Ornithology, v2025, April 2026 revision), Wikipedia article titles from [Wikidata](https://www.wikidata.org/) (CC0), and, to know which [All About Birds](https://www.allaboutbirds.org/) pages exist, the [Internet Archive](https://web.archive.org/)'s index of that site. Only links and identifiers are used; no text, photos or sounds from these sites are copied.
+| You want to | On Wingsearch |
+|---|---|
+| **find a card** | Type a name or a word of a card's text, set the filters (habitat, food, nest, eggs, points, wingspan and more), or say what you are after in plain words: `cheap wetland birds that tuck cards`. |
+| **read a card** | Each card has a page of its own. A bird's page has what the card says, the rulings on it with their sources, and the bonus cards it counts for. |
+| **meet the bird** | A plate from an old bird book, a part about the bird itself with a source behind every statement, and a map of recorded sightings, where the site has them. |
+| **read in your language** | The cards in other languages, as far as players have typed them in from their printed editions. |
+| **play** | Birdle, a daily puzzle: guess today's bird. |
+| **use it at the table** | Wingsearch can be installed as an app, and opens without a connection once it has been visited. |
 
 ## Bird pictures
-A bird's page shows a plate from an old bird book where the site has one for the bird: the plate whole, with its credit under it, beside the card on a wide screen and after everything the card says on a narrower one. The cards themselves are painted with the plates as well: a card whose bird has a plate shows it, cut to the card, and every other card keeps its silhouette. That is the display "Historical plates", which a visitor has until they choose another in the "Bird display" list at the foot of the filter panel. The 575 plates are in the public domain; the scans of 38 of them are also under a Creative Commons licence (CC BY 2.0), and the credit of each names that licence, with a link to its text, and the library it asks to be named. Most plates are by John James Audubon, by John Gerrard Keulemans, or from the books of John Gould. That is a plate for 575 of the 747 bird and hummingbird cards (77.0%). Each was cut to the card from a scan, which is a file of [Wikimedia Commons](https://commons.wikimedia.org/) or a page of a book at the [Internet Archive](https://archive.org/). Some were then edited for the site: a frame or a painted background taken away, a cut edge softened. The credit of each such plate says "Edited for Wingsearch" and what was done. The bird itself is never repainted, recoloured or mirrored, and no model draws or fills a pixel. 10 more plates stood in a painted scene of sky, water or land, and the scene around the bird was left out as the plate was cut; the credit of such a plate says "Edited for Wingsearch: painted scene removed." Many of the scans come from a library or a museum, and where the page of a scan names who it comes from, the credit does too; for a book at the Internet Archive that is the library its record there names as the contributor. The artist, book, year, source and scan of every plate, the ground on which it is in the public domain and the licence of its scan where the scan has one, are in [src/assets/data/plates.json](src/assets/data/plates.json), which the site lists under "Plate credits"; what each ground rests on, the words of the scan's page for each thing a credit shows, the source's own public-domain statement, or what its record says of rights where it gives no such statement, and a hash of each picture are in [scripts/plates/records.json](scripts/plates/records.json). The scans, their pages and the records of the books were fetched from 4 to 12 December 2026, and [scripts/plates/fetched.tsv](scripts/plates/fetched.tsv) lists every file with its address and its SHA-256. A further 15 plates have a record and are held back, because the file was changed after the scan was made, because it carries a copyright notice, because its page states a licence without saying clearly whom to credit, because its page states a licence that its record does not credit yet, because its page says that the plate shows another bird, because cutting the plate to the card loses a pale bird with the paper, because the bird cannot be taken out of its painted scene whole, or because the cut that leaves its painted scene out is not in the pack yet. A plate from another source can join the pack if it comes with the same record. The pictures are cut by [scripts/plates/cut-plate.py](scripts/plates/cut-plate.py), which keeps or leaves out pixels of the scan and changes none. An edit is made by [scripts/plates/style/plate_style.py](scripts/plates/style/plate_style.py), which changes how much of a pixel shows and never its colour; where it has to know the bird from its background, a segmentation model marked the bird's outline once, and the outline is a file beside the tool, so that every edited picture is made again from its scan with no model running. How the pack is made and reviewed is in [scripts/plates](scripts/plates/README.md).
 
-## The bird side of a card's page
-Some birds' pages end with a part called "The bird", and some hummingbirds' pages too: the bird itself in ten sections, from its size and look, its habitat, its food and its nesting to its range on a map, its conservation status and its names, and then the sources. Every statement there has what it rests on behind the small "i" beside it. Where the bird's free sources say nothing for a section, the page says so in the section's place and links to the form for proposing it.
+The public site shows a bird as a plate from an old bird book where it has one for the bird, and as a silhouette otherwise.
+That is a plate for 575 of the 747 bird and hummingbird cards (77.0%).
+The plates are in the public domain; the scans of some are also under a Creative Commons licence, which the credit of each such plate names.
+In the "Bird display" list at the foot of the filter panel a visitor can choose the silhouettes for every bird, or Robbie's hand-drawn pictures.
 
-The pages' own sentences say in other words what the English [Wikipedia](https://en.wikipedia.org/) says, each with the article, its revision and the place of the sentence it rests on. Wikipedia's own words stand only in blocks marked "Wikipedia · CC BY-SA 4.0", under the [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/) licence, with the link to the article. The conservation status and a few figures are from [Wikidata](https://www.wikidata.org/) (CC0). Passages, figures and pictures are from books in the public domain, read in the scans of the [Internet Archive](https://archive.org/): Walter Lawry Buller, *A History of the Birds of New Zealand* (London, 1873) and its second edition (1888), with a plate by J. G. Keulemans; John Gould, *The Birds of Europe* (London, 1837); John James Audubon, *The Birds of America* (New York, 1840–44, the octavo edition); John Gould, *The Birds of Australia* (London, 1848) and *The Birds of Asia* (London, 1850–83); John Cassin, *Illustrations of the Birds of California, Texas, Oregon, British and Russian America* (Philadelphia, 1853–55), with a plate drawn by Geo. G. White; John Gould, *Handbook to the Birds of Australia* (London, 1865); Daniel Giraud Elliot, *The New and Heretofore Unfigured Species of the Birds of North America* (New York, 1869); John Gould, *The Birds of Great Britain* (London, 1873); W. Vincent Legge, *A History of the Birds of Ceylon* (London, 1880); P. L. Sclater and W. H. Hudson, *Argentine Ornithology* (London, 1888–89); W. T. Blanford, *The Fauna of British India: Birds*, vol. III (London, 1895); Howard Saunders, *An Illustrated Manual of British Birds* (London, 1899); Elliott Coues, *Key to North American Birds* (Boston, 1903); Richard C. McGregor, *A Manual of Philippine Birds* (Manila, 1909); F. E. L. Beal, *Food of the Woodpeckers of the United States* (Washington, 1911); and Robert Ridgway, *The Birds of North and Middle America*, part VI (Washington, 1914). The map of a bird's range is drawn on lands made from [Natural Earth](https://www.naturalearthdata.com/), which is in the public domain, and shows the coast and no border between countries. The food icons are by Delapouite and Lorc, from [game-icons.net](https://game-icons.net), under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); the page draws each icon's path unchanged, in its own ink. The bars are drawn by code from the sources' figures, and no picture of that part was made by a machine that draws.
+**[docs/plates.md](docs/plates.md)** has the whole account: whose plates they are, where the scans come from, what was edited for the site, which plates are held back and why, and where the record of every plate is.
+[License](#license) says on which terms the pictures are offered.
 
-Every statement has its record, and a test fails when one has none, when a word of it was changed, or when the line was not read a second time on the words it has today. The pages' own sentences were written with a language model and read against what they rest on a second time by one; the words given as a book's are the book's own, proved letter for letter against the scan. The pages are made and checked where their sources are and come into this repository whole, by one command. [scripts/bird-side](scripts/bird-side/README.md) has the record, the rule and the checks.
+## The bird behind the card
 
-A bird's page can also show a map of recorded sightings since 2000, in one frame with the range map: two views, "Sightings" and "Range (books)", one shown at a time. The sightings are counts of records by half-degree square from [GBIF](https://www.gbif.org/), from downloads whose DOI, date and licence the credit under a map names; the site uses them for no commercial purpose. 724 of the 747 bird and hummingbird cards have such a map, from downloads of 9 and 10 December 2026. The other 23 have none: too few records, or a name under which the counts hold another bird as well. Every map was looked at before it came in, by a language model and by no person. [scripts/bird-side/sightings](scripts/bird-side/sightings) has the tool that draws the maps, the rules and each map's record.
+Some birds' pages end with a part called "The bird", and some hummingbirds' pages too: the bird itself in ten sections, from its size and look, its habitat, its food and its nesting to its range on a map, its conservation status and its names, and then the sources.
+Every statement there has what it rests on behind the small "i" beside it.
+Where the bird's free sources say nothing for a section, the page says so in the section's place and links to the form for proposing it.
+The pages' own sentences were written with a language model and read against what they rest on a second time by one.
 
-## Fonts
-The site uses open fonts. [Cardenio Modern](http://nilscordes.com/?page_id=564&lang=en) by Nils Cordes (CC BY 4.0), [Amatic SC](https://github.com/googlefonts/AmaticSC) by Vernon Adams, Ben Nathan and Thomas Jockin (SIL Open Font License 1.1), [Yellowtail](https://github.com/google/fonts/tree/main/apache/yellowtail) by Astigmatic (Apache License 2.0), [Jost](https://indestructibletype.com/Jost.html) by Owen Earl, [Open Sans](https://github.com/googlefonts/opensans) by Steve Matteson and [Pangolin](https://github.com/googlefonts/pangolin) by Kevin Burke (SIL Open Font License 1.1, all three) and [Material Icons](https://github.com/google/material-design-icons) by Google (Apache License 2.0) are in [src/assets/fonts](src/assets/fonts/README.md), with their licences. The site serves all of them itself: no page asks another host for a font.
-Japanese text is set in [Noto Sans JP](https://github.com/google/fonts) (SIL Open Font License 1.1; copyright Adobe, by the font's own notice), in a file that holds the characters the site's Japanese texts use and every kana, for what a visitor types. Only a page in Japanese asks for it.
+A bird's page can also show a map of recorded sightings since 2000, in one frame with the range map: two views, "Sightings" and "Range (books)", one shown at a time. The sightings are counts of records by half-degree square from [GBIF](https://www.gbif.org/), from downloads whose DOI, date and licence the credit under a map names; the site uses them for no commercial purpose.
+
+<p align="center"><img src="docs/readme/sightings-map.png" alt="The map of recorded sightings on the American Crow's page: hexagons over North America, darker where more records were counted, with the legend beside the map and the map's credit under it." width="672"></p>
+<p align="center"><sub>Where the American Crow has been reported since 2000, as its page shows it. The counts are GBIF's; the map's own credit is in the picture and in <a href="docs/credits.md#the-pictures-on-the-front-page">the credits</a>.</sub></p>
+
+**[docs/credits.md](docs/credits.md)** names the sources of these pages and maps (Wikipedia and Wikidata, each old book, Natural Earth, the makers of the food icons, GBIF) and says what was checked before a page or a map came in.
+
+## Help out
+
+- **Found a bug, or missing something?** Do not hesitate to [open an issue](https://github.com/navarog/wingsearch/issues).
+- **Own the game in a language that is not translated yet, or only in part?** I'd really appreciate your help: the [i18n folder](i18n) has the steps.
+- **Made a picture of a bird, or know a bird well?** A picture of your own and facts for a bird's page are each sent with a form: see [Sending your own picture](CONTRIBUTING.md#sending-your-own-picture) and [Proposing or correcting a bird's page](CONTRIBUTING.md#proposing-or-correcting-a-birds-page).
+- **Want to add a feature?** Read [CONTRIBUTING.md](CONTRIBUTING.md) first.
+
+## For developers
+
+```bash
+npx playwright install chromium            # once: Chromium, for the build and the browser tests
+npm run test:ci                            # the unit specs
+npm run build-pages && npm run test:e2e    # builds the site, then runs the browser smoke tests against it
+```
+
+The build needs Chromium too, to draw each card page's link-preview picture.
+[CONTRIBUTING.md](CONTRIBUTING.md) says how to set the project up, and [e2e/README.md](e2e/README.md) how to compare two builds screenshot by screenshot.
+
+## Thanks
+
+- The card data comes from the [spreadsheet](https://boardgamegeek.com/filepage/193164/wingspan-bird-card-spreadsheet) made by TawnyFrogmouth.
+- Thanks, Robbie, nightpool, and Bastian for all the work on the asset packs 🥚
+- Special thanks to gspindles for bringing additional fan promo packs to life.
+- The links from each card to the real bird, the sources of the birds' pages and of their maps, and the fonts, with their makers and licences, are in [docs/credits.md](docs/credits.md). The site uses open fonts and serves all of them itself.
+
+## Pictures made by an AI model
+
+Bastian's pictures are an asset pack: a set of bird pictures like those a visitor chooses among in the "Bird display" list (see [Bird pictures](#bird-pictures)). Bastian's pictures were made with Stable Diffusion, an AI model. Stonemaier Games' [page of fan projects](https://stonemaiergames.com/games/wingspan/wingspan-fan-creations/), which lists this site, says: "No AI-generated content of any kind is allowed."
+So the public site does not have them: no picture of that pack is in what is published, and the choice is not offered. The pictures and the scripts that made them stay in this repository for a local build only (`npm run start:ai-pack`, see [CONTRIBUTING.md](CONTRIBUTING.md#bird-pictures)).
+
+One picture of the public site was made by an AI model, and it is the only one: the site's logo, which is the tab's icon and the icon of the installed app, and stands in the picture that a shared link to the site shows.
+The logo was drawn as code by an AI model for this site in December 2026; it is original work, not modelled on the game's art or logo or on another brand; the site's owner chose it on 9 Dec 2026. It stands at the head of this page as well.
 
 ## What is counted
 The site's footer says "Visits are counted with GoatCounter, no cookies." This part says what that means, and what the site keeps in your browser.
@@ -61,6 +98,9 @@ The site's footer says "Visits are counted with GoatCounter, no cookies." This p
 - Your Birdle results and streak: one entry of the browser's storage for the site, `wingsearch.daily`, kept until you clear it with "Clear my results" on Birdle's results sheet.
 - The site's own files, so that it opens without a connection: its service worker, and copies of the site's files in the browser's caches.
 
+<details>
+<summary>What exactly is sent: a visit, the kind of page, Birdle, what is used, what is drawn, what a page meets, and the two switches</summary>
+
 The rest of this part is what exactly is sent.
 
 **A visit.** When a page is first seen the published site sends one small request: the path `/` and, for a visitor who came from another site, that site's host name (for one of the sister sites on this site's own host, its plain address). The counter also sees what any server sees of a request: the internet address, from which it takes the country, and the browser's name. Nothing of the address is sent but the kind of page it is and the number of a card it names, as the paragraphs below say (no search, no filter and no rules question), no title, no cookie and no referrer header; the site keeps nothing in the browser for the count and loads no script of the counter's. A local build, or a copy under another name, sends nothing.
@@ -77,8 +117,13 @@ The rest of this part is what exactly is sent.
 
 **The two switches.** The count's two addresses are two lines of [src/index.html](src/index.html). Emptying `count-visits` switches the whole count off, Birdle's with it: the footer then has no line about a count. Emptying `count-views` switches the kinds of pages off and nothing else. Either line is the whole change: what the site sends and what its pages say follow the two lines, and so does every test. This part is written for the site with both lines set; where a line is empty, what it switches is not counted, whatever the list above says.
 
+</details>
+
 ## License
 This project is licensed under the terms of the [GNU GPLv3  license](LICENSE.md).
+
+<details>
+<summary>Not all of the repository is under it. Open this for the historical plates, the pages about the birds and their maps, the bird pictures that players sent, and the flag pictures</summary>
 
 The historical plates, in [src/assets/cards/birds-plates](src/assets/cards/birds-plates), are not under it: the plates are in the public domain, and a picture that was cut from a scan or a picture under a Creative Commons licence is offered under that same licence or, where that is an older version of a ShareAlike licence, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), which its credit in [src/assets/data/plates.json](src/assets/data/plates.json) names with the address of its text. [src/assets/cards/birds-plates/share-alike.txt](src/assets/cards/birds-plates/share-alike.txt) lists every picture file that is offered under a ShareAlike licence, with its card, its author, the licence of its source and the licence it is offered under; it lists no file today. No other picture of that folder is offered under such a licence, and nothing else of the site or of this repository changes licence with the files that list names.
 
@@ -87,3 +132,7 @@ The pages about the birds themselves, in [src/assets/data/bird-side](src/assets/
 The bird pictures that players sent, in [src/assets/cards/birds-community](src/assets/cards/birds-community), are not under it. Each stays its artist's, and what its artist allowed is named for it in [src/assets/data/community-art.json](src/assets/data/community-art.json). `CC-BY-4.0` is the [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) licence. `Wingsearch-only` is no licence: the artist allowed Wingsearch to show the picture with its credit and to keep the file in this repository, and nothing else. What GitHub's terms give its users for every public repository, to view it and to fork it on GitHub, holds for those files too.
 
 The flag pictures that came in with a record, in [src/assets/icons/i18n](src/assets/icons/i18n), are made from files of Wikimedia Commons whose pages state that they are in the public domain. [scripts/flags/flags.json](scripts/flags/flags.json) names each file's page and quotes what the page states about its rights, and [scripts/flags/README.md](scripts/flags/README.md) says how to read it.
+
+</details>
+
+The game's own symbols and marks (the signs for habitats, food, nests, eggs, powers and the like), wherever a file of this repository shows them, belong to Stonemaier Games and are not under this repository's licence.
