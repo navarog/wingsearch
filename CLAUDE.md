@@ -2785,6 +2785,11 @@ the steps of the eggs and of the food cost against the card data,
 and the steps of a range of before;
 a typed range with the flightless birds in it,
 out of it and alone,
+a range typed after the flightless birds' button was pressed on and off with nothing typed,
+with Reset between and without,
+which keeps those birds,
+the digits of a full-width keyboard,
+a field that holds no number emptied by Reset,
 a pill pressed and pressed again,
 and the line that says what is wrong with what was typed;
 Reset,
@@ -8603,12 +8608,29 @@ Two things are new: a number of the eggs or of the food cost is pressed by itsel
   [src/app/search/filter-range/](src/app/search/filter-range/);
   the rules are plain functions in [src/app/store/typed-range.ts](src/app/store/typed-range.ts)).
   An empty field leaves that end open, any number can be typed, and what is no number counts as an empty field and is said so in the line under the fields.
+  A digit,
+  a point,
+  a comma,
+  a minus and a star of a full-width keyboard,
+  which a Japanese keyboard types,
+  are read as the plain ones (`typedText`, NFKC, as the search field reads a text);
+  the field keeps what was typed.
   That line (`role="status"`) also says that the first number is above the second, with a button that swaps them, and that no card holds such a number, with the numbers the site's birds do hold.
   Under the fields stand the ranges the cards hold as pills: a press fills both fields, and a pill is on while the fields hold its range.
   **The birds whose wingspan is printed as a star have a button of their own, "* flightless", and it has three states.**
   Left alone, they are in every typed range, as they always were under the slider, and nothing is said of them without a range.
   Pressed against that, they are taken out of a typed range ("41 to 50 cm, without *"), or shown alone where no range is typed ("* only").
   The query says it in one field, `wingspan.flightless`, which is `'out'`, `'only'` or not there.
+  **The button keeps nothing that does not show** (`settled` in `typed-range.ts`):
+  what was said of those birds is kept only while it is not what they are when they are left alone,
+  off beside a typed range or on without one.
+  Pressed on and off again with nothing typed, the form looks as it does when it opens, and it is that form: a range that is typed then keeps the flightless birds.
+  Until the fix the fields went on holding that the birds were pressed off, a wingspan typed after it left the twelve out, against the note under the fields, and Reset did not mend it.
+  So a number typed beside "* only" gives the range with those birds, and when the fields are emptied again by hand the button is off.
+  **Reset empties the fields of both ranges whatever they hold** (`empty()` of the range, which the form's `clearFilter()` calls):
+  a text that is no number is no filter,
+  so the query that Reset makes is the query there was,
+  and the fields would have kept the text.
   A range whose first number is the higher fits no bird, a flightless one neither.
   The letters of one range are one step back in the history, as the letters of a search are; a press on a pill, on the star or on the cross that empties the fields is a step of its own.
 - **What is set is one list** ([src/app/search/what-is-set.ts](src/app/search/what-is-set.ts), `whatIsSet`), made from the form's query, and three things are drawn from it.
@@ -8768,7 +8790,16 @@ Tab passed them by, and a screen reader was told a number and nothing else.
   The search field,
   the button that clears it and the buttons of the row under the search row are the frame's and show the same ring,
   the field's inside its pill (see "The band, the search row and the filters' frame").
-  A text field of Material's and the "Bird display" list keep the line Material draws under them, and a field of a typed range shows the ring on its box.
+  A field of a typed range shows the ring on its box.
+  **The two fields of Material's,
+  the bonus cards field and the "Bird display" list,
+  keep the line Material draws under them and have the ring round the field's own box**,
+  which holds the label,
+  the value and that line (`.mat-mdc-text-field-wrapper`; the rule is in `keyboard.scss`, under `::ng-deep`, because the box is a part inside Material's field).
+  The ring is not drawn on the input or on the list itself: that box cuts off what is drawn inside it, and a ring there lost its sides.
+  The bonus cards field shows the ring however the focus came to it, as a text field does, and the list only while the keyboard is on it.
+  While the bonus cards field's suggestions are open they hang from that box and lie over the ring's lower side, and the suggestion the keyboard is on has the ring.
+  Until December 2026 the two showed Material's line alone.
   `e2e/look-filter-controls.spec.ts` holds the ring of a tile, a step, a field, a pill, a switch and a chip to 3 to 1 on the ground around it.
   The ring was 2px of `#555555` while the controls were rows of buttons,
   and black on a button that was drawn at half strength;

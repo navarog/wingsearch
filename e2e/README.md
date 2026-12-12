@@ -1925,7 +1925,15 @@ a picture of the control with the keyboard on it and one without,
 and the pixels that differ between the two by 3 to 1 or more,
 because what lay there before the ring is what lies around it.
 A control with a ring has such pixels on every side of its middle, two or more deep, and enough of them for a line around seven tenths of its box.
-A field of Material's and a list are held to the line Material draws under them, as wide as the field.
+The bonus cards field and the "Bird display" list are fields of Material's:
+their ring goes round the field's own box,
+which holds the label,
+the value and the line Material draws under them,
+and is measured there.
+The bonus cards field's suggestions hang from that box and lie over the ring's lower side while they are open,
+so the test puts them away with Escape,
+which leaves the keyboard in the field,
+before it measures.
 The search field is no field of Material's: it has a ring, inside its edge.
 The sides are read on the row and the column through the control's middle.
 Where a step has a neighbour, two of the ring's three pixels show at 3 to 1 on that side: the third lies on the neighbour's edge, which is nearly the ring's colour.
@@ -3513,6 +3521,11 @@ The steps of the eggs and of the food cost are a button for each number, each pr
 A typed range of wingspan keeps the flightless birds in the list,
 and "* flightless" takes them out of it,
 or shows them alone where no range is typed;
+a range typed after "* flightless" was pressed on and off with nothing typed keeps those birds,
+with Reset between and without,
+because the button keeps nothing that does not show;
+the digits of a full-width keyboard are the numbers they say,
+and Reset empties a field that holds no number;
 a pill fills both fields and a second press on it empties them,
 one end may stay open,
 and the line under the fields says what is wrong with what was typed,
