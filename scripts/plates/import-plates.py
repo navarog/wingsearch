@@ -22,7 +22,10 @@ two go together: a plate that list brings in is refused without the record's wor
 that says "scene" is refused unless the list brings its plate in. A cut that leaves a painted wash
 out by its colour ("cut.wash"), or what is drawn in a rectangle of the page ("cut.leaveOut"), is
 such a cut too. It is the cutter's own doing and its picture is the cut: "scene" is another thing
-than the "edit" of a plate that was edited after the cut, further down.
+than the "edit" of a plate that was edited after the cut, further down. A plate can have both
+(answered on 11 December 2026): the cutter left its painted scene out and the plate was then
+edited. Its record says both, "picture" is the cut with the scene left out, "edit.picture" is the
+pack's file, and its credit says both ("scene" and "edited" in plates.json).
 
 A plate can also be under a licence that asks for credit ("licence" in the record): in the place of
 a ground, or beside one where the page of a scan states both, a public-domain mark for the plate
@@ -45,6 +48,28 @@ use with their hashes), the words the credit adds and the size and SHA-256 of th
 which is the pack's file. This script holds the form of an "edit", takes none that changes a
 colour, and writes the credit's added words ("edited" in plates.json) from the operations; the
 tool is what makes an edited picture again from its scan.
+
+A file of Wikimedia Commons whose page says that the file was changed after the scan was made
+(its light or its colours, its edges, a stain taken out, a crop) can be shown (answered on
+11 December 2026), and its record then quotes what the page says was changed and where the page
+says it ("pageSays.changed": the words, and "file history" for the entry of the current version or
+"Other versions" for the page's field of that name). The check of the fetched files, which is
+another script, finds the words in that place of the fetched page. This site changed nothing in
+such a file beyond what the credit says. A bot's turn of the file is no such change and has a field of its own
+("pageSays.turned").
+
+The table of a file's embedded data on its page can have a row that names a holder of a copyright:
+the library that gave the scan, or a photographer of the scan. Such a row holds no plate back
+(answered on 11 December 2026). The record quotes the rows ("pageSays.embedded"), and the plate
+then stands on one of the grounds that rest on the plate itself (PLATES_OWN_GROUNDS), never on the
+file's licence alone and never on a waiver of the file's maker.
+
+A plate can show the female alone where the sheet has no other figure of the bird (answered on
+11 December 2026). The record says so ("shows": "female"), quotes the words it rests on
+("read.shows"), and the credit says it once. Where the sheet itself letters a word for the female,
+"printedName" holds that word, so that the credit reads "The plate names this bird ...". Where the
+sheet letters none, the words are a fetched page's, and the credit has a sentence of its own for it
+("shows" in the credit: "The plate shows the female.").
 
 A plate can be held back: it keeps its record, and scripts/plates/decisions.json names it under
 "held" with the reason. A plate that is held back has no picture in the pack, no credit and no
@@ -290,7 +315,7 @@ SHA256 = re.compile(r'[0-9a-f]{64}')
 READ = ('artist', 'work', 'date', 'died', 'also', 'scanBy', 'licence', 'licenceAuthor', 'licenceTitle', 'licenceNotice')
 # What a record may quote besides, as part of what its ground rests on: where the book was published,
 # and the name printed on the plate, which ties the plate to the bird.
-READ_BESIDES = ('publishedIn', 'name', 'rights', 'ownWork', 'cc0')
+READ_BESIDES = ('publishedIn', 'name', 'rights', 'ownWork', 'cc0', 'shows')
 # What the cutter can leave out of a plate for this site besides the paper around the picture, as a
 # record says it under "scene": "removed" for the painted scene the bird stands in. The site has
 # words for each (SCENE_TEXT in src/app/plates/plates.service.ts).
@@ -1192,13 +1217,18 @@ def edit_problems(key, record):
     return found
 
 
-# A file of Wikimedia Commons that was uploaded again under its name is not the scan as it was made, and
-# stays out. One kind of second version changes nothing of the picture: a bot's turn of the file by a
+# A file of Wikimedia Commons that was uploaded again under its name is not the scan as it was made.
+# One kind of second version changes nothing of the picture: a bot's turn of the file by a
 # quarter or a half, which the file history enters in fixed words. A record whose page lists more than
 # one version may say that every version after the first is such a turn, by quoting the words of each
 # entry ("pageSays.turned", the newest first); the check of the fetched files reads them on the fetched page. Any
-# other words ("Uncrop", "higher resolution", "lightened") are no turn, and the plate is held back.
+# other words ("Uncrop", "higher resolution", "lightened") are no turn: such a file was changed, and its
+# plate is shown only where the record quotes what the page says was changed ("pageSays.changed", below).
 TURNED_BY_A_BOT = re.compile(r'Bot: Image rotated by (?:90|180|270)°')
+# Where a page says that its file was changed after the scan was made: in the file history's entry for
+# the current version, or in the field "Other versions" of the page's description.
+CHANGED_IN_THE_HISTORY = 'file history'
+CHANGED_WHERE = (CHANGED_IN_THE_HISTORY, 'Other versions')
 
 
 def turned_problems(record):
@@ -1213,8 +1243,131 @@ def turned_problems(record):
         return [f'"pageSays.turned": one entry for each version after the first: the record says {versions!r} versions '
                 f'("pageSays.versions") and quotes {len(turned)}']
     return [f'"pageSays.turned": {words!r} is not a bot\'s turn of the file ("Bot: Image rotated by 90°"). A file that was '
-            f'changed in any other way after the scan was made stays out of the pack'
+            f'changed in any other way after the scan was made is shown only where its record quotes what the page says '
+            f'was changed ("pageSays.changed")'
             for words in turned if not TURNED_BY_A_BOT.fullmatch(words.strip())]
+
+
+def changed_problems(record):
+    """"pageSays.changed": what the page says was changed in the file after the scan was made, and where it says so.
+
+    A file that was changed may be shown (answered on 11 December 2026), and the record then quotes the page's own
+    words about the change: the words of the file history's entry for the current version, or of the page's field
+    "Other versions". The check of the fetched files finds them in that place of the fetched page."""
+    says = record.get('pageSays') or {}
+    if 'changed' not in says:
+        return []
+    changed = says['changed']
+    if not (isinstance(changed, dict) and set(changed) == {'words', 'where'} and text(changed.get('words'))
+            and changed.get('where') in CHANGED_WHERE):
+        return ['"pageSays.changed": what the page says was changed in the file after the scan was made, in the page\'s own '
+                f'words, and where the page says it: {{"words": ..., "where": {" or ".join(repr(where) for where in CHANGED_WHERE)}}}']
+    if (record.get('source') or {}).get('name') != COMMONS:
+        return ['"pageSays.changed": for a file of Wikimedia Commons, whose page says what was changed in the file']
+    if TURNED_BY_A_BOT.fullmatch(changed['words'].strip()):
+        return ['"pageSays.changed": a bot\'s turn of the file is no change of the picture: its words stand under "pageSays.turned"']
+    if 'turned' in says:
+        return ['"pageSays.changed": the record says that every version after the first is a bot\'s turn ("pageSays.turned") and '
+                'that the file was changed: one or the other']
+    versions = says.get('versions')
+    if changed['where'] == CHANGED_IN_THE_HISTORY and not (isinstance(versions, int) and not isinstance(versions, bool) and versions > 1):
+        return ['"pageSays.changed": the words of the file history\'s entry for the current version, and the record says of no '
+                'second version ("pageSays.versions")']
+    return []
+
+
+# The grounds that rest on the plate itself: on the death of who drew it, on the year it was made or
+# published, on its book. The other ground, 'cc0', rests on what the maker of the file says of it, and
+# a licence rests on what the holder of the file says.
+PLATES_OWN_GROUNDS = tuple(ground for ground in GROUNDS if ground != CC0)
+# A row of the table of a file's embedded data that speaks of a copyright, by its name or by its value:
+# "Copyright holder", "Copyright status", "Usage terms: all rights reserved", "©2012 ...".
+COPYRIGHT_ROW = re.compile(r'copyright|\(c\)|©|rights reserved|usage terms', re.I)
+
+
+def embedded_problems(record):
+    """"pageSays.embedded": rows of the table of the file's embedded data, as the page shows them.
+
+    A row that names a holder of a copyright, be it the library that gave the scan or a photographer of the scan,
+    holds no plate back (answered on 11 December 2026): what is in the public domain is the plate, and the row is
+    about the file. So a record that quotes such a row stands on a ground that rests on the plate itself. A licence
+    alone, or the waiver of the file's maker, rests on the file, and beside such a row it is not clear whose the
+    file is to give."""
+    says = record.get('pageSays') or {}
+    if 'embedded' not in says:
+        return []
+    embedded = says['embedded']
+    if not (isinstance(embedded, dict) and embedded and all(text(name) and text(value) for name, value in embedded.items())):
+        return ['"pageSays.embedded": rows of the table of the file\'s embedded data, each by its name with its value as the page shows it']
+    rows = [f'{name}: {value}' for name, value in embedded.items() if COPYRIGHT_ROW.search(name) or COPYRIGHT_ROW.search(value)]
+    if rows and record.get('ground') not in PLATES_OWN_GROUNDS:
+        return [f'"pageSays.embedded": the file\'s embedded data speaks of a copyright ({"; ".join(rows)}). Such a row holds no plate '
+                f'back where the plate itself stands on a ground ({", ".join(PLATES_OWN_GROUNDS)}); this record rests on '
+                + ('the file\'s licence alone' if record.get('ground') is None else f'the ground {record.get("ground")}, which is a word about the file')
+                + ', and beside such a row it is not clear whose the file is to give']
+    return []
+
+
+# What a plate can show of its bird that the card's name and picture do not bring to mind, as a record
+# says it under "shows": the female alone, where the sheet has no other figure of the bird.
+SHOWS = ('female',)
+# The words a sheet prints for the female, as they are compared (plain()): English, Latin, French, German, Dutch, and the sign.
+FEMALE_PRINTED = re.compile(r'\bfemale\b|\bfem\b|\bfemina\b|\bfoemina\b|\bfemelle\b|\bweibchen\b|\bwijfje\b|\bhen\b|♀')
+
+
+def shows_entries(record):
+    """The words a record quotes for what its plate shows ("read.shows"): the entries that have words."""
+    entries = (record.get('read') or {}).get('shows')
+    return [entry for entry in entries if isinstance(entry, dict) and text(entry.get('words'))] if isinstance(entries, list) else []
+
+
+def lettered_female(record):
+    """The sheet's own words for the female among the words a record quotes for what its plate shows."""
+    return [plain(entry['words']) for entry in shows_entries(record)
+            if entry.get('on') == 'plate' and FEMALE_PRINTED.search(plain(entry['words']))]
+
+
+def shows_credit(record):
+    """What the credit says of what the plate shows, in a sentence of its own: the female, where the sheet letters no
+    word for her. Where it letters one, the sentence about the name the plate prints says it, and this is left out."""
+    return record['shows'] if record.get('shows') in SHOWS and not lettered_female(record) else None
+
+
+def shows_problems(record):
+    """"shows": that the plate shows the female alone, where the sheet has no other figure of the bird.
+
+    Such a plate may be shown with a credit that says so (answered on 11 December 2026). The record quotes the words
+    it rests on under "read.shows": the sheet's own lettering ("on": "plate") or words of a fetched page (a field of
+    the file's own page, or another fetched page), and among those words is a word for the female. The credit says
+    it once. Where the sheet letters the word, the credit's sentence "The plate names this bird ..." carries
+    "printedName", which then holds the sheet's word for the female as the lettering quoted under "read.shows" has
+    it. Where the sheet letters none, the credit has a sentence of its own ("The plate shows the female."), which
+    credit() writes from "shows"."""
+    if 'shows' not in record:
+        return ['"read.shows": words for something the record does not say ("shows")'] if 'shows' in (record.get('read') or {}) else []
+    if record['shows'] not in SHOWS:
+        return [f'"shows": what the plate shows of its bird where that is not what the card brings to mind ({", ".join(SHOWS)}); left out otherwise']
+    entries = shows_entries(record)
+    if not entries or not all(entry.get('on') == 'plate' or text(entry.get('field')) or text(entry.get('in')) for entry in entries):
+        return ['"read.shows": the words the record rests on where it says that the plate shows the female alone: the sheet\'s '
+                'lettering ("on": "plate"), or words of a fetched page with the field of the file\'s own page ("field") or the '
+                'address of the other page ("in")']
+    if not any(FEMALE_PRINTED.search(plain(entry['words'])) for entry in entries):
+        return ['"read.shows": the words quoted do not say that the plate shows the female: the sheet\'s own word for her, as it '
+                'is lettered ("on": "plate"), or words of a fetched page that say so']
+    lettered = lettered_female(record)
+    name = plain(text(record.get('printedName')))
+    if not lettered:
+        # The sheet letters no word for her: the credit says it in a sentence of its own, and the name the plate
+        # prints, where the record has one, is about the name alone.
+        if name and FEMALE_PRINTED.search(name):
+            return ['"printedName": a word for the female that the sheet\'s lettering quoted under "read.shows" does not have. '
+                    'Where the sheet letters no such word, the credit says in a sentence of its own that the plate shows the female']
+        return []
+    if not (name and FEMALE_PRINTED.search(name) and any(word.group(0) in name for words in lettered for word in FEMALE_PRINTED.finditer(words))):
+        return ['"printedName": the credit of a plate that shows the female alone says so: "printedName" holds the name with the '
+                'sheet\'s word for the female, as the lettering quoted under "read.shows" has it ("The plate names this bird ...")']
+    return []
 
 
 def account_on_years_read(record):
@@ -1296,6 +1449,9 @@ def record_problems(key, record, cards, picture, held=False, scene=None):
     found += name_problems(record)
     found += printed_name_problems(record)
     found += turned_problems(record)
+    found += changed_problems(record)
+    found += embedded_problems(record)
+    found += shows_problems(record)
 
     also = record.get('also')
     if also is not None and not (isinstance(also, list) and also and all(text(name) for name in also)):
@@ -1408,6 +1564,8 @@ def credit(record):
         'nameOfAnother': record.get('nameOfAnother'),
         # The name the plate itself prints for its bird, where that is an older name or a race's: the credit says it.
         'printedName': record.get('printedName'),
+        # What the plate shows of its bird where the sheet letters no word for it: the credit has a sentence for it.
+        'shows': shows_credit(record),
         # What the cutter left out of the plate for this site: the credit says that it was edited.
         'scene': record.get('scene'),
         # What this site did to the picture after it was cut, in the words the credit shows.
