@@ -16,7 +16,8 @@ the map: each is tied to what it rests on, and a visitor finds that behind the s
   are the book's own, proved letter for letter against the scan.
 - **The card** gives what the game prints.
 - **An open data set** (AnAge, CC BY 3.0) gives the number of one cell of a bird's row, set into a fixed
-  pattern of this site's words that names the data set; no page has such a line yet.
+  pattern of this site's words that names the data set ("AnAge lists 1 clutch a year."). Pages have such
+  lines since the batch of 12 December 2026.
 
 A bird's page can also show a **map of recorded sightings**, in one frame with the range map of this
 part. That map rests on a sixth kind of source, counts of records that GBIF gives out as a download, and
@@ -186,6 +187,8 @@ reads everything that is about to be committed beside the pinned articles.
   `build/figures/figures-made.json` give the ground for each, and a page says it in its sources.
   The front README names every book a page quotes, and `test/bird-side-books.test.mjs` holds its list
   to the pages' own Sources and each book to its record.
+- **AnAge's figures**, on the pages that have a line of that data set: CC BY 3.0, credited on the page
+  with the build, the entry and the licence's address.
 - **The food icons** are from the game-icons collection, by Delapouite and Lorc, under CC BY 3.0.
   `build/page/icons.json` names each icon's author and address, `game-icons-license.txt` is the
   collection's own licence file as it was fetched, and a page draws each icon's path unchanged and

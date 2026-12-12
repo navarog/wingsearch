@@ -34,8 +34,8 @@ const GUIDE = 'scripts/bird-side/README.md'
 const WORKS = 'scripts/bird-side/build/tools/works.json'
 const MORE = 'scripts/bird-side/build/tools/in/works'
 
-/** The keys of the lines of a page's Sources that are no book's. */
-const NOT_A_BOOK = ['wikipedia', 'wikidata']
+/** The keys of the lines of a page's Sources that are no book's: Wikipedia's, Wikidata's and the open data set's. */
+const NOT_A_BOOK = ['wikipedia', 'wikidata', 'anage']
 
 /** A line of Sources with a key, and a book's line: writer, title in italics, town, years. */
 const LINE = /<li><span data-source="([^"]+)">(.*?)<\/span>/gs
@@ -273,6 +273,7 @@ test('the reading finds a book that is left out of the list, a book too many, tw
   const page = lines => `<section id="sources"><ul>${lines.map(line => `<li>${line}</li>`).join('')}</ul></section>`
   const read = booksOf(page([
     '<span data-source="wikipedia">Wikipedia, “A bird”, the revision of 1 May 2026.</span>',
+    '<span data-source="anage">AnAge, Build 15 (3 July 2023), a database of the Human Ageing Genomic Resources (HAGR). Data under CC BY 3.0.</span>',
     '<span data-source="nobody1801">Nobody Atall, <i>A Book of No Bird, vol. 2</i>. Nowhere, 1801–03 (the copy scanned is dated 1803). Page 4. Public domain.</span>',
     '<span data-source="a-new-kind">A source of a kind that came later.</span>',
     '<span data-label>Picture:</span> <span data-source="nobody1801">From Atall, 1801.</span>',

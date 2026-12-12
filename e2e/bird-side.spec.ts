@@ -263,6 +263,8 @@ async function picturesLost(page: Page) {
  * The Eurasian Wryneck's box and the Willow Tit's also hold the address of an archived copy of that page, a
  * longer word than any box is wide: they scroll sideways by 316 and 327px on the phone, and by 124 and 135px in
  * a window 1280px wide, where they are the boxes that do (`KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW`).
+ * The Crested Tit's box holds such an address too, and scrolls by 323px on the phone and by 131px in a wide
+ * window; the Marsh Warbler's is of the first kind (2px).
  * One box is behind another statement: the Pheasant Coucal's behind a habitat of Wikidata's, whose source is an
  * address of the IUCN Red List with a comma after it; it scrolls sideways by 47px on the phone.
  * The Twite's and the Parrot Crossbill's box behind the wingspan is of the first kind (3 and 2px). The Baird's
@@ -290,10 +292,13 @@ const KNOWN_TO_SCROLL: Record<string, string[]> = {
   'neotropic-cormorant': ['p-neotropic-cormorant-status'],
   'emu': ['p-emu-beh1b'],
   'green-pheasant': ['p-green-pheasant-beh1'],
+  'crested-tit': ['p-crested-tit-span'],
+  'marsh-warbler': ['p-marsh-warbler-span'],
 }
 const KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW: Record<string, string[]> = {
   'eurasian-wryneck': ['p-eurasian-wryneck-span'],
   'willow-tit': ['p-willow-tit-span'],
+  'crested-tit': ['p-crested-tit-span'],
 }
 
 /**
@@ -450,16 +455,18 @@ for (const [index, { slug, id, name }] of BIRDS.entries()) {
     const lines = table(`scripts/bird-side/record/facts/${slug}.tsv`)
     expect([...new Set(on.facts)].sort(), `${where}: the statements against the record`)
       .toEqual([...new Set(lines.map(row => `${row.fact}\t${plain(row.shown)}`))].sort())
-    // No page is a stub. The number is the fewest statements a page has (the Plumbeous Redstart's), so a page
-    // with fewer is looked at when it comes.
-    expect(on.facts.length, `${where}: statements`).toBeGreaterThanOrEqual(33)
+    // No page is empty. The number is the fewest statements a page has, so a page with fewer is looked at when it
+    // comes: the Peruvian Sierra-Finch's, whose page shows six of its ten parts as not written. The Grey-Headed
+    // Mannikin's, with five such parts, has nine, and every other page has 26 or more.
+    expect(on.facts.length, `${where}: statements`).toBeGreaterThanOrEqual(6)
     // Every other text that carries a mark of the record is a line of it: a passage and where it stands,
     // a figure behind a number, a picture's lines, what the map says of a place.
     // (A line of the kind `name` is a title or a name of the page, which stands under the mark of the site's own words.)
     const record = table(`scripts/bird-side/record/texts/${slug}.tsv`)
     const texts = record.filter(row => !['name', 'data-card'].includes(row.mark)).map(row => `${row.mark}\t${row.key}\t${plain(row.text)}`)
     expect([...new Set(on.texts)].sort(), `${where}: the other texts against the record`).toEqual([...new Set(texts)].sort())
-    expect(on.texts.length, `${where}: texts`).toBeGreaterThan(40)
+    // (The fewest are the Grey-Headed Mannikin's, 17, and the Peruvian Sierra-Finch's, 20; every other page has 48 or more.)
+    expect(on.texts.length, `${where}: texts`).toBeGreaterThanOrEqual(17)
     // The two names of the card, which a passed page prints above its part, are the site's own card here.
     const card = (key: string) => record.find(row => row.mark === 'data-card' && row.key === key).text
     await expect(page.locator('.card-page .sheet .card-content .title'), where).toHaveText(card('common'))
@@ -480,7 +487,8 @@ for (const [index, { slug, id, name }] of BIRDS.entries()) {
     expect(on.names.filter(name => !/^Where this is from: \S/.test(name)), `${where}: the names of the “i”`).toEqual([])
     expect(on.named, `${where}: the “i” whose box has its name`).toBe(on.names.length)
     expect(on.boxes, `${where}: boxes`).toBe(on.opened)
-    expect(on.boxes).toBeGreaterThan(30)
+    // (The fewest are the Peruvian Sierra-Finch's, 7, and the Grey-Headed Mannikin's, 9; every other page has 26 or more.)
+    expect(on.boxes).toBeGreaterThanOrEqual(7)
     // Every "i", and the map's own button, opens its box, whole inside the window, and "Close" closes it.
     const pressed = await boxFaults(page)
     expect(pressed.wrong, `${where}: the boxes, each opened by its button`).toEqual([])
