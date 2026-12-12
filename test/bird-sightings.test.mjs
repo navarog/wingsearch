@@ -21,7 +21,8 @@
 // records and the served files against each other and the cards; what a record and a served file may say
 // (no key of a download, no name of a file, no path); every hexagon inside its frame with a whole count;
 // the credit; which cards have no map, by the table of names; the legend's line of a name that is joined
-// for a region; and no stroke but the coast's.
+// for a region; every hexagon of such a map in its region, and the two flamingos each from its own name; and
+// no stroke but the coast's.
 //
 // The scripts are plain Python, with no package to install, and make no request.
 import assert from 'node:assert/strict'
@@ -66,11 +67,17 @@ test('the tool that draws the maps passes its own tests', needsPython, () => {
     'test_one_changed_cell_turns_a_name_to_be_confirmed_into_a_joined_one',
     'test_a_cards_own_name_waits_where_the_species_review_says_it_is_another_birds_or_a_part_of_the_bird',
     'test_a_cards_own_name_that_waits_gives_the_card_no_square_until_one_cell_says_yes',
-    'test_a_cards_own_name_waits_where_the_look_at_its_map_found_another_cards_bird_under_it',
+    'test_a_cards_own_name_under_which_the_look_found_another_cards_bird_is_joined_for_a_region_alone',
+    'test_a_cards_own_name_that_holds_two_groups_of_the_checklist_is_joined_for_the_lands_of_the_cards_group_alone',
+    'test_a_cards_own_name_can_be_joined_for_a_region_alone_and_its_row_says_why',
     'test_a_name_of_an_old_book_names_its_leaf_and_the_words_and_every_step_of_its_tie',
     'test_a_name_with_lines_in_two_files_is_refused_and_named',
     'test_the_named_places_are_in_and_out',
     'test_the_boxes_stand_on_whole_and_half_degrees_and_on_no_border_of_a_state',
+    'test_the_boxes_of_the_americas_hold_what_the_map_base_draws_of_them_and_no_other_land',
+    'test_the_boxes_of_australia_and_new_zealand_hold_what_the_map_base_draws_of_them_and_no_other_land',
+    'test_the_boxes_from_south_east_asia_to_australia_hold_what_the_map_base_draws_of_those_lands',
+    'test_a_region_over_the_meridian_of_180_degrees_has_a_box_on_each_side_of_it',
     'test_a_name_joined_for_a_region_gives_the_card_its_squares_inside_and_counts_the_others_apart',
     'test_the_full_request_is_the_first_downloads_with_two_changes',
     'test_a_request_that_follows_it_names_only_the_given_cards_and_no_name_the_full_one_asks',
@@ -238,11 +245,35 @@ test('the frame’s words are the first lines of the sightings’ approved list,
 // bird's in one region alone ("records filed under T. guttata, Australia only"). It is a bird's name and a
 // region's: this test makes the line of every row of the table of names that has a region (the first letter
 // of the name, its other words, and the region's short word as sightings_region.py has it) and holds the
-// list's lines of that shape to being exactly those. Such a line may be a row of a language file (the script
-// that adds the rows makes one of every line of the list); no language has translated it, and a map shows it
-// as it is written, in every language.
-const FILED_UNDER = /^records filed under [A-Z]\. [a-z-]+(?: [a-z-]+)*, [A-Z][A-Za-z ]* only$/
-test('the fixed words of the sightings are rows of every language file, and the script that adds them reads their list', () => {
+// list's lines of that shape to being exactly those, one for each such row. Such a line may be a row of a
+// language file (the script that adds the rows makes one of every line of the list); no language has
+// translated one, and a map shows it as it is written, in every language. The test says how many of them
+// are no row of a language file yet.
+const FILED_UNDER = /^records filed under [A-Z]\. [a-z-]+(?: [a-z-]+)*, [A-Za-z][A-Za-z -]* only$/
+// The regions of sightings_region.py, read as text: a region's short word, and its boxes (south, north, west,
+// east, in degrees), which are the boxes of the groups its line adds up (`_AUSTRALIA + _NEW_ZEALAND`).
+let regions
+const regionsOfTheTool = () => {
+  if (regions) return regions
+  const text = read(`${HERE}/sightings_region.py`)
+  const groups = new Map([...text.matchAll(/^(_[A-Z_]+) = \(\n([\s\S]*?)^\)$/gm)].map(([, name, body]) =>
+    [name, [...body.matchAll(/^ {8}\((-?[\d.]+), (-?[\d.]+), (-?[\d.]+), (-?[\d.]+),$/gm)].map(([, ...edges]) => edges.map(Number))]))
+  regions = new Map([...text.matchAll(/^ {4}'([^']+)': \('([^']+)', ([_A-Z+ ]+)\),$/gm)].map(([, region, short, sum]) => {
+    const boxes = sum.split(' + ').flatMap(name => groups.get(name) ?? assert.fail(`sightings_region.py: the region "${region}" adds up ${name}, which is no group of boxes`))
+    assert.ok(boxes.length >= 1 && boxes.every(([south, north, west, east]) => south < north && west < east), `the boxes of the region "${region}"`)
+    return [region, { short, boxes }]
+  }))
+  assert.ok(regions.size >= 1, 'sightings_region.py has no region this test can read')
+  return regions
+}
+/** The legend's line of a name that the table joins for a region: the name by its first letter and its other words, and the region's short word. */
+const lineOfARegion = ({ name, region }) => {
+  const of = regionsOfTheTool().get(region)
+  assert.ok(of, `sightings_region.py has no short word for the region "${region}"`)
+  const [genus, ...others] = name.split(' ')
+  return `records filed under ${genus[0]}. ${others.join(' ')}, ${of.short} only`
+}
+test('the fixed words of the sightings are rows of every language file, and the script that adds them reads their list', t => {
   const lines = read(`${HERE}/labels-approved.txt`).split('\n').filter(line => line)
   const approved = lines.filter(line => !FILED_UNDER.test(line))
   assert.ok(approved.length > 6, `${approved.length} lines`)
@@ -250,26 +281,26 @@ test('the fixed words of the sightings are rows of every language file, and the 
   // in the table of names: one for each such row, in these words, and no other.
   const filed = lines.filter(line => FILED_UNDER.test(line))
   assert.deepEqual(lines.slice(lines.length - filed.length), filed, 'a line about a name and its region stands among the other words')
-  const regions = read(`${HERE}/names.tsv`).split('\n').slice(1).map(row => row.split('\t')).filter(row => row[6])
-  assert.ok(regions.length >= 1, 'no name of the table is joined for a region')
-  const places = read(`${HERE}/sightings_region.py`)
-  const lineOf = ([, , name, , , , region]) => {
-    const [, short] = places.match(new RegExp(`^    '${region}': \\('([^']+)', \\($`, 'm')) ?? []
-    assert.ok(short, `sightings_region.py has no short word for the region "${region}"`)
-    const [genus, ...others] = name.split(' ')
-    return `records filed under ${genus[0]}. ${others.join(' ')}, ${short} only`
-  }
-  assert.deepEqual([...filed].sort(), [...new Set(regions.map(lineOf))].sort(), 'the lines about a name and its region are not the lines of the table\'s rows that have a region')
-  for (const line of ['records filed under T. guttata, Australia only', 'records filed under A. novaeseelandiae major, New Zealand only'])
+  const joinedForARegion = read(`${HERE}/names.tsv`).split('\n').slice(1).map(row => row.split('\t')).filter(row => row[6])
+  assert.ok(joinedForARegion.length >= 1, 'no name of the table is joined for a region')
+  const lineOf = ([, , name, , , , region]) => lineOfARegion({ name, region })
+  assert.deepEqual([...filed].sort(), [...new Set(joinedForARegion.map(lineOf))].sort(), 'the lines about a name and its region are not the lines of the table\'s rows that have a region')
+  assert.equal(filed.length, joinedForARegion.length, 'a line for each name that is joined for a region')
+  for (const line of ['records filed under T. guttata, Australia only', 'records filed under A. novaeseelandiae major, New Zealand only',
+    'records filed under P. ruber, the Americas only', 'records filed under M. javanica, South-East Asia to Australia only'])
     assert.match(line, FILED_UNDER)
   for (const line of ['Counted by half-degree square.', 'records filed under Taeniopygia guttata, Australia only', 'records filed under T. guttata'])
     assert.doesNotMatch(line, FILED_UNDER)
   const languages = files('src/assets/data/i18n').filter(name => name.endsWith('.json'))
   assert.ok(languages.length >= 11, `${languages.length} language files`)
+  const noRow = new Set()
   for (const language of languages) {
     const rows = JSON.parse(read(language)).other
     assert.deepEqual(approved.filter(line => !(line in rows)), [], `${language}: run scripts/bird-side/add-labels.py`)
+    for (const line of filed) if (!(line in rows)) noRow.add(line)
   }
+  t.diagnostic(`${noRow.size} of the ${filed.length} legend's lines of the names that are joined for a region are no row of every language file yet`
+    + (noRow.size ? `: ${[...noRow].join('; ')}` : ''))
   assert.match(read('scripts/bird-side/add-labels.py'), /os\.path\.join\(HERE, 'sightings', 'labels-approved\.txt'\)/)
 })
 
@@ -635,12 +666,6 @@ test('no map is drawn from the lines of a name that waits for a person’s yes, 
 
 // A name that is a card's in one region alone: the legend of that card's map says under which name its
 // records are filed and where, in the one line the table's row makes, and no other map has such a line.
-const lineOfARegion = ({ name, region }) => {
-  const [, short] = read(`${HERE}/sightings_region.py`).match(new RegExp(`^    '${region}': \\('([^']+)', \\($`, 'm')) ?? []
-  assert.ok(short, `sightings_region.py has no short word for the region "${region}"`)
-  const [genus, ...others] = name.split(' ')
-  return `records filed under ${genus[0]}. ${others.join(' ')}, ${short} only`
-}
 function legendFaults({ scientific, slug, record, served }, rows) {
   const bad = []
   const has = [...served.piece.matchAll(/<p class="seen-key-title" data-label>(records filed under [^<]*)<\/p>/g)].map(([, line]) => line)
@@ -676,6 +701,153 @@ test('the legend says under which name the records are filed on the map of a car
     for (const bird of birds.filter(bird => bird.scientific === row.scientific_name && bird.record.names.includes(row.name)))
       assert.ok(withLine.includes(bird), bird.slug)
   t.diagnostic(`${withLine.length} of ${birds.length} maps have the line`)
+})
+
+// A map of a name that is joined for a region holds that region alone. A record says which hexagons are drawn,
+// and no square: so a hexagon is held to the region by the squares it can be made of. A square of the counts
+// falls into the hexagon that holds its middle (sightings_grid.py: the map's projection, and a grid that is fixed
+// in the map's units), and only squares of the region's boxes are the card's. So every drawn hexagon of such a
+// map is the hexagon of at least one square of the region: a hexagon that holds no square's middle of the region
+// was drawn from a square outside it. (A hexagon's own middle may lie outside a box, at a region's edge.)
+// The record says the name and the region as the table of names says them, of every name it rests on that the
+// table joins for a region, and of no other.
+const projectionOfTheMap = () => {
+  const { central_meridian: central, units_per_degree_of_longitude: units, period } = json('scripts/bird-side/map/areas.json').projection
+  assert.equal(period, PERIOD)
+  return {
+    x: lon => ((((lon - central + 180) % 360) + 360) % 360 - 180) * units,
+    y: lat => -(180 * units / Math.PI) * 1.25 * Math.log(Math.tan(Math.PI / 4 + 0.4 * lat * Math.PI / 180)),
+  }
+}
+/** The hexagon (c, r) of a width that a point of the map lies in, as Grid.of_point has it. */
+const hexagonOf = (x, y, width) => {
+  const [row, across] = [1.5 * width / Math.sqrt(3), Math.round(PERIOD / width)]
+  const [rf, qf] = [y / row, x / width - y / row / 2]
+  const sf = -qf - rf
+  let [q, r] = [Math.round(qf), Math.round(rf)]
+  const s = Math.round(sf)
+  const [dq, dr, ds] = [Math.abs(q - qf), Math.abs(r - rf), Math.abs(s - sf)]
+  if (dq > dr && dq > ds) q = -r - s
+  else if (dr > ds) r = -q - s
+  const c = 2 * q + r
+  return [(((c + across) % (2 * across)) + 2 * across) % (2 * across) - across, r]
+}
+const hexagonsOfRegions = new Map()
+/** Every hexagon of a width that holds the middle of a half-degree square of a region's boxes, as `c r`. */
+const hexagonsOf = (region, width) => {
+  const key = `${region} ${width}`
+  if (!hexagonsOfRegions.has(key)) {
+    const { x, y } = projectionOfTheMap()
+    const held = new Set()
+    for (const [south, north, west, east] of regionsOfTheTool().get(region)?.boxes ?? [])
+      for (let lat = south; lat < north; lat += 0.5)
+        for (let lon = west; lon < east; lon += 0.5)
+          held.add(hexagonOf(x(lon + 0.25), y(lat + 0.25), width).join(' '))
+    hexagonsOfRegions.set(key, held)
+  }
+  return hexagonsOfRegions.get(key)
+}
+function regionFaults({ scientific, slug, record }, rows) {
+  const bad = []
+  const filed = record.filed_under ?? []
+  const names = record.names ?? []
+  for (const { name, region } of filed) {
+    const row = rows.find(row => row.name === name && row.scientific_name === scientific)
+    if (!names.includes(name)) bad.push(`${slug}: the record names a region for ${name}, which is none of the names its lines came under`)
+    if (!regionsOfTheTool().has(region)) bad.push(`${slug}: the record joins ${name} for “${region}”, which is no region of the tool`)
+    if ((row?.region ?? '') !== region) bad.push(`${slug}: the record says ${name} is the bird’s in “${region}” alone, and the table of names says “${row?.region ?? ''}”`)
+  }
+  for (const name of names) {
+    const row = rows.find(row => row.name === name && row.scientific_name === scientific)
+    if (row?.region && !filed.some(of => of.name === name)) bad.push(`${slug}: the table of names joins ${name} for “${row.region}” alone, and the record says nothing of a region`)
+  }
+  // Where every name of the record is joined for a region, every hexagon of the map is made of squares of those regions.
+  if (filed.length && names.every(name => filed.some(of => of.name === name)) && filed.every(of => regionsOfTheTool().has(of.region))) {
+    const held = filed.map(of => hexagonsOf(of.region, record.hexagon_width))
+    for (const [c, r] of record.drawn)
+      if (!held.some(hexagons => hexagons.has(`${c} ${r}`))) bad.push(`${slug}: the hexagon ${c}, ${r} holds no square of the region its name is joined for`)
+  }
+  return bad
+}
+
+test('a map of a name that is joined for a region holds no hexagon outside the region, and its record says the region as the table of names does', t => {
+  const rows = namesOfTheTable()
+  const birds = takenIn()
+  const { x, y } = projectionOfTheMap()
+  // the grid, held to a record: the hexagon of a square that lies well inside a land of the first region is one the tool drew there
+  assert.deepEqual(hexagonOf(0, 0, 20), [0, 0])
+  assert.deepEqual(hexagonOf(x(11 + 1.9), y(0.2), 20), [2, 0])
+  assert.deepEqual(hexagonOf(x(-169), y(0), 10), [-360, 0], 'a point on the far side of the map’s edge is in the first column again')
+  const ofARegion = birds.filter(bird => (bird.record.filed_under ?? []).length)
+  if (ofARegion.length) {
+    for (const bird of ofARegion) {
+      // a place far from every region of this bird: half way round the world from its first drawn hexagon, on the equator
+      const width = bird.record.hexagon_width
+      const [c] = bird.record.drawn[0]
+      const far = [((c + PERIOD / width) % (2 * PERIOD / width)), 0]
+      const farAway = hexagonOf(far[0] * width / 2, 0, width)
+      const { name, region } = bird.record.filed_under[0]
+      const emptied = rows.map(row => row.name === name ? { ...row, region: '' } : row)
+      const another = rows.map(row => row.name === name ? { ...row, region: [...regionsOfTheTool().keys()].find(other => other !== region) } : row)
+      named([
+        [`${bird.slug}: a hexagon far outside the region, planted into the record`, regionFaults(faulted(bird, copy => copy.record.drawn.push([...farAway, 5])), rows), 'holds no square of the region its name is joined for'],
+        [`${bird.slug}: the row’s region emptied in a copy of the table`, regionFaults(bird, emptied), 'and the table of names says “”'],
+        [`${bird.slug}: another region in the row`, regionFaults(bird, another), 'and the table of names says “'],
+        [`${bird.slug}: a record that says nothing of the region`, regionFaults(faulted(bird, copy => delete copy.record.filed_under), rows), 'and the record says nothing of a region'],
+        [`${bird.slug}: a region that is none of the tool’s`, regionFaults(faulted(bird, copy => copy.record.filed_under[0].region = 'the Moon'), rows), 'which is no region of the tool'],
+        [`${bird.slug}: a region for a name the lines did not come under`, regionFaults(faulted(bird, copy => copy.record.filed_under.push({ name: 'Avis ignota', region })), rows), 'which is none of the names its lines came under'],
+      ])
+    }
+  } else t.diagnostic('no map is of a name that is joined for a region: nothing to plant a fault in')
+  assert.deepEqual(birds.flatMap(bird => regionFaults(bird, rows)), [])
+  // Every name that the table joins for a region and that a map rests on is said so by that map's record.
+  const said = new Set(ofARegion.flatMap(bird => bird.record.filed_under.map(of => of.name)))
+  for (const row of rows.filter(row => row.region))
+    if (birds.some(bird => bird.scientific === row.scientific_name && bird.record.names.includes(row.name))) assert.ok(said.has(row.name), row.name)
+  t.diagnostic(`${ofARegion.length} of ${birds.length} maps are of a name that is joined for a region: ${ofARegion.map(bird => `${bird.slug} (${bird.record.filed_under.map(of => of.region).join(', ')})`).join('; ')}`)
+})
+
+// Two cards, two flamingos, and one name under which GBIF files both: Phoenicopterus ruber. The American
+// Flamingo's map is drawn from that name inside the Americas alone, and the Greater Flamingo's from its own name,
+// Phoenicopterus roseus, and from no line of the other. A hexagon in the Old World on the first map, or the
+// first card's name among the names of the second, would be one card's bird on the other card's map.
+test('the American Flamingo’s map holds its own name’s records in the Americas alone, and the Greater Flamingo’s no line of that name', t => {
+  const rows = namesOfTheTable()
+  const birds = takenIn()
+  const [american, greater] = ['Phoenicopterus ruber', 'Phoenicopterus roseus'].map(name => birds.find(bird => bird.scientific === name))
+  const row = rows.find(row => row.name === 'Phoenicopterus ruber')
+  assert.deepEqual([row.kind, row.scientific_name, row.region], ['card', 'Phoenicopterus ruber', 'the Americas'])
+  assert.match(row.joined, JOINED)
+  // Each card is held by itself: a take-in after which one of the two has no map leaves the other card's half held.
+  if (american) {
+    assert.deepEqual(american.record.names, ['Phoenicopterus ruber'])
+    assert.deepEqual(american.record.filed_under, [{ name: 'Phoenicopterus ruber', region: 'the Americas' }])
+    const { x, y } = projectionOfTheMap()
+    const width = american.record.hexagon_width
+    // places of the Greater Flamingo's: the south of France, the middle of Kenya, the west of India
+    const oldWorld = [[43.5, 4.5], [-0.4, 36.1], [23.5, 70.0]].map(([lat, lon]) => hexagonOf(x(lon), y(lat), width))
+    named([
+      ...oldWorld.map(hexagon => [`a hexagon of the Old World (${hexagon}) planted into the American Flamingo’s record`,
+        regionFaults(faulted(american, copy => copy.record.drawn.push([...hexagon, 9])), rows), 'holds no square of the region its name is joined for']),
+      ['the row’s region emptied in a copy of the table', regionFaults(american, rows.map(each => each === row ? { ...each, region: '' } : each)), 'and the table of names says “”'],
+      ['the Greater Flamingo’s name among the names of the American Flamingo’s lines', nameFaults([faulted(american, copy => copy.record.names.push('Phoenicopterus roseus'))], rows),
+        'under Phoenicopterus roseus, which the table of names gives to Phoenicopterus roseus'],
+    ])
+    assert.deepEqual(regionFaults(american, rows), [])
+    assert.deepEqual(nameFaults([american], rows), [])
+    // and no hexagon of the American Flamingo's map is one of those places of the Old World
+    const drawn = new Set(american.record.drawn.map(([c, r]) => `${c} ${r}`))
+    assert.deepEqual(oldWorld.filter(hexagon => drawn.has(hexagon.join(' '))), [])
+  } else t.diagnostic('the American Flamingo has no map: nothing of its own to hold')
+  if (greater) {
+    assert.deepEqual(greater.record.names, ['Phoenicopterus roseus'])
+    assert.equal(greater.record.filed_under, undefined)
+    named([
+      ['the American Flamingo’s name among the names of the Greater Flamingo’s lines', nameFaults([faulted(greater, copy => copy.record.names.push('Phoenicopterus ruber'))], rows),
+        'under Phoenicopterus ruber, which the table of names gives to Phoenicopterus ruber'],
+    ])
+    assert.deepEqual(nameFaults([greater], rows), [])
+  } else t.diagnostic('the Greater Flamingo has no map: nothing of its own to hold')
 })
 
 // No map shows a border between two countries: the one line of a map is the coast's, which the lands bring
