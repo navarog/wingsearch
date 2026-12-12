@@ -23,16 +23,14 @@
         @if (isBirdCard(card)) {
           <mat-card appCount="card-opened-bird"
             class="opens" routerLink="/card/{{card.id}}" appPressToOpen [attr.aria-label]="name(card)">
-            <div class="card-face"><app-bird-card [card]="card" [artWhenNear]="true"
-              [showBeakDirection]="beakMarks"></app-bird-card></div>
+            <div class="card-face"><app-bird-card [card]="card" [artWhenNear]="true" [showBeakDirection]="beakMarks"></app-bird-card></div>
             <span class="card-name" aria-hidden="true" [appEnglish]="nameInEnglish(card)">{{ name(card) }}</span>
           </mat-card>
         }
         @if (isHummingbirdCard(card)) {
           <mat-card appCount="card-opened-hummingbird"
             class="opens" routerLink="/card/{{card.id}}" appPressToOpen [attr.aria-label]="name(card)">
-            <div class="card-face"><app-hummingbird-card [card]="card" [artWhenNear]="true"
-              [showBeakDirection]="beakMarks"></app-hummingbird-card></div>
+            <div class="card-face"><app-hummingbird-card [card]="card" [artWhenNear]="true" [showBeakDirection]="beakMarks"></app-hummingbird-card></div>
             <span class="card-name" aria-hidden="true" [appEnglish]="nameInEnglish(card)">{{ name(card) }}</span>
           </mat-card>
         }
