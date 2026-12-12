@@ -33,12 +33,18 @@ export const KIND_TILES: readonly Tile[] = [
 ]
 
 export const HABITAT_TILES: readonly Tile[] = [
-  { value: 'forest', picture: 'assets/icons/png/forest.webp', word: phrase('Forest'), name: phrase('forest birds'), chip: phrase('Forest') },
+  {
+    value: 'forest', picture: 'assets/icons/png/forest.webp',
+    word: phrase('Forest'), name: phrase('forest birds'), chip: phrase('Forest'),
+  },
   {
     value: 'grassland', picture: 'assets/icons/png/grassland.webp',
     word: phrase('Grassland'), name: phrase('grassland birds'), chip: phrase('Grassland'),
   },
-  { value: 'wetland', picture: 'assets/icons/png/wetland.webp', word: phrase('Wetland'), name: phrase('wetland birds'), chip: phrase('Wetland') },
+  {
+    value: 'wetland', picture: 'assets/icons/png/wetland.webp',
+    word: phrase('Wetland'), name: phrase('wetland birds'), chip: phrase('Wetland'),
+  },
 ]
 
 export const FOOD_TILES: readonly Tile[] = [
@@ -57,8 +63,14 @@ export const FOOD_TILES: readonly Tile[] = [
 
 export const NEST_TILES: readonly Tile[] = [
   { value: 'bowl', picture: 'assets/icons/png/bowl.webp', word: phrase('bowl'), name: phrase('bowl nest'), chip: phrase('bowl nest') },
-  { value: 'cavity', picture: 'assets/icons/png/cavity.webp', word: phrase('cavity'), name: phrase('cavity nest'), chip: phrase('cavity nest') },
-  { value: 'ground', picture: 'assets/icons/png/ground.webp', word: phrase('ground'), name: phrase('ground nest'), chip: phrase('ground nest') },
+  {
+    value: 'cavity', picture: 'assets/icons/png/cavity.webp',
+    word: phrase('cavity'), name: phrase('cavity nest'), chip: phrase('cavity nest'),
+  },
+  {
+    value: 'ground', picture: 'assets/icons/png/ground.webp',
+    word: phrase('ground'), name: phrase('ground nest'), chip: phrase('ground nest'),
+  },
   {
     value: 'platform', picture: 'assets/icons/png/platform.webp',
     word: phrase('platform'), name: phrase('platform nest'), chip: phrase('platform nest'),

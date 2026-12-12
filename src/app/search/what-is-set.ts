@@ -89,7 +89,8 @@ export const whatIsSet = (query: SearchQuery, offered: Offered, bonusCards: Bonu
       from => ({ ...from, nest: switchedOff(from.nest, tile.value, nests) }))))
   }
   if (!showsEverything(query.colors, offered.powers)) {
-    POWER_TILES.filter(tile => offered.powers.includes(tile.value) && query.colors[tile.value]).forEach(tile => set.push(entry('power', tile,
+    const kept = POWER_TILES.filter(tile => offered.powers.includes(tile.value) && query.colors[tile.value])
+    kept.forEach(tile => set.push(entry('power', tile,
       from => ({
         ...from,
         colors: offered.powers.some(each => each !== tile.value && from.colors[each])
@@ -102,7 +103,9 @@ export const whatIsSet = (query: SearchQuery, offered: Offered, bonusCards: Bonu
   if (eggs.length < RANGE_STEPS.eggs.length) {
     const said = stepsWords(eggs, { text: phrase('1 egg') },
       n => ({ text: phrase('{n} eggs'), fill: { n } }), (lo, hi) => ({ text: phrase('{lo} to {hi} eggs'), fill: { lo, hi } }))
-    set.push({ group: 'eggs', id: 'eggs', said, short: said, picture: GROUP_PICTURES.eggs, without: from => ({ ...from, eggs: defaults.eggs }) })
+    set.push({
+      group: 'eggs', id: 'eggs', said, short: said, picture: GROUP_PICTURES.eggs, without: from => ({ ...from, eggs: defaults.eggs }),
+    })
   }
   const points = rangeWords('points', query.points)
   if (points) {
@@ -123,7 +126,8 @@ export const whatIsSet = (query: SearchQuery, offered: Offered, bonusCards: Bonu
     const many = (n: string | number): Said => ({ text: phrase('cost {n}'), fill: { n } })
     const said = stepsWords(cost, many(1), many, (lo, hi) => ({ text: phrase('cost {lo} to {hi}'), fill: { lo, hi } }))
     set.push({
-      group: 'cost', id: 'cost', said, short: said, picture: GROUP_PICTURES.cost, without: from => ({ ...from, foodCost: defaults.foodCost }),
+      group: 'cost', id: 'cost', said, short: said, picture: GROUP_PICTURES.cost,
+      without: from => ({ ...from, foodCost: defaults.foodCost }),
     })
   }
 
@@ -134,7 +138,10 @@ export const whatIsSet = (query: SearchQuery, offered: Offered, bonusCards: Bonu
     const said: Said = side === 'neither'
       ? { text: '{heading}: {side}', fill: { heading: { text: BEAK_HEADING }, side: { text: tile.chip } } }
       : { text: tile.chip }
-    set.push({ group: 'beak', id: 'beak', said, short: { text: tile.word }, picture: tile.picture, without: from => ({ ...from, beak: defaults.beak }) })
+    set.push({
+      group: 'beak', id: 'beak', said, short: { text: tile.word }, picture: tile.picture,
+      without: from => ({ ...from, beak: defaults.beak }),
+    })
   }
 
   query.bonus.forEach(id => {

@@ -85,6 +85,14 @@
     }
 }
 
+// Five tiles are three across where the form is as narrow as it is in the sidebar: a fifth of
+// that width is narrower than a word under a tile.
+@container filters (max-width: 330px) {
+    .tiles.cols-5 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
 // The steps of a number: one button a number. Seven of them are four across where the form is
 // narrow, which it is in the sidebar and on a phone.
 .steps {

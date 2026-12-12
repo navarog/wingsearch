@@ -116,6 +116,9 @@ export interface Held { lo: number, hi: number, hummingbirds: number }
  */
 export type Said = { text: string, fill?: { [place: string]: Said | string | number } } | { plain: string }
 
+const STAR_IN_A_FIELD = phrase('For the birds printed “*”, press “* flightless” under the fields: a field takes a number.')
+const TWO_NO_NUMBERS = phrase('“{first}” and “{second}” are no numbers: both ends are left open.')
+
 /**
  * The line under the fields: what is wrong with what was typed, or that no card holds such a
  * number. Null where there is nothing to say. `swap` says that the two numbers can change places.
@@ -124,11 +127,11 @@ export const rangeLine = (key: RangeKey, fields: TypedFields, held: Held): { sai
     const { lo, hi, open, crossed, badFrom, badTo } = readFields(key, fields)
     const bad = [badFrom && fields.from.trim(), badTo && fields.to.trim()].filter(text => text) as string[]
     if (key === 'wingspan' && bad.includes('*'))
-        return { said: { text: phrase('For the birds printed “*”, press “* flightless” under the fields: a field takes a number.') }, swap: false }
+        return { said: { text: STAR_IN_A_FIELD }, swap: false }
     if (bad.length === 1)
         return { said: { text: phrase('“{text}” is no number: that end is left open.'), fill: { text: bad[0] } }, swap: false }
     if (bad.length === 2)
-        return { said: { text: phrase('“{first}” and “{second}” are no numbers: both ends are left open.'), fill: { first: bad[0], second: bad[1] } }, swap: false }
+        return { said: { text: TWO_NO_NUMBERS, fill: { first: bad[0], second: bad[1] } }, swap: false }
     if (crossed)
         return { said: { text: phrase('From {lo} is above To {hi}: no bird fits.'), fill: { lo, hi } }, swap: true }
     if (open || !((lo !== null && lo > held.hi) || (hi !== null && hi < held.lo)))
