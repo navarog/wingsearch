@@ -697,8 +697,9 @@ describe('historical plates', () => {
     })
 
     // The credits the site ships: the plates whose painted scene was left out are from books at the
-    // Internet Archive, and they are the only ones that have this sentence. None of them was edited
-    // after the cut as well, so no credit says "Edited for Wingsearch" twice.
+    // Internet Archive, and they are the only ones that have this sentence. Such a plate may be edited
+    // after the cut as well (answered on 11 December 2026): its credit then says both, the scene's
+    // sentence and, in the line of the edit, what the edit did.
     it('has the sentence for the shipped plates whose scene was left out, which are plates from books, and for no other', () => {
       const without = Object.keys(credits).filter(id => credits[id].scene)
 
@@ -707,7 +708,9 @@ describe('historical plates', () => {
       expect(without.filter(id => sceneWords(credits[id], english) !== EDITED)).toEqual([])
       expect(without.filter(id => credits[id].source !== 'Internet Archive')).toEqual([])
       expect(Object.keys(credits).filter(id => !credits[id].scene && sceneWords(credits[id], english))).toEqual([])
-      expect(without.filter(id => credits[id].edited)).toEqual([])
+      const both = without.filter(id => credits[id].edited && !credits[id].licence)
+      expect(both.filter(id => !editedLine(credits[id], english).startsWith('Edited for Wingsearch: '))).toEqual([])
+      expect(both.filter(id => sceneWords(credits[id], english) === editedLine(credits[id], english))).toEqual([])
     })
   })
 
@@ -2065,8 +2068,10 @@ describe('historical plates', () => {
       expect(said.filter(words => words !== 'Edited for Wingsearch: painted scene removed.')).toEqual([])
       const robin = all.find(li => text(li.querySelector('.bird')) === 'American Robin')
       expect(robin.querySelector('.scene-removed')).toBeNull()
-      // No row says "Edited for Wingsearch" twice: a plate has one of the two lines or neither.
-      expect(all.filter(li => li.querySelector('.scene-removed') && li.querySelector('.edited'))).toEqual([])
+      // A row says "Edited for Wingsearch" twice exactly where its plate's painted scene was left out and the plate
+      // was edited after that cut (answered on 11 December 2026): every other row has one of the two lines or neither.
+      const both = Object.values(credits).filter(credit => credit.scene && credit.edited && !credit.licence).length
+      expect(all.filter(li => li.querySelector('.scene-removed') && li.querySelector('.edited')).length).toBe(both)
     })
 
     it('says in a row that its plate was edited in the site\'s language, between the artist\'s line and the source', () => {
