@@ -10,7 +10,7 @@ import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 // beside the rest of the search form: the view in the address, Enter in the field, the guess for a
 // misspelt name, the filters and the word `images`. The guard in fixtures.ts applies here too.
 //
-// The chips are a row above the list, across the list's width. The filters stand beside the list in
+// The chips are a row above the list, across the list's column. The filters stand beside the list in
 // a window from 1080px wide (src/app/search/filters-beside.ts), where they are shown when the page
 // opens. In a narrower one they are hidden then, and shown they stand in the list's place: the list
 // and the chips above it are not drawn until they are hidden again.
@@ -107,7 +107,7 @@ test('a chip is big enough to tap and sits under the search box', async ({ page,
   expect(wetland.y + wetland.height).toBeLessThan(page.viewportSize().height)
 })
 
-test('a row of chips stands above the cards, across the list\'s width, and the cards start under it', async ({ page }) => {
+test('a row of chips stands above the cards, across the list\'s column, and the cards start under it', async ({ page }) => {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(firstPage(page))
   const round = (n: number) => Math.round(n * 10) / 10
@@ -371,7 +371,7 @@ test.describe('a sentence and the address', () => {
       await expect(tiles(page)).toHaveCount(firstPage(page))
       const mine = await shown(page)
 
-      expect(await seenBySomeoneElse(browser, baseURL, page.url(), 18))
+      expect(await seenBySomeoneElse(browser, baseURL, page.url(), firstPage(page)))
         .toEqual({ ...mine, url: page.url(), typed: '1x zwischen deinen Zügen' })
     })
 

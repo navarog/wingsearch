@@ -712,7 +712,8 @@ describe('DisplayComponent, the tiles and the lines under the list', () => {
       show([])
       expect(pill()).toBeNull()
       expect(end()).toBeNull()
-      expect(element().children.length).toBe(1)
+      // The grid, and the line of no height at the list's edge that hears a scroll near it.
+      expect(Array.from(element().children, child => child.className)).toEqual(['card-grid', 'list-edge'])
     })
 
     it('count cards and not rulings', () => {

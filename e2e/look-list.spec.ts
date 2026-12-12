@@ -3,7 +3,8 @@ import { join } from 'node:path'
 import { Page } from '@playwright/test'
 import { PNG } from 'pngjs'
 import { contrast } from './contrast'
-import { test, expect, tiles, drawsCard, expectPath, pressesMissed, firstPage, closeFilters, filtersOpen, openFilters } from './fixtures'
+import { test, expect, tiles, drawsCard, expectPath, pressesMissed, firstPage, closeFilters, filtersButton, filtersOpen } from './fixtures'
+import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 import { manyLanguages, withLanguages } from './made-up-languages'
 
 // The list of cards as it looks (src/app/display/): the page's plain ground, which the list has as
@@ -89,8 +90,14 @@ const rows = (page: Page): Promise<Rows> => page.evaluate(() => {
   }
 })
 
-/** The list across the page: the filters, which a window from 1080px opens beside the list by itself, are hidden. */
-async function acrossThePage(page: Page) {
+/**
+ * The list across the page: the filters, which a window from 1080px opens beside the list by itself,
+ * are hidden. `from` is the width the window had before the test changed it: a window that becomes
+ * that wide opens the filters in the page's next pass, which is waited for.
+ */
+async function acrossThePage(page: Page, from?: number) {
+  if (page.viewportSize().width < FILTERS_BESIDE) return
+  if (from !== undefined && from < FILTERS_BESIDE) await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'true')
   if (await filtersOpen(page)) await closeFilters(page)
 }
 
@@ -283,10 +290,12 @@ const COLUMNS: [number, number][] = [
 ]
 test('as many cards stand in a row as the window\'s width says, with the gaps of a narrow and of a wide list', async ({ page }) => {
   await list(page)
+  let was = page.viewportSize().width
   for (const [width, across] of COLUMNS) {
     await page.setViewportSize({ width, height: 800 })
     // A window that becomes 1080px wide or more opens the filters beside the list: the list across the page.
-    await acrossThePage(page)
+    await acrossThePage(page, was)
+    was = width
     await expect.poll(async () => (await rows(page)).across, `cards in a row in a window ${width}px wide`).toBe(across)
     const stands = await rows(page)
     if (across > 1) expect(stands.columnGap, `between two cards of a row at ${width}px`).toBeCloseTo(width < NAMES_UNDER ? 10 : 14, 1)
@@ -301,8 +310,9 @@ test('with the filters beside it the list has four cards in a row, and five in a
   await list(page)
   for (const [width, across] of BESIDE) {
     await page.setViewportSize({ width, height: 800 })
-    // The filters as a window of that width has them when it opens: beside the list, which says so on its own element.
-    await openFilters(page)
+    // A window of that width has the filters open, as the page opens there and when the window becomes
+    // that wide: beside the list, which says so on its own element.
+    await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'true')
     await expect(page.locator('app-display')).toHaveClass(/(^| )beside-filters( |$)/)
     await expect.poll(async () => (await rows(page)).across, `cards in a row in a window ${width}px wide`).toBe(across)
     const stands = await rows(page)
@@ -427,9 +437,11 @@ for (const card of SIGNED) {
     await list(page, `./?find=${encodeURIComponent(card.name)}`)
     await expect(page.locator('.card-grid .card-tile.asks-for-art app-art-wanted a')).toHaveCount(1)
     let lines = 0
+    let was = page.viewportSize().width
     for (const width of [320, 330, 390, 494, 495, 659, 660, 1280]) {
       await page.setViewportSize({ width, height: 800 })
-      await acrossThePage(page)
+      await acrossThePage(page, was)
+      was = width
       // A list of one card: the grid's own columns say how many cards would stand in a row.
       await expect.poll(() => page.evaluate(() => getComputedStyle(document.querySelector('.card-grid')).gridTemplateColumns.split(' ').length),
         `the columns of the list in a window ${width}px wide`).toBe(COLUMNS.find(([at]) => at === width)[1])
