@@ -719,7 +719,7 @@ and a person's own picture under an older ShareAlike version (made up, as the te
 
 A plate whose page states a public-domain mark and a licence keeps its `ground` and has the
 `licence` beside it: the plate is in the public domain, and the scan is credited as the library
-that offers it asks. All 37 licensed plates of the pack are of this kind. Their scans were posted
+that offers it asks. All 38 licensed plates of the pack are of this kind. Their scans were posted
 by the Biodiversity Heritage Library under CC BY 2.0, the page of each says so in its licensing
 section and in the review of the upload, and it names the library as where the file comes from.
 A plate can also rest on a licence alone, with no `ground`; a person's own picture always does.
@@ -1949,13 +1949,13 @@ colour than the card's picture is.
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
 the pairs under 40 MB differ by little. With the sixteen plates that came later, without the cutter's
-pictures of the one hundred and seventeen that were edited after the cut, and with the eighty larger
-pictures of edited plates, the pack's larger pictures are 33.7 MB. At these qualities no picture of the 456 is
+pictures of the one hundred and seventeen that were edited after the cut, and with the eighty-seven larger
+pictures of edited plates, the pack's larger pictures are 34.2 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 40 MB are full.** A larger picture is about 77 kB, so the pack has room for about eighty-one more.
+**When the 40 MB are full.** A larger picture is about 77 kB, so the pack has room for about seventy-five more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 40 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
@@ -2451,22 +2451,30 @@ not rely on it: a card that shows a plate always shows the printed direction bes
 
 ## The plates found by the bird's name
 
-Seventy-five records are of files of Wikimedia Commons that the survey did not pick. Twenty came
+Ninety records are of files of Wikimedia Commons that the survey did not pick. Twenty came
 first: 18 plates of
 the pack and two that are held back from the start (the Many-Colored Fruit-Dove's, card 312,
 whose page states CC BY 2.0 beside its public-domain mark, and the Common Crane's, card 500, whose
 file carries a copyright notice). Pesquet's Parrot's, card 322, was held back from the start as well, because its file was uploaded a
 second time ("The file histories were read", below), and is in the pack since it was answered, on 11 December 2026, that such a file
 may be shown where its record quotes what the page says was changed ("The plates cut on 5, 7, 9 and 10 December 2026 that came in on the answers of 11 December 2026", below). They are for birds that had no plate.
-Three of the other fifty-five came on 7 December 2026, each through an edit after the cut ("Three more files",
-below); until there, this section is about the twenty. Thirteen more are at its
-end ("More files found by the bird's name", and after it the paragraph on the files that were cut
+Three of the other seventy came on 7 December 2026, each through an edit after the cut ("Three more files",
+below); until there, this section is about the twenty. Thirteen more follow
+("More files found by the bird's name", and after it the paragraph on the files that were cut
 later for an edit), the sixteen that came on 9 December 2026 after them ("The plates that came on
 9 December 2026"), and the nine that came on 10 December 2026 after those ("The plates of 10
 December 2026"); two of the nine are for birds whose plate of the first import was held back. Nine more of that day
-are the section's last part ("More plates of 10 December 2026").
-Five more are at the very end of this section ("The plates cut on 5, 7, 9 and 10 December 2026 that came in on the answers of 11 December 2026"): their pictures were cut on 10 December 2026 as well,
+follow those ("More plates of 10 December 2026").
+Five more are told after them ("The plates cut on 5, 7, 9 and 10 December 2026 that came in on the answers of 11 December 2026"): their pictures were cut on 10 December 2026 as well,
 and the row of each names a fault that stays.
+The other fifteen are told in the parts that follow that one, and in one part above:
+eight under "The plates that were edited on 11 and 12 December 2026", of which the Great Potoo's (card 631) is held back;
+the Little Tinamou's (card 646) under "The plates that were cut on 11 December 2026";
+the Nicobar Pigeon's (card 465) and the Blue-Grey Tanager's (card 612) under "The plates that were cut on 12 December 2026: cards 465, 612 and 708",
+whose third plate is a leaf of a book;
+the Peaceful Dove's (card 321) under "The plate that was edited on 12 December 2026", which ends this section;
+and three whose pictures were cut on 10 December 2026, the White-Breasted Woodswallow's (card 354), the Ruddy Turnstone's (card 562) and the Marsh Seedeater's (card 649),
+under "The plates that came in after the answers: cards 113, 354, 562 and 649", above.
 
 **How they were found.** By the bird's name, on 4 and 5 December 2026: the page of the category that
 Wikimedia Commons keeps under the card's scientific name (`Category:<Genus species>`) and under
