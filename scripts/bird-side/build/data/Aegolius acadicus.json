@@ -1,0 +1,612 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Aegolius acadicus",
+ "common": "Northern Saw-Whet Owl",
+ "card": {
+  "id": 487,
+  "common": "Northern Saw-Whet Owl",
+  "set": "promoCA",
+  "points": 2.0,
+  "wingspan_cm": 45,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "wetland"
+  ],
+  "food": {
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "This owl, one of the Nearctic's smallest, often tears adult mice in two, splitting them across meals.",
+  "power": "Roll all dice not in birdfeeder. If you roll at least 1 [rodent], gain 1 [rodent] from the supply and cache 1 [rodent] on this bird from the supply.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 118,
+   "page": "638",
+   "lines": [
+    [
+     118,
+     18
+    ],
+    [
+     118,
+     18
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 118,
+     "page": "638",
+     "text_layer": "N. aca'dica. (Lat. acadica, of Acadia.) Acadian Owl. Saw-whet Owl.",
+     "text": "N. aca'dica. (Lat. acadica, of Acadia.) Acadian Owl. Saw-whet Owl.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "N. acadica, “Acadian Owl”, “Saw-whet Owl”: the card's bird under an older genus name (Nyctala)",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n117/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; kept: the mark after “aca” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "aca'dica",
+        "picture_has": "aca′dica",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark after 'aca' is printed as a slanting prime-like stroke (′); the words give a straight apostrophe (') in its place. All letters, points and brackets otherwise agree. The English names are set in capitals and small capitals as type style (ACADIAN OWL. SAW-WHET OWL.), read as 'Acadian Owl. Saw-whet Owl.'; the line runs on with 'WHITE-' after the words given.",
+      "words": "N. aca'dica. (Lat. acadica, of Acadia.) Acadian Owl. Saw-whet Owl.",
+      "then": "kept: the mark after “aca” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 118,
+   "page": "638",
+   "lines": [
+    [
+     118,
+     24
+    ],
+    [
+     118,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 118,
+     "page": "638",
+     "text_layer": "Under parts white, diffusely streaked or dappled with a peculiar light brown, almost pinkish-brown.",
+     "text": "Under parts white, diffusely streaked or dappled with a peculiar light brown, almost pinkish-brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n117/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n117/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 118,
+   "page": "638",
+   "lines": [
+    [
+     118,
+     34
+    ],
+    [
+     118,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 118,
+     "page": "638",
+     "text_layer": "Bill black; claws dark; eyes yellow.",
+     "text": "Bill black; claws dark; eyes yellow.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n117/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n117/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 118,
+   "page": "638",
+   "lines": [
+    [
+     118,
+     42
+    ],
+    [
+     118,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 118,
+     "page": "638",
+     "text_layer": "Length 7.50-8.00; extent 17.00-18.00; wing 5.25-5.75; tail 2.60-2.90; tarsus 0.75; bill without cere 0.50; middle toe without claw 0.60.",
+     "text": "Length 7.50–8.00; extent 17.00–18.00; wing 5.25–5.75; tail 2.60–2.90; tarsus 0.75; bill without cere 0.50; middle toe without claw 0.60.",
+     "differences": [
+      {
+       "text_layer": "7.50-8.00",
+       "scan": "7.50–8.00"
+      },
+      {
+       "text_layer": "17.00-18.00",
+       "scan": "17.00–18.00"
+      },
+      {
+       "text_layer": "5.25-5.75",
+       "scan": "5.25–5.75"
+      },
+      {
+       "text_layer": "2.60-2.90",
+       "scan": "2.60–2.90"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n117/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n117/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 118,
+   "page": "638",
+   "lines": [
+    [
+     118,
+     42
+    ],
+    [
+     118,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 118,
+     "page": "638",
+     "text_layer": "Length 7.50-8.00",
+     "text": "Length 7.50–8.00",
+     "differences": [
+      {
+       "text_layer": "7.50-8.00",
+       "scan": "7.50–8.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n117/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n117/mode/1up"
+   ],
+   "label": "Length",
+   "value": "7.50–8.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "19.1–20.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 118,
+   "page": "638",
+   "lines": [
+    [
+     118,
+     42
+    ],
+    [
+     118,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 118,
+     "page": "638",
+     "text_layer": "Length 7.50-8.00; extent 17.00-18.00",
+     "text": "Length 7.50–8.00; extent 17.00–18.00",
+     "differences": [
+      {
+       "text_layer": "7.50-8.00",
+       "scan": "7.50–8.00"
+      },
+      {
+       "text_layer": "17.00-18.00",
+       "scan": "17.00–18.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n117/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n117/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "17.00–18.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "43.2–45.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 118,
+   "page": "638",
+   "lines": [
+    [
+     118,
+     43
+    ],
+    [
+     118,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 118,
+     "page": "638",
+     "text_layer": "This curious little Owl, the most diminutive species found in Eastern N. Am., inhabits the U. S. from Atlantic to Pacific, goes N. to lat. 52° in British Am., and S. into Mexico.",
+     "text": "This curious little Owl, the most diminutive species found in Eastern N. Am., inhabits the U. S. from Atlantic to Pacific, goes N. to lat. 52° in British Am., and S. into Mexico.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n117/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n117/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 118,
+   "page": "638",
+   "lines": [
+    [
+     118,
+     45
+    ],
+    [
+     118,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 118,
+     "page": "638",
+     "text_layer": "Though common and generally distributed, it is not very well known, as it is sliy and retiring, perfectly nocturnal in habits, and does not often come under casual observation; in regions E. of the Mississippi Valley it is most frequently found in the N. half of the U. S., but in the Rocky Mts. ranges throughout; it is a wood Owl, seldom if ever occurring in open country.",
+     "text": "Though common and generally distributed, it is not very well known, as it is shy and retiring, perfectly nocturnal in habits, and does not often come under casual observation; in regions E. of the Mississippi Valley it is most frequently found in the N. half of the U. S., but in the Rocky Mts. ranges throughout; it is a wood Owl, seldom if ever occurring in open country.",
+     "differences": [
+      {
+       "text_layer": "sliy",
+       "scan": "shy"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n117/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n117/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 118,
+   "page": "638",
+   "lines": [
+    [
+     118,
+     49
+    ],
+    [
+     118,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 118,
+     "page": "638",
+     "text_layer": "It is chiefly noted for its shrill notes, which, being likened to filing a saw, have occasioned its name.",
+     "text": "It is chiefly noted for its shrill notes, which, being likened to filing a saw, have occasioned its name.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n117/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n117/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 118,
+   "page": "638",
+   "lines": [
+    [
+     118,
+     50
+    ],
+    [
+     119,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 118,
+     "page": "638",
+     "text_layer": "The nest is usually made in the hollow of a tree or stump, as a Woodpecker's or squirrel's hole, but sometimes the bird has",
+     "text": "The nest is usually made in the hollow of a tree or stump, as a Woodpecker’s or squirrel’s hole, but sometimes the bird has",
+     "differences": [
+      {
+       "text_layer": "Woodpecker's",
+       "scan": "Woodpecker’s"
+      },
+      {
+       "text_layer": "squirrel's",
+       "scan": "squirrel’s"
+      }
+     ]
+    },
+    {
+     "leaf": 119,
+     "page": "639",
+     "text_layer": "occupied artificial retreats set up for its accommodation, like the Purple Martin; the eggs are 3-6 or 7 in number, white, subglobular, about 1.18 X 1.00; the largest ones about equal those of the preceding species in length, but are both relatively and absolutely narrower.",
+     "text": "occupied artificial retreats set up for its accommodation, like the Purple Martin; the eggs are 3–6 or 7 in number, white, subglobular, about 1.18 × 1.00; the largest ones about equal those of the preceding species in length, but are both relatively and absolutely narrower.",
+     "differences": [
+      {
+       "text_layer": "1.18 X 1.00",
+       "scan": "1.18 × 1.00"
+      },
+      {
+       "text_layer": "3-6",
+       "scan": "3–6"
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n117/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n117/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n118/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 119,
+   "page": "639",
+   "lines": [
+    [
+     119,
+     4
+    ],
+    [
+     119,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 119,
+     "page": "639",
+     "text_layer": "They are laid mostly in April, but from late in March to early in June.",
+     "text": "They are laid mostly in April, but from late in March to early in June.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n118/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n118/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look1",
+     "look2",
+     "size2",
+     "len",
+     "ext",
+     "range1",
+     "habitat1",
+     "voice1",
+     "nest1",
+     "nest3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 118,
+   "parts": [
+    "Feet immaculate whitish, tinged with buff."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 119,
+   "parts": [
+    [
+     "occupied artificial retreats",
+     "absolutely narrower."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "look1",
+  "look2",
+  "size2",
+  "len",
+  "ext",
+  "range1",
+  "habitat1",
+  "voice1",
+  "nest1",
+  "nest3"
+ ]
+}

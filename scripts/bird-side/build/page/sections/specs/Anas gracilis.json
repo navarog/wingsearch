@@ -1,0 +1,868 @@
+{
+ "bird": "Anas gracilis",
+ "slug": "grey-teal",
+ "name": "Grey Teal",
+ "sources": {
+  "wikipedia": "Grey_teal",
+  "wikidata": "Q783125"
+ },
+ "why": [
+  "The lead is the wandering: the article’s longest part tells how this duck follows rain and floods over great distances in Australia, and gives two distances from one study, which stand on a ruler. The book has no picture of the bird, so the page opens with that lead.",
+  "The old book (1888) knew the bird as a rare duck of New Zealand, and the article tells how it became common there: the two are set side by side under Range, and the book’s lengths of male and female stand on a ruler because the article gives no length. The map is the book’s for New Zealand and Australia, with Indonesia from a sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Following the rain",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This duck is a great wanderer of the air and flies long distances. In Australia it roams, and after rain it is quick to move into places that then suit it.",
+      "on": [
+       "wp:Migration/p2/s1",
+       "wp:Description/p5/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Flights across the dry inland",
+        "stat": {
+         "id": "flight",
+         "fig": "1,200",
+         "unit": "km",
+         "as": "up to 1,200 km",
+         "on": [
+          "wp:Migration/p2/s9"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "How far off the rain or flood was",
+        "other": true,
+        "stat": {
+         "id": "rainfar",
+         "fig": "1,050",
+         "unit": "km",
+         "as": "up to 1,050 km",
+         "on": [
+          "wp:Migration/p2/s5"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In one Australian study of grey teal, 13 of the 32 long flights on record (each over 150 km) were put down to rain or floods.",
+      "on": [
+       "wp:Migration/p2/s3",
+       "wp:Migration/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Some flights of tracked birds were set off by thunderstorms hundreds of kilometres away. Such storms give off low-frequency sound, which the teal could detect; they then moved towards it.",
+      "on": [
+       "wp:Migration/p3/s5",
+       "wp:Migration/p3/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male’s length",
+        "stat": {
+         "id": "len-m",
+         "number": "number1"
+        }
+       },
+       {
+        "label": "A female’s length",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "number": "number2"
+        }
+       }
+      ],
+      "note": "Both lengths are an 1888 book’s; it gives them in inches."
+     }
+    },
+    {
+     "line": {
+      "id": "span-book",
+      "say": "An 1888 book lists, after each length in inches, the “extent of wings”: 25·5 for its adult male and 23·5 for its female.",
+      "on": [
+       "size2",
+       "fem1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A brown, mottled duck with flashes of green and white on its wings. Male and female wear the same colours.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eye1",
+      "say": "It can be told by the crimson iris of its eyes, which stands out more in adult males. A young bird’s eye is dull brown until it matures.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "eye1b",
+      "say": "An 1888 book describes the irises of its adult male as dark brown.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It prefers shallow water, such as lagoons, swamps and freshwater lakes that are not deep.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It also prefers a good cover of plants growing round the water’s edge, so out in the open it is seldom seen.",
+      "on": [
+       "wp:Habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "It prefers land below",
+        "stat": {
+         "id": "low",
+         "fig": "300",
+         "unit": "m",
+         "as": "below 300 m",
+         "on": [
+          "wp:Habitat/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "It tends not to settle above",
+        "other": true,
+        "stat": {
+         "id": "high",
+         "fig": "900",
+         "unit": "m",
+         "as": "above 900 m",
+         "on": [
+          "wp:Habitat/p1/s5"
+         ]
+        }
+       }
+      ],
+      "note": "Both are heights above sea level."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet_and_foraging/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet_and_foraging/p1/s5",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of its food is small animals without backbones, found where it lives: among them the larvae of mosquitoes, midges, caddisflies and water beetles. It also eats seeds of the water plants there.",
+      "on": [
+       "wp:Diet_and_foraging/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In Australia it feeds mostly on plants, and above all on seeds. Plant food makes up 87–97% of what it eats there.",
+      "on": [
+       "wp:Diet_and_foraging/p1/s3",
+       "wp:Diet_and_foraging/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It regularly dredges mud at estuaries and bare lake edges and filters food out. In shallow water it dabbles and tips up for small animals just under the surface; seeds it strips from water plants.",
+      "on": [
+       "wp:Diet_and_foraging/p2/s1",
+       "wp:Diet_and_foraging/p2/s2",
+       "wp:Diet_and_foraging/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–7",
+        "unit": "eggs",
+        "as": "Between 1–7 eggs",
+        "on": [
+         "wp:Reproduction/p3/s5"
+        ]
+       },
+       "also": {
+        "label": "An average clutch:",
+        "stat": {
+         "id": "clutch-avg",
+         "fig": "6–14",
+         "unit": "eggs",
+         "as": "between 6–14 eggs",
+         "on": [
+          "wp:Reproduction/p4/s2"
+         ]
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "25–31",
+        "unit": "days",
+        "as": "25–31 days",
+        "on": [
+         "wp:Reproduction/p4/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Days until the young fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "35–40",
+        "unit": "days",
+        "as": "usually occurs between 35 and 40 days",
+        "on": [
+         "wp:Reproduction/p6/s1"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "clutch2",
+      "say": "The two figures for the clutch are both the article’s, each from a sentence of its own: one sentence counts 1–7 eggs in a nest at one time, another puts an average clutch at 6–14 eggs. The two do not sit well together.",
+      "on": [
+       "wp:Reproduction/p3/s5",
+       "wp:Reproduction/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is usually on the ground, among plants such as reeds and tall grass. Often it is in a tree hollow instead, and some are in rabbit burrows.",
+      "on": [
+       "wp:Description/p3/s3",
+       "wp:Habitat/p1/s6",
+       "wp:Habitat/p1/s7",
+       "wp:Reproduction/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The female hollows out a bowl in the earth, fills it with litter from round the site and rings it with down.",
+      "on": [
+       "wp:Reproduction/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are creamy white, with no clear speckles. One is laid about every 24 hours, early in the morning.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Reproduction/p4/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Grey teal pair for the long term: a pair stays together all year and keeps the same mate over several seasons.",
+      "on": [
+       "wp:Reproduction/p1/s3",
+       "wp:Reproduction/p1/s4"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Song/p1/s1",
+      "from": "a cuck, cuck, cuck",
+      "to": "a sharp whistle"
+     },
+     "lead_in": "Its call, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It calls a lot, most of all at night. The male’s call is soft; the female’s is a loud quack.",
+      "on": [
+       "wp:Description/p4/s1",
+       "wp:Description/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "An 1888 book saw it swimming in pairs at times, but usually in small flocks of twelve or more.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Its writer watched birds, scared up from a marsh, rise high and then drop suddenly into a creek in a fast, slanting, rather awkward flight.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "NZL",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "of rare occurrence in most parts of New Zealand",
+       "to": "of rare occurrence in most parts of New Zealand"
+      }
+     },
+     {
+      "area": "AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "Northern Australia",
+       "to": "Northern Australia"
+      }
+     },
+     {
+      "area": "AU-SA",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range1",
+       "from": "South Australia",
+       "to": "South Australia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "New Caledonia",
+       "to": "New Caledonia"
+      },
+      "why": "the book says only that examples were recorded from there; Wikipedia’s article calls the bird a vagrant there, and a straggler’s land is not filled"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "first1",
+       "from": "on the Oroua stream",
+       "to": "in the Province of Wellington"
+      },
+      "why": "where the writer got his first specimens in 1866: a stream, and a province of that time; New Zealand, of which the book speaks, is filled whole"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "New Zealand and Australia are filled whole, though the 1888 book calls the bird rare in most parts of New Zealand and, of Australia, names its north and South Australia. The whole fill of New Zealand does not set apart its small islands, such as the Chatham Islands, where the article says the bird has been seen wandering. Indonesia is filled whole for a sentence of Wikipedia’s.",
+    "on": [
+     "range1",
+     "wp:New_Zealand_range/p2/s3",
+     "wp:Natural_global_range/p1/s1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "IDN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Natural_global_range/p1/s1",
+      "from": "Indonesia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "New Zealand and Australia are filled from a book of 1888, Indonesia for a sentence of Wikipedia’s that names all three as lands where the bird breeds. New Guinea, named in the first line below, has no fill of its own. Nor have New Caledonia and the Solomons, where that line calls the bird a vagrant. Timor, Flores and Celebes, from which the book also records examples, have no fill of their own either.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in Indonesia, New Guinea, Australia and New Zealand. It can be seen in New Caledonia and the Solomons too, where it is a vagrant.",
+      "on": [
+       "wp:Natural_global_range/p1/s1",
+       "wp:Natural_global_range/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It came to New Zealand by itself, from Australia, where far more of them live. In New Zealand it was rare until the 1950s; then several events of nature in Australia sent its numbers up hugely.",
+      "on": [
+       "wp:New_Zealand_range/p1/s1",
+       "wp:New_Zealand_range/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "An 1888 book calls it rare in most parts of New Zealand; its writer got his first ones in 1866.",
+      "on": [
+       "range1",
+       "first1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In 1957 a drought drove large numbers out of Australia and across to New Zealand. Today it is very common and found all over New Zealand.",
+      "on": [
+       "wp:New_Zealand_range/p1/s2",
+       "wp:Description/p5/s3",
+       "wp:New_Zealand_range/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con-num",
+      "say": "Counts in New Zealand: an estimated 20,000 birds in 1976, then 50,000 in 2005 and about 120,000 in 2014. The whole world then held over 1 million.",
+      "on": [
+       "wp:Game_season_and_conservation_status/p1/s1",
+       "wp:Game_season_and_conservation_status/p1/s2",
+       "wp:Game_season_and_conservation_status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Australia counts the grey teal as a game bird; it is among the birds most often shot there in the hunting season. New Zealand protects it fully: there it may not be hunted.",
+      "on": [
+       "wp:Game_season_and_conservation_status/p1/s1",
+       "wp:Predators,_parasites,_and_diseases/p1/s2",
+       "wp:Predators,_parasites,_and_diseases/p1/s3",
+       "wp:Predators,_parasites,_and_diseases/p1/s4",
+       "wp:Game_season_and_conservation_status/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Even so, at least 6% of them are shot in the hunting season: they are often seen flying with huge flocks of ducks that may be hunted.",
+      "on": [
+       "wp:Game_season_and_conservation_status/p1/s8",
+       "wp:Game_season_and_conservation_status/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con-pred",
+      "say": "Predators are a greater danger to ducklings than to adults, as a rule. Swimming ducklings may be taken by swamp harriers, rats and eels.",
+      "on": [
+       "wp:Predators,_parasites,_and_diseases/p2/s1",
+       "wp:Predators,_parasites,_and_diseases/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The mother looks after the young by herself. But if need be, for example when she dies, the father takes over and raises the ducklings.",
+      "on": [
+       "wp:Reproduction/p5/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Grown grey teal go through a moult in which they cannot fly; it has no fixed time of year.",
+      "on": [
+       "wp:Description/p6/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "In Australia, in a long wet season, birds put the wing moult off so that they can go on breeding.",
+      "on": [
+       "wp:Description/p6/s4",
+       "wp:Description/p6/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It is reckoned that a grey teal lives roughly 2–4 years. Yet the oldest wild adult on record reached 9 years in New Zealand, and 21 in Australia.",
+      "on": [
+       "wp:Survival_rates_and_life_expectancy/p1/s8",
+       "wp:Survival_rates_and_life_expectancy/p1/s9",
+       "wp:Survival_rates_and_life_expectancy/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In Māori it is called tētē.",
+      "on": [
+       "wp:New_Zealand_range/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1888 book gives the native names Tete, Tete-moroiti and Pohoriki.",
+      "on": [
+       "native1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1888 book heads its account Anas gibberifrons and calls the bird the Wood-Teal.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Once the grey teal was not counted as a species of its own: it stood under the Sunda teal, as the subspecies Anas gibberifrons gracilis.",
+      "on": [
+       "wp:Description/p8/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It is also believed to find wetlands that suit it by smell.",
+   "on": [
+    "wp:Migration/p3/s4"
+   ],
+   "why": "a belief, hedged in the article; the lead keeps to what tracked birds were found to do"
+  },
+  {
+   "say": "Some birds moved to another wetland with no clear gain.",
+   "on": [
+    "wp:Migration/p2/s7"
+   ],
+   "why": "the page ran long; the lead has the count of flights that rain explains"
+  },
+  {
+   "say": "An 1888 book calls its form remarkably slender and graceful, the body drawn out almost like a Gannet’s.",
+   "on": [
+    "form1"
+   ],
+   "why": "the page ran long, and few children know a gannet’s shape"
+  },
+  {
+   "say": "An 1888 book: the striking white bar on its wings tells it easily from all the other species.",
+   "on": [
+    "mark1"
+   ],
+   "why": "the article’s line on the wing says as much, and the book does not say which other species it means"
+  },
+  {
+   "say": "Its colours are nearly those of a female chestnut teal; a lighter neck and a paler face tell it apart, and the two birds’ voices are very much alike.",
+   "on": [
+    "wp:Description/p2/s3",
+    "wp:Song/p1/s5"
+   ],
+   "why": "the page ran long, and the line needs a second bird explained"
+  },
+  {
+   "say": "An 1888 book: the stomach of one bird its writer cut open held many bits of gravel and finely ground plant matter.",
+   "on": [
+    "food2"
+   ],
+   "why": "the page ran long; the article’s line on plant food in Australia says more"
+  },
+  {
+   "say": "Shallow water makes swimming and feeding easier for ducklings.",
+   "on": [
+    "wp:Habitat/p1/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "For breeding it tends to pick fresh water; now and then it is seen on salt water at the coast, and on slightly brackish water.",
+   "on": [
+    "wp:Habitat/p1/s4"
+   ],
+   "why": "the page ran long; Habitat keeps the shallow water, the cover and the heights"
+  },
+  {
+   "say": "Insects are eaten all year and more of them in spring; molluscs and crustaceans count only in spring and autumn.",
+   "on": [
+    "wp:Diet_and_foraging/p1/s5",
+    "wp:Diet_and_foraging/p1/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The youngest ducklings of Australia eat insects alone; at four weeks old insects are only 30% of their food. No parent feeds them: they find it all themselves.",
+   "on": [
+    "wp:Diet_and_foraging/p1/s7",
+    "wp:Diet_and_foraging/p2/s5"
+   ],
+   "why": "the page ran long; a good line for Food if a tile comes free"
+  },
+  {
+   "say": "A pair that loses its brood lays again after a few weeks; on average there are about two broods in a season.",
+   "on": [
+    "wp:Reproduction/p4/s4",
+    "wp:Reproduction/p4/s6"
+   ],
+   "why": "the page ran long; Nesting keeps the clutch, the days and the nest"
+  },
+  {
+   "say": "On average an egg measures 49.3 by 35.6 mm.",
+   "on": [
+    "wp:Description/p3/s2"
+   ],
+   "why": "a ruler of the egg was cut for length"
+  },
+  {
+   "say": "While the female sits, the male stands guard over her and the eggs.",
+   "on": [
+    "wp:Reproduction/p4/s1"
+   ],
+   "why": "the page ran long; the father’s part is told among the fun facts"
+  },
+  {
+   "say": "When the moult of late summer comes, pairs often join big flocks and stay in them until July.",
+   "on": [
+    "wp:Reproduction/p1/s4"
+   ],
+   "why": "the page ran long; the old book’s line tells of the flocks"
+  },
+  {
+   "say": "Of young birds banded in a New Zealand study, 68% died in their first year.",
+   "on": [
+    "wp:Survival_rates_and_life_expectancy/p1/s3"
+   ],
+   "why": "a hard figure for a child; the fun fact gives the expected life and the oldest birds"
+  },
+  {
+   "say": "In 2014 the hunting season of Victoria lasted 3 months and New Zealand’s 5 weeks; a hunter in Victoria was allowed as many as 10 grey teal a day.",
+   "on": [
+    "wp:Game_season_and_conservation_status/p2/s2"
+   ],
+   "why": "about the hunters’ rules of one year, not about the bird"
+  },
+  {
+   "say": "An 1888 book found it comparatively plentiful in some sulphur springs at Ohinemutu, where a Captain Mair once killed eleven at one shot.",
+   "on": [
+    "voice1"
+   ],
+   "why": "a hunting story of the 1800s about a bird that New Zealand protects today"
+  },
+  {
+   "say": "Adults that have a brood with them are at risk from ferrets and stoats.",
+   "on": [
+    "wp:Predators,_parasites,_and_diseases/p2/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "There are more of them in Otago, Waikato, South Auckland and Hawke’s Bay than elsewhere in New Zealand.",
+   "on": [
+    "wp:New_Zealand_range/p2/s1"
+   ],
+   "why": "the page ran long; the map fills New Zealand whole and has no fill of its own for these districts"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Grey teal”, the revision of 30 June 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q783125, as it stood on 14 November 2026: one mass, 23 gram, marked “birth weight”; none of a grown bird. Buller, 1888, vol. 2, p. 262 and the unnumbered page before it: lengths and the spread of the wings, no weight."
+  }
+ ],
+ "doubts": [
+  "The clutch: two sentences of the article do not agree. One has 1 to 7 eggs in a nest at once, the other an average clutch of 6 to 14. Both are shown; nothing in hand ranks them. Since the page was read whole by a second reader of the batch, a line straight under the figures says that the two are the article’s, each from a sentence of its own, and that they do not sit well together.",
+  "The eyes: the article knows the bird by a crimson iris, plainer in adult males, and gives young birds a dull brown eye; the 1888 book gives its adult male dark brown irises. Both are shown, each with its source.",
+  "The bill and the feet: the article has a blue-grey bill with dark edges and grey feet, the 1888 book a pale brown bill and pale brown feet. Neither is shown.",
+  "Open or covered: the article’s opening places the bird in open wetlands, its part on habitat says the bird prefers water with cover at the edge and is seldom seen in the open. The page keeps the fuller sentence of the habitat part.",
+  "The length: the article gives none in any sentence, list or box. The 1888 book’s lengths of an adult male and a female (17 and 15·5 inches) stand on a ruler, as the book’s.",
+  "The wingspan: the article gives none. The 1888 book’s “extent of wings” stands in a line in the book’s own words; the data holds it inside a quotation and not as a number, so it is not turned into centimetres. Wikidata’s wingspan (63.5 cm), its mass (23 gram, a birth weight) and its 28 days on the eggs all cite the Handbook of the Birds of the World, a work this site links and never copies: none is shown. The card prints a wingspan of 64 cm; a page shows only the card’s nest.",
+  "The counts: the sentence with 20,000 and 50,000 does not name New Zealand; the sentences before and after it do, and the page reads it as New Zealand’s. The same holds for the 6% shot in the hunting season. These counts could not stand as figures on a ruler: the generator finds the unit “birds” only by the words birds, individuals or teals, and the sentences write “grey teal” or no unit at all. A request is written.",
+  "Protected and common: one sentence of the article says New Zealand protects the bird because its numbers are low, others that it is now very common there and that a change of the law was weighed in 2010. The page says that it is protected and does not give the reason.",
+  "The time of breeding in New Zealand: one sentence has the eggs laid from June to September, another has the birds nest from September to November. Neither is shown.",
+  "The larvae: the article’s list can be read as larvae of four kinds of insect or as midge larvae and three other kinds of animal. The page keeps the list in one row after “the larvae of”, in another order, as open as the article leaves it.",
+  "The book’s name: the 1888 book heads the account Anas gibberifrons, Wood-Teal; the data file says the heading is the card’s bird and that the book’s list of names under it has Anas gracilis. The article says the grey teal was once counted under the Sunda teal, as a subspecies with that older name. So the book’s line on where the species is found (Timor, Flores, Celebes and more) may speak of a wider bird than today’s grey teal; the page names those three islands only in the line under the map, as places that have no fill of their own.",
+  "Who named it: the article’s box and the book’s list of names give Buller, 1869, the writer of the 1888 book himself. No sentence and no passage in hand says so, and the page does not say it.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says the same and names no year. Two more sentences use the words for a status of New Zealand’s law, not the Red List’s.",
+  "The map, the book’s fills: New Zealand whole for “of rare occurrence in most parts of New Zealand” (a land the book calls rare is filled: rare is not a straggler); Australia whole for “Northern Australia” (a part the set does not have fills the land); South Australia for its own name, inside the filled Australia. All three as “Lives”.",
+  "The map, from the article: Indonesia whole as “Breeds”, for the sentence that names four breeding lands (clause “named”). Australia and New Zealand, named in the same sentence, keep the book’s “Lives”: the generator lets no sentence paint over a book’s fill. New Guinea is not filled: it is an island that two lands share, and the guide leaves such an island plain; its western half lies inside the filled Indonesia, Papua New Guinea stays plain. New Caledonia and the Solomons are named as a vagrant’s lands and are not filled.",
+  "The map, not drawn for the book: Timor (an island that two lands share), Flores (no area of the set) and Celebes (today’s Sulawesi, which the set has only as six provinces) are not filled as places of their own; all but East Timor lie inside the filled Indonesia. Their entry in the box of places not drawn was doubted three times by second readers, who are not given the map’s set of areas, and was taken out; the line under the map names the three. New Caledonia: the book records examples from there, the article calls the bird a vagrant there, and the page does not let the book’s words stand against the article. The Oroua stream and the Province of Wellington of 1866, where the first specimens were got, lie inside the filled New Zealand; Ohinemutu and Rotomahana, places of the book’s hunting note, are no areas of the set and are not listed.",
+  "The line under the map was doubted in four rounds, each time for another clause (why New Guinea is not drawn, what the legend lists, why the vagrant’s lands are not drawn); each doubted clause was taken out, and the line now only says what has no fill. Why New Guinea has none is said here and not on the page: the guide leaves an island that two lands share unfilled.",
+  "Length: 58 statements and about 1,220 words on the face, above the guide’s aim. The map with its legend and its two lines takes about 280 of them: the rulings ask those lines to name every land that is not drawn.",
+  "The map, New Zealand whole: the article names districts where there are more of the birds (Otago, Waikato, South Auckland and Hawke’s Bay, and Canterbury with Lake Ellesmere); they have no fill of their own, since the article also says the bird is found all over New Zealand. The fill of New Zealand takes in the Chatham Islands and the far southern islands, where the article has the bird only as a wanderer; the line beside the map says so."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Description/p9/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Game_season_and_conservation_status/p1/s5",
+   "why": "speaks of the bird’s protection under New Zealand’s law, which it kept in 2010; no Red List status"
+  },
+  {
+   "on": "wp:Game_season_and_conservation_status/p1/s7",
+   "why": "speaks of the penalties under New Zealand’s protection of the bird; no Red List status"
+  },
+  {
+   "on": "wp:Predators,_parasites,_and_diseases/p2/s3",
+   "why": "its words of risk are about ducklings and the animals that take them on the water; no status of any list"
+  },
+  {
+   "on": "wp:Predators,_parasites,_and_diseases/p2/s4",
+   "why": "its words of risk are about adults with broods and the predators of the land; no status of any list"
+  }
+ ]
+}

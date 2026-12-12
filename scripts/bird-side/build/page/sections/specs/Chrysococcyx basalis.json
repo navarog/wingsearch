@@ -1,0 +1,735 @@
+{
+ "bird": "Chrysococcyx basalis",
+ "slug": "horsfields-bronze-cuckoo",
+ "name": "Horsfield's Bronze-Cuckoo",
+ "sources": {
+  "wikipedia": "Horsfield%27s_bronze_cuckoo",
+  "wikidata": "Q28108874"
+ },
+ "why": [
+  "Most of the article is about one thing: this cuckoo lays its eggs in other birds’ nests, above all those of fairy-wrens, and leaves the raising of its young to them. So that is the lead, with the days the article gives drawn on one ruler: the chick is out of its egg before the host’s eggs would hatch, and soon has the nest to itself.",
+  "The bird has a book (Gould, 1865) and no picture: the packet names no figure. The book speaks of two little bronze cuckoos at once, so its words stand only where the page first says which bird they are about. Nesting is titled for what the bird does in place of building; the map is the book’s for the mainland of Australia and Wikipedia’s for the rest."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A cuckoo raised by other birds",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small cuckoo builds no nest of its own. It lays its eggs in the nests of other birds, mainly fairy-wrens, and uses them to raise its young.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Parasitism/p1/s1",
+       "wp:Diet_and_behaviour/p2/s2",
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its two main hosts are the splendid fairy-wren and the superb fairy-wren. In certain places it may also use other small birds, scrub-wrens, warblers and thornbills among them.",
+      "on": [
+       "wp:Diet_and_behaviour/p2/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its egg hatches within",
+        "stat": {
+         "id": "hatch",
+         "fig": "12",
+         "unit": "days",
+         "as": "within 12 days",
+         "on": [
+          "wp:Parasitism/p4/s1"
+         ]
+        }
+       },
+       {
+        "label": "Before the host’s egg",
+        "other": true,
+        "stat": {
+         "id": "ahead",
+         "fig": "2",
+         "unit": "days",
+         "as": "2 days before",
+         "on": [
+          "wp:Parasitism/p4/s1"
+         ]
+        }
+       },
+       {
+        "label": "After hatching, it throws out the other eggs within",
+        "stat": {
+         "id": "eject",
+         "fig": "2",
+         "unit": "days",
+         "as": "within two days",
+         "on": [
+          "wp:Parasitism/p4/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "With the other eggs gone, the young cuckoo is the only chick in the nest. As it grows, the host parent feeds it, and possibly the host’s group does too.",
+      "on": [
+       "wp:Parasitism/p4/s1",
+       "wp:Parasitism/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Its weight, on average",
+       "stat": {
+        "id": "weight",
+        "fig": "22",
+        "unit": "g",
+        "as": "22 g",
+        "on": [
+         "wp:lead/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its back shines green and bronze. Brown bars run from its neck to its tail, but they are not complete.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A brown eye stripe and a white eyebrow set it apart from the other bronze cuckoos.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bk1",
+      "say": "An 1865 book compares this bird with a stout-billed bronze cuckoo of about the same size. This one, it says:",
+      "on": [
+       "size1",
+       "name5",
+       "range1",
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "bk1q",
+      "quote": "size1",
+      "from": "has a narrower bill",
+      "to": "a paler-coloured back"
+     }
+    },
+    {
+     "line": {
+      "id": "bk2",
+      "say": "The 1865 book says that three tail feathers on each side are rufous chestnut at the base. Its writer presumed that this colour shows very plainly when the bird flies.",
+      "on": [
+       "size1",
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its favourite country is open woodland on the drier side, away from forests.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Wikidata lists four kinds of country for it: savanna, shrubland, desert and salt marsh.",
+      "on": [
+       "wd:P2974:1",
+       "wd:P2974:2",
+       "wd:P2974:3",
+       "wd:P2974:4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet_and_behaviour/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects are its main food. It takes small ones from leaves and branches, and catches some in the air.",
+      "on": [
+       "wp:Diet_and_behaviour/p1/s1",
+       "wp:Diet_and_behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In the breeding season these cuckoos feed one another, as part of their courtship.",
+      "on": [
+       "wp:Diet_and_behaviour/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "title": "Eggs in other birds’ nests",
+   "tiles": [
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female lays just one egg in a nest. Each time, she takes out one of the host’s eggs, and hers takes its place.",
+      "on": [
+       "wp:Parasitism/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "For a bird of its size, its egg is small.",
+      "on": [
+       "wp:Parasitism/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs2",
+      "say": "Her egg mimics a fairy-wren’s or a thornbill’s: longish and pinkish-white, with red-brown speckles.",
+      "on": [
+       "wp:Parasitism/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs2b",
+      "say": "It is hard to tell from the host’s eggs, but for being slightly longer and glossier.",
+      "on": [
+       "wp:Parasitism/p3/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Fairy-wrens build oval nests with a dome, and it can be dark inside. That makes it harder for a fairy-wren to tell which egg is its own.",
+      "on": [
+       "wp:Parasitism/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Superb fairy-wrens generally do not throw the cuckoo’s egg out.",
+      "on": [
+       "wp:Parasitism/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nestbk",
+      "say": "The writer of an 1865 book left it to others to find out whether the eggs of the two little bronze cuckoos differ. He wrote:",
+      "on": [
+       "nest1",
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "nestbkq",
+      "quote": "nest1",
+      "from": "I leave to the rising ornithologists of Australia",
+      "to": "the task of investigating the subject"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In the breeding season a male and a female form a pair, in the same territories as their hosts. The pairs are short-lived: a female stays in the territory only a few weeks.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Her place is then taken by another female, who may pair up with the same male.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "A female is thought to pick her host by imprinting: she remembers which kind of bird raised her, and in the end has that kind raise her own brood.",
+      "on": [
+       "wp:Diet_and_behaviour/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh5",
+      "say": "A female may choose a breeding place where hosts live close together, which gives her more chances to get an egg into a nest.",
+      "on": [
+       "wp:Parasitism/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "the southern portion of Australia",
+       "to": "the southern portion of Australia"
+      }
+     },
+     {
+      "area": "AU-SA",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range3",
+       "from": "this species from South Australia",
+       "to": "this species from South Australia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "Moreton Bay",
+       "to": "Moreton Bay"
+      },
+      "why": "a bay, not a land; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "it is the Common Bronze Cuckoo of Tasmania",
+       "to": "of this I am not certain"
+      },
+      "why": "a belief of the book’s writer, who says himself that he is not certain of it"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "name5",
+       "from": "identical with the Javan species",
+       "to": "identical with the Javan species"
+      },
+      "why": "the sentence is about which name belongs to which bird: it names Java as the home of the bird that Horsfield named, not as a place where the book’s writer found this one"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book’s “southern portion of Australia”, where both little bronze cuckoos come in summer, the whole mainland is filled. “About this map” lists what the book names and the map does not draw for it.",
+    "on": [
+     "range1",
+     "range3",
+     "name5"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AUS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s4",
+      "from": "Australia"
+     }
+    },
+    {
+     "area": "PNG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Range/p1/s1",
+      "from": "Papua New Guinea"
+     }
+    },
+    {
+     "area": "IDN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Range/p1/s1",
+      "from": "Indonesia"
+     }
+    },
+    {
+     "area": "MYS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Range/p1/s1",
+      "from": "Malaysia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "From a book of 1865: the mainland of Australia, for its words on the south of the land, and South Australia, for its specimens; not Tasmania, of which its writer was not certain. From sentences of Wikipedia’s: the whole of Australia and three more lands. Thailand is left plain: the first line below names only its south. Also not filled: South East Asia as a whole, New Zealand (its first known specimen, in 2024) and Moreton Bay, a bay. Java, which the book names only for the bird Horsfield named, has no fill of its own.",
+    "of": [
+     "map1",
+     "map2",
+     "nd1",
+     "nd2",
+     "nd3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng3",
+     "nam2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is a native of South East Asia and of Australia, found in Indonesia, Malaysia, Papua New Guinea and the south of Thailand.",
+      "on": [
+       "wp:Range/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It is a nomad: to breed and to find food, it moves from one region of Australia to another.",
+      "on": [
+       "wp:Diet_and_behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "New Zealand recorded its first known specimen in 2024.",
+      "on": [
+       "wp:Range/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1865 book has both little bronze cuckoos visit the south of Australia every summer. Its writer had specimens of this one from South Australia and Moreton Bay, and believed, without being certain, that it was the common bronze cuckoo of Tasmania.",
+      "on": [
+       "range1",
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "All across Australia it is a common bird.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A female can lay her egg in less than 6 seconds.",
+      "on": [
+       "wp:Parasitism/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Typically it happens in the morning, when the host has just laid an egg of its own.",
+      "on": [
+       "wp:Parasitism/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A new cuckoo chick throws out the host’s eggs, so it never gets to learn the begging call of its host. Even so, the nestlings can make their main host’s calls.",
+      "on": [
+       "wp:Parasitism/p4/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Cuckoo and host are in an “arms race”: each one keeps adapting to the other.",
+      "on": [
+       "wp:Coevolutionary_arms_race/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "An 1865 book calls it the Narrow-billed Bronze Cuckoo; its scientific name in that book is Lamprococcyx basalis.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "After a careful examination, the writer of that 1865 book concluded that this narrow-billed bird was the same as a species of Java which Horsfield had named C. basalis.",
+      "on": [
+       "name5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "After several weeks a female may leave, move to a new place and breed there with a different male.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long; the line on the short-lived pairs says that a female stays only a few weeks"
+  },
+  {
+   "say": "Two breeding territories generally do not overlap, so it is possible that a pair defends its area all season.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "a possibility, not a finding; the page ran long"
+  },
+  {
+   "say": "From September to February the superb fairy-wren breeds, and one female may raise three broods in a row, which gives the cuckoo several tries.",
+   "on": [
+    "wp:Parasitism/p1/s3"
+   ],
+   "why": "about the host more than about the cuckoo; the page ran long"
+  },
+  {
+   "say": "Being a host costs a bird dearly; that drives the host to better defences, and those push the cuckoo to better ways of attack.",
+   "on": [
+    "wp:Coevolutionary_arms_race/p2/s2"
+   ],
+   "why": "the fun fact on the arms race says that each side keeps adapting; the page ran long"
+  },
+  {
+   "say": "It is a small cuckoo of the family Cuculidae, and Australia has five species of its genus.",
+   "on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "classification, with two hard words; Its names keeps to what the 1865 book tells"
+  },
+  {
+   "say": "At one site, studies found, a female used no territory where her main host had fewer than 23 pairs breeding.",
+   "on": [
+    "wp:Parasitism/p1/s5"
+   ],
+   "why": "the sentence counts pairs inside one territory, which is hard to make sense of; the line before it says the plain thing, that she may choose a place with many hosts"
+  },
+  {
+   "say": "Host females with some experience were generally picked over new breeders, and those likely to nest in much the same place as before and to bring up more than one brood in a season.",
+   "on": [
+    "wp:Parasitism/p3/s1",
+    "wp:Parasitism/p3/s2"
+   ],
+   "why": "the two sentences do not say plainly who picks whom, nor where it was found; too unsure to word as a fact"
+  },
+  {
+   "say": "The smaller the host, the likelier several broods; many small eggs are said to use energy and nutrients better than a few large ones.",
+   "on": [
+    "wp:Parasitism/p2/s2"
+   ],
+   "why": "the sentence is hard to follow, and not for a child of ten; the small egg is told in a line"
+  },
+  {
+   "say": "Studies show that host and cuckoo adapt to each other at every stage of growing up, not only at the start.",
+   "on": [
+    "wp:Coevolutionary_arms_race/p1/s2"
+   ],
+   "why": "abstract; the arms race is one fun fact already"
+  },
+  {
+   "say": "Fairy-wrens have some defences of their own that cut parasitism down.",
+   "on": [
+    "wp:Coevolutionary_arms_race/p2/s1"
+   ],
+   "why": "the defences themselves stand only in a list of the article, which a page cannot cite; the fun fact on the arms race says that each side adapts"
+  },
+  {
+   "say": "When the cuckoo breeds depends on its hosts.",
+   "on": [
+    "wp:Parasitism/p1/s2"
+   ],
+   "why": "said in effect by the line on the fairy-wren’s season; the sentence’s other half, the look of the egg, is shown"
+  },
+  {
+   "say": "The 1865 book’s full description: crown and nape bronzy brown, a stripe of dull white over the eye, the back dark shining green edged with grey, the under surface buffy white with bars of brown.",
+   "on": [
+    "size2"
+   ],
+   "why": "a long list of feathers; the article’s look stands on the face, and from the book the comparison with the stout-billed bird and the chestnut in the tail"
+  },
+  {
+   "say": "The 1865 book has the outer tail feathers strongly barred, as in the stout-billed bird.",
+   "on": [
+    "size1",
+    "size2"
+   ],
+   "why": "a detail both little bronze cuckoos share; Size and look has four tiles"
+  },
+  {
+   "say": "The 1865 book’s writer thought the chances were that both little bronze cuckoos are found in Tasmania.",
+   "on": [
+    "range3"
+   ],
+   "why": "a guess on top of a belief; the line under Range keeps to his belief and his doubt"
+  },
+  {
+   "say": "The article’s term for it is brood parasite: a bird that lays its eggs in a nest of a host species.",
+   "on": [
+    "wp:Diet_and_behaviour/p2/s1"
+   ],
+   "why": "the lead says the thing itself in plain words; the term is one more hard word"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Horsfield's bronze cuckoo”, the revision of 12 October 2026: no sentence, list, caption or box gives one. Wikidata, item Q28108874 (revision 2568211762): no wingspan among the statements read. Gould, 1865, vol. 1, pp. 626–627, the passages of the bird’s account: none."
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "how many eggs make a clutch. Wikipedia’s article has the female lay one egg in each nest, and gives no number of eggs for a clutch or a season.",
+   "looked": "Wikipedia, “Horsfield's bronze cuckoo”, the revision of 12 October 2026: its sentences under “Parasitism” speak of one egg laid in a nest and of one host egg removed; no sentence, list, caption or box gives a clutch. Wikidata, item Q28108874 (revision 2568211762): nothing on eggs among the statements read. Gould, 1865, vol. 1, pp. 626–627, the passages of the bird’s account: no number of eggs.",
+   "stands": true
+  },
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Horsfield's bronze cuckoo”, the revision of 12 October 2026: no sentence speaks of either; one calls the bird common, and the box gives a status and no more. Wikidata, item Q28108874 (revision 2568211762): the status and four habitats, nothing on either. Gould, 1865, vol. 1, pp. 626–627, the passages of the bird’s account: nothing on either."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The book (Gould, 1865) treats two little bronze cuckoos in one account, a stout-billed and a narrow-billed one; the passages kept are on the narrow-billed bird, the card’s. One passage begins with the words for “the other” of the two: the page says first which bird is meant and starts the quotation after those words. Two passages (the summer visits, the eggs left to later ornithologists) are about both birds, and the page says so.",
+  "The book’s heading gives an older scientific name of its own time; it is told under Its names as the book’s, and nowhere else.",
+  "Size: the article gives one figure, an average of 22 g, in a sentence that calls it the bird’s size; the page names it a weight. No source in hand gives a length. The game card prints a wingspan of 29 cm, which a page does not show; a note in the sources says no wingspan was found.",
+  "The clutch: no source gives a number of eggs for a clutch. The article says the female lays one egg in a nest; that is told in a line and not shown under “Eggs in a clutch”, since a nest of a host is not a clutch of the cuckoo’s. The note in the sources is of the form “Not shown”, because the article has numbers before the word egg.",
+  "The dark nest: the article’s sentence ends with the host’s egg where it must mean the cuckoo’s. The page says only that the fairy-wren finds it harder to tell which egg is its own.",
+  "The 23 pairs: one sentence has a female at one site use no territory in which the main host had fewer than 23 pairs breeding. Pairs inside one territory make little sense, so the figure is not shown; it stands among the candidates.",
+  "Habitat: the article has drier open woodland away from forest; Wikidata’s four habitats (savanna, shrubland, desert, salt marsh; its source is the IUCN Red List, retrieved in 2024) are shown beside it, named as Wikidata’s.",
+  "Where it is native: one sentence names South East Asia beside Australia and then four lands, one of which, Papua New Guinea, is not usually counted to South East Asia. The page keeps the sentence’s two statements apart and does not say which land lies in which region.",
+  "The map, Australia. Filled for the book: the mainland (the area “Australia (main part)”) for its words on the southern portion of Australia, as on the Wedge-tailed Eagle’s page for the same words of the same book, and South Australia for its specimens. The first passage is about both little bronze cuckoos as summer visitors; the legend has no word for a summer visitor, “Breeds” would say more than the book, so the place stands under “Lives” and the line under the legend tells the season. Filled for Wikipedia: Australia whole, for the sentence that has the bird common throughout the land; this adds Tasmania, of which the book’s writer was not certain (not drawn for the book). The other reading of the ruling of 6 Dec 2026 on parts (a land of which a source names a part that the set has is filled in that part only: South Australia alone) is named in the hand-back as an open case.",
+  "The map, the other lands. Filled for one sentence of Wikipedia’s, each as “Lives” by the clause “named”: Indonesia, Papua New Guinea and Malaysia. Thailand is not filled: the sentence names only its south, a small part of the land, for which the map’s set has no area. In round 601 Thailand was filled whole by the clause “part”, and a second reader doubted that the sentence carries the whole land; the fill was taken out, and the line under the map says which part the sentence names. South East Asia, which the same sentence names, is an area of the map’s set; it is filled only in the lands the sentence lists, not whole. Also not filled: New Zealand (its first known specimen, in 2024), Moreton Bay (a bay), Java (named by the book only for the bird Horsfield named, in a sentence on names; no single area of the set has its name; it lies inside Indonesia, which is filled).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; its box gives the same one.",
+  "The food picture: a beetle stands for “insects”, a pair that a reader of pictures held on an earlier page; the note under it says so.",
+  "The article’s two sentences on which host females were chosen are too unclear to word as a fact; they stand among the candidates.",
+  "The line under the map was worded three times: a second reader could not check from its grounds that Java lies inside Indonesia or that the whole of Australia adds Tasmania (round 601), and read “one specimen” as “only one” (round 602). It now says only what the legend, the lines and the passages show.",
+  "Length: 55 statements and about 1,020 words on the face, above the aim; the map with its legend and its two lines takes about 280 of them, the fixed lines of the status about 50. The cuts made for length are among the candidates."
+ ],
+ "status_read": []
+}

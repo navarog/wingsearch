@@ -1,0 +1,538 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Nannopterum brasilianum",
+ "common": "Neotropic Cormorant",
+ "card": {
+  "id": 653,
+  "common": "Neotropic Cormorant",
+  "set": "americas",
+  "points": 7.0,
+  "wingspan_cm": 102,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "These birds often join large nesting colonies with other waterbirds and sometimes fish in groups.",
+  "power": "When another player takes the “lay eggs” action, all players gain 1 [fish] from the supply. You gain 1 additional [fish].",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-2",
+   "leaf": 129,
+   "page": "91",
+   "lines": [
+    [
+     129,
+     22
+    ],
+    [
+     129,
+     23
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 129,
+     "page": "91",
+     "text_layer": "314. PHALACROCOEAX BRASILIANUS (Om.). (BRAZILIAN CORMORANT.)",
+     "text": "314. PHALACROCORAX BRASILIANUS (Gm.). (BRAZILIAN CORMORANT.)",
+     "differences": [
+      {
+       "text_layer": "PHALACROCOEAX BRASILIANUS",
+       "scan": "PHALACROCORAX BRASILIANUS"
+      },
+      {
+       "text_layer": "(Om.)",
+       "scan": "(Gm.)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Brazilian Cormorant”, Phalacrocorax brasilianus: the card’s Neotropic Cormorant under its older name",
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n128/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 129,
+   "page": "91",
+   "lines": [
+    [
+     129,
+     29
+    ],
+    [
+     129,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 129,
+     "page": "91",
+     "text_layer": "Description. — Black; feathers edged with metallic green; bill and naked skin of the face yellow: whole length 30-0 inches, wing 12-0, tail 6'0.",
+     "text": "Description.—Black; feathers edged with metallic green; bill and naked skin of the face yellow: whole length 30·0 inches, wing 12·0, tail 6·0.",
+     "differences": [
+      {
+       "text_layer": "Description. — Black",
+       "scan": "Description.—Black"
+      },
+      {
+       "text_layer": "length 30-0 inches",
+       "scan": "length 30·0 inches"
+      },
+      {
+       "text_layer": "wing 12-0",
+       "scan": "wing 12·0"
+      },
+      {
+       "text_layer": "tail 6'0",
+       "scan": "tail 6·0"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n128/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n128/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "sclater1888-2",
+   "leaf": 129,
+   "page": "91",
+   "lines": [
+    [
+     129,
+     30
+    ],
+    [
+     129,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 129,
+     "page": "91",
+     "text_layer": "length 30-0 inches",
+     "text": "length 30·0 inches",
+     "differences": [
+      {
+       "text_layer": "length 30-0 inches",
+       "scan": "length 30·0 inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n128/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n128/mode/1up"
+   ],
+   "label": "Length",
+   "value": "30·0",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "76.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 129,
+   "page": "91",
+   "lines": [
+    [
+     129,
+     33
+    ],
+    [
+     129,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 129,
+     "page": "91",
+     "text_layer": "Sea-coasts and inland waters of Central and South America.",
+     "text": "Sea-coasts and inland waters of Central and South America.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n128/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n128/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 130,
+   "page": "92",
+   "lines": [
+    [
+     130,
+     4
+    ],
+    [
+     130,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 130,
+     "page": "92",
+     "text_layer": "Azara tells us that this Cormorant is not uncommon in Paraguay, and Mr. Barrows found it an \" abundant resident \" at Concepcion in Entrerios.",
+     "text": "Azara tells us that this Cormorant is not uncommon in Paraguay, and Mr. Barrows found it an “abundant resident” at Concepcion in Entrerios.",
+     "differences": [
+      {
+       "text_layer": "an \" abundant resident \" at",
+       "scan": "an “abundant resident” at"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n129/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n129/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 130,
+   "page": "92",
+   "lines": [
+    [
+     130,
+     7
+    ],
+    [
+     130,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 130,
+     "page": "92",
+     "text_layer": "In the vicinity of Buenos Ayres several well-known authorities have met with it, and Durnford found it common and resident in Chupat.",
+     "text": "In the vicinity of Buenos Ayres several well-known authorities have met with it, and Durnford found it common and resident in Chupat.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n129/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n129/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 130,
+   "page": "92",
+   "lines": [
+    [
+     130,
+     9
+    ],
+    [
+     130,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 130,
+     "page": "92",
+     "text_layer": "The name of Brazilian Cormorant, which naturalists have bestowed on this species, is certainly inappropriate and misleading, since the bird is very abundant in La Plata, where the native name for it is Vigud; and it is also very common in the Patagonian rivers.",
+     "text": "The name of Brazilian Cormorant, which naturalists have bestowed on this species, is certainly inappropriate and misleading, since the bird is very abundant in La Plata, where the native name for it is Viguá; and it is also very common in the Patagonian rivers.",
+     "differences": [
+      {
+       "text_layer": "is Vigud;",
+       "scan": "is Viguá;"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n129/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n129/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 130,
+   "page": "92",
+   "lines": [
+    [
+     130,
+     17
+    ],
+    [
+     130,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 130,
+     "page": "92",
+     "text_layer": "It always rises reluctantly and with great labour, and has a straight rapid flight, the wings beating incessantly.",
+     "text": "It always rises reluctantly and with great labour, and has a straight rapid flight, the wings beating incessantly.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n129/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n129/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 130,
+   "page": "92",
+   "lines": [
+    [
+     130,
+     19
+    ],
+    [
+     130,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 130,
+     "page": "92",
+     "text_layer": "By day it is a silent bird, but when many individuals congregate to roost on the branches of a dead tree overhanging the water they keep up a concert of deep, harsh, powerful notes all night long, which would cause any person not acquainted with their language to imagine that numerous pigs or peccaries were moving about with incessant gruntings in his neighbourhood.",
+     "text": "By day it is a silent bird, but when many individuals congregate to roost on the branches of a dead tree overhanging the water they keep up a concert of deep, harsh, powerful notes all night long, which would cause any person not acquainted with their language to imagine that numerous pigs or peccaries were moving about with incessant gruntings in his neighbourhood.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n129/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n129/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 130,
+   "page": "92",
+   "lines": [
+    [
+     130,
+     12
+    ],
+    [
+     130,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 130,
+     "page": "92",
+     "text_layer": "It is always seen swimming, sinking its heavy body lower and lower down in the water when approached, until only the slanting snake-like head and neck are visible; or else sitting on the bank, or on a dead projecting branch, erect, and with raised beak, and never moving from its statuesque attitude until forced to fly.",
+     "text": "It is always seen swimming, sinking its heavy body lower and lower down in the water when approached, until only the slanting snake-like head and neck are visible; or else sitting on the bank, or on a dead projecting branch, erect, and with raised beak, and never moving from its statuesque attitude until forced to fly.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n129/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n129/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "number1",
+     "range1",
+     "range3",
+     "range4",
+     "name2",
+     "habits1",
+     "voice1",
+     "habits2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 129,
+   "parts": [
+    [
+     "P. Z. S. 1868,",
+     "270 (Entrerios)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 129,
+   "parts": [
+    [
+     "This appears to",
+     "coasts and"
+    ],
+    {
+     "leaf": 130,
+     "p": [
+      "inland waters of",
+      "the Republic*."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "number1",
+  "range1",
+  "range3",
+  "range4",
+  "name2",
+  "habits1",
+  "voice1",
+  "habits2"
+ ]
+}

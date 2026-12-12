@@ -1,0 +1,721 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Steatornis caripensis",
+ "common": "Oilbird",
+ "card": {
+  "id": 655,
+  "common": "Oilbird",
+  "set": "americas",
+  "points": 5.0,
+  "wingspan_cm": 101,
+  "egg_limit": 4.0,
+  "nest": "wild",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "fruit": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "These nocturnal birds navigate by echolocation, producing a high-pitched clicking sound.",
+  "power": "Choose a food type. All players who do not have it in their personal supply may gain 1 of that food from the general supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 208,
+   "page": "189",
+   "lines": [
+    [
+     208,
+     3
+    ],
+    [
+     208,
+     4
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "189",
+     "text_layer": "This is the Guacharo, or Oil-bird (Steatornts cartepensts)",
+     "text": "This is the Guacharo, or Oil-bird (Steatornis cariepensis)",
+     "differences": [
+      {
+       "text_layer": "(Steatornts cartepensts)",
+       "scan": "(Steatornis cariepensis)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“the Guacharo, or Oil-bird (Steatornis cariepensis)”: the card’s bird, the Oilbird, named in the running text where the book’s passage on it opens; the book spells the second word of the scientific name with an e more than today",
+   "scan": "https://archive.org/details/cu31924022567279/page/n208/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 208,
+   "page": "189",
+   "lines": [
+    [
+     208,
+     6
+    ],
+    [
+     208,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "189",
+     "text_layer": "Like the latter birds it is crepuscular and comes out to feed at night, and there the semblance ends.",
+     "text": "Like the latter birds it is crepuscular and comes out to feed at night, and there the semblance ends.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n208/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n208/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 208,
+   "page": "189",
+   "lines": [
+    [
+     208,
+     12
+    ],
+    [
+     208,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "189",
+     "text_layer": "The Guacharo, strictly a bird of the night, breeds only in the darkest caves both on the sea-coast and inland, and it is principally known as an inhabitant of the island of Trinidad, whence the British Museum has received most of its specimens.",
+     "text": "The Guacharo, strictly a bird of the night, breeds only in the darkest caves both on the sea-coast and inland, and it is principally known as an inhabitant of the island of Trinidad, whence the British Museum has received most of its specimens.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n208/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n208/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 208,
+   "page": "189",
+   "lines": [
+    [
+     208,
+     16
+    ],
+    [
+     209,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "189",
+     "text_layer": "To procure the nest, my friend, the late Dr. Bevan Rake, had to approach the caves in a boat from the sea, and he not only sent me specimens of the mud-built nest, but some of the young",
+     "text": "To procure the nest, my friend, the late Dr. Bevan Rake, had to approach the caves in a boat from the sea, and he not only sent me specimens of the mud-built nest, but some of the young",
+     "differences": []
+    },
+    {
+     "leaf": 209,
+     "page": "190",
+     "text_layer": "birds as well, and, more curious still, a collection of fruitstones with which the floor of the cave was strewn.",
+     "text": "birds as well, and, more curious still, a collection of fruit-stones with which the floor of the cave was strewn.",
+     "differences": [
+      {
+       "text_layer": "of fruitstones with",
+       "scan": "of fruit-stones with"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n208/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n208/mode/1up",
+    "https://archive.org/details/cu31924022567279/page/n209/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 209,
+   "page": "190",
+   "lines": [
+    [
+     209,
+     2
+    ],
+    [
+     209,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 209,
+     "page": "190",
+     "text_layer": "These should be, according to the observations made by Dr. Stolzmann in Peru, the stones of a species of Vectandra, which are rejected by the bird after the fleshy portion of the fruit has been devoured, and the last-named naturalist says that the fruit is seized by the birds when in full flight from the ends of the slender boughs on which it grows.",
+     "text": "These should be, according to the observations made by Dr. Stolzmann in Peru, the stones of a species of Nectandra, which are rejected by the bird after the fleshy portion of the fruit has been devoured, and the last-named naturalist says that the fruit is seized by the birds when in full flight from the ends of the slender boughs on which it grows.",
+     "differences": [
+      {
+       "text_layer": "of Vectandra,",
+       "scan": "of Nectandra,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n209/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n209/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 209,
+   "page": "190",
+   "lines": [
+    [
+     209,
+     8
+    ],
+    [
+     209,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 209,
+     "page": "190",
+     "text_layer": "In some places the Indians illuminate the cave with torches fixed to long poles, and then the nests can be seen at a height of fifty or sixty feet up, in funnel-like holes at the top of enormous grottoes, the roof of which is pierced likea sieve.",
+     "text": "In some places the Indians illuminate the cave with torches fixed to long poles, and then the nests can be seen at a height of fifty or sixty feet up, in funnel-like holes at the top of enormous grottoes, the roof of which is pierced like a sieve.",
+     "differences": [
+      {
+       "text_layer": "pierced likea sieve",
+       "scan": "pierced like a sieve"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n209/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n209/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 209,
+   "page": "190",
+   "lines": [
+    [
+     209,
+     13
+    ],
+    [
+     209,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 209,
+     "page": "190",
+     "text_layer": "When scared, the birds fly round and round the cave, or hide in the recesses of the rocks, whence they call to each other with plaintive cries.",
+     "text": "When scared, the birds fly round and round the cave, or hide in the recesses of the rocks, whence they call to each other with plaintive cries.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n209/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n209/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 209,
+   "page": "190",
+   "lines": [
+    [
+     209,
+     15
+    ],
+    [
+     209,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 209,
+     "page": "190",
+     "text_layer": "In the darkness little else can be heard than the calls of the birds and the fluttering of their wings, and Stolzmann says that sixty shots fired at random into the roof of the cave only brought down eleven birds.",
+     "text": "In the darkness little else can be heard than the calls of the birds and the fluttering of their wings, and Stolzmann says that sixty shots fired at random into the roof of the cave only brought down eleven birds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n209/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n209/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name2",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 209,
+   "page": "190",
+   "lines": [
+    [
+     209,
+     22
+    ],
+    [
+     209,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 209,
+     "page": "190",
+     "text_layer": "Hence arises the popular name of “Oil” bird for the Guacharo, and the Indians make special expeditions to the caves and capture numbers of the young, building their huts of palm-leaves near the entrance of the cave, and melting down the fat of the nestlings in clay pots.",
+     "text": "Hence arises the popular name of “Oil” bird for the Guacharo, and the Indians make special expeditions to the caves and capture numbers of the young, building their huts of palm-leaves near the entrance of the cave, and melting down the fat of the nestlings in clay pots.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n209/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n209/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 209,
+   "page": "190",
+   "lines": [
+    [
+     209,
+     27
+    ],
+    [
+     209,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 209,
+     "page": "190",
+     "text_layer": "The ‘oil season,” as it is called, takes place about midsummer, and the fat is known as “ Guacharo butter.”",
+     "text": "The “oil season,” as it is called, takes place about midsummer, and the fat is known as “Guacharo butter.”",
+     "differences": [
+      {
+       "text_layer": "The ‘oil season,”",
+       "scan": "The “oil season,”"
+      },
+      {
+       "text_layer": "“ Guacharo butter.”",
+       "scan": "“Guacharo butter.”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n209/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n209/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 210,
+   "page": "191",
+   "lines": [
+    [
+     210,
+     1
+    ],
+    [
+     210,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 210,
+     "page": "191",
+     "text_layer": "The old birds throw up the stones when flying, and the number of fruits which they swallow is remarkable, as Stolzmann, whose account of the species has been quoted here, states that he has shot birds in the evening with their crops quite empty, and within half-an-hour afterwards he has shot specimens with seven and eleven fruits in their crops.",
+     "text": "The old birds throw up the stones when flying, and the number of fruits which they swallow is remarkable, as Stolzmann, whose account of the species has been quoted here, states that he has shot birds in the evening with their crops quite empty, and within half-an-hour afterwards he has shot specimens with seven and eleven fruits in their crops.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n210/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n210/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 208,
+   "page": "189",
+   "lines": [
+    [
+     208,
+     8
+    ],
+    [
+     208,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "189",
+     "text_layer": "The accompanying figure shows the nest of the",
+     "text": "The accompanying figure shows the nest of the",
+     "differences": []
+    },
+    {
+     "leaf": 208,
+     "page": "189",
+     "text_layer": "Guacharo, and this, it will be seen, is a hard structure in shape resembling a cheese, and not unlike, as I said before, the nest of a Flamingo.",
+     "text": "Guacharo, and this, it will be seen, is a hard structure in shape resembling a cheese, and not unlike, as I said before, the nest of a Flamingo.",
+     "differences": [],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n208/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n208/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 209,
+   "page": "190",
+   "lines": [
+    [
+     209,
+     19
+    ],
+    [
+     209,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 209,
+     "page": "190",
+     "text_layer": "The young bird sent me by Dr. Bevan Rake from the caves of Trinidad was such a mass of yellow oily fat, that it was some little time before I could find where the bird itself was concealed.",
+     "text": "The young bird sent me by Dr. Bevan Rake from the caves of Trinidad was such a mass of yellow oily fat, that it was some little time before I could find where the bird itself was concealed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n209/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n209/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food4",
+   "kind": "quotation",
+   "volume": "sharpe1921-sharpe1921",
+   "leaf": 209,
+   "page": "190",
+   "lines": [
+    [
+     209,
+     30
+    ],
+    [
+     209,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 209,
+     "page": "190",
+     "text_layer": "Stolzmann says that the young are fed on Wectandra fruits, and the stones are thrown up by the nestlings without any apparent effort on their part, the ejection of the stone being signalized by a slight movement of the feathers of the throat, when the mouth is gently opened, and the stone appears.",
+     "text": "Stolzmann says that the young are fed on Nectandra fruits, and the stones are thrown up by the nestlings without any apparent effort on their part, the ejection of the stone being signalized by a slight movement of the feathers of the throat, when the mouth is gently opened, and the stone appears.",
+     "differences": [
+      {
+       "text_layer": "on Wectandra fruits",
+       "scan": "on Nectandra fruits"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/cu31924022567279/page/n209/mode/1up",
+   "scans": [
+    "https://archive.org/details/cu31924022567279/page/n209/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest4",
+     "food1",
+     "name1",
+     "nest3",
+     "food2",
+     "size1",
+     "voice1",
+     "voice2",
+     "name2",
+     "voice3",
+     "range1",
+     "look1",
+     "food4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest1",
+   "leaf": 208,
+   "parts": [
+    [
+     "The accompanying figure",
+     "the Guacharo."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 208,
+   "parts": [
+    [
+     "Guacharo, and this,",
+     "a Flamingo."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 209,
+   "parts": [
+    "If any of the flesh of the fruit still adheres",
+    {
+     "leaf": 210,
+     "p": "The Flamingoes Ig! to it the bird picks it off.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "cap1",
+   "leaf": 208,
+   "parts": [
+    "The Nest of the Guacharo."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest4",
+  "food1",
+  "name1",
+  "nest3",
+  "food2",
+  "size1",
+  "voice1",
+  "voice2",
+  "name2",
+  "voice3",
+  "range1",
+  "look1",
+  "food4"
+ ]
+}

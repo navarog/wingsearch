@@ -1,0 +1,930 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A mountain quail is easy to know by its topknot. A female’s topknot is the shorter one.",
+   "key_sha256": "1278e172814beadccc96413abb3eb123c0a303cd22ff2b9a17e9bf431b5f9682",
+   "note": "\"easily recognized by […]\" carries both sentences.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The topknot’s colour changes with the seasons, and also with the place where a given population lives.",
+   "key_sha256": "c10ed0bb89dcd45e4701542d1699e3e107c957dff0ac37512573a719e69a616f",
+   "note": "\"change color with […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the Plumed Partridge: an elegant species, much larger and more beautiful than the bird that the book calls “Bob White”.",
+   "key_sha256": "07d2f802bbd9df6d37118805c29609f026c43883a165ac5c4fc4d30a97c370a7",
+   "note": "Coues 1903 gives \"Plumed Partridge\" and \"An elegant species, much larger and more beautiful than Bob White\". The source kind and year match.",
+   "rests_on": [
+    "H:s",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a small bird that lives on the ground, and it belongs to the family of the New World quails.",
+   "key_sha256": "ce4da32fc5b1e8f1c19a58ea2b8a962617c9a2c91778a419d7aff7db66468067",
+   "note": "\"a small ground […]\" matches the line.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, on average: 26–28 cm",
+   "key_sha256": "37006506b9cb54d61a2e96223f5e7a10c385914372d6d49dc1275a93689a5f41",
+   "note": "\"average length is […]\": the number, unit and span match, and the name keeps \"on average\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 35–40 cm",
+   "key_sha256": "2740e1d4d52a6c681699af927c33ba8592fee00fe0e884d29158a10b044c7b05",
+   "note": "\"with a wingspan […]\" matches, and the figure is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its face and its back are brown and its breast is grey. Underneath it is heavily barred with white. The wings are rather short and rounded; the legs are long and have no feathers.",
+   "key_sha256": "50de18a5a2e4c12b493a7ec3fc14ab8018a58827e1d913fd1bf2bffebfca0abe",
+   "note": "\"brown face, gray […] ... heavily white barred underside\" and \"relatively short, rounded […]\" carry it. Leaving out the primaries is only an omission.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Next to a male, a female shows more brown on her back and a paler red below, and the white bars on her flank are wider.",
+   "key_sha256": "05ea89422aeeb88f650b9337c78e2a93d3f3047bd434230321c79c6d215ef162",
+   "note": "\"greater brown coloring […]\" matches.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives the grown male and female an olive-brown back, wings and tail, a dusky bill that is paler below, and brown feet.",
+   "key_sha256": "8c303e97177143abba382248891879ab9556372da7673653f2e8eb8f9b57042a",
+   "note": "\"Adult ♂ ♀: Back, wings, and tail olive-brown\" and \"Bill dusky, paler below; feet brown\" carry it. The book's own heading is restated, though it then calls the primaries and tail-feathers fuscous.",
+   "rests_on": [
+    "voice1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is chaparral in the mountains, westward of the Rocky Mountains.",
+   "key_sha256": "36e06a85fada275afc9333552225d3187e86c46fb6256fa0cc1fc3f93fc4d030",
+   "note": "\"inhabits mountainous chaparral […]\" carries it. Leaving out the range limits is only an omission.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high above the sea it is found: up to […]",
+   "key_sha256": "f11c20230345dea05a3b0feaab1eb23ff06b3e2de480c3b94bc695f5a6195e38",
+   "note": "The grounds say \"can be found […]\". The line keeps the \"up to\", the figure and the unit.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In California it lives in the chaparral and the wooded parts of the Sierra Nevada and the Coast Range, and also on lava reefs of the Modoc Plateau.",
+   "key_sha256": "738060812824804d912694935cb8852f8ffa6bba176dc56ad4e830cd7eba37eb",
+   "note": "In the grounds \"of California\" belongs to \"the Modoc Plateau\" only. Nothing there says the chaparral and […]\" are in California, yet the line places them there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of what it eats is plant matter and seeds.",
+   "key_sha256": "ea28272b0e75f72a2191d99ff8c1556fc7ba046b1124b2f18a88aa0147e113aa",
+   "note": "\"Its diet consists […]\" is rendered fairly as \"Most of what it eats\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks are clearly bigger insect-eaters than adults. Bit by bit, as they grow up, they eat more plant matter.",
+   "key_sha256": "7ebadbc8675960539ca1ca22eadad112f0094ea044d1fc05abef9c949eae90a3",
+   "note": "\"decidedly more insectivorous […]\" is carried by \"clearly bigger insect-eaters\" and \"bit by bit\". The wording is plain but awkward.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 9–10 eggs",
+   "key_sha256": "9b7cfceed8b8e2fca6fecceb3dec93e855e3dd54738a6b0ebfb8d024646c3cc4",
+   "note": "\"The female typically […]\" matches the line: the hedge \"typically\" becomes \"usually\", and the span is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 21–25 days",
+   "key_sha256": "06fd1aecaa66ad5947f7f2dfc92c40b16faa3cf881c886d12fe2640b0c50ee00",
+   "note": "\"Incubation lasts from […]\" matches the figure and the name the line gives it.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a simple scrape hidden among plants, often at the foot of a shrub or tree. Usually water is close by.",
+   "key_sha256": "03864689cc72df68ab5deebbe032834a89b594cd9ba868f74e917040f39e3c41",
+   "note": "\"a simple scrape […]\" is kept with both hedges, \"often\" and \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg is 3.22 to 3.7 cm long and 2.46 to 2.67 cm wide.",
+   "key_sha256": "5fb6fc5d5c32ddf800230564833d25ae2ea10c5174344338a561d77d382b5d7a",
+   "note": "\"Eggs measure 3.22 […] ... in width\" matches the line exactly.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "eggs2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the egg a miniature of the Ruffed Grouse’s, told apart only by its smaller size. The eggs are mostly laid in May and June, the book says.",
+   "key_sha256": "4bc6cdb3233b896c8e7bdcc84930cf6d9fbb3ac9f35bbec7c573cba03abb17e4",
+   "note": "Coues, Key to North American Birds, vol. 2, 1903, is a book of 1903. It says \"Egg a miniature of the Ruffed Grouse's, only distinguished by smaller size\" and \"mostly laid in May and June\", and the line keeps both.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "sit1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually the female sits on the eggs, and rarely the male. Within hours of hatching the chicks leave the nest, and their parents go with them.",
+   "key_sha256": "846babac19e33d6171ee11616c8fbb8f91c08f7d7e966277aaa7271e35a2fe68",
+   "note": "\"usually performed by […]\" and \"leaving the nest […]\" are both carried faithfully.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds the chicks in down “very curiously striped and spotted”: black, brown and chestnut on head, back and flanks, and dull whitish on breast and belly.",
+   "key_sha256": "cb29f16d95111fe4de2f92fa70dbba9659e3861c16d042f9e57859385171f50e",
+   "note": "Matches Coues 1903: \"Chicks in down very curiously striped and spotted with black, brown, and chestnut on the head, back, and flanks, dull whitish on the breast and belly.\"",
+   "rests_on": [
+    "chicks1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It gets about mainly on foot. Through brush and undergrowth it can go surprisingly fast.",
+   "key_sha256": "daf9a5f326c6aa2d26f07242ee55093bb1b54772070b747462033a7ca21d1bf0",
+   "note": "\"Primarily move about […]\" is kept as \"mainly on foot\", and \"can move […]\" is kept as well.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it does fly, the flight is as a rule short and explosive: many quick wingbeats first, then a slow glide down to the ground.",
+   "key_sha256": "da60011b0d3d92c524d6f3c3241ffa6d59a8ed24709adc4b8676f8c977b9d423",
+   "note": "\"Usually short and explosive\" becomes \"as a rule\", which keeps the hedge. The rapid wingbeats followed […] are as in the source.",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In its habits it can be secretive.",
+   "key_sha256": "eafb0ea493ca84088fbfad9e4a645f0649e6dfab685d243a8919a3b318e1465c",
+   "note": "\"The birds' habits […]\": the hedge \"can\" is kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In late summer, in fall and in winter, grown birds and their immature young gather as families: groups of as many as 20.",
+   "key_sha256": "9d4d955c1ce6e33e838dc8496c79d3b07091e719a341658a78be1148ff6e6c13",
+   "note": "\"Late summer, fall […]\". \"As many as 20\" keeps \"up to\".",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "the book tells of the bird’s recent extension in “the latter State”, which is Washington",
+   "key_sha256": "0d43bd07f817baa61ac32dbc3b2551a56d0e8b30dc8cfcccd790e93e771c4a89",
+   "note": "In \"from California to Washington; extension in the latter State recent\", \"the latter State\" is Washington.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Washington is filled whole, though the book has the bird only in the mountainous parts. The book’s “from California” is a limit and is not drawn for the book; California is filled for a sentence of Wikipedia’s. Vancouver Island is not filled under that name.",
+   "key_sha256": "920310d7ad9ecb8373ff7aec83d3c45489cfe26696a1619bece3eb06d6e775c0",
+   "note": "The book has the bird \"inhabiting the mountainous parts\" up to Washington, so Washington is filled; that this covers only part of the state is no fault under the rule. The legend fills California for Wikipedia's words, and the map lists \"lately introduced also on Vancouver Island\" as named but not drawn.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range starts in Canada’s British Columbia and in some areas of the state of Washington, in the United States. It ends on the Baja Peninsula of Mexico. All of it lies westward of the Rocky Mountains.",
+   "key_sha256": "1f20e0184840dfe45d69d8502e1d8f75c3f1f8d99ad7444d79514f3abedb1580",
+   "note": "\"West of the […]\": the line leaves out only \"mountainous chaparral\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not migrate. Yet in some mountain ranges, some populations may migrate up and down the mountains.",
+   "key_sha256": "735714e39297082511ccf83a031cc34c6754aa299be5b2a9b692848acf3be1c8",
+   "note": "\"Non-migratory species […]\": the hedges \"some\" and \"may\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it from California to Washington, and calls its spread in Washington recent: “partly natural, but artificially assisted”. It had lately been introduced on Vancouver Island too, the book says.",
+   "key_sha256": "dc2b4eca3508b67bcea56f7a242187429eaa23c1a3722aa8a9cf230b18275c03",
+   "note": "Coues 1903 says \"from California to Washington; extension in the latter State recent, partly natural, but artificially assisted; lately introduced also on Vancouver Island.\" The line leaves out only \"mountainous parts\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is plentiful over a wide range.",
+   "key_sha256": "fe52b21c4ed6705637efa98b29f8abd0f6fa50eb733e92cf39f999ee08cb57b6",
+   "note": "The source says \"being plentiful across […]\", and the line keeps that.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "But its success hangs on having enough habitat, and that habitat spreads when the climate is cooler and drier.",
+   "key_sha256": "0bd0121d1a8f34a7127c6588c60d338033e43364111f99464b192e03e18a2a10",
+   "note": "The source says \"success is tied […]\", and the line restates that faithfully.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside California, its habitat has been shrinking in Idaho, in Nevada, and in the east of Oregon and of Washington. Drought is one cause; what people do, farming and development included, is another.",
+   "key_sha256": "939981d7496fbf4bc6db6830844177b938241f6f720dcbd5b94a2835777a6d0f",
+   "note": "The source says habitat is \"decreasing in Idaho […]\". The line keeps the places and both causes.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2003 the Fish and Wildlife Service of the United States turned down a petition that asked for the bird to be listed as endangered or threatened.",
+   "key_sha256": "240876818a9fa36822a58d2463d5fb8ac6dbfe2ae5111beca435478bb75c1350",
+   "note": "The source says a petition \"to list ... as endangered or […]\". The line matches.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The University of Nevada has done preliminary research. It suggests that males have incubated chicks successfully with no help. That opens the possibility that one pair raises two broods in the same breeding season.",
+   "key_sha256": "da56b9326cb6c0d6bb8c07a798a37ea6523cc8a2c3afdd728d795224443b45c6",
+   "note": "The source says \"preliminary research by […]\", creating \"the possibility of […]\". The line keeps the hedges.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bones of mountain quail from long ago have turned up where the bird no longer has enough habitat: at Shelter Cave in New Mexico, for example.",
+   "key_sha256": "0d521012cec964f3de0fe7d839b7396c117913d6d928a8d4ab89a575bcccc76b",
+   "note": "The source says \"Subfossil remains have […]\". Leaving out Rocky Arroyo is no fault.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3",
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They are dated between the last ice age’s end and 8000 BC, or not much more.",
+   "key_sha256": "1982d95bb7accb74880fb3d882e0c44804b8be789553f4c5c142702cfb351034",
+   "note": "The source says the bones date \"from the end […]\". The line keeps the span and its hedge.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One tool for helping its numbers where drought stands much in its way: water developments made by people, commonly called “guzzlers”.",
+   "key_sha256": "16e8b68a104668163e0e5209046297fdc3218a3db5f15d375a0c029d88cf03eb",
+   "note": "The source says \"Man-made water […]\". The line matches.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the one species of its genus, Oreortyx. Sometimes Oreortyx is counted as a part of Callipepla.",
+   "key_sha256": "b7cd5071e9b6fc3076245a6b1789261d4a0eacd629fcd8c0cd4ad8726de1153f",
+   "note": "The source says \"the only one […]\". The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That does not fit, the article says: the mountain quail’s ancestors parted from the rest of the New World quails before the bobwhites did, 6 million years ago at the latest.",
+   "key_sha256": "bdf1ba77779186ab527ed30903e43ddefcdb425b9b7725daa262eb756f5d272f",
+   "note": "The source says \"This is not appropriate ... ancestors diverged from […]\". The line keeps the \"at the latest\" bound, and the ground is the article itself.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book sets it under the short name “O. pic'tus”, explains the word by the Latin picta, “pictured, painted”, and gives two English names: Plumed Partridge and “Mountain Quail of the Californians”.",
+   "key_sha256": "9888960ae6567a7d2c758b4acd8647199a5a5ea88a2300ffc057dc8c8e3e6012",
+   "note": "The grounds give \"O. pic'tus. (Lat. picta, pictured, painted.) Plumed Partridge. Mountain Quail of the Californians.\" The source is Coues, 1903.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book says there is “something of a Grouse” in the make-up of “this Partridge”.",
+   "key_sha256": "a3ba28b9bc1f0d46f8f5864e2664bbdcdf25b56fb5c40778b83dacba533e5837",
+   "note": "The line matches \"There is something of a Grouse in the composition of this Partridge.\"",
+   "rests_on": [
+    "grouse1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book’s figures reach higher than Wikipedia’s: a length of up to 30.5 cm, and spread wings of up to 43.2 cm.",
+   "key_sha256": "839ddb8e3d2fc94985312c9af1a350b29c6299b214b01f9e3979973cfb3cebc2",
+   "note": "The book gives \"Length 11.00–12.00\" and \"extent 16.00–17.00\" in inches, which make 27.9–30.5 cm and 40.6–43.2 cm. Both top values are above Wikipedia's 26–28 cm length and 35–40 cm wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "len",
+    "wp:Description/p1/s1",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Seeds” is Wikipedia’s word.",
+   "key_sha256": "22f40e9f014862e6ff3c896af092e0bae5a0052bb24bbcc0e65287b85708643c",
+   "note": "Wikipedia's sentence reads \"Its diet consists […]\", so \"seeds\" is its word.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the mountainous parts of the Pacific coast region from California”, and the map does not draw it: a region told by a coast, not filled under that name; “from California” is the start of a “from … to”, a limit.",
+   "key_sha256": "6c761bf4cf065e6ffcc16580375ddb3eab23206d6278dddfe2f3e1a5de4dedc0",
+   "note": "The book says \"inhabiting the mountainous parts of the Pacific coast region from California to Washington\". This is a coastal region, and \"from California\" opens a from…to limit. The map lists it as named, not drawn.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “lately introduced also on Vancouver Island”, and the map does not draw it: an island to which, the book says, the bird had lately been brought; it is not filled under that name.",
+   "key_sha256": "6e7d4ed3adeba9f5b798aa905f0ae1abd9ceb55499ffa2dbc78c9027f68d142b",
+   "note": "The book says \"lately introduced also on Vancouver Island\", and the map lists that phrase as named in the book, not drawn.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Washington is filled from a book of 1903, which names California too. California, British Columbia, Idaho, Nevada, Oregon, Baja California and Baja California Sur are filled for sentences of Wikipedia’s (the last two for the words “Baja Peninsula”). Each is filled whole, though some of the words name only a part. Canada, the United States and Mexico, named in the first line below, are filled in these parts only. New Mexico, where a fun fact tells of old bones, is not filled: the bird no longer has enough habitat there.",
+   "key_sha256": "ac4bb5d4557e1ac498dd8e884839a078a5519de2d741503f5d37aaa642b83c95",
+   "note": "Most of the note matches the grounds and the map. But Wikipedia's \"where sufficient habitat […]\" is said of the sites Rocky Arroyo and Shelter Cave. The line widens this to New Mexico as a whole and gives it as the reason the state is not filled.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Status_and_conservation/p2/s2",
+    "wp:Status_and_conservation/p2/s2",
+    "wp:Status_and_conservation/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat1",
+    "wp:Status_and_conservation/p1/s3",
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Washington” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Washington; extension in the latter State recent, partly natural, but artificially assisted”. The legend’s word rests on: the book tells of the bird’s recent extension in “the latter State”, which is Washington. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "61d2ed66dae172fed5e84e771934958be6706afa4176d345c3068b1dccca2afa",
+   "note": "The book says \"from California to Washington; extension in the latter State recent, partly natural, but artificially assisted\". It names Washington as a state the bird has spread into, so the bird is found there, beyond the bare limit.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “California” is filled and listed under “Lives”, for these words of Wikipedia’s: “California”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6c255c950c9d0503cb5682ccf443659a6c917b27afe2f5c1ae94da38b64ddc47",
+   "note": "The sentence reads \"Mountain quails also […]\", which names a part of California where the bird lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “British Columbia” is filled and listed under “Lives”, for these words of Wikipedia’s: “British Columbia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "07e76752399d74ac4eb93d5a0d23afe4692841d07806f213bb6c2091972ab783",
+   "note": "The sentence reads \"It inhabits mountainous chaparral ... from British Columbia […] ... to Baja Peninsula\". It names British Columbia as an end of the range the bird inhabits.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Baja California” and “Baja California Sur” are filled and listed under “Lives”, for these words of Wikipedia’s: “Baja Peninsula”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "be9d1c855ffd1e7204d06ffeede6428648671506d75ac4e22d2051af82dcff1c",
+   "note": "The sentence says the bird inhabits chaparral 'from British Columbia ... to Baja Peninsula, Mexico', so the peninsula is an inhabited end of the range. Under the 6 Dec 2026 ruling the one name fills both Baja California and Baja California Sur, though the sentence may mean only part of the peninsula.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Idaho” is filled and listed under “Lives”, for these words of Wikipedia’s: “Idaho”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5761fe0e653340d85fd7675768896e6958d326fb3630ec9631393430f722c65c",
+   "note": "'the birds' habitat […]' says the bird has habitat there, so it lives there. The decline is not a hedge on its presence.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nevada” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nevada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3ea5e0f8d1e3f5bd84a415080c2852d2ee82c349522bdc6dafedfd000ede619e",
+   "note": "'the birds' habitat […] ... Nevada' says the bird has habitat there, so it lives there.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Oregon” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern Oregon”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "3e970e34991364d246e764a56e9c6b7e3995fe0523b1680e22756fca2e74cb2b",
+   "note": "'habitat has been […] ... eastern Oregon' puts the bird in part of Oregon. The page's rule fills the whole land from a named part.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "416f36f529e9ae3a85794e0f5c13500237544bd1c82d618ef8769b61f029332b",
+   "note": "'It is not […]' names no other Red List category and no year, and does not go against 'least concern'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c25442d4916f1a1756f9aef67927cb1c1e750cbb67dc37aca3c717b962f1f477",
+   "note": "The 2003 petition denied by the […] is a listing under U.S. law, not a Red List status, so the sentence states no other Red List status.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The topknot",
+   "key_sha256": "b83f4b9c8fa7c82ef6ad2cb8b09b969e7150c7b76bcd4eaf481aea45f64cd793",
+   "note": "The part opens with 'easily recognized by […]', so the title names what the bird is known for. It claims nothing beyond the statements under it.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "H:s",
+    "habitat1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "b9ddcc848f4bb321f8fc50d65c00c233fe688c3cccaa8ab6f616f2dc137d6c65",
+   "note": "Wikidata gives 'mass: 239 gram', so 'How heavy' is a fair name for the figure.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure, for an adult.",
+   "key_sha256": "4a9995464daf9c025e0ebffbe2d92b2a8b25054a63d0af8a9579d8fda4e5058e",
+   "note": "The figure is Wikidata's, and it is marked 'has role: adult weight', so 'for an adult' is carried.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length, on average",
+   "key_sha256": "0b5d3540d4f7a9607f517a2955063ccd07243019027ae3bcd108dc9a4082d916",
+   "note": "The ground says 'The bird's average […]', which matches the row's name and its figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length, in a 1903 book",
+   "key_sha256": "ed58e222cb7a004568bac796d589ca58fdfb0ec774554c6ef99d00969437a07e",
+   "note": "Coues, Key to North American Birds, 1903, gives \"Length 11.00–12.00\" inches, which is 27.9–30.5 cm. The row name and the year match.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "8aaee7464736a15439b7974366e55d6ae0ed8ecf7d3430aec3630b9678038d4e",
+   "note": "The article says \"with a wingspan […]\", which is what the row shows.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, in a 1903 book",
+   "key_sha256": "bebad416918348a3c6f33d2fce7f6fd47138dff271d568b0cddadf8a135e59e3",
+   "note": "Coues, 1903, gives \"extent 16.00–17.00\" inches, and extent is the spread of the wings; this is 40.6–43.2 cm.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c439d95101296530257f6d6fb187d09c0b1ca2c854fd11461097336f5724bda5",
+   "note": "Everything under the title is size (length, wingspan, mass) or look (plumage, wings, legs, bill, feet), so the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "len",
+    "ext",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "voice1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "9eca6df7a13f1951beadec8caca7a989f0b2bd6eb46de5bb170f99aaf487b289",
+   "note": "The quotation \"the clutch is 6–16, averaging about a dozen\" is from Coues, Key to North American Birds, vol. 2, 1903, so the book and year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the page shows \"ground\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It lives in the chaparral and the wooded parts of the Sierra Nevada and the Coast Range, and also on lava reefs of the Modoc Plateau in California.",
+   "key_sha256": "e98f0d2c6f7f5c50270af1b7adcc38d379b860f8dbf0df30378d4c52b59d9794",
+   "note": "The grounds say the bird inhabits \"lava reefs in […]\". The line says the same and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oreortyx pictus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Washington is filled from a book of 1903, which names California too. California, British Columbia, Idaho, Nevada, Oregon, Baja California and Baja California Sur are filled for sentences of Wikipedia’s (the last two for the words “Baja Peninsula”). Each is filled whole, though some of the words name only a part. Canada, the United States and Mexico, named in the first line below, are filled in these parts only. New Mexico is not filled: a fun fact names it only for old bones, found at a place where enough habitat no longer exists.",
+   "key_sha256": "2cfb6753aed4d31d60945ec52513a39352374e0b49f98a59c52ddf2df9c76af3",
+   "note": "The 1903 Coues book has the bird \"from California to Washington\", and the Wikipedia sentences name British Columbia, Baja Peninsula, Idaho, Nevada and […] \"some areas […]\" bear out \"some of the words name only a part\", and the New Mexico sentence speaks only of subfossil remains \"where sufficient habitat […]\".",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Status_and_conservation/p2/s2",
+    "wp:Status_and_conservation/p2/s2",
+    "wp:Status_and_conservation/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat1",
+    "wp:Status_and_conservation/p1/s3",
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  }
+ ]
+}

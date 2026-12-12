@@ -1,0 +1,26 @@
+{
+ "bird": "Tragopan satyra",
+ "files": {
+  "sections/wikipedia/Satyr_tragopan.html": {
+   "url": "https://en.wikipedia.org/wiki/Satyr_tragopan",
+   "fetched": "2026-12-07T20:02:47Z",
+   "bytes": 197103,
+   "sha256": "f2d48c7f9eb54ce427574b0ad31648214eba0dd358f72521530acf1a9a7a7ad1",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q685399.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q685399.json",
+   "fetched": "2026-12-05T05:27:44Z",
+   "bytes": 136033,
+   "sha256": "42638ec28dd4203fb46566b17f18ab7e11829165aa4681db3d54ac127f97f996",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q685399.html": {
+   "url": "https://www.wikidata.org/wiki/Q685399",
+   "fetched": "2026-12-07T20:02:52Z",
+   "bytes": 487719,
+   "sha256": "826f9dfdbfa7ee0ec9b845204f704406be66593858e4d8a395865c117421b1f1",
+   "licence": "CC0 1.0"
+  }
+ }
+}

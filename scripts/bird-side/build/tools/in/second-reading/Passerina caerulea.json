@@ -1,0 +1,77 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals with full stop. Second line in small capitals (capital C, then small capitals; the species word begins with a small-capital c and has the OE ligature as one letter), comma, then 'Linn.' in italics. A handwritten pencil cross stands before the second line; it is not print.",
+   "words": "THE BLUE GROSBEAK. Coccoborus cœruleus, Linn."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "While the Cardinal Grosbeak enlivens the neighbourhood of our southern cities and villages, and frequents the lawn of the planter’s habitation, the present species, shy and bashful, retires to the borders of the almost stagnant waters used as reservoirs for the purpose of irrigating the rice plantations."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "If the place is silent, and the weather calm, this cautious bird gradually ascends some high tree, from the top of which it pours forth its melting melodies, the female sitting the while on her eggs in her grassy nest, in some low sheltered bush hard by."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'Southern' is divided at the line end (South-/ern); one word.",
+   "words": "Although this sweet songster spends the spring and summer in our Southern States, it must be considered as a rather scarce bird there. It seldom enters deep woods, but prefers such low grounds as I have described above, or the large and level abandoned fields covered with rank grasses and patches of low bushes."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "'frequently' is divided at the line end (fre-/quently); 'call-note' has its hyphen inside the line.",
+   "words": "It arrives in the lower parts of Louisiana about the middle of March, the males appearing eight or ten days before the females, in small parties of five or six, when their common call-note, a single chuck, is frequently uttered to attract the females. They proceed through Alabama, Georgia, and the Carolinas, in all which districts they breed. Beyond this, however, few are to be met with. I never observed this species on the Mississippi farther up than the neighbourhood of Natchez; nor is it ever seen in Kentucky, or in any other part of the western country. Along the Atlantic coast it is rarely found beyond the State of New Jersey."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "One or two pairs of these birds generally take possession of a field, for the purpose of breeding, making choice of one little frequented by other birds. There, in the most secluded part, the Blue Grosbeak builds its nest, placing it in the upright fork of some small slender bush, or attaching it to the tall blades of a tuft of rank grass. It is composed of fine dried grasses, which are more carefully arranged towards the interior, and is lined with a few delicate fibrous roots, dried moss, or horse-hair. There are seldom more than four eggs, but two broods are raised in the season."
+  },
+  "food4-1": {
+   "same": true,
+   "note": "'composed' is divided at the line end (com-/posed); 'rice fields' is two words without hyphen.",
+   "words": "When the first broods leave their parents, the young birds assemble in small flocks composed of a few families, and resort mostly to the rice fields, feeding on the grain when yet in its milky state, and until it is gathered. The parents join them with their second brood, and shortly after, or about the first days of September, they all depart southward."
+  },
+  "food7-1": {
+   "same": true,
+   "words": "The food of this species consists principally of different sorts of seeds. They are fond of those of rice and grass of all kinds during spring and summer."
+  },
+  "nest14-1": {
+   "same": true,
+   "words": "The song of the Blue Grosbeak is prolonged or rapidly renewed, and resembles that of the Rice-bird (Dolichonyx oryzivora), but it seldom sings after the breeding season. Its flight is prolonged, undulating, and rapid, resembling that of the Rose-breasted species. They hop on the ground, where they pick up gravel to mix with their food, and frequently bathe. They are confined to the maritime districts, seldom going more than forty or fifty miles inland."
+  },
+  "habitat6-1": {
+   "same": true,
+   "note": "'Townsend' is set as capital T with small capitals (type style, not counted).",
+   "words": "The Blue Grosbeak extends to the Rocky Mountains, on which it has been procured by Mr. Townsend. I found it abundant and breeding in the Texas."
+  },
+  "habits4-1": {
+   "same": true,
+   "note": "Not certain from the picture alone: 'head-' ends a line and 'dress' begins the next, so the print cannot show whether the hyphen of 'head-dress' in the words is the compound's own hyphen or only the line-end division. All letters agree. 'any thing' is two words in the print as in the words.",
+   "words": "This bird frequently sang in the night, and before dawn. It was extremely tame, going out and returning to its cage, generally perched on the head-dress of my wife, or on the heads of other members of the family, alighted on the table, and fed on almost any thing given to it. It is curious that if a gold or silver coin was thrown on the table, while he was near, he went to it, took it up in his bill, and tossed it about apparently with pleasure."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "From Texas to New Jersey, and up the Mississippi to Memphis. Rocky Mountains. Rather rare. Migratory."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "Adult Male."
+  },
+  "look1-2": {
+   "same": true,
+   "words": "The general colour of the plumage is deep purplish-blue. Lore, chin, and a line round the base of the mandibles, black."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Print has 7 with the fraction one-half set small after it, then 'inches,'; the comma is after the last word given.",
+   "words": "Length 7½ inches"
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Print: 'Length 7 1/2 inches, extent of wings 11;' with the half as a small fraction; the semicolon is after the last word given.",
+   "words": "Length 7½ inches, extent of wings 11"
+  }
+ }
+}

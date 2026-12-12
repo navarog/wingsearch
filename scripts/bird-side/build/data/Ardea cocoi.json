@@ -1,0 +1,863 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ardea cocoi",
+ "common": "Cocoi Heron",
+ "card": {
+  "id": 620,
+  "common": "Cocoi Heron",
+  "set": "americas",
+  "points": 6.0,
+  "wingspan_cm": 180,
+  "egg_limit": 3.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 2,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "The cocoi heron is the largest heron species in South America.",
+  "power": "Reset the birdfeeder. Cache 1 [fish] or [rodent] from the birdfeeder on this bird, if available.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-2",
+   "leaf": 131,
+   "page": "93",
+   "lines": [
+    [
+     131,
+     2
+    ],
+    [
+     131,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 131,
+     "page": "93",
+     "text_layer": "315. ARDEA COCOI, Linn. (COCOI HERON.)",
+     "text": "315. ARDEA COCOI, Linn. (COCOI HERON.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Cocoi Heron”, Ardea cocoi",
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n130/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 131,
+   "page": "93",
+   "lines": [
+    [
+     131,
+     9
+    ],
+    [
+     131,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 131,
+     "page": "93",
+     "text_layer": "Description. — Above grey; head above, wings, and tail plumbeous black; beneath white, neck and sides of belly striped with black: whole length 36-0 inches, wing 18'0, tail 7*0.",
+     "text": "Description.—Above grey; head above, wings, and tail plumbeous black; beneath white, neck and sides of belly striped with black: whole length 36·0 inches, wing 18·0, tail 7·0.",
+     "differences": [
+      {
+       "text_layer": "Description. — Above",
+       "scan": "Description.—Above"
+      },
+      {
+       "text_layer": "36-0 inches",
+       "scan": "36·0 inches"
+      },
+      {
+       "text_layer": "wing 18'0",
+       "scan": "wing 18·0"
+      },
+      {
+       "text_layer": "tail 7*0",
+       "scan": "tail 7·0"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n130/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n130/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "sclater1888-2",
+   "leaf": 131,
+   "page": "93",
+   "lines": [
+    [
+     131,
+     10
+    ],
+    [
+     131,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 131,
+     "page": "93",
+     "text_layer": "length 36-0 inches",
+     "text": "length 36·0 inches",
+     "differences": [
+      {
+       "text_layer": "length 36-0 inches",
+       "scan": "length 36·0 inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n130/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n130/mode/1up"
+   ],
+   "label": "Length",
+   "value": "36·0",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "91.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 131,
+   "page": "93",
+   "lines": [
+    [
+     131,
+     13
+    ],
+    [
+     131,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 131,
+     "page": "93",
+     "text_layer": "In size, form, and colour the Cocoi closely resembles the Common Heron of Europe; in flight, language, and feeding-habits the two species are identical, albeit inhabiting regions so widely separated.",
+     "text": "In size, form, and colour the Cocoi closely resembles the Common Heron of Europe; in flight, language, and feeding-habits the two species are identical, albeit inhabiting regions so widely separated.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n130/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n130/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 131,
+   "page": "93",
+   "lines": [
+    [
+     131,
+     15
+    ],
+    [
+     131,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 131,
+     "page": "93",
+     "text_layer": "In the southern part of South America it is not seen associating with its fellows, nor does it breed in heronries; but this may be owing to the circumstance that in the temperate countries it is very thinly distributed, and it is highly probable, I think, that in the hotter regions, where it is more abundant, its habits may not appear so unsocial.",
+     "text": "In the southern part of South America it is not seen associating with its fellows, nor does it breed in heronries; but this may be owing to the circumstance that in the temperate countries it is very thinly distributed, and it is highly probable, I think, that in the hotter regions, where it is more abundant, its habits may not appear so unsocial.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n130/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n130/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 131,
+   "page": "93",
+   "lines": [
+    [
+     131,
+     20
+    ],
+    [
+     131,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 131,
+     "page": "93",
+     "text_layer": "Though they are always seen fishing singly, they pair for life, and male and female are never found far apart, but haunt the same stream or marsh all the year round.",
+     "text": "Though they are always seen fishing singly, they pair for life, and male and female are never found far apart, but haunt the same stream or marsh all the year round.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n130/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n130/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 131,
+   "page": "93",
+   "lines": [
+    [
+     131,
+     23
+    ],
+    [
+     131,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 131,
+     "page": "93",
+     "text_layer": "Azara says that in Paraguay, where it is very scarce, it goes in pairs and breeds on trees.",
+     "text": "Azara says that in Paraguay, where it is very scarce, it goes in pairs and breeds on trees.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n130/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n130/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 131,
+   "page": "93",
+   "lines": [
+    [
+     131,
+     24
+    ],
+    [
+     131,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 131,
+     "page": "93",
+     "text_layer": "On the pampas it makes its solitary nest amongst the rushes, and lays three blue eggs.",
+     "text": "On the pampas it makes its solitary nest amongst the rushes, and lays three blue eggs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n130/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n130/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 132,
+   "page": "94",
+   "lines": [
+    [
+     132,
+     39
+    ],
+    [
+     133,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 132,
+     "page": "94",
+     "text_layer": "I am convinced that the Ardea cocoi sees as well by day as other diurnal species; the streams on the level pampas are so muddy that a fish two inches below the surface is invisible to the human eye, yet in these thick waters the",
+     "text": "I am convinced that the Ardea cocoi sees as well by day as other diurnal species; the streams on the level pampas are so muddy that a fish two inches below the surface is invisible to the human eye, yet in these thick waters the",
+     "differences": []
+    },
+    {
+     "leaf": 133,
+     "page": "95",
+     "text_layer": "Herons fish by night and by day.",
+     "text": "Herons fish by night and by day.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n131/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n131/mode/1up",
+    "https://archive.org/details/argentineornitho02sclarich/page/n132/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 131,
+   "page": "93",
+   "lines": [
+    [
+     131,
+     12
+    ],
+    [
+     131,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 131,
+     "page": "93",
+     "text_layer": "North and South America.",
+     "text": "North and South America.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n130/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n130/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "number1",
+     "food1",
+     "habits1",
+     "voice1",
+     "habits2",
+     "nest1",
+     "size2",
+     "range1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 131,
+   "parts": [
+    [
+     "Nomcncl p. 125;",
+     "271 (Entrerios)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 131,
+   "parts": [
+    [
+     "Much as the different",
+     "other habits."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 131,
+   "parts": [
+    [
+     "They possess a",
+     "pure adaptation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 131,
+   "parts": [
+    "Now in this region (the Argentine",
+    {
+     "leaf": 132,
+     "p": [
+      "Republic) Herons are",
+      "from inanition."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 132,
+   "parts": [
+    [
+     "I do not wish",
+     "with them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 132,
+   "parts": [
+    [
+     "I merely wish",
+     "external parasites."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 132,
+   "parts": [
+    [
+     "Perhaps these clammy",
+     "strangely free."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 132,
+   "parts": [
+    [
+     "They may even",
+     "so treated."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 132,
+   "parts": [
+    [
+     "Mr. Bartlett's interesting",
+     "the bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 133,
+   "parts": [
+    [
+     "Herons, of all",
+     "the air."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 133,
+   "parts": [
+    [
+     "The swift vertical",
+     "and astonishment."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 133,
+   "parts": [
+    [
+     "Raptorial species possess",
+     "very curious."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 133,
+   "parts": [
+    [
+     "The Falcon uses",
+     "same manner."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 133,
+   "parts": [
+    [
+     "The Heron, with",
+     "to do so."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 133,
+   "parts": [
+    [
+     "Thus the Heron",
+     "dead feathers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits6",
+   "leaf": 133,
+   "parts": [
+    [
+     "Herons are, I",
+     "never persecuted."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits7",
+   "leaf": 134,
+   "parts": [
+    [
+     "But in the Herons",
+     "original shape."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits8",
+   "leaf": 134,
+   "parts": [
+    [
+     "Thus the Heron",
+     "physical pain."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits9",
+   "leaf": 134,
+   "parts": [
+    [
+     "Doubtless in many",
+     "the habits."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food8",
+   "leaf": 134,
+   "parts": [
+    [
+     "In seeking for",
+     "aquatic habits."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits10",
+   "leaf": 134,
+   "parts": [
+    [
+     "A facility for",
+     "even detrimental."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 134,
+   "parts": [
+    [
+     "Now I have noticed",
+     "on again."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 134,
+   "parts": [
+    [
+     "The Paraguay Snipe,",
+     "taking flight."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 134,
+   "parts": [
+    [
+     "Grebes on land",
+     "in swimming."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 134,
+   "parts": [
+    [
+     "The Glossy Ibis",
+     "every step."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food10",
+   "leaf": 134,
+   "parts": [
+    [
+     "The Spoonbill wades",
+     "semicircle in the"
+    ],
+    {
+     "leaf": 135,
+     "p": [
+      "ater; a flock",
+      "mowing grass."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food11",
+   "leaf": 135,
+   "parts": [
+    [
+     "On dry ground",
+     "the water."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food12",
+   "leaf": 135,
+   "parts": [
+    [
+     "In birds of other",
+     "or required."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food13",
+   "leaf": 135,
+   "parts": [
+    [
+     "But the Heron",
+     "of scarcity."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food14",
+   "leaf": 135,
+   "parts": [
+    [
+     "An old naturalist",
+     "cannot remove."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food15",
+   "leaf": 135,
+   "parts": [
+    [
+     "A pretty theory,",
+     "of a bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food16",
+   "leaf": 135,
+   "parts": [
+    [
+     "In no extraneous",
+     "for food."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "number1",
+  "food1",
+  "habits1",
+  "voice1",
+  "habits2",
+  "nest1",
+  "size2",
+  "range1"
+ ]
+}

@@ -1,0 +1,1242 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season, killdeer parents have several ways to distract a predator. One of them is called the “broken-wing display”: the bird acts as if it were injured.",
+   "key_sha256": "6b151804f5c77960702b7f984170762aad9380040738d80b3eefeefbd778ee56",
+   "note": "\"various methods to […]\" and \"'broken-wing display […]'\" carry both sentences, including acting as if injured.",
+   "rests_on": [
+    "wp:Responses_to_predators/p1/s1",
+    "wp:Responses_to_predators/p1/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 tells it of the female: she droops her wings, utters plaintive notes and tries by every means she can devise to draw you away from the nest or the young.",
+   "key_sha256": "fc633ed538f761901bd4ef0cd6ac67c8ba6b925ced462dc38f400696dfb3dcd9",
+   "note": "The book (Audubon, The Birds of America, vol. 5, 1840–44) says \"The female droops her wings, emits her plaintive notes, and endeavours by every means she can devise to draw you from the nest or young\"; the line keeps the source and the years.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "First the bird usually leaves its nest at a run, with alarm calls. Once the predator is watching, it turns its tail towards it and shows the orange of its rump. Then it crouches, lets its wings droop and brings its tail down.",
+   "key_sha256": "c0e93345de27356e2e76e73e3a84a14ee6fcb5e873e41d6d26c2d431d7b56fe6",
+   "note": "The line keeps the hedge in \"it usually runs […]\" and \"crouches, droops its […]\" match; dropping \"threatening\" is only an omission.",
+   "rests_on": [
+    "wp:Responses_to_predators/p1/s3",
+    "wp:Responses_to_predators/p1/s4",
+    "wp:Responses_to_predators/p1/s5"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another display is the “ungulate display”: wings raised, rump shown and head lowered, the adult charges at the intruder. It can cost the charging bird its life.",
+   "key_sha256": "c3faaf874b0de96a2ea11a2b67819206bfefa4d846b3ef3c0e32bea5b430336e",
+   "note": "\"the adult raises […]\" and \"This can be […]\" match the line, including its \"can\".",
+   "rests_on": [
+    "wp:Responses_to_predators/p1/s7",
+    "wp:Responses_to_predators/p1/s8"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "lost",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs lost: about 53%",
+   "key_sha256": "6c0dc272c74764b384e940b74299d4121c1356bc94458adb83b6283c997d72c6",
+   "note": "\"About 53% of […]\": the hedge is kept, and the cause \"mainly to predators\" is only left out.",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "fail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests with no fledged young: about 52–63%",
+   "key_sha256": "914a535941fffb7be9ab4824cc762674480097cd723fb10c9e9870ef12cf5716",
+   "note": "\"About 52 to […]\": the span and the hedge are kept.",
+   "rests_on": [
+    "wp:Breeding/p7/s3"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 20–28 cm",
+   "key_sha256": "54a61ba849c059e18b402ffae34a84dfa92e9cd41b1d8b532c1fee17556b6ca9",
+   "note": "\"Adults ranging in […]\": the sentence has no hedge on this figure.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 59–63 cm",
+   "key_sha256": "f2145e889c2b03d77ab0c0f7b0e9ddcd19672ec132e15c8fef67f8465ed11ab7",
+   "note": "\"having a wingspan […]\": the figure is the wingspan, as the page names it.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: usually 72–121 g",
+   "key_sha256": "dc070c6c71698df9ea6166779d546856f6785414f6d15c3fb22618cc39ca5a73",
+   "note": "\"usually being between […]\": the line keeps \"usually\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A tall, slim plover with a fairly long tail. It is mostly brown above and white below, with two black bands across its breast; among North America’s plovers no other has two.",
+   "key_sha256": "e204a5b190f0f36ebac39ac33d735e9073b83fbba4ee83dc1d9fcf9f6674fb8d",
+   "note": "The line rests on \"tall and slender […]\" and \"the only plover […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "sizebook",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 gives its own measures: 10 inches to the end of the tail, 20 across the spread wings, and a weight of 5¾ oz.",
+   "key_sha256": "ef826d3b36b177564eb3aa8b821dbb9131d5f98a1bd677ff1e4bcfe49fa56356",
+   "note": "The 1840–44 Audubon book gives 'Length to end of tail 10 inches', 'extent of wings 20' and 'Weight 5¾ oz.', which the line gives faithfully.",
+   "rests_on": [
+    "size5"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It counts as a shorebird, yet its nest need not be near water. It breeds in open fields and other flat places where the plants are short, usually under 1 cm high, such as farm fields and meadows.",
+   "key_sha256": "e8d96b885867a9e6214044cc3e74e697c1baae12caa5971a6f2ca09f6cbf35c4",
+   "note": "The grounds say 'although it is […]' and 'nests in open […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "home",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Home range when breeding: about 6 ha",
+   "key_sha256": "cda1842cab8c02d7751eb1976bb3bc4bbd616793aabaa2983c1420adf8716d1b",
+   "note": "The grounds say 'When breeding, the […]'. The figure, unit and hedge match, and leaving out the larger range far from water is only an omission.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p3/s3"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects are its main food, beetles and flies above all. It also eats spiders, snails, worms and millipedes, and some seeds. Given the chance, it takes dead minnows and tree frogs too.",
+   "key_sha256": "0f894c08c131e6876e3f699bcfd4a5668da5e42c5f8568940339ac1794d687ee",
+   "note": "The grounds say 'feeds primarily on […]' and 'opportunistically takes tree […]'. The line's wording matches these.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food almost only in fields. There it sometimes walks behind a plough and takes the earthworms that are turned up.",
+   "key_sha256": "0c4c7eb33aa557fee5f5ea79d73a0223264a9308cf07e4de2c797f24635280e4",
+   "note": "The grounds say 'forages almost exclusively […]' and 'sometimes follows plows […]'. The hedges 'almost' and 'sometimes' are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 saw the same: the birds run briskly after the ploughman, to pick up worms turned out of their burrows.",
+   "key_sha256": "2ed77d5b50d9a2adcb70638bc9e3e8dfc47a6d1f3a561ba55bfba336c4420b6c",
+   "note": "The 1840–44 Audubon book says 'They run briskly after the ploughman, to pick up the worms that have been turned out of their burrows', and the line is a close paraphrase.",
+   "rests_on": [
+    "food11"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–6 eggs",
+   "key_sha256": "337016eea65c98ce7f718e89fcdc23ddd93d3493778046851c567642f168c377",
+   "note": "The grounds say 'lays a clutch […]', which matches 4–6 eggs.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 22–28 days",
+   "key_sha256": "0324236e17a704fc2275f352224451b83f11abec8c542daf75a10b57652618db",
+   "note": "The grounds say 'The eggs are […]', which matches the line.",
+   "rests_on": [
+    "wp:Breeding/p4/s8"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days from hatching to fledging: about 31 days",
+   "key_sha256": "169a087277afc456a84147a8fbb556e5b9de2b3b332ee18c6183d2065c80a2b2",
+   "note": "The grounds say 'The young fledge […] the hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Breeding/p7/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is no more than a shallow scrape in the ground, edged with some grass blades and stones.",
+   "key_sha256": "fea1f2037295867449b7d3f0d01d6ba21cd294cd2cece55e895be2f6ad38e8d9",
+   "note": "The grounds say the nest 'is merely a […]', which the line restates.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 found the nests various: some merely a hollow scooped in bare ground, others built of grass at the edge of a pond, at the foot of a thick bunch of plants.",
+   "key_sha256": "92a273d0e1b90e7b3b617d9df883c2eff6e4ce330b57ab128cfdd4956f70b92b",
+   "note": "Audubon: \"The nests are various, some being merely a hollow scooped in the bare ground\", and others on \"the edge of a pond\" with \"a nest of grass, at the foot of a thick bunch of plants.\" The book and its years 1840–44 match.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are between buff and beige, with black speckles and brown markings. They measure roughly 38 by 27 mm.",
+   "key_sha256": "b972caa174eefe7a98fa48bd78dcf2383997114f79063f282c4f1ab1354688da",
+   "note": "\"buff to beige […]\" and \"about 38 by […]\". The hedge \"about\" is kept as \"roughly\".",
+   "rests_on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "fam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs; the male typically takes the night. In hot weather their sitting cools the eggs, generally because a parent shades them.",
+   "key_sha256": "37f04e3d7c4a58deb7be17a55be98e0801af7591537f70740c3c819edf0b8a62",
+   "note": "\"incubated ... by both the […]\" and \"When it is hot ... incubation cools the […]\". Leaving out the 25 °C threshold is an omission, not a fault.",
+   "rests_on": [
+    "wp:Breeding/p4/s8",
+    "wp:Breeding/p4/s10"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "fam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 has the parents sit by turns and never leave the eggs to the heat of the sun.",
+   "key_sha256": "d3031003e005cc88c800100f00fb92d70c180da201d53722a5cfc0e58c829e14",
+   "note": "Audubon: \"the parents, who sit alternately on the eggs, never leaving them to the heat of the sun\". The book and its years match.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "fam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Chicks start to walk within their first days. Both parents lead them away from the nest. Generally they go to a feeding place with dense plants for hiding from predators, and there the chicks feed themselves. A chick has a single band across its breast.",
+   "key_sha256": "8f657362c633566902e7b7c7c1b5c5f86aeb9dd4ac6ae2e2fb596ff30b8cd159",
+   "note": "Walking, parents leading the chicks, dense vegetation and self-feeding are all in the grounds. But the band sentence (\"they have a […]\") does not show that \"they\" means the chicks, so it is unclear whether it carries \"A chick has a single band\".",
+   "rests_on": [
+    "wp:Breeding/p5/s2",
+    "wp:Breeding/p5/s3",
+    "wp:lead/p2/s7",
+    "wp:Description/p3/s6"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It calls a great deal, even at night. In alarm it gives a trill that is long and fast.",
+   "key_sha256": "6c773d50360ed2dd121d2654e68c40ca9706c78e68a6bb519d55829d8990122d",
+   "note": "\"a vocal species […]\" and \"Its alarm call […].\"",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s5"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 writes its note as “kildee, kildee, dee, dee, dee”.",
+   "key_sha256": "298fbf756e57d070d5fac587b23e840fba39fed7f0a55e4132fbcc78d1478279",
+   "note": "Audubon: \"its note, which may be imitated by the syllables kildee, kildee, dee, dee, dee\". The book and its years match.",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole for the book’s “the Middle States” and “the Western Country”, which name less land than that. Louisiana and Maine are marked for what the book says of each. The Southern States, where the book has the birds abound in the cold season, get no winter fill of their own.",
+   "key_sha256": "c9aadf7cd1e0f181b27707b9299da2b572018672492f4579c8997c30b23d3eb5",
+   "note": "The legend fills United States (main part) as Breeds for the Middle States and Western Country words, Maine as Lives and Louisiana as All year. The Southern States sentence is listed under \"Named in the book, not drawn\", so the line describes the map correctly and admits the over-fill.",
+   "rests_on": [
+    "range5",
+    "name1",
+    "range2",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The killdeer is a bird of the Americas. Its main subspecies breeds in the United States (south-eastern Alaska included), in southern Canada and in Mexico. Farther south, down to Panama, its breeding grounds are less widespread.",
+   "key_sha256": "4744ed24b0772d38954bf31f5b9fc25f25898495125243bfd9d29d896d0edda9",
+   "note": "\"found in the Americas\" and \"breeds in the […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds of the range’s southern half stay put: over most of the contiguous part of the United States the killdeer is found all year.",
+   "key_sha256": "b7086874d3c2356947aed2b2477b042ccda922e9befee953664aa45cbde3b3dc",
+   "note": "\"resident in the […]\". Shortening \"breeding range\" to \"range\" is a slight plainer wording.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some northern birds migrate. They leave the breeding grounds after the middle of July and winter as far south as Ecuador and Colombia, the West Indies, Central America and islands off Venezuela. The journey back begins in February and is over by the middle of May.",
+   "key_sha256": "f224dc22f558188ce1cb987b2c1d6e067981e6c6320502a9999a32d5a41cb807",
+   "note": "Matches \"Some northern populations […]\", and \"starts in February […]\".",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:Habitat_and_distribution/p1/s4",
+    "wp:Habitat_and_distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Beside the main subspecies there are two smaller ones. One is thought to stay all year in the Bahamas, the Greater Antilles and the Virgin Islands. The other is seen all year in Peru, western Ecuador and the far north-west of Chile.",
+   "key_sha256": "dfda638c1280b3e2321af94596fbd307d36c5a278ff8261393e9e1f710805365",
+   "note": "Both subspecies are \"smaller\" than the nominate, out of \"Three subspecies\". The line keeps the hedge in \"thought to be resident\" and matches \"seen year-round […]\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "wp:Habitat_and_distribution/p2/s1",
+    "wp:Habitat_and_distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "the IUCN used to count it as of least concern, for its large range and numbers. It is counted as near threatened as of 2024, since its numbers fell by more than 20% in three generations; that fall is too slow for the next step, vulnerable.",
+   "key_sha256": "0de90cd63cf729adcfa5ef00bc4a62ae0dcc6a0394a73f8ffdd7c1d51f10d1bf",
+   "note": "Matches \"formerly considered a […]\", \"As of 2024 ... near-threatened ... decline exceeding 20 […]\" and \"not rapid enough […] ... to a vulnerable species\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s2",
+    "wp:lead/p3/s6"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States protects it by its Migratory Bird Treaty Act, a law of 1918; Canada by its Migratory Birds Convention Act.",
+   "key_sha256": "3e5cc0d3f99953609eb485db3199f4bf5dea904dfe2469fcea06d790b93fc673",
+   "note": "Matches \"protected in the […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is hunted by common crows, American herring gulls, striped skunks and raccoons. Eggs and chicks are not the only victims: adults sitting on the eggs can be killed too, by mustelids for example.",
+   "key_sha256": "eb95dcd2ae95fcac54bcfd6591822e6a433c829e770c60d36bde823f86bdc7f7",
+   "note": "Matches \"preyed upon by […]\" and \"mustelids, for example […]\".",
+   "rests_on": [
+    "wp:Predators_and_parasites/p1/s2",
+    "wp:Predators_and_parasites/p1/s4"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Killdeer sometimes nest on rooftops. There a bird may settle on a flat roof, or pile gravel into a raised nest; white pebbles or bits of seashell sometimes line it.",
+   "key_sha256": "522bed1f37d456b044d485588d92032317a819254aed003e5415b648b3a46d4a",
+   "note": "The line keeps the hedges in \"sometimes located on rooftops\", \"may choose a […]\" and \"sometimes lined with […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s10"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To stir up prey it “foot-trembles”: standing on one foot in shallow water, it shakes the other for about five seconds and pecks at whatever comes up.",
+   "key_sha256": "38a591d3aa3a122db3918bc88a09de1800974d93c6db556afbbe9115059ac8a3",
+   "note": "Matches \"stands on one […]\". The purpose of stirring prey is carried by \"prey stirred up\".",
+   "rests_on": [
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding season its nights depend on the moon: at full moon, more of its feeding is done at night and more of its roosting by day.",
+   "key_sha256": "afbb1152eaa0ae12b6af1b2e0408a8771cebdbb675c529bc65f0d0706a8cbc3c",
+   "note": "Matches \"During the nonbreeding season ... forages during the […]\" and \"When the moon […]\".",
+   "rests_on": [
+    "wp:Feeding/p2/s6",
+    "wp:Feeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 guessed that its large eyes were given to it so that it could feed by night as well as by day.",
+   "key_sha256": "60b89a9e53ffad1b58c1de940b08ca766e080a6372eb611a916ed3a8d5fc6b5a",
+   "note": "Audubon, The Birds of America, vol. 5, 1840–44: \"large eyes seem to be given it to enable it to feed by night as well as by day\". The book's \"seem\" is fairly rendered as \"guessed\".",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its shrill call has two syllables and is often heard. It sounds like the words “kill deer”, and the bird is named for it.",
+   "key_sha256": "c193ef9d28cb935d851ef43616b6790a39718314d29a4119f50b6d1f4299614d",
+   "note": "Matches \"Its shrill, two […]\\\"\" and \"for which the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Etymology_and_taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 spells it “Kildeer”, finds “Kildee” more proper, and says that in Louisiana it had got the name “Piallard”.",
+   "key_sha256": "6e056125c3cde1b8c3ede3af06114edad2246a6525927cc6fd0648abf7c8b960",
+   "note": "The book has \"The Kildeer, or more properly 'Kildee'\" and \"In Louisiana ... it has obtained the name of 'Piallard'\". Its title page gives the years 1840–44.",
+   "rests_on": [
+    "voice3",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described it in 1758 and gave it the scientific name it still has, Charadrius vociferus. He went by an account of 1731 by the English naturalist Mark Catesby, whose name for it was the “chattering plover”.",
+   "key_sha256": "7a8c531687e9531db8204bd9cce4923e47fba7cd5f53c23aae8da7ce5f445dee",
+   "note": "The grounds have \"described in 1758 by […]\" and \"based on a […] ... 'chattering plover'\".",
+   "rests_on": [
+    "wp:Etymology_and_taxonomy/p1/s1",
+    "wp:Etymology_and_taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Predators take most of the eggs that are lost.",
+   "key_sha256": "909d46513f4d824308a0c2975d65ebfc524d80d3a15204b78d04baa777de4c37",
+   "note": "\"About 53% of […]\" says that predators are the main cause of loss, which the line gives plainly.",
+   "rests_on": [
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p7/s3"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “beetles”, and an insect that could as well be a grasshopper stands for “crickets”. “Crickets” is the word of a book of 1840–44; the other two words are Wikipedia’s.",
+   "key_sha256": "8d825c56d22bc8047ee1768ac47acbf8776b13fb3d5da0c7d2df55b6ef835764",
+   "note": "The reader saw a beetle with wings spread, and a cricket-like insect that \"a child would likely say 'grasshopper'\". \"Crickets\" comes from Audubon (1840–44), while \"beetles\" and \"some seeds\" come from the Wikipedia sentence.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "food8",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “none, I believe, in Nova Scotia, any more than in Newfoundland or Labrador”, and the map does not draw it: the book believes that none of the birds are found there.",
+   "key_sha256": "a4f77a70acac71ec66ae986201d759297635178b40238c98881b493a61d3fd5f",
+   "note": "The book has \"none, I believe, in Nova Scotia, any more than in Newfoundland or Labrador\", and the map lists it as named but not drawn.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Few winter to the east of Boston, while during the cold season they abound in the Southern States, although thousands spend the most rigorous months in the Western Country”, and the map does not draw it: a direction from a town, and then two parts of the United States; that land is filled once, as a breeding land, and its winter birds get no fill of their own.",
+   "key_sha256": "8c3ddcfadbfc692d865b02a7b7591dc10b29935f3cb6a63b829e939b37fa74a2",
+   "note": "The sentence gives a direction (\"to the east of Boston\") and two regions (\"Southern States\", \"Western Country\"). The map has United States (main part) only under Breeds and gives the winter birds no fill of their own.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The main part of the United States, Maine and Louisiana are filled from a book of 1840–44; every other land is filled for a sentence of Wikipedia’s. Of the Americas, only the lands that the sources name one by one are filled. Canada is filled whole, though its sentence names only the south. Alaska and Chile are left plain: the sentences name only Alaska’s south-east and Chile’s far north-west, and the map does not fill these two lands whole for one part of each. The United States is a breeding land on this map; neither the book’s winter birds of the Southern States nor the birds that the first line below has there all year are drawn. The West Indies and Ecuador are drawn as winter lands, though the third line below has a subspecies all year on some of the islands and in western Ecuador. Panama is a winter land like the rest of Central America, though the first line below has the bird breed as far south as that. Nova Scotia and Newfoundland and Labrador, where the book believed there were none, lie inside the fill of Canada. Venezuela is not filled: its sentence names islands off it, not the land.",
+   "key_sha256": "9a96241dd204f0715c193519fb909812c39feca5a7f140f00d532acb3175dcf9",
+   "note": "\"Only the lands that the sources name one by one are filled\" does not hold for Belize, Guatemala, Honduras and the rest: they are filled for the group name \"Central America\" and are not named one by one. Also, Louisiana (one of the Southern States) is drawn \"All year\" from the book, which sits uneasily with \"neither ... are drawn\".",
+   "rests_on": [
+    "range5",
+    "name1",
+    "range2",
+    "range2",
+    "range4",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Breeding/p3/s3",
+    "wp:Habitat_and_distribution/p1/s4",
+    "wp:Habitat_and_distribution/p1/s4",
+    "wp:Habitat_and_distribution/p1/s4",
+    "wp:Habitat_and_distribution/p2/s2",
+    "wp:lead/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s3",
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:Habitat_and_distribution/p1/s4",
+    "wp:Habitat_and_distribution/p1/s5",
+    "wp:lead/p1/s4",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "wp:Habitat_and_distribution/p2/s1",
+    "wp:Habitat_and_distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “in the Middle States a full month later, as well as in the Western Country”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b4b0c0b26750b6d74f846dadd58eabd1295787baf263a436b546dbc3f7570b26",
+   "note": "\"Middle States\" and \"Western Country\" are regions within the United States, not a name or older name for the whole country. The book's words do not name the area \"United States (main part)\", which holds lands they do not cover.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Maine” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Few are seen in the State of Maine”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a03a43f167d34d96ac70e946d04f5e2707e9620959a769dbb7c92ffbb3aee327",
+   "note": "\"Few are seen in the State of Maine\" names Maine and says the bird is found there, though scarce rather than as a straggler, which carries \"Lives\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Louisiana” (a state of the map’s set) is filled whole and listed under “All year”, for these words of the book: “In Louisiana, where it breeds and resides at all seasons”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ac25c9dd8c88b5339530971b40202c36fc6610170d81917d14f3a2405ba96d22",
+   "note": "\"In Louisiana, where it breeds and resides at all seasons\" names Louisiana and says the bird stays the whole year, which carries \"All year\".",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "efab6bc901ee2cec716adfa3a1d81c85c45053a16acbde614845005b660a45e4",
+   "note": "The sentence says the nominate subspecies \"breeds in ... southern Canada\". Only part of Canada is named, and the page's stated clause lets a part fill the whole land.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "92f938605364e891d3de7b52b9f9ea0303741cdabd234dd0935f8a3987bf7633",
+   "note": "The sentence says the bird \"breeds in the US ..., southern Canada, and […] no hedge on Mexico.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Puerto Rico” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Puerto Rico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bfb9b9c46d1fc4a3ba25e0414d38fac6bb8a2b8f497174fdcc72cbad9e1842f1",
+   "note": "\"In Puerto Rico ... breeding occurs year-round\" says the bird breeds there. The hedge \"possibly\" applies only to the other Caribbean islands.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “Honduras”, “El Salvador”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Winters”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "428e5c054c99af2e2923db43c947cbb55851eaf743d9e678f2143de50c1bc22d",
+   "note": "\"It also winters […]\" names Central America as winter range without a hedge. Read so, it covers the seven Central American lands filled.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “Winters”, for these words of Wikipedia’s: “the West Indies”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "725475d3ef134fce4621aeccf49a1acfdda1303147b8616de942d028893cc174",
+   "note": "\"winters south to ... the West Indies\" names the West Indies as winter range, which the map's \"Caribbean\" area stands for.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Colombia” and “Ecuador” are filled and listed under “Winters”, for these words of Wikipedia’s: “Colombia, Ecuador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fc9c2ebd4323dc9d43c5631dd4385387fe00f95a46de38c4c87e59c2956d2382",
+   "note": "\"winters south to ... Colombia, Ecuador\" names both lands as winter range without a hedge.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “All year”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8f3eb10f7ff4539c05d0b8e75c33764fe2458b6e295c71b2cb9d581dc3836103",
+   "note": "\"C. v. peruvianus […] ... Peru\" says the bird, by its subspecies, is there all year.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The broken-wing act",
+   "key_sha256": "49570bcdd37e45a2a4beac00c135699bd4eee594abc615a1cf06f1cb152342f1",
+   "note": "The part tells of the \"broken-wing display\" (\"the bird acts as if it were injured\") and the female drooping her wings. The title names only that and claims nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:Responses_to_predators/p1/s1",
+    "wp:Responses_to_predators/p1/s2",
+    "nest6",
+    "wp:Responses_to_predators/p1/s3",
+    "wp:Responses_to_predators/p1/s4",
+    "wp:Responses_to_predators/p1/s5",
+    "wp:Responses_to_predators/p1/s7",
+    "wp:Responses_to_predators/p1/s8",
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p7/s3"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "6fcbd027399ce368cad40fd64c0ca4b04c23137508311ceb952f40425170cf3f",
+   "note": "\"ranging in length […]\" is the figure shown, and it is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "23b1571b72881cdc2b382c95c0b9ec59aefb96a3fffdc0e2913ad460c5ce32f6",
+   "note": "\"having a wingspan […]\" is the figure shown. \"Its wings, spread\" names the wingspan correctly.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "7e3aad8c338b77496c64478a59928e1c6dca37950a20cd96470046c822402718",
+   "note": "The title stands over the length, wingspan and weight figures and the description: \"a tall and […]\", brown upper parts, white below with \"two black breast bands\", and \"the only plover […]\". Each of these is size or look, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6",
+    "size5"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Farther than 50 m from water, the range is generally larger.",
+   "key_sha256": "3377430ee3836dfa324927cc3747fbf584e55ee7759e2257274e88aa68a30a5a",
+   "note": "The source says \"this is generally […]\". The hedge \"generally\" is kept, and the line sits under the breeding home-range figure, so \"nesting\" is implied.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p3/s3"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says:",
+   "key_sha256": "b2eb068aeea9052363fae44835f850ebb7d1f78b003cdc3328d0ade5be841273",
+   "note": "The quotation is from Audubon, \"The Birds of America … vol. 5, 1840–44\", which is a book of 1840–44. The quoted words \"The eggs are almost always four\" carry the figure.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the eggs",
+   "key_sha256": "dcbcecaffc5e020fd72fdc5cf4b99fa719102ff324afa6d7c1150515a7238470",
+   "note": "\"The eggs are […]\": the figure is the time spent incubating, which the row name \"On the eggs\" fits.",
+   "rests_on": [
+    "wp:Breeding/p4/s8"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hatching to fledging",
+   "key_sha256": "96f5bf1e3237c4b90d95193cadab5522b76addd1a1f0561aa70061dbbfe32fb0",
+   "note": "\"The young fledge […]\" is exactly the span from hatching to fledging.",
+   "rests_on": [
+    "wp:Breeding/p7/s1"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", which the line introduces as it stands.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Family life and voice",
+   "key_sha256": "e05e4f741ce1395d5a8ed4ce274049938fc4bddcc7b47a2f95cd300ece2cc1ac",
+   "note": "The part covers incubation by both parents, chicks being led to a feeding territory, the chick's single breast band, \"a vocal species […]\", the alarm trill and Audubon's \"kildee\" note. All of these are family life or voice, and each sentence under the title is carried by its grounds.",
+   "rests_on": [
+    "wp:Breeding/p4/s8",
+    "wp:Breeding/p4/s10",
+    "nest6",
+    "wp:Breeding/p5/s2",
+    "wp:Breeding/p5/s3",
+    "wp:lead/p2/s7",
+    "wp:Description/p3/s6",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s5",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "fam2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Chicks start to walk within their first days. Both parents lead them away from the nest. Generally they go to a feeding place with dense plants for hiding from predators, and there the chicks feed themselves. A chick has a single band across its breast.",
+   "key_sha256": "1d0f02abba90e6fd1050b1b62d16a34d3fc45c53682e3b3dfd6780d97cf2ce8a",
+   "note": "Each claim matches the grounds: walking within the first days, both parents leading the chicks out of the […] to hide from predators, \"where the chicks […]\", and \"a single band […]\". The hedge \"generally\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p5/s2",
+    "wp:Breeding/p5/s3",
+    "wp:lead/p2/s7",
+    "wp:Description/p3/s5",
+    "wp:Description/p3/s6"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole for the book’s “the Middle States”, though these are only a part of it; the book has the bird breed in Louisiana, in the Western Country and farther north as well. Louisiana and Maine are marked for what the book says of each. The Southern States, where the book has the birds abound in the cold season, get no winter fill of their own.",
+   "key_sha256": "3c791567176fe442bc25423e5a8a94efa3c248e5c46e142e93c841d776fe8b48",
+   "note": "The legend fills \"United States (main part)\" as Breeds for \"in the Middle States\", Maine as Lives and Louisiana as All year. The book has the bird breed in Louisiana, the Middle States, \"the Western Country and farther north\". The Southern States line stands only under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range5",
+    "name1",
+    "range2",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The main part of the United States, Maine and Louisiana are filled from a book of 1840–44; every other land is filled for a sentence of Wikipedia’s. Of the Americas, only the lands and groups of lands that a source names are filled. Canada is filled whole, though its sentence names only the south. Alaska and Chile are left plain: the sentences name only Alaska’s south-east and Chile’s far north-west, and the map does not fill these two lands whole for one part of each. The United States is drawn as a breeding land, but for Maine and Louisiana. The book’s winter birds of the Southern States have no fill of their own; and where the first line below has the bird all year over most of the land, the map shows that for Louisiana alone, in the book’s words. The West Indies and Ecuador are drawn as winter lands, though the third line below has a subspecies all year on some of the islands and in western Ecuador. Panama is a winter land like the rest of Central America, though the first line below has the bird breed as far south as that. Nova Scotia and Newfoundland and Labrador, where the book believed there were none, lie inside the fill of Canada. Venezuela is not filled: its sentence names islands off it, not the land.",
+   "key_sha256": "5f1025c202a931393d949ab769787dc12532bb74df0828fb4cba5314570af83c",
+   "note": "The claims check against the map and its sentences. Canada is filled for \"southern Canada\". Alaska and Chile appear nowhere on the map. Most of the contiguous US is \"found throughout the year\", and the subspecies are resident in the […], Virgin Islands and western Ecuador. Breeding reaches \"to Panama\", Panama is filled as a winter land, and Venezuela is named only as \"islands off Venezuela\".",
+   "rests_on": [
+    "range5",
+    "name1",
+    "range2",
+    "range2",
+    "range4",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Breeding/p3/s3",
+    "wp:Habitat_and_distribution/p1/s4",
+    "wp:Habitat_and_distribution/p1/s4",
+    "wp:Habitat_and_distribution/p1/s4",
+    "wp:Habitat_and_distribution/p2/s2",
+    "wp:lead/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s3",
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:Habitat_and_distribution/p1/s4",
+    "wp:Habitat_and_distribution/p1/s5",
+    "wp:lead/p1/s4",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "wp:Habitat_and_distribution/p2/s1",
+    "wp:Habitat_and_distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “in the Middle States”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4845a5787ec4c29b86257471fcb3a1d281b9148468248e4f73313216abd01096",
+   "note": "The book's words are \"in the Middle States\", and they do say the bird breeds there. But \"Middle States\" is the name of a regional group of states, not the name \"United States\" or an older or shorter name for the same land. It is unclear whether the rule's demand that the words hold the area's name is met.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Family life and voice",
+   "key_sha256": "7c243c635ee91101eb61d7b9fe4688a13f0b6c0108f26c03f33a002f730d4852",
+   "note": "The lines under the title cover incubation by both parents, the chicks being led to feeding territory, and calls (\"a vocal species […]\", the alarm trill, the book's \"kildee\" note). The title \"Family life and voice\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Breeding/p4/s8",
+    "wp:Breeding/p4/s10",
+    "nest6",
+    "wp:Breeding/p5/s2",
+    "wp:Breeding/p5/s3",
+    "wp:lead/p2/s7",
+    "wp:Description/p3/s5",
+    "wp:Description/p3/s6",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s5",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "the book has the birds abound there in the cold season; it names the Middle States and the Western Country too, as places where they breed",
+   "key_sha256": "bbcf8f8902a1bf8377487b94354a68ef569620cf3270e5b47f8828838a125f6d",
+   "note": "The book says \"during the cold season they abound in the Southern States\" and that the species breeds \"in the Middle States a full month later, as well as in the Western Country\".",
+   "rests_on": [
+    "range4",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The main part of the United States is filled whole for the book’s “the Southern States”, which are only a part of it. The book has the bird breed in Louisiana, in the Middle States, in the Western Country and farther north; none of these breeding places has a fill of its own. Louisiana is marked “All year” for the book’s own sentence on it.",
+   "key_sha256": "ce8cb96d1c374bb1ac3c1a3e26e1917a8da9df31202a80e5bcbe18feda3167b9",
+   "note": "The legend fills United States (main part) as \"Lives\" for \"the Southern States\", which fits. But \"none of these breeding places has a fill of its own\" includes Louisiana, which the map does fill (\"All year\"), so the line contradicts itself even though it then explains the Louisiana fill.",
+   "rests_on": [
+    "range4",
+    "range5",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “Few are seen in the State of Maine; none, I believe, in Nova Scotia, any more than in Newfoundland or Labrador”, and the map does not draw it: Maine lies inside the United States, which is filled with the same word, “Lives”; of the other three lands the book believes that none of the birds are found there.",
+   "key_sha256": "1c36c5ba1fbc97dbc0fae29b26337836e7779266e9f9c7e09d2fa413ed8abd85",
+   "note": "The book says \"Few are seen in the State of Maine; none, I believe, in Nova Scotia, any more than in Newfoundland or Labrador\", which matches the note's account of Maine and of the other three lands.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “in the Middle States a full month later, as well as in the Western Country and farther north”, and the map does not draw it: two parts of the United States and a direction; that land is filled once, for the book’s “the Southern States”, and these breeding places get no fill of their own.",
+   "key_sha256": "484c2c3e1fb0bffaa3edf58608e594eb425576214b8d9c12f8c046a028ab1e31",
+   "note": "\"in the Middle States … as well as in the Western Country and farther north\" names two parts of the US and a direction. The map shown in the other items fills the US once, for \"the Southern States\", and gives these places no fill of their own.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The main part of the United States and Louisiana are filled from a book of 1840–44; every other land is filled for a sentence of Wikipedia’s. Of the Americas, only the lands and groups of lands that a source names are filled. The United States is “Lives”, for the book’s birds of the cold season in the Southern States; the first line below has the bird breed there, and stay all year over most of the land, which the map shows for Louisiana alone, in the book’s words. Canada is filled whole, though its sentence names only the south. Alaska and Chile are left plain: the sentences name only Alaska’s south-east and Chile’s far north-west, and the map does not fill these two lands whole for one part of each. The West Indies and Ecuador are drawn as winter lands, though the third line below has a subspecies all year on some of the islands and in western Ecuador. Panama is a winter land like the rest of Central America, though the first line below has the bird breed as far south as that. Nova Scotia and Newfoundland and Labrador, where the book believed there were none, lie inside the fill of Canada. Venezuela is not filled: its sentence names islands off it, not the land.",
+   "key_sha256": "6703e82f9e584678e47e5cb5b726c09ec91448717bb72a40876bafbe59604c78",
+   "note": "The page line says ternominatus \"is thought to\" stay all year in the Bahamas […]; the note's \"has a subspecies all year on some of the islands\" drops that hedge. The counts \"first line\" (breeding and staying all year) and \"third line\" (subspecies) also do not clearly match the order of the page lines; the rest agrees with the grounds.",
+   "rests_on": [
+    "range4",
+    "name1",
+    "range2",
+    "range5",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Breeding/p3/s3",
+    "wp:Habitat_and_distribution/p1/s4",
+    "wp:Habitat_and_distribution/p1/s4",
+    "wp:Habitat_and_distribution/p1/s4",
+    "wp:Habitat_and_distribution/p2/s2",
+    "wp:lead/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s3",
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:Habitat_and_distribution/p1/s4",
+    "wp:Habitat_and_distribution/p1/s5",
+    "wp:lead/p1/s4",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "wp:Habitat_and_distribution/p2/s1",
+    "wp:Habitat_and_distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the Southern States”. The legend’s word rests on: the book has the birds abound there in the cold season; it names the Middle States and the Western Country too, as places where they breed. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a1040f5c8fdfaf21528b7547628fc7658e2a1a74565663ea44b3615167a45ae4",
+   "note": "\"during the cold season they abound in the Southern States\" says the bird is found there, which fits \"Lives\". The book means only a part of the United States, which the rule allows. The breeding words the line adds rest on p. 209, which is not among this item's grounds, though another item shows it.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole for the book’s “the Southern States”, which are only a part of it. The book has the bird breed in Louisiana, in the Middle States, in the Western Country and farther north; of these breeding places only Louisiana has a fill of its own, as “All year”, for the book’s own sentence on it.",
+   "key_sha256": "a667a906d2277fc4226aa6e31ce37340dd0375087bc5499f6c3fce8f6e0cd5be",
+   "note": "The grounds carry each claim. Audubon's \"they abound in the Southern States\" stands under the whole main part of the United States. His breeding sentence names \"Louisiana … the Middle States … the Western Country and farther north\". Only Louisiana has its own fill, as All year, for \"where it breeds and resides at all seasons\"; the others are listed as not drawn.",
+   "rests_on": [
+    "range4",
+    "range5",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The main part of the United States and Louisiana are filled from a book of 1840–44; every other land is filled for a sentence of Wikipedia’s. Of the Americas, only the lands and groups of lands that a source names are filled. The United States is “Lives”, for the book’s birds of the cold season in the Southern States. The lines below have the bird breed there, and stay all year over most of the land; of the United States, the map shows that for Louisiana alone, in the book’s words. Canada is filled whole, though its sentence names only the south. Alaska and Chile are left plain: the sentences name only Alaska’s south-east and Chile’s far north-west, and the map does not fill these two lands whole for one part of each. The West Indies, but for Puerto Rico, and Ecuador are drawn as winter lands. The lines below also have one subspecies that is thought to stay all year in the Bahamas, the Greater Antilles and the Virgin Islands, and another that is seen all year in western Ecuador; the map does not mark these apart. Panama is a winter land like the rest of Central America, though the lines below have the bird breed as far south as that. Nova Scotia and Newfoundland and Labrador, where the book believed there were none, lie inside the fill of Canada. Venezuela is not filled: its sentence names islands off it, not the land.",
+   "key_sha256": "59b967800530bc16bb8ebe6c53a85a7c9f6b182bb6d25ce36d83142e1c9d4ae6",
+   "note": "Each claim matches the grounds: the US and Louisiana are filled from the 1840–44 book, and Canada is filled whole for \"southern Canada\". The map's lists leave Alaska and Chile unfilled, and show Puerto Rico as Breeds, the Caribbean and Ecuador as Winters, and Venezuela unfilled for \"islands off Venezuela\". The subspecies lines (\"thought to be resident\", \"seen year-round […]\") and \"grounds further south […]\" are stated with their hedges.",
+   "rests_on": [
+    "range4",
+    "name1",
+    "range2",
+    "range5",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Breeding/p3/s3",
+    "wp:Habitat_and_distribution/p1/s4",
+    "wp:Habitat_and_distribution/p1/s4",
+    "wp:Habitat_and_distribution/p1/s4",
+    "wp:Habitat_and_distribution/p2/s2",
+    "wp:lead/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s3",
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:Habitat_and_distribution/p1/s4",
+    "wp:Habitat_and_distribution/p1/s5",
+    "wp:lead/p1/s4",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "wp:Habitat_and_distribution/p2/s1",
+    "wp:Habitat_and_distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "One of its ways of feeding is “foot-trembling”: standing on one foot in shallow water, it shakes the other for about five seconds and pecks at whatever prey is stirred up.",
+   "key_sha256": "8e43af3e1408a0a4af72a6feeed543feb9379aa783521a53fbf0e1591df189a9",
+   "note": "The grounds say \"stands on one […]\", given as an example of how it forages. The line keeps \"about five seconds\" and \"any prey stirred up\". It attaches \"in shallow water\" to the standing rather than the shaking, which does not change the claim.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Charadrius vociferus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "610",
+   "verdict": "true",
+   "line": "Its call sounds like the words “kill deer”, and the bird is named for it.",
+   "key_sha256": "466203d5199282ed7045b580d6eadaf2fec5f3175d3542ec3526e8cce3bba4e2",
+   "note": "The ground says the call \"resembles the […]\"; \"sounds like the words\" is a plain rewording of \"resembles\", and nothing is added.",
+   "rests_on": [
+    "wp:Etymology_and_taxonomy/p3/s1"
+   ]
+  }
+ ]
+}

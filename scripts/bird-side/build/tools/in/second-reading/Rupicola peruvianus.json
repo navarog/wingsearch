@@ -1,0 +1,55 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals on two lines; the full stop stands after the closing bracket, as in the words.",
+   "words": "RUPICOLA SANGUINOLENTA. (BLOOD-RED COCK-OF-THE-ROCK)."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The picture is small and of low resolution; commas and hyphens are read at the limit of what can be seen.",
+   "words": "The first skins of this brilliantly coloured species brought to Europe were, we believe, those collected by M. Jules Bourcier, during his consulateship in Ecuador, about the year 1850, but the bird was not distinguished from its close ally, the Peruvian Cock-of-the-rock, until 1859, when Mr. Gould pointed out its differential characters, in a communication made to the Zoological Society."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Low resolution; figures 1859 and 4000 are clear.",
+   "words": "Mr. L. Fraser obtained examples of this species in February 1859 at Nanegal, a village on the western slope of Pichincha, about 4000 feet above the sea-level."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Low resolution.",
+   "words": "We believe it to be restricted to the western slope of the main range, representing in this district the Rupicola peruviana of the eastern face of the Andes."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "Low resolution.",
+   "words": "We have no account of the habits of this particular species in a state of nature, but they are doubtless similar to those of the other known members of the group."
+  },
+  "name3-1": {
+   "same": true,
+   "note": "Low resolution; the apostrophes in Fraser’s and Sclater’s look curly, as in the words, but their form cannot be seen for certain at this size.",
+   "words": "Our figure is taken from one of Fraser’s specimens, from Nanegal, now in Mr. Sclater’s collection."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "Low resolution.",
+   "words": "These are indeed but slight, consisting mainly in its slightly smaller size, and the blood-red rather than orange-tinted plumage. But the latter is sufficiently striking to be noticeable at first sight."
+  },
+  "range6-1": {
+   "same": true,
+   "note": "A footnote mark stands before Moreover and another after Cochabamba. in the print; both lie outside the words given and are not compared. The apostrophe in D’Orbigny looks curly, as in the words, but its form cannot be seen for certain at this size.",
+   "words": "Moreover, D’Orbigny obtained examples of this bird in the adjoining wood-region of Bolivia on the eastern slope of the Andes of Yungas and in the mountains east of Cochabamba."
+  },
+  "range7-1": {
+   "same": true,
+   "note": "Low resolution.",
+   "words": "As regards the present species, R. sanguinolenta, we have already stated that we believe it to be strictly confined to the Transandean forests of Ecuador."
+  },
+  "range8-1": {
+   "same": true,
+   "note": "Low resolution.",
+   "words": "The specimens of the Peruvian Cock-of-the-rock (R. peruviana) that have come before us, have been mostly received in collections from Bogota."
+  }
+ }
+}

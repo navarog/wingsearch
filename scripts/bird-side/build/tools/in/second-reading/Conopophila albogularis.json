@@ -1,0 +1,49 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals, comma after ALBOGULARIS, 'Gould.' in italic with a full stop; second line 'White-throated Honey-eater.' agrees.",
+   "words": "ENTOMOPHILA ALBOGULARIS, Gould. White-throated Honey-eater."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Double curly quotation marks open before 'I first' and before 'on Mayday', close after 'it,'; no closing mark after 'Smith.' in print, and the words have none. Semicolon after 'abundant'.",
+   "words": "“I first met with it,” says Mr. Gilbert, “on Mayday Island in Van Diemen’s Gulf, where it appeared to be tolerably abundant; I afterwards found it to be equally numerous in a large inland mangrove swamp near Point Smith."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'intermission' is divided at a line end in print (intermis-sion); one word. Semicolons after 'song' and 'harbours' agree.",
+   "words": "It is an extremely active little bird, constantly flitting from branch to branch and taking irregular flights, during which it utters its pretty Goldfinch-like song; it also pours forth its agreeable melody for a length of time without intermission while sitting on the topmost branches of the trees. I never observed it in any other than swampy situations, or among the mangroves bordering the deep bays and creeks of the harbours; small breaks in the mangroves formed by little coves or bays having a narrow entrance, and thus secluded from the effects of every wind, are the situations it chooses for the purpose of rearing its young."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'Melaleucæ' is in italic with a ligature at the end; in this italic face the ligature has a round first half, so æ and œ are hard to tell apart at this size. It reads as æ to me, but I cannot rule out œ from the cut-out alone.",
+   "words": "Its small pensile nest is suspended from the extremity of a weak projecting branch in such a manner that it hangs over and at about two feet from the water, the bird always selecting a branch bearing a sufficient number of leaves to protect the entrance, which is invariably at the top; in form the nest is deep and cup-like, and is composed of narrow strips of the soft paper-like bark of the Melaleucæ, matted together with small vegetable fibres, with which also the nest is firmly bound to the branch; the inside is slightly lined with soft grass."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Three semicolons (after 'two', 'markings', 'end') and 'chestnut-red' with a hyphen agree.",
+   "words": "The eggs appear to vary from two to three in number, as I found a nest in the latter part of November and another in the early part of December which contained three in each, while a third procured towards the end of January had only two; they are rather lengthened in form, and not very unlike those of Malurus cyaneus in the colour and disposition of their markings; their ground colour being white, thinly freckled all over with bright chestnut-red, particularly at the larger end; they are nine lines long and six lines broad."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "In print the quoted sentence 'The stomach ... generally.' begins a new paragraph; line and paragraph ends not counted. Double curly quotation marks open and close it, the full stop stands inside the closing mark, as in the words.",
+   "words": "During the breeding-season it exhibits considerable pugnacity of disposition, and instead of its usual pretty note, utters a chattering and vociferous squeaking; at other times it is rather familiar and may be easily approached. “The stomach was very small, but tolerably muscular, and its food consisted of insects generally.”"
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All nine semicolons and the hyphens (tail-feathers, wax-yellow, tail-coverts) agree.",
+   "words": "Head dark grey; all the upper surface brown; wings and tail darker brown; primaries, secondaries and basal half of the tail-feathers margined with wax-yellow; throat pure white; chest and flanks reddish buff; centre of the abdomen and under tail-coverts white; irides bright reddish brown; bill blackish grey; feet bluish grey."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The figures are those of the two sexes, and the nest of the natural size."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The first word is printed as a capital T followed by small capitals (THIS); taken as type style, not counted.",
+   "words": "This new species is a native of the northern portion of Australia."
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "bird": "Urocissa caerulea",
+ "readings": [
+  {
+   "icon": "lorc/snake",
+   "word": "snakes",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a snake seen from above or the side, body bent in an S, head at the top with an eye and an open mouth (could also be: the letter S at a very quick glance; an eel or a worm far less likely)",
+   "verdict": "fits",
+   "note": "The picture is plainly a snake bent in an S with head, eye and open mouth.",
+   "round": "620"
+  }
+ ]
+}

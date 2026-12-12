@@ -1,0 +1,987 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "This heron is of medium size and pale blue-grey almost all over, with yellow legs. White marks its face: forehead, crown, chin and the top of the throat.",
+   "key_sha256": "6d1f1369118efd4f5ae42cfd226a26fa65f64ece99ba3902c6b48deffaab203b",
+   "note": "The source says \"mostly pale blue-grey\". \"Almost all over\" may claim more than \"mostly\". The rest (medium-sized, yellow legs, white forehead, crown, chin […]) is carried.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The patch between eye and bill is black. So is the bill, though its base is often pale grey.",
+   "key_sha256": "160eac806d74be234103ef2e76bea4d8ee81bf45037fa6e439a678d3a14edc2c",
+   "note": "Grounds: \"lores are black\" and \"The beak is […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a common bird across most of Australasia. It can be met almost anywhere close to shallow water, salty or fresh.",
+   "key_sha256": "00efee9d2edbd5bed922f3876e6ccf4301306db4388492ced1e44d86ff51a0fc",
+   "note": "Grounds: \"a common bird […]\" and \"can be found […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Disturbed, it is quick to leave on long, slowly beating wings. Yet it will boldly raid fish ponds in the suburbs.",
+   "key_sha256": "1104346df1f7f39b1807850e1b8dc1eda82eb26ad66f8e41b88c1ac7e1025725",
+   "note": "Grounds: \"prompt to depart […]\".",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1865 book has an older name for it, White-fronted Heron. In all the lands it names, that book says, this is one of the commonest species of its genus, its group of close relatives.",
+   "key_sha256": "036de80d94c34532b9ab3a8c434d1470c6482cd5bc75ccb29346972a375ae0f8",
+   "note": "Gould's 1865 Handbook does use \"White-fronted Heron\" and says \"one of the commonest species of the genus in all the countries above mentioned\". But nothing in the grounds shows the name is an \"older\" or superseded one.",
+   "rests_on": [
+    "H:s",
+    "habitat1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How tall: 60–70 cm",
+   "key_sha256": "79aaabf6da83cd8fd5547bea0fe1b7c4b8a9e5ff23fae644e711aed7e0b008c5",
+   "note": "Grounds: \"ranges from 60 […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: usually 550 g",
+   "key_sha256": "f2b36ad5087904989e74fb8cb9043e7abe05f9c711007081b8f795370c3171e1",
+   "note": "Grounds: \"The adult typically […]\". \"Usually\" keeps the hedge of \"typically\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At breeding time long plumes grow: bronze or pinkish-brown ones on breast and foreneck, blue-grey ones on the back.",
+   "key_sha256": "b0e20e6d4fdb5529122bdbb84d23a40b54304c5912b6c9af9d6aa89965a9f2c9",
+   "note": "Grounds: \"pinkish-brown or […]\". \"Long\" is carried by \"long feathers (nuptial plumes)\".",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird is a paler grey and has white on the throat only; its underparts are often reddish.",
+   "key_sha256": "bbedb1dd09d055fb8005024521660e005fae88cc86f53f34cc918232806147bd",
+   "note": "Grounds: \"Immature birds are […]\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It wanders locally and is found in wetlands fresh and salty, on beaches, tidal mudflats, saltmarsh and shores, and also on pastures, farm dams and golf courses, in orchards and at garden fish ponds.",
+   "key_sha256": "a62c72cadf81efb7c155953826d70b780e5932eadb47cf3cc55e63b0128ce967",
+   "note": "Grounds: \"locally nomadic and […], ... shores, saltmarsh, tidal mudflats, ... beaches, golf courses […]\". The line only leaves some items out.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book finds it alike on low sandy ocean beaches, on arms of the sea and by rivers and lagoons, inland and near the coast. It may often be seen, the book says, “wading knee-deep” in the salt-marshes.",
+   "key_sha256": "eeebe5399af010a8c897247ceaea251bcfa46d54a68178c8b3854b691cdd6119",
+   "note": "Gould 1865: beaches, arms of the sea, rivers and lagoons 'both in the interior … as well as near the coast, are equally tenanted', and 'may frequently be seen wading knee-deep in the water of the salt-marshes'. 'Often' keeps the hedge.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats most small creatures of the water. Its menu is varied: fish, frogs, insects and small reptiles.",
+   "key_sha256": "62e868e5fff5f4ec7f73472938d0b2da5473f4baa6d3d8ee15b8d8db1afd6be6",
+   "note": "'eat most small […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book has it living mainly on insects and crabs, and names fish and marine insects as well.",
+   "key_sha256": "98fc6e32440672837721429552a8fb724608d04663149b4a43dea8097828dec6",
+   "note": "'insects and crabs, upon which it mainly subsists' and 'food, which consists of crabs, fish, and marine insects' (Gould 1865).",
+   "rests_on": [
+    "food2",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It finds food in various ways: standing still until prey moves, walking slowly through the shallows, flicking its wings, raking with a foot, even chasing after prey, wings open.",
+   "key_sha256": "f4a2c44ab58df71b109c45f141719076a0ffbe8254732004a7d9df6819739e96",
+   "note": "'standing still and […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While it waits it often moves its neck in an odd rhythm, on land as in water.",
+   "key_sha256": "b11878fbed95b8f3a8502294ed8f0fad5690330518783e84e5d186e27c39f5ca",
+   "note": "'often employing a […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book saw it otherwise: always moving about when after food, a bird that “never stands motionless in the water as the true Herons do”.",
+   "key_sha256": "a8d1828cc7e4d724563fdc27ee95553f9f3456b6478e936319cb5fed1dd722d8",
+   "note": "Gould 1865: 'is continually moving about when searching for food, and never stands motionless in the water as the true Herons do'. The quote is exact.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "30d3a5b121882a2d76551aa07b33d009c7ca9ef26ea9007b2beda84bbf27f162",
+   "note": "The sentence says 'A typical clutch […]'. The figure drops 'typical', so it can read as the full range.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "guard",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks are guarded for: 3–4 weeks",
+   "key_sha256": "9772b5f5b356d7fd79944dddf5aa7c5267555b70a1a603a8d461d45261d68267",
+   "note": "'The parents guard […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 25 days",
+   "key_sha256": "30f1e5e72caf8c28476798eb0bf823b7b066ad1bd21f35d3b0b4def7d2073044",
+   "note": "'Incubation lasts approximately […]'. 'About' keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days from hatching until the young can fly: 40 days",
+   "key_sha256": "f873a954da3f4fe2f35104cee1a0d2bfce4b1a1154899feb4035d376b7197788",
+   "note": "'fledging takes place […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest of sticks is a shallow, untidy bowl. Usually it sits 5 to 12 m up, on a branch with leaves.",
+   "key_sha256": "30b4b6aa40f08c73b41101664e1c09d18651d43e2ffb7972ce0fa3aa81c09d04",
+   "note": "Grounds: \"an untidy shallow […]\". The line keeps the hedge \"usually\" and the figures.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls the nest moderate in size, made of sticks and leaves. Its writer saw some on the tops of the smaller gum-trees in October 1838, most with newly hatched young.",
+   "key_sha256": "77e038d492e76b462e53542648057f966d4d261a2f3d8f50e0b6d4bae5586166",
+   "note": "Gould 1865 says the nest is \"of a moderate size, and is composed of sticks and leaves\". He also says \"Some nests I observed in the month of October 1838 … on the tops of the smaller gum-trees, and most of them contained newly hatched birds\". Leaving out the Derwent is no fault.",
+   "rests_on": [
+    "nest2",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pale blue and measure 48.5 by 35 mm on average.",
+   "key_sha256": "a41596c1a719e68024310af6f3191934ac808647888bda07e0e0420c1638d4ea",
+   "note": "Grounds: \"pale blue eggs […]\". The colour, the figures and \"on average\" all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1865 book has them pale bluish green, one inch and seven-eighths long by one inch and a quarter broad.",
+   "key_sha256": "2329b979ce4a2efdcbf871906f7a54d80a72695dfbb3df4e2d366e3590ba32df",
+   "note": "Gould 1865 says the eggs are \"of a pale bluish green, one inch and seven-eighths long by one inch and a quarter broad\". The line repeats this exactly.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies slowly, with a bouncing motion. An 1865 book calls its flight heavy and flapping, like that of the other herons.",
+   "key_sha256": "93f7db3384f71309d038dbeb0704fca20e3ff900b9e669ea028e66b0d3d8a4b1",
+   "note": "Wikipedia says \"Its flight is […]\". Gould 1865 says \"Its flight is heavy and flapping like that of the other Herons\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "par1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female share the work: both build the nest, sit on the eggs and look after the young. Normally they raise just one brood a year.",
+   "key_sha256": "944f59a3d5793afccd80d41bcd701087dd83dbd65b256919e55f07da143a26e9",
+   "note": "Grounds: \"Both sexes share […]\" and \"Normally only one […]\". The hedge \"normally\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tasmania, New South Wales, South Australia and Western Australia are each filled whole; Western Australia is filled for the colony that the book calls “Swan River”. The book’s writer infers that the bird is missing from the north coast: no coast is drawn for that, and the Northern Territory is filled for a sentence of Wikipedia’s.",
+   "key_sha256": "ec411f8084f9d25ab5cdca9eb5fb4f22d1f663a3cbd27d0e8a31ab87a4f6cbe7",
+   "note": "The legend and map grounds show Tasmania, New South Wales, South Australia and Western Australia under Lives, with Western Australia for \"Swan River\". The north-coast inference is listed as \"Named in the book, not drawn\", and the Northern Territory is filled as Winters for Wikipedia's words. Swan River is only part of Western Australia, but the line truthfully states the whole-area fill.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found through most of Australasia: in all but the driest parts of Australia, in New Zealand, on New Caledonia and New Guinea, in Indonesia, and on the Torres Strait islands and subantarctic islands.",
+   "key_sha256": "cf4902e2f5cdcc45549c8f769e3b7226288ae106fa1303f8d6158736ba7d5081",
+   "note": "Grounds: \"found throughout most […]\". The line keeps \"most\" and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lombok, Sumbawa and Flores are further places where it is commonly found.",
+   "key_sha256": "f8cf2ef5fe77cd4c283131dc28261d642c22c083ed0825fbd3621aec8d34abf3",
+   "note": "Grounds: \"It is also […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To the Northern Territory it comes mostly as a visitor for the winter.",
+   "key_sha256": "686205b47deebffadbb51be33899e0f44012cbedf38f6f5b9eb37f376f9e81f5",
+   "note": "Grounds: \"It is mostly […]\". The line keeps the hedge \"mostly\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1865 book had never seen one from the north coast, and so inferred that it is not found there.",
+   "key_sha256": "5c06ed004f83f498c166a39e8b3f7c4902d0c252bef003bcd90a86896cf3e72c",
+   "note": "Gould's 1865 Handbook says 'I have never seen it from the north coast, and consequently infer that it is not found there'; the line keeps that this was an inference.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It generally breeds in the south of Australia; for the rest of the year birds scatter over long distances.",
+   "key_sha256": "8bec204d6b04b670df4cb22caaf582181f0c6b9ccce32f0ba9026e7a4050302a",
+   "note": "'Breeding generally takes […].' The hedge 'generally' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Australia the law protects it, under an Act of 1974 on national parks and wildlife.",
+   "key_sha256": "07a4affb8af03c38bc6d2fcef869f29e169d4d493f2fdcc9162dad31318c803c",
+   "note": "'It is protected […].' The line only puts the Act's name in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typical enemies of the young in the nest include hawks, owls, kookaburras and Australian magpies.",
+   "key_sha256": "9754379f643ef89d0bc9222b3a8113a40e4f4404ba9afe4e95d5aed09f65c8b4",
+   "note": "'Typical nestling predators […].' The list and the word 'typical' are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It settled New Zealand by itself, late in the 1940s. Nobody took it there.",
+   "key_sha256": "0ce6c93a6da114bd91b1c214abcb88130abcfcf6954d6dbb9043ea9e3205ca2f",
+   "note": "'self-introduced to […]' carries both 'by itself' and 'Nobody took it there'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The white on the crown varies from bird to bird, and now and then runs down the neck. So one bird can be told from another.",
+   "key_sha256": "ebae2e502723e9542fbc6a7775153249896abde3b21cacd93421fb538bd00823",
+   "note": "'The crown pattern […].' The hedge 'occasionally' is kept as 'now and then'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tasmania has just one heron on record as a breeder: this one.",
+   "key_sha256": "e86bee1c8e917391e31775bd377ab25b316d910a81e99ff69cef356478500de1",
+   "note": "'It is the […].' The line keeps 'on record'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Latham, an English ornithologist, formally described it in 1790. He put it among the herons of the genus Ardea and named it Ardea novaehollandiae.",
+   "key_sha256": "953d352099f6f24eb89c4e0993d778f484fc3e3eac70ceeca6c7b5491b16a2e9",
+   "note": "Latham, an English ornithologist, described it in 1790, placed it in Ardea and coined Ardea novaehollandiae.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1865 book still heads its account Ardea Novæ-Hollandiæ. Two researchers, Payne and Risley, put the bird in the genus Egretta instead, because its skeleton is more like an egret’s than like an Ardea heron’s.",
+   "key_sha256": "4d951bf7524496c85ba5296a6b61723094220de25f13834dcae2cb39dc14491f",
+   "note": "Gould 1865 heads the account 'ARDEA NOVÆ-HOLLANDIÆ', and Payne and Risley placed it in Egretta 'due to […]'. 'Still' only implies the book keeps Latham's 1790 genus; the grounds give no year for Payne and Risley.",
+   "rests_on": [
+    "H:s",
+    "wp:Taxonomy/p2/s4"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is the white-fronted heron. Calling it a grey heron or a blue crane is incorrect, though it is known by those names too.",
+   "key_sha256": "d1568526a0cee2784d845f043a671b47be89f4426dec975127a4b1bf14282d5e",
+   "note": "'also known as […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Krawli is what the bird was called by the Ngarrindjeri, a people of South Australia’s Lower Murray region.",
+   "key_sha256": "73f446d0b315a83e538f095f42eb84c41e942672718ff3cb67e7bc4225f82fb1",
+   "note": "The grounds say 'The Ngarrindjeri people […]', and the line says no more.",
+   "rests_on": [
+    "wp:Taxonomy/p5/s1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “White-faced heron”, the revision of 12 October 2026: no sentence gives one, and no list, caption or box. Wikidata, item Q392236, as it stood on 14 November 2026: one wingspan, 106 centimetres, and the only source it names for it is the Handbook of the Birds of the World, a work that this site links and never copies; so this page does not show it. Gould, 1865, vol. 2, pp. 299–300: none in the passages in hand.",
+   "key_sha256": "8823acd246982da95c6db8c40890651403d5e2e6bb2bb7732ab2257fbc3cc278",
+   "note": "No sentence, caption, list or box row of the article gives a wingspan. Wikidata's only wingspan is '106 centimetre', stated in the Handbook of the Birds of the World, and none of the Gould passages gives one."
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Crabs” is an 1865 book’s word.",
+   "key_sha256": "69c453d4b7814acf48a3a5a3061e7ab690acff8214465e6316c43dd1bbb931b0",
+   "note": "The insects picture is a scarab beetle held as a 'stand-in'. 'crabs' comes from Gould's 1865 Handbook passage ('food, which consists of crabs, fish, and marine insects').",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “I have never seen it from the north coast, and consequently infer that it is not found there”, and the map does not draw it: a coast, which is no area of the map’s set, and one where the writer infers that the bird is missing.",
+   "key_sha256": "f82c3722e92dcfcc89c32a0609cb13ece392e48aeb2b21e62c6a419782a6470c",
+   "note": "Gould writes 'I have never seen it from the north coast, and consequently infer that it is not found there'. A coast is not an area of the map's set, and the line keeps the writer's 'infer'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1865 and from sentences of Wikipedia’s. Australia is filled in parts only: Queensland, Victoria and the small Australian Capital Territory stay plain, though the first line below has the bird in all but the driest parts of that land. Indonesia is filled only in the four provinces the legend names: two on New Guinea, two for Lombok, Sumbawa and Flores. No fill is made for the Torres Strait islands or for subantarctic islands as such.",
+   "key_sha256": "23902e5dd037b833670f53cd1c699e68ea370410c47cd5c6047b299de6090d3b",
+   "note": "The map's own words list Tasmania, NSW, SA, WA (Lives) and the Northern Territory (Winters), with no Queensland, Victoria or ACT. For Indonesia it lists only Papua, Papua Barat, Nusa Tenggara Barat and Nusa Tenggara Timur (the last two holding Lombok, Sumbawa and Flores), and it makes no fill for the Torres Strait or subantarctic islands.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “every part of Tasmania”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "51651c9a67233b68600f2381a2078a2fcfa2ec1352a3781d227cf3f6b1f36f9d",
+   "note": "Gould: 'abundantly dispersed over every part of Tasmania', which names the area and says the bird is found there.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the colonies of New South Wales, South Australia, and Swan River”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4555b4465b8a447d830ef2bbe85836b01c209da64dfc8b6cba65bae73af377c7",
+   "note": "Gould: 'abundantly dispersed over ... the colonies of New South Wales', which names the area and says the bird is found there.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the colonies of New South Wales, South Australia, and Swan River”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "40eba6e70e3c5cf0c04c9968cf6043556a5a701a35e3a0980f3cb66f549a7e77",
+   "note": "Gould: 'abundantly dispersed over ... the colonies of ... South Australia', which names the area and says the bird is found there.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Western Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the colonies of New South Wales, South Australia, and Swan River”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "60af6785c5dde883ff28d08f4f839db620c65b2c4f9a5bb71f078bf9ad5dfe6a",
+   "note": "'the colonies of ... Swan River' uses the colony's older name for Western Australia, and Gould says the bird is abundantly dispersed there. His exclusion of 'the north coast' means only part of the area is meant, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Papua New Guinea (main part)”, “Papua” and “Papua Barat” are filled and listed under “Lives”, for these words of Wikipedia’s: “New Guinea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "86dbbb5de0e3a2b6c9733790f5956039253c9d70486ea9fb6f9659c727e14f2d",
+   "note": "The sentence names 'New Guinea' plainly as a place where the bird 'is found', with no hedge. The island holds the three listed areas, so the ruling of 6 Dec 2026 fills them all.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Caledonia” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Caledonia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "12902c33c46c1a295dc5a7d3e12ca8d5a4237b7b56d55fa7a923f7b83b896775",
+   "note": "The sentence says the bird \"is found throughout […] Caledonia\", with no hedge on that land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5974cb25f368269ecf3e02fc3a40402f4fed0d70a88f0463dec0773c8ffc45d9",
+   "note": "The sentence says the bird \"is found throughout […] Zealand\", with no hedge on that land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Nusa Tenggara Barat” and “Nusa Tenggara Timur” are filled and listed under “Lives”, for these words of Wikipedia’s: “Lombok, Flores and Sumbawa”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2b573521a3bd7797ddc69c5d2f305cb34a59638e35304f27217fe76a07b9ac0f",
+   "note": "\"It is also […]\": Lombok and Sumbawa lie in Nusa Tenggara Barat and Flores in Nusa Tenggara Timur. Under the page's rule a part fills the whole area.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Northern Territory” is filled and listed under “Winters”, for these words of Wikipedia’s: “Northern Territory”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6be763eeddd99f22d5881f65811bffd67ff0ce162abd8c076b8d286df84a249d",
+   "note": "\"It is mostly […]\" carries a hedge (\"mostly\"), so the line's claim that no hedge is meant does not hold. A plain \"Winters\" fill loses that hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The white face",
+   "key_sha256": "77ae85f21d569326e3cb6ed592f8569f777895f18618654eabd478de0a48e3a5",
+   "note": "The grounds say the bird has \"white facial markings\" and that \"The forehead, crown […]\". The title claims nothing beyond this, though the part also covers other things.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "H:s",
+    "habitat1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says:",
+   "key_sha256": "709c100f7266136748f351578f31ab75bb9f0f58abce36b07e78074dff97c89e",
+   "note": "The quotation is from John Gould, Handbook to the Birds of Australia, vol. 2, 1865: \"the weight of the adult bird about one pound five ounces\".",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird",
+   "key_sha256": "1f8048e02a2894a9eb2808a33779f091bf2d0a8e10397c54d5196fb97572e53c",
+   "note": "\"The adult typically […]\" carries the row name \"A grown bird\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "At birth, as Wikidata has it",
+   "key_sha256": "5105e55fd5e91ec17f6a1e28cf25a2d39997a0c7976502155f180b506f1e7e67",
+   "note": "Wikidata gives \"mass: 32 gram\" with the role \"birth weight\".",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "0054d8d59f648022b4d9894eb2facc03c8eb79ab556eaf87b59af198becac9bd",
+   "note": "Everything under the title is about size, weight or plumage: \"60 to 70 cm in height\", \"550 g\", \"nuptial plumes\", \"Immature birds are […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "size2",
+    "wd:P2067",
+    "wp:Description/p1/s7",
+    "wp:Breeding/p1/s4",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says:",
+   "key_sha256": "b3aaff2cde04562cd70663e7a88dae46d9830a97b4f644037151a65bd7b522da",
+   "note": "The quotation is from Gould's 1865 Handbook: \"The eggs are four in number\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the label \"On the game card, the nest is:\" stands over \"platform\" and claims no more than that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its commonest call, in Wikipedia’s words",
+   "key_sha256": "eb97f4057e58444e3a58ba814fe8cadeb1f302080706c966746f8dd24de54f5e",
+   "note": "The sentence reads \"The most common […]\". \"Commonest call\" matches \"most common call\", and the quoted words are Wikipedia's own.",
+   "rests_on": [
+    "wp:Call/p1/s1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "This heron is of medium size; most of it is pale blue-grey, and its legs are yellow. White marks its face: forehead, crown, chin and the top of the throat.",
+   "key_sha256": "19d6b84f8e7acd8a23170f501f2a1d72237ce24463d820e5dd2792589b8f90a1",
+   "note": "The grounds say \"medium-sized heron\", \"mostly pale blue-grey\", \"yellow legs\" and \"The forehead, crown […]\". The line matches them and keeps \"mostly\" as \"most of it\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1865 book calls it by another of its names, White-fronted Heron. In all the lands it names, that book says, this is one of the commonest species of its genus, its group of close relatives.",
+   "key_sha256": "33378363c37aff06bb62de935b7cbd93956f946e2089231f399d343ff5d2fc62",
+   "note": "Gould's 1865 Handbook heads the species \"White-fronted Heron\", and Wikipedia confirms that name. The book says \"one of the commonest species of the genus in all the countries above mentioned\". The genus meant is the book's own (Ardea), which the line's \"its genus\" leaves loose but does not contradict.",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1",
+    "habitat1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch, typically: 3–5 eggs",
+   "key_sha256": "31633a1f9ad7cc62bb4f38b221007b77bc573ba56e7b93a57a8b4a7397313123",
+   "note": "The ground says \"A typical clutch […]\". The number, the span and the \"typical\" hedge all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Tasmania, New South Wales, South Australia and Western Australia are each filled whole; Western Australia is filled for the colony that the book calls “Swan River”. The book’s writer infers that the bird is missing from the north coast: no coast is drawn for that.",
+   "key_sha256": "34bc90f85ffe216f194ecf49cf1019b200deb24cfb9d2cbacba7b00e1c07abd2",
+   "note": "The line describes the map correctly: Tasmania, NSW, SA and WA are filled, WA stands for \"Swan River\", and the \"north coast\" is listed as not drawn. The book says \"infer that it is not found there\". Note that WA as filled takes in part of the north coast the book sets apart, though the line states this map behaviour accurately.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1865 and from sentences of Wikipedia’s. Of Australia only the four parts the book names are filled: Queensland, Victoria, the Northern Territory and the small Australian Capital Territory stay plain, though the lines below have the bird in all but the driest parts of that land, and in the Northern Territory mostly as a winter visitor. Indonesia is filled only in the four provinces the legend names: two on New Guinea, two for Lombok, Sumbawa and Flores. No fill is made for the Torres Strait islands or for subantarctic islands as such.",
+   "key_sha256": "e5fbc9554475166b4df06681b8ba803888a2d86a34a0f967b7e703d369a6552d",
+   "note": "The map lists only Tasmania, NSW, SA and WA in Australia. It lists Papua, Papua Barat, NTB and NTT in Indonesia, and NTB and NTT hold Lombok, Sumbawa and Flores. The notes on \"all but the […]\" and \"mostly a winter […]\" match the sentences, as does the absence of a Torres Strait or subantarctic fill.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The white face",
+   "key_sha256": "12857b90657de653dfb5754a8dde8f2ea508addd044816603e8fe4ac83bef927",
+   "note": "The part opens with the bird's \"white facial markings\" and the white forehead, crown, chin […]. The title claims nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "H:s",
+    "wp:lead/p1/s1",
+    "habitat1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1865 book says:",
+   "key_sha256": "f42b5def42b07235c777bd9d139e0037771aad1802ac2bcca7ccd9c002902224",
+   "note": "The quoted words \"four in number\" come from Gould's Handbook to the Birds of Australia, vol. 2, 1865, which is a book of 1865.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "604",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “White-faced heron”, the revision of 12 October 2026: no sentence gives one, and no list, caption or box. Wikidata, item Q392236, as it stood on 14 November 2026: one wingspan, 106 centimetres, and the only source it names for it is a printed handbook of the world’s birds, a work that this site links and never copies; so this page does not show it. Gould, 1865, vol. 2, pp. 299–300: none in the passages in hand.",
+   "key_sha256": "078bb7d5b8ba4bfad7afc7dcd96527ffa8b1906412499f615d2d76bedc662d65",
+   "note": "The article has no wingspan in any sentence, list, caption or box; its only body figures are 'ranges from 60 […]' and 'weighs 550 g'. Wikidata's P2050 is 'wingspan: 106 centimetre', stated in the Handbook of the Birds of the World, as the line says. Gould's passages on pp. 299–300 give only egg size and a weight of 'about one pound five ounces', with no wingspan."
+  },
+  {
+   "bird": "Egretta novaehollandiae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Crabs” is an 1865 book’s word.",
+   "key_sha256": "2c622230c7fdcaa63e7aae4754d8816109da29275ed3820096ecc6fc02544331",
+   "note": "The picture under “insects” is a beetle, judged a stand-in, so “a beetle stands for insects” holds. “Crabs” comes from Gould's Handbook to the Birds of Australia, 1865 (“food, which consists of crabs, fish, and marine insects”), so it is an 1865 book's word.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1",
+    "food1"
+   ]
+  }
+ ]
+}

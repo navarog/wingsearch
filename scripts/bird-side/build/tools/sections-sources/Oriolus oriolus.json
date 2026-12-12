@@ -1,0 +1,26 @@
+{
+ "bird": "Oriolus oriolus",
+ "files": {
+  "sections/wikipedia/Eurasian_golden_oriole.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_golden_oriole",
+   "fetched": "2026-12-07T12:38:36Z",
+   "bytes": 224928,
+   "sha256": "299363ba175f0f1bb467b9d9844ef34ee44c8f4d33938808c00b5f23b2402b2b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25388.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25388.json",
+   "fetched": "2026-12-05T02:51:58Z",
+   "bytes": 212910,
+   "sha256": "00aa78ad04ef98fcf37aa53b805a2185782081c4b89610a7cb4734c74f4cdc33",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25388.html": {
+   "url": "https://www.wikidata.org/wiki/Q25388",
+   "fetched": "2026-12-07T12:39:22Z",
+   "bytes": 747303,
+   "sha256": "a1973956ebf03b22d061652ca73da17787532d61eff650d47ad00034a95a6956",
+   "licence": "CC0 1.0"
+  }
+ }
+}

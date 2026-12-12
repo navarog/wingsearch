@@ -1,0 +1,129 @@
+{
+ "bird": "Charadrius vociferus",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "the Southern States",
+   "fact": "map1",
+   "why": "the book has the birds abound there in the cold season; it names the Middle States and the Western Country too, as places where they breed",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "US-LA",
+   "kind": "all-year",
+   "words": "In Louisiana, where it breeds and resides at all seasons",
+   "fact": "map2"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "southern Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MEX",
+   "kind": "breeds",
+   "words": "Mexico",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PRI",
+   "kind": "breeds",
+   "words": "Puerto Rico",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BLZ",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GTM",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HND",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SLV",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NIC",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CRI",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAN",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "winters",
+   "words": "the West Indies",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "COL",
+   "kind": "winters",
+   "words": "Colombia, Ecuador",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ECU",
+   "kind": "winters",
+   "words": "Colombia, Ecuador",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PER",
+   "kind": "all-year",
+   "words": "Peru",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Few are seen in the State of Maine; none, I believe, in Nova Scotia, any more than in Newfoundland or Labrador",
+   "why": "Maine lies inside the United States, which is filled with the same word, “Lives”; of the other three lands the book believes that none of the birds are found there",
+   "fact": "nd1"
+  },
+  {
+   "words": "in the Middle States a full month later, as well as in the Western Country and farther north",
+   "why": "two parts of the United States and a direction; that land is filled once, for the book’s “the Southern States”, and these breeding places get no fill of their own",
+   "fact": "nd2"
+  }
+ ]
+}

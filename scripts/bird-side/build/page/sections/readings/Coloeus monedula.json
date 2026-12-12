@@ -1,0 +1,976 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Coloeus monedula",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The jackdaw belongs to the crow family. Its feathers are black, its nape is grey, and its pale eye stands out. It is sociable and vocal, and lives in small groups.",
+   "key_sha256": "63ed4314b045b1653b1e32a83d6ef5ea4f10262bc9a1d8e096478c77523300cc",
+   "note": "Matches 'passerine bird in […]' and 'gregarious and vocal […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in holes: in trees and cliffs, in buildings that are lived in or in ruins, and in chimneys. It may nest in church steeples too.",
+   "key_sha256": "fb52a4c1d1bbb83f3961f7f77bc9dfb2929d683e3562036b7e18d2c183c17482",
+   "note": "Matches 'nest in cavities […]' and the hedge in 'They may also […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says people like the jackdaw for its love of their company, its graceful flight round church towers and its droll and comical ways.",
+   "key_sha256": "6b4b2c87d9a164118086770add97f2f9b481e714810a94415096ea9165e9f7d6",
+   "note": "Gould's Birds of Great Britain, 1873, names 'his love for the society of man', 'graceful and buoyant flight round and about church and other towers' and 'droll and comical ways' among what makes the bird popular. The line leaves out the other towers and further reasons, which is allowed.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 34–39 cm",
+   "key_sha256": "1473f637156a0ae27196428da2049c250af4bee73793283b373ddcbdf7f0ecd7",
+   "note": "'measures 34–39 […]': same span, unit and measure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 240 g",
+   "key_sha256": "fd52275e749101e3d62817037eb189b243c28d893dc6f8e7e82b9a15a92cd6db",
+   "note": "'weighs around 240 grams': the hedge 'around' is kept as 'about'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its feathers are shiny black. The nape, the neck and the cheeks are light grey or a silvery grey; underneath it is slate-grey.",
+   "key_sha256": "fb49af0c67fe8e6f9acaa6a9d5691e4ca1ccaa610e68c87f091e0bbbfad4b4ce",
+   "note": "Matches 'Most of the […]' and 'cheeks, nape and […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird has greyish or silver-white eyes. A young one starts with light blue eyes, which go brownish and then whiten at about a year old.",
+   "key_sha256": "c05565f2aa67b3ddd38621df00e8fd2ba91210416a2fd04185b489172164e337",
+   "note": "Matches 'irises of adults […]'. The hedge 'around' is kept as 'about'.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives on wooded steppe, on pasture and farmed land, on cliffs by the sea and in towns.",
+   "key_sha256": "cccb04454c155f67b12c368953df4609ecd74c59e5a76e7c3003f8d23d906cd6",
+   "note": "Matches 'inhabit wooded steppes […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers places that mix open ground with buildings and large trees. The rook gets the open fields, and the Eurasian jay the places with more trees.",
+   "key_sha256": "4dcded31ff784512799a711d6af747de11448e46926c18349b1f5592013e7cdc",
+   "note": "Matches 'a mix of […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats plants and animals alike and takes what chance offers: a wide range of plant food, animals without backbones, and food waste from towns.",
+   "key_sha256": "ce26ec28419d6870db770c3187a310b8d2c2323466bafd1566eb1c48bb7b4af6",
+   "note": "Matches 'omnivorous and opportunistic […]'. 'Plants and animals alike' is a plain rendering of 'omnivorous'.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "plants",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Plant food, on average, when it is not breeding: 84%",
+   "key_sha256": "9ecf35b1fff82d908c227e8f1bbf16c17740e3c4d16824b90cd0233fb5bf8e3c",
+   "note": "The source says \"The diet averages […]\", so the figure, its averaging and its condition all match.",
+   "rests_on": [
+    "wp:Feeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends to take small animals without backbones that are found above the ground and are up to 18 mm long, such as beetles, snails and spiders. Small rodents, bats, the chicks and eggs of birds, and animals found dead are eaten too.",
+   "key_sha256": "4dc41d02f791995a67093d895492eba4886d58801840300c38cc3168a474acc3",
+   "note": "The line keeps \"tends to feed […]… found above ground\" with beetles, snails and spiders. \"Small rodents, bats […]\" are rendered faithfully, with \"animals found dead\" for carrion.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–5 eggs",
+   "key_sha256": "d45eb90521e70179d3f0233fdc47ae1f7432a0930d4e4e5e75d56fd5df400cec",
+   "note": "The source says \"Clutches usually contain […]\", and the line keeps both the hedge and the span.",
+   "rests_on": [
+    "wp:Breeding/p7/s4"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 17–18 days",
+   "key_sha256": "c3a13a2b5a325dc50e13930b4f3c698e34a30f64f5826e13a959821c087d378f",
+   "note": "The source says \"incubated by the […]\", and the figure and span match.",
+   "rests_on": [
+    "wp:Breeding/p7/s5"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the young fly: 28–35 days",
+   "key_sha256": "4354992631b6a534aa837d36df3f5859a25d19c72495e6a8ec2a6ae5ca96110c",
+   "note": "The source says \"They fledge after […] figure and span match.",
+   "rests_on": [
+    "wp:Breeding/p7/s6"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair usually begins by dropping sticks into a crevice until they form a platform; the nest goes on top.",
+   "key_sha256": "06c3297c963320be2b8162773cb2f676ccf4b3e7e741b2bf6609bf70af4d3df4",
+   "note": "The source says \"usually constructs a […]\". The line keeps the \"usually\" and the order of steps.",
+   "rests_on": [
+    "wp:Breeding/p5/s2"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book: the bird seems to pile up more from year to year, to raise its nest to the mouth of the hole; left alone for some years, it generally gets there.",
+   "key_sha256": "3bce4d32603f3750ef668604579d39c83a51b22fcfc74e576d54c2aaa20c5009",
+   "note": "The grounds give Gould, The Birds of Great Britain, 1873, which matches \"An 1873 book\". The line's \"seems to\" keeps \"Apparently\", and \"generally gets there\" keeps \"it generally succeeds in accomplishing its object\".",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its eggs are smooth and glossy: blue-green or a pale blue, with darker speckles on them. They are lighter than the eggs of other birds of the crow family.",
+   "key_sha256": "0f0d9a89182a66fe04411a281bc1986fe5fabbc2ed676da649715b54e22dcc3b",
+   "note": "The source says \"a lighter colour […]\", but the line says only \"They are lighter than the eggs of other birds\". That can be read as weight, which the grounds do not say.",
+   "rests_on": [
+    "wp:Breeding/p7/s2"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Jackdaws are highly sociable; as a rule one sees them in flocks, large or small. Yet a male and a female pair for life, and a pair keeps together inside the flock.",
+   "key_sha256": "9a7db6a303645b2b919df236d9c214e5f98f1f6ba342cbe2ec2bfb15274fe558",
+   "note": "The source says \"Highly gregarious… generally seen in […]\", and the line keeps the hedge \"as a rule\".",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "roost",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Counted at one winter roost in Uppsala, Sweden: 40,000 birds",
+   "key_sha256": "cad9aa0bd8a8614cc6863036dfd457f8c89d8d7b64e11ab664c6063896d4b244",
+   "note": "The source says \"At Uppsala, Sweden […]\", and the figure, place and kind of count match.",
+   "rests_on": [
+    "wp:Behaviour/p2/s3"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Konrad Lorenz wrote about a flock that lived round his house at Altenberg in Austria. By his account the flock has one line of rank: higher birds dominate lower ones, and the two birds of a pair hold the same rank.",
+   "key_sha256": "5b9d7c4ebf853bb01df47f13f01b65873e6b25a796d1c00b025bb975fb019086",
+   "note": "The grounds give the flock around his house […], and \"a linear hierarchical […].\" The line says no more than this.",
+   "rests_on": [
+    "wp:Behaviour/p3/s1",
+    "wp:Behaviour/p3/s3"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United Kingdom and Ireland are filled, each whole, for the book’s “the British Islands”. The book’s wider range, from central Europe to Amoorland, stands under an “if” and is not drawn for the book’s words.",
+   "key_sha256": "34e50206f233e9a989524122e98ef515fa4786a5fdd4c6a988c06aee08b2d257",
+   "note": "The legend fills United Kingdom and Ireland for \"strictly indigenous to the British Islands\". The wider range sits under \"if the Jackdaw of Macedonia ... be regarded as a mere local variety\" and is listed as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "habits2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives from north-west Africa right across Europe, though not in Europe’s subarctic north, and on eastwards through central Asia. In the east it reaches Lake Baikal and the eastern Himalayas.",
+   "key_sha256": "aa3c1c9f58fa33ad89342fdfa79330a3d146b5f6a52ad65af5e9dda82a794db9",
+   "note": "\"from Northwest Africa […]\". Naming the two eastern limits in the other order adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most populations of jackdaws stay where they are all year. Those of the north and the east migrate more: they leave for winter quarters from September to November, and come back from February to early May.",
+   "key_sha256": "514468dc13fe0ed7e5a0d71c8c5ba65c68b849958f6ffb6d0765f4f3ce9671ab",
+   "note": "\"Most populations are resident\". The northern and eastern ones are \"more migratory\", leaving \"between September and […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Vagrants, birds that have strayed, reach the Faroe Islands and occasionally Iceland. In Malta and in Tunisia the jackdaw no longer lives.",
+   "key_sha256": "d641cb06bc09db18478977dbcfcc0c633b1a261520bf22d9f3920d8f7282548c",
+   "note": "\"vagrants to the […] ... and occasionally to Iceland\" and \"regionally extinct in […]\". The line keeps \"occasionally\" and only leaves out \"particularly in the […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is vast and its numbers are large. Europe alone is thought to hold between 15.6 and 45 million of them.",
+   "key_sha256": "6af125bba3e73c0b98443d0b3af628fa1980ba82749307b5646c0e4933bb06ea",
+   "note": "\"The range is vast\" and \"an estimated 15.6 […]\". The hedge \"estimated\" is kept as \"is thought\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United Kingdom’s jackdaws were estimated at 780,000 in 1970 and at 2.5 million in 1998.",
+   "key_sha256": "9ec6e12914a85e102bb68754becabe260d9d49be57c5432dee75b3a0465f822a",
+   "note": "\"The UK population […].\" The figures, years and hedge all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Milk bottles that the milkman leaves on doorsteps have foil caps, and jackdaws have learned how to peck them open.",
+   "key_sha256": "c41b6940b5e4b6f41cb81f09048790a712e8de450e21a7c8939ff4061f1278ae",
+   "note": "\"learned to peck […]\". The line only puts these words in plainer form.",
+   "rests_on": [
+    "wp:Parasites_and_diseases/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Jackdaws hand food to one another of their own accord, to a number of others, whatever their sex and whether kin or not. They give far more than has been recorded for any other species, chimpanzees included.",
+   "key_sha256": "9d4b00a6d97bc47feb334b2e48d70c25117623be2ea1b81c66b67d6daff372f0",
+   "note": "\"active food sharing […]\" and \"much higher levels […]\".",
+   "rests_on": [
+    "wp:Feeding/p4/s1",
+    "wp:Feeding/p4/s4"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A jackdaw will sit on a sheep’s back, or another mammal’s, and ride along. There it hunts for ticks and gathers hair or wool to take to its nest.",
+   "key_sha256": "c3695b274ef691c7c2c748ea183292f4cf87a858c83af24f6b57d4d0114158a2",
+   "note": "\"will ride on […]\". The line only leaves out the flying ants.",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Daw” is the bird’s native English name, a less common one than “jackdaw”. It is thought to copy one of the bird’s commonest calls.",
+   "key_sha256": "03257e9693f77656905d3e6330b5e039496fb3af86684506591a9ebaded1bbef",
+   "note": "The grounds say daw is \"a less common […]\". They also say it is \"thought […]\".",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Etymology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Jackdaw” is first found in writing in the 1500s. Its first half is believed to be the man’s name Jack, which in the names of animals can mean a small kind (the jack snipe) or laddish ways. Or “jack” may echo the bird’s “chyak” call, a metallic sound.",
+   "key_sha256": "36f9d9b9d5d2a2fb4165483752e36f0ccd96ceef2715563dcde8259d9f9d0285",
+   "note": "The grounds give \"first attested in […]\" and the forename Jack […]\". They give the alternative as \"an onomatopoeic […]\". The hedges \"thought to be\" and \"or\" are kept.",
+   "rests_on": [
+    "wp:Etymology/p4/s1",
+    "wp:Etymology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Linnaeus chose the species name monedula for it. The word comes from moneta, the Latin root of “money”: the bird was supposed to be fond of picking up coins.",
+   "key_sha256": "980644c1fa64646820c835dd4b9aa8ea6fa7826cb0859f3816d2142569e1d1e2",
+   "note": "The grounds say \"Owing to its […]'\".",
+   "rests_on": [
+    "wp:Etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dialect or obsolete names for it include chimney-sweep bird, from the way it nests, and sea-crow, from how often it is found on coasts.",
+   "key_sha256": "6482f4303cd9e5f810495681a768a287d66123533e340688782d2504d339cb27",
+   "note": "The grounds give \"chimney-sweep bird […])\" among \"dialectal or obsolete names\".",
+   "rests_on": [
+    "wp:Etymology/p5/s2"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects” and a cherry for “fruits”. The four words are an 1873 book’s.",
+   "key_sha256": "2c62290d676df738af8629c4a79e9de6f47484c6fc675141b34cb39c9e36bcef",
+   "note": "The pictures for insects and fruits are a beetle and cherries, both marked as stand-ins. All four words (insects, grain, seeds, fruits) stand in Gould's The Birds of Great Britain, 1873.",
+   "rests_on": [
+    "food1",
+    "food1",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "While it breeds, insects are its main food.",
+   "key_sha256": "3afe0fab9e8d9d49be774f51ab559767a2b4761745ae7050bda8a54a6fa1a5a1",
+   "note": "The grounds say \"except when breeding […]\".",
+   "rests_on": [
+    "wp:Feeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “central Europe (as far north as nearly to the 65th degree of latitude), the islands of the Mediterranean”, and the map does not draw it: a part of a continent with a limit to the north, and islands told only by their sea: no area of the map’s set has either name; and the book says both under an “if”.",
+   "key_sha256": "2ece6965e3a571f1f861fee7168ff6801c4f4e91f76365b3e32729ee6b898a33",
+   "note": "The book's list stands under \"if the Jackdaw of Macedonia ... be regarded as a mere local variety, then the present bird ranges over central Europe ..., the islands of the Mediterranean\". \"Central Europe\" is not among the map's areas as listed, and the islands are named only by their sea.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “North Africa, Cashmere, and Amoorland”, and the map does not draw it: the book gives these lands only under an “if”: if the jackdaw of Macedonia is counted as a mere variety of this bird.",
+   "key_sha256": "5ed098f99d77a0496fe3ecde16778c18885a992316ccc4b9577b0ff58d02abe3",
+   "note": "The same \"if the Jackdaw of Macedonia (Corvus collaris, Drumm.) be regarded as a mere local variety, then ...\" governs \"North Africa, Cashmere, and Amoorland\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The United Kingdom and Ireland are filled from a book of 1873, the other lands for sentences of Wikipedia’s. “Europe” is drawn as Europe’s other parts, the subarctic north of the mainland too; Norway is drawn as its main part only. Left plain: Iceland and the Faroe Islands (reached by vagrants), Malta and Tunisia (the bird no longer lives there), and north-west Africa, Lake Baikal and the eastern Himalayas (the map’s set has no such area).",
+   "key_sha256": "e9568fa8299474264ddc7de8bf8b6d6829dc670fcafac8277ba7f29441e25f05",
+   "note": "Most of the note matches the map listing and the grounds (vagrants to the […] and Iceland, \"regionally extinct in […]\"). But the grounds do not show the map's set, so the claim that north-west Africa, Lake Baikal and the eastern Himalayas have no area in it cannot be checked. Drawing the subarctic north also goes against \"except for the […]\", though the note states this openly.",
+   "rests_on": [
+    "habits2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “strictly indigenous to the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "176d50cd835be8db6c0289403e2cc4b18f5169e56eaeb30b304d1c47a7a23499",
+   "note": "The book says \"the Jackdaw is strictly indigenous to the British Islands\", which says the bird is found there. The United Kingdom lies wholly within the British Islands, so the book's words cover the filled area, though the name is broader than the UK.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “strictly indigenous to the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "996663f18bc3fdde6d422be16c9eff457a8c0c2c9e6661aecd1aaeaeff0678ef",
+   "note": "The book says \"strictly indigenous to the British Islands\". That is the name of a group of islands larger than Ireland, not a name or older name of Ireland itself, so the words do not name this area.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Western Europe”, “Eastern Europe”, “Norway (main part)”, “Sweden”, “Finland”, “Åland”, “Denmark”, “Estonia”, “Latvia”, “Lithuania”, “Isle of Man”, “Jersey”, “Guernsey”, “Portugal (main part)”, “Spain (main part)”, “Balearic Islands”, “Andorra”, “Corsica”, “Italy”, “San Marino”, “Vatican City”, “Slovenia”, “Croatia”, “Bosnia and Herzegovina”, “Serbia”, “Montenegro”, “Albania”, “North Macedonia” and “Greece” are filled and listed under “Lives”, for these words of Wikipedia’s: “Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e277c68a1e77ad43b9484f9499c5c3e68eea58abfaba8712f511d4921e253506",
+   "note": "\"It is found […]\" names Europe as a place of the bird with no hedge. The migrating northern and eastern populations still live in Europe.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central Asia” is filled and listed under “Lives”, for these words of Wikipedia’s: “central Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8f9632be6da453ab0c117509e7f03652694c9891ae6ebdbba993bbbb8610bc7c",
+   "note": "\"found ... eastwards through central Asia\" says the bird is found in central Asia. It is not a mere limit, since the limits are the eastern Himalayas […].",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” is filled and listed under “Lives”, for these words of Wikipedia’s: “Turkey”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c457ef5539dc011fdb5c712284ef7266ad6ef6bf6692567d00b5064e4841f16d",
+   "note": "\"it occurs throughout Turkey\" names Turkey as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” is filled and listed under “Lives”, for these words of Wikipedia’s: “Iran”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8587162998252b7fff0a5fd6156c332b51ae549e09b41975033b8ddc0c10e217",
+   "note": "\"it occurs throughout ... Iran\" names Iran as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iraq” is filled and listed under “Lives”, for these words of Wikipedia’s: “Iraq”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d902e0cae5fcf8c37ad51d2d9b2493e7be34b051763a5d8c3fec2b44e0f5ee28",
+   "note": "\"it occurs throughout ... Iraq\" names Iraq as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Afghanistan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Afghanistan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "98b11925d6fab8ce34cef656598b3661d914e67663022cb0bf9f4c801d4e7cf0",
+   "note": "\"it occurs throughout ... Afghanistan\" names Afghanistan as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Pakistan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Pakistan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "241c8616d28a55d0c7c85e7120843bad8e0040f3c9ab8d79cbf4d83ca3d83d5b",
+   "note": "\"it occurs throughout ... Pakistan\" names Pakistan as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "99707200e8408e02c87c4faab2d51e11799c26e35cbaee272a4c86cb372275b9",
+   "note": "\"regionally extinct in […]\" speaks of a regional loss, not of a global Red List status of the bird. It gives no year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The crow of towers and chimneys",
+   "key_sha256": "0be3e111450b4039ee1dff3d2822ae2da7db8b4b0e3fa7dd9fa4ec68e30c02f8",
+   "note": "The grounds carry the title: the bird is \"in the crow family\", nests \"in chimneys\" and may use \"church steeples\", and Gould praises its \"flight round and about church and other towers\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s4",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "3f0c1c8ba524eb72747b25e3d6421662b3622cc2acf3603238dae7d9dcae5480",
+   "note": "Wikidata gives 'wingspan: 0.65 metre', and 'Wings spread' names exactly that figure.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "b18d01a22a0d74399bb7394fb4f85ddbc5a3eb5856b646841a5eaae215a0bd36",
+   "note": "The 0.65 m figure comes from Wikidata's item Q25345384 ('wingspan: 0.65 metre'), so 'Wikidata's figure' is correct.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "6d8483d9cab0f3a469c0f6837c2225735afb524ddd0132f7b8f6a332b2aa08cd",
+   "note": "Under the title stand the length (34–39 cm), the weight (around 240 g), the wingspan, the plumage colours and the iris colours, all of size or look, and each follows its ground.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says:",
+   "key_sha256": "812a9c9d653af483c2729a5a32f6fb00bcdd678b8642d73fb26bb135d94eae64",
+   "note": "The ground is John Gould, The Birds of Great Britain, vol. 3, 1873: a book of 1873, and it says 'The eggs are four or five in number'.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the eggs",
+   "key_sha256": "34a45a2ea58dcd090eeff5981bd5389cd6911cd68954f4301a8c3b31be67ca06",
+   "note": "The row stands over 17–18 days, the time for which 'The eggs are […]'. That is the time sat on the eggs.",
+   "rests_on": [
+    "wp:Breeding/p7/s5"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Until the young fly",
+   "key_sha256": "235a383f406a591202b6fca537938d271ab227fb5992744cbc7b87acc3f94246",
+   "note": "'They fledge after […]' carries 'Until the young fly' for the 28–35 days row.",
+   "rests_on": [
+    "wp:Breeding/p7/s6"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main call, in Wikipedia’s words",
+   "key_sha256": "97685d9d9faff5459c6893850a054155c77a1bb5d03f1b20dd33b5be8f3dea8d",
+   "note": "Wikipedia says 'The main call ... is a metallic […]', so the title is right.",
+   "rests_on": [
+    "wp:Vocalisations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "f6f89ef15519311a222bbfd4c34bff3af0dbb2ec5d9c064bc9c3dea06b745d18",
+   "note": "Under the title stand flocking and pair bonds, the winter roost of 40,000 at Uppsala, the main call, and Lorenz's account of rank. These are behaviour and voice, and each follows its sentences ('generally seen in flocks', 'linear hierarchical group structure').",
+   "rests_on": [
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s3",
+    "wp:Vocalisations/p1/s2",
+    "wp:Behaviour/p3/s1",
+    "wp:Behaviour/p3/s3"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its eggs are smooth and glossy: blue-green or a pale blue, with darker speckles on them. In colour they are lighter than the eggs of other birds of the crow family.",
+   "key_sha256": "9e730203e7402174661f32ef14528e8477c5eadeaba7701c80b5425968419212",
+   "note": "The grounds say the eggs are […]\". The line keeps all of this and only leaves out the speckle colours.",
+   "rests_on": [
+    "wp:Breeding/p7/s2"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The United Kingdom is filled whole for the book’s “the British Islands”; Ireland is not filled for those words. The book’s wider range, from central Europe to Amoorland, stands under an “if” and is not drawn for the book’s words.",
+   "key_sha256": "becbe012918bf6cd6fdfa5d659a910aac6c6c14becae26cc21edb9aa4d69c11c",
+   "note": "The legend fills only United Kingdom for \"strictly indigenous to the British Islands\", and Ireland stands under Wikipedia's \"Europe\". The wider range rests on \"if the Jackdaw of Macedonia ... be regarded as a mere local variety\", and the map lists it as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "habits2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The United Kingdom is filled from a book of 1873, the other lands for sentences of Wikipedia’s. “Europe” is drawn as Europe’s other parts, each whole, so the subarctic north that the first line below leaves out is filled too; Norway is drawn as its main part only. Left plain: Iceland and the Faroe Islands (reached by vagrants), Malta and Tunisia (the bird no longer lives there). Not drawn: north-west Africa (a part of a continent), Lake Baikal and the eastern Himalayas (a lake and mountains, where the range ends).",
+   "key_sha256": "92a1ecc7e90dda36b97087d0bcc6425f71f295062762301957cf4e9d898607c2",
+   "note": "Gould 1873 is behind the United Kingdom fill, and \"except for the […]\" is overridden by whole-country fills such as Sweden and Finland, which the note admits. The vagrant words (\"vagrants to the […] ... occasionally to Iceland\"), \"regionally extinct in […]\", and the unmapped \"Northwest Africa\", \"eastern Himalayas and […]\" all match the map list.",
+   "rests_on": [
+    "habits2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the areas “Western Europe”, “Eastern Europe”, “Norway (main part)”, “Sweden”, “Finland”, “Åland”, “Denmark”, “Estonia”, “Latvia”, “Lithuania”, “Ireland”, “Isle of Man”, “Jersey”, “Guernsey”, “Portugal (main part)”, “Spain (main part)”, “Balearic Islands”, “Andorra”, “Corsica”, “Italy”, “San Marino”, “Vatican City”, “Slovenia”, “Croatia”, “Bosnia and Herzegovina”, “Serbia”, “Montenegro”, “Albania”, “North Macedonia” and “Greece” are filled and listed under “Lives”, for these words of Wikipedia’s: “Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "974eddb736edf1b8fb3bffdfe4ffc6f7e2565d350bc38bebf11c881c2fd3d1ab",
+   "note": "\"It is found […]\" names Europe as a place of the bird with no hedge. \"Mostly resident\" speaks of migration, not of presence, so it does not weaken the fill.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "The United Kingdom is filled whole for the book’s “the British Islands”; Ireland is not filled for those words. The book’s wider range, from central Europe to Amoorland, stands under an “if” and is not drawn for the book’s words.",
+   "key_sha256": "da8f20948f9cd969bcc2698b605c86497e17f4a35b5c701d72995c32367c54f7",
+   "note": "The legend gives the United Kingdom alone for “strictly indigenous to the British Islands”; Ireland is filled only under Wikipedia’s “Europe”. The wider range stands under “if the Jackdaw of Macedonia … be regarded as a mere local variety” and is listed as “Named in the book, not drawn”.",
+   "rests_on": [
+    "habits2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "In summer the range stretches north into Russia, as far as Siberia; in winter it draws back.",
+   "key_sha256": "edb35080483832d92e360c766f75c7ad25e8e078f20d4b6e6f9fe23e4c330a3a",
+   "note": "This restates “Their range expands […]” and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The United Kingdom is filled from a book of 1873, the other lands for sentences of Wikipedia’s. Each is filled whole: so Europe’s subarctic north, which the first line below leaves out, is filled, and so is all of Russia in Asia, for “Siberia”, though that line ends the range at Lake Baikal. Norway is drawn as its main part only. Left plain: Iceland and the Faroe Islands (reached by vagrants), Malta and Tunisia (the bird no longer lives there), India (only its north-west is named), north-west Africa (a part of a continent), and the Caucasus and the eastern Himalayas (mountains).",
+   "key_sha256": "e26fa738960faa061513d26d29b2d2d6b9600172d345a60275d92b6453d6aa56",
+   "note": "The map list shows Norway (main part), Sweden, Finland and Russia (in Asia) filled, despite “except for the […] “to … Lake Baikal”. Iceland, the Faroes (“vagrants”), Malta and Tunisia (“regionally extinct”), India (“northwestern India”), north-west Africa and the Caucasus are absent from the fills, as the note says.",
+   "rests_on": [
+    "habits2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "605",
+   "verdict": "doubt",
+   "line": "On the map the area “Russia (in Asia)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Siberia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "fd69d5295769c859cc313274172aa1700b25b6b124e2e4a28818aa065a52c12c",
+   "note": "“expands northwards into […]” gives Siberia only as a summer limit of the range, so a year-round “Lives” fill is not clearly carried. It is also unclear that “Siberia” covers the whole of Russia in Asia.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "The United Kingdom is filled from a book of 1873, the other lands for sentences of Wikipedia’s. “Europe” is drawn as Europe’s other parts, each whole, so the subarctic north that the first line below leaves out is filled too; Norway is drawn as its main part only. Left plain: Iceland and the Faroe Islands (reached by vagrants), Malta and Tunisia (the bird no longer lives there), and India (only its north-west is named). Not drawn: north-west Africa (a part of a continent), Lake Baikal (a lake), and the Caucasus and the eastern Himalayas (mountains).",
+   "key_sha256": "3b17cf5d1932f6310194d2fcbcbe96cec4a7bbb337409a74bdfe017ec3cbfdba",
+   "note": "The note matches the map's own list: the United Kingdom comes from Gould's 1873 'strictly indigenous to the British Islands', Norway is 'main part', and Iceland, the Faroes, Malta, Tunisia and India are not filled. Its reasons fit the sentences ('vagrants', 'regionally extinct', 'northwestern India'), and it openly admits that the subarctic north, which the sentence leaves out ('except for the […]'), is filled anyway.",
+   "rests_on": [
+    "habits2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coloeus monedula",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "Jackdaws hand food to one another of their own accord, to a number of others, whatever their sex and whether kin or not. They give far more than has been recorded for other species, chimpanzees among them.",
+   "key_sha256": "17e58b6a4d3376b20b1ea978ff121d51382852ba9592c2b1ab564036ab5935b1",
+   "note": "\"Of their own accord\" renders \"the initiative for […]\". \"A number of others, whatever their sex and whether kin or not\" matches \"with a number […]\", and \"far more … chimpanzees among them\" matches \"much higher levels […]\".",
+   "rests_on": [
+    "wp:Feeding/p4/s1",
+    "wp:Feeding/p4/s4"
+   ]
+  }
+ ]
+}

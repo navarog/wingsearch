@@ -1,0 +1,784 @@
+{
+ "bird": "Oriolus oriolus",
+ "slug": "eurasian-golden-oriole",
+ "name": "Eurasian Golden Oriole",
+ "sources": {
+  "wikipedia": "Eurasian_golden_oriole",
+  "wikidata": "Q25388"
+ },
+ "why": [
+  "The lead is the oriole’s contrast as the article has it: a male in black and yellow that a watcher still can hardly find among the leaves, and a fluting song that nobody mistakes. The song is the one thing shown in Wikipedia’s own words, since a song written out cannot be said otherwise.",
+  "Numbers are drawn where the sources give them: the length against the spread wings, and three figures of nesting. The map is filled for the article’s Europe and its winter regions of Africa, and for the 1899 book’s North Africa; the book’s lands in Europe are told in the lines beside the map. Where the book and the article differ (shy or not, the marks on the eggs, Sweden) both are shown."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf301",
+  "alt": "An old black-and-white engraving of two birds on a leafy branch with long hanging clusters of small flowers. The nearer bird is pale with black wings, a dark tail and a dark streak between bill and eye; the one behind it is greyer, with fine streaks on its breast and a wing spread.",
+  "credit": "From Saunders, 1899, p. 145, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A striking male, hard to see",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male is a striking bird, black and yellow, yet even he is remarkably hard to see. Orioles are shy, and the leaves of the treetops, dappled yellow and green, hide him.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its song is fluting, and nobody who has heard it once will mistake it. One phrase often differs subtly from the next.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "song",
+      "wpq": "wp:Description/p2/s1",
+      "from": "the song is a fluting",
+      "to": "or-iii-ole"
+     },
+     "lead_in": "The song, written out"
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "24",
+        "unit": "cm",
+        "as": "approximately 24cm",
+        "on": [
+         "wp:lead/p1/s1"
+        ],
+        "q": "about",
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "44–45",
+        "unit": "cm",
+        "as": "44-45cm",
+        "on": [
+         "wp:lead/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "span-wd",
+          "wd": "P2050"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The female looks drabber than the male: she is a green bird.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1899 book describes the grown male: most of his feathers golden-yellow, the wing feathers black with yellowish-white tips and edges, the bill dull red, the iris bright red, the legs lead-grey.",
+      "on": [
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A flying oriole looks rather like a thrush: its flight is direct and strong, and over a longer distance it has some shallow dips.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in many kinds of places. Large gardens, orchards, copses, plantations, forest beside rivers and open forest of broad-leaved trees: these it prefers in Western Europe.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It generally keeps away from places without trees, though it may look for food there.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Where it winters, it is found in woodland from semi-arid to humid, in tall forest, in forest beside rivers, and in savanna, also where savanna and woodland mix.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "An 1899 book says that the oriole is fond of shade but is not a shy bird, and that it often breeds in the gardens of large towns.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "caterpillars",
+        "to": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "fruits",
+        "to": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, and cherries stand for “fruits”. The three words are an 1899 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects and fruit are its food. The bill serves to pull insects out of crevices.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1899 book says the young are fed mainly on caterpillars, and that fruits are eaten too, cherries above all.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "On its autumn journey it passes through the Eastern Mediterranean and feeds on fruit there. For that reason it is often counted a pest in that region.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "usually between 3 and 5 eggs",
+        "on": [
+         "wp:Breeding/p1/s8"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "4–5 eggs",
+         "to": "4–5 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days to hatching",
+       "stat": {
+        "id": "incub",
+        "fig": "16–17",
+        "unit": "days",
+        "as": "16–17 days",
+        "on": [
+         "wp:Breeding/p1/s13"
+        ]
+       }
+      },
+      {
+       "kicker": "Days to fledging",
+       "stat": {
+        "id": "fledge",
+        "fig": "16–17",
+        "unit": "days",
+        "as": "16–17 days",
+        "on": [
+         "wp:Breeding/p1/s15"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a deep cup hung under a level fork of thin branches, high in a tree and out towards the edge of its crown. Fibres of plants as long as 40 cm hold it fast.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book: the tree is often an oak or a fir in a shady grove or thick wood, and the nest is woven with care from strips of bark, wool and thin grass stems.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colours: cream, white or a very pale pink, with black marks that are sometimes crowded at the bigger end.",
+      "on": [
+       "wp:Breeding/p1/s11"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "quote": "nest3",
+      "from": "the 4–5 eggs are glossy white",
+      "to": "1·2 by ·84 in."
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The female builds the nest, and the male sometimes brings some of the material. She also does most of the sitting; he takes short turns, so that she can feed.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s12"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It generally migrates at night. On the spring journey it may also travel by day.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The females usually come to the breeding area several days after the males.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The parents put up a vigorous defence of their nest; that is why predators only rarely take a clutch.",
+      "on": [
+       "wp:Breeding/p1/s16"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Its call is harsh. An 1899 book writes the alarm note as a harsh “khrr”, and says the French name “Loriot” tells of the flute-like call of the male.",
+      "on": [
+       "wp:Description/p2/s1",
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "sub-northern-africa",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range4",
+       "from": "In North Africa the Golden Oriole breeds sparingly, but winters regularly",
+       "to": "In North Africa the Golden Oriole breeds sparingly, but winters regularly"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "a mere wanderer to the south of Sweden",
+       "to": "once in the last fifty years"
+      },
+      "why": "the book knows the bird in these two places only as a wanderer and from one visit, and a straggler’s place is not filled for a book"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "name1",
+       "from": "except in the eastern half of the Mediterranean basin",
+       "to": "better known as a migrant"
+      },
+      "why": "a direction and the basin of a sea, not the name of a land; the book has the bird there too, as a migrant"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "it is found in Asia",
+       "to": "represented by O. kundoo"
+      },
+      "why": "the book names the continent only north of the great mountain ranges and as far as one town, and in the Indian region it has another oriole in this bird’s place; these are limits, and a continent named only up to such limits is not filled"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range4",
+       "from": "its migrations extending to South Africa",
+       "to": "its migrations extending to South Africa"
+      },
+      "why": "a limit (“extending to”): the book says how far its migrations go"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Of the book’s lands only Northern Africa is filled for the book’s words: whole, for its “North Africa”, where the book has the bird breeding sparingly and wintering regularly. The places in Europe where the book has the bird (England with Cornwall and the Scilly Islands, South Finland, Russia, and “the rest of Europe”) have no fills of their own: they lie in the Europe that is filled for Wikipedia’s word. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "range4",
+     "nest1",
+     "range3",
+     "name1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "con-europe",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Europe"
+     }
+    },
+    {
+     "area": [
+      "sub-middle-africa",
+      "sub-southern-africa"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "central and southern Africa"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Europe and the winter regions of Africa are filled for words of Wikipedia’s, Northern Africa from a book of 1899. Europe is filled whole, as a continent: no source of this page names Iceland or the Faroe Islands for the bird, and the book knew it in Sweden only as a wanderer. For the winter the two regions that the map calls Middle Africa and Southern Africa are filled, and no other land of Africa. No land is marked “Breeds”. Of the breeding lands in the first line below, Scandinavia and the west of Europe lie in the filled Europe; China, the eastern end, is not filled: it would stand apart from the other fills. Asia is not filled for the book either, which has the bird there as far as Irkutsk.",
+    "of": [
+     "mapw1",
+     "map4",
+     "mapw2",
+     "nd1",
+     "nd3",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It migrates: Europe has it in summer only. The lands where it breeds stretch from Scandinavia and the west of Europe as far east as China. Winter is spent in Africa, in the centre and the south of the continent.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Great Britain had it as a breeding bird in the past. East Anglia, in 2009, saw the last breeding that was confirmed.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "An 1899 book calls it a yearly spring migrant to Cornwall and the Scilly Islands, where as many as forty were seen in one April. Nests had been found, or birds seen that were very probably breeding, in six counties of England, Kent above all.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1899 book has it breeding in South Finland, and in Russia to a little north of St. Petersburg, and calls it a mere wanderer to the south of Sweden. In the rest of Europe, it says, the bird is common in summer, except in the eastern half of the Mediterranean basin, where it is better known as a migrant.",
+      "on": [
+       "range3",
+       "name1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is extremely large, and its populations are large and seem to be stable.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The greatest age recorded for this bird is ten years and one month. It was a male, given his ring in 1986 in Lincolnshire; in 1996 he was seen alive in Cambridgeshire.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The eggs are laid one a day, each early in the morning.",
+      "on": [
+       "wp:Breeding/p1/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its scientific name is one word said twice: Oriolus oriolus. Linnaeus named the bird Coracias oriolus in 1758; in 1766 he set up the genus Oriolus, where it stands now.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2",
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Around 1250 Albertus Magnus wrote the name as oriolus, in Latin, and stated that the word imitates the bird’s song. He was mistaken.",
+      "on": [
+       "wp:Etymology/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The name “oriole” was made from the Latin scientific name of the genus, and that goes back to the classical Latin “aureolus”, golden. People first used it in the 1700s.",
+      "on": [
+       "wp:Etymology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In medieval England the bird was called the woodwele, a name that came from its song.",
+      "on": [
+       "wp:Etymology/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1899 book heads its account “The Golden Oriole” and gives the scientific name as Oriolus galbula.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The Indian golden oriole used to be counted as the same species. In 2005 two ornithologists treated the two as separate, and most ornithologists now do so.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1",
+       "wp:Taxonomy_and_systematics/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "An 1899 book already kept the Indian bird apart, as O. kundoo: in its grown male the black streak reaches back behind the eye.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Other names for it: common golden oriole, European golden oriole, western Eurasian golden oriole.",
+   "on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p2/s3"
+   ],
+   "why": "a list of names; Its names has four tiles already"
+  },
+  {
+   "say": "Among the Old World orioles it is the only one that breeds in the temperate lands of the northern half of the world.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "needs “Old World” and “temperate” explained, and no source in hand explains them"
+  },
+  {
+   "say": "Linnaeus first put it in the genus Coracias, which today holds only rollers.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "the fun fact on the doubled name tells the story of 1758 and 1766 already"
+  },
+  {
+   "say": "It has no subspecies.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s4"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "The Romance languages have had forms of the word “oriole” from the 1100s and 1200s on.",
+   "on": [
+    "wp:Etymology/p1/s2"
+   ],
+   "why": "the page ran long; the origin of the word stands twice already"
+  },
+  {
+   "say": "In the Indian golden oriole the male has a longer, paler red bill and more yellow in its feathers.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "about another bird; the line on the two species keeps the one mark the 1899 book also gives"
+  },
+  {
+   "say": "The lining of the nest is wool, feathers and fine grass.",
+   "on": [
+    "wp:Breeding/p1/s7"
+   ],
+   "why": "the book’s line names what the nest is woven of, and Nesting is full"
+  },
+  {
+   "say": "On average an egg measures 30.4 mm by 21.3 mm, and its weight is reckoned at 7.3 g.",
+   "on": [
+    "wp:Breeding/p1/s10"
+   ],
+   "why": "the book’s own measure of the egg, in inches, stands in its quotation and agrees; one more pair of figures would crowd the part"
+  },
+  {
+   "say": "Both parents feed the young; it is mostly the female that broods them.",
+   "on": [
+    "wp:Breeding/p1/s14"
+   ],
+   "why": "the page ran long; the line before it says how the two share the work"
+  },
+  {
+   "say": "An 1899 book gives the wing as 6 inches.",
+   "on": [
+    "number2"
+   ],
+   "why": "the measure of one folded wing, which a child would take for the spread; the spread stands as a figure"
+  },
+  {
+   "say": "An 1899 book: the tail feathers of the grown male are yellow at the tips and black at the bases, the middle pair mostly black.",
+   "on": [
+    "look1"
+   ],
+   "why": "the line on the male’s look is long enough"
+  },
+  {
+   "say": "An 1899 book says its food is insects and their larvae.",
+   "on": [
+    "food1"
+   ],
+   "why": "the book’s word “insects” stands under a food picture, and the article’s line says the same"
+  },
+  {
+   "say": "In Eastern Europe it may also live in more unbroken forest, and in forest of conifers or of mixed trees.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "the page ran long; Habitat keeps what it prefers in the west and where it winters"
+  },
+  {
+   "say": "Orioles are faithful to a territory, even to one particular nest site, which suggests that a pair may stay together for more than one breeding season.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the page ran long, and the article itself only suggests it"
+  },
+  {
+   "say": "An oriole may put off breeding until it is 2 or 3 years old.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the page ran long; the greatest age on record is the more telling figure of its life"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "Shy or not: the article calls orioles shy; the 1899 book says the Oriole is fond of shade but not a shy bird. The article’s stands in the lead, the book’s under Habitat, named as the book’s.",
+  "The length: Wikipedia has about 24 cm, the 1899 book 9·5 inches, which is 24.1 cm: they agree. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: Wikipedia has 44 to 45 cm, Wikidata 46 cm (its source is the British Trust for Ornithology’s BirdFacts), and the card prints 46. Wikipedia’s stands on the face, Wikidata’s behind the “i”. Whether the article’s “approximately” before the length is meant of the wingspan too cannot be told; the figure is shown without it, as the generator reads it.",
+  "The clutch: Wikipedia has usually 3 to 5, the 1899 book 4–5; both are shown. Wikidata’s “litter size” is 3.5, a number with a fraction and by its look a mean: not shown.",
+  "Days on the eggs: Wikipedia’s 16 to 17 days stands; Wikidata’s 16 days (British Trust for Ornithology) lies inside it and is not shown.",
+  "The eggs: the article has them white, cream or pale pink with black marks; the 1899 book has them glossy white, blotched with reddish-purple. Both are shown, the book’s in its own words. The book’s measure of the egg (1·2 by ·84 in.) agrees with the article’s average and is shown only in the book’s words.",
+  "No source in hand gives the weight of a grown bird. The article gives only the reckoned weight of an egg; Wikidata’s only mass is 7.3 gram, marked “birth weight”, which is that same figure. The page shows no weight and has no note of one, because the generator’s search for a weight finds the egg’s in the article.",
+  "Wikidata’s “endemic to: Chail Sanctuary” is plainly at odds with every other source and is not shown. Its range map image has no source of its own, and a page reads nothing from a map of someone else’s.",
+  "The call: the article writes the call as harsh and spells it out; the 1899 book writes the alarm note as a harsh khrr. The page says harsh from both and shows the book’s spelling; whether the article’s call and the book’s alarm note are the same sound, no source says.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article gives the same status, names BirdLife International and no year.",
+  "The doubled name: the article says the placing in the genus Oriolus made a tautonym; the page says “one word said twice”, which is what the word means, and reads the name itself in the article’s first sentence.",
+  "The map, Europe: first filled for the book’s “In the rest of Europe it is a common species during the summer” (the continent named; the ruled row of 7 Dec 2026 for “Throughout Europe … abundant in summer”). Two rounds of second readers read that fill false: “the rest” sets apart the lands the book treats before, Sweden among them, where the book has only a wanderer, and the eastern half of the Mediterranean basin; a small line naming the ruling did not change the reading. Europe is now filled under “Lives” for the article’s sentence that makes the bird a summer migrant there (clause “named”), and the line under the legend says that the book names it too. The set’s Europe holds Iceland, the Faroe Islands, Ireland, and with Norway Svalbard and Jan Mayen, which no source names for the bird; the line under the map names Iceland and the Faroe Islands.",
+  "The map, the book’s lands in Europe: the generator refuses a fill of Wikipedia’s laid over a book’s fill that lies inside it, so England (the book’s visitors to the southern and eastern counties), Finland and Russia in Europe (the book’s breeding lands) have no fills of their own. They lie in the filled Europe under “Lives”; the book’s words on them stand in the line under the legend and in two lines of Range. By ruling 1 of 7 Dec 2026 Russia would have been drawn in its European part only.",
+  "The map, Scandinavia: the article starts the breeding range at western Europe and Scandinavia. Scandinavia (by the ruled row: Norway’s main part and Sweden) is not marked “Breeds” by itself: both ends lie in the filled Europe, the lands between them could not be marked, and two lands marked alone would read as the only breeding lands. The line under the map says that no land is marked “Breeds”. The book’s mere wanderer to the south of Sweden is not filled for the book; Sweden lies in the filled Europe.",
+  "The map, North Africa: the book’s “In North Africa the Golden Oriole breeds sparingly, but winters regularly” fills the set’s Northern Africa under “Lives”, with the two seasons in the legend’s words (the ruled rows: a land the book calls rare is filled; a visitor of a season is filled with the season as the legend’s word). The land rests on the book alone; it lies on the continent the article names for winter and across the sea from the filled Europe, so ruling 2 does not keep it plain. The set’s Northern Africa holds Sudan and Western Sahara, which the book’s words may not mean.",
+  "The map, the winter lands: the article’s “central and southern Africa” is drawn as the set’s Middle Africa and Southern Africa (parts that the set has, so the parts are filled and not the continent). The set’s Eastern Africa, with Zambia, Zimbabwe, Mozambique, Malawi and Tanzania, is not filled, though a reader may well count some of those lands as central or southern Africa; Middle Africa holds Chad, which reaches into the Sahara. The book’s “its migrations extending to South Africa” is a limit and is not drawn; South Africa lies in the filled Southern Africa.",
+  "The map, Asia: the book’s “found in Asia—north of the great mountain ranges—as far as Irkutsk” is not drawn (the ruled row “Asia down to the Himalayas”); the article’s China is the eastern end of the breeding range and would stand apart from the other fills, so it is not filled either. The line under the map says both."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s2",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

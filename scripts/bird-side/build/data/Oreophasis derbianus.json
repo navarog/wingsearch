@@ -1,0 +1,50 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Oreophasis derbianus",
+ "common": "Horned Guan",
+ "card": {
+  "id": 637,
+  "common": "Horned Guan",
+  "set": "americas",
+  "points": 6.0,
+  "wingspan_cm": 110,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "The red protrusion on the head of this large, endangered bird can be 6 centimeters tall.",
+  "power": "For each bird on your player mat with a [platform] nest, draw 1 new bonus card. Keep 1 and discard the rest.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Oreophasis derbianus.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 10,
+  "lines_to_read": 15,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names and the two leaves the list’s row names. The row’s leaves (Coues’s Key of 1903, vol. 2, leaves 201 and 605) name the bird once in the text that opens the Curassows’ family, as the one species of a subfamily, and once in the index; the Key gives it no entry. Three headings are other birds’ (a toucan, “Pteroglossus derbianus”, in Gould’s monograph of 1834, leaf 161; a tailorbird and a flycatcher in the British Museum’s Catalogue, vol. 7, leaf 246, and vol. 14, leaf 199, the flycatcher again in the Biologia Centrali-Americana, leaf 52 of its second volume). Two headings are this bird’s. “1. Oreophasis derbianus.” in the British Museum’s Catalogue of Birds, vol. 22 (1893), leaf 513, stands over a catalogue’s entry: the older names with where each was printed, the plumage, the measures of a male and a female in inches, and one line of where it is found. “1. Oreophasis derbianus.” in Salvin and Godman’s Biologia Centrali-Americana, Aves, vol. 3, leaf 283 (printed page 274), stands over the older names, the plumage in Latin, the places it was taken, and then a paragraph that tells how the first birds were got on the Volcan de Fuego in Guatemala: more than a catalogue’s entry. The list of held books marks that volume as a catalogue, it is held as a search text only and is no volume of the build, so it is not this half’s to bring in. The other lines are lists (a table of ranges, an index, Gray’s Genera of Birds, vol. 3, leaf 12). The bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

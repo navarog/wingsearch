@@ -1,0 +1,26 @@
+{
+ "bird": "Ibidorhyncha struthersii",
+ "files": {
+  "sections/wikipedia/Ibisbill.html": {
+   "url": "https://en.wikipedia.org/wiki/Ibisbill",
+   "fetched": "2026-12-08T00:11:32Z",
+   "bytes": 224977,
+   "sha256": "e7f7344673cf262024e6b916f725b6398cf54e3da66bfa7c5d3d426b2a528d0f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q217704.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q217704.json",
+   "fetched": "2026-12-05T05:25:35Z",
+   "bytes": 135051,
+   "sha256": "56af0049767e0779b1f6d3a640e8e79ad2eb2ad336dbcd39c2dc1b26371bcd31",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q217704.html": {
+   "url": "https://www.wikidata.org/wiki/Q217704",
+   "fetched": "2026-12-08T00:11:42Z",
+   "bytes": 480758,
+   "sha256": "f424fea574c36df542f87c6febd2411789bb2bd97d82dbd945eca4008de431c8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

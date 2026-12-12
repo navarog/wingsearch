@@ -1,0 +1,64 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Linnæus is set with the ligature in the print, as in the words. The last mark after SHRIKE is a heavy square point that I read as a full stop; it is a little blurred and could be taken for a comma, so it is not certain.",
+   "words": "576. ARTAMUS LEUCORYNCHUS (Linnæus). WHITE-BELLIED SWALLOW SHRIKE."
+  },
+  "p-1": {
+   "same": true,
+   "note": "The running head PREFACE. is followed on the same line by the page figure 3, which is outside the words.",
+   "words": "PREFACE."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Australia, Papuan and Andaman Islands, Malay Archipelago."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Figures read clearly: 136; 67; 21; 15; 16.5 with the point on the line. A speck stands above the comma after tail at the end of the first line; the mark is a comma.",
+   "words": "A male from Siquijor measures: Wing, 136; tail, 67; culmen from base, 21; bill from nostril, 15; tarsus, 16.5."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Figures read clearly: 137; 66; 20; 14; 15.",
+   "words": "A female from Luzon, wing, 137; tail, 66; culmen from base, 20; bill from nostril, 14; tarsus, 15."
+  },
+  "nest8-1": {
+   "same": true,
+   "words": "This attractive species was found breeding in abundance along the Baco River, Mindoro, in April, 1904."
+  },
+  "nest9-1": {
+   "same": true,
+   "note": "A small speck stands after had; it is a blot, not a mark of punctuation.",
+   "words": "The nests were usually placed among the upturned roots of fallen trees which had become stranded in the river."
+  },
+  "name1-1": {
+   "same": true,
+   "words": "Git-git, Ticao, Lubang, and Manila; it-it, Bohol."
+  },
+  "size6-1": {
+   "same": true,
+   "words": "Adult (sexes alike).—Upper tail-coverts pure white; remainder of upper parts with wings and tail slate-gray; mantle and back decidedly browner; primaries and rectrices blacker; loral and nasal plumes black; sides of head and neck slate-gray; chin, throat, and fore part of chest blackish slate; remainder of under parts, axillars, and wing-lining pure white. Iris dark; bill light blue, its tip black; legs and nails black."
+  },
+  "size7-1": {
+   "same": true,
+   "note": "In the print the full stop after the bracket is followed by a dash and the description; these lie after the last word given.",
+   "words": "Adult (sexes alike)."
+  },
+  "size7-2": {
+   "same": true,
+   "words": "Length, 190 to 200."
+  },
+  "size8-1": {
+   "same": true,
+   "words": "The nestling down is light buff."
+  },
+  "unit-1": {
+   "same": true,
+   "note": "A small speck stands at the foot of the y of carefully; it is a blot, not a mark of punctuation.",
+   "words": "All measurements are in the metric system. In copied descriptions inches and hundredths have been carefully reduced to millimeters and the English measurements omitted, tenths and hundredths of millimeters being disregarded in most instances."
+  }
+ }
+}

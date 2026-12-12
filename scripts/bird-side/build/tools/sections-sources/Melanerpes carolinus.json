@@ -1,0 +1,26 @@
+{
+ "bird": "Melanerpes carolinus",
+ "files": {
+  "sections/wikipedia/Red-bellied_woodpecker.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-bellied_woodpecker",
+   "fetched": "2026-12-07T20:05:23Z",
+   "bytes": 234945,
+   "sha256": "de7b706dcdcb96593f378ae82a11d85d2f7d82c78dca821d227fcd0b66642447",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q569535.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q569535.json",
+   "fetched": "2026-12-05T02:45:20Z",
+   "bytes": 146196,
+   "sha256": "d31524d8c8f1330573ca8f3c83f372825c193ea634e304a687f6c87e6bcd03f4",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q569535.html": {
+   "url": "https://www.wikidata.org/wiki/Q569535",
+   "fetched": "2026-12-07T20:05:28Z",
+   "bytes": 526723,
+   "sha256": "cfde455c767267115367dde333726c283b762e8cbe2924bc6fbd553b3cbfe1b3",
+   "licence": "CC0 1.0"
+  }
+ }
+}

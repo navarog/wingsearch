@@ -1,0 +1,14 @@
+{
+ "bird": "Cracticus torquatus",
+ "readings": [
+  {
+   "icon": "delapouite/rat",
+   "word": "mice",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a rat or mouse seen from the side, sitting up on its hind legs with the forepaws held before the chest: round ear, pointed snout with a dot of a nose, long thin curled tail (could also be: a mouse (the long bare tail and heavy body make a rat a little likelier; the two cannot be told apart for sure))",
+   "verdict": "stand-in",
+   "note": "The sitting rodent with its heavy body and long bare tail reads as a rat at least as readily as a mouse, so it shows the right kind of animal but not surely the one named.",
+   "round": "702"
+  }
+ ]
+}

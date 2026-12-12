@@ -1,0 +1,25 @@
+{
+ "bird": "Strix varia",
+ "readings": [
+  {
+   "figure": "coues1903-2-leaf108",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of an owl’s head, turned to the left. The head is rounded, dark on top and without ear tufts; rings of fine lines circle a large round eye, and a short hooked bill points downward.",
+   "agrees": true,
+   "remark": "The figure is a black-ink engraving of an owl's head alone, cut off at the neck, bill toward the left; the crown is rounded, dark with small pale flecks and has no ear tufts, light and dark rings of fine lines run round a large round eye, and a short hooked bill points down. Everything the line says can be seen and it adds nothing that is not there. It leaves out that the head is in three-quarter view, so a second eye shows partly at the left edge beside the bill, that a dark rim flecked with pale specks frames the face at the back, that the throat feathers are barred, and that there is no background or perch.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p1"
+  },
+  {
+   "figure": "coues1903-2-leaf108",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 628, in the lower part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page prints 628, and the figure (captioned on the page as Fig. 432, Barred Owl, reduced) stands at the left side wholly below the middle of the page, with about a quarter-page of text under it, so the lower part of the page is right, if loosely put. I searched all four quarters and read no name, initials or monogram: a pale fleck in the dark rim at upper right is one of the rim's specks, and the faint ticks under the lower edge of the neck are trailing feather strokes that form no letters. The author Coues and the year 1903 cannot be seen on these pictures; the running head gives only the section title.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p1"
+  }
+ ]
+}

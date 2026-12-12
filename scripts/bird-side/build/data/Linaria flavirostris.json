@@ -1,0 +1,917 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Linaria flavirostris",
+ "common": "Twite",
+ "card": {
+  "id": 438,
+  "common": "Twite",
+  "set": "asia",
+  "points": 2.0,
+  "wingspan_cm": 23,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "Outside of breeding season, twites will gather in large numbers, often with other finches.",
+  "power": "Draw 2 [card] from the deck and add them to your hand. Then, tuck any 2 [card] from your hand behind this bird.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1873-3",
+   "leaf": 205,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     205,
+     0
+    ],
+    [
+     205,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "unnumbered page",
+     "text_layer": "LINOTA MONTIUM. Twite or Mountain-Linnet.",
+     "text": "LINOTA MONTIUM. Twite or Mountain-Linnet.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Twite or Mountain-Linnet”, Linota montium: the card’s bird under the book’s English name and an older scientific name",
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n204/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 205,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     205,
+     18
+    ],
+    [
+     205,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "unnumbered page",
+     "text_layer": "These are the words of Mr. Selby, one of our best observers, with respect to this interesting little bird, which is very generally dispersed over the lowlands of the British Islands in winter and the mountain-tops in summer; there, amidst the pure air and flowering ling, it pours forth its mirthful little song, and brings forth its young.",
+     "text": "These are the words of Mr. Selby, one of our best observers, with respect to this interesting little bird, which is very generally dispersed over the lowlands of the British Islands in winter and the mountain-tops in summer; there, amidst the pure air and flowering ling, it pours forth its mirthful little song, and brings forth its young.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n204/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n204/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 205,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     205,
+     21
+    ],
+    [
+     205,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "unnumbered page",
+     "text_layer": "In the Peak district of Derbyshire, in the Cheviots of Northumberland, in the Grampians of Scotland the Twite may always be found; and northward of these localities, even to the Orkneys and the Outer Hebrides, it is the most abundant of the’ summer visitants, and may be seen breeding at the proper season.",
+     "text": "In the Peak district of Derbyshire, in the Cheviots of Northumberland, in the Grampians of Scotland the Twite may always be found; and northward of these localities, even to the Orkneys and the Outer Hebrides, it is the most abundant of the summer visitants, and may be seen breeding at the proper season.",
+     "differences": [
+      {
+       "text_layer": "the’ summer",
+       "scan": "the summer"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n204/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n204/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 205,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     205,
+     24
+    ],
+    [
+     205,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "unnumbered page",
+     "text_layer": "In the northern parts of Europe, from Scandinavia to Prussia, it is as plentiful as with us; but it becomes sensibly more scarce as we proceed southwards.",
+     "text": "In the northern parts of Europe, from Scandinavia to Prussia, it is as plentiful as with us; but it becomes sensibly more scarce as we proceed southwards.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n204/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n204/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 205,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     205,
+     27
+    ],
+    [
+     205,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "unnumbered page",
+     "text_layer": "The Twite has but few fine colours to recommend it to our notice: unlike the Linnet and its allies, in which red is the prevailing tint, a little deep blood- or purplish red on the rump of the male, and the male only, is the only variation from the uniformity of its brown colouring; I must mention, however, that in the breeding-season the bill, which is usually of a mealy white, becomes of a wax-yellow.",
+     "text": "The Twite has but few fine colours to recommend it to our notice: unlike the Linnet and its allies, in which red is the prevailing tint, a little deep blood- or purplish red on the rump of the male, and the male only, is the only variation from the uniformity of its brown colouring; I must mention, however, that in the breeding-season the bill, which is usually of a mealy white, becomes of a wax-yellow.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n204/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n204/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 205,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     205,
+     30
+    ],
+    [
+     205,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "unnumbered page",
+     "text_layer": "As a bird for the cage, it is less in request than the Linnet.",
+     "text": "As a bird for the cage, it is less in request than the Linnet.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n204/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n204/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 205,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     205,
+     45
+    ],
+    [
+     205,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "unnumbered page",
+     "text_layer": "Sir William Jardine informed Mr. Yarrell that the Twite is abundant in the North Highlands, where it takes the place, in summer, of the Common Linnet in the Lowlands.",
+     "text": "Sir William Jardine informed Mr. Yarrell that the Twite is abundant in the North Highlands, where it takes the place, in summer, of the Common Linnet in the Lowlands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n204/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n204/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 205,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     205,
+     46
+    ],
+    [
+     205,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "unnumbered page",
+     "text_layer": "A pair shot within a few hundred yards of Jardine Hall in Dumfriesshire, whither they had been driven by a winter storm, were feeding on the heads of the black knapweed (Centaurea nigra).",
+     "text": "A pair shot within a few hundred yards of Jardine Hall in Dumfriesshire, whither they had been driven by a winter storm, were feeding on the heads of the black knapweed (Centaurea nigra).",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n204/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n204/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 205,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     205,
+     49
+    ],
+    [
+     205,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "unnumbered page",
+     "text_layer": "The presence of the ‘Twite in the Orkneys has been noticed by the Rev. Mr. Low, by Mr. J. D. Salmon, and by the late Mr. Dunn.",
+     "text": "The presence of the Twite in the Orkneys has been noticed by the Rev. Mr. Low, by Mr. J. D. Salmon, and by the late Mr. Dunn.",
+     "differences": [
+      {
+       "text_layer": "the ‘Twite in",
+       "scan": "the Twite in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n204/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n204/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 205,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     205,
+     50
+    ],
+    [
+     206,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 205,
+     "page": "unnumbered page",
+     "text_layer": "Mr. Low states that it remains there all the year, building in the heath, but seldom or never in bushes; Mr. Salmon, that the Mountain was the only species of Linnet seen by his party: two nests came under their observation; one was placed upon the ground, among the young corn, the other amidst some whins (Ulex): they were both alike, their outside composed of small roots and dried grass, and their insides lined with a small quantity of hair and a few feathers; and each contained six eggs, similar",
+     "text": "Mr. Low states that it remains there all the year, building in the heath, but seldom or never in bushes; Mr. Salmon, that the Mountain was the only species of Linnet seen by his party: two nests came under their observation; one was placed upon the ground, among the young corn, the other amidst some whins (Ulex): they were both alike, their outside composed of small roots and dried grass, and their insides lined with a small quantity of hair and a few feathers; and each contained six eggs, similar",
+     "differences": []
+    },
+    {
+     "leaf": 206,
+     "page": "unnumbered page",
+     "text_layer": "in appearance, but smaller than those of the Common Linnet; and Mr. Dunn, that the “« Heather-Lintee,” as it is there called, is, so far as he was aware, the only Linnet that breeds there.",
+     "text": "in appearance, but smaller than those of the Common Linnet; and Mr. Dunn, that the “Heather-Lintee,” as it is there called, is, so far as he was aware, the only Linnet that breeds there.",
+     "differences": [
+      {
+       "text_layer": "the “« Heather-Lintee,” as",
+       "scan": "the “Heather-Lintee,” as"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n204/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n204/mode/1up",
+    "https://archive.org/details/birdsgreatbrita3goul/page/n205/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 206,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     206,
+     1
+    ],
+    [
+     206,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 206,
+     "page": "unnumbered page",
+     "text_layer": "He ‘adds that it is very generally dispersed, and that he had repeatedly taken its nest from shaded situations among long heath.",
+     "text": "He adds that it is very generally dispersed, and that he had repeatedly taken its nest from shaded situations among long heath.",
+     "differences": [
+      {
+       "text_layer": "He ‘adds",
+       "scan": "He adds"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n205/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n205/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 206,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     206,
+     2
+    ],
+    [
+     206,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 206,
+     "page": "unnumbered page",
+     "text_layer": "In winter it appears in large flocks, frequently in company with Sparrows and Snow-Buntings, and then infests the corn-yards.",
+     "text": "In winter it appears in large flocks, frequently in company with Sparrows and Snow-Buntings, and then infests the corn-yards.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n205/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n205/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range8",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 206,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     206,
+     5
+    ],
+    [
+     206,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 206,
+     "page": "unnumbered page",
+     "text_layer": "Mr. Thompson informs us that in the heath-clad mountains of the more northern parts of Ireland the Twite breeds annually.",
+     "text": "Mr. Thompson informs us that in the heath-clad mountains of the more northern parts of Ireland the Twite breeds annually.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n205/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n205/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food6",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 206,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     206,
+     17
+    ],
+    [
+     206,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 206,
+     "page": "unnumbered page",
+     "text_layer": "In autumn and spring vast flocks often frequent the fields of cole-seed in the fens of Cambridgeshire and the Isle of Ely.",
+     "text": "In autumn and spring vast flocks often frequent the fields of cole-seed in the fens of Cambridgeshire and the Isle of Ely.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n205/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n205/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1873-3",
+   "leaf": 206,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     206,
+     19
+    ],
+    [
+     206,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 206,
+     "page": "unnumbered page",
+     "text_layer": "In winter especially the Twite closely resembles the Common Linnet in plumage, but may be readily distinguished by its yellowish-red throat, devoid of dark streaks, and by the yellow colouring of the bill.",
+     "text": "In winter especially the Twite closely resembles the Common Linnet in plumage, but may be readily distinguished by its yellowish-red throat, devoid of dark streaks, and by the yellow colouring of the bill.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsgreatbrita3goul/page/n205/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsgreatbrita3goul/page/n205/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice2",
+     "nest2",
+     "range2",
+     "nest3",
+     "habits3",
+     "range3",
+     "food5",
+     "range7",
+     "nest6",
+     "nest7",
+     "habits2",
+     "range8",
+     "food6",
+     "size1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 205,
+   "parts": [
+    "Nat., tom. i. p. 917. montana, Penn."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 205,
+   "parts": [
+    "List of Birds of Eur. and N. Am., p. 34."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 205,
+   "parts": [
+    [
+     "“Tur nest of",
+     "pale orange-brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 205,
+   "parts": [
+    [
+     "The bird itself",
+     "that word.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 205,
+   "parts": [
+    [
+     "As a bird for",
+     "the seeds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 205,
+   "parts": [
+    [
+     "Its flight is",
+     "at intervals."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 205,
+   "parts": [
+    [
+     "When disturbed, it",
+     "when feeding."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 205,
+   "parts": [
+    [
+     "In spring, it",
+     "craggy spots."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 205,
+   "parts": [
+    [
+     "The nest isa",
+     "and hair."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 205,
+   "parts": [
+    [
+     "In habits it",
+     "sometimes associates."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 205,
+   "parts": [
+    [
+     "Towards the commencement",
+     "cultivated grasses."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 205,
+   "parts": [
+    [
+     "Although both this",
+     "of them.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 206,
+   "parts": [
+    [
+     "Mr. Thompson informs",
+     "the mountains."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 206,
+   "parts": [
+    "They are said to be common about Armagh in winter."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 206,
+   "parts": [
+    [
+     "I have had specimens",
+     "grassy banks."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 206,
+   "parts": [
+    [
+     "In the north they",
+     "Grey Linnet."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 206,
+   "parts": [
+    [
+     "The nests, which",
+     "the heath.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 206,
+   "parts": [
+    [
+     "Mr. Thompson mentions",
+     "and Tipperary.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 206,
+   "parts": [
+    [
+     "The Plate represents",
+     "vulgaris, Salisb.)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice2",
+  "nest2",
+  "range2",
+  "nest3",
+  "habits3",
+  "range3",
+  "food5",
+  "range7",
+  "nest6",
+  "nest7",
+  "habits2",
+  "range8",
+  "food6",
+  "size1"
+ ]
+}

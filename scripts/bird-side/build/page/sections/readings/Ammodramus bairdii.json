@@ -1,0 +1,878 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John James Audubon first described this sparrow in 1843, in North Dakota. After that, nobody recorded the species again for 29 years.",
+   "key_sha256": "a7e3409397ed537763a467c148183ee852b2f97b8f2dfb72858e70346ce055ea",
+   "note": "The source says it was \"first described […] that \"another record of […]\"; the line matches both.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of a 1903 book says the sparrow was long almost unknown, until he found it breeding in profusion in Dakota. He took 75 specimens there in the summer of 1873.",
+   "key_sha256": "b9a3c7c949037e4e71069c4f3d1f4c5752c65789b97848e1a0f681bc7e6c1f92",
+   "note": "The line follows \"long almost unknown till I found it breeding in profusion in Dakota, taking 75 specimens in the summer of 1873\". The ground shows Coues's Key, vol. 1, as dated 1903.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, generally: about 12 cm",
+   "key_sha256": "19ec1105c5caf4f6f467dec6196cff15be558298820efbc387ad88208cea6931",
+   "note": "\"Adults are generally […]\": the number, unit, the hedge \"about\" and \"generally\" are all kept.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult weighs: 17–21 g",
+   "key_sha256": "eeb65dfa8ed897ae56cfb29df00edb8f2f2e3e62b83616d136b418ede0834700",
+   "note": "\"Adults ... weigh 17–21 g\": the span and unit match, and the figure is said of adults.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, usually: about 23 cm",
+   "key_sha256": "47d069e80e9164f7bee346abf885b3298c81b4da6ddaf8db7989275153857b91",
+   "note": "\"their wingspan is […]\": \"Wings spread\" means wingspan, and both hedges are kept as \"usually\" and \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This sparrow is small and brown, with streaks. Down the middle of its crown runs a broad ochre stripe: a unique mark, by which it can be told from others.",
+   "key_sha256": "0fbe5cb3eb100d7286d3290f1c94fc3383e32f2a1d65e2cca4958459945869b5",
+   "note": "This matches \"small brown streaked sparrow\" and \"distinguished from others […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its face is yellow-brown with subtle black markings. On its chest, brown streaks form a narrow band.",
+   "key_sha256": "3bbc32a6b8ae760ae985e54b25b71f2393113e5fd6476439c083b6f6a20bd22d",
+   "note": "This matches \"faces are a […]\" and \"a narrow band […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "alike1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a larger bird than LeConte’s sparrow, with no orange on its face. Henslow’s sparrow is very like it in colour and pattern, but this bird has no green on its face.",
+   "key_sha256": "1e2d3a84762b05193df1fdfd900c2f794511dc61d2f3954102ba64dd6e8b06ff",
+   "note": "This matches \"larger than LeConte's […]\" and \"very similar coloration […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds have similar colours, but often more streaks. Adult males and females are similar in size.",
+   "key_sha256": "d6e84f7a882d5efa5c6bc084d56529c8fc69c198b629aa751f46b00153b6a8fc",
+   "note": "The line keeps the hedge in \"Juveniles exhibit similar […]\". \"Similar in size\" restates \"Adult size is […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in grassland. It relies on three kinds of prairie in southern Canada and the north of the United States: tallgrass, mixed-grass, and the moister fescue prairie.",
+   "key_sha256": "4ffe358e83931f204f1fb4acd88c91c3f0376bf0d7759fb4ea997bb5d368d673",
+   "note": "This matches \"resides in grassland habitats\" and \"rely on the ... tallgrass prairies, mixed […]\". Leaving out \"now diminishing\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "hab-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives its home as the Central Plains.",
+   "key_sha256": "5144d313424d9307bfb1dfca93fc9eff6dd18ca055d14d4b36500f6b448919b4",
+   "note": "The 1903 Coues Key opens its range with \"Central Plains\", and the further limits it gives for that range are only left out. The year and kind of source match the grounds.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Land where woody plants grow, and farmed land, generally do not suit it.",
+   "key_sha256": "0148330a6ea008328c72aaf65a05008119752f627b22b8b4548c53d242c54460",
+   "note": "The source says \"Land featuring woody […]\", and the line keeps the hedge \"generally\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It finds its food on the ground: there it picks up insects and the seeds of grasses.",
+   "key_sha256": "bc7230195afb751653f8012cebbf450fab5a381c7157ed3d9b3be6a07f7f7b59",
+   "note": "The source says \"feed on the […]\", and the line adds nothing.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2–6 eggs",
+   "key_sha256": "11291c1541abe72680896b56d3b643ee4b67d441381d53fb75d9f1c3f626bac4",
+   "note": "The source says \"A normal clutch […]\". The span and the hedge \"usually\" are both kept.",
+   "rests_on": [
+    "wp:Reproduction/life_cycle/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is on the ground, in a hollow or in a tuft of grass. It is usually of grass and has two layers, the inner one of finer material.",
+   "key_sha256": "40739ef28dca0e1764b478607f06dc1b1ea5baffba3159dc5ba56fd034e076e1",
+   "note": "The source says \"nest on the […]\" and \"usually made out […]\". The line follows both, with the hedge kept.",
+   "rests_on": [
+    "wp:Reproduction/life_cycle/p1/s1",
+    "wp:Reproduction/life_cycle/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "nest-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the nest very hard to find: a slight structure of grasses and weed-stalks, about 4 inches across.",
+   "key_sha256": "f72e0c219779659373b2ee95329715c1ed46ec8dc28e841242a9ba63e3d63cf0",
+   "note": "The 1903 book says \"very hard to find, a slight structure of grasses and weed-stalks, about 4 inches across\". The line quotes this with \"about\" kept.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white-gray, with brown spots.",
+   "key_sha256": "98816a76494b7ac22d701aed5708eba5b903192c2926a364c4699e659d49ea4f",
+   "note": "The source says \"white-gray eggs […]\".",
+   "rests_on": [
+    "wp:Reproduction/life_cycle/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "eggs-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has them white, irregularly speckled and blotched with pale and dark reddish-browns, and laid in June and July.",
+   "key_sha256": "cc83c87b30cb711b553f6fb8a3afc6206e838ceaabf14d6624b83ca572b302db",
+   "note": "The 1903 book says the eggs are \"white, irregularly speckled and blotched with pale and dark reddish-browns, laid in June and July\". Leaving out the count and size is no fault.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This is an altricial bird: after it hatches, it needs its parents’ care to survive.",
+   "key_sha256": "a57612638307b2329d5f2a60cd184817ff6adfc6df707539ff403d682f9e1c82",
+   "note": "The source says \"altricial, and rely […]\".",
+   "rests_on": [
+    "wp:Reproduction/life_cycle/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "beh-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds it quite like the Savanna Sparrow in its general habits and in its look in life. It mixes freely, the book says, with those sparrows and with three other birds, named there as Otocorys, Anthus spraguei and Calcarius ornatus.",
+   "key_sha256": "77887dbff9c79f3d6f3d67fbbc7c8521d1c63027cc4aa4ab04242be0f1772684",
+   "note": "The 1903 book says \"quite like the Savanna Sparrow\" in \"general habits and appearance in life\", and \"mixing freely with these and Otocorys, Anthus spraguei, and Calcarius ornatus\". The line gives the three names as the book does.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "alike-sav",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Savannah sparrow has heavier streaks, and one more white mark on its head.",
+   "key_sha256": "4a47e7d60af3a7374213fff89b73c7c82acd3b205e956e9594709ed82c777598",
+   "note": "Matches \"more heavily streaked […].\"",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "colony",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Their nests are grouped loosely, in small colonies.",
+   "key_sha256": "09069eb7b46722e7f2d6a16642ce48cfe8af3b16132e349ce6f633c5a344f700",
+   "note": "Matches \"nest in small […].\"",
+   "rests_on": [
+    "wp:Reproduction/life_cycle/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says “Dakota”; the map fills North Dakota and South Dakota, each whole: the site’s own match of an old name. The book’s other words are not drawn: the Central Plains are no area of the map, and the rest are limits of the range (“N. to”, “E. to”, “S. to”, “W. to”) or lands the bird reaches only casually.",
+   "key_sha256": "b5d363335543821bdb1d4911343509cd249b185dde69eb7665cdcff1d9a934dd",
+   "note": "The book names \"breeding in profusion in Dakota\". In 1873 that name covers the land of both Dakotas, so filling each whole under Breeds fits the rule, though the book may mean only part. The other words are a region not on the map (Central Plains), limits (\"N. to\", \"E. to\", \"S. to\", \"W. to\") or casual records, as the line says.",
+   "rests_on": [
+    "nest3",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its native lands are Canada, the United States and Mexico. It migrates.",
+   "key_sha256": "4bb62e323df85a2e49727a0e967fcbf2e7e9939da1814218c9940d84903ab8b5",
+   "note": "Matches \"a migratory bird […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Summer is spent breeding on tall grass prairie, in south central Canada and the north central United States. Winter is spent in northern Mexico and at the United States’ southern tip, close to Texas.",
+   "key_sha256": "7414b66601401b5f2f2e5c80eabc55a7c24b5fe03ea03a43377d8e026367b576",
+   "note": "Matches \"summer breeding habitat […]\" and \"winters in northern […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On migration it may be seen anywhere across the Midwest of the United States. In summer it is found most often in Canada, Montana, Minnesota, South Dakota and North Dakota.",
+   "key_sha256": "a9e45555dc2a29b1dead9c58fe95b338ae76dbf66439c3f20fc07384c598a108",
+   "note": "\"may be spotted […] ... during migratory seasons\" and \"most frequently ... in North Dakota […]\". The hedges \"may\" and \"most often\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "rng-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it go south in migration to Texas, New Mexico, Arizona and Chihuahua, and casually west beyond the Rocky Mountains, in Idaho, Oregon and Washington.",
+   "key_sha256": "8a9953ae290ca141212b3698d4d7246edada2a28166a7a1f26c7c883f3f62510",
+   "note": "The grounds show the 1903 Coues Key. The line follows \"S. to Texas, New Mexico, Arizona, and Chihuahua in migration; W. to Rocky Mts., casually beyond, in Idaho, Oregon, and Washington.\"",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are down from what they once were, and some concern is felt about how the species stands.",
+   "key_sha256": "b7c19dff70b32d366415a5e1899398522b0cc80305ba40652944861eb3563fd0",
+   "note": "Matches \"some concern about […]\" and \"numbers are reduced […].\"",
+   "rests_on": [
+    "wp:Conservation_status_and_threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The prairies it relies on are now shrinking.",
+   "key_sha256": "9d7cd4e8bb4ea5bf1c9b17521d185a2c4cd60ca359cb00fb9b61ed8597945038",
+   "note": "Matches \"rely on the […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As this habitat dwindles, many animals whose way of life depends on it are in peril.",
+   "key_sha256": "6917a1b0e7177ed1bb8f00207322029e5f9d8268ab3d6c702521fa8eca71708c",
+   "note": "Matches \"The dwindling status […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Keeping its original habitat matters: habitat that people make anew does not suit these birds.",
+   "key_sha256": "194ba467b530d49eb18645bed48ca9c4d2c23603aabbe4515221fd619f2b2842",
+   "note": "Restates \"Maintaining the original […]\" in plainer words.",
+   "rests_on": [
+    "wp:Conservation_status_and_threats/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When habitat is broken into pieces, conditions can turn against the sparrows; more nest parasitism is one example.",
+   "key_sha256": "81fca935f621385d943d92ea15079ceaf0fe8ea7c0b95ea873dea6691c847e37",
+   "note": "\"Fragmentation can lead […] ... including increased nest parasitism\": the line keeps the \"can\" and gives parasitism as one example.",
+   "rests_on": [
+    "wp:Conservation_status_and_threats/p1/s3",
+    "wp:Conservation_status_and_threats/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Faced with danger or a possible predator, this sparrow may escape by running away on foot instead of flying off.",
+   "key_sha256": "971e272dbe01ecdda45e0b19c2172d9e1e67b0d9395917989bd056c6c79b9ec9",
+   "note": "\"may evade their […]\": the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Reproduction/life_cycle/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The number of these sparrows that breed goes up and down from one year to the next.",
+   "key_sha256": "8d05eed60398ea7dc0abcd26b4b6e93feb2996c8dcf967f7609e345f61c6f689",
+   "note": "\"Breeding populations ... fluctuate from year […]\" is restated plainly.",
+   "rests_on": [
+    "wp:Reproduction/life_cycle/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The most likely reason is a changing environment: wildfires, drought, and herds of American bison on the move.",
+   "key_sha256": "391b4ddcfb04e76b394ee7dc538db1f710775ec183bdb2353cd196ed168fcbdd",
+   "note": "\"most likely the […]\": the hedge and all three factors are kept.",
+   "rests_on": [
+    "wp:Reproduction/life_cycle/p2/s1",
+    "wp:Reproduction/life_cycle/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls its song peculiar and writes it down as “zip-zip-zip-zr-r-r-r”: two or three tinkling syllables, then a trill.",
+   "key_sha256": "cc2b5b6f01e0ccf945db2f5e781aa5026ecb02191eef4f1ce86b388b16a782a5",
+   "note": "Coues, Key to North American Birds, 1903: \"Song peculiar, of two or three tinkling syllables and a trill, like zip-zip-zip-zr-r-r-r.\" The kind of source and the year match.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is named after Spencer Fullerton Baird, an American naturalist.",
+   "key_sha256": "fe19a073053701e7ac0d98e3bfb9f6747e865ce3d3942d1986d4bda2fa73970e",
+   "note": "\"named after the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s heading names it “Baird’s Sparrow. Prairie Sparrow.” and notes “To Prof. S. F. Baird” beside the scientific name.",
+   "key_sha256": "9e42969254a63058c7a596211da63281c0edcbc7c92e0c82ae8dadfefa2b4694",
+   "note": "The 1903 entry reads \"P. (C.) baird'i. (To Prof. S. F. Baird. Fig. 268.) Baird’s Sparrow. Prairie Sparrow.\", which matches the quoted heading and dedication.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article gives it the scientific name Centronyx bairdii. Its family there is Passerellidae, its order Passeriformes.",
+   "key_sha256": "093e846f4740eb9377aa89422bcbff658722181a54525c0c84e60ef1c02d6714",
+   "note": "\"Baird's sparrow (Centronyx bairdii) ... in the family […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s.",
+   "key_sha256": "277e167fe8ed4279265c9f7331e55067e7d55e4ac6862c7ec256419b94b4da1c",
+   "note": "Wikipedia says \"picking up insects […]\", so both words are its own; the beetle is judged a stand-in for \"insects\", which is what the note says it does.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Central Plains”, and the map does not draw it: plains, which are no area of the map’s set.",
+   "key_sha256": "b3647ffeeeb4883f80b3a43fe2d618399f5f0790a339e98cb71fcf02120c51d0",
+   "note": "The book opens with “Central Plains”. That is a region of plains, not a name in the map's set, so leaving it undrawn is right.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to the Saskatchewan”, and the map does not draw it: a limit (“N. to”): the book says how far north the range reaches, not that the bird fills a land of that name.",
+   "key_sha256": "8dba2ed072df2d449d391324f29dcbb87a6af7cae90dc9a57c7331200cf501e6",
+   "note": "“N. to the Saskatchewan” is worded as a northern limit of the range. It does not say the bird is found throughout a land of that name.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “E. to Red River of the North”, and the map does not draw it: a limit (“E. to”), told by a river.",
+   "key_sha256": "77cb8190ceb5dac2e7875bfa085ad72b9e2fad8c1d8be77a53453ccd469d4a14",
+   "note": "“E. to Red River of the North” is an eastern limit, and the limit is given by a river.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “S. to Nebraska”, and the map does not draw it: a limit (“S. to”): the book says how far south the range reaches, not that the bird lives all through that state.",
+   "key_sha256": "27c9f88ff578a50ae6af4c0a5ee59458fd965a25f2fa8588206676a0e7983a9f",
+   "note": "“S. to Nebraska” is worded as a southern limit. It does not say the bird is found all through Nebraska.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “S. to Texas, New Mexico, Arizona, and Chihuahua in migration”, and the map does not draw it: a limit (“S. to”): the book says how far south the bird goes in migration.",
+   "key_sha256": "4c12f8d0b960c6f1376529f18b9e9910beaa77277e875872a61e2f5605949102",
+   "note": "“S. to Texas, New Mexico, Arizona, and Chihuahua in migration” is a southern limit, and it is said of migration only. The note reports this correctly.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “W. to Rocky Mts.”, and the map does not draw it: a limit (“W. to”), told by a range of mountains.",
+   "key_sha256": "9bc5a684770c883873f4ea590ae7da37a20cafd3d5798c8ee2d3e843df4c9d76",
+   "note": "“W. to Rocky Mts.” is a western limit, and the limit is given by a range of mountains.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “casually beyond, in Idaho, Oregon, and Washington”, and the map does not draw it: the book says the bird is there only casually: a straggler’s places.",
+   "key_sha256": "11f32ac593b3bd40bc9ec15ae673ad610849ee2230e47fc22ef4554ca991ab63",
+   "note": "“casually beyond, in Idaho, Oregon, and Washington” marks these as places of casual, straggler occurrence. Under the rule such places are not filled.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "North Dakota and South Dakota are filled from a book of 1903, as breeding land. The other fills rest on sentences of Wikipedia’s, and each land is filled whole: Canada, though the sentence speaks of its south central part; Mexico, though it speaks of the north; Minnesota and Montana, where the bird is found in summer. The United States’ southern tip, a winter home in the second line below, is not filled.",
+   "key_sha256": "6014136139414055fdff50dfef3769c44ccb9881b36a3ae250d4977696c6d2e1",
+   "note": "The note matches the map's own words: North and South Dakota under Breeds from the book, Canada under Breeds, Minnesota and Montana under Lives, Mexico under Winters. It also rightly says Canada and Mexico are filled whole though the sentence names only “South Central Canada” and “northern Mexico”, and that the “southern tip […]” is not filled. The book is cited as the 1903 edition; its words about the summer of 1873 do not change that.",
+   "rests_on": [
+    "nest3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Dakota” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeding in profusion in Dakota”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8f9b86901894eaf84b309655558095386463fbdbf0d43c233250ac302c1d810c",
+   "note": "“breeding in profusion in Dakota” says the bird nests there, which fits Breeds. “Dakota” is the older name of the land that held both Dakotas, so North Dakota lies wholly inside it. That the book may mean only part of the area is no fault under the rule.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Dakota” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeding in profusion in Dakota”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "35263168f295352bbd1958576b853ce0169cf04fefffaa7117a5ed62a05a907a",
+   "note": "The same words, “breeding in profusion in Dakota”, carry Breeds here. South Dakota lies wholly within the older “Dakota”, and that the book may mean only part of it is no fault under the rule.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “South Central Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "149741f6bc24ae3db68404fa0d153e06ce74e609980f67451cf2bb288b68f3eb",
+   "note": "The sentence names \"its summer breeding […] ... South Central Canada\". That is a part of Canada given as breeding ground, and under the rule's clause a part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Minnesota” and “Montana” are filled and listed under “Lives”, for these words of Wikipedia’s: “Minnesota, Montana”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a28133c0c295da4989049a4540c60ada16d152612997dc79c8866841e53b01c3",
+   "note": "The sentence says the bird \"most frequently can […] ... Minnesota, Montana ... during the summer\". That names both lands as places it is found, with no hedge against its presence, so it carries \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “northern Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2a68165184dd577b2931678e5353c431e1a39867340ab83564515ba5e62c3947",
+   "note": "The sentence says the bird migrates \"to spend winters […]\". That is a part of Mexico named as wintering ground, which fills the land under the part clause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (as Wikidata looked it up in 2025). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a742a15d5d0a2c00262d078fab15b20cb69999d6d7cd6494900c86bcdc4fb508",
+   "note": "The sentence gives the IUCN Red List category \"least concern\" and no year, so it matches Wikidata's status and states nothing newer.",
+   "rests_on": [
+    "wp:Conservation_status_and_threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (as Wikidata looked it up in 2025). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ff299a8d70947d50e429ac69feb5a8952fe9f1040af9bb6c4dd56d950853a088",
+   "note": "\"There is some […]\" speaks only of reduced numbers. It states no Red List category and no year.",
+   "rests_on": [
+    "wp:Conservation_status_and_threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "29 years without a record",
+   "key_sha256": "347a749d832be5f75dd9f0b5e4349493f772014198fdc91933118ba5eb1ce9ef",
+   "note": "The ground says \"another record of […]\", which is what the title claims. Coues's \"long almost unknown\" does not go against it.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book, naming no unit:",
+   "key_sha256": "8967b4021ef4cc1a81789dbee120e04cf3927ce88ccb0d73b91a7fd988f92b53",
+   "note": "Coues's 1903 Key prints \"Length 5.10–5.85, averaging 5.67\" with no unit, as the label says.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "d08e7137ef66a4500d1f1e01004560f0a2b7ad9ba32b986ead3624bbda265ea3",
+   "note": "The figure 18.4 g is Wikidata's mass statement, marked \"adult weight\", so \"Wikidata has:\" is correct.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "5aeb1b01823150872d5172262ac8e40eadafcac0f743627bb204bb70e171f88e",
+   "note": "\"Adults are generally […]\" is the bird's length, so the row name \"Its length\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "90233a702294ad3285a54e983839e9d75c6d5a5859874f6208f5f556be79c73c",
+   "note": "\"their wingspan is […]\" is a wingspan, which \"Its wings, spread\" names correctly. The row name claims no more than that; the figure's wording is not judged here.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c034d31ce0e8b5f44b577b4355f0429c5d365ba24db8c8134bee4f5c33523e72",
+   "note": "The title stands over figures of length, weight and wingspan and over lines on colour and marks (\"small brown streaked sparrow\", \"broad ochre central […]\"). It claims nothing beyond size and appearance.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "size1",
+    "wp:Description/p1/s7",
+    "wd:P2067:2",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "c494c70535c09f34cec0049fdf5838739a3578dbbd95dbc8142d44baf001bdf3",
+   "note": "The ground is Elliott Coues, Key to North American Birds, vol. 1, 1903, which is a book of 1903, and it says \"eggs 5\".",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight at birth",
+   "key_sha256": "f8349f062c803f794a430aa34f51fed98ac26965212a3ed9b12a3efb5d97d9bc",
+   "note": "Wikidata gives \"mass: 2.21 gram\" with the role \"birth weight\", which is what the name says.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "f476b666485764a3b8279321adc85ce860abd8b3d7efa33e1479154297d3683b",
+   "note": "The figure 2.21 g comes from Wikidata's item Q1593784, so \"Wikidata's figure\" is right.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Ammodramus bairdii",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the line only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  }
+ ]
+}

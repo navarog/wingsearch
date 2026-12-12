@@ -1,0 +1,426 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Egretta novaehollandiae",
+ "common": "White-Faced Heron",
+ "card": {
+  "id": 355,
+  "common": "White-Faced Heron",
+  "set": "oceania",
+  "points": 6.0,
+  "wingspan_cm": 106,
+  "egg_limit": 4.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "These widespread herons can sometimes be found raiding suburban fish ponds.",
+  "power": "Reset the birdfeeder and gain all [fish], if there are any. You may cache any or all of them on this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 311,
+   "page": "299",
+   "lines": [
+    [
+     311,
+     1
+    ],
+    [
+     311,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 311,
+     "page": "299",
+     "text_layer": "Sp. 548. ARDEA NOVAI-HOLLANDIA, Zath. WHirte-rrontrp Heron.",
+     "text": "Sp. 548. ARDEA NOVÆ-HOLLANDIÆ, Lath. White-fronted Heron.",
+     "differences": [
+      {
+       "text_layer": "NOVAI-HOLLANDIA, Zath.",
+       "scan": "NOVÆ-HOLLANDIÆ, Lath."
+      },
+      {
+       "text_layer": "WHirte-rrontrp Heron.",
+       "scan": "White-fronted Heron."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“White-fronted Heron”, Ardea novæ-hollandiæ, Lath.: the card's bird, the White-faced Heron, under its older name",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n310/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 311,
+   "page": "299",
+   "lines": [
+    [
+     311,
+     11
+    ],
+    [
+     311,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 311,
+     "page": "299",
+     "text_layer": "The White-fronted Heron is abundantly dispersed over every part of Tasmania, the colonies of New South Wales, South Australia, and Swan River; but I have never seen it from the north coast, and consequently infer that it is not found there.",
+     "text": "The White-fronted Heron is abundantly dispersed over every part of Tasmania, the colonies of New South Wales, South Australia, and Swan River; but I have never seen it from the north coast, and consequently infer that it is not found there.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n310/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n310/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 311,
+   "page": "299",
+   "lines": [
+    [
+     311,
+     15
+    ],
+    [
+     311,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 311,
+     "page": "299",
+     "text_layer": "Low sandy beaches washed by the open ocean, arms of the sea, and the sides of rivers and lagoons, both in the interior of the country as well as near the coast, are equally tenanted by it; consequently it is one of the commonest species of the genus in all the countries above mentioned, and may frequently be seen wading knee-deep in the water of the salt-marshes in search of food, which consists of crabs, fish, and marine insects.",
+     "text": "Low sandy beaches washed by the open ocean, arms of the sea, and the sides of rivers and lagoons, both in the interior of the country as well as near the coast, are equally tenanted by it; consequently it is one of the commonest species of the genus in all the countries above mentioned, and may frequently be seen wading knee-deep in the water of the salt-marshes in search of food, which consists of crabs, fish, and marine insects.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n310/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n310/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 311,
+   "page": "299",
+   "lines": [
+    [
+     311,
+     22
+    ],
+    [
+     311,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 311,
+     "page": "299",
+     "text_layer": "Its flight is heavy and flapping like that of the other Herons, but it runs more quickly over the ground, and is continually moving about when searching for food, and never stands motionless in the water as the true Herons do; these active habits are, in fact, necessary to enable it to capture insects and crabs, upon which it mainly subsists.",
+     "text": "Its flight is heavy and flapping like that of the other Herons, but it runs more quickly over the ground, and is continually moving about when searching for food, and never stands motionless in the water as the true Herons do; these active habits are, in fact, necessary to enable it to capture insects and crabs, upon which it mainly subsists.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n310/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n310/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 311,
+   "page": "299",
+   "lines": [
+    [
+     311,
+     28
+    ],
+    [
+     311,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 311,
+     "page": "299",
+     "text_layer": "Some nests I observed in the month of October 1838, on the banks of the Derwent, were placed on the tops of the smaller gum-trees, and most of them contained newly hatched birds; Mr. Kermode informed me that it annually breeds in the neighbourhood of his estate, near the centre of Tasmania.",
+     "text": "Some nests I observed in the month of October 1838, on the banks of the Derwent, were placed on the tops of the smaller gum-trees, and most of them contained newly hatched birds; Mr. Kermode informed me that it annually breeds in the neighbourhood of his estate, near the centre of Tasmania.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n310/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n310/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 311,
+   "page": "299",
+   "lines": [
+    [
+     311,
+     33
+    ],
+    [
+     311,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 311,
+     "page": "299",
+     "text_layer": "The nest is of a moderate size, and is composed of sticks and leaves.",
+     "text": "The nest is of a moderate size, and is composed of sticks and leaves.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n310/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n310/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 311,
+   "page": "299",
+   "lines": [
+    [
+     311,
+     34
+    ],
+    [
+     312,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 311,
+     "page": "299",
+     "text_layer": "The eggs are four in number, of a pale",
+     "text": "The eggs are four in number, of a pale",
+     "differences": []
+    },
+    {
+     "leaf": 312,
+     "page": "300",
+     "text_layer": "bluish green, one inch and seven-eighths long by one inch and a quarter broad.",
+     "text": "bluish green, one inch and seven-eighths long by one inch and a quarter broad.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n310/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n310/mode/1up",
+    "https://archive.org/details/handbooktobirdso02gou/page/n311/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 312,
+   "page": "300",
+   "lines": [
+    [
+     312,
+     3
+    ],
+    [
+     312,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 312,
+     "page": "300",
+     "text_layer": "The stomach is very capacious, and the weight of the adult bird about one pound five ounces.",
+     "text": "The stomach is very capacious, and the weight of the adult bird about one pound five ounces.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n311/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n311/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "food1",
+     "food2",
+     "nest1",
+     "nest2",
+     "size1",
+     "size2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 311,
+   "parts": [
+    "Supp., vol. ii. p. 804, Ardea leucops, Wagl."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 311,
+   "parts": [
+    [
+     "Wy-an, Aborigines of",
+     "Western Australia."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 311,
+   "parts": [
+    [
+     "Ardea nove-hollandie, Gould,",
+     "vi. pl. 53."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "food1",
+  "food2",
+  "nest1",
+  "nest2",
+  "size1",
+  "size2"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two printed lines: '393. THINOCORUS RUMICIVORUS, Eschsch.' and '(COMMON SEED-SNIPE.)'; capitals, comma, hyphen, brackets and full stops agree.",
+   "words": "393. THINOCORUS RUMICIVORUS, Eschsch. (COMMON SEED-SNIPE.)"
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Description.—Above buffy brown, marbled and irregularly banded with black; wing-feathers black, edged with white, external secondaries like the back; tail"
+  },
+  "size1-2": {
+   "same": true,
+   "note": "The three decimal points (6·5, 3·9, 1·9) are raised points in the print, as in the words. The picture goes on with 'Female: above like the male ...' after the last word given; not compared.",
+   "words": "black, broadly tipped with white, central rectrices like the back: beneath white; a broad line on each side of the throat uniting in the centre of the neck and expanding into a collar on the breast black; sides of neck greyish; bill dark brown; feet yellow; claws black: whole length 6·5 inches, wing 3·9, tail 1·9."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "A very small faint tick stands above the first a of 'rasorial'; it is much lighter than the print and I take it for a speck on the paper, not an accent, but it is there.",
+   "words": "But the gallinaceous beak is not in this species correlated, as in the Partridges, with stout rasorial feet; on the contrary, the legs and feet are extremely small and feeble, and scarcely able to sustain the weight of the body."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "In the first 'Snipe' ('Seed-Snipe') the hairline of the n is faint, so the letter looks a little like 'u'; read 'Snipe'. A very small faint speck stands above the u of 'suddenly'; I take it for a speck on the paper, not an accent.",
+   "words": "When alighting the Seed-Snipe drops its body directly upon the ground and sits close like a Goatsucker; when rising it rushes suddenly away with the wild hurried flight and sharp scraping alarm-cry of a Snipe."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "I have opened the gizzards of many scores to satisfy myself that they never eat insects, and have found nothing in them but seed (usually clover-seed) and tender buds and leaves mixed with minute particles of gravel."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "These birds inhabit Patagonia, migrating north to the pampas in winter, where they arrive in April."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "They usually go in flocks of about forty or fifty individuals, and fly rapidly, keeping very close together."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "On the ground, however, they are always much scattered, and are so reluctant to rise that they will allow a person to walk or ride through the flock without taking wing, each bird creeping into a little hollow in the surface or behind a tuft of grass to escape observation."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "'feeding-' stands at a line end and 'ground' begins the next line, so the print cannot show whether the hyphen belongs to the compound; the words give 'feeding-ground'.",
+   "words": "During its winter sojourn on the pampas the flock always selects as a feeding-ground a patch of whitish argillaceous earth, with a scanty withered vegetation; and here when the birds crouch motionless on the ground, to which their grey plumage so closely assimilates in colour, it is most difficult to detect them."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "A small tick stands above 'them' in the first line, before the first word given; not compared.",
+   "words": "If a person stands still close to or in the midst of the flock the birds will presently betray their presence by answering each other with a variety of strange notes, resembling the cooing of Pigeons, loud taps on a hollow ground, and other mysterious sounds, which seem to come from beneath the earth."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "A very small faint speck stands high after 'these' ('these birds'); far smaller than any printed mark, taken for a speck on the paper.",
+   "words": "In the valley of Rio Negro I met with a few of these birds in summer, but could not find their nests."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The line begins with 'Hab.' before the first word given; not compared.",
+   "words": "Western Peru, Bolivia, Chili, Patagonia, and Argentina."
+  },
+  "food3-1": {
+   "same": true,
+   "note": "'exclu-' / 'sively' is divided at a line end; read as one word.",
+   "words": "It is exclusively a vegetable-feeder."
+  }
+ }
+}

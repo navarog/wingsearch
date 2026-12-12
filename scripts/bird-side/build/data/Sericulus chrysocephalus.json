@@ -1,0 +1,613 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sericulus chrysocephalus",
+ "common": "Regent Bowerbird",
+ "card": {
+  "id": 334,
+  "common": "Regent Bowerbird",
+  "set": "oceania",
+  "points": 3.0,
+  "wingspan_cm": 36,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "Bowerbirds decorate their bowers with items like paint, shells, and buttons to attract a mate.",
+  "power": "Choose 1 other player. You both gain 1 [invertebrate] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1848-4",
+   "leaf": 61,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     61,
+     0
+    ],
+    [
+     61,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 61,
+     "page": "unnumbered page",
+     "text_layer": "SERICULUS CHRYSOCEPHALUS. Regent Bird.",
+     "text": "SERICULUS CHRYSOCEPHALUS. Regent Bird.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Sericulus chrysocephalus”, “Regent Bird”: the card’s bird under the scientific name it still has",
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n60/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 61,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     61,
+     11
+    ],
+    [
+     61,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 61,
+     "page": "unnumbered page",
+     "text_layer": "Tuis beautiful species, one of the finest birds of the Australian Fauna, is, I believe, exclusively confined to the eastern portion of the country; it is occasionally seen in the neighbourhood of Sydney, which appears to be the extent of its range to the southward and westward.",
+     "text": "This beautiful species, one of the finest birds of the Australian Fauna, is, I believe, exclusively confined to the eastern portion of the country; it is occasionally seen in the neighbourhood of Sydney, which appears to be the extent of its range to the southward and westward.",
+     "differences": [
+      {
+       "text_layer": "Tuis beautiful",
+       "scan": "This beautiful"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n60/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n60/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 61,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     61,
+     13
+    ],
+    [
+     61,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 61,
+     "page": "unnumbered page",
+     "text_layer": "IJ met with it in the brushes at Maitland in company and feeding on the same trees with the Satin and Cat Birds and the Oriolus viridis; it is still more abundant on the Manning, at Port Macquarrie, and at Moreton Bay; I sought for and made every inquiry respecting it at Illawarra, but did not encounter it, and was informed that it is never seen there, yet the district is precisely similar m character to those in which it is abundant about two degrees to the eastward: while encamped on Mosquito Island, near the mouth of the river Hunter, I shot several, and observed it to be numerous on the neighbouring islands, particularly Baker’s Island, where there is a fine garden, and where it is one of the greatest pests the proprietor has to contend with; for during the summer months, when the peaches and other fruits are ripening, it commits serious injury to the Grops and their owner.",
+     "text": "I met with it in the brushes at Maitland in company and feeding on the same trees with the Satin and Cat Birds and the Oriolus viridis; it is still more abundant on the Manning, at Port Macquarrie, and at Moreton Bay; I sought for and made every inquiry respecting it at Illawarra, but did not encounter it, and was informed that it is never seen there, yet the district is precisely similar in character to those in which it is abundant about two degrees to the eastward: while encamped on Mosquito Island, near the mouth of the river Hunter, I shot several, and observed it to be numerous on the neighbouring islands, particularly Baker’s Island, where there is a fine garden, and where it is one of the greatest pests the proprietor has to contend with; for during the summer months, when the peaches and other fruits are ripening, it commits serious injury to the crops and their owner.",
+     "differences": [
+      {
+       "text_layer": "IJ met",
+       "scan": "I met"
+      },
+      {
+       "text_layer": "similar m character",
+       "scan": "similar in character"
+      },
+      {
+       "text_layer": "the Grops",
+       "scan": "the crops"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n60/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n60/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 61,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     61,
+     23
+    ],
+    [
+     61,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 61,
+     "page": "unnumbered page",
+     "text_layer": "Although I have spoken of this bird as abundant in the various localities referred to, I must mention that at least fifty out of colour may be observed to one fully-plumaged male, which when adorned in its gorgeous livery of golden yellow and deep velvety black exhibits an extreme shyness of disposition, as if conscious that its beauty, rendering it a conspicuous object, might lead to its destruction; it is usually therefore very quiet in its actions, and mostly resorts to the topmost branches of the trees; but when two gay-coloured males encounter each other, frequent conflicts take place.",
+     "text": "Although I have spoken of this bird as abundant in the various localities referred to, I must mention that at least fifty out of colour may be observed to one fully-plumaged male, which when adorned in its gorgeous livery of golden yellow and deep velvety black exhibits an extreme shyness of disposition, as if conscious that its beauty, rendering it a conspicuous object, might lead to its destruction; it is usually therefore very quiet in its actions, and mostly resorts to the topmost branches of the trees; but when two gay-coloured males encounter each other, frequent conflicts take place.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n60/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n60/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 61,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     61,
+     28
+    ],
+    [
+     61,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 61,
+     "page": "unnumbered page",
+     "text_layer": "To obtain specimens in their full dress, considerable caution is necessary; on the other hand, females and immature males are very tame, and when feeding among the foliage, appear to be so intent upon their occupation as not to heed the approach of an intruder; and I have occasionally stood beneath a low tree, not more than fifteen feet high, with at least ten feeding voraciously above me.",
+     "text": "To obtain specimens in their full dress, considerable caution is necessary; on the other hand, females and immature males are very tame, and when feeding among the foliage, appear to be so intent upon their occupation as not to heed the approach of an intruder; and I have occasionally stood beneath a low tree, not more than fifteen feet high, with at least ten feeding voraciously above me.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n60/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n60/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 61,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     61,
+     32
+    ],
+    [
+     61,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 61,
+     "page": "unnumbered page",
+     "text_layer": "The stomachs of those dissected contained the remains of wild figs, berries and seeds, but no trace of insects.",
+     "text": "The stomachs of those dissected contained the remains of wild figs, berries and seeds, but no trace of insects.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n60/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n60/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 61,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     61,
+     34
+    ],
+    [
+     61,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 61,
+     "page": "unnumbered page",
+     "text_layer": "I did not succeed in discovering the nest, or in obtaining any information respecting it.",
+     "text": "I did not succeed in discovering the nest, or in obtaining any information respecting it.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n60/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n60/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 61,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     61,
+     35
+    ],
+    [
+     61,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 61,
+     "page": "unnumbered page",
+     "text_layer": "I believe that the fine plumage represented in the Plate is not assumed until the second or third year, and when once acquired is not afterwards thrown off; it may be thus described:— Head and back of the neck, running in a rounded point towards the breast, rich bright gamboge-yellow tinged with orange, particularly on the centre of the forehead; the remainder of the plumage, with the exception of the secondaries and inner webs of all but the first primary, deep velvety black; the secondaries bright gamboge-yellow, with a narrow edging of black along the inner webs; the first primary is entirely black, the next have the tips and outer webs black—the half of the inner web and that part of the shaft not running through the black tip are yellow; as the primaries approach the secondaries the yellow of the inner web extends across the shaft, leaving only a black edge on the outer web, which gradually narrows until the tips only of both webs remain black; bill yellow; irides pale yellow; legs and feet black.",
+     "text": "I believe that the fine plumage represented in the Plate is not assumed until the second or third year, and when once acquired is not afterwards thrown off; it may be thus described:— Head and back of the neck, running in a rounded point towards the breast, rich bright gamboge-yellow tinged with orange, particularly on the centre of the forehead; the remainder of the plumage, with the exception of the secondaries and inner webs of all but the first primary, deep velvety black; the secondaries bright gamboge-yellow, with a narrow edging of black along the inner webs; the first primary is entirely black, the next have the tips and outer webs black—the half of the inner web and that part of the shaft not running through the black tip are yellow; as the primaries approach the secondaries the yellow of the inner web extends across the shaft, leaving only a black edge on the outer web, which gradually narrows until the tips only of both webs remain black; bill yellow; irides pale yellow; legs and feet black.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n60/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n60/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 61,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     61,
+     45
+    ],
+    [
+     61,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 61,
+     "page": "unnumbered page",
+     "text_layer": "The female has the head and throat dull brownish white, with a large patch of deep black on the-crown; all the upper surface, wings and tail pale olive-brown, the feathers of the back with a triangular-shaped mark of brownish white near the tip; the under surface is similar, but here, except on the breast, the white markings increase so much in size as to become the predominant hue; irides brown; bill and feet black.",
+     "text": "The female has the head and throat dull brownish white, with a large patch of deep black on the crown; all the upper surface, wings and tail pale olive-brown, the feathers of the back with a triangular-shaped mark of brownish white near the tip; the under surface is similar, but here, except on the breast, the white markings increase so much in size as to become the predominant hue; irides brown; bill and feet black.",
+     "differences": [
+      {
+       "text_layer": "the-crown",
+       "scan": "the crown"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n60/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n60/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 61,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     61,
+     52
+    ],
+    [
+     61,
+     53
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 61,
+     "page": "unnumbered page",
+     "text_layer": "The Plate represents a male and a female on a branch of one of the wild figs of the brushes of New South Wales, all the size of life.",
+     "text": "The Plate represents a male and a female on a branch of one of the wild figs of the brushes of New South Wales, all the size of life.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n60/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n60/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "young1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 61,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     61,
+     50
+    ],
+    [
+     61,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 61,
+     "page": "unnumbered page",
+     "text_layer": "The young males at first resemble the females, but their hues are continually changing until they gain the livery of the adult.",
+     "text": "The young males at first resemble the females, but their hues are continually changing until they gain the livery of the adult.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n60/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n60/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "food2",
+     "habits1",
+     "size1",
+     "food3",
+     "nest1",
+     "size2",
+     "size3",
+     "range2",
+     "young1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "food1",
+   "leaf": 61,
+   "parts": [
+    "Golden-crowned Honey-eater, Lath."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 61,
+   "parts": [
+    "Zool. de l’Uranie, pl. 22.—Less."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 61,
+   "parts": [
+    "Zool. de Coquille, pl. 20 (female)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 61,
+   "parts": [
+    "Journ., vol. i. p. 478.—Vig. and Horsf. in Linn."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 61,
+   "parts": [
+    "Trans., vol. xv. p. 326. —Jard. and Selb."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 61,
+   "parts": [
+    "R. Gray, List of Gen. of Birds, 2nd edit., p. 38. —Swains."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 61,
+   "parts": [
+    [
+     "Class. of Birds,",
+     "p. 340.—Steph."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name7",
+   "leaf": 61,
+   "parts": [
+    "Zool., vol. xiv. p. 266. ."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name8",
+   "leaf": 61,
+   "parts": [
+    "Man. d’Orn., tom. 1. p. 256."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "food2",
+  "habits1",
+  "size1",
+  "food3",
+  "nest1",
+  "size2",
+  "size3",
+  "range2",
+  "young1"
+ ]
+}

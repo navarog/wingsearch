@@ -1,0 +1,25 @@
+{
+ "bird": "Aegithalos caudatus",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf239",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of one small bird perched on a rough branch, facing left. The top of its head is white with a dark band above the eye, its back and wings are dark, and it has a very long, straight, dark tail; behind it are bushes, a tree and a low fence.",
+   "agrees": true,
+   "remark": "The figure is a black-on-cream wood engraving of a single small bird on a rough, bark-covered branch stub, seen partly from behind with its bill pointing left; the crown is white with a dark band over the eye that runs back into the black upper back, the wings are dark, and the very long, straight, dark tail slants down to the lower right. Bushes, a tree at the right and a low post-and-rail fence stand behind it, so everything the line says can be seen. It leaves out that the face, throat and underside are white, that a paler grey patch lies across the shoulders between the black upper back and the dark wings (the back is not dark all over), that the tail has a thin pale outer edge, and that the bird is seen from the back with the tail pointing down to the right. It also passes over a small white shape just behind the bird's back, which I could not identify.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p2"
+  },
+  {
+   "figure": "saunders1899-leaf239",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 101, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head PARIDAE and the printed number 101 at the right, and the figure fills the upper half of the page, above the heading THE LONG-TAILED TITMOUSE, so the page number and the place are right. I searched all four quarters and found no name, initials, monogram or title on the figure; the few loose strokes at its lower edge read as grass and ground, not letters. The author Saunders and the year 1899 cannot be seen on these pictures and are not judged here.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "p2"
+  }
+ ]
+}

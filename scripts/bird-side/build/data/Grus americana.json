@@ -1,0 +1,1571 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Grus americana",
+ "common": "Whooping Crane",
+ "card": {
+  "id": 250,
+  "common": "Whooping Crane",
+  "set": "core",
+  "points": 6.0,
+  "wingspan_cm": 221,
+  "egg_limit": 1.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "wild": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "From its low of 20 birds, the whooping crane population has risen to about 600.",
+  "power": "Draw 2 new bonus cards and keep 1.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "audubon1840-5",
+   "leaf": 320,
+   "page": "188",
+   "lines": [
+    [
+     320,
+     8
+    ],
+    [
+     320,
+     9
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 320,
+     "page": "188",
+     "text_layer": "THE WHOOPING CRANE. ++ GRUS AMERICANA, Forster.",
+     "text": "THE WHOOPING CRANE. GRUS AMERICANA, Forster.",
+     "differences": [
+      {
+       "text_layer": "++ GRUS AMERICANA, Forster.",
+       "scan": "GRUS AMERICANA, Forster."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Whooping Crane”, “Grus americana, Forster”: the card’s bird, under the name it has today (the heading’s plates are “Adult Male” and “Young”: Audubon took the brown Sandhill Crane for this bird’s young)",
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n257/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 320,
+   "page": "188",
+   "lines": [
+    [
+     320,
+     21
+    ],
+    [
+     320,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 320,
+     "page": "188",
+     "text_layer": "The Ducks and Geese have already reached the waters of the western ponds; here a Swan or two is seen following in their train, and as the observer of nature stands watching the appearances and events of this season of change, he hears from on high the notes of the swiftly travelling but unseen Whooping Crane.",
+     "text": "The Ducks and Geese have already reached the waters of the western ponds; here a Swan or two is seen following in their train, and as the observer of nature stands watching the appearances and events of this season of change, he hears from on high the notes of the swiftly travelling but unseen Whooping Crane.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n257/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n257/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 329,
+   "page": "189",
+   "lines": [
+    [
+     329,
+     4
+    ],
+    [
+     329,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 329,
+     "page": "189",
+     "text_layer": "Proud of its beautiful form, and prouder still of its power of flight, it stalks over the withering grasses with all the majesty of a gallant chief.",
+     "text": "Proud of its beautiful form, and prouder still of its power of flight, it stalks over the withering grasses with all the majesty of a gallant chief.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n262/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n262/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 329,
+   "page": "189",
+   "lines": [
+    [
+     329,
+     6
+    ],
+    [
+     329,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 329,
+     "page": "189",
+     "text_layer": "With long and measured steps he moves along, his head erect, his eye glistening with delight.",
+     "text": "With long and measured steps he moves along, his head erect, his eye glistening with delight.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n262/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n262/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice5",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 332,
+   "page": "192",
+   "lines": [
+    [
+     332,
+     13
+    ],
+    [
+     332,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 332,
+     "page": "192",
+     "text_layer": "If startled or shot at, they utter loud and piercing cries. ‘These cries, which I cannot compare to the sounds of any instrument known to me, I have heard at the distance of three miles, at the approach of spring, when the males were paying their addresses to the females, or fighting among themselves. ‘They may be in some degree represented by the syllables kewrr, kewrr, kewrooh; and strange and uncouth as they are, they have always sounded delightful in my ear.",
+     "text": "If startled or shot at, they utter loud and piercing cries. These cries, which I cannot compare to the sounds of any instrument known to me, I have heard at the distance of three miles, at the approach of spring, when the males were paying their addresses to the females, or fighting among themselves. They may be in some degree represented by the syllables kewrr, kewrr, kewrooh; and strange and uncouth as they are, they have always sounded delightful in my ear.",
+     "differences": [
+      {
+       "text_layer": "‘These cries, which",
+       "scan": "These cries, which"
+      },
+      {
+       "text_layer": "‘They may be",
+       "scan": "They may be"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n265/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n265/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size8",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 334,
+   "page": "194",
+   "lines": [
+    [
+     334,
+     38
+    ],
+    [
+     334,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 334,
+     "page": "194",
+     "text_layer": "On looking over my notes, I find that I have omitted to inform you that the extraordinary strength of the thighs, legs, and feet of the Whooping Crane, tends greatly to make it more terrestrial than the Herons;",
+     "text": "On looking over my notes, I find that I have omitted to inform you that the extraordinary strength of the thighs, legs, and feet of the Whooping Crane, tends greatly to make it more terrestrial than the Herons;",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n267/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n267/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size9",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 335,
+   "page": "195",
+   "lines": [
+    [
+     335,
+     10
+    ],
+    [
+     335,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "195",
+     "text_layer": "The measurements of the adult bird of my plate, drawn at New Orleans, in the month of April, were as follows:—Length from tip of bill to end of claws, 5 feet 5 inches; to end of tail, 4 feet 6 inches; the drooping feathers 1 foot beyond; alar extent 7 feet 8 inches; length of wing 22 inches; naked part of thigh 5 inches; tarsus 114 inches; length of middle toe 44, of its claw 2.",
+     "text": "The measurements of the adult bird of my plate, drawn at New Orleans, in the month of April, were as follows:—Length from tip of bill to end of claws, 5 feet 5 inches; to end of tail, 4 feet 6 inches; the drooping feathers 1 foot beyond; alar extent 7 feet 8 inches; length of wing 22 inches; naked part of thigh 5 inches; tarsus 11¼ inches; length of middle toe 4¼, of its claw ¾.",
+     "differences": [
+      {
+       "text_layer": "tarsus 114 inches",
+       "scan": "tarsus 11¼ inches"
+      },
+      {
+       "text_layer": "middle toe 44, of its claw 2.",
+       "scan": "middle toe 4¼, of its claw ¾."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n268/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n268/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat15",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 335,
+   "page": "195",
+   "lines": [
+    [
+     335,
+     39
+    ],
+    [
+     335,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "195",
+     "text_layer": "From Texas to North Carolina during autumn and winter, and across to the Rocky Mountains.",
+     "text": "From Texas to North Carolina during autumn and winter, and across to the Rocky Mountains.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n268/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n268/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size13",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 336,
+   "page": "196",
+   "lines": [
+    [
+     336,
+     35
+    ],
+    [
+     336,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "196",
+     "text_layer": "Length to end of tail 54 inches; to end of wings 53, to end of claws 65; extent of wings 92; wing from flexure 224; tail 7;",
+     "text": "Length to end of tail 54 inches; to end of wings 53, to end of claws 65; extent of wings 92; wing from flexure 22½; tail 7;",
+     "differences": [
+      {
+       "text_layer": "from flexure 224;",
+       "scan": "from flexure 22½;"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n269/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n269/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits10",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 320,
+   "page": "188",
+   "lines": [
+    [
+     320,
+     26
+    ],
+    [
+     320,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 320,
+     "page": "188",
+     "text_layer": "Gradually they descend, dress their extended lines, and prepare to alight on the earth.",
+     "text": "Gradually they descend, dress their extended lines, and prepare to alight on the earth.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n257/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n257/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "plumage1",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 336,
+   "page": "196",
+   "lines": [
+    [
+     336,
+     31
+    ],
+    [
+     336,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "196",
+     "text_layer": "Bill dusky, towards the base yellow. Iris yellow. Bare part of head carmine, with the hairs black. Feet black. The plumage is pure white, excepting the alula, primaries, and primary coverts, which are brownishblack.",
+     "text": "Bill dusky, towards the base yellow. Iris yellow. Bare part of head carmine, with the hairs black. Feet black. The plumage is pure white, excepting the alula, primaries, and primary coverts, which are brownish-black.",
+     "differences": [
+      {
+       "text_layer": "are brownishblack.",
+       "scan": "are brownish-black."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n269/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n269/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food9",
+   "kind": "quotation",
+   "volume": "audubon1840-5",
+   "leaf": 335,
+   "page": "195",
+   "lines": [
+    [
+     335,
+     2
+    ],
+    [
+     335,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "195",
+     "text_layer": "while searching in the ground or mud for roots and other vegetable substances, on which the bird principally feeds.",
+     "text": "while searching in the ground or mud for roots and other vegetable substances, on which the bird principally feeds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr05audu/page/n268/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr05audu/page/n268/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "habits10",
+     "habitat3",
+     "size2",
+     "voice5",
+     "size8",
+     "size9",
+     "habitat15",
+     "plumage1",
+     "size13",
+     "food9"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 320,
+   "parts": [
+    [
+     "The variegated foliage",
+     "and glades."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 320,
+   "parts": [
+    [
+     "Showers of sleet",
+     "of shelter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 320,
+   "parts": [
+    [
+     "The traveller gladly",
+     "industrious inmates."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 320,
+   "parts": [
+    [
+     "The lumberer prepares",
+     "winter hunts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 320,
+   "parts": [
+    [
+     "With necks outstretched,",
+     "with half-"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 329,
+   "parts": [
+    [
+     "closed wings, and",
+     "their descent."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 329,
+   "parts": [
+    [
+     "His great journey",
+     "winter avocations."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 329,
+   "parts": [
+    [
+     "The Whooping Crane",
+     "their parents."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 329,
+   "parts": [
+    [
+     "They spread from",
+     "beginning of May."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 329,
+   "parts": [
+    [
+     "They are seen",
+     "extensive marshes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 329,
+   "parts": [
+    [
+     "The interior of",
+     "sufficiently high."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 329,
+   "parts": [
+    [
+     "In the Middle",
+     "the summer."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 329,
+   "parts": [
+    [
+     "Whether the weather",
+     "the winds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 329,
+   "parts": [
+    [
+     "The members of",
+     "same habit."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 330,
+   "parts": [
+    [
+     "The birds work",
+     "three feet."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 330,
+   "parts": [
+    [
+     "Several Cranes are",
+     "greedily devour."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 330,
+   "parts": [
+    [
+     "While I watched",
+     "the adult."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 330,
+   "parts": [
+    [
+     "After observing them",
+     "might be."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 330,
+   "parts": [
+    [
+     "Accordingly, just as",
+     "I fired."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 330,
+   "parts": [
+    [
+     "On walking to",
+     "seven in all."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 330,
+   "parts": [
+    [
+     "Those which were",
+     "that afternoon."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 330,
+   "parts": [
+    [
+     "In the course",
+     "the ponds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 330,
+   "parts": [
+    [
+     "The Sand-hill Cranes",
+     "cotton plantations."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 330,
+   "parts": [
+    [
+     "They feed on",
+     "on fishes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 330,
+   "parts": [
+    "This species feeds only during the day."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 330,
+   "parts": [
+    [
+     "Besides the objects",
+     "considerable length."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 330,
+   "parts": [
+    [
+     "I opened one",
+     "its stomach."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 331,
+   "parts": [
+    [
+     "Should you accidentally",
+     "emit acry."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 331,
+   "parts": [
+    [
+     "Shut the gate",
+     "your motions."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat9",
+   "leaf": 331,
+   "parts": [
+    [
+     "To attempt to",
+     "at home."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 331,
+   "parts": [
+    [
+     "Sometimes, indeed, towards",
+     "the spot."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits6",
+   "leaf": 331,
+   "parts": [
+    [
+     "When this happens,",
+     "straight course."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat10",
+   "leaf": 331,
+   "parts": [
+    [
+     "None of these",
+     "Ibis for it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 331,
+   "parts": [
+    [
+     "The young are",
+     "been given."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits7",
+   "leaf": 331,
+   "parts": [
+    [
+     "According to circumstances,",
+     "high trees."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 331,
+   "parts": [
+    [
+     "In the latter",
+     "same branch."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat11",
+   "leaf": 332,
+   "parts": [
+    [
+     "In this situation",
+     "the shoulder."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 332,
+   "parts": [
+    [
+     "In returning towards",
+     "the weather."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits8",
+   "leaf": 332,
+   "parts": [
+    [
+     "In December 1833,",
+     "every winter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 332,
+   "parts": [
+    [
+     "Mr. Hammonp, the",
+     "are celebrated."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat12",
+   "leaf": 332,
+   "parts": [
+    [
+     "The Cranes, which",
+     "of negroes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat13",
+   "leaf": 332,
+   "parts": [
+    [
+     "They walked carefully",
+     "small pieces."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat14",
+   "leaf": 332,
+   "parts": [
+    [
+     "In this manner",
+     "the gatherers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 332,
+   "parts": [
+    [
+     "They were so",
+     "old birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 332,
+   "parts": [
+    [
+     "The specimen procured",
+     "in London."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 332,
+   "parts": [
+    [
+     "This I have always",
+     "their brown"
+    ],
+    {
+     "leaf": 333,
+     "p": [
+      "livery, and even",
+      "for food."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 333,
+   "parts": [
+    [
+     "In captivity the",
+     "vegetable substances."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food8",
+   "leaf": 333,
+   "parts": [
+    [
+     "A Mr. Maawoop,",
+     "on maize."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 333,
+   "parts": [
+    [
+     "It accidentally wounded",
+     "some weeks."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits9",
+   "leaf": 333,
+   "parts": [
+    [
+     "Having myself kept",
+     "its habits."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 333,
+   "parts": [
+    [
+     "I received it",
+     "sloop of war."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 333,
+   "parts": [
+    [
+     "It had been wounded",
+     "soon healed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food9",
+   "leaf": 333,
+   "parts": [
+    [
+     "It was so gentle",
+     "Ivory-billed Woodpecker."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 333,
+   "parts": [
+    [
+     "It also watched",
+     "were extirpated."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 333,
+   "parts": [
+    [
+     "It would pick",
+     "forming a nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 333,
+   "parts": [
+    [
+     "The stump of",
+     "poor fellow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 333,
+   "parts": [
+    [
+     "When the weather",
+     "appearance of day."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 333,
+   "parts": [
+    [
+     "Now and then",
+     "its haunts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice8",
+   "leaf": 333,
+   "parts": [
+    "At other",
+    {
+     "leaf": 334,
+     "p": [
+      "times it would",
+      "own signals."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food10",
+   "leaf": 334,
+   "parts": [
+    [
+     "It seldom swallowed",
+     "express purpose."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range10",
+   "leaf": 334,
+   "parts": [
+    [
+     "Although the winter",
+     "extremely well."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 334,
+   "parts": [
+    [
+     "So strong was",
+     "at hand."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range11",
+   "leaf": 334,
+   "parts": [
+    [
+     "The trachea of",
+     "and terrestrial."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 334,
+   "parts": [
+    [
+     "In reading the",
+     "of breeding."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 334,
+   "parts": [
+    [
+     "In the Fauna",
+     "same species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 334,
+   "parts": [
+    [
+     "I have never",
+     "full plumage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 334,
+   "parts": [
+    [
+     "The supposed new",
+     "greyishblue plumage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 335,
+   "parts": [
+    [
+     "The beauty of",
+     "the head."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 335,
+   "parts": [
+    "tail, 4 feet"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number2",
+   "leaf": 335,
+   "parts": [
+    "extent 7 feet"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number3",
+   "leaf": 335,
+   "parts": [
+    "length of wing 22 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number4",
+   "leaf": 335,
+   "parts": [
+    "tarsus 114 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 335,
+   "parts": [
+    [
+     "The measurements of the specimen",
+     "thigh 3}."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number5",
+   "leaf": 335,
+   "parts": [
+    "tail, 3 feet"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size11",
+   "leaf": 335,
+   "parts": [
+    [
+     "Measurements of that",
+     "8 inches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number6",
+   "leaf": 335,
+   "parts": [
+    "Length 4 feet"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number7",
+   "leaf": 335,
+   "parts": [
+    "extent 5 feet"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice9",
+   "leaf": 335,
+   "parts": [
+    [
+     "My friend Joun",
+     "Americana, Wils."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 335,
+   "parts": [
+    "Biog., vol. iii. p. 202, Adult; p. 441, Young."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range12",
+   "leaf": 335,
+   "parts": [
+    "Breeds from Upper California northward to the",
+    {
+     "leaf": 336,
+     "p": [
+      "Arctic regions, from",
+      "in autumn."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range13",
+   "leaf": 336,
+   "parts": [
+    "Abundant in Georgia and Florida, and from thence to Texas."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size12",
+   "leaf": 336,
+   "parts": [
+    [
+     "Feet very long;",
+     "inner edge."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number8",
+   "leaf": 336,
+   "parts": [
+    "tail 54 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size14",
+   "leaf": 337,
+   "parts": [
+    [
+     "The skin of the",
+     "the feet."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size15",
+   "leaf": 337,
+   "parts": [
+    [
+     "The trachea, which",
+     "curving backwards."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size16",
+   "leaf": 337,
+   "parts": [
+    [
+     "The cavity in",
+     "of 2 inch."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size17",
+   "leaf": 337,
+   "parts": [
+    [
+     "The ridge of",
+     "with it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size18",
+   "leaf": 337,
+   "parts": [
+    [
+     "The gizzard is",
+     "in length."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food11",
+   "leaf": 337,
+   "parts": [
+    [
+     "CEsophagus of moderate",
+     "long ceca."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice10",
+   "leaf": 337,
+   "parts": [
+    "A single pair of inferior laryngeal muscles."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 337,
+   "parts": [
+    [
+     "Nest on the ground,",
+     "pyriform, spotted."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "habits10",
+  "habitat3",
+  "size2",
+  "voice5",
+  "size8",
+  "size9",
+  "habitat15",
+  "plumage1",
+  "size13",
+  "food9"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Pluvialis apricaria",
+ "files": {
+  "sections/wikipedia/European_golden_plover.html": {
+   "url": "https://en.wikipedia.org/wiki/European_golden_plover",
+   "fetched": "2026-12-07T12:44:39Z",
+   "bytes": 241515,
+   "sha256": "60e2ec05d78c9359b5594a22c8779bf0fadb71c41ba6b2f8d862b54dcd34804a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q21148.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q21148.json",
+   "fetched": "2026-12-05T05:45:41Z",
+   "bytes": 189559,
+   "sha256": "2dc5a321674835dd50f57da9f666c7ce4993f465429f38027980d7f7c3797e02",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q21148.html": {
+   "url": "https://www.wikidata.org/wiki/Q21148",
+   "fetched": "2026-12-07T12:45:15Z",
+   "bytes": 679045,
+   "sha256": "cd257af3c96d5e52005145a18abd4ba8b12e45142adeb70e197f81f9e9fcaefe",
+   "licence": "CC0 1.0"
+  }
+ }
+}

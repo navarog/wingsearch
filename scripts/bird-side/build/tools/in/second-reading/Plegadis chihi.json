@@ -1,0 +1,49 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "327. PLEGADIS GUARAUNA (Linn.). (WHITE-FACED IBIS.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The three decimal points (22·0, 9·0, 3·0) are raised points. The last '0' of 3·0 is printed a little lighter than the others but reads as 0.",
+   "words": "Description.—Head, neck, and under surface purplish chestnut, with a white band round the base of the bill; back with metallic reflexions; wings and tail bright green, with bronzy reflexions; band across upper wing-coverts chestnut; bill reddish grey; feet brown: whole length 22·0 inches, wing 9·0, tail 3·0."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The print has 'Hab.' before the words.",
+   "words": "Central and South America."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "Curly double quotation marks round Glossy Ibis in the print, set with a space inside each (not counted); 'indi-' / 'viduals' is divided at a line end.",
+   "words": "This form of the well-known “Glossy Ibis” of Europe is one of our most abundant waterfowl on the pampas, and appears in spring in flocks; but as their movements are somewhat irregular and many individuals remain with us through the winter, their migrations probably"
+  },
+  "habits1-2": {
+   "same": true,
+   "words": "do not extend very far."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "In summer they are found beside every marsh and watercourse, briskly wading about in the shallow water and plunging their long curved beaks downwards at every step."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The ligature æ stands in 'larvæ' in the print as in the words. A small low speck stands after 'about' in 'scattered about the grassy plains'; it looks like a spot on the paper, not a full stop (a small letter follows).",
+   "words": "They frequently leave the marshy places and are seen scattered about the grassy plains, feeding like land-birds; and on the pampas they often congregate about the carcass of a dead horse or cow, to feed on the larvæ of the flesh-fly in company with the Milvago and the Hooded Gull."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Their flight is singularly graceful; and during migration the flocks are seen to follow each other in rapid succession, each flock being usually composed of from fifty to a hundred individuals, sometimes of a much larger number."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "The flock is meanwhile continually changing its form or disposition, as if at the signal of a leader."
+  },
+  "habits4-1": {
+   "same": true,
+   "words": "At times the flock appears as if suddenly seized with frenzy or panic, every bird rushing wildly away from its fellows, and descending with a violent zigzag flight; in a few moments the mad fit leaves them, they rise again, reassemble in the air, and resume their journey."
+  }
+ }
+}

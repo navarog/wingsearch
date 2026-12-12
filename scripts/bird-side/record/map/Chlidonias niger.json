@@ -1,0 +1,94 @@
+{
+ "bird": "Chlidonias niger",
+ "fills": [
+  {
+   "area": "sub-northern-africa",
+   "kind": "breeds",
+   "words": "it also nests in the marshes of North Africa",
+   "fact": "map1"
+  },
+  {
+   "area": "con-europe",
+   "kind": "breeds",
+   "words": "breeds in Europe, Western Asia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-western-asia",
+   "kind": "breeds",
+   "words": "breeds in Europe, Western Asia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "most of Canada, the northern United States",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "most of Canada, the northern United States",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-western-africa",
+   "kind": "winters",
+   "words": "winter in Africa",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-middle-africa",
+   "kind": "winters",
+   "words": "winter in Africa",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-eastern-africa",
+   "kind": "winters",
+   "words": "winter in Africa",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-southern-africa",
+   "kind": "winters",
+   "words": "winter in Africa",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "it occasionally wanders to the south of Norway",
+   "why": "the book has the bird there only as an occasional wanderer, and a straggler’s place is not filled for a book",
+   "fact": "nd1"
+  },
+  {
+   "words": "it is not known to breed north of about lat. 60° in the Baltic, the Gulf of Finland or Russia",
+   "why": "a limit (“not … north of”): the book says how far north the bird breeds, in a sea, a gulf and a land",
+   "fact": "nd2"
+  },
+  {
+   "words": "cannot be traced beyond Western Turkestan",
+   "why": "a limit (“cannot be traced beyond”): the book says how far into Asia it knew the bird",
+   "fact": "nd3"
+  },
+  {
+   "words": "there is no authentic record from India or China",
+   "why": "the book says it knows no sure record of the bird from these two lands",
+   "fact": "nd4"
+  },
+  {
+   "words": "In America, from Canada in summer to Chile in winter, its representative is H. surinamensis",
+   "why": "the book counts the bird of America as another species, which stands there in this bird’s place; and “from … to” names the two ends of a range",
+   "fact": "nd5"
+  }
+ ]
+}

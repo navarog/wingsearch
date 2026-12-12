@@ -1,0 +1,56 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The stress mark after jamaicen is printed as a slanted prime-like stroke where the words give a straight apostrophe; the mark is present in both and is not counted. GM., WILS. and RUDDY DUCK are in small capitals with larger initials, agreeing with Gm., Wils. and Ruddy Duck. The print goes on with a colon after DUCK, which lies after the last word given.",
+   "words": "E. jamaicen'sis. (Lat. of or pertaining to Jamaica, whence the bird was originally described by Latham as the Jamaica Shoveller, 1785; Anas jamaicensis Gm. 1788; Anas rubida Wils. 1814. E. rubida of most authors, as of all former editions of the Key. Fig. 665.) Ruddy Duck"
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The point of 15.00 is faint and followed by a small gap but is there, on the line.",
+   "words": "Length 15.00–17.00; extent 20.00–24.00; wing 5.50–6.00; tail 3.50; tarsus 1.25; middle toe and claw 2.60; bill 1.50 along culmen, 0.90–0.95 wide."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "A curious and interesting Duck, abundant in North America at large, wintering in the U. S. and beyond to the West Indies and South America; breeding over much of its range, as in parts of western U. S. and from N. border of the U. S. northward, and in West Indies and Guatemala."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "The e of white is slightly worn but readable.",
+   "words": "Nest bulky, usually among reeds, etc., in a slough; eggs 9–14, very large for the bird, about 2.40 × 1.80, less elliptical than usual, finely granular, buffy white."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "Cormo-rant's is divided at a line end; the apostrophe is curly in print and in the words. A small speck stands at mid-height after most in the last line; it is not a printed mark.",
+   "words": "It is an expert diver, and swims well under water, when its rudder comes into use, like a Cormorant’s; it is held cocked up when not in use, so that this Duck does not slope down behind as most do on the water."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "When alarmed, it sometimes sinks quietly backward into the water, like a Grebe; but some other Sea Ducks, as the Harlequin, will do the same."
+  },
+  "name2-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "Butter-bowl. Batter-scoot.",
+     "picture_has": "BUTTER-BOWL· BATTER-SCOOT.",
+     "class": "punctuation"
+    },
+    {
+     "words_have": "Ruddy Diver. Dun Diver.",
+     "picture_has": "RUDDY DIVER· DUN DIVER.",
+     "class": "punctuation"
+    }
+   ],
+   "note": "Not certain, and about the height of two points only: the point after BOWL (start of the third line) and the point after RUDDY DIVER (seventh line) stand a little above the foot of the line and look like raised points, where the other points of the list stand on the line; they may be full stops that printed high. All 55 names agree in letters, hyphens, capitals (small capitals with larger initials, type style) and order; 'or' twice in small roman letters; the comma after MUD-DIPPER and after DOPPER agree; curly apostrophe in Trumbull's. Four names are divided at a line end after their hyphen, so the picture cannot show whether the hyphen belongs to the word: BUTTER-/BOWL, SALT-/WATER, QUILL-/TAIL, TOUGH-/HEAD (the second part begins with a small capital each time). The R of CREEK is slightly damaged but reads R.",
+   "words": "The following is Trumbull’s list, for the most part: Dumpling Duck. Daub Duck. Deaf Duck. Fool Duck. Sleepy Duck. Butter Duck. Butter-ball. Butter-bowl. Batter-scoot. Blather-scoot. Bladder-scoot or Blatherskite. Salt-water Teal. Brown Diving Teal. Widgeon Coot. Creek Coot. Sleepy Coot. Booby Coot. Bumble-bee Coot. Quill-tailed Coot. Heavy-tailed Duck. Quill-tail. Stiff-tail. Pin-tail. Bristle-tail. Stick-tail. Spine-tail. Dip-tail Diver. Ruddy Diver. Dun Diver. Dun-bird. Mud-dipper, Dopper, or Dapper. Spoon-billed Butter-ball. Spoonbill. Broad-billed Dipper. Broad-bill. Hard-headed Broad-bill. Blue-bill. Sleepy Brother. Sleepy-head. Tough-head. Hickory-head. Steel-head. Bull-neck. Leather-back. Paddy-whack. Stub-and-twist. Lightwood-knot. Shot-pouch. Water-partridge. Dinkey. Dickey. Paddy. Noddy. Booby. Rook.",
+   "then": "kept: enlarged to 300 %, the point after “BOWL” stands on the foot of the line like the point after “BATTER-SCOOT” beside it; the point after “RUDDY DIVER” is the same round point printed a little above the foot of the line, between names that are each closed with a full stop; both are full stops, and the first reading stands"
+  },
+  "name1-1": {
+   "same": true,
+   "note": "ex-cepted is divided at a line end.",
+   "words": "called also by more fanciful and absurd names than any other, the Scoters not excepted."
+  }
+ }
+}

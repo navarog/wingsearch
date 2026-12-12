@@ -1,0 +1,26 @@
+{
+ "bird": "Malurus melanocephalus",
+ "files": {
+  "sections/wikipedia/Red-backed_fairywren.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-backed_fairywren",
+   "fetched": "2026-12-07T16:33:45Z",
+   "bytes": 276464,
+   "sha256": "b1b146ba8e7fc599a0c6c27332b11f0c14b35cf0df05095ac99d5784750e45a2",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q420379.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q420379.json",
+   "fetched": "2026-12-05T03:05:23Z",
+   "bytes": 123863,
+   "sha256": "027d58a9929c7181482ef63b44aaa17cf4708a84c07bb2a0d1363db2ba715f42",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q420379.html": {
+   "url": "https://www.wikidata.org/wiki/Q420379",
+   "fetched": "2026-12-07T16:33:55Z",
+   "bytes": 443407,
+   "sha256": "45c07ed50da6109fd9b75f07c590368821f31ec962b95b495145457b665097a0",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,1139 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Turdus philomelos",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male sings from a high perch such as a tree or a rooftop. His song is loud and clear, a string of musical phrases, each of them sung two to four times.",
+   "key_sha256": "1b8016c3331b80ed8a13930acca76d9450159c715e3f1802cc45f8e0e62b05b1",
+   "note": "Matches 'given from trees […]'. Leaving out the grating notes and mimicry is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the song much admired and says it is marked by the distinct repeating of its three or four notes.",
+   "key_sha256": "de45fdf1b88828f919eb9c1632584c77ecaa774de6de7bcad8b547258c6e00ad",
+   "note": "Matches 'The much-admired song, characterized by a distinct repetition of its three or four component notes'. Saunders' Manual of 1899 is a book, so the source and year are right.",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book adds that the song may be heard very early in the year on a warm bright day, and often on fine nights.",
+   "key_sha256": "0fcc39e9fc0e9e26f6bee344fbb959b713aeabf955d1d834f329e7e0cf73870e",
+   "note": "Matches 'may be heard on a warm bright day very early in the year' and 'frequently uttered on fine nights'. The hedge 'may' is kept, and 'often' fairly renders 'frequently'.",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 20–23.5 cm",
+   "key_sha256": "9c921d4fe942b85326028c289fc534b036ce6e6c0208d654a52ebf4ccd4fa798",
+   "note": "'20 to 23.5 centimetres ... in length' gives the same number, unit and span, and the figure is a length. The sentence gives it for the nominate subspecies as the species' representative.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 50–107 g",
+   "key_sha256": "b6b5eaded3fbb95123f28f47a847114261ed8dd4212db21db51372d93f47e138",
+   "note": "'weighs 50 to […]' gives the same number, unit and span, and the figure is a weight.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look similar. The back is plain brown; the underside is cream or yellowish buff with neat black spots, and turns paler on the belly.",
+   "key_sha256": "6eabff26acd2eb3634daeaab5c1a29b8514c33d60984c32f959e1d60d9d5fdbe",
+   "note": "Matches 'The sexes are […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To nest, it typically chooses forest that has good undergrowth, with some more open ground close by. In western Europe it uses gardens and parks as well.",
+   "key_sha256": "f1f51f2048d94577467b088d797b41cbd42a3d66233cfb069dbf9fdec55e540c",
+   "note": "Matches 'typically nests in […]'. The hedge 'typically' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "gard",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Territories in gardens: 71.5%",
+   "key_sha256": "80f58ad085321474e62664d9e88d3a510fb3fc8f4fd66e393cdc7f6712795d62",
+   "note": "The 71.5% comes from 'In one English study'. The bare label 'Territories in gardens' drops that limit and can be read as a general figure for the bird.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "farm",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Territories on farmland: 3.5%",
+   "key_sha256": "73a848ae3271a68af6668f569639160e428b253e125e30df06cd31c7359eb2c5",
+   "note": "The 3.5% comes from 'In one English study'. The bare label 'Territories on farmland' drops that limit and can be read as a general figure for the bird.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats many kinds of animals without backbones, above all earthworms and snails, and berries and soft fruit as well.",
+   "key_sha256": "b480d8cc019c48e0d153754ee1cb0ac9bcb1889032071459d03a2fc6ffe21bcd",
+   "note": "Matches 'eating a wide […]'. 'Animals without backbones' is a plain-word rendering of 'invertebrates'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "anvil",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often uses a favourite stone as its “anvil”: on it, it breaks a snail’s shell. Then it pulls out the soft body and always wipes it on the ground first, before eating it.",
+   "key_sha256": "cd656e725a65460017191fd4457f142869aa7724461971c4b18a665bb56fdf71",
+   "note": "The grounds say 'often uses a […]'. 'Always' is a fair plain word for 'invariably', and the hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "foodbook",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the bird breaks snail shells against some handy stone, feeds largely on grapes in vine-countries when the fruit is ripe, and eats whelks and other shellfish on the sea-coast.",
+   "key_sha256": "533d4aa663c5d159f41b5379f6521bd70c6dccc73f3609da5f2004496d4dbaf4",
+   "note": "The grounds say 'shells … broken against some convenient stone', 'in the vine-countries it feeds largely on grapes' when fruit is ripe, and 'on the sea-coast whelks and other \"shellfish\" are eaten'. The source is Saunders' 1899 book, as the line says.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–5 eggs",
+   "key_sha256": "9d3445bb7a0ed60a31c055232315220b28c3b2015886cb393c8e91eb996f393d",
+   "note": "'She lays four […] … eggs' matches 4–5 eggs.",
+   "rests_on": [
+    "wp:Breeding_and_survival/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 10–17 days",
+   "key_sha256": "6c5e65b3e0ab4ea4c84adce2b561c78aff65067c848ca20ac6257a0d00c25f08",
+   "note": "'The female incubates […]' gives the same span and unit.",
+   "rests_on": [
+    "wp:Breeding_and_survival/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "broods",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usual broods a year: 2–3 broods",
+   "key_sha256": "ab8ce5b89ae6221cc124d26d85d300d3d6d701502241ac9b9e8dd9ae1406e795",
+   "note": "'Two or three […]' carries the label 'Usual broods a year: 2–3'.",
+   "rests_on": [
+    "wp:Breeding_and_survival/p1/s4"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are bright, glossy and blue, lightly marked with spots of black or purple.",
+   "key_sha256": "fa2980b72915571fdf6ef5010d6c4e50293d696a3be3c151cb54a2d1953bcba8",
+   "note": "'bright glossy blue […]' says the same.",
+   "rests_on": [
+    "wp:Breeding_and_survival/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls them a shining greenish-blue, blotched with black or rusty-brown, and says that eggs without spots are not uncommon.",
+   "key_sha256": "8c630cbdcb2921469dd7ecdcb516ba4eca3bce2617bde5a9fd1029b2537c0592",
+   "note": "The book says 'shining greenish-blue, blotched with black or rusty-brown; spotless varieties being not uncommon'. It is Saunders, 1899.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is the female’s work: a neat cup with a lining of mud and dry grass, set in a bush, a tree or a creeper.",
+   "key_sha256": "b549a1880bfe0f31ab6927918146a511e8a81f83c531794faa0d297169ca060c",
+   "note": "'The female song […]'. The line leaves out the Hebridean ground nests, which is allowed.",
+   "rests_on": [
+    "wp:Breeding_and_survival/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes a smooth, water-tight lining of rotten wood and dung, and finds the nest generally in the middle of a thick bush or among ivy.",
+   "key_sha256": "ad7c15065455e6add2a379e9e251c6c7569ebd0131b09b0f9e9bd7764797e112",
+   "note": "The book says 'smooth water-tight lining of rotten wood and dung, is generally placed in the middle of a thick bush or among ivy'. The hedge 'generally' is kept, and the year 1899 is right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts by sight. On open ground it runs and stops, runs and stops; it will also rummage through fallen leaves for something to eat.",
+   "key_sha256": "0962fc3b41253749de76f7b44beb1752a3200ed4eeff0fa4118ba0f59cfebca4",
+   "note": "The grounds say 'finds animal prey […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One male may have more than 100 phrases in his song. Many of them he copies from his parents and from birds living near him.",
+   "key_sha256": "edc4863107b35e8989c4f7d973a20417e365ca4b623de5e6ad69c79849f71337",
+   "note": "The grounds say \"An individual male […]\". The line keeps \"may\" and \"many\".",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a bird of its weight, its calls are among the loudest.",
+   "key_sha256": "f270bebcecd92fe57dd61c70ee19647c5a414ebcf20e6d89e9552bffc26304bd",
+   "note": "The grounds say \"For its weight […]\", which matches \"for a bird of its weight… among the loudest\".",
+   "rests_on": [
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "mig1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On migration it flies mainly at night, in loose flocks that call often to stay in touch.",
+   "key_sha256": "566e18ce9fe7ff76c89c75ff268f306f78093ca240677b2f3ee04bd58bbac29c",
+   "note": "The grounds say \"travels mainly at night\", \"flies in loose flocks\" and \"calls frequently […]\". The hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Behaviour_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "mig1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the flocks travel at night and drop suddenly, almost straight down, into wooded places.",
+   "key_sha256": "d4db4dcadb5990c59720b3145f2f12175748db5e8a2ba2429ac169d1a19a9e41",
+   "note": "Saunders's Illustrated Manual of British Birds (1899) says \"Migration takes place at night, when flocks of this species drop suddenly and almost perpendicularly into wooded places\". The kind of source and the year are right.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book has the bird breeding sparingly in the south of Europe. Turkey is filled for the book’s “Asia Minor”, Iran for “Persia”. The British Islands, which the book also names, lie inside the filled Europe. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "a7483a3d3ec759a5da6f9844683848ab63642ed0a9acba9da4082e6cf23504db",
+   "note": "The book says \"breeds… across Europe… sparingly… in the south of Europe\", and \"in winter it visits… Asia Minor, and Persia\", which map to Turkey and Iran. The \"British Islands\" lie within the filled Europe, and the not-drawn list holds the book's other names (Lake Baikal, Pyrenees, Italy, Caucasus, Nubia, Outer Hebrides).",
+   "rests_on": [
+    "habitat1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of Europe has breeding song thrushes, and so do Ukraine and Russia, almost as far as Lake Baikal. They do not breed in most of Iberia, in the lowlands of Italy or in the south of Greece.",
+   "key_sha256": "4a6a21bd259160eee0f9ddd05df76bd2585660ccb9f7cce25c114ca920401546",
+   "note": "The grounds say \"breeds in most […]\". The line restates this faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only a part of the song thrushes migrate. Birds of Russia, eastern Europe and Scandinavia spend the winter around the Mediterranean, in the Middle East and in North Africa. In the west, which is milder, only some of them leave.",
+   "key_sha256": "5e2b993aa091b13a22825162c8b5f58adddf3e53b78e2fd80c87294048fa1500",
+   "note": "The grounds say \"partially migratory\", \"Birds from Scandinavia […]\" and \"only some of […]… leave\". The line matches these.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Between 1860 and 1880 people brought song thrushes to Australia and New Zealand. In New Zealand the bird is now widespread and common, while Australia has only a small population left, around Melbourne.",
+   "key_sha256": "ef51fd873ccae965b798b6924d1ae4f626fd926e5a9295f1fb4a0087a04c85e7",
+   "note": "The grounds say \"introduced to New […]… between 1860 and 1880\" and \"common and widespread […]\". Leaving out the subspecies name is not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Netherlands and in Great Britain the bird is on regional Red Lists.",
+   "key_sha256": "c95f496960e2d0aa37860307216dd4c2867116cec7f699828c89033a166667a2",
+   "note": "The grounds say \"In Great Britain […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "dec1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Great Britain, Netherlands: decline: over 50%",
+   "key_sha256": "927785a87be90d836145fa1741af26872152d8383b4e066c6808e5b21710a3c5",
+   "note": "The grounds say \"In Great Britain […]\". The figure, the hedge \"over\" and the name \"decline\" all match.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "dec2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Farmland: decline: 73%",
+   "key_sha256": "9eaa9d55e2f1f41e2e7c808063991f77b8868ce9745c11eec56fba4f58c7f8d4",
+   "note": "The sentence gives '73% since the […]'. The line drops the time span, so the bare 73% can be read as a decline over any period.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird is not threatened worldwide. An estimate puts the song thrushes of Europe alone at 40 to 71 million.",
+   "key_sha256": "aa5c19e1445bdebb8bb6797570cc7836df4fd0dbba881358ef73f9354c18bcd6",
+   "note": "The grounds say 'not globally threatened' and 'an estimated 40 […]', which the line matches, hedge included.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "life1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A song thrush typically lives three years. The oldest on record reached 10 years and 8 months.",
+   "key_sha256": "711f222e5dfa04702b0e410aed3e33e7e0d98cd0fedaf33bc22429327fc9b1c0",
+   "note": "'The typical lifespan […]' matches the line.",
+   "rests_on": [
+    "wp:Breeding_and_survival/p1/s6"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "life1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book passes on a report of one song thrush that was kept alive for about fifteen years.",
+   "key_sha256": "054dc2e77c31db7fb397d93ba1348b5319d65c750aac925b2c8fac921b6dae67",
+   "note": "Saunders' 1899 Manual reports through Gurney that Mr. Bilham 'kept a Song-Thrush alive about fifteen years'. The line keeps 'about' and correctly calls it a passed-on report in an 1899 book.",
+   "rests_on": [
+    "voice7"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A song thrush may imitate things that people have built, such as a telephone. Calls of birds kept in captivity get repeated too.",
+   "key_sha256": "cbe2b413dea0605f05fbb6f49ec8b3f89c905d0655e936c3de675f1b34e2c0a3",
+   "note": "The grounds say 'Mimicry may include […]'. The line keeps 'may'.",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The darkest form of the song thrush lives in western Ireland and, in Scotland, on Skye and the Outer Hebrides. It nests on the ground and will go to the seashore in winter.",
+   "key_sha256": "23f30453f75b7299d505112cab36fe06760f40f2c250ec834e73d986c32188c1",
+   "note": "The grounds say hebridensis is 'the darkest subspecies' and is 'found in the […]'. They also say it nests 'on the ground' and 'will frequent the […]'.",
+   "rests_on": [
+    "wp:Classification/p2/s2",
+    "wp:Classification/p2/s3",
+    "wp:Breeding_and_survival/p1/s1",
+    "wp:Distribution_and_habitat/p6/s1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book guessed that eating whelks and other shellfish on the sea-coast may have something to do with the dark colour of the Hebridean birds.",
+   "key_sha256": "bb6371a0d175cd46f994c31ddd9eaba7f70ffb794c23026d6a168ff1cd500adf",
+   "note": "The 1899 book says 'on the sea-coast whelks and other \"shellfish\" are eaten, and this may have something to do with the dark colour of the Hebridean birds'. The line keeps the hedge.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young song thrush has to learn the trick with the anvil. At first it flicks things about and tries to play with them.",
+   "key_sha256": "18c672a87bb7a7ee43ee2a287cf3910c0d296f3689c7ae70bf60146c8374d22c",
+   "note": "The grounds say 'Young birds initially […].'",
+   "rests_on": [
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A German bird scholar, Christian Ludwig Brehm, described the song thrush in 1831. It still bears the scientific name it was first given, Turdus philomelos.",
+   "key_sha256": "f16b8fa35801db4125926c4dec226a41dcb459e4502d9e130c2c779f000a4b1e",
+   "note": "The grounds say it was 'described by […].'",
+   "rests_on": [
+    "wp:Name/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Turdus is Latin for thrush. The second word recalls Philomela, a figure of Greek myth who was turned into a bird that sings.",
+   "key_sha256": "c0fde3366c00b2b46d8618b9ec545dc567041709b167bd852629b80d704f7c72",
+   "note": "The grounds say 'Turdus, is the […] that the epithet refers to Philomela of Greek mythology, who 'was changed into […]'. The line leaving out the tongue detail is an allowed omission.",
+   "rests_on": [
+    "wp:Name/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Throstle and mavis are dialect names for it; both just mean “thrush”. Throstle goes back to the 1300s at least, and Chaucer used it.",
+   "key_sha256": "4750119a9b78f0a525b2fd8976c8fb1fd2df690765f4e81599ae23cfd2f3fd5f",
+   "note": "The grounds say \"throstle and mavis […]\" and that throstle \"dates back […]\". The line keeps the hedge \"at least\".",
+   "rests_on": [
+    "wp:Name/p1/s4",
+    "wp:Name/p1/s5"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book sets the bird under another scientific name, Turdus musicus, and says that in the North it is known as the Throstle or the Mavis.",
+   "key_sha256": "d869406068b42c320c5b6bb1b0c1ad59dfe999e1c61f78e55d96d2ef814284ad",
+   "note": "Saunders 1899 heads the entry \"Turdus músicus, Linnæus\" and says \"known in the North as the Throstle or the Mavis\". The current name per Wikipedia is Turdus philomelos, so musicus is indeed another name.",
+   "rests_on": [
+    "H:s",
+    "voice1",
+    "wp:Name/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Counted in one study in England. Gardens were only 2% of the land there.",
+   "key_sha256": "2bbc0198e23fee1eaa3882d0f2630b57097f4d746ff01dcda3c3181f6286fa78",
+   "note": "The grounds say \"In one English study… despite that habitat […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s2",
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are an 1899 book’s.",
+   "key_sha256": "68e93fd865da0a792e263734b0198a24c5bc1e805a52863a76118012a2b403d9",
+   "note": "The picture under \"insects\" is a beetle, judged a stand-in. Both \"insects\" and \"wild berries\" stand in the 1899 book's diet sentence.",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “and Asia to Lake Baikal”, and the map does not draw it: a continent named with a limit (“to Lake Baikal”): only a part of Asia is meant.",
+   "key_sha256": "771efad80566111974706fdb19c09149b24f53f19441ea148b956043c2f37d16",
+   "note": "The book's words are \"across Europe and Asia to Lake Baikal\": a continent with a limit, so only part of Asia is meant. The fill of Russia in Asia rests on Wikipedia's words instead (see note-7).",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “down to the Pyrenean chain, the north of Italy, and the Caucasus”, and the map does not draw it: limits after “down to”: two ranges of mountains and a part of a land, which say how far south in Europe it breeds.",
+   "key_sha256": "26efa380b68cce5f1292e5388740c608db94552bb552888e7b22eb22344e0105",
+   "note": "The book says \"sparingly… in the south of Europe, down to the Pyrenean chain, the north of Italy, and the Caucasus\". These are ranges and part of a land, given as southern limits of breeding.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Nubia”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "774fd04cde0221dc1639a253e549872fb6a7ca6f5f0ee8669f8c23505ead8f0d",
+   "note": "\"Nubia\" is not among the drawn areas listed in the map's description (Madeira, Canary Islands, Northern Africa, Turkey, Iran). The map's set itself is not given among these grounds, so the reason cannot be checked against it.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Outer Hebrides”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "8fd8deb0b204f8b9a71ec69e9f48cfaafbf9dbee5856efafc1bcd733c10e5a8c",
+   "note": "\"the Outer Hebrides\" is listed as named but not drawn. The map's set is not shown in the grounds, so the claim that no area has that name cannot be checked fully.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe and the winter lands are filled from a book of 1899; Russia in Asia and New Zealand are marked for words of Wikipedia’s. Europe is filled whole, also where the first line below says the bird does not breed: most of Iberia, lowland Italy, southern Greece. Russia in Asia is filled whole, though the bird breeds only almost as far as Lake Baikal. Australia is not filled: only a small population lives there. Of the Middle East, only Turkey and Iran are filled.",
+   "key_sha256": "763ea2afdd065733f4e3909617a53a082dce6e155e1533aa0b539a27992dae83",
+   "note": "The map lists Breeds: Europe, Russia (in Asia); Lives: New Zealand; Winters: Madeira, Canaries, Northern Africa, Turkey, Iran. The other claims match the grounds: \"not in the […]\", \"almost to Lake Baikal\" and \"in Australia only […]\".",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:Description/p1/s4",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far the bird’s numbers have gone down; on farmland, counted from the middle of the 1970s. Changes in farming are believed to be the cause.",
+   "key_sha256": "8e9064414839cfd5b8a4221fb97d431a83527618f73fa9fc496ba01976516911",
+   "note": "The grounds say \"The decreases are […]\". The hedge \"believed\" is kept.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s2",
+    "wp:Status_and_conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Breeds”, for these words of the book: “it breeds (chiefly in the forest region) across Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "caa749bd95a1e79a0552319182c3f21032d5485db520cf2d7d9ca85eb7608fc5",
+   "note": "The book says it breeds 'across Europe' but only 'sparingly… in the south of Europe, down to the Pyrenean chain, the north of Italy'. That limit sets apart lands south of it, such as Spain (main part), Portugal, Malta and the Balearic Islands, yet the area filled whole holds them.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Madeira” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in winter it visits Madeira, the Canaries, Northern Africa, Nubia, Asia Minor, and Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ebe69c338746942f9f62f72503f42c166fbc724ba7ca6758a2be1dc0dbe11117",
+   "note": "'in winter it visits Madeira' names the area and says it winters there.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in winter it visits Madeira, the Canaries, Northern Africa, Nubia, Asia Minor, and Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c3555d75eabba9de6d5bdf739b1defec8a73229ce7ec6164c7b12e9aff0c581d",
+   "note": "'in winter it visits… the Canaries' is a shorter name for the Canary Islands and says it winters there.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Winters”, for these words of the book: “in winter it visits Madeira, the Canaries, Northern Africa, Nubia, Asia Minor, and Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d7887401e0b9f672ed5a489b7c9214dfa07029cea82548bc9ca43a3a93dbab33",
+   "note": "'in winter it visits… Northern Africa' names the area by its own name, and Nubia is also named. The book may mean only part of the area, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in winter it visits Madeira, the Canaries, Northern Africa, Nubia, Asia Minor, and Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ddf719f7aefb5c966650ee88c5b791132fcaa66bf9b4c1d6aa4235b8de86bdbb",
+   "note": "'in winter it visits… Asia Minor' is an older name for Anatolia, the main part of Turkey. The book means only part of the area (not East Thrace), which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in winter it visits Madeira, the Canaries, Northern Africa, Nubia, Asia Minor, and Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "312ad81488ce73041d6eab2ea9d877f2992daf4a15f488f4271a6ae5db076488",
+   "note": "'in winter it visits… Persia' uses the older name of Iran and says it winters there.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Siberia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "b3c42c1cd689d8da22437cd0b73409faf91c49d1fbd54481156fd2e1d6c0febb",
+   "note": "'across the breeding […]' names Siberia as the eastern end of the breeding range, and Siberia lies in Russia (in Asia).",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bc784784c438992008c61fdd873c39b4a1231d2bb51e4b3396a2be6e2ae3f058",
+   "note": "'it is common […]' says the bird lives there, with no hedge; only Australia's population is the small one.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c4879bbac141e6062e6bb4a9f9848281bf76df1ef1606ad9f50597746c18652f",
+   "note": "The sentence states only 'the IUCN Red […]\"', with no other status and no year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song, written out in letters",
+   "key_sha256": "de769cbfbc2b13492f15ffe6adb58f2427634e3fb0e9cfca67cb490ea34b1d9d",
+   "note": "What stands under the label is the song rendered in letters, 'filip filip filip codidio…', which the article gives as the male's song.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The repeating song",
+   "key_sha256": "f520208525add07553ea90c5582f81fb1362b22b700b1c6e6bc29ed71b51119e",
+   "note": "The grounds say the phrases are 'repeated two to […]', and the 1899 book speaks of 'a distinct repetition of its three or four component notes'. That carries 'The repeating song'.",
+   "rests_on": [
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s3",
+    "voice4",
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "6953c7b7ee1969b75a70bcb065b6e93d4dd4d3dcf144060c2e3c00488cc25bb4",
+   "note": "Wikidata gives 'wingspan: 0.36 metre'. 'Wings spread' names that figure plainly and claims nothing more.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "eb9246e9adb174bf7fd660d81ccd89e92370bff8702f2878fc328e64d724f32a",
+   "note": "The figure 0.36 m comes from 'Wikidata’s item of the bird (Q26349) says: wingspan: 0.36 metre'.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "da395b73f06188c8d6cedb7b41fbaff18b6147868d4d927f983824a982573c26",
+   "note": "Under it stand the length (20–23.5 cm), the weight (50–107 g), the wingspan (0.36 m) and the plumage ('plain brown backs… black-spotted cream […]'). That is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "390431f6479b1eea5eaa347c30209f3e47940ecf8c21d8b480daa19d08342f2d",
+   "note": "The quoted words are from 'Howard Saunders, An Illustrated Manual of British Birds, 1899', which is a book of 1899 as the line says.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', and the label introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "9caf8b671a7455957ee0252be73c578a8e665a239b59f8aa07c4023d4c5be2f2",
+   "note": "Under it stand hunting ('run-and-stop […]'), migration ('travels mainly at night… calls frequently') and the song repertoire and loud calls. Behaviour and voice covers all of these.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Description/p4/s1",
+    "wp:Description/p3/s5",
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Behaviour_and_ecology/p3/s2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "9f75a94457174e37d51f295c5f8b1fcc1b28829cecdc6a568d8fb50477173758",
+   "note": "Under it stand the IUCN status 'least concern', the regional Red Lists, the declines and the population figures. It also has the lifespan ('typical lifespan is […]') and the 1899 report of about fifteen years.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Status_and_conservation/p2/s2",
+    "wp:Status_and_conservation/p2/s2",
+    "wp:Status_and_conservation/p2/s3",
+    "wp:lead/p2/s4",
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Breeding_and_survival/p1/s6",
+    "voice7"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "gard",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Territories in gardens (one study): 71.5%",
+   "key_sha256": "d044a10183e2d94f86cd8f068c887dcd743c50c4e8d2ca1c08f156d367f66aed",
+   "note": "The grounds say \"gardens held 71.5 […]\" in \"one English study\", and the line keeps the figure and the hedge of one study.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "farm",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Territories on farmland (one study): 3.5%",
+   "key_sha256": "d7c0ab4fe68f4e7d2101154bb7212d361fea737b4717086877754eb0e428d6a1",
+   "note": "The grounds say \"only 3.5% of […]\" in \"one English study\", which matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "From the book the map takes the winter lands: Turkey is filled for the book’s “Asia Minor”, Iran for “Persia”. Europe is not filled for the book’s words, because the book ends the breeding lands in the south at the Pyrenean chain and the north of Italy. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "5e39dd166440254076a2222411bf6936daf8c33228d8d778116d599445d4ee71",
+   "note": "The legend fills Turkey and Iran for \"Asia Minor, and Persia\" among the winter lands. The book's breeding words run \"down to the Pyrenean chain, the north of Italy\", Europe is filled for Wikipedia's words, and these book places are listed as not drawn.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "dec2",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Farmland: decline since the middle 1970s: 73%",
+   "key_sha256": "b3068a31445400e8be7ca473ab66a7c5d46034d08529c3865fcb4b63a7c1bedc",
+   "note": "The grounds say \"greatest in farmlands […])\". \"Middle 1970s\" is a plain rewording.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Counted in one study in England. Gardens were only 2% of the land there.",
+   "key_sha256": "7071955d218b08b6587181f253579dc13fe7f14aee505980025f3530dd2cdbaf",
+   "note": "The grounds give \"one English study\" and say gardens were \"only 2% of […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s2",
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “it breeds (chiefly in the forest region) across Europe and Asia to Lake Baikal”, and the map does not draw it: two continents named with limits: Asia only “to Lake Baikal”, and Europe in the south only “down to” the Pyrenean chain and the north of Italy; a continent filled whole would hold lands beyond those limits.",
+   "key_sha256": "c21a13565fa4f26855f5755a69d22ff5a3c2fd582fc104e00c6580e2be94701f",
+   "note": "The book says \"across Europe and Asia to Lake Baikal\" and \"down to the Pyrenean chain, the north of Italy\", and the map lists this phrase as named in the book but not drawn.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The winter lands are filled from a book of 1899; Europe, Russia in Asia and New Zealand are marked for words of Wikipedia’s. Europe is filled whole, also where the first line below says the bird does not breed: most of Iberia, lowland Italy, southern Greece. Russia in Asia is filled whole, though the bird breeds only almost as far as Lake Baikal. Australia is not filled: only a small population lives there. Of the Middle East, only Turkey and Iran are filled.",
+   "key_sha256": "88dff41197eaee6bcaf4fecafb30494e1aa004ee63126c8efe8ab14b8a210764",
+   "note": "Most of the note matches the grounds and the map: the exceptions \"not in the […]\", \"almost to Lake Baikal\", and only Turkey and Iran filled in the Middle East. But the reason given for leaving Australia unfilled (\"only a small population lives there\") is not carried by any ground, since the sentence still says a population \"survives around Melbourne\".",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "How far the bird’s numbers have gone down. Changes in farming are believed to be the cause.",
+   "key_sha256": "09b658000b3c182bd627c622a4a334750ba6f8c9fd8e3d88d615361656a54390",
+   "note": "The grounds say only of the farmland decreases that they are \"believed to be […]\". No cause is given for the \"more than 50 […], yet the note reads as naming the cause of all the declines shown.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s2",
+    "wp:Status_and_conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Europe” is filled and listed under “Breeds”, for these words of Wikipedia’s: “most of Europe”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "55c82ac140a3764114809c87229f0c09cd56470024dc4c8f658670c18d60cdf4",
+   "note": "The sentence says \"The song thrush […]\", so it does say the bird breeds in Europe. Filling it whole by the page's part clause leaves out the named exceptions (\"not in the […]\"), which the page notes elsewhere.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The winter lands are filled from a book of 1899; Europe, Russia in Asia and New Zealand are marked for words of Wikipedia’s. Europe is filled whole, also where the first line below says the bird does not breed: most of Iberia, lowland Italy, southern Greece. Russia in Asia is filled whole, though the bird breeds only almost as far as Lake Baikal. Australia is not filled, though the last line below has a small population there, around Melbourne. Of the Middle East, only Turkey and Iran are filled.",
+   "key_sha256": "cc8797de463f65341772e71ab55e6703863fee83c9f11b1daa8b87d0e7a8f1be",
+   "note": "The map rule lists Breeds: Europe, Russia (in Asia), Lives: New Zealand, and Winters: Madeira, Canaries, Northern Africa, Turkey, Iran, the last from Saunders 1899. The line's caveats match the grounds: 'not in the […]', 'almost to Lake Baikal' and 'in Australia only […]'.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "How far the bird’s numbers have gone down. The falls are greatest on farmland, and changes in farming are believed to be behind them.",
+   "key_sha256": "585b9f76686cb4f44f532b2cf2a07021b0979c2475802c84c6f0cbaf550e070a",
+   "note": "The note matches 'The decreases are […]'. The title only says the figures below show how far numbers have fallen, which they do.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s2",
+    "wp:Status_and_conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "From the book the map takes the winter lands: Turkey is filled for the book’s “Asia Minor”, Iran for “Persia”. Europe is not filled for the book’s words, because the book ends the breeding lands in the south at the Pyrenean chain and the north of Italy. The British Islands, where the book finds the bird generally, have no fill of their own: they lie inside the Europe that is filled for Wikipedia’s words. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "5656e8cf462cc4a6756b3dbd3c929e42bcdc190d31f957df9803c5f9075531a7",
+   "note": "The legend fills Turkey and Iran for the book's \"Asia Minor, and Persia\". The book bounds breeding at \"down to the Pyrenean chain, the north of Italy, and the Caucasus\"; the line leaves out the Caucasus, which is no fault. The book says the bird \"is generally distributed throughout the British Islands\", and Europe is filled for Wikipedia's \"most of Europe\".",
+   "rests_on": [
+    "habitat1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The book names “From Norway it breeds (chiefly in the forest region) across Europe and Asia to Lake Baikal”, and the map does not draw it: a span with limits: it begins at Norway, Asia is named only “to Lake Baikal”, and in the south of Europe the book ends it at the Pyrenean chain and the north of Italy; a continent filled whole would hold lands beyond those limits.",
+   "key_sha256": "e6d3444977383bd767ae0a271fb86e269a038ae6ce4248860495cc989e1f0cca",
+   "note": "The book says \"From Norway it breeds … across Europe and Asia to Lake Baikal; sparingly … in the south of Europe, down to the Pyrenean chain, the north of Italy\". The limits the note gives are those words.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Turdus philomelos",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The winter lands are filled from a book of 1899; Europe, Russia in Asia and New Zealand are marked for words of Wikipedia’s. Europe is filled whole, also where the first line below says the bird does not breed: most of Iberia, lowland Italy, southern Greece. Russia in Asia is filled whole, though the bird breeds only almost as far as Lake Baikal. Australia is not filled, though the last line below has a small population there, around Melbourne. Of the Middle East, only Turkey and Iran are filled.",
+   "key_sha256": "e7ecb70a28d3326e81b3cc083b6e48b6ae7a114594641a644c6bc55fad91fb9b",
+   "note": "Wikipedia says the bird breeds in most […] \"almost to Lake Baikal\", and that \"in Australia only […]\". The map fills Europe and Russia in Asia whole, leaves Australia unfilled, and fills only Turkey and Iran of the Middle East; the winter fills come from the 1899 book.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  }
+ ]
+}

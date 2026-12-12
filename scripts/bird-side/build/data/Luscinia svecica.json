@@ -1,0 +1,848 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Luscinia svecica",
+ "common": "Bluethroat",
+ "card": {
+  "id": 46,
+  "common": "Bluethroat",
+  "set": "european",
+  "points": 7.0,
+  "wingspan_cm": 22,
+  "egg_limit": 5.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "The species name “svecica” comes from the male's colors matching the Swedish flag.",
+  "power": "Choose a food type. All players gain 1 of that food from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 151,
+   "page": "35",
+   "lines": [
+    [
+     151,
+     4
+    ],
+    [
+     151,
+     5
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 151,
+     "page": "35",
+     "text_layer": "THE BLUETHROAT. Cyanecula suecia (Linnreus).",
+     "text": "THE BLUETHROAT. Cyanécula suécia (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Cyanecula suecia (Linnreus)",
+       "scan": "Cyanécula suécia (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Bluethroat”, Cyanecula suecia (Linnæus), as the heading prints the name: the card's bird under its older name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n150/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 151,
+   "page": "35",
+   "lines": [
+    [
+     151,
+     6
+    ],
+    [
+     151,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 151,
+     "page": "35",
+     "text_layer": "There are two, and perhaps three, forms of the Bluethroat. The first, which has its breeding-grounds in Arctic and sub- Arctic Europe and Asia, exhibits a red spot in the centre of the blue gorget of the adult male; the second form, which breeds south of the Baltic, has the spot ivhite; in the third and rarer form, the gorget is unspotted blue, but as the feathers, on being raised, show white at their bases, it seems probable that this last is an intensified development of the white-spotted form, with which alone it is associated as regards its geographical distribution.",
+     "text": "There are two, and perhaps three, forms of the Bluethroat. The first, which has its breeding-grounds in Arctic and sub-Arctic Europe and Asia, exhibits a red spot in the centre of the blue gorget of the adult male; the second form, which breeds south of the Baltic, has the spot white; in the third and rarer form, the gorget is unspotted blue, but as the feathers, on being raised, show white at their bases, it seems probable that this last is an intensified development of the white-spotted form, with which alone it is associated as regards its geographical distribution.",
+     "differences": [
+      {
+       "text_layer": "sub- Arctic",
+       "scan": "sub-Arctic"
+      },
+      {
+       "text_layer": "ivhite",
+       "scan": "white"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n150/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n150/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 151,
+   "page": "35",
+   "lines": [
+    [
+     151,
+     20
+    ],
+    [
+     151,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 151,
+     "page": "35",
+     "text_layer": "Since 1826 this Arctic race has been recorded in England at irregular intervals, generally on the autumnal migration, and sparingly in spring; sometimes on the southern, but more often on the eastern, coasts.",
+     "text": "Since 1826 this Arctic race has been recorded in England at irregular intervals, generally on the autumnal migration, and sparingly in spring; sometimes on the southern, but more often on the eastern, coasts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n150/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n150/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 151,
+   "page": "35",
+   "lines": [
+    [
+     151,
+     23
+    ],
+    [
+     152,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 151,
+     "page": "35",
+     "text_layer": "In September, 1S83, considerable numbers were observed on our east coast, especially in Norfolk, where a much larger flock dropped in the same month of 1884. ]Most of these visitors are immature, and they merely stay to",
+     "text": "In September, 1883, considerable numbers were observed on our east coast, especially in Norfolk, where a much larger flock dropped in the same month of 1884. Most of these visitors are immature, and they merely stay to",
+     "differences": [
+      {
+       "text_layer": "1S83",
+       "scan": "1883"
+      },
+      {
+       "text_layer": "]Most",
+       "scan": "Most"
+      }
+     ]
+    },
+    {
+     "leaf": 152,
+     "page": "36",
+     "text_layer": "rest themselves after their flight from Scandinavia.",
+     "text": "rest themselves after their flight from Scandinavia.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n150/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n150/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 152,
+   "page": "36",
+   "lines": [
+    [
+     152,
+     1
+    ],
+    [
+     152,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "36",
+     "text_layer": "Five are recorded from Scotland, one of these from the Monach Island lighthouse, Outer Hebrides, in October: another Pentland Skerries, Orkney, on May 12th, 1890. Not yet obtained in Ireland.",
+     "text": "Five are recorded from Scotland, one of these from the Monach Island lighthouse, Outer Hebrides, in October; another Pentland Skerries, Orkney, on May 12th, 1890. Not yet obtained in Ireland.",
+     "differences": [
+      {
+       "text_layer": "October: another",
+       "scan": "October; another"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 152,
+   "page": "36",
+   "lines": [
+    [
+     152,
+     5
+    ],
+    [
+     152,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "36",
+     "text_layer": "The Red-spotted Bluethroat breeds in the northern portions of Scandinavia and Russia, the elevated Pamir region, and Siberia as far as Kamchatka, and has even crossed to Alaska; migrating to China, India, Arabia and North-eastern Africa.",
+     "text": "The Red-spotted Bluethroat breeds in the northern portions of Scandinavia and Russia, the elevated Pamir region, and Siberia as far as Kamchatka, and has even crossed to Alaska; migrating to China, India, Arabia and North-eastern Africa.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 152,
+   "page": "36",
+   "lines": [
+    [
+     152,
+     10
+    ],
+    [
+     152,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "36",
+     "text_layer": "From Egypt westward the White-spotted Bluethroat appears, and predominates in Northwestern Africa and South-western Europe; breeding in France, Belgium, Holland, Germany, Western Russia, and as far south and east as Armenia and Afghanistan.",
+     "text": "From Egypt westward the White-spotted Bluethroat appears, and predominates in North-western Africa and South-western Europe; breeding in France, Belgium, Holland, Germany, Western Russia, and as far south and east as Armenia and Afghanistan.",
+     "differences": [
+      {
+       "text_layer": "Northwestern",
+       "scan": "North-western"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 152,
+   "page": "36",
+   "lines": [
+    [
+     152,
+     15
+    ],
+    [
+     152,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "36",
+     "text_layer": "The nest, similar to that of the Redbreast, is placed in the side of a hummock among swampy thickets; the 5-6 eggs, laid about the middle of June, are pale olive with minute rufous spots: measurements \"75 by \"55 in.",
+     "text": "The nest, similar to that of the Redbreast, is placed in the side of a hummock among swampy thickets; the 5–6 eggs, laid about the middle of June, are pale olive with minute rufous spots: measurements ·75 by ·55 in.",
+     "differences": [
+      {
+       "text_layer": "5-6 eggs",
+       "scan": "5–6 eggs"
+      },
+      {
+       "text_layer": "\"75 by \"55 in",
+       "scan": "·75 by ·55 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 152,
+   "page": "36",
+   "lines": [
+    [
+     152,
+     18
+    ],
+    [
+     152,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "36",
+     "text_layer": "The food consists of insects — especially mosquitoes — and their larvae, earthworms and small seeds.",
+     "text": "The food consists of insects—especially mosquitoes—and their larvæ, earth-worms and small seeds.",
+     "differences": [
+      {
+       "text_layer": "insects — especially mosquitoes — and their larvae, earthworms",
+       "scan": "insects—especially mosquitoes—and their larvæ, earth-worms"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 152,
+   "page": "36",
+   "lines": [
+    [
+     152,
+     19
+    ],
+    [
+     152,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "36",
+     "text_layer": "The song, as heard during the nightless summer of the Arctic regions, is described as rivalling that of the Nightingale in richness, ending with a metallic ting ting.",
+     "text": "The song, as heard during the nightless summer of the Arctic regions, is described as rivalling that of the Nightingale in richness, ending with a metallic ting ting.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 152,
+   "page": "36",
+   "lines": [
+    [
+     152,
+     22
+    ],
+    [
+     152,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "36",
+     "text_layer": "The cock is frequently bold and conspicuous, while the female skulks among the undergrowth, and is very seldom seen.",
+     "text": "The cock is frequently bold and conspicuous, while the female skulks among the undergrowth, and is very seldom seen.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 152,
+   "page": "36",
+   "lines": [
+    [
+     152,
+     24
+    ],
+    [
+     152,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "36",
+     "text_layer": "In its habits the Bluethroat resembles the Redbreast rather than the Redstart.",
+     "text": "In its habits the Bluethroat resembles the Redbreast rather than the Redstart.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 152,
+   "page": "36",
+   "lines": [
+    [
+     152,
+     26
+    ],
+    [
+     152,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "36",
+     "text_layer": "Adult male, Arctic form: lores dark brown; a white stripe above the eye; upper parts clove-brown; bright bay tail-coverts and basal part of tail-feathers, except the two central ones, which are dark brown, like the lower half of the tail; chin, throat and gorget ultramarineblue, with a large central spot of red bay; below the blue successive bands of black, white and bay; remaining under parts buffish-white; wing-coverts and axillaries golden-buff; bill black; legs and feet brown.",
+     "text": "Adult male, Arctic form: lores dark brown; a white stripe above the eye; upper parts clove-brown; bright bay tail-coverts and basal part of tail-feathers, except the two central ones, which are dark brown, like the lower half of the tail; chin, throat and gorget ultramarine-blue, with a large central spot of red bay; below the blue successive bands of black, white and bay; remaining under parts buffish-white; wing-coverts and axillaries golden-buff; bill black; legs and feet brown.",
+     "differences": [
+      {
+       "text_layer": "ultramarineblue",
+       "scan": "ultramarine-blue"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 152,
+   "page": "36",
+   "lines": [
+    [
+     152,
+     26
+    ],
+    [
+     152,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "36",
+     "text_layer": "Adult male, Arctic form:",
+     "text": "Adult male, Arctic form:",
+     "differences": []
+    },
+    {
+     "leaf": 152,
+     "page": "36",
+     "text_layer": "Length 5-3 in.; wings to end of 3rd-4th, and longest primaries, 2-85 in.",
+     "text": "Length 5·3 in.; wings to end of 3rd–4th, and longest primaries, 2·85 in.",
+     "differences": [
+      {
+       "text_layer": "5-3",
+       "scan": "5·3"
+      },
+      {
+       "text_layer": "3rd-4th",
+       "scan": "3rd–4th"
+      },
+      {
+       "text_layer": "2-85",
+       "scan": "2·85"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 152,
+   "page": "36",
+   "lines": [
+    [
+     152,
+     26
+    ],
+    [
+     152,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "36",
+     "text_layer": "Adult male, Arctic form:",
+     "text": "Adult male, Arctic form:",
+     "differences": []
+    },
+    {
+     "leaf": 152,
+     "page": "36",
+     "text_layer": "Length 5-3 in.",
+     "text": "Length 5·3 in.",
+     "differences": [
+      {
+       "text_layer": "5-3",
+       "scan": "5·3"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "5·3",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "13.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 152,
+   "page": "36",
+   "lines": [
+    [
+     152,
+     26
+    ],
+    [
+     152,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 152,
+     "page": "36",
+     "text_layer": "Adult male, Arctic form:",
+     "text": "Adult male, Arctic form:",
+     "differences": []
+    },
+    {
+     "leaf": 152,
+     "page": "36",
+     "text_layer": "wings to end of 3rd-4th, and longest primaries, 2-85 in.",
+     "text": "wings to end of 3rd–4th, and longest primaries, 2·85 in.",
+     "differences": [
+      {
+       "text_layer": "3rd-4th",
+       "scan": "3rd–4th"
+      },
+      {
+       "text_layer": "2-85",
+       "scan": "2·85"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n151/mode/1up"
+   ],
+   "label": "Wing, male",
+   "value": "2·85",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "7.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "range1",
+     "habits1",
+     "range2",
+     "range3",
+     "nest2",
+     "nest3",
+     "food1",
+     "voice1",
+     "habits3",
+     "habits2",
+     "size1",
+     "size2",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range4",
+   "leaf": 152,
+   "parts": [
+    [
+     "On the spring",
+     "the east."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "range1",
+  "habits1",
+  "range2",
+  "range3",
+  "nest2",
+  "nest3",
+  "food1",
+  "voice1",
+  "habits3",
+  "habits2",
+  "size1",
+  "size2",
+  "number1",
+  "number2"
+ ]
+}

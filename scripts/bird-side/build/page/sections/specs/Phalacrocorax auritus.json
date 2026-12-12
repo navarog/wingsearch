@@ -1,0 +1,898 @@
+{
+ "bird": "Phalacrocorax auritus",
+ "slug": "double-crested-cormorant",
+ "name": "Double-Crested Cormorant",
+ "sources": {
+  "wikipedia": "Phalacrocorax_auritus",
+  "wikidata": "Q725289",
+  "wikidata_status": "Q82961164"
+ },
+ "why": [
+  "The article’s opening closes its portrait of the bird with feathers that get wet and have to be dried, and the 1840s book saw the same birds sunning with spread wings. So the lead is the diver that dries its wings, with the depth of a dive as its figure. The page has no picture: the packet names no figure of the book.",
+  "Where the sources give numbers they are drawn: today’s length and wingspan against the two measures of the 1840s book. The book stands beside the article wherever its writer saw the bird himself: the nests, the eggs, the young, the run across the water. The map is filled for one province the book names and for lands that sentences of the article name."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Wings spread out to dry",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Like every cormorant, this bird has feathers that are not waterproof. When it has spent time in the water, it has to dry them out.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "After a dive it stands for long spells with its wings stretched out, so that they can dry.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A book of the 1840s says these cormorants, like other kinds, are fond of sunning themselves with their wings spread out.",
+      "on": [
+       "habits3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How deep it can dive",
+       "stat": {
+        "id": "depth",
+        "fig": "1.5–7.5",
+        "unit": "m",
+        "as": "1.5–7.5 m",
+        "on": [
+         "wp:Behavior/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "dive1",
+      "say": "It dives from the surface and drives itself along with its feet. It can stay under for 30–70 seconds.",
+      "on": [
+       "wp:Behavior/p1/s1",
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "70–90",
+         "unit": "cm",
+         "as": "between 70 and 90 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "114–123",
+         "unit": "cm",
+         "as": "between 114 and 123 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Length in an 1840s book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       },
+       {
+        "label": "Wings, spread, in the 1840s book",
+        "kind": "span",
+        "stat": {
+         "id": "span-book",
+         "number": "number2"
+        }
+       }
+      ],
+      "note": "The 1840s book’s figure for the spread wings is larger than the span Wikipedia gives."
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "1.2–2.5",
+        "unit": "kg",
+        "as": "between 1.2 and 2.5 kg",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A big, stocky water bird. Its neck is long, its feet are webbed, and its bill is hooked.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "It is black all over, apart from the orange-yellow of a bare patch of skin on its face and the extra feathers of breeding time.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "In breeding time a double crest grows just above its eyes. The crest feathers are black, white, or the two mixed.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Coasts, lakes and rivers are where it is found. It can find food in the sea, in rivers and in freshwater lakes.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A book of the 1840s says the birds enter large bays, rivers and creeks as far up as the tide goes, but are seldom or never seen fishing in fresh water.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Fish are its main food. Now and then it also eats insects, crustaceans and amphibians.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It dives under water to catch fish. The smaller ones it may eat down there; a bigger catch is often brought up before the bird eats it.",
+      "on": [
+       "wp:Diet/p1/s4",
+       "wp:Diet/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Cormorants bring up pellets that hold what they could not digest of a meal, bones for example. By taking such a pellet apart, biologists can find out what the birds ate.",
+      "on": [
+       "wp:Diet/p1/s7",
+       "wp:Diet/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "A book of the 1840s lists shrimps, capelings, codlings and other fishes as its food, and says scarcely any kind comes amiss unless it is too strong or too big.",
+      "on": [
+       "food8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "size3",
+        "from": "three or four",
+        "to": "three or four"
+       },
+       "whose": "From a book of the 1840s."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is built of sticks. It may stand in a tree, at the edge of a cliff, or on the ground of an island that suits the birds.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The nests in a book of the 1840s were of sea-weeds, some sticks, moss and clods of earth, piled into a solid mass that was often as high as three feet from the rock.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1840s book says the eggs are long in shape, with a chalky coating that is more or less soiled; carefully scraped, it shows a fine light greenish-blue.",
+      "on": [
+       "size3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "By an 1840s book the newly hatched young are bluish-black, tinged with purple, and stay blind for several days. For about a fortnight the parents feed them, bringing food up into their open throats.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "It is a sociable bird and usually lives in a colony, often with water birds of other kinds.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "When it swims, its body lies deep in the water: often only the head and neck can be seen.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A book of the 1840s says they sink so as nearly to be covered when swimming.",
+      "on": [
+       "habits3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In flight it keeps low above the water and holds its bill tilted a little upward. Birds sometimes leave the colony one behind another, in long lines.",
+      "on": [
+       "wp:Behavior/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Its call is a deep, throaty grunt.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "CA-NL",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range8",
+       "from": "Breeds in Newfoundland and Labrador",
+       "to": "Breeds in Newfoundland and Labrador"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "on our eastern coasts",
+       "to": "the Capes of North Carolina"
+      },
+      "why": "“our eastern coasts” gives no name that an area of the map’s set has, and the capes are a limit: the book says the bird rarely goes farther south"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range10",
+       "from": "along the Middle Districts",
+       "to": "along the Middle Districts"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range10",
+       "from": "the Seal Islands off the Bay of Fundy",
+       "to": "Baffin’s Bay"
+      },
+      "why": "islands and two bays; no area of the map’s set has their names. Labrador, named between them, is drawn"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range5",
+       "from": "the Harbour of Whapatiguan",
+       "to": "the Harbour of Whapatiguan"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range8",
+       "from": "as far south as the coast of Maryland",
+       "to": "as far south as the coast of Maryland"
+      },
+      "why": "a limit (“as far south as”): the book says how far south the bird is common in winter"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range8",
+       "from": "on the Saskatchewan",
+       "to": "on the Saskatchewan"
+      },
+      "why": "the book says “on the Saskatchewan”, as of a river; a river is not filled, though a province of the map’s set has the name"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "habitat3",
+       "from": "by Cape Breton Island, and the shores of Nova Scotia",
+       "to": "the Bay of Halifax"
+      },
+      "why": "a way the birds take southward in August, and a bay given as a limit in winter (“not many … farther east than”)"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Newfoundland and Labrador is filled whole as a breeding land; nothing else is filled for the book. Among the places the book names and the map does not draw are its winter coasts and their southern limits, the shores the birds pass in August, bays, islands, a harbour, the Middle Districts and the Saskatchewan; “About this map” lists them.",
+    "on": [
+     "range8",
+     "habitat3",
+     "habitat1",
+     "range10",
+     "range5"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-AK",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Alaska"
+     }
+    },
+    {
+     "area": "CA-BC",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s4",
+      "from": "British Columbia"
+     }
+    },
+    {
+     "area": "CA-AB",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "Alberta"
+     }
+    },
+    {
+     "area": "CA-NS",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "Nova Scotia"
+     }
+    },
+    {
+     "area": [
+      "US-FL",
+      "CUB"
+     ],
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Florida, Cuba"
+     }
+    },
+    {
+     "area": [
+      "MX-YUC",
+      "MX-CAM",
+      "MX-ROO"
+     ],
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Yucatán Peninsula"
+     }
+    },
+    {
+     "area": "BHS",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p2/s3",
+      "from": "the Bahamas"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Newfoundland and Labrador is filled from a book of the 1840s, the other lands for sentences of Wikipedia’s. North America, named in the first line below, is filled only in those lands: of the United States, Alaska and Florida alone; of Mexico, Yucatán, Campeche and Quintana Roo, for the Yucatán Peninsula. Alaska is filled whole for its Aleutian Islands, Alberta and Nova Scotia as two ends of the breeding range. Utah, the Great Lakes states, New England and Nayarit, named in the lines below, are left plain. Of eastern Canada, which the last line below names among the breeding lands, only Newfoundland and Labrador and Nova Scotia are filled.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw7",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "North America has it far and wide: the Aleutian Islands of Alaska at one end, Florida and Mexico at the other.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It stays all year on the Pacific coast, from the Aleutian Islands down as far as Mexico’s Nayarit, though not in parts of British Columbia or in the Southern California Bight. On the Atlantic coast it stays all year around Long Island, in southern New England, in Florida, in Cuba and on the Yucatán Peninsula.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "It breeds over most of the north-centre of North America: from Utah up to Alberta, and eastward by the Great Lakes states as far as Nova Scotia.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In winter it may be anywhere on the two coasts that is free of ice, up to the south of Alaska in the west and the south of New England in the east. Birds of the coldest breeding lands, eastern Canada for one, migrate.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "DDT, a contaminant that is no longer used, made its numbers fall in the 1960s. In recent years they have risen markedly.",
+      "on": [
+       "wp:Recovery/p1/s1",
+       "wp:Recovery/p2/s2",
+       "wp:lead/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Some studies conclude that fewer contaminants made the recovery possible. Fish ponds in its southern winter lands may have helped too.",
+      "on": [
+       "wp:Recovery/p2/s2",
+       "wp:Recovery/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Now and again colonies have been persecuted in places where people think the birds compete with them for fish.",
+      "on": [
+       "wp:Recovery/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In the United States the federal agency charged with protecting these birds, the Fish and Wildlife Service, has recently let some other government bodies take measures against their growing numbers. For the general public there is no hunting season.",
+      "on": [
+       "wp:Recovery/p5/s1",
+       "wp:Recovery/p5/s2",
+       "wp:Recovery/p5/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "To get up from the water, says a book of the 1840s, these birds have to run and beat the surface for many yards before they are fairly on the wing.",
+      "on": [
+       "habits3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The writer of an 1840s book sailed past a low, flat island, about a mile long, where the birds were on their nests. The whole rock was white with their droppings, and the smell carried a great distance.",
+      "on": [
+       "range5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1840s book tells of hundreds of young scrambling out of their nests and huddling in packs of fifteen or twenty. When men came close, they opened their bills and squeaked, hissed and puffed.",
+      "on": [
+       "nest4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The second word of its scientific name, auritus, is Latin for “eared”. It points to the crests the bird wears in breeding time; its common name points to the same crests.",
+      "on": [
+       "wp:Taxonomy/p2/s3",
+       "wp:Taxonomy/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "René Primevère Lesson described the bird in 1831.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata has a grown male at 2.453 kg and a grown female at 2.056 kg.",
+   "on": [
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ],
+   "why": "both lie inside Wikipedia’s span, which stands as the figure; the page ran long, and the item does not say whether they are averages"
+  },
+  {
+   "say": "Outside breeding time a grown bird has no crests, and the skin of its face is more yellowish.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "cut for length; the crest line says when the crest is worn"
+  },
+  {
+   "say": "A young bird is more dark grey or brownish, lighter below than on the back, and darkens with age; its bill is mostly orange or yellowish, a grown bird’s dark.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4",
+    "wp:Description/p2/s6"
+   ],
+   "why": "Size and look has its four tiles"
+  },
+  {
+   "say": "The great cormorant, a larger bird, looks very much like it; this one can be told by more yellow on throat and bill. The neotropic cormorant looks much the same too.",
+   "on": [
+    "wp:Description/p2/s7",
+    "wp:Description/p2/s8"
+   ],
+   "why": "a help for telling birds apart, but Size and look is full"
+  },
+  {
+   "say": "The article says that males and females show no sexual dimorphism.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "a hard term for a reader of ten; “they look alike” might say less or more than the sentence does"
+  },
+  {
+   "say": "Five subspecies are counted.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "a bare count: the article names the five only in a list, which a page does not cite"
+  },
+  {
+   "say": "It is one of the cormorants, a family of water birds.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the first line of the lead already calls it a cormorant"
+  },
+  {
+   "say": "A very rare stray has reached Europe: the Azores, Ireland and Great Britain are given as examples.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "cut for length; a stray bird fills no land of the map either"
+  },
+  {
+   "say": "Outside the breeding season it also reaches the Cayman Islands, Hispaniola, the Turks and Caicos and the Bahamas, and the coastal plains of the United States down to Campeche.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "a list of places; Range has its three tiles, and the map shows the Bahamas"
+  },
+  {
+   "say": "It can be found southward to the Bahamas and Mexico.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "the first line of Range already runs to Mexico, and the map shows the Bahamas"
+  },
+  {
+   "say": "A book of the 1840s has it along the Middle Districts from the beginning of October to the middle of April, and says a good number breed on the Seal Islands off the Bay of Fundy.",
+   "on": [
+    "range10"
+   ],
+   "why": "old place names that need explaining; the map’s box lists them as not drawn"
+  },
+  {
+   "say": "A book of the 1840s has it reach its breeding islands from the south about the beginning of May, and all move south again by the middle of August.",
+   "on": [
+    "nest2",
+    "habitat3"
+   ],
+   "why": "cut for length; Range keeps the article’s lines on winter and migration"
+  },
+  {
+   "say": "A book of the 1840s says that in winter it rarely goes farther south than the Capes of North Carolina, where it meets the Florida Cormorant.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the article has the bird in Florida all year; told in the doubts, and listed in the map’s box as not drawn"
+  },
+  {
+   "say": "An 1840s book gives the nest a width of fifteen or eighteen inches at the top and two and a half feet at the base.",
+   "on": [
+    "size2"
+   ],
+   "why": "the height of the pile is told; three measures in old units are too many for one line"
+  },
+  {
+   "say": "An 1840s book measures the eggs: two and a half inches long on average.",
+   "on": [
+    "size3"
+   ],
+   "why": "the breadth is given in eighths of an inch; the coating and the colour are told instead"
+  },
+  {
+   "say": "In an 1840s book the nests stand as near each other as the ground allows, and a great number had been enlarged and repaired that season.",
+   "on": [
+    "nest8"
+   ],
+   "why": "cut for length; the colony is told from the article"
+  },
+  {
+   "say": "An 1840s book calls the flight strong and well sustained, and has the bird sail at times at a great height.",
+   "on": [
+    "habits2"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "The 1840s book says they walk awkwardly and cannot run without the help of their wings.",
+   "on": [
+    "habits3"
+   ],
+   "why": "cut for length; the run across the water is the fun fact"
+  },
+  {
+   "say": "The 1840s book also names “lents” among the fishes it eats.",
+   "on": [
+    "food8"
+   ],
+   "why": "a word a reader of ten cannot look up; the line keeps the names that can be"
+  },
+  {
+   "say": "A book of the 1840s heads its account of the bird “The Double-crested Cormorant”.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the same English name as today’s; it tells a reader nothing new"
+  },
+  {
+   "say": "Fish farmers count it a pest, because it preys heavily on their ponds, at a cost that can run to thousands of dollars.",
+   "on": [
+    "wp:Diet/p1/s6"
+   ],
+   "why": "cut for length; Conservation tells of the colonies that were persecuted"
+  },
+  {
+   "say": "Around the Great Lakes, people believe, the alewife (a small fish, not native there) gave the nesting birds ideal feeding; the cormorants are also suspected of a part in the fall of some sport fish.",
+   "on": [
+    "wp:Recovery/p4/s1",
+    "wp:Recovery/p4/s2"
+   ],
+   "why": "a belief and a suspicion, each needing a long line; Conservation is full"
+  },
+  {
+   "say": "In May 2008 Canada’s government greatly cut the number of nests on Middle Island in Lake Erie, to protect the island’s plants; opponents call the grounds faulty. The programme was still running in 2021.",
+   "on": [
+    "wp:Recovery/p6/s1",
+    "wp:Recovery/p6/s2",
+    "wp:Recovery/p6/s3"
+   ],
+   "why": "a dispute among people about one small island; not for a reader of ten"
+  },
+  {
+   "say": "In 2020 Ontario’s government brought in a hunting season for the bird, between 15 September and 31 December, with a daily limit of fifteen birds for a hunter.",
+   "on": [
+    "wp:Recovery/p7/s1"
+   ],
+   "why": "the killing of birds told by number; Conservation says in one line that measures are taken against the growing numbers"
+  },
+  {
+   "say": "The control measures include culling and the addling of eggs.",
+   "on": [
+    "wp:Recovery/p5/s2"
+   ],
+   "why": "left unsaid for readers of ten; the line says only that measures are taken"
+  },
+  {
+   "say": "The article quotes Thomas McIlwraith’s Birds of Ontario of 1894 on the young gathering in immense flocks until ice shuts off their food.",
+   "on": [
+    "wp:Recovery/p3/s1"
+   ],
+   "why": "a quotation inside the article, from a book this build does not hold"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and one figure; the ruler stands under Size and look.",
+  "The book’s year: the packet’s citation gives 1840–44 for the volume; the page says “a book of the 1840s”.",
+  "Wingspan: the article gives 114 to 123 cm; the 1840s book’s extent of wings is 51 inches (129.5 cm), above that span; the game card prints 132 cm; Wikidata’s 125.5 cm cites the Handbook of the Birds of the World (a work this site links and never copies) and is not shown. The article’s span and the book’s figure stand on one ruler, and the note under it says that the book’s is the larger.",
+  "Length: the article gives 70 to 90 cm, in its opening and again in the Description; the book’s 33 inches (83.8 cm) lies inside.",
+  "The book’s two measures: the packet’s entries call them an adult male’s, and another passage of the book has “Male, 33, 51.”. The passages of the two numbers themselves do not say whose they are, and a second reader held neither “male” nor “one bird” on them; the rows of the ruler are named for the book only.",
+  "Weight: the article’s 1.2 to 2.5 kg stands alone. Wikidata’s two weights (2.453 kg for a grown male, 2.056 kg for a grown female; source: a paper on avian body sizes) lie inside it and are not shown; they are among the candidates. The article says the sexes show no dimorphism, which the two weights of Wikidata’s do not quite bear out.",
+  "The clutch: no sentence of the article gives a number of eggs, and none says how long the eggs are sat on. The figure is the 1840s book’s “three or four”, named as the book’s.",
+  "Fresh water: the 1840s book says the birds are seldom or never seen fishing in fresh water; the article has them feeding in freshwater lakes and rivers and breeding inland. Both are shown under Habitat, the book’s as the book’s.",
+  "Florida: the 1840s book says that in winter the bird rarely goes south of the Capes of North Carolina, and speaks of a Florida Cormorant beyond them; the article has the bird living all year in Florida. The page and the map follow the article; the book’s words are listed as not drawn.",
+  "The colour: the article’s opening calls the bird entirely black but for the face patch and the crest; its Description has a breeding adult mostly black with a dark greyish back. The face skin is orange-yellow in the opening, yellow or orange in the Description, orange on a breeding adult. The page takes the opening’s words.",
+  "The dive: 30 to 70 seconds stands in a line, because the build has no unit word for seconds (a request is written). The depth is the figure; its sentence says the bird is able to dive so deep, and the name over the figure says “can”.",
+  "The pellets: the article’s two sentences speak of cormorants, not of this species by name. The line says “Cormorants”, as they do, and stands under Food, not among the fun facts.",
+  "DDT: no sentence says what DDT is. The line calls it a contaminant that is no longer used, which is as much as the sentence on the studies carries.",
+  "Control: the article tells of culling, of addled eggs, of nests reduced on one small island of Lake Erie, and of Ontario’s hunting season. For readers of ten the page says only that measures are taken against the growing numbers in the United States and that the public has no hunting season there; the rest is among the candidates.",
+  "Food pictures: none. The build has no picture of a fish, the main food; pictures of the foods taken only sometimes (amphibians, crustaceans, insects) would mislead at a glance, so the foods are said in lines.",
+  "The map, the book: “Breeds in Newfoundland and Labrador” fills the province of that name as Breeds; it rests on the book alone and lies inside eastern Canada, which the article names for the breeding range. Nova Scotia was first filled as Lives for the birds that the book has moving south along its shores in August; a second reader took those words for a route, so they are listed as not drawn, together with the Bay of Halifax, a limit in winter. Not drawn besides: the winter coasts (“our eastern coasts”, which name no land), the limits in North Carolina and Maryland, the Middle Districts, the Seal Islands, the Bay of Fundy, Baffin’s Bay, the harbour of Whapatiguan, and the Saskatchewan, which the book names as a river.",
+  "The map, the sentences: North America, the United States and Mexico are each named as a land, and parts of each are named too, so each is filled in its named parts only. Filled: Alaska (Lives, clause “part”, for the Aleutian Islands), British Columbia (Lives: one sentence leaves parts of it out of the all-year range, another puts it in the range), Alberta and Nova Scotia (Lives, clause “end”: two ends of the breeding range; Alberta lies beside British Columbia, Nova Scotia across a strait from Newfoundland and Labrador; Alberta was first drawn as Breeds, which a second reader would not take from an end of a range), Florida and Cuba (All year), the Yucatán Peninsula (All year) and the Bahamas (Winters). For the peninsula the map fills the three states Yucatán, Campeche and Quintana Roo: the state of Yucatán alone, the smallest area with the name, was doubted by a second reader as less than the land named.",
+  "The map, not added: eastern Canada, a region of the map’s set that one sentence names as a cold part of the breeding range (it would paint over the fill of the book, which the generator refuses); Utah, Massachusetts and Nayarit (ends of a range that would stand apart from the other fills); the Cayman Islands, Hispaniola and the Turks and Caicos (small winter lands, left out by the guide’s measure of about six areas, which the map has passed; Hispaniola is an island that two lands share); the Azores, Ireland and Great Britain (a very rare stray); Ontario (named for its government’s hunting season, not as a place of the bird); Long Island, New England, the Great Lakes states, the Southern California Bight, the Colorado River (no area of the set has these names).",
+  "S3: the generator found no sentence that speaks of a status. One sentence of the opening has the word “threatened”, said of a past danger from DDT: no listing and no year. It is named in status_read. No sentence names the Red List or the IUCN.",
+  "Length: 60 statements and about 1,290 words on the face, of which the fixed lines of the sources are some 240. The map takes 16 statements (one fill of the book, seven places not drawn, the line under the legend, seven places from sentences); the cuts made for length are among the candidates.",
+  "Eastern Canada (the builder’s note, after the reading of the map cases): the last range line names eastern Canada among the breeding lands, the map set has an area of that name, and the generator refused its fill over the book’s Newfoundland and Labrador. The map stays as it is, and the line under the map now says that of eastern Canada only two provinces are filled."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s7",
+   "why": "the word “threatened” is used there of a past danger from DDT, not of a listing: no Red List status and no year; the first line of Conservation rests on it"
+  }
+ ]
+}

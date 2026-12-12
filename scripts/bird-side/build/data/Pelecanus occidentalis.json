@@ -1,0 +1,484 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Pelecanus occidentalis",
+ "common": "Brown Pelican",
+ "card": {
+  "id": 53,
+  "common": "Brown Pelican",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 201,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Seriously endangered in the 1970s, brown pelicans are thriving after the US and Canada banned DDT.",
+  "power": "Gain 3 [fish] from the supply.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 438,
+   "page": "958",
+   "lines": [
+    [
+     438,
+     23
+    ],
+    [
+     438,
+     23
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "958",
+     "text_layer": "P. fus'cus. (Lat. /mscms, brown. Figs. 070, 671.) American Brow^n Pelican.",
+     "text": "P. fus'cus. (Lat. fuscus, brown. Figs. 670, 671.) American Brown Pelican.",
+     "differences": [
+      {
+       "text_layer": "/mscms",
+       "scan": "fuscus"
+      },
+      {
+       "text_layer": "Figs. 070, 671.",
+       "scan": "Figs. 670, 671."
+      },
+      {
+       "text_layer": "Brow^n",
+       "scan": "Brown"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "P. fuscus, “American Brown Pelican”: the card's bird under an older name; the Key counts the brown pelican of the Pacific coast apart, as P. californicus",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n437/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 400 %, the mark between “fus” and “cus” is the Key’s stress mark, a thin stroke leaning to the right, set after the stressed syllable. Every heading of this book in the build gives that mark as a straight apostrophe (“L. curviros'tra mi'nor.”, “A. phœni'ceus.”), and so does this one: the letters and the place of the mark are the print’s, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "fus'cus",
+        "picture_has": "fus′cus",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark after fus is there in both, but the print sets it as a thin slanting stroke (a prime-like stress mark, leaning to the right), while the words give an upright straight apostrophe. Everything else agrees; the English name is in capitals and small capitals (type style).",
+      "words": "P. fus'cus. (Lat. fuscus, brown. Figs. 670, 671.) American Brown Pelican.",
+      "then": "kept: enlarged to 400 %, the mark between “fus” and “cus” is the Key’s stress mark, a thin stroke leaning to the right, set after the stressed syllable. Every heading of this book in the build gives that mark as a straight apostrophe (“L. curviros'tra mi'nor.”, “A. phœni'ceus.”), and so does this one: the letters and the place of the mark are the print’s, and the first reading stands"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 438,
+   "page": "958",
+   "lines": [
+    [
+     438,
+     41
+    ],
+    [
+     438,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "958",
+     "text_layer": "Length about 4.50 feet; extent 6.50 feet; wing 18.50- 21.00 inches; bill a foot or less; gular pouch extending about the same distance along neck.",
+     "text": "Length about 4.50 feet; extent 6.50 feet; wing 18.50–21.00 inches; bill a foot or less; gular pouch extending about the same distance along neck.",
+     "differences": [
+      {
+       "text_layer": "18.50- 21.00",
+       "scan": "18.50-21.00"
+      },
+      {
+       "text_layer": "18.50-21.00",
+       "scan": "18.50–21.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n437/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 438,
+   "page": "958",
+   "lines": [
+    [
+     438,
+     41
+    ],
+    [
+     438,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "958",
+     "text_layer": "Length about 4.50 feet",
+     "text": "Length about 4.50 feet",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n437/mode/1up"
+   ],
+   "label": "Length",
+   "value": "4.50",
+   "unit": "feet",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 30.48,
+    "decimals": 1,
+    "value": "137.2",
+    "how": "1 foot = 30.48 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 438,
+   "page": "958",
+   "lines": [
+    [
+     438,
+     41
+    ],
+    [
+     438,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "958",
+     "text_layer": "extent 6.50 feet",
+     "text": "extent 6.50 feet",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n437/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "6.50",
+   "unit": "feet",
+   "conversion": {
+    "unit": "cm",
+    "factor": 30.48,
+    "decimals": 1,
+    "value": "198.1",
+    "how": "1 foot = 30.48 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 438,
+   "page": "958",
+   "lines": [
+    [
+     438,
+     47
+    ],
+    [
+     438,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "958",
+     "text_layer": "The Brown Pelican is exclusively maritime, inhabiting the Atlantic coast of America from tropical regions to North Carolina, and only casually occurring inland, as in Wyoming.",
+     "text": "The Brown Pelican is exclusively maritime, inhabiting the Atlantic coast of America from tropical regions to North Carolina, and only casually occurring inland, as in Wyoming.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n437/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 438,
+   "page": "958",
+   "lines": [
+    [
+     438,
+     49
+    ],
+    [
+     438,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "958",
+     "text_layer": "It plunges for its prey like a Gannet, not scooping it up swimming like the White Pelican.",
+     "text": "It plunges for its prey like a Gannet, not scooping it up swimming like the White Pelican.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n437/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 438,
+   "page": "958",
+   "lines": [
+    [
+     438,
+     50
+    ],
+    [
+     439,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "958",
+     "text_layer": "Breeds in colonies, indiffer-",
+     "text": "Breeds in colonies, indiffer-",
+     "differences": []
+    },
+    {
+     "leaf": 439,
+     "page": "959",
+     "text_layer": "€utly ou the ground or ou bushes and h)\\v trees.",
+     "text": "ently on the ground or on bushes and low trees.",
+     "differences": [
+      {
+       "text_layer": "€utly ou the ground or ou bushes and h)\\v trees.",
+       "scan": "ently on the ground or on bushes and low trees."
+      }
+     ],
+     "joins": "continues; the word is divided between the pages"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n437/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n438/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 439,
+   "page": "959",
+   "lines": [
+    [
+     439,
+     2
+    ],
+    [
+     439,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 439,
+     "page": "959",
+     "text_layer": "Eggs 2-3 cununuuly, white, chalky, elliptical, 3.00 X 2.00.",
+     "text": "Eggs 2–3 commonly, white, chalky, elliptical, 3.00 × 2.00.",
+     "differences": [
+      {
+       "text_layer": "cununuuly",
+       "scan": "commonly"
+      },
+      {
+       "text_layer": "3.00 X 2.00",
+       "scan": "3.00 × 2.00"
+      },
+      {
+       "text_layer": "2-3",
+       "scan": "2–3"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n438/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n438/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "number1",
+     "number2",
+     "range2",
+     "food1",
+     "habitat1",
+     "nest1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 438,
+   "parts": [
+    [
+     "Lower parts grayish-brown,",
+     "neck white."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 438,
+   "parts": [
+    [
+     "Tail 7.00, 22-feathered;",
+     "claw 4.50."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number3",
+   "leaf": 438,
+   "parts": [
+    "wing 18.50- 21.00 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "number1",
+  "number2",
+  "range2",
+  "food1",
+  "habitat1",
+  "nest1"
+ ]
+}

@@ -866,8 +866,11 @@ const TITLE_FACES = new Set(['cardeniomodernbold', 'amaticscbold']);
 const STACKS_LEFT = [
   // The part about the bird is English, and says so on its element; its two lists are the pages'
   // own, one of them held to its families above, and its style sheet is taken in and never changed.
-  /^src\/app\/bird-side\//, /^src\/assets\/bird-side\//,
+  // Not left: the mark of a part whose texts are shown in a language (NOTE_OF_THE_PART). Its box
+  // holds the site's own words in the site's language, as the site's two other notes do.
+  /^src\/app\/bird-side\/(?!bird-texts-note\.component\.)/, /^src\/assets\/bird-side\//,
 ];
+const NOTE_OF_THE_PART = 'src/app/bird-side/bird-texts-note.component.scss';
 function stackProblems(text, file) {
   const problems = [];
   uncomment(text).split('\n').forEach((line, at) => {
@@ -967,6 +970,10 @@ test('every list of families that ends in a generic family names the script\'s p
   const lists = sheets.flatMap(f => uncomment(fs.readFileSync(f, 'utf8')).split('\n').filter(line => /var\(--script-(name-)?face, /.test(line)));
   assert.ok(lists.length > 60, `only ${lists.length} lists name the script's property`);
   assert.deepEqual(sheets.flatMap(f => stackProblems(fs.readFileSync(f, 'utf8'), rel(f))), []);
+  // The one stylesheet of the part's folder that is read, and its list.
+  assert.ok(sheets.some(f => rel(f) === NOTE_OF_THE_PART), `${NOTE_OF_THE_PART} is read, though it lies in the part's folder`);
+  assert.ok(uncomment(fs.readFileSync(path.join(root, NOTE_OF_THE_PART), 'utf8')).includes('font-family: Jost, var(--script-face, sans-serif), sans-serif;'),
+    `${NOTE_OF_THE_PART} sets its box in Jost and, after it, in the script's family`);
 });
 
 test('the check of the lists of families finds a list without the property, and says what to write', () => {

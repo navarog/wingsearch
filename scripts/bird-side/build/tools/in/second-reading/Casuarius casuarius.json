@@ -1,0 +1,14 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Second line 'AUSTRALIAN CASSOWARY.' is set in capitals and small capitals; 'Wall.' is in italics. Letters, figures and points agree.",
+   "words": "Sp. 494. CASUARIUS AUSTRALIS, Wall. AUSTRALIAN CASSOWARY."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Although no specimen of this bird has been brought before the scientific world, we cannot, I think, doubt that a species of this form does really exist in the northern part of Australia; but whether it be identical with some previously described species inhabiting New Guinea and the neighbouring islands, or entirely new, must remain for the present an open question."
+  }
+ }
+}

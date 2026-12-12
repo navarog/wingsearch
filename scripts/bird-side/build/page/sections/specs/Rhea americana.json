@@ -1,0 +1,939 @@
+{
+ "bird": "Rhea americana",
+ "slug": "greater-rhea",
+ "name": "Greater Rhea",
+ "sources": {
+  "wikipedia": "Greater_rhea",
+  "wikidata": "Q192044"
+ },
+ "why": [
+  "The lead is the bird’s size on foot: Wikipedia has it as a bird without flight and as the largest bird native to the Americas, and the book of 1888–89 rates its speed above every other animal of its country. The woodcut of the head, from that book, stands beside it.",
+  "Where the sources give numbers they are drawn: one female’s eggs against a whole nest’s, and the wild flock of Germany in autumn 2018 (its count of early 2017 is told in a line, so that its ground can name Germany). The book’s own account (the neck fights, the father’s charge, the great nests, the golden egg) stands wherever it has something to say; the map is the book’s for Argentina, with four lands from a sentence of Wikipedia’s."
+ ],
+ "hero": {
+  "figure": "sclater1888-2-leaf262",
+  "alt": "A black-and-white engraving of the head and upper neck of a bird, seen from the side, with the bill pointing to the right. Short, hair-like feathers cover the head and neck and stick out like bristles along the outline; the eye is large and round, a small round ring lies behind it, and the bill is long and flattish with a slit-like nostril.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap1"
+  },
+  "credit": "From Sclater & Hudson, 1888–89, p. 216, in the lower part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The flightless giant",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The greater rhea cannot fly. Of all the birds native to the Americas it is the largest.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "One rhea, running ahead of a car",
+       "stat": {
+        "id": "speed",
+        "fig": "60",
+        "unit": "km/h",
+        "as": "over 60 km/h",
+        "on": [
+         "wp:Description/p2/s3"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A book of 1888–89 says it was faster than every other animal of its country.",
+      "on": [
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Its wings are rather long, though. They help a running rhea keep its balance in tight turns, and they are used in courtship displays.",
+      "on": [
+       "wp:Description/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Adults’ average weight",
+       "stat": {
+        "id": "weight",
+        "fig": "20–27",
+        "unit": "kg",
+        "as": "20–27 kg",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Beak to tail, often",
+       "stat": {
+        "id": "len",
+        "fig": "127–140",
+        "unit": "cm",
+        "as": "127 to 140 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "A book of 1888–89 gives:",
+        "stat": {
+         "id": "len-book",
+         "word": "size1",
+         "from": "whole length about 52·0 inches",
+         "to": "whole length about 52·0 inches"
+        }
+       }
+      },
+      {
+       "kicker": "How tall it usually stands",
+       "stat": {
+        "id": "tall",
+        "fig": "1.5",
+        "unit": "m",
+        "as": "about 1.5 m",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "sexes",
+      "say": "The male is generally the bigger bird, and in general the darker one.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A book of 1888–89 describes a blackish head and a whitish neck that turns black at its base and between the shoulders; the rest of the upper side is slaty grey.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in open country of many kinds: grassland, savanna, scrub forest, grassy wetlands, even desert. It prefers places with some tall plants, at least, and keeps near water while it breeds, in spring and summer.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A book of 1888–89 calls it peculiarly well fitted to level, woodless country: tall enough to see far, and dim grey like the haze, which made it almost invisible at a distance.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds mainly on the leaves of broad-leaved plants, especially seed and fruit when these are in season. Small birds, fish and scorpions are on its list too.",
+      "on": [
+       "wp:Feeding_and_diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cabbage",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Status_and_conservation/p2/s1",
+        "from": "cabbage"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding_and_diet/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding_and_diet/p1/s1",
+        "from": "rodents"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, and a mouse or rat for “rodents”. All three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Like many birds that live on tough plants, it swallows pebbles; they help to grind its food down.",
+      "on": [
+       "wp:Feeding_and_diet/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "Sparkling things attract it strongly, and now and then it swallows a metal or glossy object by accident.",
+      "on": [
+       "wp:Feeding_and_diet/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, on average, from seven females",
+       "stat": {
+        "id": "clutch",
+        "fig": "26",
+        "unit": "eggs",
+        "as": "26 eggs",
+        "on": [
+         "wp:Reproduction/p4/s7"
+        ]
+       },
+       "also": {
+        "label": "A book of 1888–89 says it is common to find:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "from thirty to sixty eggs in a nest",
+         "to": "from thirty to sixty eggs in a nest"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "29–43",
+        "unit": "days",
+        "as": "29–43 days",
+        "on": [
+         "wp:Reproduction/p5/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "One female’s own clutch, some",
+        "stat": {
+         "id": "clutch-one",
+         "fig": "5–10",
+         "unit": "eggs",
+         "as": "some 5–10 eggs",
+         "on": [
+          "wp:Reproduction/p4/s6"
+         ]
+        }
+       },
+       {
+        "of": "clutch",
+        "label": "An average clutch, from seven females"
+       },
+       {
+        "label": "A nest shared by twelve females",
+        "other": true,
+        "stat": {
+         "id": "clutch-most",
+         "fig": "80",
+         "unit": "eggs",
+         "as": "as many as 80 eggs",
+         "on": [
+          "wp:Reproduction/p4/s6"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "Several females lay in the same nest."
+     }
+    },
+    {
+     "line": {
+      "id": "nst1",
+      "say": "The nest: a plain scrape, wide and shallow, hidden away.",
+      "on": [
+       "wp:Reproduction/p5/s3"
+      ]
+     },
+     "more": {
+      "id": "nst1b",
+      "say": "A book of 1888–89 has all the hens of a flock laying together in a natural hollow of the ground, with nothing to hide it, each a dozen eggs or more.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "egg1",
+      "say": "A fresh egg has a greenish-yellow shell. Out in the light it soon fades to a dull cream.",
+      "on": [
+       "wp:Reproduction/p5/s2"
+      ]
+     },
+     "more": {
+      "id": "egg1b",
+      "say": "A book of 1888–89 calls the fresh egg a fine golden yellow that pales day by day and fades at last to parchment-white.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "A flock outside the breeding season",
+       "stat": {
+        "id": "flock",
+        "fig": "10–100",
+        "unit": "birds",
+        "as": "between 10 and 100 birds",
+        "on": [
+         "wp:Individual_and_flock_behavior/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "A book of 1888–89 has bands of:",
+        "stat": {
+         "id": "flock-book",
+         "word": "habits6",
+         "from": "from three or four to twenty or thirty individuals",
+         "to": "from three or four to twenty or thirty individuals"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "The male stays put and does the work alone: he tends the nest, sits on the eggs and looks after the chicks.",
+      "on": [
+       "wp:Reproduction/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A book of 1888–89 says that when an eagle flies over while the chicks are small, he crouches with a loud snorting cry, and the scattered young run in terror to shelter under his wings.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call1",
+      "say": "A grown rhea is silent outside the mating season; then it makes low booming sounds. Chicks give a mournful whistle.",
+      "on": [
+       "wp:Individual_and_flock_behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "flee1",
+      "say": "A rhea that is chased runs away in a zigzag, lifting one wing and then the other.",
+      "on": [
+       "wp:Individual_and_flock_behavior/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "flee1b",
+      "say": "A book of 1888–89 says hunted rheas soon grow wary: they run almost before the enemy has sight of them, or crouch in long grass until almost trodden on.",
+      "on": [
+       "habitat5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "ARG",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "voice1",
+       "from": "found throughout the Argentine Republic",
+       "to": "found throughout the Argentine Republic"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "Pampas of S. America",
+       "to": "north of Rio Negro"
+      },
+      "why": "the Pampas are a part of a continent, and the river is a limit (“north of”); no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "voice1",
+       "from": "down to the Rio Negro in Patagonia",
+       "to": "south of that river"
+      },
+      "why": "a limit (“down to”) set by a river, and a stretch told only by its distance south of that river; no area of the map’s set is named Rio Negro or Patagonia"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Argentina is filled whole for the book’s “Argentine Republic”, though south of the Rio Negro the book has the bird only in decreasing numbers. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "voice1",
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "BOL",
+      "BRA",
+      "PRY",
+      "URY"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Bolivia",
+      "to": "Uruguay"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Argentina is filled from a book of 1888–89; Brazil, Bolivia, Uruguay and Paraguay for a sentence of Wikipedia’s. Brazil is filled whole, though the bird is missing from wet forests and uplands along its coast. Germany is not filled: its rheas are a small, non-native population that began with birds escaped from a farm. Nor are the book’s Pampas and Patagonia, for which the map has no area.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "ger1",
+     "nd1",
+     "nd2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is the east of South America: Brazil, Bolivia, Paraguay, Uruguay and Argentina.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2",
+      "say": "It is missing from the wet forests called the Mata Atlântica and from the uplands along Brazil’s coast. Southward it goes as far as latitude 40°.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "ger1",
+      "say": "A male and five females got away from a farm in the north of Germany in August 2000. They lived through the winter, bred, and their small population settled in for good.",
+      "on": [
+       "wp:lead/p1/s6",
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Distribution_and_habitat/p2/s3",
+       "wp:Distribution_and_habitat/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "ger2",
+      "say": "Early in 2017 the rheas living wild in Germany numbered about 220.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s6"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "In Germany, autumn 2018",
+       "stat": {
+        "id": "ger-2018",
+        "fig": "566",
+        "unit": "birds",
+        "as": "566 individuals",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s10"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is believed to be in decline, through more hunting and the turning of grasslands in central South America into farms and ranches. The birds of Uruguay and Argentina are hit hardest.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2",
+       "wp:Status_and_conservation/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "A book of 1888–89 says that until very recent times it was very abundant on the pampas; its writer could remember it common within forty miles of “Buenos Ayres city”.",
+      "on": [
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Farmers sometimes count it a pest, since it eats broad-leaved crops such as chard and cabbage. Where it is one, they are apt to hunt and kill it.",
+      "on": [
+       "wp:Status_and_conservation/p2/s1",
+       "wp:Status_and_conservation/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A book of 1888–89 tells how two old males fight for the hens: they twist their long necks together like a couple of snakes and bite viciously at each other’s heads.",
+      "on": [
+       "habits4",
+       "size2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "As they turn round and round, the book of 1888–89 goes on, their pounding feet tread a round trench where the soil is wet or soft.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A book of 1888–89 warns riders off a father with chicks: he charges suddenly, neck stretched out level and wings spread, a figure so huge and strange that the tamest horse goes wild with terror.",
+      "on": [
+       "habits5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Every egg in a nest hatches inside the same 36 hours, even though the eggs were laid up to two weeks apart, perhaps.",
+      "on": [
+       "wp:Reproduction/p5/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A book of 1888–89 calls it the Common Rhea. It gives three more names: “Ñandú” in the Guarani language, “Chueké” among “the pampas Indians”, and “Ostrich” among Europeans.",
+      "on": [
+       "H:s",
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Rhea was a Greek goddess, the mother of six of the Olympians. The bird’s common name and the name of its genus come from her.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Carl Linnaeus, a Swedish naturalist, described the bird formally in 1758. He put it with the ostriches and named it Struthio americanus.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It will eat whatever big creature without a backbone it can catch: locusts, grasshoppers, cockroaches and other insect pests among them.",
+   "on": [
+    "wp:Feeding_and_diet/p4/s2"
+   ],
+   "why": "the page ran long; a picture already stands for insects"
+  },
+  {
+   "say": "Young birds eat more animal food than grown ones.",
+   "on": [
+    "wp:Feeding_and_diet/p4/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It does not usually eat cereal grain, and in a field of plants it leaves alone it can be of real use to the farmer.",
+   "on": [
+    "wp:Feeding_and_diet/p2/s1",
+    "wp:Feeding_and_diet/p4/s1"
+   ],
+   "why": "the page ran long; Conservation keeps the farmers’ complaint, which is the threat"
+  },
+  {
+   "say": "It seldom goes higher than 1,200 metres and likes low ground better.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "a dry figure; cut when the page passed 60 statements"
+  },
+  {
+   "say": "Hatching eggs smell strongly; the smell brings flies, which the new chicks eat.",
+   "on": [
+    "wp:Reproduction/p5/s6"
+   ],
+   "why": "cut when the page passed 60 statements; the hatching inside 36 hours is the stronger fact"
+  },
+  {
+   "say": "An egg is about 130 mm long and 90 mm across and weighs around 600 g on average, under half of what an ostrich’s egg measures.",
+   "on": [
+    "wp:Reproduction/p5/s1"
+   ],
+   "why": "Nesting is full: two figures, a ruler and two pairs of lines"
+  },
+  {
+   "say": "A book of 1888–89 has heard of one nest that held a hundred and twenty eggs.",
+   "on": [
+    "nest2"
+   ],
+   "why": "hearsay, as the book itself says; the book’s thirty to sixty stand under the clutch"
+  },
+  {
+   "say": "A book of 1888–89 tells of hens dropping eggs about on the plains, and thinks it probable, from the many wasted eggs found, that more are dropped outside the nest than in it.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the kept passage begins with “then”, and what comes before it was not kept: the line could not say when the hens do so"
+  },
+  {
+   "say": "A book of 1888–89: where nobody hunts them they have no fear of people, come about the houses, and are as tame as farm animals.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the page ran long; the other half of the story, the wary hunted bird, stands under Behaviour"
+  },
+  {
+   "say": "A book of 1888–89: in a flock the old male attacks the young males and drives them off.",
+   "on": [
+    "habits4"
+   ],
+   "why": "the fight of two old males, from the same passage, is the first fun fact"
+  },
+  {
+   "say": "Females go from male to male in the breeding season: each mates, leaves her eggs with him and moves on.",
+   "on": [
+    "wp:Reproduction/p4/s2"
+   ],
+   "why": "the page ran long; Behaviour says that the male does the work alone, and Nesting that several females lay in one nest"
+  },
+  {
+   "say": "Some males have a lesser male help to sit on the eggs and guard them, and then start a second nest elsewhere.",
+   "on": [
+    "wp:Reproduction/p4/s4",
+    "wp:Reproduction/p4/s5"
+   ],
+   "why": "hard to say shortly without the words for rank among males"
+  },
+  {
+   "say": "A courting male calls, lifts the front of his body with a straight neck and ruffled feathers, and may run some way with raised wings.",
+   "on": [
+    "wp:Reproduction/p2/s2",
+    "wp:Reproduction/p2/s3"
+   ],
+   "why": "the page ran long; the lead says that the wings serve in courtship"
+  },
+  {
+   "say": "In the wild it can expect to live 10.5 years.",
+   "on": [
+    "wp:lead/p1/s5"
+   ],
+   "why": "one bare figure with nothing to set beside it"
+  },
+  {
+   "say": "A large male may reach 40 kg, be nearly 1.83 m tall and more than 150 cm long; that is uncommon.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "three more figures would crowd Size, and a ruler of an average adult against so rare a male says little; cut for length"
+  },
+  {
+   "say": "In some areas a male of 35 kg is nothing unusual, and females as heavy as 32 kg have been put on the scales.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "a second pair of weights beside the average; the page ran long"
+  },
+  {
+   "say": "The foot has three toes and no hind toe; the long leg has 22 plates across its front.",
+   "on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ],
+   "why": "details of the leg; the book’s broad scutes down the leg’s front say much the same and are not shown either"
+  },
+  {
+   "say": "The other kind of rhea is the faster runner, but this one keeps going longer.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "needs the other species brought in; the lead keeps to this bird’s own speed"
+  },
+  {
+   "say": "A chick just out of the egg is grey with dark stripes along its body.",
+   "on": [
+    "wp:Description/p4/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "White birds with blue eyes, and albinos, turn up even in the wild, in Argentina above all.",
+   "on": [
+    "wp:Description/p4/s3"
+   ],
+   "why": "the page ran long, and the word for such white birds wants explaining"
+  },
+  {
+   "say": "The puma is certain to be the grown bird’s chief hunter; jaguars take it where they can.",
+   "on": [
+    "wp:Predators/p1/s1"
+   ],
+   "why": "the page ran long; the book’s eagle over the chicks is the enemy the page shows"
+  },
+  {
+   "say": "Armadillos sometimes eat the eggs, and nests have been found dug under by them.",
+   "on": [
+    "wp:Predators/p1/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In Germany farmers lost part of their harvest to the birds; some were allowed to destroy eggs, and from autumn 2018 the birds could be hunted.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s7",
+    "wp:Distribution_and_habitat/p2/s10"
+   ],
+   "why": "Range has its four tiles; a line and a figure tell how the German flock grew"
+  },
+  {
+   "say": "Late in 2017 some 250 birds were reckoned to live in Germany; a count late in 2012 had found over 100.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s8"
+   ],
+   "why": "two more counts beside the two the page gives; the sentence of 2012 names no unit for its figure, so it could not be drawn"
+  },
+  {
+   "say": "Trade across borders in rheas caught in the wild is limited under Appendix II of CITES.",
+   "on": [
+    "wp:Status_and_conservation/p3/s1"
+   ],
+   "why": "wants CITES explained, which no source in hand does"
+  },
+  {
+   "say": "Its range is shrinking and measures about 6,540,000 square kilometres.",
+   "on": [
+    "wp:Status_and_conservation/p1/s1"
+   ],
+   "why": "the sentence writes the unit out in words, which the generator does not read as a unit; a bare line of so large a number says little to a child"
+  },
+  {
+   "say": "It is farmed, much as emus and ostriches are, for meat and eggs above all; its oil goes into soap and cosmetics, and its leather is traded.",
+   "on": [
+    "wp:Relationship_with_humans/p2/s1",
+    "wp:Relationship_with_humans/p2/s2"
+   ],
+   "why": "about people’s use of the bird; the sentence names North America and Europe, which the map would then have to explain"
+  },
+  {
+   "say": "People of long ago hunted it in Patagonia and left prints of its feet on the rock walls of Cueva de las Manos.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s1"
+   ],
+   "why": "about people more than about the bird; the three fun facts are things the bird does"
+  },
+  {
+   "say": "Linnaeus went by a bird called “Nhanduguaçú” in a German naturalist’s book of 1648; the genus Rhea was set up in 1760.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "the page ran long; Its names keeps the first description"
+  },
+  {
+   "say": "It is also called the grey, the common or the American rhea, and ema in Portuguese.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the book’s names stand on the page, two of them the same as the article’s"
+  },
+  {
+   "say": "There are five subspecies, hard to tell apart without knowing where a bird is from.",
+   "on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p2/s2"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "It can eat wasps, bees and their kin in quantity and does not seem to mind the stings.",
+   "on": [
+    "wp:Feeding_and_diet/p5/s1",
+    "wp:Feeding_and_diet/p5/s2"
+   ],
+   "why": "the article names the insects only by their order’s Latin name; the page would have to explain it without a source"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The book’s year: the packet’s citation gives the work as of 1888–89, and the figure’s ground says the second volume, which holds the account, was published in London in 1889. The lines say “a book of 1888–89”, as the citation that a second reader is given does; the sources add that the copy scanned is dated 1889.",
+  "The length: Wikipedia has 127 to 140 cm, often, from beak to tail; the book has a whole length of about 52·0 inches. The data gives the book’s measure as words, not as a number with a unit, so it is shown in the book’s words under Wikipedia’s figure and not converted. By plain reckoning it lies inside Wikipedia’s span.",
+  "The leg: the book’s “tarsus 12·0” stands without a unit and is not shown. Wikipedia’s span for the same bone is larger by plain reckoning (if the book means inches), and is not shown either: see the candidates.",
+  "The eggs of one female: the article has some 5 to 10 for each female, the book a dozen or more for each hen. The article’s figure is on the ruler, the book’s words are in the small line under the nest; they do not agree.",
+  "The eggs of one nest: the article has 26 on average and as many as 80; the book calls thirty to sixty common and has heard of 120. All but the hearsay are shown. Wikidata’s “litter size” is 19.7, no whole number, and by the rule for counts with a fraction it is not shown.",
+  "The nest: the article has it in a hidden place, the book in a natural hollow with nothing to shelter it from sight. Both stand, one under the other, each as its source’s.",
+  "The flocks: the article has 10 to 100 birds outside the breeding season, the book bands of three or four up to twenty or thirty, with no season named. Both are shown.",
+  "The voice: the article calls the grown bird silent but for the mating season; the book has the father give a loud snorting cry when an eagle passes over his chicks. Both stand under Behaviour and voice, and the page does not settle it.",
+  "The egg’s colour: greenish-yellow fading to dull cream in the article, golden yellow fading to parchment-white in the book. Shown as a pair; they differ only in the words for the colours.",
+  "How far south: the article ends the range at latitude 40°; the book has the bird down to the Rio Negro and, in decreasing numbers, a considerable distance south of it. The line under the map says the first, the line under the legend the second.",
+  "The map, Argentina: filled whole as “Lives” for the book’s “Argentine Republic”, an older name of the same land, by the rule of names. The book thins the bird out south of the Rio Negro; the map’s set has no area smaller than the country.",
+  "The map, the book’s other words: “Pampas of S. America north of Rio Negro” is not drawn. The words name a region of plains, which no area of the set has, and a river as its limit; the continent is filled only where a book names the continent itself, and here it stands only to say where the Pampas lie. Patagonia and the Rio Negro of the second passage are a region no area has and a river.",
+  "The map, Wikipedia’s lands: Brazil, Bolivia, Uruguay and Paraguay are filled as “Lives” for the sentence that lists the lands the bird is native to (clause “named”); Argentina, which the same sentence names, is the book’s fill already. Brazil is filled whole although another sentence says the bird is absent from the wet forests and uplands of its coast: those are no areas of the set. Two states of Brazil that the article names for the first specimens, and a third it names for a study of the food, are named in passing and fill nothing.",
+  "The map, Germany: not filled. The article’s birds there come from six that escaped a farm in 2000: a small population far from the rest, which the rule of names leaves plain. The line under the map says so.",
+  "Wikidata: three statements “endemic to” (Bolivia, Paraguay, Uruguay), each with a reference of its own, contradict one another and the article’s five lands; none is shown. “Diel cycle: diurnality” has a reference and is not shown: no line of the page needs it. The mass of 600 gram is marked as a birth weight and rests on a work this site only links. The range map image has no source of its own.",
+  "The status: Wikidata’s Near Threatened is of the Red List’s edition 2021.3. The article’s two sentences on the status say the same and name no year.",
+  "The lead: size without flight is taken as what the bird is known for. The article’s opening also calls it notable for its breeding habits and for its wild population in Germany; those stand under Nesting, Behaviour and Range.",
+  "Food pictures: the article’s main food, the leaves of broad-leaved plants, has no picture in the build, nor have seed and fruit under the article’s own words; they are said in the first line of Food. The cabbage is a new pair of picture and word that no reader of pictures has held yet; beetle and rat are pairs already read as stand-ins.",
+  "A wingspan: no source in hand gives one, and the card prints none for this bird. The page shows none and carries no note of it.",
+  "The book’s “Darwin’s Rhea” (another bird) and its “Polyborus” (a bird of prey) are names that no ground in hand explains; no line of the page uses them. “Buenos Ayres city” and “the pampas Indians” are said as the book says them, in quotation marks.",
+  "Two figures could not be drawn, because the generator does not read their unit as the sentence writes it: the size of the range, whose unit is written out in words, and the latitude of 40°, written with the sign alone. The second is said in a line under the map; the first is among the candidates.",
+  "Length: 57 statements and about 1,210 words on the face, above the guide’s aim. The book’s lines are long because they keep its detail, and the map with its legend and its two lines takes over 200 of the words. A ruler of weights and four lines were cut for length; they are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s7",
+   "why": "the same status as Wikidata’s (Near Threatened); the sentence names no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s1",
+   "why": "the same status as Wikidata’s and no year; it adds how large the range is, which the page does not show"
+  }
+ ]
+}

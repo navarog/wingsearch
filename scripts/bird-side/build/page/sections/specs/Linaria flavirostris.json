@@ -1,0 +1,753 @@
+{
+ "bird": "Linaria flavirostris",
+ "slug": "twite",
+ "name": "Twite",
+ "sources": {
+  "wikipedia": "Twite",
+  "wikidata": "Q10965357"
+ },
+ "why": [
+  "The article says the bird has its name from its call, and that is the one thing about it a child will carry away. So the lead is the call and the name, then the bird on a ruler and what sets it apart from a linnet; the page has no picture, because the packet names no figure of the book.",
+  "The article is short (33 sentences), so John Gould’s book of 1873 carries part of the page wherever it tells what he and the men he cites saw: the bill, the winter flocks, two nests, a pair at the knapweed, the name “Heather-Lintee”. The map is filled by the rule of names, from the book’s words and from sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A finch named for its call",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The twite is a small brown finch. Its call is a nasal “twaa-it”, very distinctive, and the bird has its name from that call.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "13–13.5",
+         "unit": "cm",
+         "as": "13 to 13.5 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Wingspan, as Wikidata has it",
+        "other": true,
+        "stat": {
+         "id": "span-wd",
+         "wd": "P2050"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In size and shape it is like a linnet. But it has none of the red that linnets and redpolls show on the head and breast.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Its look",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above, it is brown with black streaks. Below, it is buff to whitish, and the streaks are brown.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Grown males have a pink rump too. In females and young birds the rump is brown.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "The bill, shaped like a cone, is grey in summer; in winter it is yellow.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "An 1873 book has the bill usually “of a mealy white”, turning wax-yellow in the breeding season.",
+      "on": [
+       "nest3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "For breeding it likes low shrubland and alpine grassland best.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Breeds in Asia at",
+       "stat": {
+        "id": "alt",
+        "fig": "3,600–4,900",
+        "unit": "m",
+        "as": "from 3,600–4,900 m",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Where summers are much cooler, in an ocean climate, it breeds much lower: down to the sea’s level in the north-west of Ireland, the west and north of Scotland, and Norway.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1873 book has it very generally spread over the lowlands of the British Islands in winter, and on the mountain-tops in summer, where it “pours forth its mirthful little song”.",
+      "on": [
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Description/p1/s8",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p1/s3",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Small seeds are its main food; now and then it eats insects too.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1873 book tells of a pair, driven by a winter storm, that were feeding on the heads of the black knapweed.",
+      "on": [
+       "food5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–6",
+        "unit": "eggs",
+        "as": "3–6 eggs",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "12–13",
+        "unit": "days",
+        "as": "12–13 days",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "incub-wd",
+         "wd": "P7770"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is the female’s work. She sets it on the ground, or in a bush, not far up.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Mr. Salmon’s party, an 1873 book tells, saw two nests, one on the ground among the young corn, one amidst some whins: small roots and dried grass outside, a little hair and a few feathers inside, six eggs in each.",
+      "on": [
+       "nest6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its eggs are blue, light or dark, with dark purplish-brown specks or blotches that vary; most of these lie round the broad end.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "The female sits on the eggs. Both parents feed the young, which fledge at 11 to 12 days old and are fed for two more weeks once out of the nest.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Once breeding is over, twites often gather in large flocks, at times with other finches among them, on salt marshes and coasts.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1873 book has it in large flocks in winter, frequently in company with Sparrows and Snow-Buntings; it then “infests the corn-yards”.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Fast trills and twitters are part of its song.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It is a partial migrant: some birds stay put, many others fly further south for the winter, or shift to the coasts.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-SCT",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "nest2",
+       "from": "in the Grampians of Scotland",
+       "to": "may always be found"
+      }
+     },
+     {
+      "area": "IRL",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "range8",
+       "from": "Mr. Thompson informs us",
+       "to": "breeds annually"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "voice2",
+       "from": "the lowlands of the British Islands",
+       "to": "the lowlands of the British Islands"
+      },
+      "why": "a name for a group of islands, not the name of one land"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "from Scandinavia to Prussia",
+       "to": "from Scandinavia to Prussia"
+      },
+      "why": "the two ends of a stretch (“from … to …”) across the northern parts of Europe"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest2",
+       "from": "In the Peak district of Derbyshire",
+       "to": "in the Cheviots of Northumberland"
+      },
+      "why": "a district of Derbyshire and the Cheviots of Northumberland; neither is the name of a whole land"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest2",
+       "from": "northward of these localities",
+       "to": "the Outer Hebrides"
+      },
+      "why": "a direction and a limit (“northward of … even to …”): the book says how far north the bird is found"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "food5",
+       "from": "Jardine Hall in Dumfriesshire",
+       "to": "Jardine Hall in Dumfriesshire"
+      },
+      "why": "the place near which one pair was shot, driven there by a winter storm"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-NOR",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Norway"
+     }
+    },
+    {
+     "area": "CHN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "western China"
+     }
+    },
+    {
+     "area": "NPL",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Nepal"
+     }
+    },
+    {
+     "area": "MNG",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Mongolia"
+     }
+    },
+    {
+     "area": "su-RUA",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Siberia"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Scotland and Ireland are each filled whole, though the book names the Grampians of the one and the more northern parts of the other. Nothing else is drawn for the book’s words.",
+    "on": [
+     "nest2",
+     "range8",
+     "range2",
+     "voice2",
+     "food5"
+    ]
+   },
+   "map_note": {
+    "text": "From a book of 1873 the map fills Scotland and Ireland, each whole, though the book names the Grampians of Scotland and only “the more northern parts of Ireland”. From sentences of Wikipedia’s it fills Norway (its main part), Nepal, Mongolia, China (whole, though only western China is named) and, for the word “Siberia”, Russia in Asia. Turkey is not filled: the line below names its east as one end of the range in Asia’s mountains. No other land of Europe or Asia is filled, though that line gives the bird the north of Europe. Not drawn for the book are its “from Scandinavia to Prussia”, the two ends of a stretch; its “British Islands”, a group of islands; and the Peak district, the Cheviots, the Orkneys, the Outer Hebrides and Dumfriesshire, which it also names.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "nd1",
+     "nd2",
+     "nd3",
+     "nd4",
+     "nd5",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range is in pieces, strongly cut off from one another: the north of Europe, and mountains of Asia from the east of Turkey to Mongolia, the west of China and Nepal.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In some parts of its range its numbers have dropped sharply; Ireland is a notable case.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Twites differ in shade. The darkest subspecies lives in a very wet ocean climate; the Asian ones, from much drier mountains, are much paler.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In the Orkneys it was called the “Heather-Lintee”, an 1873 book has from Mr. Dunn: so far as he was aware, the only Linnet that bred there.",
+      "on": [
+       "range7",
+       "nest6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus named it Fringilla flavirostris in 1758, in his Systema Naturae.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In its scientific name, flavirostris stands for “yellow-billed”.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "John Gould’s book of 1873 heads its account “Linota montium”, with the English names “Twite or Mountain-Linnet”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "An 1873 book finds it very like the Common Linnet in plumage, in winter especially, but readily told by its yellowish-red throat, which has no dark streaks, and by the yellow colouring of its bill.",
+   "on": [
+    "size1"
+   ],
+   "why": "left out for length; it would be a third word on the colour of the bill, and the three do not agree (see doubts)"
+  },
+  {
+   "say": "An 1873 book has “a little deep blood- or purplish red” on the rump of the male, and the male only: the only variation, it says, from the uniformity of the bird’s brown colouring.",
+   "on": [
+    "nest3"
+   ],
+   "why": "left out for length; the article’s pink rump stands, and the two differ only in the shade of red (see doubts)"
+  },
+  {
+   "say": "An 1873 book has it as plentiful in the northern parts of Europe, “from Scandinavia to Prussia”, as “with us”, and sensibly more scarce as one goes southwards.",
+   "on": [
+    "range2"
+   ],
+   "why": "left out for length; the first line of Range gives the north of Europe, and the book’s words for the stretch stand in the map’s legend and in the box “About this map”"
+  },
+  {
+   "say": "Sir William Jardine informed Mr. Yarrell, an 1873 book reports, that the twite is abundant in the North Highlands, where in summer it takes the place the Common Linnet has in the Lowlands.",
+   "on": [
+    "range3"
+   ],
+   "why": "left out for length: the page stood at more than 55 statements, and this line brings two more names (the North Highlands, the Lowlands) that the map cannot draw"
+  },
+  {
+   "say": "The Rev. Mr. Low, an 1873 book reports, states that in the Orkneys it remains all the year and builds in the heath, but seldom or never in bushes.",
+   "on": [
+    "range7",
+    "nest6"
+   ],
+   "why": "left out for length; Nesting has its four tiles, and the article’s line on the nest (the ground, or a bush, low down) stands with Mr. Salmon’s two nests under it"
+  },
+  {
+   "say": "Mr. Dunn, the same book adds, found it very generally dispersed and had repeatedly taken its nest from shaded situations among long heath.",
+   "on": [
+    "nest6",
+    "nest7"
+   ],
+   "why": "the passage says only “He adds”; that he is Mr. Dunn rests on the end of the passage before it. Left out for length"
+  },
+  {
+   "say": "One egg is laid each day; an egg measures 17.4 mm by 13.2 mm.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "left out for length; the clutch and the days on the eggs are the figures that matter"
+  },
+  {
+   "say": "Mr. Salmon found the six eggs of each nest similar in appearance to the Common Linnet’s, but smaller.",
+   "on": [
+    "nest6"
+   ],
+   "why": "the line on his two nests is long enough; the article’s line gives the eggs’ colours"
+  },
+  {
+   "say": "An 1873 book says that in autumn and spring vast flocks often frequent the fields of cole-seed in the fens of Cambridgeshire and the Isle of Ely.",
+   "on": [
+    "food6"
+   ],
+   "why": "left out for length; it brings two more names that the map cannot draw, and the flocks stand under Behaviour"
+  },
+  {
+   "say": "As a cage bird, an 1873 book says, it was less in request than the Linnet.",
+   "on": [
+    "habits3"
+   ],
+   "why": "a third fun fact, weighed and left out for length: the least surprising of the three"
+  },
+  {
+   "say": "Ringing shows that British twites from the eastern side of the Pennine hills winter on the coast of the south-east, and those from the western side between the Hebrides and Lancashire; twites of Britain and of the Continent do not share the areas they use outside the breeding season.",
+   "on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "weighed as a fun fact and left out for length; it names Britain, the Pennines, Lancashire and the Hebrides, none of which the map can draw under those names"
+  },
+  {
+   "say": "The twites of Wales winter nearly all in Flintshire.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "left out for length; a county, of use to few readers"
+  },
+  {
+   "say": "A number of research projects in the UK study the bird: in the Pennines, in Scotland’s Highlands, and on the coasts of Lancashire and North Wales.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "the sentence tells where the bird is studied, not where it lives; left out of the page and of the map (see doubts)"
+  },
+  {
+   "say": "Once it stood with the linnets, its close relatives, in the genus Carduelis; a study of DNA published in 2012 led to their move into Linaria, a genus that Johann Matthäus Bechstein, a German naturalist, first described in 1802.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "left out for length; hard matter for a child of ten"
+  },
+  {
+   "say": "Linaria, its genus name, is Latin for a weaver of linen, a word made from linum, “flax”.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "left out for length; the meaning of flavirostris is the one that fits the bird"
+  },
+  {
+   "say": "Nine subspecies are told apart.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "the sentence ends in a colon and heads a list that the reader of the article does not cut into sentences; the fun fact on the shades of the subspecies stands without the number"
+  },
+  {
+   "say": "After the birds of Britain and Ireland, those of Scandinavia are the next darkest.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "the fun fact keeps the two ends, the darkest and the much paler; “Britain” and “Scandinavia” are no names the map can draw"
+  },
+  {
+   "say": "Where it breeds low down by the sea, it is strongly tied to traditional farming of low intensity, on the machair grassland of the coast.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "left out for length; hard words for a child of ten"
+  },
+  {
+   "say": "It breeds from the north of Europe right across the Palearctic, as far as Siberia and China.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "the first line of Range gives the range more exactly; the map marks Russia in Asia for this sentence’s “Siberia”"
+  },
+  {
+   "say": "Wikidata has a mass of 1.37 gram, marked as a birth weight.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "the article gives no weight at all to set beside it, and a lone weight at hatching would be taken for the bird’s weight"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 4.9.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the weight of a grown bird.",
+   "looked": "Wikipedia, “Twite”, the revision of 18 November 2026: no sentence, list, table or caption gives a weight."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The bill: the article has it yellow for the winter and grey for the summer. The 1873 book has it usually of a mealy white and wax-yellow in the breeding season (passage nest3), and in another passage tells the bird from the Common Linnet, in winter especially, by the yellow colouring of the bill (size1). The three do not agree. The article’s and the book’s first stand on the page, each as its source’s; the book’s second is under candidates.",
+  "The rump of the male: pink in the article, a little deep blood- or purplish red in the book. The article’s stands on the page; the book’s is under candidates.",
+  "The nest: the article has it on the ground, or in a bush low down; the book’s Mr. Low has it in the heath, seldom or never in bushes (not shown, under candidates); Mr. Salmon’s two nests were on the ground among young corn and amidst whins (shown). The passage does not say in so many words where Mr. Salmon’s party saw the nests, and the line does not say it either.",
+  "The clutch: the article’s 3–6 eggs is the figure; Mr. Salmon’s two nests held six each (in the line under the nest); Wikidata’s “litter size” of 4.9 is no whole number and is not shown.",
+  "Days on the eggs: 12–13 in the article, 13 on Wikidata (its source the British Trust for Ornithology); both are shown.",
+  "The wingspan: the article gives none. Wikidata’s 23 centimetre has a reference of its own (a page of the British Trust for Ornithology) and stands as the second row of the ruler, named as Wikidata’s; the game card prints 23 cm too.",
+  "The weight: the article gives none; Wikidata’s only mass, 1.37 gram, is marked as a birth weight and is not shown (candidates). A note in the sources says that the weight of a grown bird was looked for and not found.",
+  "The book’s passage voice2 opens with “These are the words of Mr. Selby”, which points back to words that are not among the passages held; what follows (the lowlands in winter, the mountain-tops in summer, the song) is told as the book’s.",
+  "The book’s “as plentiful as with us” (range2): the writer is John Gould in his book on the birds of Great Britain. The words stand only under candidates, in the book’s own form, and the page does not say which land is meant.",
+  "The book’s passage on the winter flocks (habits2) follows, in the book, what Mr. Dunn tells of the Orkneys; the passage as held does not say whose words it is nor of which place, and the line gives it as the book’s.",
+  "The map, the book’s fills: Scotland rests on “in the Grampians of Scotland the Twite may always be found” (the words hold the area’s name; the Grampians are a part, and the area is filled whole), as “lives”. Ireland rests on Mr. Thompson’s report that the bird breeds annually in the mountains of “the more northern parts of Ireland”: the area Ireland, as “breeds”. Northern Ireland is not filled for those words.",
+  "The map, “Scandinavia” (the rulings’ table: Norway’s main part and Sweden): the book names it as one end of a stretch, “from Scandinavia to Prussia”, across the northern parts of Europe where it has the bird as plentiful as “with us”. It was drawn as the row says for one try, in round 601 (the book’s “from Scandinavia” as Norway’s main part and Sweden): the reader of a book’s fill, who is not given the row, read both areas “false” (the words name a region of several lands and are no name of Norway or of Sweden). The fill was taken out without argument; the book’s words stand under not_drawn and in the line under the map. Norway is filled all the same, as its main part (map question 1), for a sentence of the article that names Norway itself as a land where the bird breeds down to the sea’s level. Sweden is not filled: no sentence and no passage names it by its own name.",
+  "The map, Asia: one sentence of the article gives the bird Asia’s mountains between eastern Turkey at one end and, at the other, Mongolia, western China and Nepal. China is filled whole by the clause “part” (the map’s set has no area called western China; the west is no small part of the land); Nepal and Mongolia by the clause “end”, since each joins China on the map. Turkey is the other end and would stand apart from every other fill: not filled. I was not sure of this: by the clause “part” (eastern Turkey) the land would be filled whole.",
+  "The map, “Siberia” (the rulings’ table: Russia in Asia): another sentence has the bird breeding across the Palearctic as far as Siberia and China. Russia in Asia joins Mongolia and China on the map and is filled by the clause “end”, as “breeds”. It rests on a row of the table and not on the area’s own name, so it was one try: its reader read it “true” in round 601. The whole of Russia in Asia is filled for it, as the row says.",
+  "The map, northern Europe: the article names northern Europe twice, and the map’s set has an area Northern Europe. It is not filled: a fill of that area would paint over the whole of the book’s fills of Scotland and of Ireland, which the generator refuses (tried once in a build, before the first round; it named the book’s fill that would be painted over). The line under the map says that no other land of Europe is filled.",
+  "The map, England and Wales: no passage and no sentence holds the name England; the book names districts and counties (the Peak district of Derbyshire, the Cheviots of Northumberland, the fens of Cambridgeshire, the Isle of Ely), the article the Pennines and Lancashire, “the UK” and “Britain”. Wales is named once (“North Wales”), in a sentence on where research projects are; a land named for something else than the bird’s presence is no place of the bird, so Wales is not filled and the sentence is not used on the page; another sentence speaks of the Welsh birds and names only a county. I was not sure of this either: by the clause “part” Wales would be filled whole for “North Wales”. The map therefore shows less than the bird’s range in Great Britain.",
+  "The book’s “British Islands” (voice2) is a group’s name and is not drawn; “the Orkneys and the Outer Hebrides” are named after “even to”, a limit; Dumfriesshire is the county of a hall near which one pair was shot. The North Highlands, the Lowlands, Cambridgeshire and the Isle of Ely stand only in passages under candidates.",
+  "Status: no sentence of the article names the Red List, the IUCN or a status (the box of the species does, with the same status as Wikidata’s; a box is no sentence and is not cited). One sentence says that the bird has gone down sharply in some places, Ireland above all; it stands as a line of Conservation.",
+  "Food pictures: “seeds” under the grain and “insects” under the beetle (a stand-in, named under the pictures) are pairs a reader of pictures has held before; no new pair.",
+  "Length: the first build had 57 statements and 1161 words on the face; the surplus went under candidates before the first round (twenty-one facts stand there). The book’s men who are not on the page (Sir William Jardine, the Rev. Mr. Low) are among them. Mr. Thompson’s report on Ireland is told in the book’s own words, in the map’s legend.",
+  "The article’s list of the nine subspecies gives each a range and names further lands (among them Kazakhstan, Kyrgyzstan, Tajikistan, Afghanistan, Pakistan, India and Iran). A list is no sentence of the article: the page cites none of it, and the map fills nothing for it."
+ ]
+}

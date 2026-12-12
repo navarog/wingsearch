@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Phoenicurus fuliginosus",
+ "common": "Plumbeous Redstart",
+ "card": {
+  "id": 414,
+  "common": "Plumbeous Redstart",
+  "set": "asia",
+  "points": 4.0,
+  "wingspan_cm": 21,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "This bird's plumbeous gray color is good camouflage for the rocky streambeds where it forages.",
+  "power": "Draw 1 [card] from the deck and add it to your hand. All other players draw 1 [card] from the deck and add it to their hand if the bird has a [invertebrate] or [seed] in its food cost.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Phoenicurus fuliginosus.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 42,
+  "volumes_not_searched": 0,
+  "headings_found": 23,
+  "lines_to_read": 34,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names. No heading is this bird’s. The headings carry the species word after another genus and are other birds’: an owl and a woodpecker (McGregor’s Manual of 1909, leaves 276 and 426), the Sooty Tern (Legge’s Birds of Ceylon, vol. 2, leaves 420 to 423), a line of a Latin key to trogons (Gould’s monograph of 1838, leaf 19), and birds of other families in the British Museum’s Catalogue of Birds. The one line with the letter of the bird’s genus, “P. fuliginosus” on leaf 438 of Legge’s second volume, stands in the account of a shearwater and means another shearwater. Gray’s Genera of Birds, vol. 3, has the bird’s older name once, “Ruticilla fuliginosa”, in a list of additions to its names (leaf 450), and a petrel’s on leaf 393. The other lines are indexes and lists. Read beyond the look: in Gould’s Birds of Asia, vol. 4, the older name stands twice, in a line of older names of a forktail (leaf 281) and in words of Jerdon’s on another forktail, which “often contends with the plumbeous water Redstart (Ruticilla fuliginosa) for a choice piece of rock” (leaf 293); neither is an account of this bird. No held English book of Asia has one: the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

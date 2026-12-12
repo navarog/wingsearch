@@ -1,0 +1,14 @@
+{
+ "bird": "Circus hudsonius",
+ "readings": [
+  {
+   "icon": "delapouite/rabbit",
+   "word": "rabbits",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a rabbit sitting, seen from the side, facing right: two long ears laid back, round eye, rounded back, big hind leg, small tail (could also be: a hare; a rabbit is likelier)",
+   "verdict": "fits",
+   "note": "The picture is plainly a sitting rabbit seen from the side with long ears and a small tail, which is the animal the word names.",
+   "round": "batch-11a-icons"
+  }
+ ]
+}

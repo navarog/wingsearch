@@ -1,0 +1,32 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "DICRURUS BRACTEATUS, Gould. Spangled Drongo."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The first word is set in capitals and small capitals (HAVING), taken as type style. The print sets a thin space before each semicolon; not counted.",
+   "words": "Having carefully compared the bird here represented with the other species of the genus inhabiting Africa, the continent of India and the Indian islands, I find it to be quite distinct from the whole of them; I have therefore assigned to it a separate specific title, and selected that of bracteatus as expressive of its beautifully spangled appearance."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Its range is very extensive, the bird being equally abundant in all parts of the northern and eastern portions of Australia; it was found by Captain Grey on the north-west coast, by Mr. Gilbert at Port Essington, and it has also been observed in the neighbourhood of Moreton Bay on the east coast."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The head and the body both above and below are deep black, the feathers of the head with a crescent, and those of the body, particularly of the breast, with a spot of deep metallic green at the tip; wings and tail deep glossy green; under wing-coverts black tipped with white; irides brownish red; bill and feet blackish brown."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "A small low speck shaped like a comma stands inside 'somewhat', between 'm' and 'e'; it is inside the word and looks like a blemish on the paper, not print.",
+   "words": "The Plate represents a specimen procured at Port Essington of the natural size, and I may remark that examples obtained in that locality are somewhat smaller than those killed on the north-western and eastern coasts."
+  },
+  "habits21-1": {
+   "same": true,
+   "note": "The apostrophe of Gilbert's is curly in the print, as in the words.",
+   "words": "I did not encounter it myself during my rambles in Australia; we are therefore indebted to Mr. Gilbert’s notes for all that is known of its history."
+  }
+ }
+}

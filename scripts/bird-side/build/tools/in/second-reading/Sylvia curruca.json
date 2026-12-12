@@ -1,0 +1,107 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals 'THE LESSER WHITETHROAT.'; the Latin name is set in small capitals with an acute accent on the second U of curruca, 'Linnæus' with the ligature in round brackets, full stop at the end.",
+   "words": "THE LESSER WHITETHROAT. Sylvia currúca (Linnæus)."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "The Lesser Whitethroat, as its name implies, is a smaller bird than its congener; and although it arrives in England about the same time, or a trifle later, its distribution in our islands is decidedly less extensive."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Tolerably abundant in the southern, eastern and midland counties, it becomes rarer in the west, and though it nests in Somerset and Devon, it only visits Cornwall on migration. It breeds regularly in Brecon, and its nest has been taken near Cardigan Bay."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'distributed' is divided at a line end; one word. The print goes on after 'Durham' with a semicolon; that lies after the last word given and was not compared.",
+   "words": "To Cheshire and Lancashire it is a well-known though not very numerous summer-visitor, and it is generally distributed in Yorkshire; but it is local in the Lake district; very rare in Durham"
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "'Kirkcudbrightshire', 'Dumfriesshire' and 'Stirlingshire' are each printed as one word without a hyphen.",
+   "words": "In Scotland Mr. R. Service informs me that it is seldom met with in Kirkcudbrightshire, although better known in the eastern part of Dumfriesshire and down by the Borders, and he has only twice found its nest; it is said to breed sparingly and locally as far as Stirlingshire; but to the northern counties and in the outlying islands it is at most a rare visitor."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "The figure is 65 with a degree sign at the line end.",
+   "words": "In Scandinavia the Lesser Whitethroat breeds up to about 65°"
+  },
+  "range3-2": {
+   "same": true,
+   "note": "Before the first word given the line begins 'N. lat ;' (not compared).",
+   "words": "while southward it is found in summer over the greater part of temperate Europe."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "'Málaga' is printed with an acute accent on the first a, as in the words; 'Pyrenees' has no accent.",
+   "words": "It is, however, rare in the south-west, though I recently saw an individual in the Western Pyrenees, but a few pass the winter to the east of Málaga, and in some years the species is fairly common on migration about Valencia and Murcia."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "In Italy it is very local; but eastward it becomes more abundant, and in Transylvania its numbers far exceed those of its relative."
+  },
+  "range6-1": {
+   "same": true,
+   "words": "Our typical bird winters in Northern and Central Africa, Arabia, Palestine and Persia."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "The print has curly single quotation marks round 'Hazel-Linnet.' with the full stop inside the closing mark, and a curly apostrophe in 'bird's'; the words give the same curly forms. 'Lancashire' is divided at a line end; one word.",
+   "words": "The nest is a shallow structure of dried grasses, lined with hair, and is frequently placed in brambles or small bushes; a predilection being shown for hazel and thorn-hedges, whence the bird’s Lancashire name of ‘Hazel-Linnet.’"
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "A short dash between 5 and 6; both measurements begin with a raised point and no figure before it (·65 and ·5), as in the words.",
+   "words": "The 5–6 eggs, laid in May, are creamy-white, blotched with brown, and with under-spots of grey: measurements ·65 by ·5 in. The female sits very closely."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'sip, sip, sip' and 'check, check' are in italics (type style, not counted), with the commas as in the words.",
+   "words": "The song of the male is continued very late into the summer, and has been syllabled as sip, sip, sip, frequently uttered in sultry weather; the alarm-note is check, check."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'larvæ' with the ligature.",
+   "words": "The food consists of insects and their larvæ, and fruit in the season."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "The autumn departure generally takes place in the latter part of September, but exceptional captures up to November are on record."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "'greyish brown' is printed as two words without a hyphen and 'under parts' likewise, as in the words; the hyphen of 'slate-colour' is faint and short but it is there.",
+   "words": "Adult male: crown smoke-grey; lores and ear-coverts dark brown; nape, back and tail-coverts brownish-grey; wing-feathers ash-brown, with paler tips and margins, but without the rufous edgings to the secondaries, which are so conspicuous in the larger species; outer tail-feathers greyish brown with white outer webs; the rest of the feathers dark brown; under parts white, with a faint rosy tinge, fading into buff on the flanks; bill blackish; legs, which are short and stout, slate-colour; iris white."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Adult male:"
+  },
+  "size1-2": {
+   "same": true,
+   "note": "Raised points in 5·25 and 2·6; no comma between 'primary' and the figure, as in the words.",
+   "words": "Length 5·25 in.; wing to the tip of the 3rd and longest primary 2·6 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Adult male:"
+  },
+  "number1-2": {
+   "same": true,
+   "note": "Raised point in 5·25.",
+   "words": "Length 5·25 in."
+  },
+  "number2-1": {
+   "same": true,
+   "words": "Adult male:"
+  },
+  "number2-2": {
+   "same": true,
+   "note": "Raised point in 2·6.",
+   "words": "wing to the tip of the 3rd and longest primary 2·6 in."
+  }
+ }
+}

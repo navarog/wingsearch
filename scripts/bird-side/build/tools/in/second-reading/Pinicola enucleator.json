@@ -1,0 +1,88 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals with the hyphen, as in the words; Latin name in small capitals (type style) with the accent on the A of ENUCLEATOR; Linnæus with the ligature.",
+   "words": "THE PINE-GROSBEAK. Pyrrhula enucleátor (Linnæus)."
+  },
+  "name1-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "about forty so-called ‘occurrences’",
+     "picture_has": "about forty so called ‘occurrences’ (no hyphen to be seen between 'so' and 'called')",
+     "class": "punctuation"
+    }
+   ],
+   "note": "Not certain: between 'so' and 'called' I can see no hyphen in the cut-out, only a gap that is narrower than the word spaces of that line, as if a hyphen had printed very faintly or not at all (other hyphens on this page are faint too). Everything else agrees: 'Pine Grosbeak' without a hyphen here, single curly quotation marks, range dashes in 242–250 and 125–129, no comma after 1890, curly apostrophe in Yarrell’s.",
+   "words": "The Pine Grosbeak is at the utmost a very rare visitor to the British Islands, and although about forty so-called ‘occurrences’ are on record, critical examination by Mr. J. H. Gurney (Zool. 1877, pp. 242–250 and 1890 pp. 125–129), and Professor Newton (4th Ed. Yarrell’s B. B.), has disposed of many as unworthy of belief, although the identification of the specimens still existing is correct.",
+   "then": "corrected: enlarged to 200 %, the gap between “so” and “called” is narrower than a word space and the mark in it cannot be read for certain as a hyphen; the passage now ends before that word, at “the British Islands,”; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Print reads: 'The Pine Grosbeak is at the utmost a very rare visitor to the British Islands,' across two lines, then goes on 'and although about forty so-called ...' (not compared). All letters, capitals and the closing comma are clear and agree.",
+    "words": "The Pine Grosbeak is at the utmost a very rare visitor to the British Islands,"
+   }
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "To Denmark the Pine-Grosbeak is only a rare winter-visitor, and its occurrences, even in the suitable conifer woods of North-eastern Germany, Silesia, and Poland, are irregular."
+  },
+  "habitat3-1": {
+   "same": true,
+   "note": "'plenti-' ends a line and 'ful' begins the next (one word); degree sign after 70; 'Kuril islands' with a small i, as in the words.",
+   "words": "Its home is principally in the conifer region near the Arctic circle; but sometimes, as at Pulmak in Lapland, it extends to the birch woods as far as 70° N. lat.; while eastward, the bird is plentiful in Northern Russia, across Siberia to Kamchatka, and as far south as Lake Baikal; as a straggler it has also been obtained in the Kuril islands, to the north of Japan."
+  },
+  "habitat4-1": {
+   "same": true,
+   "words": "In America it occurs throughout the Arctic and sub-Arctic forests, migrating southward in winter to California, Colorado and the northern portions of the Eastern States."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'Pine-' stands at a line end with 'Grosbeak' on the next line, and 'breeding-' at a line end with 'haunts' on the next; the words keep both hyphens (the print alone cannot show whether they are true hyphens or line divisions). Long dashes without spaces, as in the words.",
+   "words": "For the first knowledge of the nesting and eggs of the Pine-Grosbeak, we are indebted—as in many other cases—to the researches of the late John Wolley, who discovered the breeding-haunts of this bird in Lapland."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The hyphens in 'birch-twigs' and 'birch-tree' are faint but there.",
+   "words": "The nest, similar to that of the Bullfinch, consists externally of interlaced birch-twigs, with a lining of fine stiff grass, and is usually placed on the horizontal branches of a fir or a birch-tree, near the bole."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "'greenish-' stands at a line end with 'blue' on the next line; the words keep the hyphen (cannot be told from the print whether true hyphen or line division). Colon after 'brownish-purple'; raised point in ·72 with no leading figure.",
+   "words": "The 4 eggs are deep greenish-blue, spotted with brownish-purple: measurements 1 in. by ·72 in."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The food consists partly of insects, but mainly of buds, birch-catkins, seeds and various berries."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The song has been described as loud and flute-like; the flight is undulating."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised points in 8·25 and 4·25.",
+   "words": "Length 8·25 in.; wing 4·25 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 4·25.",
+   "words": "wing 4·25 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 8·25.",
+   "words": "Length 8·25 in."
+  },
+  "plum1-1": {
+   "same": true,
+   "note": "'wing-' stands at a line end with 'coverts' on the next line, and 'blackish-' at a line end with 'brown' on the next; the words keep both hyphens (cannot be told from the print whether true hyphens or line divisions). The hyphen in 'slate-grey' is faint but there.",
+   "words": "The adult male has the feathers of the head, back and rump suffused with rich rose-red, upon a ground-colour of slate-grey; wings ash-brown, with broad pinkish-white tips to both sets of wing-coverts, and white margins to the secondaries; tail dusky-brown; under parts rose-red, turning to grey on the flanks and vent; bill dark brown, paler at the base of the lower mandible; legs blackish-brown."
+  },
+  "plum2-1": {
+   "same": true,
+   "words": "In the female the rose tint is replaced by a more or less golden-yellow, except on the back, which is slate-grey."
+  }
+ }
+}

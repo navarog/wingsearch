@@ -1,0 +1,26 @@
+{
+ "bird": "Prunella modularis",
+ "files": {
+  "sections/wikipedia/Dunnock.html": {
+   "url": "https://en.wikipedia.org/wiki/Dunnock",
+   "fetched": "2026-12-07T12:46:22Z",
+   "bytes": 258913,
+   "sha256": "2151086cefb66126fbe0f4ee8b954b632b4b6818eba6f2c3ff28098838858a8d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26698.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26698.json",
+   "fetched": "2026-12-05T02:51:37Z",
+   "bytes": 189674,
+   "sha256": "e0d34dcbd5cc7aa6f206e287b50babf74b699267c9872e85e2f1840072f22775",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26698.html": {
+   "url": "https://www.wikidata.org/wiki/Q26698",
+   "fetched": "2026-12-07T12:46:43Z",
+   "bytes": 674281,
+   "sha256": "572984c5e66334c0d33cb652522bb6ef23f5ab6a1f12280a71bd6403ea561658",
+   "licence": "CC0 1.0"
+  }
+ }
+}
