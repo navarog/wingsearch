@@ -1754,7 +1754,7 @@ describe('historical plates', () => {
         + 'the credit of such a plate says so. Where a background was taken away, a program marked the bird\'s outline and plain code '
         + 'removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.')
       expect(ABOUT_A_SCENE).toBe('Where a credit says "painted scene removed", the bird stood in a painted scene and the scene '
-        + 'around it was left out as the plate was cut to the card; no outline was marked for it.')
+        + 'around it was left out as the plate was cut to the card.')
     })
 
     it('follows a language file that arrives after the list is drawn, in the line about an edit', () => {

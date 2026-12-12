@@ -1364,7 +1364,10 @@ and this file names the one plate whose record has a later year for someone that
 a plate from a book that prints neither name of its card has a line that says what ties it to the bird,
 and quotes the name where the line says so,
 a file of Wikimedia Commons that was found later by the bird's name quotes the words of its own page that give the card's scientific name,
-and is held back where its file was uploaded again and a newer version is anything but a bot's turn of the file,
+and is held back,
+or quotes what its page says was changed,
+where its file was uploaded again and a newer version is anything but a bot's turn of the file,
+a file whose page says that it was changed after the scan was made is held back with the page's words or quotes them in its record,
 this file names each plate of the pack whose file a bot turned,
 and no other,
 the folder's README names every such file that came into the pack later with an edit,
@@ -1447,13 +1450,27 @@ on a plate that is held back by one line and brought back by taking the line out
 on a plate whose painted scene was left out whose record does not say so and on a record that says so of a plate that is none,
 on two made-up plates from a book at the Internet Archive with a picture made by the test,
 one of them with two of the facts a ground can have beside it,
-and on a made-up plate that rests on a ShareAlike licence alone.
+on a made-up plate that rests on a ShareAlike licence alone,
+on a record that quotes what its page says was changed in its file,
+which passes,
+and is refused without the words,
+without their place,
+without the number of versions and beside a bot's turn,
+on a record whose file's embedded data names a holder of a copyright,
+which passes on each ground that rests on the plate itself and is refused on a licence alone and on its maker's waiver,
+on a plate whose painted scene the cut left out and that was edited after the cut,
+whose credit has to say both,
+and on a plate that shows the female alone,
+which passes with the sheet's word for her in its credit and is refused without quoted words and without that word.
 It runs `scripts/plates/check-fetched.py` on a folder it makes,
 with the record of a made-up book:
 a plate's record that says the source states no rights passes while the fetched record says nothing of rights,
 and is refused when a copyright notice stands in the words of any of its fields,
 until the plate's record quotes it.
 It runs it again with a made-up file page of Wikimedia Commons: a record that says nothing of a second version of its file is refused when the page's file history lists two.
+A record that quotes what the page says was changed passes where the words stand in the file history's entry for the current version or in the page's field "Other versions",
+and is refused with other words,
+with the words of an older version's entry and with words that stand outside that field.
 And with a made-up file page whose artist field names two people,
 each in a box of their own:
 a record that says the field names one artist is refused,
@@ -11243,7 +11260,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   as the plates of the first import with such words are.
   So is Princess Stephanie's Astrapia's (card 326), whose file has two as well, the current one entered with "lightened".
   `check-fetched.py` now counts the versions in the file history of every fetched file page against the record's `pageSays.versions`,
-  and the test fails on a plate found by the bird's name whose file has more than one version and that is not held back with the words of the current version's entry,
+  and the test fails on a plate found by the bird's name whose file has more than one version and that is not held back with the words of the current version's entry and does not quote them in its record,
   but for one kind of newer version.
   **A bot's turn of the file keeps no plate out**, since 10 December 2026.
   The file history enters such a version in fixed words, "Bot: Image rotated by 90°", and by those words the picture was turned and nothing else was done to it.
@@ -11252,11 +11269,27 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `check-fetched.py` finds each at the end of its row of the fetched page's file history,
   and the test asks for no line under `held`.
   A bot turned the files of these plates of the pack: the Iberian Magpie's (card 514) and the Andean Cock-of-the-Rock's (card 603).
-  A file that was changed in any other way after the scan was made stays out, whatever is true of its ground.
-  **That a turn is no change of the scan is a reading,
-  and the site owner's to rule on**:
-  the rule that a file that was changed after its scan was made stays out is older than the first plate with a turn,
-  and it names no exception.
+  **A file that was changed in another way after the scan was made may be shown, and its record quotes what its page says was changed** (answered on 11 December 2026).
+  Until then such a file stayed out, whatever was true of its ground.
+  The page says it in the words of its file history's entry for the current version or in its field "Other versions",
+  and the record quotes those words and says where they stand:
+  `pageSays.changed`,
+  with `words` and with `where`,
+  which is `"file history"` or `"Other versions"`.
+  In the file history the record also says how many versions the file has, and no record has both a quoted change and a bot's turn.
+  The import refuses a quote without its words, without its place and, in the file history, without the number of versions.
+  `check-fetched.py` finds the words in that place of the fetched page: in the file history's entry for the current version and in no older one's, or in the field "Other versions".
+  `test/plates.test.mjs` names every plate whose page is known to say such a thing,
+  with the page's words and their place (`SAID_TO_BE_CHANGED`),
+  and fails on one of them that is neither held back with those words nor quotes them,
+  on a plate that is held back for it or quotes such words and is not in that list,
+  and on a quote of other words.
+  **The credit of such a plate says nothing of it.**
+  The page that the credit links says that the file was changed and what was changed, the record quotes it, and this site changed nothing in the picture beyond what its credit says.
+  **That a turn is no change of the scan is a reading.**
+  Since that answer it no longer decides whether a plate is in the pack:
+  it decides under which words a record quotes a newer version,
+  the turn's entry (`turned`) or what the page says was changed (`changed`).
   `scripts/plates/decisions.json` is the hand review of those plates (56 left out for good,
   three of them files that were found later and stay out for a reason that the ground of the two years does not lift,
   and two files of the first import that were the card's record until another print took its place,
@@ -11472,6 +11505,14 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   28 because of what was known of the plate before any cutting (the name was read on no picture, several species, a bird that is not whole on the plate, no ground or no credit that could be written),
   and 32 were cut and are `skipped` because the bird cannot be taken out of its painted scene whole,
   each with what was seen.
+  **A plate can join the list** (answered on 11 December 2026), for a leaf that the search did not list: its row says so (`later`), and no such row is in the list today.
+  Such a row has the state `in`,
+  its batch and,
+  under `later`,
+  one sentence on how the leaf came to the list;
+  it is of a leaf no other row has,
+  and the import holds it to its record as it holds every row that brings a plate in.
+  The test types the two numbers of the search once (90 rows of 89 leaves) and counts the rows that were listed later from the list.
   A plate that waits is not in the pack and has no picture in it; a record of its leaf with the plain cut, which the California Scrub-Jay has, is held back.
   The cutter does it,
   with settings that are in the record's `cut`,
@@ -11501,7 +11542,16 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and another line of the credit:
   there a mask marks the bird and the credit says what was done after the line where the scan is from;
   here the cutter itself left the scene out and nothing was done after the cut.
-  No plate of the pack has both, so no credit says "Edited for Wingsearch" twice.
+  **A plate can have both** (answered on 11 December 2026): the cutter leaves its painted scene out and the plate is then edited after that cut.
+  Its record says `scene` and has an `edit`,
+  and its credit says both:
+  the scene's sentence under the artist's line and the edit's line after the line where the scan is from,
+  or,
+  where the scan is under a licence that asks for credit,
+  both in the brackets of the licence's line,
+  in the order they were done.
+  The test holds a plate that says `scene` to one of two things: without an `edit` its picture is the cutter's own, and with one the edit has the bird's mask and the credit says what the edit did.
+  No plate of the pack has both today.
   **No kept pixel is changed, and that is measured.**
   The cutter scales what it keeps once, to the card.
   For every plate whose record says `scene`,
@@ -11940,6 +11990,38 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   keeps the scene as a block;
   with the scene left out a part of the bird is lost on two of them,
   and the third's cut waits to be looked at (see "A painted scene is left out, and the credit says so" above).
+  **The sentence names a reason while a plate is held back for it, and no longer.**
+  `test/plates.test.mjs` looks for it with a clause for each reason that holds a plate back today and for no other,
+  and holds the paragraph of numbers and the list of the reasons in the folder's README in the same way.
+  The sentence a visitor reads in the list of all credits has to be the one that the held list and the list of painted scenes give:
+  a clause for each reason that holds a plate back,
+  and none for a reason that has lost its last plate.
+  So the change that takes the last plate of a reason out changes that string, by the pack's way for a string that is reworded.
+  **Two of the reasons hold no plate back by themselves any more** (answered on 11 December 2026).
+  A file that was changed after the scan was made may be shown where its record quotes what its page says was changed (above).
+  And a row of a file's embedded data that names a holder of a copyright holds no plate back,
+  a photographer's of the scan no more than a library's:
+  what is in the public domain is the plate,
+  and the plate's own ground decides.
+  A record quotes such a row as the page has it (`pageSays.embedded`),
+  `check-fetched.py` finds every quoted row in the table of embedded data on the fetched page,
+  and the import takes a record with such a row only on a ground that rests on the plate itself,
+  which is every ground of the pack but `cc0`,
+  and refuses it on a licence alone.
+  The plates that are still held back for these two reasons wait for their plate.
+  **A plate may show the female alone where its sheet has no other figure, with a credit that says so** (answered on 11 December 2026).
+  Its record says `"shows": "female"`,
+  quotes the words that rests on under `read.shows`,
+  and gives the plate's lettering with its word for the female as the name the plate prints (`printedName`),
+  so the credit says it in the sentence it has for a printed name,
+  "The plate names this bird Botaurus lentiginosus.
+  Female.", and no language got a new sentence for it.
+  The import refuses the field without quoted words and a printed name without the sheet's word for the female.
+  A sheet that does not print the word would need a sentence of its own in the credit, which is not built.
+  The two plates of the pack that show another plumage than their card's picture brings to mind,
+  the Barred Antshrike's (card 607) and the Red Avadavat's (card 416),
+  have no such field:
+  neither sheet prints the word.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,

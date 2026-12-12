@@ -238,7 +238,7 @@ const LIST_ABOUT = [
     + 'the credit of such a plate says so. Where a background was taken away, a program marked the bird\'s outline and plain code '
     + 'removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored. '
     + 'Where a credit says "painted scene removed", the bird stood in a painted scene and the scene around it was left out '
-    + 'as the plate was cut to the card; no outline was marked for it.',
+    + 'as the plate was cut to the card.',
   'The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names '
     + 'the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet '
     + 'Archive it is the library that the record of the book there names as its contributor. The repository of this '

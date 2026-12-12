@@ -104,6 +104,7 @@ One entry per plate, by card id:
 | `also` | other species plainly visible on the plate, by scientific name |
 | `cut` | the settings the picture was cut with, where it was not cut with none ("The cut" and "Painted scenes", below) |
 | `scene` | `"removed"` where the plate's painted scene was left out of the cut, and only there. The credit then says "Edited for Wingsearch: painted scene removed." ("Painted scenes", below) |
+| `shows` | `"female"` where the plate shows the female alone and its sheet has no other figure of the bird, with the words that rests on under `read.shows`. The credit then says so, in the sentence about the name the plate prints ("Four answers of 11 December 2026", below) |
 | `picture` | size and SHA-256 of the picture the cutter makes from the scan. Where the plate has no `edit`, that is `src/assets/cards/birds-plates/<id>.webp` |
 | `edit` | only where the plate was edited after the cut ("The edit", below): the outcome, one sentence on why, the operations, the masks with their hashes, the model the masks were made with and its prompts, the words the credit adds, and under `edit.picture` the size and SHA-256 of the edited picture, which is then the pack's file |
 | `large` | where the plate has a larger picture for a card's page: the size, the bytes and the SHA-256 of `src/assets/cards/birds-plates/large/<id>.webp`, the size of the bird in the scan (`scan`) and, where an upscaler enlarged it, the upscaler under `upscaled` ("The larger picture on a card's page", below). Of a plate with an `edit` it is the larger picture of the edit, which `style/plate_style.py large` writes and pins, and never an upscaler's |
@@ -1223,7 +1224,9 @@ below). What is known of them and kept:
   Barred Antshrike's (607) is the female, rufous and unbarred (the sheet is lettered "N° 2. Le
   Rousset"); the barred male is not on it. The Red Avadavat's sheet (416) has two prints, and
   the record is of the large one, by Seligmann after Edwards: a brown bird with a yellow belly
-  and white spots, the hen or a young bird, not the red cock.
+  and white spots, the hen or a young bird, not the red cock. Neither credit says so: a record
+  can say that its plate shows the female alone since 11 December 2026, where the sheet prints
+  the word ("Four answers of 11 December 2026", below), and neither of these sheets does.
 
 ## The edit
 
@@ -1532,6 +1535,15 @@ Of the 90, 10 are in the pack with the scene left out (`"state": "in"`, with the
   toward the scene, a scene of the bird's own colours right behind it. Each row says what was seen.
 <!-- /scenes -->
 
+**A plate can join the list** (answered on 11 December 2026). The 90 rows are the search's, of 89
+leaves. A plate whose painted scene the cutter leaves out and whose leaf the search did not list
+gets a row of its own: its card, its bird, its `leaf` (the address of the record's `scan.page`),
+`"state": "in"`, its `batch`, and after the batch `later`, one sentence on how the leaf came to
+the list. Such a row brings its plate in like any other; it is never one that waits or was
+skipped, and it is of a leaf no other row has. `test/plates.test.mjs` types the search's two
+numbers once and counts the rows that were listed later from the list. A row of the search can
+also go from `waits` to `in`, with its batch, when its cut has been looked at.
+
 A plate that waits passed the same look as the plates that are in ("Every cut was judged against its scan", below),
 and something on its cut is to be seen by the site's owner before it is shown: its row says what, under
 `why`, and holds under `cut` the settings the cutter makes that picture with from the leaf. Such a plate
@@ -1609,7 +1621,17 @@ This is another thing than the `edit` of the section above, and a record keeps t
 There a plate was changed after the cut, with a mask that marks the bird, and its credit says
 what was done in a line after the line where the scan is from. Here the cutter itself left the
 scene out, with the settings of the record's `cut`: no mask, no model, and nothing after the cut.
-No plate of the pack has both, so no credit says "Edited for Wingsearch" twice.
+
+**A plate can have both** (answered on 11 December 2026): the cutter leaves its painted scene
+out, and the plate is then edited after that cut, by the tool of "The edit" and under its rules.
+Its record says `scene` and has an `edit`, whose `picture` is the pack's file, and its credit says
+both: "Edited for Wingsearch: painted scene removed." under the artist's line, and after the line
+where the scan is from "Edited for Wingsearch: " with what the edit did. Where its scan is under a
+licence that asks for credit, the licence's line says both in its brackets, in the order they
+were done: cut to the card, painted scene removed, and what the edit did. The import writes the
+two into the credit, and `test/plates.test.mjs` holds a plate that says `scene` to one of two
+things: without an `edit` its picture is the cutter's own, and with one the edit has the bird's
+mask and the credit says what the edit did. No plate of the pack has both today.
 
 **No kept pixel is changed, and that is measured.** The cutter scales what it keeps once, to
 the card. For every plate that says `scene`, `cut-plate.py --check` scales the scan itself the same
@@ -2033,29 +2055,132 @@ A plate takes between half a minute and three and a half minutes on eight thread
 the network, so it holds it by what it is: the bytes the record pins, the cutter's outline, and
 the two numbers measured again.
 
+## Four answers of 11 December 2026
+
+Four things kept a plate out of the pack that keep none out any more. Each was asked and
+answered on 11 December 2026. Each is a form of the record, and the import, `check-fetched.py`
+or `test/plates.test.mjs` refuses a record that should have the form and lacks it. No plate came
+in with the rules themselves: the plates that were held back for the first three are still held
+back, and wait for their plate.
+
+**A file that was changed after the scan was made may be shown, and its record quotes what its
+page says was changed.** The page of a file of Wikimedia Commons can say that the file is not the
+scan as it was made: in the words of its file history's entry for the current version ("light
+levels, colour balance"), or in its field "Other versions" ("Cropped and colour-corrected from BHL
+original"). Such a plate was held back with those words. It may be in the pack, with the same
+words in its record:
+
+```json
+"pageSays": { "versions": 2, "changed": { "words": "light levels, colour balance", "where": "file history" } }
+"pageSays": { "changed": { "words": "Cropped and colour-corrected from BHL original", "where": "Other versions" } }
+```
+
+`where` is `"file history"` or `"Other versions"`. In the file history the words are those of the
+entry for the current version, and the record says how many versions the file has (`versions`,
+more than one). A bot's turn of the file is no change of the scan and is quoted as before
+(`turned`); a record has one of the two and never both. The import refuses a quote without its
+words or without its place, and a file history's quote without the number of versions.
+`check-fetched.py` finds the words in that place of the fetched page, so the words of another
+file's page, or of an older version's entry, are refused there. `test/plates.test.mjs` names
+every plate whose page is known to say such a thing, with the words (`SAID_TO_BE_CHANGED`), and
+fails on one of them that is neither held back with those words nor quotes them; it fails as
+before on a plate found by the bird's name whose file has more than one version and that does
+neither. **What a visitor of the repository should know of such a plate:** its page says that
+the file was changed after the scan was made, and the record quotes what it says. Who changed it
+was whoever put that version on Wikimedia Commons, before this site fetched the file. This site
+changed nothing in it beyond what the plate's credit says: the cut to the card, and an edit
+where the credit names one. The credit itself does not say that the file was changed: it links
+the file's page, which does.
+
+**A row of a file's embedded data that names a holder of a copyright holds no plate back.** Some
+files carry rows of data that a camera or a scanning program wrote into them, and the file's
+page lists them. A row can name a library, or a photographer of the scan, as the holder of a
+copyright ("Copyright holder", "©2012"). A photograph or a scan of a plate that is in the public
+domain is that plate, so the row decides nothing, a photographer's no more than a library's: the
+plate's own ground decides. A record quotes the row as the page has it:
+
+```json
+"pageSays": { "embedded": { "Copyright holder": "©2012 A Photographer" } }
+```
+
+and the import takes such a record only on a ground that rests on the plate itself, which is
+every ground of the pack but `cc0`: its artist's death, its year, its book. A record with such a
+row that stands on a licence alone, or on its maker's waiver, is refused: there the row would be
+the only word on who holds the rights in the picture. `check-fetched.py` finds every quoted row,
+by its name and its words, in the table of embedded data on the fetched page.
+
+**A plate of a painted scene that was edited after the cut may come in, and a plate can join
+the list of painted scenes.** Both are said under "Painted scenes", above: a record can say
+`scene` and have an `edit`, with a credit that says both, and a row of `scenes` can be listed
+later, for a leaf that the search did not list (`later`).
+
+**A plate may show the female alone where its sheet has no other figure, and its credit says
+so.** The pack takes a plate as its card's bird where it shows the bird as the card names it. A
+sheet that shows the female alone, and says so in its lettering, may be the card's plate. Its
+record says so, quotes the words it rests on, and gives the plate's lettering, with its word for
+the female, as the name the plate prints:
+
+```json
+"shows": "female",
+"printedName": "Botaurus lentiginosus. Female",
+"read": { "shows": [{ "on": "plate", "words": "Female." }], "printedName": [{ "on": "plate", "words": "Botaurus lentiginosus. Female" }] }
+```
+
+The credit then says it in the sentence it has for a plate's printed name, "The plate names this
+bird Botaurus lentiginosus. Female.", under the plate and in the bird's row of the list, so no
+new sentence came into any language. The import refuses `shows` without quoted words, a word
+other than `female`, and a `printedName` that does not hold the sheet's word for the female
+("female", "hen", the word's Latin, French, German or Dutch form, or the sign ♀), because the
+credit would then not say it. A sheet that does not print the word cannot be said this way: it
+would need a sentence of its own in the credit, in every language, which is not built. The two
+plates of the pack that show another plumage than the card's picture brings to mind (the note on
+cards 607 and 416, under "The cut") are as they were and have no such field: the Barred
+Antshrike's sheet shows the female alone and letters no word for her, and the Red Avadavat's
+sheet has two prints.
+
 ## Holding a plate back, and bringing it back
 
 A plate that should not be shown for now keeps its record. It gets one line under `held` in
 `decisions.json`, with the reason and what the reason rests on: the page's words (`words`), the
-licence the page states (`licence`), or what a look at the cut showed (`seen`). There are seven
-reasons today: the file was changed after the scan was made (the page says so, in its file history
-or, for card 303, in its "Other versions" field), the file carries a copyright notice in its
-embedded data (two plates: the Savannah Sparrow's, card 216, names a photographer with "©2012",
-and the Common Crane's, card 500, names the library that gave the scan as the holder of a
-copyright with "all rights reserved", in data that dates itself to 2 November 2012; the notice of 1855 in the record of Cassin's book is
-another matter, see "What a ground can have beside it"), the page states a licence that the record
-does not credit yet (the Many-Colored Fruit-Dove's plate, card 312, which was
-found by the bird's name and whose record, written while the pack could credit no licence, does
-not hold the credit), the page says
-that the plate shows another bird than the card's (the Emu's plate, card 286: its page says the
-plate is "of (Dromaius parvulus) which is now a synonym of the Kangaroo Island Emu (Dromaius
-baudinianus)", and that "the specimen was later shown to come from King Island instead") and (the
-Willow Tit's plate, card 445, which was found by the bird's name: its page says that the plate
-shows a Coal Tit above and the Willow Tit below, the plate prints one title over both figures and
-no word at either, and the scan's right edge cuts the lower figure's tail and wing), the cut
-loses a pale bird with the paper, and, for a plate from a book, the bird cannot be taken out of its
-painted scene whole, or the cut that leaves its painted scene out is not in the pack yet ("Painted
-scenes", above):
+licence the page states (`licence`), or what a look at the cut showed (`seen`). These are the
+reasons a plate is held back for today, an item a reason. The list names a reason while a plate
+is held back for it and no longer: `test/plates.test.mjs` fails on an item without a plate and on
+a plate without an item, and holds the paragraph of numbers at the head of this file, the
+sentence of `CLAUDE.md` and the sentence a visitor reads in the list of all credits in the same
+way.
+
+<!-- held -->
+- **The file was changed after the scan was made** (the page says so, in its file history or, for card 303, in its "Other versions" field).
+  Such a plate may be shown since 11 December 2026, where its record quotes the page's words
+  ("Four answers of 11 December 2026", above). The plates that are still held back for it wait
+  for their plate: each has its record of the first import or of the day it was found, and no
+  picture in the pack yet.
+- **The file carries a copyright notice in its embedded data** (two plates: the Savannah
+  Sparrow's, card 216, names a photographer with "©2012", and the Common Crane's, card 500, names
+  the library that gave the scan as the holder of a copyright with "all rights reserved", in data
+  that dates itself to 2 November 2012; the notice of 1855 in the record of Cassin's book is
+  another matter, see "What a ground can have beside it"). Such a row holds no plate back since
+  11 December 2026, a photographer's no more than a library's, where the plate stands on a ground
+  of its own ("Four answers of 11 December 2026", above). The plates that are still held back for
+  it wait for their plate.
+- **The page states a licence that the record does not credit yet** (the Many-Colored
+  Fruit-Dove's plate, card 312, which was found by the bird's name and whose record, written while
+  the pack could credit no licence, does not hold the credit).
+- **The page says that the plate shows another bird than the card's** (the Emu's plate, card 286:
+  its page says the plate is "of (Dromaius parvulus) which is now a synonym of the Kangaroo Island
+  Emu (Dromaius baudinianus)", and that "the specimen was later shown to come from King Island
+  instead") and (the Willow Tit's plate, card 445, which was found by the bird's name: its page
+  says that the plate shows a Coal Tit above and the Willow Tit below, the plate prints one title
+  over both figures and no word at either, and the scan's right edge cuts the lower figure's tail
+  and wing).
+- **The cut loses a pale bird with the paper**.
+- **The bird cannot be taken out of its painted scene whole**, for a plate from a book ("Painted
+  scenes", above).
+- **The cut that leaves its painted scene out is not in the pack yet**, for a plate from a book
+  ("Painted scenes", above).
+<!-- /held -->
+
+A line looks like this:
 
 ```json
 "186": { "bird": "Peregrine Falcon", "why": "The file is not the scan as it was made. …", "words": "clean edges" }
@@ -2194,7 +2319,9 @@ pack** since 10 December 2026: a bot's quarter turn of the file, which the file 
 words of every entry after the first, the newest first (`pageSays.turned`). The import takes
 those words and no others, `check-fetched.py` finds each at the end of its row of the fetched
 page's file history, and the test then asks for no line under `held`. A file that was changed in
-any other way after the scan was made stays out, whatever is true of its ground.
+any other way after the scan was made was kept out until 11 December 2026; it may be shown since,
+where its record quotes what its page says was changed ("Four answers of 11 December 2026",
+above).
 
 **The cut.** The pictures were cut on 5 December 2026 by `cut-plate.py`, from the renditions in
 the table; eleven of the twenty with settings, which are in the record's `cut` ("The cut", above),
@@ -2407,7 +2534,11 @@ Sixteen more birds that had no plate got one on 9 December 2026: all from files 
 | Wattled Jacana (702) | The page: New Latin name "Jacana jacana jacana"; category "Jacana jacana (illustrations)"; the credit is François-Nicolas Martinet · Iconographia Zoologica · 1790–1796. The print: one print on the sheet. Printed at the print's upper left 'JACANA ou CHIRURGIEN.', at its upper right '161.'; written by hand on the mount 'Parra Jacana', an author's short name (read as 'Lin.'; not sure) and '(Surin. Brasil)', and a number (10530). | edited after the cut: the cut kept the scan's paper between the legs and two specks of a stain of the sheet, and the mound ended in the print's straight bottom and right edges: the paper and the specks are taken away by the masks of the bird and its mound, the tuft of grass that stood on the mound goes with them (its upright blade was a hard straight line 74 card px long), and the two straight edges fade |
 | Zebra Dove (447) | The page: New Latin name "Geopelia striata L."; category "Geopelia striata (illustrations)"; the credit is George Edwards and Johann Michael Seligmann · Iconographia Zoologica · before 1773. The print: the sheet holds two pictures. The large print: at the top 'Tab. XXXI.' and, in German script, 'Die Quergestreifte Taube.'; under the picture at the left 'G. Eduard ad viv. del.' (after a few small characters that the scan does not let one read) and at the right 'I. M. Seligmann fec. et excud.', then 'COLVMBA, fuſca, undulis obſcurioribus tranſverſis notata.' (with the long s) and 'Le PIGEON barré'. A small clipping is pasted over the large print's upper left corner: two doves, numbered 1585 and 1586 (the second digit of both may be a 3: the scan does not settle it), 'CLV.' above. Written by hand on the mount: 'Geopelia Sw.' and 'Columba striata L. (Java)', and a number. | edited after the cut: the cut kept the two small doves of a second print pasted over the sheet's upper left, letters of the caption and both signatures, a painted ground with shrubs and the scan's paper between the legs: they are taken away in five parts by the masks of the dove and its dead tree, the stump's foot fades out, and the two stubs of the left branch that the pasted print cuts off in a straight line fade out before that line, in three small parts more; elsewhere the cut stands |
 
-**What was not taken.** Eight more plates were looked at with these and are not in the pack. None of them gets a record or a picture with this batch (the California Scrub-Jay's record of its plain cut, which is held back, stays as it was), and every leaf among them stays `waits` in `scenes`:
+**What was not taken.** Eight more plates were looked at with these and are not in the pack. None of them gets a record or a picture with this batch (the California Scrub-Jay's record of its plain cut, which is held back, stays as it was), and every leaf among them stays `waits` in `scenes`. The list says what was so on 9 December 2026.
+Since the answers of 11 December 2026 a plate whose painted scene the cutter left out may be edited
+after the cut ("Painted scenes", above): the test that refused the Purple Heron's edit holds such a
+plate to the bird's mask and to its credit instead, and the sentence of the site's list of credits
+that the list quotes no longer ends "; no outline was marked for it".
 
 - the Red-Breasted Meadowlark (card 662), [the plate](https://commons.wikimedia.org/wiki/File:Le%C3%AFstes_militaris_-_1825-1834_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15800259.tif): the name is not confirmed. The print is lettered "Le Troupiale noir et rouge, Agelaius militaris." (with "P. Oudart delt." and "Lith. de G. Engelmann"); the mount is written by hand "Leïstes militaris L / Cayenne"; the file page of Wikimedia Commons, read on 9 Dec 2026, describes the file as "Leïstes militaris" and has the category "Sturnella militaris". None of these is the card's name, Leistes militaris, letter for letter, or its English name, and no name on record for the card is among them (the one on record is Emberiza militaris). The pack ties a file whose page gives only an older name in two steps: the page's words give the species word under another genus (Sturnella militaris does), and a name lettered on the print is a title of the repository's own entry for the species (scripts/species/wikidata.json); the entry for Leistes militaris, Q28919173, has no title at all, so the second step cannot be made. No printed synonymy and no page of Wikispecies is in hand, so nothing that the pack takes ties the print's name to the card's.
 - the Purple Heron (card 415), [the plate](https://archive.org/details/birdsEuropeIVGoul/page/n137/mode/1up): the plate is fit to show only with an edit, and the pack takes a leaf whose painted scene the cutter left out only as the cutter's own picture. With an edit (background removed, edges softened) that a verifier passed, the pack's own test fails on it, test/plates.test.mjs, "what the list of all credits says about the pack is true of it": "a plate whose painted scene was left out, and whose picture is not the cutter's own" (the site's list of credits says of such a plate that "the scene around it was left out as the plate was cut to the card; no outline was marked for it"). The cutter's picture by itself is not fit: the cut kept a block of the far hills and the rocks behind the legs, a wedge of the scan's paper stays under the belly, the white front of the neck is gone with the paper, and the tool's checks read red on it (paint, edges; the straight edge of 52 card px that the edges check measures is the upper edge of the bill and no cut: the block of hills has a straight top of 20 px). Nothing of the pack is changed to let it in.
