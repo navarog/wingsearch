@@ -26,7 +26,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 581 plates: 544 birds and 37 hummingbirds; 481 are files of Wikimedia Commons and 100 are leaves of books at the Internet Archive. The scans of 39 of them are under a licence that asks for credit, 39 under CC BY 2.0 and 0 under a ShareAlike licence, and their credits name it. 0 picture files of the pack are offered under a ShareAlike licence. 12 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 14 more have a record and are held back: 5 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence that its record does not credit yet, 2 whose page says that the plate shows another bird, 1 whose cut loses a pale bird with the paper, 2 whose bird cannot be taken out of its painted scene whole, and 1 whose cut with the painted scene left out is not in the pack yet. 331 credits name who the scan comes from.
+The pack holds 584 plates: 547 birds and 37 hummingbirds; 483 are files of Wikimedia Commons and 101 are leaves of books at the Internet Archive. The scans of 39 of them are under a licence that asks for credit, 39 under CC BY 2.0 and 0 under a ShareAlike licence, and their credits name it. 0 picture files of the pack are offered under a ShareAlike licence. 13 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 11 more have a record and are held back: 4 whose file was changed after the scan was made, 1 whose file carries a copyright notice, 1 whose page states a licence that its record does not credit yet, 2 whose page says that the plate shows another bird, 1 whose cut loses a pale bird with the paper, and 2 whose bird cannot be taken out of its painted scene whole. 333 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -297,13 +297,13 @@ The ground says what must be true. The record says where that was read.
 
 | `ground` | what must be true | plates | what the record has to hold |
 |---|---|---|---|
-| `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 471 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
+| `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 472 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 20 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `us-before-1929` | the plate was published in the United States before 1929 | 34 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 39 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 13 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page) or, where a volume binds the numbers of several years, from the plate's own line and the foot of its text, or, for a file of Wikimedia Commons, from the date field of its page, and the same year in `evidence.latest` |
 | `cc0` | whoever made the picture gave up their rights in it with CC0 1.0 | 0 | `evidence.maker`: who made the picture, one of the names the credit gives as its artist; `pageSays.licence`: the page's statement of CC0; `read.cc0`: the page's words that state CC0 1.0, with its version or the address of its text; no `licence`, and no `scan.by` |
-| `died-by-1955` | everyone who painted or drew the plate died in 1955 or earlier, and so did everyone else the record has a year of death for, and the plate was published before 1929 | 4 | `evidence.last` and `evidence.died`: who died last of those the credit names as having painted or drawn the plate, and the year, 1955 or earlier; `evidence.names`, as for `artist`; a `date` that is a year, or a span of years, whose latest year is before 1929, and the same year in `evidence.latest`; `read.died` and `read.date`: the words that give each year, each with the page it was read on |
+| `died-by-1955` | everyone who painted or drew the plate died in 1955 or earlier, and so did everyone else the record has a year of death for, and the plate was published before 1929 | 6 | `evidence.last` and `evidence.died`: who died last of those the credit names as having painted or drawn the plate, and the year, 1955 or earlier; `evidence.names`, as for `artist`; a `date` that is a year, or a span of years, whose latest year is before 1929, and the same year in `evidence.latest`; `read.died` and `read.date`: the words that give each year, each with the page it was read on |
 
 **`printed-by-1849` is arithmetic, and it is there for plates whose artist's year of death was
 read nowhere.** Someone whose plate was in print in 1849 was by then no younger than 16, and nobody
@@ -402,7 +402,7 @@ and the credit then says each in a sentence of its own, under the plate and in t
 |---|---|---|
 | `pageSays.rights`: `"none"` | "The source states no rights in its record of the book." The plate stands on the years that were read, and on nothing the source says | 1: the Orange-Breasted Bunting's (card 656), from the *Magasin de Zoologie*, whose record at the Archive has no field that speaks of rights. Its ground rests on a year that was read on the plate itself, which is where the site owner allows such a plate. The tests show the sentence on a made-up plate as well |
 | `pageSays.rights`: `"notice"`, with `pageSays.copyrightNotice`: `{"field": …, "words": …, "year": …}` | "The source notes a copyright of 1855 in its record of the book and says nothing else about rights." The plate stands on the years that were read. Cassin's *Illustrations* (Philadelphia, 1862): its record at the Archive has no field about rights, and one line of its description is "Copyright 1855 by John Cassin" | 8 |
-| `evidence.painter`: `{"who": …, "died": …}` beside a ground that rests on a year | "Louis Agassiz Fuertes died in 1927." The ground holds as it is written (published in the United States before 1929), and the credit does not leave out that the painter died less than 100 years ago. `read.died` quotes the words that give the year | 0: the two records that have it are held back |
+| `evidence.painter`: `{"who": …, "died": …}` beside a ground that rests on a year | "Louis Agassiz Fuertes died in 1927." The ground holds as it is written (published in the United States before 1929), and the credit does not leave out that the painter died less than 100 years ago. `read.died` quotes the words that give the year | 0: no record has it today (the ones that had it came into the pack on the ground `died-by-1955`) |
 
 A fourth sentence stands in the same place and is about the bird's name, not about the ground:
 
@@ -1007,7 +1007,6 @@ its own, "Painted scenes" below, and is not counted in this table):
 | *Magasin de Zoologie*, second series (one plate, the Orange-Breasted Bunting's, card 656) | with a larger `minArea` (0.02): the cutter's own number kept two strips of the page's edge |
 | *Reports of Explorations and Surveys*, vol. X (one plate, Cassin's Finch's, card 65) | the plate has two figures of two kinds of bird: a box around the lower one, which ends under the upper bird's feet. `threshold` 28, because with the cutter's own number a patch of the pale belly went with the paper, and `holeArea` 0.0025, which opens a triangle of bare paper between twig, leg and belly |
 | Fisher, *The Hawks and Owls of the United States*; Sharpe, *Monograph of the Paradiseidae*; Buller, *A History of the Birds of New Zealand* (one plate each; the first, the Swainson's Hawk's, is in the pack with an edit, "The edit" below, and the other two are held back) | as they are |
-| *The Book of Birds* (one plate, held back) | the page has four pictures: a box around the one of the card's bird |
 
 `threshold`, `minArea` and `holeArea` are the cutter's own three numbers. No plate of the first
 import needed another value than the cutter's own, and of the plates from books that were cut
@@ -1059,7 +1058,7 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   A fourteenth was of that kind until it was edited: the Andean Condor (604), whose ruff and wing
   patch the cut took with their drawing, and which now shows them in the scan's own cream ("The
   edit", below).
-  Seven of the 12 plates whose painted scene was left out are of that kind as well: the chin
+  Seven of the 13 plates whose painted scene was left out are of that kind as well: the chin
   stripe and the white of the undertail of the King Rail (158), the flank and the undertail of
   the Ruff (214), the wing bands of the flying Willet and the face, neck and belly of the grey
   one (252), the white of the breast and the flank of one Stubble Quail and the throat of the
@@ -1080,7 +1079,7 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   sky, which the survey's cutter kept with the bird: the American Oystercatcher (card 9), the
   Common Kingfisher (84), the House Sparrow (152), the Common Cuckoo (81), the Snowy Owl (224),
   the Wrybill (357) and the Malleefowl (310) are seven of at least 22 that were counted before
-  any plate was edited. 125 plates of that kind have had their scene taken away since (the
+  any plate was edited. 127 plates of that kind have had their scene taken away since (the
   first were the American White Pelican, card 12, which was kept whole as a rectangle with its
   border, the Anhinga, 14, and the American Bittern, 4: "The edit", below; and fifty-seven more,
   which the table of "The plates that were edited" names, and says "background removed" for each:
@@ -1158,7 +1157,12 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   it had a painted scene;
   whether it was among the 22 was not written down either; and one file told under "The plate that was edited on 12 December 2026", below, a row of that table as well:
   the Peaceful Dove (321), which had no painted scene either and is counted for its credit's words: what
-  was taken away there is told in its row of the table; six
+  was taken away there is told in its row of the table;
+  and two more files of the first import, which were held back until the answers of 11 December 2026
+  and came into the pack edited ("The plates that came in after the answers: cards 216, 326 and 583", below), each a row of that table too:
+  the Princess Stephanie's Astrapia (326) and the Savannah Sparrow (216);
+  each of these two had a painted scene;
+  whether they were among the 22 was not written down either; six
   of the eighty-two others
   had no painted scene and are counted for their credits'
   words: the Red-Crowned Crane, which stood on bare paper, the Least
@@ -1371,6 +1375,7 @@ masks:
 | Blue-Grey Tanager (612) | the cutter's window lay so close round the picture that it ended through the tip of the tail, and the cut kept letters of a signature that is written along the lower end of the stalk the bird sits on: the plate is cut again with the whole scan as the page, which gives the tail whole, and in one region at the stalk's lower end the stalk runs out softly before the signature begins; no painted background was there to take away, and everywhere else the picture is the cutter's own cut | recut, background removed |
 | Brahminy Starling (452) | the sheet is a mount with two prints, and the cut kept both, the large print of the card's bird and a clipping of another print pasted over its upper right, with a wedge of the scan's paper inside the stump and a speck of foxing beside it: the clipping, the wedge and the speck are taken away in three parts by the bird's and the branch's own masks, and the cut of the bird and its branch stands as it was | background removed |
 | Brazilian Merganser (616) | the cut kept the scan's paper where the two legs close it in, a wedge between them, and specks of the print's small lettering under the left end of the mound: both are taken away by the masks of the bird and its mound, in two small regions round those places | background removed |
+| California Scrub-Jay (583) | the cut that left the scene out had left the painter's initials out with three rectangles, which cut the leaf above them in flat steps and took that leaf's narrow end and its stalk, and its box clipped the tip of a leaf at the top, lay on the tail's edge and ended the twig above its painted foot: the plate is cut again with a wider box, so that the leaf's tip, the tail's edge and the twig's foot are whole, the initials are taken away along the leaf's lower edge, round its narrow end and along its stalk, and the top is softened over the one leaf that the print's own frame cuts | recut, background removed, edges softened |
 | Chiloé Wigeon (618) | the sheet is a mount with two clippings, and the cut showed both and took the white faces, breasts and bellies of the lower clipping's two birds for paper: the recut takes the lower clipping, whose printed caption names its figures; the two birds are kept by their own mask with the two turfs they stand on, so that the painted water, the caption, a size mark and the clipping's edge go, and two small regions take away the paper between each bird's legs; those two regions clear the turfs' own pale washed ground between the legs, not scan paper, and end it in straight lines (about 2 pixels of the card each) | recut, background removed |
 | Common Merganser (87) | the cut had taken the pale breast, the front of the neck, the white of the wing and the belly for paper, with the engraved lines that draw them (30% of the bird, the head hung by the nape): they come back from the bird's own mask, in the scan's own cream | background removed |
 | Common Tailorbird (374) | the cut kept the scan's paper as picture in six closed gaps: on both sides of the middle leaf over the nest, between the upper leaf and the stem, between the perched bird's legs, between the two hanging leaves at the right and under the long left leaf; the plate is cut again with a smaller hole area of the cutter, which clears those gaps and leaves the nest's white wool whole. Eleven faint grains of the page's tint stay left of the nest, three of them in the gap beside the middle leaf (2 to 4 px on the card each): no number of the cutter takes them without opening the wool or closing two of the gaps again | recut |
@@ -1404,6 +1409,7 @@ masks:
 | Pheasant Coucal (323) | the cut kept a wedge of the scan's paper closed in by the tail, the left leg and the branch, which showed as a cream triangle on the card's paper: the wedge is taken away in a small part round it by the bird's and the branch's own masks, and the rest of the cut stands as it was | background removed |
 | Pileated Woodpecker (188) | the trunk the four birds cling to ended at the bottom of the plate in a straight cut: it fades there, along the trunk only. Its mask does no more than keep the fade off the birds, and away from the fade it is rough: at the lower middle bird it takes in a piece of the branch and stops short of two claws. That changes no pixel of this picture; an edit that takes a background away with this mask needs a better one first | edges softened |
 | Plains-Wanderer (325) | the cut that left the painted scene out bit a rectangle out of the ground where a line of handwriting was left out, kept scraps of the far scene round the forward bird's head and between the standing bird's legs, and lost the standing bird's white collar with most of its spots: the edit starts from the whole painted scene, keeps both birds by their own mask, which brings the collar, the pale cheek, the throat and the belly back, and leaves a soft patch of ground under each bird's feet | background removed, edges softened |
+| Princess Stephanie's Astrapia (326) | the cut stopped at the page's edge the cutter found and cut the left wing's tip off in a straight line, and it kept the painted scene of mountains, rocks and lake: the plate is cut again with the whole scan as the page, which has the wing's tip whole, and the scene is taken away so that the flying bird stands alone; four small gaps inside the clenched foot keep the scene's pale paint (the largest about 2 by 6 px on the card), and a few hair-thin strands beside the tail are not kept | recut, background removed |
 | Purple Heron (415) | the cut that left the painted scene out kept the far hills and the rocks behind the legs as a ragged block with a straight top edge and a wedge of the scan's paper under the belly, and it lost the white front of the neck and the pale breast plumes with their drawing: the hills, the rocks and the wedge are taken away, the bird's own mask stands on the head, the neck and the breast, which brings the white back, and a soft patch of the shore stays under the standing foot | background removed, edges softened |
 | Red-Necked Avocet (332) | the cut kept the pasted clipping's paper as a ragged rim round the two birds, with the painted water, the whole mound and two printed numbers, and it took parts of the stooping bird's white breast and shoulder for paper: the two birds are kept by their own mask, with a soft patch of the ground under their feet | background removed, edges softened |
 | Red-Shouldered Hawk (205) | the trunk ended in a straight vertical cut at the lower left of the picture, where the print's own image ends: it fades | edges softened |
@@ -1429,6 +1435,7 @@ masks:
 | Red-Breasted Nuthatch (200) | the trunk the two birds cling to ended in a straight cut at the bottom of the picture: it fades | edges softened |
 | Red-Tailed Hawk (206) | the plate's own border cut the perches off straight, the leaning trunk at the left and at its foot and the upper branch's thick end at the right: the three cut ends fade to nothing, and the two birds are as they were | edges softened |
 | Rufous-Collared Sparrow (671) | the cut kept the print's yellow frame line, specks of the caption above it and a patch of scan paper between the twigs and the frame, and it took the bird's white face, throat, breast and belly for paper, so that the breast's drawn contour hung loose and the legs stood apart from the body: the bird's own mask and the branch's stand in the cut's place, which brings the white parts back, joins each leg to the belly and leaves the frame, the caption and the printed figure number out; the paper inside the loops of three claws is clear, one of them by a mask of its own for the piece of branch in that foot's grip, and round those claws the masks are not drawn in, so that each thin claw keeps its hooked tip; the branch's end at the print's cut edge fades with its distance from the bird, and the twigs' ends at the frame fade from the left, over 60 pixels of the card and not 28, because at 28 the thin straight twig's own upper outline is measured as a hard run above the limit; a fourth claw, the upper front claw of the left foot, keeps a speck of paper in its hook (about 2 by 4 pixels of the card), and its tip is thinned | background removed, edges softened |
+| Savannah Sparrow (216) | the cut kept two fragments of the handwriting beside the stump, ended the stump in a straight line at the sheet's lower edge and took a pale patch of the breast for paper, with its feather strokes and part of the left foot's toes: the two fragments of handwriting are taken away, the bird's and the branch's masks stand in the cut's place over that patch of the breast, and the stump's cut end is softened; the cut's own ragged edge at the pale flank above the right leg stays as the cutter cut it | background removed, edges softened |
 | Scaled Quail (219) | the sheet is a mount with two clippings, and the cut showed both, the lower one with its painted scene, a corner of its frame and its numbers: the recut takes the upper clipping alone, two birds on their turf, and a small region between the two heads takes away a wedge of the clipping's paper under the right bird's bill; everywhere else the cutter's cut stands (the pale wash of the turf that the cut took for paper is left as it is) | recut, background removed |
 | Shining Sunbeam (2012) | the scan ends at the book's gutter, and the wash and the leaves beside the right-hand stem ended there in a straight cut: that stretch fades | edges softened |
 | Southern Lapwing (680) | the cut ended in straight lines through the crown and through the ground above the feet, showed two birds of a slip that is pasted over the frame's corner, and had taken the white cheek, belly, flank and undertail for paper: the print is cut again from inside its frame, the bird's own mask stands, and the slip, the frame's line and the painted ground are taken away but for a soft patch of ground under the feet; the crest's fine strands stay as the cutter cuts them | recut, background removed, edges softened |
@@ -1628,8 +1635,8 @@ of the books at the Internet Archive found 90 plates of that kind, and `scenes` 
 has a row for each, by its leaf, with what became of it.
 
 <!-- scenes -->
-Of the 90, 12 are in the pack with the scene left out (`"state": "in"`, with the batch it came in with),
-6 were cut with the scene left out and are not in the pack yet (`"state": "waits"`), and
+Of the 90, 13 are in the pack with the scene left out (`"state": "in"`, with the batch it came in with),
+5 were cut with the scene left out and are not in the pack yet (`"state": "waits"`), and
 72 are not shown (`"state": "skipped"`, with `why`):
 
 - 12 are not shown because the bird has a plate already: 11 were not cut, and 1 was cut with its
@@ -1658,7 +1665,8 @@ A plate that waits passed the same look as the plates that are in ("Every cut wa
 and something on its cut is to be seen by the site's owner before it is shown: its row says what, under
 `why`, and holds under `cut` the settings the cutter makes that picture with from the leaf. Such a plate
 is not in the pack and has no picture in it; a record of its leaf with the plain cut, which the
-California Scrub-Jay has, is held back. To bring one in, its record is written with `scene` and the
+California Scrub-Jay had until its cut came into the pack and none of
+them has today, is held back. To bring one in, its record is written with `scene` and the
 row's settings, its row becomes `in`, and the import is run with the folder that holds the picture.
 
 **How such a plate is cut.** By `cut-plate.py`, with settings chosen for the plate and written into
@@ -1690,12 +1698,13 @@ What is left is the bird with its perch or the patch of ground it stands on. Whe
 among the leaves of its bush or the grass of its bank, those are its perch and stay.
 
 <!-- rectangles -->
-Two plates of the pack have a rectangle left out, and each has its row here. Five of the six cuts that wait have one too, and the
+Three plates of the pack have a rectangle left out, and each has its row here. Four of the five cuts that wait have one too, and the
 row of each (`scenes` in `decisions.json`) says what its rectangles are left out for. When such a plate comes into the pack, it gets
 a row here: `test/plates.test.mjs` fails on a record whose cut leaves a rectangle out and that has none.
 
 | bird (card) | what each rectangle holds |
 |---|---|
+| California Scrub-Jay (583) | the painter's three initials in the paint, beside the twig the jay stands on: the three rectangles lie side by side over them |
 | Plains-Wanderer (325) | one rectangle: a line of handwriting in the lower edge of the ground, under the forward bird |
 | Purple Heron (415) | one rectangle: the signature written into the water at the left, "Edwd Lear del." |
 <!-- /rectangles -->
@@ -1720,8 +1729,8 @@ at the scan's size and at the card's, on white and on a dark ground, by one list
 
 A plate whose first cut failed was cut once more with what was seen at hand. A plate whose
 second cut failed, or for which no setting of the cutter does it, is not shown: its row says
-`skipped`, and `why` says what was seen. Nothing is repaired by hand. One of the plates that wait
-had a third cut: the California Scrub-Jay's second cut was given up because the painter's initials
+`skipped`, and `why` says what was seen. Nothing is repaired by hand. One plate that waited and is in the
+pack now had a third cut: the California Scrub-Jay's second cut was given up because the painter's initials
 beside the twig could not be left out, and it was cut again once the cutter had `leaveOut`.
 
 **The edit is said.** A plate cut this way is not the plate as it was printed, so its record says
@@ -1745,7 +1754,7 @@ licence that asks for credit, the licence's line says both in its brackets, in t
 were done: cut to the card, painted scene removed, and what the edit did. The import writes the
 two into the credit, and `test/plates.test.mjs` holds a plate that says `scene` to one of two
 things: without an `edit` its picture is the cutter's own, and with one the edit has the bird's
-mask and the credit says what the edit did. Two plates of the pack have both (the Plains-Wanderer's, card 325, and the Purple Heron's, card 415: "The plates cut on 5, 7, 9 and 10 December 2026 that came in on the answers of 11 December 2026", below): the cutter left the painted scene out, and the plate was edited after that cut; the record says each (`scene`, and `edit`).
+mask and the credit says what the edit did. Three plates of the pack have both (the Plains-Wanderer's, card 325, and the Purple Heron's, card 415: "The plates cut on 5, 7, 9 and 10 December 2026 that came in on the answers of 11 December 2026", below, and the California Scrub-Jay's, card 583: "The plates that came in after the answers: cards 216, 326 and 583", below): the cutter left the painted scene out, and the plate was edited after that cut; the record says each (`scene`, and `edit`).
 
 **No kept pixel is changed, and that is measured.** The cutter scales what it keeps once, to
 the card. For every plate that says `scene`, `cut-plate.py --check` scales the scan itself the same
@@ -1753,8 +1762,8 @@ way and compares: every pixel of the card that is kept whole has to have exactly
 (`kept_as_scanned()` in the cutter). A pixel counts as kept whole when everything the resize reads
 for it was kept. At an edge of what was kept the resize reads kept and left-out pixels together: a
 pixel there is a mix of them by its nature, partly see-through at the soft edge, and is not
-compared. For the 12 such plates of the pack, 288,771 of the 525,947 pixels the cards draw are kept
-whole (54.9%; from 19.1% to 73.7% a plate: a cut of thin twigs, leaves and grass is edge nearly
+compared. For the 13 such plates of the pack, 324,765 of the 583,148 pixels the cards draw are kept
+whole (55.7%; from 19.1% to 73.7% a plate: a cut of thin twigs, leaves and grass is edge nearly
 everywhere, a cut with a block of ground is not), and none of them differs.
 For two of them the card draws an edit of that cut (the Plains-Wanderer's, card 325, and the Purple Heron's, card 415):
 the measure is of the cutter's own cut, which the record pins under `picture`, as it was before the edit. The file is then
@@ -1836,15 +1845,15 @@ has, and the plate looked soft beside the text. So a plate can have a second fil
 `src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
 screen with one and a half device pixels to a CSS pixel or more.
 
-448 of the 581 plates have a larger picture: 448 from the scan's own pixels and none
+451 of the 584 plates have a larger picture: 451 from the scan's own pixels and none
 enlarged by an upscaler. 133 keep the card's picture: 9 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
 and 118 that were edited after the cut and have no larger picture of their edit
-(93 of the 211 plates that were edited after the cut have the larger picture of their edit: "An
+(96 of the 214 plates that were edited after the cut have the larger picture of their edit: "An
 edited plate has the larger picture of its edit", below).
 The other 6 came into the pack after the larger pictures were made and have none yet (cards
 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-Together the larger pictures are 34.4 MB (the card's pictures are 16.1 MB); the mean is 77 kB and
+Together the larger pictures are 34.6 MB (the card's pictures are 16.2 MB); the mean is 77 kB and
 the largest 220 kB. A visitor is sent one only on the page of its bird.
 
 **What the file is.** The bird's box alone: the cut-out `cut-plate.py` makes for the card, from the
@@ -1860,8 +1869,10 @@ colour. It is written as WebP at the quality of its kind (`quality()` in `cut-pl
 `LARGE_QUALITY`, 45, where it was made smaller, and `WHOLE_QUALITY`, 70, where it has the scan's
 pixels as they are (the card's pictures are written at 80). A plate whose painted scene the cutter
 left out ("Painted scenes", above) is cut with the same settings for both files, so the scene is
-left out of its larger picture as it is left out of its card's: the twelve such plates of the pack have
-one.
+left out of its larger picture as it is left out of its card's: the ten such plates of the pack that
+were not edited after the cut have one. The California Scrub-Jay's (card 583), the Plains-Wanderer's
+(card 325) and the Purple Heron's (card 415) were edited after the cut as well, and their larger
+pictures are those of their edits.
 
 **An edited plate has the larger picture of its edit.** What the card shows of a plate that was
 edited after the cut ("The edit", above) is the edit's picture, `edit.picture`. The cutter's cut-out
@@ -1882,8 +1893,9 @@ the card off.) Its size is the pack's
 rule, as for every plate (`PAGE_BOX`, a scale of 1 at the most, `WORTH`), and its quality is
 `quality()`'s. The record pins it under `large`, beside the `edit` and not in it.
 
-Of the 211 plates that were edited, 15 have a scan that gives no larger picture worth its file (cards 157, 219, 254, 310, 321, 448, 480, 492, 496, 562, 574, 658, 668, 684 and 706), and they keep the card's picture. A larger picture shows a
-fault of a mask's edge two to three times as large as the card does, so **each of the other 196 was
+Of the 214 plates that were edited, 15 have a scan that gives no larger picture worth its file (cards
+157, 219, 254, 310, 321, 448, 480, 492, 496, 562, 574, 658, 668, 684 and 706), and they keep the card's picture. A larger picture shows a
+fault of a mask's edge two to three times as large as the card does, so **each of the other 199 was
 looked at before it came into the pack**, by a reader who had not made it (a fresh run of a language
 model that was given the pictures and the questions and nothing else): the larger picture as a phone
 with three device pixels to a CSS pixel draws it, on the frame's white and on a dark ground, beside
@@ -1922,8 +1934,8 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 **Why these qualities.** The larger pictures were to stay under 40 MB together, and
 `test/plates-large.test.mjs` fails above that. Written at quality 80, as the card's pictures are,
 the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (sixteen
-plates came later, one hundred and seventeen were edited and lost theirs, ninety-three edited plates
-have the larger picture of their edit, and the pack has 448). Two ways lead under 40, fewer pixels or
+plates came later, one hundred and seventeen were edited and lost theirs, ninety-six edited plates
+have the larger picture of their edit, and the pack has 451). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
 each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
@@ -2178,7 +2190,7 @@ Four things kept a plate out of the pack that keep none out any more. Each was a
 answered on 11 December 2026. Each is a form of the record, and the import, `check-fetched.py`
 or `test/plates.test.mjs` refuses a record that should have the form and lacks it. No plate came
 in with the rules themselves: the plates that were held back for the first three were still held
-back then. Six of them came in afterwards (cards 322, 325 and 415: "The plates cut on 5, 7, 9 and 10 December 2026 that came in on the answers of 11 December 2026", below, and cards 302 and 374: "The plates that came in after the answers: cards 302 and 374", below, and card 113: "The plates that came in after the answers: cards 113, 354, 562 and 649", below); the others wait for their plate.
+back then. Nine of them came in afterwards (cards 322, 325 and 415: "The plates cut on 5, 7, 9 and 10 December 2026 that came in on the answers of 11 December 2026", below, and cards 302 and 374: "The plates that came in after the answers: cards 302 and 374", below, and card 113: "The plates that came in after the answers: cards 113, 354, 562 and 649", below, and cards 216, 326 and 583: "The plates that came in after the answers: cards 216, 326 and 583", below); the others wait for their plate.
 
 **A file that was changed after the scan was made may be shown, and its record quotes what its
 page says was changed.** The page of a file of Wikimedia Commons can say that the file is not the
@@ -2323,6 +2335,47 @@ The Marsh Seedeater's plate: it was cut and edited on 10 December 2026 with the 
 
 - the North Island Brown Kiwi (card 318), [the plate](https://commons.wikimedia.org/wiki/File:History_of_the_birds_of_NZ_1st_ed_p358-2_(cropped).jpg): the print (a file of Wikimedia Commons of the first import) is not in the pack, and what keeps it out is the picture. Its page says that the file was changed after the scan was made, which holds no plate back any more ("Four answers of 11 December 2026", above). But the cut keeps the print's whole painted scene, ferns, washes, a stream and its bank, with a straight cut at the bottom, and the scene cannot be taken away: the large bird's fan of about twenty hair-fine bristles round the bill is drawn over the ferns and the wash behind its head, the cutter keeps or drops them together with that wash, and no mask of the tool holds them (a run of the mask model followed one bristle that stands alone and gave fragments and wedges of wash for the others). Every edit the tool has would either keep a block of scene behind the head or take the bristles from the bird. The line under `held` still gives the reason it was written with, the changed file
 
+### The plates that came in after the answers: cards 216, 326 and 583
+
+Three plates came into the pack on 12 December 2026, after the answers this chapter tells of: the Savannah Sparrow's (card 216), the Princess Stephanie's Astrapia's (card 326) and the California Scrub-Jay's (card 583).
+
+**One file found by the bird's name whose page says that the file was changed after the scan was made** (card 326). Such a plate was held back with its page's words, and the first answer (above) lets it be shown. The Princess Stephanie's Astrapia's file is told below with the files of that search ("More files found by the bird's name"): it was held back from the start, its plain cut of 7 December 2026 was never in the pack, and it comes in through an edit after that cut, as the files of that search that were cut later for an edit do (the same chapter, below). The record is the one the plate had while it was held back, and it now quotes under `pageSays.changed` what the page says was changed, in the page's words, with the place where the page says it: the file history's entry for the current version, or the field "Other versions". Its line under `held` in `decisions.json` is gone. The file page and the rendition are the ones `fetched.tsv` has pinned since they were first fetched (both fetched on 4 December 2026). The plate's file page was fetched again on 12 December 2026 and read whole: without its markup it has the words of the pinned copy, letter for letter, so that every quote of the record stands on it; no rendition was fetched again. On those copies the file history, the field "Other versions" and the table of the file's embedded data were read: the table has no row that speaks of a copyright or of terms of use.
+
+The plate went through the three steps of "The edit" (above) before it came in. It was edited: the record keeps the pin of the plain cut and has the edit beside it, and the picture in the pack is the edited one.
+
+| plate | what the page says and the print is lettered with | what became of the cut |
+|---|---|---|
+| Princess Stephanie's Astrapia (326) | The page: Description "Astrarchaia stephaniae = Astrapia stephaniae , referring to Princess Stephanie's Astrapia."; the credit is Gyula Madarász · Zeitschrift für die gesammte Ornithologie · 1885. The file has two versions, and its file history says of the current one, of 06:17, 3 May 2021: "lightened". The page's description spells the old name "Astrarchaia"; the print letters it "Astrarchia". The print: one picture on a page of a journal; above it at the left the journal's short title with the year 1885 and at the right "Taf. XVIII."; under the picture at the left "Madarász del. et lith.", in the middle a small fraction, at the right the printer's line, which ends "Grund imp"; the caption under it is "Astrarchia Stephaniae" in bold type, followed in thinner letters by words that begin "Finsch in li" and end in "sp." and the sign of a male. | edited after the cut (recut, background removed): the table of "The edit", above, has its row |
+
+The Princess Stephanie's Astrapia's record stands on another ground than it had while it was held back: `died-by-1955` in place of `old-publication`. It named, beside the year of the plate, the year in which the one who drew it died (Gyula Madarász, 1931: less than 100 years ago), and no plate of the pack does that; the ground `died-by-1955` is the one for such a plate ("The seven grounds", above: the one who painted or drew it died in 1955 or earlier, and the plate was published before 1929). The record quotes both years, as the records on that ground do: his death from the page's field "Author" (`read.died`), and the plate's year, 1885, from the page's field "Description" and from the plate's own heading (`read.date`).
+
+Eight more plates have such a page (card 113, card 186, card 302, card 303, card 309, card 318, card 322 and card 374; card 322 is a file found by the bird's name, the others are of the first import); this section brings none of them, and the list of the plates that are held back, below, says which of them are out of the pack.
+
+**One file of the first import whose embedded data name a holder of a copyright** (card 216). The file is not a print of a book. Its page describes a painting that a museum holds (the page's fields "Object type": "painting", "Medium": "watercolor on paper", "Collection": "Speed Art Museum") and gives the museum as the file's source (field "Source/Photographer": "Speed Art Museum"). The table of embedded data on the file's page has a row "Copyright holder" that names a photographer with the year 2012; the row "Author" of the same table names the same person. The row is of the photograph of the sheet, not of the drawing. The plate was held back for that row, as a plate with an unclear licence, and the second answer (above) lets it be shown: a row of a file's embedded data that names a holder of a copyright is about the file and holds no plate back, and the plate's own ground decides.
+
+The page states the public domain in one box, in two passages: for the painting, "This work is in the public domain in its country of origin and other countries and areas where the copyright term is the author's life plus 100 years or fewer"; for the file, "This file has been identified as being free of known restrictions under copyright law, including all related and neighboring rights" (the Public Domain Mark 1.0). The page has no field "Permission", no licence on the reproduction, no terms of use and no notice that asks leave. The one sentence of the box that says "must" ("You must also include a United States public domain tag to indicate why this work is in the public domain in the United States") is the standing sentence of that box about the page's own tags; it asks nothing of whoever shows the picture.
+
+The record is the one the plate had while it was held back. It now quotes the row as the page has it (`pageSays.embedded`, and under `read.rights` with a note on whose the row is), and under `read.rights` besides the page's words for what the file reproduces and the two passages of its public-domain statement; it names besides whom the page gives as the file's source (`scan.by`, quoted under `read.scanBy` from the page's field "Source/Photographer"). The sheet is lettered by hand with names of its day, and the record quotes under `read.name` the category under which the page files it, "Passerculus sandwichensis (illustrations)", which has the card's scientific name: the tie is the category alone (the record of a file of the first import quotes no words read on the sheet itself; the table below has the sheet's lettering, its own English name among it). The record stands on the ground `artist`, the death of the one who drew it in 1851, which rests on the plate itself. Its line under `held` in `decisions.json` is gone. The file page and the rendition are the ones `fetched.tsv` has pinned since the first import (both fetched on 4 December 2026). The page was fetched again on 12 December 2026 and read whole: without its markup it has the words of the pinned copy, letter for letter, and its file history lists one version, the upload. Every row of the table of embedded data was read on it: no other row speaks of a copyright or of terms of use.
+
+The plate went through the three steps of "The edit" (above) before it came in. It was edited: the record keeps the pin of the cut and has the edit beside it, and the picture in the pack is the edited one.
+
+| plate | what the page says and the sheet is lettered with | what became of the cut |
+|---|---|---|
+| Savannah Sparrow (216) | The page: Title "Savanna Finch (Fringilla savanna)"; category "Passerculus sandwichensis (illustrations)"; the credit is John James Audubon · 1831. The table of the file's embedded data has the row "Copyright holder", which the record quotes whole. The sheet: one drawing of one bird on a twig, and no print: every letter is by hand. At the lower left, in brown ink, "Savanna Finch." and beside it, in a thinner sloping hand, "The Savanna Sparrow.", and under them a Latin name of two words, the first beginning "Fringill" and the second "Savanna"; at the lower right three lines in the thinner hand: a signature that begins "J. J. Audubo", a line that begins "to Miſs" and ends in a name whose middle letters are in doubt, and a date that begins "Nov" with a raised r and a year whose third figure is in doubt; at the top a faint line in pencil that cannot be read. | edited after the cut (background removed, edges softened): the table of "The edit", above, has its row |
+
+**One leaf of a book whose cut with the painted scene left out waited** (card 583). The California Scrub-Jay's plate is a picture on a leaf of *The Book of Birds* at the Internet Archive, a bird in its own painted scene. Its record was held back with the plain cut, and the list of painted scenes had the leaf as `waits`: cut with the scene left out, and to be looked at first ("Painted scenes", above). It was looked at and comes in. The record now says `"scene": "removed"` and holds the settings of that cut (the box and three rectangles that are left out: the table of the rectangles, above, says what they hold), the picture it pins is that cut, the leaf's row of `scenes` says `in` with its batch, and the record's line under `held` in `decisions.json` is gone. The cut left the scene out, and the plate was edited after that cut: the record has both and the credit says both (a plate can have both: "Painted scenes", above). The cut had left the painter's initials out with three rectangles, which cut the leaf above them in flat steps and took that leaf's narrow end and its stalk, and its box had clipped the tip of a leaf at the top, lain on the tail's edge and ended the twig above its painted foot. The edit cuts the picture again with a wider box, so that the leaf's tip, the tail's edge and the twig's foot are whole; it takes the initials away along the drawn outlines of the leaf and of its stalk; and it softens the top over the one leaf that the print's own frame cuts. The record stands on another ground than it had while it was held back: `died-by-1955` in place of `us-before-1929`. The painter, Louis Agassiz Fuertes, died in 1927 and the book was published in 1918; the record quotes both years from the record of the book at the Internet Archive (`read.died`, `read.date`), as the records on that ground quote them, and no longer rests on where the book was published. The leaf's picture and the record of the book are the files `fetched.tsv` has pinned since they were first fetched (the leaf on 4 December 2026, the record of the book on 5 December 2026). The record of the book at the Internet Archive was read again on 12 December 2026 and gives every quoted field as the pinned copy does.
+
+The plate went through the three steps of "The edit" (above) before it came in. It was edited: the record keeps the pin of the cut and has the edit beside it, and the picture in the pack is the edited one.
+
+| plate | what the record of the book gives and the leaf is lettered with | what became of the cut |
+|---|---|---|
+| California Scrub-Jay (583) | The page: creator "Fuertes, Louis Agassiz, 1874-1927"; date "1918"; the credit is Louis Agassiz Fuertes · The Book of Birds · 1918. The print: a page of a book with four pictures, two over two, each of another bird in its own painted scene; under the left two the captions "BREWER'S BLACKBIRD" and "CALIFORNIA JAY", under the right two "BULLOCK'S ORIOLE" and "BLUE JAY"; at the foot the page number "25"; in a corner of each picture three initials in the paint, which the scan's size does not settle letter for letter. The card's bird is the lower left picture, the jay on a twig. | cut with the painted scene left out, then edited (recut, background removed, edges softened): the table of "The edit", above, has its row |
+
+**What was not brought.** Two more plates were looked at with these and are not in the pack; their records stay held back, each with its line under `held` as it was:
+
+- the Peregrine Falcon (card 186), [the plate](https://commons.wikimedia.org/wiki/File:BirdsAsiaJohnGoIGoul_0036.jpg): the print (a file of Wikimedia Commons of the first import) is not in the pack.
+- the Major Mitchell's Cockatoo (card 309), [the plate](https://commons.wikimedia.org/wiki/File:Keulemans_Onze_vogels_3_06.jpg): the print (a file of Wikimedia Commons of the first import) is not in the pack, and what keeps it out is the picture. Its page says that the file was changed after the scan was made, which holds no plate back any more ("Four answers of 11 December 2026", above). The print's painted scene (a grey-green wash with foliage round the bird) can be taken away, and the bird stays whole on its mossy stub. But the mask that keeps the bird had to be mended twice, at three places (where the stub goes on under the bird, along the bill's drawn front edge with its white band, under the lower mandible), and a closer look after the last mend still found it open at two small places inside the bird: a few pixels in the black of the bill, where the page shows through as a pale dot in the larger picture, and a like place in the pale base of the crest. The plate waits for a mask that is whole and for a closer look that finds nothing. The line under `held` still gives the reason it was written with, the changed file.
+
 ## Holding a plate back, and bringing it back
 
 A plate that should not be shown for now keeps its record. It gets one line under `held` in
@@ -2340,8 +2393,7 @@ way.
   ("Four answers of 11 December 2026", above). The plates that are still held back for it wait
   for their plate: each has its record of the first import or of the day it was found, and no
   picture in the pack yet.
-- **The file carries a copyright notice in its embedded data** (two plates: the Savannah
-  Sparrow's, card 216, names a photographer with "©2012", and the Common Crane's, card 500, names
+- **The file carries a copyright notice in its embedded data** (one plate: the Common Crane's, card 500, names
   the library that gave the scan as the holder of a copyright with "all rights reserved", in data
   that dates itself to 2 November 2012; the notice of 1855 in the record of Cassin's book is
   another matter, see "What a ground can have beside it"). Such a row holds no plate back since
@@ -2361,8 +2413,6 @@ way.
 - **The cut loses a pale bird with the paper**.
 - **The bird cannot be taken out of its painted scene whole**, for a plate from a book ("Painted
   scenes", above).
-- **The cut that leaves its painted scene out is not in the pack yet**, for a plate from a book
-  ("Painted scenes", above).
 <!-- /held -->
 
 A line looks like this:
@@ -2595,13 +2645,12 @@ renditions on 5 December: the file itself, where it is smaller than a rendition 
 each once, and each record quotes under `read.name` the words of its page that give the card's
 scientific name, as nineteen of the twenty that came first do. The pictures their records pin were cut on 7 December by
 `cut-plate.py`, two of them from a box inside a ruled frame. None of these plain cuts could enter
-the pack as it was: five of the plates are in the pack edited after the cut ("The edit", above), and
-two are held back.
+the pack as it was: six of the plates are in the pack edited after the cut ("The edit", above), one of them, the Princess Stephanie's Astrapia's, since 12 December 2026 ("The plates that came in after the answers: cards 216, 326 and 583", above), and one is held back.
 <!-- /more-by-name -->
 
 | plate | what became of it |
 |---|---|
-| Princess Stephanie's Astrapia (326) | held back from the start. The file has two versions: the first of 16 April 2021, and the current one of 3 May 2021, entered with the word "lightened"; the file's embedded data names GIMP as the software used. So the file is not the scan as it was made, and the plate is held back as Pesquet's Parrot's was (that plate is in the pack since: "The plates cut on 5, 7, 9 and 10 December 2026 that came in on the answers of 11 December 2026", below). Its record also names a painter who died less than 100 years ago (Gyula Madarász, 1931) beside a ground that rests on the year 1885 |
+| Princess Stephanie's Astrapia (326) | held back from the start, and in the pack since 12 December 2026, edited after the cut ("The plates that came in after the answers: cards 216, 326 and 583", above). The file has two versions: the first of 16 April 2021, and the current one of 3 May 2021, entered with the word "lightened"; the file's embedded data names GIMP as the software used. So the file is not the scan as it was made, and the plate was held back as Pesquet's Parrot's was (that plate is in the pack since: "The plates cut on 5, 7, 9 and 10 December 2026 that came in on the answers of 11 December 2026", below), until the first answer of 11 December 2026 let such a plate be shown. Its record also named a painter who died less than 100 years ago (Gyula Madarász, 1931) beside a ground that rested on the year 1885; it came in on the ground `died-by-1955` |
 | Red-Crowned Crane (418) | in the pack, edited after the cut. The page names the Naturalis Biodiversity Center as where the sheet is from and asks that it is named as the source; the credit names it |
 | Willow Tit (445) | held back. The plate shows two kinds of tit, and its page says which is which: "On top: Coal tit [Periparus ater (Linnaeus, 1758)]; below: Willow tit". The plate itself prints one title over both figures, "PARUS PALUSTRIS.", and no word at either (read on the scan, which no script reads), so nothing printed names a figure as the card's bird; and the scan ends through the lower figure's tail and the tip of its nearer wing. An edit after the cut takes a figure out of such a plate only where the plate's own words name it and the scan has it whole, so none was made. The file's rendition is the file itself, fetched on 5 December |
 | Amazon Kingfisher (599) | in the pack, edited after the cut. The page names John Gerrard Keulemans with his life dates as the one artist and gives no work and no year, so the credit says "before 1912", the year he died. It also notes that the site the file was taken from claims a copyright, and that this does not apply because the author died more than 70 years ago; the record keeps that note. The plate prints no name; the two birds were read as one kind, the male and the female. The file's rendition is the file itself, fetched on 5 December |
@@ -2705,6 +2754,9 @@ and the White-Breasted Woodswallow's (card 354).
 One more file found by the bird's name is in the pack through an edit after the cut and is told below
 ("The plate that was edited on 12 December 2026"):
 the Peaceful Dove's (card 321).
+One more file of that search was held back from the start, until the answers of 11 December 2026,
+went through an edit after its cut and is told above ("The plates that came in after the answers: cards 216, 326 and 583"):
+the Princess Stephanie's Astrapia's (card 326).
 One file of the twenty that came first has an edit too and was not cut later:
 the Roadside Hawk's (card 667) came into the pack with its plain cut, of 5 December, and its edit
 came after, a fade where the plate's ruled frame cut the trunk and the branches ("The edit", above).
@@ -2793,7 +2845,7 @@ Sixteen more birds that had no plate got one on 9 December 2026: all from files 
 | Wattled Jacana (702) | The page: New Latin name "Jacana jacana jacana"; category "Jacana jacana (illustrations)"; the credit is François-Nicolas Martinet · Iconographia Zoologica · 1790–1796. The print: one print on the sheet. Printed at the print's upper left 'JACANA ou CHIRURGIEN.', at its upper right '161.'; written by hand on the mount 'Parra Jacana', an author's short name (read as 'Lin.'; not sure) and '(Surin. Brasil)', and a number (10530). | edited after the cut: the cut kept the scan's paper between the legs and two specks of a stain of the sheet, and the mound ended in the print's straight bottom and right edges: the paper and the specks are taken away by the masks of the bird and its mound, the tuft of grass that stood on the mound goes with them (its upright blade was a hard straight line 74 card px long), and the two straight edges fade |
 | Zebra Dove (447) | The page: New Latin name "Geopelia striata L."; category "Geopelia striata (illustrations)"; the credit is George Edwards and Johann Michael Seligmann · Iconographia Zoologica · before 1773. The print: the sheet holds two pictures. The large print: at the top 'Tab. XXXI.' and, in German script, 'Die Quergestreifte Taube.'; under the picture at the left 'G. Eduard ad viv. del.' (after a few small characters that the scan does not let one read) and at the right 'I. M. Seligmann fec. et excud.', then 'COLVMBA, fuſca, undulis obſcurioribus tranſverſis notata.' (with the long s) and 'Le PIGEON barré'. A small clipping is pasted over the large print's upper left corner: two doves, numbered 1585 and 1586 (the second digit of both may be a 3: the scan does not settle it), 'CLV.' above. Written by hand on the mount: 'Geopelia Sw.' and 'Columba striata L. (Java)', and a number. | edited after the cut: the cut kept the two small doves of a second print pasted over the sheet's upper left, letters of the caption and both signatures, a painted ground with shrubs and the scan's paper between the legs: they are taken away in five parts by the masks of the dove and its dead tree, the stump's foot fades out, and the two stubs of the left branch that the pasted print cuts off in a straight line fade out before that line, in three small parts more; elsewhere the cut stands |
 
-**What was not taken.** Eight more plates were looked at with these and were not taken then (two of them, the Plains-Wanderer's and the Purple Heron's, came into the pack later, as their lines say). None of them gets a record or a picture with this batch (the California Scrub-Jay's record of its plain cut, which is held back, stays as it was), and every leaf among them stays `waits` in `scenes`. The list says what was so on 9 December 2026.
+**What was not taken.** Eight more plates were looked at with these and were not taken then (three of them, the California Scrub-Jay's, the Plains-Wanderer's and the Purple Heron's, came into the pack later, as their lines say). None of them got a record or a picture with this batch (the California Scrub-Jay's record of its plain cut, which was held back then, stayed as it was), and every leaf among them stayed `waits` in `scenes`. The list says what was so on 9 December 2026.
 Since the answers of 11 December 2026 a plate whose painted scene the cutter left out may be edited
 after the cut ("Painted scenes", above): the test that refused the Purple Heron's edit holds such a
 plate to the bird's mask and to its credit instead, and the sentence of the site's list of credits
@@ -2806,7 +2858,7 @@ that the list quotes no longer ends "; no outline was marked for it".
 - the American Wigeon (card 575), [the plate](https://archive.org/details/birdsofamericafr06audu/page/n343/mode/1up): a leaf that waits already cut, its painted scene left out by the cutter, and the pack as it stands cannot take such a leaf through the three steps of the edit, either way. Left as it is, it cannot be passed: the tool's checks read red on the cutter's picture before anything is done (colours, paint, edges), and the tool does not measure such a cut as the cutter made it: it makes its own base cut without the cut's wash, white and left-out rectangles (scripts/plates/style/plate_style.py, base_cut). Edited, it is refused by the pack's own test, test/plates.test.mjs: "a plate whose painted scene was left out, and whose picture is not the cutter's own" (the site's list of credits says of such a plate that "the scene around it was left out as the plate was cut to the card; no outline was marked for it"). Both were seen on the Purple Heron (card 415): its plain cut reads red, and with an edit that a verifier passed, the test refused it. This plate was therefore not edited.
 - the Blue-Winged Teal (card 578), [the plate](https://archive.org/details/birdsofamericafr06audu/page/n379/mode/1up): a leaf that waits already cut, its painted scene left out by the cutter, and the pack as it stands cannot take such a leaf through the three steps of the edit, either way. Left as it is, it cannot be passed: the tool's checks read red on the cutter's picture before anything is done (colours, paint, edges), and the tool does not measure such a cut as the cutter made it: it makes its own base cut without the cut's wash, white and left-out rectangles (scripts/plates/style/plate_style.py, base_cut). Edited, it is refused by the pack's own test, test/plates.test.mjs: "a plate whose painted scene was left out, and whose picture is not the cutter's own" (the site's list of credits says of such a plate that "the scene around it was left out as the plate was cut to the card; no outline was marked for it"). Both were seen on the Purple Heron (card 415): its plain cut reads red, and with an edit that a verifier passed, the test refused it. This plate was therefore not edited.
 - the Northern Bobwhite (card 174), [the plate](https://archive.org/details/bookofbirdscommo00nati/page/n67/mode/1up): the painter, Louis Agassiz Fuertes, died in 1927, less than 100 years ago (the book's record at the Internet Archive: "Fuertes, Louis Agassiz, 1874-1927"; his initials stand in the picture). The plate is in the public domain because the book was published in the United States in 1918, and the pack's notes have a line of the credit for such a plate ("Louis Agassiz Fuertes died in 1927."), but they say that no plate of the pack has it today: "the two records with such a painter are held back", and test/plates.test.mjs fails on a plate of the pack whose record names such a painter (evidence.painter). Bringing it in would mean changing that test, which is the site owner's to decide.
-- the California Scrub-Jay (card 583), [the plate](https://archive.org/details/bookofbirdscommo00nati/page/n38/mode/1up): the painter, Louis Agassiz Fuertes, died in 1927, less than 100 years ago (the book's record at the Internet Archive: "Fuertes, Louis Agassiz, 1874-1927"; his initials stand in the picture). The plate is in the public domain because the book was published in the United States in 1918, and the pack's notes have a line of the credit for such a plate ("Louis Agassiz Fuertes died in 1927."), but they say that no plate of the pack has it today: "the two records with such a painter are held back", and test/plates.test.mjs fails on a plate of the pack whose record names such a painter (evidence.painter). Bringing it in would mean changing that test, which is the site owner's to decide.
+- the California Scrub-Jay (card 583), [the plate](https://archive.org/details/bookofbirdscommo00nati/page/n38/mode/1up): the painter, Louis Agassiz Fuertes, died in 1927, less than 100 years ago (the book's record at the Internet Archive: "Fuertes, Louis Agassiz, 1874-1927"; his initials stand in the picture). The plate is in the public domain because the book was published in the United States in 1918, and the pack's notes have a line of the credit for such a plate ("Louis Agassiz Fuertes died in 1927."), but they say that no plate of the pack has it today: "the two records with such a painter are held back", and test/plates.test.mjs fails on a plate of the pack whose record names such a painter (evidence.painter). Bringing it in would mean changing that test, which is the site owner's to decide. Since then it was answered, on 10 December 2026, that a plate is in the public domain where everyone who painted it died in 1955 or earlier and it was published before 1929, and, on 11 December 2026, that an edited plate of a painted scene may come in, and this plate is in the pack on that ground, with its painted scene left out and with that edit ("The plates that came in after the answers: cards 216, 326 and 583", above).
 
 ### The plates of 10 December 2026
 

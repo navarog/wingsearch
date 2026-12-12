@@ -2188,7 +2188,7 @@ test('the guide says of every plate that was not taken with its batch and came i
         /the Plains-Wanderer's plate is in the list and came into the pack later, and the sentence does not say so$/)
     assert.match(notTakenProblems(guide.replace("the Plains-Wanderer's and the Purple Heron's, came", "the Plains-Wanderer's, the Greylag Goose's and the Purple Heron's, came")).join('\n'),
         /the sentence says that the Greylag Goose's plate came into the pack later, and it did not/)
-    assert.match(notTakenProblems(guide.replace('(two of them, the Plains-Wanderer', '(three of them, the Plains-Wanderer')).join('\n'), /"three of them" came into the pack later, and 2 did/)
+    assert.match(notTakenProblems(guide.replace('(three of them, the California Scrub-Jay', '(four of them, the California Scrub-Jay')).join('\n'), /"four of them" came into the pack later, and 3 did/)
     // A plate of the pack that is held back to be looked at again came in all the same; one that is held back for
     // another reason did not.
     const again = { ...held, 325: { bird: 'Plains-Wanderer', why: 'The plate is to be looked at again. Its ground.' } }
