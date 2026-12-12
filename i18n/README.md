@@ -264,6 +264,8 @@ Three things to know about them:
 * **Many rows are never seen, only heard.** `brown power`, `beak pointing left`, `forest`, `no-food` and `{name} icon` are what a screen reader says for a picture or for a button that shows only a picture. Some are written the way the picture's file is named (`smallegg`, `no-food`); translate them as the plain words they stand for ("small egg", "no food").
 * **A name stays a name.** People, fonts and sites (Navarog, Jost, eBird, Wikipedia, Stonemaier Games) are not rows, and neither are the names of the languages in the site's language picker, which each language writes its own way. The packs' and expansions' names are rows, in case the game has them in your language; leave a row blank where it does not.
 
+The last rows of the sheet, from `Unofficial fan site` down, are the words of the site's new look, which no page shows yet. Each has a note in [scripts/look/strings.json](../scripts/look/strings.json) that says where its text will stand and what it does. A row with a number in it has a second row beside it for exactly one (`{n} cards` and `1 card`). A translation that is typed in now is kept, and is shown once the page that has the text is.
+
 The Fan Art cards' flavour text and the titles of the list and of a card's page in the browser's tab stay in English in every language. So do the official rulings today: no language has translations of them yet (see "The translation memory" below).
 
 #### Adding a text to the site

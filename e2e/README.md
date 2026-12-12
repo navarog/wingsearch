@@ -2038,6 +2038,24 @@ and the explanation and percentage must be at least 10px,
 except Forest Population Monitor's percentage on a phone,
 which has 8px of card left.
 
+[egg-rows.spec.ts](egg-rows.spec.ts) holds a bird's card to laying its eggs two to a row.
+A card draws one egg for each egg its bird can hold, and the card's stylesheet gives an egg two fifths of a row with its margins, so a third has no room.
+The test takes, for each number of eggs from three to six, the first two birds of the build's card data that hold that many, by their card numbers, and names no bird itself.
+It finds each card's tile by typing the bird's name into the search field and opens the card's page with a press on the tile.
+In both places the card has to draw as many eggs as the bird holds,
+no row may hold more than two (eggs whose tops are within 2px of each other are a row),
+no egg may lie over another,
+and none may reach out of the card.
+An egg takes no room until its picture is there, so the test waits for the eggs' pictures and two frames before it reads their boxes.
+A card that is wrong in the list is read on its page all the same, so one run names both places.
+Its last test holds the reading itself to made-up boxes:
+a third egg in a row,
+also one that stands a pixel lower than its row,
+an egg over another,
+an egg out of the card,
+an egg too few and an egg that takes no room.
+A build whose card gives an egg 18% of the row in the place of 30% fails every test of it but the last, on both screens.
+
 [room-on-a-bonus-card.spec.ts](room-on-a-bonus-card.spec.ts) holds every bonus card to holding its texts: no text of a card lies on another text of it, and none leaves the card.
 A card's texts are its title,
 its condition,
