@@ -8627,6 +8627,14 @@ Two things are new: a number of the eggs or of the food cost is pressed by itsel
   Pressed on and off again with nothing typed, the form looks as it does when it opens, and it is that form: a range that is typed then keeps the flightless birds.
   Until the fix the fields went on holding that the birds were pressed off, a wingspan typed after it left the twelve out, against the note under the fields, and Reset did not mend it.
   So a number typed beside "* only" gives the range with those birds, and when the fields are emptied again by hand the button is off.
+  **A change is held against the range the component last told the form, or was handed (`told`), and not against its input.**
+  The input follows the form only at the page's next pass, and a second press or letter can come before that pass.
+  Held against the input,
+  a press that took back what the press before it had set was a change of nothing and was lost:
+  the star pressed twice,
+  a pill pressed and pressed again,
+  a digit typed and deleted.
+  A run of the browser tests on pages 100 ms late found it.
   **Reset empties the fields of both ranges whatever they hold** (`empty()` of the range, which the form's `clearFilter()` calls):
   a text that is no number is no filter,
   so the query that Reset makes is the query there was,
