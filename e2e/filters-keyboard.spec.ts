@@ -1,8 +1,7 @@
 import { Locator, Page } from '@playwright/test'
 import { PNG } from 'pngjs'
-import { test, expect, tiles, pressesMissed, languageButton, filtersButton, filtersFrame, filtersOpen, showList } from './fixtures'
+import { test, expect, tiles, pressesMissed, languageButton, filtersButton, filtersFrame, filtersOpen } from './fixtures'
 import { contrast } from './contrast'
-import { QUESTION } from './count-lines'
 import { THREE_STATES } from '../src/app/search/three-states'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
@@ -12,8 +11,7 @@ import { faults, row } from './search-row'
 // elements with a click on them: the six counts of the list and the rulings switch. Tab passed
 // them by, and a screen reader was told a number. These tests walk the form as a visitor without
 // a mouse does: Tab to every control, in the order of the screen; Space and Enter on it; and the
-// list's counts read before and after. Each walk is made twice, on a first visit, with the cookie
-// question unanswered, and with the question answered.
+// list's counts read before and after. Each walk is made on a first visit.
 //
 // The search field stands in a row of its own, which stays at the window's top. Under it is the
 // row of the button that shows and hides the filters and of "Reset", and under that the filters:
@@ -37,8 +35,7 @@ import { faults, row } from './search-row'
 // next press does, and to telling a press when it happens.
 
 const VISITS = [
-  { name: 'on a first visit, with the cookie question unanswered', answered: false },
-  { name: 'with the cookie question answered', answered: true },
+  { name: 'on a first visit' },
 ]
 
 const POWERS = ['brown', 'pink', 'white', 'teal', 'yellow'].map(colour => `${colour} power`)
@@ -81,7 +78,6 @@ const rowReset = (page: Page) => button(page, 'Reset')
 const showCards = (page: Page) => page.getByRole('button', { name: /^Show \d+ cards?$/ })
 /** The button that clears the search field, which is there while the field holds a text. */
 const clearSearch = (page: Page) => page.locator('app-search .fieldrow').getByRole('button', { name: 'Clear', exact: true })
-const question = (page: Page) => page.getByRole('region', { name: QUESTION })
 /** What a press on a button of three states told a screen reader. */
 const told = (page: Page) => page.locator('.three-state-told')
 
@@ -135,12 +131,10 @@ function controls(page: Page): Control[] {
   ]
 }
 
-/** The page as a visit opens it, with the question answered beforehand or not. Nothing is pressed yet. */
-async function visit(page: Page, baseURL: string, answered: boolean, at = './') {
-  if (answered) await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
+/** The page as a visit opens it. Nothing is pressed yet. */
+async function visit(page: Page, at = './') {
   await page.goto(at)
   await expect(tiles(page).first()).toBeVisible()
-  await expect(question(page)).toHaveCount(answered ? 0 : 1)
 }
 
 const focused = (target: Locator) => target.evaluate(el => el === document.activeElement)
@@ -228,11 +222,11 @@ async function pressesChangeTheList(page: Page, keys: string[], what: string) {
 const turns = (index: number, presses: number) =>
   Array.from({ length: presses }, (_, press) => (index + press) % 2 ? 'Enter' : 'Space')
 
-for (const { name, answered } of VISITS) {
+for (const { name } of VISITS) {
   test.describe(name, () => {
     test('Tab reaches every control of the search row, of the row under it and of the open filters, in the order of the screen, and each says what it is',
-      async ({ page, baseURL }) => {
-        await visit(page, baseURL, answered)
+      async ({ page }) => {
+        await visit(page)
         await openWithKeys(page)
 
         const all = controls(page)
@@ -276,10 +270,10 @@ for (const { name, answered } of VISITS) {
     // taken again until the count rests.
     for (const width of NARROW_END) {
       test(`at ${width}px of window Tab comes to six counts at the head of the open filters, each whole in the window and taking a press at its middle`,
-        async ({ page, baseURL, isMobile }) => {
+        async ({ page, isMobile }) => {
           test.skip(isMobile, 'a window of this width is tried once, in the desktop project')
           await page.setViewportSize({ width, height: 800 })
-          await visit(page, baseURL, answered)
+          await visit(page)
           await openWithKeys(page)
           const sixCounts = controls(page).filter(({ name: what }) => what.startsWith('the count of '))
           expect(sixCounts.map(({ within }) => within), 'where the list says the six counts stand').toEqual(Array(6).fill(FILTERS))
@@ -324,8 +318,8 @@ for (const { name, answered } of VISITS) {
         })
     }
 
-    test('Space and Enter each take a kind of card out of the list and put it back', async ({ page, baseURL }) => {
-      await visit(page, baseURL, answered)
+    test('Space and Enter each take a kind of card out of the list and put it back', async ({ page }) => {
+      await visit(page)
       await openWithKeys(page)
 
       for (const [index, of] of KINDS.entries()) {
@@ -349,8 +343,8 @@ for (const { name, answered } of VISITS) {
     })
 
     test('a habitat\'s count goes through its three states by Space and by Enter, says each, and tells each press',
-      async ({ page, baseURL }) => {
-      await visit(page, baseURL, answered)
+      async ({ page }) => {
+      await visit(page)
       await openWithKeys(page)
 
       for (const [index, of] of HABITATS.entries()) {
@@ -386,8 +380,8 @@ for (const { name, answered } of VISITS) {
       }
     })
 
-    test('a food goes through its three states by Space and by Enter, says each, and tells each press', async ({ page, baseURL }) => {
-      await visit(page, baseURL, answered)
+    test('a food goes through its three states by Space and by Enter, says each, and tells each press', async ({ page }) => {
+      await visit(page)
       await openWithKeys(page)
 
       for (const [index, food] of FOODS.entries()) {
@@ -438,8 +432,8 @@ for (const { name, answered } of VISITS) {
 
     // In these rows the first press keeps what was pressed and the second, on the same button, shows everything again.
     for (const [row, names] of [['power colours', POWERS], ['nests', NESTS]] as const) {
-      test(`Space and Enter each press every button of the ${row}`, async ({ page, baseURL }) => {
-        await visit(page, baseURL, answered)
+      test(`Space and Enter each press every button of the ${row}`, async ({ page }) => {
+        await visit(page)
         await openWithKeys(page)
 
         for (const [index, pick] of names.entries()) {
@@ -450,8 +444,8 @@ for (const { name, answered } of VISITS) {
       })
     }
 
-    test('Space and Enter each press the beaks and every promo pack', async ({ page, baseURL }) => {
-      await visit(page, baseURL, answered)
+    test('Space and Enter each press the beaks and every promo pack', async ({ page }) => {
+      await visit(page)
       await openWithKeys(page)
 
       // The beak that was pressed is kept; the other one, pressed after it, makes the row whole again.
@@ -470,8 +464,8 @@ for (const { name, answered } of VISITS) {
       }
     })
 
-    test('the arrow keys move every handle of the sliders', async ({ page, baseURL }) => {
-      await visit(page, baseURL, answered)
+    test('the arrow keys move every handle of the sliders', async ({ page }) => {
+      await visit(page)
       await openWithKeys(page)
 
       for (const [index, name] of SLIDERS.entries()) {
@@ -482,8 +476,8 @@ for (const { name, answered } of VISITS) {
       }
     })
 
-    test('Space and Enter each switch the rulings on and off', async ({ page, baseURL }) => {
-      await visit(page, baseURL, answered)
+    test('Space and Enter each switch the rulings on and off', async ({ page }) => {
+      await visit(page)
       await openWithKeys(page)
 
       await tabTo(page, rulings(page))
@@ -519,8 +513,8 @@ for (const { name, answered } of VISITS) {
       }
     })
 
-    test('a key that is held presses a count and the rulings switch once', async ({ page, baseURL }) => {
-      await visit(page, baseURL, answered)
+    test('a key that is held presses a count and the rulings switch once', async ({ page }) => {
+      await visit(page)
       await openWithKeys(page)
       // A browser sends a key that is held again and again, and clicks a button at every Enter it is
       // sent. Twice here, the second of which says that it is a repeat: two clicks would put a count
@@ -545,8 +539,8 @@ for (const { name, answered } of VISITS) {
       await expect(rulings(page)).toHaveAttribute('aria-checked', 'true')
     })
 
-    test('the keyboard opens the list of expansions, and switches a set off and on in it', async ({ page, baseURL }) => {
-      await visit(page, baseURL, answered)
+    test('the keyboard opens the list of expansions, and switches a set off and on in it', async ({ page }) => {
+      await visit(page)
       await openWithKeys(page)
 
       const expansions = select(page, 'Expansions')
@@ -592,8 +586,8 @@ for (const { name, answered } of VISITS) {
     })
 
     test('the keyboard types a search and a bonus card, takes each away again, and shows and hides the filters',
-      async ({ page, baseURL }) => {
-      await visit(page, baseURL, answered)
+      async ({ page }) => {
+      await visit(page)
       // The filters' button: Enter and Space each press it. Beside the list the filters are open
       // when the page opens, and in the list's place closed.
       const toggle = filtersButton(page)
@@ -673,8 +667,8 @@ for (const { name, answered } of VISITS) {
       ['only a text', '', 'bird'],
     ]) {
       test(`an Enter that is held on the cross of the bonus cards field chooses no bonus card: the field held ${held}`,
-        async ({ page, baseURL }) => {
-        await visit(page, baseURL, answered)
+        async ({ page }) => {
+        await visit(page)
         await openWithKeys(page)
         const everything = await counts(page)
         const field = page.locator('mat-form-field.long-field')
@@ -729,8 +723,8 @@ for (const { name, answered } of VISITS) {
       })
     }
 
-    test('the keyboard reaches the way back of every row, and the Reset at the foot of the filters, and each puts the list back', async ({ page, baseURL }) => {
-      await visit(page, baseURL, answered)
+    test('the keyboard reaches the way back of every row, and the Reset at the foot of the filters, and each puts the list back', async ({ page }) => {
+      await visit(page)
       await openWithKeys(page)
       const everything = await counts(page)
 
@@ -766,8 +760,8 @@ for (const { name, answered } of VISITS) {
 
     // The Reset of the row under the search row does the same from above the filters. It stands
     // before them, so Tab goes on from it to the counts, the bonus cards field and the power colours.
-    test('the keyboard reaches the Reset of the row under the search row, which puts the list back and keeps the keyboard', async ({ page, baseURL }) => {
-      await visit(page, baseURL, answered)
+    test('the keyboard reaches the Reset of the row under the search row, which puts the list back and keeps the keyboard', async ({ page }) => {
+      await visit(page)
       await openWithKeys(page)
       const everything = await counts(page)
 
@@ -793,8 +787,8 @@ for (const { name, answered } of VISITS) {
     // is the last control however many the form has and wherever a control stands before the nests.
     for (const [part, first] of [['from the search field to the foods', true], ['from the nests to Reset', false]] as const) {
       test(`every control ${part} shows where the keyboard is, by a ring or a line that is 3 to 1 against what was there`,
-        async ({ page, baseURL }) => {
-          await visit(page, baseURL, answered)
+        async ({ page }) => {
+          await visit(page)
           await openWithKeys(page)
           // A tooltip comes up beside a control that the keyboard is on, and is not what is measured.
           await page.addStyleTag({ content: 'mat-tooltip-component { visibility: hidden !important }' })
@@ -829,8 +823,8 @@ for (const { name, answered } of VISITS) {
         })
     }
 
-    test('a press with the pointer leaves no ring on the counts and the rulings switch', async ({ page, baseURL }) => {
-      await visit(page, baseURL, answered)
+    test('a press with the pointer leaves no ring on the counts and the rulings switch', async ({ page }) => {
+      await visit(page)
       await openWithKeys(page)
       // Put down by the keyboard above; a pointer takes it from here.
       const ringed = (target: Locator) =>
@@ -845,8 +839,8 @@ for (const { name, answered } of VISITS) {
       expect(await ringed(rulings(page)), 'the rulings switch').toBe(false)
     })
 
-    test('a list that a pointer opened shows what it always showed: no ring on an option', async ({ page, baseURL }) => {
-      await visit(page, baseURL, answered)
+    test('a list that a pointer opened shows what it always showed: no ring on an option', async ({ page }) => {
+      await visit(page)
       await openWithKeys(page)
 
       const expansions = select(page, 'Expansions')
@@ -954,25 +948,19 @@ async function ringOf(page: Page, target: Locator) {
   return { strong, sides, box }
 }
 
-// The buttons that were no buttons take a tap at their middle and just inside either end, with the
-// question still unanswered: at the two usual sizes and at a width between, where the filters stand
-// in the list's place as they do on a phone.
+// The buttons that were no buttons take a tap at their middle and just inside either end, on a
+// first visit: at the two usual sizes and at a width between, where the filters stand in the
+// list's place as they do on a phone.
 test.describe('on a first visit, the counts and the rulings switch take their own presses', () => {
   const BUTTONS = '.stats-entry, .rulings-toggle'
 
   async function everyButtonIsHit(page: Page) {
     await page.goto('./')
     await expect(tiles(page).first()).toBeVisible()
-    await expect(question(page)).toBeVisible()
     // The counts stand among the filters at every width, and are drawn while the filters are open.
     await openWithKeys(page)
 
     expect(await pressesMissed(page, BUTTONS), 'with the filters open').toEqual({ tried: 21, missed: [] })
-    // Beside the filters the question is in sight all the while. Where the filters stand in the
-    // list's place it is out of sight with the list, and back, unanswered, when the list is.
-    await showList(page)
-    await expect(question(page)).toBeVisible()
-    await expect(question(page)).toHaveCount(1)
   }
 
   test('at the size of the screen', async ({ page }) => {

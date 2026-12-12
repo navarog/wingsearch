@@ -22,8 +22,6 @@ import { SearchComponent } from './search.component'
 import { FILTERS_BESIDE } from './filters-beside'
 import { UnderstoodComponent } from './understood/understood.component'
 import { CookiesService } from '../cookies.service'
-import { AnalyticsService } from '../analytics.service'
-import { AnalyticsEventDirective } from '../analytics-event.directive'
 import { CountDirective } from '../count.directive'
 import { CountSearch } from '../count-search'
 import { CountService } from '../count.service'
@@ -40,7 +38,6 @@ import { ADDRESS_BAR } from '../view-address.service'
 describe('SearchComponent', () => {
   let store: MockStore
   let cookies: jasmine.SpyObj<CookiesService>
-  let analytics: jasmine.SpyObj<AnalyticsService>
   let changeDetector: jasmine.SpyObj<ChangeDetectorRef>
   let bar: FakeAddressBar
   let cookieJar: { [name: string]: string }
@@ -61,10 +58,8 @@ describe('SearchComponent', () => {
   /** The component, as a page opened at `address` builds it. */
   function open(address = ''): SearchComponent {
     bar = new FakeAddressBar(address)
-    cookies = jasmine.createSpyObj('CookiesService', ['getCookie', 'setCookie', 'deleteCookie', 'hasConsent'])
+    cookies = jasmine.createSpyObj('CookiesService', ['getCookie', 'setCookie', 'deleteCookie'])
     cookies.getCookie.and.callFake((name: string) => cookieJar[name] || '')
-    cookies.hasConsent.and.callFake(() => !!cookieJar.consent)
-    analytics = jasmine.createSpyObj('AnalyticsService', ['pageAddress', 'setLanguage'])
     changeDetector = jasmine.createSpyObj('ChangeDetectorRef', ['markForCheck'])
     dialog = jasmine.createSpyObj('MatDialog', ['open'])
     TestBed.configureTestingModule({
@@ -72,7 +67,6 @@ describe('SearchComponent', () => {
         provideMockStore({ initialState: { app: { displayedStats: { rulingCards: 0, fanArtCards: 0 }, translatedContent: {} } } }),
         { provide: CookiesService, useValue: cookies },
         { provide: MatDialog, useValue: dialog },
-        { provide: AnalyticsService, useValue: analytics },
         { provide: ADDRESS_BAR, useValue: bar },
         { provide: Router, useValue: { events: NEVER } },
         { provide: ChangeDetectorRef, useValue: changeDetector },
@@ -295,13 +289,12 @@ describe('SearchComponent', () => {
       expect(dispatched(bonusCardSearch.type)[0].expansion.european).toBe(false)
     })
 
-    it('stores nothing and reports no language for it', () => {
+    it('stores nothing for it', () => {
       cookieJar = { consent: 'granted' }
       open('?expansion=base&promo=&lang=de')
 
       expect(cookies.setCookie).not.toHaveBeenCalled()
       expect(cookies.deleteCookie).not.toHaveBeenCalled()
-      expect(analytics.setLanguage).not.toHaveBeenCalled()
     })
 
     it('stores only the set the visitor switches, not the sets the link asked for', () => {
@@ -336,7 +329,7 @@ describe('SearchComponent', () => {
   })
 
   describe('the language', () => {
-    it('chosen by the visitor is stored, loaded and reported, and is not a step in the history', () => {
+    it('chosen by the visitor is stored and loaded, and is not a step in the history', () => {
       cookieJar = { consent: 'denied' }
       open()
       component.query.main = 'Fischadler'
@@ -346,7 +339,6 @@ describe('SearchComponent', () => {
       expect(cookies.setCookie).toHaveBeenCalledOnceWith('language', 'de', 180)
       expect(component.language).toBe('de')
       expect(dispatched(changeLanguage.type).map(action => action.language)).toEqual(['de'])
-      expect(analytics.setLanguage).toHaveBeenCalledOnceWith('de')
       expect(bar.entries).toEqual(['', '?find=Fischadler&lang=de'])
     })
 
@@ -375,24 +367,25 @@ describe('SearchComponent', () => {
       expect(cookies.setCookie).toHaveBeenCalledOnceWith('language', 'en', 180)
       expect(cookies.deleteCookie).not.toHaveBeenCalledWith('language')
       expect(dispatched(resetLanguage.type).length).toBe(1)
-      expect(analytics.setLanguage).toHaveBeenCalledOnceWith('en')
       expect(bar.writes).toEqual([])
     })
 
-    it('chosen before the cookie question has an answer is stored nowhere: the address carries it', () => {
+    // Nothing is asked before a choice is kept: a first visit's pick is stored like any other,
+    // and the address does not have to carry it over a reload.
+    it('chosen on a first visit, with nothing kept before, is stored from the pick, and the address does not carry it', () => {
       open()
       component.languageChange('de')
 
-      expect(cookies.setCookie).not.toHaveBeenCalled()
+      expect(cookies.setCookie).toHaveBeenCalledOnceWith('language', 'de', 180)
       expect(cookies.deleteCookie).not.toHaveBeenCalled()
       expect(dispatched(changeLanguage.type).map(action => action.language)).toEqual(['de'])
-      expect(bar.entries).toEqual(['?lang=de'])
+      expect(bar.search()).toBe('')
 
-      // English again, still without an answer: written too, so that a reload does not bring German back.
+      // English again: stored too, so that a reload does not bring German back.
       component.languageChange('en')
 
-      expect(cookies.setCookie).not.toHaveBeenCalled()
-      expect(bar.entries).toEqual(['?lang=en'])
+      expect(stored().language).toBe('en')
+      expect(bar.search()).toBe('')
     })
 
     // "Keep German" on the first visit's line, and the language in use picked in the picker.
@@ -458,7 +451,6 @@ describe('SearchComponent', () => {
       component.toggleFanArt()
       component.languageChange('de')
       cookies.setCookie.calls.reset()
-      analytics.setLanguage.calls.reset()
 
       // The entry made before the language was changed has an English search in it.
       bar.back()
@@ -472,7 +464,6 @@ describe('SearchComponent', () => {
       expect(dispatched(changeLanguage.type).map(action => action.language)).toEqual(['de', 'de'])
       expect(cookies.setCookie).not.toHaveBeenCalled()
       expect(cookies.deleteCookie).not.toHaveBeenCalled()
-      expect(analytics.setLanguage).not.toHaveBeenCalled()
     })
   })
 
@@ -770,36 +761,30 @@ function windowWidth() {
   }
 }
 
-// What the page hands to the search form: the question of a first visit, and the list.
+// What the page hands to the search form: the list.
 @Component({
-  selector: 'app-page-with-question',
-  template: `
-    <app-search class="with-question">
-      <app-consent class="handed-in">May we count your visit?</app-consent>
-      <app-display class="handed-in"></app-display>
-    </app-search>`,
+  selector: 'app-page-with-list',
+  template: '<app-search><app-display class="handed-in"></app-display></app-search>',
   standalone: false,
 })
-class PageWithQuestionComponent {}
+class PageWithListComponent {}
 
 // Rendered for real this time, because the keyboard handling lives in the template: the toggle is a
 // span with role="button", so Enter and Space both have to be wired up by hand.
 describe('SearchComponent template', () => {
   let fixture: ComponentFixture<SearchComponent>
   let cookies: jasmine.SpyObj<CookiesService>
-  let sendEvent: jasmine.Spy
 
   beforeEach(() => {
-    cookies = jasmine.createSpyObj('CookiesService', ['getCookie', 'setCookie', 'deleteCookie', 'hasConsent'])
+    cookies = jasmine.createSpyObj('CookiesService', ['getCookie', 'setCookie', 'deleteCookie'])
     cookies.getCookie.and.returnValue('')
-    sendEvent = jasmine.createSpy('sendEvent')
     TestBed.configureTestingModule({
       imports: [
         NoopAnimationsModule, FormsModule, ReactiveFormsModule, MatAutocompleteModule, MatButtonModule,
         MatChipsModule, MatFormFieldModule, MatInputModule, MatIconModule,
         MatSelectModule, MatTooltipModule, NgxSliderModule,
       ],
-      declarations: [SearchComponent, UnderstoodComponent, TranslatePipe, PageWithQuestionComponent, AnalyticsEventDirective, ...WORDS],
+      declarations: [SearchComponent, UnderstoodComponent, TranslatePipe, PageWithListComponent, ...WORDS],
       providers: [
         TranslatePipe,
         provideMockStore({ initialState: { app: {
@@ -809,7 +794,6 @@ describe('SearchComponent template', () => {
         TranslatePipe,
         { provide: CookiesService, useValue: cookies },
         { provide: MatDialog, useValue: jasmine.createSpyObj('MatDialog', ['open']) },
-        { provide: AnalyticsService, useValue: { pageAddress: () => {}, sendEvent } },
         { provide: ADDRESS_BAR, useValue: new FakeAddressBar() },
         { provide: Router, useValue: { events: NEVER } },
       ],
@@ -939,7 +923,6 @@ describe('SearchComponent template', () => {
 
     it('draws no switch, no count and no row for it', () => {
       expect(form().querySelector('.fan-art-toggle, .fan-art-wrapper, .fan-art-count')).toBeNull()
-      expect(form().querySelector('[appanalyticsevent="Toggle fan art"]')).toBeNull()
       // The buttons of the filter rows say whether they are pressed. Nothing else in the form does.
       expect(Array.from(form().querySelectorAll('[aria-pressed]')).filter(button => !button.closest('.choices, .packs'))).toEqual([])
     })
@@ -1624,45 +1607,6 @@ describe('SearchComponent template', () => {
       expect(component().query.promoPack.promoUK).toBe(false)
     })
 
-    // What Analytics hears of a click is the event and the label each button has always sent (five
-    // of the promo packs have always sent an empty label), from the keyboard as from the mouse, and
-    // nothing for the way back.
-    it('tell Analytics what they always told it, and nothing new', () => {
-      const told = () => sendEvent.calls.allArgs().map(([name, parameters]) => `${name}/${parameters.event_label}`)
-
-      click(...POWERS)
-      expect(told()).toEqual(['brown', 'pink', 'white', 'teal', 'yellow'].map(label => `Toggle power/${label}`))
-
-      sendEvent.calls.reset()
-      click(...FOODS)
-      expect(told()).toEqual(
-        ['invertebrate', 'seed', 'fruit', 'fish', 'rodent', 'nectar', 'wild', 'no-food'].map(label => `Toggle food/${label}`))
-
-      sendEvent.calls.reset()
-      click(...NESTS)
-      expect(told()).toEqual(['bowl', 'cavity', 'ground', 'platform', 'wild', 'none'].map(label => `Toggle nest/${label}`))
-
-      sendEvent.calls.reset()
-      click(...BEAKS)
-      expect(told()).toEqual(['Toggle beak/left', 'Toggle beak/right'])
-
-      sendEvent.calls.reset()
-      click(...PACKS)
-      expect(told()).toEqual(['promoAsia', '', '', '', '', ''].map(label => `Toggle pack/${label}`))
-
-      sendEvent.calls.reset()
-      key(button('yellow power'), 'Enter')
-      expect(told()).toEqual(['Toggle power/yellow'])
-
-      sendEvent.calls.reset()
-      click('platform nest')
-      sendEvent.calls.reset()
-      for (const name of WAYS_BACK.filter(each => wayBack(each))) {
-        wayBack(name).click()
-        fixture.detectChanges()
-      }
-      expect(told()).toEqual([])
-    })
   })
 
   // The chips under the search box. The mock store stands in for the reducer: it says how the box was
@@ -1802,12 +1746,6 @@ describe('SearchComponent template', () => {
       expect(key(rulings(), 'Enter').defaultPrevented).toBe(false)
       expect(key(rulings(), ' ').defaultPrevented).toBe(false)
       expect(key(rulings(), 'Enter', { repeat: true }).defaultPrevented).toBe(true)
-    })
-
-    it('tells Analytics what a click on it always told it', () => {
-      rulings().click()
-
-      expect(sendEvent.calls.allArgs().map(([name]) => name)).toEqual(['Toggle rulings'])
     })
 
     it('says its name in the language once it has it, and that it is English until then', () => {
@@ -2375,27 +2313,25 @@ describe('SearchComponent template', () => {
     })
   })
 
-  // The page hands the form the list, and on a first visit its question about counting the visit.
-  // The form lays both out: the question above the list, in one box with the row of chips and after
-  // it, so that the two can never share room, and the list under that box, beside the filters or in
-  // their place.
+  // The page hands the form the list. The form lays it out under the box that the row of chips has
+  // above the list, beside the filters or in their place. Nothing else stands in that box: the page
+  // hands the form nothing for it.
   describe('what the page hands to the form', () => {
-    let page: ComponentFixture<PageWithQuestionComponent>
+    let page: ComponentFixture<PageWithListComponent>
     let below: HTMLElement
 
     beforeEach(() => {
-      page = TestBed.createComponent(PageWithQuestionComponent)
+      page = TestBed.createComponent(PageWithListComponent)
       page.detectChanges()
       below = page.nativeElement.querySelector('section.results > .below-panel')
     })
 
-    it('stands above the list, in one box with the row of chips and after it', () => {
+    it('stands under the box of the row of chips, which holds the row and nothing else', () => {
       expect(below).toBeTruthy()
-      expect(Array.from(below.children).map(el => el.tagName.toLowerCase())).toEqual(['app-understood', 'app-consent'])
-      expect(below.querySelector('app-consent').textContent).toBe('May we count your visit?')
+      expect(Array.from(below.children).map(el => el.tagName.toLowerCase())).toEqual(['app-understood'])
       // The list follows the box, as the last thing of the results.
       expect(Array.from(below.parentElement.children).map(el => el.tagName.toLowerCase())).toEqual(['div', 'app-display'])
-      expect(page.nativeElement.querySelectorAll('app-consent, app-display').length).toBe(2)
+      expect(page.nativeElement.querySelectorAll('app-display').length).toBe(1)
     })
 
     it('is outside the search row and outside the filters', () => {
@@ -2403,7 +2339,7 @@ describe('SearchComponent template', () => {
         expect(handedIn.closest('.fieldrow')).toBeNull()
         expect(handedIn.closest('aside.filters')).toBeNull()
       }
-      expect(page.nativeElement.querySelectorAll('.handed-in').length).toBe(2)
+      expect(page.nativeElement.querySelectorAll('.handed-in').length).toBe(1)
     })
 
     it('leaves the box holding only the row when the page hands in nothing', () => {
@@ -2441,7 +2377,6 @@ class BandWatcher {
 describe('SearchComponent, the filters\' frame', () => {
   let fixture: ComponentFixture<SearchComponent>
   let used: jasmine.Spy
-  let sendEvent: jasmine.Spy
   let width: ReturnType<typeof windowWidth>
   let scrollTo: jasmine.Spy
   const observer = window.IntersectionObserver
@@ -2502,8 +2437,7 @@ describe('SearchComponent, the filters\' frame', () => {
     BandWatcher.made = []
     window.IntersectionObserver = BandWatcher as unknown as typeof IntersectionObserver
     used = jasmine.createSpy('used')
-    sendEvent = jasmine.createSpy('sendEvent')
-    const cookies = jasmine.createSpyObj('CookiesService', ['getCookie', 'setCookie', 'deleteCookie', 'hasConsent'])
+    const cookies = jasmine.createSpyObj('CookiesService', ['getCookie', 'setCookie', 'deleteCookie'])
     cookies.getCookie.and.returnValue('')
     TestBed.configureTestingModule({
       imports: [
@@ -2511,13 +2445,12 @@ describe('SearchComponent, the filters\' frame', () => {
         MatChipsModule, MatFormFieldModule, MatInputModule, MatIconModule,
         MatSelectModule, MatTooltipModule, NgxSliderModule, CountDirective,
       ],
-      declarations: [SearchComponent, UnderstoodComponent, TranslatePipe, AnalyticsEventDirective, ...WORDS],
+      declarations: [SearchComponent, UnderstoodComponent, TranslatePipe, ...WORDS],
       providers: [
         TranslatePipe,
         provideMockStore({ initialState: state() }),
         { provide: CookiesService, useValue: cookies },
         { provide: MatDialog, useValue: jasmine.createSpyObj('MatDialog', ['open']) },
-        { provide: AnalyticsService, useValue: { pageAddress: () => {}, setLanguage: () => {}, sendEvent } },
         { provide: CountService, useValue: { used } },
         // What a typed search came to is told a second after the typing, which no spec here waits for.
         { provide: CountSearch, useValue: { typed: () => {} } },
@@ -2807,7 +2740,6 @@ describe('SearchComponent, the filters\' frame', () => {
       expect(open()).toBe(true)
 
       expect(handed()).toEqual([])
-      expect(sendEvent).not.toHaveBeenCalled()
     })
   })
 
@@ -3301,7 +3233,7 @@ describe('SearchComponent, the filters\' frame', () => {
         expect(bonusField().value).toBe('')
       })
 
-      it(`${where} hands the count the one name of Reset, and tells Analytics what Reset always told it`, async () => {
+      it(`${where} hands the count the one name of Reset`, async () => {
         made(true)
         expect(one(selector).getAttribute('appCount')).toBe('filter-reset')
         handed()
@@ -3309,7 +3241,6 @@ describe('SearchComponent, the filters\' frame', () => {
         await press(one(selector))
 
         expect(handed()).toEqual([['filter-reset']])
-        expect(sendEvent.calls.allArgs().map(([name, parameters]) => `${name}/${parameters.event_label}`)).toEqual(['Reset filter/'])
       })
     }
 
@@ -3358,21 +3289,6 @@ describe('SearchComponent, the filters\' frame', () => {
 
       expect(form.query.main).toBe('heron')
       expect(bar.entries).toEqual(['', '?find=heron'])
-    })
-
-    it('tells Analytics of a press on the field or on the button that clears it what a press on the field always told it', () => {
-      made(false)
-
-      field().click()
-      type(field(), 'osprey')
-      one('.fieldrow button.fieldbtn').click()
-      expect(sendEvent.calls.allArgs().map(([name]) => name)).toEqual(['Main search', 'Main search'])
-
-      // The buttons that show the filters are no part of the field.
-      sendEvent.calls.reset()
-      searchRowButton().click()
-      rowButton().click()
-      expect(sendEvent).not.toHaveBeenCalled()
     })
 
     it('says its name and its line in the language where it has them, and the line says that it is English where not', () => {

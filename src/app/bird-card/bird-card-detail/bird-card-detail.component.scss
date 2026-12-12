@@ -1,164 +1,19 @@
-// The page of a bird or a hummingbird card. Three widths: from 1200px the card stands at 380px beside
-// the text; from 761px the same two columns, closer together; up to 760px one column (`PHONE` in the
-// component is the same number, because the template folds the related rulings there).
-$paper: #f5f6f1;
-$ink: #4a4139;
-$dark: #3d362f;
-// 4.5 to 1 on the folds' ground too (#ebe9df), where the rulings' headings stand on a phone; the
-// #74685e this was is 4.44 there. The row of bonus cards and the plate's credit write the same brown.
-$soft: #73675d;
-$line: #c7c1b3;
-$link: #33627a;
-$head: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
+// The page of a bird or a hummingbird card: what its two containers hold. The frame around them
+// (what scrolls, the bar, the page on its ground, a container's edge) is card-page-frame.scss,
+// which this component lists first. `PHONE` in the component is 760px, up to which the template
+// folds the related rulings.
 // The widest a block of running text gets: about 75 characters of the text face at its size here.
-// The column beside the card is wider than that when the sheet has no plate.
 $measure: 540px;
 
-// The dialog's pane is the size of the window, and every box down to the page has to pass that height
-// on: a host element is `display: inline` by default, which passes on nothing.
-:host {
-    display: block;
-    height: 100%;
-}
+// ---- the container "Card" ----
 
-// What the empty sheet says while the page waits (`app-card-page-sign`) is placed in this box, so the
-// box is a positioned one for as long as the sheet is held back, and no longer. A browser draws what
-// is inside a positioned box in another pass: left positioned on a page that is shown, a phone's
-// browser drew some hundred pixels at the edges of the card's pictures a shade off, with nothing in
-// another place.
-:host:has(> .arriving) {
+// On the page of a card that hand-made art is asked for, the card's place is the box the sign is
+// laid out in (`app-art-wanted`), and so a positioned one. Only there. A browser paints a positioned
+// box in a later pass than what follows it on the page: with every card's place positioned, the
+// card's shadow lay over the tops of the letters under it (the species links' title), a few pixels
+// a shade off on every bird's page. The page of every other card is painted as it was.
+.card-content.asks-for-art {
     position: relative;
-}
-
-// The page itself is what scrolls. The pane around it lets clicks through (`.card-detail-panel`), and
-// the page takes them back: the wheel has to work over the margins beside the sheet as well.
-.card-page.detail-container {
-    display: block;
-    height: 100%;
-    overflow-x: hidden;
-    overflow-y: auto;
-    overscroll-behavior: contain;
-    pointer-events: auto;
-}
-
-// ---- the bar ----
-
-.page-bar {
-    position: sticky;
-    top: 0;
-    z-index: 5;
-}
-
-// ---- the sheet ----
-
-.sheet {
-    box-sizing: border-box;
-    max-width: 1152px;
-    margin: 24px auto 40px;
-    padding: 40px 44px 44px;
-    background-color: $paper;
-    border-radius: 14px;
-    box-shadow: 0 6px 30px rgba(20, 40, 40, 0.35);
-    display: grid;
-    grid-template-columns: 380px minmax(0, 1fr);
-    // The card spans the first two rows. The second takes what the card is taller by, so the name and
-    // the fold stay together at the top.
-    grid-template-rows: auto 1fr;
-    column-gap: 44px;
-    align-items: start;
-    // No text colour here. The card takes the colour of some of its text from what is around it,
-    // and has to get what the dialog gave it; the parts with text of their own set theirs.
-
-    > * {
-        grid-column: 1 / -1;
-        min-width: 0;
-    }
-}
-
-// Until the card's symbols and the page's fonts are here the sheet is paper with nothing on it. Its
-// content is laid out all the same and has its room: what arrives changes places inside the sheet,
-// and none of that is seen. `visibility`, not `display`: the fonts are only asked for by a text that
-// is laid out. The bar is shown at once: its cross is set in a font the device has.
-.arriving .sheet > * {
-    visibility: hidden;
-}
-
-// With a plate there is a third column for it, and the sheet is as much wider.
-.with-plate .sheet {
-    max-width: 1376px;
-    grid-template-columns: 380px minmax(0, 1fr) 320px;
-}
-
-.sheet > .rail {
-    grid-column: 1;
-    grid-row: 1 / span 2;
-}
-
-.sheet > .head {
-    grid-column: 2;
-    grid-row: 1;
-}
-
-.sheet > .how {
-    grid-column: 2;
-    grid-row: 2;
-}
-
-// The plate's column is often the tallest of the three, and its credit arrives after the page is
-// drawn (the file of credits is fetched when the first plate is shown). So the credit's room is held
-// from the start, at the height of the longest credit this column has in any language: without that
-// the first rows grew when the credit came, and everything under them moved down. A hummingbird
-// card's credit has no sentence about the beak and is as much shorter. e2e/plates.spec.ts holds the
-// longest credits to these numbers; a credit that outgrows one fails there. The longest of a bird's
-// page is that of the Greater Roadrunner's plate: one of the six from Cassin's Illustrations (a title
-// of three lines, and after the ground the sentence about the copyright notice in the source's
-// record of the book), and one of those that were edited after the cut, which its credit says in
-// a line more; the Roadrunner's names two things that were done and is two lines tall.
-// The longest of a hummingbird's page are those of plates whose scan is under a
-// licence that asks for credit, which have a line more than the others, two lines tall.
-.with-plate .sheet > .hero {
-    grid-column: 3;
-    grid-row: 1 / span 2;
-    --caption-room: 322px;
-}
-
-.with-plate .sheet.hummingbird > .hero {
-    --caption-room: 182px;
-}
-
-// A hummingbird card has no numbers, no power and no appendix entry, so beside the card there would be
-// its name and nothing else. Its bonus cards stand there instead.
-.sheet.hummingbird > .bonus {
-    grid-column: 2;
-    grid-row: 2;
-    padding-top: 26px;
-}
-
-// ---- the card, and the lines under its picture ----
-
-.card-wrapper {
-    width: 100%;
-    padding: 0;
-    // The wrapper is not a surface of its own on the page: the sheet is the paper, and the card casts
-    // the shadow.
-    background-color: transparent;
-    box-shadow: none;
-    border-radius: 0;
-    --mat-card-elevated-container-color: transparent;
-    --mat-card-elevated-container-elevation: none;
-}
-
-.card-content {
-    width: 100%;
-    // The shape the card had in the dialog. The card component fills this box and sizes everything in
-    // it from the box's height, so the height must not come from the content.
-    aspect-ratio: 400 / 624;
-    flex-shrink: 0;
-    // 2.5% of the card's height, as the dialog had it.
-    border-radius: 3.9% / 2.5%;
-    overflow: hidden;
-    background-color: $paper;
-    box-shadow: 0 3px 14px rgba(40, 30, 20, 0.35);
 }
 
 // The species links are fetched when the first card is opened. They are a title and one line of links,
@@ -170,85 +25,18 @@ $measure: 540px;
     min-height: 74px;
 }
 
-// ---- the name and the fold ----
-
-.head {
-    .name {
-        margin: 0;
-        font-family: $head;
-        font-size: 66px;
-        font-weight: normal;
-        line-height: 0.98;
-        letter-spacing: 0.02em;
-        text-transform: uppercase;
-        color: $dark;
-        overflow-wrap: anywhere;
-    }
-
-    .native {
-        margin-top: 4px;
-        font-family: Jost, var(--script-face, sans-serif), sans-serif;
-        font-size: 18px;
-        line-height: 1.3;
-        color: $soft;
-    }
-
-    .scientific {
-        margin: 2px 0 20px;
-        font-family: Yellowtail, var(--script-face, cursive), cursive;
-        font-size: 30px;
-        line-height: 1.2;
-        color: $soft;
-    }
+// What the card says in words: a heading, the labelled tiles, and under them the line about the
+// beak of the bird's Fan Art Pack card, where it faces another way.
+.in-words app-pack-beak {
+    margin-top: var(--ws-s3);
 }
 
-// The folds: one over what the card says (its tiles and its power in words), at every width, and
-// on a phone one over the related rulings.
-.fold,
-.related {
-    border: 1px solid $line;
-    border-radius: 10px;
-    background-color: #ebe9df;
-
-    summary {
-        padding: 10px 14px;
-        font-family: Jost, var(--script-face, sans-serif), sans-serif;
-        font-size: 16px;
-        font-weight: 500;
-        color: $link;
-        cursor: pointer;
-    }
-}
-
-// ---- the appendix entry ----
-
+// The appendix entry, and after it the note on the card's texts that are not a printed edition's.
 .how {
-    padding-top: 26px;
-}
+    padding-top: var(--ws-s5);
 
-h2 {
-    margin: 0 0 4px;
-    font-family: $head;
-    font-size: 27px;
-    font-weight: normal;
-    line-height: 1.15;
-    letter-spacing: 0.02em;
-    color: #666666;
-}
-
-// The texts: Jost at a size and a line length made for reading.
-.note,
-.rulings {
-    font-family: Jost, var(--script-face, sans-serif), sans-serif;
-    font-size: 17px;
-    font-weight: 300;
-    line-height: 1.58;
-    letter-spacing: normal;
-    color: $ink;
-
-    ::ng-deep a,
-    ::ng-deep [applink] {
-        color: $link;
+    &:first-child {
+        padding-top: 0;
     }
 }
 
@@ -256,44 +44,53 @@ h2 {
     max-width: $measure;
 }
 
-// ---- the bonus cards ----
-
 .bonus {
-    padding-top: 38px;
+    padding-top: var(--ws-s5);
 }
 
-// ---- the rulings ----
-
 .rulings {
-    padding-top: 38px;
-
-    h2:not(:first-child) {
-        margin-top: 22px;
+    h3:not(:first-child) {
+        margin-top: var(--ws-s4);
     }
 
     // As many columns as fit at 300px, and at most the number the template gives (the number of
     // rulings, up to three). A column is never wider than a line made for reading.
     .rules {
         column-width: 300px;
-        column-gap: 44px;
+        column-gap: var(--ws-s6);
 
         &.alone {
             max-width: $measure;
         }
     }
 
-    // The related rulings' fold. Its line is their heading, set as the other fold's line is, and
-    // their number.
+    // The related rulings' fold, on a phone. Its line is their heading and their number.
     .related {
+        border: 1.5px solid var(--ws-ink-3);
+        border-radius: var(--ws-s3);
+        background-color: var(--ws-ground);
+
         &:not(:first-child) {
-            margin-top: 6px;
+            margin-top: var(--ws-s2);
         }
 
-        summary h2 {
+        summary {
+            padding: 10px 14px;
+            font-size: var(--ws-t-body);
+            font-weight: 600;
+            color: var(--ws-ink);
+            cursor: pointer;
+
+            &:focus-visible {
+                outline: 3px solid var(--ws-focus);
+                outline-offset: 2px;
+            }
+        }
+
+        summary h3 {
             display: inline;
             margin: 0;
             font: inherit;
-            letter-spacing: inherit;
             color: inherit;
         }
 
@@ -302,169 +99,159 @@ h2 {
         }
     }
 
-    .ruling {
-        break-inside: avoid;
-        padding-bottom: 16px;
-
-        h3 {
-            margin: 0 0 2px;
-            font-family: Jost, var(--script-face, sans-serif), sans-serif;
-            font-size: 13px;
-            font-weight: 600;
-            letter-spacing: 0.12em;
-            line-height: 1.5;
-            text-transform: uppercase;
-            color: $soft;
-        }
-
-        a {
-            margin-left: 6px;
-
-            mat-icon {
-                width: 12px;
-                height: 12px;
-            }
-        }
-
-        // The source's icon and the note's mark go to the next line together, or not at all.
-        .marks {
-            white-space: nowrap;
-        }
+    // The heading of a ruling a card shares with others.
+    .ruling h4 {
+        margin: 0 0 2px;
+        font-size: var(--ws-t-fine);
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        line-height: 1.5;
+        text-transform: uppercase;
+        color: var(--ws-ink-2);
     }
 }
 
-// ---- between a phone and a wide screen ----
+// ---- the container "Bird" ----
 
-@media (min-width: 761px) and (max-width: 1199px) {
-    .sheet {
-        margin: 20px 24px 32px;
-        padding: 32px 34px 36px;
-        grid-template-columns: clamp(260px, 36%, 330px) minmax(0, 1fr);
-        column-gap: 34px;
+// One column: the way to propose a page about the bird, the fan art, the bird's plate, and last the
+// part about the bird itself.
+.bird-box {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+
+    > * {
+        min-width: 0;
     }
 
-    // The plate has no column of its own here: it stands at the end, its credit under it.
-    .with-plate .sheet {
-        grid-template-columns: clamp(260px, 36%, 330px) minmax(0, 1fr);
+    // The way to propose a page about the bird and the fan art are parts of this container, one
+    // under the other in its first column. Each brings room above itself that it had under the
+    // part before it; here the first of them stands under the container's heading.
+    ::ng-deep .propose {
+        grid-column: 1;
+        padding-top: 0;
     }
 
-    // On most pages nothing stands under it there, so its credit needs no room held. A page that
-    // goes on with the bird side holds it: the last rules of this file.
-    .with-plate .sheet > .hero,
-    .with-plate .sheet.hummingbird > .hero {
+    > .fan-art-part {
+        padding-top: 0;
+    }
+
+    > .propose-part + .fan-art-part {
+        padding-top: var(--ws-s5);
+    }
+
+    > .bird-side {
         grid-column: 1 / -1;
-        grid-row: auto;
-        max-width: 330px;
-        padding-top: 38px;
-        --caption-room: 0px;
-    }
-
-    .head .name {
-        font-size: 56px;
-    }
-
-    .head .scientific {
-        font-size: 26px;
-        margin-bottom: 14px;
+        // The part is as wide as the container lets it be up to its own widest, and stands in the
+        // container's middle beyond that.
+        width: 100%;
+        justify-self: center;
+        margin-top: var(--ws-s5);
     }
 }
 
-// A wide screen that is not wide enough for the widest sheet: the three columns, closer together.
-@media (min-width: 1200px) and (max-width: 1423px) {
-    .with-plate .sheet {
-        margin: 20px 24px 32px;
-        padding: 32px 34px 36px;
-        grid-template-columns: 330px minmax(0, 1fr) 270px;
-        column-gap: 34px;
+// On a page whose bar has the pair, the container is as tall as the window under the bar, so that
+// its head can be brought up to the bar whatever it holds. The page ends `--ws-s6` under it.
+.paired .bird-box {
+    min-height: calc(100vh - var(--ws-bar-h) - var(--ws-s6));
+}
+
+// The plate comes after the fan art, and on most pages nothing stands under it there, so its
+// credit needs no room held: the credit arrives after the page is drawn, and only the container
+// grows by it. A page that goes on with the part about the bird holds the room: the last rule of
+// this file.
+.bird-box > .hero {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    margin: var(--ws-s5) auto 0;
+    --caption-room: 0px;
+}
+
+// From 860px a page with a plate has a column for it beside the fan art, 320px wide. Its credit
+// arrives after the page is drawn (the file of credits is fetched when the first plate is shown),
+// and the column is often the taller of the two, so the credit's room is held from the start, at
+// the height of the longest credit this column has in any language: without that the row grew
+// when the credit came, and the part about the bird under it moved down. A hummingbird card's
+// credit has no sentence about the beak and is as much shorter. e2e/plates.spec.ts holds the
+// longest credits to these numbers; a credit that outgrows one fails there.
+//
+// Every part has its row by name. The plate's column reaches over the rows of the first column
+// and one more, which takes what the plate is taller than they are: so the way to propose a page
+// and the fan art are as tall as what they hold and stand where they stand without a plate, and
+// a plate's place that is given up (its credits could not be had) moves neither.
+@media (min-width: 860px) {
+    .with-plate .bird-box {
+        grid-template-columns: minmax(0, 1fr) 320px;
+        grid-template-rows: auto auto auto minmax(0, 1fr) auto;
+        column-gap: var(--ws-s6);
     }
 
-    .with-plate .head .name {
-        font-size: 56px;
+    .with-plate .bird-box > .box-title {
+        grid-column: 1 / -1;
+        grid-row: 1;
     }
 
-    // The column is 270px wide here, and the same credits take more lines. A bird's longest credit
-    // comes to the same height as in the wider column, where it is another language's.
-    .with-plate .sheet > .hero {
+    .with-plate .bird-box ::ng-deep .propose {
+        grid-row: 2;
+    }
+
+    .with-plate .bird-box > .fan-art-part {
+        grid-column: 1;
+        grid-row: 3;
+    }
+
+    // The plate is as tall as what it holds and no taller: stretched over its rows, its box ended
+    // lower while the container had room to spare, and higher once the part about the bird came.
+    .with-plate .bird-box > .hero {
+        grid-column: 2;
+        grid-row: 2 / 5;
+        align-self: start;
+        max-width: none;
+        margin: 0;
+    }
+
+    .with-plate .bird-box > .bird-side {
+        grid-row: 5;
+    }
+
+    .with-plate .bird-box > .hero {
         --caption-room: 322px;
     }
 
-    .with-plate .sheet.hummingbird > .hero {
-        --caption-room: 201px;
-    }
-}
-
-// ---- a phone ----
-
-@media (max-width: 760px) {
-    .sheet,
-    .with-plate .sheet {
-        display: block;
-        max-width: none;
-        margin: 0;
-        padding: 14px 16px 28px;
-        border-radius: 0;
-        box-shadow: none;
-    }
-
-    .card-wrapper {
-        width: min(88%, 400px);
-        margin: 0 auto;
-    }
-
-    // The card carries the name and the scientific name.
-    .head .native,
-    .head .scientific {
-        display: none;
-    }
-
-    .head {
-        padding-top: 8px;
-    }
-
-    .how {
-        padding-top: 22px;
-    }
-
-    h2 {
-        font-size: 24px;
-    }
-
-    .note,
-    .rulings {
-        font-size: 16px;
-    }
-
-    .bonus,
-    .rulings {
-        padding-top: 24px;
-    }
-
-    .with-plate .sheet > .hero,
-    .with-plate .sheet.hummingbird > .hero {
-        display: block;
-        max-width: 400px;
-        margin: 24px auto 0;
-        --caption-room: 0px;
+    .with-plate .hummingbird .bird-box > .hero {
+        --caption-room: 182px;
     }
 }
 
 // ---- a page that goes on under its plate ----
 
-// Below 1200px the plate comes after everything the card says, and on most pages nothing stands
-// under it. A bird's page that has the bird side goes on there, and that part moved down as far as
-// the credit is tall when the file of credits came. So on such a page the credit's room is held
-// below 1200px too. It is the room of the narrowest column a plate has (270px wide, from 1200 to
-// 1423px), and that is enough for every credit here: below 1200px a credit is nowhere narrower than
-// in that column (288px on a screen 320px wide, 330px from 761px), and the same words in a wider
-// box take no more lines. The number is that column's, above: a plate import that raises it there
-// raises it here, and test/bird-side.test.mjs fails until it does.
-// e2e/bird-side.spec.ts measures that nothing under the plate moves. Under a shorter credit the
-// rest of the room is empty paper above the bird side.
-// One rule, for a bird's page and a hummingbird's: a hummingbird's page that has the bird side holds
-// the bird's room too, which is more than a hummingbird's credit needs. A rule of its own for that
-// page was here and took this file over the size at which the build warns.
-@media (max-width: 1199px) {
-    .with-plate .sheet:has(> .bird-side) > .hero {
+// Below 860px the plate comes after the fan art, and on most pages nothing stands under it. A page
+// that has the part about the bird goes on there, and that part moved down as far as the credit is
+// tall when the file of credits came. So on such a page the credit's room is held below 860px too.
+// It is the room of the narrowest column a plate has had (270px wide), and that is enough for
+// every credit here: below 860px a plate is nowhere narrower than that (288px on a screen 320px
+// wide), and the same words in a wider box take no more lines. A plate import that makes the
+// longest credit taller raises the number here, and test/bird-side.test.mjs fails until the two
+// numbers of a bird's page are one. e2e/bird-side.spec.ts measures that nothing under the plate
+// moves. Under a shorter credit the rest of the room is empty above the part about the bird.
+// One rule, for a bird's page and a hummingbird's: a hummingbird's page that has the part holds
+// the bird's room too, which is more than a hummingbird's credit needs.
+@media (max-width: 859px) {
+    .with-plate .bird-box:has(> .bird-side) > .hero {
         --caption-room: 322px;
+    }
+}
+
+// On paper nothing arrives, so no room is held under a credit, and the container is as tall as
+// what it holds.
+@media print {
+    .paired .bird-box {
+        min-height: 0;
+    }
+
+    .with-plate .bird-box > .hero,
+    .with-plate .bird-box:has(> .bird-side) > .hero {
+        --caption-room: 0px !important;
     }
 }

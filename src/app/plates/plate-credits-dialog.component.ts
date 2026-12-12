@@ -31,10 +31,12 @@ export const ABOUT_THE_PICTURES = 'The bird pictures are plates from old bird bo
 /**
  * What follows it in the same paragraph, a key of its own: what "painted scene removed" in a credit
  * means. Such a scene was left out by the cutter when the plate was cut to the card, which is
- * another thing than the backgrounds the paragraph's sentence about a program speaks of.
+ * another thing than the backgrounds the paragraph's sentence about a program speaks of. It says
+ * nothing of an outline: a plate of that kind can be edited after the cut as well, and what the
+ * sentences before this one say of a program is then true of its edit.
  */
 export const ABOUT_A_SCENE = 'Where a credit says "painted scene removed", the bird stood in a painted scene and the scene ' +
-  'around it was left out as the plate was cut to the card; no outline was marked for it.'
+  'around it was left out as the plate was cut to the card.'
 
 export interface PlateCreditRow {
   id: number

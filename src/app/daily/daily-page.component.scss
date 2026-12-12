@@ -321,13 +321,6 @@
     }
 }
 
-// The cookie question, where the shell hands it over: at the left under the board on a phone, in
-// the side column on a wide screen. Its own margins are for its place under the search panel.
-.question {
-    display: flex;
-    justify-content: center;
-}
-
 // Below 380px a tile is narrower than what stands over it and in it at the usual sizes: the name
 // "Wingspan" over the tiles, the word "brown" in the power's tile and, from 363px down, a wingspan
 // of three figures. There each takes its size from the tile, so a name never reaches the next

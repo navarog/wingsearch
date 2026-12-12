@@ -321,9 +321,12 @@ def wikidata_read_problems(b, rel, mine, page):
 
 
 def ruled_words():
-    """The words that the map fills by a ruling and not by a name (ruled-words.json of the map's set; none where the file is not there)."""
+    """The words that the map fills by a ruling and not by a name, for the words alone (ruled-words.json of the map's set: its
+    entries marked "filled_for_its_words_alone"; none where the file is not there). Every other entry of that list holds only
+    where the spec of a page in sections names it ("ruled"), and a list of the first layout names none."""
     path = os.path.join(map_rule.map_dir(), 'ruled-words.json')
-    return json.loads(slurp(path))['words'] if os.path.exists(path) else {}
+    words = json.loads(slurp(path))['words'] if os.path.exists(path) else {}
+    return {k: e for k, e in words.items() if e.get('filled_for_its_words_alone')}
 
 
 def ruling_of(words, area):
@@ -387,10 +390,40 @@ def book_figure(e):
     return shown, '%s%s %s%s' % (before, e['value'], e['unit'], after)
 
 
+PART_OF_ONE = {'½': 0.5, '¼': 0.25, '¾': 0.75}
+NO_FIGURE = ('the book’s figure “%s” is not one figure, nor two joined by a dash, by “to” or by “or” (a figure may end in ½, ¼ or ¾): '
+             'its conversion cannot be worked out anew')
+
+
+def figures_in(value):
+    """The figure, or the two figures, of a book's number as the book prints it, as numbers: “7.50”, “5·6”, “4½”; two joined
+    by a dash, by “to” or by “or” (“7.00–7.50”, “216 to 229”, “4 or 5”). None when the value is written another way.
+    Read here a second time, apart from the generator's reader (make.figures_of)."""
+    out = []
+    for part in re.split(r'–|\bto\b|\bor\b', str(value)):
+        m = re.fullmatch(r'\s*((?:\d{1,3}(?:,\d{3})+|\d+)(?:[.·]\d+)?)?([½¼¾])?\s*', part)      # a comma only before three digits
+        if not m or not (m.group(1) or m.group(2)):
+            return None
+        out.append(float((m.group(1) or '0').replace('·', '.').replace(',', '')) + PART_OF_ONE.get(m.group(2), 0))
+    return out if len(out) in (1, 2) else None
+
+
 def product(e):
-    """The book's figure times the stated factor, worked out anew; of two figures ("7.00–7.50"), each."""
+    """The book's figure times the stated factor, worked out anew; of two figures ("7.00–7.50", "216 to 229"), each.
+    A figure that cannot be read as a number raises ValueError with the sentence that says so (product_or_why gives it)."""
     c = e['conversion']
-    return '–'.join('%.*f' % (c['decimals'], float(v) * c['factor']) for v in e['value'].replace('·', '.').split('–'))
+    figures = figures_in(e['value'])
+    if figures is None:
+        raise ValueError(NO_FIGURE % e['value'])
+    return '–'.join('%.*f' % (c['decimals'], v * c['factor']) for v in figures)
+
+
+def product_or_why(e):
+    """(the conversion worked out anew, None), or (None, the sentence that says why it cannot be)."""
+    try:
+        return product(e), None
+    except ValueError as why:
+        return None, str(why)
 
 
 def rows_of(out):
@@ -489,7 +522,9 @@ def problems(out):
                 want = book_figure(e)[0]
                 if r['shown'] != want:
                     bad.append('%s %s: the number shown is not the data’s (%s)' % (rel, r['fact'], want))
-                if c and product(e) != c['value']:
+                if c and product_or_why(e)[1]:
+                    bad.append('%s %s: %s' % (rel, r['fact'], product_or_why(e)[1]))
+                elif c and product(e) != c['value']:
                     bad.append('%s %s: the conversion is not the figure times the factor' % (rel, r['fact']))
                 if e['value'] not in make.words(e):
                     bad.append('%s %s: the figure is not in the passage' % (rel, r['fact']))
@@ -569,7 +604,12 @@ def problems(out):
             e = b.entry(ref)
             c = e.get('conversion')
             want = 'The book’s own figure: %s.' % book_figure(e)[1]
-            if c and b.sheet == make.SHEET_MORE:
+            if c and product_or_why(e)[1]:
+                continue                               # named at the number itself, above
+            by_a_word = re.split(r'\bto\b|\bor\b', e['value']) if c and '–' not in e['value'] else []
+            if len(by_a_word) == 2:                    # two figures joined by a word ("216 to 229"): each times the factor
+                want += ' %s, so %s = %s %s.' % (c['how'], ' and '.join('%s × %s' % (v.strip().replace('·', '.'), c['factor']) for v in by_a_word), product(e), c['unit'])
+            elif c and b.sheet == make.SHEET_MORE:
                 want += ' %s, so %s = %s %s.' % (c['how'], ' and '.join('%s × %s' % (v, c['factor']) for v in e['value'].replace('·', '.').split('–')),
                                                product(e), c['unit'])
             elif c:

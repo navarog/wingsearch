@@ -1,8 +1,5 @@
-import { readFileSync } from 'node:fs'
-import { join } from 'node:path'
 import { Locator } from '@playwright/test'
 import { test, expect, tiles, birdTile, searchBox, openFilters, pickLanguage } from './fixtures'
-import { QUESTION } from './count-lines'
 
 // The languages, in a browser. The page says which language it is shown in (`<html lang>` and
 // `<html dir>`), and what is English inside another language says so of itself. A link and a cookie
@@ -13,17 +10,6 @@ import { QUESTION } from './count-lines'
 /** The language file a visit asked for, by its name: `de.json`. */
 const languageFiles = (requests: string[]) =>
   requests.filter(url => /\/assets\/data\/i18n\//.test(url)).map(url => new URL(url).pathname.split('/').pop())
-
-/**
- * The texts of the cookie question that the German file has no words for, as this build shows
- * them: in English. The question is its one line and its two choices, each a row of the file, so
- * this follows the file: it is no text while German has all three.
- */
-function englishInTheGermanQuestion(): string[] {
-  const { other }: { other: Record<string, { Translated: string | null }> } =
-    JSON.parse(readFileSync(join(__dirname, '..', 'src', 'assets', 'data', 'i18n', 'de.json'), 'utf8'))
-  return [QUESTION, 'Accept', 'Decline'].filter(text => !other[text]?.Translated)
-}
 
 test('the page says which language it is shown in, and marks what is English inside another one', async ({ page }) => {
   const html = page.locator('html')
@@ -37,15 +23,7 @@ test('the page says which language it is shown in, and marks what is English ins
   await pickLanguage(page, 'Deutsch')
   await expect(html).toHaveAttribute('lang', 'de')
   await expect(html).toHaveAttribute('dir', 'ltr')
-  // What the German file has is German and unmarked: the cookie question and the cards' names.
-  // A text of the question that German lacks says for itself that it is English.
-  await expect(page.locator('app-consent')).not.toContainText(QUESTION)
-  const english = englishInTheGermanQuestion()
-  const marked = page.locator('app-consent [lang]')
-  await expect(marked).toHaveCount(english.length)
-  const says = await marked.evaluateAll(all =>
-    all.map(element => [element.textContent.trim(), element.getAttribute('lang'), element.getAttribute('dir')]))
-  expect(says).toEqual(english.map(sentence => [sentence, 'en', 'ltr']))
+  // What the German file has is German and unmarked: the cards' names.
   await expect(tiles(page).first().locator('app-bird-card .title')).not.toBeEmpty()
   await expect(tiles(page).first().locator('app-bird-card .title [lang]')).toHaveCount(0)
   // What it has not is shown in English, and says so: the line under the search field. The field's
@@ -68,7 +46,7 @@ test('a link from before Japanese was `ja` opens in Japanese', async ({ page, gu
 })
 
 test('a cookie from before Danish was `da` shows Danish', async ({ page, context, guard, baseURL }) => {
-  // The site reads the language cookie only once the cookie question has been answered.
+  // The cookie as the site wrote it for years, beside the answer to a question the site no longer asks.
   await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: 'dk', url: baseURL }])
   await page.goto('./')
 

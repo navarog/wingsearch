@@ -28,8 +28,7 @@ async function settled(page: Page) {
 }
 
 async function inUkrainian(page: Page, baseURL: string, path: string) {
-  // The site reads the language cookie only once the banner has been answered, so this visitor
-  // has declined: nothing may leave the site for them at all.
+  // Nothing may leave the site for this visitor at all.
   await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: 'uk', url: baseURL }])
   const translation = page.waitForResponse(response => response.url().endsWith('assets/data/i18n/uk.json'))
   await page.goto(path)

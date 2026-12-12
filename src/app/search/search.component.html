@@ -7,7 +7,7 @@
 <div class="fieldrow" #fieldRow [class.is-docked]="docked()" [class.filters-open]="filtersOpen()">
   <div class="fieldrow-in">
     <div class="perch" role="search" (keydown)="onKeyDown($event)">
-      <span class="typed" appAnalyticsEvent="Main search">
+      <span class="typed">
         <input #mainInput class="main-field" type="text" autocomplete="off" spellcheck="false" enterkeyhint="search" appCount="search-typed"
           [attr.placeholder]="words('Search birds and bonus cards')" [attr.aria-label]="words('Search birds and bonus cards')"
           aria-describedby="main-search-hint" [(ngModel)]='query.main' (ngModelChange)="onQueryChange('field')">
@@ -34,7 +34,7 @@
     <button #rowToggle type="button" class="btn filters-toggle" aria-controls="site-filters" [attr.aria-expanded]="filtersOpen()"
       (click)="toggleFilters(rowToggle)" [appWords]="filtersOpen() ? 'Hide filters' : 'Filters'"></button>
     <h1 class="count" aria-live="polite" aria-atomic="true" [appEnglish]="foundEnglish()">{{ foundLine() }}</h1>
-    <button type="button" class="textbtn row-reset" appAnalyticsEvent="Reset filter" appCount="filter-reset"
+    <button type="button" class="textbtn row-reset" appCount="filter-reset"
       (click)="clearFilter()"><span appWords="Reset"></span><mat-icon>filter_alt</mat-icon></button>
   </div>
   <!-- For a screen reader, about the buttons of three states: a food, and a habitat among the counts
@@ -66,7 +66,7 @@
         <div class="counts-row">
           <app-stats [statsControls]="query.stats" (statsChange)="onStatsChange($event)"></app-stats>
         </div>
-        <mat-form-field appAnalyticsEvent="Search by bonus cards" appearance="fill" class="long-field" [class.by-keys]="bonusByKeys()">
+        <mat-form-field appearance="fill" class="long-field" [class.by-keys]="bonusByKeys()">
           <mat-label>
             <picture>
               <img class="input-image" src="assets/cards/backgrounds/bonus-background.webp" appAlt="bonus background"
@@ -129,7 +129,7 @@
           #powerTip="matTooltip">
           <div class="choices" role="group" [attr.aria-label]="words('Toggle birds with a specific power color')">
             @for (color of offeredPowers(); track color) {
-              <span appAnalyticsEvent="Toggle power" [eventLabel]="color" class="pointer shrink" role="button" tabindex="0" appCount="filter-power" [countOf]="color"
+              <span class="pointer shrink" role="button" tabindex="0" appCount="filter-power" [countOf]="color"
                 [appLabel]="powerNames[color]" [attr.aria-pressed]="!!query.colors[color] && powerFilters()"
                 [ngClass]="{inactive: !query.colors[color], chosen: query.colors[color] && powerFilters()}"
                 (click)="togglePower(color)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
@@ -152,7 +152,7 @@
           #foodTip="matTooltip">
           <div class="choices" role="group" [attr.aria-label]="words('Toggle birds with a specific food cost')">
             @for (button of offeredFoods(); track button.food) {
-              <span appAnalyticsEvent="Toggle food" [eventLabel]="button.eventLabel" class="pointer shrink" role="button" tabindex="0" appCount="filter-food" [countOf]="button.food"
+              <span class="pointer shrink" role="button" tabindex="0" appCount="filter-food" [countOf]="button.food"
                 [appLabel]="query.food[button.food] === 2 ? '{food} excluded' : button.name" [fill]="{ food: words(button.name) }"
                 [attr.aria-pressed]="query.food[button.food] !== 0" [attr.aria-describedby]="'food-state-' + query.food[button.food]"
                 [ngClass]="{
@@ -181,7 +181,7 @@
               #nestTip="matTooltip">
               <div class="choices" role="group" [attr.aria-label]="words('Toggle birds with a specific nest type')">
                 @for (button of nestButtons; track button.nest) {
-                  <span appAnalyticsEvent="Toggle nest" [eventLabel]="button.nest" class="pointer shrink" role="button" tabindex="0" appCount="filter-nest" [countOf]="button.nest"
+                  <span class="pointer shrink" role="button" tabindex="0" appCount="filter-nest" [countOf]="button.nest"
                     [appLabel]="button.name" [attr.aria-pressed]="!!query.nest[button.nest] && nestFilters()"
                     [ngClass]="{
                       inactive: !query.nest[button.nest],
@@ -204,7 +204,7 @@
               </span>
             </div>
             <div class="flex-mgt10">
-              <span appAnalyticsEvent="Slide eggs" class="slider-wrapper">
+              <span class="slider-wrapper">
                 <div class="custom-slider" style="max-width: 272px">
                   <ngx-slider [(value)]="eggs.min" [(highValue)]="eggs.max" [options]="eggOptions()" appCount="filter-eggs"
                   (userChangeEnd)="onEggsChange()"></ngx-slider>
@@ -217,7 +217,7 @@
               </span>
             </div>
             <div class="flex-mgt10">
-              <span appAnalyticsEvent="Slide points" class="slider-wrapper">
+              <span class="slider-wrapper">
                 <div class="custom-slider" style="max-width: 400px">
                   <ngx-slider [(value)]="points.min" [(highValue)]="points.max" [options]="pointOptions()" appCount="filter-points"
                   (userChangeEnd)="onPointsChange()"></ngx-slider>
@@ -230,7 +230,7 @@
               </span>
             </div>
             <div class="flex-mgt10">
-              <span appAnalyticsEvent="Slide wingspan" class="slider-wrapper">
+              <span class="slider-wrapper">
                 <div class="custom-slider" style="max-width: 400px">
                   <ngx-slider [(value)]="wingspan.min" [(highValue)]="wingspan.max" [options]="wingspanOptions()" appCount="filter-wingspan"
                   (userChangeEnd)="onWingspanChange()"></ngx-slider>
@@ -243,7 +243,7 @@
               </span>
             </div>
             <div class="flex-mgt10">
-              <span appAnalyticsEvent="Slide foodCost" class="slider-wrapper">
+              <span class="slider-wrapper">
                 <div class="custom-slider" style="max-width: 400px">
                   <ngx-slider [(value)]="foodCost.min" [(highValue)]="foodCost.max" [options]="foodCostOptions()" appCount="filter-food-cost"
                   (userChangeEnd)="onFoodCostChange()"></ngx-slider>
@@ -264,7 +264,7 @@
                  It says "on" and "off" and not "pressed": in this form only the buttons of the filter
                  rows say that (search.component.spec.ts holds the form to it). -->
             <div class="rulings-wrapper">
-              <button type="button" role="switch" appAnalyticsEvent="Toggle rulings" appCount="filter-rulings" class="pointer rulings-toggle"
+              <button type="button" role="switch" appCount="filter-rulings" class="pointer rulings-toggle"
                 [ngClass]="{inactive: !query.stats.rulings}" [attr.aria-checked]="!!query.stats.rulings"
                 (click)="toggleRulings()" (keydown.enter)="once($event)"
                 [appTip]="query.stats.rulings ? 'Hide official rulings' : 'Show official rulings'">
@@ -286,7 +286,7 @@
               <div class="flex-row choices" role="group" [attr.aria-label]="words('Toggle birds with a specific beak type')"
                 appTip="Toggle birds with a specific beak type">
                 @for (button of beakButtons; track button.beak) {
-                  <span appAnalyticsEvent="Toggle beak" [eventLabel]="button.beak" class="pointer shrink" role="button" tabindex="0" appCount="filter-beak" [countOf]="button.beak"
+                  <span class="pointer shrink" role="button" tabindex="0" appCount="filter-beak" [countOf]="button.beak"
                     [appLabel]="button.name" [attr.aria-pressed]="!!query.beak[button.beak] && beakFilters()"
                     [ngClass]="{inactive: !query.beak[button.beak], chosen: query.beak[button.beak] && beakFilters()}"
                     (click)="toggleBeak(button.beak)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
@@ -314,7 +314,7 @@
                   </mat-select-trigger>
                   @for (expansion of supportedExpansions; track expansion) {
                     <mat-option class="expansion-option"
-                      [value]="expansion.value" appAnalyticsEvent="Toggle expansion" [eventLabel]="expansion.value" appCount="filter-expansions" [countOf]="expansion.value">
+                      [value]="expansion.value" appCount="filter-expansions" [countOf]="expansion.value">
                       <span class="option-content">
                         <span class="option-icon">
                           <picture>
@@ -329,7 +329,7 @@
             </div>
             <div class="flex-mgt10 justify-content-unset packs" role="group" [attr.aria-label]="words('Promo packs')">
               @for (button of packButtons; track button.pack) {
-                <span appAnalyticsEvent="Toggle pack" [eventLabel]="button.eventLabel" class="pointer shrink" role="button" tabindex="0" appCount="filter-packs" [countOf]="button.pack"
+                <span class="pointer shrink" role="button" tabindex="0" appCount="filter-packs" [countOf]="button.pack"
                   appLabel="{pack} promo pack" [fill]="{ pack: words(button.name) }" [attr.aria-pressed]="!!query.promoPack[button.pack]"
                   [ngClass]="{inactive: !query.promoPack[button.pack], chosen: query.promoPack[button.pack]}"
                   appTip="{pack} promo pack"
@@ -347,7 +347,7 @@
                  Tab stop and no word for a screen reader. -->
             @if (hasFanArtFilter) {
               <div class="fan-art-wrapper">
-                <span appAnalyticsEvent="Toggle fan art" class="pointer fan-art-toggle" role="button" tabindex="0"
+                <span class="pointer fan-art-toggle" role="button" tabindex="0"
                   [attr.aria-pressed]="!!query.fanArt" [ngClass]="{inactive: !query.fanArt}"
                   (click)="toggleFanArt()" (keydown.enter)="toggleFanArt()"
                   (keydown.space)="$event.preventDefault(); toggleFanArt()"
@@ -373,7 +373,7 @@
                   <mat-select-trigger [appWords]="currentAssetPackDisplay()"></mat-select-trigger>
                   @for (pack of assetPacks; track pack) {
                     <mat-option class="assetPack-option"
-                      [value]="pack.value" appAnalyticsEvent="Toggle Asset Pack" [eventLabel]="pack.value" appCount="bird-display" [countOf]="pack.value">
+                      [value]="pack.value" appCount="bird-display" [countOf]="pack.value">
                       <span [appWords]="pack.display"></span>
                     </mat-option>
                   }
@@ -388,7 +388,7 @@
       <div class="dock">
         <button type="button" class="btn primary show-cards" appCount="filters-show-cards" (click)="showCards()"
           [appEnglish]="showEnglish()">{{ showLine() }}</button>
-        <button appAnalyticsEvent="Reset filter" mat-raised-button color="primary" [attr.aria-label]="words('Reset all filters')" appCount="filter-reset"
+        <button mat-raised-button color="primary" [attr.aria-label]="words('Reset all filters')" appCount="filter-reset"
           (click)="clearFilter()" appTip="Reset all filters (except expansions)">
           <!-- MDC's button template projects icons *before* the label unless they carry
                `iconPositionEnd`, so the funnel jumped to the left of the word on upgrade. -->
@@ -404,9 +404,6 @@
           <!-- The one line of a first visit about its language, above the chips in the row's box. -->
           <app-first-visit (pick)="languageChange($event)"></app-first-visit>
         </app-understood>
-        <!-- The cookie question of a first visit (app.component.html). It is laid out here, after the
-             row of chips, so that the two can never share room. -->
-        <ng-content select="app-consent"></ng-content>
       </div>
       <!-- The list (app.component.html). -->
       <ng-content></ng-content>

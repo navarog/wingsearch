@@ -139,20 +139,21 @@ test('the service is the one place that sends a count, and its code touches no c
 // ---- the words ----
 
 const { strings, retired, translations } = JSON.parse(read('scripts/count/strings.json'))
-const [HEADING, VISITS_LINE, VIEWS_LINE, PUZZLE_LINE, BIRDLE_LINE, FOOTER_LINE, MORE] = Object.keys(strings)
-/** The line the question has on a site that counts nothing without cookies: a row the sheets had before the count. */
-const OLD_HEADING = 'May we count your visit?'
+const [VISITS_LINE, VIEWS_LINE, PUZZLE_LINE, BIRDLE_LINE, FOOTER_LINE, MORE] = Object.keys(strings)
+/** What the cookie question said, which the site asked until a change asked on 12 Dec 2026: its two lines, its two choices, the footer's way back to it and the paragraph it once had. */
+const QUESTION_ROWS = ['May Google Analytics count your visit?', 'May we count your visit?', 'Accept', 'Decline', 'Cookie settings',
+  'If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.']
 const LANGUAGES = fs.readdirSync(path.join(root, 'src/assets/data/i18n')).filter(name => name.endsWith('.json')).sort()
 const other = language => JSON.parse(read(`src/assets/data/i18n/${language}`)).other
 
-// The question's one line, the footer's one line and its link are what a page shows. The three
+// The footer's one line and its link are what a page shows. The three
 // sentences about what is counted stand in the service too, and no page draws them at present:
 // the README's part says them (below).
 test('the app holds the strings of scripts/count/strings.json, letter for letter', () => {
-  assert.equal(Object.keys(strings).length, 7)
+  assert.equal(Object.keys(strings).length, 6)
   // A string in a TypeScript file has its apostrophe escaped.
   const source = file => read(file).replaceAll('\\\'', '\'')
-  for (const text of [HEADING, VISITS_LINE, VIEWS_LINE, PUZZLE_LINE, FOOTER_LINE, MORE])
+  for (const text of [VISITS_LINE, VIEWS_LINE, PUZZLE_LINE, FOOTER_LINE, MORE])
     assert.ok(source('src/app/count.service.ts').includes(`'${text}'`), `count.service.ts holds: ${text}`)
   // Birdle's sentence is one of the puzzle's words, which are read as the page reads them.
   assert.ok(dailyStrings().includes(BIRDLE_LINE), `daily-words.ts shows: ${BIRDLE_LINE}`)
@@ -167,14 +168,14 @@ test('every string is a row of every language file', () => {
 })
 
 // A translation of these sentences is a statement to a visitor about what is counted. Whatever
-// its wording, it keeps the names: who is asked about (Google Analytics), who counts without
+// its wording, it keeps the names: who counts without
 // asking (GoatCounter), and that the last sentence is about Birdle. Birdle is a name and no row
 // spells it (test/daily-words.test.mjs): the sentence has the place `{name}` for it, once, and
 // no other of these rows has a place at all.
 test('a translation keeps the names of its sentence, and the sentence about visits promises nothing about pages or Birdle', () => {
   const NO_PLACE = /^[^{}]*$/
   const NAMES = {
-    [HEADING]: [/Google/, NO_PLACE], [VISITS_LINE]: [/GoatCounter/], [VIEWS_LINE]: [NO_PLACE], [PUZZLE_LINE]: [/^[^{}]*\{name\}[^{}]*$/],
+    [VISITS_LINE]: [/GoatCounter/], [VIEWS_LINE]: [NO_PLACE], [PUZZLE_LINE]: [/^[^{}]*\{name\}[^{}]*$/],
     [BIRDLE_LINE]: [NO_PLACE], [FOOTER_LINE]: [/GoatCounter/, NO_PLACE], [MORE]: [NO_PLACE],
   }
   for (const text of Object.keys(NAMES))
@@ -191,32 +192,23 @@ test('a translation keeps the names of its sentence, and the sentence about visi
     const visits = rows[VISITS_LINE].Translated
     if (visits) assert.doesNotMatch(visits, /Birdle|\{name\}/, `${language}: the sentence about visits`)
   }
-  assert.ok(translated >= 36, `only ${translated} translations were looked at`)
+  assert.ok(translated >= 27, `only ${translated} translations were looked at`)
 })
 
-// The question is one line and two buttons. It asks about Google Analytics and says nothing of the
-// count without cookies: the footer names the counter, in a line of its own. So the question's
-// line names the counter in no language, on a site that counts and on one that does not.
-test('the cookie question\'s one line does not name the counter without cookies, in English or in any translation', () => {
-  const counter = /goat\s*counter/i
-  let looked = 0
-  for (const text of [HEADING, OLD_HEADING]) {
-    assert.doesNotMatch(text, counter)
-    assert.ok(text.length <= 40, `the question's line is one short line: "${text}" has ${text.length} characters`)
-    for (const language of LANGUAGES) {
-      const { Translated } = other(language)[text]
-      if (!Translated) continue
-      looked++
-      assert.doesNotMatch(Translated, counter, `${language}: ${text}`)
-    }
-  }
-  assert.ok(looked >= 18, `only ${looked} translations were looked at`)
-
-  // And the template draws that line, the two choices and nothing else that holds words.
-  const template = read('src/app/consent/consent.component.html').replace(/<!--[\s\S]*?-->/g, '')
-  assert.deepEqual([...template.matchAll(/<([a-z][a-z-]*)/g)].map(([, tag]) => tag), ['mat-card', 'strong', 'div', 'button', 'button'])
-  assert.doesNotMatch(template, counter)
-  assert.doesNotMatch(read('src/app/consent/consent.component.scss'), /url\(/, 'the question draws no picture')
+// The site asks no question: the count without cookies is not asked about, and nothing else on the
+// site counts. What the question said is retired, row for row (the test of the retired rows below
+// holds the language files to that), and no template or component draws a question, one of its
+// two choices or the footer's way back to it.
+test('nothing asks: the cookie question\'s rows are retired, and no file of the app draws a question, a choice or "Cookie settings"', () => {
+  for (const row of QUESTION_ROWS) assert.ok(row in retired.strings, `scripts/count/strings.json lists as retired: ${row}`)
+  assert.ok(!fs.existsSync(path.join(root, 'src/app/consent')), 'the folder of the question, src/app/consent, is gone')
+  const draws = /app-consent|\bConsentComponent\b|cookie-settings|appWords="(Accept|Decline|Cookie settings)"|'(Accept|Decline|Cookie settings)'/
+  assert.match('<button type="button" appWords="Accept"></button>', draws)
+  assert.match('<app-consent></app-consent>', draws)
+  assert.match('<button type="button" class="cookie-settings" appWords="Cookie settings"></button>', draws)
+  const app = filesUnder('src/app').filter(file => !file.endsWith('.spec.ts'))
+  assert.ok(app.length > 200, 'the files of the app were read')
+  assert.deepEqual(app.filter(file => draws.test(read(file))), [], 'files of the app that draw the question, a choice or the way back to it')
 })
 
 // What the site sends of a game is a name for a guess, by its number and by whether it solved the
@@ -241,7 +233,7 @@ test('no sentence about the count promises more than that something is counted: 
 // used, which choice of a filter it was, which screen was drawn, which language the site is shown
 // in, which card's page was drawn, and what a page met: an error, a visit from the installed app.
 // No name says who a visitor is, and nothing typed is in any.
-// No page says so: the question is one line and the footer has one short line. The part "What is
+// No page says so: the footer has one short line. The part "What is
 // counted" of the README says it, in the last line of its list, and that line is held here word
 // for word. It names buttons, filters, pages, the language, the cards that are opened, errors and
 // visits from the installed app, says what is never counted, and does not say that every button
@@ -267,32 +259,33 @@ test('the sentence about what is used is the README\'s alone: it names buttons, 
   // holds and then this one, a line each, in that order.
   const readme = read('README.md')
   const part = readme.slice(readme.indexOf('\n## What is counted\n'))
-  const list = part.slice(part.indexOf('**Counted for every visitor'), part.indexOf('**Counted only after a yes.**'))
+  const list = part.slice(part.indexOf('**Counted for every visitor'), part.indexOf('**No Google Analytics.**'))
   assert.deepEqual(list.split('\n').filter(line => line.startsWith('- ')).map(line => line.slice(2)),
     [VISITS_LINE, VIEWS_LINE, PUZZLE_LINE.replace('{name}', 'Birdle'), USE_LINE])
 
-  // No page draws it and it is no row of the sheets: the service's words are the question's line,
+  // No page draws it and it is no row of the sheets: the service's words are
   // the three sentences, the footer's line and its link, and no file of the app, of the browser
   // tests or of the build's tools, no language file and no translation memory holds the sentence.
   const words = /export const COUNT_WORDS = \{([\s\S]*?)\n\}/.exec(read('src/app/count.service.ts'))[1]
-  assert.deepEqual([...words.matchAll(/^\s*([a-z]+): '/gm)].map(([, key]) => key), ['heading', 'visits', 'views', 'puzzle', 'footer', 'more'])
+  assert.deepEqual([...words.matchAll(/^\s*([a-z]+): '/gm)].map(([, key]) => key), ['visits', 'views', 'puzzle', 'footer', 'more'])
   assert.ok(!(USE_LINE in strings) && !(USE_LINE in retired.strings), 'scripts/count/strings.json does not list the sentence')
   const written = [...filesUnder('src/app'), ...filesUnder('e2e'), ...filesUnder('tools')].filter(file => read(file).includes(USE_LINE))
   assert.deepEqual(written, [], 'files that write the sentence')
   for (const language of LANGUAGES) assert.ok(!(USE_LINE in other(language)), `${language} has a row for the sentence`)
   for (const memory of fs.readdirSync(path.join(root, 'i18n/tm')).filter(name => name.endsWith('.jsonl')))
     assert.ok(!read(`i18n/tm/${memory}`).includes(JSON.stringify(USE_LINE)), `i18n/tm/${memory} has a line for the sentence`)
-  // Neither the question nor the footer's line draws a sentence about what is counted.
-  const drawn = read('src/app/app.component.html') + read('src/app/consent/consent.component.html') + read('src/app/consent/consent.component.ts')
-  assert.doesNotMatch(drawn, /\bcountLines\b/, 'the question and the footer draw no sentence of countLines()')
+  // The footer's line draws no sentence about what is counted.
+  const drawn = read('src/app/app.component.html')
+  assert.doesNotMatch(drawn, /\bcountLines\b/, 'the footer draws no sentence of countLines()')
 })
 
 // A sentence that is reworded gets a new key, and its old key leaves the sheets: its translations
 // say what the site no longer says (that a game is counted at its start and its end, with the
-// puzzle's number). scripts/count/add-strings.py takes the rows out; this holds what is built.
+// puzzle's number). So does a row of the cookie question, which the site asked until a change asked
+// on 12 Dec 2026. scripts/count/add-strings.py takes the rows out; this holds what is built.
 test('a sentence about the count that the site shows no more is in no language file, in no translation memory and nowhere in the app', () => {
   const gone = Object.keys(retired.strings)
-  assert.equal(gone.length, 3)
+  assert.equal(gone.length, 9)
   for (const text of gone) {
     assert.ok(!(text in strings), `listed as retired and as a string: ${text}`)
     assert.ok(retired.strings[text], `no reason for retiring: ${text}`)
@@ -300,6 +293,9 @@ test('a sentence about the count that the site shows no more is in no language f
       assert.ok(!(text in other(language)), `${language} still has the row "${text}"; run scripts/count/add-strings.py`)
     for (const memory of fs.readdirSync(path.join(root, 'i18n/tm')).filter(name => name.endsWith('.jsonl')))
       assert.ok(!read(`i18n/tm/${memory}`).includes(JSON.stringify(text)), `i18n/tm/${memory} still has a line for "${text}"; run scripts/count/add-strings.py`)
+    // A row of a word or two ("Accept") is also a part of other words, and the browser tests name it as a button that must not
+    // be there: the app is held to drawing none of those by the test above, by what a template hands the lookup.
+    if (text.split(' ').length < 3) continue
     const escaped = text.replaceAll('\'', '\\\'')
     const shown = [...filesUnder('src/app'), ...filesUnder('e2e'), ...filesUnder('tools')]
       .filter(file => read(file).includes(text) || read(file).includes(escaped))
@@ -316,29 +312,11 @@ test('the translations that came with the strings are in the language files, unl
   }
 })
 
-// The cookie question asks about Google Analytics alone, the footer says that visits are counted,
-// and neither they nor the sentences the README says for them say that the count can be looked at
-// by a visitor.
+// The footer says that visits are counted, and neither it nor the sentences the README says for
+// it say that the count can be looked at by a visitor.
 test('no sentence about the count offers a visitor a look at the numbers', () => {
   for (const text of Object.keys(strings))
     assert.doesNotMatch(text, /dashboard|statistics|public|see the|look at|view the/i, text)
-})
-
-// The question has one of two headings, by the first of the two lines. A browser test that finds
-// it by a heading of its own passes on the build of one state and fails on the day a line is
-// changed, and a test written against a site that counted nothing fails the day it meets this one
-// (merge after merge of master brought such a test). e2e/count-lines.ts reads the lines of the
-// build under test, and is the one file of the browser tests that writes the headings.
-test('no browser test writes the cookie question\'s heading itself: each asks e2e/count-lines.ts for it', () => {
-  const lines = read('e2e/count-lines.ts')
-  for (const heading of [HEADING, OLD_HEADING])
-    assert.ok(lines.includes(`'${heading}'`), `e2e/count-lines.ts holds the heading "${heading}"`)
-  const own = filesUnder('e2e')
-    .filter(file => /\.(ts|mjs)$/.test(file) && file !== 'e2e/count-lines.ts')
-    .flatMap(file => read(file).split('\n')
-      .map((text, at) => [HEADING, OLD_HEADING].some(heading => text.includes(heading)) ? `${file}:${at + 1}` : '')
-      .filter(Boolean))
-  assert.deepEqual(own, [], 'a browser test that names the heading itself: import QUESTION from e2e/count-lines.ts in its place')
 })
 
 // A translator reads i18n/README.md beside the sheet. The rows of the count have notes there, and
@@ -352,30 +330,26 @@ test('i18n/README.md has a note for each row of the count, and tells translators
   const note = text => at(text) < 0 ? '' : lines[at(text)].slice(`| ${text}|`.length).replace(/\|\s*$/, '').trim()
   const lost = 'a merge takes the workbooks and the language files from the other side, never this file'
 
-  for (const text of [HEADING, VISITS_LINE, VIEWS_LINE, PUZZLE_LINE, FOOTER_LINE, MORE])
+  for (const text of [VISITS_LINE, VIEWS_LINE, PUZZLE_LINE, FOOTER_LINE, MORE])
     assert.ok(note(text), `i18n/README.md has no row with a note for "${text}": ${lost}`)
   // A translator is told which rows a page shows: the three sentences about what is counted are
   // shown by none while the footer has its one line and the README says the rest.
-  const drawn = read('src/app/app.component.html') + read('src/app/consent/consent.component.html') + read('src/app/consent/consent.component.ts')
+  const drawn = read('src/app/app.component.html')
   for (const [text, key] of [[VISITS_LINE, 'visits'], [VIEWS_LINE, 'views'], [PUZZLE_LINE, 'puzzle']])
     assert.equal(/no page shows this sentence at present/i.test(note(text)), !new RegExp(`\\b(countLines|COUNT_WORDS\\.${key}|countWords\\.${key})\\b`).test(drawn),
-      `the note of "${text}" says that no page shows the sentence exactly while the question and the footer do not draw it`)
-  assert.match(note(HEADING), /do not name GoatCounter/, 'the note of the question\'s line tells translators not to name the counter in it')
+      `the note of "${text}" says that no page shows the sentence exactly while the footer does not draw it`)
   assert.match(note(PUZZLE_LINE), /\{name\}/, 'the note of the sentence about Birdle tells translators to keep the place of its name')
   assert.match(note(PUZZLE_LINE), /`every guess` or `each guess`/, 'the note of the sentence about Birdle tells translators not to promise every guess')
   for (const text of Object.keys(retired.strings))
     assert.ok(!read('i18n/README.md').includes(text), `i18n/README.md still speaks of a row that is gone: "${text}"`)
-  assert.match(note(OLD_HEADING), /counts nothing/,
-    `the row of "${OLD_HEADING}" says that it is the heading of a site that counts nothing without cookies: ${lost}`)
-  assert.equal(at(HEADING), at(OLD_HEADING) + 1,
-    'the line the published site shows is the row after the old line, which is what the old line\'s note says')
+  for (const row of QUESTION_ROWS) assert.equal(at(row), -1, `i18n/README.md still has a row for "${row}", which the sheets have no more`)
   assert.equal(at(MORE), at(FOOTER_LINE) + 1,
     'the words of the footer\'s link are the row after the footer\'s line, which is what the line\'s note says')
 
   const paragraphs = lines.filter(line => line && !line.startsWith('|'))
   assert.ok(paragraphs.some(line => line.includes(`\`${BIRDLE_LINE}\``)),
     `i18n/README.md has no paragraph that names Birdle's sentence about the count, "${BIRDLE_LINE}": ${lost}`)
-  const facts = paragraphs.find(line => line.includes(`\`${HEADING}\``) && /say exactly what the site sends/.test(line))
+  const facts = paragraphs.find(line => line.includes(`\`${FOOTER_LINE}\``) && /say exactly what the site sends/.test(line))
   assert.ok(facts, `i18n/README.md has no paragraph that says the rows of the count say exactly what the site sends: ${lost}`)
   assert.match(facts, /nothing of who can see the counts/,
     'that paragraph tells translators that the rows say nothing of who can see the counts, and that a translation should not either')
@@ -385,16 +359,15 @@ test('i18n/README.md has a note for each row of the count, and tells translators
 
 // ---- the README ----
 
-// The cookie question is one line and the footer has one short line, so neither says what is
-// counted. The footer's link leads to the part of the README that does, and that part says
-// everything the question and the footer said before they were short: each of the three sentences
-// about the count word for word, what Google Analytics counts after a yes, that nothing is asked
-// of Google before an answer or after a no, and that the settings are kept in cookies either way.
-// It says each once.
+// The footer has one short line, so it does not say what is counted. Its link leads to the part
+// of the README that does. That part says each of the three sentences about the count word for
+// word and the sentence about what is used, each once; that the site does not use Google
+// Analytics, and what becomes of what a browser still holds of it and of the question the site
+// once asked; and what the site keeps on a device, which is the list the browser test of the
+// walks is held to (e2e/kept-on-device.json), sentence for sentence.
 const WHAT_ADDRESS = 'https://github.com/navarog/wingsearch#what-is-counted'
-/** What the question said under its line until it was one line: what a yes turns on, and what is kept either way. */
-const AFTER_A_YES = 'If you accept, Google Analytics counts visits and which features get used.'
-const EITHER_WAY = 'Your language and expansion settings are kept in cookies on this device either way.'
+/** Everything the site keeps on a device: the one list, which e2e/kept-on-device.spec.ts walks the built site against. */
+const KEPT = JSON.parse(read('e2e/kept-on-device.json')).kept
 
 /** The fragment GitHub gives a heading: small letters, a hyphen for each space, nothing for what is neither a letter, a digit nor a hyphen. */
 const anchor = heading => heading.trim().toLowerCase().replace(/[^\p{L}\p{N} _-]/gu, '').replaceAll(' ', '-')
@@ -415,15 +388,13 @@ test('the footer\'s link leads to the part of the README that has its words as i
   assert.equal(links.length, 1, 'the footer has one link with the words "What is counted"')
   assert.ok(links[0].includes(`href="${WHAT_ADDRESS}"`), `the link leads to ${WHAT_ADDRESS}: ${links[0]}`)
   assert.ok(links[0].includes('target="_blank"') && links[0].includes('rel="noopener noreferrer"'), `the link opens a tab of its own: ${links[0]}`)
-  assert.ok(!/appAnalyticsEvent/.test(links[0]), 'the link sends no event: it is no part of what is counted')
   // The browser tests read the link's address from one place, and it is this one.
   assert.ok(read('e2e/count-lines.ts').includes(`'${WHAT_ADDRESS}'`), 'e2e/count-lines.ts holds the same address')
-  // No other file of the app writes it, and the question has no link at all.
+  // No other file of the app writes it.
   assert.deepEqual(filesUnder('src/app').filter(file => read(file).includes('#what-is-counted') && !file.endsWith('.spec.ts')), ['src/app/app.component.html'])
-  assert.doesNotMatch(read('src/app/consent/consent.component.html'), /<a\b|href/)
 })
 
-test('the README\'s part "What is counted" says everything the question and the footer said, each once', () => {
+test('the README\'s part "What is counted" says what is counted, each sentence once, that the site does not use Google Analytics, and what the site keeps on a device, which is the list the walks are held to', () => {
   const readme = read('README.md')
   const from = readme.indexOf(`\n## ${MORE}\n`)
   assert.ok(from >= 0, `README.md has the part "## ${MORE}"`)
@@ -436,11 +407,7 @@ test('the README\'s part "What is counted" says everything the question and the 
     [VIEWS_LINE, 'that the kind of page is counted'],
     [PUZZLE_LINE.replace('{name}', 'Birdle'), 'what is counted of Birdle'],
     [USE_LINE, 'what is counted of the use of the site'],
-    [AFTER_A_YES, 'what Google Analytics counts after a yes'],
-    [EITHER_WAY, 'that the language and expansion settings are kept in cookies either way'],
     [FOOTER_LINE, 'the footer\'s line'],
-    [HEADING, 'the question\'s line'],
-    [OLD_HEADING, 'the question\'s line on a copy that counts nothing'],
   ]
   for (const [sentence, what] of said) {
     assert.equal(times(sentence, part), 1, `the part says ${what} once, word for word: "${sentence}"`)
@@ -451,12 +418,42 @@ test('the README\'s part "What is counted" says everything the question and the 
   for (const sentence of [VISITS_LINE, VIEWS_LINE, PUZZLE_LINE])
     assert.ok(read('src/app/count.service.ts').replaceAll('\\\'', '\'').includes(`'${sentence}'`), sentence)
 
-  // Nothing is asked of Google before an answer or after a no, said once.
-  const google = part.split(/(?<=[.:])\s+/).filter(sentence => /nothing is requested from Google/i.test(sentence))
-  assert.equal(google.length, 1, 'one sentence of the part says that nothing is requested from Google')
-  assert.match(google[0], /until you have answered/i, 'before an answer')
-  assert.match(google[0], /after you decline/i, 'after a no')
-  assert.equal(times('requested from Google', readme), 1, 'README.md says it nowhere else')
+  // The part quotes nothing of the question the site asked until a change asked on 12 Dec 2026, and has no paragraph about a yes.
+  for (const row of QUESTION_ROWS.filter(row => row.split(' ').length > 2)) assert.ok(!readme.includes(row), `README.md still quotes the question: "${row}"`)
+  assert.doesNotMatch(part, /Counted only after a yes|if you accept|until you have answered|after you decline|"Cookie settings"/i)
+
+  // Google Analytics is named in one paragraph: the site does not use it, since what was asked on
+  // 12 Dec 2026, and a browser that still holds its cookies or an answer to the question has them
+  // removed at its next visit (src/app/left-behind.spec.ts and e2e/returning-visitor.spec.ts hold
+  // the removing; test/no-analytics.test.mjs and the guard of e2e/fixtures.ts that it is not used).
+  const google = part.split('\n').filter(line => /Google/.test(line))
+  assert.equal(google.length, 1, 'one paragraph of the part names Google')
+  assert.match(google[0], /^\*\*No Google Analytics\.\*\* The site does not use Google Analytics, and asks no question about cookies\./)
+  assert.match(google[0], /asked on 12 Dec 2026/, 'the paragraph says since when')
+  assert.match(google[0], /has them removed at its next visit\.$/, 'the paragraph says what becomes of what a browser still holds')
+  assert.equal(times('Google Analytics', readme), times('Google Analytics', google[0]), 'README.md names Google Analytics in that paragraph and nowhere else')
+  // No sentence of the part says more than a test holds: none says what is never done.
+  assert.doesNotMatch(part, /\bwe never\b|\bno tracking\b|\bnot tracked\b|\bdoes not track\b/i)
+
+  // What is kept on a device is the list's sentences, in the list's order, and no other line: the
+  // browser test of the walks fails on a cookie, a stored key, a cache or a worker that the list
+  // lacks, so a change that keeps something new is red until the list, and with it this part, says it.
+  const kept = part.slice(part.indexOf('**Kept on your device.**'), part.indexOf('The rest of this part is what exactly is sent.'))
+  assert.ok(kept.length > 200, 'the part has its paragraph "Kept on your device", before the sentence that leads on to what is sent')
+  const sentences = KEPT.map(({ readme }) => readme).filter(Boolean)
+  assert.deepEqual(kept.split('\n').filter(line => line.startsWith('- ')).map(line => line.slice(2)), sentences,
+    'the lines of "Kept on your device", against the `readme` sentences of e2e/kept-on-device.json')
+  // Each cookie and each stored entry of the list has a sentence of its own that names it; only a cache has none, and the
+  // sentence about the site's own files names the caches.
+  for (const { kind, fits, readme } of KEPT) {
+    if (kind === 'cache') { assert.equal(readme, null, `${fits}: a cache has no sentence of its own`); continue }
+    const named = [...readme.matchAll(/`([^`]+)`/g)].map(([, name]) => name.replace('<set>', 'core'))
+    if (kind === 'service worker') assert.match(readme, /its service worker, and copies of the site's files in the browser's caches\.$/)
+    else assert.ok(named.some(name => new RegExp(fits).test(name)), `the sentence of ${kind} ${fits} names what is kept: ${readme}`)
+  }
+  assert.deepEqual([...new Set(KEPT.map(({ kind }) => kind))], ['cookie', 'localStorage', 'service worker', 'cache'], 'the kinds of thing the list has')
+  // A visit without a pick sets no cookie (e2e/kept-on-device.spec.ts and e2e/kept-from-the-pick.spec.ts hold it).
+  assert.match(kept, /^\*\*Kept on your device\.\*\* A visit on which you pick nothing sets no cookie\./)
 
   // It promises no more of a guess than the pages do, and offers no look at the numbers.
   assert.doesNotMatch(part, /\b(every|each|all)\s+(of\s+)?(the\s+|a\s+|your\s+)?(game's\s+)?(guess|guesses|try|tries|attempt)/i)
@@ -532,6 +529,8 @@ const FAMILIES = {
   'bird-part-box': [SECTIONS, 'the ids of the sections in the files of `src/assets/data/bird-side/`'],
   'bird-map-switched': [[.../export type View = ([^\n]*)/.exec(read('src/app/bird-sightings/map-frame.ts'))[1].matchAll(/'([^']*)'/g)].map(([, view]) => view),
     'the type `View` of `src/app/bird-sightings/map-frame.ts`'],
+  'card-page-jump': [[.../export const PAGE_PARTS = \[([^\]]*)\] as const/.exec(read('src/app/bird-card/card-page-parts.ts'))[1].matchAll(/'([^']*)'/g)].map(([, part]) => part),
+    '`PAGE_PARTS` in `src/app/bird-card/card-page-parts.ts`'],
   'search-typed': [['text', 'names', 'sentence', 'nothing'], '`SEARCH_KINDS` in `src/app/count-families.ts`'],
   'bird-display': [['SILHOUETTES', 'ROBBIE', 'PLATES'].map(pack => new RegExp(`export const ${pack} = '([a-z]+)'`).exec(read('src/app/store/asset-packs.ts'))[1]),
     '`SILHOUETTES`, `ROBBIE` and `PLATES` in `src/app/store/asset-packs.ts`, the displays every build\'s list has'],
@@ -574,6 +573,11 @@ test('the fixed names are three lists of the service\'s: small letters and hyphe
   for (const name of [...CONTROLS, ...VIEW_NAMES, ...STATES]) assert.match(name, /^[a-z]+(-[a-z]+)+$/, name)
   assert.equal(new Set([...CONTROLS, ...VIEW_NAMES, ...STATES]).size, CONTROLS.length + VIEW_NAMES.length + STATES.length, 'a name stands twice in the lists')
   assert.ok(CONTROLS.length < 70, `${CONTROLS.length} names of controls: the list is to stay under seventy`)
+  // The cookie question's two answers and the footer's way back to it had a name each until the question left: none is a name any more.
+  for (const gone of ['consent-accepted', 'consent-declined', 'cookie-settings']) {
+    assert.ok(!CONTROLS.includes(gone), `${gone} is a name of the list again`)
+    assert.ok(!service.includes(`'${gone}'`), `the service writes ${gone}`)
+  }
   for (const name of VIEW_NAMES) assert.match(name, /^view-/, `${name}: a screen's name begins with view-`)
   for (const name of CONTROLS) assert.doesNotMatch(name, /^view-/, `${name}: a control's name does not begin with view-`)
   // What a page met is written out, as the screens are: eight names, of which the three of a bird's page begin as a screen's does.
@@ -625,6 +629,7 @@ test('every name a template or a component hands over is a name of the list, wri
 const SEVERAL_OF_ONE_NAME = [
   ['src/app/app.component.html', 'link-footer', 9, 'every link of the footer says that a link of the footer was pressed, and after it which link',
     'e2e/count-met.spec.ts'],
+  ['src/app/bird-card/card-page-bar/card-page-bar.component.html', 'card-page-jump', 2, 'each button of the pair "Card" and "Bird" says the pair'],
   ['src/app/daily/daily-page.component.html', 'birdle-sheet', 2, 'three buttons that open a sheet each say the sheet'],
   ['src/app/fan-art/fan-art.component.html', 'link-source', 3, 'every link to a source that shares its template with another'],
   ['src/app/first-visit/first-visit.component.html', 'first-visit-way', 3, 'line says that a button of the line was pressed, and after it which', 'e2e/count-met.spec.ts'],
@@ -677,6 +682,9 @@ test('a family is a fixed name and the values the site\'s data has for it: the l
   assert.deepEqual(written('MAP_VIEWS'), FAMILIES['bird-map-switched'][0], 'the views of a bird\'s two maps, against the frame\'s own type')
   assert.deepEqual(written('CARD_KINDS'), FAMILIES['filter-card-kinds'][0], 'the kinds of card a count chip switches, against the query\'s switches')
   assert.deepEqual(written('SEARCH_KINDS'), FAMILIES['search-typed'][0])
+  // The two containers of a bird's page are a list of a file of their own, which the page's bar reads too.
+  assert.deepEqual(FAMILIES['card-page-jump'][0], ['card', 'bird'], 'the containers the pair of a bird\'s page leads to')
+  assert.ok(families.includes('\'card-page-jump\': () => PAGE_PARTS'), 'count-families.ts reads the containers of a bird\'s page from their own list')
   // The fixed words of the code, each list against the same words here; where a file of the site
   // has the things the words stand for (the footer's links, the sites a bird is linked on, the
   // kinds of a first visit's line), the words here are read from that file.
@@ -996,7 +1004,6 @@ test('the front README names what is counted with names the site can send, one o
     'a card by its number': name => /^view-card-[a-z]+-\d+$/.test(name),
     'the language': name => name.startsWith(`${SHOWN_IN}-`),
     'which kind of link it was': name => EVERY_MEMBER.includes(name) && /^link-(source|species|footer)-/.test(name),
-    'an answer to the question about Google Analytics': name => /^consent-/.test(name) && CONTROLS.includes(name),
     'how a result of Birdle was shared': name => EVERY_MEMBER.includes(name) && name.startsWith('birdle-share-'),
     'what a page met': name => STATES.includes(name),
     'a file that did not arrive': name => EVERY_MEMBER.includes(name) && name.startsWith('error-file-'),

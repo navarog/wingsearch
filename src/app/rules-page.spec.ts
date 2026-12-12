@@ -10,7 +10,6 @@ import { Store } from '@ngrx/store'
 import { provideMockStore } from '@ngrx/store/testing'
 import { BehaviorSubject, Subject, firstValueFrom, of } from 'rxjs'
 import { filter } from 'rxjs/operators'
-import { AnalyticsService } from './analytics.service'
 import { routes } from './app-routing.module'
 import { AppComponent } from './app.component'
 import { BandComponent } from './band/band.component'
@@ -43,11 +42,6 @@ import { WORDS } from './words.directive'
 
 const WORD = 'zzyzxq'
 const PINK = '?ask=pink%20power'
-
-// The shell tells the address service when the cookie question is answered, and asks nothing else
-// of it, so the specs that draw the shell hand it a stand-in, as app.component.spec.ts does: the
-// service itself reads cookies, the router and Analytics, which those specs stand in for too.
-const addressToldOnly = () => ({ provide: ViewAddressService, useValue: jasmine.createSpyObj('ViewAddressService', ['answered']) })
 
 /** A page for the routes of the app's own table, in the place of the shell they name. */
 @Component({ standalone: false, template: '' })
@@ -84,15 +78,11 @@ describe('the rules question page behind its flag', () => {
 
       /** The shell, drawn with its own template and with the band, which holds the doors; the other parts it names are not built. */
       function shell(path = ''): HTMLElement {
-        const analytics = jasmine.createSpyObj('AnalyticsService', ['start'])
-        Object.defineProperty(analytics, 'consent', { get: () => 'denied' })
         TestBed.configureTestingModule({
           imports: [RouterTestingModule],
           declarations: [AppComponent, BandComponent, SearchFormStandInComponent, ...WORDS],
           providers: [
             { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
-            { provide: AnalyticsService, useValue: analytics },
-            addressToldOnly(),
             {
               provide: CountService,
               useValue: jasmine.createSpyObj('CountService', ['visit', 'page', 'drawn', 'met', 'listShows'],
@@ -166,8 +156,7 @@ describe('the rules question page behind its flag', () => {
             { provide: Store, useValue: { select: (s: unknown) => s === selectUrl ? url$ : of(undefined) } },
             { provide: Router, useValue: { navigate: jasmine.createSpy('navigate'), events: routerEvents } },
             { provide: ADDRESS_BAR, useValue: new FakeAddressBar(search) },
-            { provide: CookiesService, useValue: { getCookie: () => '', hasConsent: () => false } },
-            { provide: AnalyticsService, useValue: jasmine.createSpyObj('AnalyticsService', ['pageAddress', 'cameFromView']) },
+            { provide: CookiesService, useValue: { getCookie: () => '' } },
             { provide: Dialog, useValue: {
               afterAllClosed: of(undefined),
               open: (component: unknown, config: { data: unknown }) => {
@@ -300,8 +289,7 @@ describe('the rules question page behind its flag', () => {
         TestBed.configureTestingModule({
           providers: [
             { provide: ADDRESS_BAR, useValue: bar },
-            { provide: CookiesService, useValue: { getCookie: () => '', hasConsent: () => false } },
-            { provide: AnalyticsService, useValue: jasmine.createSpyObj('AnalyticsService', ['pageAddress', 'cameFromView']) },
+            { provide: CookiesService, useValue: { getCookie: () => '' } },
             { provide: Router, useValue: { events: routerEvents } },
           ],
         })
@@ -347,15 +335,11 @@ describe('the rules question page behind its flag', () => {
       it(`the shell tells the count ${on ? 'of the page' : 'nothing of the page'}, started at its address and on the way`, async () => {
         const count = jasmine.createSpyObj('CountService', ['visit', 'page', 'drawn', 'met', 'listShows'],
           { countsVisits: true, countsViews: true })
-        const analytics = jasmine.createSpyObj('AnalyticsService', ['start'])
-        Object.defineProperty(analytics, 'consent', { get: () => 'denied' })
         TestBed.configureTestingModule({
           imports: [RouterTestingModule],
           declarations: [AppComponent, SearchFormStandInComponent],
           providers: [
             { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
-            { provide: AnalyticsService, useValue: analytics },
-            addressToldOnly(),
             { provide: CountService, useValue: count },
             { provide: TranslatePipe, useValue: { transform: (text: string) => text } },
           ],

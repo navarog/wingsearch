@@ -275,7 +275,7 @@ const applySearch = (state: AppState, query: SearchQuery): AppState => {
 
     // The list takes its next cards on a scroll only while it has cards it does not show: a result
     // that fits the first page, an empty one included, has nothing to take, and a scroll over it is
-    // none the list hears (DisplayComponent.onScroll tells Analytics of each one it does hear).
+    // none the list hears.
     return {
         ...state, query, displayedCards, displayedCardsHidden, displayedStats, scrollDisabled: !displayedCardsHidden.length,
         expansion: query.expansion, suggestionsFor, understood,
@@ -600,9 +600,15 @@ const reducer = createReducer(
         return { ...state, activeBonusCards }
     }),
 
-    on(appActions.scroll, (state) => {
-        const displayedCards = state.displayedCards.concat(state.displayedCardsHidden.slice(0, SLICE_WINDOW))
-        const displayedCardsHidden = state.displayedCardsHidden.slice(SLICE_WINDOW)
+    on(appActions.scroll, (state, { across = 1, rowOnly = false }) => {
+        // A page of cards, made up to a whole row where the list says how many cards stand in a row
+        // of it: its last row is whole while cards are still to come. A ruling is no card of a row,
+        // it spans the list, and the rulings come before the cards.
+        const page = rowOnly ? 0 : SLICE_WINDOW
+        const cards = state.displayedCards.concat(state.displayedCardsHidden.slice(0, page)).filter(card => !isRulingCard(card)).length
+        const take = page + (across - cards % across) % across
+        const displayedCards = state.displayedCards.concat(state.displayedCardsHidden.slice(0, take))
+        const displayedCardsHidden = state.displayedCardsHidden.slice(take)
 
         return { ...state, displayedCards, displayedCardsHidden, scrollDisabled: !displayedCardsHidden.length }
     }),

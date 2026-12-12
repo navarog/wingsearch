@@ -1,5 +1,5 @@
 import { Page } from '@playwright/test'
-import { expect, tiles } from './fixtures'
+import { expect, tiles, firstPage } from './fixtures'
 
 // The search row and the six counts as a browser has laid them out, for search-row-counts.spec.ts
 // and search-row-scrollbar.spec.ts. The search row holds the search field and stays at the window's
@@ -46,7 +46,7 @@ export const toggle = (page: Page) => page.locator('app-search .found .filters-t
 /** The list as a visitor who has answered the cookie question gets it, with its fonts. */
 export async function start(page: Page) {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await page.evaluate(() => document.fonts.ready)
 }
 

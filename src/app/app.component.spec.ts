@@ -19,23 +19,22 @@ import { RouterTestingModule } from '@angular/router/testing'
 import { AppComponent } from './app.component'
 import { CookiesService } from './cookies.service'
 import { COUNT_WORDS, CountService } from './count.service'
-import { AnalyticsService, ConsentChoice } from './analytics.service'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { DAILY_TITLE, SHELL_WORDS, dailyTitle, isDailyUrl } from './daily/daily-route'
 import { HOME_TITLE } from './display/display.component'
+import { LeftBehind } from './left-behind'
 import { PlateCreditsDialogComponent } from './plates/plate-credits-dialog.component'
 import { FILTERS_BESIDE } from './search/filters-beside'
 import { SearchComponent } from './search/search.component'
 import { tryRulesPage } from './store/rules-page'
 import { TranslatePipe } from './translate.pipe'
 import { FakeAddressBar } from './view-address.fake'
-import { ADDRESS_BAR, ViewAddressService } from './view-address.service'
+import { ADDRESS_BAR } from './view-address.service'
 import { WORDS } from './words.directive'
 
-// The shell tells the address service when the cookie question is answered, and asks nothing else
-// of it. The service itself reads cookies, the router and Analytics, which these specs stand in
-// for with a few members each; so it is a stand-in here too.
-const address = () => ({ provide: ViewAddressService, useValue: jasmine.createSpyObj('ViewAddressService', ['answered']) })
+// When it starts, the shell has a returning visitor's browser cleared of what the site no longer
+// uses (left-behind.spec.ts holds what that is). Here it is a stand-in that says whether it was asked.
+const leftBehind = () => ({ provide: LeftBehind, useValue: jasmine.createSpyObj('LeftBehind', ['clear']) })
 
 /**
  * The search form as the shell needs it where the form itself is not under test: the shell asks it
@@ -47,30 +46,24 @@ class SearchFormStandInComponent {
   readonly beside = signal(false)
 }
 
-// AppComponent's template is just the shell: the band, the search form with the cookie question
-// and the list handed to it, and the footer. So NO_ERRORS_SCHEMA lets us assert on the component
-// without pulling in the whole module graph (store, Material, every card component).
+// AppComponent's template is just the shell: the band, the search form with the list handed to it,
+// and the footer. So NO_ERRORS_SCHEMA lets us assert on the component without pulling in the whole
+// module graph (store, Material, every card component).
 describe('AppComponent', () => {
   let fixture: ComponentFixture<AppComponent>
   let component: AppComponent
   let cookies: jasmine.SpyObj<CookiesService>
-  let analytics: jasmine.SpyObj<AnalyticsService>
-  let consent: ConsentChoice
 
   beforeEach(() => {
     cookies = jasmine.createSpyObj('CookiesService', ['getCookie', 'setCookie'])
     cookies.getCookie.and.returnValue('')
-    consent = null
-    analytics = jasmine.createSpyObj('AnalyticsService', ['start'])
-    Object.defineProperty(analytics, 'consent', { get: () => consent })
 
     TestBed.configureTestingModule({
       imports: [RouterTestingModule],
       declarations: [AppComponent, SearchFormStandInComponent, ...WORDS],
       providers: [
         { provide: CookiesService, useValue: cookies },
-        { provide: AnalyticsService, useValue: analytics },
-        address(),
+        leftBehind(),
         provideMockStore({ initialState: { app: { translatedContent: {} } } }),
         TranslatePipe,
       ],
@@ -98,100 +91,41 @@ describe('AppComponent', () => {
     expect(compiled.querySelector('app-search > app-display')).toBeTruthy()
   })
 
-  describe('consent banner', () => {
-    it('shows when the visitor has not answered it', () => {
-      component.ngOnInit()
-
-      expect(component.displayConsent).toBe(true)
-    })
-
-    it('starts analytics with the stored language', () => {
-      cookies.getCookie.and.callFake(name => name === 'language' ? 'de' : '')
-
-      component.ngOnInit()
-
-      expect(analytics.start).toHaveBeenCalledOnceWith('de')
-    })
-
-    for (const answer of ['granted', 'denied'] as const)
-      it(`stays hidden once it has been answered (${answer})`, () => {
-        consent = answer
-
-        component.ngOnInit()
-
-        expect(component.displayConsent).toBe(false)
-      })
-
-    it('hides once it is answered', () => {
-      component.ngOnInit()
-
-      component.onConsentChange()
-
-      expect(component.displayConsent).toBe(false)
-    })
-
-    it('tells the address service of the answer, which can keep a language only from then on', () => {
-      const told = TestBed.inject(ViewAddressService) as jasmine.SpyObj<ViewAddressService>
-      component.ngOnInit()
-      expect(told.answered).not.toHaveBeenCalled()
-
-      component.onConsentChange()
-
-      expect(told.answered).toHaveBeenCalledTimes(1)
-    })
-
-    it('comes back from the footer link, so the answer can be changed', () => {
-      consent = 'granted'
+  // The site asked a cookie question until Google Analytics left it. Nothing asks now: a first
+  // visit is the page a visitor had after an answer.
+  describe('no question', () => {
+    it('is drawn on a first visit: none in the search form or anywhere else, and the form is told of none', () => {
       fixture.detectChanges()
       const compiled: HTMLElement = fixture.nativeElement
-      expect(compiled.querySelector('app-consent')).toBeNull()
-
-      compiled.querySelector<HTMLButtonElement>('footer button.cookie-settings').click()
-      fixture.detectChanges()
-
-      expect(compiled.querySelector('app-consent')).toBeTruthy()
-    })
-
-    // The search form has a row of its own above the list (how a sentence was read), where the question
-    // of a first visit used to be laid over it. The form can only hold the two apart if the question is
-    // its own content: it is handed to the form, before the list, and the form is told that it has it.
-    it('is handed to the search form on a first visit, before the list, and the form is told that it has it', () => {
-      fixture.detectChanges()
-      const compiled: HTMLElement = fixture.nativeElement
-
-      expect(compiled.querySelectorAll('app-consent').length).toBe(1)
-      expect(compiled.querySelector('app-search > app-consent')).toBeTruthy()
-      expect(Array.from(compiled.querySelector('app-search').children, part => part.tagName.toLowerCase()))
-        .toEqual(['app-consent', 'app-display'])
-      expect(compiled.querySelector('app-search').classList).toContain('with-question')
-      expect(compiled.querySelector('app-consent').classList).not.toContain('floating')
-    })
-
-    it('leaves the search form once it is answered', () => {
-      fixture.detectChanges()
-      const compiled: HTMLElement = fixture.nativeElement
-
-      // The answer, as the question reports it (the question itself is not rendered here).
-      compiled.querySelector('app-consent').dispatchEvent(new Event('consentChange'))
-      fixture.detectChanges()
 
       expect(compiled.querySelector('app-consent')).toBeNull()
       expect(compiled.querySelector('app-search').classList).not.toContain('with-question')
-      expect(compiled.querySelector('app-search > app-display')).toBeTruthy()
+      // The form holds what the shell hands it, which is the list and nothing else.
+      expect(Array.from(compiled.querySelector('app-search').children, part => part.tagName.toLowerCase())).toEqual(['app-display'])
     })
 
-    it('floats outside the search form when it comes back from the footer link', () => {
-      consent = 'denied'
+    it('can be asked for from the footer: its one button is the way to the plate credits', () => {
       fixture.detectChanges()
-      const compiled: HTMLElement = fixture.nativeElement
+      const footer: HTMLElement = fixture.nativeElement.querySelector('footer')
 
-      compiled.querySelector<HTMLButtonElement>('footer button.cookie-settings').click()
+      expect(Array.from(footer.querySelectorAll('button')).map(button => button.className)).toEqual(['plate-credits'])
+      expect(footer.textContent).not.toContain('Cookie settings')
+    })
+
+    it('is left in the browser: what the site no longer uses is cleared once, when the shell starts', () => {
+      const cleared = TestBed.inject(LeftBehind) as jasmine.SpyObj<LeftBehind>
+      expect(cleared.clear).not.toHaveBeenCalled()
+
+      fixture.detectChanges()
       fixture.detectChanges()
 
-      expect(compiled.querySelectorAll('app-consent').length).toBe(1)
-      expect(compiled.querySelector('app-consent').classList).toContain('floating')
-      expect(compiled.querySelector('app-search app-consent')).toBeNull()
-      expect(compiled.querySelector('app-search').classList).not.toContain('with-question')
+      expect(cleared.clear).toHaveBeenCalledTimes(1)
+    })
+
+    it('stores nothing when the shell starts', () => {
+      fixture.detectChanges()
+
+      expect(cookies.setCookie).not.toHaveBeenCalled()
     })
   })
 
@@ -323,15 +257,12 @@ describe('AppComponent, started at an address', () => {
 
   /** Builds the shell with the address already `path` and the tab's title `served`. */
   function startAt(path: string, served: string) {
-    const analytics = jasmine.createSpyObj('AnalyticsService', ['start'])
-    Object.defineProperty(analytics, 'consent', { get: () => 'denied' })
     TestBed.configureTestingModule({
       imports: [RouterTestingModule],
       declarations: [AppComponent, SearchFormStandInComponent],
       providers: [
         { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
-        { provide: AnalyticsService, useValue: analytics },
-        address(),
+        leftBehind(),
         { provide: TranslatePipe, useValue: { transform: (text: string) => text } },
       ],
       schemas: [NO_ERRORS_SCHEMA],
@@ -375,15 +306,12 @@ describe('AppComponent and the count without cookies', () => {
     // `met` and `listShows` are what the shell tells of an address it has no page for and of a list that shows no card.
     const methods = ['visit', 'page', 'drawn', 'guessed', 'ended', 'met', 'listShows']
     const count = jasmine.createSpyObj('CountService', methods, { countsVisits, countsViews })
-    const analytics = jasmine.createSpyObj('AnalyticsService', ['start'])
-    Object.defineProperty(analytics, 'consent', { get: () => 'denied' })
     TestBed.configureTestingModule({
       imports: [RouterTestingModule],
       declarations: [AppComponent, SearchFormStandInComponent, ...WORDS],
       providers: [
         { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
-        { provide: AnalyticsService, useValue: analytics },
-        address(),
+        leftBehind(),
         { provide: CountService, useValue: count },
         provideMockStore({ initialState: { app: { language, translatedContent } } }),
         TranslatePipe,
@@ -515,19 +443,17 @@ describe('AppComponent and the count without cookies', () => {
     expect(sentence.textContent).toBe(`${COUNT_WORDS.footer} `)
     expect(link.textContent).toBe(COUNT_WORDS.more)
     expect(line.querySelectorAll('a').length).toBe(1)
-    expect(line.compareDocumentPosition(footer.querySelector('.cookie-settings')) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
-    // The sentences the footer had until the question became one line are the README's.
+    // The sentences the footer once had are the README's.
     expect(footer.textContent).not.toContain('the site you came from')
     expect(footer.textContent).not.toContain('kind of page')
     expect(footer.textContent).not.toContain('are counted too')
   })
 
-  it('leads from that link to the part of the README of that name, in a tab of its own, and tells Analytics nothing of it', () => {
+  it('leads from that link to the part of the README of that name, in a tab of its own', () => {
     const link = startAt('').footer.querySelector<HTMLAnchorElement>('.counted a')
 
     expect(link.getAttribute('href')).toBe('https://github.com/navarog/wingsearch#what-is-counted')
     expect([link.target, link.rel]).toEqual(['_blank', 'noopener noreferrer'])
-    expect(link.hasAttribute('appAnalyticsEvent')).toBe(false)
   })
 
   it('says the same line whether the kinds of pages are counted or not', () => {
@@ -542,7 +468,7 @@ describe('AppComponent and the count without cookies', () => {
     expect(footer.querySelector('.counted')).toBeNull()
     expect(footer.textContent).not.toContain('GoatCounter')
     expect(footer.textContent).not.toContain('counted')
-    expect(footer.querySelector('.cookie-settings')).toBeTruthy()
+    expect(footer.querySelector('.cookie-settings')).toBeNull()
   })
 
   it('says the same on Birdle\'s page, whose footer is the shell\'s', () => {
@@ -567,15 +493,12 @@ describe('AppComponent and the count without cookies', () => {
 
 describe('AppComponent with the real count service', () => {
   it('shows no line about counting in the page the specs run in, which names no count address', () => {
-    const analytics = jasmine.createSpyObj('AnalyticsService', ['start'])
-    Object.defineProperty(analytics, 'consent', { get: () => null })
     TestBed.configureTestingModule({
       imports: [RouterTestingModule],
       declarations: [AppComponent, SearchFormStandInComponent],
       providers: [
         { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
-        { provide: AnalyticsService, useValue: analytics },
-        address(),
+        leftBehind(),
         { provide: TranslatePipe, useValue: { transform: (text: string) => text } },
       ],
       schemas: [NO_ERRORS_SCHEMA],
@@ -597,15 +520,12 @@ describe('AppComponent, in another language', () => {
 
   /** The shell at the puzzle's address, with the puzzle's code not fetched, in a language with these rows. */
   async function failedPuzzle(language: string, translatedContent: { [text: string]: { Translated: string } }) {
-    const analytics = jasmine.createSpyObj('AnalyticsService', ['start'])
-    Object.defineProperty(analytics, 'consent', { get: () => 'denied' })
     TestBed.configureTestingModule({
       imports: [RouterTestingModule],
       declarations: [AppComponent, SearchFormStandInComponent, ...WORDS],
       providers: [
         { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
-        { provide: AnalyticsService, useValue: analytics },
-        address(),
+        leftBehind(),
         provideMockStore({ initialState: { app: { language, translatedContent } } }),
         TranslatePipe,
       ],
@@ -672,21 +592,17 @@ describe('AppComponent, in another language', () => {
 })
 
 // The shell with the search form drawn for real. The form lays out what the shell hands it, the
-// cookie question of a first visit and the list, and the shell says on the list's own element
-// whether the filters stand beside it: the list then has less of the window's width, and its own
-// style sets fewer cards across.
+// list, and the shell says on the list's own element whether the filters stand beside it: the list
+// then has less of the window's width, and its own style sets fewer cards across.
 describe('AppComponent with the search form drawn', () => {
   /**
    * The shell on the list's page, in a window that is wide enough for the filters beside the list
    * or in one that is not. `becomes` changes the window's width under the page, as a browser
    * tells of it.
    */
-  function shell(wide: boolean, consent: ConsentChoice = 'denied') {
-    const cookies = jasmine.createSpyObj('CookiesService', ['getCookie', 'setCookie', 'deleteCookie', 'hasConsent'])
+  function shell(wide: boolean) {
+    const cookies = jasmine.createSpyObj('CookiesService', ['getCookie', 'setCookie', 'deleteCookie'])
     cookies.getCookie.and.returnValue('')
-    cookies.hasConsent.and.returnValue(false)
-    const analytics = jasmine.createSpyObj('AnalyticsService', ['start', 'pageAddress', 'cameFromView', 'sendEvent', 'setLanguage'])
-    Object.defineProperty(analytics, 'consent', { get: () => consent })
     TestBed.configureTestingModule({
       imports: [
         RouterTestingModule, NoopAnimationsModule, FormsModule, ReactiveFormsModule, MatAutocompleteModule, MatButtonModule,
@@ -695,7 +611,7 @@ describe('AppComponent with the search form drawn', () => {
       declarations: [AppComponent, SearchComponent, TranslatePipe, ...WORDS],
       providers: [
         { provide: CookiesService, useValue: cookies },
-        { provide: AnalyticsService, useValue: analytics },
+        leftBehind(),
         // The form reads the view from the address: the real one is the address of the page the specs run in.
         { provide: ADDRESS_BAR, useValue: new FakeAddressBar() },
         provideMockStore({ initialState: { app: {
@@ -704,7 +620,7 @@ describe('AppComponent with the search form drawn', () => {
         } } }),
         TranslatePipe,
       ],
-      // The band, the list, the question and the parts of the form are not built.
+      // The band, the list and the parts of the form are not built.
       schemas: [NO_ERRORS_SCHEMA],
     })
     // The window's width, as the form asks the browser for it and is told of a change.
@@ -788,36 +704,11 @@ describe('AppComponent with the search form drawn', () => {
     expect(list().parentElement).toBe(results)
     expect(results.lastElementChild).toBe(list())
     expect(Array.from(page.children, part => part.tagName.toLowerCase())).toEqual(['app-site-band', 'app-search', 'footer'])
-  })
-
-  it('has the cookie question of a first visit inside the form\'s results too, before the list', () => {
-    const { page, list } = shell(true, null)
-    const results = page.querySelector<HTMLElement>('app-search section.results')
-    const question = page.querySelector('app-consent')
-
-    expect(page.querySelectorAll('app-consent').length).toBe(1)
-    expect(results.contains(question)).toBe(true)
-    // In the box above the list, after the form's own row there.
-    expect(question.parentElement).toBe(results.querySelector(':scope > .below-panel'))
-    expect(question.previousElementSibling.tagName.toLowerCase()).toBe('app-understood')
-    expect(question.compareDocumentPosition(list()) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
-    expect(page.querySelector('app-search').classList).toContain('with-question')
-    // Neither is in the search row or in the filters.
-    for (const part of [question, list()]) {
-      expect(part.closest('.fieldrow')).toBeNull()
-      expect(part.closest('aside.filters')).toBeNull()
-    }
-  })
-
-  it('leaves the list where it is when the question is answered and goes', () => {
-    const { fixture, page, list } = shell(true, null)
-
-    page.querySelector('app-consent').dispatchEvent(new Event('consentChange'))
-    fixture.detectChanges()
-
-    expect(page.querySelector('app-consent')).toBeNull()
-    expect(list().parentElement).toBe(page.querySelector('app-search section.results'))
-    expect(beside(list())).toBe(true)
-    expect(page.querySelector('app-search').classList).not.toContain('with-question')
+    // In the box above the list the form has its own row and nothing of the shell's.
+    const above = results.querySelector(':scope > .below-panel')
+    expect(Array.from(above.children, part => part.tagName.toLowerCase())).toEqual(['app-understood'])
+    // The list is neither in the search row nor in the filters.
+    expect(list().closest('.fieldrow')).toBeNull()
+    expect(list().closest('aside.filters')).toBeNull()
   })
 })

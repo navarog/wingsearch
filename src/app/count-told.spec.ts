@@ -332,7 +332,7 @@ describe('a first visit\'s line about its language, to the count without cookies
         { provide: SITE_LANGUAGES, useValue: LIST },
         {
           provide: ViewAddressService,
-          useValue: { visitor: visitorOf({ list: LIST, browser, answered: false, stored: null }), saidLanguage: signal(said) },
+          useValue: { visitor: visitorOf({ list: LIST, browser, stored: null }), saidLanguage: signal(said) },
         },
         { provide: CountService, useValue: heard.count },
       ],

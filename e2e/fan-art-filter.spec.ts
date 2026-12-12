@@ -1,7 +1,6 @@
 import { Page } from '@playwright/test'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
-import { test, expect, tiles, searchBox, openFilters, showList, filtersFrame, languageName } from './fixtures'
-import { QUESTION } from './count-lines'
+import { test, expect, tiles, firstPage, searchBox, openFilters, showList, filtersFrame, languageName } from './fixtures'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 
 // The Fan Art Pack filter narrows the birds to the 255 that have a card in the publisher's Fan Art
@@ -93,7 +92,7 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       test.skip(isMobile !== (width < 600), 'a phone\'s widths in the phone project, the desktop\'s in the desktop project')
       await page.setViewportSize({ width, height })
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await openFilters(page)
       const filters = filtersFrame(page)
       // The filters are open, and what stood around the switch is there: the promo packs before it,
@@ -154,7 +153,7 @@ test.describe('hidden, the Fan Art Pack filter', () => {
     test.setTimeout(120_000)
     await page.setViewportSize({ width: 320, height: 844 })
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await openFilters(page)
     await expect(reset(page)).toHaveCount(1)
     await expect(showCards(page)).toHaveCount(1)
@@ -193,7 +192,7 @@ test.describe('hidden, the Fan Art Pack filter', () => {
 
   test('leaves Tab from the Expansions list to go through the promo packs and the "Bird display" select to the foot of the filters, which ends with Reset', async ({ page }) => {
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await openFilters(page)
     await expect(expansions(page)).toHaveCount(1)
 
@@ -289,7 +288,7 @@ test.describe('hidden, the Fan Art Pack filter', () => {
     await expect(page.getByRole('dialog').locator('app-fan-art')).toHaveCount(1)
     await expect(page.getByRole('dialog').locator('app-fan-art')).not.toContainText('Fan Art Pack')
 
-    const close = page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true })
+    const close = page.getByRole('dialog').getByRole('button', { name: 'Back', exact: true })
     await expect(close).toHaveCount(1)
     await close.click()
     await settled(page, '?nest=platform')
@@ -299,7 +298,7 @@ test.describe('hidden, the Fan Art Pack filter', () => {
   test('is not brought back by Back or Forward to an entry made while the site had the switch', async ({ page }) => {
     const herons = await shownAt(page, '?find=heron')
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     const plain = await list(page)
 
     // An entry as the switch made it, in this tab's history: what a visitor has who pressed the
@@ -347,7 +346,7 @@ test.describe('hidden, the Fan Art Pack filter', () => {
   for (const typed of ['fan art', 'fan art pack', 'Fan Art Pack']) {
     test(`is not what "${typed}" typed into the search box asks for: the words are searched as words`, async ({ page }) => {
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await searchBox(page).fill(typed)
       await expect.poll(() => address(page)).toBe(`?find=${encodeURIComponent(typed)}`)
 
@@ -364,14 +363,14 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       await expect(tiles(page)).toHaveCount(0)
       await expect(chips(page)).toHaveCount(0)
       await searchBox(page).fill('')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       expect(address(page)).toBe('')
     })
   }
 
   test('is not one of the filters a sentence is read as: "wetland fan art" is the wetland birds with "art" in a name', async ({ page }) => {
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await searchBox(page).fill('wetland fan art')
 
     await expect(chip(page, 'Wetland')).toHaveCount(1)
@@ -402,9 +401,8 @@ test.describe('hidden, the Fan Art Pack filter', () => {
   })
 
   // The "Bird display" field stands where the switch's row was, and Reset in the foot of the
-  // filters after it. On a first visit the cookie question is unanswered, over the list: each
-  // control of the end of the filters still takes a press at its middle, at the two usual sizes
-  // and at a width between them.
+  // filters after it. On a first visit each control of the end of the filters takes a press at
+  // its middle, at the two usual sizes and at a width between them.
   for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
     const size = `${width}x${height}`
     test(`leaves the end of the open filters to its own presses on a first visit, at ${size}`, async ({ page, context, isMobile }) => {
@@ -412,13 +410,8 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       await context.clearCookies()
       await page.setViewportSize({ width, height })
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
-      const question = page.getByRole('region', { name: QUESTION })
-      await expect(question).toBeVisible()
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await openFilters(page)
-      // Beside the list the filters leave the question in sight. In the list's place they are
-      // drawn and the question is not, until they are hidden again.
-      await expect(question).toBeVisible({ visible: beside(page) })
       await page.evaluate(() => document.fonts.ready)
 
       const pressed = await page.evaluate(() => {
@@ -442,10 +435,6 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       // expansions and is not one of these: e2e/language-picker.spec.ts presses it on a first visit.
       expect(pressed.tried, 'controls pressed').toBeGreaterThanOrEqual(20)
       expect(pressed.missed).toEqual([])
-      // The question is still there, unanswered: beside the filters, or back with the list once they are hidden.
-      await showList(page)
-      await expect(question).toBeVisible()
-      await expect(question).toHaveCount(1)
     })
   }
 })
@@ -456,7 +445,7 @@ test.describe('shown, the Fan Art Pack filter', () => {
   test('is a switch in the open filters, between the promo packs and the "Bird display" field, with the count of the birds that have a Fan Art card',
     async ({ page }) => {
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await openFilters(page)
 
       await expect(fanArtSwitch(page)).toBeVisible()
@@ -510,7 +499,7 @@ test.describe('shown, the Fan Art Pack filter', () => {
 
   test('is what "fan art" typed into the search box asks for, under a chip that can be removed', async ({ page }) => {
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await searchBox(page).fill('fan art')
 
     await expect(chip(page, 'Fan Art Pack')).toHaveCount(1)

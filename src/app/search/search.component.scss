@@ -25,9 +25,7 @@ $switched-off-symbol: #8e8e8e;
     margin-bottom: var(--ws-s2);
 }
 
-// The row of chips and, on a first visit, the cookie question that app.component.html hands in,
-// above the list and across its width. One box lays out both, so that they cannot share room: the
-// question follows the row. A formatting context of its own keeps the question's margins.
+// The row of chips, in a box of its own above the list and across its width.
 .below-panel {
     display: flow-root;
 }

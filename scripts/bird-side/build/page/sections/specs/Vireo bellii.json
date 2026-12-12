@@ -192,6 +192,7 @@
   {
    "part": "habitat",
    "title": "Habitat and song",
+   "with": ["behaviour"],
    "tiles": [
     {
      "line": {

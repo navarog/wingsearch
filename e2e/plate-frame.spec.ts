@@ -1,7 +1,6 @@
 import { BrowserContext, Locator, Page } from '@playwright/test'
 import { PNG } from 'pngjs'
-import { test, expect, searchBox, tiles } from './fixtures'
-import { QUESTION } from './count-lines'
+import { test, expect, searchBox, tiles, PARTS_OF_A_PAGE } from './fixtures'
 
 // The frame of the plate on a card's page (src/app/page-plate/plate-frame.ts). A plate's picture is
 // the card's picture box, 446 by 684 pixels, and the bird fills a part of it. The page draws the
@@ -13,7 +12,7 @@ import { QUESTION } from './count-lines'
 // draws of each picture; that the bird fills its frame up to the margin, by where the picture lies
 // and by the pixels of a screenshot, at 1280x800, 1000x800 and 390x844; that nothing in the page
 // moves when the credit and the boxes arrive after the page is drawn; who asks for the file of
-// boxes; and, with the cookie question unanswered, that everything under the frame takes a tap
+// boxes; and, on a first visit, that everything under the frame takes a tap
 // where it now stands. plates.spec.ts holds the plate's credit, and every-card.spec.ts the frame
 // of every plate at the two usual sizes.
 
@@ -386,21 +385,21 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
         })
       }
       /** Where every part of the sheet begins, how large the frame is and where the credit begins, from the sheet's own top. */
-      const parts = () => page.locator('.card-page .sheet').evaluate(sheet => {
+      const parts = () => page.locator('.card-page .sheet').evaluate((sheet, partsOfAPage) => {
         const top = sheet.getBoundingClientRect().top
         const at = (el: Element) => Math.round((el.getBoundingClientRect().top - top) * 10) / 10
         // A part that draws no box of its own (the way to propose a bird's page) stands where the
         // one thing it holds does: asked for its own place, it is at the window's corner wherever the page is.
         const drawn = (part: Element) => getComputedStyle(part).display === 'contents' ? part.firstElementChild : part
         const frame = sheet.querySelector('app-page-plate .frame').getBoundingClientRect()
-        // Not the sheet's height: below 1200px the plate is the last part of the page, no room is
-        // held for its credit there, and the sheet grows downwards by the credit, under everything.
+        // Not the sheet's height: where the plate is the last part of the page no room is held for
+        // its credit, and the sheet grows downwards by the credit, under everything.
         return {
-          parts: [...sheet.children].map(part => [part.tagName.toLowerCase() + '.' + part.className, at(drawn(part))]),
+          parts: [...sheet.querySelectorAll(partsOfAPage)].map(part => [part.tagName.toLowerCase() + '.' + part.className, at(drawn(part))]),
           frame: [frame.width, frame.height],
           caption: at(sheet.querySelector('app-page-plate figcaption')),
         }
-      })
+      }, PARTS_OF_A_PAGE)
       const twoFrames = () => page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
       // A card fits its own text when its symbols and its fonts arrive, and a line inside it can
       // move by a part of a pixel then (fit-text.spec.ts and card-page.spec.ts hold the cards);
@@ -497,7 +496,7 @@ test('the file of boxes is asked for with the credits, once a visit, by the firs
 
   // Nothing chosen, which is the plates: the list paints its cards with plates and asks for no box and no credit.
   await context.clearCookies({ name: 'assetPack' })
-  expect((await context.cookies()).map(cookie => cookie.name)).toEqual(['consent'])
+  expect((await context.cookies()).map(cookie => cookie.name)).toEqual([])
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
   await expect(page.locator('.card-grid .content-wrapper[style*="birds-plates/"]').first()).toBeVisible()
@@ -537,19 +536,16 @@ test('a page whose plate cannot be framed, because the file of boxes cannot be h
 })
 
 // What this change moves is everything under the frame: the credit's lines, the link to the scan
-// and the "Plate credits" button now stand where the frame used to reach. A visitor who has not
-// answered the cookie question has the question on the page too, so each of them is hit at its
-// middle there, line by line, at 1280x800, at a width where the question is pulled up under the
-// closed panel, and at 390x844, on the page of a plate in the lowest frame, where they have moved the most.
+// and the "Plate credits" button now stand where the frame used to reach. Each of them is hit at its
+// middle on a first visit, line by line, at 1280x800, at a width between,
+// and at 390x844, on the page of a plate in the lowest frame, where they have moved the most.
 for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
-  test(`with the cookie question unanswered, everything under the frame of a wide plate takes a tap at its middle, ${width}px wide`,
+  test(`on a first visit everything under the frame of a wide plate takes a tap at its middle, ${width}px wide`,
     async ({ page, context, isMobile }) => {
       test.skip(isMobile !== width < 600, 'a phone\'s width on the phone, the others on the desktop')
       await page.setViewportSize({ width, height })
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
-      const question = page.getByRole('region', { name: QUESTION })
-      await expect(question).toBeVisible()
       // A visitor who has chosen nothing is shown the plates, and nothing has opened to say so.
       await expect(page.getByRole('dialog')).toHaveCount(0)
       await searchBox(page).fill('Anthus spragueii')
@@ -604,10 +600,9 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await list.getByRole('button', { name: 'Close' }).click()
       await expect(list).toHaveCount(0)
 
-      // The question is still there to answer once the page is closed, and nothing was kept.
+      // Nothing was kept.
       await page.keyboard.press('Escape')
       await expect(page.getByRole('dialog')).toHaveCount(0)
-      await expect(question).toBeVisible()
       expect(await context.cookies()).toEqual([])
     })
 }

@@ -47,7 +47,7 @@ async function expectDialog(page: Page, card: { id: number, name: string }) {
   await expect(dialog(page)).toHaveCount(1)
   await expect(dialog(page)).toHaveAccessibleName(card.name)
   await expect.poll(() => dialog(page).evaluate(el => el.contains(document.activeElement))).toBe(true)
-  await expect(dialog(page).getByRole('button', { name: 'Close', exact: true })).toBeAttached()
+  await expect(dialog(page).getByRole('button', { name: 'Back', exact: true })).toBeAttached()
 }
 
 async function closeWithEscape(page: Page, tile: Locator) {

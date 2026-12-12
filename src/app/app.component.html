@@ -1,9 +1,8 @@
 @if (onDaily()) {
   <!-- Birdle, the daily puzzle (src/app/daily). Its code is fetched when the page is opened, so until it
-  arrives there is nothing to draw but the room for it. The cookie question is handed to the page,
-  which puts it beside the board: a visitor who opens the puzzle from a shared link never sees the list. -->
+  arrives there is nothing to draw but the room for it. -->
   @if (dailyPage(); as page) {
-    <ng-container *ngComponentOutlet="page; inputs: { question: displayConsent && !consentFloating ? question : null }" />
+    <ng-container *ngComponentOutlet="page" />
   } @else {
     <div class="daily-wait" role="status">
       @if (dailyFailed()) {
@@ -27,22 +26,13 @@
   </app-site-band>
 
   <!-- The search form draws the search row, the row under it and the filters, and lays out what is
-  handed to it here: the list, beside the filters or under the row, and above the list the cookie
-  question of a first visit. The question is in the page, not floating over it: a fixed bar lay over
-  the controls under it and took the taps meant for them. -->
-  <app-search #form [class.with-question]="displayConsent && !consentFloating">
-    @if (displayConsent && !consentFloating) {
-      <app-consent (consentChange)="onConsentChange()"></app-consent>
-    }
+  handed to it here: the list, beside the filters or under the row. -->
+  <app-search #form>
     <!-- The list says on its own element whether the filters stand beside it: it then has less of
     the window's width, and its own style sets fewer cards across. -->
     <app-display [class.beside-filters]="form.beside()"></app-display>
   </app-search>
 }
-
-<ng-template #question>
-  <app-consent (consentChange)="onConsentChange()"></app-consent>
-</ng-template>
 
 <footer>
   <div class="text-wrapper">
@@ -50,10 +40,10 @@
       <!-- Each sentence is a text of the translators' sheet, with the names and the links as its
       parts, so that another language can put them where its own grammar wants them. -->
       <span appSentence="Created with 🖤 by {name}">
-        <ng-template appPart="name"><a appAnalyticsEvent="Github profile" appCount="link-footer" countOf="author" href="https://github.com/navarog" target="_blank" rel="noopener noreferrer">Navarog</a></ng-template>
+        <ng-template appPart="name"><a appCount="link-footer" countOf="author" href="https://github.com/navarog" target="_blank" rel="noopener noreferrer">Navarog</a></ng-template>
       </span><br>
       <span appSentence="Using {link|data} made by {name}" [fill]="{ name: 'TawnyFrogmouth' }">
-        <ng-template appPart="link" let-words><a appAnalyticsEvent="BGG data" appCount="link-footer" countOf="data" href="https://boardgamegeek.com/filepage/193164/wingspan-bird-card-spreadsheet" target="_blank"
+        <ng-template appPart="link" let-words><a appCount="link-footer" countOf="data" href="https://boardgamegeek.com/filepage/193164/wingspan-bird-card-spreadsheet" target="_blank"
     rel="noopener noreferrer">{{words}}</a></ng-template>
       </span><br>
       <!-- What the painted birds on the cards are, for a visitor who chose no display and so was told
@@ -64,23 +54,23 @@
         type="button" class="plate-credits" appCount="plate-credits" (click)="showPlateCredits()" appWords="Plate credits"></button></span><br><br>
     <span appWords="Uses the following fonts:"></span>
     <br><span appSentence="{font} by {name}," [fill]="{ name: 'Nils Cordes' }">
-      <ng-template appPart="font"><a appAnalyticsEvent="Cardenio Modern page" appCount="link-footer" countOf="cardenio-modern" href="http://nilscordes.com/?page_id=564&lang=en" target="_blank" rel="noopener noreferrer">Cardenio Modern</a></ng-template>
+      <ng-template appPart="font"><a appCount="link-footer" countOf="cardenio-modern" href="http://nilscordes.com/?page_id=564&lang=en" target="_blank" rel="noopener noreferrer">Cardenio Modern</a></ng-template>
     </span>
     <br><span appSentence="{font} by {name}," [fill]="{ name: 'Owen Earl' }">
-      <ng-template appPart="font"><a appAnalyticsEvent="Jost page" appCount="link-footer" countOf="jost" href="https://indestructibletype.com/Jost.html" target="_blank" rel="noopener noreferrer">Jost*</a></ng-template>
+      <ng-template appPart="font"><a appCount="link-footer" countOf="jost" href="https://indestructibletype.com/Jost.html" target="_blank" rel="noopener noreferrer">Jost*</a></ng-template>
     </span>
     <br><span appSentence="{font} by {name}," [fill]="{ name: 'Steve Matteson' }">
-      <ng-template appPart="font"><a appAnalyticsEvent="Open Sans page" appCount="link-footer" countOf="open-sans" href="https://github.com/googlefonts/opensans" target="_blank" rel="noopener noreferrer">Open Sans</a></ng-template>
+      <ng-template appPart="font"><a appCount="link-footer" countOf="open-sans" href="https://github.com/googlefonts/opensans" target="_blank" rel="noopener noreferrer">Open Sans</a></ng-template>
     </span>
     <br><span appSentence="{font} by {name}," [fill]="{ name: 'Kevin Burke' }">
-      <ng-template appPart="font"><a appAnalyticsEvent="Pangolin page" appCount="link-footer" countOf="pangolin" href="https://github.com/googlefonts/pangolin" target="_blank" rel="noopener noreferrer">Pangolin</a></ng-template>
+      <ng-template appPart="font"><a appCount="link-footer" countOf="pangolin" href="https://github.com/googlefonts/pangolin" target="_blank" rel="noopener noreferrer">Pangolin</a></ng-template>
     </span>
     <br><span appSentence="{font} by {first}, {second} and {third},"
       [fill]="{ first: 'Vernon Adams', second: 'Ben Nathan', third: 'Thomas Jockin' }">
-      <ng-template appPart="font"><a appAnalyticsEvent="Amatic SC page" appCount="link-footer" countOf="amatic-sc" href="https://github.com/googlefonts/AmaticSC" target="_blank" rel="noopener noreferrer">Amatic SC</a></ng-template>
+      <ng-template appPart="font"><a appCount="link-footer" countOf="amatic-sc" href="https://github.com/googlefonts/AmaticSC" target="_blank" rel="noopener noreferrer">Amatic SC</a></ng-template>
     </span>
     <br><span appSentence="and {font} by {name}" [fill]="{ name: 'Astigmatic' }">
-      <ng-template appPart="font"><a appAnalyticsEvent="Yellowtail page" appCount="link-footer" countOf="yellowtail" href="https://github.com/google/fonts/tree/main/apache/yellowtail" target="_blank" rel="noopener noreferrer">Yellowtail</a></ng-template>
+      <ng-template appPart="font"><a appCount="link-footer" countOf="yellowtail" href="https://github.com/google/fonts/tree/main/apache/yellowtail" target="_blank" rel="noopener noreferrer">Yellowtail</a></ng-template>
     </span>
     <br><br>
     <span appWords="This is not an official Stonemaier Games app and has no official connection to Wingspan"></span>
@@ -92,14 +82,13 @@
       <!-- One short line about the count without cookies, and the way to everything that is
       counted and by whom: the part "What is counted" of the README, which test/count.test.mjs
       holds to that heading. The space after the sentence is written here: between two elements a
-      line break is no space. The link sends Google Analytics no event, as it never did; the count
-      without cookies is told that a link of the footer was pressed, and which, like the others. -->
+      line break is no space. The count without cookies is told that a link of the footer was
+      pressed, and which, like the others. -->
       <span class="counted">
         <span [appWords]="countWords.footer" after=" "></span>
         <a href="https://github.com/navarog/wingsearch#what-is-counted" target="_blank" rel="noopener noreferrer" appCount="link-footer" countOf="what-is-counted" [appWords]="countWords.more"></a>
       </span><br>
     }
-    <button type="button" class="cookie-settings" appCount="cookie-settings" (click)="openConsent()" appWords="Cookie settings"></button>
   </div>
 </div>
 <div class="image-wrapper">
@@ -114,9 +103,3 @@
   </picture>
 </div>
 </footer>
-
-<!-- Reopened from the footer it floats in the corner, as it always did: the player has just asked for
-it, and in the page it would sit under the footer, which the infinite scroll keeps pushing down. -->
-@if (displayConsent && consentFloating) {
-  <app-consent class="floating" (consentChange)="onConsentChange()"></app-consent>
-}

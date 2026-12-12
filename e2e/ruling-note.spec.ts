@@ -8,8 +8,7 @@ import { test, expect, expectPath, tiles } from './fixtures'
 // it was drafted with a language model or edited with one where the repository's records show one
 // of the two, and the original as a link (or the name of the document, where the source is one).
 //
-// Nothing here answers the cookie question, so every test is a first visit, with the question on
-// the page, at 1280x800 and at 390x844; the tests of where the marks lie also run at 900px wide.
+// Every test is a first visit, at 1280x800 and at 390x844; the tests of where the marks lie also run at 900px wide.
 // No link to a source is followed: the guard in fixtures.ts fails a test whose page asks another
 // host for anything, and the links are read by their address and hit-tested, never pressed.
 
@@ -539,20 +538,6 @@ async function expectMarksLieClear(page: Page, place: string) {
     await mark(ruling).click()
     await expect(box(ruling)).toBeHidden()
   }
-
-  if (place === 'the list') {
-    // The cookie question is on the page with the rulings, still to be answered, and its two
-    // buttons take their own presses.
-    const question = page.locator('app-consent button')
-    await expect(question).toHaveCount(2)
-    for (const button of await question.all()) {
-      expect(await button.evaluate(el => {
-        el.scrollIntoView({ block: 'center', behavior: 'instant' })
-        const at = el.getBoundingClientRect()
-        return el.contains(document.elementFromPoint(at.left + at.width / 2, at.top + at.height / 2))
-      }), 'a button of the cookie question takes a press at its middle').toBe(true)
-    }
-  }
 }
 
 for (const place of Object.keys(PLACES)) {
@@ -585,8 +570,7 @@ test('a bonus card\'s dialog: where a finger\'s mark reaches into a link of the 
     expect(found.onSource, 'marks that lie on the control of their source').toEqual([])
   })
 
-// Between a phone and a wide window: where the cookie question stands in the room under the search
-// panel, and a bird's page has two columns.
+// Between a phone and a wide window, where a bird's page has two columns.
 test.describe('at 900px wide', () => {
   test.use({ viewport: { width: 900, height: 800 } })
 
@@ -640,18 +624,3 @@ test.describe('at 1000x600', () => {
   })
 })
 
-test('the list: for a visitor who has answered the cookie question the marks lie as clear', async ({ page, context, baseURL }) => {
-  await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
-  await expectMarksLieClearAnswered(page)
-})
-
-async function expectMarksLieClearAnswered(page: Page) {
-  const rulings = await PLACES['the list'](page)
-  await settled(page)
-  await expect(page.locator('app-consent button')).toHaveCount(0)
-  const found = await lie(rulings)
-
-  expect(found.marks).toBe(await rulings.count())
-  expect([found.small, found.onSource, found.missed, found.outside, found.othersMissed, found.taken, found.taller])
-    .toEqual([[], [], [], [], [], [], []])
-}

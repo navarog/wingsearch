@@ -90,6 +90,11 @@ export interface PlateCredit {
    * race and not the card's: the credit says it.
    */
   printedName?: string
+  /**
+   * What the plate shows of its bird where that is not what the card brings to mind and the sheet
+   * letters no word for it: the female alone. The credit says it in a sentence of its own.
+   */
+  shows?: 'female'
   /** The licence the scan's page states, beside the ground or in its place */
   licence?: PlateLicence
   /** Scientific names of other species drawn on the same plate */
@@ -227,6 +232,12 @@ export const NAME_OF_ANOTHER = 'The book names this bird {name}, a name that was
  * who sees that name on the plate knows that it was seen. The name goes where the braces are.
  */
 export const PRINTED_NAME = 'The plate names this bird {name}.'
+/**
+ * A sixth sentence, in the same place: the plate shows the female alone, on a sheet that has no
+ * other figure of the bird and letters no word for her. A sheet that letters the word has it in
+ * the name the plate prints, and the fifth sentence says it.
+ */
+export const SHOWS_FEMALE = phrase('The plate shows the female.')
 
 /**
  * What the credit of a plate says where the larger picture of the plate was enlarged by an
@@ -416,8 +427,8 @@ export const groundInEnglish = (credit: PlateCredit, words: (text: string) => st
  * The sentences that follow a plate's ground, in the reader's language: "Louis Agassiz Fuertes
  * died in 1927." beside a ground that rests on a year, and what the source's record of the book
  * says about rights where it gives no statement of them: nothing, or a copyright notice of long
- * ago; and last, that the book's name for the bird was first given to another bird. None for most
- * plates. `words` is the translation; one that has lost the place of a name or of a year is not
+ * ago; then that the book's name for the bird was first given to another bird, which name the
+ * plate itself prints, and last that the plate shows the female. None for most plates. `words` is the translation; one that has lost the place of a name or of a year is not
  * used, because the sentence would lose it.
  */
 export const groundFacts = (credit: PlateCredit, words: (text: string) => string): string[] => {
@@ -443,6 +454,8 @@ export const groundFacts = (credit: PlateCredit, words: (text: string) => string
     const translated = words(PRINTED_NAME)
     facts.push((translated.split('{name}').length === 2 ? translated : PRINTED_NAME).replace('{name}', () => credit.printedName))
   }
+  if (credit.shows === 'female')
+    facts.push(words(SHOWS_FEMALE))
   return facts
 }
 

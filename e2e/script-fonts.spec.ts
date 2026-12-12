@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
-import { test, expect, tiles, openFilters, showList, languageButton, languageName, languagePanel, SiteGuard } from './fixtures'
+import { test, expect, tiles, openFilters, languageButton, languageName, languagePanel, SiteGuard, firstPage } from './fixtures'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 import { manyLanguages, withLanguages } from './made-up-languages'
 import { fromOwnServer } from './own-server'
@@ -234,12 +234,14 @@ const pastItsBox = (page: Page, scope: string) => page.evaluate(scope => {
 
 /**
  * The list in Japanese with one card, the page of that card, and the search form with its filters
- * open. A view that cannot be seen whole at once has a second state (`then`), and is read in both.
+ * open: a view in Japanese, and how many Japanese characters it has at the least, enough for the
+ * look at its fonts to mean something.
  */
-const VIEWS: { name: string, scope: string, open: (page: Page) => Promise<void>, then?: (page: Page) => Promise<void> }[] = [
+const VIEWS: { name: string, scope: string, least: number, open: (page: Page) => Promise<void> }[] = [
   {
     name: 'a tile of the list',
     scope: '.card-grid .card-tile',
+    least: 20,
     open: async page => {
       await page.goto(`./?lang=ja&find=${encodeURIComponent(NAME)}`)
       await expect(tiles(page)).toHaveCount(1)
@@ -249,37 +251,33 @@ const VIEWS: { name: string, scope: string, open: (page: Page) => Promise<void>,
   {
     name: 'a card\'s page',
     scope: '.card-page .sheet',
+    least: 20,
     open: async page => {
       await page.goto(`card/${CARD}?lang=ja`)
       await expect(page.locator('.card-page h1')).toHaveText(NAME)
       await expect(page.locator('.card-page.arriving')).toHaveCount(0)
       // The plate's credit, which arrives after the page, in Japanese where the language has the words.
       await expect(page.locator('app-page-plate figcaption .credit')).toBeVisible()
-      // What the page folds away is text of the page too: the card in words, and on a phone the related rulings.
+      // What the page folds away is text of the page too: on a phone the related rulings. The card in words stands open.
       await page.evaluate(() => document.querySelectorAll<HTMLDetailsElement>('.card-page .sheet details').forEach(fold => fold.open = true))
-      await expect(page.locator('.card-page details.fold .power')).toBeVisible()
+      await expect(page.locator('.card-page .in-words .power')).toBeVisible()
     },
   },
   {
-    // The filters' own labels are English in Japanese today. Their Japanese is the name of a bonus
-    // card that is chosen as a filter, on its chip among the filters, and the cookie question, which
-    // stands above the list. The view is everything of the search form but the list, which the form
+    // The filters' own labels are English in Japanese today. Their Japanese is little: the name of a
+    // bonus card that is chosen as a filter, on its chip among the filters. (Until the site stopped
+    // asking its cookie question, the question stood above the list with a Japanese line and two
+    // Japanese choices.) The view is everything of the search form but the list, which the form
     // also lays out: the search row and the row under it, the filters, and what stands above the list.
-    // Beside the list the filters leave the question in sight. In the list's place they are drawn
-    // and the question is not, until they are hidden again: the second state.
-    name: 'the open filters and the cookie question',
+    name: 'the open filters',
     scope: 'app-search .fieldrow, app-search .hintrow, app-search .found, app-search aside.filters, app-search .below-panel',
+    least: 10,
     open: async page => {
       await page.goto(`./?lang=ja&bonus=${BONUS}`)
       await expect(page.locator('html')).toHaveAttribute('lang', 'ja')
       await expect(tiles(page).first()).toBeVisible()
       await openFilters(page)
       await expect(page.locator('app-search aside.filters mat-chip-row.custom-chip')).toHaveText(new RegExp(BONUS_NAME))
-      await expect(page.locator('app-search app-consent')).toBeVisible({ visible: page.viewportSize().width >= FILTERS_BESIDE })
-    },
-    then: async page => {
-      await showList(page)
-      await expect(page.locator('app-search app-consent')).toBeVisible()
     },
   },
 ]
@@ -287,7 +285,7 @@ const VIEWS: { name: string, scope: string, open: (page: Page) => Promise<void>,
 test.describe('loading', () => {
   test('an English visit asks for the font files it asked for before there was a font of another script', async ({ page, guard }) => {
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await settled(page)
     // The filters are a part of the list's page: shown beside the list in a wide window, and hidden
     // in a narrower one, where they are not laid out until they are shown. A browser asks for a face
@@ -304,12 +302,11 @@ test.describe('loading', () => {
     await expect(page.locator('.card-page.arriving')).toHaveCount(0)
     await settled(page)
     expect(fontFiles(guard), 'the font files of the list and of a card\'s page').toEqual([...ENGLISH_LIST, ENGLISH_CARD].sort())
-    expect(guard.blockedAnalytics).toEqual([])
   })
 
   test('the open picker adds the font of the languages\' names and no script\'s font', async ({ page, guard }) => {
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     // The picker's button stands among the filters, which ask for the face of their counts when
     // they are first shown: they are shown before the fonts are read, so that what is added after
     // that is the picker's.
@@ -346,7 +343,7 @@ test.describe('loading', () => {
       if (response) await route.fulfill({ response })
     })
     await page.goto('./?lang=ja')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await expect(page.locator('html')).toHaveAttribute('lang', 'en')
     await openFilters(page)
     const name = 'app-language-picker .language-button .name'
@@ -375,7 +372,7 @@ test.describe('loading', () => {
     await page.addInitScript(languages => Object.defineProperty(navigator, 'languages', { get: () => languages }), ['ja-JP', 'ja', 'en'])
     const made = await withLanguages(page, list)
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     expect(made.times(), 'the list of languages was put into the site\'s script').toBe(1)
     await expect(page.locator('html')).toHaveAttribute('lang', 'en')
     const line = page.locator('app-first-visit .first-visit')
@@ -402,7 +399,7 @@ test.describe('loading', () => {
     const ofDevice = device.texts && device.names
     await page.goto('./?lang=ja')
     await expect(page.locator('html')).toHaveAttribute('lang', 'ja')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await settled(page)
     // The list sets Japanese at the text's weight and, in the names of the cards, at 700: two rules, one file.
     expect(timesAsked(guard, JAPANESE.file), 'on the list').toBe(ofDevice ? 0 : 1)
@@ -424,16 +421,8 @@ test.describe('drawing', () => {
       await settled(page)
       const pieces = await drawn(page, view.scope)
       const past = await pastItsBox(page, view.scope)
-      if (view.then) {
-        await view.then(page)
-        await settled(page)
-        // A text that is drawn in both states is read twice, and counted once.
-        const known = new Set(pieces.map(piece => `${piece.what} ${piece.text}`))
-        pieces.push(...(await drawn(page, view.scope)).filter(piece => !known.has(`${piece.what} ${piece.text}`)))
-        past.push(...(await pastItsBox(page, view.scope)).filter(line => !past.includes(line)))
-      }
       const ofScript = pieces.reduce((sum, piece) => sum + [...piece.text].filter(inScript).length, 0)
-      expect(ofScript, `the Japanese characters of ${view.name}`).toBeGreaterThan(20)
+      expect(ofScript, `the Japanese characters of ${view.name}`).toBeGreaterThan(view.least)
       expect(leftToTheDevice(pieces)).toEqual([])
       expect(past).toEqual([])
     })
@@ -466,7 +455,7 @@ test.describe('drawing', () => {
 
     await page.goto('./?lang=ja')
     await expect(page.locator('html')).toHaveAttribute('lang', 'ja')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     const search = 'app-search .fieldrow input.main-field'
     await page.locator(search).fill(word)
     await expect(page.locator(search)).toHaveValue(word)
@@ -568,7 +557,7 @@ test.describe('drawing', () => {
     await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: 'uk', url: baseURL }])
     await page.goto('./')
     await expect(page.locator('html')).toHaveAttribute('lang', 'uk')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await settled(page)
     const stacks = await page.locator('.card-grid .card-tile').first().evaluate(tile =>
       [...new Set([tile, ...tile.querySelectorAll('*')].map(el => getComputedStyle(el).fontFamily))].sort())

@@ -195,9 +195,9 @@ const SENTENCES = {
     'The set is a cookie, i.e. Core is on unless it says off, e.g. Asia. That is all.',
     ['The set is a cookie, i.e. Core is on unless it says off, e.g. Asia.', 'That is all.'],
   ],
-  'a file name outside a code span, and a small letter after a full stop': [
-    '**gtag commands must be pushed as an `arguments` object.** gtag.js runs a `dataLayer` entry as a command only if it is one; a plain array is dropped silently. Read master.json through `card-data.ts`, never directly.',
-    ['**gtag commands must be pushed as an `arguments` object.** gtag.js runs a `dataLayer` entry as a command only if it is one; a plain array is dropped silently.', 'Read master.json through `card-data.ts`, never directly.'],
+  'a file name outside a code span, and a small letter after a full stop (made up: the guide\'s sentence of this kind left with the cookie question)': [
+    '**The count addresses are two lines of the page.** index.html holds them and no other file names one; emptying the first switches the whole count off. Read master.json through `card-data.ts`, never directly.',
+    ['**The count addresses are two lines of the page.** index.html holds them and no other file names one; emptying the first switches the whole count off.', 'Read master.json through `card-data.ts`, never directly.'],
   ],
   'versions and numbers': [
     'Angular 9 → 22, NgRx 10 → 22, TypeScript 3.8 → 6.0, Node 14 → 22. A ruling is close at 0.7 of the first or 0.45 of the second. Jost 3.710 covers Russian. It is pinned at exactly 0.6.32 because 0.8 changes what the search returns.',
@@ -261,7 +261,7 @@ for (const [name, [text, lines]] of Object.entries(SENTENCES)) {
 // ---- A long sentence ----
 
 test(`a sentence of ${LONG} characters or fewer stays on its line, whatever is in it`, () => {
-  const text = 'Until `consent=granted` it requests nothing from Google and pushes nothing to `dataLayer`, and on accept it loads the GA4 id `G-G2MRDF5R18` with the standard gtag snippet.'
+  const text = '`CookiesService.setCookie` writes one, and nothing stands before it: a visitor who sets nothing gets no cookie.'
   assert.ok(text.length <= LONG)
   assert.deepEqual(inParts(text), [text])
   const exactly = `${'a, '.repeat((LONG - 2) / 3)}b.`
@@ -272,14 +272,14 @@ test(`a sentence of ${LONG} characters or fewer stays on its line, whatever is i
 
 test('a long sentence: a line for each part, and for the parts of a long part inside its brackets', () => {
   const text = 'Playwright loads the `build-pages` output and checks cards render, '
-    + 'the cookie banner (nothing reaches an analytics host before an answer; Accept requests the GA4 tag once, Decline requests nothing), '
+    + 'the keyboard on a card\'s page (the first Tab is the cross; Enter, Space and Escape leave the card for its tile), '
     + 'search, a filter, the card dialog, a `/card/<id>` deep link, '
     + 'the rules question page (a question shows its ruling with the card link and the source link, a shared link, the two ways of saying nothing fits, '
     + 'the page of a card the question names, the line above the results waiting for the typing to rest, the keyboard, and the card search before, during and after), '
     + 'and the view in the address (a reload, a copied address in a second browser).'
   assert.deepEqual(inParts(text), [
     'Playwright loads the `build-pages` output and checks cards render,',
-    'the cookie banner (nothing reaches an analytics host before an answer; Accept requests the GA4 tag once, Decline requests nothing),',
+    'the keyboard on a card\'s page (the first Tab is the cross; Enter, Space and Escape leave the card for its tile),',
     'search,',
     'a filter,',
     'the card dialog,',

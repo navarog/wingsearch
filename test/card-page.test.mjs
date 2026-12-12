@@ -2,9 +2,10 @@
 // browser can hold, because they are about files beside the app:
 //
 // - Its words. Every string the page hands to the translation is a row of the `Other` sheet in
-//   every language's workbook, so a translator is shown it; and the line of the fold over what the
-//   card says, "The card in words", is translated in all eleven. The bar hands over one, the name
-//   of its cross, and the sign of a page that waits one, its line.
+//   every language's workbook, so a translator is shown it; and the heading over what the card
+//   says, "The card in words", is translated in all eleven. The bar hands over five ("Back", the
+//   pair's two buttons and the pair's name, and the name of its link to the list), and the sign of
+//   a page that waits one, its line.
 // - Its plate. Where the site has a historical plate for a card, the page shows it to every
 //   visitor, whatever they chose for the cards, and asks for the picture only when it comes into
 //   view (page-plate.spec.ts). The service worker must not fetch plates ahead of time either: they
@@ -12,8 +13,10 @@
 //   This is held on the addresses the page asks for, for a bird and a hummingbird card. The words
 //   of a plate's credit are rows that come with the plates: they are asked for while the site has
 //   one.
-// - Its inks. A component's stylesheet cannot read another's, so each part of the page writes the
-//   page's colours and its measure again. Each is held to the page's value here.
+// - Its inks. Every colour of the page's frame and of the parts that are dressed with it is a token
+//   of the site's look, and none is written out. A component's stylesheet cannot read another's, so
+//   each part of the page that sets running text writes the page's measure again, and each is held
+//   to the page's value here.
 // Run with `npm run test:data`.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -37,9 +40,11 @@ const SIGN = 'src/app/bird-card/card-page-sign/card-page-sign.component.html';
 const TEMPLATES = [
   'src/app/bird-card/bird-card-detail/bird-card-detail.component.html',
   BAR,
+  // The head: the kind of card, its set and the card's name.
+  'src/app/bird-card/card-page-head/card-page-head.component.html',
   SIGN,
   'src/app/bird-card/card-tiles/card-tiles.component.html',
-  // The line about the beak of a bird's Fan Art Pack card, under the fold over what the card says.
+  // The line about the beak of a bird's Fan Art Pack card, under what the card says in words.
   'src/app/bird-card/pack-beak/pack-beak.component.html',
   // The "Fan art" part.
   'src/app/fan-art/fan-art.component.html',
@@ -58,8 +63,8 @@ const WORDS = [...new Set([...TEMPLATES.flatMap(wordsOf), ...powerTitles, signLi
 const plateService = read('src/app/plates/plates.service.ts');
 const grounds = [...plateService.match(/GROUND_TEXT[^=]*=\s*\{([\s\S]+?)\n\}/)[1].matchAll(/:\s*(?:phrase\()?((?:'(?:[^'\\]|\\.)*'\s*\+?\s*)+)/g)]
   .map(([, joined]) => [...joined.matchAll(/'((?:[^'\\]|\\.)*)'/g)].map(([, part]) => part).join(''));
-// And the five sentences a ground can have after it, which the credit takes from five constants.
-const facts = [...plateService.matchAll(/export const (?:RIGHTS_NONE|RIGHTS_NOTICE|ARTIST_DIED|NAME_OF_ANOTHER|PRINTED_NAME) = (?:phrase\()?'((?:[^'\\]|\\.)+)'/g)]
+// And the six sentences a ground can have after it, which the credit takes from six constants.
+const facts = [...plateService.matchAll(/export const (?:RIGHTS_NONE|RIGHTS_NOTICE|ARTIST_DIED|NAME_OF_ANOTHER|PRINTED_NAME|SHOWS_FEMALE) = (?:phrase\()?'((?:[^'\\]|\\.)+)'/g)]
   .map(([, text]) => text);
 const PLATE_WORDS = [...new Set([...wordsOf(PLATE_TEMPLATE), ...grounds, ...facts])];
 // Whether the site has plates: the entry of extra-assets.json the page reads.
@@ -67,7 +72,7 @@ const hasPlates = 'plates' in JSON.parse(read('src/assets/data/extra-assets.json
 
 test('the page takes its words from the translation, and the test finds them', () => {
   assert.ok(LANGUAGES.length === 11, `eleven languages beside English, found ${LANGUAGES.length}`);
-  for (const word of ['The card in words', 'Close', 'Loading…', 'Beak direction', 'Neither', 'Fan Art card', 'Regular card',
+  for (const word of ['The card in words', 'Back', 'Card', 'Bird', 'Loading…', 'Beak direction', 'Neither', 'Fan Art card', 'Regular card',
     'The beak filter uses the regular card.', 'Fan art', 'No fan art for this bird yet.', 'WHEN ACTIVATED', 'GAME END'])
     assert.ok(WORDS.includes(word), `"${word}" is no longer among the page's words: ${WORDS.join(' | ')}`);
   for (const word of ['Source', 'Also on the plate', 'Public domain: the artist died more than 100 years ago',
@@ -76,8 +81,9 @@ test('the page takes its words from the translation, and the test finds them', (
   assert.equal(grounds.length, 7, `the seven grounds: ${grounds.join(' | ')}`);
   assert.deepEqual(facts, ['The source states no rights in its record of the book.',
     'The source notes a copyright of {year} in its record of the book and says nothing else about rights.', '{artist} died in {year}.',
-    'The book names this bird {name}, a name that was first given to another bird.', 'The plate names this bird {name}.'],
-    'the five sentences a ground can have after it');
+    'The book names this bird {name}, a name that was first given to another bird.', 'The plate names this bird {name}.',
+    'The plate shows the female.'],
+    'the six sentences a ground can have after it');
   // A word written into a template as plain text would be English for everyone
   // (test/interface-words.test.mjs holds every template to that; this holds the page's to the pipe).
   for (const file of [...TEMPLATES, PLATE_TEMPLATE]) {
@@ -85,19 +91,28 @@ test('the page takes its words from the translation, and the test finds them', (
   }
 });
 
-// The bar has one control, the cross, and one word, its name for a screen reader. The ways back it
-// used to have are gone, words and all: "All cards" is still a row, because the daily puzzle's
-// page has a link of that name; "Back to the question" is a row that no page shows any more, and
-// it stays in the sheets; and "Back to {name}", which read "Back to Birdle" on a card that was
-// opened from the puzzle, was a row that nothing else read, so it is taken out of every workbook
-// and every language file (scripts/card-page/strings.py), and nothing the site is built from may
-// ask for it again.
-test('the bar hands over the name of its cross and no other word', () => {
-  assert.deepEqual(wordsOf(BAR), ['Close']);
-  const plain = read(BAR).replace(/<!--[\s\S]*?-->/g, '').replace(/<[^>]*>/g, '').replace(/\{\{[\s\S]*?\}\}/g, '');
-  assert.equal(plain.replace(/\s+/g, ''), '×', 'what the bar\'s template prints beside the card\'s name is the cross');
+// The bar's words: "Back", which leaves the card; the two buttons of the pair of a bird's page and
+// the pair's name for a screen reader; and the name of the link to the list, which stands for the
+// logo's bird and the site's name beside it. The site's name is a name, the same in every language,
+// and is the one thing the bar's template prints as it is. The ways back the bar had before it had
+// one control were words of their own: "All cards" is still a row, because the daily puzzle's page
+// has a link of that name; "Back to the question" is a row that no page shows any more, and it
+// stays in the sheets; and "Back to {name}", which read "Back to Birdle" on a card that was opened
+// from the puzzle, was a row that nothing else read, so it is taken out of every workbook and
+// every language file (scripts/card-page/strings.py), and nothing the site is built from may ask
+// for it again.
+test('the bar hands over "Back", the pair\'s words and the name of its link to the list, and no other word', () => {
+  assert.deepEqual(wordsOf(BAR), ['Go to a part of this page', 'Wingsearch: all cards', 'Back', 'Card', 'Bird']);
+  const plain = read(BAR).replace(/<!--[\s\S]*?-->/g, '').replace(/<[^>]*>/g, '').replace(/\{\{[\s\S]*?\}\}/g, '')
+    .replace(/@(?:if|else|for)\b[^{]*\{|\}/g, '');
+  assert.equal(plain.replace(/\s+/g, ''), 'Wingsearch', 'what the bar\'s template prints beside the card\'s name is the site\'s name');
+  // One way back, and it is a button: no cross, and no icon in its place.
+  const bar = read(BAR).replace(/<!--[\s\S]*?-->/g, '');
+  assert.equal(bar.split('(click)="left.emit($event)"').length - 1, 1, 'the bar has one control that leaves the card');
+  assert.match(bar, /<button type="button" class="back" appWords="Back"[^>]*\(click\)="left\.emit\(\$event\)"><\/button>/);
+  assert.doesNotMatch(bar, /×|mat-icon|appLabel="Close"/, 'the bar has a cross again');
   for (const file of TEMPLATES)
-    assert.doesNotMatch(read(file).replace(/<!--[\s\S]*?-->/g, ''), /All cards|Back to/, `${file} still has a way back in words`);
+    assert.doesNotMatch(read(file).replace(/<!--[\s\S]*?-->/g, ''), /All cards|Back to/, `${file} still has a way back in more words than "Back"`);
 });
 
 test('the row of the way back from the puzzle is gone from every language file, and from what the site is built from', () => {
@@ -124,20 +139,31 @@ test('the sign of a page that waits has its line from the translation, and no ot
   assert.doesNotMatch(plain, /\p{L}/u, `a word written into the sign's template: ${plain.replace(/\s+/g, ' ').trim()}`);
 });
 
-// The tiles are the card's symbols and numbers. The site has no translated word for what they are,
-// so a word under a tile would be English in every language until someone translates it: the two
-// they hand over are rows the sheets had before the page, read out for a beak that faces neither way.
-// The row under them is the card's power in the card's own words: its text from the card, and the
-// words that open it from the table of the five kinds, which the card itself is drawn with.
-test('the tiles add no word of their own', () => {
+// A tile is a label and, under it, the card's own symbols and numbers. Every label is a row of the
+// translators' sheet, said through the lookup: the names the filters give the same things, two
+// rows that came with the page's look ("Egg limit", "Continents ({n})"), and over the power's text
+// the name of the power's colour, which the tiles take from a table by that colour. Under that
+// label the row is the card's power in the card's own words: its text from the card, and the words
+// that open it from the table of the five kinds, which the card itself is drawn with.
+test('the tiles say their labels through the lookup and write no word of their own', () => {
   const tiles = 'src/app/bird-card/card-tiles/card-tiles.component.html';
-  assert.deepEqual(wordsOf(tiles).sort(), ['Beak direction', 'Neither']);
-  assert.match(read(tiles), /\{\{powerTitle\}\}/, 'the power\'s row no longer opens with the words of its kind');
-  assert.match(read('src/app/bird-card/card-tiles/card-tiles.component.ts'), /this\.words\(POWER_TITLES\[this\.card\.Color\]\)/,
+  assert.deepEqual(wordsOf(tiles).sort(), ['Beak direction', 'Continents ({n})', 'Egg limit', 'Habitat', 'Neither', 'Nest', 'Points', 'Wingspan', 'food cost']);
+  // Each of the eight values has its label, and the power has one more.
+  const template = read(tiles).replace(/<!--[\s\S]*?-->/g, '');
+  assert.equal(template.split('<dt ').length - 1, 9, 'a label for each of the eight tiles and for the power');
+  assert.equal(template.split('<dd>').length - 1, 9);
+  assert.match(template, /<dt \[appWords\]="powerLabel"><\/dt>/, 'the power\'s label is the name of its colour');
+  const component = read('src/app/bird-card/card-tiles/card-tiles.component.ts');
+  const labels = [...component.match(/const POWER_LABELS[^=]*=\s*\{([^}]+)\}/)[1].matchAll(/: '([a-z ]+)'/g)].map(([, text]) => text);
+  assert.deepEqual(labels.sort(), ['brown power', 'pink power', 'teal power', 'white power', 'yellow power']);
+  for (const language of LANGUAGES)
+    for (const label of labels) assert.ok(label in other(language), `${language}.json has no row "${label}"`);
+  assert.match(template, /\{\{powerTitle\}\}/, 'the power\'s row no longer opens with the words of its kind');
+  assert.match(component, /this\.words\(POWER_TITLES\[this\.card\.Color\]\)/,
     'the words that open the power are no longer the table\'s, read through words()');
   // Nothing written between the tags either: what is left of the template without its tags, its
   // comments and its `{{ }}` and `@` blocks has no letter in it.
-  const plain = read(tiles).replace(/<!--[\s\S]*?-->/g, '').replace(/<[^>]*>/g, '').replace(/\{\{[\s\S]*?\}\}/g, '')
+  const plain = template.replace(/<[^>]*>/g, '').replace(/\{\{[\s\S]*?\}\}/g, '')
     .replace(/@(?:if|else|for)\b[^{]*\{|\}/g, '');
   assert.doesNotMatch(plain, /\p{L}/u, `a word written into the tiles' template: ${plain.replace(/\s+/g, ' ').trim()}`);
 });
@@ -164,7 +190,7 @@ test('the words of a plate\'s credit are rows of the Other sheet once the site h
   assert.deepEqual(missing, [], 'the plates are there and these words of their credit on a card\'s page have no row');
 });
 
-test('the fold\'s line is translated in all eleven languages', () => {
+test('the heading over what the card says in words is translated in all eleven languages', () => {
   const lines = Object.fromEntries(LANGUAGES.map(language => [language, other(language)['The card in words']?.Translated ?? null]));
   for (const [language, line] of Object.entries(lines)) {
     assert.ok(line && line.trim(), `${language} has no translation of "The card in words"`);
@@ -231,27 +257,38 @@ test('the service worker fetches no plate and no credit ahead of time, and keeps
 
 // ---- the inks ----
 
-// The parts of the page are components with stylesheets of their own, and each names the colours it
-// sets its text in, and how wide a block of text gets, as the page's stylesheet does: `$ink`, `$soft`
-// and the others. The values are written again in each, so a colour of the page that is changed is
-// changed in one place and stays in the others, as the bird side's soft brown did (test/bird-side.test.mjs
-// holds that part). The line about the beak of a Fan Art Pack card and the "Fan art" part are two
-// more copies.
-test('what a part of the page names as the page\'s stylesheet does has the page\'s value', () => {
+// The page's frame and the parts that are dressed with it take every colour from the tokens of the
+// site's look (src/_tokens.scss): none writes a colour out. The parts that set running text name
+// how wide a block of it gets, `$measure`, as the page's stylesheet does: a component's stylesheet
+// cannot read another's, so the value is written again in each, and each is held to the page's here.
+test('the page\'s frame and its dressed parts write no colour of their own, and a part that names the page\'s measure has the page\'s value', () => {
+  const DRESSED = [
+    'src/app/bird-card/card-page-frame.scss',
+    'src/app/bird-card/bird-card-detail/bird-card-detail.component.scss',
+    'src/app/bird-card/card-page-bar/card-page-bar.component.scss',
+    'src/app/bird-card/card-page-head/card-page-head.component.scss',
+    'src/app/bird-card/card-page-sign/card-page-sign.component.scss',
+    'src/app/bird-card/card-tiles/card-tiles.component.scss',
+    'src/app/bird-card/pack-beak/pack-beak.component.scss',
+    'src/app/bonus-card/bonus-strip/bonus-strip.component.scss',
+    'src/app/bonus-card/bonus-card-detail/bonus-card-detail.component.scss',
+  ];
+  for (const file of DRESSED) {
+    const rules = read(file).replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '').replace(/\s\/\/ .*$/gm, '');
+    assert.doesNotMatch(rules, /#[0-9a-fA-F]{3,8}\b|\brgba?\(|\bhsla?\(/, `${file} writes a colour out: take it from the tokens`);
+    for (const [, name] of rules.matchAll(/var\(--(ws-[a-z0-9-]+)/g))
+      assert.ok(read('src/_tokens.scss').includes(`--${name}:`), `${file} names --${name}, which is no token`);
+    assert.ok(/var\(--ws-/.test(rules), `${file} takes nothing from the tokens`);
+  }
   const named = file => Object.fromEntries([...read(file).matchAll(/^\$([a-z-]+):\s*([^;]+);/gm)].map(([, name, value]) => [name, value.trim()]));
   const page = named('src/app/bird-card/bird-card-detail/bird-card-detail.component.scss');
-  assert.deepEqual([page.ink, page.soft, page.measure], ['#4a4139', '#73675d', '540px'], 'the test reads the page\'s names');
-  const PARTS = {
-    'src/app/bird-card/pack-beak/pack-beak.component.scss': ['ink', 'soft', 'measure'],
-    'src/app/fan-art/fan-art.component.scss': ['ink', 'soft', 'line', 'link', 'measure'],
-    'src/app/bird-card/card-tiles/card-tiles.component.scss': ['paper', 'line'],
-    'src/app/bird-card/card-page-bar/card-page-bar.component.scss': ['ink', 'line'],
-    'src/app/bonus-card/bonus-strip/bonus-strip.component.scss': ['paper', 'soft'],
-  };
-  for (const [file, names] of Object.entries(PARTS)) {
-    const part = named(file);
-    const shared = Object.keys(part).filter(name => name in page);
-    assert.deepEqual(shared, names, `${file}: what it names as the page does`);
-    assert.deepEqual(Object.fromEntries(shared.map(name => [name, part[name]])), Object.fromEntries(shared.map(name => [name, page[name]])), file);
-  }
+  assert.deepEqual(page, { measure: '540px' }, 'the test reads the page\'s names');
+  const PARTS = [
+    'src/app/bird-card/pack-beak/pack-beak.component.scss',
+    'src/app/bonus-card/bonus-card-detail/bonus-card-detail.component.scss',
+    'src/app/fan-art/fan-art.component.scss',
+    'src/app/bird-page-forms/propose-page.component.scss',
+  ];
+  for (const file of PARTS)
+    assert.equal(named(file).measure, page.measure, `${file}: how wide a block of running text gets`);
 });

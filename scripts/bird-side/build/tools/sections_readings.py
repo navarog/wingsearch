@@ -9,7 +9,11 @@
     python3 -I sections_readings.py merge <round> [slug…]     reads <slug>-answers.json of that round into the record: page/sections/readings.json
                                                              (the first three birds), or with slugs each bird's own file
                                                              (page/sections/readings/<scientific name>.json)
-    python3 -I sections_readings.py keep [file…]              writes every record of readings (or the files named) again in the form that is handed over
+    python3 -I sections_readings.py keep [file…]              writes every record of readings (or the files named) again in the form that is handed over;
+                                                             a reading of a line that no page shows today keeps its round and its verdict,
+                                                             and its line is cut short wherever it holds a row of the article's words (a
+                                                             land's name as a sentence writes it, on a place the map no longer has).
+                                                             Run it before step 8's checker, which refuses such a row in a reading
 
 The record keeps, for each reading: the bird, the item, its kind, the round, the verdict, the line that was read (the page's
 own words), where its grounds stand (the places of Wikipedia's sentences, the ids of the books' passages), the SHA-256 of
@@ -86,13 +90,15 @@ def cut_short(note, rows, keep=3):
     return ''.join(out) + note[at:]
 
 
-def kept(reading, line, refs):
+def kept(reading, line, refs, shown_today=True):
     """A reading in the form that is handed over."""
     key = reading.get('key_sha256') or hashlib.sha256(reading['key'].encode('utf-8')).hexdigest()
     # the line is the page's own wording; an early wording that was later found close to a sentence (a name over a figure, before names
-    # were measured) is cut short like a note. An item of the map shows the land's name as the sentence writes it: that stays.
+    # were measured) is cut short like a note. An item of the map shows the land's name as the sentence writes it: that stays while
+    # the page shows the place. A reading of a place that no page shows today is cut like any other line: the page no longer shows
+    # those words as Wikipedia's, and the checker refuses them in the record.
     out = {'bird': reading['bird'], 'fact': reading['fact'], 'kind': reading['kind'], 'round': reading['round'], 'verdict': reading['verdict'],
-           'line': line if reading['kind'] == 'map' else cut_short(line, rows_of(reading['bird'])), 'key_sha256': key,
+           'line': line if reading['kind'] == 'map' and shown_today else cut_short(line, rows_of(reading['bird'])), 'key_sha256': key,
            'note': cut_short(reading.get('note', ''), rows_of(reading['bird']))}
     if refs:
         out['rests_on'] = refs
@@ -107,37 +113,51 @@ def keep(only=None):
         paths += [os.path.join(folder, f) for f in sorted(os.listdir(folder)) if f.endswith('.json')]
     if only:
         paths = [p for p in paths if os.path.basename(p) in only]
-    places = {}                                   # where the grounds of what stands on a page today are
+    places, built = {}, set()                     # where the grounds of what stands on a page today are; the birds whose pages were made
     for bird, _ in sections.build():
+        built.add(bird.name)
         for it in items_of(bird):
             places[(bird.name, sections.key_sha256(it['line'], it['grounds']))] = it['rests_on']
     for path in paths:
         record = make.read_json(path)
-        out = []
+        out, cut = [], 0
         for r in record['readings']:
             line = r['line'] if 'line' in r else r['key'].split(' ⟵ ', 1)[0]
             sha = r.get('key_sha256') or hashlib.sha256(r['key'].encode('utf-8')).hexdigest()
-            out.append(kept(r, line, r.get('rests_on') or places.get((r['bird'], sha))))
+            # a line that no page shows today: only said of a bird whose page this run made (SECTIONS_ONLY may leave birds out)
+            stale = r['bird'] in built and (r['bird'], sha) not in places
+            new = kept(r, line, r.get('rests_on') or places.get((r['bird'], sha)), shown_today=not stale)
+            cut += stale and new['line'] != line
+            out.append(new)
         record['readings'] = out
         record['about'] = ABOUT
         with open(path, 'w', encoding='utf-8') as f:
             json.dump(record, f, indent=1, ensure_ascii=False)
             f.write('\n')
-        print('%-60s %d readings, %d of lines that stand on a page today' % (os.path.relpath(path, PAGE), len(out), sum(1 for r in out if 'rests_on' in r)))
+        print('%-60s %d readings, %d of lines that stand on a page today%s' % (
+            os.path.relpath(path, PAGE), len(out), sum(1 for r in out if 'rests_on' in r),
+            ('; %d of a line that no page shows today cut short' % cut) if cut else ''))
 
 
 def items_of(bird):
     out = []
+
+    def item(of, it):
+        # A place of the map, and a line that speaks of the map, go to their reader with what the map's rulings say of them
+        # ("told": the entries of the list of ruled words that touch it, the rulings word for word, and for a line what each
+        # filled area holds; sections.told_of). It is given beside the grounds and is no part of what the reading is held to.
+        told = sections.told_of(bird, of, it['line'], it['grounds'])
+        out.append(dict(it, told=told) if told else it)
     for f in bird.facts:
         line = sections.read_as(bird, f)
         if line:
-            out.append({'id': f['id'], 'kind': f['kind'], 'part': f.get('part', ''), 'line': line, 'grounds': sections.grounds_of(bird, f), 'rests_on': list(f['refs'])})
+            item(f, {'id': f['id'], 'kind': f['kind'], 'part': f.get('part', ''), 'line': line, 'grounds': sections.grounds_of(bird, f), 'rests_on': list(f['refs'])})
     refs_of = lambda ids: [r for fid in ids for r in bird.fact(fid)['refs']]
     for n, note in enumerate(bird.notes, 1):
-        out.append({'id': 'note-%d' % n, 'kind': 'note', 'part': note['part'], 'line': note['text'], 'grounds': sections.note_grounds(bird, note), 'rests_on': refs_of(note['of'])})
+        item(note, {'id': 'note-%d' % n, 'kind': 'note', 'part': note['part'], 'line': note['text'], 'grounds': sections.note_grounds(bird, note), 'rests_on': refs_of(note['of'])})
     for n, m in enumerate(bird.map_reads, 1):      # a place of the map that rests on a sentence of Wikipedia's is read like a book's line (S1);
-        out.append({'id': 'map-%d' % n, 'kind': 'map', 'part': 'range', 'line': m['text'],     # and, for a bird after the twenty, a place its book fills
-                    'grounds': [bird.ground(m['on'])] + m.get('more', []), 'rests_on': [m['on']]})
+        item(m, {'id': 'map-%d' % n, 'kind': 'map', 'part': 'range', 'line': m['text'],     # and, for a bird after the twenty, a place its book fills
+                 'grounds': [bird.ground(m['on'])] + m.get('more', []), 'rests_on': [m['on']]})
     for n, m in enumerate(bird.status_reads, 1):   # a sentence that speaks of a status and is not shown beside Wikidata's: does it state another status, or a newer year? (S3)
         out.append({'id': 'status-read-%d' % n, 'kind': 'status', 'part': 'conservation', 'line': m['text'], 'grounds': [bird.ground(m['on'])], 'rests_on': [m['on']]})
     for n, said in enumerate(bird.said, 1):        # a title or a name that says something of the bird is read like a line
@@ -173,7 +193,8 @@ def hand_out(rnd, only=None):
         doc = {'bird': bird.spec['name'], 'scientific': bird.name, 'round': rnd,
                'how': 'For each item: is the line true to its grounds, and does it say nothing they do not say? Answer true, doubt or false, with a note of one or two sentences that names the words you judged by. '
                       'An item of the kind “label” is a title or a name on the page; its first ground says what it is. Is it true of what stands under it, and does it claim nothing its grounds do not say? '
-                      'An item of the kind “note” is a line under a ruler, under food pictures or under a map; it speaks of what stands beside it, which the grounds give.',
+                      'An item of the kind “note” is a line under a ruler, under food pictures or under a map; it speaks of what stands beside it, which the grounds give. '
+                      'An item that is a place of the map, or a line that speaks of the map, may carry “told”: what the rulings on the map say that touches it. Judge by its grounds and by those rulings.',
                'items': todo}
         if any(it['kind'] == 'none' for it in todo):   # what was read for a thing not found: whole, so that the reader can look for it too
             with open(os.path.join(folder, bird.slug + '-article.txt'), 'w', encoding='utf-8') as f:

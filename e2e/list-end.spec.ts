@@ -1,10 +1,11 @@
 import { Page } from '@playwright/test'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
-import { test, expect, closeFilters, openFilters, searchBox, tiles } from './fixtures'
-import { events, leave, visitor } from './analytics-stand-in'
+import { test, expect, closeFilters, firstPage, openFilters, searchBox, tiles } from './fixtures'
 
-// The list's end. The list shows 18 cards and takes 18 more when a visitor comes near the page's
-// end. One arrival at the end is one page of cards, whatever the window's height and the footer's:
+// The list's end. The list shows a page of cards and takes a page more when a visitor comes near the
+// page's end. A page is 18 cards, made up to whole rows of the list: 20 where four or five cards
+// stand in a row, which beside the open filters is every window of the desk here (`firstPage`).
+// One arrival at the end is one page of cards, whatever the window's height and the footer's:
 // the page stays where it stood, the new cards are where the footer was, and the list takes no
 // more until the visitor scrolls on.
 //
@@ -27,10 +28,6 @@ const WINDOWS = [
   { width: 1280, height: 800 },
   { width: 1280, height: 600 },
 ]
-const PAGE_OF_CARDS = 18
-
-/** The cookie question, by the button every form of it has. */
-const question = (page: Page) => page.locator('app-consent').getByRole('button', { name: 'Decline' })
 
 /** Makes the footer 120px taller than it is, by an added style. */
 async function makeFooterTaller(page: Page) {
@@ -77,84 +74,79 @@ const stands = (page: Page) => page.evaluate(() => {
 
 for (const { width, height } of WINDOWS) {
   for (const footer of ['as it is', '120px taller']) {
-    for (const visit of ['unanswered', 'declined', 'accepted']) {
-      test(`${width}x${height}, the footer ${footer}, the cookie question ${visit}: `
-        + 'one scroll to the page\'s end brings one page of cards, and the list rests until the next',
-      async ({ page, context, baseURL, isMobile }) => {
-        test.skip(isMobile !== (width < 600), 'a phone\'s widths in the phone project, the desktop\'s in the desktop project')
-        if (visit !== 'unanswered')
-          await context.addCookies([{ name: 'consent', value: visit === 'accepted' ? 'granted' : 'denied', url: baseURL }])
-        await page.setViewportSize({ width, height })
-        await page.goto('./')
-        await expect(tiles(page)).toHaveCount(PAGE_OF_CARDS)
-        await expect(question(page)).toHaveCount(visit === 'unanswered' ? 1 : 0)
-        if (footer !== 'as it is') await makeFooterTaller(page)
+    test(`${width}x${height}, the footer ${footer}: `
+      + 'one scroll to the page\'s end brings one page of cards, and the list rests until the next',
+    async ({ page, isMobile }) => {
+      test.skip(isMobile !== (width < 600), 'a phone\'s widths in the phone project, the desktop\'s in the desktop project')
+      await page.setViewportSize({ width, height })
+      await page.goto('./')
+      await expect(tiles(page)).toHaveCount(firstPage(page))
+      if (footer !== 'as it is') await makeFooterTaller(page)
 
-        // The first arrival at the end: 18 more cards, and no more in the three seconds after them.
-        const end = await toTheEnd(page)
-        await expect(tiles(page)).toHaveCount(2 * PAGE_OF_CARDS)
-        await goesOn(page, 3000)
-        expect(await tiles(page).count(), 'cards in the list three seconds after the first scroll to the end').toBe(2 * PAGE_OF_CARDS)
+      // The first arrival at the end: a page of cards more, and no more in the three seconds after them.
+      const end = await toTheEnd(page)
+      await expect(tiles(page)).toHaveCount(2 * firstPage(page))
+      await goesOn(page, 3000)
+      expect(await tiles(page).count(), 'cards in the list three seconds after the first scroll to the end').toBe(2 * firstPage(page))
 
-        // The page stands where it stood when the cards came, and is no longer at its end. Some of
-        // the new cards are in the window, where the footer was: the visitor goes on from there.
-        const rested = await stands(page)
-        expect(Math.abs(rested.at - end), 'how far the page moved by itself when the cards came').toBeLessThan(1)
-        expect(rested.end - rested.at, 'the room to scroll on that the new cards made').toBeGreaterThan(height / 2)
-        expect(rested.inWindow.filter(nth => nth > PAGE_OF_CARDS).length, `new cards among those in the window (${rested.inWindow})`)
-          .toBeGreaterThan(0)
+      // The page stands where it stood when the cards came, and is no longer at its end. Some of
+      // the new cards are in the window, where the footer was: the visitor goes on from there.
+      const rested = await stands(page)
+      expect(Math.abs(rested.at - end), 'how far the page moved by itself when the cards came').toBeLessThan(1)
+      expect(rested.end - rested.at, 'the room to scroll on that the new cards made').toBeGreaterThan(height / 2)
+      expect(rested.inWindow.filter(nth => nth > firstPage(page)).length, `new cards among those in the window (${rested.inWindow})`)
+        .toBeGreaterThan(0)
 
-        // The visitor scrolls on to the end: the next 18, and again no more.
-        const next = await toTheEnd(page)
-        expect(next, 'the second scroll went further down').toBeGreaterThan(end + height / 2)
-        await expect(tiles(page)).toHaveCount(3 * PAGE_OF_CARDS)
-        await goesOn(page, 1000)
-        expect(await tiles(page).count(), 'cards in the list a second after the second scroll to the end').toBe(3 * PAGE_OF_CARDS)
-        expect(Math.abs((await stands(page)).at - next), 'how far the page moved by itself when the next cards came').toBeLessThan(1)
-      })
-    }
+      // The visitor scrolls on to the end: the next page, and again no more.
+      const next = await toTheEnd(page)
+      expect(next, 'the second scroll went further down').toBeGreaterThan(end + height / 2)
+      await expect(tiles(page)).toHaveCount(3 * firstPage(page))
+      await goesOn(page, 1000)
+      expect(await tiles(page).count(), 'cards in the list a second after the second scroll to the end').toBe(3 * firstPage(page))
+      expect(Math.abs((await stands(page)).at - next), 'how far the page moved by itself when the next cards came').toBeLessThan(1)
+    })
   }
 }
 
-// A list that shows every card it has takes nothing, so it does not listen for a scroll: a scroll
-// over it used to be told to Analytics as "Scroll cards", once after every search, with nothing
-// taken. The visitor here accepted, and the analytics hosts are answered by the tests' stand-in.
+// A list that shows every card it has takes nothing, so it does not listen for a scroll. With the
+// whole list back, the same scroll takes the next cards: that is the control.
+/**
+ * How far, in px, a page has to scroll at the least for these tests' scrolls to be scrolls. It was
+ * 100 while the footer had a line more, "Cookie settings", under its line about the count.
+ */
+const SCROLLS = 60
 for (const { finds, text, cards } of [
   { finds: 'one card', text: 'Belted Kingfisher', cards: 1 },
   { finds: 'no card', text: 'qqqqxxzz', cards: 0 },
 ]) {
-  test(`a search that finds ${finds}: a scroll takes nothing and tells Analytics nothing`, async ({ browser, baseURL }) => {
-    const told = await visitor(browser, baseURL, 'granted')
-    const { page } = told
+  test(`a search that finds ${finds}: a scroll takes nothing`, async ({ page }) => {
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(PAGE_OF_CARDS)
-    await expect.poll(() => events(told)).toEqual(['page_view'])
+    await expect(tiles(page)).toHaveCount(firstPage(page))
 
     await searchBox(page).fill(text)
     await expect(tiles(page)).toHaveCount(cards)
     // Nothing stands in for the cards either: no note that says the closest names are shown.
     await expect(page.locator('.card-grid .suggestion-note')).toHaveCount(0)
-    expect((await stands(page)).end, 'how far the page with that list scrolls').toBeGreaterThan(100)
+    // The page has to scroll for a scroll to be heard. With no card in the list a phone's page
+    // scrolls by the footer's lower part alone: 96px at 390x844.
+    expect((await stands(page)).end, 'how far the page with that list scrolls').toBeGreaterThan(SCROLLS)
 
     // Down to the end, up again and down once more, with the page left to go on after each.
     for (const to of ['end', 'top', 'end'] as const) {
       const before = (await stands(page)).at
       if (to === 'end') await toTheEnd(page)
       else await page.evaluate(() => window.scrollTo(0, 0))
-      expect(Math.abs((await stands(page)).at - before), `how far the scroll to the ${to} moved the page`).toBeGreaterThan(100)
+      expect(Math.abs((await stands(page)).at - before), `how far the scroll to the ${to} moved the page`).toBeGreaterThan(SCROLLS)
       await goesOn(page, 500)
     }
     expect(await tiles(page).count(), 'cards in the list after the scrolls').toBe(cards)
-    expect(events(told), 'what Analytics was told').toEqual(['page_view'])
 
-    // The stand-in speaks: with the whole list back the same scroll takes the next cards, and that is told.
+    // The control: with the whole list back the same scroll takes the next cards.
     await page.evaluate(() => window.scrollTo(0, 0))
     await searchBox(page).fill('')
-    await expect(tiles(page)).toHaveCount(PAGE_OF_CARDS)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await toTheEnd(page)
-    await expect(tiles(page)).toHaveCount(2 * PAGE_OF_CARDS)
-    await expect.poll(() => events(told)).toEqual(['page_view', 'Scroll cards'])
-    await leave(told)
+    await expect(tiles(page)).toHaveCount(2 * firstPage(page))
   })
 }
 
@@ -195,30 +187,29 @@ async function pressFilter(page: Page, name: string) {
 
 for (const { width, height } of [{ width: 1280, height: 800 }, { width: 1920, height: 1080 }, { width: 390, height: 844 }]) {
   test(`${width}x${height}: a search or a filter once the list has taken a page leaves a list that takes its next pages, to its last card`,
-  async ({ page, context, baseURL, isMobile }) => {
+  async ({ page, isMobile }) => {
     test.skip(isMobile !== (width < 600), 'a phone\'s widths in the phone project, the desktop\'s in the desktop project')
     test.slow()
-    await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
     await page.setViewportSize({ width, height })
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(PAGE_OF_CARDS)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
 
     // The list takes its second page: at a small scroll beside the filters, where eighteen cards
     // end in the window, and at the page's end on a phone.
     if (width >= FILTERS_BESIDE) await page.evaluate(() => window.scrollTo(0, 120))
     else await toTheEnd(page)
-    await expect(tiles(page)).toHaveCount(2 * PAGE_OF_CARDS)
+    await expect(tiles(page)).toHaveCount(2 * firstPage(page))
 
     // A letter typed into the search field, which stays at the window's top: eighteen cards again,
     // of some hundred, with nothing above the list that is taller for it. The list goes on.
     const all = await said(page)
     await searchBox(page).fill('a')
     await expect.poll(() => said(page), 'the count of cards with a letter typed').toBeLessThan(all)
-    expect(await said(page), 'cards with the letter').toBeGreaterThan(5 * PAGE_OF_CARDS)
+    expect(await said(page), 'cards with the letter').toBeGreaterThan(5 * firstPage(page))
     for (const pages of [2, 3]) {
       await downAgain(page)
       await expect.poll(() => tiles(page).count(), `cards of the typed search after ${pages - 1} more scrolls to the page's end`)
-        .toBeGreaterThanOrEqual(pages * PAGE_OF_CARDS)
+        .toBeGreaterThanOrEqual(pages * firstPage(page))
     }
     await page.evaluate(() => window.scrollTo(0, 0))
     await searchBox(page).fill('')
@@ -227,13 +218,13 @@ for (const { width, height } of [{ width: 1280, height: 800 }, { width: 1920, he
     // A filter: eighteen cards again, of a list that holds some hundred.
     await pressFilter(page, 'brown power')
     const brown = await said(page)
-    expect(brown, 'cards with a brown power').toBeGreaterThan(5 * PAGE_OF_CARDS)
+    expect(brown, 'cards with a brown power').toBeGreaterThan(5 * firstPage(page))
 
     // The list goes on: a page of cards at each arrival at the page's end.
     for (const pages of [2, 3, 4]) {
       await downAgain(page)
       await expect.poll(() => tiles(page).count(), `cards in the list after ${pages - 1} more scrolls to the page's end`)
-        .toBeGreaterThanOrEqual(pages * PAGE_OF_CARDS)
+        .toBeGreaterThanOrEqual(pages * firstPage(page))
     }
 
     // Two filters more, and the list is read to its last card.
@@ -241,7 +232,7 @@ for (const { width, height } of [{ width: 1280, height: 800 }, { width: 1920, he
     await pressFilter(page, 'fish')
     await pressFilter(page, 'platform nest')
     const left = await said(page)
-    expect(left, 'cards that are left').toBeGreaterThan(PAGE_OF_CARDS)
+    expect(left, 'cards that are left').toBeGreaterThan(firstPage(page))
     expect(left, 'cards that are left').toBeLessThan(brown)
     await expect.poll(async () => {
       await downAgain(page)
@@ -317,22 +308,21 @@ async function expectFromItsFirstCard(page: Page, what: string, count: 'in the w
   const later = await seen(page)
   expect(later.at, `${what}: where the page stands a second later`).toBe(first.at)
   expect(told(later), `${what}: what is whole in the window a second later`).toEqual(wanted)
-  expect(later.cards, `${what}: cards in the list a second later`).toBeLessThanOrEqual(2 * PAGE_OF_CARDS)
+  expect(later.cards, `${what}: cards in the list a second later`).toBeLessThanOrEqual(2 * firstPage(page))
   return later
 }
 
 for (const { width, height, depth } of [{ width: 1280, height: 800, depth: 2400 }, { width: 390, height: 844, depth: 6000 }]) {
-  /** The list as a visitor who has answered the cookie question finds it, in a window of this size. */
-  const sized = async (page: Page, baseURL: string, isMobile: boolean) => {
+  /** The list as a visitor finds it, in a window of this size. */
+  const sized = async (page: Page, isMobile: boolean) => {
     test.skip(isMobile !== (width < 600), 'a phone\'s width in the phone project, the desk\'s in the desktop project')
-    await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
     await page.setViewportSize({ width, height })
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(PAGE_OF_CARDS)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
   }
 
-  test(`${width}x${height}: a name typed from ${depth}px down the list shows its one card and the count, and the page stands still`, async ({ page, baseURL, isMobile }) => {
-    await sized(page, baseURL, isMobile)
+  test(`${width}x${height}: a name typed from ${depth}px down the list shows its one card and the count, and the page stands still`, async ({ page, isMobile }) => {
+    await sized(page, isMobile)
     await downTheList(page, depth)
 
     // Letter by letter, as a visitor types: the page goes to the row at the first, and the typing goes on.
@@ -346,8 +336,8 @@ for (const { width, height, depth } of [{ width: 1280, height: 800, depth: 2400 
     expect(result.at, 'where the page stands, which is not where it stood').toBeLessThan(depth)
   })
 
-  test(`${width}x${height}: a filter pressed from ${depth}px down the list shows the new list from its first card, and the page stands still`, async ({ page, baseURL, isMobile }) => {
-    await sized(page, baseURL, isMobile)
+  test(`${width}x${height}: a filter pressed from ${depth}px down the list shows the new list from its first card, and the page stands still`, async ({ page, isMobile }) => {
+    await sized(page, isMobile)
     await downTheList(page, depth)
     const all = await said(page)
 
@@ -364,9 +354,9 @@ for (const { width, height, depth } of [{ width: 1280, height: 800, depth: 2400 
     }
 
     await expect.poll(() => said(page), 'the count of cards with a brown power').toBeLessThan(all)
-    expect(await said(page), 'cards with a brown power').toBeGreaterThan(5 * PAGE_OF_CARDS)
+    expect(await said(page), 'cards with a brown power').toBeGreaterThan(5 * firstPage(page))
     const result = await expectFromItsFirstCard(page, '"brown power" pressed', beside ? 'just above' : 'in the window')
-    expect(result.cards, 'cards in the list').toBeGreaterThanOrEqual(PAGE_OF_CARDS)
+    expect(result.cards, 'cards in the list').toBeGreaterThanOrEqual(firstPage(page))
     expect(result.at, 'where the page stands, which is not where it stood').toBeLessThan(depth)
 
     if (beside) {
@@ -380,8 +370,8 @@ for (const { width, height, depth } of [{ width: 1280, height: 800, depth: 2400 
     }
   })
 
-  test(`${width}x${height}: a letter typed from ${depth}px down the list with the filters hidden shows the new list from its first card, and nothing moves for one typed at the page's top`, async ({ page, baseURL, isMobile }) => {
-    await sized(page, baseURL, isMobile)
+  test(`${width}x${height}: a letter typed from ${depth}px down the list with the filters hidden shows the new list from its first card, and nothing moves for one typed at the page's top`, async ({ page, isMobile }) => {
+    await sized(page, isMobile)
     await closeFilters(page)
     const all = await said(page)
 
@@ -389,7 +379,7 @@ for (const { width, height, depth } of [{ width: 1280, height: 800, depth: 2400 
     for (const at of [0, 30]) {
       await page.evaluate(at => window.scrollTo(0, at), at)
       await searchBox(page).fill('heron')
-      await expect.poll(() => said(page), 'the count of cards for "heron"').toBeLessThan(PAGE_OF_CARDS)
+      await expect.poll(() => said(page), 'the count of cards for "heron"').toBeLessThan(firstPage(page))
       await goesOn(page, 200)
       expect(await page.evaluate(() => window.scrollY), `where the page stands after a search typed at ${at}px`).toBe(at)
       await searchBox(page).fill('')
@@ -402,9 +392,9 @@ for (const { width, height, depth } of [{ width: 1280, height: 800, depth: 2400 
     await searchBox(page).pressSequentially('a')
 
     await expect.poll(() => said(page), 'the count of cards with a letter typed').toBeLessThan(all)
-    expect(await said(page), 'cards with the letter').toBeGreaterThan(5 * PAGE_OF_CARDS)
+    expect(await said(page), 'cards with the letter').toBeGreaterThan(5 * firstPage(page))
     await expect(searchBox(page)).toBeFocused()
     const result = await expectFromItsFirstCard(page, 'a letter typed')
-    expect(result.cards, 'cards in the list').toBeGreaterThanOrEqual(PAGE_OF_CARDS)
+    expect(result.cards, 'cards in the list').toBeGreaterThanOrEqual(firstPage(page))
   })
 }

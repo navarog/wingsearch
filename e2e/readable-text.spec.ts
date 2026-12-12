@@ -1,9 +1,8 @@
 import { Page } from '@playwright/test'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
-import { test, expect, tiles, openFilters, showList, searchBox } from './fixtures'
+import { test, expect, tiles, openFilters, showList, searchBox, firstPage } from './fixtures'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 import { PaintedText, contrast, paintedTexts, rgb } from './contrast'
-import { QUESTION } from './count-lines'
 
 // The page's own text has to stand out from its ground: 4.5 to 1, and 3 to 1 for large type and for
 // a symbol of the icon font (contrast.ts has the measure). A switched-off filter used to be drawn at
@@ -18,12 +17,16 @@ import { QUESTION } from './count-lines'
 // that page for every visitor, and is read with it.
 //
 // Not held to the line here: the faces of the cards, which follow the printed cards, and text on a
-// picture. The cookie question stood on a picture until it became one line; its ground is one plain
-// colour now, and it is read like any other text. The footer's text is on a picture and is not
-// looked at. One thing on a picture is
-// known to be under 3 to 1 and is left as it is: the site's name over the background. The cross
-// that closes a bonus card was the other, white at half strength over the dimmed list; it stands on
-// a disc of its own now and is read here like any symbol (bonus-card-cross.spec.ts holds the disc).
+// picture. The footer's text is on a picture and is not
+// looked at. The site's name was under 3 to 1 while the page stood on a picture; it is in the
+// page's ink now, 10.8 to 1 on the page's plain ground by the two colours, and is still not read
+// here: to this measure it stands on a picture, the bird's behind the page's head;
+// look-list.spec.ts holds its colour against the ground's token, at 3 to 1, where the name is
+// drawn, and not the pixels behind it; where the tips of the bird's wing feathers reach the name
+// is told in CLAUDE.md, "The list on the page's ground".
+// The cross that closed a bonus card was the other thing known to be under its line, white at half
+// strength over the dimmed list; a bonus card opens as a page now, and what leaves it is the word
+// "Back" in its bar, which is read here like any text (bonus-card-cross.spec.ts holds its edge).
 
 const say = (text: PaintedText) => `${text.where} "${text.text}": ${text.color} on ${text.ground} is `
   + `${text.ratio.toFixed(2)} to 1, and ${text.size}px${text.icon ? ' of the icon font' : ''} needs ${text.line}`
@@ -50,11 +53,14 @@ async function settled(page: Page) {
   await expect.poll(() => page.evaluate(() => document.getAnimations().filter(a => a.playState === 'running').length)).toBe(0)
 }
 
-/** The list with the cookie question answered, so that the question is not what a test reads. */
-async function openList(page: Page, baseURL: string) {
+/**
+ * The list with the cookie question answered, so that the question is not what a test reads.
+ * `cards`: the list's first page, which is eighteen cards made up to whole rows.
+ */
+async function openList(page: Page, baseURL: string, cards = 18) {
   await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(cards)
 }
 
 // The stats bar: bonus cards, hummingbirds, birds, then the three habitats.
@@ -92,7 +98,8 @@ test.describe('at 720px wide, where the filters stand in the list\'s place and t
   test.use({ viewport: { width: 720, height: 800 } })
 
   test('switched off, the counts and the two switches can be read', async ({ page, baseURL }) => {
-    await openList(page, baseURL)
+    // Four cards stand in a row at this width, so the first page is twenty.
+    await openList(page, baseURL, 20)
     await expect(page.locator(`${FILTERS} app-stats`)).toHaveCount(1)
     await expectSwitchedOffReadable(page)
     await expect(page.locator('app-display')).toBeHidden()
@@ -179,19 +186,13 @@ test('the name of an expansion that is switched off can be read', async ({ page,
   expect(contrast(rgb(off.color), rgb(on.color)), `off (${off.color}) beside on (${on.color})`).toBeGreaterThanOrEqual(2)
 })
 
-test('the list as it opens, the cookie question, a search that finds nothing', async ({ page }) => {
-  // A first visit: the question is on the page.
+test('the list as it opens, a search that finds nothing', async ({ page }) => {
+  // A first visit.
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
-  await expect(page.getByRole('region', { name: QUESTION })).toBeVisible()
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await settled(page)
   const opened = await paintedTexts(page, { mark: true })
   expect(opened.length).toBeGreaterThan(150)
-  // The question's ground is one plain colour: its line and its two choices are held to it like
-  // any other text of the page.
-  const question = at(opened, 'app-consent')
-  expect(question.length, 'texts of the cookie question').toBe(3)
-  expect(question.map(text => text.ratio), 'no text of the question stands on a picture').not.toContain(null)
   expect(faint(opened)).toEqual([])
   // What opens with the page is read with it: the band at the page's head, the search row, the row
   // under it with the number of cards, and beside the list the filters, which are shown there.
@@ -214,30 +215,31 @@ test('an opened bonus card, its note and its rulings', async ({ page, baseURL })
   const texts = await paintedTexts(page, { root: '.cdk-overlay-container' })
   expect(at(texts, 'div.ruling').length, 'texts of the rulings').toBeGreaterThan(5)
   expect(at(texts, 'div.note').length, 'texts of the note').toBeGreaterThan(0)
-  // The cross that closes the card is among them, on a ground that can be read: its own disc.
-  const cross = symbol(texts, 'close')
-  expect(cross, 'the cross that closes the card').toHaveLength(1)
-  expect(cross[0].ratio, 'the cross on its ground').not.toBeNull()
+  // What leaves the card is among them, on a ground that can be read: the word "Back" on its fill.
+  const back = texts.filter(text => text.where.includes('button.back'))
+  expect(back, 'the word "Back" of the page\'s bar').toHaveLength(1)
+  expect(back[0].ratio, '"Back" on its ground').not.toBeNull()
+  expect(symbol(texts, 'close'), 'a cross on the page').toHaveLength(0)
   expect(faint(texts)).toEqual([])
 })
 
-test("a bird's page: its power in words under the fold, the headings of its rulings, and the credit under its plate", async ({
+test("a bird's page: its power in words, the headings of its rulings, and the credit under its plate", async ({
   page, baseURL,
 }) => {
   await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
   // Osprey: a brown power, rulings it shares with other birds, each under a heading, and a historical
   // plate, which the page shows with its credit under it whatever is chosen as "Bird display".
   await page.goto('card/182')
-  await expect(page.locator('.card-page details.fold summary')).toBeVisible()
+  await expect(page.locator('.card-page .in-words > h3')).toBeVisible()
   await expect(page.locator('app-species-links a').first()).toBeVisible()
   await expect(page.locator('.card-page app-page-plate figcaption .credit')).not.toBeEmpty()
-  // What the card says is folded away, and on a phone the related rulings are too; a visitor opens them.
+  // On a phone the related rulings are folded away; a visitor opens them.
   await page.evaluate(() => document.querySelectorAll('details').forEach(fold => { fold.open = true }))
-  await expect(page.locator('.card-page .tiles > li.power')).toBeVisible()
+  await expect(page.locator('.card-page .tiles > .power')).toBeVisible()
   await settled(page)
 
   const texts = await paintedTexts(page, { root: '.cdk-overlay-container' })
-  // Beside the drawn card the power stands once, in words: the last row under the fold, the words of
+  // Beside the drawn card the power stands once, in words: the last tile of the card in words, the words of
   // its kind and then its text. The row is on the tiles' paper whatever the kind of the power, so it
   // is read like any other text of the page and no band is under it.
   const power = at(texts, 'app-card-tiles').filter(text => /strong\.kind|span\.power-text/.test(text.where))
@@ -249,7 +251,7 @@ test("a bird's page: its power in words under the fold, the headings of its ruli
   expect(Math.min(...power.map(text => text.ratio)), 'the row on its paper').toBeGreaterThanOrEqual(4.5)
   expect(texts.filter(text => !text.face && text.ground === null), 'nothing of the page beside the cards is on a picture').toEqual([])
 
-  const headings = at(texts, 'div.ruling h3')
+  const headings = at(texts, 'div.ruling h4')
   expect(headings.length, 'headings of the rulings').toBeGreaterThan(0)
   expect(at(texts, 'app-species-links').length, 'the species links').toBeGreaterThanOrEqual(3)
   // The credit under the plate: who made it, where the scan is from, why it may be shown, the note
@@ -266,7 +268,7 @@ test("a bird's page: its power in words under the fold, the headings of its ruli
   expect([...new Set(soft.map(text => text.color))], 'one soft brown').toHaveLength(1)
 })
 
-// The line about the beak of a bird's Fan Art Pack card stands under the fold on the birds whose
+// The line about the beak of a bird's Fan Art Pack card stands under the card's tiles on the birds whose
 // pack card faces another way, which the Osprey's does not. Its stylesheet writes the page's ink
 // and the page's soft brown again: the line is read here, and its two colours are the page's.
 test("a bird whose Fan Art Pack card faces another way: the line about that beak", async ({ page, baseURL }) => {

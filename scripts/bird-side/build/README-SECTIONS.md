@@ -31,7 +31,7 @@ a request to another host: the pages rest on files that were fetched once and ar
 | `tools/wikidata_entity.py` | Reads a pinned item: a statement's value, its label, its references, the revision. |
 | `tools/overlap.py` | The measure of how close a line is to a sentence: the longest run of words they share, the share of the line's words inside shared runs of three words or more, and the share of its words that stand in the sentence in the same order. |
 | `tools/sections_readings.py` | `hand-out <round> [slug…]` writes what a second reader is given (only what is not yet read true on its present words; for a “not found” note the whole article, lists and tables too); `merge <round> [slug…]` takes the answers back; `keep [file…]` writes a record of readings in the form that keeps no grounds. |
-| `tools/sections_scrub.py` | Cuts every row of five words of a bird's article out of the notes of its spec (`--check` only says what it would cut). |
+| `tools/sections_scrub.py` | Says which rows of five words of a bird's article stand in the notes of its spec, and writes nothing; with `--write` it cuts them out. |
 | `tools/sections_handover.py <folder>` | Reads every text file of a folder that is to be handed over, but the pinned articles: no sentence of Wikipedia's whole (outside a marked block of a page), no path of a machine. `HANDOVER_NOT_READ` names files of the folder that are another's (a reviewer's notes) and are left out; the record says so. |
 | `tools/sections_texts.py` | The texts of the pages for the translation line, their word counts beside the first layout's, and what each page shows of Wikipedia's own words. |
 | `tools/sections_status_count.py` | For a report: how many sentences of the pinned articles speak of a status by the generator's pattern, how many a spec names, which stand beside the status. Places and counts only. |
@@ -40,6 +40,8 @@ a request to another host: the pages rest on files that were fetched once and ar
 | `tools/sections_jobs.py`, `tools/sections_walk_read.py`, `tools/sections_keys_read.py` | The first writes the browser's jobs for every page of a folder (the walk at 390 and 1280 px, light and dark; 33 widths from 320 to 1920 px); the second reads what the browser measured and says every fault in a line (exit 1 on one); the third does the same for the keyboard and touch walk and the walk of the boxes. |
 | `tools/sections_browser_chain.sh` | Every browser test of the pages, one after the other, each without a network: the walk, the widths, the keyboard and touch, the boxes that scroll, the map inside a page, the base's seams, the frames of the pages' maps. |
 | `tools/sections_first_layout.sh` | Makes the first layout anew with this build, holds it byte for byte against the first layout as it was, and runs its own suites (`red/FIRST-LAYOUT.txt`). No browser. |
+| `dataset/` | A fifth kind of source, a row of an open data set (AnAge): the pin of its release (`anage.pin.json`), the reader of the pinned archive (`anage.py`), the rule that makes a line of a cell by a fixed pattern (`anage_rule.py`), the record's lines and their check (`anage_record.py`), the reading of a page's record for what the page has already (`anage_stands.py`), the patterns as a second reader is given them and the readers' verdicts (`anage_read.py`, `anage-patterns-read.json`), the approved fixed words, and its own tests (`test_anage.py`, `red_run_anage.py`). It loads nothing of the build; `dataset/README.md` says what each file is. The archive is no file of the build: `ANAGE_ARCHIVE` names its place. |
+| `tools/test_dataset.py`, `tools/red_run_dataset.py` | The build's part of the fifth kind, on made-up pages in copies of the build: a page of a bird with a row shows its lines and the checker holds it; the checker refuses it while a pattern is unread; each refusal of the generator; the packet, the sheet for translation, the hand-over. The second plants a fault for each test of the first. |
 | `tools/shoot_sections.mjs` | The browser: pictures (a page whole or in parts, light or dark, a box open, an enlargement) and measures (what runs beyond the edge, lines cut, contrast, the area a finger gets of everything that can be tapped, by a hit test, what the page asked for). |
 
 ## To run
@@ -60,6 +62,11 @@ of birds, with commas) makes the generator, the checker and the red run go by th
 stays red for it). `SECTIONS_LET_CLOSE=1` lets a line that is close to Wikipedia's words be built, for the
 red run alone. `NOT_ON_A_PAGE=<file>` gives the checker a list of patterns (one on a line) that no page may
 hold, beside the paths of a machine it always looks for.
+
+**A line of a data set** (`{"id": "anage-weight", "ds": "weight"}` in a spec; `RULES-SECTIONS.md`, section 2) is made
+of the bird's row in the pinned archive of AnAge, which lies in no folder of the build: `ANAGE_ARCHIVE` names its
+place, and the generator, the checker and the red run refuse a page with such a line without it. A build whose
+pages show no such line needs neither the archive nor the folder `dataset/`.
 
 **Where the map base is.** The map is drawn by the build's own `tools/map_rule.py` on the base in the folder
 `map` beside this build (`../map`: `base.svg`, `areas.json`, `frames.json`), where `make.py` looks for it

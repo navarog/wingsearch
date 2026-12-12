@@ -218,7 +218,7 @@ They are for the tests and for pictures, and never reach the site.
 | `sightings_site.py` | the rule the way in and the check go by, and the file the site serves |
 | `sightings_take_in.py` | the one way in |
 | `sightings_check.py` | holds the repository to what the way in wrote |
-| `labels-approved.txt` | the fixed words: the frame's own first, then every word the tool writes under a map, each a row of the translation workbooks (`../add-labels.py` adds them); last, the legend's line for each name that is joined for a region alone, which is a name and a place and no row |
+| `labels-approved.txt` | the fixed words: the frame's own first, then every word the tool writes under a map, each a row of the translation workbooks (`../add-labels.py` adds them); last, the legend's line for each name that is joined for a region alone, which is a name and a place; `../add-labels.py` makes a row of it as of the others |
 | `taken-in.json`, `record/` | what was taken in: every file with its SHA-256, and each bird's record |
 | `keys.tsv` | the 747 cards, each with its scientific name and the number Wikidata states as its "GBIF taxon ID" (see "The table of keys") |
 | `names.tsv` | the table of names: every name a line may carry for a card, where it comes from, whether a request asks for it and whether a line under it is the card's |
@@ -328,10 +328,9 @@ Which names are asked and joined:
   numbers. The legend of such a map has one line more, `records filed under T. guttata, Australia only`:
   the name by its first letter and its second word, and the region's short word. A region is boxes in whole
   and half degrees, each edge with its reason, in `sightings_region.py`; nothing of it is drawn.
-  That line is a fixed word of `labels-approved.txt` and no row of the translators' sheets yet: every
-  language shows it as it is written, a name and a place. (`../add-labels.py` makes a row of every line of
-  the list, so its next run makes one of this line too; a language without a translation of it goes on
-  showing it as written.)
+  That line is a fixed word of `labels-approved.txt`, and `../add-labels.py` makes a row of the
+  translators' sheets of it as of every line of the list. No language has translated it: every language
+  shows it as it is written, a name and a place.
 
 **GBIF's own list of names** is a small download (a line for every name GBIF files records of birds under:
 `specieskey, species, genus, family, records`). With it and a run's folder,

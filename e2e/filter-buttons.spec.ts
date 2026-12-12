@@ -1,7 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { Locator, Page } from '@playwright/test'
 import { test, expect, tiles, openFilters, showList, filtersFrame } from './fixtures'
-import { QUESTION } from './count-lines'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 
 // The rows of buttons among the filters. A player who wants the birds with a yellow power clicks
@@ -803,13 +802,9 @@ test.describe('an address from before', () => {
   })
 })
 
-// A first visit has the cookie question on the page, above the list: beside the filters in a wide
-// window, and out of sight with the list while the filters stand in the list's place. Every button
-// here must take its own taps with the question still unanswered: a point at the middle of each
+// Every button here must take its own taps on a first visit: a point at the middle of each
 // belongs to that button.
-test.describe('with the cookie question unanswered', () => {
-  const question = (page: Page) => page.getByRole('region', { name: QUESTION })
-
+test.describe('on a first visit', () => {
   /** The buttons of the rows and the four ways back whose middle would send a tap somewhere else. */
   const missed = async (page: Page) => {
     // A row's tooltip, which the click before brought up with the mouse it was made with, lies over
@@ -844,11 +839,7 @@ test.describe('with the cookie question unanswered', () => {
   async function everyButtonTakesItsTaps(page: Page) {
     await page.goto('./')
     await expect(tiles(page).first()).toBeVisible()
-    await expect(question(page)).toBeVisible()
     await openFilters(page)
-    // Beside the filters the question stays in sight; in the list's place the filters stand where it was.
-    if (beside(page)) await expect(question(page)).toBeVisible()
-    else await expect(question(page)).toBeHidden()
     // 27 buttons in the rows and the six count chips.
     expect(await missed(page), 'as the filters open').toEqual({ checked: 33, found: [] })
 
@@ -863,10 +854,6 @@ test.describe('with the cookie question unanswered', () => {
     await expect.poll(() => pressed(page, [...POWER_NAMES, ...FOODS, ...NEST_NAMES, ...BEAKS])).toEqual([])
     await expect.poll(() => faint(page, [...POWER_NAMES, ...NEST_NAMES, ...BEAKS])).toEqual([])
     await expect.poll(() => address(page)).toBe('')
-    // The question is still there, unanswered: beside the filters, or back with the list once they are hidden.
-    await showList(page)
-    await expect(question(page)).toBeVisible()
-    await expect(question(page)).toHaveCount(1)
   }
 
   test('every button of the rows, and every way back, takes its own taps', async ({ page }) => {

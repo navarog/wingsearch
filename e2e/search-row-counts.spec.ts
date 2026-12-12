@@ -1,6 +1,5 @@
 import { Page } from '@playwright/test'
-import { test, expect, tiles, openFilters, birdCount } from './fixtures'
-import { QUESTION } from './count-lines'
+import { test, expect, tiles, firstPage, openFilters, birdCount } from './fixtures'
 import { faults, row, start, toggle, widen, widestNumbers } from './search-row'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 
@@ -173,20 +172,16 @@ test.describe('for a visitor who has answered the cookie question', () => {
       }
       await expect.poll(states).toEqual(before)
     }
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
   })
 })
 
-// The counts are controls among the filters. A visitor who has not answered the cookie question has
-// the question above the list: beside the open filters in a wide window, and out of sight with the
-// list while the filters stand in the list's place.
+// The counts are controls among the filters, on a first visit as on any other.
 for (const width of [620, 700, 1280]) {
-  test(`on a first visit at ${width}px, with the cookie question unanswered, each count in the open filters takes a press at its middle, and so does the button that shows the filters`, async ({ page, context, isMobile }) => {
+  test(`on a first visit at ${width}px each count in the open filters takes a press at its middle, and so does the button that shows the filters`, async ({ page, context, isMobile }) => {
     test.skip(isMobile && width >= 850, 'a window this wide is tried once, in the desktop project')
     await page.setViewportSize({ width, height: 800 })
     await start(page)
-    const question = page.getByRole('region', { name: QUESTION })
-    await expect(question).toBeVisible()
     const loaded = await row(page)
     expect(faults(loaded)).toEqual([])
     if (!loaded.open) await pressToggle(page, isMobile, true)
@@ -199,20 +194,7 @@ for (const width of [620, 700, 1280]) {
     await press(page, isMobile, (open.counts[0].left + open.counts[0].right) / 2, (open.counts[0].top + open.counts[0].bottom) / 2)
     await expect(bonuses).toHaveClass(/inactive/)
     await expect(toggle(page)).toHaveAttribute('aria-expanded', 'true')
-    // In the list's place the filters are all there is under the row: the question is back with the list.
-    if (!open.beside) {
-      await expect(question).toBeHidden()
-      await pressToggle(page, isMobile, false)
-    }
-    // The question is still there, with its two choices taking their own presses, and nothing was kept.
-    await expect(question).toBeVisible()
-    const choices = await question.getByRole('button').evaluateAll(buttons => buttons.map(button => {
-      button.scrollIntoView({ block: 'nearest', behavior: 'instant' })
-      const box = button.getBoundingClientRect()
-      const hit = document.elementFromPoint(box.left + box.width / 2, box.top + box.height / 2)
-      return !!hit && button.contains(hit)
-    }))
-    expect(choices).toEqual([true, true])
+    // Nothing was kept.
     expect(await context.cookies()).toEqual([])
   })
 }

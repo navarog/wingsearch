@@ -507,7 +507,7 @@
    "kind": "map",
    "round": "601",
    "verdict": "true",
-   "line": "On the map the areas “Netherlands”, “Germany”, “Poland” and “Ukraine” are filled and listed under “Winters”, for these words of Wikipedia’s: “the Netherlands, Germany, Poland, Ukraine”.",
+   "line": "On the map the areas “Netherlands”, “Germany”, “Poland” and “Ukraine” are filled and listed under “Winters”, for these words of Wikipedia’s: “the Netherlands, Germany […]”.",
    "key_sha256": "f8e20665aa5077e275acc71b0e6a8234d2feb2291304c9277205f45cd801389d",
    "note": "The sentence says \"During the winter […]\".",
    "rests_on": [
@@ -906,6 +906,124 @@
    "rests_on": [
     "food",
     "food"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "tools4-1",
+   "verdict": "doubt",
+   "line": "The British Islands, the Færoes, Spitsbergen, Iceland and Siberia are filled from a book of 1899. For a sentence of Wikipedia’s the map adds four winter lands: Germany and Poland are filled whole, the Netherlands and Ukraine as their main parts. North America and Greenland, which the lines below name, are not drawn.",
+   "key_sha256": "b91aee05c6e1a719db92b4590c089f5273c8fa869e425e53086ec4f692f4b72c",
+   "note": "The 1899 fills match the book: the British Islands as a 'cold-weather visitor', breeding on the 'higher mountains of the Scottish mainland', the Færoes, Spitsbergen, Iceland 'throughout the year' and Siberia (T1). The four winter lands match the sentence, with the main parts per T7, T17 and T18. But the lines below also name Norway and Russia, which are not filled (Norway main part and Russia in Europe stay unfilled, T15 and T16). Naming only North America and Greenland as not drawn can be read to say every other named land is drawn.",
+   "rests_on": [
+    "visitor",
+    "scotland",
+    "north",
+    "arctic",
+    "arctic",
+    "north",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "tools4-1",
+   "verdict": "true",
+   "line": "On the map the areas “Netherlands (main part)”, “Germany”, “Poland” and “Ukraine (main part)” are filled and listed under “Winters”, for these words of Wikipedia’s: “the Netherlands, Germany, Poland, Ukraine”.",
+   "key_sha256": "1ca60f7d6e03ad9c5cab5bfc99f8a67935c9a643b3232bcb221b6c8475b46f2f",
+   "note": "'During the winter […]' names each land as a winter place. Germany and Poland are filled whole (T5, T6). The Netherlands and Ukraine are drawn as their main parts where the source speaks of Europe (T7, T17, T18).",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "tools4-2",
+   "verdict": "doubt",
+   "line": "The British Islands, the Færoes, Spitsbergen, Iceland and Siberia are filled from a book of 1899. For a sentence of Wikipedia’s the map adds four winter lands: Germany and Poland are filled whole, the Netherlands and Ukraine as their main parts. Among the lands that the lines below name, North America, Greenland and Norway are not drawn, and Russia only in its Asian part, for the book’s Siberia.",
+   "key_sha256": "0613817de7f578edef01edc2117fb28f7b70f44470c7981f6d5d56299ebe13db",
+   "note": "Most of the note matches the map. The book's British Islands, Færoes, Spitsbergen, Iceland and Siberia are filled (T1, T13). Wikipedia's 'the Netherlands, Germany […]' are filled as winter lands, the Netherlands and Ukraine as main parts (T7, T17, T18), and North America and Greenland are left unfilled. But the line says Norway is 'not drawn', while T15 makes the filled Svalbard a part of the land Norway: it should say Norway is drawn only as Svalbard, for the book's Spitsbergen, as it does for Russia.",
+   "rests_on": [
+    "visitor",
+    "scotland",
+    "north",
+    "arctic",
+    "arctic",
+    "north",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "tools4-3",
+   "verdict": "doubt",
+   "line": "The British Islands, the Færoes, Spitsbergen, Iceland and Siberia are filled from a book of 1899. For a sentence of Wikipedia’s the map adds four winter lands: Germany and Poland are filled whole, the Netherlands and Ukraine as their main parts. Among the lands that the lines below name, North America and Greenland are not drawn; Norway is drawn only in Svalbard, for the book’s Spitsbergen, and Russia only in its Asian part, for the book’s Siberia.",
+   "key_sha256": "da194c6328a3c1f5ccb8fe60dc602b66d23721961bab83d47d642b2617d5fd50",
+   "note": "Most of the note matches the map. The British Islands, Færoes, Spitsbergen, Iceland and Siberia are filled from the 1899 book. Germany and Poland are filled whole, and the Netherlands and Ukraine as main parts (T7, T17, T18). North America and Greenland are not drawn, and Norway is filled only in Svalbard (T15). But T2 rules that the book's 'South Russia' is drawn as Russia (in Europe), and the book winters the bird there; the note's 'Russia only in its Asian part' therefore reports a map that goes against T2, unless T8 ('a far land named only by an old book is not filled') is read to cover it.",
+   "rests_on": [
+    "visitor",
+    "scotland",
+    "north",
+    "arctic",
+    "arctic",
+    "north",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "tools4-4",
+   "verdict": "doubt",
+   "line": "The British Islands, the Færoes, Spitsbergen, Iceland and Siberia are filled from a book of 1899. For a sentence of Wikipedia’s the map adds four winter lands: Germany and Poland are filled whole, the Netherlands and Ukraine as their main parts. Among the lands that the lines below name, North America and Greenland are not drawn; Norway is drawn only in Svalbard, for the book’s Spitsbergen, and Russia only in its Asian part, for the book’s Siberia.",
+   "key_sha256": "da194c6328a3c1f5ccb8fe60dc602b66d23721961bab83d47d642b2617d5fd50",
+   "note": "The note matches the map as listed: Svalbard, Faroes and Scotland under Breeds, UK and Ireland under Winters, Iceland all year, Russia (in Asia) under Lives. The four winter lands match too, with the Netherlands and Ukraine as main parts per T7 and T17–T18, and the book's limits ('migrating southwards in winter to…', 'South Russia') rightly left undrawn. I doubt it because the Wikipedia sentence 'This species is […] … Norway, Russia …' names Norway and Russia whole as places of the bird, and T5/T6 ('where it names only the land, fill the whole land') would fill them whole, so the note's 'Norway is drawn only in Svalbard' and 'Russia only in its Asian part' describe a map that seems to go against those rulings.",
+   "rests_on": [
+    "visitor",
+    "scotland",
+    "north",
+    "arctic",
+    "arctic",
+    "north",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "tools4-5",
+   "verdict": "true",
+   "line": "The British Islands, the Færoes, Spitsbergen, Iceland and Siberia are filled from a book of 1899. For a sentence of Wikipedia’s the map adds four winter lands: Germany and Poland are filled whole, the Netherlands and Ukraine as their main parts. Among the lands that the lines below name, North America and Greenland are not drawn; Norway is drawn only in Svalbard, for the book’s Spitsbergen, and Russia only in its Asian part, for the book’s Siberia.",
+   "key_sha256": "da194c6328a3c1f5ccb8fe60dc602b66d23721961bab83d47d642b2617d5fd50",
+   "note": "The map lists United Kingdom, Ireland, Scotland, Faroe Islands, Svalbard, Iceland and Russia (in Asia) from Saunders 1899 (the British Islands, Færoes, Spitsbergen, Iceland, Siberia). It adds Germany, Poland, Netherlands (main part) and Ukraine (main part) as winter lands from the Wikipedia sentence, with Great Britain already filled; this agrees with T8 and T18–T19. North America (which takes in southern Canada and the northern US) and Greenland are not drawn, Norway is filled only as Svalbard (T16), and Russia only as Russia in Asia (T2, T17), so the line says nothing of the map that is not so (T1).",
+   "rests_on": [
+    "visitor",
+    "scotland",
+    "north",
+    "arctic",
+    "arctic",
+    "north",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
    ]
   }
  ]

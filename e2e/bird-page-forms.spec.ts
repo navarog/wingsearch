@@ -1,7 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Browser, BrowserContext, Locator, Page } from '@playwright/test'
-import { events, leave, visitor } from './analytics-stand-in'
 import { test, expect, expectPath, drawsCard, pressesMissed } from './fixtures'
 import { fromOwnServer } from './own-server'
 
@@ -64,8 +63,8 @@ const corrects = (card: Card) => address('bird-page-correction.yml', 'Bird page 
 // ---- the page ----
 
 const sheet = (page: Page) => page.locator('.card-page .sheet')
-const block = (page: Page) => page.locator('.card-page .sheet > app-propose-page')
-const side = (page: Page) => page.locator('.card-page .sheet > app-bird-side')
+const block = (page: Page) => page.locator('.card-page .sheet app-propose-page')
+const side = (page: Page) => page.locator('.card-page .sheet app-bird-side')
 const line = (page: Page) => side(page).locator('> app-correct-page')
 
 /** A visitor who has answered the cookie question, with whatever else they have stored. */
@@ -104,17 +103,23 @@ const places = (page: Page) => page.evaluate(() => {
     const { left, top, right, bottom, width, height } = el.getBoundingClientRect()
     return { left, top, right, bottom, width, height }
   }
-  const one = (selector: string) => box(paper.querySelector(selector))
-  const pad = parseFloat(getComputedStyle(paper).paddingLeft)
-  const part = paper.querySelector(':scope > app-bird-side')
+  // What the page has of the bird stands in its container "Bird", the sheet's last: inside that
+  // container's edge and the room it keeps at its sides.
+  const bird = paper.querySelector(':scope > .bird-box')
+  const one = (selector: string) => box(bird.querySelector(selector))
+  const pad = parseFloat(getComputedStyle(bird).paddingLeft) + parseFloat(getComputedStyle(bird).borderLeftWidth)
+  const part = bird.querySelector(':scope > app-bird-side')
+  // The head and the two containers, and then what the container "Bird" holds.
+  const all = Array.from(paper.querySelectorAll(':scope > *, :scope > .bird-box > *'))
   return {
     page: [scroller.scrollWidth, scroller.clientWidth], window: [document.documentElement.scrollWidth, innerWidth],
-    inside: { left: paper.getBoundingClientRect().left + pad, right: paper.getBoundingClientRect().right - pad },
-    parts: Array.from(paper.children).map(el => el.localName.startsWith('app-') ? el.localName : el.classList[0]),
+    inside: { left: bird.getBoundingClientRect().left + pad, right: bird.getBoundingClientRect().right - pad },
+    parts: all.map(el => el.localName.startsWith('app-') ? el.localName : el.classList[0]),
     fanArt: one(':scope > app-fan-art'), block: one(':scope > app-propose-page .propose'), blockLink: one(':scope > app-propose-page a'),
-    // The last part of the sheet before the block that has a box of its own.
-    above: box(Array.from(paper.children).filter(el => el.compareDocumentPosition(paper.querySelector(':scope > app-propose-page') ?? el)
+    // The last thing before the block that has a box of its own: the heading of the container the block stands in.
+    above: box(Array.from(bird.children).filter(el => el.compareDocumentPosition(bird.querySelector(':scope > app-propose-page') ?? el)
       & Node.DOCUMENT_POSITION_FOLLOWING && el.getBoundingClientRect().height > 0).at(-1) ?? null),
+    card: box(paper.querySelector(':scope > .card-box')),
     plate: one(':scope > app-page-plate'), main: one(':scope > app-bird-side > main.bird'), sources: one(':scope > app-bird-side #sources'),
     line: one(':scope > app-bird-side > app-correct-page'), lineLink: one(':scope > app-bird-side > app-correct-page a'),
     partEnds: part ? Array.from(part.children).filter(el => !el.matches('[popover]')).map(el => el.localName) : [],
@@ -157,16 +162,18 @@ for (const [what, card] of WITHOUT) {
       await expect(side(page).locator('#sources, main.bird > :not(section.sx-seen)')).toHaveCount(0)
 
       const at = await places(page)
-      // After what the card says and before the fan art, which the plate follows where the page has one,
-      // and then the map of the bird's recorded sightings where it has one.
+      // After what the card says, first in the container "Bird" under its heading, and before the fan art,
+      // which the plate follows where the page has one, and then the map of the bird's recorded sightings
+      // where it has one.
       const here = at.parts.indexOf('app-propose-page')
-      expect(here).toBeGreaterThanOrEqual(2)
+      expect(at.parts.slice(0, here)).toEqual(['app-card-page-head', 'box', 'box', 'box-title'])
       expect(at.parts.slice(here + 1)).toEqual(
         ['app-fan-art', ...(card.id in PLATES ? ['app-page-plate'] : []), ...(hasMap(card) ? ['app-bird-side'] : [])])
+      expect(at.block.top, 'under the container of what the card says').toBeGreaterThanOrEqual(at.card.bottom - 0.5)
       expect(at.block.top).toBeGreaterThanOrEqual(at.above.bottom - 0.5)
       expect(at.fanArt.top).toBeGreaterThanOrEqual(at.block.bottom - 0.5)
       // On no part of the page, inside the sheet's margins, and the page does not scroll sideways.
-      // The plate is beside what the card says from 1200px and under the fan art below that: never on the block.
+      // The plate is beside the block and the fan art from 860px and under the fan art below that: never on the block.
       const clear = !at.plate || at.plate.top >= at.block.bottom - 0.5 || at.plate.bottom <= at.block.top + 0.5
         || at.plate.left >= at.block.right - 0.5 || at.plate.right <= at.block.left + 0.5
       expect(clear, 'the plate is clear of the block').toBe(true)
@@ -446,8 +453,7 @@ test('the keyboard reaches each link after what stands before it, and Enter pres
 
 // ---- a first visit ----
 
-// With the cookie question unanswered. The question stands in the list, behind the page of a card,
-// and each link is a control like any other: it has to take a press at its middle and just inside
+// Each link is a control like any other: it has to take a press at its middle and just inside
 // both ends, also at the foot of the screen.
 for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
   test(`on a first visit at ${width}x${height} each link takes its own presses`, async ({ page, isMobile }) => {
@@ -457,54 +463,20 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
 
     for (const card of [APOSTROPHE, OTHER_LETTER]) {
       await open(page, card)
-      // The question is unanswered: it stands in the list, which a screen reader is not shown while a page is open.
-      await expect(page.getByRole('button', { name: 'Accept', includeHidden: true })).toHaveCount(1)
       const { tried, missed } = await pressesMissed(page, '.card-page app-propose-page a')
       expect(missed, card.name).toEqual([])
       expect(tried).toBe(3)
     }
 
     await open(page, WITH_PART, true)
-    await expect(page.getByRole('button', { name: 'Accept', includeHidden: true })).toHaveCount(1)
     const { tried, missed } = await pressesMissed(page, '.card-page app-correct-page a')
     expect(missed).toEqual([])
     expect(tried).toBe(3)
-    // Nothing is written for it: the question is still unanswered, and nothing is kept in the browser.
-    expect(await page.evaluate(() => document.cookie)).not.toContain('consent')
+    // Nothing is written for it: no cookie, and nothing is kept in the browser.
+    expect(await page.evaluate(() => document.cookie)).toBe('')
     expect(await page.evaluate(() => Object.keys(localStorage).filter(key => /form|page|propos|correct/i.test(key)))).toEqual([])
   })
 }
-
-// ---- nothing is counted ----
-
-// The links leave the site, and the site counts nothing for them: no event when one is pressed, and
-// nothing new in what a page view says. Pressed here with the press kept from going anywhere.
-test('pressing the two links tells Analytics nothing', async ({ browser, baseURL }) => {
-  test.skip(!APOSTROPHE || !WITH_PART, none('bird of each kind'))
-  const told = await visitor(browser, baseURL, 'granted')
-  const { page } = told
-
-  await open(page, APOSTROPHE)
-  await expect.poll(() => events(told)).toEqual(['page_view'])
-  await keepHere(page, 'app-propose-page a')
-  await block(page).getByRole('link').click()
-  expect(await presses(page)).toBe(1)
-
-  await open(page, WITH_PART, true)
-  await expect.poll(() => events(told)).toEqual(['page_view', 'page_view'])
-  await keepHere(page, 'app-correct-page a')
-  await line(page).getByRole('link').click()
-  expect(await presses(page)).toBe(1)
-
-  // An event the site sends is with the stand-in in the same task as the press. This waits all the same.
-  await page.waitForTimeout(500)
-  expect(events(told), 'what Analytics was told of').toEqual(['page_view', 'page_view'])
-  expect(told.hits.map(hit => [...hit.keys()].filter(key => key.startsWith('ep')).join()), 'parameters of the page views').toEqual(['', ''])
-  // Nothing of a form is in what was sent.
-  expect(told.attempts.filter(url => /github|issues|bird-page|Bird%20page/i.test(url))).toEqual([])
-  expect(page.context().pages()).toHaveLength(1)
-  await leave(told)
-})
 
 // ---- the page a card's address is served with ----
 
