@@ -219,6 +219,12 @@ the two buttons that show and hide the filters,
 with what each says of itself and what the count is told,
 which is nothing while the form is drawn,
 the page brought to the row and the keyboard handed to the region where they open in the list's place,
+the page brought to that row when the search or a filter is changed from below it,
+with the keyboard left where it is,
+and left where it stands at that row or above it,
+while the filters stand in the list's place,
+and for a language or a bird display that is picked,
+a scroll and a step back,
 the button that shows the cards,
 Escape,
 the page's heading,
@@ -2692,6 +2698,9 @@ leading to the puzzle,
 whose page has no band;
 the page that Birdle's address is served with standing at one place from its first frame to the puzzle,
 with the large name above it from 850px;
+the page that a card's address is served with having no room and no painting above its summary before the stylesheet is there,
+with the stylesheet and the app's scripts held back,
+and standing where it stood when the stylesheet comes;
 that the link with the site's name and the door "Cards" keep a search and filters,
 add no entry and bring the page to its top;
 what the count is told of them,
@@ -2807,7 +2816,14 @@ with the same scroll over the whole list as the control;
 and at 1280x800,
 1920x1080 and 390x844,
 a search or a filter once the list has taken a page leaves a list that takes its next pages,
-to its last card.
+to its last card;
+and at 1280x800 from 2400px down the list and at 390x844 from 6000px down it,
+a name typed,
+a filter pressed and a letter typed with the filters hidden each show the new result from its first card,
+with the count of cards in the window,
+the keyboard still in the search field after the typing,
+the page at the same place a second later and one page of cards more at the most,
+and a search typed at the page's top or 30px down it moves nothing.
 `e2e/translated-rulings.spec.ts` holds a language's translated rulings (see "The translation memory, and the files built from it"),
 with a language that is made up,
 built by the repository's builder when the test runs and answered in the place of German's files:
@@ -3925,6 +3941,40 @@ and the template makes that line anew for every result.
 The line is drawn from a list of one that is tracked by the counts of the result (`displayedStats`), which each search makes and which a page of cards that the list takes leaves as they are.
 So within one result the library's rule holds as it did, and the first scroll near the end of a new result takes a page whatever was taken before.
 `display.component.spec.ts` holds it with the library's own directive, and `e2e/list-end.spec.ts` walks it.
+**A result that begins anew is seen from its first card.**
+The search row stays at the window's top and the filters stay beside the list, so a visitor changes the search or a filter from anywhere down the list.
+A new result begins with one page of cards, which is shorter than where the page stood.
+Left there, a browser showed the end of the short page: for a result of a few cards the footer and no card, with the count out of the window.
+For a long result it ran the page down the new list by itself.
+A browser that holds a page by a thing in view goes on bringing that thing to where it was, each such step was an arrival at the page's end, and the list took a page of cards at each.
+From 2400px down at 1280x800 a filter left the page at 2400px of the new list, with five pages of cards taken in 0.6 s.
+So when the visitor changes the search text or a filter while the page stands below the row with the count of cards,
+the form brings the page to that row (`fromItsFirstCard()` in `search.component.ts`, which `onQueryChange()` calls),
+as it does when the filters are shown in a narrow window.
+The page is set there in one step, for every visitor, so nothing is animated for one who asks for less motion.
+The keyboard stays where it is: a visitor who types goes on typing, and a filter that a key pressed keeps the keyboard.
+**Nothing moves** where the page stands at that row or above it,
+nothing while the filters stand in the list's place,
+where no list is drawn and a control would leave the finger,
+and nothing for a scroll,
+for a card that is opened or closed,
+for a language or a bird display that is picked,
+or for Back and Forward,
+which the browser puts where it kept the entry's page.
+The page is brought to the row before the address is written,
+so the entry a step back leads to has the row as its place:
+after a name typed from 2400px down,
+Back shows the whole list from its first card,
+and Forward the one card again.
+**What it costs**:
+beside the list the filters stand 50px lower while the page is at that row than while the search row holds them,
+so a filter pressed from down the list moves the filters by that much under the pointer,
+once.
+**Left as it is**: a language picked from down the list.
+The list begins anew in the language's order when its file arrives,
+the page is not brought to the row,
+and the browser runs it down the new list as it did after a filter (from 2400px down at 1280x800: 90 cards after two seconds, the page at 2400px).
+`search.component.spec.ts` holds when the page is brought to the row and when not, and `e2e/list-end.spec.ts` types and presses from down the list.
 
 Step 1 goes through a lazy wrapper.
 `birdCardsSearch`/`bonusCardsSearch` in [src/app/store/cards-search.ts](src/app/store/cards-search.ts) no longer return a FlexSearch index — they return an object with a `search` method that builds one on first use,
@@ -8311,6 +8361,17 @@ Birdle's page has no band and is as it was.
   as Birdle's page does (`where-no-puzzle` in `styles.scss`):
   it is told by the address it names as its own in its head and by the summary it holds until the app starts.
   Without them there, the summary stood 212px higher than the page that takes its place, and the page jumped when the app started.
+  **Each selector of that rule begins with the box itself (`.flycatcher`), and says what the page is after it.**
+  A page is first drawn before its stylesheet is there,
+  by the rules that the build writes into every page's head,
+  and the build keeps a rule there by what is left of its selector once everything from the first `:` to the last bracket is taken away:
+  what is left has to be something that the shell holds.
+  A selector that began with the page (`html:not(…) .flycatcher…`) left `html`,
+  which the build does not find,
+  because it looks through what the page's own element holds:
+  so the rule was not written into the pages.
+  A card's served page then stood under the room and across the painting until the stylesheet arrived, and its summary jumped up when it did, by 51px at 1280x800 and by 68px at 1920x1080.
+  `e2e/look-band.spec.ts` holds a card's served page with the stylesheet held back.
   A visitor whose service worker answers Birdle's address gets the shell, which holds no summary: there the name is drawn with the puzzle's page, and nothing that was drawn moves.
 
 `src/app/band/band.component.spec.ts` and `search.component.spec.ts` hold the band and the frame, and `e2e/look-band.spec.ts` and `e2e/look-filters-frame.spec.ts` hold them in a browser.

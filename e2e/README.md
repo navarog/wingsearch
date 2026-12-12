@@ -872,6 +872,29 @@ On the phone the filters' part of the walk passed before the list's end was made
 and the typed search is the part that did not:
 showing the filters there scrolls the page with the list not drawn,
 after which the library remembered another height.
+Six more tests are a search and a filter from down the list, at 1280x800 from 2400px down and at 390x844 from 6000px down, each in the project of its screen.
+The page is scrolled to the list's end until the list is long enough, and then to the depth, where it has to rest.
+"osprey" is typed letter by letter:
+the list holds its one card,
+the keyboard is still in the search field with the whole word in it,
+the card and the count of cards are whole in the window under the search row,
+and a second later,
+by the page's clock,
+the page stands where it stood.
+"brown power" is pressed,
+beside the list at the desk and by the search row's button on the phone,
+where the filters are closed again:
+the first card of some hundred and the count are whole in the window,
+the page stands still for the second,
+and the list has taken one page of cards more at the most.
+And a letter is typed with the filters hidden, which finds some hundred cards and is held to the same.
+That test first types "heron" and empties the field with the page at its top and 30px down it, where the row with the count is in the window: the page stands where it stood after each.
+On the build from before the page was brought to the row,
+five of the six fail:
+a name typed leaves the footer in the window and no card,
+and a filter or a letter leaves the page down the new list with four or five pages of cards taken.
+The phone's filter passes there too, because showing the filters on a phone brings the page to the row by itself.
+The first card and the count are read by their boxes after a wait of the page's own for the press to be drawn, and the place of the page twice.
 
 [card-page.spec.ts](card-page.spec.ts) is about the page a bird's or a hummingbird's card opens as.
 A visitor's first request for `/card/2` must be answered with status 200 and the card's own page,
@@ -3187,6 +3210,16 @@ by a script the test puts into the page before anything else runs:
 in every frame from the summary to the puzzle the large name ends at one place,
 and from 850px the page begins at one place under it;
 in a narrower window the name is drawn in no frame.
+The page that a card's address is served with is looked at with its stylesheet and the app's scripts held back ([page-watch.ts](page-watch.ts)),
+as a slow connection holds them:
+with the summary in the page and no stylesheet yet,
+the box above it has no room and no painting and the large name is not drawn;
+the stylesheet is let go,
+and once it is there the same holds and the summary has moved by 4px at the most;
+then the scripts are let go and the app takes the summary away.
+The rule that takes the room and the painting away has to be among the rules the build writes into the page's head,
+and on a build where it is not the test fails at its first look,
+on the room at the desk and on the painting on both screens.
 The link with the site's name and the door "Cards" are pressed from down a filtered list:
 the address is what it was,
 the list holds as many cards and begins with the same,
