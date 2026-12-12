@@ -1152,7 +1152,7 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   water round the two birds, and the Common Goldeneye (82), the Tundra Swan (567), the Great
   Egret (135) and the Swainson's Hawk (232), which were held back until then, and the Greater Flamingo (138), of whose drawn ground with its grasses a soft patch under the two birds is left, and the Red-Legged Partridge (204), of whose painted strip of land a soft patch of the ground under the feet is left; and the rows of two
   more plates from books in that table name a painted landscape and a block of painted water that
-  were taken away, the Greater Roadrunner's (140) and the Great Cormorant's (393). Nobody has gone through all 391 for this. Those that were not edited are
+  were taken away, the Greater Roadrunner's (140) and the Great Cormorant's (393). Nobody has gone through all the plates of the first import for this. Those that were not edited are
   the plain cut, as they were, and their credits say nothing of an edit.
   The table under "The edit", below, has every plate whose credit says "background removed", and
   names every plate that was edited and what was done.
@@ -1919,7 +1919,7 @@ farther from the scan in brightness than the card's picture is, and the 27 that 
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 40 MB are full.** A larger picture is about 77 kB, so the pack has room for eighty-two more.
+**When the 40 MB are full.** A larger picture is about 77 kB, so the pack has room for about eighty-one more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 40 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
@@ -1982,7 +1982,7 @@ Some scans are small: the bird has fewer pixels in them than a phone draws, and 
 the scan's own pixels is then still drawn enlarged, or is not worth a file at all. Where the scan
 has less than two thirds of `PAGE_BOX` (`UPSCALE_BELOW`, 0.67), or too little for a larger picture
 of its own (`WORTH`), `upscale-plate.py` may enlarge the cut-out with a network that was trained to
-enlarge photographs. 52 plates of the pack are of that kind. **None of them has such a picture
+enlarge photographs. 52 plates of the pack were of that kind when an enlarged picture was made of each. **None of them has such a picture
 today**: every one that was made failed one of the checks below, the last sixteen at a closer look
 ("What was kept out"). The script, the rule and the credit's line are here for an upscaler that
 passes them. **It would be the one place in the pack where a picture holds pixels that are not the
@@ -2448,7 +2448,7 @@ files have one version, the upload itself. Pesquet's Parrot's (card 322) has two
 23 April 2013, 514 by 866 pixels, and the current one of 24 April 2013, 1,927 by 2,306 pixels, from
 another uploader, with the words "higher resolution, color, brightness". The page does not say
 whether that is a better scan in the first one's place or a scan whose colour and brightness
-were changed. The pack keeps a file out on such words (seven of the first import: "light
+were changed. The pack kept a file out on such words then (seven of the first import: "light
 levels, colour balance", "colors and contrasts" and the like), so this plate was held back too, from the start. It is in the pack since it was answered, on 11 December 2026, that a file
 whose page says it was changed after the scan may be shown where the record quotes what the page says was
 changed: the record quotes the entry's words, "higher resolution, color, brightness", under `pageSays.changed` ("The plates cut on 5, 7, 9 and 10 December 2026 that came in on the answers of 11 December 2026", below).
@@ -2457,7 +2457,8 @@ Two things keep a file's history from going unread again. `check-fetched.py` cou
 in the file history of every fetched file page and refuses a record whose `pageSays.versions`
 says another number (a record gives the number where there is more than one). And
 `test/plates.test.mjs` fails on a plate found by the bird's name whose file has more than one
-version, unless it is held back by a line that quotes the entry of the current version: the hand
+version, unless it is held back by a line that quotes the entry of the current version or, since
+11 December 2026, its record quotes what that entry says was changed (`pageSays.changed`): the hand
 review read those entries for the first import, and nobody reviewed these plates by hand.
 **One kind of newer version changes nothing of the picture, and a plate with it may be in the
 pack** since 10 December 2026: a bot's quarter turn of the file, which the file history enters as

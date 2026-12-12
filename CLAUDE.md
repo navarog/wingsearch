@@ -11366,7 +11366,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   under the eggs,
   and that icon is drawn for a beak that faces left,
   right or both.
-  On the pages of 21 birds that have a plate such a visitor's card then draws no beak icon (counted on 8 Dec 2026: the birds with a plate whose beak faces neither way),
+  On the pages of the birds that have a plate and whose beak faces neither way such a visitor's card then draws no beak icon (21 birds when they were counted on 8 Dec 2026),
   and the credit's "The beak icon shows the printed direction." speaks of an icon that is not there;
   the direction is under the fold "The card in words".
   The Great Crested Grebe's page is not one of them: its mark, `LL`, counts as facing left and only left (`LeftBeakDirections`), and its card draws the icon that faces left.
@@ -11485,11 +11485,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Pesquet's Parrot's file (card 322) has two,
   the current one entered with "higher resolution, color, brightness",
   so that plate was held back from the start,
-  as the plates of the first import with such words are,
+  as the plates of the first import with such words were,
   and it is in the pack since it was answered,
   on 11 December 2026,
   that such a file may be shown where its record quotes what the page says was changed (`pageSays.changed`).
-  So is Princess Stephanie's Astrapia's (card 326), whose file has two as well, the current one entered with "lightened".
+  Princess Stephanie's Astrapia's (card 326), whose file has two as well, the current one entered with "lightened", is still held back.
   `check-fetched.py` now counts the versions in the file history of every fetched file page against the record's `pageSays.versions`,
   and the test fails on a plate found by the bird's name whose file has more than one version and that is not held back with the words of the current version's entry and does not quote them in its record,
   but for one kind of newer version.
@@ -11730,7 +11730,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   **Every cut has to be looked at**: a white bird on white paper is cut away with the paper, and a bird in a painted scene has no paper behind it, so that the plain cut keeps the scene as a block.
   At least twenty-one plates of the pack are kept with a white part of the bird gone (the Bald Eagle's head, the Maned Duck's flanks, the Manx Shearwater's throat and breast),
   eleven of the plates from books that were cut plainly,
-  seven of the ten whose painted scene was left out and three of those under a licence:
+  seven of those whose painted scene was left out and three of those under a licence:
   on the site's white ground the part reads as white,
   and on any other ground it would be a hole.
   The Red-Breasted Merganser's was a twenty-second until it was edited: its flank and collar, which the cut had taken with the white, came back when its painted scene was taken away.
@@ -11937,7 +11937,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     drawn as a phone draws it,
     than fewer pixels (measured on 23 plates),
     and the two numbers were weighed on all 456 pictures the pack then had (the folder's README has both tables).
-    At these qualities every one of them is closer to the scan in brightness than the card's picture is; the sixteen plates that came later were not weighed.
+    At these qualities every one of them is closer to the scan in brightness than the card's picture is; the plates that came later were not weighed.
     **The data test fails at 40 MB,
     and the pack is close to it**:
     a new plate whose larger picture would not fit gets none,
@@ -11948,7 +11948,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     The import refuses a larger picture without an entry, an entry without its picture, a picture that is not the one pinned, a scale above 1 and a size that is not what the rule gives.
     A plate's credit in `plates.json` says `large` (`scan` or `upscaled`), which is how the page knows that there is one.
   - **Where the scan is small an upscaler may enlarge the cut-out**: where the scan has less than two thirds of `PAGE_BOX` (`UPSCALE_BELOW`), or too little for a larger picture of its own pixels.
-    52 plates are of that kind, and **none of them has an enlarged picture today**: every one that was made failed one of the checks below.
+    52 plates were of that kind when an enlarged picture was made of each, and **none of them has an enlarged picture today**: every one that was made failed one of the checks below.
     The script, the rule and the credit's line are there for an upscaler that passes them.
     `scripts/plates/upscale-plate.py` enlarges the cut-out twice with Swin2SR's network for "classical image super-resolution" (github.com/mv-lab/swin2sr,
     release `v0.0.1`,
