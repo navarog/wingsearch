@@ -6631,21 +6631,6 @@
     "The beak filter uses the regular card.": {
       "Translated": null
     },
-    "May we count your visit?": {
-      "Translated": "Mogen we je bezoek tellen?"
-    },
-    "If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.": {
-      "Translated": "Als je akkoord gaat, telt Google Analytics de bezoeken en welke functies worden gebruikt. Je taal- en uitbreidingsinstellingen worden hoe dan ook in cookies op dit apparaat opgeslagen."
-    },
-    "Accept": {
-      "Translated": "Accepteren"
-    },
-    "Decline": {
-      "Translated": "Weigeren"
-    },
-    "Cookie settings": {
-      "Translated": "Cookie-instellingen"
-    },
     "No card matches": {
       "Translated": null
     },
@@ -7022,12 +7007,6 @@
       "Translated": null
     },
     "Guesses per win": {
-      "Translated": null
-    },
-    "Your results and streak are kept in this browser, whatever you answered about cookies.": {
-      "Translated": null
-    },
-    "If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.": {
       "Translated": null
     },
     "This browser does not let the page keep anything, so your results and streak last only until the page is closed.": {
@@ -8344,9 +8323,6 @@
     "The painted birds are plates from old bird books, not the game's art.": {
       "Translated": null
     },
-    "May Google Analytics count your visit?": {
-      "Translated": "Mag Google Analytics je bezoek tellen?"
-    },
     "Visits are counted with GoatCounter, no cookies.": {
       "Translated": "Bezoeken worden geteld met GoatCounter, zonder cookies."
     },
@@ -8378,6 +8354,9 @@
       "Translated": null
     },
     "The plate shows the female.": {
+      "Translated": null
+    },
+    "Your results and streak are kept in this browser.": {
       "Translated": null
     }
   },
