@@ -3,6 +3,7 @@ import { SearchQuery } from '../../store/app.interfaces'
 import {
   FLIGHTLESS_PRESSED, Held, RANGE_PILLS, RangeKey, Said, TypedFields, rangeLine, readFields, toFields, toQuery
 } from '../../store/typed-range'
+import { Members } from '../../count-families'
 import { CountService } from '../../count.service'
 import { TranslatePipe, phrase } from '../../translate.pipe'
 import { enterOnce } from '../three-states'
@@ -80,13 +81,13 @@ export class FilterRangeComponent implements OnChanges {
 
   /** Something was typed into a field. */
   type(end: 'from' | 'to', text: string) {
-    this.used()
+    this.tell()
     this.set({ ...this.fields(), [end]: text }, false)
   }
 
   /** A pill fills both fields with its range; pressed again, it empties them. */
   press(pill: Pill) {
-    this.used(pill.label)
+    this.tell(pill.label)
     this.set(this.pressed(pill)
       ? { ...this.fields(), from: '', to: '' }
       : { ...this.fields(), from: String(pill.min), to: String(pill.max) })
@@ -100,7 +101,7 @@ export class FilterRangeComponent implements OnChanges {
 
   /** The flightless birds: a press says them the other way than they are said now. */
   pressStar() {
-    this.used(FLIGHTLESS_PRESSED)
+    this.tell(FLIGHTLESS_PRESSED)
     this.set({ ...this.fields(), star: !this.read().star })
   }
 
@@ -125,11 +126,15 @@ export class FilterRangeComponent implements OnChanges {
   }
 
   /** The count is told which of the two ranges was used, and of a pill its fixed label. Nothing typed. */
-  private used(member?: string) {
+  private tell(member?: string) {
+    // A member is a word of the family's own list, which the service looks it up in: a pill of the
+    // other range, or anything else, is told as the range's name alone.
+    const ofPoints = member as Members['filter-points']
+    const ofWingspan = member as Members['filter-wingspan']
     if (this.key === 'points')
-      this.count.used('filter-points', member as never)
+      this.count.used('filter-points', ofPoints)
     else
-      this.count.used('filter-wingspan', member as never)
+      this.count.used('filter-wingspan', ofWingspan)
   }
 
   /** What the line under the fields says, and whether the two numbers can change places. */

@@ -1,5 +1,6 @@
 // A tile of the filters. Every colour, face, type size and corner is a token of the new look
-// (src/_tokens.scss); the tile's measures are its own.
+// (src/_tokens.scss); the tile's measures are its own. The words of a tile are the look's
+// smallest type, and its corners the look's corner of a panel: the look has no smaller of either.
 
 :host {
     position: relative;
@@ -13,10 +14,10 @@
     margin: 0;
     padding: 2px 0;
     border: 0;
-    border-radius: 12px;
+    border-radius: var(--ws-r-panel);
     background: none;
     color: var(--ws-ink);
-    font: 500 .75rem/1.12 var(--ws-f-text);
+    font: 500 var(--ws-t-fine)/1.12 var(--ws-f-text);
     letter-spacing: normal;
     text-align: center;
     cursor: pointer;
@@ -35,7 +36,7 @@
     width: 48px;
     height: 48px;
     border: 2px solid var(--ws-edge);
-    border-radius: 15px;
+    border-radius: var(--ws-r-panel);
     background: var(--ws-tile);
     color: var(--ws-tile-ink);
 
@@ -58,7 +59,7 @@
 
 // Words in the picture's place, where the site has no picture.
 .tile-none {
-    font: 600 .6875rem/1.05 var(--ws-f-text);
+    font: 600 var(--ws-t-fine)/1.05 var(--ws-f-text);
 }
 
 // On and left out are said in a word on the picture's corner: the picture itself stays as it is.
@@ -69,14 +70,14 @@
     display: grid;
     place-items: center;
     box-sizing: border-box;
-    min-width: 22px;
-    height: 18px;
+    min-width: 24px;
+    height: 20px;
     padding: 0 5px;
     border: 2px solid var(--ws-surface);
     border-radius: var(--ws-r-pill);
     background: var(--ws-ink);
     color: var(--ws-surface);
-    font: 700 .625rem/1 var(--ws-f-text);
+    font: 700 var(--ws-t-fine)/1 var(--ws-f-text);
     letter-spacing: .02em;
 }
 
@@ -98,7 +99,7 @@
 .tile-n {
     display: block;
     color: var(--ws-ink-2);
-    font: 400 .6875rem/1.1 var(--ws-f-text);
+    font: 400 var(--ws-t-fine)/1.1 var(--ws-f-text);
 }
 
 // What a card prints in capitals before a power is small letters under the colour's name.

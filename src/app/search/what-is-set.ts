@@ -24,7 +24,7 @@ import {
  *   entry each, and each chosen bonus card is one.
  */
 export type FilterGroup = 'kind' | 'habitat' | 'food' | 'nest' | 'power' | 'eggs' | 'points' | 'wingspan' | 'cost' | 'beak'
-  | 'bonus' | 'expansions' | 'packs' | 'rulings' | 'fanart'
+  | 'bonus' | 'expansions' | 'packs' | 'rulings' | 'fan-art'
 
 export interface SetFilter {
   group: FilterGroup
@@ -47,7 +47,8 @@ export interface SetFilter {
 export interface Offered {
   powers: string[]
   foods: string[]
-  fanArt: boolean
+  /** The Fan Art Pack's switch is drawn and on. The form says it: this file reads nothing of that filter. */
+  artPack: boolean
 }
 
 const BEAK_HEADING = phrase('Beak direction')
@@ -136,7 +137,7 @@ export const whatIsSet = (query: SearchQuery, offered: Offered, bonusCards: Bonu
   if (side) {
     const tile = BEAK_TILES.find(each => each.value === side)
     const said: Said = side === 'neither'
-      ? { text: '{heading}: {side}', fill: { heading: { text: BEAK_HEADING }, side: { text: tile.chip } } }
+      ? { head: { text: BEAK_HEADING }, of: { text: tile.chip } }
       : { text: tile.chip }
     set.push({
       group: 'beak', id: 'beak', said, short: { text: tile.word }, picture: tile.picture,
@@ -172,9 +173,9 @@ export const whatIsSet = (query: SearchQuery, offered: Offered, bonusCards: Bonu
       without: from => ({ ...from, stats: { ...from.stats, rulings: false } }),
     })
   }
-  if (offered.fanArt && query.fanArt) {
+  if (offered.artPack) {
     const said: Said = { text: phrase('Fan Art Pack') }
-    set.push({ group: 'fanart', id: 'fanart', said, short: said, glyph: 'palette', without: from => ({ ...from, fanArt: false }) })
+    set.push({ group: 'fan-art', id: 'fan-art', said, short: said, glyph: 'palette', without: from => ({ ...from, fanArt: false }) })
   }
   return set
 }
@@ -191,16 +192,16 @@ export const sayIt = (said: Said | string | number, lookup: Lookup): string => {
     return String(said)
   if ('plain' in said)
     return said.plain
+  if ('head' in said)
+    return `${sayIt(said.head, lookup)}: ${sayIt(said.of, lookup)}`
   const fill = Object.fromEntries(Object.entries(said.fill ?? {}).map(([place, part]) => [place, sayIt(part, lookup)]))
-  // A text that is only places is no row of the sheet: its parts are joined as it writes them.
-  return isRow(said.text) ? lookup.transform(said.text, fill) : said.text.replace(/\{(\w+)\}/g, (_whole, place) => fill[place] ?? '')
+  return lookup.transform(said.text, fill)
 }
-
-const isRow = (text: string) => text.replace(/\{\w+\}/g, '').replace(/[\s:,]/g, '') !== ''
 
 /** The texts of the sheet a thing said is made of. */
 const rowsOf = (said: Said | string | number): string[] => typeof said !== 'object' || 'plain' in said ? []
-  : [...(isRow(said.text) ? [said.text] : []), ...Object.values(said.fill ?? {}).flatMap(rowsOf)]
+  : 'head' in said ? [...rowsOf(said.head), ...rowsOf(said.of)]
+    : [said.text, ...Object.values(said.fill ?? {}).flatMap(rowsOf)]
 
 /**
  * Whether a thing said is English inside another language: every text it is made of is. Made of a

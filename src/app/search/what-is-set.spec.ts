@@ -1,7 +1,6 @@
 import { appReducer, initialState } from '../store/app.reducer'
 import { search } from '../store/app.actions'
 import { AppState, BonusCard, SearchQuery } from '../store/app.interfaces'
-import { tryFanArtFilter } from '../store/fan-art-filter'
 import { defaultQuery } from '../store/view-address'
 import { FOOD_TILES, POWER_TILES } from './filter-tiles'
 import { FilterGroup, Lookup, SetFilter, saidInEnglish, sayIt, whatIsSet } from './what-is-set'
@@ -9,7 +8,7 @@ import { FilterGroup, Lookup, SetFilter, saidInEnglish, sayIt, whatIsSet } from 
 // What the filters have set, as one list: the chips over the list, the line at the head of each
 // group and the number on the buttons that show the filters are made of it.
 
-const OFFERED = { powers: POWER_TILES.map(tile => tile.value), foods: FOOD_TILES.map(tile => tile.value), fanArt: false }
+const OFFERED = { powers: POWER_TILES.map(tile => tile.value), foods: FOOD_TILES.map(tile => tile.value), artPack: false }
 const BONUS = [{ id: 1000, 'Bonus card': 'Anatomist' }, { id: 1016, 'Bonus card': 'Forester' }] as unknown as BonusCard[]
 
 /** A lookup that has no row: every text is English. */
@@ -32,8 +31,6 @@ const says = (filters: SetFilter[]) => filters.map(filter => `${filter.out ? 'no
 const groups = (filters: SetFilter[]) => [...new Set(filters.map(filter => filter.group))]
 
 describe('what the filters have set', () => {
-  afterEach(() => tryFanArtFilter())
-
   it('is nothing for the form a first visit shows', () => {
     expect(set(() => {})).toEqual([])
   })
@@ -187,10 +184,14 @@ describe('what the filters have set', () => {
     expect(sayIt(chosen[0].said, some({ 'fits {name}': 'passt zu {name}' }))).toBe('passt zu Forester')
   })
 
-  it('has an entry for the rulings, and for the Fan Art Pack only while the site has that filter', () => {
+  // Whether the site has the Fan Art Pack filter is the form's to ask (store/fan-art-filter.ts):
+  // this list is told that the switch is drawn and on, and reads nothing of the filter itself.
+  it('has an entry for the rulings, and for the Fan Art Pack only where the form says its switch is on', () => {
     expect(says(set(query => query.stats.rulings = true))).toEqual(['Official rulings'])
     expect(set(query => query.fanArt = true)).toEqual([])
-    expect(says(set(query => query.fanArt = true, { ...OFFERED, fanArt: true }))).toEqual(['Fan Art Pack'])
+    const on = set(query => query.fanArt = true, { ...OFFERED, artPack: true })
+    expect(says(on)).toEqual(['Fan Art Pack'])
+    expect(on[0].without({ ...defaultQuery(), fanArt: true }).fanArt).toBe(false)
   })
 
   it('lists the groups in the order they stand in the filters', () => {

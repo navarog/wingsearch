@@ -857,6 +857,21 @@ describe('SearchComponent template', () => {
       expect(fixture.componentInstance.query.fanArt).toBe(true)
     })
 
+    it('has a chip while it is on, which switches it off, and is counted on the button that shows the filters', () => {
+      const chips = () => Array.from(fixture.nativeElement.querySelectorAll('.found button.tag')) as HTMLElement[]
+      expect(chips()).toEqual([])
+
+      toggle.click()
+      fixture.detectChanges()
+      expect(chips().map(chip => chip.getAttribute('aria-label'))).toEqual(['Fan Art Pack. Remove.'])
+      expect(fixture.nativeElement.querySelector('.filters-toggle .badge').textContent.trim()).toBe('1')
+
+      chips()[0].click()
+      fixture.detectChanges()
+      expect(fixture.componentInstance.query.fanArt).toBe(false)
+      expect(chips()).toEqual([])
+    })
+
     it('toggles on Space without scrolling the page', () => {
       const event = press(' ')
 
@@ -906,6 +921,15 @@ describe('SearchComponent template', () => {
     const form = () => fixture.nativeElement as HTMLElement
 
     beforeEach(() => drawnWithFilter(false))
+
+    it('has no chip for a query that asks for the filter', () => {
+      fixture.componentInstance.query = { ...fixture.componentInstance.query, fanArt: true }
+      fixture.componentInstance.onQueryChange()
+      fixture.detectChanges()
+
+      expect(form().querySelectorAll('.found button.tag').length).toBe(0)
+      expect(form().querySelector('.filters-toggle .badge')).toBeNull()
+    })
 
     it('draws no switch, no count and no row for it', () => {
       expect(form().querySelector('.fan-art-toggle, .fan-art-wrapper, .fan-art-count')).toBeNull()

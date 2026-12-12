@@ -912,9 +912,6 @@ const NO_GENERIC_LEFT = [
   ['src/app/bird-card/bird-card.component.scss', 'Yellowtail, Arial, Helvetica'],
   ['src/app/hummingbird-card/hummingbird-card.component.scss', 'Yellowtail, Arial, Helvetica'],
   ['src/app/daily/daily-reveal.component.scss', 'Yellowtail, Arial, Helvetica'],
-  // The chip of a chosen bonus card. Its label is set by Material's own list, which names the
-  // property (src/styles.scss): e2e/script-fonts.spec.ts reads a Japanese name on such a chip.
-  ['src/app/search/search.component.scss', 'Pangolin'],
 ];
 function noGenericLists(text, file) {
   const found = [];

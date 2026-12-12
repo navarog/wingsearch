@@ -425,7 +425,7 @@ export class SearchComponent implements OnInit, AfterViewInit {
     return whatIsSet(query, {
       powers: this.offeredPowers().map(tile => tile.value),
       foods: this.offeredFoods().map(tile => tile.value),
-      fanArt: this.hasFanArtFilter,
+      artPack: this.hasFanArtFilter && !!query.fanArt,
     }, this.bonusNow() ?? [])
   })
 

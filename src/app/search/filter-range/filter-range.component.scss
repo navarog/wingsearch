@@ -28,7 +28,7 @@
         margin: 0;
         padding: 0 10px;
         border: 2px solid var(--ws-edge);
-        border-radius: 12px;
+        border-radius: var(--ws-r-panel);
         background: var(--ws-ground);
         color: var(--ws-ink);
         font: 600 var(--ws-t-body)/1 var(--ws-f-text);
@@ -115,7 +115,7 @@
     // The star is the character a card prints, in the page's type; it stands high in its line.
     b {
         margin-top: .3em;
-        font: 700 1.25rem/1 var(--ws-f-text);
+        font: 700 var(--ws-t-lead)/1 var(--ws-f-text);
     }
 }
 

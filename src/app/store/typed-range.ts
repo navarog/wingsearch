@@ -112,9 +112,11 @@ export interface Held { lo: number, hi: number, hummingbirds: number }
 /**
  * Something the form says: a text of the interface (a row of the translators' sheet) with what
  * fills its places, each a thing said in its turn, a number or plain characters; or plain
- * characters alone, which no language changes (a number, a bird's name).
+ * characters alone, which no language changes (a number, a bird's name); or a heading and what is
+ * said under it, with a colon between the two, as a card's page says the way a beak points.
  */
 export type Said = { text: string, fill?: { [place: string]: Said | string | number } } | { plain: string }
+    | { head: Said, of: Said }
 
 const STAR_IN_A_FIELD = phrase('For the birds printed “*”, press “* flightless” under the fields: a field takes a number.')
 const TWO_NO_NUMBERS = phrase('“{first}” and “{second}” are no numbers: both ends are left open.')
