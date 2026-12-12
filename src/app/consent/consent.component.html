@@ -4,7 +4,7 @@
     <strong id="consent-heading" [appEnglish]="english(headingWords)">{{ heading() }}</strong>
     <div class="choices">
         <!-- Two identical buttons on purpose: declining has to be exactly as easy as accepting. -->
-        <button type="button" class="choice" (click)="accept()" appWords="Accept"></button>
-        <button type="button" class="choice" (click)="decline()" appWords="Decline"></button>
+        <button type="button" class="choice" appCount="consent-accepted" (click)="accept()" appWords="Accept"></button>
+        <button type="button" class="choice" appCount="consent-declined" (click)="decline()" appWords="Decline"></button>
     </div>
 </mat-card>
