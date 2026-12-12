@@ -271,13 +271,13 @@ export class SearchComponent implements OnInit, AfterViewInit {
    * Nothing moves where the page stands at that place or above it, and nothing while the filters
    * stand in the list's place, where no list is drawn and a control would leave the finger.
    */
-  private fromItsFirstCard(from: 'search row' | 'filters') {
+  private fromItsFirstCard(from: 'field' | 'filters') {
     if (!this.foundRow || !this.fieldRow || !this.filtersLine || (this.filtersOpen() && !this.wide())) {
       return
     }
     // A browser keeps the page at whole pixels of the screen, so a page that was brought to a place
     // can stand a part of a pixel past it: that is the place.
-    const top = from === 'search row' ? this.rowPlace() : this.listPlace()
+    const top = from === 'field' ? this.rowPlace() : this.listPlace()
     if (window.scrollY - top > 1) {
       window.scrollTo(0, Math.max(0, top))
     }
@@ -539,7 +539,7 @@ export class SearchComponent implements OnInit, AfterViewInit {
    * search row (or by the button that clears it), in the filters (and wherever else the form has a
    * control), or by a chip of a search read as a sentence.
    */
-  onQueryChange(from: 'search row' | 'filters' | 'chips' = 'filters') {
+  onQueryChange(from: 'field' | 'filters' | 'chips' = 'filters') {
     // The list begins anew, and the page is brought up to it. Before the address is written, so that
     // the entry a step back leads to keeps that place as well. Not for a chip that is removed: the
     // chips stand above the list, so the list begins under the chip that was pressed.

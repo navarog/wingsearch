@@ -10,10 +10,10 @@
       <span class="typed" appAnalyticsEvent="Main search">
         <input #mainInput class="main-field" type="text" autocomplete="off" spellcheck="false" enterkeyhint="search" appCount="search-typed"
           [attr.placeholder]="words('Search birds and bonus cards')" [attr.aria-label]="words('Search birds and bonus cards')"
-          aria-describedby="main-search-hint" [(ngModel)]='query.main' (ngModelChange)="onQueryChange('search row')">
+          aria-describedby="main-search-hint" [(ngModel)]='query.main' (ngModelChange)="onQueryChange('field')">
         @if (query.main) {
           <button type="button" class="fieldbtn" appLabel="Clear" appCount="search-cleared"
-            (click)="query.main=''; onQueryChange('search row'); mainInput.focus()">
+            (click)="query.main=''; onQueryChange('field'); mainInput.focus()">
             <mat-icon>close</mat-icon>
           </button>
         }
