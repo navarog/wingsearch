@@ -21,3 +21,12 @@ Run it by hand when the site's look has changed, look at the two pictures, and c
   another bird is a change of those lines too, and its plate has to be one whose credit names no licence.
 - **A picture is 1,344 pixels wide**, and the README shows it 672 wide, so that it is sharp on a screen with two device pixels to a CSS pixel.
   Each is kept under 400,000 bytes.
+
+[check.mjs](check.mjs) is of another kind: `npm run test:data` runs it (`test/readme.test.mjs`).
+It holds the README and the two pages beside the pictures, `docs/plates.md` and `docs/credits.md`, to what GitHub is known to show:
+every picture is a file of the repository and no wider than twice the width it is shown at, every relative link leads to a file and to a heading of it,
+no heading stands twice, and the HTML in them is of a short list of tags and attributes.
+
+```bash
+node scripts/readme/check.mjs             # says what it counted; ends with an error on a fault, and names it
+```

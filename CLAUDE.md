@@ -29,6 +29,8 @@ npm run i18n:pages     # build a language's texts of the part about the bird fro
 node scripts/i18n/sheets.mjs <built site>   # a workbook of every text of each language, for readers, into <built site>/translations: the last step of build-pages and build-preview; `--check` writes nothing (see "The translation memory, and the files built from it")
 node scripts/images/pwa-icons.mjs   # makes every file of the site's logo, the installed app's icons and the tab's icon, from its drawing; `--check` writes nothing (see "The site's logo")
 node scripts/images/share-picture.mjs   # draws the picture a shared link shows, src/assets/ogimage.jpg, in the tests' browser; `--check` writes nothing (see "The picture a shared link shows")
+node scripts/readme/check.mjs   # holds the front README and its two pages, docs/plates.md and docs/credits.md, to what GitHub is known to show and to the files of the repository (see "The front README and its two pages")
+node scripts/readme/pictures.mjs   # makes the two pictures of the site that the front README shows, from a build, in the tests' browser (see "The front README and its two pages")
 npm run preview        # build + serve an exact production replica (see below)
 npm run build-pages    # production build into dist/wingsearch, plus the card pages and their preview pictures (what CI deploys)
 npm run test:pages     # node --test over that build: card pages, preview pictures, sitemap.xml, robots.txt, the fonts' licence texts (build first)
@@ -825,6 +827,27 @@ in the picture's middle square above the name.
 It tries its reading of the file on a copy that is taller, on one that is too large, on one cut short and on a PNG.
 It tries its reading of the head without each line, with each line twice and with a line that says something else.
 It starts no browser.
+`test/readme.test.mjs` holds the front README and the two pages it sends its readers to,
+`docs/plates.md` and `docs/credits.md` (see "The front README and its two pages"):
+the three files pass `scripts/readme/check.mjs` as they are;
+the check is tried on the README with one fault each (a tag and an attribute that are not in its list,
+an HTML comment,
+a picture that is no file of the repository,
+one from another host,
+one without a width,
+one shown narrower than half its file's width,
+one without words for a reader who cannot see it,
+a link to no file,
+to no heading of its file and out of the repository,
+a link to a file of this repository by its address on GitHub,
+a line of Markdown straight after a line of HTML,
+a heading that stands twice) and has to name the fault;
+the README links to both pages and each page leads back;
+no `README.md` stands in `docs/` or in `.github/`;
+the pictures of `docs/readme` are the ones the README shows,
+each written by `scripts/readme/pictures.mjs` and under 400,000 bytes,
+and the README and the page of credits name the script's bird;
+and the part of the README that `scripts/images/pwa-icons.mjs` names for the sentence about the logo is there and speaks of the logo.
 `test/i18n-files.test.mjs` holds the three copies of a language's texts to each other (see "The translation memory, and the files built from it"):
 the cells of every workbook to the lines of its memory,
 by reading each workbook again with the importer,
@@ -13048,7 +13071,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
 `images/` (card art),
 `flags/` (the flag pictures of the languages, each with where it is from),
 `plates/` (the historical plates pack),
-`ci/` (what a run of the workflow's browser tests took, from its log) — with Python deps in `scripts/requirements.txt` and an orientation map in [scripts/README.md](scripts/README.md).
+`ci/` (what a run of the workflow's browser tests took, from its log),
+`readme/` (the check of the front README and the pictures it shows) — with Python deps in `scripts/requirements.txt` and an orientation map in [scripts/README.md](scripts/README.md).
 **But for two scripts,
 none of it runs during a build or in CI** (the two are `i18n/pages.mjs` and `i18n/sheets.mjs`,
 both below;
@@ -13070,6 +13094,9 @@ in memory,
 which needs Node and nothing else,
 on the committed record and on changed copies in a temp folder,
 `slow-browser-tests.test.mjs` runs `ci/slow-browser-tests.mjs` on the log of a run that it makes up in a temp folder,
+`readme.test.mjs` runs the check of `readme/check.mjs`,
+which needs Node and nothing else,
+on the front README and its two pages and on changed copies in memory,
 `plates.test.mjs` and `plates-large.test.mjs` run `plates/import-plates.py`,
 plain Python with no package to install,
 on the committed record and on changed copies in a temp folder,
@@ -13518,6 +13545,97 @@ What is here is the form, where the pictures go, and the only way in.
   a redrawn copy,
   a picture from an AI tool that was saved again,
   and what taking out a plain background leaves behind.
+
+## The front README and its two pages
+
+`README.md` is the page GitHub shows first, and it is kept short: a title block, a table of what the site does, and short parts.
+Asked on 12 Dec 2026: the page should be easy to scan, and the plates had too much text.
+What it once held in long paragraphs is on two pages that it links to:
+`docs/plates.md`,
+the account of the historical plates,
+and `docs/credits.md`,
+the sources of the birds' pages,
+of their maps and of the links to the real bird,
+and the fonts.
+**A credit or a licence line is never dropped from these three files: it stays, or it moves whole to one of the two pages, with a link from the README.**
+
+- **Where a sentence that a test holds stands.**
+  The pack's numbers (`The <n> plates are in the public domain; …` and `A further <k> plates have a record and are held back, …`, which one pattern of `test/plates.test.mjs` reads in one line),
+  the days of the fetch,
+  and `Some were then edited for the site` (which `test/plate-style.test.mjs` reads after the full stop of the sentence before it, in the same line) are in `docs/plates.md`.
+  The share of the cards that have a plate is in the README's "Bird pictures", in the words that test holds for the README and for this file.
+  The list of the old books is in `docs/credits.md`, in one line, and `test/bird-side-books.test.mjs` reads it there.
+  "What is counted" and "License" are in the README, every word as the tests of the count, of the plates, of the players' pictures and of the flags hold them.
+  **So a change that brings plates changes three files**: the numbers in `docs/plates.md`, the share in `README.md`, and this file.
+- **Two parts of the README are folded.**
+  In "What is counted" everything from "The rest of this part is what exactly is sent." on,
+  and in "License" the paragraphs that say what is not under the licence,
+  stand in a `<details>` whose `<summary>` says what it holds.
+  The lines of a fold are lines of their own around the paragraphs,
+  which are as they were:
+  a blank line follows `</summary>` and stands before `</details>`,
+  or the Markdown between them is shown as it is written.
+  The footer's link "What is counted" leads to the heading,
+  and what a visitor reads there without opening the fold is what is counted for every visitor,
+  what only after a yes,
+  and what is kept on the device.
+  The last paragraph of "License", about the game's own symbols, is outside the fold.
+- **The pictures made by an AI model have a part of their own in the README**,
+  with the sentences about the AI-made pack and about the logo (see "The AI-made pack is for a local build only" and "The site's logo").
+  `scripts/images/pwa-icons.mjs` points to that part by its heading, and `test/readme.test.mjs` fails when the README has no part of that name.
+  The logo also stands at the head of the README, and the part says so: it is `src/assets/icons/pwa/192-any-perch.png`, the installed app's opaque icon, which reads on a light and on a dark page.
+  An icon that gets a new file name gets it in the README too, and the test fails until it has.
+- **No number stands in the README that no test holds.**
+  The count of the maps of recorded sightings is in `docs/credits.md`, with its sentence, where no test holds it: a change that brings maps changes it there.
+- **The README shows two pictures of the site,
+  files of `docs/readme`**:
+  the top of the American Crow's page (the card, and the plate with its credit) and the map of recorded sightings further down that page.
+  `node scripts/readme/pictures.mjs` makes both from a build (`npm run build-pages`),
+  in the browser the tests use;
+  it draws nothing,
+  serves the build with the tests' own server and fails if the page asked another host for anything.
+  It is run by hand when the site's look has changed, and by no build and no test.
+  The bird is one whose plate is in the public domain on a ground of its own and whose scan is under no licence,
+  with the part "The bird" and a map of recorded sightings;
+  its plate is one of the three that `test/plate-style.test.mjs` holds to the files they were.
+  The README's captions and `docs/credits.md` name the bird,
+  the plate's artist and the map's own credit (GBIF's download with its DOI, its date and its licence),
+  so another bird is a change of those lines too.
+  A picture is 1,344 pixels wide and is shown 672 wide; each is under 400,000 bytes.
+  The site has one theme, so there is one picture each.
+- **The three files keep to a short list of HTML, and `scripts/readme/check.mjs` holds them to it** (`npm run test:data` runs it, `test/readme.test.mjs`).
+  GitHub draws a Markdown file with a renderer of its own, which no test can ask, and what that renderer does not let through it takes out without a word.
+  The list is `TAGS` in the script:
+  `<p>`,
+  `<h1>` and `<div>` with `align="center"`,
+  `<a href>`,
+  `<img>` with `src`,
+  `alt`,
+  `width` and `height`,
+  `<picture>` with `<source media srcset>`,
+  `<details>` and `<summary>`,
+  and a few tags for single words.
+  No `style`, no `class`, no `id`, no script and no comment.
+  GitHub's documentation,
+  as it was read on 12 Dec 2026,
+  names `<picture>` with the `prefers-color-scheme` media feature,
+  `<details>` with `<summary>` and Markdown between blank lines,
+  tables,
+  relative links and the address it gives a heading;
+  it names neither `align` nor the `width` of a picture.
+  **Not checked: how GitHub draws the three files.**
+  The check also fails on a picture that is no file of the repository or comes from another host (no badge, no counter),
+  on a picture without a width or more than twice as wide as it is shown,
+  on a relative link that leads to no file or to no heading of its file,
+  on a link to a file of this repository by its address on GitHub,
+  and on a heading that stands twice.
+- **There is no `README.md` in `docs/` and none in `.github/`**,
+  and the test fails on one:
+  by GitHub's documentation a repository's front page is the README of `.github`,
+  then the root's,
+  then the one of `docs`.
+- **A page of `docs/` begins with one line that says what it is and a link back to the README.**
+  Its links to files of the repository begin with `../`.
 
 ## Conventions
 

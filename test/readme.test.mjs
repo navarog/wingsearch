@@ -1,0 +1,157 @@
+// The front README, and the two pages it sends its readers to: docs/plates.md and docs/credits.md.
+//
+// GitHub shows these three files to whoever opens the repository, with a renderer of its own that no
+// test can ask. scripts/readme/check.mjs holds them to a short list of things that renderer is known
+// to show, and to the files of the repository: every picture is a file here and no wider than twice
+// the width it is shown at, every relative link leads to a file and to a heading of it, no heading
+// stands twice, and the HTML in them is of a short list of tags and attributes.
+//
+// 1. The three files pass the check as they are.
+// 2. The check is tried on the files with one fault each, of every kind it says it finds, and has to
+//    name the fault.
+// 3. The credits and the account of the plates that the README once held in long paragraphs are one
+//    click away: the README links to both pages, and each page leads back.
+// 4. The pictures of the site that the README shows are the files of docs/readme, each written by
+//    scripts/readme/pictures.mjs and each under 400,000 bytes.
+// 5. The script that makes the logo's files says which part of the README has the sentence about the
+//    logo, by the heading's words, and the README has that heading.
+//
+// It reads files of the repository and nothing else: no browser is started and no request is made.
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { readdirSync, readFileSync, statSync } from 'node:fs'
+import { dirname, join } from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { anchor, check, checkFile, FILES, headingsOf, SHARPEST, TAGS, treeAt } from '../scripts/readme/check.mjs'
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..')
+const read = path => readFileSync(join(root, path), 'utf8')
+const FRONT = 'README.md'
+const PICTURES = 'docs/readme'
+const tree = treeAt(root)
+
+test('the front README and its two pages keep to what GitHub is known to show, and to the files of the repository', () => {
+  assert.deepEqual(FILES, [FRONT, 'docs/plates.md', 'docs/credits.md'])
+  const { faults, counted } = check(root)
+  assert.deepEqual(faults, [])
+  // It read something: the README has its headings, its links and its pictures, and each page its links.
+  assert.ok(counted[FRONT].headings >= 5 && counted[FRONT].links >= 20 && counted[FRONT].pictures >= 2, JSON.stringify(counted[FRONT]))
+  for (const page of FILES.slice(1)) assert.ok(counted[page].headings >= 3 && counted[page].relative >= 3, `${page}: ${JSON.stringify(counted[page])}`)
+})
+
+test('the check names a fault of each kind it says it finds', () => {
+  const front = read(FRONT)
+  assert.deepEqual(checkFile(FRONT, front, tree).faults, [])
+  /** The faults of the README with one thing changed; the change has to change something. */
+  const faultsWith = (change, file = FRONT, text = front) => {
+    const changed = change(text)
+    assert.notEqual(changed, text, 'the fault was planted')
+    return checkFile(file, changed, tree).faults
+  }
+  const after = (text, more) => `${text}\n${more}\n`
+  const named = (faults, pattern, times = 1) => {
+    assert.equal(faults.length, times, faults.join('\n'))
+    for (const fault of faults) assert.match(fault, pattern)
+  }
+
+  // A tag that is not in the list, each on a line of its own at the file's end.
+  for (const tag of ['span', 'center', 'font', 'script', 'style', 'iframe', 'svg', 'table', 'video'])
+    named(faultsWith(text => after(text, `<${tag}>words</${tag}>`)), new RegExp(`README\\.md, line \\d+: the tag <${tag}> is not one of the tags`), 2)
+  assert.ok(!('span' in TAGS) && !('center' in TAGS) && !('script' in TAGS))
+  // An attribute that is not in the list, and a value of `align` other than the one.
+  for (const [attribute, written] of [['style', 'style="color: red"'], ['class', 'class="lead"'], ['id', 'id="top"'], ['onclick', 'onclick="x()"']])
+    named(faultsWith(text => text.replace('<h1 align="center">', `<h1 align="center" ${written}>`)), new RegExp(`<h1> has the attribute ${attribute}, and may have only align`))
+  named(faultsWith(text => text.replace('<h1 align="center">', '<h1 align="right">')), /<h1 align="right">: the one value these files use is "center"/)
+  named(faultsWith(text => text.replace(' width="96">', ' width="96" align="right">')), /<img> has the attribute align/)
+  named(faultsWith(text => text.replace('<details>', '<details name="one">')), /<details> has the attribute name, and may have only open/)
+  named(faultsWith(text => after(text, 'Words. <!-- hidden -->')), /an HTML comment/)
+
+  // A picture: no file of the repository, from another host, without a width, wider than twice its width, without words.
+  const shown = /<img src="docs\/readme\/([a-z-]+\.png)" alt="[^"]+" width="(\d+)">/.exec(front)
+  assert.ok(shown, 'the README shows a picture of docs/readme with its width')
+  const [written, name, width] = shown
+  named(faultsWith(text => text.replace(`docs/readme/${name}`, 'docs/readme/no-such-picture.png')), /the picture docs\/readme\/no-such-picture\.png is no file of the repository/)
+  named(faultsWith(text => text.replace(`docs/readme/${name}`, 'https://img.example.org/badge.svg')), /is no file of this repository: every picture these files show is one/)
+  named(faultsWith(text => after(text, '![a badge](https://img.example.org/badge.svg)')), /is no file of this repository/)
+  named(faultsWith(text => after(text, `![the site](docs/readme/${name})`)), /has no width/)
+  named(faultsWith(text => text.replace(written, written.replace(` width="${width}"`, ''))), /has no width/)
+  const wide = tree.width(`docs/readme/${name}`)
+  assert.ok(wide <= SHARPEST * Number(width), `docs/readme/${name} is ${wide} pixels wide and is shown ${width} wide`)
+  const narrow = Math.ceil(wide / SHARPEST) - 1
+  named(faultsWith(text => text.replace(written, written.replace(`width="${width}"`, `width="${narrow}"`))), new RegExp(`is ${wide} pixels wide and is shown ${narrow} wide`))
+  named(faultsWith(text => text.replace(written, written.replace(/alt="[^"]+"/, 'alt=""'))), /has no words for a reader who cannot see it/)
+  named(faultsWith(text => after(text, '<img src="package.json" alt="no picture" width="10">')), /is no PNG/)
+
+  // A link: to no file, to no heading of its file, to no heading of this file, out of the repository, and to a file of this repository by its address on GitHub.
+  named(faultsWith(text => after(text, '[the plates](docs/no-such-page.md)')), /leads to docs\/no-such-page\.md, which is no file of the repository/)
+  named(faultsWith(text => after(text, '[the plates](docs/plates.md#no-such-heading)')), /names the heading #no-such-heading, and docs\/plates\.md has no heading with that address/)
+  named(faultsWith(text => after(text, '[up](#no-such-heading)')), /names the heading #no-such-heading, and README\.md has no heading with that address/)
+  named(faultsWith(text => after(text, '<a href="docs/no-such-page.md">the plates</a>')), /leads to docs\/no-such-page\.md, which is no file of the repository/)
+  named(faultsWith(text => after(text, '[out](../somewhere.md)')), /leads out of the repository/)
+  named(faultsWith(text => after(text, '[a folder](src#top)')), /names a heading, and src is no Markdown file/)
+  for (const address of ['https://github.com/navarog/wingsearch/blob/master/CONTRIBUTING.md', 'https://github.com/navarog/wingsearch/tree/master/i18n',
+    'https://raw.githubusercontent.com/navarog/wingsearch/master/docs/readme/card-and-plate.png', 'https://github.com/navarog/wingsearch#license'])
+    named(faultsWith(text => after(text, `[here](${address})`)), /is a file of this repository: write the link from this file/)
+  // And not a page of the repository on GitHub that is no file of it, nor another site.
+  for (const address of ['https://github.com/navarog/wingsearch/issues', 'https://github.com/navarog/wingsearch/issues/new?template=bird-art.yml', 'https://navarog.github.io/wingsearch/'])
+    assert.deepEqual(checkFile(FRONT, after(front, `[there](${address})`), tree).faults, [], address)
+  // From a page one folder down, a link is read from that folder.
+  const page = read('docs/plates.md')
+  named(faultsWith(text => after(text, '[the README](README.md)'), 'docs/plates.md', page), /leads to docs\/README\.md, which is no file of the repository/)
+  assert.deepEqual(checkFile('docs/plates.md', after(page, '[the README](../README.md#license) and [from the top](/README.md#license)'), tree).faults, [])
+
+  // A line of Markdown straight after a line of HTML.
+  named(faultsWith(text => text.replace('</summary>\n\n', '</summary>\n')), /a line of Markdown straight after a line of HTML \(<summary>\)/)
+  named(faultsWith(text => text.replace('\n\n</details>', '\n</details>\nMore words.')), /a line of Markdown straight after a line of HTML \(<details>\)/)
+
+  // A heading that stands twice, as Markdown and as HTML.
+  const heading = headingsOf(front).find(each => each.anchor === 'thanks')
+  assert.ok(heading, 'the README has the part "Thanks"')
+  named(faultsWith(text => after(text, '## Thanks')), /the heading "Thanks" stands a second time in this file/)
+  named(faultsWith(text => after(text, '<h1 align="center">Wingsearch</h1>')), /the heading "Wingsearch" stands a second time in this file/)
+  // What is quoted as code is no markup: a tag in a code span and a fenced block are left alone.
+  assert.deepEqual(checkFile(FRONT, after(front, 'Write `<span class="x">` so.\n\n```html\n<script src="https://example.org/x.js"></script>\n## Thanks\n```'), tree).faults, [])
+
+  // The address of a heading, as GitHub makes it.
+  assert.equal(anchor('What is counted'), 'what-is-counted')
+  assert.equal(anchor('Proposing or correcting a bird\'s page'), 'proposing-or-correcting-a-birds-page')
+  assert.deepEqual(headingsOf('# One\n\n## Two words\n\n## Two words\n\n```\n## Not one\n```\n').map(each => each.anchor), ['one', 'two-words', 'two-words-1'])
+})
+
+test('the account of the plates and the credits are one click from the README, and each page leads back', () => {
+  const front = read(FRONT)
+  for (const page of FILES.slice(1)) {
+    assert.ok(front.includes(`](${page})`), `${FRONT} links to ${page}`)
+    assert.match(read(page).split('\n').slice(0, 4).join('\n'), /\]\(\.\.\/README\.md(?:#[a-z-]+)?\)/, `${page} begins with what it is and a link back to the README`)
+  }
+  // The README is the root's alone: a README in docs/ or in .github/ would be one more candidate for the page GitHub shows first.
+  for (const other of ['docs/README.md', '.github/README.md']) assert.equal(tree.kind(other), null, `${other} must not be there`)
+})
+
+test('the pictures of the site that the README shows are the files of docs/readme, each written by the script and each under 400,000 bytes', () => {
+  const front = read(FRONT)
+  const shown = [...front.matchAll(/<img src="docs\/readme\/([^"]+)"/g)].map(([, name]) => name).sort()
+  assert.ok(shown.length > 0, 'the README shows pictures of docs/readme')
+  assert.deepEqual(readdirSync(join(root, PICTURES)).sort(), shown, `${PICTURES} holds the pictures the README shows and nothing else`)
+  const script = read('scripts/readme/pictures.mjs')
+  for (const name of shown) {
+    assert.ok(script.includes(`'${name}'`), `scripts/readme/pictures.mjs writes ${name}`)
+    const bytes = statSync(join(root, PICTURES, name)).size
+    assert.ok(bytes < 400_000, `${PICTURES}/${name} is ${bytes} bytes: make the pictures again at a smaller scale (SCALE in scripts/readme/pictures.mjs)`)
+  }
+  // The script names its bird, and the README and the page of credits name the same bird under the pictures.
+  const bird = /export const BIRD = '([^']+)'/.exec(script)?.[1]
+  assert.ok(bird, 'scripts/readme/pictures.mjs names its bird')
+  assert.ok(front.includes(`The ${bird}'s page`), `${FRONT} names the ${bird} under its first picture`)
+  assert.ok(read('docs/credits.md').includes(`the page of the ${bird}`), `docs/credits.md names the ${bird} where it says what the pictures show`)
+})
+
+test('the script that makes the logo\'s files names a part of the README that is there', () => {
+  const named = /\(README\.md, "([^"]+)", has the whole sentence\)/.exec(read('scripts/images/pwa-icons.mjs').replace(/\n\/\/ /g, ' '))?.[1]
+  assert.ok(named, 'scripts/images/pwa-icons.mjs says which part of README.md has the sentence about the logo')
+  const part = headingsOf(read(FRONT)).find(heading => heading.words === named)
+  assert.ok(part, `README.md has no part "${named}", which scripts/images/pwa-icons.mjs names`)
+  const front = read(FRONT)
+  const from = front.indexOf(`\n## ${named}\n`)
+  assert.ok(from >= 0 && /\bthe site's logo\b/.test(front.slice(from, front.indexOf('\n## ', from + 1))), `the part "${named}" of README.md speaks of the site's logo`)
+})
