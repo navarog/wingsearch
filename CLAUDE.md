@@ -1615,12 +1615,16 @@ a page that draws no map with a list for the map beside it,
 one that does not say so,
 and a page with its map that says no land was found for one,
 the map's mark and a stroke on the map,
+the box of a map that no book fills that speaks of a book beside its list of what the bird's book names and the map does not draw,
+and such a box without that list,
 a script,
 a handler,
 a link that runs a script and a rule in a map's style for the page around the part.
 Where the build has its module of an open data set (`build/dataset/`) the test also names the faults of a line that rests on a row of one,
 and where it has none the script says that it planted none of them.
-A part that is not written, a page without a map and a line of an open data set are each made in memory where no page of the repository has one.
+A part that is not written,
+a page without a map,
+a line of an open data set and a map that no book fills whose box lists what the bird's book names are each made in memory where no page of the repository has one.
 A fault that changes one statement,
 one text or one file is found only by a finding that names that place,
 and the script tries that measure on itself:
@@ -6818,6 +6822,8 @@ The pages come in batches, and nothing here is written for a number of them: a t
   a line that no second reader has read true on the words it has today,
   a mark of a source that is not what the record says,
   a map that is not what the rule draws from the bird's list,
+  a box "About this map" of a map that no book's words fill that speaks of a book anywhere but in its sentence on the mark "Wikipedia" and in its list of what the bird's book names and the map does not draw,
+  or that has not that list once with as many places as the bird's list for the map names,
   a page without a map that does not say so in its Range,
   a row of names at the top that is not the parts that stand,
   a part that is marked as not written and has a statement on the page or a line of the record,

@@ -99,6 +99,9 @@ test('every planted fault is named by the check', needsPython, () => {
     'a page without a map, with a list for the map beside it': /a page without a map: a list for the map lies beside it/,
     'a page without a map that does not say so': /a page without a map: its Range does not say that a land for the map was looked for and not found/,
     'a page with its map that says no land was found for one': /a page with its map: its Range says as well that no land was found for one/,
+    'a map that no book fills, speaking of a book beside its list of what the book names and the map does not draw':
+      /the map: a map that no book fills, whose box lists what the bird’s book names and the map does not draw, speaks of a book in another place of the box/,
+    'such a map’s box without that list': /the map: the same box without its list, which the list for the map still names/,
     'the map’s mark': /the map: the mark “Wikipedia” taken off/,
     'a stroke on the map': /the map: a stroke in the bird’s own rules/,
     'a border in the base': /the map: a stroke on the lands in the base the site serves/,
