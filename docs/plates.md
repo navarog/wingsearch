@@ -12,7 +12,7 @@ Most plates are by John James Audubon, by John Gerrard Keulemans, or from the bo
 
 ## How many, and which are held back
 
-The 555 plates are in the public domain; the scans of 37 of them are also under a Creative Commons licence (CC BY 2.0), and the credit of each names that licence, with a link to its text, and the library it asks to be named. A further 15 plates have a record and are held back, because the file was changed after the scan was made, because it carries a copyright notice, because its page states a licence that its record does not credit yet, because its page says that the plate shows another bird, because cutting the plate to the card loses a pale bird with the paper, because the bird cannot be taken out of its painted scene whole, or because the cut that leaves its painted scene out is not in the pack yet.
+The 575 plates are in the public domain; the scans of 38 of them are also under a Creative Commons licence (CC BY 2.0), and the credit of each names that licence, with a link to its text, and the library it asks to be named. A further 15 plates have a record and are held back, because the file was changed after the scan was made, because it carries a copyright notice, because its page states a licence that its record does not credit yet, because its page says that the plate shows another bird, because cutting the plate to the card loses a pale bird with the paper, because the bird cannot be taken out of its painted scene whole, or because the cut that leaves its painted scene out is not in the pack yet.
 
 ## Every plate, from a scan to a card
 
@@ -25,7 +25,7 @@ The bird itself is never repainted, recoloured or mirrored, and no model draws o
 
 Many of the scans come from a library or a museum, and where the page of a scan names who it comes from, the credit does too; for a book at the Internet Archive that is the library its record there names as the contributor.
 The artist, book, year, source and scan of every plate, the ground on which it is in the public domain and the licence of its scan where the scan has one, are in [src/assets/data/plates.json](../src/assets/data/plates.json), which the site lists under "Plate credits"; what each ground rests on, the words of the scan's page for each thing a credit shows, the source's own public-domain statement, or what its record says of rights where it gives no such statement, and a hash of each picture are in [scripts/plates/records.json](../scripts/plates/records.json).
-The scans, their pages and the records of the books were fetched from 4 to 10 December 2026, and [scripts/plates/fetched.tsv](../scripts/plates/fetched.tsv) lists every file with its address and its SHA-256.
+The scans, their pages and the records of the books were fetched from 4 to 12 December 2026, and [scripts/plates/fetched.tsv](../scripts/plates/fetched.tsv) lists every file with its address and its SHA-256.
 A plate from another source can join the pack if it comes with the same record.
 
 ## The tools
