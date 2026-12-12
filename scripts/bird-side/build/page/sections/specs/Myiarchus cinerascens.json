@@ -8,7 +8,7 @@
  },
  "why": [
   "The lead is the way this flycatcher hunts: the article has it leave a perch for prey on the ground or on low leaves, almost never for prey in the air, and go on to a new perch where many of its relatives return to the old one. For a bird called a flycatcher that is the thing a child will tell again.",
-  "The article is short (33 sentences), so nearly all of it is used and nothing is stretched: three figures of size with a ruler, the clutch with the book’s beside it, the calls in Wikipedia’s own words. Habitat is one sentence and stands with Range under “Where it lives”; Behaviour holds the voice alone and is titled for it. The nest boxes stand under Nesting, the study of noise under Conservation. The map is the 1903 book’s: the main part of the United States and Mexico. The page opens with the 1903 book’s own cut of the bird (Fig. 349, p. 520), which was set by eye in the second pass: the tool that looks for a figure finds only a band without text, and this cut stands beside the lines."
+  "The article is short (33 sentences), so nearly all of it is used and nothing is stretched: three figures of size with a ruler, the clutch with the book’s beside it, the calls told in a line of the page’s own, with no call written out. Habitat is one sentence and stands with Range under “Where it lives”; Behaviour holds the voice alone and is titled for it. The nest boxes stand under Nesting, the study of noise under Conservation. The map is the 1903 book’s: the main part of the United States and Mexico. The page opens with the 1903 book’s own cut of the bird (Fig. 349, p. 520), which was set by eye in the second pass: the tool that looks for a figure finds only a band without text, and this cut stands beside the lines."
  ],
  "hero": {
   "figure": "coues1903-1-leaf576",
@@ -278,19 +278,20 @@
      }
     },
     {
-     "wp": {
-      "id": "call",
-      "wpq": "wp:Vocalizations/p1/s1",
-      "from": "a burry kabrick",
-      "to": "heard year-round"
-     },
-     "lead_in": "Its calls, in Wikipedia’s words"
+     "line": {
+      "id": "voice2",
+      "say": "One of its calls has a burr in it, and another is rough. The bird can be heard calling the whole year through.",
+      "on": [
+       "wp:Vocalizations/p1/s1"
+      ]
+     }
     }
    ]
   },
   {
    "part": "range",
    "title": "Where it lives",
+   "with": ["habitat"],
    "map": {
     "fills": [
      {
@@ -631,7 +632,7 @@
   "The wings: the article’s sentence on the tail feathers and the wings can be read with “brown” said of both or of the tail feathers alone. A first wording called the wings brown and was doubted; the line now says brown of the tail feathers only.",
   "The book’s “crinitus”: the book measures this bird, and its eggs, against another bird that it names only by that one word. The page says “a bird it calls crinitus” and no more; that it is another flycatcher of the same genus is not said in the kept passages in so many words.",
   "The book’s “our border”: the book says the bird ordinarily comes over “our border” early in March, right after naming the Lower Colorado valley, U. S. The page keeps the two words in quotation marks and adds “into the United States”.",
-  "The calls: the article’s sentence can be read so that all the calls are heard the whole year, or only the last two it names. The page does not choose: the words stand as Wikipedia’s own, in a marked block.",
+  "The calls: the article’s sentence can be read so that all the calls are heard the whole year, or only the last two it names. The page does not choose: its line says that the bird can be heard calling the whole year. The article writes the calls out in letters, in a sentence whose footnote is another work; the page writes none of them out.",
   "The names: the article writes Sclater in one sentence and Slater in the next, for the man who moved the bird into Myiarchus. The page names Sclater for the first sentence and tells the move of genus without a name.",
   "The map, the United States: the book’s “Western U. S.” fills the main part of the United States whole, as “Breeds”, for the book’s words that the bird comes over the border in March and lays in May and June. The words hold the land’s name, and the rule of names fills the whole area also where a book means a part; the rulings of 7 Dec 2026 draw these very words as the United States. So the map shows the east of the land as a breeding land, where the article has only wanderers; the line under the map says so.",
   "The map, the states: Oregon, Wyoming, Colorado, Utah and Nevada stand after “N. to”, and Texas, New Mexico, Arizona and California inside “W. from … to the Pacific”. They are limits and a direction by the rule of names, and all lie inside the filled United States; none is marked by itself. Lower California is the old name of the peninsula of Baja California, which lies inside the filled Mexico.",

@@ -42,6 +42,13 @@ INDEX = APP_DATA + '/index.json'
 MAP_BASE = APP_FILES + '/map-base.svg'
 PART_CSS = APP_FILES + '/part.css'
 LABELS = BUILD + '/page/sections/labels-approved.txt'
+# A line that rests on a row of an open data set (build/dataset/) brings fixed words of its own onto a page: the
+# small title of its box, the line on the references, the words of its links. The module approves them in a list of
+# its own, which the build's checker reads beside the pages' list. A build without the module has no such list.
+DATASET_WORDS = BUILD + '/dataset/anage-words-approved.txt'
+# A place in a line of that list: the line is a pattern, which the build fills with a figure, a unit or what the pin
+# gives, and stands on no page as it is.
+A_PLACE = re.compile(r'\{[a-z0-9_]+\}')
 
 # The folders take-in.py owns whole: a file in one of them that it did not write is taken out again.
 OWNED = (BUILD, MAP, RECORD, APP_DATA, APP_FILES)
@@ -66,6 +73,9 @@ def served_font(rel):
 
 
 BASE_FROM, BASE_TO = '<!--base-->', '<!--/base-->'
+# The map of a part: one drawing, with the base in it. A page whose article names no land that the map has shows a
+# note in the map's place, in its Range, and has no map: no drawing, no base, and no list for the map beside it.
+A_MAP = re.compile(r'<svg id="map-[a-z0-9-]+" class="rangemap"')
 PART_PLACE, BOXES_PLACE = '{{part}}', '{{boxes}}'
 PICTURE_IN = re.compile(r'<img src="data:image/webp;base64,([A-Za-z0-9+/=]+)" (width="\d+" height="\d+" data-figure="([^"]+)")')
 PICTURE_OUT = re.compile(r'<img (width="\d+" height="\d+" data-figure="([^"]+)")')
@@ -99,6 +109,11 @@ def base_block(base_svg):
     if base_svg.count(BASE_FROM) != 1 or base_svg.count(BASE_TO) != 1:
         raise Refused('the map base does not have its two marks once each')
     return base_svg[base_svg.index(BASE_FROM):base_svg.index(BASE_TO) + len(BASE_TO)]
+
+
+def has_map(part):
+    """Whether a part draws a map. A part without one holds neither the base nor the place the base is cut out of."""
+    return A_MAP.search(part) is not None
 
 
 def cut(page, fonts, sheets, figures, block):
@@ -148,8 +163,11 @@ def cut(page, fonts, sheets, figures, block):
     part, boxes = PICTURE_IN.sub(out, part), PICTURE_IN.sub(out, boxes)
     if 'base64,' in part or 'base64,' in boxes or 'src=' in part or 'src=' in boxes:
         raise Refused('the part holds a file that is no picture of the build’s')
-    if part.count(block) != 1 or block in boxes:
-        raise Refused('the map base does not stand in the part once, byte for byte')
+    if block in boxes or part.count(block) != (1 if has_map(part) else 0):
+        raise Refused('the map base does not stand in the part once, byte for byte' if has_map(part) else
+                      'the part draws no map, and the map base stands in it')
+    if BASE_FROM in part.replace(block, '') or BASE_TO in part.replace(block, ''):
+        raise Refused('the part holds the marks of the map base where the base does not stand')
     part = part.replace(block, BASE_FROM + BASE_TO)
     skeleton = head + '<body>\n' + frame + PART_PLACE + '\n</article>\n' + BOXES_PLACE + end
     return skeleton, part, boxes, used, pictures
@@ -159,8 +177,9 @@ def rebuild(skeleton, part, boxes, fonts, sheets, figures, block):
     """The handed-over page, from its pieces."""
     def back(m):
         return '<img src="data:image/webp;base64,%s" %s' % (base64.b64encode(figures[m.group(2)]).decode('ascii'), m.group(1))
-    if part.count(BASE_FROM + BASE_TO) != 1:
-        raise Refused('the part does not have the place of the map base once')
+    if part.count(BASE_FROM + BASE_TO) != (1 if has_map(part) else 0) or part.count(BASE_FROM) != part.count(BASE_FROM + BASE_TO):
+        raise Refused('the part does not have the place of the map base once' if has_map(part) else
+                      'the part draws no map, and has the place of the map base')
     part = PICTURE_OUT.sub(back, part).replace(BASE_FROM + BASE_TO, block)
     boxes = PICTURE_OUT.sub(back, boxes)
     page = re.sub(r'\{\{font:([^}]+)\}\}', lambda m: base64.b64encode(fonts[m.group(1)]).decode('ascii'), skeleton)
@@ -303,6 +322,24 @@ LABEL_TEXT = re.compile(r'<[a-z0-9]+\b[^<>]*\sdata-label(?:="")?[^<>]*>([^<]*)<'
 NAME_TEXT = re.compile(r'\saria-label="([^"]*)"')
 
 
+def approved_words(text_of):
+    """The site's fixed words, as the lists of the build approve them, in the lists' order and each once: the lines of
+    the pages' own list, then the lines of the data set's list that can stand on a page as they are (a line of that
+    list with a place in it is a pattern, and is left out). `text_of(rel)` gives the text of a file of the repository,
+    or None where there is no such file: a build without the data set's module has the pages' list alone."""
+    lines = []
+    for rel, whole in ((LABELS, True), (DATASET_WORDS, False)):
+        text = text_of(rel)
+        if text is None:
+            if rel == LABELS:
+                raise Refused('the list of the pages’ fixed words is missing (%s)' % rel)
+            continue
+        for line in text.split('\n'):
+            if line and line not in lines and (whole or not A_PLACE.search(line)):
+                lines.append(line)
+    return lines
+
+
 def fixed_words(approved, part, boxes):
     """The site's own words that a part draws: the lines of the approved list that stand in it as the text of
     an element marked `data-label` or as the name of a control or a region, in the list's order. They are what
@@ -361,6 +398,10 @@ class Repo:
 
     def with_(self, changed):
         return Repo(self.root, dict(self.changed, **changed))
+
+    def approved_words(self):
+        """The fixed words the build's lists approve (approved_words), read from the repository."""
+        return approved_words(lambda rel: self.text(rel) if self.has(rel) else None)
 
     # the pieces of a page
     def fonts(self):

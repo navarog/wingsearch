@@ -6,6 +6,7 @@ import { Subscription } from 'rxjs'
 import { englishText } from '../store/english-card'
 import { DEFAULT_LANGUAGE, directionOf } from '../store/languages'
 import { TranslatePipe } from '../translate.pipe'
+import { CORRECT_TEMPLATE, correctPageUrl } from '../bird-page-forms/bird-page-forms'
 import { BirdSightings } from '../bird-sightings/bird-sightings.service'
 import { FRAME_WORDS, MapFrame, View } from '../bird-sightings/map-frame'
 import { PART_SOURCE, sectionAt, sectionOf } from '../count-families'
@@ -17,6 +18,7 @@ import { BirdTextsRead, PartText, TEXT_MARKS, TranslatedText, fitsText, textsIn 
 import { BirdTextsNoteComponent } from './bird-texts-note.component'
 import { BirdTexts } from './bird-texts.service'
 import { PART_NAME } from './bird-texts-words'
+import { PART_WORDS, PROPOSE_FORM, PROPOSE_LINK } from './part-words'
 
 /** A text of the part that can be shown in the site's language, and what it shows now. */
 interface ShownText extends PartText {
@@ -42,6 +44,8 @@ const A_FIGURE = /^[a-z0-9-]+$/
  *
  *   - a picture's file and the map's lands are asked for when their place comes near the screen;
  *   - the site's own words in it (the ones its file names under `labels`) go through the translation;
+ *   - a part that is not written, which the page shows as its heading and one fixed line, gets the
+ *     way to propose it: a link after the line, to the form that adds to a bird's page (`proposals`);
  *   - in a language that has translations of the bird's texts (`BirdTexts`), each text of the part
  *     that has one shows it, in the place of its English text, and says the language; the part itself
  *     goes on saying that it is English, and every other text is the part's own. While a machine's
@@ -108,6 +112,8 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
   private note: ComponentRef<BirdTextsNoteComponent> | null = null
   // What the note was last told, so that it is told again only when that has changed.
   private noteSays = ''
+  // The links to the form on which a part that is not written is proposed, each with the heading of its part.
+  private proposed: [Element, Element | null][] = []
   // The links to another place of the part, each with the place.
   private jumps = new Map<Element, string>()
   private watcher: IntersectionObserver | null = null
@@ -158,6 +164,7 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
     this.labels = []
     this.names = []
     this.spoken.clear()
+    this.proposed = []
     this.texts = []
     this.textsFrom = null
     this.english = false
@@ -187,6 +194,7 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
       this.own(nodes, side.labels)
       this.texts = this.translatable(nodes, side.labels)
       this.links(nodes)
+      this.proposals(nodes)
       this.pictures = Array.from(nodes.querySelectorAll<HTMLImageElement>('img[data-figure]'))
         .filter(picture => A_FIGURE.test(picture.dataset.figure))
       this.maps.range = Array.from(nodes.querySelectorAll('svg g')).find(group => this.placeOfBase(group))
@@ -253,6 +261,46 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
         link.setAttribute('target', '_blank')
         link.setAttribute('rel', 'noopener noreferrer')
       }
+    }
+  }
+
+  // ---- a part that is not written ----
+
+  /**
+   * Where nothing was found for a part, the page shows the part's heading and one fixed line in the
+   * part's place (the section is marked `data-unwritten`, and `data-propose` names the form's file).
+   * The line is the build's and says no more than that. The frame adds the way on: a link after the
+   * line, to the form on which anyone can propose the part, with this card's English name and its
+   * number filled in, as the line after the part leads to it. No address stands in a page's file.
+   *
+   * The link is the site's: it leaves the site in a tab of its own, its words go through the
+   * translation, and a screen reader is told the part with them. A section that names another form
+   * than the one this site has, and a part that is drawn for no card, get no link: the line is true alone.
+   *
+   * It stands inside the part and is no control of the part. It leads to a form, as the line after
+   * the part does, which is no source: `pressed` knows the link by its class, and tells the count
+   * of a press on it what a press on that line's link tells, the forms' name and which form.
+   */
+  private proposals(nodes: ParentNode) {
+    const name = this.card === null ? '' : englishText(this.card, 'Common name')
+    if (!name)
+      return
+    for (const section of Array.from(nodes.querySelectorAll<HTMLElement>('section[data-unwritten]'))) {
+      const line = Array.from(section.children).find(child => child.matches('p.sx-unwritten-line'))
+      if (!line || section.dataset.propose !== CORRECT_TEMPLATE)
+        continue
+      const link = document.createElement('a')
+      link.className = PROPOSE_LINK
+      link.setAttribute('href', correctPageUrl(name, this.card))
+      link.setAttribute('target', '_blank')
+      link.setAttribute('rel', 'noopener noreferrer')
+      link.textContent = PART_WORDS.propose
+      const row = document.createElement('p')
+      row.className = 'part-proposal'
+      row.appendChild(link)
+      line.after(row)
+      this.labels.push([link, PART_WORDS.propose])
+      this.proposed.push([link, Array.from(section.children).find(child => child.localName === 'h2') ?? null])
     }
   }
 
@@ -364,6 +412,12 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
     }
     for (const [element, name] of this.names)
       element.setAttribute('aria-label', this.translate.transform(name))
+    // A link to propose a part says which part, in the heading's own words as they are shown now.
+    for (const [link, heading] of this.proposed) {
+      const part = heading?.textContent.trim()
+      link.setAttribute('aria-label',
+        `${this.translate.transform(PART_WORDS.propose)}${part ? `: ${part}` : ''} (${this.translate.transform(PART_WORDS.opens)})`)
+    }
   }
 
   // ---- the bird's texts in the site's language ----
@@ -599,6 +653,8 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
    * leads to a form, which is no source, and says its own name by its own element. So is the mark
    * of a part that shows a machine's texts, with its box: it stands inside the part and is the
    * site's, and the mark and the buttons of its box each say their own name by their own element.
+   * The frame's own link under the line of a part that is not written has no element of a template
+   * to say a name by: it leads to the same form as the line after the part, and says the same here.
    */
   private pressed(on: Element) {
     // What the page puts after the part is the site's and no control of the part: a press in it tells nothing.
@@ -607,7 +663,7 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
     // Neither does a press on the mark at the part's head or in its box.
     if (this.note?.location.nativeElement.contains(on))
       return
-    const link = on.closest?.('a[href]')
+    const link = on.closest?.(`a[href]:not(.${PROPOSE_LINK})`)
     // The row at the part's end: the bird's pages on other sites.
     const species = !!link?.closest('nav.sx-links')
     if (link && this.jumps.has(link))
@@ -618,6 +674,8 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
       this.count.used('link-source', PART_SOURCE)
     else if (on.closest?.('button[popovertarget]:not([popovertargetaction="hide"])'))
       this.count.used('bird-part-box', sectionOf(on))
+    else if (on.closest?.(`a.${PROPOSE_LINK}`))
+      this.count.used('bird-page-form', PROPOSE_FORM)
   }
 
   // ---- a box behind a small "i" ----
