@@ -104,6 +104,11 @@ type Text = { mark: string, markup: string, lang: string | null, dir: string | n
 /**
  * Every marked text of the part, in the part's order: its mark, what its element holds, written the one
  * way a line of a pages memory has it (scripts/i18n/pages.mjs), and what the element says of its language.
+ *
+ * A bird that has a map of recorded sightings shows it in one frame with its range map, in the part's Range
+ * section. The view of sightings is no text of the part: it is a piece of its own, from a file of its own, and its
+ * marked words are the site's fixed words, which no builder of a bird's texts reads. So it is left out here. The
+ * range view is the part's own, and is read whichever view is on.
  */
 const texts = (page: Page): Promise<Text[]> => side(page).evaluate(part => {
   const MARKS = ['fact', 'label', 'source', 'credit', 'whose', 'conv', 'numlabel', 'area', 'frame', 'mapnote', 'looked', 'wd', 'wikidata', 'passage', 'licence', 'card']
@@ -116,7 +121,8 @@ const texts = (page: Page): Promise<Text[]> => side(page).evaluate(part => {
     return `<${inner.localName}${Array.from(inner.attributes).map(a => ` ${a.name}="${text(a.value).replace(/"/g, '&quot;')}"`).join('')}>${markup(inner)}</${inner.localName}>`
   }).join('')
   const marksOf = (element: Element) => Array.from(element.attributes).map(a => a.name).filter(name => name.startsWith('data-') && MARKS.includes(name.slice(5)))
-  return Array.from(part.querySelectorAll('*')).filter(element => !element.closest('app-bird-texts-note') && element.localName !== 'svg').flatMap(element => {
+  const apart = 'app-bird-texts-note, .map-frame .mf-seen'
+  return Array.from(part.querySelectorAll('*')).filter(element => !element.closest(apart) && element.localName !== 'svg').flatMap(element => {
     const marks = marksOf(element)
     if (marks.length !== 1 || Array.from(element.querySelectorAll('*')).some(inner => !INLINE.includes(inner.localName) || marksOf(inner).length)) return []
     return [{ mark: marks[0].slice(5), markup: markup(element), lang: element.getAttribute('lang'), dir: element.getAttribute('dir') }]

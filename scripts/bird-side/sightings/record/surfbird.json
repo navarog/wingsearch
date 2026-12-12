@@ -1,0 +1,586 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Surfbird",
+ "box": [
+  -2015.7,
+  -1244.6,
+  2016.1,
+  2016.1
+ ],
+ "by_step": [
+  20,
+  16,
+  25,
+  9,
+  4
+ ],
+ "card": 594,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -58,
+   -16,
+   13
+  ],
+  [
+   -56,
+   -16,
+   9
+  ],
+  [
+   -54,
+   -16,
+   23
+  ],
+  [
+   -52,
+   -16,
+   2
+  ],
+  [
+   -50,
+   -16,
+   2
+  ],
+  [
+   -59,
+   -15,
+   435
+  ],
+  [
+   -57,
+   -15,
+   17
+  ],
+  [
+   -55,
+   -15,
+   5
+  ],
+  [
+   -53,
+   -15,
+   74
+  ],
+  [
+   -51,
+   -15,
+   2
+  ],
+  [
+   -49,
+   -15,
+   46
+  ],
+  [
+   -60,
+   -14,
+   5
+  ],
+  [
+   -58,
+   -14,
+   337
+  ],
+  [
+   -56,
+   -14,
+   2
+  ],
+  [
+   -54,
+   -14,
+   1051
+  ],
+  [
+   -52,
+   -14,
+   7
+  ],
+  [
+   -50,
+   -14,
+   21
+  ],
+  [
+   -59,
+   -13,
+   1
+  ],
+  [
+   -57,
+   -13,
+   72
+  ],
+  [
+   -55,
+   -13,
+   2363
+  ],
+  [
+   -53,
+   -13,
+   390
+  ],
+  [
+   -51,
+   -13,
+   48
+  ],
+  [
+   -49,
+   -13,
+   1388
+  ],
+  [
+   -47,
+   -13,
+   1
+  ],
+  [
+   -60,
+   -12,
+   10
+  ],
+  [
+   -58,
+   -12,
+   6
+  ],
+  [
+   -56,
+   -12,
+   10
+  ],
+  [
+   -54,
+   -12,
+   22
+  ],
+  [
+   -48,
+   -12,
+   756
+  ],
+  [
+   -46,
+   -12,
+   3
+  ],
+  [
+   -42,
+   -12,
+   1
+  ],
+  [
+   -59,
+   -11,
+   4
+  ],
+  [
+   -47,
+   -11,
+   768
+  ],
+  [
+   -45,
+   -11,
+   803
+  ],
+  [
+   -43,
+   -11,
+   3
+  ],
+  [
+   -46,
+   -10,
+   3953
+  ],
+  [
+   -44,
+   -10,
+   14901
+  ],
+  [
+   -45,
+   -9,
+   9044
+  ],
+  [
+   -46,
+   -8,
+   2626
+  ],
+  [
+   -44,
+   -8,
+   13732
+  ],
+  [
+   -45,
+   -7,
+   10596
+  ],
+  [
+   -43,
+   -7,
+   13346
+  ],
+  [
+   -42,
+   -6,
+   798
+  ],
+  [
+   -40,
+   -6,
+   6
+  ],
+  [
+   -36,
+   -6,
+   111
+  ],
+  [
+   -41,
+   -5,
+   116
+  ],
+  [
+   -39,
+   -5,
+   192
+  ],
+  [
+   -37,
+   -5,
+   108
+  ],
+  [
+   -56,
+   -4,
+   12
+  ],
+  [
+   -40,
+   -4,
+   5
+  ],
+  [
+   -38,
+   -4,
+   261
+  ],
+  [
+   -37,
+   -3,
+   5
+  ],
+  [
+   -35,
+   -3,
+   72
+  ],
+  [
+   -33,
+   -3,
+   134
+  ],
+  [
+   -32,
+   -2,
+   1337
+  ],
+  [
+   -30,
+   -2,
+   221
+  ],
+  [
+   -31,
+   -1,
+   12
+  ],
+  [
+   -29,
+   -1,
+   62
+  ],
+  [
+   -34,
+   0,
+   108
+  ],
+  [
+   -30,
+   0,
+   327
+  ],
+  [
+   -31,
+   1,
+   133
+  ],
+  [
+   -30,
+   2,
+   677
+  ],
+  [
+   -29,
+   3,
+   357
+  ],
+  [
+   -27,
+   3,
+   730
+  ],
+  [
+   -28,
+   4,
+   406
+  ],
+  [
+   -27,
+   5,
+   1009
+  ],
+  [
+   -28,
+   6,
+   140
+  ],
+  [
+   -29,
+   7,
+   1
+  ],
+  [
+   -27,
+   7,
+   1217
+  ],
+  [
+   -28,
+   8,
+   187
+  ],
+  [
+   -29,
+   9,
+   105
+  ],
+  [
+   -26,
+   10,
+   1
+  ],
+  [
+   -27,
+   11,
+   27
+  ],
+  [
+   -26,
+   12,
+   111
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "un-americas",
+ "hexagon_width": 60,
+ "hexagons": 74,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 6,
+ "keys": [
+  "9HHNT"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Calidris virgata"
+ ],
+ "records": 85886,
+ "records_beyond": 0,
+ "records_left_out": 138,
+ "scientific": "Calidris virgata",
+ "slug": "surfbird",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    39628
+   ],
+   [
+    "Canada",
+    1666
+   ],
+   [
+    "Chile (main part)",
+    1532
+   ],
+   [
+    "Peru",
+    1144
+   ],
+   [
+    "Costa Rica",
+    1003
+   ],
+   [
+    "Mexico",
+    647
+   ],
+   [
+    "Ecuador (main part)",
+    277
+   ],
+   [
+    "Panama",
+    142
+   ],
+   [
+    "Argentina",
+    119
+   ],
+   [
+    "Nicaragua",
+    99
+   ],
+   [
+    "Colombia",
+    59
+   ],
+   [
+    "Galapagos Islands",
+    25
+   ],
+   [
+    "Honduras",
+    21
+   ],
+   [
+    "El Salvador",
+    9
+   ],
+   [
+    "Guatemala",
+    7
+   ]
+  ],
+  "records": 85886,
+  "sea": 39508,
+  "states": [
+   [
+    "California",
+    27274
+   ],
+   [
+    "Alaska",
+    5150
+   ],
+   [
+    "Oregon",
+    4349
+   ],
+   [
+    "Washington",
+    2822
+   ],
+   [
+    "Texas",
+    33
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 74 hexagons hold 85,886 records. Most records lie in the United States of America (46%), Canada (2%) and Chile (main part) (2%). In the United States of America most lie in California, Alaska and Oregon. 46% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 138 records in 6 hexagons. The picture shows: 169° E to 11° E, 88° N to 65° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 138 records in 6 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 660 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 138 records in 6 hexagons. A hexagon is about 660 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (46%), Canada (2%) and Chile (main part) (2%). In the United States of America most lie in California, Alaska and Oregon. 46% lie at sea or on small islands the map does not name."
+ }
+}

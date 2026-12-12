@@ -1,0 +1,444 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Elegant Trogon",
+ "box": [
+  -1402.7,
+  -396.3,
+  1065.9,
+  1065.9
+ ],
+ "by_step": [
+  7,
+  5,
+  15,
+  8,
+  1
+ ],
+ "card": 624,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -82,
+   -14,
+   2
+  ],
+  [
+   -83,
+   -13,
+   3
+  ],
+  [
+   -81,
+   -13,
+   23924
+  ],
+  [
+   -79,
+   -13,
+   6
+  ],
+  [
+   -77,
+   -13,
+   1
+  ],
+  [
+   -82,
+   -12,
+   698
+  ],
+  [
+   -80,
+   -12,
+   304
+  ],
+  [
+   -72,
+   -12,
+   69
+  ],
+  [
+   -81,
+   -11,
+   438
+  ],
+  [
+   -79,
+   -11,
+   980
+  ],
+  [
+   -75,
+   -11,
+   6
+  ],
+  [
+   -73,
+   -11,
+   1
+  ],
+  [
+   -80,
+   -10,
+   278
+  ],
+  [
+   -78,
+   -10,
+   413
+  ],
+  [
+   -76,
+   -10,
+   3
+  ],
+  [
+   -74,
+   -10,
+   1712
+  ],
+  [
+   -72,
+   -10,
+   804
+  ],
+  [
+   -79,
+   -9,
+   440
+  ],
+  [
+   -77,
+   -9,
+   1663
+  ],
+  [
+   -75,
+   -9,
+   122
+  ],
+  [
+   -73,
+   -9,
+   1390
+  ],
+  [
+   -78,
+   -8,
+   7065
+  ],
+  [
+   -76,
+   -8,
+   1131
+  ],
+  [
+   -74,
+   -8,
+   417
+  ],
+  [
+   -72,
+   -8,
+   46
+  ],
+  [
+   -77,
+   -7,
+   151
+  ],
+  [
+   -75,
+   -7,
+   46
+  ],
+  [
+   -73,
+   -7,
+   706
+  ],
+  [
+   -71,
+   -7,
+   288
+  ],
+  [
+   -72,
+   -6,
+   12
+  ],
+  [
+   -68,
+   -6,
+   369
+  ],
+  [
+   -66,
+   -6,
+   520
+  ],
+  [
+   -64,
+   -6,
+   85
+  ],
+  [
+   -67,
+   -5,
+   1726
+  ],
+  [
+   -65,
+   -5,
+   1289
+  ],
+  [
+   -64,
+   -4,
+   5127
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-central-america-sub-south-america",
+ "hexagon_width": 30,
+ "hexagons": 36,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "7CVS4"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Trogon elegans"
+ ],
+ "records": 52235,
+ "records_beyond": 0,
+ "records_left_out": 1,
+ "scientific": "Trogon elegans",
+ "slug": "elegant-trogon",
+ "where": {
+  "countries": [
+   [
+    "Mexico",
+    22792
+   ],
+   [
+    "United States of America",
+    19192
+   ],
+   [
+    "Costa Rica",
+    2801
+   ],
+   [
+    "El Salvador",
+    1536
+   ],
+   [
+    "Nicaragua",
+    913
+   ],
+   [
+    "Honduras",
+    874
+   ],
+   [
+    "Guatemala",
+    492
+   ]
+  ],
+  "records": 52235,
+  "sea": 3635,
+  "states": [
+   [
+    "Sonora",
+    7935
+   ],
+   [
+    "Nayarit",
+    4542
+   ],
+   [
+    "Jalisco",
+    3515
+   ],
+   [
+    "Nuevo León",
+    1224
+   ],
+   [
+    "Sinaloa",
+    986
+   ],
+   [
+    "Tamaulipas",
+    883
+   ],
+   [
+    "San Luis Potosí",
+    574
+   ],
+   [
+    "Colima",
+    483
+   ],
+   [
+    "Coahuila",
+    481
+   ],
+   [
+    "Oaxaca",
+    402
+   ],
+   [
+    "Chihuahua",
+    349
+   ],
+   [
+    "Morelos",
+    304
+   ],
+   [
+    "Michoacán",
+    227
+   ],
+   [
+    "Guerrero",
+    161
+   ],
+   [
+    "Durango",
+    156
+   ],
+   [
+    "Puebla",
+    141
+   ],
+   [
+    "Distrito Federal",
+    73
+   ],
+   [
+    "Querétaro",
+    68
+   ],
+   [
+    "Guanajuato",
+    66
+   ],
+   [
+    "Aguascalientes",
+    63
+   ],
+   [
+    "México",
+    59
+   ],
+   [
+    "Zacatecas",
+    48
+   ],
+   [
+    "Veracruz",
+    37
+   ],
+   [
+    "Hidalgo",
+    14
+   ],
+   [
+    "Tlaxcala",
+    1
+   ]
+  ],
+  "states_of": "Mexico"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 36 hexagons hold 52,235 records. Most records lie in Mexico (44%), the United States of America (37%) and Costa Rica (5%). In Mexico most lie in Sonora, Nayarit and Jalisco. 7% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 1 record in 1 hexagon. The picture shows: 129° W to 23° W, 38° N to 59° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 1 record in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 330 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 1 record in 1 hexagon. A hexagon is about 330 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Mexico (44%), the United States of America (37%) and Costa Rica (5%). In Mexico most lie in Sonora, Nayarit and Jalisco. 7% lie at sea or on small islands the map does not name."
+ }
+}

@@ -1,0 +1,747 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Barrow's Goldeneye",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  21,
+  18,
+  15,
+  19,
+  10
+ ],
+ "card": 25,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -42,
+   -12,
+   10
+  ],
+  [
+   -40,
+   -12,
+   22
+  ],
+  [
+   -38,
+   -12,
+   16
+  ],
+  [
+   -36,
+   -12,
+   22
+  ],
+  [
+   -34,
+   -12,
+   5
+  ],
+  [
+   -45,
+   -11,
+   5
+  ],
+  [
+   -43,
+   -11,
+   7
+  ],
+  [
+   -41,
+   -11,
+   494
+  ],
+  [
+   -39,
+   -11,
+   1957
+  ],
+  [
+   -37,
+   -11,
+   320
+  ],
+  [
+   -35,
+   -11,
+   19
+  ],
+  [
+   -33,
+   -11,
+   5
+  ],
+  [
+   -31,
+   -11,
+   3
+  ],
+  [
+   -9,
+   -11,
+   345
+  ],
+  [
+   -7,
+   -11,
+   5833
+  ],
+  [
+   -44,
+   -10,
+   4
+  ],
+  [
+   -42,
+   -10,
+   225
+  ],
+  [
+   -40,
+   -10,
+   14550
+  ],
+  [
+   -38,
+   -10,
+   1158
+  ],
+  [
+   -36,
+   -10,
+   16104
+  ],
+  [
+   -34,
+   -10,
+   620
+  ],
+  [
+   -32,
+   -10,
+   24
+  ],
+  [
+   -30,
+   -10,
+   3
+  ],
+  [
+   -26,
+   -10,
+   5
+  ],
+  [
+   -22,
+   -10,
+   3
+  ],
+  [
+   -20,
+   -10,
+   7
+  ],
+  [
+   -18,
+   -10,
+   17
+  ],
+  [
+   -4,
+   -10,
+   6
+  ],
+  [
+   -45,
+   -9,
+   326
+  ],
+  [
+   -43,
+   -9,
+   92
+  ],
+  [
+   -41,
+   -9,
+   1667
+  ],
+  [
+   -37,
+   -9,
+   3997
+  ],
+  [
+   -35,
+   -9,
+   7102
+  ],
+  [
+   -33,
+   -9,
+   4122
+  ],
+  [
+   -31,
+   -9,
+   1322
+  ],
+  [
+   -29,
+   -9,
+   2
+  ],
+  [
+   -23,
+   -9,
+   1
+  ],
+  [
+   -19,
+   -9,
+   3
+  ],
+  [
+   -5,
+   -9,
+   10
+  ],
+  [
+   -3,
+   -9,
+   129
+  ],
+  [
+   -1,
+   -9,
+   45
+  ],
+  [
+   1,
+   -9,
+   2
+  ],
+  [
+   41,
+   -9,
+   10
+  ],
+  [
+   -36,
+   -8,
+   82
+  ],
+  [
+   -34,
+   -8,
+   62833
+  ],
+  [
+   -32,
+   -8,
+   45366
+  ],
+  [
+   -30,
+   -8,
+   415
+  ],
+  [
+   -28,
+   -8,
+   49
+  ],
+  [
+   -26,
+   -8,
+   6
+  ],
+  [
+   -24,
+   -8,
+   1
+  ],
+  [
+   -22,
+   -8,
+   77
+  ],
+  [
+   -20,
+   -8,
+   29651
+  ],
+  [
+   -18,
+   -8,
+   3662
+  ],
+  [
+   -16,
+   -8,
+   383
+  ],
+  [
+   -4,
+   -8,
+   11
+  ],
+  [
+   -2,
+   -8,
+   28
+  ],
+  [
+   0,
+   -8,
+   6
+  ],
+  [
+   2,
+   -8,
+   1
+  ],
+  [
+   40,
+   -8,
+   9
+  ],
+  [
+   44,
+   -8,
+   36
+  ],
+  [
+   -33,
+   -7,
+   68292
+  ],
+  [
+   -31,
+   -7,
+   34694
+  ],
+  [
+   -29,
+   -7,
+   418
+  ],
+  [
+   -27,
+   -7,
+   335
+  ],
+  [
+   -25,
+   -7,
+   1738
+  ],
+  [
+   -23,
+   -7,
+   2779
+  ],
+  [
+   -21,
+   -7,
+   19266
+  ],
+  [
+   -19,
+   -7,
+   7927
+  ],
+  [
+   -17,
+   -7,
+   1010
+  ],
+  [
+   -34,
+   -6,
+   12293
+  ],
+  [
+   -32,
+   -6,
+   1791
+  ],
+  [
+   -30,
+   -6,
+   13652
+  ],
+  [
+   -28,
+   -6,
+   2932
+  ],
+  [
+   -26,
+   -6,
+   260
+  ],
+  [
+   -24,
+   -6,
+   383
+  ],
+  [
+   -22,
+   -6,
+   2391
+  ],
+  [
+   -20,
+   -6,
+   4045
+  ],
+  [
+   -33,
+   -5,
+   1052
+  ],
+  [
+   -31,
+   -5,
+   2004
+  ],
+  [
+   -29,
+   -5,
+   408
+  ],
+  [
+   -27,
+   -5,
+   188
+  ],
+  [
+   -25,
+   -5,
+   18
+  ],
+  [
+   -32,
+   -4,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 83,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "NM26"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Bucephala islandica"
+ ],
+ "records": 381112,
+ "records_beyond": 0,
+ "records_left_out": 1,
+ "scientific": "Bucephala islandica",
+ "slug": "barrows-goldeneye",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    170339
+   ],
+   [
+    "Canada",
+    107829
+   ],
+   [
+    "Iceland",
+    5392
+   ],
+   [
+    "United Kingdom",
+    86
+   ],
+   [
+    "Germany",
+    46
+   ],
+   [
+    "Netherlands (main part)",
+    6
+   ],
+   [
+    "Faroe Islands",
+    3
+   ],
+   [
+    "Ireland",
+    2
+   ],
+   [
+    "Czech Republic",
+    1
+   ],
+   [
+    "France (main part)",
+    1
+   ],
+   [
+    "Mexico",
+    1
+   ]
+  ],
+  "records": 381112,
+  "sea": 97406,
+  "states": [
+   [
+    "Washington",
+    46486
+   ],
+   [
+    "Alaska",
+    26160
+   ],
+   [
+    "Montana",
+    16888
+   ],
+   [
+    "Wyoming",
+    15081
+   ],
+   [
+    "California",
+    14310
+   ],
+   [
+    "Oregon",
+    11961
+   ],
+   [
+    "Colorado",
+    9506
+   ],
+   [
+    "Idaho",
+    7327
+   ],
+   [
+    "Utah",
+    4898
+   ],
+   [
+    "Massachusetts",
+    3078
+   ],
+   [
+    "Maine",
+    2500
+   ],
+   [
+    "New York",
+    2419
+   ],
+   [
+    "Vermont",
+    1960
+   ],
+   [
+    "New Hampshire",
+    1250
+   ],
+   [
+    "Nevada",
+    1075
+   ],
+   [
+    "Michigan",
+    799
+   ],
+   [
+    "Arizona",
+    767
+   ],
+   [
+    "Wisconsin",
+    572
+   ],
+   [
+    "Minnesota",
+    563
+   ],
+   [
+    "Connecticut",
+    500
+   ],
+   [
+    "Pennsylvania",
+    467
+   ],
+   [
+    "New Mexico",
+    414
+   ],
+   [
+    "Illinois",
+    377
+   ],
+   [
+    "Nebraska",
+    181
+   ],
+   [
+    "Kansas",
+    125
+   ],
+   [
+    "Maryland",
+    121
+   ],
+   [
+    "Arkansas",
+    120
+   ],
+   [
+    "Missouri",
+    98
+   ],
+   [
+    "New Jersey",
+    82
+   ],
+   [
+    "South Dakota",
+    75
+   ],
+   [
+    "Iowa",
+    56
+   ],
+   [
+    "Oklahoma",
+    55
+   ],
+   [
+    "Texas",
+    32
+   ],
+   [
+    "Tennessee",
+    18
+   ],
+   [
+    "North Dakota",
+    15
+   ],
+   [
+    "Kentucky",
+    1
+   ],
+   [
+    "Ohio",
+    1
+   ],
+   [
+    "Rhode Island",
+    1
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 83 hexagons hold 381,112 records. Most records lie in the United States of America (45%), Canada (28%) and Iceland (1%). In the United States of America most lie in Washington, Alaska and Montana. 26% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 1 record in 1 hexagon. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 1 record in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 1 record in 1 hexagon. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (45%), Canada (28%) and Iceland (1%). In the United States of America most lie in Washington, Alaska and Montana. 26% lie at sea or on small islands the map does not name."
+ }
+}

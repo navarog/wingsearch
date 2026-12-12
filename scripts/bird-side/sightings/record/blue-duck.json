@@ -1,0 +1,388 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Blue Duck",
+ "box": [
+  1534.0,
+  349.7,
+  162.2,
+  162.2
+ ],
+ "by_step": [
+  14,
+  15,
+  11,
+  0,
+  0
+ ],
+ "card": 524,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   328,
+   46,
+   1
+  ],
+  [
+   330,
+   46,
+   14
+  ],
+  [
+   332,
+   46,
+   42
+  ],
+  [
+   334,
+   46,
+   13
+  ],
+  [
+   327,
+   47,
+   2
+  ],
+  [
+   329,
+   47,
+   765
+  ],
+  [
+   331,
+   47,
+   161
+  ],
+  [
+   333,
+   47,
+   20
+  ],
+  [
+   326,
+   48,
+   146
+  ],
+  [
+   328,
+   48,
+   289
+  ],
+  [
+   330,
+   48,
+   885
+  ],
+  [
+   332,
+   48,
+   35
+  ],
+  [
+   329,
+   49,
+   1
+  ],
+  [
+   331,
+   49,
+   53
+  ],
+  [
+   322,
+   50,
+   53
+  ],
+  [
+   324,
+   50,
+   100
+  ],
+  [
+   328,
+   50,
+   1
+  ],
+  [
+   321,
+   51,
+   1
+  ],
+  [
+   323,
+   51,
+   391
+  ],
+  [
+   325,
+   51,
+   9
+  ],
+  [
+   320,
+   52,
+   30
+  ],
+  [
+   322,
+   52,
+   15
+  ],
+  [
+   324,
+   52,
+   5
+  ],
+  [
+   319,
+   53,
+   95
+  ],
+  [
+   321,
+   53,
+   333
+  ],
+  [
+   323,
+   53,
+   4
+  ],
+  [
+   316,
+   54,
+   8
+  ],
+  [
+   318,
+   54,
+   35
+  ],
+  [
+   313,
+   55,
+   267
+  ],
+  [
+   315,
+   55,
+   415
+  ],
+  [
+   317,
+   55,
+   60
+  ],
+  [
+   312,
+   56,
+   32
+  ],
+  [
+   314,
+   56,
+   128
+  ],
+  [
+   316,
+   56,
+   11
+  ],
+  [
+   311,
+   57,
+   8
+  ],
+  [
+   313,
+   57,
+   31
+  ],
+  [
+   315,
+   57,
+   8
+  ],
+  [
+   312,
+   58,
+   2
+  ],
+  [
+   314,
+   58,
+   1
+  ],
+  [
+   316,
+   58,
+   2
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "NZL",
+ "hexagon_width": 10,
+ "hexagons": 40,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "3NJWW"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Hymenolaimus malacorhynchos"
+ ],
+ "records": 4472,
+ "records_beyond": 0,
+ "records_left_out": 2,
+ "scientific": "Hymenolaimus malacorhynchos",
+ "slug": "blue-duck",
+ "where": {
+  "countries": [
+   [
+    "New Zealand",
+    4335
+   ]
+  ],
+  "records": 4472,
+  "sea": 137,
+  "states": [
+   [
+    "Waikato",
+    1237
+   ],
+   [
+    "West Coast",
+    635
+   ],
+   [
+    "Hawke's Bay",
+    515
+   ],
+   [
+    "Southland",
+    467
+   ],
+   [
+    "Otago",
+    458
+   ],
+   [
+    "Manawatu-Wanganui",
+    447
+   ],
+   [
+    "Tasman District",
+    327
+   ],
+   [
+    "Taranaki",
+    168
+   ],
+   [
+    "Bay of Plenty",
+    49
+   ],
+   [
+    "Canterbury",
+    19
+   ],
+   [
+    "Gisborne District",
+    7
+   ],
+   [
+    "Marlborough District",
+    6
+   ]
+  ],
+  "states_of": "New Zealand"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 40 hexagons hold 4,472 records. Most records lie in New Zealand (97%). In New Zealand most lie in Waikato, the West Coast and Hawke's Bay. 3% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 2 records in 2 hexagons. The picture shows: 164° E to 179° W, 34° S to 47° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 2 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 85 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 2 records in 2 hexagons. A hexagon is about 85 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in New Zealand (97%). In New Zealand most lie in Waikato, the West Coast and Hawke's Bay. 3% lie at sea or on small islands the map does not name."
+ }
+}

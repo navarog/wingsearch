@@ -1,0 +1,788 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Carolina Wren",
+ "box": [
+  -1884.9,
+  -1198.7,
+  1754.6,
+  1159.9
+ ],
+ "by_step": [
+  12,
+  13,
+  19,
+  11,
+  37
+ ],
+ "card": 63,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -54,
+   -16,
+   69
+  ],
+  [
+   -46,
+   -16,
+   3
+  ],
+  [
+   -40,
+   -16,
+   5
+  ],
+  [
+   -38,
+   -16,
+   2
+  ],
+  [
+   -55,
+   -15,
+   11
+  ],
+  [
+   -53,
+   -15,
+   21
+  ],
+  [
+   -51,
+   -15,
+   110
+  ],
+  [
+   -49,
+   -15,
+   20
+  ],
+  [
+   -47,
+   -15,
+   167
+  ],
+  [
+   -45,
+   -15,
+   414
+  ],
+  [
+   -43,
+   -15,
+   54
+  ],
+  [
+   -41,
+   -15,
+   2075
+  ],
+  [
+   -39,
+   -15,
+   274
+  ],
+  [
+   -37,
+   -15,
+   213
+  ],
+  [
+   -58,
+   -14,
+   3
+  ],
+  [
+   -56,
+   -14,
+   11
+  ],
+  [
+   -54,
+   -14,
+   136
+  ],
+  [
+   -52,
+   -14,
+   1760
+  ],
+  [
+   -50,
+   -14,
+   841
+  ],
+  [
+   -48,
+   -14,
+   3407
+  ],
+  [
+   -46,
+   -14,
+   1604
+  ],
+  [
+   -44,
+   -14,
+   10394
+  ],
+  [
+   -42,
+   -14,
+   52760
+  ],
+  [
+   -40,
+   -14,
+   13335
+  ],
+  [
+   -38,
+   -14,
+   1778
+  ],
+  [
+   -36,
+   -14,
+   8
+  ],
+  [
+   -57,
+   -13,
+   14
+  ],
+  [
+   -55,
+   -13,
+   284
+  ],
+  [
+   -53,
+   -13,
+   10924
+  ],
+  [
+   -51,
+   -13,
+   24160
+  ],
+  [
+   -49,
+   -13,
+   119913
+  ],
+  [
+   -47,
+   -13,
+   350005
+  ],
+  [
+   -45,
+   -13,
+   222965
+  ],
+  [
+   -43,
+   -13,
+   633803
+  ],
+  [
+   -41,
+   -13,
+   826130
+  ],
+  [
+   -39,
+   -13,
+   27
+  ],
+  [
+   -60,
+   -12,
+   1
+  ],
+  [
+   -58,
+   -12,
+   296
+  ],
+  [
+   -56,
+   -12,
+   516
+  ],
+  [
+   -54,
+   -12,
+   79473
+  ],
+  [
+   -52,
+   -12,
+   149536
+  ],
+  [
+   -50,
+   -12,
+   239938
+  ],
+  [
+   -48,
+   -12,
+   502833
+  ],
+  [
+   -46,
+   -12,
+   421099
+  ],
+  [
+   -44,
+   -12,
+   2293622
+  ],
+  [
+   -42,
+   -12,
+   644827
+  ],
+  [
+   -59,
+   -11,
+   133
+  ],
+  [
+   -57,
+   -11,
+   430
+  ],
+  [
+   -55,
+   -11,
+   50270
+  ],
+  [
+   -53,
+   -11,
+   130976
+  ],
+  [
+   -51,
+   -11,
+   137057
+  ],
+  [
+   -49,
+   -11,
+   306128
+  ],
+  [
+   -47,
+   -11,
+   483666
+  ],
+  [
+   -45,
+   -11,
+   861818
+  ],
+  [
+   -43,
+   -11,
+   287246
+  ],
+  [
+   -62,
+   -10,
+   2
+  ],
+  [
+   -60,
+   -10,
+   144
+  ],
+  [
+   -58,
+   -10,
+   451
+  ],
+  [
+   -56,
+   -10,
+   3662
+  ],
+  [
+   -54,
+   -10,
+   241670
+  ],
+  [
+   -52,
+   -10,
+   128308
+  ],
+  [
+   -50,
+   -10,
+   93387
+  ],
+  [
+   -48,
+   -10,
+   678229
+  ],
+  [
+   -46,
+   -10,
+   546994
+  ],
+  [
+   -44,
+   -10,
+   100615
+  ],
+  [
+   -61,
+   -9,
+   51
+  ],
+  [
+   -59,
+   -9,
+   25
+  ],
+  [
+   -57,
+   -9,
+   935
+  ],
+  [
+   -55,
+   -9,
+   407815
+  ],
+  [
+   -53,
+   -9,
+   347172
+  ],
+  [
+   -51,
+   -9,
+   177604
+  ],
+  [
+   -49,
+   -9,
+   146037
+  ],
+  [
+   -47,
+   -9,
+   521299
+  ],
+  [
+   -45,
+   -9,
+   2618
+  ],
+  [
+   -56,
+   -8,
+   5173
+  ],
+  [
+   -54,
+   -8,
+   84973
+  ],
+  [
+   -46,
+   -8,
+   405773
+  ],
+  [
+   -55,
+   -7,
+   1479
+  ],
+  [
+   -49,
+   -7,
+   3
+  ],
+  [
+   -47,
+   -7,
+   11
+  ],
+  [
+   -45,
+   -7,
+   949
+  ],
+  [
+   -54,
+   -6,
+   33
+  ],
+  [
+   -52,
+   -6,
+   1
+  ],
+  [
+   -50,
+   -6,
+   6897
+  ],
+  [
+   -48,
+   -6,
+   155
+  ],
+  [
+   -53,
+   -5,
+   2
+  ],
+  [
+   -51,
+   -5,
+   3960
+  ],
+  [
+   -49,
+   -5,
+   398
+  ],
+  [
+   -52,
+   -4,
+   1
+  ],
+  [
+   -50,
+   -4,
+   63
+  ],
+  [
+   -48,
+   -4,
+   135
+  ],
+  [
+   -49,
+   -3,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-caribbean-sub-northern-america",
+ "hexagon_width": 40,
+ "hexagons": 92,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 3,
+ "keys": [
+  "56N7Q"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Thryothorus ludovicianus"
+ ],
+ "records": 12774590,
+ "records_beyond": 0,
+ "records_left_out": 18,
+ "scientific": "Thryothorus ludovicianus",
+ "slug": "carolina-wren",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    11409898
+   ],
+   [
+    "Canada",
+    194677
+   ],
+   [
+    "Mexico",
+    25581
+   ],
+   [
+    "Guatemala",
+    3484
+   ],
+   [
+    "Belize",
+    394
+   ],
+   [
+    "Nicaragua",
+    130
+   ],
+   [
+    "Honduras",
+    9
+   ]
+  ],
+  "records": 12774590,
+  "sea": 1140417,
+  "states": [
+   [
+    "Pennsylvania",
+    1103407
+   ],
+   [
+    "Texas",
+    1043870
+   ],
+   [
+    "Virginia",
+    1031167
+   ],
+   [
+    "North Carolina",
+    900728
+   ],
+   [
+    "Florida",
+    744265
+   ],
+   [
+    "Georgia",
+    644219
+   ],
+   [
+    "Maryland",
+    618118
+   ],
+   [
+    "New York",
+    614205
+   ],
+   [
+    "Ohio",
+    583776
+   ],
+   [
+    "New Jersey",
+    506530
+   ],
+   [
+    "Tennessee",
+    443581
+   ],
+   [
+    "South Carolina",
+    375883
+   ],
+   [
+    "Massachusetts",
+    353737
+   ],
+   [
+    "Missouri",
+    280134
+   ],
+   [
+    "Indiana",
+    249709
+   ],
+   [
+    "Alabama",
+    235203
+   ],
+   [
+    "Kentucky",
+    211914
+   ],
+   [
+    "Illinois",
+    188658
+   ],
+   [
+    "Louisiana",
+    174401
+   ],
+   [
+    "Michigan",
+    162334
+   ],
+   [
+    "Arkansas",
+    161558
+   ],
+   [
+    "Connecticut",
+    143092
+   ],
+   [
+    "Kansas",
+    132059
+   ],
+   [
+    "Oklahoma",
+    112961
+   ],
+   [
+    "West Virginia",
+    70607
+   ],
+   [
+    "Mississippi",
+    69381
+   ],
+   [
+    "New Hampshire",
+    65545
+   ],
+   [
+    "Delaware",
+    56655
+   ],
+   [
+    "Vermont",
+    40106
+   ],
+   [
+    "Maine",
+    39385
+   ],
+   [
+    "Iowa",
+    17217
+   ],
+   [
+    "Wisconsin",
+    12504
+   ],
+   [
+    "Rhode Island",
+    12229
+   ],
+   [
+    "Nebraska",
+    7627
+   ],
+   [
+    "Minnesota",
+    1415
+   ],
+   [
+    "New Mexico",
+    695
+   ],
+   [
+    "Colorado",
+    674
+   ],
+   [
+    "South Dakota",
+    288
+   ],
+   [
+    "Arizona",
+    43
+   ],
+   [
+    "North Dakota",
+    14
+   ],
+   [
+    "Wyoming",
+    4
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 92 hexagons hold 12,774,590 records. Most records lie in the United States of America (89%) and Canada (2%). In the United States of America most lie in Pennsylvania, Texas and Virginia. 9% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 18 records in 3 hexagons. The picture shows: 177° W to 2° W, 86° N to 4° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 18 records in 3 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 320 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 18 records in 3 hexagons. A hexagon is about 320 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (89%) and Canada (2%). In the United States of America most lie in Pennsylvania, Texas and Virginia. 9% lie at sea or on small islands the map does not name."
+ }
+}

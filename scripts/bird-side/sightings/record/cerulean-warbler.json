@@ -1,0 +1,675 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Cerulean Warbler",
+ "box": [
+  -2015.7,
+  -1244.6,
+  2016.1,
+  2016.1
+ ],
+ "by_step": [
+  16,
+  19,
+  10,
+  12,
+  6
+ ],
+ "card": 68,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -33,
+   -11,
+   1
+  ],
+  [
+   -36,
+   -10,
+   8
+  ],
+  [
+   -34,
+   -10,
+   34
+  ],
+  [
+   -32,
+   -10,
+   10
+  ],
+  [
+   -30,
+   -10,
+   6
+  ],
+  [
+   -28,
+   -10,
+   39
+  ],
+  [
+   -22,
+   -10,
+   30
+  ],
+  [
+   -20,
+   -10,
+   1
+  ],
+  [
+   -35,
+   -9,
+   4924
+  ],
+  [
+   -33,
+   -9,
+   12495
+  ],
+  [
+   -31,
+   -9,
+   15250
+  ],
+  [
+   -29,
+   -9,
+   13862
+  ],
+  [
+   -27,
+   -9,
+   2961
+  ],
+  [
+   -25,
+   -9,
+   44
+  ],
+  [
+   -46,
+   -8,
+   50
+  ],
+  [
+   -38,
+   -8,
+   1
+  ],
+  [
+   -36,
+   -8,
+   258
+  ],
+  [
+   -34,
+   -8,
+   4768
+  ],
+  [
+   -32,
+   -8,
+   19628
+  ],
+  [
+   -30,
+   -8,
+   29678
+  ],
+  [
+   -28,
+   -8,
+   14431
+  ],
+  [
+   -45,
+   -7,
+   1
+  ],
+  [
+   -43,
+   -7,
+   7
+  ],
+  [
+   -39,
+   -7,
+   13
+  ],
+  [
+   -37,
+   -7,
+   3
+  ],
+  [
+   -35,
+   -7,
+   2018
+  ],
+  [
+   -33,
+   -7,
+   5815
+  ],
+  [
+   -31,
+   -7,
+   7085
+  ],
+  [
+   -29,
+   -7,
+   122
+  ],
+  [
+   -25,
+   -7,
+   8
+  ],
+  [
+   -42,
+   -6,
+   5
+  ],
+  [
+   -38,
+   -6,
+   2
+  ],
+  [
+   -36,
+   -6,
+   7320
+  ],
+  [
+   -34,
+   -6,
+   3514
+  ],
+  [
+   -32,
+   -6,
+   912
+  ],
+  [
+   -30,
+   -6,
+   272
+  ],
+  [
+   -37,
+   -5,
+   949
+  ],
+  [
+   -35,
+   -5,
+   1
+  ],
+  [
+   -31,
+   -5,
+   1466
+  ],
+  [
+   -36,
+   -4,
+   14
+  ],
+  [
+   -34,
+   -4,
+   39
+  ],
+  [
+   -32,
+   -4,
+   58
+  ],
+  [
+   -30,
+   -4,
+   12
+  ],
+  [
+   -35,
+   -3,
+   91
+  ],
+  [
+   -33,
+   -3,
+   522
+  ],
+  [
+   -31,
+   -3,
+   14
+  ],
+  [
+   -32,
+   -2,
+   1735
+  ],
+  [
+   -30,
+   -2,
+   412
+  ],
+  [
+   -28,
+   -2,
+   569
+  ],
+  [
+   -26,
+   -2,
+   285
+  ],
+  [
+   -24,
+   -2,
+   55
+  ],
+  [
+   -33,
+   -1,
+   1
+  ],
+  [
+   -31,
+   -1,
+   2
+  ],
+  [
+   -29,
+   -1,
+   5179
+  ],
+  [
+   -27,
+   -1,
+   97
+  ],
+  [
+   -25,
+   -1,
+   4
+  ],
+  [
+   -30,
+   0,
+   2832
+  ],
+  [
+   -28,
+   0,
+   81
+  ],
+  [
+   -31,
+   1,
+   23
+  ],
+  [
+   -29,
+   1,
+   244
+  ],
+  [
+   -30,
+   2,
+   2
+  ],
+  [
+   -28,
+   2,
+   32
+  ],
+  [
+   -27,
+   3,
+   12
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "un-americas",
+ "hexagon_width": 60,
+ "hexagons": 63,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 4,
+ "keys": [
+  "4X3BJ"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Setophaga cerulea"
+ ],
+ "records": 160307,
+ "records_beyond": 0,
+ "records_left_out": 4,
+ "scientific": "Setophaga cerulea",
+ "slug": "cerulean-warbler",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    131812
+   ],
+   [
+    "Canada",
+    7879
+   ],
+   [
+    "Colombia",
+    6217
+   ],
+   [
+    "Ecuador (main part)",
+    2160
+   ],
+   [
+    "Costa Rica",
+    1478
+   ],
+   [
+    "Venezuela",
+    616
+   ],
+   [
+    "Panama",
+    371
+   ],
+   [
+    "Peru",
+    263
+   ],
+   [
+    "Mexico",
+    201
+   ],
+   [
+    "Nicaragua",
+    155
+   ],
+   [
+    "Guatemala",
+    141
+   ],
+   [
+    "Honduras",
+    134
+   ],
+   [
+    "Belize",
+    89
+   ],
+   [
+    "Trinidad (main part)",
+    49
+   ],
+   [
+    "Bolivia",
+    5
+   ],
+   [
+    "Cuba",
+    4
+   ],
+   [
+    "El Salvador",
+    1
+   ]
+  ],
+  "records": 160307,
+  "sea": 8732,
+  "states": [
+   [
+    "Ohio",
+    18145
+   ],
+   [
+    "Pennsylvania",
+    16574
+   ],
+   [
+    "New York",
+    14819
+   ],
+   [
+    "Virginia",
+    11103
+   ],
+   [
+    "Indiana",
+    8806
+   ],
+   [
+    "Michigan",
+    8022
+   ],
+   [
+    "Texas",
+    5326
+   ],
+   [
+    "Tennessee",
+    4927
+   ],
+   [
+    "Illinois",
+    4842
+   ],
+   [
+    "Wisconsin",
+    4330
+   ],
+   [
+    "West Virginia",
+    4233
+   ],
+   [
+    "Iowa",
+    3850
+   ],
+   [
+    "Missouri",
+    3700
+   ],
+   [
+    "New Jersey",
+    3319
+   ],
+   [
+    "Kentucky",
+    2646
+   ],
+   [
+    "North Carolina",
+    2435
+   ],
+   [
+    "Alabama",
+    2271
+   ],
+   [
+    "Massachusetts",
+    2012
+   ],
+   [
+    "Georgia",
+    1886
+   ],
+   [
+    "Arkansas",
+    1785
+   ],
+   [
+    "Connecticut",
+    1663
+   ],
+   [
+    "Florida",
+    1584
+   ],
+   [
+    "Minnesota",
+    1109
+   ],
+   [
+    "Maryland",
+    750
+   ],
+   [
+    "Vermont",
+    644
+   ],
+   [
+    "Louisiana",
+    258
+   ],
+   [
+    "Mississippi",
+    193
+   ],
+   [
+    "Maine",
+    134
+   ],
+   [
+    "Rhode Island",
+    120
+   ],
+   [
+    "New Hampshire",
+    104
+   ],
+   [
+    "South Carolina",
+    77
+   ],
+   [
+    "Kansas",
+    40
+   ],
+   [
+    "Oklahoma",
+    34
+   ],
+   [
+    "Nebraska",
+    27
+   ],
+   [
+    "South Dakota",
+    14
+   ],
+   [
+    "New Mexico",
+    13
+   ],
+   [
+    "Delaware",
+    10
+   ],
+   [
+    "California",
+    6
+   ],
+   [
+    "Colorado",
+    1
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 63 hexagons hold 160,307 records. Most records lie in the United States of America (82%), Canada (5%) and Colombia (4%). In the United States of America most lie in Ohio, Pennsylvania and New York. 5% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 4 records in 4 hexagons. The picture shows: 169° E to 11° E, 88° N to 65° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 4 records in 4 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 660 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 4 records in 4 hexagons. A hexagon is about 660 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (82%), Canada (5%) and Colombia (4%). In the United States of America most lie in Ohio, Pennsylvania and New York. 5% lie at sea or on small islands the map does not name."
+ }
+}

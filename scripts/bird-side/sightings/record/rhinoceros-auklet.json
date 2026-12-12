@@ -1,0 +1,383 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Rhinoceros Auklet",
+ "box": [
+  0.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  16,
+  8,
+  6,
+  5,
+  4
+ ],
+ "card": 421,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -42,
+   -10,
+   1
+  ],
+  [
+   -40,
+   -10,
+   2914
+  ],
+  [
+   -38,
+   -10,
+   119
+  ],
+  [
+   -36,
+   -10,
+   58
+  ],
+  [
+   34,
+   -10,
+   13
+  ],
+  [
+   -45,
+   -9,
+   276
+  ],
+  [
+   -43,
+   -9,
+   26
+  ],
+  [
+   -41,
+   -9,
+   252
+  ],
+  [
+   -39,
+   -9,
+   5
+  ],
+  [
+   -37,
+   -9,
+   1799
+  ],
+  [
+   -35,
+   -9,
+   1976
+  ],
+  [
+   31,
+   -9,
+   2
+  ],
+  [
+   33,
+   -9,
+   3
+  ],
+  [
+   37,
+   -9,
+   5
+  ],
+  [
+   41,
+   -9,
+   4
+  ],
+  [
+   -36,
+   -8,
+   2229
+  ],
+  [
+   -34,
+   -8,
+   71230
+  ],
+  [
+   32,
+   -8,
+   1
+  ],
+  [
+   34,
+   -8,
+   6
+  ],
+  [
+   36,
+   -8,
+   8
+  ],
+  [
+   40,
+   -8,
+   1
+  ],
+  [
+   42,
+   -8,
+   9
+  ],
+  [
+   44,
+   -8,
+   5
+  ],
+  [
+   -35,
+   -7,
+   735
+  ],
+  [
+   -33,
+   -7,
+   43477
+  ],
+  [
+   31,
+   -7,
+   20
+  ],
+  [
+   33,
+   -7,
+   1058
+  ],
+  [
+   35,
+   -7,
+   33
+  ],
+  [
+   37,
+   -7,
+   5
+  ],
+  [
+   -34,
+   -6,
+   10157
+  ],
+  [
+   30,
+   -6,
+   373
+  ],
+  [
+   32,
+   -6,
+   317
+  ],
+  [
+   34,
+   -6,
+   1
+  ],
+  [
+   -33,
+   -5,
+   14491
+  ],
+  [
+   -31,
+   -5,
+   25
+  ],
+  [
+   29,
+   -5,
+   9
+  ],
+  [
+   31,
+   -5,
+   26
+  ],
+  [
+   33,
+   -5,
+   57
+  ],
+  [
+   -32,
+   -4,
+   3
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world-pacific",
+ "hexagon_width": 80,
+ "hexagons": 39,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "T4FG"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Cerorhinca monocerata"
+ ],
+ "records": 151729,
+ "records_beyond": 0,
+ "records_left_out": 3,
+ "scientific": "Cerorhinca monocerata",
+ "slug": "rhinoceros-auklet",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    36582
+   ],
+   [
+    "Canada",
+    4415
+   ],
+   [
+    "South Korea (main part)",
+    123
+   ],
+   [
+    "Hokkaido",
+    111
+   ],
+   [
+    "Russia",
+    70
+   ],
+   [
+    "Honshu",
+    35
+   ],
+   [
+    "North Korea",
+    8
+   ],
+   [
+    "Mexico",
+    4
+   ],
+   [
+    "Jejudo",
+    1
+   ]
+  ],
+  "records": 151729,
+  "sea": 110380,
+  "states": [
+   [
+    "Washington",
+    20978
+   ],
+   [
+    "California",
+    10536
+   ],
+   [
+    "Oregon",
+    3052
+   ],
+   [
+    "Alaska",
+    2016
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 39 hexagons hold 151,729 records. Most records lie in the United States of America (24%) and Canada (3%). In the United States of America most lie in Washington, California and Oregon. 73% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 3 records in 2 hexagons. The picture shows: The world, the Pacific in the middle (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 3 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 3 records in 2 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (24%) and Canada (3%). In the United States of America most lie in Washington, California and Oregon. 73% lie at sea or on small islands the map does not name."
+ }
+}

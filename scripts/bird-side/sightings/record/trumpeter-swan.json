@@ -1,0 +1,773 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Trumpeter Swan",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  16,
+  20,
+  18,
+  14,
+  13
+ ],
+ "card": 235,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -35,
+   -13,
+   1
+  ],
+  [
+   -42,
+   -12,
+   12
+  ],
+  [
+   -40,
+   -12,
+   52
+  ],
+  [
+   -38,
+   -12,
+   19
+  ],
+  [
+   -36,
+   -12,
+   27
+  ],
+  [
+   -34,
+   -12,
+   1
+  ],
+  [
+   -30,
+   -12,
+   1
+  ],
+  [
+   -43,
+   -11,
+   252
+  ],
+  [
+   -41,
+   -11,
+   1859
+  ],
+  [
+   -39,
+   -11,
+   6394
+  ],
+  [
+   -37,
+   -11,
+   538
+  ],
+  [
+   -35,
+   -11,
+   14
+  ],
+  [
+   -33,
+   -11,
+   8
+  ],
+  [
+   -31,
+   -11,
+   39
+  ],
+  [
+   -29,
+   -11,
+   5
+  ],
+  [
+   -44,
+   -10,
+   14
+  ],
+  [
+   -42,
+   -10,
+   372
+  ],
+  [
+   -40,
+   -10,
+   23872
+  ],
+  [
+   -38,
+   -10,
+   3737
+  ],
+  [
+   -36,
+   -10,
+   10796
+  ],
+  [
+   -34,
+   -10,
+   803
+  ],
+  [
+   -32,
+   -10,
+   59
+  ],
+  [
+   -30,
+   -10,
+   11
+  ],
+  [
+   -28,
+   -10,
+   4
+  ],
+  [
+   -26,
+   -10,
+   80
+  ],
+  [
+   -45,
+   -9,
+   1
+  ],
+  [
+   -43,
+   -9,
+   3
+  ],
+  [
+   -41,
+   -9,
+   621
+  ],
+  [
+   -37,
+   -9,
+   2542
+  ],
+  [
+   -35,
+   -9,
+   2375
+  ],
+  [
+   -33,
+   -9,
+   4819
+  ],
+  [
+   -31,
+   -9,
+   3539
+  ],
+  [
+   -29,
+   -9,
+   209
+  ],
+  [
+   -27,
+   -9,
+   59
+  ],
+  [
+   -25,
+   -9,
+   33
+  ],
+  [
+   -23,
+   -9,
+   9
+  ],
+  [
+   -19,
+   -9,
+   2
+  ],
+  [
+   -3,
+   -9,
+   3
+  ],
+  [
+   -1,
+   -9,
+   58
+  ],
+  [
+   -36,
+   -8,
+   33
+  ],
+  [
+   -34,
+   -8,
+   73763
+  ],
+  [
+   -32,
+   -8,
+   39209
+  ],
+  [
+   -30,
+   -8,
+   619
+  ],
+  [
+   -28,
+   -8,
+   3663
+  ],
+  [
+   -26,
+   -8,
+   8631
+  ],
+  [
+   -24,
+   -8,
+   599
+  ],
+  [
+   -22,
+   -8,
+   2542
+  ],
+  [
+   -20,
+   -8,
+   3333
+  ],
+  [
+   -4,
+   -8,
+   7
+  ],
+  [
+   -2,
+   -8,
+   48
+  ],
+  [
+   0,
+   -8,
+   13
+  ],
+  [
+   2,
+   -8,
+   1
+  ],
+  [
+   -33,
+   -7,
+   60178
+  ],
+  [
+   -31,
+   -7,
+   46028
+  ],
+  [
+   -29,
+   -7,
+   920
+  ],
+  [
+   -27,
+   -7,
+   133630
+  ],
+  [
+   -25,
+   -7,
+   128825
+  ],
+  [
+   -23,
+   -7,
+   175789
+  ],
+  [
+   -21,
+   -7,
+   28102
+  ],
+  [
+   -19,
+   -7,
+   2
+  ],
+  [
+   -34,
+   -6,
+   965
+  ],
+  [
+   -32,
+   -6,
+   861
+  ],
+  [
+   -30,
+   -6,
+   6758
+  ],
+  [
+   -28,
+   -6,
+   3518
+  ],
+  [
+   -26,
+   -6,
+   39810
+  ],
+  [
+   -24,
+   -6,
+   156655
+  ],
+  [
+   -22,
+   -6,
+   24957
+  ],
+  [
+   -20,
+   -6,
+   579
+  ],
+  [
+   -33,
+   -5,
+   256
+  ],
+  [
+   -31,
+   -5,
+   703
+  ],
+  [
+   -29,
+   -5,
+   417
+  ],
+  [
+   -27,
+   -5,
+   764
+  ],
+  [
+   -25,
+   -5,
+   2626
+  ],
+  [
+   -23,
+   -5,
+   391
+  ],
+  [
+   -21,
+   -5,
+   66
+  ],
+  [
+   -26,
+   -4,
+   43
+  ],
+  [
+   -24,
+   -4,
+   62
+  ],
+  [
+   -22,
+   -4,
+   284
+  ],
+  [
+   10,
+   -4,
+   2
+  ],
+  [
+   12,
+   -4,
+   1
+  ],
+  [
+   11,
+   -3,
+   24
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 81,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 5,
+ "keys": [
+  "32ZQ5"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Cygnus buccinator"
+ ],
+ "records": 1008920,
+ "records_beyond": 0,
+ "records_left_out": 8,
+ "scientific": "Cygnus buccinator",
+ "slug": "trumpeter-swan",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    694655
+   ],
+   [
+    "Canada",
+    262229
+   ],
+   [
+    "Netherlands (main part)",
+    62
+   ],
+   [
+    "United Kingdom",
+    43
+   ],
+   [
+    "United Arab Emirates",
+    26
+   ],
+   [
+    "Germany",
+    13
+   ],
+   [
+    "Belgium",
+    9
+   ],
+   [
+    "Mexico",
+    5
+   ],
+   [
+    "Poland",
+    1
+   ]
+  ],
+  "records": 1008920,
+  "sea": 51877,
+  "states": [
+   [
+    "Minnesota",
+    139067
+   ],
+   [
+    "Ohio",
+    109945
+   ],
+   [
+    "Michigan",
+    86014
+   ],
+   [
+    "Wisconsin",
+    82355
+   ],
+   [
+    "Washington",
+    56434
+   ],
+   [
+    "Alaska",
+    35654
+   ],
+   [
+    "New York",
+    24692
+   ],
+   [
+    "Illinois",
+    23740
+   ],
+   [
+    "Montana",
+    23032
+   ],
+   [
+    "Iowa",
+    18437
+   ],
+   [
+    "Missouri",
+    16444
+   ],
+   [
+    "Wyoming",
+    14428
+   ],
+   [
+    "Idaho",
+    11856
+   ],
+   [
+    "Oregon",
+    10173
+   ],
+   [
+    "Indiana",
+    5689
+   ],
+   [
+    "Nebraska",
+    4282
+   ],
+   [
+    "Pennsylvania",
+    4198
+   ],
+   [
+    "Maryland",
+    3935
+   ],
+   [
+    "Colorado",
+    3554
+   ],
+   [
+    "Virginia",
+    3119
+   ],
+   [
+    "Kansas",
+    2856
+   ],
+   [
+    "Arkansas",
+    2173
+   ],
+   [
+    "Utah",
+    1844
+   ],
+   [
+    "New Jersey",
+    1678
+   ],
+   [
+    "California",
+    1519
+   ],
+   [
+    "North Dakota",
+    1245
+   ],
+   [
+    "Massachusetts",
+    884
+   ],
+   [
+    "South Dakota",
+    862
+   ],
+   [
+    "Arizona",
+    567
+   ],
+   [
+    "Oklahoma",
+    497
+   ],
+   [
+    "New Mexico",
+    405
+   ],
+   [
+    "Nevada",
+    402
+   ],
+   [
+    "Vermont",
+    379
+   ],
+   [
+    "Florida",
+    348
+   ],
+   [
+    "Kentucky",
+    306
+   ],
+   [
+    "New Hampshire",
+    241
+   ],
+   [
+    "Tennessee",
+    239
+   ],
+   [
+    "North Carolina",
+    236
+   ],
+   [
+    "Georgia",
+    225
+   ],
+   [
+    "Texas",
+    221
+   ],
+   [
+    "Alabama",
+    141
+   ],
+   [
+    "Connecticut",
+    75
+   ],
+   [
+    "Maine",
+    70
+   ],
+   [
+    "Rhode Island",
+    58
+   ],
+   [
+    "West Virginia",
+    58
+   ],
+   [
+    "Louisiana",
+    45
+   ],
+   [
+    "Delaware",
+    22
+   ],
+   [
+    "South Carolina",
+    9
+   ],
+   [
+    "Mississippi",
+    2
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 81 hexagons hold 1,008,920 records. Most records lie in the United States of America (69%) and Canada (26%). In the United States of America most lie in Minnesota, Ohio and Michigan. 5% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 8 records in 5 hexagons. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 8 records in 5 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 8 records in 5 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (69%) and Canada (26%). In the United States of America most lie in Minnesota, Ohio and Michigan. 5% lie at sea or on small islands the map does not name."
+ }
+}

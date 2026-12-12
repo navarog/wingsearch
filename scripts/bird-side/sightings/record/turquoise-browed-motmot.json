@@ -1,0 +1,560 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Turquoise-Browed Motmot",
+ "box": [
+  -1305.3,
+  -355.2,
+  447.2,
+  298.9
+ ],
+ "by_step": [
+  12,
+  11,
+  32,
+  18,
+  3
+ ],
+ "card": 696,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -198,
+   -26,
+   348
+  ],
+  [
+   -196,
+   -26,
+   1
+  ],
+  [
+   -203,
+   -25,
+   53
+  ],
+  [
+   -201,
+   -25,
+   3517
+  ],
+  [
+   -199,
+   -25,
+   717
+  ],
+  [
+   -197,
+   -25,
+   801
+  ],
+  [
+   -195,
+   -25,
+   127
+  ],
+  [
+   -202,
+   -24,
+   6391
+  ],
+  [
+   -200,
+   -24,
+   2417
+  ],
+  [
+   -198,
+   -24,
+   4747
+  ],
+  [
+   -196,
+   -24,
+   5587
+  ],
+  [
+   -205,
+   -23,
+   3
+  ],
+  [
+   -203,
+   -23,
+   778
+  ],
+  [
+   -201,
+   -23,
+   135
+  ],
+  [
+   -199,
+   -23,
+   750
+  ],
+  [
+   -197,
+   -23,
+   210
+  ],
+  [
+   -206,
+   -22,
+   1
+  ],
+  [
+   -204,
+   -22,
+   444
+  ],
+  [
+   -202,
+   -22,
+   136
+  ],
+  [
+   -200,
+   -22,
+   378
+  ],
+  [
+   -198,
+   -22,
+   44
+  ],
+  [
+   -209,
+   -21,
+   1
+  ],
+  [
+   -207,
+   -21,
+   128
+  ],
+  [
+   -205,
+   -21,
+   168
+  ],
+  [
+   -203,
+   -21,
+   30
+  ],
+  [
+   -201,
+   -21,
+   196
+  ],
+  [
+   -199,
+   -21,
+   10
+  ],
+  [
+   -206,
+   -20,
+   5
+  ],
+  [
+   -204,
+   -20,
+   39
+  ],
+  [
+   -202,
+   -20,
+   15
+  ],
+  [
+   -209,
+   -19,
+   1
+  ],
+  [
+   -195,
+   -19,
+   1
+  ],
+  [
+   -210,
+   -18,
+   20
+  ],
+  [
+   -208,
+   -18,
+   516
+  ],
+  [
+   -206,
+   -18,
+   40
+  ],
+  [
+   -204,
+   -18,
+   49
+  ],
+  [
+   -202,
+   -18,
+   267
+  ],
+  [
+   -200,
+   -18,
+   480
+  ],
+  [
+   -198,
+   -18,
+   2723
+  ],
+  [
+   -196,
+   -18,
+   2553
+  ],
+  [
+   -194,
+   -18,
+   199
+  ],
+  [
+   -192,
+   -18,
+   11
+  ],
+  [
+   -190,
+   -18,
+   1
+  ],
+  [
+   -207,
+   -17,
+   341
+  ],
+  [
+   -205,
+   -17,
+   2717
+  ],
+  [
+   -203,
+   -17,
+   948
+  ],
+  [
+   -201,
+   -17,
+   2336
+  ],
+  [
+   -199,
+   -17,
+   2400
+  ],
+  [
+   -197,
+   -17,
+   8113
+  ],
+  [
+   -195,
+   -17,
+   511
+  ],
+  [
+   -193,
+   -17,
+   229
+  ],
+  [
+   -191,
+   -17,
+   1
+  ],
+  [
+   -204,
+   -16,
+   208
+  ],
+  [
+   -202,
+   -16,
+   2565
+  ],
+  [
+   -200,
+   -16,
+   8198
+  ],
+  [
+   -198,
+   -16,
+   1019
+  ],
+  [
+   -196,
+   -16,
+   2265
+  ],
+  [
+   -194,
+   -16,
+   168
+  ],
+  [
+   -201,
+   -15,
+   553
+  ],
+  [
+   -199,
+   -15,
+   1201
+  ],
+  [
+   -197,
+   -15,
+   920
+  ],
+  [
+   -195,
+   -15,
+   922
+  ],
+  [
+   -193,
+   -15,
+   368
+  ],
+  [
+   -196,
+   -14,
+   807
+  ],
+  [
+   -194,
+   -14,
+   10919
+  ],
+  [
+   -192,
+   -14,
+   86
+  ],
+  [
+   -195,
+   -13,
+   260
+  ],
+  [
+   -193,
+   -13,
+   527
+  ],
+  [
+   -194,
+   -12,
+   6200
+  ],
+  [
+   -192,
+   -12,
+   11598
+  ],
+  [
+   -190,
+   -12,
+   105
+  ],
+  [
+   -193,
+   -11,
+   5137
+  ],
+  [
+   -191,
+   -11,
+   14203
+  ],
+  [
+   -189,
+   -11,
+   5
+  ],
+  [
+   -190,
+   -10,
+   1
+  ],
+  [
+   -188,
+   -10,
+   3
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "sub-central-america",
+ "hexagon_width": 10,
+ "hexagons": 76,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 0,
+ "keys": [
+  "6GYL8"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Eumomota superciliosa"
+ ],
+ "records": 120872,
+ "records_beyond": 0,
+ "records_left_out": 0,
+ "scientific": "Eumomota superciliosa",
+ "slug": "turquoise-browed-motmot",
+ "where": {
+  "countries": [
+   [
+    "Mexico",
+    26092
+   ],
+   [
+    "Costa Rica",
+    18881
+   ],
+   [
+    "Honduras",
+    17836
+   ],
+   [
+    "Nicaragua",
+    13792
+   ],
+   [
+    "El Salvador",
+    12828
+   ],
+   [
+    "Guatemala",
+    6351
+   ],
+   [
+    "Belize",
+    1
+   ]
+  ],
+  "records": 120872,
+  "sea": 25091,
+  "states": [
+   [
+    "Yucatán",
+    15893
+   ],
+   [
+    "Quintana Roo",
+    7075
+   ],
+   [
+    "Campeche",
+    1953
+   ],
+   [
+    "Chiapas",
+    894
+   ],
+   [
+    "Tabasco",
+    277
+   ]
+  ],
+  "states_of": "Mexico"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 76 hexagons hold 120,872 records. Most records lie in Mexico (22%), Costa Rica (16%) and Honduras (15%). In Mexico most lie in Yucatán, Quintana Roo and Campeche. 21% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. The picture shows: 120° W to 75° W, 34° N to 6° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 100 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. A hexagon is about 100 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Mexico (22%), Costa Rica (16%) and Honduras (15%). In Mexico most lie in Yucatán, Quintana Roo and Campeche. 21% lie at sea or on small islands the map does not name."
+ }
+}

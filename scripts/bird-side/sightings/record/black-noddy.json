@@ -1,0 +1,838 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Black Noddy",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  41,
+  43,
+  23,
+  11,
+  0
+ ],
+ "card": 273,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -44,
+   -4,
+   70
+  ],
+  [
+   -42,
+   -4,
+   1
+  ],
+  [
+   -24,
+   -4,
+   652
+  ],
+  [
+   28,
+   -4,
+   61
+  ],
+  [
+   32,
+   -4,
+   13
+  ],
+  [
+   42,
+   -4,
+   1298
+  ],
+  [
+   44,
+   -4,
+   131
+  ],
+  [
+   -45,
+   -3,
+   12
+  ],
+  [
+   -43,
+   -3,
+   2606
+  ],
+  [
+   -41,
+   -3,
+   6483
+  ],
+  [
+   -25,
+   -3,
+   43
+  ],
+  [
+   -21,
+   -3,
+   2
+  ],
+  [
+   -19,
+   -3,
+   3
+  ],
+  [
+   25,
+   -3,
+   12
+  ],
+  [
+   27,
+   -3,
+   64
+  ],
+  [
+   33,
+   -3,
+   54
+  ],
+  [
+   37,
+   -3,
+   1
+  ],
+  [
+   39,
+   -3,
+   306
+  ],
+  [
+   43,
+   -3,
+   1
+  ],
+  [
+   -24,
+   -2,
+   7
+  ],
+  [
+   -20,
+   -2,
+   95
+  ],
+  [
+   -18,
+   -2,
+   8
+  ],
+  [
+   28,
+   -2,
+   4
+  ],
+  [
+   30,
+   -2,
+   1
+  ],
+  [
+   32,
+   -2,
+   34
+  ],
+  [
+   34,
+   -2,
+   1188
+  ],
+  [
+   38,
+   -2,
+   12
+  ],
+  [
+   40,
+   -2,
+   34
+  ],
+  [
+   -43,
+   -1,
+   93
+  ],
+  [
+   -25,
+   -1,
+   21
+  ],
+  [
+   -23,
+   -1,
+   32
+  ],
+  [
+   -21,
+   -1,
+   2
+  ],
+  [
+   -17,
+   -1,
+   1
+  ],
+  [
+   -5,
+   -1,
+   2
+  ],
+  [
+   -3,
+   -1,
+   1
+  ],
+  [
+   -1,
+   -1,
+   4
+  ],
+  [
+   27,
+   -1,
+   45
+  ],
+  [
+   29,
+   -1,
+   10
+  ],
+  [
+   31,
+   -1,
+   4775
+  ],
+  [
+   33,
+   -1,
+   18
+  ],
+  [
+   35,
+   -1,
+   214
+  ],
+  [
+   37,
+   -1,
+   109
+  ],
+  [
+   39,
+   -1,
+   200
+  ],
+  [
+   41,
+   -1,
+   123
+  ],
+  [
+   -42,
+   0,
+   132
+  ],
+  [
+   -24,
+   0,
+   4
+  ],
+  [
+   -22,
+   0,
+   2
+  ],
+  [
+   -12,
+   0,
+   2
+  ],
+  [
+   -10,
+   0,
+   9
+  ],
+  [
+   -4,
+   0,
+   1
+  ],
+  [
+   -2,
+   0,
+   54
+  ],
+  [
+   0,
+   0,
+   21
+  ],
+  [
+   30,
+   0,
+   94
+  ],
+  [
+   32,
+   0,
+   17
+  ],
+  [
+   34,
+   0,
+   139
+  ],
+  [
+   36,
+   0,
+   13
+  ],
+  [
+   38,
+   0,
+   8
+  ],
+  [
+   40,
+   0,
+   22
+  ],
+  [
+   42,
+   0,
+   2
+  ],
+  [
+   -45,
+   1,
+   8
+  ],
+  [
+   -43,
+   1,
+   7
+  ],
+  [
+   -41,
+   1,
+   16
+  ],
+  [
+   -37,
+   1,
+   481
+  ],
+  [
+   -13,
+   1,
+   3
+  ],
+  [
+   -11,
+   1,
+   449
+  ],
+  [
+   -7,
+   1,
+   130
+  ],
+  [
+   27,
+   1,
+   1
+  ],
+  [
+   29,
+   1,
+   4
+  ],
+  [
+   31,
+   1,
+   1
+  ],
+  [
+   33,
+   1,
+   67
+  ],
+  [
+   35,
+   1,
+   311
+  ],
+  [
+   37,
+   1,
+   199
+  ],
+  [
+   39,
+   1,
+   11
+  ],
+  [
+   41,
+   1,
+   12
+  ],
+  [
+   43,
+   1,
+   4
+  ],
+  [
+   -44,
+   2,
+   3
+  ],
+  [
+   -42,
+   2,
+   1
+  ],
+  [
+   -40,
+   2,
+   1263
+  ],
+  [
+   -38,
+   2,
+   53
+  ],
+  [
+   -6,
+   2,
+   1
+  ],
+  [
+   -4,
+   2,
+   213
+  ],
+  [
+   28,
+   2,
+   270
+  ],
+  [
+   30,
+   2,
+   10
+  ],
+  [
+   32,
+   2,
+   8
+  ],
+  [
+   34,
+   2,
+   1240
+  ],
+  [
+   36,
+   2,
+   14
+  ],
+  [
+   38,
+   2,
+   47
+  ],
+  [
+   40,
+   2,
+   12
+  ],
+  [
+   42,
+   2,
+   533
+  ],
+  [
+   44,
+   2,
+   251
+  ],
+  [
+   -45,
+   3,
+   4
+  ],
+  [
+   -43,
+   3,
+   142
+  ],
+  [
+   -41,
+   3,
+   89
+  ],
+  [
+   -39,
+   3,
+   98
+  ],
+  [
+   -37,
+   3,
+   58
+  ],
+  [
+   -35,
+   3,
+   45
+  ],
+  [
+   27,
+   3,
+   1
+  ],
+  [
+   33,
+   3,
+   24
+  ],
+  [
+   35,
+   3,
+   1614
+  ],
+  [
+   37,
+   3,
+   23
+  ],
+  [
+   39,
+   3,
+   175
+  ],
+  [
+   41,
+   3,
+   305
+  ],
+  [
+   43,
+   3,
+   360
+  ],
+  [
+   -40,
+   4,
+   17
+  ],
+  [
+   -38,
+   4,
+   6
+  ],
+  [
+   -36,
+   4,
+   27
+  ],
+  [
+   -34,
+   4,
+   8
+  ],
+  [
+   26,
+   4,
+   4
+  ],
+  [
+   36,
+   4,
+   1214
+  ],
+  [
+   40,
+   4,
+   1846
+  ],
+  [
+   42,
+   4,
+   18
+  ],
+  [
+   35,
+   5,
+   291
+  ],
+  [
+   37,
+   5,
+   1228
+  ],
+  [
+   39,
+   5,
+   5
+  ],
+  [
+   41,
+   5,
+   12
+  ],
+  [
+   43,
+   5,
+   9
+  ],
+  [
+   34,
+   6,
+   1
+  ],
+  [
+   40,
+   6,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 118,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 6,
+ "keys": [
+  "5V9V5"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Anous minutus"
+ ],
+ "records": 32614,
+ "records_beyond": 0,
+ "records_left_out": 265,
+ "scientific": "Anous minutus",
+ "slug": "black-noddy",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    1780
+   ],
+   [
+    "Australia",
+    491
+   ],
+   [
+    "Taiwan",
+    116
+   ],
+   [
+    "Fiji",
+    81
+   ],
+   [
+    "Solomon Islands",
+    64
+   ],
+   [
+    "French Polynesia",
+    48
+   ],
+   [
+    "São Tomé (main part)",
+    42
+   ],
+   [
+    "Papua New Guinea (main part)",
+    34
+   ],
+   [
+    "New Caledonia",
+    12
+   ],
+   [
+    "People's Republic of China",
+    11
+   ],
+   [
+    "Samoa",
+    10
+   ],
+   [
+    "Indonesia",
+    5
+   ],
+   [
+    "Brazil",
+    3
+   ],
+   [
+    "Colombia",
+    3
+   ],
+   [
+    "Panama",
+    3
+   ],
+   [
+    "Philippines",
+    3
+   ],
+   [
+    "Vanuatu",
+    3
+   ],
+   [
+    "Venezuela",
+    3
+   ],
+   [
+    "Costa Rica",
+    2
+   ],
+   [
+    "Ecuador (main part)",
+    2
+   ],
+   [
+    "Liberia",
+    2
+   ],
+   [
+    "New Zealand",
+    2
+   ],
+   [
+    "Puerto Rico",
+    2
+   ],
+   [
+    "Bougainville",
+    1
+   ],
+   [
+    "Gabon",
+    1
+   ],
+   [
+    "Ivory Coast",
+    1
+   ],
+   [
+    "Mexico",
+    1
+   ]
+  ],
+  "records": 32614,
+  "sea": 29888,
+  "states": [
+   [
+    "Hawaii",
+    1780
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 118 hexagons hold 32,614 records. Most records lie in the United States of America (5%) and Australia (2%). 92% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 265 records in 6 hexagons. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 265 records in 6 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 265 records in 6 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (5%) and Australia (2%). 92% lie at sea or on small islands the map does not name."
+ }
+}

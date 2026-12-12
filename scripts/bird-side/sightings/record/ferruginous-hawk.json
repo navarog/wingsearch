@@ -1,0 +1,552 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Ferruginous Hawk",
+ "box": [
+  -2015.7,
+  -1244.6,
+  2016.1,
+  2016.1
+ ],
+ "by_step": [
+  8,
+  9,
+  10,
+  22,
+  3
+ ],
+ "card": 124,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -42,
+   -12,
+   3
+  ],
+  [
+   -40,
+   -12,
+   1
+  ],
+  [
+   -4,
+   -12,
+   2
+  ],
+  [
+   -45,
+   -11,
+   1
+  ],
+  [
+   -43,
+   -11,
+   18
+  ],
+  [
+   -41,
+   -11,
+   3641
+  ],
+  [
+   -39,
+   -11,
+   1487
+  ],
+  [
+   -37,
+   -11,
+   52
+  ],
+  [
+   -3,
+   -11,
+   10
+  ],
+  [
+   -46,
+   -10,
+   1
+  ],
+  [
+   -44,
+   -10,
+   1717
+  ],
+  [
+   -42,
+   -10,
+   3336
+  ],
+  [
+   -40,
+   -10,
+   8357
+  ],
+  [
+   -38,
+   -10,
+   2947
+  ],
+  [
+   -36,
+   -10,
+   803
+  ],
+  [
+   -34,
+   -10,
+   2
+  ],
+  [
+   -45,
+   -9,
+   3523
+  ],
+  [
+   -43,
+   -9,
+   8914
+  ],
+  [
+   -41,
+   -9,
+   6257
+  ],
+  [
+   -39,
+   -9,
+   4348
+  ],
+  [
+   -37,
+   -9,
+   1844
+  ],
+  [
+   -35,
+   -9,
+   69
+  ],
+  [
+   -33,
+   -9,
+   34
+  ],
+  [
+   -31,
+   -9,
+   196
+  ],
+  [
+   -27,
+   -9,
+   100
+  ],
+  [
+   -46,
+   -8,
+   1712
+  ],
+  [
+   -44,
+   -8,
+   28169
+  ],
+  [
+   -42,
+   -8,
+   4519
+  ],
+  [
+   -40,
+   -8,
+   4723
+  ],
+  [
+   -38,
+   -8,
+   27486
+  ],
+  [
+   -36,
+   -8,
+   830
+  ],
+  [
+   -34,
+   -8,
+   72
+  ],
+  [
+   -32,
+   -8,
+   260
+  ],
+  [
+   -30,
+   -8,
+   4
+  ],
+  [
+   -28,
+   -8,
+   288
+  ],
+  [
+   -45,
+   -7,
+   1009
+  ],
+  [
+   -43,
+   -7,
+   18812
+  ],
+  [
+   -41,
+   -7,
+   8388
+  ],
+  [
+   -39,
+   -7,
+   9840
+  ],
+  [
+   -37,
+   -7,
+   7983
+  ],
+  [
+   -35,
+   -7,
+   151
+  ],
+  [
+   -33,
+   -7,
+   186
+  ],
+  [
+   -42,
+   -6,
+   663
+  ],
+  [
+   -40,
+   -6,
+   3710
+  ],
+  [
+   -38,
+   -6,
+   1766
+  ],
+  [
+   -36,
+   -6,
+   1831
+  ],
+  [
+   -34,
+   -6,
+   157
+  ],
+  [
+   -41,
+   -5,
+   6
+  ],
+  [
+   -39,
+   -5,
+   61
+  ],
+  [
+   -37,
+   -5,
+   1045
+  ],
+  [
+   -38,
+   -4,
+   12
+  ],
+  [
+   -36,
+   -4,
+   29
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "un-americas",
+ "hexagon_width": 60,
+ "hexagons": 52,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "NYVM"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Buteo regalis"
+ ],
+ "records": 171375,
+ "records_beyond": 0,
+ "records_left_out": 2,
+ "scientific": "Buteo regalis",
+ "slug": "ferruginous-hawk",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    154326
+   ],
+   [
+    "Canada",
+    12364
+   ],
+   [
+    "Mexico",
+    1211
+   ],
+   [
+    "Belgium",
+    6
+   ],
+   [
+    "Netherlands (main part)",
+    3
+   ],
+   [
+    "United Kingdom",
+    2
+   ]
+  ],
+  "records": 171375,
+  "sea": 3463,
+  "states": [
+   [
+    "California",
+    46849
+   ],
+   [
+    "Colorado",
+    27071
+   ],
+   [
+    "Texas",
+    10407
+   ],
+   [
+    "New Mexico",
+    10198
+   ],
+   [
+    "Arizona",
+    10101
+   ],
+   [
+    "Oregon",
+    9719
+   ],
+   [
+    "Montana",
+    7770
+   ],
+   [
+    "Utah",
+    7761
+   ],
+   [
+    "Wyoming",
+    4763
+   ],
+   [
+    "Idaho",
+    4455
+   ],
+   [
+    "Nevada",
+    2757
+   ],
+   [
+    "North Dakota",
+    2266
+   ],
+   [
+    "South Dakota",
+    2007
+   ],
+   [
+    "Kansas",
+    1934
+   ],
+   [
+    "Oklahoma",
+    1891
+   ],
+   [
+    "Washington",
+    1689
+   ],
+   [
+    "Nebraska",
+    1582
+   ],
+   [
+    "New York",
+    286
+   ],
+   [
+    "Indiana",
+    201
+   ],
+   [
+    "Tennessee",
+    120
+   ],
+   [
+    "Arkansas",
+    116
+   ],
+   [
+    "Iowa",
+    87
+   ],
+   [
+    "Ohio",
+    81
+   ],
+   [
+    "Missouri",
+    80
+   ],
+   [
+    "Louisiana",
+    63
+   ],
+   [
+    "Michigan",
+    31
+   ],
+   [
+    "Minnesota",
+    12
+   ],
+   [
+    "Mississippi",
+    12
+   ],
+   [
+    "Maine",
+    8
+   ],
+   [
+    "Illinois",
+    5
+   ],
+   [
+    "New Jersey",
+    2
+   ],
+   [
+    "Pennsylvania",
+    1
+   ],
+   [
+    "Wisconsin",
+    1
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 52 hexagons hold 171,375 records. Most records lie in the United States of America (90%), Canada (7%) and Mexico (1%). In the United States of America most lie in California, Colorado and Texas. 2% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 2 records in 1 hexagon. The picture shows: 169° E to 11° E, 88° N to 65° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 2 records in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 660 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 2 records in 1 hexagon. A hexagon is about 660 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (90%), Canada (7%) and Mexico (1%). In the United States of America most lie in California, Colorado and Texas. 2% lie at sea or on small islands the map does not name."
+ }
+}
