@@ -544,6 +544,18 @@ the keyboard,
 a press,
 Escape,
 a press elsewhere and another language in its place.
+`src/app/bird-side/part-proposals.spec.ts` holds the link the frame adds to a part that is not written (see "The bird side of a bird's page"),
+on a made-up part:
+one link after the page's own line,
+inside the part's section,
+with the address of the form that corrects a page and the card filled in,
+a link for each such part,
+each named after its own part,
+nothing added to a page whose parts all stand,
+no link where the section names another form or the part is drawn for no card,
+the link taken away with the part,
+its words in a language that has them,
+and a press that tells the count nothing.
 `src/app/bird-sightings/bird-sightings.spec.ts` holds the map of recorded sightings and the frame it shares with the range map (see "The map of recorded sightings"):
 that the list of the birds is asked for once in a visit and a bird's file once,
 with the part's style sheet,
@@ -1535,10 +1547,19 @@ a changed word,
 a text that is neither,
 a second reading that is not of the present words,
 a fault for each kind of source,
+the sentence of a card that prints no nest type,
+on a card that prints one and in other words,
+a name in the row of names for a part that is not written and a part that stands without its name,
+a page that draws no map with a list for the map beside it,
+one that does not say so,
+and a page with its map that says no land was found for one,
 the map's mark and a stroke on the map,
 a script,
 a handler,
 a link that runs a script and a rule in a map's style for the page around the part.
+Where the build has its module of an open data set (`build/dataset/`) the test also names the faults of a line that rests on a row of one,
+and where it has none the script says that it planted none of them.
+A part that is not written, a page without a map and a line of an open data set are each made in memory where no page of the repository has one.
 A fault that changes one statement,
 one text or one file is found only by a finding that names that place,
 and the script tries that measure on itself:
@@ -1550,6 +1571,8 @@ which makes a hand-over of the repository's own pages in a folder of temporary f
 as it was given out nothing changes,
 a changed word names its bird and its statement and no other bird,
 a bird less is named as taken out,
+a page whose Range shows a note in the map's place is taken without a list for the map,
+such a page with a list beside it and a page that draws a map without its list are refused,
 and a file on neither list,
 a new kind of file in a folder of its own,
 a pinned source of each kind and a page the record lacks are each refused.
@@ -1600,6 +1623,15 @@ it tries its reading on the list without each of its titles,
 with a book more,
 with the years of two books of one item exchanged,
 on a made-up item of two books and on a line of Sources that it cannot read.
+`test/part-proposals.test.mjs` holds a part that is not written to the files beside the app:
+every section that a served page marks as not written names the form this site has,
+which is a file of the repository,
+and holds the page's one line,
+no other element of a page names a form,
+the frame puts its link only into a section that names that form and makes the address as the line after the part does,
+a press on the link is kept from what the frame tells the count of a link,
+and the link's class and words are the ones the frame's stylesheet and the translation go by;
+it tries its reading on a page as the build makes it and on planted faults.
 `tools/card-pages/bird-side.test.mjs`,
 part of `npm run test:pages`,
 holds the build to serving the repository's files of the part byte for byte,
@@ -2367,6 +2399,22 @@ that the site finds on the bird's page the texts the builder's reader finds ther
 each written the same way:
 with a line for every text that can have one,
 each such text is shown in the language and every other marked text as the part has it.
+`e2e/part-proposals.spec.ts` holds the link of a part that is not written on the build,
+on the pages it finds by the build's files:
+the link after the page's line on a page with one such part and on the page with the most,
+on every such page,
+some pages a test,
+no link on a page whose parts all stand,
+the keyboard,
+a first visit at 1280,
+1000 and 390px,
+where each link takes its own presses and no cookie is written,
+that a press tells the count without cookies and Analytics nothing,
+the link's words in a German that has their row and in one that has not,
+the page on paper,
+which keeps its line and has no link,
+and a made-up part.
+While no page of the build shows a part as not written, the tests of such pages are skipped and say so, and the made-up part is tried.
 `e2e/part-layout.ts` is the look for things that reach past their box, which that spec shares with `e2e/bird-side.spec.ts`.
 `e2e/open-page.ts` is the road some tests of `e2e/plates.spec.ts`,
 `e2e/plate-large.spec.ts`,
@@ -6572,7 +6620,22 @@ The pages come in batches, and nothing here is written for a number of them: a t
   a line that no second reader has read true on the words it has today,
   a mark of a source that is not what the record says,
   a map that is not what the rule draws from the bird's list,
+  a page without a map that does not say so in its Range,
+  a row of names at the top that is not the parts that stand,
   and markup that could run or fetch anything.
+  A fact of the kind `card` is held to the site's card data,
+  and one sentence of it is the build's own:
+  of a card of another kind than a bird card whose nest is none,
+  a page says "The game card prints no nest type.",
+  which the check takes from the build's page module (`sections.CARD_PRINTS_NO_NEST`) and never writes itself.
+  A line that rests on a row of an open data set (the kind `dataset`) is held from the record and the page alone,
+  by the build's own module of it:
+  which fact stands in which part,
+  the fixed sum of a second unit in brackets,
+  a pattern that a second reader read once for every line it makes,
+  and never a "Source" that names a person.
+  The pinned archive of the data set is in no repository and the check reads none.
+  No page has such a line yet.
   It also puts each page together again from the repository's pieces and holds it to the SHA-256 of the page that was handed over.
   `scripts/bird-side/test_check.py` plants faults in memory and fails on one the check does not name, at the statement, the text or the file where the fault has such a place.
   `scripts/bird-side/test_take_in.py` holds the way in itself, on a hand-over it makes of the repository's own pages.
@@ -6773,6 +6836,42 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `e2e/map-two-views.spec.ts` looks for such an id, and found the arrow's while the line had one.
   **Whatever else the frame is handed to put after the part brings no id that the page has elsewhere.**
   The line is not printed.
+- **A part that is not written says so, and the frame adds the way to propose it.**
+  A page of the build can show a part of which the bird's free sources say nothing as its heading and one fixed line, "Not written yet: no free source was found for this part."
+  The section is marked `data-unwritten` with the part's name, names a form in `data-propose`, and has no name in the row at the top: the check holds that row to the parts that stand.
+  The line is the page's own, a fixed word of the build's list.
+  **The link under it is the site's**: "Propose this part", which the frame puts after the line, inside the section, in the step that draws the part (`proposals()` in `BirdSideComponent`).
+  It leads to the form that corrects a page, by the address the line after the part has (`correctPageUrl`): the card's English name and its id, and nothing of the part or of the visitor.
+  It opens a tab of its own with `rel="noopener noreferrer"`, and its name for a screen reader names the part and says that it opens GitHub in a new tab.
+  A section that names another form than the one this site has gets no link, and neither does a part that is drawn for no card.
+  The link is no part of the page that was passed:
+  the record's checks read a bird's file,
+  where it is not,
+  and the browser test that lays the site's part beside the passed page takes the link's line out first.
+  **A press on it tells the count nothing**:
+  the part's one listener leaves it alone,
+  by its class,
+  where it would otherwise take it for a link that leaves the site and count it as a source (see "The count without cookies").
+  Analytics hears nothing of it either.
+  Its words are `PART_WORDS` in `src/app/bird-side/part-words.ts`:
+  "Propose this part" is a row of the `Other` sheets that `scripts/bird-side/add-labels.py` adds with the pages' fixed words,
+  translated in no language,
+  and "opens GitHub in a new tab" is a row the sheets had.
+  A word of the link that the language has says the site's language, as a fixed word of the part does.
+  The link is not printed.
+- **A page can be without a map.**
+  Where no sentence of a bird's article names a land that the map has,
+  the build draws no map:
+  the Range has its lines and,
+  in the map's place,
+  one note that a land for the map was looked for and not found,
+  and no list for the map lies beside the page.
+  `take-in.py` takes such a page, and refuses a list beside it, a page that draws a map without its list, and the lands of a map on a page that draws none.
+  `check.py` holds such a page to saying so once, in its Range and in its record, and to holding nothing of a map, the map's credit in its sources included; a page with a map must not say it.
+  The frame draws such a part as it is: it finds no map and asks for no lands.
+  A map of recorded sightings of such a bird would stand in a section of its own at the part's end (`framed()`), which was read in the code and not tried.
+  The browser tests of the maps go by the birds that have a list for the map (`WITH_A_MAP` in `e2e/bird-side.spec.ts`).
+  **No page of the repository is such a page yet**: the rule was tried on a page that the tests make of one that has a map.
 - **What a page with the part costs** (measured on 6 Dec 2026 at a server that answers as Pages does, gzip and `max-age=600`, for the Trumpeter Swan, the Red Junglefowl and the Sri Lanka Frogmouth):
   opened and not scrolled,
   15 to 21 kB more than a page without the part (the bird's file and the style sheet);
@@ -8702,6 +8801,10 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   where the part's one listener would take it for a link that leaves the site and count it as a source,
   so that listener leaves alone what the page puts after the part;
   a name for the two is a change of its own;
+  the link "Propose this part" under the line of a part that is not written,
+  which stands inside the part's element as well and leads to the form that corrects a page:
+  the part's listener leaves it alone by its class,
+  and it has no name in the list either;
   a card opened over Birdle,
   of which nothing is told (below);
   the "+N" that shows the rest of the cards a ruling is filed under,

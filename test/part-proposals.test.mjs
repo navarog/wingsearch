@@ -14,7 +14,8 @@
 // - the form to being a file of the repository;
 // - the frame to asking the section for that form, to making the address the way the line after the
 //   part makes it, and to keeping a press on the link from the count's ear for a source;
-// - the frame's stylesheet to the link's class.
+// - the frame's stylesheet to the link's class;
+// - the script that adds the part's fixed words to the translators' workbooks to reading the link's words.
 // It tries its reading on a made-up page with one fault each, and on a real page that shows the
 // line where the site has one, and fails on a fault that is not found.
 // Run with `npm run test:data`.
@@ -165,4 +166,19 @@ test('the link’s class and words are the ones the frame’s stylesheet and the
   assert.deepEqual(Object.keys(PART_WORDS), ['propose', 'opens'])
   for (const words of Object.values(PART_WORDS))
     assert.match(words, /^[A-Za-z ]+$/, `“${words}” is one string of plain words, for the translators’ sheet`)
+})
+
+// The link's words are the frame's own, so no list of the build has them. The script that makes the part's fixed
+// words rows of the translators' workbooks (scripts/bird-side/add-labels.py) reads them from the app's table, in
+// the one way this test reads the table too: a name and a plain string in single quotes a line.
+test('the script that adds the part’s fixed words to the workbooks reads the link’s words from the app’s own table', () => {
+  const script = read('scripts/bird-side/add-labels.py')
+  assert.match(script, /^FRAME_WORDS = os\.path\.join\(os\.path\.dirname\(SCRIPTS\), 'src', 'app', 'bird-side', 'part-words\.ts'\)$/m)
+  assert.match(script, /^    return lines \+ \[words for words in frame_words\(frame\) if words not in lines\]$/m)
+  const table = read('src/app/bird-side/part-words.ts').match(/export const PART_WORDS = \{\n([\s\S]*?)\n\} satisfies Phrases/)
+  assert.ok(table, 'the table of the link’s words is not written as the script reads it')
+  const entries = table[1].split('\n').filter(line => /^ {2}[A-Za-z]+:/.test(line))
+  for (const line of entries)
+    assert.match(line, /^ {2}[A-Za-z]+: '[^'\\]+',$/, `the script does not read this line of the table: ${line.trim()}`)
+  assert.deepEqual(entries.map(line => line.match(/'([^']+)'/)[1]), Object.values(PART_WORDS))
 })
