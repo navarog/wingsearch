@@ -1158,7 +1158,10 @@ test('a plate that is held back has a record and a reason, and no picture, credi
         // A plate held for the licence its page states may quote the page for it as well.
         assert.equal([entry.licence ?? entry.words, entry.seen].filter(basis => basis?.trim()).length, 1,
             `${id}: the page's words or its licence, or what was seen on the cut, and not both`)
-        if (entry.seen) assert.ok(entry.why.includes(entry.seen) && fromABook(everything[id]), `${id}: what was seen is not in the reason`)
+        // What was seen stands in the reason. It is a look at a cut, so the plate is from a book, or it is what is to be
+        // looked at again on a plate that the pack's files hold, whatever its source.
+        if (entry.seen) assert.ok(entry.why.includes(entry.seen) && (fromABook(everything[id]) || LOOKED_AT_AGAIN.test(entry.why)), `${id}: what was seen is not in the reason`)
+        if (LOOKED_AT_AGAIN.test(entry.why)) assert.ok(entry.seen?.trim(), `${id}: a plate that is to be looked at again says what is to be looked at ("seen")`)
         if (entry.licence) assert.ok(everything[id].pageSays.licence.split(' | ').includes(entry.licence), `${id}: ${entry.licence} is not a tag of the page`)
     }
     // The pack is what is left: counted, not typed.
@@ -3846,6 +3849,7 @@ const HELD_LEAD = 'A plate is held back, and its bird keeps its silhouette, '
 const NOT_THE_SCAN = /^The file is not the scan as it was made\./
 const COPYRIGHT_NOTICE = /^The file's embedded data names .* copyright/
 const SCENE_KEPT = /^The plate is a painted scene, and its bird cannot be taken out of it whole\./
+const LOOKED_AT_AGAIN = /^The plate is to be looked at again\./
 const REASONS = [
     { clause: 'where the file was changed after the scan was made', why: NOT_THE_SCAN },
     { clause: 'where the file carries a recent copyright notice', why: COPYRIGHT_NOTICE },
@@ -3858,12 +3862,15 @@ const REASONS = [
     { clause: 'where a bird cannot be taken out of its painted scene whole', why: SCENE_KEPT,
         also: rows => rows.some(row => row.state === 'skipped' && NOT_WHOLE.test(row.why)) },
     { clause: 'where a painted scene is not removed yet', why: SCENE_WAITS, also: rows => rows.some(row => row.state === 'waits') },
+    // A plate that the pack's files hold and that is held back until it is looked at again: its line says what is to be
+    // looked at ("seen"). The sentence a visitor reads has no clause for it; the guide and the notes count it.
+    { clause: null, why: LOOKED_AT_AGAIN },
 ]
 /** The reasons for which a plate is held back today, in the sentence's order. */
 const reasonsHeld = (heldBack, rows = scenes) => REASONS.filter(reason => Object.values(heldBack).some(entry => reason.why.test(entry.why)) || reason.also?.(rows))
 /** The sentence the list of all credits has to have for these held plates and painted scenes, or null where nothing holds a plate back. */
 const heldSentence = (heldBack, rows = scenes) => {
-    const clauses = reasonsHeld(heldBack, rows).map(reason => reason.clause)
+    const clauses = reasonsHeld(heldBack, rows).map(reason => reason.clause).filter(clause => clause !== null)
     if (clauses.length === 0) return null
     return `${HELD_LEAD}${clauses.length === 1 ? clauses[0] : `${clauses.slice(0, -1).join(', ')}, or ${clauses.at(-1)}`}.`
 }
@@ -3930,7 +3937,7 @@ test('what the list of all credits says about the pack is true of it', () => {
     {
         // And it can fail, both ways. A reason whose last plate leaves the held list: the sentence the lists give no
         // longer has its clause, so the site's sentence, which has it, is not that sentence.
-        const HELD_ONLY = REASONS.filter(reason => !reason.also && Object.values(held).some(entry => reason.why.test(entry.why)))
+        const HELD_ONLY = REASONS.filter(reason => reason.clause !== null && !reason.also && Object.values(held).some(entry => reason.why.test(entry.why)))
         for (const reason of HELD_ONLY) {
             const others = Object.fromEntries(Object.entries(held).filter(([, entry]) => !reason.why.test(entry.why)))
             assert.ok(sentence.includes(reason.clause) && !(heldSentence(others) ?? '').includes(reason.clause), `"${reason.clause}": the clause goes with the last plate that is held back for it`)
@@ -4462,6 +4469,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         [/^The cut loses the bird\./, 'whose cut loses a pale bird with the paper'],
         [SCENE_KEPT, 'whose bird cannot be taken out of its painted scene whole'],
         [SCENE_WAITS, 'whose cut with the painted scene left out is not in the pack yet'],
+        [LOOKED_AT_AGAIN, 'held to be looked at again'],
     ]
     assert.equal(said[12], heldCounts(README_CLAUSES), 'scripts/plates/README.md, why plates are held back: a clause for each reason that holds a plate back, and for no other')
     assert.equal(README_CLAUSES.reduce((sum, [reason]) => sum + why(reason), 0), Object.keys(held).length, 'a plate that is held back for a reason the paragraph has no clause for')
@@ -4484,6 +4492,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         [/^The cut loses the bird\./, 'The cut loses a pale bird with the paper'],
         [SCENE_KEPT, 'The bird cannot be taken out of its painted scene whole'],
         [SCENE_WAITS, 'The cut that leaves its painted scene out is not in the pack yet'],
+        [LOOKED_AT_AGAIN, 'The plate is to be looked at again'],
     ]
     const guideList = read('scripts/plates/README.md').match(/<!-- held -->\n([^]*?)\n<!-- \/held -->/)?.[1]
     assert.ok(guideList !== undefined, 'scripts/plates/README.md no longer has the list of the reasons a plate is held back for, between its marks')
@@ -4597,6 +4606,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         [why(/^The cut loses the bird\./), 'whose cut loses a pale bird with the paper', []],
         [why(SCENE_KEPT), 'whose bird cannot be taken out of its painted scene whole', []],
         [sceneWaits.length, 'whose cut with the painted scene left out is not in the pack yet \\([^()]*, card (\\d+)\\)', sceneWaits.map(Number)],
+        [why(LOOKED_AT_AGAIN), 'held to be looked at again', []],
     ].filter(([count]) => count > 0)
     assert.equal(noteClauses.reduce((sum, [count]) => sum + count, 0), Object.keys(held).length, 'a plate that is held back for a reason the notes have no clause for')
     const sentences = [

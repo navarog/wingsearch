@@ -12064,6 +12064,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which is every ground of the pack but `cc0`,
   and refuses it on a licence alone.
   The plates that are still held back for these two reasons wait for their plate.
+  **A plate that the pack's files hold can be held back to be looked at again.**
+  Its line begins "The plate is to be looked at again." and says what is to be looked at, in the reason and under `seen`.
+  It is the one reason that the list of all credits has no clause for; the folder's README and this file count it while a plate is held back for it.
   **A plate may show the female alone where its sheet has no other figure, with a credit that says so** (answered on 11 December 2026).
   Its record says `"shows": "female"`,
   quotes the words that rests on under `read.shows`,

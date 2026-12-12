@@ -2095,9 +2095,9 @@ the file's page, which does.
 **A row of a file's embedded data that names a holder of a copyright holds no plate back.** Some
 files carry rows of data that a camera or a scanning program wrote into them, and the file's
 page lists them. A row can name a library, or a photographer of the scan, as the holder of a
-copyright ("Copyright holder", "©2012"). A photograph or a scan of a plate that is in the public
-domain is that plate, so the row decides nothing, a photographer's no more than a library's: the
-plate's own ground decides. A record quotes the row as the page has it:
+copyright ("Copyright holder", "©2012"). Such a row is about the file. It holds no plate back,
+a photographer's no more than a library's: the plate's own ground decides. A record quotes the
+row as the page has it:
 
 ```json
 "pageSays": { "embedded": { "Copyright holder": "©2012 A Photographer" } }
@@ -2189,6 +2189,20 @@ A line looks like this:
 "186": { "bird": "Peregrine Falcon", "why": "The file is not the scan as it was made. …", "words": "clean edges" }
 "484": { "bird": "Ivory Gull", "why": "The cut loses the bird. …", "seen": "a white gull on white paper: the cut keeps its legs and the rock and loses the bird" }
 ```
+
+**A plate that the pack's files hold can be held back to be looked at again.** Its record, and
+its masks where it was edited, stay; the reason says that and what is to be looked at, and `seen`
+has the same words:
+
+```json
+"<card>": { "bird": "<the card's bird>", "why": "The plate is to be looked at again. <what is to be looked at>", "seen": "<what is to be looked at>" }
+```
+
+It is the one reason that the list of all credits has no clause for: that sentence tells a
+visitor why a bird that could have a plate keeps its silhouette for good or until another file
+is found, and this is a plate that waits for a look. The paragraph of numbers at the head of this
+file, the list above and the sentence of `CLAUDE.md` count it while a plate is held back for it,
+and `test/plates.test.mjs` holds them to that as for every reason.
 
 The next run of the import takes its picture out of the pack, and with it the credit and the
 place in the index; the site's count of plates, the list of credits and the note that opens when
