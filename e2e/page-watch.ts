@@ -73,6 +73,10 @@ export const watchThePage = () => {
       const page = document.querySelector('.card-page')
       if (!page || frames.length === 600) return
       const back = page.querySelector('app-card-page-bar button.back')
+      // Its word: "Back" wherever the button says that it is English (on the English site, and in a
+      // language that has no word for it), and the language's own word otherwise.
+      const word = back?.textContent.trim() ?? ''
+      const saysBack = back?.closest('[lang]')?.getAttribute('lang') === 'en' ? word === 'Back' : word.length > 0
       const sign = document.querySelector('app-card-page-sign .sign')
       let barSeen = page.querySelector('app-card-page-bar') ? 1 : 0
       for (let el = page.querySelector('app-card-page-bar'); el; el = el.parentElement)
@@ -88,7 +92,7 @@ export const watchThePage = () => {
           .filter(picture => !picture.complete && !picture.closest('app-fan-art .piece')).length,
         fonts: document.fonts.status === 'loading',
         faces: Array.from(document.fonts).filter(face => face.status === 'loaded').length,
-        control: !!back && back.textContent.trim().length > 0 && back.checkVisibility({ visibilityProperty: true })
+        control: !!back && saysBack && back.checkVisibility({ visibilityProperty: true })
           && back.getBoundingClientRect().width > 0,
         sign: sign ? Number(getComputedStyle(sign).opacity) : 0,
         signClock: sign ? (sign.getAnimations()[0]?.currentTime as number ?? null) : null,

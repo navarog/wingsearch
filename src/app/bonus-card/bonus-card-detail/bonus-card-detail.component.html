@@ -18,7 +18,7 @@
       <h2 id="page-card-title" class="box-title" [appEnglish]="english('Card')">{{ words('Card') }}</h2>
       <div class="cols">
         <div class="rail">
-          <mat-card #cardWrapper class="card-wrapper">
+          <mat-card class="card-wrapper">
             <div class="card-content">
               <app-bonus-card [card]="data.card"></app-bonus-card>
             </div>
@@ -102,7 +102,7 @@
           <div class="together">
             <h3 id="together-title"><span appWords="Compatible bonus cards" after=" "></span><span class="subtitle"
               appWords="(That go well together)"></span></h3>
-            <ul #carousel class="carousel" aria-labelledby="together-title">
+            <ul class="carousel" aria-labelledby="together-title">
               @for (bonus of bonusCards; track bonus.id) {
                 <li>
                   <div class="bonus-card-wrapper">
