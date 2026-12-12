@@ -801,7 +801,7 @@ test.describe('the daily puzzle', () => {
     await expectPath(page, 'birdle')
     // The puzzle under the page is as it was: no row has a sign.
     await expect(rows(page).locator('app-art-wanted, a.art-wanted')).toHaveCount(0)
-    await over.getByRole('button', { name: 'Close', exact: true }).click()
+    await over.getByRole('button', { name: 'Back', exact: true }).click()
     await expect(over).toHaveCount(0)
     await expect(page.locator('app-art-wanted, a.art-wanted')).toHaveCount(0)
 
