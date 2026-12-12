@@ -2,6 +2,7 @@ import BonusCards from '../assets/data/bonus.json'
 import HummingbirdCards from '../assets/data/hummingbirds.json'
 import Sides from '../assets/data/bird-side/index.json'
 import type { View } from './bird-sightings/map-frame'
+import { PLATES, ROBBIE, SILHOUETTES, hasPlate } from './store/asset-packs'
 import { birdCards } from './store/card-data'
 import type { SearchQuery } from './store/app.interfaces'
 import { LANGUAGE_CODES } from './store/languages'
@@ -45,6 +46,104 @@ export type SearchKind = typeof SEARCH_KINDS[number]
 /** The kinds of card a count chip switches. */
 export const CARD_KINDS = ['birds', 'hummingbirds', 'bonuses'] as const satisfies readonly (keyof SearchQuery['stats'])[]
 
+// The lists below are fixed words of the site's own, each written here once: no data file holds
+// them. Each says which of a few things of the site it was, and none says anything of a visitor.
+
+/** The displays the "Bird display" list of every build has, by the values the list itself goes by. */
+export const DISPLAY_PACKS = [SILHOUETTES, ROBBIE, PLATES] as const
+
+/**
+ * The buttons of a first visit's line about its language: `english`, the way to English on a page
+ * that is shown in the browser's language; `kept`, the button that keeps that language; `taken`,
+ * the one button of a line that offers the browser's language on an English page.
+ */
+export const FIRST_VISIT_WAYS = ['english', 'kept', 'taken'] as const
+export type FirstVisitWay = typeof FIRST_VISIT_WAYS[number]
+/**
+ * The two kinds of that line, by the rule's own words (store/language-choice.ts): the page is
+ * shown in the browser's language, or offers it.
+ */
+export const FIRST_VISIT_LINES = ['shown', 'offered'] as const
+export type FirstVisitLine = typeof FIRST_VISIT_LINES[number]
+
+/**
+ * What a rules question came to once it rested: the page calls its rulings close (`found`), or
+ * says that no ruling is close (`nothing`).
+ */
+export const QUESTION_OUTCOMES = ['found', 'nothing'] as const
+export type QuestionOutcome = typeof QUESTION_OUTCOMES[number]
+
+/** The two forms a bird's page links to: the one that proposes the part about the bird, and the one that corrects it. */
+export const PAGE_FORMS = ['propose', 'correct'] as const
+export type PageForm = typeof PAGE_FORMS[number]
+
+/**
+ * The links of the footer, in the footer's order: who made the site, whose data it uses, the six
+ * fonts, and the part of the README that says what is counted.
+ */
+export const FOOTER_LINKS = [
+  'author', 'data', 'cardenio-modern', 'jost', 'open-sans', 'pangolin', 'amatic-sc', 'yellowtail', 'what-is-counted',
+] as const
+export type FooterLink = typeof FOOTER_LINKS[number]
+
+/** The sites a bird's page links the bird on, in the order the links stand. */
+export const SPECIES_SITES = ['ebird', 'all-about-birds', 'wikipedia'] as const
+export type SpeciesSite = typeof SPECIES_SITES[number]
+
+/**
+ * The kinds of link to where something comes from: a ruling's source, the page of a plate's scan,
+ * the text of a licence, the credit of a picture of "Fan art", and a source of the part about the
+ * bird. Never the address.
+ */
+export const SOURCE_KINDS = ['ruling', 'scan', 'licence', 'fan-art', 'bird-part'] as const
+export type SourceKind = typeof SOURCE_KINDS[number]
+/** The kind every link of the part about the bird is that leaves the site and is not one of its row to the bird elsewhere. */
+export const PART_SOURCE = 'bird-part' satisfies SourceKind
+
+/**
+ * How a result of Birdle was shared: by the device's own share sheet, by the clipboard, or by
+ * neither (the text is then shown to be copied by hand).
+ */
+export const SHARE_WAYS = ['sheet', 'copied', 'failed'] as const
+export type ShareWay = typeof SHARE_WAYS[number]
+/**
+ * Birdle's sheets, by the button that opens each: "How to play", "Results" in the page's head,
+ * and "Your results" of a game that is over.
+ */
+export const BIRDLE_SHEETS = ['how-to-play', 'results', 'your-results'] as const
+
+/** The maps a bird's page has: the range map of the part about the bird and a map of recorded sightings, one of them, or neither. */
+export const PAGE_MAPS = ['both', 'range', 'sightings', 'none'] as const
+export type PageMaps = typeof PAGE_MAPS[number]
+
+/**
+ * The kinds of file of the site that a page asks for after it has loaded, each with the folder
+ * or the file it is asked for at (`fileKind`). A file that does not arrive is counted by its
+ * kind and by nothing else of it.
+ */
+export const FILE_KINDS = ['language', 'bird-part', 'sightings', 'plates', 'fan-art', 'species', 'rulings', 'birdle'] as const
+export type FileKind = typeof FILE_KINDS[number]
+/**
+ * The kinds of file that the page of a card asks for, and for some of them only the page of a
+ * card that has the thing: the plates' two files are asked for by the page of a bird that has a
+ * plate, a file of the part about the bird by the page of a bird that has the part. So that such
+ * a file did not arrive says something of the card, and it is told only where the card's own
+ * number is (`CountService.met`). A language's file and Birdle's code are asked for by no card.
+ */
+export const CARD_FILES: readonly FileKind[] = ['bird-part', 'sightings', 'plates', 'fan-art', 'species', 'rulings']
+/**
+ * What a press on the page of a card says of that card, of the names that were not sent before
+ * 11 Dec 2026: the families whose member is something the card has (the kind of a source, the
+ * site a bird is linked on, which of the two forms the page leads to), and the controls that only
+ * some cards' pages have (a plate's credits, the note on texts that are not printed, a translated
+ * ruling's English text). Where a card's own number is not sent, none of them is: a press there
+ * says what it said before, the fixed name of a link, and nothing more of the card.
+ */
+export const CARDS_MEMBERS: readonly Family[] = ['link-source', 'link-species', 'bird-page-form']
+export const SOME_CARDS_CONTROLS = [
+  'plate-credits', 'translation-note', 'translation-english', 'ruling-original', 'correction-link',
+] as const
+
 /**
  * What a member of each family is, as the site's code has it. `CountService.used` takes a
  * control and, for a control that has a family, one of these.
@@ -64,16 +163,41 @@ export interface Members {
   'bird-part-box': PartSection
   'bird-map-switched': View
   'search-typed': SearchKind
+  /** The display picked in the "Bird display" list, by the list's own value for it. */
+  'bird-display': string
+  /** The language a visitor picked, by the site's code for it. */
+  'language-picked': string
+  'first-visit-way': FirstVisitWay
+  'rulings-asked': QuestionOutcome
+  'bird-page-form': PageForm
+  'link-footer': FooterLink
+  'link-species': SpeciesSite
+  'link-source': SourceKind
+  'birdle-share': ShareWay
+  'birdle-sheet': typeof BIRDLE_SHEETS[number]
   /** A card whose page is drawn, by its number. */
   'view-card-bird': number
   'view-card-hummingbird': number
   'view-card-bonus': number
   /** The language the site is shown in, by the site's code for it. This family has no fixed name of its own. */
   'language-shown': string
+  /** The kind of a first visit's line that is drawn. No fixed name of its own. */
+  'first-visit-line': FirstVisitLine
+  /** The maps the page of a bird has. No fixed name of its own. */
+  'view-bird-maps': PageMaps
+  /** The kind of a file that did not arrive. No fixed name of its own. */
+  'error-file': FileKind
 }
 export type Family = keyof Members
-/** The one family whose members are sent without a fixed name before them: the language the site is shown in. */
+/** The family of the language the site is shown in: its members are sent without a fixed name before them. */
 export const SHOWN_IN = 'language-shown' satisfies Family
+/**
+ * The families of what a page met without a press: the first visit's line that is drawn, the
+ * maps a bird's page has, a file that did not arrive. Like the language's, their members are
+ * sent without a fixed name before them: each is one request, and no press stands behind it.
+ */
+export const MET = ['first-visit-line', 'view-bird-maps', 'error-file'] as const satisfies readonly Family[]
+export type MetFamily = typeof MET[number]
 
 /** A member as a name says it: small letters, digits and hyphens. */
 export const said = (member: string | number): string => String(member)
@@ -100,10 +224,23 @@ const VALUES: { [F in Family]: () => readonly (string | number)[] } = {
   'bird-part-box': () => PART_SECTIONS,
   'bird-map-switched': () => MAP_VIEWS,
   'search-typed': () => SEARCH_KINDS,
+  'bird-display': () => DISPLAY_PACKS,
+  'language-picked': () => LANGUAGE_CODES,
+  'first-visit-way': () => FIRST_VISIT_WAYS,
+  'rulings-asked': () => QUESTION_OUTCOMES,
+  'bird-page-form': () => PAGE_FORMS,
+  'link-footer': () => FOOTER_LINKS,
+  'link-species': () => SPECIES_SITES,
+  'link-source': () => SOURCE_KINDS,
+  'birdle-share': () => SHARE_WAYS,
+  'birdle-sheet': () => BIRDLE_SHEETS,
   'view-card-bird': () => numbers(birdCards),
   'view-card-hummingbird': () => numbers(HummingbirdCards),
   'view-card-bonus': () => numbers(BonusCards),
   'language-shown': () => LANGUAGE_CODES,
+  'first-visit-line': () => FIRST_VISIT_LINES,
+  'view-bird-maps': () => PAGE_MAPS,
+  'error-file': () => FILE_KINDS,
 }
 
 /** The families, in the order above. */
@@ -133,22 +270,23 @@ export const familyNames = (family: Family): string[] => [...membersOf(family).v
 /** The kinds of card that have a page or a dialog of their own, as a view's name says them. */
 export type CardKind = 'bird' | 'hummingbird' | 'bonus'
 
-let cards: Map<number, { kind: CardKind, part: boolean }> | null = null
+let cards: Map<number, { kind: CardKind, part: boolean, plate: boolean }> | null = null
 /**
- * The card with this number: its kind, and whether its page ends with the part about the bird
- * (the list in the bundle says which birds have one, by scientific name). Undefined for a number
- * no card has, which is where the app shows the list.
+ * The card with this number: its kind, whether its page ends with the part about the bird (the
+ * list in the bundle says which birds have one, by scientific name) and whether its page has a
+ * historical plate (the pack's list in the bundle says which cards have one). Undefined for a
+ * number no card has, which is where the app shows the list.
  */
-export const cardOf = (number: number): { kind: CardKind, part: boolean } | undefined => {
+export const cardOf = (number: number): { kind: CardKind, part: boolean, plate: boolean } | undefined => {
   if (!cards) {
     const withPart = (card: { 'Scientific name': string }) => Object.hasOwn(Sides.birds, card['Scientific name'])
     cards = new Map()
     for (const card of birdCards)
-      cards.set(card.id, { kind: 'bird', part: withPart(card) })
+      cards.set(card.id, { kind: 'bird', part: withPart(card), plate: hasPlate(card.id) })
     for (const card of HummingbirdCards)
-      cards.set(card.id, { kind: 'hummingbird', part: withPart(card) })
+      cards.set(card.id, { kind: 'hummingbird', part: withPart(card), plate: hasPlate(card.id) })
     for (const card of BonusCards)
-      cards.set(card.id, { kind: 'bonus', part: false })
+      cards.set(card.id, { kind: 'bonus', part: false, plate: false })
   }
   return cards.get(number)
 }
@@ -174,3 +312,37 @@ export const sectionOf = (element: Element | null | undefined): PartSection | un
 /** The section of a part that holds the place with this id: where a link of the part leads. */
 export const sectionAt = (part: Element, id: string | undefined): PartSection | undefined =>
   id ? sectionOf(Array.from(part.querySelectorAll('[id]')).find(element => element.id === id)) : undefined
+
+/**
+ * Which of the three sites a bird is linked on, by the site's name as the page writes it ("eBird",
+ * "All About Birds", "Wikipedia", and "Wikipedia (English)" where the article is the English one
+ * on a page in another language): a word of the site's own, and never the link's address.
+ */
+export const speciesSite = (name: string | null | undefined): SpeciesSite | undefined => {
+  // Without what stands in brackets after the name, and without the spaces and capitals of the name.
+  const word = said(String(name ?? '').replace(/\s*\([^)]*\)\s*$/, '')).replaceAll('-', '')
+  return SPECIES_SITES.find(site => word === site.replaceAll('-', ''))
+}
+
+/** Where each kind of file is asked for: the start of its address inside the site, as the code that asks for it writes it. */
+const FILES: readonly (readonly [string, FileKind])[] = [
+  ['assets/data/i18n/', 'language'],
+  ['assets/data/bird-side/', 'bird-part'],
+  ['assets/bird-side/map-base.svg', 'bird-part'],
+  ['assets/data/bird-sightings/', 'sightings'],
+  ['assets/data/plates.json', 'plates'],
+  ['assets/data/plate-boxes.json', 'plates'],
+  ['assets/data/community-art.json', 'fan-art'],
+  ['assets/data/species/', 'species'],
+  ['assets/data/rulings/', 'rulings'],
+]
+/**
+ * The kind of file of the site a request is for, or undefined for any other request: one of a
+ * few fixed words, by the folder or the file's name. Nothing else of the request is kept.
+ */
+export const fileKind = (asked: string | null | undefined): FileKind | undefined =>
+  typeof asked === 'string' ? FILES.find(([start]) => asked.startsWith(start))?.[1] : undefined
+
+/** The maps a bird's page has, from whether its part has a range map and whether the bird has a map of recorded sightings. */
+export const pageMaps = (range: boolean, sightings: boolean): PageMaps =>
+  range ? sightings ? 'both' : 'range' : sightings ? 'sightings' : 'none'

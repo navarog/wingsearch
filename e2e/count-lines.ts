@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import type { Drawn } from './count-names'
+import { Drawn, metBy } from './count-names'
 
 // The two lines of the build under test that say where visits are counted, and what a build
 // with those lines sends and says.
@@ -95,12 +95,26 @@ const view = (kind: Kind) => `${LINES.views}?p=wingsearch-view-${kind}&e=true&b=
 /**
  * What this build asks the counter for when a page of that kind is loaded, in the order it
  * leaves: the visit, on Birdle its own line after it, with a views address the page view, the
- * names of the screen that is drawn (`draws`), and last the language the site is shown in. A
- * card's page is named by its card.
+ * names of the screen that is drawn (`draws`), the language the site is shown in, and last what
+ * the page of a bird or a hummingbird meets without a press (`meets`). A card's page is named by
+ * its card.
  */
 export function loads(kind: Kind, card?: Drawn, language = 'en'): string[] {
   if (!COUNTS.visits) return []
-  return [visit(), ...(kind === 'birdle' ? [puzzle()] : []), ...(COUNTS.views ? [view(kind)] : []), ...draws(kind, card), ...shows(language)]
+  return [
+    visit(), ...(kind === 'birdle' ? [puzzle()] : []), ...(COUNTS.views ? [view(kind)] : []), ...draws(kind, card), ...shows(language),
+    ...(kind === 'card' ? meets(card) : []),
+  ]
+}
+
+/**
+ * What it asks for the first time the page of a bird or a hummingbird is drawn after a page has
+ * loaded, beyond the names of the screen: that the card has a historical plate or none, that its
+ * "Fan art" part holds a picture, and which maps the page has. They leave after everything else
+ * the page says. A bonus card's dialog says none of them.
+ */
+export function meets(card: Drawn): string[] {
+  return COUNTS.visits ? metBy(card).map(told) : []
 }
 
 /**

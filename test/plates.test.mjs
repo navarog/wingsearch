@@ -2168,6 +2168,31 @@ test('the Masked Lapwing\'s credit names the one its print is signed by, and its
     assert.match(run.stderr, /"read\.artist": the words quoted do not name Martinet, whom the credit names/)
 })
 
+// A ground that rests on the artist's year needs someone who drew the plate. The Great Potoo's file (card 631) names
+// two men in its page's Author field, Alfred Brehm and Thomas Rymer Jones, the page's title of the book says that the
+// book is from the text of Dr. Brehm, and the print letters nobody as its maker. Nothing that was read says who drew
+// the plate, so the line under it would say of a writer that he is the artist who died more than 100 years ago. The
+// import reads the record and no print and takes it. So this holds the one plate, by name: for as long as its record
+// names the people of the page's Author field, and nobody the print letters, on that ground, the plate is held back to
+// be looked at again and the site shows nothing of it. A record that names who drew the plate, or that stands on
+// another ground, is no longer held here. So is the plate on the site owner's answer that a page's author field is
+// enough for this ground where a print letters nobody: this test then goes with the plate's line under `held`.
+test('the Great Potoo\'s plate is held back while its record names the people of its page\'s author field on the ground that rests on the artist', () => {
+    const id = '631'
+    const plate = everything[id]
+    assert.ok(plate, 'the record is kept')
+    const fromTheAuthorField = plate.read.artist.filter(entry => entry.field === 'Author')
+    const stands = plate.ground === 'artist' && plate.read.artist.length > 0
+        && fromTheAuthorField.length === plate.read.artist.length && !plate.read.artist.some(entry => entry.on === 'plate')
+    if (!stands) return
+    assert.ok(id in held, 'the plate is held back')
+    assert.match(held[id].why, /^The plate is to be looked at again\. /, 'to be looked at again')
+    assert.match(held[id].why, /Author field/, 'and its line says what is to be looked at: whom the credit names')
+    assert.equal(id in manifest, false, 'the site shows no credit of it')
+    assert.equal(existsSync(join(packDir, `${id}.webp`)), false, 'and no picture')
+    assert.equal(existsSync(join(packDir, 'large', `${id}.webp`)), false, 'and no larger picture')
+})
+
 // The guide's lists of the plates that were looked at with a batch and not taken say what was so then. A plate of
 // such a list that came into the pack since is named in the list's first sentence as one that came in later, and no
 // other plate is: it is in the pack, or it is held back to be looked at again, which only a plate of the pack is.

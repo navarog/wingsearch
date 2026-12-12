@@ -338,7 +338,7 @@
             <mat-select-trigger [appWords]="currentAssetPackDisplay()"></mat-select-trigger>
             @for (pack of assetPacks; track pack) {
               <mat-option class="assetPack-option"
-                [value]="pack.value" appAnalyticsEvent="Toggle Asset Pack" [eventLabel]="pack.value">
+                [value]="pack.value" appAnalyticsEvent="Toggle Asset Pack" [eventLabel]="pack.value" appCount="bird-display" [countOf]="pack.value">
                 <span [appWords]="pack.display"></span>
               </mat-option>
             }

@@ -4,7 +4,7 @@
       <span #line class="title" appWords="Learn more about this bird"></span>
       <span #line class="links">
         @for (link of links; track link.href) {
-          <a [href]="link.href" [attr.hreflang]="link.hreflang" target="_blank" rel="noopener noreferrer" appCount="link-species"
+          <a [href]="link.href" [attr.hreflang]="link.hreflang" target="_blank" rel="noopener noreferrer" appCount="link-species" [countOf]="link.site"
             >@if (link.words) {<span [appWords]="link.label"></span>} @else {{{link.label}}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>
         }
       </span>
