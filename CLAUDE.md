@@ -11911,7 +11911,7 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   five from 825px and six from 990px,
   in a list 1400px wide at the most.
   Between two rows are 12px and between two cards of a row 10px in a window under 660px, and 16px and 14px from 660px; they were 16px everywhere.
-  The narrowest card is 151.66px wide, at 990px, and the first card starts where it started (616px down the page at 1280×800, 257px at 390×844).
+  The narrowest card is 151.66px wide, at 990px, and the first card starts where it started (616px down the page at 1280×800, 152px at 390×844).
   **With the class `beside-filters` on the list's element, `app-display`, four cards stand in a row** with 18px and 16px between them, and five in a window from 1400px.
   It is for a list that is narrower than its window because the filters stand beside it.
   Nothing sets the class today: whatever sets the filters there says so with it.
