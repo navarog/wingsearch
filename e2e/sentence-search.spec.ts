@@ -1,7 +1,6 @@
 import { Browser, BrowserContext, Page } from '@playwright/test'
 import { ZONE, answerOf, at, guess, helpSheet, reveal, wrongGuesses } from './daily'
 import { test, expect, searchBox, tiles, firstPage, birdTile, birdCount, openFilters, pressesMissed, pickLanguage } from './fixtures'
-import { QUESTION } from './count-lines'
 
 // A search read as a sentence (src/app/store/sentence-search.ts) in the real build: the chips under
 // the search box, what they are called, and what removing one does. The second half is the sentence
@@ -141,26 +140,22 @@ test('chips that need more room than the open filter panel leaves push the cards
 
 // The first link under the form shares the room under the panel with the row. That is the link to
 // the rules question page while the site has that page (src/app/store/rules-page.ts), and the link
-// to the daily puzzle otherwise. For a visitor who
-// has answered the cookie question it is pulled up into the foot of that room, from 850px wide, while
+// to the daily puzzle otherwise. It is pulled up into the foot of that room, from 850px wide, while
 // the row shows nothing. While the row shows anything the link follows the form in the flow, 12px under
 // the row: pulled up behind a row that fills the room, it lay over the last chips (with the panel open
 // the room is 100px, and one row of chips and the link are already more). Tried at the project's size
-// and at a width between 850 and 1100px; chips-first-visit.spec.ts has the same with the question
-// unanswered, where the link follows the form whatever the row shows, and chips-and-links.spec.ts
+// and at a width between 850 and 1100px; chips-and-links.spec.ts
 // holds the row beside both links of that place, the one to the daily puzzle too, at more widths.
 for (const size of [null, { width: 900, height: 700 }]) {
-  test.describe(`the row of chips and the first link under it, for a visitor who has answered${size ? ', at 900px wide' : ''}`, () => {
+  test.describe(`the row of chips and the first link under it${size ? ', at 900px wide' : ''}`, () => {
     if (size) test.use({ viewport: size })
 
     const link = (page: Page) => page.locator('.list-links > :first-child a')
     const round = (n: number) => Math.round(n * 10) / 10
 
-    async function answered(page: Page) {
+    async function opened(page: Page) {
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(firstPage(page))
-      await page.getByRole('region', { name: QUESTION }).getByRole('button', { name: 'Decline' }).click()
-      await expect(page.locator('app-consent')).toHaveCount(0)
       await page.evaluate(() => document.fonts.ready)
     }
 
@@ -178,7 +173,7 @@ for (const size of [null, { width: 900, height: 700 }]) {
     }
 
     test('with the panel closed the link is under the row, and from 850px nothing moves when chips appear', async ({ page }) => {
-      await answered(page)
+      await opened(page)
       const before = { link: await link(page).boundingBox(), card: (await tiles(page).first().boundingBox()).y }
 
       await searchBox(page).fill(SENTENCE)
@@ -197,7 +192,7 @@ for (const size of [null, { width: 900, height: 700 }]) {
     })
 
     test('with the panel open a row of chips pushes the link and the cards down, the link 12px under the row', async ({ page }) => {
-      await answered(page)
+      await opened(page)
       await openFilters(page)
       await searchBox(page).fill(TWELVE)
       await expect(row(page).locator('button')).toHaveCount(12)

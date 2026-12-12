@@ -1,9 +1,8 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Locator, Page } from '@playwright/test'
-import { test, expect, expectPath, searchBox, tiles, ANALYTICS, COUNTER, PARTS_OF_A_PAGE } from './fixtures'
+import { test, expect, expectPath, searchBox, tiles, COUNTER, PARTS_OF_A_PAGE } from './fixtures'
 import { watchThePage } from './page-watch'
-import { QUESTION } from './count-lines'
 
 // The plate of a bird's page and the "Bird display" list (src/app/page-plate/, src/app/store/asset-packs.ts),
 // in the real build. The list says how the cards are painted, in the list of cards and on a card's
@@ -16,7 +15,7 @@ import { QUESTION } from './count-lines'
 // such a page is painted with the bird's plate, and the plate stands whole beside it. The card and
 // the page's plate differ for a visitor who chose the silhouettes or Robbie's birds, and that is the
 // visitor of most tests here: the plate with its credit beside a card that is no plate. A first
-// visit, with the cookie question unanswered, is a visit of someone who has chosen nothing.
+// visit is a visit of someone who has chosen nothing.
 // plates.spec.ts and the files beside it hold the page whose card is painted with the plate, and
 // what the list does with a choice.
 
@@ -180,7 +179,7 @@ async function drawn(page: Page) {
 // pack is asked for the two files of the page's plate and, where the cards are no plates, for one
 // picture, the bird's.
 const VISITORS = [
-  { who: 'has not answered the cookie question', kept: null as Record<string, string> | null, art: 'birds-plates' },
+  { who: 'comes for the first time', kept: null as Record<string, string> | null, art: 'birds-plates' },
   { who: 'chose nothing', kept: {}, art: 'birds-plates' },
   { who: 'chose the silhouettes', kept: { assetPack: 'silhouette' }, art: 'birds' },
   { who: 'chose Robbie\'s birds', kept: { assetPack: 'robbie' }, art: 'birds-robbie' },
@@ -248,7 +247,7 @@ for (const visitor of VISITORS) {
       await page.waitForLoadState('networkidle')
       if (!plates) expect(ofThePack()).toEqual(asked)
       expect(guard.requests.filter(url => SOURCES.test(new URL(url).hostname)), 'requests to the sources of the scans').toEqual([])
-      // Nothing is kept for a visitor who has not answered, the page's plate changed nobody's choice,
+      // Nothing is kept on a first visit, the page's plate changed nobody's choice,
       // and a stored pack the site does not have is taken away.
       const cookies = Object.fromEntries((await context.cookies()).map(cookie => [cookie.name, cookie.value]))
       if (!visitor.kept) expect(cookies).toEqual({})
@@ -400,17 +399,16 @@ for (const visitor of CARDS_OF) test(`when the credits fail once the page is sho
 // start, with its height, and where something stands under the plate the room of its credit is
 // held too. plates.spec.ts and plate-frame.spec.ts hold that for a visitor whose stored choice is
 // the plates; here it is the visitor who chose the silhouettes, whose card is no plate, and the
-// visitor of a first visit, who has chosen nothing and has the question unanswered in the list
-// behind the page, at the same sizes of the window and on the same pages. The two files are held back and let go one after the other, in
+// visitor of a first visit, who has chosen nothing, at the same sizes of the window and on the same pages. The two files are held back and let go one after the other, in
 // either order, and no part of the sheet may begin anywhere else after either.
 for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800], [1424, 900], [1920, 1080]]) {
-  for (const answered of [true, false]) {
+  for (const chose of [true, false]) {
     test(`nothing in a bird's page moves when the credit of its plate arrives late, ${width}px wide, `
-      + (answered ? 'for a visitor who chose the silhouettes' : 'on a first visit, with the cookie question unanswered'),
+      + (chose ? 'for a visitor who chose the silhouettes' : 'on a first visit'),
     async ({ page, context, baseURL, isMobile }) => {
       test.skip(isMobile !== width <= 760, 'a phone\'s width on the phone, the others on the desktop')
       await page.setViewportSize({ width, height })
-      if (answered) await returning(context, baseURL, { assetPack: 'silhouette' })
+      if (chose) await returning(context, baseURL, { assetPack: 'silhouette' })
       await page.addInitScript(watchThePage)
       // Each of the two requests waits here until it is let go.
       const late: { credits?: () => void, boxes?: () => void } = {}
@@ -437,7 +435,7 @@ for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800],
         await page.goto(`card/${id}`)
         // The page is complete but for the credit: the plate's place is held, with no picture in it.
         await shown(page, id, false)
-        await expect(cardArt(page)).toHaveAttribute('style', new RegExp(`assets/cards/${answered ? 'birds' : 'birds-plates'}/${id}\\.webp`))
+        await expect(cardArt(page)).toHaveAttribute('style', new RegExp(`assets/cards/${chose ? 'birds' : 'birds-plates'}/${id}\\.webp`))
         await expect(sheet(page).locator('app-bonus-strip li').first()).toBeVisible()
         // A page that goes on with the part about the bird is whole when that part is there.
         if (WITH_THE_PART.some(card => card.id === id)) await expect(theBird(page).locator('#sources')).toBeAttached()
@@ -467,7 +465,7 @@ for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800],
         const shifts = await page.evaluate(() => (window as unknown as { shifts: { inPage: boolean }[] }).shifts)
         expect(shifts.filter(shift => shift.inPage), `layout shifts inside the page of card ${id}`).toEqual([])
       }
-      if (!answered) expect(await context.cookies()).toEqual([])
+      if (!chose) expect(await context.cookies()).toEqual([])
     })
   }
 }
@@ -615,15 +613,14 @@ const missed = (root: Locator, selector: string) => root.evaluate((el, parts) =>
   return found
 }, selector)
 
-// A visitor who comes for the first time has the cookie question on the page and has chosen
-// nothing. The page of a bird they open from the list has the bird's plate, whole, and with it
+// A visitor who comes for the first time has chosen nothing. The page of a bird they open from the list has the bird's plate, whole, and with it
 // two controls: the link to the scan's page and "Plate credits". Each is tried at
-// 1280x800, at a width between 850 and 1100px where the question stands under the closed panel,
+// 1280x800, at a width between 850 and 1100px,
 // and on a phone: a press at its middle has to land on it, and then it is pressed. The link leaves
 // the site, so the test opens a browser profile of its own in which every address of another host
 // is answered here: the press and the new tab are real, and no request reaches the scan's host.
 for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
-  test(`on a first visit, with the cookie question unanswered, the plate, the link to its scan and "Plate credits" take their press, at ${width}x${height}`,
+  test(`on a first visit the plate, the link to its scan and "Plate credits" take their press, at ${width}x${height}`,
     async ({ browser, baseURL, isMobile }) => {
       test.skip(isMobile !== width < 600, 'a phone\'s screen on the phone, the two wide ones on the desktop')
       const { deviceScaleFactor, hasTouch } = test.info().project.use
@@ -633,7 +630,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       const leaves = (url: string) => /^https?:/.test(url) && !url.startsWith(new URL(baseURL).origin)
       const left: string[] = []
       const problems: string[] = []
-      await context.route(url => leaves(url.href), route => ANALYTICS.test(route.request().url()) || COUNTER.test(route.request().url())
+      await context.route(url => leaves(url.href), route => COUNTER.test(route.request().url())
         ? route.abort('blockedbyclient')
         : route.fulfill({ contentType: 'text/html', body: '<!doctype html><title>A stand-in for another site</title>' }))
       context.on('request', request => {
@@ -648,8 +645,6 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
 
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
-      const question = page.getByRole('region', { name: QUESTION })
-      await expect(question).toBeVisible()
       await searchBox(page).fill(ROADRUNNER.scientific)
       await expect(tiles(page)).toHaveCount(1)
       // The tile is painted with the bird's plate: nothing was chosen, and nothing has opened by itself.
@@ -696,10 +691,9 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await creditsList(page).getByRole('button', { name: 'Close' }).click()
       await expect(creditsList(page)).toHaveCount(0)
 
-      // The question is still there to answer once the page is left, and nothing was kept.
+      // Nothing was kept.
       await page.keyboard.press('Escape')
       await expect(page.locator('.card-page')).toHaveCount(0)
-      await expect(question).toBeVisible()
       expect(await context.cookies()).toEqual([])
       expect(problems, 'errors while the page was open').toEqual([])
       await context.close()

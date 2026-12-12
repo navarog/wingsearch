@@ -2,7 +2,6 @@ import { TestBed } from '@angular/core/testing'
 import { NavigationEnd, Router } from '@angular/router'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { Subject } from 'rxjs'
-import { AnalyticsService } from './analytics.service'
 import { CookiesService } from './cookies.service'
 import { CountShown } from './count-shown'
 import { CountService } from './count.service'
@@ -109,7 +108,7 @@ describe('CountShown, on a first visit', () => {
   beforeEach(() => tryRulesPage(true))
   afterEach(() => tryRulesPage())
 
-  /** A first visit by the plain address of the list, or of the page at `path`: nothing kept, the cookie question unanswered. */
+  /** A first visit by the plain address of the list, or of the page at `path`: nothing kept. */
   function start(browser: string[], list: readonly Language[], path = '/') {
     shownIn = jasmine.createSpy('shownIn')
     routerEvents = new Subject<unknown>()
@@ -117,10 +116,9 @@ describe('CountShown, on a first visit', () => {
       providers: [
         { provide: CountService, useValue: { shownIn } },
         { provide: ADDRESS_BAR, useValue: new FakeAddressBar('', path) },
-        { provide: CookiesService, useValue: { getCookie: () => '', hasConsent: () => false, setCookie: () => undefined } },
+        { provide: CookiesService, useValue: { getCookie: () => '', setCookie: () => undefined } },
         { provide: BROWSER_LANGUAGES, useValue: browser },
         { provide: SITE_LANGUAGES, useValue: list },
-        { provide: AnalyticsService, useValue: jasmine.createSpyObj('AnalyticsService', ['setLanguage', 'pageAddress']) },
         { provide: Router, useValue: { events: routerEvents } },
         provideMockStore({ initialState: { app: { language: 'en' } } }),
       ],

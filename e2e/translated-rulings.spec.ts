@@ -5,7 +5,6 @@ import { join } from 'node:path'
 import { BrowserContext, Locator, Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
 import { test, expect, searchBox, tiles, birdTile } from './fixtures'
-import { visitor, leave, events, heard } from './analytics-stand-in'
 import { FORM_ADDRESS, form, noTabs, tabs, takesPress } from './correction-form'
 import { beginning } from '../src/app/correction/correction-address'
 
@@ -727,7 +726,6 @@ test.describe('"English original"', () => {
       await context.clearCookies()
       const { of } = await originals(page, place)
       const { button, english, note } = of(0)
-      await expect(page.locator('app-consent mat-card')).toBeVisible()
 
       await button.scrollIntoViewIfNeeded()
       expect(await takesPress(button), '"English original" takes a press at its middle').toBe(true)
@@ -741,8 +739,7 @@ test.describe('"English original"', () => {
       const suggest = note.locator('.box').getByRole('button', { name: SUGGEST })
       await expect(suggest).toBeVisible()
       expect(await takesPress(suggest), 'the button to the form takes a press at its middle').toBe(true)
-      // The question is still there, unanswered, and no cookie was written.
-      await expect(page.locator('app-consent mat-card')).toBeVisible()
+      // No cookie was written.
       expect(await context.cookies()).toEqual([])
     })
   }
@@ -894,7 +891,6 @@ test.describe('"English original"', () => {
         await context.clearCookies()
         const { of } = await originals(page, place)
         const { button, english, note } = of(0)
-        await expect(page.locator('app-consent mat-card')).toBeVisible()
         await button.scrollIntoViewIfNeeded()
         expect(await takesPress(button)).toBe(true)
         await button.click()
@@ -928,39 +924,6 @@ test.describe('"English original"', () => {
     await expect(dialog(page)).toBeVisible()
   })
 })
-
-// Analytics hears nothing of either: the rules question page is the place whose rulings report the
-// most (a source that is followed, a card's link), so it is the place that is walked. While the site
-// has no such page the list is walked, the other place whose rulings report a source that is followed.
-const WALKED = RULES_PAGE ? 'the rules question page' : 'the list'
-for (const consent of [undefined, 'denied', 'granted'] as const) {
-  test(`Analytics is told nothing of "English original" and of the note's button to the form: ${consent ?? 'unanswered'}`, async ({
-    browser, baseURL,
-  }) => {
-    const told = await visitor(browser, baseURL, consent)
-    await madeUpSite(told.context)
-    const { of } = await originals(told.page, WALKED)
-    const { button, english, note } = of(0)
-    await told.page.waitForLoadState('networkidle')
-    const before = { attempts: told.attempts.length, events: events(told) }
-
-    await button.click()
-    await expect(english).toBeVisible()
-    await note.locator('button.mark').click()
-    await note.locator('.box').getByRole('button', { name: SUGGEST }).click()
-    await told.page.keyboard.press('Escape')
-    await button.click()
-    await expect(english).toBeHidden()
-    await told.page.waitForTimeout(300)
-
-    expect((await tabs(told.page)).length).toBe(1)
-    expect(told.attempts.length, 'requests to an analytics host because of them').toBe(before.attempts)
-    expect(events(told)).toEqual(before.events)
-    if (consent !== 'granted') expect(told.attempts, 'nothing reaches an analytics host without a yes').toEqual([])
-    expect(heard(told.hits), 'changes of the address the tag heard of').toEqual([])
-    await leave(told)
-  })
-}
 
 // ---- the build as it is ----
 

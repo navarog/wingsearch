@@ -3,7 +3,6 @@ import { PNG } from 'pngjs'
 import { RULES_PAGE } from '../src/app/store/rules-page'
 import { test, expect, expectPath, tabToBack, tiles } from './fixtures'
 import { contrast, hex } from './contrast'
-import { QUESTION } from './count-lines'
 
 // What leaves a bonus card: "Back", in the bar of its page. A bonus card's dialog had no surface of
 // its own, and the cross that closed it stood on whatever lay behind the dialog: the dimmed list, a
@@ -313,8 +312,8 @@ for (const [width, height] of [[320, 568], [360, 640], [390, 844]]) {
   })
 }
 
-// A control that was changed is tried where a first visit has it: with the cookie question
-// unanswered, on a desktop, in a window between the layouts, and on a phone.
+// A control that was changed is tried where a first visit has it: on a desktop, in a window
+// between the layouts, and on a phone.
 for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
   test(`a press at the middle of "Back" leaves the card on a first visit, ${width}px wide`, async ({ page, context, isMobile }) => {
     test.skip(isMobile !== width <= 760, 'a phone\'s width on the phone, the others on the desktop')
@@ -322,8 +321,6 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
     await page.goto(`card/${ANATOMIST}`)
     await expect(dialog(page)).toHaveAccessibleName('Anatomist')
     await settled(page)
-    // The question is in the list, which nothing behind an open dialog is named for a screen reader.
-    await expect(page.getByRole('region', { name: QUESTION, includeHidden: true }), 'the cookie question, behind the card').toBeAttached()
 
     // One button, named for a screen reader by its own word, and a finger's size. A bonus card's page has no pair.
     await expect(back(page)).toHaveCount(1)
@@ -350,9 +347,8 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
     else await page.mouse.click(...middle)
     await expect(dialog(page)).toHaveCount(0)
     await expectPath(page, '')
-    // The press answered nothing.
-    await expect(page.getByRole('region', { name: QUESTION })).toBeVisible()
-    expect((await context.cookies()).filter(cookie => cookie.name === 'consent'), 'an answer to the cookie question').toEqual([])
+    // The press kept nothing.
+    expect(await context.cookies(), 'cookies written on a first visit').toEqual([])
   })
 }
 

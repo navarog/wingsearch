@@ -88,12 +88,3 @@ export function withHint(progress: Progress, number: number): Progress {
   const shown = day.h ?? 0
   return day.r || shown >= offered ? progress : withDay(progress, number, { ...day, h: shown + 1 })
 }
-
-/** Whether an event of this puzzle (a bit of `SENT`) has been sent to Analytics. */
-export const wasSent = (progress: Progress, number: number, bit: number): boolean => ((dayOf(progress, number).e ?? 0) & bit) !== 0
-
-/** The progress with that event marked as sent. */
-export const withSent = (progress: Progress, number: number, bit: number): Progress => {
-  const day = dayOf(progress, number)
-  return withDay(progress, number, { ...day, e: (day.e ?? 0) | bit })
-}

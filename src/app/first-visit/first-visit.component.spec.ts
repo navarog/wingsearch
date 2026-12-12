@@ -53,7 +53,7 @@ describe('FirstVisitComponent', () => {
         TranslatePipe,
         { provide: SITE_LANGUAGES, useValue: LIST },
         { provide: ViewAddressService, useValue: {
-          visitor: visitorOf({ list: LIST, browser, answered: stored !== null, stored }),
+          visitor: visitorOf({ list: LIST, browser, stored }),
           saidLanguage: said,
         } },
       ],

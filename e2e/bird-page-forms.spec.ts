@@ -1,7 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Browser, BrowserContext, Locator, Page } from '@playwright/test'
-import { events, leave, visitor } from './analytics-stand-in'
 import { test, expect, expectPath, drawsCard, pressesMissed } from './fixtures'
 import { fromOwnServer } from './own-server'
 
@@ -454,8 +453,7 @@ test('the keyboard reaches each link after what stands before it, and Enter pres
 
 // ---- a first visit ----
 
-// With the cookie question unanswered. The question stands in the list, behind the page of a card,
-// and each link is a control like any other: it has to take a press at its middle and just inside
+// Each link is a control like any other: it has to take a press at its middle and just inside
 // both ends, also at the foot of the screen.
 for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
   test(`on a first visit at ${width}x${height} each link takes its own presses`, async ({ page, isMobile }) => {
@@ -465,54 +463,20 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
 
     for (const card of [APOSTROPHE, OTHER_LETTER]) {
       await open(page, card)
-      // The question is unanswered: it stands in the list, which a screen reader is not shown while a page is open.
-      await expect(page.getByRole('button', { name: 'Accept', includeHidden: true })).toHaveCount(1)
       const { tried, missed } = await pressesMissed(page, '.card-page app-propose-page a')
       expect(missed, card.name).toEqual([])
       expect(tried).toBe(3)
     }
 
     await open(page, WITH_PART, true)
-    await expect(page.getByRole('button', { name: 'Accept', includeHidden: true })).toHaveCount(1)
     const { tried, missed } = await pressesMissed(page, '.card-page app-correct-page a')
     expect(missed).toEqual([])
     expect(tried).toBe(3)
-    // Nothing is written for it: the question is still unanswered, and nothing is kept in the browser.
-    expect(await page.evaluate(() => document.cookie)).not.toContain('consent')
+    // Nothing is written for it: no cookie, and nothing is kept in the browser.
+    expect(await page.evaluate(() => document.cookie)).toBe('')
     expect(await page.evaluate(() => Object.keys(localStorage).filter(key => /form|page|propos|correct/i.test(key)))).toEqual([])
   })
 }
-
-// ---- nothing is counted ----
-
-// The links leave the site, and the site counts nothing for them: no event when one is pressed, and
-// nothing new in what a page view says. Pressed here with the press kept from going anywhere.
-test('pressing the two links tells Analytics nothing', async ({ browser, baseURL }) => {
-  test.skip(!APOSTROPHE || !WITH_PART, none('bird of each kind'))
-  const told = await visitor(browser, baseURL, 'granted')
-  const { page } = told
-
-  await open(page, APOSTROPHE)
-  await expect.poll(() => events(told)).toEqual(['page_view'])
-  await keepHere(page, 'app-propose-page a')
-  await block(page).getByRole('link').click()
-  expect(await presses(page)).toBe(1)
-
-  await open(page, WITH_PART, true)
-  await expect.poll(() => events(told)).toEqual(['page_view', 'page_view'])
-  await keepHere(page, 'app-correct-page a')
-  await line(page).getByRole('link').click()
-  expect(await presses(page)).toBe(1)
-
-  // An event the site sends is with the stand-in in the same task as the press. This waits all the same.
-  await page.waitForTimeout(500)
-  expect(events(told), 'what Analytics was told of').toEqual(['page_view', 'page_view'])
-  expect(told.hits.map(hit => [...hit.keys()].filter(key => key.startsWith('ep')).join()), 'parameters of the page views').toEqual(['', ''])
-  // Nothing of a form is in what was sent.
-  expect(told.attempts.filter(url => /github|issues|bird-page|Bird%20page/i.test(url))).toEqual([])
-  expect(page.context().pages()).toHaveLength(1)
-  await leave(told)
-})
 
 // ---- the page a card's address is served with ----
 

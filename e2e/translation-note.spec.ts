@@ -2,7 +2,6 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Locator, Page } from '@playwright/test'
 import { test, expect, tiles, birdTile, drawsCard, searchBox } from './fixtures'
-import { visitor, leave, events, heard } from './analytics-stand-in'
 import { FORM_ADDRESS, form, noTabs, tabs, takesPress } from './correction-form'
 import { languageFile, withLanguages } from './made-up-languages'
 import { BEHAVIORIST, CUCKOO, HUMMINGBIRD, LIST, MACAW, OSPREY, OWL, TEXTS, WEAVER, WORDS, change, german } from './translated-cards'
@@ -489,14 +488,13 @@ for (const [place, kind] of Object.entries({ 'a bird\'s page': BIRD, 'a bonus ca
     })
 }
 
-// On a first visit the cookie question is on the page. Every control the note adds takes its own
-// press at its middle: at the two usual sizes here, and at 1000px wide below.
+// On a first visit every control the note adds takes its own press at its middle: at the two
+// usual sizes here, and at 1000px wide below.
 const FIRST_VISIT = { 'a bird\'s page': KINDS['a bird none of whose four texts is printed, which is the longest box'], 'a bonus card\'s dialog': BONUS }
 
 async function pressesOnAFirstVisit(page: Page, kind: Kind) {
   await page.context().clearCookies()
   await open(page, kind.id)
-  await expect(page.locator('app-consent mat-card')).toBeVisible()
   await mark(page).scrollIntoViewIfNeeded()
   expect(await takesPress(mark(page)), 'the mark takes a press at its middle').toBe(true)
   await mark(page).click()
@@ -506,8 +504,7 @@ async function pressesOnAFirstVisit(page: Page, kind: Kind) {
     expect(await takesPress(control), `"${await words(control)}" takes a press at its middle`).toBe(true)
   }
   expect(await box(page).getByRole('button').count()).toBe(kind.rows.length + 1)
-  // The question is still there, unanswered, and no cookie was written.
-  await expect(page.locator('app-consent mat-card')).toBeVisible()
+  // No cookie was written.
   expect(await page.context().cookies()).toEqual([])
 }
 
@@ -824,14 +821,13 @@ test.describe('the footer', () => {
     await expect(sentence(page)).toHaveCount(0)
   })
 
-  test('takes a press on its button on a first visit, with the cookie question unanswered', async ({ page, context }) => {
+  test('takes a press on its button on a first visit', async ({ page, context }) => {
     await context.clearCookies()
     await withLanguages(page, LIST, german())
     await noTabs(page)
     await page.goto(`./?lang=de&find=${encodeURIComponent(TEXTS.macaw.name)}`)
     await expect(page.locator('html')).toHaveAttribute('lang', 'de')
     await expect(tiles(page)).toHaveCount(1)
-    await expect(page.locator('app-consent mat-card')).toBeVisible()
     await sentence(page).getByRole('button').scrollIntoViewIfNeeded()
     expect(await takesPress(sentence(page).getByRole('button'))).toBe(true)
     await sentence(page).getByRole('button').click()
@@ -872,37 +868,3 @@ test('a press on a row\'s button opens the form in a tab of its own, which canno
   await expect(box(page)).toBeVisible()
   await context.close()
 })
-
-// Analytics hears nothing of the note: not for a visitor who has not answered, not for one who
-// declined, and for one who accepted nothing beyond what the card's page sent before.
-for (const consent of [undefined, 'denied', 'granted'] as const) {
-  test(`Analytics is told nothing of the note, its buttons and the English text: ${consent ?? 'unanswered'}`, async ({ browser, baseURL }) => {
-    const told = await visitor(browser, baseURL, consent)
-    await withLanguages(told.context, LIST, german())
-    await noTabs(told.page)
-    await told.page.goto(`./card/${BIRD.id}?lang=de`)
-    await expect(told.page.locator('html')).toHaveAttribute('lang', 'de')
-    await drawsCard(told.page, BIRD.id)
-    await expect(dialog(told.page).locator('.card-page.arriving')).toHaveCount(0)
-    await told.page.waitForLoadState('networkidle')
-    const before = { attempts: told.attempts.length, events: events(told) }
-
-    await mark(told.page).click()
-    await expect(box(told.page)).toBeVisible()
-    await rows(told.page).first().getByRole('button').click()
-    await swap(told.page).click()
-    await expect(swap(told.page)).toHaveAttribute('aria-pressed', 'true')
-    await swap(told.page).click()
-    await told.page.keyboard.press('Escape')
-    await expect(box(told.page)).toBeHidden()
-    await told.page.waitForTimeout(300)
-
-    expect(told.attempts.length, 'requests to an analytics host because of the note').toBe(before.attempts)
-    expect(events(told)).toEqual(before.events)
-    if (consent !== 'granted') expect(told.attempts, 'nothing reaches an analytics host without a yes').toEqual([])
-    expect(heard(told.hits), 'changes of the address the tag heard of').toEqual([])
-    // The page's title is the card's, as in every language.
-    expect(await told.page.title()).toMatch(new RegExp(`^${ENGLISH[BIRD.id]['Common name']} .* \\| Wingsearch$`))
-    await leave(told)
-  })
-}

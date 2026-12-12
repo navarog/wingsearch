@@ -17,8 +17,8 @@ import { serveMadeUp } from './made-up-sightings'
 
 // The controls a visitor uses, as the count without cookies is told of them (src/app/count.service.ts,
 // `CONTROL_NAMES`): one name for a control, sent to the address the visit goes to the first time the
-// control is used after a page has loaded, for every visitor, whatever they answered about Google
-// Analytics. A name says which control it was and nothing else.
+// control is used after a page has loaded, for every visitor. A name says which control it was
+// and nothing else.
 //
 // Every test shows the build under the site's published name, where alone anything is counted,
 // with the counter answered by a stand-in (count-stand-in.ts). Nothing leaves the machine. Every
@@ -26,7 +26,7 @@ import { serveMadeUp } from './made-up-sightings'
 // with a field beside it, or to another address than the visits address.
 //
 // What is held here: every name of the list is sent by its control and by no other, at both
-// sizes and for each of the three answers a visitor can have given; every button of a row says
+// sizes, without a views address and with one; every button of a row says
 // the row's name, and after it which button it was, by the name the site's data has for it; a
 // control that is used again says nothing again; nothing a visitor types, no value a slider is
 // set to and no ruling's id is in any request; the page says nothing of a control by itself; and
@@ -55,7 +55,6 @@ const MAP = 'bird-map-switched'
 /** The other: the button to a language's spreadsheet is drawn on a page that is not English, and the walks are English. Its test picks a language. */
 const SHEET = 'language-spreadsheet'
 
-const WHO = [[undefined, 'has not answered'], ['denied', 'declined'], ['granted', 'accepted']] as const
 
 /** Everything that was counted is on its way or here: a name leaves when its control is used, or, where four have just left, within the seconds after. */
 const sent = (told: Counted, names: string[]) => expect.poll(told.controls, { timeout: 10_000 }).toEqual(names)
@@ -97,7 +96,7 @@ async function expectOnlyNames(told: Counted) {
 }
 
 test('the walks of this file send every name of the list between them, and the map\'s test and the spreadsheet\'s the last two', () => {
-  // The controls that came after these walks were written (the footer's links, the cookie question's answers, the picker's
+  // The controls that came after these walks were written (the footer's links, the picker's
   // field, a first visit's line and so on) are pressed by the tests of count-met.spec.ts, which holds itself to this list of them.
   const elsewhere = Object.values(MORE_CONTROLS).flat()
   const walked = new Set([...PANEL, ...LIST, ...PAGE(true), ...PAGE(false), ...PART, ...BIRDLE, MAP, SHEET, ...elsewhere])
@@ -113,12 +112,10 @@ test('the walks of this file send every name of the list between them, and the m
 
 // One walk through every control of a screen, as a visitor with a pointer makes it, two buttons of
 // each row and most controls more than once. The count is told each control's name, once, in the
-// order of first use: the same for a visitor who has not answered the cookie question, one who
-// declined and one who accepted. With a views address set (the visitor who declined), nothing of
+// order of first use: the same without a views address and with one set, where nothing of
 // it goes there.
-for (const [consent, who] of WHO) {
-  const views = consent === 'denied' ? VIEWS : ''
-  const visitor = (browser: Parameters<typeof counted>[0], baseURL: string, more = {}) => counted(browser, baseURL, { consent, views, more })
+for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a views address']]) {
+  const visitor = (browser: Parameters<typeof counted>[0], baseURL: string, more = {}) => counted(browser, baseURL, { views, more })
   /** The walk is over: the names that were to be sent were sent, and what else was counted is the visits and, with a views address, the views. */
   async function walked(told: Counted, names: string[]) {
     await sent(told, names)
@@ -126,12 +123,12 @@ for (const [consent, who] of WHO) {
     expect(told.controls()).toEqual(names)
     await expectOnlyNames(told)
     for (const count of told.counts.filter(({ to }) => to !== VISITS)) expect(count.fields.p, count.url).toMatch(/^wingsearch-view-(list|card|rulings|birdle)$/)
-    // No cookie comes of the count: a visitor who has answered keeps the answer and the sets they switched, and one who has not keeps nothing.
-    expect((await kept(told)).cookies.filter(cookie => !consent || !/^(consent|expansion\.[A-Za-z]+)=/.test(cookie)), 'cookies but the site\'s own').toEqual([])
+    // No cookie comes of the count: a visitor keeps the sets they switched and nothing else.
+    expect((await kept(told)).cookies.filter(cookie => !/^expansion\.[A-Za-z]+=/.test(cookie)), 'cookies but the site\'s own').toEqual([])
     await leave(told)
   }
 
-  test.describe(`a visitor who ${who}`, () => {
+  test.describe(where, () => {
     test('the search and the filter panel: each control\'s name, once', async ({ browser, baseURL }) => {
       const told = await visitor(browser, baseURL)
       const said = listens()
@@ -190,20 +187,20 @@ test.describe('every button of a row says the row\'s name', () => {
   async function pressEach(page: Page, at: number): Promise<{ names: string[], which: string[] }> {
     const names: string[] = []
     const which: string[] = []
-    for (const [name, , buttons] of ROWS) {
+    for (const [name, buttons] of ROWS) {
       if (at >= buttons.length) continue
       names.push(name)
-      which.push(member(name, buttons[at][2]))
+      which.push(member(name, buttons[at][1]))
       await page.getByRole('button', { name: buttons[at][0], exact: true }).click()
     }
-    for (const [name, , handles] of SLIDERS) {
+    for (const [name, handles] of SLIDERS) {
       if (at >= handles.length) continue
       names.push(name)
       await slide(page, handles[at], at === 0)
     }
     if (at < KINDS.length) {
       names.push('filter-card-kinds')
-      which.push(member('filter-card-kinds', KINDS[at][2]))
+      which.push(member('filter-card-kinds', KINDS[at][1]))
       await chip(page, KINDS[at][0]).click()
     }
     if (at < HABITATS.length) {
@@ -218,7 +215,7 @@ test.describe('every button of a row says the row\'s name', () => {
     }
     return { names, which }
   }
-  const longest = Math.max(...ROWS.map(([, , buttons]) => buttons.length), SETS.length)
+  const longest = Math.max(...ROWS.map(([, buttons]) => buttons.length), SETS.length)
 
   // A test a place in a row, as many as the longest row has buttons: the loop goes around the
   // test. The names of a load leave four a second, so as two tests (the places 1 and 2, then 3
@@ -660,7 +657,7 @@ test.describe('what is never in a name', () => {
     const other = (await ruling.getAttribute('applink')).match(/\d+/)[0]
     await ruling.click()
     await expect(page).toHaveURL(new RegExp(`/card/${other}(\\?|$)`))
-    // A ruling's source, whose address names a thread and whose event for Google Analytics names the ruling.
+    // A ruling's source, whose address names a thread.
     const source = sheet.locator('.ruling .marks > a[target="_blank"]').first()
     const thread = await source.getAttribute('href')
     await source.click()
@@ -724,8 +721,8 @@ test.describe('what is never in a name', () => {
     for (const name of which.filter(name => name.startsWith('rulings-asked-'))) expect(name).toMatch(/^rulings-asked-(found|nothing)$/)
     // The cards whose pages were drawn, each by its number and once, and no card of Birdle's: not the bird that was guessed.
     expect(told.cards()).toEqual(drawn)
-    // The language the site was shown in: English at each load (nothing is kept for a visitor who has not answered), and German once it was picked.
-    expect(told.languages()).toEqual(['language-shown-en', 'language-shown-de', 'language-shown-en', 'language-shown-en'])
+    // The language the site was shown in: English at the first load, German once it was picked, and German at each load after it, because a pick is kept.
+    expect(told.languages()).toEqual(['language-shown-en', 'language-shown-de', 'language-shown-de', 'language-shown-de'])
     // The controls of this test: the word was in the address, the slider's value in the address and on the handle, the ruling's thread on the page.
     expect(thread).toMatch(/^https:\/\/.+\d/)
     expect(Number(set), 'the slider was moved to a value that no name of this test holds').toBeGreaterThan(9)
@@ -857,7 +854,7 @@ test.describe('the six counts of the list and the rulings switch are buttons', (
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
       await openFilters(page)
-      const kinds = KINDS.map(([alt, , key]) => ({ at: chip(page, alt), which: member('filter-card-kinds', key) }))
+      const kinds = KINDS.map(([alt, key]) => ({ at: chip(page, alt), which: member('filter-card-kinds', key) }))
       const habitats = HABITATS.map(habitat => ({ at: chip(page, `${habitat} birds`), which: member('filter-habitats', habitat) }))
       const rulings = page.getByRole('switch', { name: /^\d+ Official rulings$/ })
       // A press is drawn after its click, so each is waited for: a kind of card out of the list

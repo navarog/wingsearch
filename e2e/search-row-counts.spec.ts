@@ -1,6 +1,5 @@
 import { Page } from '@playwright/test'
 import { test, expect, tiles, firstPage, openFilters, birdCount } from './fixtures'
-import { QUESTION } from './count-lines'
 import { faults, header, row, start, widen, widestNumbers } from './search-row'
 import { STATS_IN_THE_ROW } from '../src/app/search/stats-in-the-row'
 
@@ -155,15 +154,12 @@ test.describe('for a visitor who has answered the cookie question', () => {
   })
 })
 
-// The counts are controls, and in a window narrower than the row needs they are among the filters,
-// where a visitor who has not answered the cookie question has the question under the panel.
+// The counts are controls, and in a window narrower than the row needs they are among the filters.
 for (const width of [620, 700]) {
-  test(`on a first visit at ${width}px, with the cookie question unanswered, each count in the open filters takes a press at its middle, and so does the arrow`, async ({ page, context, isMobile }) => {
+  test(`on a first visit at ${width}px each count in the open filters takes a press at its middle, and so does the arrow`, async ({ page, context, isMobile }) => {
     test.skip(width >= STATS_IN_THE_ROW, 'the counts stand in the row at this width')
     await page.setViewportSize({ width, height: 800 })
     await start(page)
-    const question = page.getByRole('region', { name: QUESTION })
-    await expect(question).toBeVisible()
     const closed = await row(page)
     expect(faults(closed)).toEqual([])
     await press(page, isMobile, (closed.arrow.left + closed.arrow.right) / 2, (closed.arrow.top + closed.arrow.bottom) / 2)
@@ -178,15 +174,7 @@ for (const width of [620, 700]) {
     await press(page, isMobile, (open.inPanel[0].left + open.inPanel[0].right) / 2, (open.inPanel[0].top + open.inPanel[0].bottom) / 2)
     await expect(bonuses).toHaveClass(/inactive/)
     await expect(header(page)).toHaveAttribute('aria-expanded', 'true')
-    // The question is still there, with its two choices taking their own presses, and nothing was kept.
-    await expect(question).toBeVisible()
-    const choices = await question.getByRole('button').evaluateAll(buttons => buttons.map(button => {
-      button.scrollIntoView({ block: 'nearest', behavior: 'instant' })
-      const box = button.getBoundingClientRect()
-      const hit = document.elementFromPoint(box.left + box.width / 2, box.top + box.height / 2)
-      return !!hit && button.contains(hit)
-    }))
-    expect(choices).toEqual([true, true])
+    // Nothing was kept.
     expect(await context.cookies()).toEqual([])
   })
 }

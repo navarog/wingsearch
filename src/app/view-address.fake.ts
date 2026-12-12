@@ -10,7 +10,7 @@ export class FakeAddressBar implements AddressBar {
   /** Every write, in order: how it was written and what. */
   writes: ['push' | 'replace', string][] = []
   private listeners: (() => void)[] = []
-  private shown: (() => boolean)[] = []
+  private shown: (() => void)[] = []
 
   /** `at` is the page the address names when the page opens, as the router writes it. */
   constructor(search = '', private at = '/') {
@@ -37,16 +37,13 @@ export class FakeAddressBar implements AddressBar {
     this.listeners.push(listener)
   }
 
-  onShownAgain(listener: () => boolean) {
+  onShownAgain(listener: () => void) {
     this.shown.push(listener)
   }
 
-  /**
-   * The browser shows the page again as it was left. Answers what a script that listens after the
-   * site finds in the address bar at that moment, or null when the event did not reach it.
-   */
-  shownAgain(): string | null {
-    return this.shown.every(listener => listener()) ? this.search() : null
+  /** The browser shows the page again as it was left. */
+  shownAgain() {
+    this.shown.forEach(listener => listener())
   }
 
   back() {

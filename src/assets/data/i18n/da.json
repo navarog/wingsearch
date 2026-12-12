@@ -4480,21 +4480,6 @@
     "The beak filter uses the regular card.": {
       "Translated": null
     },
-    "May we count your visit?": {
-      "Translated": "M\u00e5 vi t\u00e6lle dit bes\u00f8g?"
-    },
-    "If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.": {
-      "Translated": "Hvis du accepterer, t\u00e6ller Google Analytics bes\u00f8g og hvilke funktioner der bliver brugt. Dine indstillinger for sprog og udvidelser gemmes i cookies p\u00e5 denne enhed uanset hvad."
-    },
-    "Accept": {
-      "Translated": "Accepter"
-    },
-    "Decline": {
-      "Translated": "Afvis"
-    },
-    "Cookie settings": {
-      "Translated": "Cookie-indstillinger"
-    },
     "No card matches": {
       "Translated": null
     },
@@ -4871,12 +4856,6 @@
       "Translated": null
     },
     "Guesses per win": {
-      "Translated": null
-    },
-    "Your results and streak are kept in this browser, whatever you answered about cookies.": {
-      "Translated": null
-    },
-    "If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.": {
       "Translated": null
     },
     "This browser does not let the page keep anything, so your results and streak last only until the page is closed.": {
@@ -6193,9 +6172,6 @@
     "The painted birds are plates from old bird books, not the game's art.": {
       "Translated": null
     },
-    "May Google Analytics count your visit?": {
-      "Translated": "M\u00e5 Google Analytics t\u00e6lle dit bes\u00f8g?"
-    },
     "Visits are counted with GoatCounter, no cookies.": {
       "Translated": "Bes\u00f8g t\u00e6lles med GoatCounter, uden cookies."
     },
@@ -6260,6 +6236,9 @@
       "Translated": null
     },
     "Propose this part": {
+      "Translated": null
+    },
+    "Your results and streak are kept in this browser.": {
       "Translated": null
     },
     "Draw this bird for Wingsearch?": {

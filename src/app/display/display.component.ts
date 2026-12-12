@@ -13,7 +13,6 @@ import { scroll } from '../store/app.actions'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
 import { cardPageDialog, holdWidthBehind, releaseWidthBehind, wishesToLeave } from '../bird-card/card-page-dialog'
 import { BonusCardDetailComponent } from '../bonus-card/bonus-card-detail/bonus-card-detail.component'
-import { AnalyticsService } from '../analytics.service'
 import { WayBackService } from '../way-back.service'
 import { ActivatedRoute, NavigationEnd, Router } from '@angular/router'
 import { Title } from '@angular/platform-browser'
@@ -37,7 +36,6 @@ interface ListCount { shown: number, found: number }
 export class DisplayComponent implements OnInit, AfterViewInit {
   private store = inject<Store<State>>(Store)
   dialog = inject(MatDialog)
-  private analytics = inject(AnalyticsService)
   private router = inject(Router)
   private route = inject(ActivatedRoute)
   private title = inject(Title)
@@ -295,6 +293,5 @@ export class DisplayComponent implements OnInit, AfterViewInit {
 
   onScroll() {
     this.store.dispatch(scroll({ across: this.across() || 1 }))
-    this.analytics.sendEvent('Scroll cards', { event_category: 'engagement' })
   }
 }

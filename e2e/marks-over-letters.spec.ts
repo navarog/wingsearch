@@ -174,7 +174,7 @@ test('on the page the fault was reported on, the letters of its line have their 
 test('on a page in another language, a letter with the same mark has it over itself', async ({ page, baseURL }) => {
   expect(elsewhere, 'no language of the build has an appendix entry with a letter that has the mark of the reported line: this test needs another text to read').toBeTruthy()
   const { language, id, letter } = elsewhere
-  // The site reads the language cookie only once the cookie question has been answered, so this visitor has declined.
+  // A visitor who reads the site in that language.
   await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: language, url: baseURL }])
   const entry = 'app-bird-card-detail .how .note'
   await page.goto(`card/${id}`)

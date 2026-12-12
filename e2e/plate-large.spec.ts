@@ -1,7 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Browser, BrowserContext, Page } from '@playwright/test'
-import { QUESTION } from './count-lines'
 import { ZONE, answerOf, at, guess, openDaily, reveal, rows, wrongGuessThat } from './daily'
 import { test, expect, searchBox, tiles } from './fixtures'
 import { fromOwnServer } from './own-server'
@@ -884,10 +883,9 @@ test.describe('with three device pixels to a CSS pixel', () => {
   })
 })
 
-// "Upscaled for Wingsearch" is a line the credit of some plates gains. A visitor who has not
-// answered the cookie question has the question on the page too, so the line is hit at its middle
-// there, with what stands around it, at 1280x800, at a width where the question is pulled up under
-// the closed panel, and at 390x844.
+// "Upscaled for Wingsearch" is a line the credit of some plates gains. The line is hit at its middle
+// on a first visit, with what stands around it, at 1280x800, at a width between,
+// and at 390x844.
 for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
   test.describe(`on a first visit, ${width}px wide`, () => {
     test.use({ deviceScaleFactor: width < 600 ? 3 : 2 })
@@ -901,8 +899,6 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await page.setViewportSize({ width, height })
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
-      const question = page.getByRole('region', { name: QUESTION })
-      await expect(question).toBeVisible()
       // A visitor who has chosen nothing is shown the plates, and nothing has opened to say so.
       await expect(page.getByRole('dialog')).toHaveCount(0)
       await searchBox(page).fill(RECORDS[id].bird)
@@ -952,10 +948,9 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await expect(list.locator('li').first()).toBeVisible()
       await list.getByRole('button', { name: 'Close' }).click()
       await expect(list).toHaveCount(0)
-      // The question is still there to answer once the page is closed, and nothing was kept.
+      // Nothing was kept.
       await page.keyboard.press('Escape')
       await expect(page.getByRole('dialog')).toHaveCount(0)
-      await expect(question).toBeVisible()
       expect(await context.cookies()).toEqual([])
     })
   })

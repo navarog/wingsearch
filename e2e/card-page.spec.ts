@@ -1,7 +1,6 @@
 import { Locator, Page, Request } from '@playwright/test'
 import { test, expect, expectPath, searchBox, tabToBack, tiles } from './fixtures'
 import { type Frame, holdBack, watchThePage } from './page-watch'
-import { QUESTION as COOKIE_QUESTION } from './count-lines'
 
 // The page of a bird or a hummingbird card. It is the card's dialog at the size of the window:
 // a bar that stays at the top, and under it, on the page's ground, a sheet with the card's name
@@ -352,8 +351,7 @@ test('what the card says stands open under its heading: a label over every value
   expect(await scroller(page).evaluate(el => el.scrollWidth - el.clientWidth), 'nothing reaches sideways').toBe(0)
 })
 
-// On a first visit the cookie question is part of the list and waits there while a card is opened
-// from a tile. The page lies over it. Under the tiles of the card in words the page of this bird has
+// On a first visit a card is opened from a tile. Under the tiles of the card in words the page of this bird has
 // the line about the beak of its Fan Art Pack card, which faces the other way (the line stood in the
 // "Fan art" part until that part lost what has no picture under it). It is words and no control, and
 // it is tried like one: nothing may lie over it, and it may lie on nothing. And every link, button
@@ -361,7 +359,6 @@ test('what the card says stands open under its heading: a label over every value
 async function expectPageTakesItsPresses(page: Page) {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
-  await expect(page.getByRole('region', { name: COOKIE_QUESTION })).toBeInViewport({ ratio: 1 })
   await tiles(page).first().locator('mat-card').click()
   await shown(page, BOOBY)
 
@@ -392,8 +389,6 @@ async function expectPageTakesItsPresses(page: Page) {
   const vulture = await missedInPage(page)
   expect(vulture.checked, `links, buttons and fold lines of ${VULTURE.name}'s page`).toBeGreaterThan(booby.checked)
   expect(vulture.missed, `a press ${VULTURE.name}'s page would miss`).toEqual([])
-  // The cookie question is still there to answer, behind the page.
-  await expect(page.locator('app-consent button')).toHaveCount(2)
 }
 
 /**
@@ -419,7 +414,7 @@ function missedInPage(page: Page): Promise<{ checked: number, missed: string[] }
   })
 }
 
-test('with the cookie question unanswered, nothing lies over the line about the pack card\'s beak, and every control takes its own press',
+test('on a first visit nothing lies over the line about the pack card\'s beak, and every control takes its own press',
   async ({ page }) => {
     await expectPageTakesItsPresses(page)
   })
@@ -428,7 +423,7 @@ test.describe('the page at 1000px wide', () => {
   test.use({ viewport: { width: 1000, height: 800 } })
   test.skip(({ isMobile }) => isMobile, 'a window\'s width, which the desktop has: the phone would only run the same again')
 
-  test('with the cookie question unanswered, nothing lies over the line about the pack card\'s beak, and every control takes its own press',
+  test('on a first visit nothing lies over the line about the pack card\'s beak, and every control takes its own press',
     async ({ page }) => {
       await expectPageTakesItsPresses(page)
     })
@@ -1139,15 +1134,12 @@ function misses(page: Page, selector: string): Promise<{ checked: number, misses
   }, selector)
 }
 
-// On a first visit the cookie question is part of the list, under the search panel, and waits there
-// while the visitor opens a card. The card's page lies over all of it, so "Back" and every other
-// control of the bar must take its own press, at the middle and at both ends, and a press on
-// "Back" leaves the card with the question still to answer.
+// On a first visit the visitor opens a card from the list. "Back" and every other control of the bar
+// must take its own press, at the middle and at both ends, and a press on "Back" leaves the card for
+// the list, with nothing kept.
 async function expectBackTakesItsPresses(page: Page, isMobile: boolean) {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
-  const question = page.getByRole('region', { name: COOKIE_QUESTION })
-  await expect(question).toBeInViewport({ ratio: 1 })
   await tiles(page).first().locator('mat-card').click()
   await expect(dialog(page)).toHaveCount(1)
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
@@ -1156,8 +1148,6 @@ async function expectBackTakesItsPresses(page: Page, isMobile: boolean) {
   const pressed = await misses(page, '.card-page app-card-page-bar :is(a, button)')
   expect(pressed.checked, 'the controls of the bar').toBe(page.viewportSize().width >= HAS_LINK ? 4 : 3)
   expect(pressed.misses, 'presses on a control of the bar that would miss it').toEqual([])
-  // The cookie question is still there to answer, behind the page.
-  await expect(page.locator('app-consent button')).toHaveCount(2)
 
   const at = await box(back(page))
   const middle = { x: at.x + at.width / 2, y: at.y + at.height / 2 }
@@ -1165,18 +1155,17 @@ async function expectBackTakesItsPresses(page: Page, isMobile: boolean) {
   else await page.mouse.click(middle.x, middle.y)
   await expect(dialog(page)).toHaveCount(0)
   await expectPath(page, '')
-  await expect(question).toBeInViewport({ ratio: 1 })
-  await expect(page.locator('app-consent button')).toHaveCount(2)
+  expect(await page.context().cookies(), 'cookies written on a first visit').toEqual([])
 }
 
-test('with the cookie question unanswered, "Back" takes its own press and leaves the card', async ({ page, isMobile }) => {
+test('on a first visit "Back" takes its own press and leaves the card', async ({ page, isMobile }) => {
   await expectBackTakesItsPresses(page, isMobile)
 })
 
 test.describe('at 1000px wide', () => {
   test.use({ viewport: { width: 1000, height: 800 } })
 
-  test('with the cookie question unanswered, "Back" takes its own press and leaves the card', async ({ page, isMobile }) => {
+  test('on a first visit "Back" takes its own press and leaves the card', async ({ page, isMobile }) => {
     test.skip(isMobile, 'a window between the two layouts is a desktop\'s')
     await expectBackTakesItsPresses(page, isMobile)
   })

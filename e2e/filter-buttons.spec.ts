@@ -1,7 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { Locator, Page } from '@playwright/test'
 import { test, expect, tiles, openFilters } from './fixtures'
-import { QUESTION } from './count-lines'
 
 // The rows of buttons in the filter panel. A player who wants the birds with a yellow power clicks
 // the yellow button. Every colour was switched on to begin with, so that click used to switch
@@ -757,12 +756,9 @@ test.describe('an address from before', () => {
   })
 })
 
-// A first visit has the cookie question on the page, and on a wide window it is pulled up into the
-// room under the search panel. Every button here must take its own taps with the question still
-// unanswered: a point at the middle of each belongs to that button.
-test.describe('with the cookie question unanswered', () => {
-  const question = (page: Page) => page.getByRole('region', { name: QUESTION })
-
+// Every button here must take its own taps on a first visit: a point at the middle of each
+// belongs to that button.
+test.describe('on a first visit', () => {
   /** The buttons of the rows and the four ways back whose middle would send a tap somewhere else. */
   const missed = async (page: Page) => {
     // A row's tooltip, which the click before brought up with the mouse it was made with, lies over
@@ -796,7 +792,6 @@ test.describe('with the cookie question unanswered', () => {
 
   async function everyButtonTakesItsTaps(page: Page) {
     await openPanel(page)
-    await expect(question(page)).toBeVisible()
     // 27 buttons in the rows and the six count chips.
     expect(await missed(page), 'as the panel opens').toEqual({ checked: 33, found: [] })
 
@@ -811,7 +806,6 @@ test.describe('with the cookie question unanswered', () => {
     await expect.poll(() => pressed(page, [...POWER_NAMES, ...FOODS, ...NEST_NAMES, ...BEAKS])).toEqual([])
     await expect.poll(() => faint(page, [...POWER_NAMES, ...NEST_NAMES, ...BEAKS])).toEqual([])
     await expect.poll(() => address(page)).toBe('')
-    await expect(question(page)).toHaveCount(1)
   }
 
   test('every button of the rows, and every way back, takes its own taps', async ({ page }) => {
@@ -849,7 +843,7 @@ test.describe('with the cookie question unanswered', () => {
         const backs = Array.from(document.querySelectorAll('.row-clear button')).map(el => el.getBoundingClientRect())
         const others = Array.from(document.querySelectorAll(
           'mat-expansion-panel [role="button"], mat-expansion-panel .rulings-toggle, mat-expansion-panel mat-form-field, '
-          + 'mat-expansion-panel .ngx-slider-pointer, mat-expansion-panel [appanalyticsevent="Show language support"]'))
+          + 'mat-expansion-panel .ngx-slider-pointer'))
         return others.filter(el => {
           const box = el.getBoundingClientRect()
           const x = box.left + box.width / 2

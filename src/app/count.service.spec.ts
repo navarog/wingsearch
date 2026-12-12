@@ -216,7 +216,6 @@ const CONTROLS = [
   'rules-link', 'birdle-link', 'birdle-sheet', 'birdle-hint', 'birdle-share',
   'birdle-card', 'birdle-results-cleared', 'birdle-to-list',
   'bird-display', 'language-picked', 'language-searched', 'language-help', 'first-visit-way',
-  'consent-accepted', 'consent-declined', 'cookie-settings',
   'rulings-asked', 'rulings-example',
   'translation-note', 'translation-english', 'ruling-original', 'correction-link',
   'plate-credits', 'bird-page-form', 'link-footer', 'link-translations', 'link-mail',
@@ -237,6 +236,8 @@ const NO_CONTROLS = [
   // Nor is what a page meets without a press, or a member of a family: a press says a control's name.
   'list-empty', 'address-unknown', 'error-app', 'app-installed', 'visit-installed', 'view-plate', 'view-no-plate', 'view-fan-art',
   'error-file-language', 'first-visit-line-shown', 'view-bird-maps-range', 'consent', 'consent-granted', 'link-footer-author',
+  // Nor the three names of the cookie question and of "Cookie settings", which the site had until it asked nothing.
+  'consent-accepted', 'consent-declined', 'cookie-settings',
   // Names every object answers to.
   'constructor', 'toString', 'has', 'size', '__proto__', 'hasOwnProperty',
 ]
@@ -2083,7 +2084,7 @@ describe('CountService', () => {
     })
 
     it('is as many names as the lists and the data give', () => {
-      expect(CONTROL_NAMES.length).toBe(60)
+      expect(CONTROL_NAMES.length).toBe(57)
       expect(VIEW_NAMES.length).toBe(7)
       expect(STATE_NAMES.length).toBe(8)
       expect(MEMBERS.length).toBe(Object.values(COUNTS).reduce((sum, count) => sum + count, 0))
@@ -3188,7 +3189,6 @@ describe('the sentences about the count', () => {
 
   it('holds the sentences whole', () => {
     expect(COUNT_WORDS).toEqual({
-      heading: 'May Google Analytics count your visit?',
       visits: 'Every visit is counted without cookies by GoatCounter: the site you came from and your country.',
       views: 'It also counts the kind of page you open.',
       puzzle: 'A visit to {name}, a game\'s guesses and how it ends are counted too.',

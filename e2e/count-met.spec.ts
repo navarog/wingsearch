@@ -19,8 +19,8 @@ import { fromOwnServer } from './own-server'
 import { LIST as GERMAN_SHIPPED, OWL, change } from './translated-cards'
 
 // What the count without cookies is told beyond the controls of the walks and the screens
-// (src/app/count.service.ts): the controls that came after those (the footer's links, the cookie
-// question's two answers, the "Bird display" list, the language picker's field and a pick, the
+// (src/app/count.service.ts): the controls that came after those (the footer's links,
+// the "Bird display" list, the language picker's field and a pick, the
 // two forms of a bird's page, Birdle's cards and its way back, a first visit's line and the
 // controls of texts that are not printed), which kind of link or of source a press was on, and
 // what a page meets without a press: a plate on a bird's page or none, a picture of fan art, its
@@ -37,7 +37,6 @@ import { LIST as GERMAN_SHIPPED, OWL, change } from './translated-cards'
 // are in count-more.ts, and its last test holds the file to them.
 
 const WORD = 'zzyzxq'
-const WHO = [[undefined, 'has not answered'], ['denied', 'declined'], ['granted', 'accepted']] as const
 const SITE = process.env.E2E_SITE || 'dist/wingsearch'
 const json = (file: string) => JSON.parse(readFileSync(file, 'utf8'))
 
@@ -81,7 +80,6 @@ async function expectOnlyNames(told: Counted) {
 }
 
 const sheet = (page: Page) => page.getByRole('dialog')
-const question = (page: Page) => page.locator('app-consent')
 const cardPage = (page: Page) => page.locator('.card-page-panel')
 
 /** A link that writes a letter is kept from opening anything, as a link that leaves the site is (`staysHere`). */
@@ -183,21 +181,18 @@ async function leastBird(told: Counted, local: string): Promise<Drawn> {
   return partless(made)
 }
 
-// Each of these is the same for a visitor who has not answered the cookie question, one who
-// declined and one who accepted. With a views address set (the visitor who declined), nothing of
-// it goes there.
-for (const [consent, who] of WHO) {
-  const views = consent === 'denied' ? VIEWS : ''
-  const visitor = (browser: Parameters<typeof counted>[0], baseURL: string, more = {}) => counted(browser, baseURL, { consent, views, more })
+// Each of these is tried without a views address and with one set, where nothing of it goes there.
+for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a views address']]) {
+  const visitor = (browser: Parameters<typeof counted>[0], baseURL: string, more = {}) => counted(browser, baseURL, { views, more })
   /** The test is over: what was told is of the make every name has, nothing of it went to the views address, and no cookie came of it. */
   async function over(told: Counted) {
     await expectOnlyNames(told)
     await leave(told)
   }
 
-  test.describe(`a visitor who ${who}`, () => {
+  test.describe(where, () => {
     test('every link of the footer says that a link of the footer was pressed, and after it which link; '
-      + 'its "Plate credits" and "Cookie settings" say their own names', async ({ browser, baseURL }) => {
+      + 'its "Plate credits" says its own name', async ({ browser, baseURL }) => {
       const told = await visitor(browser, baseURL)
       const { page } = told
       await staysHere(told.context)
@@ -214,15 +209,13 @@ for (const [consent, who] of WHO) {
       await expect.poll(() => pressed(told), soon).toEqual(['link-footer'])
       await expect.poll(() => which(told), soon).toEqual(membersOf('link-footer'))
 
-      // The button that ends the footer's line about the painted birds, and the button under the footer's lines.
+      // The button that ends the footer's line about the painted birds.
       const credits = foot.getByRole('button', { name: 'Plate credits', exact: true })
       await expect(credits).toHaveCount(1)
       await credits.click()
       await expect(sheet(page).locator('.plate-credits')).toBeVisible()
       await page.keyboard.press('Escape')
       await expect(sheet(page)).toHaveCount(0)
-      await expect(foot.locator('.cookie-settings')).toHaveCount(1)
-      await foot.locator('.cookie-settings').evaluate((button: HTMLElement) => button.click())
       await expect.poll(() => pressed(told), soon).toEqual(MORE_CONTROLS.foot)
       await page.waitForTimeout(1500)
       expect(pressed(told)).toEqual(MORE_CONTROLS.foot)
@@ -230,37 +223,6 @@ for (const [consent, who] of WHO) {
       expect(met(told), 'a list that shows a card meets nothing').toEqual([])
       // No address of a link is in any request: the word of each is the code's.
       for (const count of told.counts) expect(decodeURIComponent(count.url.split('?')[1])).not.toMatch(/github|boardgamegeek|nilscordes|indestructible|https?:/)
-      await over(told)
-    })
-
-    test('the cookie question: each of its two answers says its own name, a fixed word, and nothing of what is kept of the answer', async ({ browser, baseURL }) => {
-      const told = await visitor(browser, baseURL)
-      const { page } = told
-      let answered = !!consent
-      for (const [answer, name] of [['Accept', 'consent-accepted'], ['Decline', 'consent-declined']]) {
-        await page.goto('./')
-        await expect(tiles(page).first()).toBeVisible()
-        const expected: string[] = []
-        // A visitor who has answered is asked again by the footer's button, which has a name of its own.
-        if (answered) {
-          await page.locator('footer .cookie-settings').evaluate((button: HTMLElement) => button.click())
-          expected.push('cookie-settings')
-        }
-        const button = question(page).getByRole('button', { name: answer, exact: true })
-        await expect(button).toHaveCount(1)
-        await button.click()
-        await expect(question(page).getByRole('button')).toHaveCount(0)
-        answered = true
-        expected.push(name)
-        await expect.poll(() => pressed(told), { message: answer, ...soon }).toEqual(expected)
-        await page.waitForTimeout(1500)
-        expect(pressed(told), answer).toEqual(expected)
-        expect(which(told)).toEqual([])
-        expect(met(told)).toEqual([])
-      }
-      expect(sorted(told.controls().filter(name => name.startsWith('consent-')))).toEqual(sorted(MORE_CONTROLS.answers))
-      // What the browser keeps of an answer is `granted` or `denied`: neither word is in any request.
-      for (const count of told.counts) expect(count.url).not.toMatch(/granted|denied/i)
       await over(told)
     })
 
@@ -909,7 +871,10 @@ test.describe('a first visit\'s line about its language', () => {
     // A button of the line is a pick of a language too, and is told as every pick is: by the site's code for the language.
     await expect.poll(() => [...pressed(told), ...which(told)], soon)
       .toEqual(['first-visit-way', 'language-picked', 'first-visit-way-english', 'language-picked-en'])
-    // Nothing is kept for a visitor who has not answered: the plain address shows the line again.
+    // The pick is kept, so the line is gone for this browser. A browser that has kept nothing is shown it again.
+    await load()
+    await expect(line(page)).toHaveCount(0)
+    await told.context.clearCookies()
     await load()
     await expect.poll(() => met(told), soon).toEqual(['first-visit-line-shown'])
     await line(page).getByRole('button', { name: 'Keep German', exact: true }).click()
