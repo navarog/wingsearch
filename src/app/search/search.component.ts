@@ -224,8 +224,7 @@ export class SearchComponent implements OnInit, AfterViewInit {
     }
     afterNextRender(() => {
       if (narrow) {
-        const top = window.scrollY + this.foundRow.nativeElement.getBoundingClientRect().top
-          - this.fieldRow.nativeElement.offsetHeight - 6
+        const top = this.rowPlace()
         if (open || window.scrollY > top) {
           window.scrollTo(0, Math.max(0, top))
         }
@@ -237,6 +236,35 @@ export class SearchComponent implements OnInit, AfterViewInit {
         back.focus({ preventScroll: true })
       }
     }, { injector: this.injector })
+  }
+
+  /** Where the page stands when the row with the count of cards stands at the search row's foot. */
+  private rowPlace(): number {
+    return window.scrollY + this.foundRow.nativeElement.getBoundingClientRect().top
+      - this.fieldRow.nativeElement.offsetHeight - 6
+  }
+
+  /**
+   * A result that begins anew is seen from its first card. The search row stays at the window's top
+   * and the filters stay beside the list, so a visitor searches and filters from anywhere down the
+   * list, and a new result begins with one page of cards: where the page stood further down than
+   * that, the browser showed the page's end, the footer and no card, and then ran down the new list
+   * by itself, a page of cards at each step, to where the page had stood. So where the page stands
+   * below the row with the count, it is brought to that row, as it is when the filters are shown in
+   * a narrow window. It is set there in one step, for every visitor, and the keyboard stays where it
+   * is. Nothing moves where the page stands at that row or above it, and nothing while the filters
+   * stand in the list's place, where no list is drawn and a control would leave the finger.
+   */
+  private fromItsFirstCard() {
+    if (!this.foundRow || !this.fieldRow || (this.filtersOpen() && !this.wide())) {
+      return
+    }
+    // A browser keeps the page at whole pixels of the screen, so a page that was brought to the row
+    // can stand a part of a pixel past the row's place: that is the row's place.
+    const top = this.rowPlace()
+    if (window.scrollY - top > 1) {
+      window.scrollTo(0, Math.max(0, top))
+    }
   }
 
   /** The page's heading: how many cards the list holds. */
@@ -491,6 +519,9 @@ export class SearchComponent implements OnInit, AfterViewInit {
   }
 
   onQueryChange() {
+    // The visitor changed the search text or a filter: the list begins anew. Before the address is
+    // written, so that the entry a step back leads to keeps the page at the row as well.
+    this.fromItsFirstCard()
     // What the last press on a button of three states was told is true until the form changes.
     this.told.set([])
     // A removed chip stays plain text for as long as its words are in the box, and no longer:

@@ -249,3 +249,126 @@ for (const { width, height } of [{ width: 1280, height: 800 }, { width: 1920, he
     }, { message: 'cards in the list once it is scrolled to its end', timeout: 30_000 }).toBe(left)
   })
 }
+
+// A result that begins anew while the page stands down the list. The search row stays at the
+// window's top and the filters stay beside the list, so a visitor searches and filters from a
+// screen or more down. A new result begins with one page of cards, which is shorter than where the
+// page stood. Left there, the browser showed the end of the short page, the footer and no card, for
+// a result of a few cards, and for a long one it ran the page down the new list by itself, a page
+// of cards at each step, to where the page had stood. So the page is brought to the row with the
+// count when the search or a filter changes while it stands below that row (search.component.ts),
+// and the result is seen from its first card.
+//
+// On a phone the filters stand in the list's place, and showing them brings the page to that row
+// by itself: there the filter's half was so before, and the typed search is what was not.
+
+/** The page stands `depth` px down a list that is long enough for it, and rests there. */
+async function downTheList(page: Page, depth: number) {
+  await expect.poll(() => toTheEnd(page), { message: `how far down the list's end is, wanted ${depth}px and a window more`, timeout: 30_000 })
+    .toBeGreaterThanOrEqual(depth + page.viewportSize().height)
+  await page.evaluate(depth => window.scrollTo(0, depth), depth)
+  await goesOn(page, 300)
+  expect(await page.evaluate(() => window.scrollY), 'where the page stands down the list').toBe(depth)
+}
+
+/**
+ * What a visitor sees of the result: where the page stands, how many cards the list has drawn, and
+ * whether the result's first card and the count of cards are whole in the window, under the search row.
+ */
+const seen = (page: Page) => page.evaluate(() => {
+  const foot = document.querySelector('app-search .fieldrow').getBoundingClientRect().bottom
+  const whole = (part: Element | null) => {
+    const box = part?.getBoundingClientRect()
+    return !!box && box.height > 0 && box.top >= foot - 0.5 && box.bottom <= window.innerHeight + 0.5
+  }
+  const cards = document.querySelectorAll('.card-grid .card-tile')
+  return { at: window.scrollY, cards: cards.length, firstCard: whole(cards[0] ?? null), count: whole(document.querySelector('app-search h1')) }
+})
+
+/** The result is seen from its first card, with its count, and a second later the page stands where it stood, with one page of cards more at the most. */
+async function expectFromItsFirstCard(page: Page, what: string) {
+  await goesOn(page, 200)
+  const first = await seen(page)
+  expect({ firstCard: first.firstCard, count: first.count }, `${what}: what of the result is whole in the window, with the page at ${first.at}px`)
+    .toEqual({ firstCard: true, count: true })
+  await goesOn(page, 1000)
+  const later = await seen(page)
+  expect(later.at, `${what}: where the page stands a second later`).toBe(first.at)
+  expect({ firstCard: later.firstCard, count: later.count }, `${what}: what is whole in the window a second later`).toEqual({ firstCard: true, count: true })
+  expect(later.cards, `${what}: cards in the list a second later`).toBeLessThanOrEqual(2 * PAGE_OF_CARDS)
+  return later
+}
+
+for (const { width, height, depth } of [{ width: 1280, height: 800, depth: 2400 }, { width: 390, height: 844, depth: 6000 }]) {
+  /** The list as a visitor who has answered the cookie question finds it, in a window of this size. */
+  const sized = async (page: Page, baseURL: string, isMobile: boolean) => {
+    test.skip(isMobile !== (width < 600), 'a phone\'s width in the phone project, the desk\'s in the desktop project')
+    await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
+    await page.setViewportSize({ width, height })
+    await page.goto('./')
+    await expect(tiles(page)).toHaveCount(PAGE_OF_CARDS)
+  }
+
+  test(`${width}x${height}: a name typed from ${depth}px down the list shows its one card and the count, and the page stands still`, async ({ page, baseURL, isMobile }) => {
+    await sized(page, baseURL, isMobile)
+    await downTheList(page, depth)
+
+    // Letter by letter, as a visitor types: the page goes to the row at the first, and the typing goes on.
+    await searchBox(page).pressSequentially('osprey')
+
+    await expect.poll(() => said(page), 'the count of cards for "osprey"').toBe(1)
+    await expect(searchBox(page)).toBeFocused()
+    await expect(searchBox(page)).toHaveValue('osprey')
+    const result = await expectFromItsFirstCard(page, '"osprey" typed')
+    expect(result.cards, 'cards in the list').toBe(1)
+    expect(result.at, 'where the page stands, which is not where it stood').toBeLessThan(depth)
+  })
+
+  test(`${width}x${height}: a filter pressed from ${depth}px down the list shows the new list from its first card, and the page stands still`, async ({ page, baseURL, isMobile }) => {
+    await sized(page, baseURL, isMobile)
+    await downTheList(page, depth)
+    const all = await said(page)
+
+    if (width >= FILTERS_BESIDE) {
+      await page.locator('app-search aside.filters').getByRole('button', { name: 'brown power', exact: true }).click()
+    } else {
+      // On a phone the way to the filters from down the list is the button of the search row.
+      await page.locator('app-search .fieldrow button.dockbtn').click()
+      await page.locator('app-search aside.filters').getByRole('button', { name: 'brown power', exact: true }).click()
+      await page.locator('app-search aside.filters button.show-cards').click()
+    }
+
+    await expect.poll(() => said(page), 'the count of cards with a brown power').toBeLessThan(all)
+    expect(await said(page), 'cards with a brown power').toBeGreaterThan(5 * PAGE_OF_CARDS)
+    const result = await expectFromItsFirstCard(page, '"brown power" pressed')
+    expect(result.cards, 'cards in the list').toBeGreaterThanOrEqual(PAGE_OF_CARDS)
+  })
+
+  test(`${width}x${height}: a letter typed from ${depth}px down the list with the filters hidden shows the new list from its first card, and nothing moves for one typed at the page's top`, async ({ page, baseURL, isMobile }) => {
+    await sized(page, baseURL, isMobile)
+    await closeFilters(page)
+    const all = await said(page)
+
+    // At the page's top, and a little down it where the row with the count is still in the window: nothing moves.
+    for (const at of [0, 30]) {
+      await page.evaluate(at => window.scrollTo(0, at), at)
+      await searchBox(page).fill('heron')
+      await expect.poll(() => said(page), 'the count of cards for "heron"').toBeLessThan(PAGE_OF_CARDS)
+      await goesOn(page, 200)
+      expect(await page.evaluate(() => window.scrollY), `where the page stands after a search typed at ${at}px`).toBe(at)
+      await searchBox(page).fill('')
+      await expect.poll(() => said(page), 'the count of cards with the field emptied').toBe(all)
+      await goesOn(page, 200)
+      expect(await page.evaluate(() => window.scrollY), `where the page stands after the field was emptied at ${at}px`).toBe(at)
+    }
+
+    await downTheList(page, depth)
+    await searchBox(page).pressSequentially('a')
+
+    await expect.poll(() => said(page), 'the count of cards with a letter typed').toBeLessThan(all)
+    expect(await said(page), 'cards with the letter').toBeGreaterThan(5 * PAGE_OF_CARDS)
+    await expect(searchBox(page)).toBeFocused()
+    const result = await expectFromItsFirstCard(page, 'a letter typed')
+    expect(result.cards, 'cards in the list').toBeGreaterThanOrEqual(PAGE_OF_CARDS)
+  })
+}

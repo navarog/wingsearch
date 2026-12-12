@@ -2502,7 +2502,7 @@ describe('SearchComponent, the filters\' frame', () => {
         provideMockStore({ initialState: state() }),
         { provide: CookiesService, useValue: cookies },
         { provide: MatDialog, useValue: jasmine.createSpyObj('MatDialog', ['open']) },
-        { provide: AnalyticsService, useValue: { pageAddress: () => {}, sendEvent } },
+        { provide: AnalyticsService, useValue: { pageAddress: () => {}, setLanguage: () => {}, sendEvent } },
         { provide: CountService, useValue: { used } },
         // What a typed search came to is told a second after the typing, which no spec here waits for.
         { provide: CountSearch, useValue: { typed: () => {} } },
@@ -2844,6 +2844,127 @@ describe('SearchComponent, the filters\' frame', () => {
 
       expect(open()).toBe(true)
       expect(document.activeElement).toBe(filters())
+      expect(scrollTo).not.toHaveBeenCalled()
+    })
+  })
+
+  // The search row stays at the window's top and the filters stay beside the list, so a visitor
+  // changes the search or a filter from anywhere down the list. The list then begins anew, with one
+  // page of cards, and the page is brought to the row with the count, from which the result is seen
+  // from its first card. The page the specs run in is scrolled for these, by a room of the spec's own
+  // under the form; `window.scrollTo`, which the form calls, is the spy.
+  describe('a change of the search or of a filter while the page stands down the list', () => {
+    let room: HTMLElement
+    const field = () => one<HTMLInputElement>('.fieldrow input.main-field')
+    const power = () => one('[appCount="filter-power"]')
+    /** How far under the search row's lower edge the row under it begins, with the page scrolled to `y`. */
+    const underTheSearchRow = (y: number) =>
+      window.scrollY + one('.found').getBoundingClientRect().top - y - one('.fieldrow').offsetHeight
+    /** Where the page stands when the row with the count stands at the search row's foot. */
+    const atTheRow = () => window.scrollY + one('.found').getBoundingClientRect().top - one('.fieldrow').offsetHeight - 6
+    /** The page, scrolled for real: so far below the place of the row, or above it. */
+    const stand = (below: number) => {
+      room = document.createElement('div')
+      room.style.height = '6000px'
+      document.body.appendChild(room)
+      document.documentElement.scrollTop = 0
+      document.documentElement.scrollTop = Math.max(0, atTheRow() + below)
+      return window.scrollY - atTheRow()
+    }
+
+    afterEach(() => {
+      room?.remove()
+      document.documentElement.scrollTop = 0
+    })
+
+    it('bring the page to the row with the count when something is typed, and leave the keyboard in the field', () => {
+      made(true)
+      expect(stand(900)).toBeCloseTo(900, 0)
+      field().focus()
+
+      type(field(), 'o')
+
+      expect(scrollTo).toHaveBeenCalledTimes(1)
+      const [x, y] = scrollTo.calls.mostRecent().args
+      expect(x).toBe(0)
+      expect(underTheSearchRow(y)).toBeGreaterThanOrEqual(0)
+      expect(underTheSearchRow(y)).toBeLessThan(16)
+      expect(document.activeElement).toBe(field())
+    })
+
+    it('bring the page to the same place when a filter is pressed, beside the list and with the filters hidden', async () => {
+      made(true)
+      stand(900)
+
+      await press(power())
+
+      expect(scrollTo).toHaveBeenCalledTimes(1)
+      const [, beside] = scrollTo.calls.mostRecent().args
+      expect(underTheSearchRow(beside)).toBeGreaterThanOrEqual(0)
+      expect(underTheSearchRow(beside)).toBeLessThan(16)
+
+      scrollTo.calls.reset()
+      await press(rowButton())
+      expect(open()).toBe(false)
+      type(field(), 'o')
+
+      expect(scrollTo).toHaveBeenCalledTimes(1)
+      expect(scrollTo.calls.mostRecent().args).toEqual([0, beside])
+    })
+
+    it('bring the page there from two pixels below the row\'s place, and move nothing at that place or above it', async () => {
+      made(true)
+      expect(stand(2)).toBeCloseTo(2, 0)
+      type(field(), 'o')
+      expect(scrollTo).toHaveBeenCalledTimes(1)
+
+      scrollTo.calls.reset()
+      document.documentElement.scrollTop = atTheRow()
+      type(field(), 'os')
+      await press(power())
+      document.documentElement.scrollTop = 0
+      type(field(), 'osp')
+      await press(power())
+
+      expect(scrollTo).not.toHaveBeenCalled()
+    })
+
+    it('bring the page there in a narrow window while the list is drawn, and not while the filters stand in its place', async () => {
+      made(false)
+      stand(900)
+
+      type(field(), 'o')
+
+      expect(scrollTo).toHaveBeenCalledTimes(1)
+
+      // The filters open in the list's place, which brings the page to the row once (the spy moves nothing).
+      await press(rowButton())
+      expect(open()).toBe(true)
+      scrollTo.calls.reset()
+
+      await press(power())
+      type(field(), 'os')
+
+      expect(scrollTo).not.toHaveBeenCalled()
+    })
+
+    it('move nothing for a language that is picked, for the bird display, for a scroll or for a step back', async () => {
+      const form = made(true)
+      // A filter pressed at the page's top, which is an entry to step back from.
+      await press(power())
+      const searches = () => (TestBed.inject(MockStore).dispatch as jasmine.Spy).calls.allArgs()
+        .filter(([action]) => action.type === search.type).length
+      spyOn(TestBed.inject(MockStore), 'dispatch').and.callThrough()
+      stand(900)
+
+      form.languageChange('de')
+      form.assetPackChange('silhouette')
+      window.dispatchEvent(new Event('scroll'))
+      ;(TestBed.inject(ADDRESS_BAR) as unknown as FakeAddressBar).back()
+      fixture.detectChanges()
+
+      // The step back searched again, with the view of the entry it led to.
+      expect(searches()).toBe(1)
       expect(scrollTo).not.toHaveBeenCalled()
     })
   })
