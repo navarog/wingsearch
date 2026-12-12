@@ -1,0 +1,605 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "hide1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "This sparrow keeps out of sight. It feeds down on the ground. When something disturbs it, it flits off into the plants.",
+   "key_sha256": "43cee39e8fb4c62d88e136dcd74479189fd683df5deead8d8dfb43a76bf0fe86",
+   "note": "The grounds call it a \"secretive\" bird that \"feeds on the […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "hide2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "One can be seen when it sings from a raised perch.",
+   "key_sha256": "e39ac22b628906438fd6946e60a7e064f7db174eaad984642ed73fa44e7601e5",
+   "note": "The grounds say \"It can be […]\". The line keeps the \"can\" and adds nothing.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "How long: about 13 cm",
+   "key_sha256": "3b74ca765c43911f77ae3c536824c9df04fb12e1bf7e15c1f9c7bf901dc83f97",
+   "note": "The grounds give \"a total length […]\". The figure, the unit, the hedge \"about\" and the name \"How long\" all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is a sturdy sparrow. Its head is big and its tail short.",
+   "key_sha256": "cc30e2d5d7cc3b7dfbeb3b3f272df8768de542238fbe549c05224191f2f0dfd5",
+   "note": "The grounds say \"a robust species […]\". \"Sturdy\" and \"big\" are plain words for \"robust\" and \"large\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its legs are fairly long, but its wings are short.",
+   "key_sha256": "16e832ab1a770db158e6b4d0a35eaf6f0c60779abe177ea47b4fc3bf88b108aa",
+   "note": "The grounds say \"The wings are […]\". The line keeps the hedge \"fairly\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Above, it is brownish-grey with black streaks. Underneath it is dull white, with a greyish or pinkish buff on the breast and sides.",
+   "key_sha256": "2cf01618b8e259482faca6e059e9075b3b717fc724277a22a8a2e01a6afe15eb",
+   "note": "The grounds say \"brownish-grey streaked […]\" for the upper parts and \"greyish-buff or […]\" for the breast and flanks, with \"dull white\" underparts. The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "A narrow white ring goes round the eye. One yellow spot sits on the lores, the patch between eye and bill, and another where the wing bends.",
+   "key_sha256": "0678ea184a62a54a4d8d4e90ea617a45d467825f936681cad143fa1df5230a0f",
+   "note": "The grounds give \"a narrow white […]\". The line's gloss of the lores is only a plain definition and adds no claim about the bird.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its usual home is the tall grassland of the savannah.",
+   "key_sha256": "2d70f7686a55800dfda5267c3a8699424f51ce141feb5bc8bc3f90d4e08f5af5",
+   "note": "The grounds say \"Its typical habitat […]\". \"Usual\" keeps the sense of \"typical\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It lives on pasture and in cerrado as well.",
+   "key_sha256": "8a4c593a0b9598aa66f13a9b452a0a95faf2c6d24f2db3b8b7000350cbf25d95",
+   "note": "The grounds say \"it also inhabits […]\". The line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It also lives on dry savannah, and on tropical or subtropical lowland grassland that is wet or flooded for part of the year.",
+   "key_sha256": "9d181480c5e69b8c62a4ccee8baee90ba8bfc8eef4311298f1cae029e21ce4d3",
+   "note": "The grounds give \"dry savannah, subtropical […]\" among its natural habitats. \"Wet or flooded for part of the year\" renders \"seasonally\" faithfully.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It lives in lowlands and at heights that reach 1,100 metres. In southern Venezuela it possibly goes higher.",
+   "key_sha256": "da84cd6a98136f0b14ae63ff296b5a93f60b9901a03f643ae9ac031f3c65856d",
+   "note": "The grounds read \"present in lowland […]\". \"Heights that reach 1,100 metres\" keeps the limit, and the \"possibly\" hedge is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It eats seeds: grass seeds, and seeds of other kinds.",
+   "key_sha256": "201a75ff08ce0edae337393106197a2fcd7848b66e3f36c0dcced36a7cfb9bd9",
+   "note": "The grounds read \"The diet consists […]\". The line says the same.",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It eats small insects as well, especially in the breeding season.",
+   "key_sha256": "2a0cdd6746c08910379246f7511f907c9b727fbe8643fafb6527398df937fa7f",
+   "note": "The grounds read \"small insects are […]\". \"Especially\" keeps the hedge of \"particularly\".",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the ground it builds a nest in the shape of a cup.",
+   "key_sha256": "d8a1bc4b4ab4d57124ae720e7eadd66fe185d7fb3458a8415c0d31c5db8b0717",
+   "note": "The grounds read \"The nest is […]\". Leaving out the runway is no fault.",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Early in the morning and late in the evening it comes into the open to feed.",
+   "key_sha256": "cd5a3c52c3e2b432e1181702f1c9aa406a9b7818dc8c46b02ebc14c4c0aa6bab",
+   "note": "The grounds read \"feeds out in […]\". The line says no more than this.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its song is thin and high: a string of sad-sounding phrases.",
+   "key_sha256": "935ee22212fb54dd8d09afaa50386dddd31bef11b3b408c5b96874a6cb4e2728",
+   "note": "The grounds read \"a high-pitched […]\". \"Thin and high\" and \"sad-sounding\" are plainer words for the same.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Each of the eleven lands is filled whole: the sentence names the lands and no part of any of them.",
+   "key_sha256": "f7adc68c85f18f3b99dfa1fd638e25c16285ed115db67654c48e012107d32b2e",
+   "note": "The sentence names eleven whole lands, French Guiana among them, and no part of any of them. The legend fills each of the eleven areas as named, which is what T4 and T5 rule. Per T12, French Guiana is itself an area of the map's set, and it is filled whole as named.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is native to South America.",
+   "key_sha256": "b4a1440c948137e402ebae7dc8fb358533954dbb1363a66dd8bbbf77498a992a",
+   "note": "The grounds read \"native to the […]\". The line leaves out \"western half\", which is an omission and claims nothing more.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Wikipedia’s article names eleven lands in its range: Venezuela, Colombia, Guyana, Suriname, French Guiana, Brazil, Peru, Bolivia, Paraguay, Uruguay and Argentina.",
+   "key_sha256": "f667256c21b7368ce0cb49093f3fdd68c39e0458ba5a12f8507b4085096de4f3",
+   "note": "Both sentences list the same eleven lands, and the line names exactly those eleven.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The bird is common, and its range is very wide.",
+   "key_sha256": "e54b08f80715ec5fe99b9913e53dadcea2601ccd97105a380179d97465685475",
+   "note": "The grounds read \"is a common […]\". The line says the same.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "No threat in particular is known for it.",
+   "key_sha256": "0e9148ff10186dcde29c81e52a433f9a2ae2a62e8dfbc0be3b1ab98a6f68f2d8",
+   "note": "The grounds say \"No particular threats […] line says just that.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The bird gets to its nest along a runway through the plants.",
+   "key_sha256": "7f8f035da6d48a38b0ff78084d200a700c10162679dfd4cbc5f190de86bad5f0",
+   "note": "The grounds say the nest has \"a runway through […]\". A runway leading to the nest is a way in to it, and \"plants\" is a plainer word for \"foliage\".",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The yellow-browed sparrow looks similar, but has a face with more yellow and a voice that is quite different.",
+   "key_sha256": "7c5756c51b40f75a1db41bf4d236f4cfa6373bfe7c1cc0337bbea5bb924d1ad4",
+   "note": "The grounds say it is \"similar in […]\". The line restates this faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its scientific name is Ammodramus humeralis, and its family is the Passerellidae.",
+   "key_sha256": "282ee573bf8168a2a0acf84305f30f17efa9b7ed1797a8ac6edbfe13c4405849",
+   "note": "The grounds say \"The grassland sparrow […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Grassland sparrow”, the revision of 6 December 2025: no sentence gives one. Wikidata, item Q3314713, revision 2557103733: no weight.",
+   "key_sha256": "d38c3029535f64966e09df978b6ee019412b93976848cfc5c1ee52d2aa7c3f55",
+   "note": "No sentence, list, table or box row of the article gives a weight. The Wikidata statements read (P141, P7725, P181) include no mass (P2067)."
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Grassland sparrow”, the revision of 6 December 2025: no sentence gives one. Wikidata, item Q3314713, revision 2557103733: no wingspan.",
+   "key_sha256": "11869760104d2a58cd72827814b0d3d089cecd5954258b3e5fd5e8765fe15565",
+   "note": "The article gives only a total length […]\" and no wingspan anywhere. Wikidata has no P2050."
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: the number of eggs in a clutch. Read for it: Wikipedia, “Grassland sparrow”, the revision of 6 December 2025: no sentence says how many eggs are laid. Wikidata, item Q3314713, revision 2557103733: only a “litter size” of 3.5, a number with a fraction, which looks like a mean and is not shown as a count.",
+   "key_sha256": "956b53c72b43d49666a52c2400f48ec9013a12ccb1d94fb3d5609c04855cb6df",
+   "note": "The article speaks of the nest but never of how many eggs are laid. Wikidata gives only \"litter size: 3.5\", which the line describes correctly as a fractional number not shown as a count."
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "eaf47fa12fdb60ccc4d90d8e298c2a0fc345ed7bd6ecfbd91a5660ede3052152",
+   "note": "The picture under \"insects\" is a scarab beetle that was judged a \"stand-in\", so the line saying a beetle stands for insects is accurate.",
+   "rests_on": [
+    "wp:Behavior/p1/s3",
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, which names eleven lands as the bird’s range; each is filled whole. The first line below says South America: the lands of that continent which the sentence does not name are left plain.",
+   "key_sha256": "77a2823ed745d0e09321886d76d409dd2e63bc234d6847a4da934c032a67295e",
+   "note": "\"Its range includes […]\" names eleven lands, and the map lists exactly these under Lives, each filled whole (French Guiana as its own area, per T12 and T4). South American lands the sentence does not name are left plain, as the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f29c9710885582b4eec32e9c12d4b8da7229e63b8d754269435306a91f0d5a0a",
+   "note": "Venezuela is named without a hedge in \"Its range includes … Venezuela\", so filling it whole under Lives agrees with T4 and T5.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "72654d3cc5a21a2ae8e7c6669808b5ee996898ef3edc837f81b31cc48fbdb514",
+   "note": "The sentence \"Its range includes ... Colombia ...\" names Colombia as part of the bird's range and gives no hedge, so filling it under \"Lives\" is right. Per T4 and T5, a land named only as the land is filled whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Guyana” is filled and listed under “Lives”, for these words of Wikipedia’s: “Guyana”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9584e5cefd1ea8da47021b5039af24d53cd1bf406ee94eebeed4aeccc530d34e",
+   "note": "\"Its range includes ... Guyana ...\" names Guyana as a place of the bird with no hedge, which carries a fill under \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Suriname” is filled and listed under “Lives”, for these words of Wikipedia’s: “Suriname”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d74d0362787d45d806c0d6fa9a8469dc5da33c239515041a3fb339f25daf9f7d",
+   "note": "\"Its range includes ... Suriname ...\" names Suriname as a place of the bird with no hedge, which carries a fill under \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “French Guiana” is filled and listed under “Lives”, for these words of Wikipedia’s: “French Guiana”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "cd94e522a273118533308657478916d9ee2e0f4a52aee1b21cf88a11daa856bf",
+   "note": "\"Its range includes ... French Guiana ...\" names French Guiana itself, which is its own area of the map's set. Filling only that part and not France's other parts (T11) matches the words and T5.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a9ba7464873780a86ce9e7ddd17feb1fcc4ddc49eec83e46aab9fd0ce3c8cf72",
+   "note": "\"Its range includes ... Brazil ...\" names only the land with no hedge, so per T5 and T10 Brazil is filled whole under \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "eb35ab202b0f6860af4d3692e81cf48e7760604f0055a3c09b9757d0eafbc43e",
+   "note": "\"Its range includes ... Peru ...\" names Peru as a place of the bird with no hedge, which carries a fill under \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b27a88caf7f8a683fe4d8f538c391993369f8bcdedbc914e90bb101a6db86dda",
+   "note": "\"Its range includes ... Bolivia ...\" names Bolivia as a place of the bird with no hedge, which carries a fill under \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “Paraguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7bc938fcb68ce031642e8ec9edb6133bd03289da855abaad865a195da5a70c41",
+   "note": "\"Its range includes ... Paraguay ...\" names Paraguay as a place of the bird with no hedge, which carries a fill under \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Uruguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “Uruguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a0632735f7841777642b3dc9f21c8d9dadda42ffab53e591eef03d71a64d244d",
+   "note": "\"Its range includes ... Uruguay ...\" names Uruguay as a place of the bird with no hedge, which carries a fill under \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” is filled and listed under “Lives”, for these words of Wikipedia’s: “Argentina”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "abce86cd51497b64bca40f6ca9aa3e5b1d58fa824bf53d15aef41bc4af25e718",
+   "note": "\"Its range includes Argentina ...\" names Argentina as a place of the bird with no hedge, which carries a fill under \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "901",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6dadbb6f0d5da1e65d3177064a3379350207a21310abce1691305aaa5f37641c",
+   "note": "The sentence states only that the IUCN has assessed the bird as \"least concern\", which matches Wikidata's status. It gives no year, so it states no newer one.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "The sparrow that hides",
+   "key_sha256": "19cb778183b1ab0c6e4c2922035a2447ad1d011aa85b9b7712a21d97c8e70ca6",
+   "note": "\"The sparrow that hides\" is a plain rendering of \"A 'secretive' bird\" that \"flits away into […]\". It claims nothing more than the lines under it.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "178b2600fbe44b55a29fed548ebabc311fb4c7192dee7e5693ae7cbd6bfdc2e7",
+   "note": "The figure is \"a total length […]\", so the row name \"Its length\" is what the sentence says the figure is.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "84904c6031fe4c1f643146920925a3469fd2192003c5b169048efa66e85c658e",
+   "note": "The lines under it give the total length, build, wings, legs, plumage and markings, all of which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ammodramus humeralis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "bird": "Pericrocotus cinnamomeus",
+ "fills": [
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "generally diffused throughout Ceylon",
+   "fact": "map1"
+  },
+  {
+   "area": "IND",
+   "kind": "breeds",
+   "words": "In India it nests",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the northern half, from Colombo to Jaffna",
+   "why": "a half of the island marked off by two towns; no area of the map’s set has these names, and the island is filled whole",
+   "fact": "nd1"
+  },
+  {
+   "words": "the south-west of the island",
+   "why": "a part of the island for which the map’s set has no area; the island is filled whole",
+   "fact": "nd2"
+  },
+  {
+   "words": "the Western Province",
+   "why": "a province of the island; the map’s set has no area for it, and the island is filled whole",
+   "fact": "nd3"
+  },
+  {
+   "words": "On the continent",
+   "why": "the words name no land; no area of the map’s set has that name",
+   "fact": "nd4"
+  }
+ ]
+}

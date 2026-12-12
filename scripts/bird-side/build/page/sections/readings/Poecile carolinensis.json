@@ -1,0 +1,1468 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Carolina chickadee looks extremely like another bird, the black-capped chickadee. Unless they call, the two are very hard to tell apart by eye, even at an excellent view.",
+   "key_sha256": "27cd4b8830498d84083a58d98d3dc5a1a7d8ce6cba405ded61ea746e07b949de",
+   "note": "The grounds say 'looks extremely similar […] 'Without calls, visual distinction… is very difficult […]'. The line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "notes-c",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Notes in its song: 4 notes",
+   "key_sha256": "7c9f0ee5cb545349606af9c85cbb0badec6643bce167f12d732eef15955e430f",
+   "note": "The grounds say 'the Carolina chickadee […]'.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "notes-b",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the black-capped’s song: 2–3 notes",
+   "key_sha256": "68cfe8ea007dd42fcb991472a05230b73454d8f42b5d3ea10622e78979e006a2",
+   "note": "The grounds say 'the black-capped […]', which matches 2–3 notes.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An experienced ear can hear that the two birds’ voices differ, though subtly. The Carolina chickadee’s call of chick-a-dee is the quicker and the higher in pitch, and its song goes see-dee-see-dee.",
+   "key_sha256": "1b2f00714959bbd589fae8350230be50fb4f9774e6d3a416b6efde6d7b893c87",
+   "note": "The grounds say the calls and song 'differ subtly to […]' and that the chick-a-dee […]'. They also give the 'see-dee-see […]'.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What sets the Carolina chickadee apart to the eye: a slightly browner wing, with white edging that shows a little less, and a tail slightly shorter and squarer at its end.",
+   "key_sha256": "13ad0b207bc2fee129986026a80f823c9532d7a734f5c9c5b8548ff93e46d79f",
+   "note": "The grounds give 'slightly browner wing', 'white fringing on […]' and 'tail… slightly shorter and […]'. The line only leaves out which feathers carry the edging and the coverts detail, and leaving things out is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book measures it against a bird it calls P. atricapillus: smaller on average, with a shorter tail, and with very little whitish edging on wings and tail.",
+   "key_sha256": "1d1e40ce760dd5f406cabdea4679355d0d1755de5a1e3b1d04fa350553aae8dd",
+   "note": "Coues, Key to North American Birds, 1903, says 'Averaging smaller than P. atricapillus, with… shorter tail' and 'wings and tail very little edged with whitish'. The source is a book and the year is right.",
+   "rests_on": [
+    "smaller"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 10–12 cm",
+   "key_sha256": "4fe6b6d412396fba023015c343ee4ed1a7decf7793f6354c754cbf12f189c3b3",
+   "note": "The grounds say 'Adults are 10 […]… long'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 15–20 cm",
+   "key_sha256": "68327e926b3a3ff554f1291d5ab5b03f1b3ca899cefbaab69ad469c7a03b9745",
+   "note": "The grounds say 'a wingspan of […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 8–12 g",
+   "key_sha256": "0261cff3c4c02463d285a7c2fc9743fd1f205c4a6c6398c38efbad3c3dbf8940",
+   "note": "The grounds say 'a weight of […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cap and bib are black, and the cheeks stand out white. Its back is grey; underneath it is white, with rusty brown along the flanks.",
+   "key_sha256": "0e0b75487c80e3de1b80afc1fcc4edc7407bc57864efa195107fb1e8542cbfba",
+   "note": "The grounds say 'black cap and […]' and 'underparts are white […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill is short and dark, the wings are short, and the tail is moderately long.",
+   "key_sha256": "359d99667ec10e89cf64eed2cd1a46570ed345b9845a4581a36515f3ee46af07",
+   "note": "The source says \"a short dark […]\", and the line restates exactly that.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A large share of what it eats is insects, in summer above all. In winter, berries and seeds become important.",
+   "key_sha256": "4e2b352bf7bda01f0622ce91e1ea4048f458c66e3316494dacae2bfdbc9124f2",
+   "note": "The source says \"Insects form a […]\". The line keeps both the share and the seasons.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hops along the branches of trees, looking for insects. Sometimes it hangs upside down or hovers, and it may fly a short way to catch an insect in the air.",
+   "key_sha256": "2d2b18597f523d643aa64f8e94e53914b07877d00a669818a258643a95b30b5d",
+   "note": "The source says \"hop along tree […]\". The hedges \"sometimes\" and \"may\" are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it hammers a seed against a tree or a shrub to get it open. It also stores seeds, to use later.",
+   "key_sha256": "f9ed5dd8396a73a7ed2d2c96fb6f7280556eab2dbd4cedb7513f29a3f2ba358c",
+   "note": "\"Now and then\" renders the source's \"sometimes hammer seeds […]\", and the source also says \"will store seeds […]\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3–10 eggs",
+   "key_sha256": "b7d895175080b580e26c4033bba74e56b3c75f7cd0f10af5575269ccf7c675ff",
+   "note": "The source says \"Clutches are usually […]\". The number, the span and the hedge \"usually\" all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 12–16 days",
+   "key_sha256": "246e995e77209864bd16025a9ef4808b77e1d255520753259f06664c7fd04ae1",
+   "note": "The source gives \"an incubation period […]\" with no hedge. \"Days the eggs are sat on\" is a fair name for incubation.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the young stay in the nest: usually 16–19 days",
+   "key_sha256": "2c14f978474f068cbe6a7d06d847c886c481b6b2801bc9cb8e9bd549c1e591f3",
+   "note": "The source says \"The nestling period […]\". \"Days the young stay in the nest\" names the nestling period, and \"usually\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "egg-len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s length: about 1.5 cm",
+   "key_sha256": "2f3bce688b35e12af0df32e539c7bac0659a23c480eb54c4df93840002b5650c",
+   "note": "The source says \"Eggs are about […]\". The number, the unit and \"about\" match.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "egg-wid",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s width, about: 1.1 cm",
+   "key_sha256": "d0171b1ef35f6ef6cbac5ed897ea98edd5b8e5d6eb93e91d8a8b4d353740a53e",
+   "note": "The source says \"about ... 1.1 cm (0.4 […]\". The number, the unit and \"about\" match.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is in a tree hole. A pair digs it out, using a natural hollow or sometimes an old nest of a woodpecker.",
+   "key_sha256": "7fae917641376b240b051bdfd560410361014a8a485a98915110ad479b6b5294",
+   "note": "The source says \"nests in a […]\". The line keeps \"sometimes\" and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds it from bark strips and moss, then lines it with plant fibres or hair.",
+   "key_sha256": "f67a32ad4f6fe6f7b2cf826917243f443610e7437240e568d1e1dd608011e592",
+   "note": "The grounds say \"The female will […]\". The line keeps the builder, the materials and the order.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colour: white, marked with reddish brown in patches that run from dots up to small blotches.",
+   "key_sha256": "dced7d43da9f5026652e742e65d109d177beef5395123edc3df949c5845e169c",
+   "note": "The grounds say \"white with areas […]\". The line renders this faithfully.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it nests like a bird it calls P. atricapillus, and that its eggs are similar but rather smaller.",
+   "key_sha256": "b5e71a3530ee20a0e4d62a22f349fb74831198d817d4b73654764e8eb56ccffd",
+   "note": "The grounds read \"Nesting like P. atricapillus; eggs similar, rather smaller\", and the citation shows Coues, Key to North American Birds, 1903. A 1903 book is the right kind of source and year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter, chickadees often gather in flocks, and every bird of a flock has its rank.",
+   "key_sha256": "7de191de6205b3fa698aa815578ab6796e66a84a30553f6fdde94ba19bcb9149",
+   "note": "The grounds say \"During the winter […]\" and \"Each of the […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1",
+    "wp:Behavior_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Come spring, the high-ranked birds stay to breed on the flock’s territory; those of lower rank must find new ground to breed on.",
+   "key_sha256": "dc0567a9001fe02f38d8d0808ad0dc4f5fe0e5216e68417e9f1cada7a99a08c4",
+   "note": "The grounds say \"in the spring […]\". The line matches.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carolina chickadees actively defend spaces of their own, 0.6 to 1.5 metres apart. If another bird pushes into such a space, the dominant bird may give a gargle call.",
+   "key_sha256": "e72953a2c9677057aa5b0595069c041881f33a6d74842ae3b24bc7e6397671bf",
+   "note": "The grounds say \"actively defend individual […]\" and \"the dominant bird […]\". The figures and the hedge \"may\" are kept.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "About half of the time a flock is mixed. Many other kinds of birds, warblers, nuthatches and titmice among them, can often be seen feeding with these flocks.",
+   "key_sha256": "b9d2982442caf1f15f6ba136f1e1c95e797e3a2afba94a6cfce823c9d56afa5e",
+   "note": "The grounds say \"Mixed flocks occur […]\" and \"can often be […]\". The hedges \"about\" and \"often\" are kept, and the species named are the same.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s3",
+    "wp:Behavior_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What holds a mixed flock together is the chickadees’ calling: they call out each time they find a good supply of food, and so the other birds find food more efficiently.",
+   "key_sha256": "ab9a01d61151f2a9057612ffd910606e90e6a7459b92fa06c7eb0dec8545b97a",
+   "note": "The grounds say \"Mixed flocks stay […]\", and that this lets the other birds \"find food more efficiently\". The line says the same.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s5",
+    "wp:Behavior_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually sleeps in a hole, though it may sleep in the branches. A female usually sleeps in the nest hole; a male normally on a branch close by.",
+   "key_sha256": "01b712f0eeeeaebac71a235bc356dfacf541b89120e5aff83b4b4c4e8f5b4d0a",
+   "note": "The grounds say \"usually sleep in […]\", and that females \"usually\" sleep […] while males \"normally\" sleep on […]. All the hedges are kept.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p3/s1",
+    "wp:Behavior_and_ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole, though the sentence says its south-east and its middle. Kansas is filled whole as well, where the sentence says southern Kansas.",
+   "key_sha256": "517e208fc0c7ac47c7aef68e8894b0b42bca9e366027f6019ea22a52418ba2d7",
+   "note": "The legend fills \"United States (main part)\" for \"southeastern and central […]\" and fills Kansas for \"southern Kansas\". The line correctly reports both fills and what the sentences actually say.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives mostly in the south-east and the middle of the United States. Its breeding range begins at New Jersey and Pennsylvania, reaches west as far as southern Kansas, and south as far as Florida and Texas.",
+   "key_sha256": "a53cfdcb64c3a4762b7869edfd940f8977e3dca32390f9efcbcfea29424afe39",
+   "note": "'largely found in […]' supports 'lives mostly'. The breeding span matches 'from New Jersey […]'.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There it breeds in forest: deciduous forest, whose trees shed their leaves, or mixed forest.",
+   "key_sha256": "44abccebd41baf2a7aaabd88a6be2f8bf906542417db1042cd08a4a0a6359098",
+   "note": "'Their breeding habitat […]'. The gloss of 'deciduous' is only plainer wording.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "High up in the Appalachian Mountains its range has a gap. There its place is taken by the black-capped chickadee, a relative that otherwise lives more to the north.",
+   "key_sha256": "9e224b1d2097cd6eecbec2f59c958674dea4912ff4991241ddb312900ebb1226",
+   "note": "'a gap in […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not migrate: it stays the whole year, and even a severe winter does not usually send it south.",
+   "key_sha256": "71d130d4ddae39e3cb489f759c48871868dbfaeb6ecc6cae794b96fe69b0d6b0",
+   "note": "'non-migratory' and 'permanent residents, not […]'. The line keeps the hedge 'usually'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives its range as the South Atlantic and Gulf States, north to New Jersey, Illinois and Missouri.",
+   "key_sha256": "96ac2749bf6b52d4271dd0fca9e6cb6fa5983e4d984782e873393e6e96ee3a49",
+   "note": "The grounds are Coues, Key to North American Birds, 1903: 'S. Atlantic and Gulf States; N. to New Jersey, Illinois, and Missouri.' The line names a book of the right year.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "surv1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can lower its own body temperature on purpose and go into a state called torpor. It does this in extremely cold winters, to save energy.",
+   "key_sha256": "710bfadcec54c6627d3ea3170735b4e91deeea59d18add063d96875d566f6362",
+   "note": "'able to lower […]' and 'to conserve energy […]'.",
+   "rests_on": [
+    "wp:Survival/p1/s1",
+    "wp:Survival/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "surv2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In extreme cold it looks for a hole to hide in, and can stay there in torpor for as much as fifteen hours at a stretch. All that time it is awake, but does not respond.",
+   "key_sha256": "5436913b2f0a6fb8a2a94686fac0cb6caf56128306091e8f3bf0e9509377da9e",
+   "note": "'look for cavities […]' supports 'as much as fifteen hours'. 'awake but unresponsive' supports the last sentence.",
+   "rests_on": [
+    "wp:Survival/p1/s3",
+    "wp:Survival/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "surv3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At such a time nobody should pick the bird up and handle it: being held is a stress that may cause its death.",
+   "key_sha256": "bf185174f268a32e8d1157ca184b45dae4c7f0a7e15120f4c5fd46f1944c47db",
+   "note": "'should not be […]'.",
+   "rests_on": [
+    "wp:Survival/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where Carolina and black-capped chickadees both live, each can mimic the other’s song.",
+   "key_sha256": "6c2380759479011339205af7cadf06ce3276bc76dfc78d7040c7fed943613d92",
+   "note": "'In areas where […]'.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There the two may also breed with each other, although they most likely went separate ways around 2.5 million years ago. It can make telling them apart even harder.",
+   "key_sha256": "07203b71fb3903229e463258dad3161d8866e647a9b7921358d1a0f94bf4d3b6",
+   "note": "'most likely diverged […]' and 'still hybridize in […]'. Also 'may interbreed ... which can make […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Cherokee specially honour this chickadee: in their tradition it had a part in defeating Spearfinger, a witch and monster who fed on human livers.",
+   "key_sha256": "dc2ce8d4dbccaec670e5eebe6b9883476851be0905d73e99a0a41066454f2738",
+   "note": "The source says it 'is especially venerated […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:In_culture/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Native American oral traditions know it as a bringer of news and a teller of truth.",
+   "key_sha256": "78a86b10f492c40976fb143bdd1911411fb739edbe3384fc9ab02ef06d741095",
+   "note": "The source says it 'is recognized in […]'.",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It commonly comes to feeders. There it usually takes a seed, flies off with it, and eats it on a branch away from other birds.",
+   "key_sha256": "c82d27c7a43f584bf97d3b9f6022efbe93df5196c0539957e5b6dcb484ced774",
+   "note": "The sources say 'commonly make use […]' and 'will usually take […]'. Both hedges are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Behavior_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name copies its call. In English, people wrote the sound as chickadee-dee-dee.",
+   "key_sha256": "76fedf813ad18b3cc3d20b784436606edeba7b33cf6bff78fe63546b01600cee",
+   "note": "The sources say the name is 'onomatopoeic […]' and that 'In English the […]'.",
+   "rests_on": [
+    "wp:Vocalization/p2/s1",
+    "wp:Vocalization/p2/s3"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Native Americans knew it as tsi’kilili’.",
+   "key_sha256": "273fb09e8cd57acce677174df73ab9f534831759f5294fdc282f9b153481d2a8",
+   "note": "The source says 'Native Americans called […]’'.",
+   "rests_on": [
+    "wp:Vocalization/p2/s2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Poecile carolinensis. A 1903 book explains the second word as Latin for “of Carolina”.",
+   "key_sha256": "caf65a3e05d2b0d77b0ea30f0056baeb9f6832eda9fb13eb584d174423eccf21",
+   "note": "The scientific name is 'Poecile carolinensis' in Wikipedia. Coues, Key to North American Birds, 1903, gives 'P. carolinen'sis. (Lat. of Carolina.)'. The line names the right kind of source and year.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: whether its numbers rise or fall, or a threat to it other than being handled while in torpor. Read for it: Wikipedia, “Carolina chickadee”, the revision of 28 September 2026: no sentence says whether its numbers rise or fall; the one danger named is to a bird that is picked up while in torpor, which the page shows. Wikidata, item Q1079441, as it stood on 21 August 2026: the status and a birth weight, nothing on either. Coues, 1903, vol. 1, p. 271: nothing on either.",
+   "key_sha256": "501d48fd58a9fbe2acf0711095a9cc27bf23596c9e6c79624571258c996fe14c",
+   "note": "No sentence, list or box row of the article gives a population trend; the box has only 'Least Concern (IUCN 3.1)'. The only danger named is 'should not be […]... may cause death'. Wikidata (besides a range map image) and the Coues passages say nothing on either."
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first row is Wikipedia’s span for adults. The second is Wikidata’s “birth weight”.",
+   "key_sha256": "ee823c311d36f7aadb659ae2ec9194f71974dfe72b36398730e8bb2c8686f9cf",
+   "note": "8–12 g is the adult span in 'Adults are... with a weight […]'. 1.02 g is Wikidata's mass marked 'birth weight'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The three words are Wikipedia’s.",
+   "key_sha256": "ff3fbb40e6474df6fc59cc804de79067e31fe74abc129255b989754278dc9d15",
+   "note": "The beetle picture is judged a 'stand-in' for 'insects'. The words 'insects', 'seeds' and 'berries' all stand in the Wikipedia food sentences.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Every fill rests on a sentence of Wikipedia’s. The main part of the United States is filled whole, which is more land than the bird has: the five states marked “Breeds” are the ends of its breeding range, as the first line below gives them. A 1903 book’s range, in the third line below, is not drawn.",
+   "key_sha256": "9625ad097eaefda2158294e3a416d1df8c75c0adf2b4ac7e6e783aec4bb2fedd",
+   "note": "The fills rest on 'largely found in […]' and on the breeding-range sentence, whose end points are the five states (Kansas only 'southern'). The note admits the overfill. But the grounds show only two page lines, so the line called 'the third line below' for the 1903 range cannot be checked.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “southeastern and central […]”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "cb73c24747e8a8264e0203d55b44e5b4acf2a74101c18d6df6c99949e4ec1d62",
+   "note": "\"It is largely […]\" says the bird is found there, so \"Lives\" fits. The sentence names only a part of the land, which by the stated rule fills the whole.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Jersey” is filled and listed under “Breeds”, for these words of Wikipedia’s: “New Jersey”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "79dc7595a1c1f0e00127b8878e1369590373cc7ba7f3ca791901a056a480f6a8",
+   "note": "\"Their breeding habitat is … in the United […]\" names New Jersey as an end of the breeding range, so \"Breeds\" fits.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Pennsylvania” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Pennsylvania”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "6ae9641b279eeaf88cd335d09a751717062b671c766ac904a60753cc80109c7e",
+   "note": "\"from New Jersey […]\" names Pennsylvania as an end of the breeding range, so \"Breeds\" fits.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Kansas” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Kansas”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "87d303207d01b17dfd7e540581101b5f4775d3f80b23998f31f4afe2278a6ad5",
+   "note": "\"west to southern Kansas\" names Kansas as an end of the breeding range. Only the south of the state is meant, which the rule allows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Florida” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Florida”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "1d5c6511eba023a66c681aa406cedc5a8ba57e40628733524b362785716ccdc0",
+   "note": "\"south to Florida […]\" names Florida as an end of the breeding range, so \"Breeds\" fits.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Texas” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Texas”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "4ff6ef01a10a6f3b607519a0c129b6413a87009294a9dc6a236d3557c8a22353",
+   "note": "\"south to Florida […]\" names Texas as an end of the breeding range, so \"Breeds\" fits.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The look-alike",
+   "key_sha256": "75f928987fbd847a2228f7213b8fa6eaa50b03af6a2d0f8b7ffeb8ccf835e745",
+   "note": "Every line under the title is about the bird looking \"extremely similar to […] how to tell the two apart. \"The look-alike\" claims no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s1",
+    "wp:Description/p1/s4",
+    "smaller"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "5e8c4c7328856589786932102b01af426c487f4e19cbced0f530b1366655fcdb",
+   "note": "\"Adults are 10 […]\" is the length, and the row's name says only that.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "d5293ffe1cadeaab0e7f8a8b898c5b03f3e5c9a61ac7564765a55c379d1f292a",
+   "note": "\"a wingspan of […]\" is the span of the spread wings, which the row's name says rightly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "275103fcf47d70db4f45abf810656d864edb590f41139c31f08c5225477dd421",
+   "note": "\"a weight of […]\" is the weight, and the row's name \"How heavy\" says only that.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "At birth, on Wikidata",
+   "key_sha256": "a7f25027d27994e5e3267f6bb901dad2c6267fb442f60f2ff1fefeb59fb88ced",
+   "note": "Wikidata gives 'mass: 1.02 gram' with the role 'birth weight', so the row name 'At birth, on Wikidata' fits the figure under it.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "da79725790e84123e52b6f309c0aba4030d2b0852e4550746834abeb4d18c8e6",
+   "note": "The part holds length, wingspan, weight, birth weight and plumage and bill ('black cap and bib', 'short dark bill'), which is what 'Size and look' names.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird’s length",
+   "key_sha256": "99f76efd711132f6d29ea4444fbaf14af47a137146b0de54de434b2e80f166b8",
+   "note": "'Adults are 10 […]' is a length of the bird, as the row name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The card prints 'nest: cavity', and the words introduce exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "b9e005f8548cfcd6bc8b6b43cd57a433e89264fd9e044586d3d7e2328af5a8e4",
+   "note": "The part gives range ('largely found in […]'), breeding habitat, the Appalachian gap and residency ('permanent residents'); the title 'Where it lives' claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "range"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and surviving the cold",
+   "key_sha256": "6a231a205f7f81539cd78940ce31b6e17d81e0739518d4d87843d1a428fb82d1",
+   "note": "Under the title stand the IUCN status 'least concern' and the torpor sentences ('during extremely cold winters'), matching 'Conservation and surviving the cold'.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Survival/p1/s1",
+    "wp:Survival/p1/s2",
+    "wp:Survival/p1/s3",
+    "wp:Survival/p1/s4",
+    "wp:Survival/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Every fill rests on a sentence of Wikipedia’s. The main part of the United States is filled whole, which is more land than the bird has: the five states marked “Breeds” are the ends of its breeding range, as the first line below gives them. A 1903 book’s range, in the last line below, is not drawn.",
+   "key_sha256": "1ac789b9a3ea1b37eb4951cc5dc3e7b1167957199f9728b08897723b1b151c44",
+   "note": "The note matches its grounds. The whole-US fill rests on \"largely found in […]\", and the note itself says this is more land than the bird has. The five Breeds states are the limits named in \"from New Jersey […]\", which the note fairly calls the ends of the range; the map's rule line shows no fill from Coues's 1903 range, so \"not drawn\" holds.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its scientific name is Poecile carolinensis.",
+   "key_sha256": "ec5ee6fb615a9e6bba74faca22c22c645c5f549fd763819380edf9f5efed0d0e",
+   "note": "The ground gives \"The Carolina chickadee […])\", which is the line's scientific name.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "701",
+   "verdict": "true",
+   "line": "Looked for, and not found: whether its numbers rise or fall, or a threat to it other than being handled while in torpor. Read for it: Wikipedia, “Carolina chickadee”, the revision of 28 September 2026: no sentence says whether its numbers rise or fall; the one danger named is to a bird that is picked up while in torpor, which the page shows. Wikidata, item Q1079441, as it stood on 21 August 2026: the status and a birth weight, nothing on either.",
+   "key_sha256": "e8fb932ed3d6adb8c832c3fa954d1daf574af06ef7f60ff09ed946076ee676bc",
+   "note": "No sentence, list, caption or box row speaks of numbers rising or falling. The only danger named is handling during torpor (\"should not be […]… may cause death\"); the box's Least Concern is a status, not a trend or a threat. The Wikidata item holds only the status (P141), the birth weight (P2067) and a range map image (P181), which the line leaves out; none of these speaks to trend or threats."
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "Every fill rests on a sentence of Wikipedia’s. The main part of the United States is filled whole, which is more land than the bird has: the five states marked “Breeds” are the ends of its breeding range, as the first line below gives them.",
+   "key_sha256": "944f7f3a1f6897d7a943eead5c680b04363e75f9b418620792b09077024c0b5c",
+   "note": "The ground \"largely found in […]\" is a part of the land, and the line says the whole main part was filled, more than the bird has; T11 allows filling whole for a named part with the line saying so. The five states are indeed the ends of the range in \"from New Jersey […]\", as the page's range line gives them.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "The look-alike",
+   "key_sha256": "0695e9bfebc0d30f074242271a1eaa48cae3c49c54652ee46882835ec86f8ce6",
+   "note": "What stands under the title is about the bird looking \"extremely similar to […] how to tell the two apart. \"The look-alike\" claims nothing more than that.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s1",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "f2d81ed1e894b293b202829c1a3bfd48489ab230c2ba49be5219f7468c96d8f7",
+   "note": "What stands under the title is the range (\"largely found in […]\"), the breeding habitat, the Appalachian gap and the bird being a permanent resident. \"Where it lives\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "703",
+   "verdict": "true",
+   "line": "Conservation and surviving the cold",
+   "key_sha256": "98909db283a2bd3739190506de320fd64ce5abbf30df7ca2135422e97c0f473a",
+   "note": "'Conservation' is carried by the Least Concern status (Wikidata, IUCN Red List 2021.3). 'Surviving the cold' is carried by the torpor lines: they 'conserve energy during […]' and hide in cavities 'in extreme cold weather'. The AnAge longevity line falls under neither topic, but the title claims nothing false of it.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Survival/p1/s1",
+    "wp:Survival/p1/s2",
+    "ds:anage:15:01114:Maximum longevity (yrs)",
+    "wp:Survival/p1/s3",
+    "wp:Survival/p1/s4",
+    "wp:Survival/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "The author of a book of 1840–44 at first supposed this bird to be the same as the northern Black-cap Titmouse, as writers before him had done. Not until 1833 did he discover that they differ in size and habits.",
+   "key_sha256": "40b473f2f809f14931fec10d300f79ac785b8d2ff59272e629101eb85064c13c",
+   "note": "The book says \"having at first carelessly supposed the bird to be identical with the northern species, as my predecessors had done\" and \"It was not until 1833 that I discovered the difference as to size and habits\" from the Black-cap Titmouse.",
+   "rests_on": [
+    "habits1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "An experienced ear can hear that the two birds’ voices differ, though subtly. The Carolina chickadee’s call is the quicker and the higher in pitch, and its song has more notes.",
+   "key_sha256": "d528e684654372deeeea94f6cf08378c4c7cbd473752c52e88d2965e28490064",
+   "note": "The grounds say the calls and song \"differ subtly to […]\" and the call is \"faster […]\". The song has more notes: four (\"see-dee-see-dee\") against two or three.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A book of 1840–44 says its notes are “less sonorous, and less frequent” than those of the titmouse of the middle and northern districts.",
+   "key_sha256": "7c7eb8eb3f1887f8f597b6aaacc45d197818d55f244bf443871d3f6b7bdc6c28",
+   "note": "The line quotes \"less sonorous, and less frequent, than those of the Titmouse found in the Middle and Northern Districts\" exactly.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "It breeds in forest: deciduous forest, whose trees shed their leaves, or mixed forest.",
+   "key_sha256": "85a2a0cd8976fe1fd1f62b53369fa74166d549bebdf47de7e3e7228c168d3a2a",
+   "note": "The grounds say \"Their breeding habitat […]\". The gloss of deciduous adds no claim.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A book of 1840–44 says that in general it is found only right beside ponds and deep, marshy swamps; in winter rarely more than one pair together, and often a bird alone.",
+   "key_sha256": "104aabcdc193e24672054166e96d3b0d4c7c4c464d23e62286942382731cbb26",
+   "note": "The book says \"In general it is found only in the immediate vicinity of ponds and deep marshy and moist swamps, rarely during winter in greater numbers than one pair together, and frequently singly\". The hedges are kept.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "It is never met, the book says, in the orchards, gardens and villages where the other species goes about in flocks all winter, and it is the shyer bird at every season.",
+   "key_sha256": "5f010dfd4a54dea3b957c511f6b471c743d9cab6a64605cd847ac7c1a58820f2",
+   "note": "The book says the other species \"moves in flocks during the whole winter, frequenting the orchards, the gardens ... entering the villages\". The southern bird \"is never met with in such places at any time of the year, and is at all seasons a shyer bird\".",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "The nest is in a tree hole. A pair digs it out, using a natural hollow or sometimes an old nest of a woodpecker. The female builds it from bark strips and moss, then lines it with plant fibres or hair.",
+   "key_sha256": "d357a80227754b6d75a5bee05ab11109cfc07e8935b07992714991c6f96c8936",
+   "note": "The grounds say \"mating pairs excavate […]\". They also say \"The female will […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "nestb",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A book of 1840–44 says it breeds in holes that the Brown-headed Nuthatch has left. It describes one nest, found in a hollow stump: a cup of fine wool, cotton and a few plant fibres, felted together. The eggs, it says, are pure white.",
+   "key_sha256": "9e0257db83050d5aa560f1e2626c6f5935b69170d4973f87726f5573586c7915",
+   "note": "The book says \"breeds in the holes abandoned by the Brown-headed Nuthatch\" and describes a nest found \"in a hollow stump\", \"cup-shaped\". It is \"composed of fine wool, cotton, and a few fibres of plants, felted together\", and \"The eggs are pure white.\"",
+   "rests_on": [
+    "nest2",
+    "size1",
+    "lining1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "Kansas is filled whole, where the sentence says southern Kansas, and so is Louisiana, where a book of 1840–44 says its lower parts. The book’s Southern States and the Roanoke river, at which its range ends, are not drawn.",
+   "key_sha256": "f910ef027714c6dbe85d5f59f31c21e6a186e7f39873fb5114ba814ea48aa83a",
+   "note": "The map does fill Kansas (Breeds) and Louisiana (Lives) whole, as T4/T5/T11 allow, and lists the Southern States and the Roanoke borders as not drawn. But \"at which its range ends\" says more than the book. The book only traced it \"as far as the borders of the Roanoke river\" and adds that it \"reaches eastward as far as the State of New Jersey\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "rng1c",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A book of 1840–44 calls it a constant inhabitant of the Southern States. Its author traced it from the lower parts of Louisiana, through the Floridas, as far as the Roanoke river between North Carolina and Virginia, and writes that it reaches east as far as New Jersey.",
+   "key_sha256": "0d030fc310717112c2a6e7dbc32b32b80f68e74764dd4ab920dc2e5cb2d8a294",
+   "note": "The book says \"a constant inhabitant of the Southern States, in which I have traced it from the lower parts of Louisiana through the Floridas as far as the borders of the Roanoke river, which separates North Carolina from Virginia\". It adds that it \"reaches eastward as far as the State of New Jersey\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Its name copies its call.",
+   "key_sha256": "a7b9ea721fe1f9d764b7eeceaf1fe10400dc76e7a0cb95da16968b6ed7623d71",
+   "note": "The grounds say the name is onomatopoeic […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Vocalization/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A book of 1840–44 calls it the Carolina Titmouse, Parus carolinensis.",
+   "key_sha256": "f3bb9a1911814c944cd83d4c53c26ae4c369d1ba1dafc31e7df7f7f627a2a789",
+   "note": "Audubon, The Birds of America, vol. 2, 1840–44, p. 152, heads the account \"CAROLINA TITMOUSE. Parus carolinensis\".",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "The author of that book of 1840–44 says that he named the bird after Carolina himself: partly because it is found there, and partly out of gratitude to the citizens of that State, for their hospitality to him.",
+   "key_sha256": "012e67d9eebb90a848655ab65ee26b2fd89c23df0af300e09ac6399d9f1cb089",
+   "note": "\"I have named it so, partly because it occurs in Carolina, and partly because I was desirous of manifesting my gratitude towards the citizens of that State, who by their hospitality…\" carries every part of the line.",
+   "rests_on": [
+    "name1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "801",
+   "verdict": "true",
+   "line": "Looked for, and not found: whether its numbers rise or fall, or a threat to it other than being handled while in torpor. Read for it: Wikipedia, “Carolina chickadee”, the revision of 28 September 2026: no sentence says whether its numbers rise or fall; the one danger named is to a bird that is picked up while in torpor, which the page shows. Wikidata, item Q1079441, as it stood on 21 August 2026: the status and a birth weight, nothing on either. Audubon, 1840–44, vol. 2, pp. 152–154: the account names no threat and does not say whether the bird’s numbers rise or fall.",
+   "key_sha256": "29a0ff47e399f75c23115ea052d47ca7bc0240b2b1906459a3ca430e0b6fdc61",
+   "note": "No sentence, list, box row or caption of the article speaks of a trend in numbers; the box gives only Least Concern. The one danger is in Survival/p1/s4 (handling a bird in torpor). The Wikidata statements and the book passages name no threat or trend either."
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "The book names “the Southern States”, and the map does not draw it: no area of the map’s set has that name; the states the book names one by one are filled.",
+   "key_sha256": "708cd71eb7e2982b8a52e8279a2848ae550e7a871b9c35860efd240f09dd76ab",
+   "note": "No area of the set is named \"the Southern States\", so leaving it undrawn is right. But the book names Virginia one by one, and the map does not fill it, so \"the states the book names one by one are filled\" says more than holds. New Jersey is filled for Wikipedia, not for the book.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "The book names “the borders of the Roanoke river, which separates North Carolina from Virginia”, and the map does not draw it: a river, at which the book’s range ends; Virginia is named only to say where the river runs.",
+   "key_sha256": "f3fdf3fa3ea94e7406eda2bf13b8b116b20cbfa5dbac7fc69421ebd045ba25c0",
+   "note": "\"as far as the borders of the Roanoke river, which separates North Carolina from Virginia\" is a limit at a river. Virginia is named only to place the river, so not drawing it is right.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "The book names “as far as the State of New Jersey”, and the map does not draw it: an end of the book’s range, not a place of its own; the state is filled for a sentence of Wikipedia’s.",
+   "key_sha256": "e031abccddff500672888e5ab9be8d13375345bccf0858ec7747f3019dcb4392",
+   "note": "\"reaches eastward as far as the State of New Jersey\" is given as the end of the range. The map lists New Jersey under Breeds for the Wikipedia sentence (\"from New Jersey […]…\"), as the line says.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "Louisiana, Florida and the two Carolinas are filled from a book of 1840–44; New Jersey, Pennsylvania, Kansas and Texas for a sentence of Wikipedia’s, which names them as ends of the breeding range (the first line below). The United States is filled in these states only: the range is told by its ends, and the land between them, where the bird lives too, is left plain. So is the river at which the book’s own range ends, in the smaller line below.",
+   "key_sha256": "06b0be02ceb03b414ea1012445689d48b159b28e8b55a5432e2dba44a4cffc9b",
+   "note": "The map's own words list Louisiana and the Carolinas under Lives and Florida under Breeds from the book, and New Jersey, Pennsylvania, Kansas and Texas from the Wikipedia sentence, which names them as limits. The land between is left plain; the river is not drawn. Filling Kansas whole for \"southern Kansas\" agrees with T4/T11.",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Louisiana” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “from the lower parts of Louisiana”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ebd430a79b16ecdc64339a3e8ee0e5ab3f7f2744a94c79f55c6c8c97293d460a",
+   "note": "\"a constant inhabitant of the Southern States, in which I have traced it from the lower parts of Louisiana\" says the bird is found in Louisiana, so Lives is right. The book means only the lower part, which the rule and T4 allow to fill whole.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Florida” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “through the Floridas”. The legend’s word rests on: “written in the Floridas, in the winter of 1831–32, I find that they are mentioned as being much more abundant than in the Carolinas, and as breeding in the swamps as early as the middle of February”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0ccfdeadf505d131ed4c58d9bbd917f574f9c552a6883df86821d4863e244ebb",
+   "note": "\"the Floridas\" is an older name taking in Florida. \"through the Floridas\" says the bird is found there, and \"as breeding in the swamps as early as the middle of February\" carries Breeds. The book may mean only part of the area.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "On the map the area “North Carolina” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “than in the Carolinas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "eb7a8bd22be3996076c9721fdfb7c36156bc0004b61dab96ce5f6570f854b47e",
+   "note": "The book says the birds were \"much more abundant than in the Carolinas\" in the Floridas. That implies they are found in the Carolinas, which covers North Carolina, but only as a comparison in a sentence about Florida. It is unclear whether so passing a mention carries a \"Lives\" fill.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "On the map the area “South Carolina” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “than in the Carolinas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1ff5eee636e32389fac17265a5ff65ba1642b71694c0e028ace99bb85820c0ed",
+   "note": "The same words, \"than in the Carolinas\", cover South Carolina and imply the bird is present there. But they are only a point of comparison in a sentence about the Floridas, so it is unclear that the book says the bird is found there.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "The look-alike",
+   "key_sha256": "eb699093180702ec8b343e278c5ba8fbff72d5d259ac78f5e021c6744a31e969",
+   "note": "The part under the title is about the bird looking \"extremely similar to […] how hard the two are to tell apart. \"The look-alike\" claims nothing more than that.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s5",
+    "habits1",
+    "nest2",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s1",
+    "voice2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "map3w",
+   "kind": "say",
+   "round": "802",
+   "verdict": "true",
+   "line": "the book says elsewhere that the bird “occurs in Carolina”, that a small number is met with in South Carolina in winter, and that its author traced it as far as the river “which separates North Carolina from Virginia”",
+   "key_sha256": "9302a0b830e02a35ffe5ac55300405ab9b8139e9f780d754221ce19de877b300",
+   "note": "The book's words carry each part of the line: “partly because it occurs in Carolina”, “the small number met with there [South Carolina] at that season [winter]”, and “traced it … as far as the borders of the Roanoke river, which separates North Carolina from Virginia”. Shortening “the borders of the Roanoke river” to “the river” adds nothing.",
+   "rests_on": [
+    "name1",
+    "winter1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "802",
+   "verdict": "true",
+   "line": "Kansas is filled whole, where the sentence says southern Kansas, and so is Louisiana, where a book of 1840–44 says its lower parts. The book’s Southern States and the Roanoke river, as far as which its author traced the bird, are not drawn.",
+   "key_sha256": "869e2dca01d1eca313be1aff7d8417859fc0c1249a9208db8560650bcf1bed01",
+   "note": "The map fills Kansas whole for “southern Kansas”, and the line says so, as T11 allows. Louisiana is filled for “the lower parts of Louisiana”. The map's list has “the Southern States” and “the borders of the Roanoke river” among the places named in the book and not drawn, as the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "802",
+   "verdict": "true",
+   "line": "The book names “the Southern States”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "aaf2a01510b1a48a558e3bce1b102923627cabfe7cabc7b82d04306884d5671f",
+   "note": "The book says “a constant inhabitant of the Southern States”, and the map lists “the Southern States” as named in the book but not drawn. The map's areas, as the legend and picture show them, are single states, and none bears that name.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "802",
+   "verdict": "true",
+   "line": "On the map the area “North Carolina” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “than in the Carolinas”. The legend’s word rests on: the book says elsewhere that the bird “occurs in Carolina”, that a small number is met with in South Carolina in winter, and that its author traced it as far as the river “which separates North Carolina from Virginia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7fa394cfa7590110427717ea3ab21160294adde0e3588a6e83dba31b079414a5",
+   "note": "“much more abundant than in the Carolinas” presupposes that the bird is found in the Carolinas, a name that holds North Carolina. A fill under Lives (found there) fits, and filling the area whole is per T4/T5.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "802",
+   "verdict": "true",
+   "line": "On the map the area “South Carolina” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “than in the Carolinas”. The legend’s word rests on: the book says elsewhere that the bird “occurs in Carolina”, that a small number is met with in South Carolina in winter, and that its author traced it as far as the river “which separates North Carolina from Virginia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b6a6f9720e83bfdafc1bd3d6a74343244425dd793a852bb310e41b4f5c494aee",
+   "note": "“much more abundant than in the Carolinas” presupposes the bird's presence in the Carolinas, which includes South Carolina. Lives and a whole fill accord with T4/T5. The bird being less abundant there is no ground against the fill (cf. T2).",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "831",
+   "verdict": "true",
+   "line": "The book names “the borders of the Roanoke river, which separates North Carolina from Virginia”, and the map does not draw it: a river, as far as which the book’s author traced the bird; Virginia is named only to say where the river runs.",
+   "key_sha256": "5197184563c33ab97e35ad48b561461edf2704a8f08d5027a0cf72a12518b6ca",
+   "note": "The book traces the bird 'as far as the borders of the Roanoke river', which is a limit of the range, not a place where the bird lives. It names Virginia only in saying that the river 'separates North Carolina from Virginia'. The map's own list gives these words as 'Named in the book, not drawn', which agrees with the line.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Poecile carolinensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "831",
+   "verdict": "true",
+   "line": "Louisiana, Florida and the two Carolinas are filled from a book of 1840–44; New Jersey, Pennsylvania, Kansas and Texas for a sentence of Wikipedia’s, which names them as ends of the breeding range (the first line below). The United States is filled in these states only: the range is told by its ends, and the land between them, where the bird lives too, is left plain. So is the river as far as which the book’s author traced the bird, in the smaller line below.",
+   "key_sha256": "d7207e0f5ff7f12062ddd48c971284c2fa2f68ffa1e9de7759d9a5e8972be0b5",
+   "note": "The map fills Louisiana and the Carolinas under Lives and Florida under Breeds; the book says 'from the lower parts of Louisiana through the Floridas', 'than in the Carolinas' and 'breeding in the swamps' in the Floridas. New Jersey, Pennsylvania, Kansas and Texas are filled under Breeds for the Wikipedia sentence 'from New Jersey […]'. The map lists the Roanoke river as not drawn, so 'left plain' is accurate, and T8 allows a map that shows less than the page says when the line under it says so.",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat2"
+   ]
+  }
+ ]
+}

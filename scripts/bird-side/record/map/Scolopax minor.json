@@ -1,0 +1,65 @@
+{
+ "bird": "Scolopax minor",
+ "fills": [
+  {
+   "area": "US-region-south",
+   "kind": "winters",
+   "words": "Equally abundant in winter in the Southern States",
+   "fact": "map1"
+  },
+  {
+   "area": "CA-PE",
+   "kind": "breeds",
+   "words": "Nova Scotia, Prince Edward Island, and New Brunswick",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-NB",
+   "kind": "breeds",
+   "words": "Nova Scotia, Prince Edward Island, and New Brunswick",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-NS",
+   "kind": "breeds",
+   "words": "Nova Scotia, Prince Edward Island, and New Brunswick",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-IL",
+   "kind": "breeds",
+   "words": "northern Illinois, Missouri, and eastern Kansas",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-MO",
+   "kind": "breeds",
+   "words": "northern Illinois, Missouri, and eastern Kansas",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-KS",
+   "kind": "breeds",
+   "words": "northern Illinois, Missouri, and eastern Kansas",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "in the Middle and Eastern Districts, as well as in the interior",
+   "why": "no area of the map’s set has the name of these Districts, and “the interior” is a part told without a land’s name",
+   "fact": "nd1"
+  },
+  {
+   "words": "even in the Middle Districts",
+   "why": "no area of the map’s set has that name; the book finds the bird there in winter only now and then",
+   "fact": "nd2"
+  }
+ ]
+}

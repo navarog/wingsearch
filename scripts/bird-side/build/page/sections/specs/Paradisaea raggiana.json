@@ -1,0 +1,594 @@
+{
+ "bird": "Paradisaea raggiana",
+ "slug": "count-raggis-bird-of-paradise",
+ "name": "Count Raggi's Bird-of-Paradise",
+ "sources": {
+  "wikipedia": "Raggiana_bird-of-paradise",
+  "wikidata": "Q749577"
+ },
+ "why": [
+  "The lead is the nation’s bird: the article’s opening makes it Papua New Guinea’s national bird, on the emblem and the flag since 1971, and the card’s own fact line is the flag. The praise of the 1875–88 book stands beside it.",
+  "Where the sources give numbers they are drawn: the article’s length against the book’s 14 inches and its wing, Wikidata’s weights of male and female, the days on the eggs in the wild and in captivity. The page has no picture (the book’s account holds no figure) and no map: every source places the bird on New Guinea, an island that two lands share, and no area of the map’s set bears that name."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A nation’s bird",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Papua New Guinea has this bird as its national bird.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "It became the emblem of the nation in 1971 and was put on the flag as well.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Where it lives its name is kumul. The country’s rugby league side, the national team, is nicknamed “The Kumuls”: Tok Pisin for birds-of-paradise.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:lead/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A book of 1875–88 calls it, all in all, the grandest paradise-bird discovered since Wallace sent home the Semioptera.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "34",
+         "unit": "cm",
+         "as": "34 centimetres",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Bill to tail, in an old book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        }
+       },
+       {
+        "label": "The wing, in that book",
+        "other": true,
+        "stat": {
+         "id": "wing-book",
+         "number": "wing"
+        }
+       }
+      ],
+      "note": "The book, of 1875–88, gives 14 inches from bill to tail and 7 for the wing; the ruler shows them in centimetres."
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "An adult male",
+        "stat": {
+         "id": "wm",
+         "wd": "P2067:1"
+        }
+       },
+       {
+        "label": "An adult female",
+        "other": true,
+        "stat": {
+         "id": "wf",
+         "wd": "P2067:2"
+        }
+       }
+      ],
+      "note": "Both weights are Wikidata’s figures."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A male’s crown is yellow and his throat a dark emerald green. Between that throat and the blackish feathers of the upper breast he wears a yellow collar.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "It is adorned with two long black wires in the tail and large plumes on the flanks. The long feather of the tail is the male’s alone; the female has none.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The bill is greyish blue, the iris yellow, the feet greyish brown; the colour of the bird overall is a maroon-brown. The female, comparatively drab, is a maroonish-brown bird.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The flank plumes are red to orange; the colour depends on the subspecies. A book of 1875–88 found the long flank-feathers a “splendid blood-red”.",
+      "on": [
+       "wp:Description/p1/s7",
+       "size3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits”, which is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of what it eats is fruit and arthropods.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p1/s9",
+        "from": "one to two (usually two)"
+       }
+      },
+      {
+       "kicker": "Nest above the ground",
+       "stat": {
+        "id": "nest-h",
+        "fig": "2–11",
+        "unit": "m",
+        "as": "2–11 m",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "On the eggs, recorded in the wild",
+        "stat": {
+         "id": "incub-wild",
+         "fig": "18",
+         "unit": "days",
+         "as": "18 days",
+         "on": [
+          "wp:Breeding/p1/s10"
+         ]
+        }
+       },
+       {
+        "label": "Recorded in captivity",
+        "other": true,
+        "stat": {
+         "id": "incub-capt",
+         "fig": "20",
+         "unit": "days",
+         "as": "20 days",
+         "on": [
+          "wp:Breeding/p1/s10"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest has the shape of a bowl. Ferns, stems, leaves, bits of leaf and other plant fibres go into it.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Its lining is a material like horsehair, and it sits on the branches of a tree.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pinkish buff. As in all birds-of-paradise that are polygamous, only the female sits on them.",
+      "on": [
+       "wp:Breeding/p1/s9",
+       "wp:Breeding/p1/s11"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A book of 1875–88 wishes that a traveller would send word of the nesting and of the colour of the eggs.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Males gather at leks: arenas where they display, and where females come to visit.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How wide a lek can be",
+       "stat": {
+        "id": "lek",
+        "fig": "30–100",
+        "unit": "m",
+        "as": "30–100 meters",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Inside a lek, tall slender trees stand in a group. On them the males compete for the perches that stand out, and defend those against rivals.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "On such a perch a male puts on a display that involves clapping his wings and shaking his head.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "with": ["habitat"],
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found widely across the south and the north-east of New Guinea.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It is a bird of tropical forests.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A book of 1875–88 says the bird stayed totally unknown until Signor d’Albertis visited the southern parts of New Guinea.",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The book holds it quite certain that the bird is equally common in all the parts d’Albertis, Captain Moresby and other travellers had yet visited.",
+      "on": [
+       "range3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In the book’s words it “holds a place in the south of New Guinea”, as P. papuana does in the north.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In eastern New Guinea it is common and widespread, all through the tropical forests.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Its plumes are cropped heavily for the headdresses that people wear at ceremonies.",
+      "on": [
+       "wp:Status_and_conservation/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Even so, this is no threat to the bird’s survival in the long run.",
+      "on": [
+       "wp:Status_and_conservation/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It is an important spreader of seeds for some fruit-bearing trees of New Guinea. For some kinds of mahogany and nutmeg it is the main spreader of their fruit.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Where people disturb the nests, a nest may sit higher up.",
+      "on": [
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "That so large and splendid a bird had stayed totally unknown until then shows, a book of 1875–88 says, that other treasures probably remain for future explorers.",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "The book calls New Guinea “this great unknown land”.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The word raggiana in its scientific name remembers a man of Genoa, the Marquis Francesco Raggi. Count Luigi Maria D’Albertis had asked for that.",
+      "on": [
+       "wp:lead/p2/s3",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A book of 1875–88 heads its account “Marquis de Raggi’s Bird of Paradise” and spells the scientific name Paradisea raggiana.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Count Raggi’s is one name for this bird-of-paradise; Raggiana is another.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Another of its names is cenderawasih.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "One subspecies, of north-east New Guinea, has apricot-orange plumes. It is also known by a name that begins “Empress of Germany’s”.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The article names its breeding system: polygamy.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "a hard word that no source in hand explains; the line on the eggs says the bird is polygamous"
+  },
+  {
+   "say": "CITES names it in its Appendix II.",
+   "on": [
+    "wp:Status_and_conservation/p1/s2"
+   ],
+   "why": "no source in hand says what the appendix means; not for a child of ten"
+  },
+  {
+   "say": "The deepest red plumes are those of the subspecies the species is named from.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "a detail of one subspecies; the look says that the plumes run from red to orange"
+  },
+  {
+   "say": "When it was made the emblem in 1971, it went by another scientific name, Gerrus paradisaea.",
+   "on": [
+    "wp:lead/p3/s2"
+   ],
+   "why": "a name no other source explains; Its names keeps to the names a reader meets"
+  },
+  {
+   "say": "A book of 1875–88: bill pale blue, feet lead-colour with a pinky tint, forehead and throat a beautiful green that is almost metallic, a distinct mark of yellow on the shoulders.",
+   "on": [
+    "size3"
+   ],
+   "why": "the article’s colours stand on the face; of the book’s the blood-red of the long flank-feathers is shown"
+  },
+  {
+   "say": "A book of 1875–88: the two long thread-like feathers are narrow and end in a spatula.",
+   "on": [
+    "size3"
+   ],
+   "why": "the line on the tail wires says as much in plainer words"
+  },
+  {
+   "say": "A book of 1875–88: naturalists need not fear that collections will long stay without examples of it.",
+   "on": [
+    "range3"
+   ],
+   "why": "about collections of 1875–88, not about the bird"
+  },
+  {
+   "say": "Wikidata: its daily cycle is diurnality.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the statement’s source is given only as an item number, and the word needs explaining"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nomap",
+   "what": "map",
+   "none": "a land that the map can fill.",
+   "looked": "Wikipedia, “Raggiana bird-of-paradise”, the revision of 17 October 2026. Its sentences place the bird in parts of New Guinea (the south, the north-east, the east), and New Guinea is not a name of the map’s set: the set’s Guinea is another land. Papua New Guinea, which is a name of the set, stands twice: in the opening (paragraph 3, sentence 1) as the country whose national bird this is, and in a caption under Description for its flag; neither says that the bird lives there. Germany stands in the Description (sentence 8) only inside a second name of a subspecies. A caption of the box names a national park, no area of the set. Gould and Sharpe, 1875–88, vol. 1, the unnumbered page of the bird’s account: New Guinea and its southern parts, and no name of the set.",
+   "stands": true
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Raggiana bird-of-paradise”, the revision of 17 October 2026: no sentence gives one. Wikidata, item Q749577, as it stood on 14 November 2026: no wingspan. Gould and Sharpe, 1875–88, vol. 1, the unnumbered page of the bird’s account: the only measure of a wing is “wing 7”; no spread of the wings is given."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia gives 34 centimetres, the 1875–88 book 14 inches from bill to tail, which is 35.6 cm. The book’s data marks its measures as a male’s; the passage itself does not say so, and the rows of the ruler do not either. Both stand on one ruler.",
+  "The wing: the book writes “wing 7” after the 14 inches and names no unit for it; the data reads inches (17.8 cm). The note under the ruler says what the book writes.",
+  "The weight: the article gives none. Wikidata’s two masses (272 g marked male, 185 g marked female, both marked adult weight; the source a paper on the body sizes of birds) are shown and named as Wikidata’s.",
+  "The clutch: Wikipedia gives one egg or two, two as a rule; the figure is shown in Wikipedia’s own words. Wikidata’s “litter size” of 2 names the Handbook of the Birds of the World, a work this site links and never copies: not shown. The card’s egg limit is 2.",
+  "The wingspan: the card prints 55 cm; no source in hand gives one.",
+  "Where it lives: the 1875–88 book knew it from the south of New Guinea alone; the article has it in the south and the north-east, and all through the forests of the east. Both are told, each with its source.",
+  "No map. The book’s passages name New Guinea and its southern parts: an island that two lands share (the map’s set has Papua New Guinea and its main part, and the Indonesian provinces Papua and Papua Barat), which the rule of names does not fill. The article names parts of the same island and no land of the set as a place of the bird; Papua New Guinea stands there as the nation whose bird and flag this is, and Germany inside a name. So Range has lines and a note in the map’s place; the note is of the form “Not shown”, since names of the set stand in the article.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "The article’s sentence on CITES is not among the status sentences the generator finds, and is not shown (candidates).",
+  "The names: the card and the article say Count Raggi; the book’s heading says Marquis de Raggi, and the article’s own sentence on the name has a Marquis Francesco Raggi. The page gives each as its source has it. The book spells the genus Paradisea, the card and the article Paradisaea.",
+  "The colours: the book has a pale blue bill, lead-coloured feet with a pinky tint and a rich maroon chest; the article a greyish-blue bill, greyish-brown feet and a blackish upper breast. The article’s stand on the face; of the book’s only the blood-red flank-feathers are shown.",
+  "The line on the tail wires and plumes begins “It”, as its sentence does: the sentence stands after the one on the male and does not say whether the male alone is meant.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The food pictures: the cherry under “fruits” was read before (a stand-in). The build holds no picture of arthropods as a group; a beetle under that word was tried, and the second reader would not take the note that named it while no reader of pictures had held the pair. The arthropods are said in the line, and the page brings no new pair.",
+  "The book has two authors (Gould, and Sharpe, who finished it): a first wording spoke of “the writer”, which a second reader doubted. The page says “a book of 1875–88”."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

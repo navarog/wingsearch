@@ -1,0 +1,448 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Prinia gracilis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "This small warbler looks very much like another bird, the delicate prinia.",
+   "key_sha256": "660726ecbc9931d1cb0bc0520f87202b06f5eea5721e12f09a475486b8a6c700",
+   "note": "The grounds say \"a small warbler […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The two were once counted as one species. Today the delicate prinia stands as a species of its own.",
+   "key_sha256": "0af3e4599ce1716b696ad514607aa2d7f417f059a58258c9db7f0905afe689f8",
+   "note": "The grounds say it was \"previously considered conspecific … but has since […]\", and the line restates this.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "They were split because they differ in body form, in voice and in their genes.",
+   "key_sha256": "7d28ab3295b55e0885159b28fcc63e24d96169662c2a88a34dac7d7d13e1b748",
+   "note": "The grounds give \"morphological, vocal and […]\" as the basis, and \"body form, voice and genes\" is a plain rendering of these.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "size1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is a small bird with a long tail.",
+   "key_sha256": "5fc9a551743ba5d4524c4ddbbcbd0383d0b47aa96e6413f74beb4bd3cf43961a",
+   "note": "The grounds say \"a small warbler\" and \"Its tail is long\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "size2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Above it is grey-brown, heavily streaked with dark. Below it is pale.",
+   "key_sha256": "665dfad90d5b19829b79348f323ab70877ba5b8f3c5da6bc1e9d6514f8e858af",
+   "note": "The grounds say \"gray-brown upperparts […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is a bird of dry places, where it lives in rank vegetation.",
+   "key_sha256": "662bcab61019c27bc313d288f501b37dde815ca7292809de2cff618366b471e6",
+   "note": "The grounds say \"found in arid […]\", and \"dry places\" is a plainer word for arid.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "nest-height",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "Nest above the ground: 0.15–1.3 m",
+   "key_sha256": "bfb409e56616c731fc9c64bb7ea5e1cfdd734139b79fa24b3f6320e21472cc0a",
+   "note": "The grounds say \"at 0.15–1.3 m … above the ground […] number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The male builds the nest, an oval of dry grass and other plant matter.",
+   "key_sha256": "8a45c8c2d1b23de177018a35b631c047ece2f71f2873875030d379d1e89760da",
+   "note": "The grounds say \"The males construct […]\". The line leaves out the spider material, which is allowed.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The female adds the lining.",
+   "key_sha256": "599e74bd4c07127b81e4ae7ca8bfa7e097c8757135e22ada0263589471d57ef1",
+   "note": "The grounds say \"the females add […]\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The eggs are laid in a nest set in a tree or in tall grass.",
+   "key_sha256": "bf629797e723f67432f8c23dd1f017ca33725cb49d92089084ea49ae023461dd",
+   "note": "The grounds say \"The nests are […]\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "They form pairs, one mate each, and every pair breeds on its own.",
+   "key_sha256": "faf0d3fa69fdae4e3e11fab78684222ca471cc1c35c5b3227b6e118ecfc05ea7",
+   "note": "\"They are solitary […]\" carries one mate each and each pair breeding on its own.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "A pair defends its territory all year round.",
+   "key_sha256": "66751015210a41282eb11e93c22686c5fd9f5d8091353d2ce8a8fd4eafb61bad",
+   "note": "\"pairs that defend […]\" carries a pair defending its territory all year round.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is a very vocal bird.",
+   "key_sha256": "ffaffd578cdc48a4966c97d40e819b514864a69e63f91e52fa533a48cd713b7c",
+   "note": "\"it is very vocal\" is said as plainly as the line says it.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The sentence writes North Africa and East Africa. The map has areas named Northern Africa and Eastern Africa, and each is filled whole.",
+   "key_sha256": "5cee0859b1bf1dde794e38787e0ffd41b0110595d4bbe813af5e2191c7299af7",
+   "note": "The sentence has \"East Africa, North Africa\", and the legend shows them drawn as Eastern Africa and Northern Africa under Lives. Filling each whole is what T4 (\"Fill a named land whole\") and T5 say; the line states only what the map does.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Four regions hold it: the Indian subcontinent, the Middle East, and the north and the east of Africa.",
+   "key_sha256": "a35a7e6b5864d789cd2cd2b478b3337d77ff694b03757876f7c20a0612eb2b26",
+   "note": "\"found in East […]\" names the same four regions; the line only reorders them in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Spider webs and the cocoons of spiders go into its nest.",
+   "key_sha256": "c04bf6cb681e1baf6ce18fbba901f9c711e712f011a6be4541ef9563426bee1a",
+   "note": "The nests are built \"out of ... spider cocoons and […]\". The line leaves out the other materials, which is no fault.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Another name for it is the streaked wren-warbler.",
+   "key_sha256": "99d0db41d6f377da46708e8e17db8578ab12f9cd70cc3b1e1122946a393ccc42",
+   "note": "\"also known as […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Some older writings name it the graceful warbler.",
+   "key_sha256": "15e059895c10d3d41a8e2c94babaa5dfab8297f6a3ad8a9a8c62e4b917772d49",
+   "note": "\"in some older […]\"; the hedge \"some\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Gracilis, the second word of its scientific name, is Latin. It means thin, slim, slender or elegant.",
+   "key_sha256": "cdd2f9a6dd502615b55e5b9a377dcf0c2866bfaa8a27982e52565e2a201d2d38",
+   "note": "\"The specific name […]'\". The specific name is the second word of the binomial, and all four meanings are given.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Hinrich Lichtenstein gave the first description of it, in 1823.",
+   "key_sha256": "883be13972ea33cf52165027a9fa4cbf759f262eaca62d547cb56fb5e47993ab",
+   "note": "\"first described by […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The genus he put it in was Sylvia. Only later did it come into Prinia.",
+   "key_sha256": "bef13292861707c66487492c06320804f66dce2367a135c4c0cc13a01ad11d78",
+   "note": "The grounds say \"first described by […]\", which carries both sentences of the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It belongs to the bird family Cisticolidae.",
+   "key_sha256": "dcf173db53c4552893b4c137550040d2e42f2174dfb2954d3295ea20f2233f7c",
+   "note": "The grounds say \"a species of […] the family Cisticolidae\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Seven subspecies of it are recognised.",
+   "key_sha256": "76275d33a8a53645cd5d662018e5e12af336291dc805fc1075382d436fd67430",
+   "note": "The grounds say \"There are seven […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Graceful prinia”, the revision of 30 November 2026: no sentence gives a weight. Wikidata, item Q248603, revision 2568956207: no weight among the statements read.",
+   "key_sha256": "b2b678e126168461a5d93ac0cc23883f32d87d4f1ec90b9c7b159a378fceae1c",
+   "note": "No sentence, list, caption or box row of the article gives a weight. Wikidata has no P2067 (mass); its statements are status, litter size, incubation and endemic-to only."
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Graceful prinia”, the revision of 30 November 2026: no sentence gives a wingspan. Wikidata, item Q248603, revision 2568956207: no wingspan among the statements read.",
+   "key_sha256": "6a6e07790f651c0d2ed1be423c049e5a2da7863c03bd80a5bf6fbf00c0f287b5",
+   "note": "No part of the article gives a wingspan, and Wikidata has no P2050 statement."
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s. It fills the areas Northern Africa and Eastern Africa, each whole. The Middle East and the Indian subcontinent, which the line below also names, are not filled: the map has no area of either name.",
+   "key_sha256": "bcefc64027632021861f1f3341be32c6cc79b6ca64f6ef11ca8744cee81ba4d0",
+   "note": "The sentence names East Africa, North […] the Indian subcontinent, and the map fills only Northern Africa and Eastern Africa, whole as T4 and T5 rule. Going by the filled areas' names and T12/T13, the set seems to have no area called Middle East or Indian subcontinent, though the set itself was not given.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” is filled and listed under “Lives”, for these words of Wikipedia’s: “North Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "48208626b2a81826806f0826c85daaa15733579781016f1396d50be05736099f",
+   "note": "\"The graceful prinia […] ... North Africa\" names the land as a place of the bird with no hedge. Filling Northern Africa whole follows T4 and T5.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Eastern Africa” is filled and listed under “Lives”, for these words of Wikipedia’s: “East Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4ec9194c4aadd4ce4a31b3b21ecac82577921aa9372aa8013a7d65e2a13bd88e",
+   "note": "\"The graceful prinia […]\" names the land with no hedge. Filling Eastern Africa whole follows T4 and T5.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "The look-alike",
+   "key_sha256": "1ad81da57e0865892c15c9b0cba9c292468c0ec23180449d50d5eb70f0b0308e",
+   "note": "The part under the title rests on \"visually very similar […]\" and on the split from it, so \"The look-alike\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "022a592346cb4309085250f1d98d62a778e68bb91c842c79de11eac9cbffe7d4",
+   "note": "The part under the title gives \"a small warbler\", \"Its tail is […]\", which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "0f99d8a72cb44cf4546ae2522c00b9232466c555be5d123d0e5e515972c19896",
+   "note": "The sentence says the eggs \"come in clutches […]\", so \"Eggs in a clutch\" is a fair name for the figure \"clutches of 3–5\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "Height of the nest",
+   "key_sha256": "c1dd629bb2d974c5c08c6507e23c0a221da571d911f128c00804e4bdb3fe6fb3",
+   "note": "The sentence says the nests are placed \"at 0.15–1.3 m ... above the ground\". \"Height of the nest\" can be read as the size of the nest itself rather than how high above the ground it sits.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Prinia gracilis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "902",
+   "verdict": "true",
+   "line": "Nest’s height above ground",
+   "key_sha256": "0839f54276c9dc852d7049bf64768f0a8f4aa957eb90309eee4623a214d58555",
+   "note": "The sentence says the nests are placed 'at 0.15–1.3 m … above the ground'; the label 'Nest’s height above ground' names exactly that figure and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  }
+ ]
+}

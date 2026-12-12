@@ -1,0 +1,26 @@
+{
+ "bird": "Tympanuchus pallidicinctus",
+ "files": {
+  "sections/wikipedia/Lesser_prairie-chicken.html": {
+   "url": "https://en.wikipedia.org/wiki/Lesser_prairie-chicken",
+   "fetched": "2026-12-07T14:21:01Z",
+   "bytes": 176394,
+   "sha256": "8fa178ab917392217df50d52273283e7a458f2c1a2c52da009982cd9468797f3",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q19551.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q19551.json",
+   "fetched": "2026-12-05T05:47:49Z",
+   "bytes": 134331,
+   "sha256": "fc9ff841e66a1734c7bb52b06815912da500d10aa98c610cec0f3649b68ee7ea",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q19551.html": {
+   "url": "https://www.wikidata.org/wiki/Q19551",
+   "fetched": "2026-12-07T14:21:06Z",
+   "bytes": 487597,
+   "sha256": "43ed854b69eb964c5a6333cc1316e6b0d704ffd41937269719d4fbe62e1181ec",
+   "licence": "CC0 1.0"
+  }
+ }
+}

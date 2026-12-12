@@ -1,0 +1,640 @@
+{
+ "bird": "Sericulus chrysocephalus",
+ "slug": "regent-bowerbird",
+ "name": "Regent Bowerbird",
+ "sources": {
+  "wikipedia": "Regent_bowerbird",
+  "wikidata": "Q853470"
+ },
+ "why": [
+  "The lead is the painted bower: the article’s fullest sentences tell how these birds make a paint in their mouths and now and then spread it with leaves, which counts as tool use. The bower’s walls and ornaments stand with it.",
+  "The article is short, so the 1848 book carries much of the page: the shy golden males and the tame brown birds, the garden’s peaches, the fifty plain birds to one in full colour. Numbers are few: the bird’s length, the nest’s two measures on one ruler, Wikidata’s clutch, and two lines of the data set AnAge (an adult weight, the longest life on record). The map is filled for the article’s one sentence on the range; the book’s places are towns, rivers and islands that no area of the map’s set names."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The painted bower",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Regent bowerbirds are known to paint their bowers. They mix the paint in their mouths: a muddy grey-blue, or as green as a pea.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Sometimes they take wads of greenish leaves for brushes, which help to spread the paint.",
+      "on": [
+       "wp:Behaviour/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Only a few cases are known of a bird using a tool. This is one of them.",
+      "on": [
+       "wp:Behaviour/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The male builds the bower. It is of the avenue kind, with two walls made of sticks, and he decorates it with leaves, berries, seeds and shells.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead4",
+      "say": "Among bowerbirds every male makes a bower: it is there to attract a mate. A bower can be a simple clearing on the ground or an elaborate structure.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "25",
+        "unit": "cm",
+        "as": "up to 25 cm",
+        "on": [
+         "wp:lead/p1/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look-m",
+      "say": "The male is black, with a crown and mantle of golden orange-yellow and wing feathers tipped with black. His bill is yellow and so is the iris of his eye; his feet are black.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look-mq",
+      "say": "An 1848 book calls the grown male’s colours a “gorgeous livery of golden yellow and deep velvety black”.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-f",
+      "say": "The female is brown, marked with whitish or fawn. Her bill is grey; her feet and her crown are black.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look-fb",
+      "say": "The 1848 book describes her bill as black, and her eyes as brown.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Young males look like females at first, an 1848 book says. Then their colours go on changing until they wear the grown male’s dress.",
+      "on": [
+       "young1"
+      ]
+     },
+     "more": {
+      "id": "anage-weight",
+      "ds": "weight"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in rainforests and at their margins.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1848 book met it in “the brushes” at Maitland, feeding in the same trees as the Satin Bird, the Cat Bird and Oriolus viridis.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "The book’s plate shows a male and a female on a branch of a wild fig, a tree “of the brushes of New South Wales”.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat2",
+        "word": "food3",
+        "from": "berries",
+        "to": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "word": "food3",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "“Berries” and “seeds” are an 1848 book’s words. “Insects” is Wikipedia’s word, and a beetle stands for it."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food is mainly berries, fruits and insects.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1848 book looked into the stomachs of some. They held the remains of wild figs, berries and seeds, “but no trace of insects”.",
+      "on": [
+       "food3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "On an island with a fine garden, the same book says, it was one of the greatest pests the owner had. In the summer months, when the peaches and other fruits were ripening, it did the crops serious harm.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wd": "P7725"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Her nest is shaped like a saucer and made of twigs. She often builds it at a distance from the male’s bower.",
+      "on": [
+       "wp:Behaviour/p1/s5",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The writer of the 1848 book never found a nest, and could learn nothing about it from anyone.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The nest’s height",
+        "stat": {
+         "id": "nest-h",
+         "fig": "30",
+         "unit": "cm",
+         "as": "30 cm",
+         "on": [
+          "wp:Behaviour/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "The nest’s width",
+        "other": true,
+        "stat": {
+         "id": "nest-w",
+         "fig": "15–20",
+         "unit": "cm",
+         "as": "15–20 cm",
+         "on": [
+          "wp:Behaviour/p1/s5"
+         ]
+        }
+       }
+      ],
+      "note": "As the article gives them: the nest is higher than it is wide."
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "By Wikidata’s figure, a clutch is two eggs.",
+      "on": [
+       "wd:P7725"
+      ]
+     },
+     "more": {
+      "id": "young3",
+      "say": "The male takes no part in raising the young.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A male in his full colours is extremely shy, an 1848 book says. He is usually very quiet in his actions, and mostly keeps to the topmost branches of the trees.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "The book’s guess: it is as if he knew that his beauty makes him easy to see, and might be the end of him.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Females and young males, the book goes on, are very tame. Feeding among the leaves, they seem too busy to heed a person coming near.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "When two brightly coloured males meet, the same book says, they often fight.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "One male will take several females as mates.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "Queensland and New South Wales are each filled whole, though the article’s sentence gives the bird only the east and has its range begin in central Queensland. Of Australia nothing else is filled.",
+    "on": [
+     "wp:Habitat/p1/s1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AU-QLD",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Habitat/p1/s1",
+      "from": "Queensland"
+     }
+    },
+    {
+     "area": "AU-NSW",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Habitat/p1/s1",
+      "from": "New South Wales"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled for one sentence of Wikipedia’s, on which the first line below rests: Queensland whole, though the range begins only in central Queensland, and all New South Wales, though to the 1848 book the country near Sydney seemed to be the end of the range to the south and west, and the book was told the bird is never seen at Illawarra. That book’s places in the other lines are not drawn: none is an area of the map’s set.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives nowhere but in Australia, in the east. Its range begins in central Queensland and reaches to New South Wales.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1848 book believed it was confined to the east of the country. Now and then it was seen near Sydney, which seemed to be as far south and west as it went.",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The book found it still more plentiful on the Manning, at “Port Macquarrie” and at Moreton Bay than at Maitland, and was told that it is never seen at Illawarra.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Wherever it lives, it is a common bird.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "An 1848 book, too, called it abundant in the places it names.",
+      "on": [
+       "habits1",
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "anage-life",
+      "ds": "life"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The writer of an 1848 book now and then stood under a low tree, not more than fifteen feet high, while at least ten of these birds fed greedily right above him.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "For every male in full plumage, the 1848 book reckons, at least fifty birds “out of colour” may be seen.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "young2",
+      "say": "Its writer believed that the fine plumage comes only in the second or third year, and is never lost again.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A regent bowerbird and a satin bowerbird can, rarely, produce a hybrid in the wild. It has a name of its own: Rawnsley’s bowerbird.",
+      "on": [
+       "wp:Habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its name is a tribute to a prince regent in the United Kingdom.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1848 book heads its account Sericulus chrysocephalus, the Regent Bird.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "It counts this beautiful species among the finest birds of Australia.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The article calls it a medium-sized bowerbird whose two sexes look unlike.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the length stands as a figure and the two sexes are described one after the other; “medium-sized” says little without another bowerbird beside it"
+  },
+  {
+   "say": "An 1848 book describes the male feather by feather: which wing feathers are yellow, which black, and where the black edges run.",
+   "on": [
+    "size2"
+   ],
+   "why": "a long description in the words of a feather’s parts; the page keeps the book’s short phrase for his colours"
+  },
+  {
+   "say": "An 1848 book gives the female a dull brownish-white head and throat, olive-brown upper parts, and white marks on the back and below.",
+   "on": [
+    "size3"
+   ],
+   "why": "the article’s line on the female says the main of it; the page keeps the two points where the book differs or adds (bill, eyes)"
+  },
+  {
+   "say": "An 1848 book wondered that the bird was missing at Illawarra, a district it found just like those where the bird was plentiful.",
+   "on": [
+    "food2"
+   ],
+   "why": "the line under Range says the bird was never seen there; the book’s reckoning of where the two districts lie is hard to follow"
+  },
+  {
+   "say": "The writer of the 1848 book shot several on an island near the mouth of the Hunter.",
+   "on": [
+    "food2"
+   ],
+   "why": "about the collector, not the bird; the island’s garden stands under Food"
+  },
+  {
+   "say": "To get a male in full dress, an 1848 book says, one must go carefully.",
+   "on": [
+    "size1"
+   ],
+   "why": "advice to a collector; the shyness of the grown male is told under Behaviour"
+  },
+  {
+   "say": "Wikidata gives a mass of 13.8 gram, marked as a birth weight.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "the item does not say whether an egg or a hatched chick was weighed; told in the doubts"
+  },
+  {
+   "say": "Fruits stand first among the foods the article names.",
+   "on": [
+    "wp:Diet/p1/s1"
+   ],
+   "why": "said in the first Food line; a picture under the article’s word would be one word of Wikipedia’s more than this short article allows"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Regent bowerbird”, the revision of 8 October 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q853470, as it stood on 15 November 2026: none. Gould, 1848, vol. 4, the passages of the bird’s account on its unnumbered page: none."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Regent bowerbird”, the revision of 8 October 2026: one sentence calls the species common and gives its status; no sentence names a threat or says how its numbers change. Wikidata, item Q853470, as it stood on 15 November 2026: the status alone. Gould, 1848, vol. 4, the passages of the bird’s account on its unnumbered page: the bird is a pest of one garden and the writer shot several; no threat to the species and no change in its numbers is named."
+  }
+ ],
+ "doubts": [
+  "The female’s bill: the article has it grey, the 1848 book black. Both are shown, the book’s in the small line under the article’s.",
+  "The male’s wing: the article’s sentence can be read with the golden colour on the wing feathers too, or with the black tips alone said of them. The line keeps to what is sure: wing feathers tipped with black. The 1848 book’s long description has the secondaries yellow; it is among the candidates.",
+  "Insects: the article counts them among the main foods; the 1848 book found none in the stomachs it opened. Both are shown, each as its source’s, and the note under the food pictures says whose word “insects” is.",
+  "The nest’s measures: the article gives a height of 30 cm and a width of 15–20 cm for a nest it calls saucer-shaped. A saucer taller than it is wide sits oddly; the page shows the two figures as the article has them and says under the ruler which is the larger.",
+  "The clutch: neither the article nor the 1848 book has a number of eggs (the book’s writer never found a nest). Wikidata’s “litter size” of 2 names a paper on clutch sizes as its source and is shown as Wikidata’s. The line with the word “eggs” says the same in words: no source in hand tells anything else of the eggs.",
+  "Days on the eggs: Wikidata’s 19 days names the Handbook of the Birds of the World as its source, a work this site links and never copies; it is not shown.",
+  "Wikidata’s only mass is 13.8 gram, marked “birth weight”; it is not shown. The weight of a grown bird is AnAge’s line (100 g) under Size and look; the note that no weight was found went out when that line came in.",
+  "AnAge’s weight, its place: Size and look had its four tiles, and each of its three lines its smaller line. The 1848 book’s belief on when the fine plumage comes was moved, with no word changed, under the fun fact on the fifty birds out of colour, which it helps to explain; AnAge’s line stands where it stood, as the smaller line under the young males’ colours.",
+  "AnAge’s maturity (1,454 days, for females) is not shown. The page has the 1848 book’s belief that the fine plumage comes in the second or third year, and from the two it cannot be told whether they speak of one thing; the book’s line stays, and AnAge’s is left out.",
+  "AnAge’s longest life on record (17.2 years, in the wild) stands as a line of Conservation. No other source in hand gives an age.",
+  "Wikidata’s “endemic to: Australia” has no source and is not cited; the first Range line rests on the article’s sentence, which says the same.",
+  "The quoted words in the article (the paint, the brushes) were looked up in the pinned copy: the one reference of their paragraph that follows them is an encyclopedia of animal life of 1982, and no reference of the article is a work of the Cornell Lab. The lines of the lead rest on those sentences in this page’s own words; the article’s quoted words are not shown.",
+  "The map, New South Wales: a first form filled it from the 1848 book’s one sentence that holds the name, which is about the plate (the pair is drawn on a wild fig of the brushes of that land). A second reader would not take that sentence for the bird’s place (round 601), so the land is filled for the article’s sentence instead, as an end of the range that joins Queensland (clause “end”). The book’s sentence on the plate stands under Habitat.",
+  "The map, Queensland: filled whole from the article’s sentence by the clause “part”: the sentence names central Queensland as where the range begins. The part named is not small beside the land, so the ruling on a small part of a large land was not used; the lines beside the map say which part the sentence names.",
+  "The map, Australia: named by the article as the bird’s only home; filled in its two parts only, not whole, as the guide asks where a sentence names parts.",
+  "The map, the book’s places: no fill rests on the 1848 book. Its places are the neighbourhood of Sydney, Maitland, the Manning, Port Macquarie, Moreton Bay, Illawarra (where the bird was never seen) and islands near the mouth of the Hunter: a town’s surroundings, towns, a river, a bay, a district and islands, none of them an area of the map’s set. With no fill of the book’s, the box of the map may not list them (its fixed words then speak of the article’s sentence alone, and the checker refuses the word “book” in it); the two lines of the book under the map name them, and the line under the map says that they are not drawn. Illawarra and Sydney lie inside the filled New South Wales.",
+  "The United Kingdom is named in the article only for the prince regent behind the name: no place of the bird.",
+  "The book’s spelling “Port Macquarrie” is kept, in quotation marks, in the small line under Range.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article’s sentence says the same and names no year.",
+  "The game card prints a wingspan of 36 cm; it is the game’s and is not shown. A wingspan was looked for in the sources and not found.",
+  "Wikipedia’s own words: this article is so short that the page may show 14 of them. They are spent on the length, the nest’s two measures, the two lands of the map and one food word (“insects”); the article’s word for fruits has no picture and is said in a line.",
+  "The lead: the article’s sentences on the paint and the leaves speak of regent bowerbirds, not of the male by name; a second reader held a first wording with “he” to be more than the sentences say (round 601). The lines now say “they”; that the male builds the bower rests on another sentence.",
+  "“Very quiet”: the 1848 book’s words are quiet in its actions; a first wording dropped the last three and could be read of the voice (round 601). They are back.",
+  "The map, the Australian Capital Territory: in the map’s set it is an area of its own inside New South Wales. No source in hand names it for this bird, so it stays plain.",
+  "Length: 53 statements and about 1,050 words on the face. The lines beside and under the map take about 110 of them, because the map fills two whole states for a bird of the eastern rainforests and the book’s places cannot be drawn.",
+  "The line under the map: a wording that had the 1848 book see the bird no further than near Sydney was doubted (round 605): the book says the bird is now and then seen near Sydney, which appears to be the end of its range that way. The line now keeps that hedge."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year; the Conservation line takes from it that the bird is common"
+  }
+ ]
+}

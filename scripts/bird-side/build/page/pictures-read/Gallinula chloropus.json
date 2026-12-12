@@ -1,0 +1,25 @@
+{
+ "bird": "Gallinula chloropus",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf801",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of one dark bird seen from the side, striding to the left on long legs with very long toes. It has a short pointed bill and a short tail, and grass and leafy plants stand around it.",
+   "agrees": true,
+   "remark": "The figure is a black-on-cream wood engraving of a single dark bird in side view facing left, head low and stretched forward, one leg reaching forward and the other planted behind, both ending in very long clawed toes. The bill is short and pointed, the tail short, and leafy plants (left), reed-like stems (behind) and grass tufts (right) surround it, so everything the line says can be seen and it adds nothing that is not there. It leaves out the pale plate running from the base of the bill up onto the forehead, the round pale-ringed eye, the small white streak on the flank below the folded wing, and the faint horizontal lines behind the bird that suggest water.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  },
+  {
+   "figure": "saunders1899-leaf801",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 517, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page prints the running head RALLIDAE (with the AE ligature) in the centre and the page number 517 at the right, and the figure stands in the upper part of the page, above the heading THE MOOR-HEN, so the page number and the place are right. I searched all four quarters and found no name, initials or monogram; the only letter-like marks are a few short strokes of ground hatching below the forward foot, which cannot be read as lettering. The author Saunders and the year 1899 cannot be seen on these pictures and are not judged here.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  }
+ ]
+}

@@ -1,0 +1,592 @@
+{
+ "bird": "Chaetura vauxi",
+ "slug": "vauxs-swift",
+ "name": "Vaux's Swift",
+ "sources": {
+  "wikipedia": "Vaux%27s_swift",
+  "wikidata": "Q1262078"
+ },
+ "why": [
+  "Sixteen of the article’s 41 sentences tell of one roost: a school chimney in Portland where thousands of these swifts sleep on autumn nights. So the lead is the chimney, with the yearly estimates on a bar of its own.",
+  "The bird has no book, so the page has no picture and its map is filled from sentences alone; it shows less land than the lines of Range name. Size, nest, food and flight are short because the article is short: each line says what one or two sentences carry."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Thousands in one chimney",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Every autumn, thousands of these swifts sleep inside one old brick chimney at a school in Portland, Oregon.",
+      "on": [
+       "wp:Swifts_at_Chapman_Elementary_School/p1/s1",
+       "wp:Swifts_at_Chapman_Elementary_School/p3/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "No gathering of Vaux’s swifts in North America is larger.",
+      "on": [
+       "wp:Swifts_at_Chapman_Elementary_School/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Swifts estimated, in different years",
+        "stat": {
+         "id": "roost-count",
+         "fig": "1,700–35,000",
+         "unit": "birds",
+         "as": "1,700 to 35,000 swifts",
+         "on": [
+          "wp:Swifts_at_Chapman_Elementary_School/p3/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Each evening from the middle of August to the middle of October they gather in the sky above the school. Between sunset and dark the flock whirls like a living tornado and funnels into the chimney.",
+      "on": [
+       "wp:Swifts_at_Chapman_Elementary_School/p3/s1",
+       "wp:Swifts_at_Chapman_Elementary_School/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3",
+      "say": "Going in takes roughly 30 minutes. They roost on the chimney’s inside wall and leave at sunrise.",
+      "on": [
+       "wp:Swifts_at_Chapman_Elementary_School/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "size1",
+      "say": "It is a small swift, small even beside the other species of its genus, Chaetura.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "10.7–11.2",
+         "unit": "cm",
+         "as": "10.7 to 11.2 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Northern birds",
+        "other": true,
+        "stat": {
+         "id": "len-north",
+         "fig": "11.5",
+         "unit": "cm",
+         "as": "11.5 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "The birds of the north are slightly larger."
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Its weight",
+       "stat": {
+        "id": "weight",
+        "fig": "18",
+        "unit": "g",
+        "as": "18 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "weight-wd",
+         "wd": "P2067"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its body has the shape of a cigar and its wings the shape of crescents. The short tail ends bluntly, squared off.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "Dusky black are the wings, the head and the upper side; greyish brown are the underside, the tail coverts and the rump. The throat is a paler grey, whitish in northern birds.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Among the places it prefers are old-growth forests, of coniferous or of deciduous trees.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "For nesting it needs large hollow trees, and for roosting it prefers hollow trees that still stand.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:History/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "ants"
+       }
+      }
+     ],
+     "tiles_note": "One flying beetle stands for “beetles”. The ants the article names are “flying ants”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It catches its food in the air: flying insects, among them wasps, termites, beetles and flying ants.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It hunts above forests and above more open places, towns included.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3",
+        "unit": "eggs",
+        "as": "three white eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white. It lays them some time between March and July.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a cup made of twigs and saliva. It is built on an upright surface inside a dark hollow, such as a hole in a tree, a crevice in a cliff or an attic.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest2",
+      "say": "Another sentence of the article has the nests shaped like saucers, of twigs or of needles of spruce and pine, stuck to the inner wall of a chimney or a hollow tree, 20 inches to 6 feet above the bottom of the hollow.",
+      "on": [
+       "wp:Nesting/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It likes company: a flock holds 30 birds or more. Often swifts of other kinds fly with it, the white-collared swift for one, above all at weather fronts.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its flight is a mix: stiff beats of the wings, then unsteady glides.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Its calls are more varied than those of the others in its genus: a mix of chips, squeaks, buzzes and chattering.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "US-OR",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Swifts_at_Chapman_Elementary_School/p1/s1",
+      "from": "Portland, Oregon"
+     }
+    },
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "SLV",
+      "HND",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "lives",
+     "ruled": "Central America",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": "VEN",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Swifts_at_Chapman_Elementary_School/p3/s5",
+      "from": "Venezuela"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Oregon is filled whole for one roost in Portland. Central America is drawn as seven countries, from Belize and Guatemala to Panama.",
+    "on": [
+     "wp:Swifts_at_Chapman_Elementary_School/p1/s1",
+     "wp:lead/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from sentences of Wikipedia’s alone, and shows less than the lines below say. Oregon stands under “Lives” for a roost of the autumn. Alaska, Montana, California and Mexico with the Yucatán Peninsula are not drawn: the lines below name them only where a stretch begins or ends. Venezuela is marked for the winter, though the first line below has the bird nest in its north.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It nests in highlands, in two stretches. One reaches from the south of Alaska to the middle of California. The other reaches from the south of Mexico and the north of the Yucatán Peninsula to the east of Panama and the north of Venezuela.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Another sentence starts the northern stretch in south-eastern Alaska and in Montana, and puts the nesting birds in mountains and foothills, mainly above 700 m.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It winters in the tropics. The birds of the United States are migrants: they winter from central Mexico southwards, across the part of Central America where the species breeds.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The school in Portland lies on the migrants’ way to winter sites in the south of Central America and in Venezuela.",
+      "on": [
+       "wp:Swifts_at_Chapman_Elementary_School/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Early in the 1980s the swifts took to the school chimney. The article gives the reason: so much of their roosting habitat in nature was gone, the forest snags and the old-growth Douglas-fir.",
+      "on": [
+       "wp:History/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Around 2003 came the money for another heating system at the school, one that does not depend on the brick chimney: $60,000 to $75,000, given by Portland’s Audubon Society, by school fundraisers and by company sponsors.",
+      "on": [
+       "wp:History/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Today the chimney is kept up for the birds alone.",
+      "on": [
+       "wp:History/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "For the swifts’ sake the school went without its heating in the weeks when they roosted. Pupils and teachers put on sweaters and jackets.",
+      "on": [
+       "wp:History/p2/s1",
+       "wp:History/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "By late September it can be only 10 to 16 °C in a classroom.",
+      "on": [
+       "wp:History/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The swifts draw predators: Cooper’s hawks, owls and peregrine falcons. They draw people too: hundreds to thousands come to watch.",
+      "on": [
+       "wp:Swifts_at_Chapman_Elementary_School/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The Vaux in its name was William Sansom Vaux, an American scientist. His name is said “vox”.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In early 2021 the International Ornithological Congress recognised seven subspecies.",
+      "on": [
+       "wp:Subspecies/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A former subspecies from eastern Venezuela now counts as a species of its own, the ashy-tailed swift. The IOC accepted that in January 2021; a classification committee for South America had done so in June 2020.",
+      "on": [
+       "wp:Subspecies/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Sometimes the resident birds of the south are counted as a species of their own, the dusky-backed swift.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Around Portland the birds of the chimney are known as “Chapman swifts”. They are not Chapman’s swift, which is another species, of South America.",
+      "on": [
+       "wp:Swifts_at_Chapman_Elementary_School/p1/s2",
+       "wp:Swifts_at_Chapman_Elementary_School/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "The article gives a probable reason for the larger northern birds: Bergmann’s rule, what migration asks of a bird, or both.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "a rule of biology that a child of ten would need explained; the figure itself stands on the ruler"
+  },
+  {
+   "say": "Male and female look alike; a young bird has dusky bases to the feathers of its throat.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "Size and look has its four tiles, and the colours already stand in the smaller line"
+  },
+  {
+   "say": "The brick chimney of the school was built about 1925.",
+   "on": [
+    "wp:Swifts_at_Chapman_Elementary_School/p3/s4"
+   ],
+   "why": "a date of the building, not of the bird; the lead says the chimney is old"
+  },
+  {
+   "say": "Wikidata has a litter size of 2.6.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a count with a fraction is by its look a mean and the item does not say so; the rules show no such count, and the article’s three eggs stand as the figure"
+  },
+  {
+   "say": "The local name comes in part from the show itself: so many birds packed into one chimney every evening draw big crowds.",
+   "on": [
+    "wp:Swifts_at_Chapman_Elementary_School/p1/s2"
+   ],
+   "why": "the crowds stand in a fun fact, the name under Its names"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-wingspan",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia’s article as it stood on 19 March 2026 (revision 1344353164) and the Wikidata item Q1262078 (revision 2533958985)."
+  }
+ ],
+ "doubts": [
+  "No book and no picture: the bird’s only book text was a short entry of a key, which is not cited. The page opens with its lead.",
+  "AnAge: the packet says the bird’s row is rated low and offers no line; none is asked for.",
+  "Weight: the article has 18 g, Wikidata 18.5 g (marked as an adult weight). Wikipedia’s figure stands on the face and Wikidata’s right under it; the two differ by half a gram and neither is corrected.",
+  "Clutch: the article says three eggs, without a hedge. Wikidata’s litter size of 2.6 has a fraction and is not shown.",
+  "The nest is told twice in the article and not alike: once as a cup of twigs and saliva in a tree hole, a cliff crevice or an attic, once as saucer-shaped, of twigs or conifer needles, in a hollow tree or a chimney. The page tells both, the second as another sentence’s. That sentence gives the height in inches and feet only; the page keeps the article’s units in a line and makes no figure of them.",
+  "The flock of 30 or more and the 700 m are told in lines, not as figures: “or more”, “mainly” and “above” are hedges that a figure cannot carry.",
+  "The map, a case for a decision: the article names Alaska, Montana, California, Mexico and the Yucatán Peninsula only where a stretch of the range begins or ends, each with a part word before it (southern, south-eastern, central, northern). Such a name is both a part and an end. The first build filled California as an end that joins Oregon, and the three states of the Yucatán Peninsula as a part (by the row of the ruled words) that joins Central America; Alaska and Montana were left out as ends that would stand apart. The second readers of round 601 doubted both places: each took the name for a limit of the range, not plainly a place where the bird breeds. Both were taken out. So no land that the article names only at an end of a stretch is drawn, and the line under the map says which.",
+  "Oregon is filled as Lives for one autumn roost in the city of Portland (a visitor of a season, for which the legend has no word; clause: part). The line under the map says so. Whether one roost of migrants is enough to fill a state is not ruled.",
+  "Central America is filled for the opening sentence, which names it outright as a land the bird is native to, by the row of the ruled words (seven countries; a reading that is not the owner’s). With it the map has nine areas in three places, more than the six or so the guide speaks of.",
+  "Venezuela is filled as Winters for the sentence that names it as a winter site of the Portland migrants. The sentence on breeding names its north as the far end of the southern stretch, after Panama; that end is not drawn, and the breeding is told in the first line of Range and under the map. The article also says that the former subspecies of eastern Venezuela is a species of its own today.",
+  "North America and the north of South America, named in the opening sentence, are not filled as continents: other sentences name their parts. The United States is named for its migrating populations and is not filled whole for the same reason. Brazil, Ecuador and a land the article spells Columbia are named for another bird and are no places of this one.",
+  "Food pictures: both pairs were held by a reader before (the flying beetle for beetles as a stand-in, the ant for ants). The article’s ants are flying ants; the note under the pictures and the line of Food say so.",
+  "S3: no sentence of the article names a Red List status, the IUCN or a year of listing; the status is Wikidata’s alone.",
+  "The game card prints a wingspan of 31 cm; a page shows only the card’s nest, and neither the article nor the item gives a wingspan, so the note says it was not found."
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "bird": "Tragopan temminckii",
+ "fills": [
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "a native of China",
+   "fact": "map1"
+  },
+  {
+   "area": "CN-YN",
+   "kind": "lives",
+   "words": "procured from the province of Yunnan",
+   "fact": "map2"
+  },
+  {
+   "area": "IN-region-northeast",
+   "kind": "lives",
+   "words": "northeast India",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "probably the hills in continuation of the great Himalayas",
+   "why": "a guess of the book’s, and of hills, which are no land of the map’s set",
+   "fact": "nd1"
+  },
+  {
+   "words": "bordering on Thibet",
+   "why": "named as the neighbour of Yunnan, not as a place of the bird",
+   "fact": "nd2"
+  },
+  {
+   "words": "living examples in the celebrated menagerie of the late Mr. Beale, at Macao",
+   "why": "birds kept in a menagerie there, not birds living wild",
+   "fact": "nd3"
+  },
+  {
+   "words": "the C. melanocephalus in the north-western provinces of Kumaon, at an elevation of 10,000 feet, and the C. satyra at a similar altitude in Nepaul, Bootan, and Sikhim",
+   "why": "lands the book names for two other birds of the genus, not for this one",
+   "fact": "nd4"
+  }
+ ]
+}

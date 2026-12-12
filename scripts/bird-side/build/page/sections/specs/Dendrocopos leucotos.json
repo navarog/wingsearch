@@ -1,0 +1,700 @@
+{
+ "bird": "Dendrocopos leucotos",
+ "slug": "white-backed-woodpecker",
+ "name": "White-Backed Woodpecker",
+ "sources": {
+  "wikipedia": "White-backed_woodpecker",
+  "wikidata": "Q207290"
+ },
+ "why": [
+  "The English name and the scientific name say one thing, and both the article and the 1873 book single out the white of the back: so the lead is the white back, with the bird’s length and its spread wings on one ruler. The page has no picture, because the packet names no figure of the book.",
+  "The article is short (20 sentences), so every part is brief. The 1873 book is one on the birds of Great Britain whose writer figures the bird as an accidental visitor; its passages give the look of the bird, the lands of the map and the two fun facts, each told as the book’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The white back",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A Eurasian woodpecker whose lower back is white. Its scientific name ends in leucotos, a word that joins the Greek for “white” and for “-backed”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s2",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "24–26",
+         "unit": "cm",
+         "as": "24–26 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "38–40",
+         "unit": "cm",
+         "as": "38–40 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "No spotted woodpecker of the western Palearctic is larger.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1873 book says it is a larger bird than the one it calls P. major.",
+      "on": [
+       "size3",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1873 book calls the white rump a conspicuous mark of the adult bird.",
+      "on": [
+       "size2",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "How it looks",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its plumage is like the great spotted woodpecker’s, except that its wings have white bars instead of spots.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A male’s crown is red, a female’s black.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "An 1873 book has the male’s crown and the upper part of his nape scarlet.",
+      "on": [
+       "size3",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "An 1873 book says the young bird is marked on its flanks with long, somewhat obscure streaks.",
+      "on": [
+       "size4",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "anage-weight",
+      "ds": "weight"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It needs large stretches of mature deciduous forest with a great deal of dead wood, standing and lying alike.",
+      "on": [
+       "wp:Distribution/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "The bird is scarce.",
+      "on": [
+       "wp:Distribution/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1873 book, citing Meyer, says that in Livonia it visits gardens and places near houses.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Ecology/p1/s3",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Ecology/p1/s3",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A scarab beetle stands for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mostly it lives on beetles that bore into wood, and on their larvae.",
+      "on": [
+       "wp:Ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It also eats berries, seeds, nuts and other insects.",
+      "on": [
+       "wp:Ecology/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "three to five white eggs",
+        "on": [
+         "wp:Ecology/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "10–11",
+        "unit": "days",
+        "as": "10–11 days",
+        "on": [
+         "wp:Ecology/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "When it breeds, it digs a nest hole into the trunk of a decaying tree.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Roughly 7 cm across and 30 cm deep: that is the size of the hole.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its eggs are white.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Sounds and life span",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Males drum very loudly.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "One of its calls is soft; another is longer.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A wild bird can live three to four years. Kept in captivity, one can last about eleven years.",
+      "on": [
+       "wp:Life_Span/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "SWE",
+       "su-NOR",
+       "FIN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range4",
+       "from": "The native home of the P. leuconotus is Sweden, Norway, Finland",
+       "to": "The native home of the P. leuconotus is Sweden, Norway, Finland"
+      }
+     },
+     {
+      "area": "POL",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "is tolerably common in Poland",
+       "to": "is tolerably common in Poland"
+      }
+     },
+     {
+      "area": "DEU",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range1",
+       "from": "rare in Eastern Germany",
+       "to": "rare in Eastern Germany"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range4",
+       "from": "it appears to be quite unknown in Denmark",
+       "to": "Spain, and Italy"
+      },
+      "why": "the book says the bird appears to be quite unknown in these lands"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "not uncommon in Livonia",
+       "to": "not uncommon in Livonia"
+      },
+      "why": "the passage gives the name Livonia and says no more of where that place lies"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "it has been taken in the neighbourhood of Moscow",
+       "to": "it has been taken in the neighbourhood of Moscow"
+      },
+      "why": "the book says that the bird has been taken there: specimens caught, not a statement that it lives there"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "has been captured in Bohemia and in Southern Austria",
+       "to": "has been captured in Bohemia and in Southern Austria"
+      },
+      "why": "the book says that the bird has been captured there: specimens caught, not a statement that it lives there"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range1",
+       "from": "it is said to breed in the Hautes-Pyrénées",
+       "to": "it is said to breed in the Hautes-Pyrénées"
+      },
+      "why": "the book gives this as a thing that is said (“it is said”), not as a statement of its own"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "name5",
+       "from": "the great flight of Woodpeckers",
+       "to": "over the Hebrides",
+       "also": [
+        "range3"
+       ]
+      },
+      "why": "a flight of woodpeckers that visited those islands on two occasions; in another passage the book’s writer figures the bird as one of “our accidental visitors”"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "TUR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Turkey"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Germany is filled whole, though the book’s words are “rare in Eastern Germany”; Norway is drawn as its main part. Livonia, Moscow, Bohemia, Southern Austria, the Hautes-Pyrénées and the lands where the book says the bird appears to be quite unknown are not drawn.",
+    "on": [
+     "range4",
+     "range1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1873: Sweden, Norway (its main part) and Finland as the bird’s native home, Poland for “tolerably common in Poland”, and Germany whole for “rare in Eastern Germany”. Turkey is filled for a sentence of Wikipedia’s. Not filled: the lands where the book says the bird appears to be quite unknown (Denmark, the Low Countries, the greater part of France, Spain and Italy). Moscow, Bohemia, Southern Austria and the Hautes-Pyrénées are not filled: the book’s words for them are “has been taken”, “has been captured” and “it is said to breed”. Livonia, which the book also names, is not drawn. No part of Great Britain is filled, and the Hebrides are not drawn: the book figures the bird as an accidental visitor. The Balkans, named in the first line below, are not drawn; Korea and Japan, named under it as the far end of the range, are not filled. Northern and central Europe, named in that first line, and the Nordic countries, named under Conservation, are not filled as a whole.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "nd1",
+     "nd2",
+     "nd3",
+     "nd4",
+     "nd5",
+     "nd6",
+     "rng1",
+     "rng1b",
+     "con1",
+     "ff1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "One race lives in northern and central Europe, another in Turkey and the Balkans.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Ten more races live to the east of these, as far as Japan and Korea.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1873 book gives its native home as Sweden, Norway, Finland and other parts of Scandinavia.",
+      "on": [
+       "range4",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the Nordic countries its numbers have gone down.",
+      "on": [
+       "wp:Distribution/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Because its numbers fell in Sweden, the government there has enacted protection for it in a national plan, the Biodiversity Action Plan.",
+      "on": [
+       "wp:Distribution/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1873 book on the birds of Great Britain figures this woodpecker as “one of our accidental visitors”.",
+      "on": [
+       "range3",
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "After a careful comparison, its writer judged one specimen to be a young bird of this species: doubtless, he says, one of those killed from a great flight of woodpeckers that twice visited the Hebrides. Most of that flight, he thought, were in all probability the same.",
+      "on": [
+       "name5",
+       "name6",
+       "range3",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "On one specimen the white rump is missing, an 1873 book says; yet lift the long black feathers of its back, and a large amount of white will be found beneath.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Johann Matthäus Bechstein, a German naturalist, described it in 1802 and named it Picus leucotos.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its genus today is Dendrocopos, a genus that Carl Ludwig Koch, a German naturalist, introduced in 1816.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It has twelve recognised subspecies. One, owstoni, is sometimes counted as a species of its own, the Amami woodpecker.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1873 book heads its account Picus leuconotus, Bechst., and White-backed Woodpecker; Wikipedia’s article gives Bechstein’s name for it as Picus leucotos.",
+      "on": [
+       "H:s",
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "It appears to be quite unknown, the book adds, in Denmark, the Low Countries, the greater part of France, Spain and Italy.",
+   "on": [
+    "range4"
+   ],
+   "why": "the legend and the line under the map already show the book’s own words for these lands; said again in a line it only made the Range longer"
+  },
+  {
+   "say": "An 1873 book, citing Meyer, has it not uncommon in Livonia; the passage goes on to call it tolerably common in Poland and rare in Eastern Germany.",
+   "on": [
+    "range1"
+   ],
+   "why": "the legend and the line under the map already show the book’s own words for these lands; said again in a line it only made the Range longer"
+  },
+  {
+   "say": "The book adds that it has been taken near Moscow and captured in Bohemia and in Southern Austria, and that it is said to breed in the Hautes-Pyrénées.",
+   "on": [
+    "range1"
+   ],
+   "why": "the legend and the line under the map already show the book’s own words for these lands; said again in a line it only made the Range longer"
+  },
+  {
+   "say": "The first bird of the species to be described came from Silesia, a historical region that lies mainly in Poland.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "a fact for specialists; Poland is filled on the map for the book’s words, and a fifth tile is more than Its names holds"
+  },
+  {
+   "say": "Wikidata has a litter size of 3.9.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count"
+  },
+  {
+   "say": "Wikidata has 15 days on the eggs.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "its source is the Handbook of the Birds of the World, a work this site links and never copies; the article’s figure stands"
+  },
+  {
+   "say": "The game card gives a wingspan of 39 cm.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "it lies inside the article’s span, and of the card only the nest is shown"
+  },
+  {
+   "say": "An 1873 book says the male of the bird it calls P. major has only the nape crimson, and that its young lack the streaks on the flanks.",
+   "on": [
+    "size3",
+    "size4"
+   ],
+   "why": "they tell of the other bird; the page keeps to what the book says of this one"
+  },
+  {
+   "say": "The writer of the 1873 book figured the bird in the hope that people who had procured other examples would make them known.",
+   "on": [
+    "range3"
+   ],
+   "why": "the fun fact already tells why he figured it; left out for length"
+  },
+  {
+   "say": "The book’s writer sets his opinion against a statement of Messrs. Sharpe and Dresser.",
+   "on": [
+    "name6"
+   ],
+   "why": "the passage does not say what the two men stated; the fun fact tells the writer’s own opinion only"
+  },
+  {
+   "say": "The life spans as two figures on a ruler of years; the nest hole’s two measures as figures.",
+   "on": [
+    "wp:Life_Span/p1/s1",
+    "wp:Ecology/p1/s1"
+   ],
+   "why": "the page may show 17 of Wikipedia’s own words at most; they are spent on the length, the wingspan, the clutch, the days on the eggs, two food words and one land’s name, and these facts are said in lines"
+  },
+  {
+   "say": "Nuts and seeds as food pictures.",
+   "on": [
+    "wp:Ecology/p1/s3"
+   ],
+   "why": "no picture of the build has been held against “nuts”, and the words under pictures are counted as Wikipedia’s own; both foods are said in a line"
+  },
+  {
+   "say": "The article writes two of the calls out in letters.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the page writes no sound out in letters; its line says what the sentence tells of the two calls, that one is soft and the other longer"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The book (Gould, 1873, on the birds of Great Britain) heads its account with an older scientific name, Picus leuconotus; the article gives the name Bechstein used as Picus leucotos. The page shows both spellings, each as its source’s. Lines that rest on passages naming P. leuconotus cite the heading too, so that a reader sees whose name it is.",
+  "The book does not hold the bird to be a British resident: its writer figures it as an accidental visitor, on the strength of one specimen and of a flight of woodpeckers over the Hebrides. An accidental visitor is a straggler, so no part of Britain is filled; the fun fact tells it as the writer’s.",
+  "The passage on Livonia, Moscow, Poland, Germany, Bohemia, Austria and the Pyrenees begins with the words that give Meyer as its source. Whether Meyer stands behind the whole passage or only its first statement cannot be told from the words: the page gives Livonia as Meyer’s and the rest as what the passage goes on to say.",
+  "The map, the book’s fills: Sweden, Norway (drawn as its main part, by ruling 1 on European lands) and Finland for the passage on the native home; Poland for “tolerably common”; Germany whole for “rare in Eastern Germany” (rare is not a straggler, by the table’s row; the set has no eastern part of Germany, so the land is filled whole by the note on a land’s part, and the line under the map names the part).",
+  "The map, Scandinavia: the passage adds “other parts of Scandinavia” after the three lands. By the table’s row that word is drawn as Norway’s main part and Sweden, which are filled on their own names; nothing more is filled for it, and the fills rest on the lands’ own names.",
+  "The map, what the book names and is not filled: Denmark, the Low Countries, France, Spain and Italy (the book: unknown there); Moscow (taken), Bohemia and Southern Austria (captured), the Hautes-Pyrénées (said to breed): each a hedge; the Hebrides and Britain (an accidental visitor); Livonia. Livonia is an old name that is not plainly the same land as one area of the map’s set (as far as the writer of this page knows, without a source in hand, it took in parts of what are now Latvia and Estonia), so nothing is filled for it; the reason shown beside it keeps to what the passage says, because its reader is given the passage and not the list of areas.",
+  "The map, from the article: Turkey is filled for the sentence that gives one race to the Balkans and Turkey (clause “named”). The Balkans are no area of the set. Korea and Japan are named only as the eastern end of the range and would stand far apart from every fill, so by the rule they stay plain. The set’s Northern Europe was tried once for the article’s northern Europe, and the generator refused it: it would paint over the whole of the book’s fill of Sweden, Norway and Finland. It also holds Denmark, where the book says the bird is unknown, and Britain. The line under the map says that the region is not filled as a whole.",
+  "The line under the map also says that the Nordic countries, named under Conservation, are not filled as a whole: Sweden, Norway and Finland are filled for the book, Denmark is not. The western Palearctic, named in the lead as the frame of a comparison of sizes, is no place of the bird and is not named under the map.",
+  "The days on the eggs: the article has 10–11 days; Wikidata has 15 days, citing the Handbook of the Birds of the World (a work this site links and never copies), so only the article’s figure is shown.",
+  "The clutch: the article has three to five eggs; Wikidata’s litter size of 3.9 is no whole number and is not shown.",
+  "The nest hole: the article’s “about” stands before the width; whether it also covers the depth cannot be told. The line puts “roughly” before both measures.",
+  "The other woodpecker of the book’s comparisons, P. major, is not said in the passages to be the great spotted woodpecker of the article; the page calls it “the one it calls P. major” and does not join the two.",
+  "The weight: no sentence, list or caption of the article gives one, Wikidata’s item has no mass, and the book’s passages give none. AnAge (Build 15) lists an adult weight of 117 g, and the page shows that line of the data set under How it looks.",
+  "The longest life: AnAge lists 15.9 years on record, in the wild. The article says that a wild bird can live three to four years and a captive one about eleven, and the page tells that in a line of its own. The two sources do not agree. A figure of the data set does not stand beside a statement of the same thing from the article, so AnAge’s is not shown; the pair is left here for a person to read.",
+  "S3: no sentence of the article speaks of a status; status_read is empty. The status is Wikidata’s alone.",
+  "Food pictures: “beetles” under the beetle (a stand-in, named under the pictures) and “berries” under the blackcurrant are pairs a reader of pictures has held before.",
+  "Wikipedia’s own words are few on so short an article (at most 17): they are spent on four figures, two words under food pictures and Turkey’s name in the legend.",
+  "The checker: its test that no sentence of the article stands whole on the page also asks that more than 20 sentences of the article be looked for. The article has 20 sentences, 19 of them of five words or more, so that one assertion cannot be met for this bird by anything a spec says; no sentence stands whole on the page."
+ ]
+}

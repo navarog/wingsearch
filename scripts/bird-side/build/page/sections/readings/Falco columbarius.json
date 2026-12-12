@@ -1,0 +1,1084 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Falco columbarius",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The merlin is a small falcon, a swift flier and a skilled hunter. Its speciality is small birds, from sparrow size to dove size.",
+   "key_sha256": "841f8a24de05c2cf6e40d438ab081bedee1bbd1185206b516a1a387d6ff91025",
+   "note": "Grounds: \"small species of falcon\", \"swift fliers and […]\". Leaving out the medium-sized shorebirds is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 24–33 cm",
+   "key_sha256": "598e41ea8a0340d60dc597debb1fbf78f0471311ec1695481ad168c5e61047a5",
+   "note": "Grounds: \"24–33 cm ... long\". The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 50–73 cm",
+   "key_sha256": "a08e90d433c4945591a4a02a369adb87f19ced44b1ac6c57b9b1036ebf1fc900",
+   "note": "Grounds: \"a 50–73 […]\". The figure is named as the wingspan, as the sentence says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For centuries it has been well thought of as a bird for falconry. An 1895 book says no falcon ranks before the merlin for courage and speed.",
+   "key_sha256": "a50564b6974698a6e7067c71f1af5698aa012847dc97ad1bcbcdca9d5f4f5614",
+   "note": "Grounds: \"has for centuries […]\" and Blanford 1895, \"For courage and speed no Falcon ranks before the Merlin\". The source is a book and the year is right.",
+   "rests_on": [
+    "wp:lead/p1/s6",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Quite unafraid, it readily goes for any prey that moves about in plain view.",
+   "key_sha256": "b346106c3fb89bffedd2598d9b765cf88ec5f919803fd37bd5c705ad347651a9",
+   "note": "Grounds: \"quite unafraid, so […]\". \"Moves about in plain view\" is a plain rewording.",
+   "rests_on": [
+    "wp:Ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "What a grown male may weigh: 125 […]",
+   "key_sha256": "eeb9e2e06d7b70be2bc44a1ba237f8121a2b34ff0260bafd0f212fa1b267fb87",
+   "note": "Grounds: \"adult males may […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "What a grown female may weigh: 190–300 g",
+   "key_sha256": "fea1b9baf4cf8fce79ecca9c5e3230be8cd43fd9193a70a9c09d0b752838ddb9",
+   "note": "Grounds: \"females 190–300 g\", governed by \"may weigh\". The hedge is kept.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females are slightly larger than males. That lets the two hunt different prey, and shrinks the territory a pair needs to feed itself.",
+   "key_sha256": "2540522c43517f3e76fdf83a34c81ef808760fb9b7c98c7f46d3d096a997ef97",
+   "note": "Grounds: \"with females being […]\" and \"allows males and […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s back is blue-grey, from silver-grey to nearly black by subspecies. Females and young are brownish-grey to dark brown above, whitish-buff with brown spots below.",
+   "key_sha256": "d23b717555a088ccfc92bbab6157ad7fb115bd1dd77602a73558176abb21efef",
+   "note": "Grounds: \"blue-gray back […]\" and \"brownish-gray to […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Merlins live in fairly open country: scrub of birch or willow, moorland, and grassland such as prairie or steppe, but also taiga forest and parks, anywhere between sea level and the treeline.",
+   "key_sha256": "948cf0ca136e36b462c427b3e10b676bbde97b484a17a283ab794aa6adb0f3fd",
+   "note": "Grounds: \"fairly open country […]\" and \"from sea level […]\". Dropping \"shrubland\" is an omission.",
+   "rests_on": [
+    "wp:Ecology/p1/s1",
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It even lives where people have settled, given low and high plants, enough prey and places to nest.",
+   "key_sha256": "2064dffcadbb14a48b2d9f34466e43b4a8fffdede1a2303fc3963c39f4205b2a",
+   "note": "The source says it \"will even live […] ... and nesting sites\". The line says the same.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "hab4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In North America some have taken to city life so well that they no longer migrate.",
+   "key_sha256": "5806be8d5705383592fd6c3975b22750bb5160780bc1c322a695f28985f55611",
+   "note": "The source says \"some merlins becoming […]\" of North American populations. The line keeps \"some\" and leaving out \"in recent decades\" is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "preyw",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most prey, above all in the breeding season, are smallish birds that weigh: 10–40 g",
+   "key_sha256": "489b2bef3620a97f7a4ecce468b4c796fbd13cfbb9cb809aec374c81d42d1f4f",
+   "note": "The source says \"In particular during […]\". The figure, the unit and the hedges all match.",
+   "rests_on": [
+    "wp:Ecology/p5/s1"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nearly any kind of small bird is taken; in each place it prefers whichever is most plentiful.",
+   "key_sha256": "df605523825d4e9503ddd31344a6fccd214b98e90354521a9474eaae44d222d5",
+   "note": "The source says \"Almost any such […]\". \"Nearly any\" and \"in each place\" render this faithfully.",
+   "rests_on": [
+    "wp:Ecology/p5/s1",
+    "wp:Ecology/p5/s2"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bigger birds and other animals round out its diet; outside the breeding season they can be a considerable part of it.",
+   "key_sha256": "6b4ac9b934162ac714d673c0041bd8b78a734b7002ed512883e3afba849917f2",
+   "note": "The source says \"Larger birds ... and other animals ... complement its diet\" and \"more important outside […]\". The line keeps the \"can\".",
+   "rests_on": [
+    "wp:Ecology/p6/s1",
+    "wp:Ecology/p6/s2"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It even takes rock doves that weigh as much as it does.",
+   "key_sha256": "5ce29f66e60ab85f18ea611752fdf661351e6b8a887dd1f319c26c0de4e49c49",
+   "note": "The source says \"even rock doves […]\" among the larger birds taken.",
+   "rests_on": [
+    "wp:Ecology/p6/s1"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–5 eggs",
+   "key_sha256": "64c98abffc4545cb621ce6273e52087fc92716c4bc3d0866856183886c0abe5e",
+   "note": "The source says \"Three to six […]\". The line keeps \"usually\" and the 4–5 span.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "sit",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female’s share of the sitting: about 90%",
+   "key_sha256": "ec85b58ce1bb200e1e182aeefaa0ffe2772d299f4980cf0d1f747cad5ae6463a",
+   "note": "The source says \"Incubation is performed […] hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Reproduction/p2/s4"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs: 28–32 days",
+   "key_sha256": "be1151473d8936be887dc1043ce5d9e6361cb4814e45a77382839a70e5c70b3c",
+   "note": "The source says \"The incubation period […]\".",
+   "rests_on": [
+    "wp:Reproduction/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hatching to fledging, or so: 30 days",
+   "key_sha256": "624b84642fbda164d6bf5646e6f5d621bbed2d6761487548e5473bd0650ec9a0",
+   "note": "The source says \"The young fledge […]\", which follows the incubation and so counts from hatching. The hedge \"or so\" is kept in the label.",
+   "rests_on": [
+    "wp:Reproduction/p2/s6"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Merlins build no real nest of their own. Most use an abandoned nest of a hawk or of the crow family (a crow’s or a magpie’s above all), among conifers or mixed trees.",
+   "key_sha256": "57e3a02bc6b4418b1805407af6baafcdea573892eb10e9961daf3bdee3bc9ec8",
+   "note": "The line matches \"does not build […]\" and \"Most will use […].\"",
+   "rests_on": [
+    "wp:Reproduction/p1/s3",
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On moors the female usually scrapes a hollow in thick heather instead; an 1895 book says simply that it nests on the ground.",
+   "key_sha256": "9355c46d5813dd8fd5c3ee6229be0f6a8320035bc04f7f28bd2fe19367fc7215",
+   "note": "The line matches \"In moorland… the female will […]\", and Blanford 1895 says \"nests on the ground\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s5",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are rusty brown, about 40 mm by 31.5 mm on average. An 1895 book calls them brick-red, and counts 4 to 6 to a clutch.",
+   "key_sha256": "68f8404c0ea9f8741fb0c39ddca389c202d05ea94551d5fdd4fcb5a4ea16e0d2",
+   "note": "The line matches \"rusty brown eggs […]\", and Blanford 1895 says \"4 to 6 brick-red eggs\".",
+   "rests_on": [
+    "wp:Reproduction/p2/s2",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A merlin relies on speed and agility. Often it hunts in fast, low flight, and uses trees and big shrubs to surprise its prey.",
+   "key_sha256": "f784b631cecfd7c56f6bb8a6c5b3918cd8d1a591bd32bcfdd2a96207425baa43",
+   "note": "The line matches \"rely on speed […]\" and \"often hunt by […]\", with the hedge \"often\" kept.",
+   "rests_on": [
+    "wp:Ecology/p3/s1",
+    "wp:Ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It actually catches most of its prey in the air, chasing startled birds from behind.",
+   "key_sha256": "e3ceb033f3f1c319f5ac13740837465b2043f1952b1818cb4b10c363e4b614f8",
+   "note": "The line matches \"actually capture most […]\"; \"from behind\" is a plain rendering of \"tail-chase\".",
+   "rests_on": [
+    "wp:Ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "low",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typical height of that low flight above the ground: under 1 m",
+   "key_sha256": "620ffd3533f02fc596762f823fb1888539b76b2c5655545d5b2d6d3ddd7174dc",
+   "note": "The figure matches \"typically less than […]\" for the low hunting flight, with the hedge \"typically\" kept as \"Typical\".",
+   "rests_on": [
+    "wp:Ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even in bad conditions it usually catches one target in 20; in good ones, almost half of its attacks succeed.",
+   "key_sha256": "ea6ecd56acd769fece8bd3c8edb71ae4e0d9c16c3541a55416ac6c2178451647",
+   "note": "The line matches \"Even under adverse […]\", with \"usually\" and \"almost\" kept.",
+   "rests_on": [
+    "wp:Ecology/p4/s4"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other meat-eating birds mostly avoid merlins, which are aggressive and agile. A merlin is so keen to drive bigger raptors from its territory that one can know it by that.",
+   "key_sha256": "bf0aadf5f2bd78c52165a94307938d8658db8e1c5d38c2955a8c5756be41437b",
+   "note": "\"In general, however […]\" is fairly rendered as \"mostly avoid\". The line also matches \"so pronounced that […]\".",
+   "rests_on": [
+    "wp:Ecology/p7/s3",
+    "wp:Ecology/p7/s4"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the 1895 book the map fills the Punjab alone, as a winter place. “About this map” lists the book’s places that are not drawn.",
+   "key_sha256": "d98fb1ffcc713b90b9bd39e57ef589c039adae8560389334e75531ff8c86087a",
+   "note": "The legend shows only Winters: \"the Punjab\" (the book's words). The list \"Named in the book, not drawn\" gives the book's other places: the Palæarctic region, the Western Himalayas, Sind and Gilgit.",
+   "rests_on": [
+    "range0",
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a falcon of the Northern Hemisphere, with many subspecies across Eurasia and North America. It breeds in the north; in winter some migrate to subtropical regions and the northern tropics.",
+   "key_sha256": "c53b8e69419cbece3303b299dd8bff3e501324e4837ef59aacac3f5bf1ee9a5f",
+   "note": "The line matches \"from the Northern […]\" and \"breeds in the […]\", with \"some\" kept.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most populations migrate to winter in warmer regions: birds of northern Europe move to North Africa and southern Europe, North American ones to lands from the southern United States down to northern South America.",
+   "key_sha256": "61657b8ba70fd8d09f634044e3264d682e054200625731f021b18cb675978b2c",
+   "note": "Grounds: \"Most populations are […]\"; northern European birds go to southern Europe […], North American ones to \"the southern […]\".",
+   "rests_on": [
+    "wp:Ecology/p2/s1",
+    "wp:Ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In mild breeding lands by the sea, such as Great Britain and western Iceland, it only moves down in winter from high ground to coasts and lowlands.",
+   "key_sha256": "c344b34d4aa3f6cd52e6efdaf59507d951fc2acbd7e1873ef339a102bb26788b",
+   "note": "Grounds: \"milder maritime parts […] ... and western Iceland\", where it \"merely deserts […]\". Leaving out the Pacific Northwest and Central Asia is an allowed omission.",
+   "rests_on": [
+    "wp:Ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By far its most serious threat in the long run is the destruction of habitat, above all where it breeds.",
+   "key_sha256": "70000eeca207a41d401076767c59572326edc3243b691b1034dc2366063588fd",
+   "note": "Grounds: \"By far the […].\"",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Perhaps the commonest fatal accident is a crash into something man-made, especially during an attack; that may explain almost half of all early deaths.",
+   "key_sha256": "9ea336aa84ff0f0e2890fe6c7284cfd17b31407d64a2c7cdb7b60d41e984f2eb",
+   "note": "Both hedges are kept: \"Perhaps the most […]\" and \"may account for […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p4/s1",
+    "wp:Status_and_conservation/p4/s2"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "con4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "During the 1960s and the 1970s pesticides thinned eggshells and broods failed; numbers fell, in Canada above all. Since DDT and chemicals like it were restricted, numbers have bounced back.",
+   "key_sha256": "182176e0e15fe93e26c61be62b108e7ef22606892d0531ac9a17883ac1aaf746",
+   "note": "Grounds: in the 1960 […]\", remedied by \"restrictions on the […]\". Saying \"pesticides\" for organochlorine pesticides is plainer wording.",
+   "rests_on": [
+    "wp:Status_and_conservation/p4/s3",
+    "wp:Status_and_conservation/p4/s4"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "con4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In recent decades North America’s merlins have increased significantly; Europe’s rose until about 2000 and have been steady since.",
+   "key_sha256": "0a4c25f8415247a9896037ccb3f59418584944c36f6d477218d0a435245fbab3",
+   "note": "Grounds: \"In recent decades […].\"",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have even watched merlins try to “catch” trains and cars.",
+   "key_sha256": "b7cf38ceedd87c0a91d1d8797e3181afd5c60e52f10cb411885f5068d6364ffc",
+   "note": "Grounds: \"Merlins have even […]\".",
+   "rests_on": [
+    "wp:Ecology/p4/s3"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A merlin can be seen following a sharp-shinned hawk about, to catch the birds that flee from that hawk’s ambush out into the open.",
+   "key_sha256": "df2c30f76a97e395dc09d34a976a2fcf2c2d470c29bc56cb70eba48238865ae0",
+   "note": "Grounds: it \"can, for example […]\".",
+   "rests_on": [
+    "wp:Ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the Cayman Islands, bananaquits have been noted dying, unharmed, of what looked like a heart attack or a stroke when a merlin came for them and they had no escape.",
+   "key_sha256": "ba2a1768b122774a8ebda71a55c82e7f18a6a44bc25f7a07ca9b9d349d3c0cf1",
+   "note": "Grounds: \"In the Cayman Islands ... bananaquits were noted […].\"",
+   "rests_on": [
+    "wp:Ecology/p5/s4"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name goes back to esmerillon, an Old French word. It has nothing to do with Merlin, the wizard of the King Arthur legends, though the two are spelt and spoken alike.",
+   "key_sha256": "1b109df6c565916422131cae8bb94172a39e47b470f80d76f1fdd40be8162fc3",
+   "note": "Grounds: \"ultimately derives from […]\" and \"Despite the identical […]\".",
+   "rests_on": [
+    "wp:Nomenclature/p2/s2",
+    "wp:Nomenclature/p3/s1"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Far into the twentieth century North Americans widely knew it as the “pigeon hawk”, for looking like a pigeon in flight. Its scientific name keeps the comparison: columbarius is Latin for “to do with doves”.",
+   "key_sha256": "a1ee8ee5ce04e28703569c122f33fd1eb846f82b8c60080c1e9afb3aa406b5c5",
+   "note": "The grounds say it was 'widely known […]'. They also say columbarius means 'of or pertaining […]'.",
+   "rests_on": [
+    "wp:Nomenclature/p2/s5",
+    "wp:Nomenclature/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book lists the bird as “Æsalon regulus. The Merlin.” Wikipedia’s article calls it Falco columbarius.",
+   "key_sha256": "d3ac3351581d8413762b3246514d0a6e7170640f0924b9223b19a2f38e33d664",
+   "note": "The book entry reads '1263. Æsalon regulus. The Merlin.' (Blanford, 1895), and the article opens with 'The merlin (Falco columbarius)'.",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A heavy male can outweigh a light female.",
+   "key_sha256": "02ebf5954927cfed5dd29b6c4f3ab4da009943f8a69fbdd62bafd4698b6f8ed9",
+   "note": "Males weigh 125–210 g and females 190 […], so a male of up to 210 g can outweigh a female of 190 g.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects” and a rat for “small mammals”, two of the other kinds of animal it eats.",
+   "key_sha256": "7142692c44bacc907d9ada7d68eddbea190d386bcb74b2d6ba59514933ac96a8",
+   "note": "The diet sentence names 'insects (… beetles)' and 'small mammals (… rodents)' among the 'other animals' that 'complement its diet'. The pictures are a beetle and a rodent, held as stand-ins.",
+   "rests_on": [
+    "wp:Ecology/p6/s1",
+    "wp:Ecology/p6/s1"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "After that the young need their parents for at most 4 weeks more.",
+   "key_sha256": "59b106e2c120c0e2b5b09ff2a0ba78ccb82d48c4353ac8ac71e3bdab6165b105",
+   "note": "The grounds say the young 'fledge […]'; 'at most 4 weeks' keeps the 'up to'.",
+   "rests_on": [
+    "wp:Reproduction/p2/s3",
+    "wp:Reproduction/p2/s6"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “The Palæarctic region”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "e986755737e2d7fbc0cb618856491db8d18466aa692f816f9258058323016c4f",
+   "note": "The book names 'The Palæarctic region'. That is a broad zoogeographic region, not a land of the kind the map fills.",
+   "rests_on": [
+    "range0"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Western Himalayas”, and the map does not draw it: a range of mountains, named with a direction.",
+   "key_sha256": "ef75d802e05d4eefed40d19145d11530ed804101d5cde9d07cd9d1d738668dfe",
+   "note": "The book's words are 'found in the Western Himalayas … in winter'. That is a mountain range named with a direction, which the rules exclude.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Sind”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "9c961680305f252ecfda90aa64b79d99f9cb76d7a4b7dcc060c642b10b8c77cb",
+   "note": "The book says the Merlin is found in 'the Punjab and Sind … in winter'. The map's set is not given here; since it holds Punjab, it may hold Sindh, another spelling of Sind, which would make the line false.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Gilgit at the same season, and probably breeds farther north”, and the map does not draw it: no area of the map’s set is named Gilgit; “farther north” is a direction, and the book says “probably”.",
+   "key_sha256": "dce921405033964ab0ceb4d8f086720b59a72f49b2ff6c8fc68295ff625ea6cd",
+   "note": "The book says 'visits Gilgit at the same season, and probably breeds farther north'. 'Farther north' is a direction and the breeding is hedged with 'probably'.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Punjab is filled from the book of 1895, every other place for a sentence of Wikipedia’s. Southern Europe, Northern Africa and the South of the United States, under “Lives”, are lands that migrating merlins move to. The rest of Eurasia and North America is left plain, and northern South America, named below, is not drawn.",
+   "key_sha256": "79eaf5badadb9271dd755613cd7b28647ec18eebadcd0db70e63d30754d92f4a",
+   "note": "The map summary has 'Winters: Punjab' from the 1895 book and fills the other areas from Wikipedia sentences. 'Southern Europe and […] 'the southern United States' come from the sentence on where northern birds 'move to'. Northern South America is named but not drawn, which matches the note.",
+   "rests_on": [
+    "range1",
+    "wp:Ecology/p2/s3",
+    "wp:Ecology/p2/s3",
+    "wp:Status_and_conservation/p1/s3",
+    "wp:Status_and_conservation/p4/s3",
+    "wp:Ecology/p2/s2",
+    "wp:Ecology/p2/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Ecology/p2/s1",
+    "wp:Ecology/p2/s2",
+    "wp:Ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Punjab” (a state of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “the Punjab”. The legend’s word rests on: “but only, so far as is known, in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c4b75706ab896997f64719e6f41a8a3a604bfd313dd336999acd0276fdf74ab4",
+   "note": "The book says the Merlin \"is found in ... the Punjab ... but only, so far as is known, in winter\", which carries a Winters fill. The book's Punjab was the larger British-Indian province, so the map's state is only a part of it, and the rule allows that.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “England”, “Scotland” and “Wales” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Great Britain”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "407c7e928137bffb56a05acdd4a89d197b37497627739f57642993e12572f11b",
+   "note": "\"Great Britain\" is named as one of the \"milder maritime […]\", so it is a place where the bird breeds. England, Scotland and Wales make up Great Britain.",
+   "rests_on": [
+    "wp:Ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “western Iceland”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d10f0cf76c054abcd677b781bfd300e6322cd7af662d3257ec1750d07a0c1dd8",
+   "note": "\"western Iceland\" is named as part of \"its breeding range\". By the stated rule a part fills the whole land.",
+   "rests_on": [
+    "wp:Ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” is filled and listed under “Lives”, for these words of Wikipedia’s: “European Russia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "76b4b6079c1417c53d79b2c5495af9390fc8d73933652a149a699e6a3d681263",
+   "note": "\"as many as […]\" says the bird is found there. The hedge \"perhaps\" bears on the count, not on whether the bird is present.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Canada” is filled and listed under “Lives”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "de8762da88ccf4b0a080073e73a2d15c63e6ff73192c63db338b7f44d5f9edc3",
+   "note": "Canada is named only in passing, as the place of \"declines ... particularly in Canada\" from pesticides. The sentence speaks of declines, not of where the bird lives.",
+   "rests_on": [
+    "wp:Status_and_conservation/p4/s3"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Southern Europe” and “Northern Africa” are filled and listed under “Lives”, for these words of Wikipedia’s: “southern Europe and North Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "dda488089386a311b8f6bc271b02d5fc0babcbd6f8de1e6e41d696a3543bfc1c",
+   "note": "\"Northern European birds […]\" says the birds are found there, in their seasonal range. \"Lives\" claims no more than that.",
+   "rests_on": [
+    "wp:Ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South (United States of America)” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern United States”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "22e3167facbe2d6aa536dc4a6c0f7259f4a1ffae137c89b71991b9c8b723ed03",
+   "note": "\"North American populations [move] to the southern […]\" says the birds are found there. \"Lives\" claims no more than that.",
+   "rests_on": [
+    "wp:Ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "442cd86379f661bd74c44c1b5455b7409b7fedf71aaeb837e1cb44409a1ea126",
+   "note": "The sentence says the bird \"is considered a […]\". It states no other status and no year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small, swift and unafraid",
+   "key_sha256": "2ea0e496a7ee1079d3fbc08cae260c959844493e939a706330d8806171ab1066",
+   "note": "\"small species of falcon\", \"swift fliers\" and \"quite unafraid\" carry each word of the title.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s6",
+    "range3",
+    "wp:Ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "74757db485e36b7c592fe0880716ddd2077788816bb5d67655c1a55f3f9df7fd",
+   "note": "The part gives weights, the size difference between the sexes and the plumage colours, so it is about size and look.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whole span: three to six.",
+   "key_sha256": "696c7c462775fb7e173b2a74568b8e050453e6a6a91152828ea190b8adfef3d4",
+   "note": "The source says \"Three to six […].\" The line \"The whole span: three to six\" gives the full range, and the usual 4–5 stands beside it.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the page shows \"platform\" under these words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "From the 1895 book the map fills the Punjab alone, as a winter place. “About this map” lists the book’s places that are not drawn.",
+   "key_sha256": "e317edd5eb80d80b55a095765ea82ff46c501cd4297ddb8218dd6aff5f0e56af",
+   "note": "The legend fills only Punjab from the book, under Winters, from “the Punjab … but only, so far as is known, in winter.” The other places the book names are listed as “Named in the book, not drawn”.",
+   "rests_on": [
+    "range0",
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In mild breeding lands by the sea, such as Great Britain and western Iceland, and in Central Asia too, it only moves down in winter from high ground to coasts and lowlands.",
+   "key_sha256": "924872422aea17a4bcc2606edff3aa7bbf3799cd470c95434bcd3807ecc06fea",
+   "note": "This matches “it merely deserts […]” for Great Britain, western Iceland and Central Asia. Leaving out the Pacific Northwest is allowed.",
+   "rests_on": [
+    "wp:Ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “Sind”, and the map does not draw it: no area of the map’s set has that name, spelt Sind or Sindh.",
+   "key_sha256": "20b77781884d36c1010d8e6dc96f8028b66763c706f2ab271299cf69a5d71a3f",
+   "note": "The map does list Sind as “Named in the book, not drawn”. But the map's set of area names is not among the grounds, so the claim that no area there is spelt Sind or Sindh cannot be checked.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The Punjab is filled from the book of 1895, every other place for a sentence of Wikipedia’s. Southern Europe, Northern Africa and the South of the United States, under “Lives”, are lands that migrating merlins move to. The rest of Eurasia and North America is left plain, and northern South America, named below, is not drawn.",
+   "key_sha256": "41295e85b3f7756a53de1ffb3d45515422d36873956f7bb854bf2bf2c10f5d9b",
+   "note": "Only Punjab is filled from the book. “Northern European birds […]” carries the migration claim, and the map's list leaves northern South America and the rest of Eurasia and North America undrawn.",
+   "rests_on": [
+    "range1",
+    "wp:Ecology/p2/s3",
+    "wp:Ecology/p2/s3",
+    "wp:Status_and_conservation/p1/s3",
+    "wp:Ecology/p2/s3",
+    "wp:Ecology/p2/s2",
+    "wp:Ecology/p2/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Ecology/p2/s1",
+    "wp:Ecology/p2/s2",
+    "wp:Ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Central Asia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Central Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6575410481766d1a4df18f916533af5b12504acf29b78fbb06b495c0f45b1807",
+   "note": "“as well as […]” says the bird stays in Central Asia, which supports “Lives”. No hedge is put on it.",
+   "rests_on": [
+    "wp:Ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "From the 1895 book the map fills the Punjab alone, as a winter place. Sind, which the book names with it, is not drawn; “About this map” lists the book’s other places that are not drawn.",
+   "key_sha256": "b9f42b69260eb63c08a6e9919255bb6a485371d5adc58cabb4941884833c4f69",
+   "note": "The book says the Merlin is found in 'the Western Himalayas, the Punjab and Sind, but only, so far as is known, in winter', and the map fills only Punjab under Winters, so that part holds. But the map's list 'Named in the book, not drawn' gives the Palæarctic region, the Western Himalayas and Gilgit and leaves out Sind, so the line's suggestion that 'About this map' lists all the book's undrawn places, Sind among them, is not borne out.",
+   "rests_on": [
+    "range0",
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The Punjab is filled from the book of 1895, every other place for a sentence of Wikipedia’s. Southern Europe, Northern Africa and the South of the United States, under “Lives”, are lands that migrating merlins move to. The rest of Eurasia and North America is left plain, and northern South America, named below, is not drawn.",
+   "key_sha256": "37d6ca1d4a8c95fe0985ce2d0b13300754f24bacc2fc6fc14b785c926cb52309",
+   "note": "Only Punjab rests on the 1895 book ('the Punjab… in winter'); every other fill rests on a Wikipedia sentence. 'Northern European birds […]' carries the line on migrants, and the map's own words show that northern South America is not drawn and no other land is filled.",
+   "rests_on": [
+    "range1",
+    "wp:Ecology/p2/s3",
+    "wp:Ecology/p2/s3",
+    "wp:Status_and_conservation/p1/s3",
+    "wp:Ecology/p2/s3",
+    "wp:Ecology/p2/s2",
+    "wp:Ecology/p2/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Ecology/p2/s1",
+    "wp:Ecology/p2/s2",
+    "wp:Ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "From the 1895 book the map fills the Punjab alone, as a winter place. Not drawn: Sind, which the book names with it, and the three places that “About this map” lists (the Palæarctic region, the Western Himalayas, Gilgit).",
+   "key_sha256": "27f911dc21e636f2c69545bec6aba04269089d4884706f0bc467ed8d53bc6935",
+   "note": "The legend shows only “the Punjab” from the book, under Winters (“found in … the Punjab and Sind, but only, so far as is known, in winter”), and Sind, though named with it, appears nowhere on the map. The three undrawn places match the map's list “Named in the book, not drawn: The Palæarctic region; the Western Himalayas; Gilgit”, though the grounds do not show that list under the title “About this map”.",
+   "rests_on": [
+    "range0",
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "which",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "From the 1895 book the map fills the Punjab alone, as a winter place. Not drawn: Sind, which the book names with it, and the three places that “About this map” lists (the Palæarctic region, the Western Himalayas, Gilgit).",
+   "key_sha256": "309bc65e60b6d3b444da4aedcf00c8ea738278e361ba982b8c7c83f25dcd065d",
+   "note": "The map's own text has the Punjab as the only area filled from the book, under Winters, matching \"found in … the Punjab … but only, so far as is known, in winter\". Sind is named in the book but absent from both the map and its not-drawn list, and the not-drawn list does hold exactly the Palæarctic region, the Western Himalayas and Gilgit. Per T1, the line is not at fault for how the map could otherwise have been drawn.",
+   "rests_on": [
+    "range0",
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "The Punjab is filled from the book of 1895, every other place for a sentence of Wikipedia’s. Southern Europe, Northern Africa and the South of the United States, under “Lives”, are lands that migrating merlins move to. The rest of Eurasia and North America is left plain, and northern South America, named below, is not drawn.",
+   "key_sha256": "f84f95909c2aaa98b88dd89459937e2a2f11e6202ef8562ff08592e29a5ae02f",
+   "note": "Most of the line holds: the Punjab rests on the 1895 book and the other places on Wikipedia sentences. \"Northern European birds […]\" carries that migrants move there, and T3 allows a seasonal land under Lives. But the grounds do not show that northern South America is \"named below\" the map; the page's line that names it may stand elsewhere.",
+   "rests_on": [
+    "range1",
+    "wp:Ecology/p2/s3",
+    "wp:Ecology/p2/s3",
+    "wp:Status_and_conservation/p1/s3",
+    "wp:Status_and_conservation/p1/s3",
+    "wp:Ecology/p2/s3",
+    "wp:Ecology/p2/s2",
+    "wp:Ecology/p2/s2",
+    "wp:Ecology/p5/s4",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Ecology/p2/s1",
+    "wp:Ecology/p2/s2",
+    "wp:Ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Belarus” is filled and listed under “Lives”, for these words of Wikipedia’s: “Belarus”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1b5e99fb20ffa2742bfe4fb7e1a02d90dd68f3fce3ea14745def0b384edd2b83",
+   "note": "\"In about every […]\" names Belarus as a land the bird inhabits, with no hedge on that land. Under T5 a land named only as a whole is filled whole, so the fill under Lives holds.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Cayman Islands” is filled and listed under “Winters”, for these words of Wikipedia’s: “Cayman Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8f9ccbfcf3d6c6b63de686c5adefa1d1c556d1ce8a5ad2ef42708aa3085c9267",
+   "note": "\"In the Cayman […])\" states directly that the bird is there in winter. That carries the fill under Winters, even though the sentence goes on to speak of bananaquits.",
+   "rests_on": [
+    "wp:Ecology/p5/s4"
+   ]
+  },
+  {
+   "bird": "Falco columbarius",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "802",
+   "verdict": "true",
+   "line": "The Punjab is filled from the book of 1895, every other place for a sentence of Wikipedia’s. Southern Europe, Northern Africa and the South of the United States, under “Lives”, are lands that migrating merlins move to. The rest of Eurasia and North America is left plain, and northern South America is not drawn.",
+   "key_sha256": "5951304ca3dbce85607beb95d48f5748e1e7b9ff00410b40a0f9234f5ce76d77",
+   "note": "The Punjab rests on Blanford 1895 ('the Punjab and Sind… in winter'), and every other filled area rests on a Wikipedia sentence. Southern Europe, Northern Africa and the South (USA) are filled under 'Lives' for 'Northern European birds […]…', and the map leaves northern South America undrawn, so the line describes the map as it is; filling a visitor's land under 'Lives' is no fault by T3.",
+   "rests_on": [
+    "range1",
+    "wp:Ecology/p2/s3",
+    "wp:Ecology/p2/s3",
+    "wp:Status_and_conservation/p1/s3",
+    "wp:Status_and_conservation/p1/s3",
+    "wp:Ecology/p2/s3",
+    "wp:Ecology/p2/s2",
+    "wp:Ecology/p2/s2",
+    "wp:Ecology/p5/s4",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Ecology/p2/s1",
+    "wp:Ecology/p2/s2",
+    "wp:Ecology/p2/s3"
+   ]
+  }
+ ]
+}

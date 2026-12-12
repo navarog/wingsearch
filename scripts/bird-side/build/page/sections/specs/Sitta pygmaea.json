@@ -1,0 +1,440 @@
+{
+ "bird": "Sitta pygmaea",
+ "slug": "pygmy-nuthatch",
+ "name": "Pygmy Nuthatch",
+ "sources": {
+  "wikipedia": "Pygmy_nuthatch",
+  "wikidata": "Q244199"
+ },
+ "why": [
+  "The lead is the crowd: the article’s one big number is the count of birds seen packed into a single roost hole, and it calls the bird highly sociable; flocks, helpers at the nest and the shared roost all follow from that.",
+  "The article is short and the page with it. Only the length, the wingspan, the clutch and the roost count stand as figures, because few of Wikipedia’s own words may be shown; the weight and the days at the nest are told in lines."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "More than 100 in one hole",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This tiny songbird is a very sociable bird.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p4/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Seen in one hole",
+       "stat": {
+        "id": "huddle",
+        "fig": "100",
+        "unit": "birds",
+        "as": "over 100 birds",
+        "on": [
+         "wp:Description/p4/s4"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It also sleeps in company: these birds roost together.",
+      "on": [
+       "wp:Description/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "9–11",
+        "unit": "cm",
+        "as": "9–11 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "19.7",
+        "unit": "cm",
+        "as": "19.7 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "weight1",
+      "say": "It weighs between 9.3 and 11.4 grams.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The cap is a warm grey, the upper side blue-grey and the underside whitish. Every plumage looks much the same.",
+      "on": [
+       "wp:Description/p5/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "On the nape sits a whitish spot, plainest in summer, when the feathers are worn. In flight a white band shows near the end of the tail.",
+      "on": [
+       "wp:Description/p5/s2",
+       "wp:Description/p5/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Conifers are its usual home: Douglas-fir and pines, the ponderosa pine above all.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Description/p2/s3",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Description/p2/s3",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”; the word is Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It clambers like an acrobat among the foliage of its trees while it feeds.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Less often it creeps along a branch or the trunk, the way bigger nuthatches do.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–9",
+        "unit": "eggs",
+        "as": "4–9 eggs",
+        "on": [
+         "wp:Description/p3/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is in a hole in the dead stub of a conifer. Its floor is lined with scales of pine cones, plant fibres and other soft stuff from plants and animals.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white, finely spotted with reddish brown. The female does most of the sitting, for about 16 days.",
+      "on": [
+       "wp:Description/p3/s3",
+       "wp:Description/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "anage-clutches",
+      "ds": "clutches"
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "About 22 days after they hatch, the young move out of the nest. A pair with a nest may get help from other birds.",
+      "on": [
+       "wp:Description/p3/s5",
+       "wp:Description/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "anage-maturity",
+      "ds": "maturity"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "When they are not breeding, they roam about in noisy flocks.",
+      "on": [
+       "wp:Description/p4/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its voice is very varied: it chatters, peeps and chirps.",
+      "on": [
+       "wp:Description/p5/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Description/p2/s1",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": "su-USB",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Description/p2/s1",
+      "from": "western U.S."
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Mexico and the main part of the United States are each filled whole. The sentence gives the bird less: Mexico as far as its centre, and scattered parts of the western United States.",
+    "on": [
+     "wp:Description/p2/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from one sentence of Wikipedia’s, the one the first line below rests on. It leaves out British Columbia, in whose south the range begins: Canada is not coloured at all, though the article’s opening speaks of western North America. The mountains named below are not drawn.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is a bird of western North America. From the south of British Columbia its range reaches down to central Mexico.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In between it lives in separate patches of the western United States: the north-west, the Sierra Nevada and the southern Rockies among them.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A look-alike, the brown-headed nuthatch, lives in the south-east of the United States. Their ranges do not overlap.",
+      "on": [
+       "wp:Description/p7/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "anage-life",
+      "ds": "life"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In the film Charlie’s Angels, made in 2000, a character finds out where the villains’ fortress is by knowing this bird’s call.",
+      "on": [
+       "wp:In_popular_culture/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The call heard there is a fox sparrow’s, and the bird on screen is a Venezuelan troupial.",
+      "on": [
+       "wp:In_popular_culture/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "They may stuff fur into the cracks around the nest’s entrance.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "What this is for, nobody knows.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Today science counts six subspecies of it. A seventh, named S. p. chihuahuae, is found in some older texts.",
+      "on": [
+       "wp:Description/p6/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The brown-headed nuthatch has a more orange-brown cap, a plainer white nape spot and less white in its tail.",
+   "on": [
+    "wp:Description/p7/s2"
+   ],
+   "why": "how another bird looks; this page keeps to its own bird and says only that the two are alike and live apart"
+  },
+  {
+   "say": "In the film the character says the bird lives nowhere but in one town of California.",
+   "on": [
+    "wp:In_popular_culture/p1/s1"
+   ],
+   "why": "a film’s line, which the article itself sets right in its next sentence; left out so that nobody reads it as the bird’s range"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The map rests on the one sentence of the article that tells the range. Mexico and British Columbia are the two ends of that range and are named there by a part each (the centre, the south). Both were first drawn whole by the clause for an end, since each joins the fill of the United States. A second reader held Mexico true and doubted British Columbia as a limit and no place; that fill was taken out, and the line under the map says that the map leaves the province out. So the two ends of one range are drawn differently now: Mexico is filled, British Columbia is plain. This is a case for whoever decides on maps.",
+  "The main part of the United States is drawn whole, by the clause for a part, for the sentence’s words for the west of that land. The guide’s list of words has a row for those words, written with a space between the two letters of the land’s short name; the article writes them without the space, the generator does not take that spelling for the row, and so the place names no row. It is drawn as that row draws its words: the main part, without Alaska and Hawaii.",
+  "The article’s opening names the west of the continent, words that the guide’s list would draw as Canada whole with the main part of the United States. No place rests on them: the sentence on the range gives Canada only the south of British Columbia, the narrower of the two holds, and Canada stays plain; the line under the map says so.",
+  "California stands in the article only in a film character’s line, and the south-east of the United States only for another bird: neither is a place of this bird, and neither is filled.",
+  "AnAge’s row has an adult weight (10.7 g), a clutch (7 eggs) and an incubation (15 days). The page has the article’s own for each (a span of weights that holds AnAge’s, a span of eggs that holds 7, and about 16 days on the eggs), so those three lines are not asked for; the incubation differs by a day.",
+  "The weight, the days on the eggs and the days in the nest stand in lines and not as figures: the article is short, and a page may show few of its own words.",
+  "The article tells the voice in a row of plain words for sounds; the page says them in another order and writes no call out in letters."
+ ]
+}

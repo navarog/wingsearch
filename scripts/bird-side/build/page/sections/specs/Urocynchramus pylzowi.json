@@ -1,0 +1,398 @@
+{
+ "bird": "Urocynchramus pylzowi",
+ "slug": "pinktail",
+ "name": "Pinktail",
+ "sources": {
+  "wikipedia": "Przevalski%27s_finch",
+  "wikidata": "Q1585404"
+ },
+ "why": [
+  "The lead is the question of where the bird belongs among its kin: the article says most about that, and the one passage of the old book’s own that speaks of the bird gives that book’s answer.",
+  "The only figure in hand is the height it lives at, so Habitat carries the one ruler. Nothing in hand tells of its food, so that part is not written."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Finch, bunting or neither?",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Is it a finch? Is it a bunting? For a long time nobody could say where this bird belongs.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In 2000 came a proposal: it is neither. It would be the only bird of a family of its own, the Urocynchramidae.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Janusz von Domaniewski had put the same idea forward in 1918, in German writing on birds, and Wolters did so again in 1979.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "One feather marks its family: the outer primary (a flight feather of the wing). In finches and buntings it is only a tiny stub. In this bird it is two-thirds as long as the primary beside it.",
+      "on": [
+       "wp:Description_and_ecology/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "A book finished in 1883 judged that it belongs close to the Siberian Grosbeak, a bird it is like in the tail, in spite of its bunting-like bill.",
+      "on": [
+       "kin1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "The bird is small. It looks much like another bird, the long-tailed rosefinch.",
+      "on": [
+       "wp:Description_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its long tail is stepped: the feathers at its edges are much shorter than the middle ones. Typical finches have nothing like it.",
+      "on": [
+       "wp:Description_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Male and female differ: throat, breast and belly of the male are bright pink.",
+      "on": [
+       "wp:Description_and_ecology/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "Male and female alike wear brown feathers with streaks on the back and on the wings.",
+      "on": [
+       "wp:Description_and_ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look4",
+      "say": "Rosefinches have thicker bills than this bird.",
+      "on": [
+       "wp:Description_and_ecology/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How high it lives",
+       "stat": {
+        "id": "elev",
+        "fig": "3,050–5,000",
+        "unit": "m",
+        "as": "between 3,050 and 5,000 metres",
+        "on": [
+         "wp:Description_and_ecology/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "elev",
+        "label": "How high up"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is a bird of the mountains.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "In the breeding season these birds usually live in pairs.",
+      "on": [
+       "wp:Description_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In winter it usually goes about in small flocks.",
+      "on": [
+       "wp:Description_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Przhevalsky said its song is like the song of buntings.",
+      "on": [
+       "wp:Description_and_ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It has been studied little in the wild, and not much is known of how it behaves.",
+      "on": [
+       "wp:Description_and_ecology/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "China is filled whole, though the sentence puts the bird only in the mountains of its central west.",
+    "on": [
+     "wp:lead/p1/s1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives nowhere but in China.",
+      "on": [
+       "wd:P183",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its home there is the mountains of the central west.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a sentence of Wikipedia’s and shows China whole. The bird lives only in a part of it, the mountains of the central west, as the lines below say.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CHN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "central-west China"
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "What people do is not thought to put it in danger.",
+      "on": [
+       "wp:Description_and_ecology/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A book finished in 1883 pictured two males and a female, as large as life. The female was drawn from a description.",
+      "on": [
+       "plate1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Two more of its names are Przevalski’s pinktail and Przevalski’s finch.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "While its kin was unclear it was also called Przewalski’s rosefinch and the pink-tailed bunting.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It was named for Mikhail Pyltsov, a Russian explorer. He went with Nikolai Przhevalsky on the journey on which the bird was collected.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A book finished in 1883 calls it Pylzoff’s Rose Bunting.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "The man who gave it the genus name Urocynchramus did so for the odd shape of its bill, that book says: it is like a bunting’s.",
+      "on": [
+       "kin1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "One checklist of birds took up the family of its own in its sixth edition.",
+   "on": [
+    "wp:lead/p1/s5"
+   ],
+   "why": "a fact about a list more than about the bird; the page names no checklist, so the line would say little"
+  },
+  {
+   "say": "The two males of the old book’s plate are drawn in different positions.",
+   "on": [
+    "plate1"
+   ],
+   "why": "a detail of a plate that the page does not show; the fun fact keeps what is odd about it"
+  },
+  {
+   "say": "The article calls it an unusual perching bird.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "says nothing a child can picture; what is unusual stands in the lead"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Przevalski’s finch”, the revision of 13 November 2026: no sentence gives one. Wikidata, item Q1585404, revision 2544881331: no mass. The two passages in hand of The Birds of Asia, vol. 5 (1850–83): no measure."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Przevalski’s finch”, the revision of 13 November 2026: no sentence gives one. Wikidata, item Q1585404, revision 2544881331: no wingspan. The two passages in hand of The Birds of Asia, vol. 5 (1850–83): no measure."
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "the number of eggs in a clutch.",
+   "looked": "Wikipedia, “Przevalski’s finch”, the revision of 13 November 2026: no sentence speaks of eggs or of a nest. Wikidata, item Q1585404, revision 2544881331: no clutch. The two passages in hand of The Birds of Asia, vol. 5 (1850–83): nothing on eggs."
+  }
+ ],
+ "doubts": [
+  "The map: the one sentence that names a land names a part of it, the mountains of the central west of China. The map’s set has no area for that part, so China is filled whole (clause: part) and the line under the map says so. The set has China twice, whole and as a main part; the whole land is taken, since the sentence names no far part by itself and the land is not one of Europe.",
+  "Where it belongs: the book finished in 1883 would set it close to the Siberian Grosbeak; the article tells of a proposal of 2000 that gives it a family of its own. Both stand on the page, each as its source’s.",
+  "The article does not say outright that the bird is in that family today: it tells of a proposal and of one checklist that took it up. The page keeps to “a proposal” and names no checklist.",
+  "The book’s record names two writers (John Gould, and Richard Bowdler Sharpe, who finished the work), so the page says “a book finished in 1883” and names neither. The “he” of the book’s passage is not named in it; the page says “the man who gave it the genus name”.",
+  "The rest of the book’s account is a traveller’s report in translation and is not among the passages in hand: nothing of it is told.",
+  "The article spells one man’s name three ways (Przevalski, Przewalski, Przhevalsky); each line keeps the spelling of the sentence it rests on.",
+  "One sentence gives the pairs of the breeding season and the flocks of winter together, under one “usually”. The pairs stand under Nesting, as the one thing in hand on breeding, and the flocks under Behaviour; both keep the hedge.",
+  "The game card gives a wingspan, a habitat and a food; only its nest type is shown on a page, so Food is not written and no wingspan is shown."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Description_and_ecology/p2/s4",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

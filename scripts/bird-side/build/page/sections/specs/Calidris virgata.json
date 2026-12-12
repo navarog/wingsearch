@@ -1,0 +1,721 @@
+{
+ "bird": "Calidris virgata",
+ "slug": "surfbird",
+ "name": "Surfbird",
+ "sources": {
+  "wikipedia": "Surfbird",
+  "wikidata": "Q28070835"
+ },
+ "why": [
+  "The lead is the strip of coast: the article’s strongest claim is that no bird of North America has a longer and thinner range outside the nesting season, and that the bird hardly leaves the edge of the sea along it.",
+  "The article gives figures for the body, the height of the nesting grounds, the food of one study and the eggs, so each of those parts has a figure or a bar. Conservation holds the status alone: the article says nothing of threats or of numbers."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The long, thin coast",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Outside the nesting season the Surfbird lives on a strip of coast that is longer and thinner than the range of any other North American bird.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:lead/p3/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The strip begins at Kodiak Island in Alaska. It ends at the Straits of Magellan, where South America stops.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "And it hugs the sea all the way: it is seldom more than a few metres from the water’s edge.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "On the coast it feeds from the spray at the edge of the water to a little above the line of the tide.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "23–26",
+        "unit": "cm",
+        "as": "23 to 26 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "133–251",
+        "unit": "g",
+        "as": "133–251 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "A stocky wader with a short dark bill and yellow legs. Its white rump ends in a black band.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "size1b",
+      "say": "Male and female look the same; females are a little bigger on average.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size2",
+      "say": "From March through August it wears its breeding plumage: the head and breast are streaked with dark, and the white belly is spotted.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "size2b",
+      "say": "In winter, and when young, it is mainly grey above and on the breast, and white below with streaks.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It nests on mountain tundra. Best of all it likes rocky ridges covered with loose stones, rock fields, lichens and low shrubs.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Tundra of mosses and sedges is used less often.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How high up, in the nesting season",
+        "stat": {
+         "id": "height",
+         "fig": "150–1,800",
+         "unit": "m",
+         "as": "150–1,800 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Even ground that would suit it is mostly left alone when forest is close by.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "For the rest of the year it is a specialist of rocky shores: it feeds on rocks, reefs and ledges along the coast.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "Now and then it also feeds on sandy beaches or mudflats that lie near rocks.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet_and_feeding/p1/s2",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet_and_feeding/p1/s2",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:lead/p4/s2",
+        "from": "crustaceans"
+       }
+      }
+     ],
+     "tiles_note": "A beetle in flight stands for “beetles”, and a shrimp for “crustaceans”; both are Wikipedia’s words."
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Flies",
+        "stat": {
+         "id": "share-flies",
+         "fig": "55",
+         "unit": "%",
+         "as": "55%",
+         "on": [
+          "wp:Diet_and_feeding/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Beetles",
+        "other": true,
+        "stat": {
+         "id": "share-beetles",
+         "fig": "36",
+         "unit": "%",
+         "as": "36%",
+         "on": [
+          "wp:Diet_and_feeding/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "Shares of the food in one study that looked into the birds’ stomachs. The flies were counted as eggs, pupae and adults together."
+     }
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Where it nests it eats mainly insects. Besides flies and beetles it takes moths, butterflies, bees and wasps.",
+      "on": [
+       "wp:lead/p4/s1",
+       "wp:Diet_and_feeding/p1/s1",
+       "wp:Diet_and_feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Now and then it eats a snail or some seeds, but that is rare.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "The rest of the year its food is mollusks and crustaceans, picked from rocky coasts right where the surf comes in.",
+      "on": [
+       "wp:lead/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4",
+        "unit": "eggs",
+        "as": "usually four eggs",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days on the eggs, an estimate",
+       "stat": {
+        "id": "incub",
+        "fig": "22–24",
+        "unit": "days",
+        "as": "between 22 and 24 days",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "An egg, the longer way",
+        "stat": {
+         "id": "egg-long",
+         "fig": "43",
+         "unit": "mm",
+         "as": "43 mm",
+         "on": [
+          "wp:Breeding/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "An egg, the shorter way",
+        "other": true,
+        "stat": {
+         "id": "egg-wide",
+         "fig": "31",
+         "unit": "mm",
+         "as": "31 mm",
+         "on": [
+          "wp:Breeding/p2/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a plain hollow in the ground, out in the open. Its lining is lichens, and sometimes mountain avens too.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:lead/p2/s5",
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Nests are mostly on slopes that face north or west.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are buff with grey or purple marks. Father and mother both sit on them.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Both parents care for the chicks, and the chicks find their own food.",
+      "on": [
+       "wp:lead/p2/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "For the rest of the year, when it is not nesting, it usually goes about in small flocks, often in the company of turnstones.",
+      "on": [
+       "wp:lead/p4/s2",
+       "wp:lead/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It travels almost wholly along the coast. Only a very few have been seen inland on migration.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "How it breeds is poorly known. It is assumed to keep a territory and to have one mate.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "It sings in whistled notes.",
+      "on": [
+       "wp:lead/p5/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "US-AK",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s4",
+      "from": "Alaska"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Peru"
+     }
+    },
+    {
+     "area": "CHL",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Chile"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Alaska is filled whole, though the bird nests only on its mountains. Peru and Chile are filled whole, though the bird keeps to the shore.",
+    "on": [
+     "wp:lead/p2/s4",
+     "wp:Distribution_and_habitat/p1/s3",
+     "wp:Distribution_and_habitat/p2/s1",
+     "wp:Distribution_and_habitat/p1/s2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It nests in Alaska’s mountains and in the west of the Yukon.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:lead/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "After nesting it flies to the coasts of the Pacific, in North and in South America. Its main winter grounds lie in Peru and Chile.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Not all of them fly back: some stay where they wintered the whole year through.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The first leave the nesting grounds in July and the last in October. From the middle of August they arrive in the south; early in March they begin to leave South America again.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Now and then one strays far off course: to Florida, to Texas, even to the Falkland Islands.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from sentences of Wikipedia’s article alone. Alaska is marked as the land where it nests, Peru and Chile as its main winter grounds. The Yukon is left plain, though the bird nests there: one sentence names the Yukon whole, a fuller one only its west, which this map cannot draw, and the map keeps to the narrower of the two. The long coast between Alaska and the far south, which the article tells only by its two ends, is not filled; nor are the lands where strays were seen.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng3b"
+    ]
+   }
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The wind clears its nesting places for it. They are so exposed that by early May, when the birds arrive, high winds have usually blown the snow away.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The bird that science first described was collected in Alaska in 1778, on the third of James Cook’s voyages to the Pacific.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Its closest relative in its genus is the great knot, which looks very like a Surfbird that is bigger, a little darker and longer in the bill.",
+      "on": [
+       "wp:Taxonomy/p1/s9",
+       "wp:Taxonomy/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Virgata, the second word of its scientific name, comes from a Latin word for something with stripes or streaks.",
+      "on": [
+       "wp:Taxonomy/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Calidris goes back to an Ancient Greek word. Aristotle used it for some grey birds of the waterside.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Johann Friedrich Gmelin, a naturalist from Germany, gave it its first scientific name in 1789: Tringa virgata.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "In 1839 John James Audubon moved it into a genus all its own, Aphriza.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "For a long time it was thought to be a relative of the turnstones. Newer data suggest that its genes are very close to those of the red knot and the great knot, and it is now placed with them in the genus Calidris.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s3",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Some even made a bird family of their own out of it and the turnstones.",
+      "on": [
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It has no subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s8"
+   ],
+   "why": "true, but nothing a child would repeat"
+  },
+  {
+   "say": "Its genus holds 24 species and was set up in 1804 by Blasius Merrem.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "a fact about the genus, not about this bird"
+  },
+  {
+   "say": "John Latham described the bird in 1785 under an English name, and Gmelin’s Latin name of 1789 rests on that account.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the English name stands in quotation marks in the article, and the page shows no quoted words; the year 1778 and the voyage are told as a fun fact"
+  },
+  {
+   "say": "In breeding plumage the wings carry some flax or rust colour, the crown is rusty, and the streaks grow fainter lower on the body.",
+   "on": [
+    "wp:lead/p2/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ],
+   "why": "the sentence of the Description has words missing in the pinned revision and does not agree with the opening on the head; the page keeps to what both carry"
+  },
+  {
+   "say": "The article writes the song out in letters.",
+   "on": [
+    "wp:lead/p5/s1"
+   ],
+   "why": "a sound written out in letters is not shown; the page says only that the song is whistled"
+  },
+  {
+   "say": "It is likened to the turnstones and to the great knot in its look.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the likeness to the great knot is told as a fun fact from the Taxonomy’s sentences"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Surfbird”, the revision of 9 April 2026: no sentence gives one. Wikidata, item Q28070835, revision 2567851576: no wingspan."
+  },
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Surfbird”, the revision of 9 April 2026: no sentence names a threat or a count of birds. Wikidata, item Q28070835, revision 2567851576: the status and nothing more on this."
+  }
+ ],
+ "doubts": [
+  "How big: the opening calls the bird small, the Description calls it a large sandpiper. The page says stocky and shows the figures.",
+  "The head in breeding plumage: brownish with dark streaks in the opening; white with black streaks and a rusty crown in the Description, in a sentence that has words missing. The page says streaked with dark and names no ground colour for the head.",
+  "The map, Alaska: filled whole as a breeding land for the opening’s sentence that names it (clause: named), though both sentences place the nests on its tundra and mountains only. The line under the map says so.",
+  "The map, the Yukon: left plain. The opening names it outright, the body only its western part; where two clauses of the guide meet on one land the narrower holds, and the line under the map says so. A second reader doubted that line twice: by the guide’s clause on a land that a sentence names alone the Yukon would be filled whole, and by its clauses on a part it would stay plain only if the part were small. The line was reworded to tell both sentences and which of them the map keeps to, and was then read true. Open for whoever decides on maps: the Yukon filled whole as a breeding land, or plain as drawn.",
+  "The map, Peru and Chile: filled whole as winter lands (clause: named). The sentence names only the land Chile, so the whole land is taken (CHL) and not its main part, as the guide gives it for a land outside Europe.",
+  "The map, the range outside the nesting season: told only by its ends (Kodiak Island and southern Alaska in the north; the Straits of Magellan and Tierra del Fuego in the south). The southern ends are no areas of the set; Alaska as the northern end is not marked as a winter land beside its fill as a breeding land. The coast between is not filled.",
+  "The map, Florida, Texas and the Falkland Islands: named for vagrants only; not filled.",
+  "The incubation of 22 to 24 days is an estimate in its sentence. The generator knows no hedge of that word, so the name over the figure says it.",
+  "The shares of flies and beetles: the sentence speaks of one study of stomach contents and stands after a sentence on breeding birds; it does not say itself which birds were studied, and the page does not either.",
+  "The egg: the sentence gives two measures and does not say which is the length; the page calls them the longer and the shorter way.",
+  "The card prints a wingspan of 66 cm; only the card’s nest is shown on a page, so the wingspan stands as looked for and not found.",
+  "The pair of the shrimp picture and the word crustaceans has not been read by a reader of pictures yet (the shrimp was read for another page’s words only)."
+ ]
+}

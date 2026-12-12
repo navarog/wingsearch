@@ -1,0 +1,58 @@
+{
+ "bird": "Cyanistes cyanus",
+ "fills": [
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "a native of Siberia",
+   "fact": "map1"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "lives",
+   "words": "Russia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-RUK",
+   "kind": "lives",
+   "words": "Russia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CN-region-northwest-china",
+   "kind": "lives",
+   "words": "northwest China",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CN-region-northeast-china",
+   "kind": "lives",
+   "words": "Manchuria",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAK",
+   "kind": "lives",
+   "words": "Pakistan",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "it frequently strays into the northern parts of Europe, such as Russia and Poland",
+   "why": "the book says the bird “strays into” these lands: lands of a stray, not lands it lives in",
+   "fact": "nd1"
+  },
+  {
+   "words": "it has been known to penetrate so far south as Germany",
+   "why": "the book says only that the bird “has been known to penetrate” so far: a stray, and the far end of its straying",
+   "fact": "nd2"
+  }
+ ]
+}

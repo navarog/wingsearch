@@ -1,0 +1,577 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "This tiny songbird is a very sociable bird.",
+   "key_sha256": "faf28edb5f7debc905e07662bae6488868acadccf416b796d2636950b2023496",
+   "note": "\"tiny songbird\" and \"highly gregarious\" carry \"tiny songbird\" and \"very sociable\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "huddle",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "Huddled in one hole: over 100 birds",
+   "key_sha256": "76233290436d46a456f756cf45965ce4819d4bf672255501597f6aec9cf7e511",
+   "note": "The source says \"over 100 birds […]\", a sighting. The figure drops \"have been seen\" and can read as a usual number.",
+   "rests_on": [
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "It sleeps in company too: the birds roost together, packed into a hole in a tree.",
+   "key_sha256": "c2bb4321f36500c84880b53859aa31d0d220af8de1c97cc0863e4d01945d9aa3",
+   "note": "The grounds say \"roosts communally\" and give one sighting of birds \"huddled in a […]\". They do not plainly say that communal roosting is always packed into a tree hole.",
+   "rests_on": [
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "len",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "How long: 9–11 cm",
+   "key_sha256": "7121211f0e6aae8bead8c3ca72913a49a1e0a324cbf3d801812efaa44890e26d",
+   "note": "\"9–11 cm […]\" matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "span",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Wings spread: 19.7 cm",
+   "key_sha256": "ef130932ea6ae590e311b05215835b840eced82720e99c3832a9fb8ae753b1b0",
+   "note": "\"with a wingspan […]\" matches \"Wings spread: 19.7 cm\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "weight1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It weighs between 9.3 and 11.4 grams.",
+   "key_sha256": "959d818435e895cbc39a8c5b6c31144d55e666002fa12a9d0deb15cb1f062570",
+   "note": "\"weighs 9.3–11.4 g\" matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "look1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The cap is a warm grey, the upper side blue-grey and the underside whitish. Every plumage looks much the same.",
+   "key_sha256": "29c635e2f97ea3932de54dcba6c42462986d34fbf9596b0da54a4c4005f704e9",
+   "note": "\"All plumages are […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p5/s1"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the nape sits a whitish spot, plainest in summer, when the feathers are worn. In flight a white band shows near the end of the tail.",
+   "key_sha256": "e26b5a6017130b71cebe80c8760bd6af1fa895f646803b1b116f386bc06313d0",
+   "note": "\"whitish spot on […])\" and \"white subterminal band […]\" in flight carry the line; \"near the end of the tail\" is a fair plain word for subterminal.",
+   "rests_on": [
+    "wp:Description/p5/s2",
+    "wp:Description/p5/s3"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Conifers are its usual home: Douglas-fir and pines, the ponderosa pine above all.",
+   "key_sha256": "6e966f43560116af512176fe63a45881dba630449baec17c5abf9e2d8300db5d",
+   "note": "\"usually found in […]\" carries the line; the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "food1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "It gets its food clambering about the trees’ foliage like an acrobat.",
+   "key_sha256": "3c625d9900d9a33867a714fd6c5849fe01cb1d0d3df3cb76937d265436ca8ec4",
+   "note": "The source says they \"clamber acrobatically in […] ... feeding\" and that \"less often they […]\". The line gives clambering as the way it feeds, which loses that it is only the main way.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Less often it creeps along a branch or the trunk, the way bigger nuthatches do.",
+   "key_sha256": "6687b42ceada49a44e02d6e14f8f4085221752b89d37914238ebac953ad7380d",
+   "note": "The source says \"less often they […]\". The hedge is kept.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–9 eggs",
+   "key_sha256": "4f85713439e6dca60028b8703cc22865800c9bc6a3d05be50a5ece87c301509f",
+   "note": "The source says \"The female lays […]\". The number, the span and the name match.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The nest is in a hole in the dead stub of a conifer. Its floor is lined with scales of pine cones, plant fibres and other soft stuff from plants and animals.",
+   "key_sha256": "9d38758ca4d125f767222820a6d5e7583bda8e0d82b0d6f513ef54d6a1da15e3",
+   "note": "The source says \"nest in cavities […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The eggs are white, finely spotted with reddish brown. The female does most of the sitting, for about 16 days.",
+   "key_sha256": "200cd17ca54107b157906f981b2354f606dc800048aee51faed51e08b70584b7",
+   "note": "The source says \"white with fine […]\" and \"She does most […]\". \"Most\" and \"about\" are both kept.",
+   "rests_on": [
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "young1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "About 22 days after they hatch, the young move out of the nest. A pair with a nest may get help from other birds.",
+   "key_sha256": "4a830b611431e6639f7a1bbb532ebfd8152effc8b7760c05f6731130e47a24ac",
+   "note": "The source says \"leave the nest […]\" and \"may have other […]\". Both hedges are kept.",
+   "rests_on": [
+    "wp:Description/p3/s5",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "When they are not breeding, they roam about in noisy flocks.",
+   "key_sha256": "cfb533dbdd609ae1e4620c41309705a59a41dd0f0c002367105582d73a82aeb6",
+   "note": "The source says \"Outside the breeding […].\"",
+   "rests_on": [
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its voice is very varied: it chatters, peeps and chirps.",
+   "key_sha256": "bd703a2e6b0e9f045820693c12e85d2d80471185d0c79183e536e14dbd4158e2",
+   "note": "The source says \"highly varied chirps […]\".",
+   "rests_on": [
+    "wp:Description/p5/s4"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "which",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Mexico, British Columbia and the main part of the United States are each filled whole. The sentence gives the bird less: Mexico as far as its centre, the south of British Columbia, and scattered parts of the western United States.",
+   "key_sha256": "45a00ffeee2b6b3bfb4e409e7ea87182155cf307f29c71693140d823ef4cecfa",
+   "note": "The legend fills Mexico, the United States (main part) and British Columbia whole, as T2, T5 and T13 say. The sentence gives \"southern British Columbia\", \"various discontinuous parts […].\" and \"to central Mexico\", and the line reports that it gives less without claiming anything false of the map.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It is a bird of western North America. From the south of British Columbia its range reaches down to central Mexico.",
+   "key_sha256": "b1e9efb39e0bd2a97ca57930edc5cb30de101aded6c03db0c9d4e17b926e52ed",
+   "note": "The source says \"native to western […]\" and \"ranges from southern […] ... to central Mexico\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "In between it lives in separate patches of the western United States: the north-west, the Sierra Nevada and the southern Rockies among them.",
+   "key_sha256": "5195ecf384e19bbc4e5a7a9aa402cd03f97bdaf2824619dd94b2f916c8ddf7cf",
+   "note": "The source says \"various discontinuous parts […].)\". \"Among them\" keeps the \"etc.\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "A look-alike, the brown-headed nuthatch, lives in the south-east of the United States. Their ranges do not overlap.",
+   "key_sha256": "c9581f71fb5d65557842cdd0d0faf62d0dad2a1103b1c17fdabdc1b632a22af6",
+   "note": "The grounds say \"very similar to […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Description/p7/s1"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "In the film Charlie’s Angels, made in 2000, a character finds out where the villains’ fortress is by knowing this bird’s call.",
+   "key_sha256": "de5770b6226bf089540feb6906211d155edd6b4f4341ed440f6cb974cb0bbf0c",
+   "note": "The grounds say that in the 2000 film […] a character \"discovers the location […]\", and the line keeps to that.",
+   "rests_on": [
+    "wp:In_popular_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The call heard there is a fox sparrow’s, and the bird on screen is a Venezuelan troupial.",
+   "key_sha256": "56f819785036e62c03d711e1dee7505da0719fb7543c7307b183f13d71770d4d",
+   "note": "The grounds say \"the film imposter […]\", which the line follows.",
+   "rests_on": [
+    "wp:In_popular_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "They may stuff fur into the cracks around the nest’s entrance.",
+   "key_sha256": "685e042577eeb0de737a133e2097ee761cdde4af7f88c0662ca83edc7810810c",
+   "note": "The line keeps the hedge \"may\" of \"They may fill […]\". Reading \"entrance\" as the nest's entrance is a plain wording.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "What this is for, nobody knows.",
+   "key_sha256": "be414eeb51ddf6684675539135341736a9a994e4e59e51c21952145e6295df53",
+   "note": "The grounds say \"the function of […]\", which the line says in plainer words.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Today science counts six subspecies of it. A seventh, named S. p. chihuahuae, is found in some older texts.",
+   "key_sha256": "4371603288307c5b2800d216ffa12da3de237efc40f2ced465ad8b91ff3cb74b",
+   "note": "The grounds say \"Six subspecies are […]\", and the line keeps the \"some\".",
+   "rests_on": [
+    "wp:Description/p6/s1"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”; the word is Wikipedia’s.",
+   "key_sha256": "9aeaab0fad3f172aded200332ffd47b03c31a3621be0cb5c8540a86b5cd9fd7f",
+   "note": "The word \"insects\" is Wikipedia's (\"feeding on insects […]\"). The picture is a scarab beetle, judged a stand-in for the word.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, the one the first line below rests on. Of Canada, British Columbia alone is coloured, though the article’s opening speaks of western North America as a whole. The mountains named below are not drawn.",
+   "key_sha256": "804467d01d1e5e7719149c262b3d73ee4f5959ecfd19895af74cc069f5ddbad4",
+   "note": "The map fills Mexico, United States (main part) and British Columbia from the range sentence \"ranges from southern […] ... to central Mexico\", which the first line rests on (the first line also rests on the opening sentence). Of Canada only British Columbia is filled, though the opening says \"western North America\", which T2's unowned entry would draw as Canada whole; I judged by that entry, the line states this truly, and T1 allows a map that shows less. The Sierra Nevada and southern Rockies are not drawn.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "19c107f857d1c3e33ab3252548755d1372f7160c9c9eb09a00c9338ab6d7402a",
+   "note": "\"ranges ... to central Mexico\" puts part of Mexico inside the range, so it is more than a bare limit. A named part fills the land whole by the rulings T6 and T13.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “western U.S.”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "1d4223de94d730d6adebd6ed21b3af9658714fd2e0b72a24c823b56557291f55",
+   "note": "\"various discontinuous parts […].\" gives the land as a place of the bird. By T3 (owner's ruling, row 3) \"Western U. S.\" is drawn as United States (main part), and T14 confirms Alaska and Hawaii are not filled.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "On the map the area “British Columbia” is filled and listed under “Lives”, for these words of Wikipedia’s: “British Columbia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "5f6b4586c7f99b19147244ae6d051a9e981072ba0e62aa5db46a21af423d78bd",
+   "note": "The sentence says the bird ranges \"from southern […]\", so it names an end of the range and only the southern part of the land. Whether that is a place of the bird or only a limit (which is not drawn) is unclear. Under T5/T10 a named part may be filled whole only if the line under the map says so, and that is not shown here.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "More than 100 in one hole",
+   "key_sha256": "07baccc95ad4083b015fcd5a445902fc88d8d144ff1ea74320d984443927970e",
+   "note": "The source says \"over 100 birds […]\", which carries \"More than 100 in one hole\"; \"hole\" is a plainer word for tree cavity.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s4",
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "a180270191cd9c60c702d3456ae464f06ed93fd8b7779bd011ee20da232e6ec6",
+   "note": "The source says the bird \"is 9–11 cm ... long\", so the row name \"Its length\" fits the figure 9–11 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "8f57a79fb1fe0d80de932e9722ac2fbf4f5317696220be3adbdc5310fd73e146",
+   "note": "The source gives \"a wingspan of […]\", so \"Its wings, spread\" names the wingspan correctly and not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "6d427f516b138a87ac8f21c4b9eecf41a54cee48852f93d13ec8633673a9309d",
+   "note": "Everything under the title is length, wingspan, weight and plumage (\"warm gray cap […]...\"), which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p5/s1",
+    "wp:Description/p5/s2",
+    "wp:Description/p5/s3"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the label introduces that nest entry.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "huddle",
+   "kind": "fig",
+   "round": "702",
+   "verdict": "true",
+   "line": "Seen in one hole: over 100 birds",
+   "key_sha256": "eb545a892cc521a679904823b489d6c0871c8db8eba5e29bbfe932d75eadb7a9",
+   "note": "The grounds say \"over 100 birds […]\". The hedge \"over\" and the sense of \"seen\" are kept, and \"hole\" is a plainer word for tree cavity.",
+   "rests_on": [
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "It also sleeps in company: these birds roost together.",
+   "key_sha256": "a6bf7f7383c45bf6bde273e59e26d665e5c8ed4017b7a3a677f4cda8803824fd",
+   "note": "The grounds say \"It also roosts communally\". Saying it sleeps in company and roosts together restates that.",
+   "rests_on": [
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "food1",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "It clambers like an acrobat among the foliage of its trees while it feeds.",
+   "key_sha256": "72964169e0d5c63aacd4c1ac3523922e8c7218b3f36a8093f087f2097f0277ba",
+   "note": "The grounds say \"clamber acrobatically in […]\". The line leaves out the less frequent creeping, which is allowed.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "which",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "Mexico and the main part of the United States are each filled whole. The sentence gives the bird less: Mexico as far as its centre, and scattered parts of the western United States.",
+   "key_sha256": "1d51389b2a7efbbad69216f00ead8d68d745c434601636429d60c19846a0f5ef",
+   "note": "The legend fills Mexico and United States (main part) whole, under T2 and T5/T6. The sentence says \"to central Mexico\" and \"various discontinuous parts […].\", so the line describes both the map and the sentence correctly.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "702",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, the one the first line below rests on. It leaves out British Columbia, in whose south the range begins: Canada is not coloured at all, though the article’s opening speaks of western North America. The mountains named below are not drawn.",
+   "key_sha256": "d1c2a10ffc54ff46ec19ed6eb56e21e9b7dab8f819016f62c32301e15dc775f5",
+   "note": "The map fills only Mexico and the US main part, and the range begins \"from southern British Columbia\". The opening says \"native to western […]\", and the Sierra Nevada and southern Rockies are not drawn as parts. The line only reports what the map leaves out, which T1, T9 and T11 allow; under T14, an unruled reading I judged by as given, the line is not at fault for saying Canada is uncoloured.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sitta pygmaea",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "702",
+   "verdict": "true",
+   "line": "More than 100 in one hole",
+   "key_sha256": "79a545ec17af18e6df7a26da1fe53bedb101dfe3d2e2151db44240ffb9b63f1f",
+   "note": "The title rests on \"over 100 birds […]\". \"More than 100\" keeps \"over 100\", and the title claims no more than that one observed count.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s4",
+    "wp:Description/p4/s4"
+   ]
+  }
+ ]
+}

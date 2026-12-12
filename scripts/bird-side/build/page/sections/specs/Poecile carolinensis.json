@@ -1,0 +1,939 @@
+{
+ "bird": "Poecile carolinensis",
+ "slug": "carolina-chickadee",
+ "name": "Carolina Chickadee",
+ "sources": {
+  "wikipedia": "Carolina_chickadee",
+  "wikidata": "Q1079441"
+ },
+ "why": [
+  "The lead is the likeness: the article says three times over how hard this bird is to tell from the black-capped chickadee by eye, and the author of the book of 1840–44 writes that he took it for the northern bird himself until 1833. What does tell the two apart, the voice, is drawn as a ruler of notes in each song.",
+  "Numbers are drawn where the sources have them: the length against the spread wings, a grown bird’s weight against Wikidata’s weight at birth, the bird against its egg. The article has nothing on threats or numbers, so Conservation holds the status and how the bird gets through extreme cold, under a title that says so. Habitat has a part of its own: the article gives one clause on it, and the book says where its author found the bird. The book’s account has no figure cut for this bird, so the page has no picture; the map is filled from the states the book names and from a sentence of Wikipedia’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The look-alike",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The Carolina chickadee looks extremely like another bird, the black-capped chickadee. Unless they call, the two are very hard to tell apart by eye, even at an excellent view.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "The author of a book of 1840–44 at first supposed this bird to be the same as the northern Black-cap Titmouse, as writers before him had done. Not until 1833 did he discover that they differ in size and habits.",
+      "on": [
+       "habits1",
+       "nest2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Notes in its song",
+        "stat": {
+         "id": "notes-c",
+         "fig": "4",
+         "unit": "notes",
+         "as": "four-note",
+         "on": [
+          "wp:Vocalization/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "In the black-capped’s song",
+        "other": true,
+        "stat": {
+         "id": "notes-b",
+         "fig": "2–3",
+         "unit": "notes",
+         "as": "two- or three-note",
+         "on": [
+          "wp:Vocalization/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "An experienced ear can hear that the two birds’ voices differ, though subtly. The Carolina chickadee’s call is the quicker and the higher in pitch, and its song has more notes.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "A book of 1840–44 says its notes are “less sonorous, and less frequent” than those of the titmouse of the middle and northern districts.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "What sets the Carolina chickadee apart to the eye: a slightly browner wing, with white edging that shows a little less, and a tail slightly shorter and squarer at its end.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "10–12",
+        "unit": "cm",
+        "as": "10–12 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "15–20",
+        "unit": "cm",
+        "as": "15–20 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "span-book",
+          "number": "number2"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "8–12",
+        "unit": "g",
+        "as": "8–12 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "How heavy"
+       },
+       {
+        "label": "At birth, on Wikidata",
+        "stat": {
+         "id": "w-birth",
+         "wd": "P2067"
+        },
+        "other": true
+       }
+      ],
+      "note": "The first row is Wikipedia’s span for adults. The second is Wikidata’s “birth weight”."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Cap and bib are black, and the cheeks stand out white. Its back is grey; underneath it is white, with rusty brown along the flanks.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The bill is short and dark, the wings are short, and the tail is moderately long.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in forest: deciduous forest, whose trees shed their leaves, or mixed forest.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A book of 1840–44 says that in general it is found only right beside ponds and deep, marshy swamps; in winter rarely more than one pair together, and often a bird alone.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "It is never met, the book says, in the orchards, gardens and villages where the other species goes about in flocks all winter, and it is the shyer bird at every season.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "A large share of what it eats is insects, in summer above all. In winter, berries and seeds become important.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It hops along the branches of trees, looking for insects. Sometimes it hangs upside down or hovers, and it may fly a short way to catch an insect in the air.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Now and then it hammers a seed against a tree or a shrub to get it open. It also stores seeds, to use later.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–10",
+        "unit": "eggs",
+        "as": "usually made up of 3–10 eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12–16",
+        "unit": "days",
+        "as": "12–16 days",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the young stay in the nest",
+       "stat": {
+        "id": "fledge",
+        "fig": "16–19",
+        "unit": "days",
+        "as": "usually 16–19 days",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "The bird’s length"
+       },
+       {
+        "label": "An egg’s length",
+        "other": true,
+        "stat": {
+         "id": "egg-len",
+         "fig": "1.5",
+         "unit": "cm",
+         "as": "about 1.5 cm",
+         "on": [
+          "wp:Description/p2/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "An egg’s width, about",
+        "other": true,
+        "stat": {
+         "id": "egg-wid",
+         "fig": "1.1",
+         "unit": "cm",
+         "as": "1.1 cm",
+         "on": [
+          "wp:Description/p2/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is in a tree hole. A pair digs it out, using a natural hollow or sometimes an old nest of a woodpecker. The female builds it from bark strips and moss, then lines it with plant fibres or hair.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nestb",
+      "say": "A book of 1840–44 says it breeds in holes that the Brown-headed Nuthatch has left. It describes one nest, found in a hollow stump: a cup of fine wool, cotton and a few plant fibres, felted together. The eggs, it says, are pure white.",
+      "on": [
+       "nest2",
+       "size1",
+       "lining1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colour: white, marked with reddish brown in patches that run from dots up to small blotches.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "anage-clutches",
+      "ds": "clutches"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In winter, chickadees often gather in flocks, and every bird of a flock has its rank.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s1",
+       "wp:Behavior_and_ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Come spring, the high-ranked birds stay to breed on the flock’s territory; those of lower rank must find new ground to breed on.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Carolina chickadees actively defend spaces of their own, 0.6 to 1.5 metres apart. If another bird pushes into such a space, the dominant bird may give a gargle call.",
+      "on": [
+       "wp:Behavior_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "About half of the time a flock is mixed. Many other kinds of birds, warblers, nuthatches and titmice among them, can often be seen feeding with these flocks.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s3",
+       "wp:Behavior_and_ecology/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "What holds a mixed flock together is the chickadees’ calling: they call out each time they find a good supply of food, and so the other birds find food more efficiently.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s5",
+       "wp:Behavior_and_ecology/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "It usually sleeps in a hole, though it may sleep in the branches. A female usually sleeps in the nest hole; a male normally on a branch close by.",
+      "on": [
+       "wp:Behavior_and_ecology/p3/s1",
+       "wp:Behavior_and_ecology/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-LA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat2",
+       "from": "from the lower parts of Louisiana",
+       "to": "from the lower parts of Louisiana"
+      }
+     },
+     {
+      "area": "US-FL",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "habitat2",
+       "from": "through the Floridas",
+       "to": "through the Floridas"
+      },
+      "why": {
+       "id": "map2w",
+       "quote": "nest1",
+       "from": "written in the Floridas",
+       "to": "the middle of February"
+      }
+     },
+     {
+      "area": [
+       "US-NC",
+       "US-SC"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "nest1",
+       "from": "than in the Carolinas",
+       "to": "than in the Carolinas"
+      },
+      "why": {
+       "id": "map3w",
+       "say": "the book says elsewhere that the bird “occurs in Carolina”, that a small number is met with in South Carolina in winter, and that its author traced it as far as the river “which separates North Carolina from Virginia”",
+       "on": [
+        "name1",
+        "winter1",
+        "habitat2"
+       ]
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "the Southern States",
+       "to": "the Southern States"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "the borders of the Roanoke river",
+       "to": "North Carolina from Virginia"
+      },
+      "why": "a river, as far as which the book’s author traced the bird; Virginia is named only to say where the river runs"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "as far as the State of New Jersey",
+       "to": "as far as the State of New Jersey"
+      },
+      "why": "an end of the book’s range, not a place of its own; the state is filled for a sentence of Wikipedia’s"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-NJ",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "New Jersey"
+     }
+    },
+    {
+     "area": "US-PA",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Pennsylvania"
+     }
+    },
+    {
+     "area": "US-KS",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Kansas"
+     }
+    },
+    {
+     "area": "US-TX",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Texas"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Kansas is filled whole, where the sentence says southern Kansas, and so is Louisiana, where a book of 1840–44 says its lower parts. The book’s Southern States and the Roanoke river, as far as which its author traced the bird, are not drawn.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1",
+     "habitat2"
+    ]
+   },
+   "map_note": {
+    "text": "Louisiana, Florida and the two Carolinas are filled from a book of 1840–44; New Jersey, Pennsylvania, Kansas and Texas for a sentence of Wikipedia’s, which names them as ends of the breeding range (the first line below). The United States is filled in these states only: the range is told by its ends, and the land between them, where the bird lives too, is left plain. So is the river as far as which the book’s author traced the bird, in the smaller line below.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw6",
+     "rng1",
+     "rng1c"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives mostly in the south-east and the middle of the United States. Its breeding range begins at New Jersey and Pennsylvania, reaches west as far as southern Kansas, and south as far as Florida and Texas.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1c",
+      "say": "A book of 1840–44 calls it a constant inhabitant of the Southern States. Its author traced it from the lower parts of Louisiana, through the Floridas, as far as the Roanoke river between North Carolina and Virginia, and writes that it reaches east as far as New Jersey.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "High up in the Appalachian Mountains its range has a gap. There its place is taken by the black-capped chickadee, a relative that otherwise lives more to the north.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "It does not migrate: it stays the whole year, and even a severe winter does not usually send it south.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and surviving the cold",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "surv1",
+      "say": "It can lower its own body temperature on purpose and go into a state called torpor. It does this in extremely cold winters, to save energy.",
+      "on": [
+       "wp:Survival/p1/s1",
+       "wp:Survival/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "anage-life",
+      "ds": "life"
+     }
+    },
+    {
+     "line": {
+      "id": "surv2",
+      "say": "In extreme cold it looks for a hole to hide in, and can stay there in torpor for as much as fifteen hours at a stretch. All that time it is awake, but does not respond.",
+      "on": [
+       "wp:Survival/p1/s3",
+       "wp:Survival/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "surv3",
+      "say": "At such a time nobody should pick the bird up and handle it: being held is a stress that may cause its death.",
+      "on": [
+       "wp:Survival/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Where Carolina and black-capped chickadees both live, each can mimic the other’s song.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "There the two may also breed with each other, although they most likely went separate ways around 2.5 million years ago. It can make telling them apart even harder.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The Cherokee specially honour this chickadee: in their tradition it had a part in defeating Spearfinger, a witch and monster who fed on human livers.",
+      "on": [
+       "wp:In_culture/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Native American oral traditions know it as a bringer of news and a teller of truth.",
+      "on": [
+       "wp:In_culture/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It commonly comes to feeders. There it usually takes a seed, flies off with it, and eats it on a branch away from other birds.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4",
+       "wp:Behavior_and_ecology/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its name copies its call.",
+      "on": [
+       "wp:Vocalization/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Native Americans knew it as tsi’kilili’.",
+      "on": [
+       "wp:Vocalization/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its scientific name is Poecile carolinensis.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A book of 1840–44 calls it the Carolina Titmouse, Parus carolinensis.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The author of that book of 1840–44 says that he named the bird after Carolina himself: partly because it is found there, and partly out of gratitude to the citizens of that State, for their hospitality to him.",
+      "on": [
+       "name1",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The young of pairs of hybrid chickadees hatch less often, and more of them are males.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "needs “hybrid” and a rule of genetics explained; not for a child of ten"
+  },
+  {
+   "say": "Scientists often used to put it in the genus Parus, where most other tits stood; since 1998 the American Ornithologists’ Union treats Poecile as a genus of its own.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "needs “genus” explained; Its names keeps to the name a child hears"
+  },
+  {
+   "say": "A study of 2022 found gargle calls at a higher rate where the feeding habitat was of high quality than where it was of low quality.",
+   "on": [
+    "wp:Behavior_and_ecology/p2/s3"
+   ],
+   "why": "one study’s finding; the line on the gargle call is enough for Behaviour, which has its four tiles"
+  },
+  {
+   "say": "Different birds of a flock sleep in the same hole from one night to the next.",
+   "on": [
+    "wp:Behavior_and_ecology/p3/s2"
+   ],
+   "why": "the sentence can be read two ways (one hole shared in turn, or a hole kept to); the line on sleep keeps to the two sentences that are plain"
+  },
+  {
+   "say": "In many stories its presence and its song foretell meeting an absent friend again, or trouble on the way from a hidden enemy.",
+   "on": [
+    "wp:In_culture/p1/s2"
+   ],
+   "why": "about people’s stories more than about the bird, and in hard words; the fun fact keeps the two plainer sentences"
+  },
+  {
+   "say": "The greater coverts of its wing are brown and not fringed with whitish.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "needs the names of feather groups; the lead says that the wing is slightly browner"
+  },
+  {
+   "say": "The space a bird defends, 0.6 to 1.5 metres, as a figure of its own.",
+   "on": [
+    "wp:Behavior_and_ecology/p2/s1"
+   ],
+   "why": "said in a line: the page stands close to the most of Wikipedia’s own words it may show, and Behaviour has its four tiles"
+  },
+  {
+   "say": "Mixed flocks about half of the time, as a figure of 50 per cent.",
+   "on": [
+    "wp:Behavior_and_ecology/p1/s4"
+   ],
+   "why": "said in a line, for the same two reasons"
+  },
+  {
+   "say": "As much as fifteen hours in torpor, as a figure.",
+   "on": [
+    "wp:Survival/p1/s3"
+   ],
+   "why": "the article writes the number as a word beyond twelve, which the generator does not read as a number; the hours stand in a line"
+  },
+  {
+   "say": "In a book of 1840–44 a friend of the author gives his opinion that the bird partly leaves South Carolina for the winter, because so few are met there at that season.",
+   "on": [
+    "winter1"
+   ],
+   "why": "an opinion of the book’s day, not something seen; the line on the book’s range has its “constant inhabitant”, and the page is long"
+  },
+  {
+   "say": "The female is like the male, but somewhat fainter in its tints, says a book of 1840–44.",
+   "on": [
+    "female1"
+   ],
+   "why": "Size and look has its four tiles, and its one line of the look has a smaller line already"
+  },
+  {
+   "say": "The book of 1840–44 gives the bill as black, the iris as dark brown and the feet as bluish-grey.",
+   "on": [
+    "look1"
+   ],
+   "why": "a list of colours; what the book says of the cap, the throat, the cheeks and the back agrees with the line on the look, which is full"
+  },
+  {
+   "say": "The nest in the book stood about four feet above the ground; it was two inches across inside at the mouth, three outside, and two inches deep.",
+   "on": [
+    "size1"
+   ],
+   "why": "the measures of one nest, which the book gives in inches and not as a figure of its own; the box behind the line on the book’s nest shows the passage"
+  },
+  {
+   "say": "In the winter of 1831–32 the book’s author found the birds much more abundant in the Floridas than in the Carolinas.",
+   "on": [
+    "nest1"
+   ],
+   "why": "one winter’s note; its passage stands in the map’s legend as the ground for “Breeds” on Florida"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "whether its numbers rise or fall, or a threat to it other than being handled while in torpor.",
+   "looked": "Wikipedia, “Carolina chickadee”, the revision of 28 September 2026: no sentence says whether its numbers rise or fall; the one danger named is to a bird that is picked up while in torpor, which the page shows. Wikidata, item Q1079441, as it stood on 21 August 2026: the status and a birth weight, nothing on either. Audubon, 1840–44, vol. 2, pp. 152–154: the account names no threat and does not say whether the bird’s numbers rise or fall."
+  }
+ ],
+ "doubts": [
+  "The lead: its likeness to the other chickadee, the black-capped one, is taken as what the bird is known for; the article’s opening, its Description and its Breeding all come back to it. The voice, which tells the two apart, stands right under it.",
+  "The wingspan: Wikipedia’s 15–20 cm stands on the face. The book’s extent of wings, 6 inches (15.2 cm), lies at the lower end of it and stands behind the “i”. The card prints 20, the upper end, and is not shown.",
+  "The length: Wikipedia’s 10–12 cm stands on the face; the book’s 4¼ inches (10.8 cm) lies inside it and stands behind the “i”. The book’s data labels both of its measures as an adult male’s; the passages as they are cut say only “Length” and “extent of wings”, so no line of the page names a sex for them.",
+  "The weight: Wikipedia’s 8–12 g is said of adults. Wikidata’s only mass, 1.02 gram, is marked “birth weight”; it is shown on a ruler under the adults’ span, named as Wikidata’s and as the weight at birth. What exactly its source weighed, the item does not say.",
+  "The clutch and the days on the eggs stand in one sentence of the article; its “usually” stands before the clutch and is kept in that figure. The days are shown without it: the hedge stands too far before them to be taken into the figure’s words, and I read it as said of the clutch.",
+  "The egg: the article’s “about” stands before the length, and the width follows after “and”. The row of the width carries the word “about” in its name.",
+  "The nest: the article says that the pair digs the nest out and, after the word “using”, names a natural hollow or an old woodpecker’s nest; whether they always dig, or sometimes only move in, the sentence does not settle. The line keeps the sentence’s own turn.",
+  "The space each bird defends: the sentence gives 0.6–1.5 m “apart” and does not say from what; the line keeps the word and does not explain it.",
+  "The Native American name: its sentence says only “it”, after a sentence on the bird’s name and its call; the line keeps “it”. Which people’s name it is, the article does not say there.",
+  "The torpor: the article’s hedge “up to” is kept as “as much as”. The hours are written as a word in the article and stand in a line.",
+  "The gloss of “deciduous” (trees that shed their leaves) is the page’s own plain wording for a child, not the article’s.",
+  "The map, the book: three places. Louisiana as “Lives” for “from the lower parts of Louisiana”: the land where the book’s range begins, and a part of it; filled whole. Florida as “Breeds” for “through the Floridas”, an older name of the same land; the legend’s word rests on the author’s journals, written there, which have the birds breeding in the swamps by the middle of February. North and South Carolina as “Lives” for “than in the Carolinas”: the journals call the bird much more abundant in the Floridas than there, which places it there too. So passing a mention may not carry a fill by itself, so the place has a ground beside it: the book says elsewhere that the bird occurs in Carolina, that a small number is met with in South Carolina in winter, and that the author traced it as far as the river on North Carolina’s border with Virginia. Not drawn: the Southern States (no area has that name); the Roanoke river, as far as which the author traced the bird (Virginia is named only to place the river and stays plain); and New Jersey as the book has it, an end reached eastward, which is filled for the article’s sentence. Whether Louisiana, as the land a range starts from, should be filled is a case for a decision; it is filled here.",
+  "The map, the sentences: four places. New Jersey, Pennsylvania, Kansas and Texas as “Breeds” (clause “end”): the sentence on the breeding habitat names them as the ends of the range. Florida, the fifth end in that sentence, was marked the same way; it is filled as “Breeds” from the book now, and a sentence does not say a book’s fill once more. The main part of the United States was filled whole as “Lives” for the opening’s words on the south-east and the middle of the country. That fill is gone: it would paint over the book’s states, and the article names states of the country, so the country is drawn in those parts only. The cost: “Breeds” stands on five states though the bird breeds between them too, and Kansas, New Jersey and Pennsylvania do not touch the book’s states; the line under the map says that the land between is left plain. Kansas is named as southern Kansas (a part and an end at once; the clause given is “end”). Whether an end that stands apart from the other fills should be filled is a case for a decision; the four are kept as they were read.",
+  "The map, what is not drawn: the Appalachian Mountains, where the range has a gap (a range of mountains; no area of the set), and the south-east and the middle of the United States as the opening names them (no area of the set holds those parts).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status, so status_read is empty.",
+  "Conservation: the article has no sentence on numbers and names no threat but one. The part holds the status and, under a title that says so, how the bird gets through extreme cold; that ends in the one thing the article asks of people, not to handle a bird in torpor. A note in the sources says what was looked for and not found.",
+  "Wikipedia’s own words: 42 of the 50 that this page may show (5 % of the article’s 1,013 words). The share of mixed flocks and the defended space are said in lines and not as figures.",
+  "Not used from Wikidata: the range map image, which names no source of its own and is a map of someone else’s.",
+  "The book: the account headed “Carolina Titmouse, Parus carolinensis” in the second volume of Audubon’s Birds of America (dated 1840–44 in its citation, pp. 152–154) is taken as this bird’s under its older name; the article says the bird was often placed in Parus. The lines call it “a book of 1840–44”, as the citation dates the volume.",
+  "The book’s other bird: its “Black-cap Titmouse” of the Middle and Northern States, which it also calls the northern species and the other species, is taken to be the bird the article calls the black-capped chickadee. No source in hand says so in words, so the lines that rest on the book keep the book’s own names for it.",
+  "Where the book and the article differ, both stand on the page, each with its source. The eggs: pure white in the book, white with reddish-brown marks in the article. The nest: of fine wool, cotton and a few plant fibres in the book’s one nest, of moss and bark strips with a lining of hair or plant fibres in the article; in holes the Brown-headed Nuthatch has left in the book, in a natural hollow or an old woodpecker’s nest in the article. Where it is found: only close to ponds and swamps and never in orchards, gardens or villages in the book, in forest and commonly at feeders in the article. In winter: rarely more than a pair together in the book, often in flocks in the article. The book’s author also gives a friend’s opinion that the bird partly leaves South Carolina in winter, where the article has it stay all year; that opinion is kept among the candidates and not shown.",
+  "The joined line on the nest: the article’s two sentences on the nest stood as a line and a smaller line; they stand as one line now, word for word, so that the book’s nest has the smaller line under them.",
+  "AnAge: the longest life and the clutches of a year are shown. Its weight, its clutch and its days of incubation are not asked for, since the page has a figure of each from the article. Its line of maturity (365 days) is not shown either: Nesting has its four tiles, and each of its two lines has its smaller line.",
+  "Length: 73 statements and about 1,550 words on the face. Nineteen of the statements rest on the book, on a page that was full before it; the Range with its map, a legend of seven places with two grounds, the three names that are not drawn and its lines takes the most."
+ ],
+ "status_read": []
+}

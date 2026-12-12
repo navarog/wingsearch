@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Prinia gracilis",
+ "common": "Graceful Prinia",
+ "card": {
+  "id": 390,
+  "common": "Graceful Prinia",
+  "set": "asia",
+  "points": 5.0,
+  "wingspan_cm": 13,
+  "egg_limit": 2.0,
+  "nest": "wild",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "The prinia's nest is an oval pouch woven out of grass, with a side entrance near the top.",
+  "power": "Discard 1 [egg]. If you do, gain 1 [invertebrate] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Prinia gracilis.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 44,
+  "volumes_not_searched": 0,
+  "headings_found": 18,
+  "lines_to_read": 22,
+  "read_by_a_person": "Read on the text layer, 11 Dec 2026, the lines the look names. No held book of accounts has a heading of this bird. Legge’s Birds of Ceylon (volume 1, leaves 631 and 632) names “P. gracilis” twice in passing, in notes under other species of the genus; the species it heads under the genus are other birds (Prinia socialis, Prinia hodgsoni), as is Jerdon’s “Prinia cursitans”. The headings that carry the species word under another genus are no birds of this kind (“Corpus gracile …”, a snake “Calliophis gracilis”). The other lines stand in the British Museum’s Catalogue, which the list of held books marks as a catalogue: a catalogue’s entry is no account. The bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

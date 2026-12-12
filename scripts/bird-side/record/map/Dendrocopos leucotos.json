@@ -1,0 +1,74 @@
+{
+ "bird": "Dendrocopos leucotos",
+ "fills": [
+  {
+   "area": "SWE",
+   "kind": "lives",
+   "words": "The native home of the P. leuconotus is Sweden, Norway, Finland",
+   "fact": "map1"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "The native home of the P. leuconotus is Sweden, Norway, Finland",
+   "fact": "map1"
+  },
+  {
+   "area": "FIN",
+   "kind": "lives",
+   "words": "The native home of the P. leuconotus is Sweden, Norway, Finland",
+   "fact": "map1"
+  },
+  {
+   "area": "POL",
+   "kind": "lives",
+   "words": "is tolerably common in Poland",
+   "fact": "map2"
+  },
+  {
+   "area": "DEU",
+   "kind": "lives",
+   "words": "rare in Eastern Germany",
+   "fact": "map3"
+  },
+  {
+   "area": "TUR",
+   "kind": "lives",
+   "words": "Turkey",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "it appears to be quite unknown in Denmark, the Low Countries, the greater part of France, Spain, and Italy",
+   "why": "the book says the bird appears to be quite unknown in these lands",
+   "fact": "nd1"
+  },
+  {
+   "words": "not uncommon in Livonia",
+   "why": "the passage gives the name Livonia and says no more of where that place lies",
+   "fact": "nd2"
+  },
+  {
+   "words": "it has been taken in the neighbourhood of Moscow",
+   "why": "the book says that the bird has been taken there: specimens caught, not a statement that it lives there",
+   "fact": "nd3"
+  },
+  {
+   "words": "has been captured in Bohemia and in Southern Austria",
+   "why": "the book says that the bird has been captured there: specimens caught, not a statement that it lives there",
+   "fact": "nd4"
+  },
+  {
+   "words": "it is said to breed in the Hautes-Pyrénées",
+   "why": "the book gives this as a thing that is said (“it is said”), not as a statement of its own",
+   "fact": "nd5"
+  },
+  {
+   "words": "the great flight of Woodpeckers which visited and dispersed themselves on two recent occasions over the Hebrides",
+   "why": "a flight of woodpeckers that visited those islands on two occasions; in another passage the book’s writer figures the bird as one of “our accidental visitors”",
+   "fact": "nd6"
+  }
+ ]
+}

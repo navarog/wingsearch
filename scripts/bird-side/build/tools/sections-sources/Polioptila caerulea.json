@@ -1,0 +1,26 @@
+{
+ "bird": "Polioptila caerulea",
+ "files": {
+  "sections/wikipedia/Blue-gray_gnatcatcher.html": {
+   "url": "https://en.wikipedia.org/wiki/Blue-gray_gnatcatcher",
+   "fetched": "2026-12-07T12:33:56Z",
+   "bytes": 156128,
+   "sha256": "701bc4cbbcb57442a1fa6c4d3d2c119a416240fff4e748c0f25d83be60bf0c6f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q883006.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q883006.json",
+   "fetched": "2026-12-05T02:38:02Z",
+   "bytes": 129521,
+   "sha256": "0c02afb244a18c0527ae48b7f0f685dd6b0b3200fbd0cd411b16e8743bc1ca6e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q883006.html": {
+   "url": "https://www.wikidata.org/wiki/Q883006",
+   "fetched": "2026-12-07T12:34:11Z",
+   "bytes": 474764,
+   "sha256": "835599667858ff7aa1fdc39053a52f981daf005116cbe3f6c0429b8e96d9dbbf",
+   "licence": "CC0 1.0"
+  }
+ }
+}
