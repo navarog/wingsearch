@@ -1,5 +1,6 @@
 import { Component, signal } from '@angular/core'
 import { ComponentFixture, TestBed } from '@angular/core/testing'
+import { By } from '@angular/platform-browser'
 import { MatIconModule } from '@angular/material/icon'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { CountService } from '../../count.service'
@@ -272,6 +273,107 @@ describe('FilterRangeComponent', () => {
       // A pill fills the fields and leaves the star as it was pressed.
       press(pill('wingspan', '66–75'))
       expect(form().wingspan()).toEqual({ min: 66, max: 75, flightless: 'out' })
+    })
+
+    // The button keeps nothing that does not show. Pressed on and off again with no range, the
+    // form looks as it did when the page opened, and it has to be that form: a range that is
+    // typed after it keeps the flightless birds, as the note under the fields says.
+    it('leaves nothing behind when it is pressed on and off with no range: a range typed after it keeps those birds', () => {
+      press(star())
+      press(star())
+      expect(star().getAttribute('aria-pressed')).toBe('false')
+      expect(clear('wingspan')).toBeNull()
+
+      type('wingspan', 'from', '41')
+      type('wingspan', 'to', '50')
+
+      expect(star().getAttribute('aria-pressed')).toBe('true')
+      expect(form().wingspan()).toEqual({ min: 41, max: 50 })
+    })
+
+    it('leaves nothing behind when it is pressed off and on beside a range: the fields emptied by hand list every bird', () => {
+      type('wingspan', 'from', '41')
+      press(star())
+      press(star())
+      expect(star().getAttribute('aria-pressed')).toBe('true')
+      expect(form().wingspan()).toEqual({ min: 41, max: 500 })
+
+      type('wingspan', 'from', '')
+
+      expect(star().getAttribute('aria-pressed')).toBe('false')
+      expect(form().wingspan()).toEqual({ min: 0, max: 500 })
+    })
+
+    it('is as a range has it by itself once a number is typed beside the flightless birds alone, and off when the number goes', () => {
+      press(star())
+      expect(form().wingspan()).toEqual({ min: 0, max: 500, flightless: 'only' })
+
+      // The form with a pill on and the star on is one form, however it was reached.
+      press(pill('wingspan', '41–50'))
+      expect(star().getAttribute('aria-pressed')).toBe('true')
+      expect(form().wingspan()).toEqual({ min: 41, max: 50 })
+
+      press(pill('wingspan', '41–50'))
+      expect(star().getAttribute('aria-pressed')).toBe('false')
+      expect(form().wingspan()).toEqual({ min: 0, max: 500 })
+    })
+
+    it('is pressed off beside a range and stays off when the range is typed anew, until the fields are empty', () => {
+      type('wingspan', 'from', '41')
+      press(star())
+      type('wingspan', 'from', '4')
+      expect(form().wingspan()).toEqual({ min: 4, max: 500, flightless: 'out' })
+
+      // With nothing typed there is no range to take them out of: the button is off, and left alone.
+      type('wingspan', 'from', '')
+      expect(form().wingspan()).toEqual({ min: 0, max: 500 })
+
+      type('wingspan', 'from', '41')
+      expect(star().getAttribute('aria-pressed')).toBe('true')
+      expect(form().wingspan()).toEqual({ min: 41, max: 500 })
+    })
+  })
+
+  // The form's Reset empties the fields whatever they hold (`empty()`): the form hands in the
+  // range that filters nothing, which a field that holds no number says already.
+  describe('emptied by the form', () => {
+    const empty = () => {
+      for (const each of fixture.debugElement.queryAll(By.directive(FilterRangeComponent)))
+        (each.componentInstance as FilterRangeComponent).empty()
+      fixture.detectChanges()
+    }
+
+    it('holds no text that is no number any more, and says nothing under the fields', () => {
+      type('points', 'from', 'abc')
+      type('wingspan', 'to', '*')
+      expect(said('points')).toContain('is no number')
+      form().changes = []
+
+      empty()
+
+      expect([field('points', 'from').value, field('wingspan', 'to').value]).toEqual(['', ''])
+      expect([said('points'), said('wingspan')]).toEqual(['', ''])
+      expect(clear('points')).toBeNull()
+      // The form took the ranges out of its query itself: it is told nothing.
+      expect(form().changes).toEqual([])
+    })
+
+    it('is the form of a page that was just opened: a range typed after it keeps the flightless birds', () => {
+      press(star())
+      press(star())
+      empty()
+
+      type('wingspan', 'from', '41')
+      type('wingspan', 'to', '50')
+
+      expect(star().getAttribute('aria-pressed')).toBe('true')
+      expect(form().wingspan()).toEqual({ min: 41, max: 50 })
+    })
+
+    it('tells the count nothing', () => {
+      used.calls.reset()
+      empty()
+      expect(used).not.toHaveBeenCalled()
     })
   })
 

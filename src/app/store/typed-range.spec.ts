@@ -5,7 +5,7 @@ import BonusCards from '../../assets/data/bonus.json'
 import HummingbirdCards from '../../assets/data/hummingbirds.json'
 import { birdCards as Birds } from './card-data'
 import {
-    Held, RANGE_PILLS, RangeKey, TypedFields, rangeLine, rangeWords, readFields, toFields, toQuery, typedNumber, wholeRange,
+    Held, RANGE_PILLS, RangeKey, TypedFields, rangeLine, rangeWords, readFields, settled, toFields, toQuery, typedNumber, wholeRange,
 } from './typed-range'
 import { defaultQuery, fromParams, serialize, toParams } from './view-address'
 
@@ -28,9 +28,12 @@ const listed = (query: SearchQuery): number[] => {
 /** The query with what the fields of one range hold, and everything else as a first visit has it. */
 const typed = (key: RangeKey, fields: TypedFields): SearchQuery => ({ ...defaultQuery(), [key]: toQuery(key, fields) })
 
-/** A field's text as a number, by the rule: a comma is a point, and a number may begin or end with its point. */
+/**
+ * A field's text as a number, by the rule: a comma is a point, a number may begin or end with its
+ * point, and a digit or a sign of a full-width keyboard is the plain one.
+ */
 const number = (text: string) => {
-    const t = String(text).trim().replace(',', '.')
+    const t = String(text).normalize('NFKC').trim().replace(',', '.')
     return /^-?(\d+\.?\d*|\.\d+)$/.test(t) ? Number(t) : null
 }
 
@@ -87,8 +90,24 @@ describe('a typed range', () => {
         it('is no number for anything else, and nothing for an empty field', () => {
             expect(typedNumber('')).toBeNull()
             expect(typedNumber('   ')).toBeNull()
-            for (const text of ['abc', '1e3', '５', '<b>', '*', '--', '0x10', '3-5', '.', '-.', '1.2.3', '1 2'])
+            for (const text of ['abc', '1e3', '<b>', '*', '--', '0x10', '3-5', '.', '-.', '1.2.3', '1 2', '五', '٥'])
                 expect(typedNumber(text)).withContext(text).toBeNaN()
+        })
+
+        // A Japanese keyboard types digits, a point, a comma and a minus that are as wide as a
+        // kana. The search field reads such a text as the plain one, and so does a range's field.
+        it('is read from the digits and signs of a full-width keyboard as from the plain ones', () => {
+            expect(typedNumber('５')).toBe(5)
+            expect(typedNumber('４１')).toBe(41)
+            expect(typedNumber('２．５')).toBe(2.5)
+            expect(typedNumber('４，５')).toBe(4.5)
+            expect(typedNumber('－３')).toBe(-3)
+            // A space of that keyboard at either end is a space.
+            expect(typedNumber('　７　')).toBe(7)
+            expect(typedNumber('　')).toBeNull()
+            // What such a field lists is what the plain digits list.
+            expect(listed(typed('wingspan', fields('４１', '５０')))).toEqual(listed(typed('wingspan', fields('41', '50'))))
+            expect(listed(typed('points', fields('', '５')))).toEqual(listed(typed('points', fields('', '5'))))
         })
 
         it('is kept to three places and to a hundred thousand either way', () => {
@@ -226,6 +245,45 @@ describe('a typed range', () => {
             expect(toQuery('wingspan', fields('80', '20', true))).toEqual({ min: 80, max: 20, flightless: 'out' })
         })
 
+        // Two forms that look the same have to give the same list, so the fields keep of `*` only
+        // what shows: that it was pressed off beside a range, or on without one.
+        it('keeps what was said of the flightless birds only where it is not what they are when they are left alone', () => {
+            // Said against what a range does by itself: kept.
+            expect(settled('wingspan', fields('30', '50', false))).toEqual(fields('30', '50', false))
+            expect(settled('wingspan', fields('', '', true))).toEqual(fields('', '', true))
+            // Said the way they are anyway: left alone again.
+            expect(settled('wingspan', fields('', '', false))).toEqual(fields('', ''))
+            expect(settled('wingspan', fields('30', '50', true))).toEqual(fields('30', '50'))
+            expect(settled('wingspan', fields('30', '', true))).toEqual(fields('30', ''))
+            // A field that holds no number is an empty field for this.
+            expect(settled('wingspan', fields('x', '', false))).toEqual(fields('x', ''))
+            expect(settled('wingspan', fields('x', '', true))).toEqual(fields('x', '', true))
+            // Left alone stays left alone, and the points have no such birds.
+            expect(settled('wingspan', fields('30', '50'))).toEqual(fields('30', '50'))
+            expect(settled('points', fields('3', '5', false))).toEqual(fields('3', '5'))
+        })
+
+        it('holds the same query settled as it held before, whatever was said of the flightless birds', () => {
+            for (const [from, to] of [['', ''], ['30', '50'], ['30', ''], ['', '50'], ['80', '20'], ['x', ''], ['0', '500']])
+                for (const star of [null, true, false]) {
+                    const typedIn = fields(from, to, star)
+
+                    expect(toQuery('wingspan', settled('wingspan', typedIn))).withContext(JSON.stringify(typedIn))
+                        .toEqual(toQuery('wingspan', typedIn))
+                }
+        })
+
+        // What was pressed and pressed back leaves nothing behind: a range that is typed after it
+        // lists what it lists on a page that was just opened.
+        it('lists the same cards for a range typed after `*` was pressed on and off as for the range alone', () => {
+            const onAndOff = settled('wingspan', { ...settled('wingspan', fields('', '', true)), star: false })
+            expect(onAndOff).toEqual(fields('', ''))
+
+            const after = { ...onAndOff, from: '41', to: '50' }
+            expect(toQuery('wingspan', after)).toEqual({ min: 41, max: 50 })
+            expect(listed(typed('wingspan', after))).toEqual(reckon('wingspan', fields('41', '50')))
+        })
+
         it('reads what the fields hold: the two ends, what is no number, and whether `*` is on', () => {
             expect(readFields('wingspan', fields('30', 'x')))
                 .toEqual({ lo: 30, hi: null, open: false, badFrom: false, badTo: true, crossed: false, star: true })
@@ -305,6 +363,8 @@ describe('a typed range', () => {
             const star = 'For the birds printed “*”, press “* flightless” under the fields: a field takes a number.'
             expect(line('wingspan', '*', '')).toEqual({ said: { text: star }, swap: false })
             expect(line('wingspan', '30', '*')).toEqual({ said: { text: star }, swap: false })
+            // The star of a full-width keyboard is the star.
+            expect(line('wingspan', '＊', '')).toEqual({ said: { text: star }, swap: false })
             // The points have no such birds: there a star is a text that is no number.
             expect(line('points', '*', '').said).toEqual({ text: '“{text}” is no number: that end is left open.', fill: { text: '*' } })
         })

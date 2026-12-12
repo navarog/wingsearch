@@ -1,6 +1,6 @@
 import {
-  AfterViewInit, ChangeDetectorRef, Component, DestroyRef, ElementRef, Injector, OnInit, ViewChild, afterNextRender, computed, inject,
-  signal
+  AfterViewInit, ChangeDetectorRef, Component, DestroyRef, ElementRef, Injector, OnInit, QueryList, ViewChild, ViewChildren,
+  afterNextRender, computed, inject, signal
 } from '@angular/core'
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { Store } from '@ngrx/store'
@@ -28,6 +28,7 @@ import { fanArtFilter } from '../store/fan-art-filter'
 import { TranslatePipe, phrase } from '../translate.pipe'
 import { showsRow } from './understood/understood.component'
 import { FILTERS_BESIDE } from './filters-beside'
+import { FilterRangeComponent } from './filter-range/filter-range.component'
 import { enterOnce, stateLine } from './three-states'
 import { enterPressesOnce } from '../held-enter'
 import {
@@ -113,6 +114,8 @@ export class SearchComponent implements OnInit, AfterViewInit {
   @ViewChild('rowToggle') private rowToggle: ElementRef<HTMLElement>
   @ViewChild('filtersBox') private filtersBox: ElementRef<HTMLElement>
   @ViewChild('bonusInput') private bonusField: ElementRef<HTMLInputElement>
+  /** The two typed ranges, which keep what was typed into their fields. */
+  @ViewChildren(FilterRangeComponent) private ranges: QueryList<FilterRangeComponent>
 
   /** How many cards the list holds: its birds, hummingbirds and bonus cards. A ruling among them is no card. */
   readonly found = this.store.selectSignal(({ app }) =>
@@ -617,6 +620,9 @@ export class SearchComponent implements OnInit, AfterViewInit {
     if (this.bonusField) {
       this.bonusField.nativeElement.value = ''
     }
+    // So does what the fields of a typed range hold, a text that is no number too: after Reset
+    // the form is the form of a page that was just opened.
+    this.ranges?.forEach(range => range.empty())
     this.onBonusChange()
     this.onQueryChange()
   }

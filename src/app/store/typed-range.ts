@@ -26,9 +26,16 @@ export interface TypedFields {
 
 type Wingspan = SearchQuery['wingspan']
 
+/**
+ * A field's text as a keyboard of any width types it: a full-width digit, point, comma, minus or
+ * star (`７`, `．`, `，`, `－`, `＊`, which a Japanese keyboard types) is the plain one (NFKC, as
+ * the search field reads a text).
+ */
+export const typedText = (text: string): string => String(text ?? '').normalize('NFKC').trim()
+
 /** A field's text as a number; null for an empty field; NaN for what is no number. */
 export const typedNumber = (text: string): number | null => {
-    const typed = String(text ?? '').trim().replace(',', '.')
+    const typed = typedText(text).replace(',', '.')
     return typed === '' ? null : /^-?(\d+\.?\d*|\.\d+)$/.test(typed) ? heldNumber(Number(typed)) : NaN
 }
 
@@ -47,6 +54,18 @@ export const readFields = (key: RangeKey, fields: TypedFields) => {
         star: key === 'wingspan' && (fields.star === null ? !open : fields.star),
     }
 }
+
+/**
+ * The fields with nothing in them that does not show. `*` is kept only where it was said against
+ * what it is when it is left alone: off beside a typed range, on without one. Said the way it is
+ * anyway, it is left alone again (null). Otherwise two forms that look the same would give two
+ * lists: on and off again with no range typed looks like a form that was never touched, and a
+ * range typed after that would leave the flightless birds out.
+ */
+export const settled = (key: RangeKey, fields: TypedFields): TypedFields =>
+    fields.star !== null && (key !== 'wingspan' || fields.star === !readFields(key, fields).open)
+        ? { ...fields, star: null }
+        : fields
 
 /** What the query holds for the fields. An open end is the end no card is past. */
 export const toQuery = (key: RangeKey, fields: TypedFields): Wingspan => {
@@ -128,7 +147,7 @@ const TWO_NO_NUMBERS = phrase('“{first}” and “{second}” are no numbers: 
 export const rangeLine = (key: RangeKey, fields: TypedFields, held: Held): { said: Said, swap: boolean } | null => {
     const { lo, hi, open, crossed, badFrom, badTo } = readFields(key, fields)
     const bad = [badFrom && fields.from.trim(), badTo && fields.to.trim()].filter(text => text) as string[]
-    if (key === 'wingspan' && bad.includes('*'))
+    if (key === 'wingspan' && bad.some(text => typedText(text) === '*'))
         return { said: { text: STAR_IN_A_FIELD }, swap: false }
     if (bad.length === 1)
         return { said: { text: phrase('“{text}” is no number: that end is left open.'), fill: { text: bad[0] } }, swap: false }

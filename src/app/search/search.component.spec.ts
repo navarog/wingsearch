@@ -1227,15 +1227,50 @@ describe('SearchComponent template', () => {
       fixture.detectChanges()
       expect(fixture.componentInstance.query.stats.habitat.forest).toBe(2)
       expect(forest().getAttribute('aria-label')).toBe('forest birds excluded')
+      expect(forest().getAttribute('aria-label')).not.toMatch(/\d/)
       expect(forest().getAttribute('aria-pressed')).toBe('true')
       expect(forest().querySelector('.tile-badge').textContent).toBe('not')
       expect(forest().getAttribute('aria-describedby')).toBe('food-state-2')
+      // The number is still what the tile shows.
+      expect(forest().querySelector('.tile-n').textContent).toBe('403')
 
       forest().click()
       fixture.detectChanges()
       expect(fixture.componentInstance.query.stats.habitat.forest).toBe(0)
       expect(forest().getAttribute('aria-pressed')).toBe('false')
+      expect(forest().getAttribute('aria-label')).toBe('403 forest birds')
       expect(forest().getAttribute('aria-describedby')).toBe('food-state-0')
+    })
+
+    it('leave the two other habitats as they were while one goes through its three states', () => {
+      counted({})
+      const others = () => six().slice(4)
+      for (const state of [1, 2, 0]) {
+        six()[3].click()
+        fixture.detectChanges()
+
+        expect(fixture.componentInstance.query.stats.habitat).withContext(`forest at ${state}`)
+          .toEqual({ forest: state, grassland: 0, wetland: 0 })
+        expect(others().map(tile => tile.getAttribute('aria-label'))).withContext(`forest at ${state}`)
+          .toEqual(['378 grassland birds', '376 wetland birds'])
+        expect(others().map(tile => tile.getAttribute('aria-pressed'))).toEqual(['false', 'false'])
+        expect(others().map(tile => tile.getAttribute('aria-describedby'))).toEqual(['food-state-0', 'food-state-0'])
+        expect(others().map(tile => tile.querySelector('.tile-badge'))).toEqual([null, null])
+      }
+      // The three kinds of card were not touched either.
+      expect(six().slice(0, 3).map(tile => tile.getAttribute('aria-label')))
+        .toEqual(['707 birds, on', '40 hummingbirds, on', '61 bonus cards, on'])
+    })
+
+    it('are described by a line for each state that says the state and what the next press does, and no two alike', () => {
+      expect(new Set(THREE_STATES).size).toBe(3)
+      for (const line of THREE_STATES)
+        expect(line).toMatch(/^[^.]+\. Press to [^.]+\.$/)
+      // The lines a habitat's tile names are the three of the form, each once.
+      const lines = ['food-state-0', 'food-state-1', 'food-state-2']
+        .map(id => fixture.nativeElement.querySelectorAll(`#${id}`) as NodeListOf<HTMLElement>)
+      expect(lines.map(found => found.length)).toEqual([1, 1, 1])
+      expect(lines.map(found => found[0].textContent)).toEqual([...THREE_STATES])
     })
   })
 
@@ -2062,6 +2097,55 @@ describe('SearchComponent template', () => {
       expect(['points-from', 'points-to', 'wingspan-from', 'wingspan-to'].map(id => field(id).value)).toEqual(['', '', '', ''])
       expect(component().query).toEqual(defaultQuery())
     })
+
+    // After Reset the form is the form of a page that was just opened. A text that is no number
+    // is no filter, so the query Reset makes is the query there was: the fields are emptied all
+    // the same, as the bonus cards field is of a text that chose no card.
+    it('are emptied by Reset of a text that is no number, with the line that named it', () => {
+      const says = (key: string) => fixture.nativeElement.querySelector(`#${key}-say`).textContent.trim()
+      type('points-from', 'abc')
+      type('wingspan-to', '*')
+      expect(component().query).toEqual(defaultQuery())
+      expect(says('points')).toContain('“abc” is no number')
+
+      component().clearFilter()
+      fixture.detectChanges()
+
+      expect(['points-from', 'points-to', 'wingspan-from', 'wingspan-to'].map(id => field(id).value)).toEqual(['', '', '', ''])
+      expect([says('points'), says('wingspan')]).toEqual(['', ''])
+      expect(fixture.nativeElement.querySelector('app-filter-range button.rng-clear')).toBeNull()
+    })
+
+    // The button for the flightless birds keeps nothing that does not show. Pressed on and off
+    // with no range typed, the form looks as it does when it opens: no chip, "any" at the group's
+    // head, nothing in the address. A range typed then keeps those birds, as on a page that was
+    // just opened, with Reset between or without.
+    for (const reset of [false, true]) {
+      const when = reset ? ', and after Reset' : ''
+      it(`keep the flightless birds in a range that is typed after their button was pressed on and off${when}`, () => {
+        const bar = TestBed.inject(ADDRESS_BAR) as FakeAddressBar
+        star().click()
+        fixture.detectChanges()
+        expect(bar.search()).toBe('?wingspan=flightless')
+        star().click()
+        fixture.detectChanges()
+        expect(bar.search()).toBe('')
+        expect(star().getAttribute('aria-pressed')).toBe('false')
+
+        if (reset) {
+          component().clearFilter()
+          fixture.detectChanges()
+        }
+        type('wingspan-from', '41')
+        type('wingspan-to', '50')
+
+        expect(component().query.wingspan).toEqual({ min: 41, max: 50 })
+        expect(bar.search()).toBe('?wingspan=41-50')
+        expect(star().getAttribute('aria-pressed')).toBe('true')
+        // What the list is asked for is what a page that was just opened asks for with those two numbers.
+        expect(component().query).toEqual({ ...defaultQuery(), wingspan: { min: 41, max: 50 } })
+      })
+    }
 
     it('tell Analytics nothing', () => {
       type('points-from', '3')

@@ -1,7 +1,7 @@
 import { Component, EventEmitter, Input, OnChanges, Output, inject, signal } from '@angular/core'
 import { SearchQuery } from '../../store/app.interfaces'
 import {
-  FLIGHTLESS_PRESSED, Held, RANGE_PILLS, RangeKey, Said, TypedFields, rangeLine, readFields, toFields, toQuery
+  FLIGHTLESS_PRESSED, Held, RANGE_PILLS, RangeKey, Said, TypedFields, rangeLine, readFields, settled, toFields, toQuery
 } from '../../store/typed-range'
 import { Members } from '../../count-families'
 import { CountService } from '../../count.service'
@@ -35,8 +35,12 @@ const WORDS = {
  * wingspan has one button more, for the flightless birds, whose wingspan is printed as `*`.
  *
  * The fields keep what was typed, letter for letter; what the list is filtered by is the query's
- * range (store/typed-range.ts). A range the form is handed from outside (an address, Reset, a chip
- * that was pressed) is put into the fields, unless it is what the fields say already.
+ * range (store/typed-range.ts). A range the form is handed from outside (an address, a chip that
+ * was pressed) is put into the fields, unless it is what the fields say already. Reset empties
+ * them whatever they hold (`empty()`).
+ *
+ * The fields hold nothing that does not show: what was said of `*` is kept only while it is not
+ * what `*` is when it is left alone (`settled()`).
  *
  * What a visitor types goes to the form and nowhere else. The count is told that a field was
  * used, and of a pill its own fixed label: never a number that was typed.
@@ -118,7 +122,16 @@ export class FilterRangeComponent implements OnChanges {
     first.focus({ preventScroll: true })
   }
 
-  private set(fields: TypedFields, pressed = true) {
+  /**
+   * Reset: the fields are as a page that was just opened has them. The form has taken the range
+   * out of its query already, so nothing is told. What was typed and is no number goes too.
+   */
+  empty() {
+    this.fields.set({ from: '', to: '', star: null })
+  }
+
+  private set(typed: TypedFields, pressed = true) {
+    const fields = settled(this.key, typed)
     this.fields.set(fields)
     const range = toQuery(this.key, fields)
     if (!same(range, this.value))
