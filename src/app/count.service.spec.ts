@@ -204,7 +204,7 @@ const ENDS = ['birdle-out-of-tries', 'birdle-gave-up']
  * one, so that a name added there is a line changed here, in a file whose name says what it is.
  */
 const CONTROLS = [
-  'search-typed', 'filters-opened', 'bonus-filter',
+  'search-typed', 'search-cleared', 'filters-opened', 'filters-hidden', 'filters-show-cards', 'bonus-filter',
   'filter-power', 'filter-food', 'filter-nest', 'filter-beak',
   'filter-eggs', 'filter-points', 'filter-wingspan', 'filter-food-cost',
   'filter-rulings', 'filter-expansions', 'filter-packs', 'filter-card-kinds', 'filter-habitats', 'filter-reset',
@@ -213,7 +213,7 @@ const CONTROLS = [
   'card-words-fold', 'related-rulings-fold', 'ruling-note',
   'bird-part-jump', 'bird-part-box', 'bird-map-switched',
   'link-species', 'link-source', 'fan-art-submit',
-  'rules-link', 'birdle-link', 'birdle-sheet', 'birdle-hint', 'birdle-share',
+  'home-link', 'cards-link', 'rules-link', 'birdle-link', 'birdle-sheet', 'birdle-hint', 'birdle-share',
   'birdle-card', 'birdle-results-cleared', 'birdle-to-list',
   'bird-display', 'language-picked', 'language-searched', 'language-help', 'first-visit-way',
   'consent-accepted', 'consent-declined', 'cookie-settings',
@@ -1109,9 +1109,9 @@ describe('CountService', () => {
       // Small letters in words joined by hyphens, as Birdle's names are, and no digit.
       for (const name of CONTROL_NAMES)
         expect(name).toMatch(/^[a-z]+(-[a-z]+)+$/)
-      // Fewer than sixty names of controls. What else the service can send is counted below,
+      // Fewer than seventy names of controls. What else the service can send is counted below,
       // name by name, from the lists and the data ("every name of use").
-      expect(CONTROL_NAMES.length).toBeLessThan(60)
+      expect(CONTROL_NAMES.length).toBeLessThan(70)
     })
 
     it('is one of four views at the views address, and nothing at all there without one', () => {
@@ -2076,7 +2076,7 @@ describe('CountService', () => {
     })
 
     it('is as many names as the lists and the data give', () => {
-      expect(CONTROL_NAMES.length).toBe(59)
+      expect(CONTROL_NAMES.length).toBe(64)
       expect(VIEW_NAMES.length).toBe(7)
       expect(STATE_NAMES.length).toBe(8)
       expect(MEMBERS.length).toBe(Object.values(COUNTS).reduce((sum, count) => sum + count, 0))

@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
+import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 import { RULES_PAGE } from '../src/app/store/rules-page'
 import { ANATOMIST, staysHere } from './controls-walk'
 import { FORM_ADDRESS, noTabs, tabs } from './correction-form'
@@ -55,6 +56,11 @@ const which = (told: Counted) => sinceLoad(told).filter(name => isMember(name) &
 /** What the page met without a press since it was loaded. */
 const met = (told: Counted) => sinceLoad(told).filter(isMet)
 const sorted = (names: string[]) => [...names].sort()
+/**
+ * What a press that shows the filters says: its name in a window where they are closed when the
+ * page opens, and nothing where they stand open beside the list from the start, with no press.
+ */
+const opened = (page: Page) => (page.viewportSize()?.width ?? 0) < FILTERS_BESIDE ? ['filters-opened'] : []
 
 /**
  * Every request to the counter is a POST without a body, a cookie or a referrer, with the fields
@@ -293,10 +299,10 @@ for (const [consent, who] of WHO) {
       }
       const displays = ['silhouette', 'robbie', 'plates'].map(pack => member('bird-display', pack))
       expect(sorted(displays), 'the displays this test picks are the family\'s').toEqual(sorted(membersOf('bird-display')))
-      await expect.poll(() => pressed(told), soon).toEqual(['filters-opened', 'bird-display', 'link-source'])
+      await expect.poll(() => pressed(told), soon).toEqual([...opened(page), 'bird-display', 'link-source'])
       await expect.poll(() => which(told), soon).toEqual([displays[0], displays[1], member('link-source', 'fan-art'), displays[2]])
       await page.waitForTimeout(1500)
-      expect(pressed(told)).toEqual(['filters-opened', 'bird-display', 'link-source'])
+      expect(pressed(told)).toEqual([...opened(page), 'bird-display', 'link-source'])
       expect(met(told)).toEqual([])
       for (const count of told.counts) expect(decodeURIComponent(count.url.split('?')[1])).not.toMatch(/nightpool|github/)
       await over(told)
@@ -341,7 +347,7 @@ for (const [consent, who] of WHO) {
       await languageRow(page, 'Deutsch').click()
       await expect(page.locator('html')).toHaveAttribute('lang', 'de')
 
-      const expected = ['filters-opened', 'language-opened', ...MORE_CONTROLS.panel.filter(name => name !== 'bird-display')]
+      const expected = [...opened(page), 'language-opened', ...MORE_CONTROLS.panel.filter(name => name !== 'bird-display')]
       await expect.poll(() => pressed(told), soon).toEqual(expected)
       await expect.poll(() => which(told), soon).toEqual([member('language-picked', 'de')])
       await page.waitForTimeout(1500)

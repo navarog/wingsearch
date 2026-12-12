@@ -8,7 +8,6 @@ import { MatButtonModule } from '@angular/material/button'
 import { MatCardModule } from '@angular/material/card'
 import { MatChipsModule } from '@angular/material/chips'
 import { MatDialogModule } from '@angular/material/dialog'
-import { MatExpansionModule } from '@angular/material/expansion'
 import { MatFormFieldModule } from '@angular/material/form-field'
 import { MatInputModule } from '@angular/material/input'
 import { MatIconModule } from '@angular/material/icon'
@@ -67,6 +66,7 @@ import { FitTextDirective} from './fittext.directive'
 import { SafePipe } from './safe.pipe'
 import { SpeciesLinksComponent } from './species-links/species-links.component'
 import { DailyLinkComponent } from './daily/daily-link.component'
+import { BandComponent } from './band/band.component'
 import { PlateCreditsDialogComponent } from './plates/plate-credits-dialog.component'
 import { PagePlateComponent } from './page-plate/page-plate.component'
 import { FanArtComponent } from './fan-art/fan-art.component'
@@ -119,6 +119,7 @@ import { SitePlatformLocation } from './browser-history'
     SafePipe,
     SpeciesLinksComponent,
     DailyLinkComponent,
+    BandComponent,
     PlateCreditsDialogComponent,
     PagePlateComponent,
     FanArtComponent,
@@ -144,7 +145,6 @@ import { SitePlatformLocation } from './browser-history'
     MatCardModule,
     MatChipsModule,
     MatDialogModule,
-    MatExpansionModule,
     MatFormFieldModule,
     MatIconModule,
     MatInputModule,

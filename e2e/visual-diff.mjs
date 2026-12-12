@@ -49,7 +49,20 @@ const PHONE = { viewport: { width: 390, height: 844 }, deviceScaleFactor: 3, isM
 // brought in the two-button one; `cookiesFor` sends both so that comparison is banner-free as well.
 const CONSENT = { consent: 'denied' }
 
+// The filters are shown by the button of the row under the search row, which says whether they
+// are open: beside the list they are open when the page opens. A build from before that button
+// has the filters in a panel, whose header opens them; the two builds of a comparison can differ
+// in this, so each is opened by what it has.
 const openFilters = async page => {
+  const button = page.locator('app-search .found .filters-toggle')
+  if (await button.count()) {
+    if (await button.getAttribute('aria-expanded') !== 'true') {
+      await button.focus()
+      await button.press('Enter')
+    }
+    await page.locator('app-search .found .filters-toggle[aria-expanded="true"]').waitFor()
+    return
+  }
   const header = page.locator('mat-expansion-panel-header')
   await header.focus()
   await header.press('Enter')

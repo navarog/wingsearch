@@ -1,384 +1,415 @@
-<div class="search-area" [class.expanded]="panel.expanded">
-<mat-expansion-panel #panel (window:resize)="onResize()">
-  <mat-expansion-panel-header collapsedHeight="84px" expandedHeight="84px" appCount="filters-opened">
-    <mat-panel-title (keydown)="onKeyDown($event)">
-      <mat-form-field appAnalyticsEvent="Main search" appearance="fill" (click)="$event.stopPropagation()">
-        <mat-label>
-          <picture>
-            <img class="input-image" src="assets/icons/png/flocking.webp" appAlt="flocking" aria-hidden="true">
-          </picture><span appWords="Search birds and bonus cards" before=" " after=" "></span>
-        </mat-label>
-        <input matInput autocomplete="off" [(ngModel)]='query.main' (ngModelChange)="onQueryChange()" appCount="search-typed">
+<!-- Where the band above the form ends: when this line has left the window at its top, the band has
+     scrolled away and the search row, which stays, is all of the page's head that is in view. -->
+<div class="band-end" #bandEnd></div>
+<!-- The search row: the field, the button that clears it, and the button that opens the filters while
+     the row is all of the head that is in view and the filters are closed. It stays at the window's
+     top while the page scrolls. -->
+<div class="fieldrow" #fieldRow [class.is-docked]="docked()" [class.filters-open]="filtersOpen()">
+  <div class="fieldrow-in">
+    <div class="perch" role="search" (keydown)="onKeyDown($event)">
+      <span class="typed" appAnalyticsEvent="Main search">
+        <input #mainInput class="main-field" type="text" autocomplete="off" spellcheck="false" enterkeyhint="search" appCount="search-typed"
+          [attr.placeholder]="words('Search birds and bonus cards')" [attr.aria-label]="words('Search birds and bonus cards')"
+          aria-describedby="main-search-hint" [(ngModel)]='query.main' (ngModelChange)="onQueryChange('field')">
         @if (query.main) {
-          <button mat-icon-button matSuffix appLabel="Clear"
-            (click)="query.main=''; onQueryChange()">
+          <button type="button" class="fieldbtn" appLabel="Clear" appCount="search-cleared"
+            (click)="query.main=''; onQueryChange('field'); mainInput.focus()">
             <mat-icon>close</mat-icon>
           </button>
         }
-        <mat-hint appWords="Use card name or description"></mat-hint>
-      </mat-form-field>
-      @if (canFitStats) {
-        <app-stats [mobile]="false" [statsControls]="query.stats"
-        (statsChange)="onStatsChange($event)"></app-stats>
-      }
-    </mat-panel-title>
-  </mat-expansion-panel-header>
-  <!-- In a window too narrow for the header to hold the stats bar (STATS_IN_THE_ROW says from
-       which width it does) the bar renders here instead: its own row between the two search
-       fields. It used to be the last element in the panel, where it was three screens of filters
-       below the counts it belongs to. -->
-  @if (!canFitStats) {
-    <app-stats [mobile]="true" [statsControls]="query.stats" (statsChange)="onStatsChange($event)">
-    </app-stats>
-  }
-  <mat-form-field appAnalyticsEvent="Search by bonus cards" appearance="fill" class="long-field" [class.by-keys]="bonusByKeys()">
-    <mat-label>
-      <picture>
-        <img class="input-image" src="assets/cards/backgrounds/bonus-background.webp" appAlt="bonus background"
-          aria-hidden="true">
-      </picture><span appWords="Search birds by applicable bonus cards" before=" " after=" "></span>
-    </mat-label>
-    <mat-hint appWords="Use bonus card name or condition"></mat-hint>
-    <mat-chip-grid #chipList [attr.aria-label]="words('Bonus cards selection')">
-      @for (bonus of bonusCards | async; track bonus) {
-        @if (query.bonus.includes(bonus.id)) {
-          <mat-chip-row class="custom-chip" [removable]="true"
-            (removed)="removeBonus(bonus.id)">
-            <span [appEnglish]="englishOnly(bonus, 'Bonus card')">{{ bonus['Bonus card'] }}</span>
-            <mat-icon matChipRemove appLabel="Remove">cancel</mat-icon>
-          </mat-chip-row>
-        }
-      }
-      <input #bonusInput [matChipInputFor]="chipList" type="text" matInput [formControl]="bonusControl"
-        [attr.aria-label]="words('Search birds by applicable bonus cards')"
-        [matAutocomplete]="auto" (matChipInputTokenEnd)="bonusControl.setValue(''); bonusInput.value = ''"
-        (focus)="bonusFocused()" (keydown)="bonusByKeys.set(true)" (pointerdown)="bonusByKeys.set(false)" (blur)="bonusByKeys.set(false)"
-        (click)="openPanel()">
-      @if (bonusControl.value || query.bonus.length) {
-        <!-- The cross goes with what it clears. Pressed from the keyboard, it hands the keyboard to
-             the field (backToField); a pointer's press is left as it was. An Enter that pressed it
-             is still down when the keyboard is in the field, and chooses nothing there (crossKey). -->
-        <button mat-icon-button matSuffix appLabel="Clear" (keydown)="crossKey($event)"
-          (click)="bonusControl.setValue(''); bonusInput.value = ''; query.bonus=[]; onBonusChange(); onQueryChange(); backToField(bonusInput, $event)">
-          <mat-icon>close</mat-icon>
-        </button>
-      }
-    </mat-chip-grid>
-    <mat-autocomplete autoActiveFirstOption #auto="matAutocomplete" appCount="bonus-filter"
-      (optionSelected)="addBonus($event); bonusInput.value = ''">
-      @for (card of filteredBonusCards | async; track card) {
-        <mat-option class="bonus-card-option"
-          [value]="card.id" appCount="bonus-filter" [countOf]="card.id">
-          <app-bonus-card-option [card]="card"></app-bonus-card-option>
-        </mat-option>
-      }
-    </mat-autocomplete>
-  </mat-form-field>
-  <!-- The three rows of buttons below, and the beaks and the promo packs further down, are the same
-       kind of button: a span that the keyboard reaches and that tells a screen reader whether it is
-       pressed. A button is pressed when it carries the mark (a bar under it), and so is a food that
-       must not be there, which has the strike in place of the bar. What a click does differs by row:
-       - power colour, nest type and beak are rows a bird has exactly one value of. They start with
-         everything in the list, no mark and nothing pressed; the first click keeps only what was
-         clicked (store/filter-choice.ts);
-       - food has three states for each value (does not matter, must have, must not have);
-       - the promo packs are a player's own sets, each its own switch, and so each is pressed and
-         carries its mark from the start.
-       A row that filters shows a button at its end that takes its filter away.
-       A row's tooltip is on the row, which is as wide as its column, and not on its group of
-       buttons: a tooltip stands under the middle of what it is on and takes the clicks where it
-       lies, and under the middle of the buttons it lay over the buttons of the next row. The
-       button at a row's end has a tooltip of its own, and puts the row's away while the mouse is
-       on it, so that the two never show together. -->
-  <div class="flex-mgt20 justify-content-unset filter-row" appTip="Toggle birds with a specific power color"
-    #powerTip="matTooltip">
-    <div class="choices" role="group" [attr.aria-label]="words('Toggle birds with a specific power color')">
-      @for (color of offeredPowers(); track color) {
-        <span appAnalyticsEvent="Toggle power" [eventLabel]="color" class="pointer shrink" role="button" tabindex="0" appCount="filter-power" [countOf]="color"
-          [appLabel]="powerNames[color]" [attr.aria-pressed]="!!query.colors[color] && powerFilters()"
-          [ngClass]="{inactive: !query.colors[color], chosen: query.colors[color] && powerFilters()}"
-          (click)="togglePower(color)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
-          <picture>
-            <img class="power-image" src="assets/icons/png/{{color}}.webp" alt="">
-          </picture>
-        </span>
-      }
-    </div>
-    <span class="row-clear">
-      @if (powerFilters()) {
-        <button type="button" appLabel="Show all power colors" appTip="Show all power colors"
-          (mouseenter)="powerTip.hide(0)" (click)="clearRow('colors', $event)">
-          <mat-icon>close</mat-icon>
-        </button>
-      }
-    </span>
-  </div>
-  <div class="flex-mgt20 justify-content-unset filter-row" appTip="Toggle birds with a specific food cost"
-    #foodTip="matTooltip">
-    <div class="choices" role="group" [attr.aria-label]="words('Toggle birds with a specific food cost')">
-      @for (button of offeredFoods(); track button.food) {
-        <span appAnalyticsEvent="Toggle food" [eventLabel]="button.eventLabel" class="pointer shrink" role="button" tabindex="0" appCount="filter-food" [countOf]="button.food"
-          [appLabel]="query.food[button.food] === 2 ? '{food} excluded' : button.name" [fill]="{ food: words(button.name) }"
-          [attr.aria-pressed]="query.food[button.food] !== 0" [attr.aria-describedby]="'food-state-' + query.food[button.food]"
-          [ngClass]="{
-            inactive: query.food[button.food] === 0,
-            chosen: query.food[button.food] === 1,
-            exclude: query.food[button.food] === 2
-          }" (click)="toggleFood(button.food)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
-          <picture>
-            <img class="food-image" src="assets/icons/png/{{button.icon}}.webp" alt="">
-          </picture>
-        </span>
-      }
-    </div>
-    <span class="row-clear">
-      @if (foodFilters()) {
-        <button type="button" appLabel="Show all foods" appTip="Show all foods"
-          (mouseenter)="foodTip.hide(0)" (click)="clearRow('food', $event)">
-          <mat-icon>close</mat-icon>
-        </button>
-      }
-    </span>
-  </div>
-  <div class="row">
-    <div class="flex-column">
-      <div class="flex-mgt20 justify-content-unset filter-row" appTip="Toggle birds with a specific nest type"
-        #nestTip="matTooltip">
-        <div class="choices" role="group" [attr.aria-label]="words('Toggle birds with a specific nest type')">
-          @for (button of nestButtons; track button.nest) {
-            <span appAnalyticsEvent="Toggle nest" [eventLabel]="button.nest" class="pointer shrink" role="button" tabindex="0" appCount="filter-nest" [countOf]="button.nest"
-              [appLabel]="button.name" [attr.aria-pressed]="!!query.nest[button.nest] && nestFilters()"
-              [ngClass]="{
-                inactive: !query.nest[button.nest],
-                chosen: query.nest[button.nest] && nestFilters(),
-                'flex-center': button.nest === 'none'
-              }" (click)="toggleNest(button.nest)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
-              <picture>
-                <img class="food-image" src="assets/icons/png/{{button.icon}}.webp" alt="">
-              </picture>
-            </span>
-          }
-        </div>
-        <span class="row-clear">
-          @if (nestFilters()) {
-            <button type="button" appLabel="Show all nest types" appTip="Show all nest types"
-              (mouseenter)="nestTip.hide(0)" (click)="clearRow('nest', $event)">
-              <mat-icon>close</mat-icon>
-            </button>
-          }
-        </span>
-      </div>
-      <div class="flex-mgt10">
-        <span appAnalyticsEvent="Slide eggs" class="slider-wrapper">
-          <div class="custom-slider" style="max-width: 272px">
-            <ngx-slider [(value)]="eggs.min" [(highValue)]="eggs.max" [options]="eggOptions()" appCount="filter-eggs"
-            (userChangeEnd)="onEggsChange()"></ngx-slider>
-          </div>
-          <picture>
-            <img src="assets/icons/png/egg.webp" appAlt="egg" aria-hidden="false"
-              appTip="Filter by the egg capacity" appLabel="Select number of eggs"
-              style="max-height: 24px; width: auto; margin-left: 10px">
-          </picture>
-        </span>
-      </div>
-      <div class="flex-mgt10">
-        <span appAnalyticsEvent="Slide points" class="slider-wrapper">
-          <div class="custom-slider" style="max-width: 400px">
-            <ngx-slider [(value)]="points.min" [(highValue)]="points.max" [options]="pointOptions()" appCount="filter-points"
-            (userChangeEnd)="onPointsChange()"></ngx-slider>
-          </div>
-          <picture>
-            <img src="assets/icons/png/point.webp" appAlt="point" aria-hidden="false"
-              appTip="Filter by the number of points" appLabel="Select number of points"
-              style="max-height: 34px; width: auto; margin-left: 10px">
-          </picture>
-        </span>
-      </div>
-      <div class="flex-mgt10">
-        <span appAnalyticsEvent="Slide wingspan" class="slider-wrapper">
-          <div class="custom-slider" style="max-width: 400px">
-            <ngx-slider [(value)]="wingspan.min" [(highValue)]="wingspan.max" [options]="wingspanOptions()" appCount="filter-wingspan"
-            (userChangeEnd)="onWingspanChange()"></ngx-slider>
-          </div>
-          <picture>
-            <img src="assets/icons/png/wingspan.webp" appAlt="wingspan" aria-hidden="false"
-              appTip="Filter by wingspan" appLabel="Select wingspan"
-              style="max-height: 10px; width: auto; margin-left: 10px; margin-top: 10px">
-          </picture>
-        </span>
-      </div>
-      <div class="flex-mgt10">
-        <span appAnalyticsEvent="Slide foodCost" class="slider-wrapper">
-          <div class="custom-slider" style="max-width: 400px">
-            <ngx-slider [(value)]="foodCost.min" [(highValue)]="foodCost.max" [options]="foodCostOptions()" appCount="filter-food-cost"
-            (userChangeEnd)="onFoodCostChange()"></ngx-slider>
-          </div>
-          <img src="assets/icons/svg/food-cost.svg" appAlt="food cost" aria-hidden="false"
-            appTip="Filter by food cost" appLabel="Select food cost"
-            style="max-height: 70%; width: auto; margin-left: 10px; margin-top: 2px">
-        </span>
-      </div>
-    </div>
-    <div class="flex-column justify-end">
-      <!-- Adds rulings to the result list rather than filtering cards out, hence "Show"/"Hide"
-           where the stats bar's card toggles count in and filter out. It was in that bar until
-           its 71px was what pushed the habitat column out of the 652px panel header. -->
-      <!-- A button that is a switch: on while the rulings are in the list. Its name is its count
-           and "Official rulings" (the words are for a screen reader only: the gavel says it to
-           the eye), and its tooltip, which says what the next press does, is its description.
-           It says "on" and "off" and not "pressed": in this form only the buttons of the filter
-           rows say that (search.component.spec.ts holds the form to it). -->
-      <div class="rulings-wrapper">
-        <button type="button" role="switch" appAnalyticsEvent="Toggle rulings" appCount="filter-rulings" class="pointer rulings-toggle"
-          [ngClass]="{inactive: !query.stats.rulings}" [attr.aria-checked]="!!query.stats.rulings"
-          (click)="toggleRulings()" (keydown.enter)="once($event)"
-          [appTip]="query.stats.rulings ? 'Hide official rulings' : 'Show official rulings'">
-          {{rulingCards | async}}
-          <mat-icon>gavel</mat-icon>
-          <span class="visually-hidden" appWords="Official rulings"></span>
-        </button>
-      </div>
-      <div class="beak-wrapper filter-row">
-        <!-- Before the beaks and not after them, because they stand at the panel's edge. -->
-        <span class="row-clear">
-          @if (beakFilters()) {
-            <button type="button" appLabel="Show all beak directions" appTip="Show all beak directions"
-              (click)="clearRow('beak', $event)">
-              <mat-icon>close</mat-icon>
-            </button>
-          }
-        </span>
-        <div class="flex-row choices" role="group" [attr.aria-label]="words('Toggle birds with a specific beak type')"
-          appTip="Toggle birds with a specific beak type">
-          @for (button of beakButtons; track button.beak) {
-            <span appAnalyticsEvent="Toggle beak" [eventLabel]="button.beak" class="pointer shrink" role="button" tabindex="0" appCount="filter-beak" [countOf]="button.beak"
-              [appLabel]="button.name" [attr.aria-pressed]="!!query.beak[button.beak] && beakFilters()"
-              [ngClass]="{inactive: !query.beak[button.beak], chosen: query.beak[button.beak] && beakFilters()}"
-              (click)="toggleBeak(button.beak)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
-              <picture>
-                <img class="beak-image" src="assets/icons/png/{{button.icon}}.webp" alt="">
-              </picture>
-            </span>
-          }
-        </div>
-      </div>
-      <!-- The language, where the language select stood: among the filters, so that the panel's
-           header holds no control of it and a press on the header only opens and closes the filters. -->
-      <app-language-picker [language]="language" (pick)="languageChange($event)"></app-language-picker>
-      <div class="expansion-wrapper">
-        <mat-form-field>
-          <mat-label appWords="Expansions"></mat-label>
-          <mat-select [(ngModel)]="selectedExpansions" (ngModelChange)="expansionChange($event)" multiple
-            [panelWidth]="null">
-            <mat-select-trigger>
-              @for (expansion of selectedExpansions; track expansion) {
-                <picture>
-                  <img src="assets/icons/png/{{expansion}}.webp" [appAlt]="expansionDisplay(expansion)">
-                </picture>
-              }
-            </mat-select-trigger>
-            @for (expansion of supportedExpansions; track expansion) {
-              <mat-option class="expansion-option"
-                [value]="expansion.value" appAnalyticsEvent="Toggle expansion" [eventLabel]="expansion.value" appCount="filter-expansions" [countOf]="expansion.value">
-                <span class="option-content">
-                  <span class="option-icon">
-                    <picture>
-                      <img src="assets/icons/png/{{expansion.value}}.webp" alt="">
-                    </picture>
-                  </span><span [appWords]="expansion.display" before=" "></span>
-                </span>
-              </mat-option>
-            }
-          </mat-select>
-        </mat-form-field>
-      </div>
-      <div class="flex-mgt10 justify-content-unset packs" role="group" [attr.aria-label]="words('Promo packs')">
-        @for (button of packButtons; track button.pack) {
-          <span appAnalyticsEvent="Toggle pack" [eventLabel]="button.eventLabel" class="pointer shrink" role="button" tabindex="0" appCount="filter-packs" [countOf]="button.pack"
-            appLabel="{pack} promo pack" [fill]="{ pack: words(button.name) }" [attr.aria-pressed]="!!query.promoPack[button.pack]"
-            [ngClass]="{inactive: !query.promoPack[button.pack], chosen: query.promoPack[button.pack]}"
-            appTip="{pack} promo pack"
-            (click)="togglePack(button.pack)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
-            <picture>
-              <img class="pack-image" src="assets/icons/png/expansion-indicators/{{button.icon}}.webp" alt="">
-            </picture>
-          </span>
-        }
-      </div>
-      <!-- Beside the sets because that is where a player looks for a product, but a filter rather
-           than a set: it narrows the birds to the 255 the Fan Art Pack has a card for, so Reset
-           clears it and no cookie keeps it. The count is how many of the birds on display have one.
-           Not drawn while the filter is hidden (store/fan-art-filter.ts): no row, no room, no
-           Tab stop and no word for a screen reader. -->
-      @if (hasFanArtFilter) {
-        <div class="fan-art-wrapper">
-          <span appAnalyticsEvent="Toggle fan art" class="pointer fan-art-toggle" role="button" tabindex="0"
-            [attr.aria-pressed]="!!query.fanArt" [ngClass]="{inactive: !query.fanArt}"
-            (click)="toggleFanArt()" (keydown.enter)="toggleFanArt()"
-            (keydown.space)="$event.preventDefault(); toggleFanArt()"
-            appTip="Birds with a Fan Art Pack card">
-            <!-- The label is said through the pipe, which test/fan-art-filter.test.mjs holds the switch to.
-                 The pipe is pure and would keep the words it first found, so the label is drawn from a list
-                 of one that is made anew when the language's words change; its element says when the
-                 words are English. -->
-            <mat-icon>palette</mat-icon>@for (now of [wordsNow()]; track now) {<span
-              [appEnglish]="english('Fan Art Pack')"> {{'Fan Art Pack' | translate}} </span>}<span class="fan-art-count">{{fanArtCards | async}}</span>
-          </span>
-        </div>
-      }
-      <!-- What the cards are painted with. Always here, so that a visitor who wants another display
-           than the one the site starts with finds the choice without knowing a word to type. -->
-      <div class="assetPack-wrapper">
-        <mat-form-field class="assetPack-select">
-          <mat-label appWords="Bird display"></mat-label>
-          <mat-select [(ngModel)]="assetPack" (ngModelChange)="assetPackChange($event)">
-            <!-- The name is the trigger's own text, with no element round it: the trigger lays its
-                 content out as a row (the pictures of the Expansions select above), and a box in
-                 that row is not where a line of plain text is. -->
-            <mat-select-trigger [appWords]="currentAssetPackDisplay()"></mat-select-trigger>
-            @for (pack of assetPacks; track pack) {
-              <mat-option class="assetPack-option"
-                [value]="pack.value" appAnalyticsEvent="Toggle Asset Pack" [eventLabel]="pack.value" appCount="bird-display" [countOf]="pack.value">
-                <span [appWords]="pack.display"></span>
-              </mat-option>
-            }
-          </mat-select>
-        </mat-form-field>
-      </div>
-      <button appAnalyticsEvent="Reset filter" mat-raised-button color="primary" [attr.aria-label]="words('Reset all filters')" appCount="filter-reset"
-        (click)="clearFilter(); bonusInput.value = ''" appTip="Reset all filters (except expansions)">
-        <!-- MDC's button template projects icons *before* the label unless they carry
-             `iconPositionEnd`, so the funnel jumped to the left of the word on upgrade. -->
-        <span appWords="Reset" after=" "></span><mat-icon iconPositionEnd>filter_alt</mat-icon>
-      </button>
+      </span>
+      <!-- Always in the page, and drawn only while it has something to do, so that the keyboard can
+           be handed back to it when the filters it opened are closed again. -->
+      <button #dockToggle type="button" class="dockbtn" aria-controls="site-filters" aria-expanded="false"
+        (click)="toggleFilters(dockToggle)" appWords="Filters"></button>
     </div>
   </div>
-</mat-expansion-panel>
-<div class="below-panel">
-  <!-- How a search that found nothing was read as a sentence: a chip for each phrase that became a
-       filter. Outside the panel header, which is itself a button, and under it rather than in the filter
-       form, so that it is in view with the panel closed. -->
-  <app-understood [read]="understood | async" (removed)="readAsText($event.words, $event.index, $event.touch)">
-    <!-- The one line of a first visit about its language, above the chips in the row's box. -->
-    <app-first-visit (pick)="languageChange($event)"></app-first-visit>
-  </app-understood>
-  <!-- The cookie question of a first visit (app.component.html). It is laid out here, with the row of
-       chips, so that the two can never share room: beside the row under the closed panel on a wide
-       screen, after it everywhere else. -->
-  <ng-content></ng-content>
 </div>
-<!-- For a screen reader, about the buttons of three states: a food, and a habitat among the counts
-     (three-states.ts). The three lines describe a food by its state and are not drawn. The status
-     line is told what a press changed: the button's name as it is now, and the line of its new
-     state. It is outside the panel, which a habitat's count can be pressed without opening, and it
-     is made anew at every press, so that the same words are told again. All of it stands after the
-     row of chips, which follows the panel directly. -->
-<span hidden id="food-state-0" appEnglish>{{ lineOf(0) }}</span>
-<span hidden id="food-state-1" appEnglish>{{ lineOf(1) }}</span>
-<span hidden id="food-state-2" appEnglish>{{ lineOf(2) }}</span>
-<p class="visually-hidden three-state-told" role="status">
-  @for (press of told(); track press) {
-    <span [appEnglish]="press.english">{{ press.name }}.</span>&ngsp;<span appEnglish>{{ lineOf(press.state) }}</span>
-  }
-</p>
+<div class="hintrow"><p class="hint" id="main-search-hint" appWords="Name, scientific name or power text."></p></div>
+
+<div class="wrap">
+  <!-- The row under the search row: the button that shows and hides the filters, how many cards
+       the list holds, as the page's heading, and Reset. Chips for what is set will stand here. -->
+  <div class="found" #foundRow>
+    <button #rowToggle type="button" class="btn filters-toggle" aria-controls="site-filters" [attr.aria-expanded]="filtersOpen()"
+      (click)="toggleFilters(rowToggle)" [appWords]="filtersOpen() ? 'Hide filters' : 'Filters'"></button>
+    <h1 class="count" aria-live="polite" aria-atomic="true" [appEnglish]="foundEnglish()">{{ foundLine() }}</h1>
+    <button type="button" class="textbtn row-reset" appAnalyticsEvent="Reset filter" appCount="filter-reset"
+      (click)="clearFilter()"><span appWords="Reset"></span><mat-icon>filter_alt</mat-icon></button>
+  </div>
+  <!-- For a screen reader, about the buttons of three states: a food, and a habitat among the counts
+       (three-states.ts). The three lines describe a food by its state and are not drawn. The status
+       line is told what a press changed: the button's name as it is now, and the line of its new
+       state. It is outside the filters, which are not drawn while they are closed, and it is made
+       anew at every press, so that the same words are told again. It stands before the list, so
+       that nothing but the list's own cards is under the list. -->
+  <span hidden id="food-state-0" appEnglish>{{ lineOf(0) }}</span>
+  <span hidden id="food-state-1" appEnglish>{{ lineOf(1) }}</span>
+  <span hidden id="food-state-2" appEnglish>{{ lineOf(2) }}</span>
+  <p class="visually-hidden three-state-told" role="status">
+    @for (press of told(); track press) {
+      <span [appEnglish]="press.english">{{ press.name }}.</span>&ngsp;<span appEnglish>{{ lineOf(press.state) }}</span>
+    }
+  </p>
+  <!-- A line of no height, as far above the filters as the search row holds them under itself
+       (filters-frame.scss): it has left the window at its top once they are held there. -->
+  <div class="filters-line" #filtersLine></div>
+  <div class="lay" [class.is-open]="filtersOpen()">
+    <!-- The filters: a region of the page and no dialog, so nothing holds the Tab key in it. It is in
+         the page while it is closed too, and not drawn then. Beside the list in a window from
+         1080px wide, and in the list's place in a narrower one. -->
+    <aside class="filters" id="site-filters" #filtersBox tabindex="-1" [class.settling]="settling()" [class.is-held]="filtersHeld()"
+      [attr.aria-label]="words('Filters')">
+      <div class="filters-head"><h2 appWords="Filters"></h2></div>
+      <div class="filters-form">
+        <!-- The six counts of the list, in one row at the head of the form. -->
+        <div class="counts-row">
+          <app-stats [statsControls]="query.stats" (statsChange)="onStatsChange($event)"></app-stats>
+        </div>
+        <mat-form-field appAnalyticsEvent="Search by bonus cards" appearance="fill" class="long-field" [class.by-keys]="bonusByKeys()">
+          <mat-label>
+            <picture>
+              <img class="input-image" src="assets/cards/backgrounds/bonus-background.webp" appAlt="bonus background"
+                aria-hidden="true">
+            </picture><span appWords="Search birds by applicable bonus cards" before=" " after=" "></span>
+          </mat-label>
+          <mat-hint appWords="Use bonus card name or condition"></mat-hint>
+          <mat-chip-grid #chipList [attr.aria-label]="words('Bonus cards selection')">
+            @for (bonus of bonusCards | async; track bonus) {
+              @if (query.bonus.includes(bonus.id)) {
+                <mat-chip-row class="custom-chip" [removable]="true"
+                  (removed)="removeBonus(bonus.id)">
+                  <span [appEnglish]="englishOnly(bonus, 'Bonus card')">{{ bonus['Bonus card'] }}</span>
+                  <mat-icon matChipRemove appLabel="Remove">cancel</mat-icon>
+                </mat-chip-row>
+              }
+            }
+            <input #bonusInput [matChipInputFor]="chipList" type="text" matInput [formControl]="bonusControl"
+              [attr.aria-label]="words('Search birds by applicable bonus cards')"
+              [matAutocomplete]="auto" (matChipInputTokenEnd)="bonusControl.setValue(''); bonusInput.value = ''"
+              (focus)="bonusFocused()" (keydown)="bonusByKeys.set(true)" (pointerdown)="bonusByKeys.set(false)" (blur)="bonusByKeys.set(false)"
+              (click)="openPanel()">
+            @if (bonusControl.value || query.bonus.length) {
+              <!-- The cross goes with what it clears. Pressed from the keyboard, it hands the keyboard to
+                   the field (backToField); a pointer's press is left as it was. An Enter that pressed it
+                   is still down when the keyboard is in the field, and chooses nothing there (crossKey). -->
+              <button mat-icon-button matSuffix appLabel="Clear" (keydown)="crossKey($event)"
+                (click)="bonusControl.setValue(''); bonusInput.value = ''; query.bonus=[]; onBonusChange(); onQueryChange(); backToField(bonusInput, $event)">
+                <mat-icon>close</mat-icon>
+              </button>
+            }
+          </mat-chip-grid>
+          <mat-autocomplete autoActiveFirstOption #auto="matAutocomplete" appCount="bonus-filter"
+            (optionSelected)="addBonus($event); bonusInput.value = ''">
+            @for (card of filteredBonusCards | async; track card) {
+              <mat-option class="bonus-card-option"
+                [value]="card.id" appCount="bonus-filter" [countOf]="card.id">
+                <app-bonus-card-option [card]="card"></app-bonus-card-option>
+              </mat-option>
+            }
+          </mat-autocomplete>
+        </mat-form-field>
+        <!-- The three rows of buttons below, and the beaks and the promo packs further down, are the same
+             kind of button: a span that the keyboard reaches and that tells a screen reader whether it is
+             pressed. A button is pressed when it carries the mark (a bar under it), and so is a food that
+             must not be there, which has the strike in place of the bar. What a click does differs by row:
+             - power colour, nest type and beak are rows a bird has exactly one value of. They start with
+               everything in the list, no mark and nothing pressed; the first click keeps only what was
+               clicked (store/filter-choice.ts);
+             - food has three states for each value (does not matter, must have, must not have);
+             - the promo packs are a player's own sets, each its own switch, and so each is pressed and
+               carries its mark from the start.
+             A row that filters shows a button at its end that takes its filter away.
+             A row's tooltip is on the row, which is as wide as its column, and not on its group of
+             buttons: a tooltip stands under the middle of what it is on and takes the clicks where it
+             lies, and under the middle of the buttons it lay over the buttons of the next row. The
+             button at a row's end has a tooltip of its own, and puts the row's away while the mouse is
+             on it, so that the two never show together. -->
+        <div class="flex-mgt20 justify-content-unset filter-row" appTip="Toggle birds with a specific power color"
+          #powerTip="matTooltip">
+          <div class="choices" role="group" [attr.aria-label]="words('Toggle birds with a specific power color')">
+            @for (color of offeredPowers(); track color) {
+              <span appAnalyticsEvent="Toggle power" [eventLabel]="color" class="pointer shrink" role="button" tabindex="0" appCount="filter-power" [countOf]="color"
+                [appLabel]="powerNames[color]" [attr.aria-pressed]="!!query.colors[color] && powerFilters()"
+                [ngClass]="{inactive: !query.colors[color], chosen: query.colors[color] && powerFilters()}"
+                (click)="togglePower(color)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
+                <picture>
+                  <img class="power-image" src="assets/icons/png/{{color}}.webp" alt="">
+                </picture>
+              </span>
+            }
+          </div>
+          <span class="row-clear">
+            @if (powerFilters()) {
+              <button type="button" appLabel="Show all power colors" appTip="Show all power colors"
+                (mouseenter)="powerTip.hide(0)" (click)="clearRow('colors', $event)">
+                <mat-icon>close</mat-icon>
+              </button>
+            }
+          </span>
+        </div>
+        <div class="flex-mgt20 justify-content-unset filter-row" appTip="Toggle birds with a specific food cost"
+          #foodTip="matTooltip">
+          <div class="choices" role="group" [attr.aria-label]="words('Toggle birds with a specific food cost')">
+            @for (button of offeredFoods(); track button.food) {
+              <span appAnalyticsEvent="Toggle food" [eventLabel]="button.eventLabel" class="pointer shrink" role="button" tabindex="0" appCount="filter-food" [countOf]="button.food"
+                [appLabel]="query.food[button.food] === 2 ? '{food} excluded' : button.name" [fill]="{ food: words(button.name) }"
+                [attr.aria-pressed]="query.food[button.food] !== 0" [attr.aria-describedby]="'food-state-' + query.food[button.food]"
+                [ngClass]="{
+                  inactive: query.food[button.food] === 0,
+                  chosen: query.food[button.food] === 1,
+                  exclude: query.food[button.food] === 2
+                }" (click)="toggleFood(button.food)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
+                <picture>
+                  <img class="food-image" src="assets/icons/png/{{button.icon}}.webp" alt="">
+                </picture>
+              </span>
+            }
+          </div>
+          <span class="row-clear">
+            @if (foodFilters()) {
+              <button type="button" appLabel="Show all foods" appTip="Show all foods"
+                (mouseenter)="foodTip.hide(0)" (click)="clearRow('food', $event)">
+                <mat-icon>close</mat-icon>
+              </button>
+            }
+          </span>
+        </div>
+        <div class="row">
+          <div class="flex-column">
+            <div class="flex-mgt20 justify-content-unset filter-row" appTip="Toggle birds with a specific nest type"
+              #nestTip="matTooltip">
+              <div class="choices" role="group" [attr.aria-label]="words('Toggle birds with a specific nest type')">
+                @for (button of nestButtons; track button.nest) {
+                  <span appAnalyticsEvent="Toggle nest" [eventLabel]="button.nest" class="pointer shrink" role="button" tabindex="0" appCount="filter-nest" [countOf]="button.nest"
+                    [appLabel]="button.name" [attr.aria-pressed]="!!query.nest[button.nest] && nestFilters()"
+                    [ngClass]="{
+                      inactive: !query.nest[button.nest],
+                      chosen: query.nest[button.nest] && nestFilters(),
+                      'flex-center': button.nest === 'none'
+                    }" (click)="toggleNest(button.nest)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
+                    <picture>
+                      <img class="food-image" src="assets/icons/png/{{button.icon}}.webp" alt="">
+                    </picture>
+                  </span>
+                }
+              </div>
+              <span class="row-clear">
+                @if (nestFilters()) {
+                  <button type="button" appLabel="Show all nest types" appTip="Show all nest types"
+                    (mouseenter)="nestTip.hide(0)" (click)="clearRow('nest', $event)">
+                    <mat-icon>close</mat-icon>
+                  </button>
+                }
+              </span>
+            </div>
+            <div class="flex-mgt10">
+              <span appAnalyticsEvent="Slide eggs" class="slider-wrapper">
+                <div class="custom-slider" style="max-width: 272px">
+                  <ngx-slider [(value)]="eggs.min" [(highValue)]="eggs.max" [options]="eggOptions()" appCount="filter-eggs"
+                  (userChangeEnd)="onEggsChange()"></ngx-slider>
+                </div>
+                <picture>
+                  <img src="assets/icons/png/egg.webp" appAlt="egg" aria-hidden="false"
+                    appTip="Filter by the egg capacity" appLabel="Select number of eggs"
+                    style="max-height: 24px; width: auto; margin-left: 10px">
+                </picture>
+              </span>
+            </div>
+            <div class="flex-mgt10">
+              <span appAnalyticsEvent="Slide points" class="slider-wrapper">
+                <div class="custom-slider" style="max-width: 400px">
+                  <ngx-slider [(value)]="points.min" [(highValue)]="points.max" [options]="pointOptions()" appCount="filter-points"
+                  (userChangeEnd)="onPointsChange()"></ngx-slider>
+                </div>
+                <picture>
+                  <img src="assets/icons/png/point.webp" appAlt="point" aria-hidden="false"
+                    appTip="Filter by the number of points" appLabel="Select number of points"
+                    style="max-height: 34px; width: auto; margin-left: 10px">
+                </picture>
+              </span>
+            </div>
+            <div class="flex-mgt10">
+              <span appAnalyticsEvent="Slide wingspan" class="slider-wrapper">
+                <div class="custom-slider" style="max-width: 400px">
+                  <ngx-slider [(value)]="wingspan.min" [(highValue)]="wingspan.max" [options]="wingspanOptions()" appCount="filter-wingspan"
+                  (userChangeEnd)="onWingspanChange()"></ngx-slider>
+                </div>
+                <picture>
+                  <img src="assets/icons/png/wingspan.webp" appAlt="wingspan" aria-hidden="false"
+                    appTip="Filter by wingspan" appLabel="Select wingspan"
+                    style="max-height: 10px; width: auto; margin-left: 10px; margin-top: 10px">
+                </picture>
+              </span>
+            </div>
+            <div class="flex-mgt10">
+              <span appAnalyticsEvent="Slide foodCost" class="slider-wrapper">
+                <div class="custom-slider" style="max-width: 400px">
+                  <ngx-slider [(value)]="foodCost.min" [(highValue)]="foodCost.max" [options]="foodCostOptions()" appCount="filter-food-cost"
+                  (userChangeEnd)="onFoodCostChange()"></ngx-slider>
+                </div>
+                <img src="assets/icons/svg/food-cost.svg" appAlt="food cost" aria-hidden="false"
+                  appTip="Filter by food cost" appLabel="Select food cost"
+                  style="max-height: 70%; width: auto; margin-left: 10px; margin-top: 2px">
+              </span>
+            </div>
+          </div>
+          <div class="flex-column justify-end">
+            <!-- Adds rulings to the result list rather than filtering cards out, hence "Show"/"Hide"
+                 where the stats bar's card toggles count in and filter out. It was in that bar until
+                 its 71px was what pushed the habitat column out of the 652px panel header. -->
+            <!-- A button that is a switch: on while the rulings are in the list. Its name is its count
+                 and "Official rulings" (the words are for a screen reader only: the gavel says it to
+                 the eye), and its tooltip, which says what the next press does, is its description.
+                 It says "on" and "off" and not "pressed": in this form only the buttons of the filter
+                 rows say that (search.component.spec.ts holds the form to it). -->
+            <div class="rulings-wrapper">
+              <button type="button" role="switch" appAnalyticsEvent="Toggle rulings" appCount="filter-rulings" class="pointer rulings-toggle"
+                [ngClass]="{inactive: !query.stats.rulings}" [attr.aria-checked]="!!query.stats.rulings"
+                (click)="toggleRulings()" (keydown.enter)="once($event)"
+                [appTip]="query.stats.rulings ? 'Hide official rulings' : 'Show official rulings'">
+                {{rulingCards | async}}
+                <mat-icon>gavel</mat-icon>
+                <span class="visually-hidden" appWords="Official rulings"></span>
+              </button>
+            </div>
+            <div class="beak-wrapper filter-row">
+              <!-- Before the beaks and not after them, because they stand at the panel's edge. -->
+              <span class="row-clear">
+                @if (beakFilters()) {
+                  <button type="button" appLabel="Show all beak directions" appTip="Show all beak directions"
+                    (click)="clearRow('beak', $event)">
+                    <mat-icon>close</mat-icon>
+                  </button>
+                }
+              </span>
+              <div class="flex-row choices" role="group" [attr.aria-label]="words('Toggle birds with a specific beak type')"
+                appTip="Toggle birds with a specific beak type">
+                @for (button of beakButtons; track button.beak) {
+                  <span appAnalyticsEvent="Toggle beak" [eventLabel]="button.beak" class="pointer shrink" role="button" tabindex="0" appCount="filter-beak" [countOf]="button.beak"
+                    [appLabel]="button.name" [attr.aria-pressed]="!!query.beak[button.beak] && beakFilters()"
+                    [ngClass]="{inactive: !query.beak[button.beak], chosen: query.beak[button.beak] && beakFilters()}"
+                    (click)="toggleBeak(button.beak)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
+                    <picture>
+                      <img class="beak-image" src="assets/icons/png/{{button.icon}}.webp" alt="">
+                    </picture>
+                  </span>
+                }
+              </div>
+            </div>
+            <!-- The language, where the language select stood: among the filters, so that the panel's
+                 header holds no control of it and a press on the header only opens and closes the filters. -->
+            <app-language-picker [language]="language" (pick)="languageChange($event)"></app-language-picker>
+            <div class="expansion-wrapper">
+              <mat-form-field>
+                <mat-label appWords="Expansions"></mat-label>
+                <mat-select [(ngModel)]="selectedExpansions" (ngModelChange)="expansionChange($event)" multiple
+                  [panelWidth]="null">
+                  <mat-select-trigger>
+                    @for (expansion of selectedExpansions; track expansion) {
+                      <picture>
+                        <img src="assets/icons/png/{{expansion}}.webp" [appAlt]="expansionDisplay(expansion)">
+                      </picture>
+                    }
+                  </mat-select-trigger>
+                  @for (expansion of supportedExpansions; track expansion) {
+                    <mat-option class="expansion-option"
+                      [value]="expansion.value" appAnalyticsEvent="Toggle expansion" [eventLabel]="expansion.value" appCount="filter-expansions" [countOf]="expansion.value">
+                      <span class="option-content">
+                        <span class="option-icon">
+                          <picture>
+                            <img src="assets/icons/png/{{expansion.value}}.webp" alt="">
+                          </picture>
+                        </span><span [appWords]="expansion.display" before=" "></span>
+                      </span>
+                    </mat-option>
+                  }
+                </mat-select>
+              </mat-form-field>
+            </div>
+            <div class="flex-mgt10 justify-content-unset packs" role="group" [attr.aria-label]="words('Promo packs')">
+              @for (button of packButtons; track button.pack) {
+                <span appAnalyticsEvent="Toggle pack" [eventLabel]="button.eventLabel" class="pointer shrink" role="button" tabindex="0" appCount="filter-packs" [countOf]="button.pack"
+                  appLabel="{pack} promo pack" [fill]="{ pack: words(button.name) }" [attr.aria-pressed]="!!query.promoPack[button.pack]"
+                  [ngClass]="{inactive: !query.promoPack[button.pack], chosen: query.promoPack[button.pack]}"
+                  appTip="{pack} promo pack"
+                  (click)="togglePack(button.pack)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
+                  <picture>
+                    <img class="pack-image" src="assets/icons/png/expansion-indicators/{{button.icon}}.webp" alt="">
+                  </picture>
+                </span>
+              }
+            </div>
+            <!-- Beside the sets because that is where a player looks for a product, but a filter rather
+                 than a set: it narrows the birds to the 255 the Fan Art Pack has a card for, so Reset
+                 clears it and no cookie keeps it. The count is how many of the birds on display have one.
+                 Not drawn while the filter is hidden (store/fan-art-filter.ts): no row, no room, no
+                 Tab stop and no word for a screen reader. -->
+            @if (hasFanArtFilter) {
+              <div class="fan-art-wrapper">
+                <span appAnalyticsEvent="Toggle fan art" class="pointer fan-art-toggle" role="button" tabindex="0"
+                  [attr.aria-pressed]="!!query.fanArt" [ngClass]="{inactive: !query.fanArt}"
+                  (click)="toggleFanArt()" (keydown.enter)="toggleFanArt()"
+                  (keydown.space)="$event.preventDefault(); toggleFanArt()"
+                  appTip="Birds with a Fan Art Pack card">
+                  <!-- The label is said through the pipe, which test/fan-art-filter.test.mjs holds the switch to.
+                       The pipe is pure and would keep the words it first found, so the label is drawn from a list
+                       of one that is made anew when the language's words change; its element says when the
+                       words are English. -->
+                  <mat-icon>palette</mat-icon>@for (now of [wordsNow()]; track now) {<span
+                    [appEnglish]="english('Fan Art Pack')"> {{'Fan Art Pack' | translate}} </span>}<span class="fan-art-count">{{fanArtCards | async}}</span>
+                </span>
+              </div>
+            }
+            <!-- What the cards are painted with. Always here, so that a visitor who wants another display
+                 than the one the site starts with finds the choice without knowing a word to type. -->
+            <div class="assetPack-wrapper">
+              <mat-form-field class="assetPack-select">
+                <mat-label appWords="Bird display"></mat-label>
+                <mat-select [(ngModel)]="assetPack" (ngModelChange)="assetPackChange($event)">
+                  <!-- The name is the trigger's own text, with no element round it: the trigger lays its
+                       content out as a row (the pictures of the Expansions select above), and a box in
+                       that row is not where a line of plain text is. -->
+                  <mat-select-trigger [appWords]="currentAssetPackDisplay()"></mat-select-trigger>
+                  @for (pack of assetPacks; track pack) {
+                    <mat-option class="assetPack-option"
+                      [value]="pack.value" appAnalyticsEvent="Toggle Asset Pack" [eventLabel]="pack.value" appCount="bird-display" [countOf]="pack.value">
+                      <span [appWords]="pack.display"></span>
+                    </mat-option>
+                  }
+                </mat-select>
+              </mat-form-field>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- The foot of the filters, which stays in view: in a window narrower than 1080px the button
+           that closes the filters and shows the list, and at every width the form's Reset. -->
+      <div class="dock">
+        <button type="button" class="btn primary show-cards" appCount="filters-show-cards" (click)="showCards()"
+          [appEnglish]="showEnglish()">{{ showLine() }}</button>
+        <button appAnalyticsEvent="Reset filter" mat-raised-button color="primary" [attr.aria-label]="words('Reset all filters')" appCount="filter-reset"
+          (click)="clearFilter()" appTip="Reset all filters (except expansions)">
+          <!-- MDC's button template projects icons *before* the label unless they carry
+               `iconPositionEnd`, so the funnel jumped to the left of the word on upgrade. -->
+          <span appWords="Reset" after=" "></span><mat-icon iconPositionEnd>filter_alt</mat-icon>
+        </button>
+      </div>
+    </aside>
+    <section class="results" [attr.aria-label]="words('Cards')">
+      <div class="below-panel">
+        <!-- How a search that found nothing was read as a sentence: a chip for each phrase that became
+             a filter. Above the list and across its width, so that it is in view with the filters closed. -->
+        <app-understood [read]="understood | async" (removed)="readAsText($event.words, $event.index, $event.touch)">
+          <!-- The one line of a first visit about its language, above the chips in the row's box. -->
+          <app-first-visit (pick)="languageChange($event)"></app-first-visit>
+        </app-understood>
+        <!-- The cookie question of a first visit (app.component.html). It is laid out here, after the
+             row of chips, so that the two can never share room. -->
+        <ng-content select="app-consent"></ng-content>
+      </div>
+      <!-- The list (app.component.html). -->
+      <ng-content></ng-content>
+    </section>
+  </div>
 </div>

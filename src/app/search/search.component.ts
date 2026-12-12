@@ -1,5 +1,6 @@
 import {
-  ChangeDetectorRef, Component, ElementRef, Injector, OnInit, ViewChild, afterNextRender, computed, inject, signal
+  AfterViewInit, ChangeDetectorRef, Component, DestroyRef, ElementRef, Injector, OnInit, ViewChild, afterNextRender, computed, inject,
+  signal
 } from '@angular/core'
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { Store } from '@ngrx/store'
@@ -18,6 +19,7 @@ import { hasModifierKey } from '@angular/cdk/keycodes'
 import { CookiesService } from '../cookies.service'
 import { LOCAL_PACKS } from '../store/local-packs'
 import { MatDialog } from '@angular/material/dialog'
+import { MAT_TOOLTIP_DEFAULT_OPTIONS } from '@angular/material/tooltip'
 import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.component'
 import { AnalyticsService } from '../analytics.service'
 import { CountService } from '../count.service'
@@ -25,9 +27,14 @@ import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES } from '../store/asset-packs'
 import { fanArtFilter } from '../store/fan-art-filter'
 import { TranslatePipe, phrase } from '../translate.pipe'
 import { showsRow } from './understood/understood.component'
-import { STATS_IN_THE_ROW } from './stats-in-the-row'
+import { FILTERS_BESIDE } from './filters-beside'
 import { enterOnce, stateLine } from './three-states'
 import { enterPressesOnce } from '../held-enter'
+
+// How many cards the list holds, as the page's heading says it and as the button says it that
+// closes the filters and shows the list: a sentence for one card and one for any other number.
+const FOUND = { one: phrase('1 card'), many: phrase('{n} cards') }
+const SHOW = { one: phrase('Show 1 card'), many: phrase('Show {n} cards') }
 
 // The names of the habitats' counts (stats.component.html): what a press on one is told by.
 const HABITAT_NAMES = {
@@ -40,12 +47,20 @@ const HABITAT_NAMES = {
   standalone: false,
   selector: 'app-search',
   templateUrl: './search.component.html',
-  styleUrls: ['./search.component.scss', './filter-rows.scss', './keyboard.scss'],
-  // While the row of chips shows anything, what follows the form follows the row: the page's shell
-  // does not pull the links up into the room under the panel then (app.component.scss).
-  host: { '[class.with-chips]': 'showsRow()' }
+  styleUrls: ['./search.component.scss', './filters-frame.scss', './filter-rows.scss', './keyboard.scss'],
+  // While the row of chips shows anything, the line of a first visit above it is no lower edge
+  // (first-visit.component.scss). Escape closes the filters where they stand in the list's place.
+  host: { '[class.with-chips]': 'showsRow()', '(keydown.escape)': 'onEscape($event)' },
+  // A tooltip of the form takes no press. The form is one column wherever it stands, so a
+  // control's tooltip, which stands under the control, lies on the control below it, and a mouse
+  // that went on to that control pressed the tooltip. The other values are Material's own. For the
+  // form's own view and not for what is handed to it: the list and the cookie question.
+  viewProviders: [{
+    provide: MAT_TOOLTIP_DEFAULT_OPTIONS,
+    useValue: { showDelay: 0, hideDelay: 0, touchendHideDelay: 1500, disableTooltipInteractivity: true },
+  }],
 })
-export class SearchComponent implements OnInit {
+export class SearchComponent implements OnInit, AfterViewInit {
   private store = inject<Store<{
     app: AppState;
 }>>(Store)
@@ -58,6 +73,51 @@ export class SearchComponent implements OnInit {
   private address = inject(ViewAddressService)
   private changeDetector = inject(ChangeDetectorRef)
   private translate = inject(TranslatePipe)
+  private destroyed = inject(DestroyRef)
+
+  // ---- The filters' frame ----
+  //
+  // The filters are a region of the page. In a window from FILTERS_BESIDE px wide they stand beside
+  // the list, as a sidebar at its left, and in a narrower one in the list's place, where the list is
+  // not shown meanwhile. They are open when the page opens in a wide window and closed in a narrow
+  // one, and a window that crosses that width opens or closes them. Whether they are open is kept
+  // nowhere: not between visits and not in the address.
+  private readonly besideFrom = window.matchMedia(`(min-width: ${FILTERS_BESIDE}px)`)
+  /** Whether the window is wide enough for the filters to stand beside the list. */
+  readonly wide = signal(this.besideFrom.matches)
+  readonly filtersOpen = signal(this.wide())
+  /** Whether the filters stand beside the list: the page's shell says so on the list's element. */
+  readonly beside = computed(() => this.filtersOpen() && this.wide())
+  /** Whether the band above the form has scrolled away: the search row then holds the button "Filters". */
+  readonly docked = signal(false)
+  /**
+   * Whether the page is scrolled as far as the search row holds the filters under itself. From there
+   * the whole box of the filters beside the list is in the window, and the wheel over them is theirs
+   * alone (filters-frame.scss).
+   */
+  readonly filtersHeld = signal(false)
+  /** The button that opened the filters, which the keyboard is handed back to when Escape closes them. */
+  private opener: HTMLElement | null = null
+  /**
+   * Whether the filters were shown a moment ago. While they are hidden they are not laid out, so a
+   * slider learns its width when they are shown and puts its handles in their places then. For that
+   * moment they go there at once (filters-frame.scss): left to itself the slider slides them there
+   * from the start of its track, as it slides a handle to a press on the track.
+   */
+  readonly settling = signal(false)
+  private settled?: ReturnType<typeof setTimeout>
+
+  @ViewChild('bandEnd') private bandEnd: ElementRef<HTMLElement>
+  @ViewChild('filtersLine') private filtersLine: ElementRef<HTMLElement>
+  @ViewChild('fieldRow') private fieldRow: ElementRef<HTMLElement>
+  @ViewChild('foundRow') private foundRow: ElementRef<HTMLElement>
+  @ViewChild('rowToggle') private rowToggle: ElementRef<HTMLElement>
+  @ViewChild('filtersBox') private filtersBox: ElementRef<HTMLElement>
+  @ViewChild('bonusInput') private bonusField: ElementRef<HTMLInputElement>
+
+  /** How many cards the list holds: its birds, hummingbirds and bonus cards. A ruling among them is no card. */
+  readonly found = this.store.selectSignal(({ app }) =>
+    app.displayedStats.birdCards + app.displayedStats.hummingbirdCards + app.displayedStats.bonusCards)
 
   constructor() {
     const store = this.store
@@ -75,6 +135,174 @@ export class SearchComponent implements OnInit {
     if (this.query.bonus.length)
       this.onBonusChange()
     this.address.moved.pipe(takeUntilDestroyed()).subscribe(view => this.onMoved(view))
+    // A window that becomes wide enough for the filters beside the list opens them, and one that
+    // becomes narrower closes them. Nothing is counted for it: no visitor pressed anything.
+    const crossed = (now: MediaQueryListEvent) => {
+      this.wide.set(now.matches)
+      this.filtersOpen.set(now.matches)
+      if (now.matches) {
+        this.settle()
+      }
+    }
+    this.besideFrom.addEventListener('change', crossed)
+    this.destroyed.onDestroy(() => {
+      this.besideFrom.removeEventListener('change', crossed)
+      clearTimeout(this.settled)
+    })
+  }
+
+  ngAfterViewInit(): void {
+    // The band has scrolled away when the line that ends it has left the window at its top.
+    if (typeof IntersectionObserver === 'undefined') {
+      return
+    }
+    const left = (line: IntersectionObserverEntry) => !line.isIntersecting && line.boundingClientRect.top < 0
+    const band = new IntersectionObserver(([end]) => this.docked.set(left(end)))
+    band.observe(this.bandEnd.nativeElement)
+    // The filters are held under the search row when the line that stands that far above them has left it too.
+    const filters = new IntersectionObserver(([line]) => this.filtersHeld.set(left(line)))
+    filters.observe(this.filtersLine.nativeElement)
+    this.destroyed.onDestroy(() => {
+      band.disconnect()
+      filters.disconnect()
+    })
+  }
+
+  /**
+   * A press on one of the two buttons that show and hide the filters: the one in the row under the
+   * search row, and the one in the search row. The press is counted by what it does. Nothing else
+   * that opens or closes the filters is counted here: not the page as it opens, not a window that
+   * changes its width, not Escape.
+   */
+  toggleFilters(button: HTMLElement) {
+    const open = !this.filtersOpen()
+    this.count.used(open ? 'filters-opened' : 'filters-hidden')
+    this.setFilters(open, button)
+  }
+
+  /** The button at the foot of the filters in a narrow window: the filters close and the list is shown. */
+  showCards() {
+    this.setFilters(false)
+  }
+
+  /**
+   * Escape closes the filters where they stand in the list's place, and the keyboard goes back to
+   * the button that opened them. Not where they stand beside the list, which they do not cover.
+   * A box that a control of the form has open (a list of choices) takes the key for itself: the
+   * control says that it has one open (`aria-expanded`).
+   */
+  onEscape(key: Event) {
+    if (!this.filtersOpen() || this.wide()) {
+      return
+    }
+    if ((key.target as HTMLElement).closest?.('[aria-expanded="true"]:not(.filters-toggle)')) {
+      return
+    }
+    this.setFilters(false)
+  }
+
+  /** The filters are being shown: for a fifth of a second their sliders put their handles in place at once. */
+  private settle() {
+    this.settling.set(true)
+    clearTimeout(this.settled)
+    this.settled = setTimeout(() => this.settling.set(false), 200)
+  }
+
+  /**
+   * Shows or hides the filters. In a narrow window the page is brought to the row under the search
+   * row, which the filters or the list then follow. The keyboard goes with what a press took away:
+   * into the filters when they open in the list's place, or by the button of the search row, which
+   * is gone while they are open; and back to the button that opened them when something other
+   * than a press on that button closes them.
+   */
+  private setFilters(open: boolean, by?: HTMLElement) {
+    const narrow = !this.wide()
+    this.filtersOpen.set(open)
+    if (open) {
+      this.opener = by ?? null
+      this.settle()
+    }
+    afterNextRender(() => {
+      if (narrow) {
+        const top = this.rowPlace()
+        if (open || window.scrollY > top) {
+          window.scrollTo(0, Math.max(0, top))
+        }
+      }
+      if (open && (narrow || by !== this.rowToggle.nativeElement)) {
+        this.filtersBox.nativeElement.focus({ preventScroll: true })
+      } else if (!open && !by) {
+        const back = this.opener?.offsetParent ? this.opener : this.rowToggle.nativeElement
+        back.focus({ preventScroll: true })
+      }
+    }, { injector: this.injector })
+  }
+
+  /** Where the page stands when the row with the count of cards stands at the search row's foot. */
+  private rowPlace(): number {
+    return window.scrollY + this.foundRow.nativeElement.getBoundingClientRect().top
+      - this.fieldRow.nativeElement.offsetHeight - 6
+  }
+
+  /**
+   * Where the page stands when the list's part of the page begins at the search row's foot. Beside
+   * the list the filters begin there too: from this place on the search row holds them.
+   */
+  private listPlace(): number {
+    return window.scrollY + this.filtersLine.nativeElement.getBoundingClientRect().top
+  }
+
+  /**
+   * A result that begins anew is seen from its first card. The search row stays at the window's top
+   * and the filters stay beside the list, so a visitor searches and filters from anywhere down the
+   * list, and a new result begins with one page of cards: where the page stood further down than
+   * that, the browser showed the page's end, the footer and no card, and then ran down the new list
+   * by itself, a page of cards at each step, to where the page had stood. So the page is brought up
+   * to the list's beginning, in one step, for every visitor, and the keyboard stays where it is.
+   *
+   * How far up goes by where the change was made, so that what was pressed stays under the pointer.
+   * A change in the search row, which stays where it is, brings the page to the row with the count
+   * of cards, as showing the filters in a narrow window does. A change in the filters brings it to
+   * where the list begins at the search row's foot and no further: beside the list the search row
+   * holds the filters from that place on, so they stand where they stood, and the row with the count
+   * is just above the window. Brought to that row, the filters stood 50px lower than a moment
+   * before, and a second press at the same place was a press on the control of the row above.
+   *
+   * Nothing moves where the page stands at that place or above it, and nothing while the filters
+   * stand in the list's place, where no list is drawn and a control would leave the finger.
+   */
+  private fromItsFirstCard(from: 'field' | 'filters') {
+    if (!this.foundRow || !this.fieldRow || !this.filtersLine || (this.filtersOpen() && !this.wide())) {
+      return
+    }
+    // A browser keeps the page at whole pixels of the screen, so a page that was brought to a place
+    // can stand a part of a pixel past it: that is the place.
+    const top = from === 'field' ? this.rowPlace() : this.listPlace()
+    if (window.scrollY - top > 1) {
+      window.scrollTo(0, Math.max(0, top))
+    }
+  }
+
+  /** The page's heading: how many cards the list holds. */
+  foundLine(): string {
+    return this.manyCards(FOUND, this.found())
+  }
+
+  foundEnglish(): boolean {
+    return this.english(this.found() === 1 ? FOUND.one : FOUND.many)
+  }
+
+  /** What the button says that closes the filters and shows the list. */
+  showLine(): string {
+    return this.manyCards(SHOW, this.found())
+  }
+
+  showEnglish(): boolean {
+    return this.english(this.found() === 1 ? SHOW.one : SHOW.many)
+  }
+
+  private manyCards(words: { one: string, many: string }, count: number): string {
+    return count === 1 ? this.words(words.one) : this.translate.transform(words.many, { n: count })
   }
 
   // `display` is a text of the translators' sheet: the template hands it to the lookup.
@@ -157,8 +385,6 @@ export class SearchComponent implements OnInit {
   // How the reducer read the search box as a sentence, or null when it did not (see sentence-search.ts).
   understood: Observable<Understood>
   readonly showsRow = this.store.selectSignal(({ app }) => showsRow(app.understood))
-
-  canFitStats: boolean
 
   // ariaLabel/ariaLabelHigh name the two handles of each range; without them ngx-slider names
   // them "ngx-slider" and "ngx-slider-max". The slider takes its words as plain strings in its
@@ -288,7 +514,6 @@ export class SearchComponent implements OnInit {
   }
 
   ngOnInit(): void {
-    this.canFitStats = window.innerWidth >= STATS_IN_THE_ROW
     this.bonusControl.valueChanges.subscribe(() => this.onBonusChange())
     const stored = this.cookies.getCookie('assetPack')
     if (this.assetPacks.some(pack => pack.value === stored))
@@ -309,7 +534,18 @@ export class SearchComponent implements OnInit {
     this.store.dispatch(changeAssetPack({ assetPack: this.assetPack }))
   }
 
-  onQueryChange() {
+  /**
+   * The visitor changed the search text or a filter. `from` says where: in the search field of the
+   * search row (or by the button that clears it), in the filters (and wherever else the form has a
+   * control), or by a chip of a search read as a sentence.
+   */
+  onQueryChange(from: 'field' | 'filters' | 'chips' = 'filters') {
+    // The list begins anew, and the page is brought up to it. Before the address is written, so that
+    // the entry a step back leads to keeps that place as well. Not for a chip that is removed: the
+    // chips stand above the list, so the list begins under the chip that was pressed.
+    if (from !== 'chips') {
+      this.fromItsFirstCard(from)
+    }
     // What the last press on a button of three states was told is true until the form changes.
     this.told.set([])
     // A removed chip stays plain text for as long as its words are in the box, and no longer:
@@ -364,7 +600,7 @@ export class SearchComponent implements OnInit {
    */
   readAsText(words: string, index: number, touch = false) {
     this.query = { ...this.query, asText: [...(this.query.asText ?? []), words] }
-    this.onQueryChange()
+    this.onQueryChange('chips')
     // The button that had the focus is gone. Leaving the focus on nothing would send a keyboard or
     // screen reader user back to the top of the page, so it goes to the chip now in that place, or
     // to the search box after the last one. Not after a tap, though: a phone opens its keyboard for a
@@ -381,30 +617,18 @@ export class SearchComponent implements OnInit {
     this.store.dispatch(bonusCardSearch({ bonus: this.query.bonus, bonusfield: this.bonusControl.value, expansion: this.query.expansion }))
   }
 
-  // The search field and its clear button sit inside the panel's header, and the header opens or
-  // closes the panel on every Enter and Space keydown that reaches it (and cancels the key, so
-  // the clear button never cleared). A key comes from the control that has the focus, never from
-  // the header's empty space, so both keys stop at the header's title, whatever in it they came
-  // from: Space types a space, Enter has nothing to start because the list already follows the
-  // typing, and on the clear button they press the button.
+  // Every key in the search row. Enter in the field has nothing to start, because the list already
+  // follows the typing, and on the buttons of the row the browser presses the button.
   onKeyDown(event: KeyboardEvent) {
-    if (event.key !== ' ' && event.key !== 'Enter') {
-      return
-    }
-    event.stopPropagation()
     // Where the main pointer is a finger, an on-screen keyboard lies over the list, and its
     // Enter key means "show me": the field gives up the focus, which puts the keyboard away.
-    // Only the plain Enter, the one the header used to act on. Not Enter with Shift, Ctrl, Alt
-    // or Meta held, which did nothing before. Not an Enter that belongs to an input method,
-    // where it picks a candidate: that one is marked as composing, or carries keyCode 229.
+    // Only the plain Enter. Not Enter with Shift, Ctrl, Alt or Meta held. Not an Enter that
+    // belongs to an input method, where it picks a candidate: that one is marked as composing,
+    // or carries keyCode 229.
     if (event.key === 'Enter' && event.target instanceof HTMLInputElement && !hasModifierKey(event)
       && !event.isComposing && event.keyCode !== 229 && window.matchMedia('(pointer: coarse)').matches) {
       event.target.blur()
     }
-  }
-
-  onResize() {
-    this.canFitStats = window.innerWidth >= STATS_IN_THE_ROW
   }
 
   onStatsChange(stats) {
@@ -432,6 +656,10 @@ export class SearchComponent implements OnInit {
       language: this.language,
     })
     this.bonusControl.setValue('')
+    // What is typed into the bonus cards field and not yet chosen goes too.
+    if (this.bonusField) {
+      this.bonusField.nativeElement.value = ''
+    }
     this.onBonusChange()
     this.onQueryChange()
   }

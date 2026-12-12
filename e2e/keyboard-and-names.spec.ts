@@ -1,5 +1,7 @@
 import { Locator, Page } from '@playwright/test'
-import { test, expect, expectPath, searchBox, openFilters, tiles, languageButton } from './fixtures'
+import {
+  test, expect, expectPath, searchBox, openFilters, showList, filtersButton, filtersFrame, filtersOpen, tiles, languageButton,
+} from './fixtures'
 
 // A player using only the keyboard can reach every card tile with Tab. Enter and Space have to
 // open it, the dialog has to take the focus and be named after the card, and closing it has to
@@ -13,14 +15,28 @@ const BONUS = { id: 1000, name: 'Anatomist' }
 const dialog = (page: Page) => page.getByRole('dialog')
 const isFocused = (tile: Locator) => tile.evaluate(el => el === document.activeElement)
 
-/** Types the card's name into the search box, then presses Tab until its tile has the focus. */
+/**
+ * Types the card's name into the search box, then presses Tab until its tile has the focus. In a
+ * window from 1080px wide the filters are shown beside the list when the page opens, and every
+ * control of theirs is a stop between the search row and the list. Their button is the stop before
+ * them: Enter on it hides them, as a player does who is on the way to the cards, and the next stops
+ * are Reset and the list.
+ */
 async function tabToTile(page: Page, name: string) {
   await searchBox(page).focus()
   await page.keyboard.type(name)
   const tile = tiles(page).filter({ has: page.locator('.title', { hasText: new RegExp(`^\\s*${name}\\s*$`) }) })
     .locator('mat-card')
   await expect(tile).toBeVisible()
-  for (let i = 0; i < 40 && !await isFocused(tile); i++) await page.keyboard.press('Tab')
+  for (let i = 0; i < 40 && !await isFocused(tile); i++) {
+    await page.keyboard.press('Tab')
+    if (await isFocused(filtersButton(page)) && await filtersOpen(page)) {
+      await page.keyboard.press('Enter')
+      await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'false')
+      await expect(filtersFrame(page)).toBeHidden()
+      await expect(filtersButton(page)).toBeFocused()
+    }
+  }
   await expect(tile).toBeFocused()
   return tile
 }
@@ -82,12 +98,12 @@ test('the focused tile shows a focus ring, and a clicked one does not', async ({
 })
 
 // Soft assertions, so a run on a build without the names reports each missing one, not the first.
-test('the filter panel names its icons, the bonus card field and the sliders', async ({ page }) => {
+test('the filters name their icons, the bonus card field and the sliders', async ({ page }) => {
   await page.goto('./')
   await openFilters(page)
-  const panel = page.locator('mat-expansion-panel')
+  const panel = filtersFrame(page)
 
-  // Every picture in the panel says what it is, or is marked as decoration.
+  // Every picture among the filters says what it is, or is marked as decoration.
   const unnamed = await panel.locator('img:not([alt])').evaluateAll(imgs => imgs.map(img => img.getAttribute('src')))
   expect.soft(unnamed).toEqual([])
 
@@ -162,6 +178,9 @@ test('ruling panels in the list name their source links', async ({ page }) => {
   await page.goto('./')
   await openFilters(page)
   await page.locator('.rulings-toggle').click()
+  await expect(page.locator('.rulings-toggle')).toHaveAttribute('aria-checked', 'true')
+  // Where the filters stand in the list's place, the list is drawn again once they are hidden.
+  await showList(page)
   const sources = page.locator('app-ruling-card .ruling-header > a')
   await expect.soft(sources.first()).toBeVisible()
   const names = await sources.evaluateAll(links => links.map(a => a.getAttribute('aria-label')))

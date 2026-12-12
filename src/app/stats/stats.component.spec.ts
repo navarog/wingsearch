@@ -25,13 +25,17 @@ const COUNTS = {
   habitat: { forest: 403, grassland: 322, wetland: 318 },
 }
 
-/** The page around the counts: it keeps the state, as the search form does, and stands where the panel's header is. */
+/**
+ * The page around the counts: it keeps the state, as the search form does, and writes down every
+ * click and every key that reaches what is around the counts. The counts are drawn twice, so that
+ * the lines of the one set and of the other can be told apart.
+ */
 @Component({
   standalone: false,
   template: `
-    <div class="header" (click)="reached.push('click')" (keydown)="reached.push($event.key)">
+    <div class="around" (click)="reached.push('click')" (keydown)="reached.push($event.key)">
       <app-stats [statsControls]="controls" (statsChange)="changes.push($event); controls = $event"></app-stats>
-      <app-stats [statsControls]="controls" [mobile]="true"></app-stats>
+      <app-stats [statsControls]="controls"></app-stats>
     </div>`,
 })
 class PageComponent {
@@ -54,7 +58,7 @@ describe('StatsComponent', () => {
   }
 
   const page = () => fixture.componentInstance
-  /** The counts in the header, and the ones in the panel on a phone. */
+  /** The counts, and the second set of them on the same page. */
   const stats = (which = 0) => fixture.nativeElement.querySelectorAll('app-stats')[which] as HTMLElement
   const buttons = (which = 0) => [...stats(which).querySelectorAll('.stats-entry')] as HTMLButtonElement[]
   /** What a screen reader says for a count: its label where it has one, and else its number and its picture's name. */
@@ -183,7 +187,7 @@ describe('StatsComponent', () => {
       expect(getComputedStyle(line).display).toBe('none')
   })
 
-  it('names the lines of the counts in the header and of the counts in the panel apart', () => {
+  it('names the lines of two sets of counts on one page apart', () => {
     const ids = [...fixture.nativeElement.querySelectorAll('span[hidden]')].map(line => line.id)
     expect(ids.length).toBe(6)
     expect(new Set(ids).size).toBe(6)
@@ -198,7 +202,7 @@ describe('StatsComponent', () => {
     expect([...group.querySelectorAll('button')].map(name)).toEqual(['403 forest birds', '322 grassland birds', '318 wetland birds'])
   })
 
-  it('keeps a click on a count from what is around it: in the header that is the button that opens the panel', () => {
+  it('keeps a click on a count from what is around it: a press on a count is the count\'s alone', () => {
     click('61 bonus cards')
     click('403 forest birds')
 
@@ -216,7 +220,7 @@ describe('StatsComponent', () => {
     expect(key(birds, ' ').defaultPrevented).toBe(false)
     expect(key(birds, 'Enter', { repeat: true }).defaultPrevented).toBe(true)
     expect(key(named('403 forest birds'), 'Enter', { repeat: true }).defaultPrevented).toBe(true)
-    // The keys themselves go on to the header's title, which is where the header's own are stopped.
+    // The keys themselves go on to what is around the counts, where nothing acts on them.
     expect(page().reached).toEqual(['Enter', ' ', 'Enter', 'Enter'])
   })
 

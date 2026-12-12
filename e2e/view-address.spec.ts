@@ -2,7 +2,8 @@ import { Browser, BrowserContext, Page } from '@playwright/test'
 import { STAND_IN, Told, device, events, heard, leave, visitor } from './analytics-stand-in'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { RULES_PAGE } from '../src/app/store/rules-page'
-import { test, expect, searchBox, tiles, birdTile, openFilters, languageName, pickLanguage } from './fixtures'
+import { test, expect, searchBox, tiles, birdTile, openFilters, filtersOpen, showList, languageName, pickLanguage } from './fixtures'
+import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 import { QUESTION } from './count-lines'
 
 // The view in the address: the search text and every filter are kept in the query string, so a
@@ -44,7 +45,10 @@ async function settled(page: Page, expected: string | RegExp) {
   // The address is written inside the press or the key, and the list that goes with it is drawn in the
   // page's next pass, which comes before the second frame: what is read after this is the list of that address.
   await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
-  await expect(tiles(page).first()).toBeVisible()
+  // In a narrow window the open filters stand in the list's place: the list is in the page, with the
+  // cards of that address, and is drawn once the filters close.
+  if (await filtersOpen(page) && (page.viewportSize()?.width ?? 0) < FILTERS_BESIDE) await expect(tiles(page).first()).toBeAttached()
+  else await expect(tiles(page).first()).toBeVisible()
 }
 
 const escape = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
@@ -80,6 +84,7 @@ test('a filtered view survives a reload', async ({ page }) => {
   await page.keyboard.press('ArrowRight')
   await page.keyboard.press('ArrowRight')
   await settled(page, '?find=heron&food=fish&nest=platform&eggs=2-6')
+  await showList(page)
   await expect(birdTile(page, 'Great Blue Heron')).toBeVisible()
   const filtered = await list(page)
   expect(filtered.figures).not.toEqual(everything)
@@ -87,6 +92,7 @@ test('a filtered view survives a reload', async ({ page }) => {
   await page.reload()
 
   await settled(page, '?find=heron&food=fish&nest=platform&eggs=2-6')
+  await showList(page)
   await expect(birdTile(page, 'Great Blue Heron')).toBeVisible()
   expect(await list(page)).toEqual(filtered)
   // The form says what the list shows.
@@ -163,6 +169,7 @@ test('a search is one step back however many letters it has, and so is a slider 
 
   await searchBox(page).pressSequentially('osprey')
   await settled(page, '?find=osprey')
+  await showList(page)
   await expect(birdTile(page, OSPREY.name)).toBeVisible()
   await openFilters(page)
   await page.getByRole('slider', { name: 'Fewest points' }).focus()
@@ -184,6 +191,7 @@ test('a search is one step back however many letters it has, and so is a slider 
   await page.goForward()
   await settled(page, '?find=osprey')
   await expect(searchBox(page)).toHaveValue('osprey')
+  await showList(page)
   await expect(birdTile(page, OSPREY.name)).toBeVisible()
 })
 
@@ -212,6 +220,7 @@ test('a card opened from a filtered list keeps the view, and closing it leaves t
   await settled(page, '?find=osprey&food=fish')
   const filtered = await list(page)
 
+  await showList(page)
   await birdTile(page, OSPREY.name).locator('mat-card').click()
   await expect(dialog(page).locator('.card-content .title')).toHaveText(OSPREY.name)
   await settled(page, `card/${OSPREY.id}?find=osprey&food=fish`)
@@ -278,6 +287,7 @@ test('a link in a ruling to the card that is open adds no step to the history', 
   await page.goto('./?habitat=wetland')
   await searchBox(page).fill('avocet')
   await settled(page, '?find=avocet&habitat=wetland')
+  await showList(page)
   await birdTile(page, AVOCET.name).locator('mat-card').click()
   await settled(page, `card/${AVOCET.id}?find=avocet&habitat=wetland`)
   const steps = await page.evaluate(() => history.length)
@@ -401,6 +411,7 @@ test.describe('the language', () => {
 
     await searchBox(page).fill('Fischadler')
     await settled(page, '?find=Fischadler&lang=de')
+    await showList(page)
     await expect(birdTile(page, 'Fischadler')).toBeVisible()
     // Choosing the language was not a step: Back undoes the search, and the site stays German.
     await page.goBack()
@@ -412,6 +423,7 @@ test.describe('the language', () => {
     const other = await freshVisitor(browser, baseURL)
     const theirs = await other.newPage()
     await theirs.goto(page.url())
+    await showList(theirs)
     await expect(birdTile(theirs, 'Fischadler')).toBeVisible()
     expect(await names(theirs)).toEqual(await names(page))
     await other.close()
@@ -545,6 +557,7 @@ test.describe('what Analytics is told', () => {
   test('is nothing at all before a choice and after Decline, whatever the address holds', async ({ browser, baseURL }) => {
     const told = await visitor(browser, baseURL)
     await told.page.goto('./?find=osprey&food=fish')
+    await showList(told.page)
     await expect(birdTile(told.page, OSPREY.name)).toBeVisible()
     await openFilters(told.page)
     await toggle(told.page, 'platform nest')
@@ -554,7 +567,10 @@ test.describe('what Analytics is told', () => {
     await told.page.waitForLoadState('networkidle')
     expect(told.attempts).toEqual([])
 
+    // The question stands above the list: in a narrow window it is answered once the filters have left the list's place.
+    await showList(told.page)
     await banner(told.page).getByRole('button', { name: 'Decline' }).click()
+    await openFilters(told.page)
     await toggle(told.page, 'platform nest')
     await settled(told.page, '?find=osprey&food=fish&nest=platform')
     await told.page.reload()
@@ -576,14 +592,18 @@ test.describe('what Analytics is told', () => {
       await settled(told.page, '?find=osprey&food=fish')
       expect(told.attempts).toEqual([])
 
+      // The question stands above the list: in a narrow window it is answered once the filters have left the list's place.
+      await showList(told.page)
       await banner(told.page).getByRole('button', { name: 'Accept' }).click()
       await expect.poll(() => events(told)).toContain('page_view')
       expect(told.hits.find(hit => hit.get('en') === 'page_view').get('dl')).toBe(site)
 
       // Events of the site's own, with the view in the address all the while.
+      await openFilters(told.page)
       await toggle(told.page, 'platform nest')
       await settled(told.page, '?find=osprey&food=fish&nest=platform')
       await expect.poll(() => events(told)).toContain('Toggle nest')
+      await showList(told.page)
       await birdTile(told.page, OSPREY.name).locator('mat-card').click()
       await settled(told.page, `card/${OSPREY.id}?find=osprey&food=fish&nest=platform`)
       // The cross is a step back in the history, which the site makes itself; Forward and Back cross the card.
@@ -604,6 +624,7 @@ test.describe('what Analytics is told', () => {
       // A change of the fragment, which a visitor can make by hand.
       await told.page.evaluate(() => { location.hash = 'top' })
       await settled(told.page, '?find=osprey&food=fish&nest=platform#top')
+      await openFilters(told.page)
       await toggle(told.page, 'ground nest')
       await expect.poll(() => events(told).filter(name => name === 'Toggle nest').length).toBe(2)
 
@@ -638,6 +659,7 @@ test.describe('what Analytics is told', () => {
     await expect(dialog(told.page)).toHaveCount(0)
     expect(await told.page.evaluate(() => history.length), 'entries of the history once the list has the card\'s place').toBe(entries)
     // The card again, from its tile: left by Escape, which is a step back, and crossed by Forward and Back.
+    await showList(told.page)
     await birdTile(told.page, OSPREY.name).locator('mat-card').click()
     await settled(told.page, `card/${OSPREY.id}?find=osprey&habitat=wetland`)
     await told.page.keyboard.press('Escape')
@@ -729,7 +751,7 @@ test.describe('what Analytics is told', () => {
     await expect.poll(() => events(told)).toContain('page_view')
 
     // Typed with the tag on the page, letter by letter, then one chip removed and a filter switched.
-    await told.page.locator('mat-panel-title mat-form-field').click()
+    await searchBox(told.page).click()
     await told.page.keyboard.type(SENTENCE)
     await expect(wetland).toBeVisible()
     await settled(told.page, SENTENCE_FIND)
@@ -744,6 +766,7 @@ test.describe('what Analytics is told', () => {
     await expect.poll(() => events(told)).toContain('Toggle nest')
 
     // A card, Back and Forward across the removed chip, a page shown again, a reload.
+    await showList(told.page)
     await birdTile(told.page, 'Common Teal').locator('mat-card').click()
     await expect(dialog(told.page)).toHaveCount(1)
     await told.page.goBack()
@@ -804,6 +827,7 @@ test.describe('what Analytics is told', () => {
     const told = await visitor(browser, baseURL, 'granted')
     await told.page.goto('./')
     await expect(tiles(told.page)).toHaveCount(18)
+    await showList(told.page)
     await tiles(told.page).first().locator('mat-card').click()
     await expect(dialog(told.page)).toHaveCount(1)
     await dialog(told.page).getByRole('button', { name: 'Close', exact: true }).click()
@@ -859,6 +883,7 @@ test.describe('what Analytics is told', () => {
     await expect(dialog(told.page)).toHaveCount(0)
     // A hummingbird card, on a list of its own.
     await told.page.goto('./?find=woodstar')
+    await showList(told.page)
     await tiles(told.page).filter({ hasText: 'Amethyst Woodstar' }).locator('mat-card').click()
     await settled(told.page, 'card/2000?find=woodstar')
     await dialog(told.page).getByRole('button', { name: 'Close', exact: true }).click()

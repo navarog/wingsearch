@@ -1,7 +1,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { Download, Locator, Page } from '@playwright/test'
-import { test, expect, tiles, drawsCard, pressesMissed, openFilters, languageButton } from './fixtures'
+import { test, expect, tiles, drawsCard, pressesMissed, openFilters, showList, languageButton } from './fixtures'
 import { STAND_IN, TAG, events, heard, leave, visitor } from './analytics-stand-in'
 import { languageFile, manyLanguages, withLanguages, SITE_LANGUAGES } from './made-up-languages'
 
@@ -391,6 +391,9 @@ test.describe('a first visit, with the cookie question unanswered', () => {
         await isTheBuilt(await saved(page, inThePicker(page)))
         await page.keyboard.press('Escape')
         await expect(panel(page)).toBeHidden()
+        // Where the filters stand in the list's place the question is not drawn while they are
+        // shown: they are hidden again, and the question is in the page as it was.
+        await showList(page)
         await isTheBuilt(await saved(page, underTheList(page)))
         await expect(page.locator('app-consent mat-card')).toBeVisible()
 

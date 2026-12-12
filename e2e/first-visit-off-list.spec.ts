@@ -520,8 +520,8 @@ for (const [width, height] of SIZES) {
 
     // (The language picker's button is not beside the line: it stands in the filters, and is
     // pressed there at the end of this test.)
-    const presses = await pressesMissed(page, 'app-first-visit .way, app-consent button, .list-links a')
-    expect(presses.tried).toBeGreaterThanOrEqual(3 * 5)
+    const presses = await pressesMissed(page, 'app-first-visit .way, app-consent button, app-site-band nav.doors a')
+    expect(presses.tried).toBeGreaterThanOrEqual(3 * 6)
     expect(presses.missed).toEqual([])
 
     const boxes = await page.evaluate(() => {

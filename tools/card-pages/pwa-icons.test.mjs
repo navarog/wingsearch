@@ -11,7 +11,8 @@
 // begin on any page (the list, a card's page, the rules question page, Birdle's), each a copy of the
 // shell, and a browser reads the tab's icon, the manifest and the Home Screen icon for iOS from the
 // page it is on, against that page's <base href>. The service worker must not fetch for every
-// visitor an icon that no page draws, and has to fetch the tab's icon with every version, because
+// visitor an icon that no page draws, has to fetch the one icon that the band at the head of the
+// list's page draws its bird from, and has to fetch the tab's icon with every version, because
 // its address never changes. And no file of what is published may be one of the logo the site had
 // before, whatever its name or folder.
 
@@ -66,11 +67,17 @@ test('every page names the tab\'s icon, the manifest, the Home Screen icon for i
   assert.deepEqual(wrong, [])
 })
 
-test('the service worker fetches the manifest with every version, and no icon of the installed app by itself', () => {
+test('the service worker fetches the manifest with every version, and of the installed app\'s icons only the one the band draws', () => {
   const worker = JSON.parse(readFileSync(join(dist, 'ngsw.json'), 'utf8'))
   const base = /<base href="([^"]*)">/.exec(readFileSync(join(dist, 'index.html'), 'utf8'))[1]
-  const icons = [...manifest.icons.map(icon => icon.src), attribute(source[2], 'href')].map(src => base + src)
+  // The band at the head of the list's page draws its bird from one of the icons (BAND_LOGO in
+  // src/app/band/band.component.ts). That one is a picture of the first screen, so the worker
+  // fetches it with every version; no page draws any other.
+  const band = /BAND_LOGO = '([^']+)'/.exec(readFileSync(join(root, 'src', 'app', 'band', 'band.component.ts'), 'utf8'))?.[1]
+  assert.ok(band && manifest.icons.some(icon => icon.src === band), `the band's picture, ${band}, is no icon the manifest names`)
+  const icons = [...manifest.icons.map(icon => icon.src), attribute(source[2], 'href')].filter(src => src !== band).map(src => base + src)
   const fetched = worker.assetGroups.filter(group => group.installMode === 'prefetch').flatMap(group => group.urls)
+  assert.ok(fetched.includes(base + band), 'the picture of the band\'s bird is not among the files the worker fetches by itself')
   assert.ok(fetched.includes(`${base}manifest.webmanifest`), 'the manifest is no longer among the files the worker fetches by itself')
   // The tab's icon keeps its address, so a visitor whose worker has the site is shown a changed one
   // only because the worker fetches the file of each version by its hash.

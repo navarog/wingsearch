@@ -319,8 +319,8 @@ test.describe('no line is shown', () => {
   })
 })
 
-// The line stands in the row under the search panel: beside the cookie question on a wide window,
-// before it on a phone, and never under it.
+// The line stands above the list, in the row of the chips: before the cookie question, which
+// stands under it, and never under the question.
 const SIZES: [number, number][] = [[1280, 800], [1000, 800], [390, 844]]
 const KINDS: [string, string[], string][] = [
   ['the line of a language shown by itself', GERMAN_BROWSER, 'de'],
@@ -339,11 +339,11 @@ for (const [width, height] of SIZES) {
 
       // (The language picker's button is not beside the line: it stands in the filters, and
       // language-picker.spec.ts presses it there with the question unanswered.)
-      const presses = await pressesMissed(page, 'app-first-visit .way, app-consent button, .list-links a')
+      const presses = await pressesMissed(page, 'app-first-visit .way, app-consent button, app-site-band nav.doors a')
       // The least there is beside a line, each pressed at three points: one way of the line, the
-      // question's two buttons and the links of the row under the form, which are the puzzle's and,
+      // question's two buttons and the doors of the band, which are "Cards", the puzzle's and,
       // while the site has that page, the rules question page's before it.
-      expect(presses.tried).toBeGreaterThanOrEqual(3 * (RULES_PAGE ? 5 : 4))
+      expect(presses.tried).toBeGreaterThanOrEqual(3 * (RULES_PAGE ? 6 : 5))
       expect(presses.missed).toEqual([])
 
       // The line and the question share no room, the line is whole inside the window, and the page
@@ -370,21 +370,27 @@ for (const [width, height] of SIZES) {
   }
 }
 
-// From 850px the line stands in the room the panel keeps under it, so the list does not move when
-// the line goes.
+// The line stands in the flow above the list, so the list goes up by the room the line took when
+// the line goes: in one step, and by no more. (From 850px the line used to stand in a room that the
+// filter panel kept free under itself, and the list did not move.)
 for (const answered of [false, true]) {
-  test(`the list stays where it is when the line goes, with the question ${answered ? 'answered' : 'unanswered'}`, async ({ page, context, baseURL, isMobile }) => {
-    test.skip(isMobile, 'on a phone the line is in the flow, and the list follows it')
+  test(`the list goes up by the line and no further when the line goes, with the question ${answered ? 'answered' : 'unanswered'}`, async ({ page, context, baseURL, isMobile }) => {
+    test.skip(isMobile, 'a window on a desk: on a phone the line was always in the flow')
     if (answered) await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
     await arrive(page, GERMAN_BROWSER)
     await inGerman(page)
     await expect(line(page)).toBeVisible()
     await page.evaluate(() => document.fonts.ready)
-    const top = () => page.locator('.card-grid').evaluate(grid => grid.getBoundingClientRect().top)
+    const top = () => page.locator('.card-grid').evaluate(grid => grid.getBoundingClientRect().top + scrollY)
     const before = await top()
+    const took = (await line(page).boundingBox()).height
     await way(page, 'Keep German').click()
     await expect(line(page)).toHaveCount(0)
-    expect(await top()).toBeCloseTo(before, 0)
+    await expect.poll(top, 'the list once the line has gone').toBeLessThan(before)
+    const up = before - await top()
+    // The line keeps nothing free around itself: the list goes up by the line's own height.
+    expect(up, 'how far up the list went: by the line').toBeCloseTo(took, 1)
+    if (!answered) await expect(banner(page), 'the question is still there to answer').toBeVisible()
   })
 }
 

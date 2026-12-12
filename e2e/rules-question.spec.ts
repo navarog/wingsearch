@@ -62,9 +62,10 @@ test('the list links to the rules question page, which opens over it', async ({ 
   await expect(tiles(page)).toHaveCount(18)
 })
 
-// On a first visit the cookie question is in the page under the search panel, which is where the
-// link is. From 850px the link is pulled up into the room the panel keeps free; pulled up with the
-// question in that room, it would lie over the question's buttons on a screen up to about 1000px wide.
+// On a first visit the cookie question is in the page above the list, and the link is a door of
+// the band, above the search row: the two cannot meet. (While the link stood in a row under the
+// search panel it was pulled up into the room the panel kept free, and with the question in that
+// room it lay over the question's buttons on a screen up to about 1000px wide.)
 async function expectLinkClearOfCookieQuestion(page: Page) {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
@@ -75,18 +76,18 @@ async function expectLinkClearOfCookieQuestion(page: Page) {
   const asked = await question.boundingBox()
   const link = await entry(page).boundingBox()
   const card = await tiles(page).first().boundingBox()
-  expect(link.y, 'the link starts below the question').toBeGreaterThanOrEqual(asked.y + asked.height)
-  expect(card.y, 'the first card starts below the link').toBeGreaterThanOrEqual(link.y + link.height)
+  expect(asked.y, 'the question starts below the door').toBeGreaterThanOrEqual(link.y + link.height)
+  expect(card.y, 'the first card starts below the question').toBeGreaterThanOrEqual(asked.y + asked.height)
   expect(card.y, 'the first card starts on the first screen').toBeLessThan(page.viewportSize().height)
 
-  // Answered, the link is still there, between the panel and the cards.
+  // Answered, the door is still there, where it was, above the search field.
   await question.getByRole('button', { name: 'Decline' }).click()
   await expect(question).toHaveCount(0)
   await expect(entry(page)).toBeInViewport({ ratio: 1 })
-  const panel = await page.locator('mat-expansion-panel').boundingBox()
-  const after = await entry(page).boundingBox()
-  expect(after.y, 'the link starts below the search panel').toBeGreaterThanOrEqual(panel.y + panel.height)
-  expect((await tiles(page).first().boundingBox()).y, 'the first card starts below the link').toBeGreaterThanOrEqual(after.y + after.height)
+  expect(await entry(page).boundingBox(), 'the door, where it was').toEqual(link)
+  const field = await searchBox(page).boundingBox()
+  expect(field.y, 'the search field starts below the door').toBeGreaterThanOrEqual(link.y + link.height)
+  expect((await tiles(page).first().boundingBox()).y, 'the first card starts below the search field').toBeGreaterThanOrEqual(field.y + field.height)
 }
 
 interface Miss { control: string, x: number, y: number, hit: string }
@@ -125,7 +126,7 @@ function misses(page: Page, selector: string): Promise<{ checked: number, misses
 // field, because a press on its label is a press on the field.
 const PAGE_CONTROLS = ['mat-form-field', 'button', 'a'].map(s => `app-ruling-finder ${s}`).join(', ')
 
-// With the cookie question unanswered it is part of the page, beside the link, and whatever it lay
+// With the cookie question unanswered it is part of the page, above the list, and whatever it lay
 // over would lose its presses to it (as the link, pulled up, once lay over its Accept button). So
 // each of these is hit at its middle and at its ends while the question waits: the link, the
 // question's own two buttons, and every control of the page the link opens, empty and with a

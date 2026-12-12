@@ -6,82 +6,30 @@ $switched-on: #333333;
 $switched-off: #707070;
 $switched-off-symbol: #8e8e8e;
 
-@media screen and (min-width: 850px) {
-    .search-area {
-        // The room kept under the panel for the background illustration. The row of chips stands in
-        // it rather than above it, so the cards do not move when the row appears. It is a least
-        // height, not a fixed one: chips that need more than the room (under the open filter panel,
-        // where the room is 100px and the rules link has its foot, already one row of them) push the
-        // cards down instead of covering them. What the row does with the room is in its own
-        // stylesheet (understood.component.scss): this one is at the size at which the build warns.
-        --room-below: 300px;
-    }
-
-    .search-area.expanded {
-        --room-below: 100px;
-    }
-
-    mat-expansion-panel {
-        max-width: 700px;
-        margin: 0 auto;
-        background-color: #f5f6f1;
-    }
-
-    // A first visit, with the panel closed: the cookie question stands in the room under the panel,
-    // 20px below it at the right edge of the window, where it stood before there was a row of chips.
-    // On a window narrower than about 1400px that place is partly under the panel's own column, which
-    // is the row's. So the two are columns of one grid: the row has the panel's column as far as the
-    // question's column leaves it, and the question's column is as wide as the question. A row that is
-    // narrower wraps its chips sooner; nothing here depends on how many there are or how long.
-    // The room is the one every other visitor has: its least height here and the 64px of the two
-    // links, which follow the form in the flow while it holds the question. The question is one
-    // line and two buttons in the room's top corner, so the cards start where they start once it
-    // is answered, and do not move at the answer. A question or a row that is taller than the room
-    // pushes the links and the cards down.
-    :host(.with-question) .search-area:not(.expanded) .below-panel {
-        display: grid;
-        // The panel's left margin, the panel's column, what is left over, the question.
-        grid-template-columns: calc((100% - 700px) / 2) minmax(0, 700px) minmax(8px, 1fr) max-content;
-        // 15px and the question's own 5px are the 20px it keeps from the panel.
-        grid-template-rows: 15px auto;
-        align-items: start;
-        min-height: calc(var(--room-below) - 64px);
-    }
-
-    // On a first visit the room slides with the panel as it does for everyone else, and what slides
-    // is this box's least height: the row's own is a keyword while the panel is closed
-    // (understood.component.scss), and nothing slides from a keyword or to one. Under the open panel
-    // the box holds the row's 100px and the question under it (77px: one row of the question, 56px,
-    // and its margins), so that is its least height there, and the list goes with the panel both
-    // ways. A question whose buttons stand under its line, which a long translation's do in a
-    // narrow window, is 28px taller than that: the list then goes up by those 28px in the first
-    // frame of the closing. The moment the question leaves the form this rule is no longer the
-    // box's, and nothing slides.
-    :host(.with-question) .below-panel {
-        transition: min-height 225ms cubic-bezier(0.4, 0, 0.2, 1);
-    }
-
-    :host(.with-question) .search-area.expanded .below-panel {
-        min-height: calc(var(--room-below) + 77px);
-    }
+// The form's box: what tells the steps of this stylesheet how wide the form is. The form stands in
+// a sidebar beside the list or across the page in the list's place (filters-frame.scss), so its
+// layout goes by its own width and not by the window's. The type is what Material's panel gave
+// the form while the form stood in one: the form's fields and labels take their sizes from it.
+.filters-form {
+    container: filters / inline-size;
+    max-width: 700px;
+    margin: 0 auto;
+    font: 400 14px/20px Roboto, "Helvetica Neue", var(--script-face, sans-serif), sans-serif;
+    letter-spacing: normal;
 }
 
-// The row of chips and, on a first visit, the cookie question that app.component.html hands in.
-// One box lays out both, so that they cannot share room: the question follows the row here, and
-// stands beside it in the grid above. A formatting context of its own keeps the question's margins.
+// The six counts of the list, in one row at the head of the form: the three kinds of card side by
+// side and the three habitats one under the other, as wide as the form and no wider.
+.counts-row {
+    height: 75px;
+    margin-bottom: var(--ws-s2);
+}
+
+// The row of chips and, on a first visit, the cookie question that app.component.html hands in,
+// above the list and across its width. One box lays out both, so that they cannot share room: the
+// question follows the row. A formatting context of its own keeps the question's margins.
 .below-panel {
     display: flow-root;
-}
-
-mat-panel-title > mat-form-field {
-    margin-bottom: 20px;
-    width: 300px;
-    max-width: 70vw;
-    margin-right: 16px;
-}
-
-mat-panel-title {
-    justify-content: space-between;
 }
 
 .long-field {
@@ -253,7 +201,9 @@ mat-select-trigger {
     }
 }
 
-@media screen and (max-width: 460px) {
+// A narrow form: up to 412px, which is the form of a window 460px wide while the form stood in the
+// panel (the panel kept 24px at either side of it).
+@container filters (max-width: 412px) {
     // No fixed widths here: the row wraps, so both fields can take the same width they have on
     // desktop instead of being squeezed to 80px/48px and clipping their contents.
     .expansion-wrapper {
@@ -474,7 +424,7 @@ button {
 // at the right end of whichever line it is on. Reset goes beside the promo packs where it fits there
 // and otherwise has a line of its own, or one the field starts; a lone item of this row stands at
 // the left, which is where Reset stood at some widths while the toggle was drawn.
-@media screen and (max-width: 460px) {
+@container filters (max-width: 412px) {
     .fan-art-wrapper + .assetPack-wrapper {
         flex: 1 1 94px;
         width: auto;

@@ -41,9 +41,9 @@ const namesOfBirdsWith = (language: string, part: string): string[] =>
 /** The most cards a test expects of a query whose cards it reads from the tiles: the first screen of the list. */
 const FIRST_SCREEN = 18
 
-// The site's search field, named by its form field in the panel's header. (The language picker has a
-// search field of its own, which is in the page while its panel is closed: it stands in the filters.)
-const box = (page: Page) => page.locator('mat-expansion-panel-header mat-form-field input')
+// The site's search field, named by its place in the search row. (The language picker has a search
+// field of its own, which is in the page while its panel is closed: it stands in the filters.)
+const box = (page: Page) => page.locator('app-search .fieldrow input.main-field')
 const note = (page: Page) => page.locator('.suggestion-note')
 const chips = (page: Page) => page.locator('app-understood .understood-chip')
 

@@ -566,14 +566,14 @@ const OF_CARDS = ['bonus-filter', 'view-card-bird', 'view-card-hummingbird', 'vi
 /** Every name the site can send beside the two paths and the names of a game. */
 const EVERY_MEMBER = Object.keys(FAMILIES).flatMap(family => membersOf(family).map(member => `${family}-${member}`))
 
-test('the fixed names are three lists of the service\'s: small letters and hyphens, no digit, no name twice, and fewer than sixty controls', () => {
+test('the fixed names are three lists of the service\'s: small letters and hyphens, no digit, no name twice, and fewer than seventy controls', () => {
   assert.ok(CONTROLS.length > 0 && VIEW_NAMES.length > 0 && STATES.length > 0, 'the lists were read')
   assert.equal(service.split('CONTROL_NAMES = [').length, 2, 'the service has one list of control names')
   assert.equal(service.split('VIEW_NAMES = [').length, 2, 'the service has one list of the names of screens')
   assert.equal(service.split('STATE_NAMES = [').length, 2, 'the service has one list of the names of what a page can meet')
   for (const name of [...CONTROLS, ...VIEW_NAMES, ...STATES]) assert.match(name, /^[a-z]+(-[a-z]+)+$/, name)
   assert.equal(new Set([...CONTROLS, ...VIEW_NAMES, ...STATES]).size, CONTROLS.length + VIEW_NAMES.length + STATES.length, 'a name stands twice in the lists')
-  assert.ok(CONTROLS.length < 60, `${CONTROLS.length} names of controls: the list is to stay under sixty`)
+  assert.ok(CONTROLS.length < 70, `${CONTROLS.length} names of controls: the list is to stay under seventy`)
   for (const name of VIEW_NAMES) assert.match(name, /^view-/, `${name}: a screen's name begins with view-`)
   for (const name of CONTROLS) assert.doesNotMatch(name, /^view-/, `${name}: a control's name does not begin with view-`)
   // What a page met is written out, as the screens are: eight names, of which the three of a bird's page begin as a screen's does.
@@ -632,6 +632,7 @@ const SEVERAL_OF_ONE_NAME = [
   ['src/app/plates/plate-credits-dialog.component.html', 'link-source', 4, 'every link to a source that shares its template with another'],
   ['src/app/ruling-finder/ruling-finder.component.html', 'card-link', 3, 'every link to a card on the rules question page says the link'],
   ['src/app/search/search.component.html', 'bonus-filter', 2, 'a bonus card that is picked as a filter says which, by its number', 'e2e/count-usage.spec.ts'],
+  ['src/app/search/search.component.html', 'filter-reset', 2, 'each Reset says the name after a load of its own'],
   ['src/app/stats/stats.component.html', 'filter-card-kinds', 3, 'the handles of the sliders, the count chips and the sets'],
   ['src/app/stats/stats.component.html', 'filter-habitats', 3, 'the handles of the sliders, the count chips and the sets'],
 ]

@@ -1,7 +1,7 @@
 import { Page } from '@playwright/test'
 import { PNG } from 'pngjs'
 import { RULES_PAGE } from '../src/app/store/rules-page'
-import { test, expect, expectPath, tiles } from './fixtures'
+import { test, expect, expectPath, tiles, closeFilters } from './fixtures'
 import { contrast, hex } from './contrast'
 import { QUESTION } from './count-lines'
 
@@ -134,6 +134,9 @@ test('the cross is white on a dark disc with a white rim, 3 to 1 on it, and the 
   await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
+  // With the filters hidden, so that the list has the window's width: beside the filters a desk's
+  // cards are narrower, and the cross's column can fall between two of them, where no band is.
+  await closeFilters(page)
 
   // Where the cross stands: opened once to read it, and closed again.
   await openOverTheList(page)

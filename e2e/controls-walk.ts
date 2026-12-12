@@ -1,7 +1,7 @@
 import { BrowserContext, Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
 import { TODAY, answerOf, at, guess, helpSheet, reveal, wrongGuesses } from './daily'
-import { expect, languagePanel, languageRow, openFilters, searchBox, tiles } from './fixtures'
+import { closeFilters, expect, filtersButton, filtersOpen, languagePanel, languageRow, openFilters, searchBox, tiles } from './fixtures'
 
 // A walk through the controls of the site, screen by screen, as a visitor with a pointer makes it.
 //
@@ -150,22 +150,33 @@ export async function slide(page: Page, name: string, low: boolean) {
   await page.keyboard.press(low ? 'ArrowRight' : 'ArrowLeft')
 }
 
-/** The search row and the filter panel: the search field, the language picker's button, and every control of the panel that is counted, two buttons of each row. */
+/**
+ * The search row and the filters: the search field with the button that clears it, the buttons that
+ * show and hide the filters, the language picker's button, and every control of the form that is
+ * counted, two buttons of each row.
+ */
 export async function panel(page: Page, said: Walked) {
   said.load()
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
 
-  // The search field: something typed into it, and a press on it. The press comes second: over an
-  // empty box lies the field's label, and a press on a label is a click on the label and one more
-  // on the box it names, which Analytics hears as two.
+  // The search field: something typed into it, a press on it, and the button that clears it, which
+  // stands in the field and is a press on the field to Analytics, as it always was.
   said.press('search-typed')
   await searchBox(page).pressSequentially('heron')
   await expect(page).toHaveURL(/find=heron/)
   said.press(null, 'Main search')
   await searchBox(page).click()
-  await searchBox(page).fill('')
+  said.press('search-cleared', 'Main search')
+  await page.getByRole('search').getByRole('button', { name: 'Clear', exact: true }).click()
+  await expect(searchBox(page)).toHaveValue('')
 
+  // The filters. Beside the list they are open when the page opens, which is no press and says
+  // nothing: there the button hides them first. A press that opens them says so.
+  if (await filtersOpen(page)) {
+    said.press('filters-hidden')
+    await closeFilters(page)
+  }
   said.press('filters-opened')
   await openFilters(page)
 
@@ -219,6 +230,19 @@ export async function panel(page: Page, said: Walked) {
 
   said.press('filter-reset', 'Reset filter')
   await button(page, 'Reset all filters').click()
+
+  // In the list's place the filters have a button at their foot that closes them and shows the
+  // list. Beside the list there is no such button. And the button that showed them hides them.
+  const showCards = page.locator('app-search .dock .show-cards')
+  if (await showCards.isVisible()) {
+    said.press('filters-show-cards')
+    await showCards.click()
+    await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'false')
+    said.press('filters-opened')
+    await openFilters(page)
+    said.press('filters-hidden')
+    await closeFilters(page)
+  }
 }
 
 /** The list: a tile of each kind of card, a ruling among the cards, a bonus card's dialog, and the link to the rules question page with what it opens. */
@@ -389,6 +413,17 @@ export async function birdle(page: Page, said: Walked) {
   await page.clock.install({ time: at() })
   said.load()
   await page.goto('./')
+  await expect(tiles(page).first()).toBeVisible()
+
+  // The band: its link to the list, which a window from 1024px wide has, and the door "Cards". Both
+  // lead to the list, where the page is, so nothing moves but the page, to its top.
+  const home = page.getByRole('link', { name: 'Wingsearch, unofficial fan site: all cards', exact: true })
+  if (await home.isVisible()) {
+    said.press('home-link')
+    await home.click()
+  }
+  said.press('cards-link')
+  await page.getByRole('navigation', { name: 'Parts of the site' }).getByRole('link', { name: 'Cards', exact: true }).click()
   await expect(tiles(page).first()).toBeVisible()
 
   said.press('birdle-link')

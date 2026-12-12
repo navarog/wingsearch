@@ -1,5 +1,5 @@
 import { Page } from '@playwright/test'
-import { test, expect, tiles } from './fixtures'
+import { test, expect, tiles, openFilters, showList } from './fixtures'
 import { Face, GlyphsOnPage, data, facesOfTheBuild, glyphsOnPage, lettersWithMarks, toldOfGlyphs } from './mark-place'
 
 // With offline-pictures.spec.ts, the specs that let the service worker register
@@ -80,8 +80,16 @@ test('the worker fetches the fonts of the first screen and of an opened card by 
   }
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
+  // The filters are a part of the list's page: open beside the list in a wide window, and closed
+  // in a narrower one, where they are not laid out until they are shown. A browser asks for a face
+  // when a text set in it is laid out, so the face of the filters' counts is asked for when the
+  // filters are first shown. The group is the fonts of the list's page with its filters, so they
+  // are shown here, as a visitor shows them.
+  await openFilters(page)
   await settled(group.filter(file => file !== DIALOG_FONT), 'the fonts the first screen of the home page loads')
   // The one font more is for a card opened from the list, and the first card needs no other.
+  // In a narrow window the shown filters stand in the list's place, so the list is shown again first.
+  await showList(page)
   await tiles(page).first().click()
   await expect(page.locator('.card-detail-panel .card-content > app-bird-card')).toBeVisible()
   await settled(group, 'the fonts the home page and a card opened from it load')

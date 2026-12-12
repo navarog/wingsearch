@@ -9,13 +9,19 @@ import { selectCard } from '../store/router'
 import { tryRulesPage } from '../store/rules-page'
 import { AnalyticsService } from '../analytics.service'
 import { RouterTestingModule } from '@angular/router/testing'
-import { NO_ERRORS_SCHEMA } from '@angular/core'
+import { ElementRef, NO_ERRORS_SCHEMA } from '@angular/core'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { TranslatePipe } from '../translate.pipe'
 import { WORDS } from '../words.directive'
+import { scroll } from '../store/app.actions'
 import { initialState } from '../store/app.reducer'
 import { AppState } from '../store/app.interfaces'
 import { WayBackService } from '../way-back.service'
+import { InfiniteScrollDirective } from 'ngx-infinite-scroll'
+
+// The list's own element, for a list that is made and not drawn: the list asks its element
+// whether it is drawn when it hears a scroll.
+const listElement = () => ({ provide: ElementRef, useValue: new ElementRef(document.createElement('app-display')) })
 
 // A card's dialog as `MatDialog.open` hands it back: what the list listens to, and nothing more.
 // `closed` is what ends it; `keys` and `backdrop` are what the visitor does to it.
@@ -55,6 +61,7 @@ describe('DisplayComponent title', () => {
         { provide: ActivatedRoute, useValue: {} },
         { provide: AnalyticsService, useValue: { sendEvent: () => {} } },
         { provide: WayBackService, useValue: { leave: () => {} } },
+        listElement(),
       ]
     })
     title = TestBed.inject(Title)
@@ -135,6 +142,7 @@ describe('DisplayComponent, the list behind a card\'s page', () => {
         { provide: ActivatedRoute, useValue: {} },
         { provide: AnalyticsService, useValue: { sendEvent: () => {} } },
         { provide: WayBackService, useValue: { leave: () => {} } },
+        listElement(),
       ]
     })
     TestBed.runInInjectionContext(() => new DisplayComponent()).ngOnInit()
@@ -225,6 +233,7 @@ describe('DisplayComponent leaving a card', () => {
         { provide: WayBackService, useValue: { leave } },
         // The lookup the component asks for the words of its note.
         TranslatePipe,
+        listElement(),
       ]
     })
     TestBed.runInInjectionContext(() => new DisplayComponent()).ngOnInit()
@@ -346,6 +355,170 @@ describe('DisplayComponent leaving a card', () => {
     tryRulesPage(false)
     visit('/rulings')
     expect(history.scrollRestoration).toBe('auto')
+  })
+})
+
+// The library that tells of a scroll near the list's end takes a list without a box for one that
+// always ends in view. In a narrow window the open filters stand in the list's place, and a scroll
+// of the page is then a scroll of the filters: a list that is not drawn takes no cards.
+describe('DisplayComponent, a scroll near the list\'s end', () => {
+  let around: HTMLElement
+  let dispatch: jasmine.Spy
+  let sendEvent: jasmine.Spy
+  let list: DisplayComponent
+
+  beforeEach(() => {
+    // What the list stands in, as the search form's results hold it.
+    around = document.body.appendChild(document.createElement('section'))
+    const host = around.appendChild(document.createElement('app-display'))
+    dispatch = jasmine.createSpy('dispatch')
+    sendEvent = jasmine.createSpy('sendEvent')
+    TestBed.configureTestingModule({
+      providers: [
+        TranslatePipe,
+        { provide: Store, useValue: { select: () => of([]), dispatch } },
+        { provide: MatDialog, useValue: {} },
+        { provide: Router, useValue: { events: NEVER } },
+        { provide: ActivatedRoute, useValue: {} },
+        { provide: AnalyticsService, useValue: { sendEvent } },
+        { provide: WayBackService, useValue: { leave: () => {} } },
+        { provide: ElementRef, useValue: new ElementRef(host) },
+      ]
+    })
+    list = TestBed.runInInjectionContext(() => new DisplayComponent())
+  })
+
+  afterEach(() => around.remove())
+
+  it('takes the next cards and tells Analytics of them while the list is drawn', () => {
+    list.onScroll()
+
+    expect(dispatch.calls.allArgs()).toEqual([[scroll()]])
+    expect(sendEvent.calls.allArgs()).toEqual([['Scroll cards', { event_category: 'engagement' }]])
+  })
+
+  it('takes no cards and tells Analytics nothing while the list is not drawn, and takes cards again once it is', () => {
+    around.style.display = 'none'
+    list.onScroll()
+    list.onScroll()
+
+    expect(dispatch).not.toHaveBeenCalled()
+    expect(sendEvent).not.toHaveBeenCalled()
+
+    around.style.display = ''
+    list.onScroll()
+
+    expect(dispatch.calls.allArgs()).toEqual([[scroll()]])
+    expect(sendEvent).toHaveBeenCalledTimes(1)
+  })
+})
+
+// The library that tells of a scroll near the list's end remembers the height the list had when it
+// last took a page of cards, and takes no page at that height again. A result that is as tall as
+// the list was then is one the library would take nothing for, at any scroll: eighteen cards again
+// after a filter, where nothing above the list is taller for it. The template makes the list's end
+// anew for every result. These
+// specs draw the template with the library's own directive, on stand-ins for the cards, and scroll
+// the page the specs run in.
+describe('DisplayComponent, a list that begins anew', () => {
+  let fixture: ComponentFixture<DisplayComponent>
+  let store: MockStore
+  let dispatch: jasmine.Spy
+  let room: HTMLElement
+  let stood: number
+
+  const cards = [1, 2, 3].map(id => ({ id, CardType: 'Bird', 'Common name': `Bird ${id}` })) as unknown as AppState['displayedCards']
+  // A result: its counts are an object of its own, as every search makes one.
+  const result = (app: Partial<AppState> = {}) => {
+    const displayedStats = { ...initialState.displayedStats }
+    store.setState({ app: { ...initialState, displayedCards: cards, scrollDisabled: false, displayedStats, ...app } })
+    fixture.detectChanges()
+  }
+  // A scroll down the page by a few pixels, and the time the library takes to tell of it. The first
+  // one brings the list to the window's top, so that the list's end is in the window whatever else
+  // the page the specs run in holds above the list.
+  let steps = 0
+  const scrollOn = async () => {
+    const list = fixture.nativeElement.getBoundingClientRect().top + window.scrollY
+    window.scrollTo(0, list + 4 * ++steps)
+    window.dispatchEvent(new Event('scroll'))
+    await new Promise(done => setTimeout(done, 120))
+  }
+  const taken = () => dispatch.calls.allArgs().filter(([action]) => action.type === scroll().type).length
+
+  beforeEach(() => {
+    TestBed.configureTestingModule({
+      imports: [RouterTestingModule, InfiniteScrollDirective],
+      declarations: [DisplayComponent, ...WORDS],
+      providers: [
+        TranslatePipe,
+        provideMockStore({ initialState: { app: initialState } }),
+        { provide: AnalyticsService, useValue: jasmine.createSpyObj('AnalyticsService', ['sendEvent']) },
+        { provide: MatDialog, useValue: jasmine.createSpyObj('MatDialog', ['open', 'closeAll', 'getDialogById']) },
+      ],
+      schemas: [NO_ERRORS_SCHEMA],
+    })
+    store = TestBed.inject(MockStore)
+    store.overrideSelector(selectCard, undefined)
+    dispatch = spyOn(store, 'dispatch')
+    stood = window.scrollY
+    steps = 0
+    fixture = TestBed.createComponent(DisplayComponent)
+    // Room under the list, so that the page can be scrolled.
+    room = document.body.appendChild(document.createElement('div'))
+    room.style.height = '4000px'
+  })
+
+  afterEach(() => {
+    room.remove()
+    window.scrollTo(0, stood)
+  })
+
+  it('takes a page of cards once while the list is as tall as it was, which is the library\'s rule', async () => {
+    result()
+
+    await scrollOn()
+    expect(taken()).toBe(1)
+
+    await scrollOn()
+    await scrollOn()
+    expect(taken()).toBe(1)
+  })
+
+  it('takes a page of cards again for a new result that is as tall as the list was when it took one', async () => {
+    result()
+    await scrollOn()
+    expect(taken()).toBe(1)
+
+    result()
+    await scrollOn()
+    expect(taken()).toBe(2)
+
+    await scrollOn()
+    expect(taken()).toBe(2)
+  })
+
+  it('keeps what the library remembers for a page of cards that the list takes, whose counts are the result\'s', async () => {
+    const displayedStats = { ...initialState.displayedStats }
+    result({ displayedStats })
+    await scrollOn()
+    expect(taken()).toBe(1)
+
+    result({ displayedStats, displayedCards: [...cards] })
+    await scrollOn()
+    expect(taken()).toBe(1)
+  })
+
+  it('takes nothing for a new result that has no cards to take', async () => {
+    result()
+    await scrollOn()
+    expect(taken()).toBe(1)
+
+    result({ scrollDisabled: true })
+    await scrollOn()
+    result({ scrollDisabled: true })
+    await scrollOn()
+    expect(taken()).toBe(1)
   })
 })
 

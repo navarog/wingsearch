@@ -3,7 +3,7 @@ import { join } from 'node:path'
 import { BrowserContext, Locator, Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
 import { COUNTS, FOOTER, QUESTION, SAYS, WHAT } from './count-lines'
-import { test, expect, openFilters } from './fixtures'
+import { test, expect, openFilters, filtersFrame } from './fixtures'
 import { fromOwnServer } from './own-server'
 
 // English inside another language says that it is English, in the parts of the site that say
@@ -356,7 +356,7 @@ test('in German the buttons of the filter rows say which of their names are Engl
   await page.goto('./')
   await expect(page.locator('html')).toHaveAttribute('lang', 'de')
   await openFilters(page)
-  const panel = page.locator('mat-expansion-panel')
+  const panel = filtersFrame(page)
   const named = (name: string) => panel.locator(`[aria-label="${name}"]`)
   const one = async (name: string) => {
     await expect(named(name), name).toHaveCount(1)

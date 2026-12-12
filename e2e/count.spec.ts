@@ -58,7 +58,7 @@ const named = (told: Counted, name: string) => told.counts.filter(({ fields }) =
 /** What the address of the rules question page is counted as: the page while the site has it (src/app/store/rules-page.ts), the list otherwise. */
 const RULES = RULES_PAGE ? 'rulings' : 'list'
 /** The links under the search panel: the puzzle's, and the rules question page's while the site has that page. */
-const LINKS = RULES_PAGE ? 2 : 1
+const DOORS = RULES_PAGE ? 3 : 2
 
 /** The sentence about Google Analytics in Birdle's two sheets, which they always had. */
 const BIRDLE_GOOGLE = /^If you accepted cookies, Google Analytics counts/
@@ -808,11 +808,13 @@ test.describe('what is never sent', () => {
     await settled(told)
 
     expect(told.plain(), 'everything counted through all of that, but for the names of the controls').toEqual([visit, view('list')])
-    // The search field, the panel and the row of power colours each said that they were used, once.
+    // The search field and the row of power colours each said that they were used, once. The filters
+    // stand open beside the list when the page opens in this window, so no press opened them and
+    // nothing was said for them (count-controls.spec.ts holds the press that opens them, on both screens).
     // A chip that was taken away and Back and Forward said nothing. The footer's button and the two answers
     // say their own names since the count is told of them (count-met.spec.ts holds each): three fixed
     // words, which say that the button and each answer was pressed and nothing of what else was done here.
-    expect(told.controls()).toEqual(['search-typed', 'filters-opened', 'filter-power', 'cookie-settings', 'consent-declined', 'consent-accepted'])
+    expect(told.controls()).toEqual(['search-typed', 'filter-power', 'cookie-settings', 'consent-declined', 'consent-accepted'])
     // The row of power colours also said which colour: the button's own, a value of the site's
     // list. And the search field what the typing came to once it rested, which is one of four words.
     expect(told.members().filter(name => !name.startsWith('search-typed-'))).toEqual(['filter-power-brown'])
@@ -1243,8 +1245,8 @@ test.describe('the question on a first visit', () => {
           if (language !== 'en') await expect(question(page).locator('#consent-heading')).not.toHaveText(HEADING)
           await page.evaluate(() => document.fonts.ready)
 
-          const { tried, missed } = await pressesMissed(page, 'app-consent .choice, .list-links a')
-          expect(tried).toBe((2 + LINKS) * 3)
+          const { tried, missed } = await pressesMissed(page, 'app-consent .choice, app-site-band nav.doors a')
+          expect(tried).toBe((2 + DOORS) * 3)
           expect(missed).toEqual([])
           const box = await page.evaluate(() => {
             const card = document.querySelector('app-consent mat-card').getBoundingClientRect()
@@ -1267,12 +1269,12 @@ test.describe('the question on a first visit', () => {
 })
 
 // A site that counts nothing has the same box with the line it always had, "May we count your
-// visit?". From 850px the question stands in the room the search panel keeps under itself, which
-// is as tall with the question as without it, so the list does not move at the answer.
+// visit?". The question stands above the list, in the flow, so the list goes up by the room the
+// question took when it is answered, at every width.
 // (question-leaves.spec.ts holds the same for a site that counts.)
 test.describe('with no visits address the question is the same box with the line it always had', () => {
   for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]] as const)
-    test(`${width}x${height}: one line and two buttons, every control near it takes its press, and the list stays where it is at the answer`, async ({ browser, baseURL, isMobile }) => {
+    test(`${width}x${height}: one line and two buttons, every control near it takes its press, and the list goes up by the question's room at the answer`, async ({ browser, baseURL, isMobile }) => {
       test.skip(isMobile !== (width < 600), 'each size in the project that has its kind of screen')
       const told = await counted(browser, baseURL, { visits: '', views: VIEWS, more: { viewport: { width, height } } })
       const { page } = told
@@ -1283,8 +1285,12 @@ test.describe('with no visits address the question is the same box with the line
         const card = document.querySelector('app-consent mat-card')?.getBoundingClientRect()
         const first = document.querySelector('.card-grid .card-tile').getBoundingClientRect()
         const round = (length: number) => Math.round(length * 10) / 10
+        // The room the question takes above the list: its element with the margins it keeps.
+        const host = document.querySelector<HTMLElement>('app-search app-consent')
+        const margins = host ? parseFloat(getComputedStyle(host).marginTop) + parseFloat(getComputedStyle(host).marginBottom) : 0
         return {
           wide: card ? round(card.width) : null, tall: card ? round(card.height) : null, list: round(first.top + scrollY),
+          room: host ? round(host.getBoundingClientRect().height + margins) : 0,
           sideways: document.documentElement.scrollWidth - document.documentElement.clientWidth,
         }
       })
@@ -1294,8 +1300,8 @@ test.describe('with no visits address the question is the same box with the line
       expect(before.wide, 'how wide the question\'s box is').toBeLessThanOrEqual(width - 5)
       expect(before.sideways, 'the page does not scroll sideways').toBe(0)
 
-      const { tried, missed } = await pressesMissed(page, 'app-consent .choice, .list-links a')
-      expect(tried).toBe((2 + LINKS) * 3)
+      const { tried, missed } = await pressesMissed(page, 'app-consent .choice, app-site-band nav.doors a')
+      expect(tried).toBe((2 + DOORS) * 3)
       expect(missed).toEqual([])
       // Its three texts are held to the plain ground under them.
       const texts = await paintedTexts(page, { root: 'app-consent', mark: true })
@@ -1305,8 +1311,10 @@ test.describe('with no visits address the question is the same box with the line
 
       await question(page).getByRole('button', { name: 'Decline' }).click()
       await expect(question(page)).toHaveCount(0)
-      // From 850px the question stood in the room the panel keeps, and the room is as tall without it.
-      if (width >= 850) await expect.poll(async () => (await box()).list, 'where the list starts once the question has left').toBe(before.list)
+      // The question stood above the list, in the flow: the list is higher by the room the question took.
+      // The question keeps 5px free above itself and 16px under itself (app.component.scss).
+      expect(before.room, 'the room the question took').toBeCloseTo(before.tall + 21, 1)
+      await expect.poll(async () => (await box()).list, 'where the list starts once the question has left').toBeCloseTo(before.list - before.room, 0)
       await settled(told)
       expect(told.counts, 'requests to the counter').toEqual([])
       await leave(told)

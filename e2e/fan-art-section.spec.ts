@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { Browser, BrowserContext, Page } from '@playwright/test'
-import { test, expect, expectPath, pressesMissed, searchBox, birdTile, openFilters } from './fixtures'
+import { test, expect, expectPath, pressesMissed, searchBox, birdTile, openFilters, showList } from './fixtures'
 import { events, leave, visitor } from './analytics-stand-in'
 import { flatPicture } from './made-up-plate.mjs'
 import { type Shift, watchThePage } from './page-watch'
@@ -399,6 +399,8 @@ test('the part stays as it is when the choice is changed in the "Bird display" l
   await expect(note.getByRole('button', { name: 'Close' })).toHaveCount(1)
   await note.getByRole('button', { name: 'Close' }).click()
   await expect(note).toHaveCount(0)
+  // The list again: in a narrow window it is not drawn while the filters stand in its place.
+  await showList(page)
 
   const after = await visit()
   expect(after.art, 'the card follows the choice').toBe('assets/cards/birds-robbie/10.webp')
