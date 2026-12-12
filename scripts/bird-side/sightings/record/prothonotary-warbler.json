@@ -1,0 +1,915 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Prothonotary Warbler",
+ "box": [
+  -2015.7,
+  -1244.6,
+  2016.1,
+  2016.1
+ ],
+ "by_step": [
+  28,
+  21,
+  22,
+  12,
+  16
+ ],
+ "card": 190,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -43,
+   -11,
+   22
+  ],
+  [
+   -41,
+   -11,
+   1
+  ],
+  [
+   -39,
+   -11,
+   28
+  ],
+  [
+   -37,
+   -11,
+   2
+  ],
+  [
+   -31,
+   -11,
+   2
+  ],
+  [
+   -23,
+   -11,
+   1
+  ],
+  [
+   -46,
+   -10,
+   6
+  ],
+  [
+   -44,
+   -10,
+   84
+  ],
+  [
+   -42,
+   -10,
+   37
+  ],
+  [
+   -40,
+   -10,
+   3
+  ],
+  [
+   -38,
+   -10,
+   2
+  ],
+  [
+   -36,
+   -10,
+   33
+  ],
+  [
+   -34,
+   -10,
+   5
+  ],
+  [
+   -32,
+   -10,
+   7
+  ],
+  [
+   -30,
+   -10,
+   2
+  ],
+  [
+   -28,
+   -10,
+   444
+  ],
+  [
+   -26,
+   -10,
+   53
+  ],
+  [
+   -24,
+   -10,
+   4
+  ],
+  [
+   -22,
+   -10,
+   46
+  ],
+  [
+   -20,
+   -10,
+   2
+  ],
+  [
+   -45,
+   -9,
+   29
+  ],
+  [
+   -43,
+   -9,
+   49
+  ],
+  [
+   -41,
+   -9,
+   48
+  ],
+  [
+   -39,
+   -9,
+   8
+  ],
+  [
+   -37,
+   -9,
+   5
+  ],
+  [
+   -35,
+   -9,
+   7557
+  ],
+  [
+   -33,
+   -9,
+   20758
+  ],
+  [
+   -31,
+   -9,
+   63561
+  ],
+  [
+   -29,
+   -9,
+   2648
+  ],
+  [
+   -27,
+   -9,
+   2024
+  ],
+  [
+   -25,
+   -9,
+   165
+  ],
+  [
+   -23,
+   -9,
+   1
+  ],
+  [
+   -46,
+   -8,
+   48
+  ],
+  [
+   -44,
+   -8,
+   434
+  ],
+  [
+   -42,
+   -8,
+   19
+  ],
+  [
+   -40,
+   -8,
+   108
+  ],
+  [
+   -38,
+   -8,
+   691
+  ],
+  [
+   -36,
+   -8,
+   7750
+  ],
+  [
+   -34,
+   -8,
+   19864
+  ],
+  [
+   -32,
+   -8,
+   41617
+  ],
+  [
+   -30,
+   -8,
+   47354
+  ],
+  [
+   -28,
+   -8,
+   28271
+  ],
+  [
+   -26,
+   -8,
+   4
+  ],
+  [
+   -14,
+   -8,
+   34
+  ],
+  [
+   -45,
+   -7,
+   368
+  ],
+  [
+   -43,
+   -7,
+   1421
+  ],
+  [
+   -41,
+   -7,
+   373
+  ],
+  [
+   -39,
+   -7,
+   218
+  ],
+  [
+   -37,
+   -7,
+   1723
+  ],
+  [
+   -35,
+   -7,
+   22619
+  ],
+  [
+   -33,
+   -7,
+   52390
+  ],
+  [
+   -31,
+   -7,
+   45071
+  ],
+  [
+   -29,
+   -7,
+   46194
+  ],
+  [
+   -25,
+   -7,
+   690
+  ],
+  [
+   -42,
+   -6,
+   43
+  ],
+  [
+   -40,
+   -6,
+   265
+  ],
+  [
+   -38,
+   -6,
+   80
+  ],
+  [
+   -36,
+   -6,
+   24193
+  ],
+  [
+   -34,
+   -6,
+   39563
+  ],
+  [
+   -32,
+   -6,
+   20975
+  ],
+  [
+   -30,
+   -6,
+   5690
+  ],
+  [
+   -28,
+   -6,
+   1
+  ],
+  [
+   -41,
+   -5,
+   4
+  ],
+  [
+   -39,
+   -5,
+   3
+  ],
+  [
+   -37,
+   -5,
+   2700
+  ],
+  [
+   -35,
+   -5,
+   8
+  ],
+  [
+   -33,
+   -5,
+   2
+  ],
+  [
+   -31,
+   -5,
+   13544
+  ],
+  [
+   -29,
+   -5,
+   250
+  ],
+  [
+   -40,
+   -4,
+   2
+  ],
+  [
+   -38,
+   -4,
+   37
+  ],
+  [
+   -36,
+   -4,
+   239
+  ],
+  [
+   -34,
+   -4,
+   939
+  ],
+  [
+   -32,
+   -4,
+   1984
+  ],
+  [
+   -30,
+   -4,
+   221
+  ],
+  [
+   -28,
+   -4,
+   63
+  ],
+  [
+   -26,
+   -4,
+   663
+  ],
+  [
+   -24,
+   -4,
+   1
+  ],
+  [
+   -37,
+   -3,
+   7
+  ],
+  [
+   -35,
+   -3,
+   190
+  ],
+  [
+   -33,
+   -3,
+   5400
+  ],
+  [
+   -31,
+   -3,
+   529
+  ],
+  [
+   -29,
+   -3,
+   17
+  ],
+  [
+   -27,
+   -3,
+   296
+  ],
+  [
+   -25,
+   -3,
+   227
+  ],
+  [
+   -23,
+   -3,
+   34
+  ],
+  [
+   -32,
+   -2,
+   19686
+  ],
+  [
+   -30,
+   -2,
+   8162
+  ],
+  [
+   -28,
+   -2,
+   11034
+  ],
+  [
+   -26,
+   -2,
+   366
+  ],
+  [
+   -24,
+   -2,
+   172
+  ],
+  [
+   -33,
+   -1,
+   5
+  ],
+  [
+   -31,
+   -1,
+   407
+  ],
+  [
+   -29,
+   -1,
+   2805
+  ],
+  [
+   -27,
+   -1,
+   24
+  ],
+  [
+   -25,
+   -1,
+   1
+  ],
+  [
+   -23,
+   -1,
+   6
+  ],
+  [
+   -30,
+   0,
+   74
+  ],
+  [
+   -28,
+   0,
+   5
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "un-americas",
+ "hexagon_width": 60,
+ "hexagons": 99,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "4N6GN"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Protonotaria citrea"
+ ],
+ "records": 575815,
+ "records_beyond": 0,
+ "records_left_out": 2,
+ "scientific": "Protonotaria citrea",
+ "slug": "prothonotary-warbler",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    461200
+   ],
+   [
+    "Canada",
+    16009
+   ],
+   [
+    "Colombia",
+    9884
+   ],
+   [
+    "Costa Rica",
+    9747
+   ],
+   [
+    "Panama",
+    5760
+   ],
+   [
+    "Belize",
+    2379
+   ],
+   [
+    "Mexico",
+    2137
+   ],
+   [
+    "Honduras",
+    1101
+   ],
+   [
+    "Guatemala",
+    854
+   ],
+   [
+    "Nicaragua",
+    588
+   ],
+   [
+    "Puerto Rico",
+    287
+   ],
+   [
+    "Venezuela",
+    282
+   ],
+   [
+    "Guadeloupe",
+    143
+   ],
+   [
+    "Cuba",
+    92
+   ],
+   [
+    "Trinidad (main part)",
+    54
+   ],
+   [
+    "Ecuador (main part)",
+    48
+   ],
+   [
+    "Jamaica",
+    44
+   ],
+   [
+    "Dominican Republic",
+    25
+   ],
+   [
+    "El Salvador",
+    15
+   ],
+   [
+    "United States Virgin Islands",
+    9
+   ],
+   [
+    "The Bahamas",
+    4
+   ],
+   [
+    "Guyana",
+    2
+   ],
+   [
+    "Haiti",
+    2
+   ]
+  ],
+  "records": 575815,
+  "sea": 65149,
+  "states": [
+   [
+    "Ohio",
+    62637
+   ],
+   [
+    "North Carolina",
+    38008
+   ],
+   [
+    "Virginia",
+    35128
+   ],
+   [
+    "Texas",
+    24151
+   ],
+   [
+    "Tennessee",
+    23616
+   ],
+   [
+    "Illinois",
+    23200
+   ],
+   [
+    "Florida",
+    23026
+   ],
+   [
+    "Maryland",
+    21187
+   ],
+   [
+    "Louisiana",
+    21011
+   ],
+   [
+    "South Carolina",
+    20979
+   ],
+   [
+    "Indiana",
+    20727
+   ],
+   [
+    "Missouri",
+    17262
+   ],
+   [
+    "Kentucky",
+    16143
+   ],
+   [
+    "Alabama",
+    16142
+   ],
+   [
+    "Georgia",
+    11946
+   ],
+   [
+    "Arkansas",
+    11063
+   ],
+   [
+    "Mississippi",
+    9533
+   ],
+   [
+    "New Jersey",
+    9258
+   ],
+   [
+    "Michigan",
+    8679
+   ],
+   [
+    "Wisconsin",
+    7826
+   ],
+   [
+    "Pennsylvania",
+    7445
+   ],
+   [
+    "Oklahoma",
+    6863
+   ],
+   [
+    "New York",
+    6372
+   ],
+   [
+    "Kansas",
+    5573
+   ],
+   [
+    "Iowa",
+    3951
+   ],
+   [
+    "Delaware",
+    2671
+   ],
+   [
+    "Minnesota",
+    1931
+   ],
+   [
+    "California",
+    1303
+   ],
+   [
+    "Massachusetts",
+    848
+   ],
+   [
+    "Colorado",
+    734
+   ],
+   [
+    "Arizona",
+    568
+   ],
+   [
+    "Maine",
+    252
+   ],
+   [
+    "New Mexico",
+    231
+   ],
+   [
+    "Connecticut",
+    150
+   ],
+   [
+    "Utah",
+    117
+   ],
+   [
+    "Rhode Island",
+    114
+   ],
+   [
+    "Nevada",
+    111
+   ],
+   [
+    "Vermont",
+    107
+   ],
+   [
+    "West Virginia",
+    97
+   ],
+   [
+    "Nebraska",
+    61
+   ],
+   [
+    "Oregon",
+    55
+   ],
+   [
+    "Montana",
+    39
+   ],
+   [
+    "South Dakota",
+    35
+   ],
+   [
+    "Washington",
+    30
+   ],
+   [
+    "New Hampshire",
+    11
+   ],
+   [
+    "North Dakota",
+    4
+   ],
+   [
+    "Wyoming",
+    3
+   ],
+   [
+    "Idaho",
+    2
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 99 hexagons hold 575,815 records. Most records lie in the United States of America (80%), Canada (3%) and Colombia (2%). In the United States of America most lie in Ohio, North Carolina and Virginia. 11% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 2 records in 2 hexagons. The picture shows: 169° E to 11° E, 88° N to 65° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 2 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 660 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 2 records in 2 hexagons. A hexagon is about 660 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (80%), Canada (3%) and Colombia (2%). In the United States of America most lie in Ohio, North Carolina and Virginia. 11% lie at sea or on small islands the map does not name."
+ }
+}

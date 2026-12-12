@@ -1,0 +1,329 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Kea",
+ "box": [
+  1524.2,
+  423.9,
+  140.0,
+  83.8
+ ],
+ "by_step": [
+  7,
+  12,
+  9,
+  5,
+  0
+ ],
+ "card": 298,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   322,
+   50,
+   67
+  ],
+  [
+   324,
+   50,
+   237
+  ],
+  [
+   321,
+   51,
+   36
+  ],
+  [
+   323,
+   51,
+   1000
+  ],
+  [
+   325,
+   51,
+   24
+  ],
+  [
+   320,
+   52,
+   17
+  ],
+  [
+   322,
+   52,
+   61
+  ],
+  [
+   324,
+   52,
+   14
+  ],
+  [
+   326,
+   52,
+   38
+  ],
+  [
+   317,
+   53,
+   49
+  ],
+  [
+   319,
+   53,
+   1278
+  ],
+  [
+   321,
+   53,
+   3649
+  ],
+  [
+   323,
+   53,
+   41
+  ],
+  [
+   316,
+   54,
+   182
+  ],
+  [
+   318,
+   54,
+   647
+  ],
+  [
+   320,
+   54,
+   22
+  ],
+  [
+   322,
+   54,
+   3
+  ],
+  [
+   324,
+   54,
+   3
+  ],
+  [
+   313,
+   55,
+   2516
+  ],
+  [
+   315,
+   55,
+   2682
+  ],
+  [
+   317,
+   55,
+   399
+  ],
+  [
+   319,
+   55,
+   7
+  ],
+  [
+   321,
+   55,
+   1
+  ],
+  [
+   312,
+   56,
+   502
+  ],
+  [
+   314,
+   56,
+   642
+  ],
+  [
+   316,
+   56,
+   138
+  ],
+  [
+   311,
+   57,
+   125
+  ],
+  [
+   313,
+   57,
+   214
+  ],
+  [
+   315,
+   57,
+   10
+  ],
+  [
+   319,
+   57,
+   4
+  ],
+  [
+   312,
+   58,
+   57
+  ],
+  [
+   314,
+   58,
+   1
+  ],
+  [
+   318,
+   58,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "su-NZS",
+ "hexagon_width": 10,
+ "hexagons": 33,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "4793F"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Nestor notabilis"
+ ],
+ "records": 14667,
+ "records_beyond": 0,
+ "records_left_out": 1,
+ "scientific": "Nestor notabilis",
+ "slug": "kea",
+ "where": {
+  "countries": [
+   [
+    "New Zealand",
+    14209
+   ]
+  ],
+  "records": 14667,
+  "sea": 458,
+  "states": [
+   [
+    "West Coast",
+    5611
+   ],
+   [
+    "Southland",
+    3822
+   ],
+   [
+    "Otago",
+    2660
+   ],
+   [
+    "Tasman District",
+    1128
+   ],
+   [
+    "Canterbury",
+    982
+   ],
+   [
+    "Marlborough District",
+    6
+   ]
+  ],
+  "states_of": "New Zealand"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 33 hexagons hold 14,667 records. Most records lie in New Zealand (97%). In New Zealand most lie in the West Coast, Southland and Otago. 3% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 1 record in 1 hexagon. The picture shows: 163° E to 177° E, 40° S to 47° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 1 record in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 81 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 1 record in 1 hexagon. A hexagon is about 81 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in New Zealand (97%). In New Zealand most lie in the West Coast, Southland and Otago. 3% lie at sea or on small islands the map does not name."
+ }
+}

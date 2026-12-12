@@ -1,0 +1,445 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Australian Shelduck",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  14,
+  19,
+  5,
+  3,
+  4
+ ],
+ "card": 271,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -3,
+   -9,
+   11
+  ],
+  [
+   -1,
+   -9,
+   23
+  ],
+  [
+   1,
+   -9,
+   56
+  ],
+  [
+   -4,
+   -8,
+   8
+  ],
+  [
+   -2,
+   -8,
+   89
+  ],
+  [
+   0,
+   -8,
+   3
+  ],
+  [
+   2,
+   -8,
+   6
+  ],
+  [
+   -5,
+   -7,
+   2
+  ],
+  [
+   -3,
+   -7,
+   2
+  ],
+  [
+   -1,
+   -7,
+   4
+  ],
+  [
+   1,
+   -7,
+   13
+  ],
+  [
+   -4,
+   -6,
+   2
+  ],
+  [
+   28,
+   2,
+   14
+  ],
+  [
+   30,
+   2,
+   14
+  ],
+  [
+   32,
+   2,
+   2
+  ],
+  [
+   34,
+   2,
+   1
+  ],
+  [
+   25,
+   3,
+   9
+  ],
+  [
+   27,
+   3,
+   97
+  ],
+  [
+   31,
+   3,
+   61
+  ],
+  [
+   33,
+   3,
+   5
+  ],
+  [
+   35,
+   3,
+   8
+  ],
+  [
+   26,
+   4,
+   2505
+  ],
+  [
+   28,
+   4,
+   344
+  ],
+  [
+   30,
+   4,
+   1
+  ],
+  [
+   32,
+   4,
+   264
+  ],
+  [
+   34,
+   4,
+   295
+  ],
+  [
+   36,
+   4,
+   18
+  ],
+  [
+   25,
+   5,
+   8
+  ],
+  [
+   27,
+   5,
+   54930
+  ],
+  [
+   29,
+   5,
+   56
+  ],
+  [
+   31,
+   5,
+   6945
+  ],
+  [
+   33,
+   5,
+   26518
+  ],
+  [
+   35,
+   5,
+   6495
+  ],
+  [
+   37,
+   5,
+   24
+  ],
+  [
+   41,
+   5,
+   62
+  ],
+  [
+   32,
+   6,
+   16037
+  ],
+  [
+   34,
+   6,
+   70413
+  ],
+  [
+   40,
+   6,
+   11
+  ],
+  [
+   42,
+   6,
+   10
+  ],
+  [
+   33,
+   7,
+   19
+  ],
+  [
+   35,
+   7,
+   350
+  ],
+  [
+   39,
+   7,
+   127
+  ],
+  [
+   41,
+   7,
+   23
+  ],
+  [
+   38,
+   8,
+   15
+  ],
+  [
+   40,
+   8,
+   25
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 45,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 6,
+ "keys": [
+  "54GHW"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Tadorna tadornoides"
+ ],
+ "records": 185925,
+ "records_beyond": 0,
+ "records_left_out": 7,
+ "scientific": "Tadorna tadornoides",
+ "slug": "australian-shelduck",
+ "where": {
+  "countries": [
+   [
+    "Australia",
+    160416
+   ],
+   [
+    "New Zealand",
+    168
+   ],
+   [
+    "Netherlands (main part)",
+    47
+   ],
+   [
+    "United Kingdom",
+    18
+   ],
+   [
+    "Belgium",
+    16
+   ],
+   [
+    "France (main part)",
+    11
+   ],
+   [
+    "Sweden",
+    11
+   ],
+   [
+    "Italy (main part)",
+    10
+   ],
+   [
+    "Germany",
+    7
+   ],
+   [
+    "Czech Republic",
+    6
+   ],
+   [
+    "Slovenia",
+    2
+   ],
+   [
+    "Portugal (main part)",
+    1
+   ],
+   [
+    "Spain (main part)",
+    1
+   ]
+  ],
+  "records": 185925,
+  "sea": 25211,
+  "states": [
+   [
+    "Victoria",
+    61732
+   ],
+   [
+    "Western Australia",
+    56301
+   ],
+   [
+    "South Australia",
+    19222
+   ],
+   [
+    "Tasmania",
+    10999
+   ],
+   [
+    "New South Wales",
+    9147
+   ],
+   [
+    "Australian Capital Territory",
+    2871
+   ],
+   [
+    "Queensland",
+    82
+   ],
+   [
+    "Northern Territory",
+    62
+   ]
+  ],
+  "states_of": "Australia"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 45 hexagons hold 185,925 records. Most records lie in Australia (86%). In Australia most lie in Victoria, Western Australia and South Australia. 14% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 7 records in 6 hexagons. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 7 records in 6 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 7 records in 6 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Australia (86%). In Australia most lie in Victoria, Western Australia and South Australia. 14% lie at sea or on small islands the map does not name."
+ }
+}

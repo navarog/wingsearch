@@ -84,8 +84,11 @@ const ROWS: Row[] = [...data('master.json'), ...data('hummingbirds.json')].sort(
 const ROBBIE: Record<string, unknown> = data('extra-assets.json').robbie
 const PLATES: Record<string, unknown> = data('extra-assets.json').plates
 const FROM_PLAYERS: Record<string, Made> = data('community-art.json').pictures
-// The birds whose page goes on after the fan art, with the part about the bird itself, by their scientific names.
-const GOES_ON: Record<string, unknown> = data('bird-side/index.json').birds
+// The birds that have the part about the bird itself, by their scientific names, and the birds whose page goes on
+// after the fan art: with that part, or, for a bird without it, with the map of the bird's recorded sightings,
+// which the same element (`app-bird-side`) draws alone at the end of the page.
+const WITH_THE_PART: Record<string, unknown> = data('bird-side/index.json').birds
+const GOES_ON: Record<string, unknown> = { ...data('bird-sightings/index.json').birds, ...WITH_THE_PART }
 const goesOn = (card: Card) => String(ROWS.find(row => row.id === card.id)['Scientific name']) in GOES_ON
 // Which sides a beak's code names (`LL` and `L` are both the left alone), as the page's line about the pack's beak reads it.
 const sides = (code: unknown) => ['L', 'R'].filter(side => String(code ?? '').includes(side)).join('')
@@ -122,7 +125,7 @@ const KINDS = {
   // After the fan art such a page has the bird's historical plate, where the site has one, and nothing else.
   withoutTheBird: {
     is: 'bird with Robbie\'s drawing and a card in the Fan Art Pack whose page does not go on with the part about the bird',
-    fits: (row: Row) => !!ROBBIE[row.id] && inPack(row) && !GOES_ON[String(row['Scientific name'])],
+    fits: (row: Row) => !!ROBBIE[row.id] && inPack(row) && !WITH_THE_PART[String(row['Scientific name'])],
   },
   // A page that ends with the fan art: nothing stands under the part, neither the bird's plate nor the part about
   // the bird itself. Such a page is looked up for the same reason.
@@ -150,6 +153,16 @@ const paintedWith = ({ id }: Card): Record<string, string> => ({
 
 const dialog = (page: Page) => page.getByRole('dialog')
 const sheet = (page: Page) => page.locator('.card-page .sheet')
+/**
+ * For a test that compares every element of a page that ends with the fan art: a visitor to a site whose list of
+ * recorded sightings names no bird, so that the page ends as it did before the maps. Most birds have a map of
+ * their sightings since the downloads of December 2026, and a bird without the part about the bird has it as the
+ * last thing on its page, after the fan art: its lands arrive when the map comes near, and a picture of the fan
+ * art that comes late pushes it down, as it pushes down whatever stands under the part. Those are the map's own
+ * arrivals and moves (e2e/map-two-views.spec.ts and e2e/sightings-maps.spec.ts hold them), not this part's.
+ */
+const withoutSightings = (page: Page) =>
+  page.route('**/assets/data/bird-sightings/index.json', route => route.fulfill({ json: { about: '', birds: {} } }))
 const part = (page: Page) => page.locator('.card-page .sheet > app-fan-art')
 /** The picture the card at the top of the page is painted with, as the address in its style. */
 const cardArt = (page: Page) => sheet(page).locator('.card-content .content-wrapper').first()
@@ -759,6 +772,7 @@ test('nothing on the page moves when the part\'s pictures arrive', async ({ page
   const card = PICK.withoutTheBird
   test.skip(!card, noneOf('withoutTheBird'))
   await returning(context, baseURL, { assetPack: 'silhouette' })
+  await withoutSightings(page)
   await page.addInitScript(watchThePage)
   await page.route(FILE, route => route.fulfill({ json: { pictures: { [card.id]: record(card) } } }))
   // Both pictures are held back until the test lets them go: Robbie's drawing, which is a file of
@@ -784,7 +798,7 @@ test('nothing on the page moves when the part\'s pictures arrive', async ({ page
   await birdTile(page, card.name).click()
   await shown(page, card)
   expect(await cardArt(page)).toBe(`assets/cards/birds/${card.id}.webp`)
-  await expect(sheet(page).locator('> app-bird-side'), 'a page without the part about the bird').toHaveCount(0)
+  await expect(sheet(page).locator('> app-bird-side'), 'a page without the part about the bird and without a map of sightings').toHaveCount(0)
   // The page is shown without waiting for them: their places are there, empty, at the pictures' shape.
   const before = { card: await cardPlace(page), all: await places(page) }
   await part(page).evaluate(el => el.scrollIntoView({ block: 'center', behavior: 'instant' }))
@@ -810,6 +824,7 @@ const WHOLE_WITHIN = 3000
 test('the page waits for the file of the players\' pictures, so that the part is drawn once', async ({ page, context, baseURL }) => {
   test.setTimeout(120_000)
   await returning(context, baseURL)
+  await withoutSightings(page)
   await page.addInitScript(watchThePage)
   let release: () => void
   let released: Promise<void>
@@ -890,6 +905,8 @@ for (const brings of ['nothing of the bird', 'a picture of the bird']) {
       test.skip(!card, noneOf('endsThere'))
       const pictures: Record<number, Made> = brings === 'nothing of the bird' ? {} : { [card.id]: record(card) }
       await returning(context, baseURL)
+      // The picture that comes late pushes down what stands under the part: on this page that is the part's own link alone.
+      if (brings === 'a picture of the bird') await withoutSightings(page)
       let release: () => void
       const released = new Promise<void>(done => release = done)
       await page.route(FILE, async route => {

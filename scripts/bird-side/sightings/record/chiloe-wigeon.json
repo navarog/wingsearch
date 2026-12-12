@@ -1,0 +1,494 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Chiloé Wigeon",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  2466.6
+ ],
+ "by_step": [
+  13,
+  19,
+  7,
+  9,
+  3
+ ],
+ "card": 618,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -1,
+   -11,
+   125
+  ],
+  [
+   3,
+   -11,
+   14
+  ],
+  [
+   0,
+   -10,
+   71
+  ],
+  [
+   2,
+   -10,
+   3
+  ],
+  [
+   -5,
+   -9,
+   1
+  ],
+  [
+   -3,
+   -9,
+   38
+  ],
+  [
+   -1,
+   -9,
+   151
+  ],
+  [
+   1,
+   -9,
+   87
+  ],
+  [
+   3,
+   -9,
+   10
+  ],
+  [
+   -4,
+   -8,
+   50
+  ],
+  [
+   -2,
+   -8,
+   1614
+  ],
+  [
+   0,
+   -8,
+   238
+  ],
+  [
+   2,
+   -8,
+   40
+  ],
+  [
+   -5,
+   -7,
+   90
+  ],
+  [
+   -3,
+   -7,
+   63
+  ],
+  [
+   -1,
+   -7,
+   148
+  ],
+  [
+   1,
+   -7,
+   30
+  ],
+  [
+   3,
+   -7,
+   11
+  ],
+  [
+   5,
+   -7,
+   13
+  ],
+  [
+   -32,
+   -6,
+   3
+  ],
+  [
+   -24,
+   -6,
+   1
+  ],
+  [
+   -4,
+   -6,
+   24
+  ],
+  [
+   -2,
+   -6,
+   22
+  ],
+  [
+   -33,
+   -5,
+   56
+  ],
+  [
+   -27,
+   -5,
+   43
+  ],
+  [
+   -25,
+   -5,
+   2
+  ],
+  [
+   -26,
+   -4,
+   1
+  ],
+  [
+   -24,
+   -4,
+   10
+  ],
+  [
+   -22,
+   -4,
+   2
+  ],
+  [
+   11,
+   -3,
+   65
+  ],
+  [
+   -22,
+   2,
+   6
+  ],
+  [
+   -20,
+   2,
+   2
+  ],
+  [
+   -21,
+   3,
+   4
+  ],
+  [
+   -19,
+   3,
+   26
+  ],
+  [
+   -20,
+   4,
+   2771
+  ],
+  [
+   -18,
+   4,
+   7
+  ],
+  [
+   -16,
+   4,
+   3
+  ],
+  [
+   -14,
+   4,
+   4
+  ],
+  [
+   -21,
+   5,
+   22908
+  ],
+  [
+   -19,
+   5,
+   2379
+  ],
+  [
+   -17,
+   5,
+   3112
+  ],
+  [
+   -22,
+   6,
+   4091
+  ],
+  [
+   -20,
+   6,
+   10594
+  ],
+  [
+   -18,
+   6,
+   3652
+  ],
+  [
+   -21,
+   7,
+   8889
+  ],
+  [
+   -19,
+   7,
+   1306
+  ],
+  [
+   -22,
+   8,
+   106
+  ],
+  [
+   -20,
+   8,
+   12597
+  ],
+  [
+   -18,
+   8,
+   981
+  ],
+  [
+   -21,
+   9,
+   383
+  ],
+  [
+   -19,
+   9,
+   3427
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world-antarctica",
+ "hexagon_width": 80,
+ "hexagons": 51,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "9HJGT"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Mareca sibilatrix"
+ ],
+ "records": 80274,
+ "records_beyond": 0,
+ "records_left_out": 18,
+ "scientific": "Mareca sibilatrix",
+ "slug": "chiloe-wigeon",
+ "where": {
+  "countries": [
+   [
+    "Chile (main part)",
+    32918
+   ],
+   [
+    "Argentina",
+    26053
+   ],
+   [
+    "Uruguay",
+    1326
+   ],
+   [
+    "Belgium",
+    862
+   ],
+   [
+    "Netherlands (main part)",
+    651
+   ],
+   [
+    "Germany",
+    314
+   ],
+   [
+    "Falkland Islands (Malvinas)",
+    267
+   ],
+   [
+    "Norway (main part)",
+    176
+   ],
+   [
+    "France (main part)",
+    158
+   ],
+   [
+    "United Kingdom",
+    110
+   ],
+   [
+    "Spain (main part)",
+    79
+   ],
+   [
+    "Sweden",
+    65
+   ],
+   [
+    "United Arab Emirates",
+    65
+   ],
+   [
+    "United States of America",
+    54
+   ],
+   [
+    "Switzerland",
+    44
+   ],
+   [
+    "Brazil",
+    36
+   ],
+   [
+    "Czech Republic",
+    34
+   ],
+   [
+    "Italy (main part)",
+    29
+   ],
+   [
+    "Portugal (main part)",
+    18
+   ],
+   [
+    "Poland",
+    17
+   ],
+   [
+    "Serbia",
+    11
+   ],
+   [
+    "Austria",
+    9
+   ],
+   [
+    "Denmark (main part)",
+    3
+   ],
+   [
+    "Russia",
+    3
+   ],
+   [
+    "Peru",
+    2
+   ],
+   [
+    "Slovenia",
+    1
+   ]
+  ],
+  "records": 80274,
+  "sea": 16969,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 51 hexagons hold 80,274 records. Most records lie in Chile (main part) (41%), Argentina (32%) and Uruguay (2%). 21% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 18 records in 2 hexagons. The picture shows: The world with Antarctica (all the way round, 84° N to 90° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 18 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 890 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 18 records in 2 hexagons. A hexagon is about 890 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Chile (main part) (41%), Argentina (32%) and Uruguay (2%). 21% lie at sea or on small islands the map does not name."
+ }
+}

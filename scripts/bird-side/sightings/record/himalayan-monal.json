@@ -1,0 +1,462 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Himalayan Monal",
+ "box": [
+  544.4,
+  -406.5,
+  344.0,
+  344.0
+ ],
+ "by_step": [
+  21,
+  18,
+  17,
+  2,
+  0
+ ],
+ "card": 400,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   121,
+   -43,
+   2
+  ],
+  [
+   123,
+   -43,
+   2
+  ],
+  [
+   124,
+   -42,
+   10
+  ],
+  [
+   126,
+   -42,
+   3
+  ],
+  [
+   128,
+   -42,
+   2
+  ],
+  [
+   127,
+   -41,
+   63
+  ],
+  [
+   129,
+   -41,
+   22
+  ],
+  [
+   126,
+   -40,
+   2
+  ],
+  [
+   128,
+   -40,
+   46
+  ],
+  [
+   130,
+   -40,
+   58
+  ],
+  [
+   129,
+   -39,
+   12
+  ],
+  [
+   131,
+   -39,
+   51
+  ],
+  [
+   133,
+   -39,
+   24
+  ],
+  [
+   132,
+   -38,
+   342
+  ],
+  [
+   134,
+   -38,
+   126
+  ],
+  [
+   133,
+   -37,
+   30
+  ],
+  [
+   135,
+   -37,
+   237
+  ],
+  [
+   137,
+   -37,
+   133
+  ],
+  [
+   139,
+   -37,
+   1
+  ],
+  [
+   132,
+   -36,
+   1
+  ],
+  [
+   134,
+   -36,
+   1
+  ],
+  [
+   136,
+   -36,
+   1586
+  ],
+  [
+   138,
+   -36,
+   742
+  ],
+  [
+   140,
+   -36,
+   32
+  ],
+  [
+   142,
+   -36,
+   1
+  ],
+  [
+   135,
+   -35,
+   1
+  ],
+  [
+   137,
+   -35,
+   1
+  ],
+  [
+   139,
+   -35,
+   108
+  ],
+  [
+   141,
+   -35,
+   4
+  ],
+  [
+   143,
+   -35,
+   20
+  ],
+  [
+   169,
+   -35,
+   5
+  ],
+  [
+   142,
+   -34,
+   4
+  ],
+  [
+   144,
+   -34,
+   5
+  ],
+  [
+   146,
+   -34,
+   101
+  ],
+  [
+   148,
+   -34,
+   385
+  ],
+  [
+   150,
+   -34,
+   148
+  ],
+  [
+   152,
+   -34,
+   2
+  ],
+  [
+   158,
+   -34,
+   10
+  ],
+  [
+   160,
+   -34,
+   56
+  ],
+  [
+   170,
+   -34,
+   23
+  ],
+  [
+   172,
+   -34,
+   4
+  ],
+  [
+   149,
+   -33,
+   25
+  ],
+  [
+   151,
+   -33,
+   405
+  ],
+  [
+   153,
+   -33,
+   11
+  ],
+  [
+   155,
+   -33,
+   17
+  ],
+  [
+   157,
+   -33,
+   123
+  ],
+  [
+   159,
+   -33,
+   620
+  ],
+  [
+   161,
+   -33,
+   145
+  ],
+  [
+   163,
+   -33,
+   431
+  ],
+  [
+   173,
+   -33,
+   1
+  ],
+  [
+   148,
+   -32,
+   1
+  ],
+  [
+   150,
+   -32,
+   2
+  ],
+  [
+   152,
+   -32,
+   2
+  ],
+  [
+   154,
+   -32,
+   35
+  ],
+  [
+   156,
+   -32,
+   1038
+  ],
+  [
+   158,
+   -32,
+   116
+  ],
+  [
+   160,
+   -32,
+   153
+  ],
+  [
+   162,
+   -32,
+   144
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-KAS-su-INX",
+ "hexagon_width": 10,
+ "hexagons": 58,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 4,
+ "keys": [
+  "3W3VY"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Lophophorus impejanus"
+ ],
+ "records": 7675,
+ "records_beyond": 0,
+ "records_left_out": 6,
+ "scientific": "Lophophorus impejanus",
+ "slug": "himalayan-monal",
+ "where": {
+  "countries": [
+   [
+    "India",
+    4098
+   ],
+   [
+    "Bhutan",
+    1423
+   ],
+   [
+    "Nepal",
+    943
+   ],
+   [
+    "Arunachal Pradesh",
+    602
+   ],
+   [
+    "People's Republic of China",
+    386
+   ],
+   [
+    "Jammu and Kashmir",
+    205
+   ],
+   [
+    "Pakistan",
+    17
+   ],
+   [
+    "Myanmar",
+    1
+   ]
+  ],
+  "records": 7675,
+  "sea": 0,
+  "states": [
+   [
+    "India (main part)",
+    4098
+   ]
+  ],
+  "states_of": "India"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 58 hexagons hold 7,675 records. Most records lie in India (53%), Bhutan (19%) and Nepal (12%). The darker a hexagon, the more records it holds. Not drawn: 6 records in 4 hexagons. The picture shows: 65° E to 100° E, 39° N to 6° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 6 records in 4 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 100 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 6 records in 4 hexagons. A hexagon is about 100 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in India (53%), Bhutan (19%) and Nepal (12%)."
+ }
+}

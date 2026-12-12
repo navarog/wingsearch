@@ -1,0 +1,814 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Peaceful Dove",
+ "box": [
+  756.8,
+  -339.1,
+  1027.0,
+  859.8
+ ],
+ "by_step": [
+  27,
+  15,
+  38,
+  33,
+  13
+ ],
+ "card": 321,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   59,
+   -5,
+   2
+  ],
+  [
+   59,
+   -3,
+   2
+  ],
+  [
+   60,
+   -2,
+   3
+  ],
+  [
+   61,
+   -1,
+   3
+  ],
+  [
+   62,
+   0,
+   62
+  ],
+  [
+   87,
+   1,
+   1
+  ],
+  [
+   86,
+   2,
+   4
+  ],
+  [
+   90,
+   2,
+   17
+  ],
+  [
+   87,
+   3,
+   27
+  ],
+  [
+   89,
+   3,
+   1
+  ],
+  [
+   91,
+   3,
+   876
+  ],
+  [
+   80,
+   4,
+   898
+  ],
+  [
+   82,
+   4,
+   123
+  ],
+  [
+   84,
+   4,
+   6
+  ],
+  [
+   88,
+   4,
+   898
+  ],
+  [
+   90,
+   4,
+   66
+  ],
+  [
+   92,
+   4,
+   5
+  ],
+  [
+   77,
+   5,
+   446
+  ],
+  [
+   79,
+   5,
+   24681
+  ],
+  [
+   81,
+   5,
+   20110
+  ],
+  [
+   83,
+   5,
+   2080
+  ],
+  [
+   87,
+   5,
+   1380
+  ],
+  [
+   89,
+   5,
+   830
+  ],
+  [
+   74,
+   6,
+   437
+  ],
+  [
+   76,
+   6,
+   4070
+  ],
+  [
+   78,
+   6,
+   7493
+  ],
+  [
+   80,
+   6,
+   6666
+  ],
+  [
+   82,
+   6,
+   3596
+  ],
+  [
+   84,
+   6,
+   1673
+  ],
+  [
+   86,
+   6,
+   11
+  ],
+  [
+   88,
+   6,
+   2950
+  ],
+  [
+   90,
+   6,
+   36897
+  ],
+  [
+   73,
+   7,
+   54
+  ],
+  [
+   75,
+   7,
+   14149
+  ],
+  [
+   77,
+   7,
+   5914
+  ],
+  [
+   79,
+   7,
+   846
+  ],
+  [
+   81,
+   7,
+   745
+  ],
+  [
+   83,
+   7,
+   337
+  ],
+  [
+   85,
+   7,
+   2092
+  ],
+  [
+   87,
+   7,
+   2232
+  ],
+  [
+   89,
+   7,
+   36081
+  ],
+  [
+   91,
+   7,
+   9963
+  ],
+  [
+   70,
+   8,
+   899
+  ],
+  [
+   72,
+   8,
+   1145
+  ],
+  [
+   74,
+   8,
+   353
+  ],
+  [
+   76,
+   8,
+   2
+  ],
+  [
+   78,
+   8,
+   58
+  ],
+  [
+   80,
+   8,
+   30
+  ],
+  [
+   82,
+   8,
+   435
+  ],
+  [
+   84,
+   8,
+   343
+  ],
+  [
+   86,
+   8,
+   3760
+  ],
+  [
+   88,
+   8,
+   474
+  ],
+  [
+   90,
+   8,
+   32854
+  ],
+  [
+   92,
+   8,
+   8093
+  ],
+  [
+   69,
+   9,
+   822
+  ],
+  [
+   71,
+   9,
+   615
+  ],
+  [
+   73,
+   9,
+   432
+  ],
+  [
+   75,
+   9,
+   17
+  ],
+  [
+   77,
+   9,
+   4
+  ],
+  [
+   79,
+   9,
+   24
+  ],
+  [
+   81,
+   9,
+   1963
+  ],
+  [
+   83,
+   9,
+   287
+  ],
+  [
+   85,
+   9,
+   443
+  ],
+  [
+   87,
+   9,
+   852
+  ],
+  [
+   89,
+   9,
+   1921
+  ],
+  [
+   91,
+   9,
+   1477
+  ],
+  [
+   93,
+   9,
+   6136
+  ],
+  [
+   68,
+   10,
+   508
+  ],
+  [
+   70,
+   10,
+   156
+  ],
+  [
+   72,
+   10,
+   61
+  ],
+  [
+   74,
+   10,
+   7
+  ],
+  [
+   80,
+   10,
+   105
+  ],
+  [
+   82,
+   10,
+   36
+  ],
+  [
+   84,
+   10,
+   5
+  ],
+  [
+   86,
+   10,
+   434
+  ],
+  [
+   88,
+   10,
+   698
+  ],
+  [
+   90,
+   10,
+   888
+  ],
+  [
+   92,
+   10,
+   1452
+  ],
+  [
+   94,
+   10,
+   17231
+  ],
+  [
+   69,
+   11,
+   440
+  ],
+  [
+   71,
+   11,
+   23
+  ],
+  [
+   81,
+   11,
+   2
+  ],
+  [
+   83,
+   11,
+   77
+  ],
+  [
+   85,
+   11,
+   372
+  ],
+  [
+   87,
+   11,
+   1140
+  ],
+  [
+   89,
+   11,
+   7085
+  ],
+  [
+   91,
+   11,
+   1507
+  ],
+  [
+   93,
+   11,
+   10250
+  ],
+  [
+   95,
+   11,
+   42909
+  ],
+  [
+   70,
+   12,
+   4
+  ],
+  [
+   74,
+   12,
+   1
+  ],
+  [
+   78,
+   12,
+   1
+  ],
+  [
+   80,
+   12,
+   1
+  ],
+  [
+   82,
+   12,
+   4
+  ],
+  [
+   84,
+   12,
+   233
+  ],
+  [
+   86,
+   12,
+   301
+  ],
+  [
+   88,
+   12,
+   995
+  ],
+  [
+   90,
+   12,
+   1914
+  ],
+  [
+   92,
+   12,
+   7435
+  ],
+  [
+   94,
+   12,
+   8274
+  ],
+  [
+   96,
+   12,
+   3
+  ],
+  [
+   69,
+   13,
+   1
+  ],
+  [
+   71,
+   13,
+   1
+  ],
+  [
+   75,
+   13,
+   1
+  ],
+  [
+   77,
+   13,
+   3
+  ],
+  [
+   81,
+   13,
+   6
+  ],
+  [
+   83,
+   13,
+   35
+  ],
+  [
+   85,
+   13,
+   4818
+  ],
+  [
+   87,
+   13,
+   1618
+  ],
+  [
+   89,
+   13,
+   811
+  ],
+  [
+   91,
+   13,
+   6779
+  ],
+  [
+   93,
+   13,
+   14710
+  ],
+  [
+   95,
+   13,
+   916
+  ],
+  [
+   82,
+   14,
+   2
+  ],
+  [
+   84,
+   14,
+   467
+  ],
+  [
+   86,
+   14,
+   11332
+  ],
+  [
+   88,
+   14,
+   5901
+  ],
+  [
+   90,
+   14,
+   10227
+  ],
+  [
+   92,
+   14,
+   3532
+  ],
+  [
+   94,
+   14,
+   778
+  ],
+  [
+   85,
+   15,
+   124
+  ],
+  [
+   87,
+   15,
+   8406
+  ],
+  [
+   89,
+   15,
+   13617
+  ],
+  [
+   91,
+   15,
+   3352
+  ],
+  [
+   93,
+   15,
+   347
+  ],
+  [
+   90,
+   16,
+   6
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-melanesia-sub-south-eastern-asia",
+ "hexagon_width": 30,
+ "hexagons": 126,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 6,
+ "keys": [
+  "3FQSH"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Geopelia placida"
+ ],
+ "records": 444508,
+ "records_beyond": 0,
+ "records_left_out": 6,
+ "scientific": "Geopelia placida",
+ "slug": "peaceful-dove",
+ "where": {
+  "countries": [
+   [
+    "Australia",
+    360017
+   ],
+   [
+    "Papua New Guinea (main part)",
+    946
+   ],
+   [
+    "Indonesia",
+    10
+   ],
+   [
+    "Malaysia",
+    6
+   ],
+   [
+    "Thailand",
+    4
+   ]
+  ],
+  "records": 444508,
+  "sea": 83525,
+  "states": [
+   [
+    "Queensland",
+    173408
+   ],
+   [
+    "New South Wales",
+    56639
+   ],
+   [
+    "Northern Territory",
+    41814
+   ],
+   [
+    "Western Australia",
+    36091
+   ],
+   [
+    "Victoria",
+    34194
+   ],
+   [
+    "South Australia",
+    17634
+   ],
+   [
+    "Australian Capital Territory",
+    237
+   ]
+  ],
+  "states_of": "Australia"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 126 hexagons hold 444,508 records. Most records lie in Australia (81%). In Australia most lie in Queensland, New South Wales and the Northern Territory. 19% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 6 records in 6 hexagons. The picture shows: 87° E to 171° W, 33° N to 48° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 6 records in 6 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 330 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 6 records in 6 hexagons. A hexagon is about 330 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Australia (81%). In Australia most lie in Queensland, New South Wales and the Northern Territory. 19% lie at sea or on small islands the map does not name."
+ }
+}
