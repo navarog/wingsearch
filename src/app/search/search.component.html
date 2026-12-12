@@ -55,7 +55,8 @@
     <!-- The filters: a region of the page and no dialog, so nothing holds the Tab key in it. It is in
          the page while it is closed too, and not drawn then. Beside the list in a window from
          1080px wide, and in the list's place in a narrower one. -->
-    <aside class="filters" id="site-filters" #filtersBox tabindex="-1" [attr.aria-label]="words('Filters')">
+    <aside class="filters" id="site-filters" #filtersBox tabindex="-1" [class.settling]="settling()"
+      [attr.aria-label]="words('Filters')">
       <div class="filters-head"><h2 appWords="Filters"></h2></div>
       <div class="filters-form">
         <!-- The six counts of the list, in one row at the head of the form. -->

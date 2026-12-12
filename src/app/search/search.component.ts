@@ -92,6 +92,14 @@ export class SearchComponent implements OnInit, AfterViewInit {
   readonly docked = signal(false)
   /** The button that opened the filters, which the keyboard is handed back to when Escape closes them. */
   private opener: HTMLElement | null = null
+  /**
+   * Whether the filters were shown a moment ago. While they are hidden they are not laid out, so a
+   * slider learns its width when they are shown and puts its handles in their places then. For that
+   * moment they go there at once (filters-frame.scss): left to itself the slider slides them there
+   * from the start of its track, as it slides a handle to a press on the track.
+   */
+  readonly settling = signal(false)
+  private settled?: ReturnType<typeof setTimeout>
 
   @ViewChild('bandEnd') private bandEnd: ElementRef<HTMLElement>
   @ViewChild('fieldRow') private fieldRow: ElementRef<HTMLElement>
@@ -125,9 +133,15 @@ export class SearchComponent implements OnInit, AfterViewInit {
     const crossed = (now: MediaQueryListEvent) => {
       this.wide.set(now.matches)
       this.filtersOpen.set(now.matches)
+      if (now.matches) {
+        this.settle()
+      }
     }
     this.besideFrom.addEventListener('change', crossed)
-    this.destroyed.onDestroy(() => this.besideFrom.removeEventListener('change', crossed))
+    this.destroyed.onDestroy(() => {
+      this.besideFrom.removeEventListener('change', crossed)
+      clearTimeout(this.settled)
+    })
   }
 
   ngAfterViewInit(): void {
@@ -173,6 +187,13 @@ export class SearchComponent implements OnInit, AfterViewInit {
     this.setFilters(false)
   }
 
+  /** The filters are being shown: for a fifth of a second their sliders put their handles in place at once. */
+  private settle() {
+    this.settling.set(true)
+    clearTimeout(this.settled)
+    this.settled = setTimeout(() => this.settling.set(false), 200)
+  }
+
   /**
    * Shows or hides the filters. In a narrow window the page is brought to the row under the search
    * row, which the filters or the list then follow. The keyboard goes with what a press took away:
@@ -185,6 +206,7 @@ export class SearchComponent implements OnInit, AfterViewInit {
     this.filtersOpen.set(open)
     if (open) {
       this.opener = by ?? null
+      this.settle()
     }
     afterNextRender(() => {
       if (narrow) {

@@ -266,6 +266,13 @@
     display: block;
 }
 
+// A slider learns its width when the filters are shown, and its handles go to their places then.
+// At once, for that moment: the slider's own slide, which is for a press on its track, took them
+// there from the start of the track in a third of a second, every time the filters were shown.
+.filters.settling ::ng-deep .ngx-slider * {
+    transition: none !important;
+}
+
 .filters-head {
     display: flex;
     align-items: center;
