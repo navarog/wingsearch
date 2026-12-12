@@ -856,8 +856,11 @@ one without words for a reader who cannot see it,
 a picture inside a link,
 which is how a badge is written,
 a picture and a link whose address stands in a list of references or on another line,
+a list of references whose name runs over two lines,
 a tag that is broken over two lines,
-one with a `>` in a value and one with an attribute twice,
+one with a `>` in a value,
+one with an attribute twice and one with a value without quotes,
+a `<source>` that is no file of the repository or has no `<img>` after it,
 a link to no file,
 to no heading of its file and out of the repository,
 a link to a file of this repository by its address on GitHub,
@@ -873,9 +876,16 @@ a span that does not end on its line,
 a backtick after a backslash,
 a block opened by tildes,
 by four backticks or away from the line's start,
+by a space,
+a tab or another white character,
+in an item of a list too,
 a block that does not end,
-a tag between backticks in a block of HTML and a block of code straight after a line of HTML) and has to name the fault;
-it holds the check to passing the same things as plain text and as code;
+a tag between backticks in a block of HTML,
+a block of code straight after a line of HTML,
+a line of a white character that is no space inside a block of HTML,
+and a carriage return inside a line) and has to name the fault;
+it holds the check to passing the same things as plain text and as code,
+and a `<picture>` with a `<source>` for a dark page;
 the README links to both pages and each page leads back;
 no `README.md` stands in `docs/` or in `.github/`;
 `docs/` holds Markdown pages,
@@ -13941,13 +13951,16 @@ and the fonts.
   a span as one backtick,
   words and one backtick,
   and a block as a line of three backticks,
-  its lines and a line of three backticks:
+  its lines and a line of three backticks,
+  with nothing before the backticks,
+  no space either:
   what is quoted as code is not read as markup,
-  so the check takes nothing for code that GitHub might draw.
+  and the check is written to take nothing for code that GitHub might draw.
+  A block of code that was opened two spaces in, in an item of a list, was once taken for code down to its last line, where GitHub ends it with the item.
+  A `<source>` of a `<picture>` is held as an `<img>` is, to the width of the `<img>` that follows it.
   The first check read a picture inside a link as a link, read no list of references and no tag that was broken over two lines, and passed a badge in each of those forms.
-  **It is no reader of Markdown as GitHub's is**:
-  it takes more for markup than GitHub does (a line indented as code, a line that begins with a tag of a few words),
-  which is a fault too many and never one too few.
+  **It is no reader of Markdown as GitHub's is**: it takes more for markup than GitHub does (a line indented as code, a line that begins with a tag of a few words), which is a fault too many.
+  It was tried on the forms its test plants and against no reader of GitHub's own, so a form that nobody thought of can still pass.
 - **There is no `README.md` in `docs/` and none in `.github/`**,
   and the test fails on one:
   by GitHub's documentation a repository's front page is the README of `.github`,

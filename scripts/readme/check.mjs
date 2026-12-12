@@ -36,7 +36,9 @@
 //
 // What it does not do: it is no reader of Markdown as GitHub's is. It takes more for markup than GitHub
 // does (a line indented as code, a bracket or a tag after a backslash, a line that begins with a tag of
-// a few words), which is a fault too many and never one too few. It opens no link to another site, and
+// a few words), which is a fault too many. It is written to pass nothing that GitHub draws as a picture or
+// a link without having read it; that was tried on the forms test/readme.test.mjs plants, against no reader
+// of GitHub's own, so a form nobody thought of can still pass. It opens no link to another site, and
 // it reads the width of a PNG only.
 import { existsSync, readFileSync, realpathSync, statSync } from 'node:fs'
 import { dirname, join, normalize } from 'node:path'
@@ -74,7 +76,8 @@ const UNDERLINED = /^ {0,3}(?![#|>=<]|[-*+] |\d+[.)] |-+[ \t]*$)\S/
  * The lines of a Markdown text, each with whether it is a line of a fenced block of code. A block opens with a
  * line of three or more backticks or tildes and ends with a line of as many of the same or more. `odd` is told
  * of a block that is written in another way than the plain one, three backticks at the line's start with at
- * most a word after them, and of one that does not end.
+ * most a word after them, and of one that does not end. Nothing may stand before the three backticks, no space
+ * either: a block that is opened some spaces in, in an item of a list, ends for GitHub where the item ends.
  */
 function fencesOf(text, odd = () => {}) {
   let open = null
@@ -85,7 +88,7 @@ function fencesOf(text, odd = () => {}) {
     }
     const [, indent, mark, after] = /^(\s*)(`{3,}|~{3,})(.*)$/.exec(line) ?? []
     if (!mark || (mark[0] === '`' && after.includes('`'))) return { line, code: false }
-    if (indent.length > 3 || mark !== '```' || !/^[ \t]*[\w+-]*[ \t]*$/.test(after))
+    if (indent.length > 0 || mark !== '```' || !/^[ \t]*[\w+-]*[ \t]*$/.test(after))
       odd(index + 1, `a block of code that is opened by "${line.trim().slice(0, 30)}": write three backticks at the line's start, with at most a word after them`)
     open = { mark, line: index + 1 }
     return { line, code: true }
@@ -93,6 +96,9 @@ function fencesOf(text, odd = () => {}) {
   if (open) odd(open.line, 'a block of code that does not end: every line after it is code to GitHub')
   return lines
 }
+
+/** A blank line, as Markdown has it: nothing, or spaces and tabs. A line of another white character is a line of text to it. */
+const BLANK = /^[ \t]*$/
 
 /** A whole tag on one line, and an address between `<` and `>`, which Markdown makes a link of. */
 const TAG = /<(\/?)([a-zA-Z][a-zA-Z0-9-]*)((?:\s[^<>]*)?)\/?>/g
@@ -162,7 +168,7 @@ function withoutCode(text, odd) {
       return shown ? line : ''
     }
     shown = false
-    if (line.trim() === '') html = false
+    if (BLANK.test(line)) html = false
     else if (/^(?:\s|[-*+>]|\d+[.)])*<[a-zA-Z/!?]/.test(line)) html = true
     return html ? line : withoutSpans(line, words => odd(index + 1, words))
   })
@@ -215,8 +221,18 @@ const ATTRIBUTE = /([^\s"'=<>/]+)(\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'=<>`]+)))
 function attributesOf(written) {
   const found = []
   for (const [, name, , double, single, bare] of written.matchAll(ATTRIBUTE))
-    found.push([name.toLowerCase(), double ?? single ?? bare ?? true])
+    found.push([name.toLowerCase(), double ?? single ?? bare ?? true, bare !== undefined])
   return found
+}
+/** The width of the first `<img>` of some lines, before a `<picture>` ends in them: the width a `<source>` of that picture is shown at. */
+function widthOfPicture(lines) {
+  for (const line of lines) {
+    const img = /<img\b([^<>]*)>/i.exec(line)
+    const end = line.search(/<\/picture\b/i)
+    if (img && (end < 0 || img.index < end)) return attributesOf(img[1].replace(/\/$/, '')).find(([name]) => name === 'width')?.[1]
+    if (end >= 0) return undefined
+  }
+  return undefined
 }
 
 /** What the tree holds at a path from the top of the repository: 'file', 'folder' or nothing; and a PNG's width from its first chunk. */
@@ -242,6 +258,11 @@ export function checkFile(path, text, tree) {
   const folder = dirname(path) === '.' ? '' : dirname(path)
   /** A relative address as a path from the top of the repository; one that begins with a slash starts there. */
   const fromTop = address => normalize(address.startsWith('/') ? address.slice(1) : join(folder, address)).replace(/\/$/, '')
+
+  // A carriage return that does not end its line with a line feed ends a line for GitHub and none for this check.
+  text.split('\n').forEach((raw, index) => {
+    if (raw.replace(/\r$/, '').includes('\r')) say(index + 1, 'a carriage return inside a line: GitHub begins a new line there, and this check reads on')
+  })
 
   const headings = headingsOf(text)
   counted.headings = headings.length
@@ -306,8 +327,11 @@ export function checkFile(path, text, tree) {
       if (!closed.has(found.index) && written[opensAt(written, found.index) - 1] !== '!')
         say(line, `a link whose address this check cannot read where it stands (${written.slice(found.index, found.index + 40)}): write the address straight after the bracket, on the same line, without a space in it`)
     if (/^(?:\s|[-*+>]|\d+[.)])*\[[^\]]+\]:/.test(written)) say(line, `a list of references (${written.trim().slice(0, 40)}): write the address of a link where the link stands, so that this check reads it there`)
+    for (const found of written.matchAll(/\]:/g))
+      if (opensAt(written, found.index) < 0) say(line, `a list of references whose name begins on another line (${written.trim().slice(0, 40)}): write the address of a link where the link stands, so that this check reads it there`)
     if (/<!--/.test(written)) say(line, 'an HTML comment: these files hold none')
-    for (const [whole, closing, name, rest] of written.matchAll(TAG)) {
+    for (const found of written.matchAll(TAG)) {
+      const [whole, closing, name, rest] = found
       const tag = name.toLowerCase()
       counted.tags[tag] = (counted.tags[tag] ?? 0) + (closing ? 0 : 1)
       if (!(tag in TAGS)) {
@@ -318,7 +342,8 @@ export function checkFile(path, text, tree) {
       const attributes = attributesOf(rest.replace(/\/$/, ''))
       // What is left of a tag beside its attributes is a quote that does not close: a value that holds a ">" ends the tag for this check and not for a browser.
       if (rest.replace(ATTRIBUTE, '').replace(/[\s/]/g, '')) say(line, `a tag that this check cannot read to its end (${whole.slice(0, 60)}): write every value between two quotes, with no "<" and no ">" in it`)
-      for (const [attribute, value] of attributes) {
+      for (const [attribute, value, bare] of attributes) {
+        if (bare) say(line, `<${tag}> has the value of ${attribute} without quotes: write every value between two quotes (${whole.slice(0, 80)})`)
         if (attributes.filter(([each]) => each === attribute).length > 1 && attributes.find(([each]) => each === attribute)[1] === value) say(line, `<${tag}> has the attribute ${attribute} twice: ${whole.slice(0, 80)}`)
         if (!TAGS[tag].includes(attribute)) say(line, `<${tag}> has the attribute ${attribute}, and may have ${TAGS[tag].length ? `only ${TAGS[tag].join(', ')}` : 'none'}: ${whole.slice(0, 80)}`)
         else if (attribute === 'align' && value !== 'center') say(line, `<${tag} align="${value}">: the one value these files use is "center"`)
@@ -334,8 +359,11 @@ export function checkFile(path, text, tree) {
         if (typeof of('alt') !== 'string' || !of('alt').trim()) say(line, `the picture ${of('src')} has no words for a reader who cannot see it (alt)`)
       }
       if (tag === 'source') {
+        // A <source> is shown at the width of its picture's <img>, which stands after it, on its line or on a later one.
+        const shown = widthOfPicture([written.slice(found.index + whole.length), ...lines.slice(index + 1)])
         if (typeof of('srcset') !== 'string') say(line, `a <source> without a file: ${whole.slice(0, 80)}`)
-        else for (const each of of('srcset').split(',')) picture(line, each.trim().split(/\s+/)[0], 'as its <img>')
+        else if (shown === undefined) say(line, `a <source> with no <img width="…"> after it in its <picture>: the picture is shown as wide as that <img> (${whole.slice(0, 80)})`)
+        else for (const each of of('srcset').split(',')) picture(line, each.trim().split(/\s+/)[0], shown)
       }
     }
     // An address between `<` and `>` is a link, and so is one that stands bare in the text.
@@ -351,7 +379,7 @@ export function checkFile(path, text, tree) {
     // A block of HTML ends at a blank line, and what follows it before that is not read as Markdown.
     const block = /^\s*<\/?([a-zA-Z][a-zA-Z0-9]*)\b/.exec(written)?.[1]?.toLowerCase()
     const next = lines[index + 1]
-    if (block && BLOCKS.includes(block) && next !== undefined && next.trim() !== '' && !/^\s*</.test(next))
+    if (block && BLOCKS.includes(block) && next !== undefined && !BLANK.test(next) && !/^\s*</.test(next))
       say(line + 1, `a line of Markdown straight after a line of HTML (<${block}>): leave a blank line between the two, or the Markdown is shown as it is written`)
   })
   return { faults, counted }

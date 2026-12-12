@@ -113,6 +113,15 @@ test('the check names a fault of each kind it says it finds', () => {
   named(faultsWith(text => text.replace(written, written.replace(`width="${width}"`, `width="${narrow}"`))), new RegExp(`is ${wide} pixels wide and is shown ${narrow} wide`))
   named(faultsWith(text => text.replace(written, written.replace(/alt="[^"]+"/, 'alt=""'))), /has no words for a reader who cannot see it/)
   named(faultsWith(text => after(text, '<img src="package.json" alt="no picture" width="10">')), /is no PNG/)
+  // A <picture> with a <source> for a dark page is no fault, on one line and on several: a <source> is a file of the
+  // repository as an <img> is, and is shown as wide as the <img> of its picture, which stands after it.
+  const SOURCE = `<source media="(prefers-color-scheme: dark)" srcset="docs/readme/${name}">`
+  for (const pictured of [`<picture>${SOURCE}${written}</picture>`, `<p align="center"><picture>${SOURCE}${written}</picture></p>`, `<picture>\n${SOURCE}\n${written}\n</picture>`])
+    assert.deepEqual(checkFile(FRONT, after(front, pictured), tree).faults, [], pictured)
+  named(faultsWith(text => after(text, `<picture>${SOURCE.replace(`docs/readme/${name}`, 'https://img.example.org/dark.png')}${written}</picture>`)), /the picture https:\/\/img\.example\.org\/dark\.png is no file of this repository/)
+  named(faultsWith(text => after(text, `<picture>${SOURCE.replace(name, 'no-such-picture.png')}${written}</picture>`)), /the picture docs\/readme\/no-such-picture\.png is no file of the repository/)
+  named(faultsWith(text => after(text, `<picture>${SOURCE}</picture>\n\n${written}`)), /a <source> with no <img width="…"> after it in its <picture>/)
+  named(faultsWith(text => after(text, `<picture>${SOURCE}${written.replace(`width="${width}"`, `width="${narrow}"`)}</picture>`)), new RegExp(`is ${wide} pixels wide and is shown ${narrow} wide`), 2)
 
   // A picture the Markdown way is a picture wherever it stands: inside a link, which is how a badge is written, and with its address between < and >.
   const BADGE = 'https://img.example.org/badge/build-passing-green'
@@ -128,6 +137,8 @@ test('the check names a fault of each kind it says it finds', () => {
   // Such a list counts for the whole file from inside a quotation and from an item of a list too.
   for (const written of ['> [the plates]: docs/no-such-page.md', '- [the plates]: docs/no-such-page.md', '   [the plates]: docs/no-such-page.md "The plates"'])
     named(faultsWith(text => after(text, `[the plates][]\n\n${written}`)), /a list of references \((?:[>-] )?\[the plates\]: /)
+  // And so does a list whose name runs over two lines, which a line at a time reads as no list.
+  named(faultsWith(text => after(text, '[the plates][the\nplates]\n\n[the\nplates]: docs/no-such-page.md')), /line \d+: a list of references whose name begins on another line \(plates\]: docs\/no-such-page\.md\)/)
   // A picture or a link whose words or whose address are on another line.
   each(faultsWith(text => after(text, `![a\nbadge](${BADGE})`)), [/a picture written as !\[…\] whose address this check cannot read where it stands/, /a link or a picture whose words begin on another line/])
   named(faultsWith(text => after(text, `![a badge](\n${BADGE})`)), /a picture written as !\[…\] whose address this check cannot read where it stands/)
@@ -197,6 +208,19 @@ test('the check names a fault of each kind it says it finds', () => {
   named(faultsWith(text => after(text, `\`\`\`\`\n\`\`\`\n${REMOTE}\n\`\`\`\``)), /a block of code that is opened by "````"/)
   named(faultsWith(text => after(text, `    \`\`\`\n${REMOTE}\n    \`\`\``)), /a block of code that is opened by "```": write three backticks at the line's start/)
   named(faultsWith(text => after(text, '```\ncode')), /a block of code that does not end/)
+  // Nothing stands before the three backticks, no space either: in an item of a list a block that is opened two spaces in ends for GitHub
+  // where the item ends, at the first line that begins at the line's start, and a tag on that line is a tag. A tab, or a white
+  // character that is no space to Markdown, opens no block of code at all.
+  const BLOCK = `<p align="center">${REMOTE}</p>`
+  named(faultsWith(text => after(text, `- an item\n\n  \`\`\`\n  code\n${BLOCK}\n  \`\`\``)), /a block of code that is opened by "```": write three backticks at the line's start/)
+  named(faultsWith(text => after(text, `1. an item\n\n   \`\`\`\n   code\n${BLOCK}\n   \`\`\``)), /write three backticks at the line's start/)
+  for (const before of ['\t', ' \t', '\u00a0', '\f'])
+    named(faultsWith(text => after(text, `Words.\n\n${before}\`\`\`\n${BLOCK}\n\`\`\``)), /write three backticks at the line's start/)
+  // A blank line is nothing, or spaces and tabs: a line of another white character does not end a block of HTML.
+  each(faultsWith(text => after(text, `<p align="center">Words.</p>\n\u00a0\n\`${REMOTE}\``)), [/a line of Markdown straight after a line of HTML \(<p>\)/, seen])
+  // A carriage return alone ends a line for GitHub and none for a check that reads up to the line feed.
+  named(faultsWith(text => after(text, `Words \`a\r${BLOCK}\` more.`)), /line \d+: a carriage return inside a line/)
+  assert.deepEqual(checkFile(FRONT, front.replaceAll('\n', '\r\n'), tree).faults.filter(fault => /carriage return/.test(fault)), [], 'a file whose lines end with a carriage return and a line feed has no carriage return inside a line')
   // In a block of HTML nothing is code to GitHub, so a tag between backticks there is read as a tag; and a block of code straight after a line of HTML is read as that line is.
   named(faultsWith(text => after(text, `<p align="center">\`${REMOTE}\`</p>`)), seen)
   named(faultsWith(text => after(text, `- <p>\`${REMOTE}\`</p>`)), seen)
@@ -204,6 +228,9 @@ test('the check names a fault of each kind it says it finds', () => {
   // A value that holds a ">" ends the tag for a check that reads to the first ">", and an attribute that stands twice has two values.
   assert.match(faultsWith(text => after(text, `<img src="docs/readme/${name}" width="${width}" alt="a > b">`))[0], /a tag that this check cannot read to its end/)
   named(faultsWith(text => after(text, `<img src="docs/readme/${name}" src="${BADGE}" alt="the site" width="${width}">`)), /<img> has the attribute src twice/)
+  // A value stands between two quotes, one of the list's own too.
+  named(faultsWith(text => after(text, '<p align=center>Words.</p>')), /<p> has the value of align without quotes: write every value between two quotes/)
+  each(faultsWith(text => after(text, `<img src=${BADGE} alt=badge width=90>`)), [/<img> has the value of src without quotes/, /<img> has the value of alt without quotes/, /<img> has the value of width without quotes/, seen])
 
   // The address of a heading, as GitHub makes it.
   assert.equal(anchor('What is counted'), 'what-is-counted')

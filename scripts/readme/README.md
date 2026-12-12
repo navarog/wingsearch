@@ -34,11 +34,13 @@ It reads a line at a time, and what it cannot read that way is a fault, so that 
 - **A link's address stands where the link stands.**
   A list of references (`[name]: address`) is a fault, and so is a link whose words or whose address are on another line.
 - **A tag is whole on one line**, with every value between quotes and no `<` or `>` in a value.
-- **Code is written in its plainest forms**: a span as one backtick, words, one backtick, and a block as a line of three backticks, its lines and a line of three backticks.
-  What is quoted as code is not read as markup, so the check takes nothing for code that GitHub might draw: two backticks in a row, a backtick after a backslash, a block opened by tildes and a block straight after a line of HTML are faults.
+  A `<source>` of a `<picture>` is held as an `<img>` is, to the width of the `<img>` that follows it.
+- **Code is written in its plainest forms**: a span as one backtick, words, one backtick, and a block as a line of three backticks, its lines and a line of three backticks, with nothing before the backticks, no space either.
+  What is quoted as code is not read as markup, and the check is written to take nothing for code that GitHub might draw: two backticks in a row, a backtick after a backslash, a block opened by tildes or some spaces in, and a block straight after a line of HTML are faults.
   In a block of HTML (a line that begins with a tag, and the lines after it up to a blank one) nothing is code to GitHub, and a tag between backticks there is read as a tag.
 
-It is no reader of Markdown as GitHub's is: it takes more for markup than GitHub does, which is a fault too many and never one too few.
+It is no reader of Markdown as GitHub's is: it takes more for markup than GitHub does, which is a fault too many.
+It was tried on the forms its test plants and against no reader of GitHub's own, so a form that nobody thought of can still pass.
 
 ```bash
 node scripts/readme/check.mjs             # says what it counted; ends with an error on a fault, and names it
