@@ -566,8 +566,14 @@ test('the "Bird display" list offers the silhouettes first and the historical pl
 
 test('with another pack chosen, the list asks for nothing of the pack, '
   + 'and a bird\'s page shows the plate beside a card in the chosen pack\'s picture', async ({ page, context }) => {
-  await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  // The visit begins on a list without the Robin, whose plate the bird's page is held to asking for
+  // once, further down. With nothing chosen the list's cards are painted with their plates, and a
+  // browser that has a picture in the page already can draw it in another place without asking for
+  // it a second time: on the whole list the Robin is among the first cards.
+  await page.goto('./?find=hawk')
+  await expect(tiles(page).first().locator('.title')).toContainText(/hawk/i)
+  await expect(tiles(page).locator('.scientific').filter({ hasText: ROBIN.scientific })).toHaveCount(0)
+  await expect(platesInGrid(page).first()).toBeVisible()
   await choosePack(page, 'Robbie\'s birds')
   // That pack's note is headed by the pack's name, and has nothing about plates in it.
   await expect(packNote(page).getByRole('heading', { level: 2 })).toHaveText('Robbie\'s birds')
@@ -2027,8 +2033,14 @@ test('choosing another display changes no search result, and Reset leaves the ch
   await expect(platesInGrid(page)).toHaveCount(0)
 
   await openFilters(page)
+  // The form's Reset stands under the window here, so the press first brings the page down to it,
+  // past where the list begins. The list then begins anew and the page is brought up to it, which is
+  // a scroll near the list's end: the list may take its second page with it. So the list is held to
+  // being the whole list from its first card, in whole pages, and not to its first page alone.
   await page.getByRole('button', { name: 'Reset all filters' }).click()
-  await expect(tiles(page)).toHaveCount(18)
+  await expect.poll(async () => (await titles()).slice(0, 18), 'the list\'s first page after Reset').toEqual(before.titles)
+  expect(await birdCount(page), 'birds in the list after Reset').toBe(before.birds)
+  expect([18, 36], 'cards in the list after Reset: one page, or two').toContain(await tiles(page).count())
   await expect(platesInGrid(page)).toHaveCount(0)
   await expect(packField(page)).toHaveText('Silhouettes')
   await openPackList(page)
