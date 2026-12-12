@@ -42,6 +42,13 @@ INDEX = APP_DATA + '/index.json'
 MAP_BASE = APP_FILES + '/map-base.svg'
 PART_CSS = APP_FILES + '/part.css'
 LABELS = BUILD + '/page/sections/labels-approved.txt'
+# A line that rests on a row of an open data set (build/dataset/) brings fixed words of its own onto a page: the
+# small title of its box, the line on the references, the words of its links. The module approves them in a list of
+# its own, which the build's checker reads beside the pages' list. A build without the module has no such list.
+DATASET_WORDS = BUILD + '/dataset/anage-words-approved.txt'
+# A place in a line of that list: the line is a pattern, which the build fills with a figure, a unit or what the pin
+# gives, and stands on no page as it is.
+A_PLACE = re.compile(r'\{[a-z0-9_]+\}')
 
 # The folders take-in.py owns whole: a file in one of them that it did not write is taken out again.
 OWNED = (BUILD, MAP, RECORD, APP_DATA, APP_FILES)
@@ -303,6 +310,24 @@ LABEL_TEXT = re.compile(r'<[a-z0-9]+\b[^<>]*\sdata-label(?:="")?[^<>]*>([^<]*)<'
 NAME_TEXT = re.compile(r'\saria-label="([^"]*)"')
 
 
+def approved_words(text_of):
+    """The site's fixed words, as the lists of the build approve them, in the lists' order and each once: the lines of
+    the pages' own list, then the lines of the data set's list that can stand on a page as they are (a line of that
+    list with a place in it is a pattern, and is left out). `text_of(rel)` gives the text of a file of the repository,
+    or None where there is no such file: a build without the data set's module has the pages' list alone."""
+    lines = []
+    for rel, whole in ((LABELS, True), (DATASET_WORDS, False)):
+        text = text_of(rel)
+        if text is None:
+            if rel == LABELS:
+                raise Refused('the list of the pages’ fixed words is missing (%s)' % rel)
+            continue
+        for line in text.split('\n'):
+            if line and line not in lines and (whole or not A_PLACE.search(line)):
+                lines.append(line)
+    return lines
+
+
 def fixed_words(approved, part, boxes):
     """The site's own words that a part draws: the lines of the approved list that stand in it as the text of
     an element marked `data-label` or as the name of a control or a region, in the list's order. They are what
@@ -361,6 +386,10 @@ class Repo:
 
     def with_(self, changed):
         return Repo(self.root, dict(self.changed, **changed))
+
+    def approved_words(self):
+        """The fixed words the build's lists approve (approved_words), read from the repository."""
+        return approved_words(lambda rel: self.text(rel) if self.has(rel) else None)
 
     # the pieces of a page
     def fonts(self):

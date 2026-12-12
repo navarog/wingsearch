@@ -91,6 +91,10 @@ test('every planted fault is named by the check', needsPython, () => {
     'a book': /a book: exact words changed on the page and in the record alike/,
     'Wikidata, the status': /Wikidata, the status: changed on the page and in the record alike/,
     'the card': /the card: the nest changed/,
+    'the card that prints no nest type, on a card that prints one': /the card: the build’s words for a card that prints no nest type, on the page of a card that prints one/,
+    'the card that prints no nest type, in other words': /the card: other words in their place on the page of a card that prints no nest type/,
+    'a name in the row for a part that is not written': /a name in the row of names for a part that is not written and shows the fixed line/,
+    'a part that stands without its name in the row': /a name of a part that stands taken out of the row, on a page that shows the fixed line in another part/,
     'the map’s mark': /the map: the mark “Wikipedia” taken off/,
     'a stroke on the map': /the map: a stroke in the bird’s own rules/,
     'a border in the base': /the map: a stroke on the lands in the base the site serves/,
@@ -98,6 +102,24 @@ test('every planted fault is named by the check', needsPython, () => {
     'a handler': /markup: a handler on a button \(onclick\)/,
     'a link that runs a script': /markup: a link that runs a script \(javascript:\)/,
     'a map’s style that restyles the page around the part': /markup: a rule for the page’s own bar in a map’s style/,
+  }
+  // A line that rests on a row of an open data set is held by the build's own module of it (build/dataset), which
+  // comes in with the pages' build. With the module the faults of such a line are planted, one for each thing the
+  // check holds of it; without it the script says that it planted none of them.
+  if (fs.existsSync(new URL(`../${HERE}/build/dataset/anage_record.py`, import.meta.url))) {
+    Object.assign(kinds, {
+      'the data set: the sum in brackets': /the data set: in brackets after a figure, another number than the fixed sum of its cell/,
+      'the data set: brackets without a sum': /the data set: a second unit in brackets where no sum gives one/,
+      'the data set: the part, in the record': /the data set: the record has the fact in another part than the part of its kind/,
+      'the data set: the part, on the page': /the data set: the statement stands in another part of the page than the part of its fact/,
+      'the data set: a person': /the data set: the record writes out a “Source” that names a person/,
+      'the data set: a pattern that was not read': /the data set: the record says that the line’s pattern was not read/,
+      'the data set: a reading of other words': /the data set: the pattern’s reading is of other words than the pattern has today/,
+      'the data set: a word of the box': /the data set: a fixed word of the line’s box that neither of the build’s lists approves/,
+    })
+    assert.doesNotMatch(done.stdout, /NOT planted/)
+  } else {
+    assert.match(done.stdout, /^test_check: the build of this repository has no module of an open data set \(build\/dataset\): the \d+ faults of a line that rests on one are NOT planted/m)
   }
   for (const [kind, line] of Object.entries(kinds))
     assert.ok(found.some(f => line.test(f)), `no planted fault was found for: ${kind}`)
@@ -327,6 +349,12 @@ test('the signs’ fonts the site serves are the build’s, byte for byte, with 
 test('the fixed words of the pages are rows of every language file, and a page names no other for the translation', t => {
   const approved = read(`${HERE}/build/page/sections/labels-approved.txt`).split('\n').filter(line => line)
   assert.ok(approved.length > 70)
+  // A line that rests on a row of an open data set brings fixed words of its own, which the build approves in
+  // the list of the data set's module: its lines are rows as well, but for those with a place in them, which are
+  // patterns that the build fills and that stand on no page (scripts/bird-side/pieces.py, approved_words).
+  const ofTheDataSet = `${HERE}/build/dataset/anage-words-approved.txt`
+  if (fs.existsSync(new URL('../' + ofTheDataSet, import.meta.url)))
+    approved.push(...read(ofTheDataSet).split('\n').filter(line => line && !/\{[a-z0-9_]+\}/.test(line) && !approved.includes(line)))
   const languages = files('src/assets/data/i18n').filter(name => name.endsWith('.json'))
   assert.ok(languages.length >= 11)
   for (const language of languages) {

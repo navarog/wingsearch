@@ -21,6 +21,8 @@ take-in.py wrote and nothing else, and says of every bird's page:
   the sources   a line of a book is the proved passage, and exact words stand in it; a line of Wikipedia's keeps the
                 revision, the place and the hash of its sentence and none of its words, and its box names both; the
                 status is Wikidata's, with what it means; what the card prints is what the site's card data says;
+                a line of an open data set is made by one of the build's fixed patterns that a second reader read
+                true, stands in the part of its fact, writes out no person, and has in brackets the fixed sum;
   the map       the drawing is what the rule makes of the list beside the page, on the base that draws no border;
                 nothing but the coast and the rings round small areas can get a stroke; a place that rests on
                 Wikipedia is marked so;
@@ -57,6 +59,10 @@ from pieces import Refused, sha256  # noqa: E402
 
 BUILD_PAGE = os.path.join(HERE, 'build', 'page')
 BUILD_TOOLS = os.path.join(HERE, 'build', 'tools')
+# The build's module of an open data set (AnAge): the rule that makes a line of a row's cells, the record of such a
+# line and the readings of the rule's patterns. A build from before the module has no such folder.
+BUILD_DATASET = os.path.join(HERE, 'build', 'dataset')
+DATASET_READINGS = pieces.BUILD + '/dataset/anage-patterns-read.json'
 SPECS_FIRST = pieces.BUILD + '/page/specs'
 READINGS = pieces.BUILD + '/page/sections/readings.json'
 READINGS_FOLDER = pieces.BUILD + '/page/sections/readings'
@@ -106,6 +112,20 @@ def build():
             sys.path.insert(0, folder)
     import test_sections as theirs
     return theirs
+
+
+def dataset_record():
+    """The build's record of a line that rests on a row of an open data set (build/dataset/anage_record.py), or None
+    where the build has no such module. It is loaded for its names and its sums alone: which fact rests on which
+    column and stands in which part, the form of an entry and of a passage, the patterns, the fixed sum of a second
+    unit, and whether a pattern was read. The pinned archive is in no repository, and nothing here reads it: the
+    build's own reader of it (page/sections.py, dataset()) is never called."""
+    if not os.path.isfile(os.path.join(BUILD_DATASET, 'anage_record.py')):
+        return None
+    if BUILD_DATASET not in sys.path:
+        sys.path.insert(0, BUILD_DATASET)
+    import anage_record
+    return anage_record
 
 
 class Markup(HTMLParser):
@@ -406,7 +426,7 @@ class Check:
         # the site's own words are the ones the site translates: the file names them, and no title of the page among them
         # (the page as it was handed over has a frame of its own around the part, with words the site does not draw)
         named = given.get('labels')
-        if named != pieces.fixed_words(self.repo.text(pieces.LABELS).split('\n'), part, boxes) or not set(named) <= labels:
+        if named != pieces.fixed_words(self.repo.approved_words(), part, boxes) or not set(named) <= labels:
             wrong('label', 'the fixed words the file names for the translation are not the fixed words the part draws')
         opened = set(re.findall(r'popovertarget="([^"]+)"', part))
         if len(opened) != boxes.count('<div popover '):
@@ -424,6 +444,8 @@ class Check:
             first_layout = says_under(repo.json('%s/%s.json' % (SPECS_FIRST, name)).get('lives', {}), 'say')
         except (FileNotFoundError, ValueError):
             first_layout = []
+        # A line that a fixed pattern makes of a row of an open data set (the kind `ds`) has no reading of its own: its
+        # pattern was read once, for every line it makes, and the sources below hold the line to that reading.
         seen = set()
         for r in facts:
             if r['fact'] in seen or r['kind'] not in ('say', 'fig', 'none'):
@@ -520,6 +542,9 @@ class Check:
                 if printed is None or printed.lower() != r['shown'].lower():
                     wrong('source', '%s: the page shows “%s” as what the card prints, the site’s card data says “%s”%s' % (
                         who, r['shown'], value, '' if printed in (None, str(value)) else ', and of such a card a page says “%s”' % printed))
+            elif kind == 'dataset':
+                if r is by_fact[r['fact']][0]:                                     # a fact of two cells has two lines: looked at once
+                    self.dataset(who, by_fact[r['fact']], part, wrong)
             elif kind != 'none':
                 wrong('source', '%s: a source of no listed kind (%s)' % (who, kind))
         status = [r for r in facts if r['kind'] == 'wd' and r['entry'] == 'wd:P141']
@@ -570,6 +595,68 @@ class Check:
             wrong('card', '%s is no card of the site' % name)
         elif common != [card['Common name']] or [t for i, t in p.of('data-card') if i == 'scientific'] != [name]:
             wrong('card', 'the page’s names are not the card’s (%s, %s)' % (card['Common name'], name))
+
+    def dataset(self, who, lines, part, wrong):
+        """A statement that rests on a row of an open data set, held from its lines of the record and from the page
+        alone: the pinned archive is in no repository, so whether a recorded cell is the cell of the file is for the
+        build's own checker, where the archive is (with-sources.py). What is held here, in the build's own names
+        (dataset/anage_record.py): the lines are of the record's form, of a fact of the data set and of its columns;
+        the fact stands in its part, in the record and on the page; no `Source` that names a person is written out;
+        the line has the words of a pattern of its fact, which a second reader read true on the words the pattern has
+        today, and the record says so; and what stands in brackets after a figure is the fixed sum of that figure's
+        cell, or nothing where no sum gives any."""
+        rec = dataset_record()
+        if rec is None:
+            wrong('source', '%s: a line of an open data set, and the build has no module for one (build/dataset)' % who)
+            return
+        first = lines[0]
+        fid, shown = first['fact'], first['shown']
+        if fid not in rec.NAMED:
+            wrong('source', '%s: “%s” is none of the facts of the data set' % (who, fid))
+            return
+        columns, its_part = rec.NAMED[fid]
+        cells = []
+        for r in lines:
+            place = rec.place_of(r['entry'])
+            said = rec.cells_of(r['passage'], place[3]) if place and place[0] == rec.DATASET else None
+            if r['kind'] != rec.KIND or r['shown'] != shown or said is None or place[3] not in columns or place[3] in [c for c, _ in cells]:
+                wrong('source', '%s: not a line of the data set in the record’s form (its kind, its entry, its passage or its column)' % who)
+                return
+            if r['part'] != its_part:
+                wrong('source', '%s: the record has the fact in the part “%s”, and a fact of its kind stands in “%s”' % (who, r['part'], its_part))
+            if rec.A_PERSON.search(said['cells'].get('Source', '')):
+                wrong('source', '%s: the record writes out a “Source” that names a person (“… pers. comm.”)' % who)
+            cells.append((place[3], said['cells'][place[3]]))
+        section = re.search(r'<section class="part[^"]*" id="%s"[^>]*>.*?</section>' % re.escape(its_part), part, re.S)
+        if not section or 'data-fact="%s"' % html.escape(fid) not in section.group(0):
+            wrong('source', '%s: the statement does not stand in the part “%s” of the page, the part of its fact' % (who, its_part))
+        pattern, gaps = rec.fits(shown, fid)
+        if pattern is None:
+            wrong('source', '%s: the line has not the words of a pattern of its fact: “%s”' % (who, shown[:100]))
+            return
+        # the reading of the pattern, on the words it has today
+        try:
+            read = {p['pattern']: p for p in self.repo.json(DATASET_READINGS)['patterns']}
+        except (FileNotFoundError, ValueError, KeyError, TypeError):
+            read = {}
+        if not rec.read_true(pattern, read) or any(r['second_reader'] != rec.read_words(pattern, read) for r in lines):
+            wrong('reading', '%s: the pattern “%s” of the line was not read true by a second reader on the words it has today (the record says “%s”)'
+                  % (who, pattern, first['second_reader']))
+        # the second unit: one figure for both sexes stands for two cells that are the same
+        figures = [cell for _, cell in cells]
+        if len(figures) == 2 and len(gaps['also']) == 1 and figures[0] == figures[1]:
+            figures = figures[:1]
+        if len(figures) != len(gaps['also']):
+            wrong('source', '%s: the line gives %d figures, and the record has %d cells for it' % (who, len(gaps['also']), len(figures)))
+            return
+        for cell, has in zip(figures, gaps['also']):
+            try:
+                sum_of = rec.second_of(fid, cell)
+            except (ValueError, ZeroDivisionError, ArithmeticError):
+                sum_of = None
+            if has != sum_of:
+                wrong('source', '%s: after the figure of the cell %s the line has %s in brackets, and the fixed sum gives %s' % (
+                    who, cell, '“%s”' % has if has else 'nothing', 'no number' if sum_of is None else '“%s”' % sum_of if sum_of else 'nothing'))
 
     def map(self, slug, name, page, part, the_boxes, facts, readings, wrong):
         sections, map_rule, repo = self.sections, self.map_rule, self.repo
@@ -687,7 +774,8 @@ class Check:
             for card in self.repo.json(rel):
                 cards.setdefault(card['Scientific name'], card)
         readings = self.readings()
-        approved = set(self.repo.text(pieces.LABELS).split('\n'))
+        # the pages' own list, and the words that a line of an open data set brings onto a page (pieces.approved_words)
+        approved = set(self.repo.text(pieces.LABELS).split('\n')) | set(self.repo.approved_words())
         with tempfile.TemporaryDirectory(prefix='bird-side-check-') as folder:
             for slug in manifest['birds']:
                 if only and slug not in only:

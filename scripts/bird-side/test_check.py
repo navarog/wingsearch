@@ -445,6 +445,243 @@ def the_row_may_leave_out_a_part_that_is_not_written():
     return not named(check.problems(REPO.with_({app(slug): as_file(d)}), only=[slug]), ('order',), None)
 
 
+# ---- a line that rests on a row of an open data set (build/dataset) ----
+#
+# Such a line is made by one of the build's fixed patterns from the cells of the bird's row, and its record is made
+# by the build's own module. The faults below are planted on a page that has such a line, and where no page has one
+# (the first come with later pages) on a line made up in memory: what the build's rule makes of a made-up row, set
+# into a real page as the build's writer sets one (the statement in the part of its fact, its box, its line among
+# the sources, its name among the page's sources, and its lines of the two records). The row is no row of the file:
+# the archive is in no repository, and the check holds such a line from its record and the page alone.
+DATASET = check.dataset_record()
+A_STANDING_SECTION = r'<section class="part[^"]*" id="%s"(?![^>]*\sdata-unwritten=)[^>]*>.*?</section>'
+
+
+def of_the_data_set(slug):
+    """{fact: its lines} of a page's statements that rest on a row of the data set, in the record's order."""
+    out = {}
+    for r in rows(facts(slug))[1]:
+        if r['source_kind'] == 'dataset':
+            out.setdefault(r['fact'], []).append(r)
+    return out
+
+
+def a_made_up_line(in_part=None):
+    """(slug, the changed files, the line's rows of the record) for a line made up in memory: a maturity of 730 days
+    for females alone, which has a second unit in brackets. `in_part`: the part of the page the statement is set into,
+    where that is to be another than the part of its fact."""
+    if DATASET is None:
+        raise CannotPlant('the build has no module of an open data set (build/dataset)')
+    anage, rule = sys.modules['anage'], sys.modules['anage_rule']
+    pin = anage.read_pin()
+    fid = 'maturity'
+    part_of_it = rule.fact(fid)[1]
+    for slug in BIRDS:
+        d = doc(slug)
+        if ' ' in NAME[slug] and not of_the_data_set(slug) and all(re.search(A_STANDING_SECTION % k, d['part'], re.S) for k in (part_of_it, in_part or part_of_it)):
+            break
+    else:
+        raise CannotPlant('no page has the part “%s” to set a made-up line into' % part_of_it)
+    genus, species = NAME[slug].split(' ', 1)
+    row = dict.fromkeys(rule.COLUMNS + rule.QUALIFYING, '')
+    row.update({pin['table']['key']: '00000', 'Genus': genus, 'Species': species, 'Female maturity (days)': '730',
+                'Specimen origin': 'wild', 'Sample size': 'medium', 'Data quality': 'acceptable', 'References': '1,2'})
+    made = rule.write(fid, row)
+    lines = DATASET.rows_of(made, row, pin, 'sections/%s.html' % slug)
+    entry, shown, box_id = lines[0]['entry'], made['line'], 'p-%s-%s' % (slug, lines[0]['fact'])
+    E = html.escape
+    where_from = E('Where this is from: %s…' % ' '.join(shown.split(' ')[:7]))
+    box = dict((what, text) for what, text, _ in rule.box(made, row, pin) if what != 'link')
+    links = ''.join(' <a href="%s" data-label>%s</a>' % (E(address), E(text)) for what, text, address in rule.box(made, row, pin) if what == 'link')
+    sources_line, sources_links = rule.sources_line(pin)
+    tile = ('<div class="sx-tile sx-l"><p class="sx-line"><span class="st" data-fact="%s">%s</span><span class="tie"> <button type="button" class="i" '
+            'popovertarget="%s" aria-label="%s"><span aria-hidden="true" data-label>i</span></button></span></p></div>' % (E(lines[0]['fact']), E(shown), box_id, where_from))
+    section = re.search(A_STANDING_SECTION % (in_part or part_of_it), d['part'], re.S).group(0)
+    d['part'] = d['part'].replace(section, section[:-len('</section>')] + tile + '</section>', 1)
+    ends = '</ul>'
+    sources = re.search(r'<section class="part p-sources.*?</section>', d['part'], re.S)
+    from_line = re.search(r'<p class="from">.*?</p>', d['part'], re.S)
+    if not sources or sources.group(0).count(ends) != 1 or not from_line:
+        raise CannotPlant('the sources of %s are not written as this test knows them' % slug)
+    d['part'] = d['part'].replace(sources.group(0), sources.group(0).replace(ends, '<li><span data-source="anage">%s</span>%s</li>%s' % (
+        E(sources_line), ''.join(' <a href="%s" data-label>%s</a>' % (E(address), E(text)) for text, address in sources_links), ends)), 1)
+    d['part'] = d['part'].replace(from_line.group(0), from_line.group(0)[:-len('</p>')] + ' · <span data-source="from">%s</span></p>' % E(pin['name']), 1)
+    d['boxes'] += ('<div popover id="%s" class="pop" aria-label="%s"><button type="button" class="shut" popovertarget="%s" popovertargetaction="hide" data-label>Close</button>'
+                   '<p class="kicker" data-label>%s</p><p class="looked" data-passage="%s">%s</p><p class="conv" data-label>%s</p>'
+                   '<p class="src"><span data-source="anage" data-of="%s">%s</span>%s</p></div>' % (
+                       box_id, where_from, box_id, E(box['title']), E(entry), E(box['cells']), E(box['references']), E(entry), E(box['source']), links))
+    d['labels'] = pieces.fixed_words(REPO.approved_words(), d['part'], d['boxes'])
+    f_head, f_rows = rows(facts(slug))
+    t_head, t_rows = rows(texts(slug))
+    page = 'sections/%s.html' % slug
+    t_rows += [dict(zip(t_head, (page, mark, key, text, 'made up for this test'))) for mark, key, text in (
+        ('data-passage', entry, box['cells']), ('data-source', 'anage', box['source']), ('data-source', 'anage', sources_line), ('data-source', 'from', pin['name']))]
+    return slug, {app(slug): as_file(d), facts(slug): as_tsv(f_head, f_rows + [dict(zip(f_head, (r[c] for c in f_head))) for r in lines]),
+                  texts(slug): as_tsv(t_head, t_rows)}, lines
+
+
+def a_line_of_the_data_set(fits=lambda lines: True):
+    """(slug, the files changed to have it, the line's rows of the record) of a statement that rests on the data set: one
+    of a page's own where a page has one that fits, else one made up in memory."""
+    for slug in BIRDS:
+        for lines in of_the_data_set(slug).values():
+            if fits(lines):
+                return slug, {}, lines
+    slug, changed, lines = a_made_up_line()
+    if not fits(lines):
+        raise CannotPlant('neither a page’s line of the data set nor the made-up one fits')
+    return slug, changed, lines
+
+
+def with_the_line_changed(slug, changed, fact, change=None, shown=None):
+    """The files of a page with a line of the data set, with that line's rows of the record changed, and where `shown`
+    is given its statement on the page and in the record alike."""
+    repo = REPO.with_(changed)
+    lines = repo.text(facts(slug)).split('\n')
+    head = lines[0].split('\t')
+    all_rows = [dict(zip(head, line.split('\t'))) for line in lines[1:] if line]
+    was = next(r['shown'] for r in all_rows if r['fact'] == fact)
+    for r in all_rows:
+        if r['fact'] == fact:
+            if change:
+                change(r)
+            if shown is not None:
+                r['shown'] = shown
+    out = dict(changed, **{facts(slug): as_tsv(head, all_rows)})
+    if shown is not None:
+        d = repo.json(app(slug))
+        piece = 'data-fact="%s">%s</span>' % (html.escape(fact), html.escape(was))
+        if d['part'].count(piece) != 1:
+            raise CannotPlant('the statement %s does not stand once and plainly on the page of %s' % (fact, slug))
+        d['part'] = d['part'].replace(piece, 'data-fact="%s">%s</span>' % (html.escape(fact), html.escape(shown)))
+        out[app(slug)] = as_file(d)
+    return out
+
+
+HAS_BRACKETS = lambda lines: re.search(r' \([^()]+\)', lines[0]['shown']) is not None
+
+
+def f_data_set_brackets_are_another_sum():
+    slug, changed, lines = a_line_of_the_data_set(HAS_BRACKETS)
+    shown = lines[0]['shown']
+    inner = re.search(r' \(([^()]+)\)', shown).group(1)
+    other = re.sub(r'\d[\d,.]*', lambda m: '%s9' % m.group(0), inner, count=1)
+    return slug, with_the_line_changed(slug, changed, lines[0]['fact'], shown=shown.replace('(%s)' % inner, '(%s)' % other, 1)), 'the line %s:' % lines[0]['fact']
+
+
+def f_data_set_brackets_where_no_sum_gives_any():
+    """730 days are two years; 731 days are no whole years, and the line still says so in brackets."""
+    slug, changed, lines = a_made_up_line()
+    fact = lines[0]['fact']
+    new = lines[0]['shown'].replace('730', '731')
+
+    def cell(r):
+        r['entry'], r['passage'] = r['entry'], r['passage'].replace(': 730;', ': 731;')
+    return slug, with_the_line_changed(slug, changed, fact, cell, shown=new), 'the line %s:' % fact
+
+
+def f_data_set_part_in_the_record():
+    slug, changed, lines = a_line_of_the_data_set()
+    other = next(k for k in ('size', 'nesting', 'conservation') if k != lines[0]['part'])
+    return slug, with_the_line_changed(slug, changed, lines[0]['fact'], lambda r: r.update(part=other)), 'the line %s:' % lines[0]['fact']
+
+
+def f_data_set_part_on_the_page():
+    """The made-up line, set into another part of the page than the part of its fact; the record says the fact's part."""
+    if DATASET is None:
+        raise CannotPlant('the build has no module of an open data set (build/dataset)')
+    its_part = DATASET.NAMED['anage-maturity'][1]
+    for other in ('behaviour', 'food', 'size', 'habitat'):
+        if other == its_part:
+            continue
+        try:
+            slug, changed, lines = a_made_up_line(in_part=other)
+        except CannotPlant:
+            continue
+        return slug, changed, 'the line %s:' % lines[0]['fact']
+    raise CannotPlant('no page has a second part to set the made-up line into')
+
+
+def f_data_set_names_a_person():
+    slug, changed, lines = a_line_of_the_data_set()
+
+    def person(r):
+        r['passage'] = re.sub(r'; Source: [^;]*; References: ', '; Source: J. Smith, pers. comm.; References: ', r['passage'])
+    out = with_the_line_changed(slug, changed, lines[0]['fact'], person)
+    if 'pers. comm.' not in out[facts(slug)]:
+        raise CannotPlant('the passage of the line is not written as this test knows it')
+    return slug, out, 'the line %s:' % lines[0]['fact']
+
+
+def f_data_set_record_says_not_read():
+    slug, changed, lines = a_line_of_the_data_set()
+    pattern = DATASET.fits(lines[0]['shown'], lines[0]['fact'])[0]
+    return slug, with_the_line_changed(slug, changed, lines[0]['fact'], lambda r: r.update(second_reader=DATASET.NOT_READ % pattern)), 'the line %s:' % lines[0]['fact']
+
+
+def f_data_set_pattern_read_on_other_words():
+    """The pattern's reading is of other words than the pattern has today: a verdict on other words is no verdict."""
+    slug, changed, lines = a_line_of_the_data_set()
+    pattern = DATASET.fits(lines[0]['shown'], lines[0]['fact'])[0]
+    read = REPO.json(check.DATASET_READINGS)
+    for entry in read['patterns']:
+        if entry['pattern'] == pattern:
+            entry['read_sha256'] = '0' * 64
+    return slug, dict(changed, **{check.DATASET_READINGS: as_file(read)}), 'the line %s:' % lines[0]['fact']
+
+
+def f_data_set_words_of_no_pattern():
+    slug, changed, lines = a_line_of_the_data_set()
+    return slug, with_the_line_changed(slug, changed, lines[0]['fact'], shown=lines[0]['shown'].replace('AnAge lists', 'AnAge says', 1)), 'the line %s:' % lines[0]['fact']
+
+
+def f_data_set_kind_of_the_line():
+    slug, changed, lines = a_line_of_the_data_set()
+    return slug, with_the_line_changed(slug, changed, lines[0]['fact'], lambda r: r.update(entry=r['entry'].replace('ds:anage:', 'ds:another:', 1))), 'the line %s:' % lines[0]['fact']
+
+
+def f_data_set_word_of_the_box():
+    """A fixed word of the line's box that neither of the build's two lists approves."""
+    slug, changed, lines = a_line_of_the_data_set()
+    repo = REPO.with_(changed)
+    d = repo.json(app(slug))
+    title = sys.modules['anage_rule'].BOX_TITLE
+    piece = '<p class="kicker" data-label>%s</p>' % html.escape(title)
+    if piece not in d['boxes']:
+        raise CannotPlant('the box of the line is not written as this test knows it')
+    d['boxes'] = d['boxes'].replace(piece, '<p class="kicker" data-label>AnAge’s own row</p>', 1)
+    return slug, dict(changed, **{app(slug): as_file(d)}), 'AnAge’s own row'
+
+
+def beyond_the_hashes(said):
+    """The findings that are about more than a file's hash: a change in memory is always found by the hash of its file,
+    and by the page no longer being the page that was taken in."""
+    return [(k, w) for k, w in said if k not in ('files', 'page')]
+
+
+def a_line_of_the_data_set_is_taken():
+    """The other side of the faults above: a page with a line as the build's rule makes it is named for nothing but
+    its hashes. So the kind is one the check knows, the words of the line's box are approved, the file names them
+    for the translation, and each text of the line has its line of the record."""
+    if DATASET is None:
+        return True
+    slug, changed, lines = a_made_up_line()
+    said = beyond_the_hashes(check.problems(REPO.with_(changed), only=[slug]))
+    named_for_translation = set(json.loads(changed[app(slug)])['labels'])
+    rule = sys.modules['anage_rule']
+    return not said and {rule.BOX_TITLE, rule.BOX_REFERENCES, rule.BOX_LINK, rule.SOURCES_LINK} <= named_for_translation
+
+
+def the_data_sets_own_list_approves_its_words():
+    """With the data set's list of approved words emptied the same page is named for the fixed words of the line's box:
+    it is that list which approves them, and not the pages' own."""
+    if DATASET is None:
+        return True
+    slug, changed, lines = a_made_up_line()
+    said = check.problems(REPO.with_(dict(changed, **{pieces.DATASET_WORDS: ''})), only=[slug])
+    return any(k == 'label' and sys.modules['anage_rule'].BOX_TITLE in w for k, w in said)
+
+
 def a_map(pick=lambda bm: True):
     for slug in BIRDS:
         bm = REPO.json('%s/map/%s.json' % (pieces.RECORD, NAME[slug]))
@@ -766,6 +1003,23 @@ FAULTS = (
     ('the style sheet the site serves given a rule for the site’s own page', ('markup',), f_style_sheet_reaches_the_site),
     ('the style sheet the site serves given the dark theme’s rules', ('markup',), f_dark_rules_served),
 )
+# The faults of a line that rests on a row of an open data set. They need the build's module of the data set, which
+# comes in with the pages' build: in a repository whose build is from before it they are not planted, and the test
+# says so.
+DATA_SET_FAULTS = (
+    ('the data set: in brackets after a figure, another number than the fixed sum of its cell', ('source',), f_data_set_brackets_are_another_sum),
+    ('the data set: a second unit in brackets where no sum gives one', ('source',), f_data_set_brackets_where_no_sum_gives_any),
+    ('the data set: the record has the fact in another part than the part of its kind', ('source',), f_data_set_part_in_the_record),
+    ('the data set: the statement stands in another part of the page than the part of its fact', ('source',), f_data_set_part_on_the_page),
+    ('the data set: the record writes out a “Source” that names a person', ('source',), f_data_set_names_a_person),
+    ('the data set: the record says that the line’s pattern was not read', ('reading',), f_data_set_record_says_not_read),
+    ('the data set: the pattern’s reading is of other words than the pattern has today', ('reading',), f_data_set_pattern_read_on_other_words),
+    ('the data set: a line that has not the words of a pattern of its fact', ('source',), f_data_set_words_of_no_pattern),
+    ('the data set: a line whose entry is no place of the data set', ('source',), f_data_set_kind_of_the_line),
+    ('the data set: a fixed word of the line’s box that neither of the build’s lists approves', ('label',), f_data_set_word_of_the_box),
+)
+if DATASET is not None:
+    FAULTS += DATA_SET_FAULTS
 
 
 # Two measures of the check that no planted page can hold, tried on words of their own: when a reading's line with a
@@ -787,6 +1041,9 @@ MEASURES = (
     # ... and one that is asked of a page when the test runs: what the check must leave alone.
     ('a page that shows the fixed line of a part that is not written, and does not name the part in its row of names, is not named for its row',
      the_row_may_leave_out_a_part_that_is_not_written),
+    ('a page with a line of an open data set, as the build’s rule makes one, is named for nothing but its hashes, and its file names the words of the '
+     'line’s box for the translation', a_line_of_the_data_set_is_taken),
+    ('with the data set’s own list of approved words emptied, such a page is named for the fixed words of the line’s box', the_data_sets_own_list_approves_its_words),
 )
 
 
@@ -802,6 +1059,9 @@ def main(argv):
             print('  NOT SO  %s' % words)
         return 1
     print('test_check: %d measures of the check tried on words of their own' % len(MEASURES))
+    if DATASET is None:
+        print('test_check: the build of this repository has no module of an open data set (build/dataset): the %d faults of a line that rests on one '
+              'are NOT planted, and the two measures of such a line say nothing' % len(DATA_SET_FAULTS))
     clean = check.problems(REPO, only=BIRDS[:1])
     if clean:
         print('test_check: the repository is not clean before any fault is planted:')

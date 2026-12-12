@@ -286,7 +286,7 @@ def plan(handover):
         used_by_page.append(used)
     css = pieces.site_css(sheets, used_by_page)
     always = [n for n in pieces.order_of(used_by_page) if all(n in u for u in used_by_page)]
-    approved = files[pieces.LABELS].decode('utf-8').split('\n')
+    approved = pieces.approved_words(lambda rel: files[rel].decode('utf-8') if rel in files else None)
 
     pages = {}
     for name in order:
@@ -412,10 +412,13 @@ def what_changed(repo, files, info):
                 build.append('new: ' + rel)
             elif before != data:
                 build.append('changed: ' + rel)
-    labels_new = files['%s/build/page/sections/labels-approved.txt' % pieces.HOME].decode('utf-8').split('\n')
-    before = old(pieces.LABELS)
-    labels_old = before.decode('utf-8').split('\n') if before else []
-    labels = [l for l in labels_new if l and l not in labels_old]
+    # The fixed words: the pages' own list, and the words that a line of the data set brings onto a page (pieces.py).
+    labels_new = pieces.approved_words(lambda rel: files[rel].decode('utf-8') if rel in files else None)
+    try:
+        labels_old = pieces.approved_words(lambda rel: old(rel).decode('utf-8') if old(rel) else None)
+    except pieces.Refused:                               # a repository that holds no page yet
+        labels_old = []
+    labels = [l for l in labels_new if l not in labels_old]
     return said, build, labels
 
 
