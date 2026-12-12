@@ -26,6 +26,12 @@ than the "edit" of a plate that was edited after the cut, further down. A plate 
 (answered on 11 December 2026): the cutter left its painted scene out and the plate was then
 edited. Its record says both, "picture" is the cut with the scene left out, "edit.picture" is the
 pack's file, and its credit says both ("scene" and "edited" in plates.json).
+Where the cutter cannot leave a scene out and an edit took it away after the plain cut, by the
+bird's mask (answered on 12 December 2026), the list brings the plate in as well: its row says
+"in", its record has that edit and no "scene", because the cut left nothing out, and its credit
+says what the edit did and what stays under the bird, in the edit's own words ("background
+removed", and "edges softened" where a soft patch of the scene is kept). Such a row is refused
+for a record without an edit that takes the background away with the bird's mask.
 
 A plate can also be under a licence that asks for credit ("licence" in the record): in the place of
 a ground, or beside one where the page of a scan states both, a public-domain mark for the plate
@@ -1151,6 +1157,15 @@ def notice_problems(record):
     return []
 
 
+def takes_the_background_away(record):
+    """Whether the record's edit takes the background away by the bird's mask: an operation remove-background that keeps it."""
+    edit = record.get('edit')
+    if not isinstance(edit, dict) or not isinstance(edit.get('ops'), list) or not isinstance(edit.get('masks'), dict):
+        return False
+    return 'bird' in edit['masks'] and any(isinstance(op, dict) and op.get('op') == 'remove-background' and 'bird' in (op.get('keep') or [])
+                                           for op in edit['ops'])
+
+
 def scene_problems(record, row):
     """A scene that was left out is said, and only that: the record's word and the list of painted scenes go together.
 
@@ -1159,9 +1174,16 @@ def scene_problems(record, row):
     leaves_a_wash_out = isinstance(cut, dict) and 'wash' in cut
     leaves_a_mark_out = isinstance(cut, dict) and 'leaveOut' in cut
     if scene is None:
-        if row is not None:
+        # A plate of the list is brought in by the cutter, which left its scene out, or by an edit that took the
+        # scene away after the plain cut (answered on 12 December 2026). The second says nothing under "scene":
+        # the cut left nothing out, and the credit says what the edit did. A cut that did leave a wash or a
+        # rectangle out is the cutter's way, whatever edit follows it, and its record says so.
+        if row is not None and (leaves_a_wash_out or leaves_a_mark_out or not takes_the_background_away(record)):
             return ['"scene": the plate is a painted scene that was brought in with its scene left out ("scenes" in decisions.json), '
-                    'and the record does not say so; its credit would not say that the plate was edited']
+                    'and the record does not say so; its credit would not say that the plate was edited '
+                    '(a plate whose scene an edit took away after the cut has an "edit" whose operation remove-background keeps the bird\'s mask)']
+        if row is not None and row.get('leaf') != (record.get('scan') or {}).get('page'):
+            return ['"edit": "scenes" in decisions.json brings in another leaf for this card than the record\'s "scan.page"']
         if leaves_a_wash_out:
             return ['"scene": the cut leaves a painted wash out ("cut.wash"), so the record says what was left out ("scene": "removed") '
                     'and the credit says that the plate was edited']

@@ -1670,6 +1670,12 @@ skipped, and it is of a leaf no other row has. `test/plates.test.mjs` types the 
 numbers once and counts the rows that were listed later from the list. A row of the search can
 also go from `waits` to `in`, with its batch, when its cut has been looked at.
 
+**An edit can take a scene away where the cutter cannot** (answered on 12 December 2026). A row
+that was `skipped` because the bird cannot be taken out of its painted scene whole goes to `in`,
+with its batch, when the plate comes in edited after the plain cut, by the bird's mask ("A
+painted scene that an edit took away", below). The cut left nothing out there, so the record
+of such a plate does not say `scene`.
+
 A plate that waits passed the same look as the plates that are in ("Every cut was judged against its scan", below),
 and something on its cut is to be seen by the site's owner before it is shown: its row says what, under
 `why`, and holds under `cut` the settings the cutter makes that picture with from the leaf. Such a plate
@@ -2514,6 +2520,33 @@ a ground that does not rest on its year, `artist` or `cc0`, or on a licence alon
 refuses the note beside any other ground, beside a year, and a record that says "year not known"
 without it. A record with no word at all where the year stands is refused as before. No plate of
 the pack has the note, and the rule is shown on a made-up record.
+
+**A painted scene that an edit took away.** This is no note: it is said by the edit, of the
+same answer. The cutter cannot take every bird out of its painted scene: a white bird against a
+pale sky has no outline it can follow, and the list of painted scenes says so of such a plate
+(`skipped`: "The bird cannot be taken out of its painted scene whole"). The style tool can,
+after the plain cut: by the bird's mask, with what its rules let stay under the bird, a perch
+or a soft patch of the ground, the rock or the water the bird is on. Such a plate comes in like
+any edited plate, and three things say it:
+
+- its record has the `edit`, whose operation `remove-background` keeps the bird's mask, and no
+  `scene`: the cut left nothing out, and `picture` is the plain cut with the scene in it;
+- its credit says what was done and what stays, in the edit's words and the import's order:
+  "Edited for Wingsearch: background removed, edges softened" where a soft patch stays under the
+  bird, "background removed" where nothing does. No sentence is typed, and the credit has no
+  sentence "painted scene removed", which is the cutter's;
+- the row of its leaf in the list of painted scenes, where the leaf has one, says `in`, with
+  its batch.
+
+The import refuses: a row `in` whose record says neither `scene` nor has an edit that takes the
+background away with the bird's mask (a record without an `edit`, an edit without that mask, an
+edit that only fades an edge); a row `in` whose leaf is not the record's; and, as before, a
+credit that is not what the operations did, so that a credit cannot lack the softened edge of
+what stays. Every check of a picture stands as it was. A plate whose scene the cut left out and
+that was edited afterwards goes on saying both ("Four answers of 11 December 2026"): a cut that
+leaves a wash or a rectangle out is the cutter's way whatever edit follows it, and a record of
+such a cut without `scene` is refused as before. The rule is shown on a plate of the pack whose
+leaf is given a row (`test/plates.test.mjs`).
 
 **A reason can lose its last plate.** The plates that were held back for what a note now says
 leave the held list as they come in. Every sentence that counts or names a reason a plate is
@@ -3536,8 +3569,9 @@ every Artist field. Its outcome is in `records.json`, and the test holds the two
 - `held`: the plates that are held back (above). The import reads this section and `scenes`, and
   no other.
 - `scenes`: the 90 plates from books at the Internet Archive whose bird stands in a painted scene,
-  each by its card and its leaf: `in` where the plate was cut with its scene left out and is in
-  the pack, `skipped` where it is not, with the reason ("Painted scenes", above). It is not part
+  each by its card and its leaf: `in` where the plate is in the pack, cut with its scene left
+  out or with its scene taken away by an edit after the cut, `skipped` where it is not, with the
+  reason ("Painted scenes", above). It is not part
   of the survey's review; it is here because the import reads it.
 - `drop`: the 56 plates left out for good, each with the reason: a plate shared with other species
   on which the card's bird does not lead, or whose scan is already used for another card (17); a

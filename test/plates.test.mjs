@@ -2988,12 +2988,20 @@ test('a person\'s own picture under CC BY 4.0 passes without the marks of ShareA
 // leaf, the record says "scene", the plate is in the pack and its credit says "scene"; and no other record
 // and no other credit says so. The import refuses the same on its own; this holds the committed files to it,
 // and the list to being whole.
+// A row can also bring in a plate whose scene an edit took away after the plain cut (answered on 12 December 2026),
+// where the cutter cannot leave the scene out: by the bird's mask, with what the tool lets stay under the bird. The cut
+// left nothing out there, so the record does not say "scene" and the credit has no sentence about a scene that the
+// cut removed: the record has an edit that takes the background away with the bird's mask, and the credit says what
+// that edit did. `byAnEdit` tells such a row by its record.
 const scenes = decisions.scenes.plates
 const scenesIn = scenes.filter(row => row.state === 'in')
 // A plate that was brought in can be held back to be looked at again, by one line under "held": its row stays as it
 // is, its record goes on saying that its scene was left out, and it is no plate of the pack while the line stands.
 // `scenesShown` are the rows whose plate the pack holds.
 const scenesShown = scenesIn.filter(row => !(String(row.card) in held))
+const takesTheBackgroundAway = plate => plate?.edit?.masks?.bird !== undefined
+    && plate.edit.ops.some(op => op.op === 'remove-background' && op.keep?.includes('bird'))
+const byAnEdit = row => everything[String(row.card)]?.scene === undefined
 const scenesWaiting = scenes.filter(row => row.state === 'waits')
 // What the search of the books found: its rows, and the leaves they stand on (one leaf stands for two cards).
 const SEARCH_FOUND = { rows: 90, leaves: 89 }
@@ -3045,15 +3053,26 @@ test('every painted scene of the books has its state, and the ones that were bro
     for (const row of scenesIn) {
         const id = String(row.card)
         assert.equal(everything[id]?.scan.page, row.leaf, `${id}: the record is not of the leaf that was brought in`)
-        assert.equal(everything[id].scene, 'removed', `${id}: the record does not say that the plate's painted scene was left out`)
+        // The cut left the scene out and the record says so; or an edit took it away after the plain cut, by the
+        // bird's mask, and the record says nothing under "scene". One or the other.
+        if (byAnEdit(row)) {
+            assert.ok(takesTheBackgroundAway(everything[id]),
+                `${id}: the record says neither that the plate's painted scene was left out nor has it an edit that takes the background away with the bird's mask`)
+        } else assert.equal(everything[id].scene, 'removed', `${id}: the record does not say that the plate's painted scene was left out`)
         // In the pack; or held back to be looked at again, and for nothing else.
         if (id in held) assert.match(held[id].why, LOOKED_AT_AGAIN, `${id}: brought in and held back`)
-        else assert.equal(manifest[id].scene, 'removed', `${id}: the credit does not say that the plate's painted scene was left out`)
+        else if (byAnEdit(row)) {
+            assert.equal(manifest[id].scene, undefined, `${id}: the credit says that the cut left the plate's painted scene out, and it did not`)
+            assert.ok(manifest[id].edited?.includes('background removed'), `${id}: the credit does not say that the background was removed`)
+        } else assert.equal(manifest[id].scene, 'removed', `${id}: the credit does not say that the plate's painted scene was left out`)
         assert.equal(everything[id].source.name, ARCHIVE, id)
     }
     const broughtIn = scenesIn.map(row => String(row.card)).sort()
-    assert.deepEqual(Object.keys(everything).filter(id => everything[id].scene !== undefined).sort(), broughtIn, 'the records that say "scene"')
-    assert.deepEqual(Object.keys(manifest).filter(id => manifest[id].scene !== undefined).sort(), scenesShown.map(row => String(row.card)).sort(), 'the credits that say "scene"')
+    // No record says "scene" but one that a row brings in, and every row's record says it or was edited as above.
+    assert.deepEqual(Object.keys(everything).filter(id => everything[id].scene !== undefined).sort(),
+        scenesIn.filter(row => !byAnEdit(row)).map(row => String(row.card)).sort(), 'the records that say "scene"')
+    assert.deepEqual(Object.keys(manifest).filter(id => manifest[id].scene !== undefined).sort(),
+        scenesShown.filter(row => !byAnEdit(row)).map(row => String(row.card)).sort(), 'the credits that say "scene"')
     // A setting that leaves a painted wash or a rectangle of the page out is said, whatever else the record says.
     assert.deepEqual(Object.keys(everything).filter(id => (everything[id].cut?.wash || everything[id].cut?.leaveOut) && everything[id].scene !== 'removed'), [])
 
@@ -3743,6 +3762,66 @@ test('a record may say that the year is not known only on a ground that does not
         assert.ok(typeof credit.year === 'string' && credit.year.trim(), `${id}: a credit without a word on when the plate was made`)
         assert.equal(credit.year === 'year not known', noteOf(plates[id], 'year-not-known') !== undefined, `${id}: "year not known" goes with the note "year-not-known"`)
     }
+})
+
+// A painted scene that an edit took away (answered on 12 December 2026). Some birds cannot be taken out of their
+// painted scene by the cutter, which the rows of the list of painted scenes say of them ("skipped": "The bird cannot be
+// taken out of its painted scene whole"). The style tool can: by the bird's mask, with a soft patch of the scene kept
+// under the bird where the tool's rules let one stay. The record says so by its edit's own operations and by no typed
+// sentence, the credit says what was done and what stays in the edit's words and the import's order ("background
+// removed, edges softened"), and the row of the plate's leaf says that the plate is in. Tried on a plate of the pack
+// from a book whose edit takes the background away with the bird's mask and keeps a soft patch under the bird, with a
+// row that is made up for its leaf.
+const TAKEN_OUT_BY_AN_EDIT = some(plate => fromABook(plate) && plate.scene === undefined && plate.licence === undefined && plate.large !== undefined
+    && !('wash' in (plate.cut ?? {})) && !('leaveOut' in (plate.cut ?? {}))
+    && plate.edit?.ops.length === 1 && plate.edit.ops[0].op === 'remove-background' && plate.edit.ops[0].keep?.includes('bird') && plate.edit.ops[0].ground)
+const rowFor = (plate, leaf = plate.scan.page) => ({ plates: [{ card: Number(TAKEN_OUT_BY_AN_EDIT), bird: plate.bird, leaf, state: 'in', batch: 1 }] })
+test('a painted scene that an edit took away is brought in by its row: the record has the edit and no word for a scene that the cut left out, and the credit says what stays', needsPython, async () => {
+    const plate = everything[TAKEN_OUT_BY_AN_EDIT]
+    assert.ok(takesTheBackgroundAway(plate))
+    assert.deepEqual(editedWords(plate.edit.ops), ['background removed', 'edges softened'], 'the plate the rule is tried on')
+    // With the row of its leaf the plate is taken as it is: the credit says what the edit did and what stays under the
+    // bird, a patch with a softened edge, and has no sentence about a scene that the cut removed.
+    const run = await runImport(changed(TAKEN_OUT_BY_AN_EDIT, () => {}), { mode: [], scenes: rowFor(plate) })
+    assert.equal(run.code, 0, run.stderr)
+    assert.deepEqual(run.written.credits[TAKEN_OUT_BY_AN_EDIT].edited, ['background removed', 'edges softened'])
+    assert.equal(run.written.credits[TAKEN_OUT_BY_AN_EDIT].scene, undefined)
+    // The credit of the same plate without the row is the same credit: the row brings the plate in and adds no word.
+    const without = await runImport(changed(TAKEN_OUT_BY_AN_EDIT, () => {}), { mode: [], scenes: { plates: [] } })
+    assert.equal(without.code, 0, without.stderr)
+    assert.deepEqual(without.written.credits, run.written.credits)
+    // A plate whose scene the cut left out and that was edited afterwards says both, as before (the four answers'
+    // third form): the row and the word go together there.
+    const both = await runImport(changed(TAKEN_OUT_BY_AN_EDIT, plate => { plate.scene = 'removed' }), { mode: [], scenes: rowFor(plate) })
+    assert.equal(both.code, 0, both.stderr)
+    assert.equal(both.written.credits[TAKEN_OUT_BY_AN_EDIT].scene, 'removed')
+
+    const SCENE = /"scene": the plate is a painted scene that was brought in with its scene left out \("scenes" in decisions\.json\), and the record does not say so/
+    const refused = [
+        ['a credit that lacks what stays: the softened edge of the patch under the bird',
+            changed(TAKEN_OUT_BY_AN_EDIT, plate => { plate.edit.credit = 'Edited for Wingsearch: background removed' }),
+            /"edit\.credit": "Edited for Wingsearch: background removed, edges softened", which is what the operations did/],
+        ['the row of another leaf', changed(TAKEN_OUT_BY_AN_EDIT, () => {}), /"edit": "scenes" in decisions\.json brings in another leaf for this card than the record's "scan\.page"/,
+            rowFor(plate, plate.scan.page.replace(/\/page\/n\d+\//, '/page/n99999/'))],
+        ['a record without an edit', changed(TAKEN_OUT_BY_AN_EDIT, plate => {
+            delete plate.edit
+            delete plate.large
+        }), SCENE],
+        ['an edit without the bird\'s mask', changed(TAKEN_OUT_BY_AN_EDIT, plate => { delete plate.edit.masks.bird }),
+            /"edit\.masks": a fade or a removed background needs the bird's mask: the bird is what they leave alone/],
+        ['an edit without the bird\'s mask, which brings no plate of the list in either', changed(TAKEN_OUT_BY_AN_EDIT, plate => { delete plate.edit.masks.bird }), SCENE],
+        ['an edit whose operation does not keep the bird\'s mask', changed(TAKEN_OUT_BY_AN_EDIT, plate => { plate.edit.ops[0].keep = [] }), SCENE],
+        ['an edit that takes no background away', changed(TAKEN_OUT_BY_AN_EDIT, plate => {
+            plate.edit.ops = [{ op: 'fade', edge: 'bottom', width: 28 }]
+            plate.edit.outcome = 'fade'
+            plate.edit.credit = 'Edited for Wingsearch: edges softened'
+        }), SCENE],
+    ]
+    const runs = await Promise.all(refused.map(([, records, , scenes = rowFor(plate)]) => runImport(records, { scenes })))
+    refused.forEach(([what, , message], at) => {
+        assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
+        assert.match(runs[at].stderr, message, what)
+    })
 })
 
 // The two facts a ground can have beside it: that the record of the book states no rights, and

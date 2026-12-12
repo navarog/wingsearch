@@ -1524,6 +1524,15 @@ a name in the note on a maker's line that was not read for certain;
 and a year that is not known on a ground that rests on the year,
 beside a year and without its note.
 It holds the import's check of the credits file to failing on a credit that has lost a note of its record.
+It runs the import on a plate of the pack from a book whose edit takes the background away,
+with a row of the list of painted scenes that is made up for its leaf:
+which passes with the edit's words in its credit and no word for a scene that the cut left out,
+and is refused with a credit that lacks the softened edge of what stays,
+with a row of another leaf,
+without an edit,
+without the bird's mask,
+with an operation that does not keep that mask,
+and with an edit that takes no background away.
 It runs `scripts/plates/check-fetched.py` on a folder it makes,
 with the record of a made-up book:
 a plate's record that says the source states no rights passes while the fetched record says nothing of rights,
@@ -11875,6 +11884,14 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the cutter left the painted scene out,
   and the plate was edited after that cut;
   the record says each (`scene`, and `edit`).
+  **A row can bring in a plate whose scene an edit took away** (answered on 12 December 2026).
+  The cutter cannot take every bird out of its painted scene, and the rows that are `skipped` for it say so.
+  The style tool can, after the plain cut: by the bird's mask, with what its rules let stay under the bird, a perch or a soft patch of what the bird is on.
+  Such a plate's row says `in`, with its batch.
+  Its record has that `edit`, whose operation `remove-background` keeps the bird's mask, and does not say `scene`, because the cut left nothing out.
+  Its credit says what was done and what stays, in the edit's words: "Edited for Wingsearch: background removed, edges softened" where a soft patch stays under the bird.
+  It has no sentence "painted scene removed", which is the cutter's.
+  The import refuses a row `in` whose record says neither `scene` nor has such an edit, and a row whose leaf is not the record's; a credit that is not what the operations did is refused as before.
   **No kept pixel is changed, and that is measured.**
   The cutter scales what it keeps once, to the card.
   For every plate whose record says `scene`,
