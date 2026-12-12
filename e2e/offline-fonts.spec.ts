@@ -1,5 +1,5 @@
 import { Page } from '@playwright/test'
-import { test, expect, tiles, openFilters } from './fixtures'
+import { test, expect, tiles, openFilters, showList } from './fixtures'
 import { Face, GlyphsOnPage, data, facesOfTheBuild, glyphsOnPage, lettersWithMarks, toldOfGlyphs } from './mark-place'
 
 // With offline-pictures.spec.ts, the specs that let the service worker register
@@ -88,6 +88,8 @@ test('the worker fetches the fonts of the first screen and of an opened card by 
   await openFilters(page)
   await settled(group.filter(file => file !== DIALOG_FONT), 'the fonts the first screen of the home page loads')
   // The one font more is for a card opened from the list, and the first card needs no other.
+  // In a narrow window the shown filters stand in the list's place, so the list is shown again first.
+  await showList(page)
   await tiles(page).first().click()
   await expect(page.locator('.card-detail-panel .card-content > app-bird-card')).toBeVisible()
   await settled(group, 'the fonts the home page and a card opened from it load')

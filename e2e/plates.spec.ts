@@ -1760,6 +1760,13 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
         // a row below the lower edge of that list is in the window and not to be seen. A box that
         // is fixed to the window (a dialog's layer, the list of a select) is cut by nothing above it.
         let onScreen = x >= 0 && y >= 0 && x <= innerWidth - 1 && y <= innerHeight - 1
+        // Out of sight as well: under the search row, which stays at the window's top, or under the
+        // foot of the filters, which stays at their lower edge. What scrolls under one of the two is
+        // pressed once it is scrolled out from under it, as what is under the window's edge is.
+        const bars = [...document.querySelectorAll('app-search .fieldrow, app-search aside.filters .dock')]
+          .filter(bar => !bar.contains(el)).map(bar => bar.getBoundingClientRect())
+        // By a whole pixel, as at the window's edge: a box is drawn from the pixel its edge falls in.
+        onScreen &&= !bars.some(bar => bar.width > 0 && x >= bar.left - 1 && x <= bar.right + 1 && y >= bar.top - 1 && y <= bar.bottom + 1)
         for (let inner = el; onScreen && inner.parentElement && getComputedStyle(inner).position !== 'fixed'; inner = inner.parentElement) {
           if (getComputedStyle(inner.parentElement).overflowY === 'visible') continue
           const shown = inner.parentElement.getBoundingClientRect()
