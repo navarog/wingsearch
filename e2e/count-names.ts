@@ -41,13 +41,21 @@ const parts: string[] = readdirSync('src/assets/data/bird-side').filter(name => 
 const inOrder = (found: string[][]) => [...new Set(found.flat())]
 const SECTIONS = inOrder(parts.map(part => [...part.matchAll(/<section[^>]*\bid="([^"]+)"/g)].map(([, id]) => id)))
 const ids = (file: string): number[] => json(file).map((card: { id: number }) => card.id)
+/** The pills under the fields of a typed range, each by its fixed label, as the table of typed-range.ts writes them. */
+const pillsOf = (range: 'points' | 'wingspan'): string[] => {
+  const table = new RegExp(`\\n {4}${range}: \\[\\n([\\s\\S]*?)\\n {4}\\],`).exec(read('src/app/store/typed-range.ts'))
+  if (!table) throw new Error(`src/app/store/typed-range.ts has no table of the pills of ${range}`)
+  return [...table[1].matchAll(/label: '([^']*)'/g)].map(([, label]) => label)
+}
 
 /** Each family's members as the site's data has them, in the data's order. */
 const VALUES: Record<string, (string | number)[]> = {
   'filter-power': Object.keys(query.colors),
   'filter-food': Object.keys(query.food),
   'filter-nest': Object.keys(query.nest),
-  'filter-beak': Object.keys(query.beak),
+  'filter-beak': [...Object.keys(query.beak), 'neither'],
+  'filter-points': pillsOf('points'),
+  'filter-wingspan': [...pillsOf('wingspan'), 'flightless'],
   'filter-expansions': Object.keys(query.expansion),
   'filter-packs': Object.keys(query.promoPack),
   'filter-card-kinds': Object.keys(query.stats).filter(key => typeof query.stats[key] === 'boolean' && key !== 'rulings'),

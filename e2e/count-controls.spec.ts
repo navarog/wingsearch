@@ -4,13 +4,14 @@ import { BrowserContext, Locator, Page } from '@playwright/test'
 import { SHEETS_FOLDER, sheetFileName } from '../src/app/language-sheet/language-sheet-address'
 import { RULES_PAGE } from '../src/app/store/rules-page'
 import {
-  ANATOMIST, AVOCET, HABITATS, KINDS, ROBIN, ROWS, SETS, SLIDERS, birdPage, birdPart, birdle, list, listens, panel, pickSets, slide, staysHere,
+  ANATOMIST, AVOCET, FLIGHTLESS, HABITATS, KINDS, RANGES, ROBIN, ROWS, SETS, STEPS, birdPage, birdPart, birdle, list, listens, panel, pickSets, staysHere,
 } from './controls-walk'
 import { MORE_CONTROLS, NOT_ON_THE_SITE } from './count-more'
 import { cardOf, cardsOf, isCard, isLanguage, isMember, isMet, isUse, isView, member } from './count-names'
 import { CONTROL_NAMES, COUNTER, Counted, VIEWS, VISITS, counted, kept, leave } from './count-stand-in'
 import { ZONE, answerOf, at, guess, guessBox, helpSheet, reveal } from './daily'
 import { test, expect, filtersButton, filtersFrame, languageButton, languagePanel, languageRow, openFilters, searchBox, tiles } from './fixtures'
+import { pill, rangeField, star, step, tile } from './filter-controls'
 import { SITE_LANGUAGES } from './made-up-languages'
 import { LICENSED_CREDIT, LICENSED_ID } from './made-up-licensed-plate.mjs'
 import { serveMadeUp } from './made-up-sightings'
@@ -185,35 +186,49 @@ for (const [consent, who] of WHO) {
 // page load, so each button is pressed after a load of its own: the first button of every row
 // after one load, the second of every row after the next, and so on down the longest row.
 test.describe('every button of a row says the row\'s name', () => {
-  const chip = (page: Page, alt: string) => page.locator('.stats-entry', { has: page.getByAltText(alt, { exact: true }) })
+  /** How many steps a group of steps has: the eggs 0 to 6, the food cost 0 to 3. */
+  const STEPS_OF = { eggs: 7, cost: 4 }
   /**
    * Presses button number `at` of every row that has one, and says which names that is: the
    * rows', and which button of its row each was, as the search form's own query calls it. A
-   * slider has no such name: where a handle was moved to is a value.
+   * step has no such name: its number is a value. A pill under the fields of a range says
+   * which pill it was by its fixed label, and the button for the flightless birds, which
+   * stands after the wingspan's pills, by its word.
    */
   async function pressEach(page: Page, at: number): Promise<{ names: string[], which: string[] }> {
     const names: string[] = []
     const which: string[] = []
-    for (const [name, , buttons] of ROWS) {
+    for (const [name, buttons] of ROWS) {
       if (at >= buttons.length) continue
       names.push(name)
-      which.push(member(name, buttons[at][2]))
-      await page.getByRole('button', { name: buttons[at][0], exact: true }).click()
+      which.push(member(name, buttons[at][1]))
+      await tile(page, buttons[at][0]).click()
     }
-    for (const [name, , handles] of SLIDERS) {
-      if (at >= handles.length) continue
+    for (const [name, of] of STEPS) {
+      if (at >= STEPS_OF[of]) continue
       names.push(name)
-      await slide(page, handles[at], at === 0)
+      await step(page, of, at).click()
+    }
+    for (const [name, of, pills] of RANGES) {
+      if (at < pills.length) {
+        names.push(name)
+        which.push(member(name, pills[at][1]))
+        await pill(page, of, pills[at][0]).click()
+      } else if (of === 'wingspan' && at === pills.length) {
+        names.push(name)
+        which.push(member(name, FLIGHTLESS))
+        await star(page).click()
+      }
     }
     if (at < KINDS.length) {
       names.push('filter-card-kinds')
-      which.push(member('filter-card-kinds', KINDS[at][2]))
-      await chip(page, KINDS[at][0]).click()
+      which.push(member('filter-card-kinds', KINDS[at][1]))
+      await tile(page, KINDS[at][0]).click()
     }
     if (at < HABITATS.length) {
       names.push('filter-habitats')
       which.push(member('filter-habitats', HABITATS[at]))
-      await chip(page, `${HABITATS[at]} birds`).click()
+      await tile(page, `${HABITATS[at]} birds`).click()
     }
     if (at < SETS.length) {
       names.push('filter-expansions')
@@ -222,14 +237,14 @@ test.describe('every button of a row says the row\'s name', () => {
     }
     return { names, which }
   }
-  const longest = Math.max(...ROWS.map(([, , buttons]) => buttons.length), SETS.length)
+  const longest = Math.max(...ROWS.map(([, buttons]) => buttons.length), ...RANGES.map(([, , pills]) => pills.length + 1), SETS.length)
 
   // A test a place in a row, as many as the longest row has buttons: the loop goes around the
   // test. The names of a load leave four a second, so as two tests (the places 1 and 2, then 3
   // to 8) the second took 24 to 28 s of the 30 s every test has, and once, on a busy machine,
   // more (11 Dec 2026).
   for (let at = 0; at < longest; at++)
-    test(`button ${at + 1} of each row of the filters, with the handles of the sliders, the count chips and the sets that stand there`, async ({ browser, baseURL, isMobile }) => {
+    test(`button ${at + 1} of each row of the filters, with the steps, the pills, the count tiles and the sets that stand there`, async ({ browser, baseURL, isMobile }) => {
       const told = await counted(browser, baseURL)
       const { page } = told
       await page.goto('./')
@@ -611,7 +626,7 @@ test.describe('what is never in a name', () => {
   /** Every request to the counter, whole: its address and every header. */
   const everything = (told: Counted) => told.counts.map(count => decodeURIComponent(count.url) + ' ' + JSON.stringify(count.headers))
 
-  test('a made-up word typed into every field, a slider moved, a ruling\'s source and its link pressed: no word, no value of the slider and no id of a ruling is in any request, and of a card opened and a language picked the card\'s number and the language\'s code alone', async ({ browser, baseURL }) => {
+  test('a made-up word typed into every field, a number typed into a range, a ruling\'s source and its link pressed: no word, no typed number and no id of a ruling is in any request, and of a card opened and a language picked the card\'s number and the language\'s code alone', async ({ browser, baseURL }) => {
     const told = await counted(browser, baseURL, { views: VIEWS })
     const { page } = told
     await staysHere(told.context)
@@ -632,17 +647,11 @@ test.describe('what is never in a name', () => {
     await bonus.fill('anat')
     await page.locator('mat-option.bonus-card-option').first().click()
     await expect(page.locator('mat-chip-row')).toHaveText(/Anatomist/)
-    // A slider moved: the upper handle of the wingspan, some steps down. Where it stands then is a value.
-    const handle = page.getByRole('slider', { name: 'Largest wingspan', exact: true })
-    await handle.focus()
-    // A key is not drawn inside its press: each step is waited for, on the handle, and the last in the address.
-    let set = await handle.getAttribute('aria-valuenow')
-    for (const _step of [1, 2, 3]) {
-      const was = set
-      await page.keyboard.press('ArrowLeft')
-      await expect.poll(async () => set = await handle.getAttribute('aria-valuenow'), 'the handle after an arrow key').not.toBe(was)
-    }
-    await expect.poll(() => new URL(page.url()).searchParams.get('wingspan') ?? '', 'the address after the last step').toContain(set)
+    // A number typed into a field of a range: the highest wingspan. What is typed is a value.
+    const set = '137'
+    await rangeField(page, 'wingspan', 'to').pressSequentially(set)
+    // A letter is not drawn inside its key: the last digit is waited for in the address.
+    await expect.poll(() => new URL(page.url()).searchParams.get('wingspan') ?? '', 'the address after the last digit').toContain(set)
     const inAddress = new URL(page.url()).searchParams.get('wingspan')
     await page.getByRole('button', { name: 'Reset all filters', exact: true }).click()
 
@@ -734,16 +743,16 @@ test.describe('what is never in a name', () => {
     expect(told.cards()).toEqual(drawn)
     // The language the site was shown in: English at each load (nothing is kept for a visitor who has not answered), and German once it was picked.
     expect(told.languages()).toEqual(['language-shown-en', 'language-shown-de', 'language-shown-en', 'language-shown-en'])
-    // The controls of this test: the word was in the address, the slider's value in the address and on the handle, the ruling's thread on the page.
+    // The controls of this test: the word was in the address, the typed number in the address and in its field, the ruling's thread on the page.
     expect(thread).toMatch(/^https:\/\/.+\d/)
-    expect(Number(set), 'the slider was moved to a value that no name of this test holds').toBeGreaterThan(9)
+    expect(Number(set), 'the typed number is one that no name of this test holds').toBeGreaterThan(9)
     expect([182, Number(other), ANATOMIST]).not.toContain(Number(set))
     expect(inAddress).toContain(set)
     for (const request of everything(told)) {
       expect(request).not.toContain(WORD)
       expect(request, 'a card\'s name').not.toMatch(/osprey|fischadler|pandion|anatomist|cowbird/i)
       expect(request, 'a ruling\'s id').not.toMatch(/20\d{6}[a-z]?\b/)
-      expect(request, 'the value the slider was set to').not.toMatch(new RegExp(`[=/ -]${set}\\b|wingspan=|${inAddress}`))
+      expect(request, 'the number that was typed').not.toMatch(new RegExp(`[=/ -]${set}\\b|wingspan=|${inAddress}`))
       expect(request, 'the address of a ruling\'s source').not.toContain(new URL(thread).host)
       expect(request, 'the language by anything but its code').not.toMatch(/deutsch|german/i)
       expect(request).not.toContain('/wingsearch/')
@@ -823,13 +832,14 @@ test.describe('what is never in a name', () => {
     await page.keyboard.press('Space')
     await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'true')
     await expect(filtersFrame(page)).toBeVisible()
-    await page.getByRole('button', { name: 'seed', exact: true }).focus()
+    await tile(page, 'seed').focus()
     await page.keyboard.press('Space')
-    await page.getByRole('button', { name: 'bowl nest', exact: true }).focus()
+    await tile(page, 'bowl nest').focus()
     await page.keyboard.press('Enter')
-    await page.getByRole('slider', { name: 'Most points', exact: true }).focus()
-    // Home on the lower handle moves nothing; an arrow on the upper one does.
+    // A key that types nothing into a field of a range says nothing; a digit does.
+    await rangeField(page, 'points', 'to').focus()
     await page.keyboard.press('ArrowLeft')
+    await page.keyboard.press('5')
     await page.locator('app-site-band a.daily-link').focus()
     await page.keyboard.press('Tab')
     await tiles(page).first().locator('mat-card').focus()
@@ -848,7 +858,7 @@ test.describe('what is never in a name', () => {
   })
 })
 
-// The six counts of the list and the rulings switch are real buttons: a browser clicks a button
+// The six tiles that carry a count of the list and the rulings switch are real buttons: a browser clicks a button
 // at Space and at Enter, and the count hears a click. Each way of pressing has a page load of its
 // own, since a name leaves once after a load, and each is held to the same requests: the name of
 // the control once, in the order of first use, and after the names which count it was, once for
@@ -856,7 +866,6 @@ test.describe('what is never in a name', () => {
 // at the end is how the test knows that nothing more is on its way: names leave in the order of
 // their uses, so whatever a second press had said would have left before the food's.
 test.describe('the six counts of the list and the rulings switch are buttons', () => {
-  const chip = (page: Page, alt: string) => page.locator('.stats-entry', { has: page.getByAltText(alt, { exact: true }) })
   const WAYS: [string, (page: Page, control: Locator) => Promise<void>][] = [
     ['by a pointer', (_page, control) => control.click()],
     ['with Space', async (page, control) => { await control.focus(); await page.keyboard.press('Space') }],
@@ -872,8 +881,8 @@ test.describe('the six counts of the list and the rulings switch are buttons', (
       // so. Beside the list they are open with the page, which says nothing.
       await openFilters(page)
       const opened = isMobile ? ['filters-opened'] : []
-      const kinds = KINDS.map(([alt, , key]) => ({ at: chip(page, alt), which: member('filter-card-kinds', key) }))
-      const habitats = HABITATS.map(habitat => ({ at: chip(page, `${habitat} birds`), which: member('filter-habitats', habitat) }))
+      const kinds = KINDS.map(([name, key]) => ({ at: tile(page, name), which: member('filter-card-kinds', key) }))
+      const habitats = HABITATS.map(habitat => ({ at: tile(page, `${habitat} birds`), which: member('filter-habitats', habitat) }))
       const rulings = page.getByRole('switch', { name: /^\d+ Official rulings$/ })
       // A press is drawn after its click, so each is waited for: a kind of card out of the list
       // and in it again, a habitat that filters and then leaves its birds out, the switch on and off.
@@ -888,16 +897,16 @@ test.describe('the six counts of the list and the rulings switch are buttons', (
         await expect(at).toHaveAttribute('aria-pressed', 'false')
         await press(page, at)
         await expect(at).toHaveAttribute('aria-pressed', 'true')
-        await expect(at).not.toHaveClass(/\bexclude\b/)
+        await expect(at).toHaveAttribute('data-state', '1')
         await press(page, at)
-        await expect(at).toHaveClass(/\bexclude\b/)
+        await expect(at).toHaveAttribute('data-state', '2')
       }
       await expect(rulings).toHaveAttribute('aria-checked', 'false')
       await press(page, rulings)
       await expect(rulings).toHaveAttribute('aria-checked', 'true')
       await press(page, rulings)
       await expect(rulings).toHaveAttribute('aria-checked', 'false')
-      await page.getByRole('button', { name: 'seed', exact: true }).click()
+      await tile(page, 'seed').click()
 
       const which = [...kinds, ...habitats].map(each => each.which)
       await expect.poll(() => sinceLoad(told), { message: `the seven controls pressed ${way}, twice each, and a food`, timeout: 15_000 })
@@ -936,7 +945,7 @@ test.describe('a finger', () => {
     await filtersButton(page).tap()
     await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'true')
     await expect(filtersFrame(page)).toBeVisible()
-    await page.locator('.stats-entry', { has: page.getByAltText('wetland birds', { exact: true }) }).tap()
+    await tile(page, 'wetland birds').tap()
     await page.getByRole('button', { name: 'seed', exact: true }).tap()
     await page.getByRole('button', { name: 'seed', exact: true }).tap()
     await filtersButton(page).tap()
@@ -965,8 +974,7 @@ test('twenty controls pressed in one moment: every name is sent, in the order of
   for (const kind of ['bird', 'bonus']) await expect(page.locator(`.card-tile app-${kind}-card`).first()).toBeAttached()
   // In a wide window the filters stand open beside the list when the page opens, which says nothing.
   await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'true')
-  await page.getByRole('combobox', { name: 'Expansions' }).click()
-  await expect(page.getByRole('option', { name: 'Oceania expansion' })).toBeVisible()
+  await expect(tile(page, 'Oceania expansion')).toBeVisible()
   await expect.poll(told.plain).toEqual([visit])
   await sent(told, [])
   // The visit has left more than a second ago: the next four leave at once.
@@ -983,10 +991,13 @@ test('twenty controls pressed in one moment: every name is sent, in the order of
   const pressed = await page.evaluate(rulesPage => {
     const names: string[] = []
     const one = (selector: string) => document.querySelector<HTMLElement>(selector)
-    const named = (name: string) => one(`[role="button"][aria-label="${name}"]`)
-    const key = (handle: HTMLElement, code: number) => {
-      handle.dispatchEvent(new FocusEvent('focus'))
-      for (const type of ['keydown', 'keyup']) handle.dispatchEvent(new KeyboardEvent(type, { keyCode: code, bubbles: true } as KeyboardEventInit))
+    // A tile by the words its name begins with: a pack is on from the start, and its name says so after them.
+    const named = (name: string) => one(`button.tile[aria-label^="${name}"]`)
+    const inGroup = (group: string, control: string) => one(`section[aria-labelledby="fg-${group}"] ${control}`)
+    // Something typed into a field: the field's own event, with a digit in the field.
+    const typed = (field: HTMLInputElement, digit: string) => {
+      field.value = digit
+      field.dispatchEvent(new InputEvent('input', { bubbles: true }))
     }
     // What is on the list first, while the list is as it was loaded: the presses after it change it.
     const press: [string, () => void][] = [
@@ -1002,11 +1013,11 @@ test('twenty controls pressed in one moment: every name is sent, in the order of
       ['filter-rulings', () => one('.rulings-toggle').click()],
       ['filter-card-kinds', () => one('.stats-entry').click()],
       ['filter-habitats', () => Array.from(document.querySelectorAll<HTMLElement>('.stats-entry')).pop().click()],
-      ['filter-eggs', () => key(one('[role="slider"][aria-label="Fewest eggs"]'), 39)],
-      ['filter-points', () => key(one('[role="slider"][aria-label="Fewest points"]'), 39)],
-      ['filter-wingspan', () => key(one('[role="slider"][aria-label="Smallest wingspan"]'), 39)],
-      ['filter-food-cost', () => key(one('[role="slider"][aria-label="Lowest food cost"]'), 39)],
-      ['filter-expansions', () => Array.from(document.querySelectorAll<HTMLElement>('mat-option.expansion-option')).pop().click()],
+      ['filter-eggs', () => inGroup('eggs', 'button.step').click()],
+      ['filter-points', () => typed(one('#points-from') as HTMLInputElement, '4')],
+      ['filter-wingspan', () => inGroup('wingspan', 'button.pill').click()],
+      ['filter-food-cost', () => inGroup('cost', 'button.step').click()],
+      ['filter-expansions', () => Array.from(document.querySelectorAll<HTMLElement>('section[aria-labelledby="fg-expansions"] button.tile')).pop().click()],
       ['search-typed', () => one('app-search input.main-field').dispatchEvent(new InputEvent('input', { bubbles: true }))],
       ['filter-reset', () => one('button[aria-label="Reset all filters"]').click()],
       ['language-opened', () => one('app-language-picker .language-button').click()],
@@ -1031,13 +1042,14 @@ test('twenty controls pressed in one moment: every name is sent, in the order of
   // page, or without that page the page of the card the fourth press's link leads to: the router
   // arrives between two presses of one moment), by their fixed names: none of them
   // took a control's place. Then what says which one, in the order it came: the cards by their own
-  // names, and which one each control was, for the nine that have such a name, in the order of the presses
+  // names, and which one each control was, for the ten that have such a name, in the order of the presses
   // (the first press was the source of a ruling, which says of itself that it is a ruling's).
   const which = [
     member('link-source', 'ruling'),
     member('filter-power', 'pink'), member('filter-food', 'fish'), member('filter-nest', 'bowl'), member('filter-beak', 'left'),
-    member('filter-packs', 'promoUK'), member('filter-card-kinds', 'bonuses'), member('filter-habitats', 'wetland'),
-    member('filter-expansions', 'americas'),
+    member('filter-packs', 'promoUK'), member('filter-card-kinds', 'birds'), member('filter-habitats', 'wetland'),
+    // The points were typed, which says no number; the wingspan's first pill says which pill it was.
+    member('filter-wingspan', 'up-to-30'), member('filter-expansions', 'americas'),
   ]
   const after = () => left.slice(20).map(({ name }) => name)
   await expect.poll(() => after().filter(name => !isView(name) && !isCard(name) && !isMet(name)), { timeout: 15_000 }).toEqual(which)
