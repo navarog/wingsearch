@@ -699,7 +699,7 @@ through the real reducer,
 for the left beak alone,
 the right beak alone and neither,
 for a search that was read as a sentence that sets a beak,
-and no again for a row that shows all,
+and no again once both beaks are on,
 for a sentence that sets none and for a sentence whose chip is removed;
 a card that is not told to draw the mark,
 which draws none whatever it is painted with and reads nothing of the search itself;
@@ -2934,13 +2934,14 @@ one mark on every bird and hummingbird card,
 showing the printed direction,
 with the left beak alone,
 the right beak alone and neither,
-by the buttons,
+by their tiles,
 by an address and by a sentence that is read as a beak filter,
 on a card that still waits for its picture as well;
 `LL` as left,
 `LR` as both and `N` as both icons faint under a stroke;
-the marks gone without a reload when the row is put back,
+the marks gone without a reload at a second press on the tile that is on,
 at Reset,
+at the filter's chip above the list,
 when the sentence's chip is removed and at Back,
 and there again when the filter is on again and at Forward;
 the mark's place and size in the list for every count of eggs from none to six,
@@ -13090,13 +13091,20 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and a card that showed a silhouette drew a mark on its page alone,
   and none there for a bird that faces neither way.
   **"A beak filter is on" is one fact of the store** (`beakFilterOn()` in `app.interfaces.ts`):
-  the form's row of the two beaks is not at "both",
+  the search's two beaks are not both on,
   which is one beak alone or neither,
-  however it came to be so (a button, an address, Back),
+  and in the filters the tile for left,
+  for right or for neither way that is on,
+  however it came to be so (a tile, an address, Back),
   or the search was read as a sentence that sets a beak.
   A sentence moves no control and leaves the stored query alone (see "Reading a search as a sentence"), so its reading says it: `Understood.beak`, which `searchSentence` sets.
   The list reads the fact once and hands it to its bird and hummingbird cards (`[showBeakDirection]` in `display.component.html`), and no card asks the store for it.
-  So the marks come and go with the filter, on the cards that are there and with no reload: by the row's way back, by Reset, by a chip that is removed and by Back.
+  So the marks come and go with the filter,
+  on the cards that are there and with no reload:
+  by a second press on the tile that is on,
+  by the filter's chip above the list,
+  by Reset,
+  by a sentence's chip that is removed and by Back.
   **The mark is one element, the last of the card's left column, directly under the eggs** (`.beak` in `bird-card.component.html`), and under the points on a bird without an egg.
   On a page it is as large as the mark of a page's silhouette card always was, 16px, the text size the card is handed there, and stands where that mark stood.
   It has no size of its own there on purpose: a link's preview picture copies the page's card with the text size it inherits (see "A real page for every card").

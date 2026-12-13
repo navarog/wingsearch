@@ -2940,19 +2940,21 @@ With no beak filter no card of the list may draw a mark: on the first page, afte
 With a filter on every bird and hummingbird card of the list must draw exactly one,
 with the icons of its printed direction,
 and no bonus card any:
-with the left beak alone and the right beak alone by their buttons,
-with neither by the same button pressed twice,
+with the left beak alone,
+the right beak alone and neither way by their tiles,
 by the address of each of the three,
 and by a search that is read as a sentence (`birds facing left`),
 whose chip the test waits for.
-A button of the filters is pressed with the filters open,
+A tile of the filters is found by what it is called (`tile` of `filter-controls.ts`: its name also says what it is set to),
+it is pressed with the filters open,
 and the list is brought back after it (`showList`):
 in a window narrower than 1080px the open filters stand in the list's place,
 where the list is not drawn and takes no cards.
 A card that still waits for its picture must draw its mark all the same (in a window 1280x450 and on the phone, where cards of the first page are far from the screen).
 A card with two birds that face left must show one beak, a card that faces both ways both, and a card that faces neither way both, faint, under a stroke that is not faint and at least 2px thick.
-The marks must go when the row's way back is pressed,
+The marks must go at a second press on the tile that is on,
 at Reset,
+when the chip that a beak has above the list is pressed,
 when the chip of a sentence's beak is removed and when Back leads to a view without the filter,
 and must be there again when the filter is pressed on again and at Forward;
 a mark that the test put on the window before the first press must still be there at the end,

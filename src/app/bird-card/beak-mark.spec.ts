@@ -46,15 +46,15 @@ const searched = (change: (query: SearchQuery) => void = () => {}, from: AppStat
 
 describe('a card\'s beak mark', () => {
   describe('the one fact that a beak filter is on', () => {
-    it('is no while the row of the two beaks filters nothing', () => {
+    it('is no while the search\'s two beaks are both on, which filters nothing', () => {
       expect(beakFilterOn(initialState)).toBe(false)
       expect(beakFilterOn(searched())).toBe(false)
       expect(beakFilterOn(searched(query => query.main = 'heron'))).toBe(false)
-      // Another row of the form is no beak filter.
+      // Another filter of the form is no beak filter.
       expect(beakFilterOn(searched(query => query.nest = { ...query.nest, bowl: false }))).toBe(false)
     })
 
-    it('is yes for the left beak alone, for the right beak alone and for neither, and no again once the row shows all', () => {
+    it('is yes for the left beak alone, for the right beak alone and for neither, and no again once both beaks are on', () => {
       const left = searched(query => query.beak = { left: true, right: false })
       const right = searched(query => query.beak = { left: false, right: true })
       const neither = searched(query => query.beak = { left: false, right: false })
@@ -64,10 +64,10 @@ describe('a card\'s beak mark', () => {
         expect(beakFilterOn(searched(() => {}, state))).toBe(false)
     })
 
-    it('is yes for a search that was read as a sentence that sets a beak, though the form\'s row filters nothing', () => {
+    it('is yes for a search that was read as a sentence that sets a beak, though the form\'s beaks filter nothing', () => {
       const sentence = searched(query => query.main = 'birds facing left')
 
-      // The sentence was read: the form's own row is as it was, and the reading says that it set a beak.
+      // The sentence was read: the form's own beaks are as they were, and the reading says that it set a beak.
       expect(sentence.understood?.chips.length).toBeGreaterThan(0)
       expect(sentence.query.beak).toEqual({ left: true, right: true })
       expect(sentence.understood.beak).toBe(true)

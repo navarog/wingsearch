@@ -53,10 +53,11 @@ export interface Understood {
 }
 
 /**
- * Whether a beak filter is on: the form's row of the two beaks is not at "both" (one beak alone, or
- * neither, which lists the birds that face neither way), however it came to be so, or the search
- * was read as a sentence that set a beak. While it is, the list draws the beak mark of its cards
- * (DisplayComponent hands this to them); a card's page always draws it.
+ * Whether a beak filter is on: the search's two beaks are not both on (one beak alone, or neither,
+ * which lists the birds that face neither way; in the filters, the tile for left, for right or
+ * for neither way is on), however it came to be so, or the search was read as a sentence that set
+ * a beak. While it is, the list draws the beak mark of its cards (DisplayComponent hands this to
+ * them); a card's page always draws it.
  */
 export const beakFilterOn = ({ query, understood }: Pick<AppState, 'query' | 'understood'>): boolean =>
     (!!query?.beak && !(query.beak.left && query.beak.right)) || !!understood?.beak
