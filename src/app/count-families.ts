@@ -7,6 +7,7 @@ import { PLATES, ROBBIE, SILHOUETTES, hasPlate } from './store/asset-packs'
 import { birdCards } from './store/card-data'
 import type { SearchQuery } from './store/app.interfaces'
 import { LANGUAGE_CODES } from './store/languages'
+import { FLIGHTLESS_PRESSED, RANGE_PILLS } from './store/typed-range'
 import { defaultQuery } from './store/view-address'
 
 // The families of names the count without cookies can be told (count.service.ts).
@@ -20,7 +21,8 @@ import { defaultQuery } from './store/view-address'
 //
 // A member's name is the family's fixed name, a hyphen, and the member in small letters, digits
 // and hyphens (`wild (food)` is `wild-food`, `promoCA` is `promo-ca`). A digit stands only where
-// the data has one: in a card's number.
+// the site's own list has one: in a card's number, and in the fixed label of a pill under a typed
+// range (`filter-points-3-4`), which is the pill's and never a number that was typed.
 //
 // The scheme is not this site's alone. Another site takes it by writing its own lists here: a
 // family is a fixed name and the values its data has for it.
@@ -44,8 +46,11 @@ export const MAP_VIEWS = ['seen', 'range'] as const satisfies readonly View[]
 export const SEARCH_KINDS = ['text', 'names', 'sentence', 'nothing'] as const
 export type SearchKind = typeof SEARCH_KINDS[number]
 
-/** The kinds of card a count chip switches. */
+/** The kinds of card a tile of the filters switches. */
 export const CARD_KINDS = ['birds', 'hummingbirds', 'bonuses'] as const satisfies readonly (keyof SearchQuery['stats'])[]
+
+/** The third tile of the way a beak points: the birds whose beak points neither way, which the query says by both switches off. */
+export const BEAK_NEITHER = 'neither'
 
 // The lists below are fixed words of the site's own, each written here once: no data file holds
 // them. Each says which of a few things of the site it was, and none says anything of a visitor.
@@ -153,7 +158,12 @@ export interface Members {
   'filter-power': keyof SearchQuery['colors']
   'filter-food': keyof SearchQuery['food']
   'filter-nest': keyof SearchQuery['nest']
-  'filter-beak': keyof SearchQuery['beak']
+  /** The way a beak points: the two switches the query has, and the birds whose beak points neither way. */
+  'filter-beak': keyof SearchQuery['beak'] | typeof BEAK_NEITHER
+  /** A pill under the fields of a typed range, by its fixed label. Never a number that was typed. */
+  'filter-points': string
+  /** A pill of the wingspan, by its fixed label, or the button for the flightless birds. */
+  'filter-wingspan': string
   'filter-expansions': keyof SearchQuery['expansion']
   'filter-packs': keyof SearchQuery['promoPack']
   'filter-card-kinds': typeof CARD_KINDS[number]
@@ -217,7 +227,9 @@ const VALUES: { [F in Family]: () => readonly (string | number)[] } = {
   'filter-power': () => Object.keys(query.colors),
   'filter-food': () => Object.keys(query.food),
   'filter-nest': () => Object.keys(query.nest),
-  'filter-beak': () => Object.keys(query.beak),
+  'filter-beak': () => [...Object.keys(query.beak), BEAK_NEITHER],
+  'filter-points': () => RANGE_PILLS.points.map(pill => pill.label),
+  'filter-wingspan': () => [...RANGE_PILLS.wingspan.map(pill => pill.label), FLIGHTLESS_PRESSED],
   'filter-expansions': () => Object.keys(query.expansion),
   'filter-packs': () => Object.keys(query.promoPack),
   'filter-card-kinds': () => CARD_KINDS,

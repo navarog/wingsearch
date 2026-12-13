@@ -1,0 +1,76 @@
+// The chips of what is set, and the same as a line of words at the head of a group of the
+// filters. Every colour, face, type size and corner is a token of the new look (src/_tokens.scss).
+
+:host {
+    display: contents;
+}
+
+// The chips stand under the row with the count of cards, at the head of the list's column: as many
+// lines of them as there are, with the list after them.
+.set {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px var(--ws-s2);
+    min-width: 0;
+    margin-bottom: var(--ws-s3);
+}
+
+.tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    box-sizing: border-box;
+    max-width: 100%;
+    min-height: 44px;
+    margin: 0;
+    padding: 0 var(--ws-s2) 0 var(--ws-s3);
+    border: 2px solid var(--ws-accent);
+    border-radius: var(--ws-r-pill);
+    background: var(--ws-accent-soft);
+    color: var(--ws-ink);
+    font: 600 var(--ws-t-small)/1.1 var(--ws-f-text);
+    letter-spacing: normal;
+    text-align: left;
+    cursor: pointer;
+
+    img {
+        flex: none;
+        height: 20px;
+        max-width: 44px;
+    }
+
+    mat-icon {
+        flex: none;
+        width: 20px;
+        height: 20px;
+        font-size: var(--ws-t-lead);
+    }
+
+    &:focus-visible {
+        outline: 3px solid var(--ws-focus);
+        outline-offset: 2px;
+    }
+}
+
+// A filter that is turned round: a dashed edge on the page's surface, and "not" before the name.
+.tag.is-out {
+    border-style: dashed;
+    background: var(--ws-surface);
+}
+
+.tag-words {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+// The sheet has a word in small letters or as a card prints it. A chip begins with a capital:
+// "not" where the chip has it, and its words otherwise.
+.tag > span:first-of-type::first-letter {
+    text-transform: uppercase;
+}
+
+.said,
+.any {
+    display: inline;
+}

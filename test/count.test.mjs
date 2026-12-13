@@ -513,16 +513,28 @@ const SECTIONS = inOrder(parts.map(part => [...part.matchAll(/<section[^>]*\bid=
 const JUMPS = inOrder(parts.map(part => [...(/<nav[^>]*class="[^"]*\bsx-jump\b[^"]*"[\s\S]*?<\/nav>/.exec(part)?.[0] ?? '').matchAll(/href="#([^"]+)"/g)]
   .map(([, id]) => id)))
 const ids = file => json(file).map(card => card.id)
+/** The pills under the fields of a typed range, each by its fixed label, as the table of typed-range.ts writes them. */
+const pillsOf = range => {
+  const table = new RegExp(`\\n {4}${range}: \\[\\n([\\s\\S]*?)\\n {4}\\],`).exec(read('src/app/store/typed-range.ts'))
+  assert.ok(table, `src/app/store/typed-range.ts has a table of the pills of ${range}`)
+  return [...table[1].matchAll(/label: '([^']*)'/g)].map(([, label]) => label)
+}
+/** The families whose member is a pill's fixed label, which has the numbers of the pill's range in it. */
+const OF_PILLS = ['filter-points', 'filter-wingspan']
 /** Each family's members as the site's data has them, in the data's order, and where that is. */
 const FAMILIES = {
   'filter-power': [Object.keys(query.colors), 'the keys of `colors` in `defaultQuery()` of `src/app/store/view-address.ts`'],
   'filter-food': [Object.keys(query.food), 'the keys of `food` in `defaultQuery()` of `src/app/store/view-address.ts`'],
   'filter-nest': [Object.keys(query.nest), 'the keys of `nest` in `defaultQuery()` of `src/app/store/view-address.ts`'],
-  'filter-beak': [Object.keys(query.beak), 'the keys of `beak` in `defaultQuery()` of `src/app/store/view-address.ts`'],
+  'filter-beak': [[...Object.keys(query.beak), 'neither'],
+    'the keys of `beak` in `defaultQuery()` of `src/app/store/view-address.ts`, and `BEAK_NEITHER` in `src/app/count-families.ts` for a beak that points neither way'],
+  'filter-points': [pillsOf('points'), 'the labels of the pills of the points in `RANGE_PILLS` of `src/app/store/typed-range.ts`'],
+  'filter-wingspan': [[...pillsOf('wingspan'), 'flightless'],
+    'the labels of the pills of the wingspan in `RANGE_PILLS` of `src/app/store/typed-range.ts`, and `FLIGHTLESS_PRESSED` there for the button of the flightless birds'],
   'filter-expansions': [Object.keys(query.expansion), 'the keys of `expansion` in `defaultQuery()` of `src/app/store/view-address.ts`'],
   'filter-packs': [Object.keys(query.promoPack), 'the keys of `promoPack` in `defaultQuery()` of `src/app/store/view-address.ts`'],
   'filter-card-kinds': [Object.keys(query.stats).filter(key => typeof query.stats[key] === 'boolean' && key !== 'rulings'),
-    'the switches of `stats` in `defaultQuery()` of `src/app/store/view-address.ts` that a count chip has'],
+    'the switches of `stats` in `defaultQuery()` of `src/app/store/view-address.ts` that a tile of the card kinds has'],
   'filter-habitats': [Object.keys(query.stats.habitat), 'the keys of `stats.habitat` in `defaultQuery()` of `src/app/store/view-address.ts`'],
   'bonus-filter': [ids('src/assets/data/bonus.json'), '`id` in `src/assets/data/bonus.json`'],
   'bird-part-jump': [JUMPS, 'the sections the row of names leads to in the files of `src/assets/data/bird-side/`'],
@@ -638,8 +650,6 @@ const SEVERAL_OF_ONE_NAME = [
   ['src/app/ruling-finder/ruling-finder.component.html', 'card-link', 3, 'every link to a card on the rules question page says the link'],
   ['src/app/search/search.component.html', 'bonus-filter', 2, 'a bonus card that is picked as a filter says which, by its number', 'e2e/count-usage.spec.ts'],
   ['src/app/search/search.component.html', 'filter-reset', 2, 'each Reset says the name after a load of its own'],
-  ['src/app/stats/stats.component.html', 'filter-card-kinds', 3, 'the handles of the sliders, the count chips and the sets'],
-  ['src/app/stats/stats.component.html', 'filter-habitats', 3, 'the handles of the sliders, the count chips and the sets'],
 ]
 test('a template that puts one name on several elements is one of a list, and a browser test presses each of its elements after a load of its own', () => {
   const elements = new Map()
@@ -721,11 +731,16 @@ test('a family is a fixed name and the values the site\'s data has for it: the l
   assert.deepEqual(forbidden.filter(word => new RegExp(`\\b${word}\\b`).test(code)), [], 'count-families.ts names something it has no business with')
 })
 
-test('a member\'s name is small letters, digits and hyphens after its family\'s name, a digit only in a card\'s number, and no name stands twice', () => {
+// A pill under the fields of a typed range is told by its fixed label, which names the pill's own
+// range: two numbers, or "up to" and "over" before one. Nothing typed is in it, and no pill's label
+// is a number alone. The button for the flightless birds is told by a word.
+const PILL = /^([0-9]+-[0-9]+|up-to-[0-9]+|over-[0-9]+|flightless)$/
+test('a member\'s name is small letters, digits and hyphens after its family\'s name, a digit only in a card\'s number and in a pill\'s own label, and no name stands twice', () => {
   for (const family of Object.keys(FAMILIES)) {
     assert.ok(membersOf(family).length > 0, `${family} has members`)
     for (const member of membersOf(family))
-      assert.match(member, OF_CARDS.includes(family) ? /^[1-9][0-9]{0,3}$/ : family === SHOWN_IN ? /^[a-z]{2}$/ : /^[a-z]+(-[a-z]+)*$/, `${family}-${member}`)
+      assert.match(member, OF_CARDS.includes(family) ? /^[1-9][0-9]{0,3}$/ : OF_PILLS.includes(family) ? PILL : family === SHOWN_IN ? /^[a-z]{2}$/
+        : /^[a-z]+(-[a-z]+)*$/, `${family}-${member}`)
     assert.equal(new Set(membersOf(family)).size, membersOf(family).length, `${family}: two values of the data are said the same way`)
   }
   const all = [...CONTROLS, ...VIEW_NAMES, ...STATES, ...EVERY_MEMBER]
@@ -747,10 +762,31 @@ test('a template hands a member over on a control that has a family, as a value 
     if (bound) assert.match(value, /^[A-Za-z_]\w*(\.[A-Za-z_]\w*)*$/, `${file}:${line} puts a member together: ${value}`)
     else assert.ok(FAMILIES[control][0].includes(value), `${file}:${line} writes out "${value}", which the data does not have for ${control}`)
   }
-  // Every value the chips write out, between them: a chip for each kind of card and each habitat.
-  for (const family of ['filter-card-kinds', 'filter-habitats'])
-    assert.deepEqual(handed.filter(({ text, bound }) => !bound && text.includes(`appCount="${family}"`)).map(({ value }) => value).sort(),
-      [...FAMILIES[family][0]].sort(), `the chips of ${family}`)
+  // A group of tiles hands over the value of each tile's own row of its table (`[countOf]="tile.value"`),
+  // and the table has a tile for each value the data has for the family: a tile for each kind of
+  // card, each habitat, each food and so on. The beak's third tile is the one value the query has no key for.
+  const tables = read('src/app/search/filter-tiles.ts')
+  for (const [family, table] of [['filter-card-kinds', 'KIND_TILES'], ['filter-habitats', 'HABITAT_TILES'], ['filter-food', 'FOOD_TILES'],
+    ['filter-nest', 'NEST_TILES'], ['filter-power', 'POWER_TILES'], ['filter-beak', 'BEAK_TILES'], ['filter-expansions', 'EXPANSION_TILES'],
+    ['filter-packs', 'PACK_TILES']]) {
+    const rows = new RegExp(`export const ${table}: readonly Tile\\[\\] = \\[\\n([\\s\\S]*?)\\n\\]\\n`).exec(tables)
+    assert.ok(rows, `src/app/search/filter-tiles.ts has the table ${table}`)
+    assert.deepEqual([...rows[1].matchAll(/\bvalue: '([^']*)'/g)].map(([, value]) => value).sort(), [...FAMILIES[family][0]].sort(), `the tiles of ${family}`)
+    assert.ok(handed.some(({ text, bound, value }) => bound && value === 'tile.value' && text.includes(`appCount="${family}"`)),
+      `the tiles of ${family} hand over the value of their own row`)
+    // And the row is a row of that table: the loop the tile stands in goes over a member of the
+    // form that is the table itself, or the table less the tiles that no switched-on set offers.
+    const template = read('src/app/search/search.component.html').split('\n')
+    const at = template.findIndex(text => text.includes(`appCount="${family}"`) && text.includes('[countOf]="tile.value"'))
+    assert.ok(at >= 0, `the form's template draws the tiles of ${family}`)
+    const over = /@for \(tile of (\w+)(\(\))?; track tile\.value\)/.exec(template.slice(0, at).reverse().find(text => text.includes('@for (')) ?? '')
+    assert.ok(over, `the tiles of ${family} are drawn by a loop over a member of the form, by each tile's value`)
+    const form = read('src/app/search/search.component.ts')
+    const fromTheTable = over[2]
+      ? new RegExp(`\\n {2}${over[1]}\\(\\): Tile\\[\\] \\{\\n {4}return ${table}\\.filter\\(`).test(form)
+      : form.includes(`\n  readonly ${over[1]} = ${table}\n`)
+    assert.ok(fromTheTable, `the tiles of ${family} are drawn from ${table}: the form's ${over[1]} is that table`)
+  }
   // A control that has a family says its member wherever a template hands the control over. Three do not:
   // the "Share" of Birdle, whose member is how the result went out, which the page says once it has
   // (daily-page.component.ts), the search field, whose member is what the typing came to
@@ -1012,7 +1048,7 @@ test('the front README names what is counted with names the site can send, one o
   for (const untrue of [/\bno card\b/, /not which card/, /not the language that was picked/, /whichever button was pressed/, /which control it was and nothing else/])
     assert.doesNotMatch(about, untrue, 'the front README says of the names what was true before a second name said which one it was')
   // What it still says a name never holds is what the guide says.
-  assert.match(about, /No name holds anything that was typed, a ruling, a value a slider was set to or a link's address/)
+  assert.match(about, /No name holds anything that was typed, a ruling, a number a field or a step was set to or a link's address/)
   // Of what a page meets it says what is never sent, that a card over Birdle has one name
   // whichever card it is, and that nothing is sent again or later.
   assert.match(about, /No such name holds the error's text, the address or the file's name/)

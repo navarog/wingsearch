@@ -16,7 +16,7 @@ const WORD = 'zzyzxq'
 // The families of names the count without cookies can be told: each family's members are read
 // from where the site keeps them, and a name is made of a member only if the list has it.
 describe('the families of the count without cookies', () => {
-  it('are thirty-one, each with the members the site\'s own data has for it, in '
+  it('are thirty-three, each with the members the site\'s own data has for it, in '
     + 'the data\'s order, or the fixed words the code has for it', () => {
     const query = defaultQuery()
     const members = (family: string) => familyNames(family as never).map(name => name.slice(family.length + 1))
@@ -25,7 +25,11 @@ describe('the families of the count without cookies', () => {
     expect(members('filter-food')).toEqual(['invertebrate', 'seed', 'fruit', 'fish', 'rodent', 'nectar', 'no-food', 'wild-food'])
     expect(members('filter-food').length).toBe(Object.keys(query.food).length)
     expect(members('filter-nest')).toEqual(Object.keys(query.nest))
-    expect(members('filter-beak')).toEqual(Object.keys(query.beak))
+    // The beak's two switches, and the birds whose beak points neither way, which the query says by both switches off.
+    expect(members('filter-beak')).toEqual([...Object.keys(query.beak), 'neither'])
+    // The pills under the two typed ranges, each by its own fixed label, and the wingspan's button for the flightless birds.
+    expect(members('filter-points')).toEqual(['0-2', '3-4', '5-6', '7-9'])
+    expect(members('filter-wingspan')).toEqual(['up-to-30', '31-40', '41-50', '51-65', '66-75', '76-100', 'over-100', 'flightless'])
     expect(members('filter-expansions')).toEqual(Object.keys(query.expansion))
     expect(members('filter-packs')).toEqual(['promo-asia', 'promo-ca', 'promo-europe', 'promo-nz', 'promo-uk', 'promo-us'])
     expect(members('filter-packs').length).toBe(Object.keys(query.promoPack).length)
@@ -60,7 +64,7 @@ describe('the families of the count without cookies', () => {
     expect(members('view-bird-maps')).toEqual(['both', 'range', 'sightings', 'none'])
     expect(members('error-file')).toEqual([...FILE_KINDS])
     expect([...MET]).toEqual(['first-visit-line', 'view-bird-maps', 'error-file'])
-    expect(FAMILIES.length).toBe(31)
+    expect(FAMILIES.length).toBe(33)
   })
 
   it('have a kind of card for each chip of the stats bar that switches one, which the query has as a switch', () => {
