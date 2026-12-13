@@ -1745,7 +1745,7 @@ def the_plain_word_in_a_box_is_a_word():
     """The word before a colon, and a tag with such an address written out as words (its signs escaped), in the words
     of a book in a box: the page is named for nothing of its markup. (Its record no longer has those words, which is
     not what is asked here.)"""
-    for more in (' This yields the following data: legs rose-pink.', ' The line was written as &lt;a href="%s"&gt;, sign for sign.' % OWN_CONTENT):
+    for more in (' The label gives the following data: a number and a day.', ' The line was written as &lt;a href="%s"&gt;, sign for sign.' % OWN_CONTENT):
         slug, changed = in_a_books_words(more)
         said = check.problems(REPO.with_(changed), only=[slug])
         if named(said, ('markup',), None) or not named(said, ('text',), None):      # ... and the words were written into the page: its record lacks them
@@ -1761,7 +1761,7 @@ FAULTS += (
 )
 MEASURES += (
     ('the plain word “data” before a colon, in the words of a box, is no address',
-     not check.markup_problems('', '<div popover id="p-x" class="pop"><p class="looked">The skin yields the following data: Legs rose-pink.</p></div>')),
+     not check.markup_problems('', '<div popover id="p-x" class="pop"><p class="looked">The label gives the following data: a number and a day.</p></div>')),
     ('nor is it one in the words of a drawing', not check.markup_problems('<svg><title>The data: none.</title></svg>', '')),
     ('in the value of a link’s address it is one, with spaces around the colon too',
      holds('<a href="data : text/html,x">x</a>', 'the markup holds “href="data : text/html,x”')),
@@ -1779,6 +1779,9 @@ MEASURES += (
     ('the same tag written as a tag is markup', holds('<div popover id="p-x" class="pop"><p class="looked">The line was <a href="data:text/html,x">this</a>.</p></div>',
                                                       'the markup holds “href="data:text/html,x”')),
     ('so is one that the reader of the markup takes for words: a tag that is not closed', holds('<p>x</p><a href="data:text/html,x"', 'the markup holds “<a href="data:text/html,x"”')),
+    ('and so is such a tag at the end of the markup with a “>” in a quoted value before the address, in either kind of quotes',
+     holds('<p>x</p> and <a title=">" href="data:text/html,x"', 'the markup holds “<a title=">" href="data:text/html,x"”')
+     and holds("<p>x</p> and <a title='>' href='data:text/html,x", "the markup holds “<a title='>' href='data:text/html,x”")),
     ('a word that ends in “data” before a colon is no address in the value of an attribute either', not check.markup_problems('<p aria-label="its metadata: none">x</p>', '')),
     ('on a page: the plain word, and a tag written out as words, in the words of a book in a box are named for nothing of the markup', the_plain_word_in_a_box_is_a_word),
 )

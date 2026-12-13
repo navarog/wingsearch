@@ -7386,10 +7386,12 @@ The pages come in batches, and nothing here is written for a number of them: a t
   where a browser can take the letters for one:
   in the value of every attribute,
   in every style and inside whatever is written as a tag.
+  What is written as a tag runs from a "<" to the ">" that closes it, a ">" inside a quoted value closes nothing, and where none closes it, it runs to the end of the markup.
   In the words between the tags the same letters are a word like any other,
   as in a book's "the following data: …":
   the nodes that the app moves into the page hold those words as text,
   and nothing reads them as markup again.
+  A piece of a map of recorded sightings is held by the same search, because its tools hand it to the same function (`markup_problems`) and the app reads it by the same reader as a part.
   **A map's own `<style>` is read for what it may hold, not for what it may not.**
   A style sheet in a drawing holds for the whole page, so one that neither ran nor fetched anything could still restyle the page around the part.
   Each of its rules has to begin at a map (the map's class, the group of its lands, the id of a bird's own lands) and go down from there,

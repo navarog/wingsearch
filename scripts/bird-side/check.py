@@ -131,10 +131,11 @@ NEVER_IN_MARKUP = (r'<\s*script', r'javascript\s*:', r'vbscript\s*:', r'<\s*(?:i
 # into nodes and puts the nodes into its page, and never hands the markup to anything as HTML again
 # (src/app/bird-side/bird-side-markup.ts). So it is looked for where a browser can take it for an address, and no
 # longer in those words: in the value of every attribute, as a browser's reader gives it; in every style; and, where
-# the reader below found none, wherever it is written inside a tag (after a “<” that no “>” has closed), which is
-# where the markup has it when the reader takes for words something that is written as a tag.
+# the reader below found none, wherever it is written inside a tag, which is where the markup has it when the reader
+# takes for words something that is written as a tag. What is written as a tag runs from a “<” to the “>” that closes
+# it, and a “>” inside a quoted value closes nothing; where no “>” closes it, it runs to the end of the markup.
 OWN_CONTENT = re.compile(r'(?<![A-Za-z])data\s*:', re.I)
-OWN_CONTENT_IN_A_TAG = re.compile(r'<[^>]*?' + OWN_CONTENT.pattern, re.I)
+WRITTEN_AS_A_TAG = re.compile(r'''<(?:"[^"]*"|'[^']*'|[^>"'])*(?:["'].*)?''', re.S)
 MACHINE = re.compile(r'/home/(?!someone\b)|/fast/|/Users/|/local/|/tmp/|[A-Z]:\\\\')
 
 
@@ -281,8 +282,8 @@ def markup_problems(part, boxes):
     carried = reader.own_content + ['%s” in a style: “%s' % (at.group(0), style[max(0, at.start() - 20):at.end() + 30])
                                     for style in reader.styles for at in [OWN_CONTENT.search(style)] if at]
     if not carried:
-        at = OWN_CONTENT_IN_A_TAG.search(both)
-        carried = [both[max(at.start(), at.end() - 30):at.end() + 30].replace('\n', ' ')] if at else []
+        inside = next((tag.group(0)[:at.end() + 30] for tag in WRITTEN_AS_A_TAG.finditer(both) for at in [OWN_CONTENT.search(tag.group(0))] if at), None)
+        carried = [inside[-60:].replace('\n', ' ')] if inside else []
     bad += ['the markup holds “%s”' % held for held in carried]
     bad += reader.bad
     twice = sorted({i for i in reader.ids if reader.ids.count(i) > 1})
