@@ -26,7 +26,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 608 plates: 571 birds and 37 hummingbirds; 492 are files of Wikimedia Commons and 116 are leaves of books at the Internet Archive. The scans of 39 of them are under a licence that asks for credit, 39 under CC BY 2.0 and 0 under a ShareAlike licence, and their credits name it. 0 picture files of the pack are offered under a ShareAlike licence. 14 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 14 more have a record and are held back: 3 whose file was changed after the scan was made, 1 whose file carries a copyright notice, 2 whose page says that the plate shows another bird, 1 whose cut loses a pale bird with the paper, 1 whose bird cannot be taken out of its painted scene whole, and 6 held to be looked at again. 356 credits name who the scan comes from.
+The pack holds 609 plates: 572 birds and 37 hummingbirds; 492 are files of Wikimedia Commons and 117 are leaves of books at the Internet Archive. The scans of 39 of them are under a licence that asks for credit, 39 under CC BY 2.0 and 0 under a ShareAlike licence, and their credits name it. 0 picture files of the pack are offered under a ShareAlike licence. 14 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 14 more have a record and are held back: 3 whose file was changed after the scan was made, 1 whose file carries a copyright notice, 2 whose page says that the plate shows another bird, 1 whose cut loses a pale bird with the paper, 1 whose bird cannot be taken out of its painted scene whole, and 6 held to be looked at again. 357 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -221,10 +221,10 @@ The record of such a plate is the same record, read from other files:
   beside a quoted "del." line would pass.
 - **The name the plate prints is what ties the plate to the card, and an old book prints old
   names.** Where the printed words hold the card's English name or its scientific name, that is
-  the tie. Where they hold neither (65 of the plates from books that have a record: an older
+  the tie. Where they hold neither (66 of the plates from books that have a record: an older
   genus, an older English or a French name, a species word of another gender, or a name that is no
   longer the bird's at all), the plate has a line under `species` in `decisions.json` that says
-  which name ties it to the bird and where that name stands. For 44 of them the name is not on the
+  which name ties it to the bird and where that name stands. For 45 of them the name is not on the
   plate, and the record quotes it under `read.name` from a text in the fetch table: the heading
   or the list of names of the plate's account in the same volume, for one plate the volume's list
   of illustrations (Cassin's Finch's, card 65, below), and for nineteen plates a second
@@ -316,7 +316,7 @@ The ground says what must be true. The record says where that was read.
 |---|---|---|---|
 | `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 482 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 21 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
-| `us-before-1929` | the plate was published in the United States before 1929 | 39 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
+| `us-before-1929` | the plate was published in the United States before 1929 | 40 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 43 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 16 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page) or, where a volume binds the numbers of several years, from the plate's own line and the foot of its text, or, for a file of Wikimedia Commons, from the date field of its page, and the same year in `evidence.latest` |
 | `cc0` | whoever made the picture gave up their rights in it with CC0 1.0 | 0 | `evidence.maker`: who made the picture, one of the names the credit gives as its artist; `pageSays.licence`: the page's statement of CC0; `read.cc0`: the page's words that state CC0 1.0, with its version or the address of its text; no `licence`, and no `scan.by` |
@@ -1021,7 +1021,7 @@ its own, "Painted scenes" below, and is not counted in this table):
 | Cassin, *Illustrations of the Birds of California, Texas, Oregon, British and Russian America* (1862) | the plates are printed on a tint block, whose edge the cutter takes for a drawn line. Six were cut from a box set just inside the block (`box`, in pixels of the page); two are bound sideways, were turned, and needed no box |
 | Temminck, *Nouveau recueil de planches coloriées d'oiseaux*; Des Murs, *Iconographie ornithologique*; Spix, *Avium species novae* | as they are; one plate of Temminck's, the Red-Legged Seriema's (card 665), with `threshold` 30 |
 | *Magasin de Zoologie*, second series (one plate, the Orange-Breasted Bunting's, card 656) | with a larger `minArea` (0.02): the cutter's own number kept two strips of the page's edge |
-| *Reports of Explorations and Surveys*, vol. X (one plate, Cassin's Finch's, card 65) | the plate has two figures of two kinds of bird: a box around the lower one, which ends under the upper bird's feet. `threshold` 28, because with the cutter's own number a patch of the pale belly went with the paper, and `holeArea` 0.0025, which opens a triangle of bare paper between twig, leg and belly |
+| *Reports of Explorations and Surveys*, vol. X (two plates) | each of the two plates has two figures of two kinds of bird, and its box is set around the one of the card's bird. Cassin's Finch's (card 65): a box around the lower one, which ends under the upper bird's feet. `threshold` 28, because with the cutter's own number a patch of the pale belly went with the paper, and `holeArea` 0.0025, which opens a triangle of bare paper between twig, leg and belly. Vaux's Swift's (card 238): a box around the upper one, which ends above the lower bird, with the cutter's own numbers; its picture was edited after the cut ("The edit", below) |
 | Fisher, *The Hawks and Owls of the United States*; Sharpe, *Monograph of the Paradiseidae*; Buller, *A History of the Birds of New Zealand* (one plate each; the first, the Swainson's Hawk's, is in the pack with an edit, "The edit" below, and the other two are held back) | as they are |
 
 `threshold`, `minArea` and `holeArea` are the cutter's own three numbers. No plate of the first
@@ -1529,6 +1529,7 @@ masks:
 | Sunbittern (689) | the cut kept what was left of the print's line about the size as a row of marks under the mound, and three specks of the sheet's foxing, under the mound's left end, between the legs and beside the tail: they are taken away by the masks of the bird and its mound, in four small regions round those places | background removed |
 | Tropical Royal Flycatcher (695) | the cut kept a second study of the sheet, an outline drawing of the bill with its bristles, as a piece of its own under the bird, and it ended in the cutter's page window, which cut the tips of the crest's topmost feather flat: the scan is cut again with the whole scan as the page, so that the crest ends in its points, and with a larger `minArea`, which leaves that drawing out and keeps the bird and its twig as they were | recut |
 | Tufted Puffin (496) | specks of the caption and of the engravers' lines stood under the picture, and the ground under the two birds ended in straight cuts at the left, the bottom and the right: the picture is cut again from a box that ends above the lettering, and the three cut sides fade | recut, edges softened |
+| Vaux's Swift (238) | the plain cut took the white throat and breast for paper, so that the ground showed through the bird, and it ended the branch the bird clings to in a straight line at the left and at the bottom: the bird and the branch stand by their own masks inside two boxes, a small one under a large one, round the head, the chin, the throat and the breast, and the branch's two cut ends fade, the upper one over 16 pixels of the card and not 28, because the two upper claws lie 13 pixels of the card from that end and at 28 the branch under them was half clear; everywhere else the picture is the cutter's own cut; the sheet's second bird, a larger swift on a rock below, is not in the picture | background removed, edges softened |
 | Wattled Jacana (702) | the cut kept the scan's paper between the legs and two specks of a stain of the sheet, and the mound ended in the print's straight bottom and right edges: the paper and the specks are taken away by the masks of the bird and its mound, the tuft of grass that stood on the mound goes with them (its upright blade was a hard straight line 74 card px long), and the two straight edges fade | background removed, edges softened |
 | White-Breasted Nuthatch (245) | the trunk the four birds cling to ended in a straight cut at the bottom of the picture: it fades | edges softened |
 | White-Breasted Woodswallow (354) | the sheet is a mount with a large print and a small clipping at its upper left, and the cut kept the clipping beside the large print's bird, kept the scan's paper between the two legs, a stain of the page at the branch's lower end and a faint stain dot beside the tail, and took the white breast and belly for paper: the clipping, that paper, the stain and the dot are taken away, and over the breast, the belly and the upper legs the bird's own mask stands, which brings the white part back in the scan's own cream inside its drawn outline; everywhere else the cutter's cut stands | background removed |
@@ -1936,18 +1937,18 @@ has, and the plate looked soft beside the text. So a plate can have a second fil
 `src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
 screen with one and a half device pixels to a CSS pixel or more.
 
-475 of the 608 plates have a larger picture: 475 from the scan's own pixels and none
+476 of the 609 plates have a larger picture: 476 from the scan's own pixels and none
 enlarged by an upscaler. 133 keep the card's picture: 9 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
 and 117 that were edited after the cut and have no larger picture of their edit
-(119 of the 236 plates that were edited after the cut have the larger picture of their edit: "An
+(120 of the 237 plates that were edited after the cut have the larger picture of their edit: "An
 edited plate has the larger picture of its edit", below).
 One had a larger picture that was taken out of the pack again when it was looked at (card 174: "The
 larger pictures that were looked at after their plates came in on the answer of 12 December 2026:
 cards 151, 174 and 220", below).
 The other 6 came into the pack after the larger pictures were made and have none yet (cards
 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-Together the larger pictures are 35.6 MB (the card's pictures are 16.6 MB); the mean is 75 kB and
+Together the larger pictures are 35.7 MB (the card's pictures are 16.6 MB); the mean is 75 kB and
 the largest 220 kB. A visitor is sent one only on the page of its bird.
 
 **What the file is.** The bird's box alone: the cut-out `cut-plate.py` makes for the card, from the
@@ -1989,9 +1990,8 @@ the card off.) Its size is the pack's
 rule, as for every plate (`PAGE_BOX`, a scale of 1 at the most, `WORTH`), and its quality is
 `quality()`'s. The record pins it under `large`, beside the `edit` and not in it.
 
-Of the 236 plates that were edited, 14 have a scan that gives no larger picture worth its file (cards
-157, 219, 254, 310, 321, 448, 480, 492, 496, 562, 574, 658, 668 and 706), and they keep the card's picture. A larger picture shows a
-fault of a mask's edge two to three times as large as the card does, so **each of the other 222 was
+Of the 237 plates that were edited, 14 have a scan that gives no larger picture worth its file (cards 157, 219, 254, 310, 321, 448, 480, 492, 496, 562, 574, 658, 668 and 706), and they keep the card's picture. A larger picture shows a
+fault of a mask's edge two to three times as large as the card does, so **each of the other 223 was
 looked at before it came into the pack**, by a reader who had not made it (a fresh run of a language
 model that was given the pictures and the questions and nothing else): the larger picture as a phone
 with three device pixels to a CSS pixel draws it, on the frame's white and on a dark ground, beside
@@ -2032,8 +2032,8 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 **Why these qualities.** The larger pictures were to stay under 40 MB together, and
 `test/plates-large.test.mjs` fails above that. Written at quality 80, as the card's pictures are,
 the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (seventeen
-plates came later, one hundred and seventeen were edited and lost theirs, one hundred and nineteen edited plates
-have the larger picture of their edit, and the pack has 475). Two ways lead under 40, fewer pixels or
+plates came later, one hundred and seventeen were edited and lost theirs, one hundred and twenty edited plates
+have the larger picture of their edit, and the pack has 476). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
 each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
@@ -2063,13 +2063,13 @@ colour than the card's picture is.
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
 the pairs under 40 MB differ by little. With the seventeen plates that came later, without the cutter's
-pictures of the one hundred and seventeen that were edited after the cut, and with the one hundred and nineteen larger
-pictures of edited plates, the pack's larger pictures are 35.6 MB. At these qualities no picture of the 456 is
+pictures of the one hundred and seventeen that were edited after the cut, and with the one hundred and twenty larger
+pictures of edited plates, the pack's larger pictures are 35.7 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 40 MB are full.** A larger picture is about 75 kB, so the pack has room for about fifty-eight more.
+**When the 40 MB are full.** A larger picture is about 75 kB, so the pack has room for about fifty-seven more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 40 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
@@ -4053,6 +4053,16 @@ One plate came into the pack on 12 December 2026, on what was answered that day:
 | plate | what the page says and the print is lettered with | what became of the cut |
 |---|---|---|
 | Greater Prairie-Chicken (139) | The record of the book: creator "Catesby, Mark, 1683-1749"; date "1771"; the credit is Mark Catesby · The Natural History of Carolina, Florida, and the Bahama Islands · 1771. The print: the leaf has no title, no caption, no number and no signature, as both readings found; one small engraved mark of two curves set back to back stands in the ground beside the bird's left foot, and the same mark again, larger and faint, in the dark ground at the lower left: neither a word nor a number. | edited after the cut (background removed, edges softened): the table of "The edit", above, has its row |
+
+### The leaf of a book that was cut on 12 December 2026: card 238
+
+One more bird that had no plate has one whose picture was cut on 12 December 2026: from a leaf of a book at the Internet Archive ("A plate from a book at the Internet Archive", above). It went through the three steps of "The edit", above, before it came in.
+
+**The leaf of a book at the Internet Archive.** The leaf's picture is in `fetched.tsv` as it was fetched on 12 December 2026, once, from the file server the book's record names; the record of the book and the text of its scan are rows the table had already (*Reports of Explorations and Surveys*). The record quotes under `read.name` what the plate prints, as it was read on the leaf's picture, which no script reads: it was read twice, and a piece of lettering stands in quotation marks below only where both readings give it letter for letter. The plate prints neither name of its card: the record quotes the words of a text of the fetch table that tie the plate to the card's bird, the plate's row below says which, and its line under `species` in `decisions.json` tells the steps. The Vaux's Swift's leaf has two figures of two kinds of bird, and its picture was cut from a box around the upper one (`box`, in pixels of the page), with the cutter's own numbers; the table of the books' cuts, above, has its row. The picture the record pins was cut by `cut-plate.py` on 12 December 2026; it was edited after the cut, and its picture was made by `plate_style.py` on the same day.
+
+| plate | what the source gives and the print is lettered with | what became of the cut |
+|---|---|---|
+| Vaux's Swift (238) | The leaf: [n628](https://archive.org/details/reportsofexplora10unit/page/n628/mode/1up); the credit is artist not named · Reports of Explorations and Surveys · 1858–1859. The print: above the ruled frame, at the left, the line of the survey, whose letters both readings give and two of whose points are not settled, and at the right "Birds", one long rule and "Plate XVIII"; nothing under the frame and nothing inside it: no name of a bird, no number of a figure, no line of a maker. The tie: the plate letters no name of a bird; the volume's list of illustrations gives Plate XVIII, Fig. 2, as Chaetura vauxii, Dekay, and calls it the upper figure (quoted under read.name from the text of the scan, as a machine read it): the card's scientific name, Chaetura vauxi, in another spelling of the species word. | edited after the cut: the plain cut took the white throat and breast for paper, so that the ground showed through the bird, and it ended the branch the bird clings to in a straight line at the left and at the bottom: the bird and the branch stand by their own masks inside two boxes, a small one under a large one, round the head, the chin, the throat and the breast, and the branch's two cut ends fade, the upper one over 16 pixels of the card and not 28, because the two upper claws lie 13 pixels of the card from that end and at 28 the branch under them was half clear; everywhere else the picture is the cutter's own cut; the sheet's second bird, a larger swift on a rock below, is not in the picture |
 
 ## The American Bittern's wider scan
 
