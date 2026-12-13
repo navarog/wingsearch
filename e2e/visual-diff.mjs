@@ -81,6 +81,13 @@ const startGuessing = async page => {
   await start.click()
   await page.locator('app-daily-help dialog:not([open])').waitFor({ state: 'attached' })
 }
+// The suggestions of the bonus cards field, open: the filters shown, then a press on the field,
+// which brings the field into the window. The list is shot as it opens, its first rows.
+const bonusList = async page => {
+  await openFilters(page)
+  await page.locator('mat-form-field.long-field').click()
+  await page.locator('mat-option.bonus-card-option').first().waitFor()
+}
 
 // The fixed list. Each is a path, a device, cookies set before load, and an optional action;
 // `puzzle` says that the view is the daily puzzle's page and not the list's.
@@ -100,6 +107,8 @@ const VIEWS = [
   { name: 'german-desktop', title: 'German, desktop', device: DESKTOP, path: './', cookies: { ...CONSENT, language: 'de' } },
   { name: 'birdle-desktop', title: 'Birdle, an empty game, desktop', device: DESKTOP, path: 'birdle', puzzle: true, act: startGuessing },
   { name: 'birdle-phone', title: 'Birdle, an empty game, phone', device: PHONE, path: 'birdle', puzzle: true, act: startGuessing },
+  { name: 'bonus-list-desktop', title: 'Bonus cards field, list open, desktop', device: DESKTOP, path: './', cookies: CONSENT, act: bonusList },
+  { name: 'bonus-list-phone', title: 'Bonus cards field, list open, phone', device: PHONE, path: './', cookies: CONSENT, act: bonusList },
 ]
 
 const only = process.env.VISUAL_DIFF_VIEWS?.split(',').map(name => name.trim()).filter(Boolean)

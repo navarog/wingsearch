@@ -1,24 +1,28 @@
-<div class="option-container">
-  <div class="row">
-    <div class="description-container">
-      <div class="name" [innerHTML]="card['Bonus card'] | iconize" [appEnglish]="englishOnly(card, 'Bonus card')">
-      </div>
-      <div class="description" [innerHTML]="card.Condition | iconize" [appEnglish]="englishOnly(card, 'Condition')">
-      </div>
-    </div>
-    <div class="points">
-      @for (condition of getPointConditions(); track condition) {
-        <div class="condition">
-          @for (part of condition; track part) {
-            <div class="part" [ngClass]="{point: part.point}"
-            [innerHTML]="part.value | iconize" [appEnglish]="englishOnly(card, 'VP')"></div>
-          }
-        </div>
-      }
-    </div>
+<!-- From the top: the card's name, what it asks for, every step of its scoring, its note. Each has
+     the row's whole width, and the row is as tall as the four are. -->
+<div class="name" [innerHTML]="card['Bonus card'] | iconize" [appEnglish]="englishOnly(card, 'Bonus card')"></div>
+<div class="description" [innerHTML]="card.Condition | iconize" [appEnglish]="englishOnly(card, 'Condition')"></div>
+@if (steps.length) {
+  <!-- A step is one block: its words, and its number with the feather beside them on their line.
+       The number is kept on the line of the word next to it (`keep`), and blocks go to the next
+       line whole. -->
+  <div class="points">
+    @for (step of steps; track $index) {
+      <span class="condition" [appEnglish]="englishOnly(card, 'VP')">
+        @for (run of step; track $index) {
+          <span [class.keep]="run.kept">
+            @for (piece of run.pieces; track $index) {
+              <span class="part" [class.point]="piece.point" [innerHTML]="piece.value | iconize"></span>
+            }
+          </span>
+        }
+      </span>
+    }
   </div>
-  @if (card['Explanatory text']) {
-    <div class="explanation" [innerHTML]="card['Explanatory text'] | iconize"
-      [appEnglish]="englishOnly(card, 'Explanatory text')"></div>
-  }
-</div>
+}
+@if (card['Explanatory text']) {
+  <!-- The row's one cut: the note ends after two lines, with an ellipsis where it is longer. The
+       element holds the whole note, and the card's own page shows it whole. -->
+  <div class="explanation" [innerHTML]="card['Explanatory text'] | iconize"
+    [appEnglish]="englishOnly(card, 'Explanatory text')"></div>
+}
