@@ -348,7 +348,9 @@ test.describe('a new version of the site', () => {
     expect((await mark(page)).taken, 'the versions the tab loaded itself anew for').toHaveLength(1)
   })
 
-  test('D: a load that did not bring the new version is not made again: the page stays as it is', async ({ page, versions }) => {
+  test('D: a load that did not bring the new version is not made again, five minutes on either: the page stays as it is', async ({ page, versions }) => {
+    // The page's clock is the test's: it runs as a clock does, and the test moves it on.
+    await page.clock.install()
     await onDevice(page, versions)
     const loads = loadsOf(page)
     // The worker says that a version is ready which the next load does not bring: the host has no other than the first.
@@ -361,8 +363,15 @@ test.describe('a new version of the site', () => {
     await said(page, never)
     await front(page)
     await said(page, never)
-    await page.waitForTimeout(3000)
+    await page.waitForTimeout(2000)
     expect(loads.count, 'loads of the page: never a second of its own').toBe(1)
+    // Nor once the five minutes are over in which the page loads itself anew for no version at all:
+    // it has loaded itself anew for this one.
+    await page.clock.fastForward('06:00')
+    await said(page, never)
+    await front(page)
+    await page.waitForTimeout(2000)
+    expect(loads.count, 'loads of the page, six minutes on').toBe(1)
     expect((await mark(page)).taken).toEqual([never])
     await shows(page, versions.first)
   })

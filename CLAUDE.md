@@ -13064,6 +13064,11 @@ What the visitor had stands after the load, as far as the points below say.
   measured on a phone 2,000 px down the list,
   54 cards where there had been 36,
   at the same place.
+  **The list can still end one page of cards longer than it was,
+  under the window**:
+  where the page is put back within the list's reach of the end of its first cards,
+  the list takes a page for that scroll as well.
+  That was measured on a phone 1,500 px down a search with three filters, 54 cards where there had been 36, with the place and the first card in view as they were.
   **The search field's letters are in the address before the load** (`searchField()`).
   The form writes every letter into the address as it is typed, so there is something to do in two cases.
   A browser holds back the letters that an input method is still putting together,

@@ -10,8 +10,7 @@
 // builder, which writes it into the page's script. A visitor reads it there to see whether the
 // page is the newest one, so it has to be the build's own: this reads it from the build.
 //
-//   - the page's script holds one stamp, in the stamp's form, and not the word a build without a
-//     stamp says of itself;
+//   - the page's script holds one stamp, in the stamp's form, and no other script holds one;
 //   - the stamp's minute is the build's: no later than the moment the builder wrote the service
 //     worker's manifest, and not long before it. A stamp that was written into the source would be
 //     the same for every build, and older than that from the next build on;
@@ -26,7 +25,7 @@ import assert from 'node:assert/strict'
 import { readFileSync, readdirSync, existsSync } from 'node:fs'
 import { join, dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { STAMP } from '../site-stamp.mjs'
+import { STAMP, commit } from '../site-stamp.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..')
 const dist = resolve(root, process.env.PAGES_DIR || join('dist', 'wingsearch'))
@@ -45,7 +44,10 @@ test('the page\'s script holds the build\'s stamp, once, and no other script hol
   const held = Object.fromEntries(scripts.map(name => [name, stampsOf(name)]).filter(([, stamps]) => stamps.length))
   assert.deepEqual(Object.keys(held), [main], 'the scripts of the build that hold a stamp')
   assert.equal(held[main].length, 1, `the stamps in ${main}: ${held[main].join(' | ')}`)
-  assert.match(held[main][0], /, [0-9a-f]{7}$/, 'the stamp names the commit: the build was made in a checkout')
+  // Where the folder is a checkout, the build was made from a commit and the stamp names one. A copy of
+  // the tree without its history has the time alone.
+  if (commit(root))
+    assert.match(held[main][0], /, [0-9a-f]{7}$/, 'the stamp names a commit: the build was made in a checkout')
 })
 
 test('the stamp\'s minute is the build\'s own: no later than the builder\'s manifest, and not long before it', () => {
