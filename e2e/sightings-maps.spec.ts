@@ -40,7 +40,8 @@ const NEITHER = CARDS.filter(bird => !(bird.scientific in SEEN) && !(bird.scient
 const [HEAD, ...ROWS] = repo('scripts/bird-side/sightings/names.tsv').split('\n').filter(row => row).map(row => row.split('\t'))
 const REGIONS = ROWS.map(row => Object.fromEntries(HEAD.map((column, at) => [column, row[at] ?? '']))).filter(row => row.region)
 const lineOf = (row: Record<string, string>) => {
-  const [, short] = repo('scripts/bird-side/sightings/sightings_region.py').match(new RegExp(`^    '${row.region}': \\('([^']+)', \\($`, 'm')) ?? []
+  const [, short] = repo('scripts/bird-side/sightings/sightings_region.py').match(new RegExp(`^    '${row.region}': \\('([^']+)', `, 'm')) ?? []
+  if (!short) throw new Error(`sightings_region.py has no short word for the region "${row.region}"`)
   const [genus, ...others] = row.name.split(' ')
   return `records filed under ${genus[0]}. ${others.join(' ')}, ${short} only`
 }
@@ -239,10 +240,11 @@ for (const bird of ALONE) {
     await visitor(context, baseURL)
     const slug = SEEN[bird.scientific]
     await open(page, bird.id)
-    // The last thing on the sheet, under a small heading, with no chip and no arrow: there is no second map.
+    // The last thing on the page, under a small heading, with no chip and no arrow: there is no second map.
+    // It is the last part of the container "Bird", which is the sheet's last.
     await expect(frame(page)).toHaveCount(1)
     await expect(frame(page)).toHaveClass(/mf-alone/)
-    expect(await page.locator('.card-page .sheet').evaluate(sheet => sheet.lastElementChild.localName)).toBe('app-bird-side')
+    expect(await page.locator('.card-page .sheet > .bird-box:last-child').evaluate(box => box.lastElementChild.localName)).toBe('app-bird-side')
     await expect(side(page).locator('.mf-chips, .mf-chip, .mf-arrow, .mf-said, .mf-range')).toHaveCount(0)
     await expect(side(page).locator(RANGE_MAP)).toHaveCount(0)
     await expect(side(page).locator('main.bird > section')).toHaveCount(1)

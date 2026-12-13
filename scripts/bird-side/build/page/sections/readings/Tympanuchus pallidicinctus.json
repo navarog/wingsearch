@@ -1,0 +1,797 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "lead-boom",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The booming call of its mating displays is what this bird is known for above all. The call belongs to its lekking.",
+   "key_sha256": "98940a18abdc97f3e173f0a6faf3d24b35063115fcae0430f1391ff48813f807",
+   "note": "The source says it is \"known […]\". The line's \"known for above all\" puts the call ahead of the lekking itself, which reads more into \"particularly\" than the source says.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "lead-sacs",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male has a pinkish-red sac on either side of his neck. The sacs swell up for his mating displays, and he can raise long head feathers to show them.",
+   "key_sha256": "865b7595630e2f30466cb3091dc06d1eb445b6b9701ca8f49fa8765ac54461a7",
+   "note": "Matches \"Mature males\", \"One is present […]\" and \"long head feathers […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "lead-ground",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a lek, the birds usually prefer a wide and open place, such as a hill or a ridge with short grass.",
+   "key_sha256": "fe634f106eb0b74bd97e1a5356c202ef0ce34a17605ffb9f5427cf366909268e",
+   "note": "\"Typically prefer wide […]\" is rendered with \"usually\", which keeps the hedge. Leaving out the man-made structures is an omission, not a fault.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "length",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 38–41 cm",
+   "key_sha256": "b367a713f025e4b5786beecd3d4f6689eef99f2701789b2726c1b5ba768dc9bc",
+   "note": "\"Adults range from ... (38 to 41 […]\" gives the same number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 630–810 g",
+   "key_sha256": "ad7b702d75350abb2b964d380db365d941e89296a6541b2079cac3cde81fe7a4",
+   "note": "\"(630 to 810 […]\" for adults gives the same number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "look",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adults are birds of medium to large size with brown and white stripes. The greater prairie-chicken, a near relative, is striped the same way, but this bird is the smaller and paler one.",
+   "key_sha256": "eddd75a42a0805e6f616f6058703aa8d47977bf7259d033f5753834dcdcb3b1c",
+   "note": "Matches \"medium to large […].\"",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "tribe",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird belongs to the tribe of the grouse.",
+   "key_sha256": "a72ad59c759f8619c7f1798e1dedbc63e39fb41555ceaaca0b8c714e5bfe24c0",
+   "note": "Matches \"a species in […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "look-male",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male has yellow feathers that look like a comb over each eye.",
+   "key_sha256": "9825b6b98c6546060dd9ebd6983a43fce2299e75696d0896f34f594104df9f32",
+   "note": "Matches \"Mature males sport […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "hab-plants",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers places with shinnery oak and sand sagebrush. Various shrubs and grasses grow there too, and which ones depends on the area.",
+   "key_sha256": "41712481758ba9efb33ac8723cd2a2dda6bbeae1bfd83b283bc670d2cd7c16fa",
+   "note": "Matches \"prefer environments containing […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "hab-warming",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some evidence suggests that global warming may be especially harmful, because it may shrink the sagebrush lands by a lot.",
+   "key_sha256": "2eafbced1ed90e693d2567d3172a4690745abbbe36466727b09d57dafb5d7c5b",
+   "note": "Matches \"evidence suggesting that […]\", and keeps both hedges (\"suggests\", \"may\").",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "hab-sandhills",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "About half of today’s birds, those that do not live in western Kansas, live in sandhills and on prairies.",
+   "key_sha256": "658c17d003e458af93b1acb8790c7962c60625d7923c6c028b94ba218ebff0c7",
+   "note": "The grounds say \"About half of […] line leaves out the named lands, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "food-most",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its food is insects, seeds and crops that it forages, along with fruits, leaves and the buds of forbs. It eats all of them the year round, when they are to be had.",
+   "key_sha256": "49768670471a89c6fbfe18c9008aeec61c0fc9f16b9b650ca29820b8b986fbde",
+   "note": "The grounds say \"The majority of […]\" and \"All of these […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "food-young",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds under 10 weeks old tend to live mostly on insects, and adults do the same in warmer months.",
+   "key_sha256": "a08c28826cce1faed18c0e882d1306af5c711104a66e0c41eff53e6eba9c3a48",
+   "note": "The grounds say \"adolescents under 10 […]\". The hedge \"tend to\" is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "food-fall",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fall brings a shift, mostly to seeds; in the winter months leaves and flowers are eaten too.",
+   "key_sha256": "67c39b1c843f04ab230ff3305b9d39266509541246b6d2d1773a430001e312f0",
+   "note": "The grounds say \"In fall, they […]\". The line keeps \"mostly\" and the winter months.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "food-crops",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Corn, grains and other crops are eaten when they are there and have been left out.",
+   "key_sha256": "12356a0a6041061064096b12a5401890daa41d2f17bfb2e083fe03f96012c1e2",
+   "note": "The grounds say \"When available, crops […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 11–14 eggs",
+   "key_sha256": "0ebc5975af1eb0d905a20905ec00da3e6badfb089f813e394da8047722a83a7b",
+   "note": "The grounds say \"A single brood […]\". The number, the span and \"usually\" match.",
+   "rests_on": [
+    "wp:Behavior/p2/s4"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "incub-days",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the eggs hatch: about 23 days",
+   "key_sha256": "ab845ee4d5dd25afbbd6cd7d51be44c975b54d1cc59f046b1368d8219cb08956",
+   "note": "The grounds say \"hatching about 23 […]\". The figure and \"about\" match.",
+   "rests_on": [
+    "wp:Behavior/p2/s4"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "nest-depth",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How deep the nest is dug: about 5 […]",
+   "key_sha256": "85efa6cb3af2fd9457a82238d4ab8e1972da7b4ed159a175a01f550790c0a8f2",
+   "note": "The grounds say \"Nests are dug […]\". The span, the unit and \"about\" match.",
+   "rests_on": [
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "nest-width",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How wide it is: up to 20 cm",
+   "key_sha256": "85c0eb57903cee91bd2815dd40ae957e44d62da4e926f2856062437d840bc15c",
+   "note": "The grounds say \"with a width […]\". The figure, the unit and \"up to\" match, and it is said of the nest.",
+   "rests_on": [
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "nest-hen",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hen begins to nest after mating, most often in May. The nest is lined with feathers, leaves and grasses, and may lie in taller grass or under brush and shrubs, where it has shade and shelter.",
+   "key_sha256": "d3f6989952a1d9e92983b2198520dd13f3cb2a28149b3bfc381962bdedd9bf8f",
+   "note": "The grounds say \"Females will begin […]\" and that nests \"are lined […]\". The hedges \"most frequently\" and \"may\" are kept.",
+   "rests_on": [
+    "wp:Behavior/p2/s1",
+    "wp:Behavior/p2/s3"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "nest-chicks",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once out of the egg, a chick is fledged within 4 weeks. After 8 to 10 weeks the mother hen goes off to molt, and the young are left to themselves.",
+   "key_sha256": "373e94a9f72cacc0b71d5baf7648a24425b280705ee0c9625f63ed5cdc48a923",
+   "note": "Matches \"Chicks become fledged […]\"; the line reads the bare \"8–10\" as weeks, as the sentence implies.",
+   "rests_on": [
+    "wp:Behavior/p2/s4",
+    "wp:Behavior/p2/s5"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "beh-spring",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In April and May a male sets up an area for himself and for possible mates. As spring goes on, males usually turn territorial.",
+   "key_sha256": "a70bcc2a564676df6698e7e3853f5275e412a745b81e138399bc21c2e7a62734",
+   "note": "Matches \"During the months […]\"; \"typically\" is kept as \"usually\".",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "beh-fall",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same thing happens again in fall, though less strongly. It starts in late August at the earliest and is at its height in October.",
+   "key_sha256": "341222ae864c521c692b5f4b92d1708e8627650f4c2ba660b8c43c0f9646343d",
+   "note": "Matches \"repeated to a […]\".",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "beh-return",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male above all is likely to keep coming back to the same territory.",
+   "key_sha256": "84e1388faf863443b1b78f691e71b4bd119757eab86e37a55ab0814011487a7a",
+   "note": "Matches \"Males in particular […]\"; the hedge \"likely\" is kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each of the five states is filled whole, though the sentence names only a part of each: the Texas Panhandle, the west of Kansas and of Oklahoma, the east of New Mexico and the south-east of Colorado.",
+   "key_sha256": "b8b7ef0128b139d8b1c4c36797ae43d8ef47e999bda40e66da5a7e676791a415",
+   "note": "The legend fills Colorado, Kansas, Oklahoma, New Mexico and Texas whole for \"southeastern Colorado\", \"western Kansas\", \"western Oklahoma\", \"eastern New Mexico\" and \"the Texas Panhandle\", and the line says so. This is what T11 allows: a part the map can't draw is filled whole, with the line saying which.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "range-half",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Western Kansas holds about half of the birds alive today. The other half is spread over the south-east of Colorado, the east of New Mexico, the Texas Panhandle with the Llano Estacado, and the west of Oklahoma.",
+   "key_sha256": "2c554b39d643e30d89b84e1a15f69a7b78d65f5ad86e0add6219acd89cf1f68e",
+   "note": "Matches \"About half of […]\". Leaving out \"sandhills and prairies\" is only an omission.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "range-old",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Subfossil remains of the bird are known. One place they come from is Rocky Arroyo, which lies in the Guadalupe Mountains and outside the range of today. As the last ice age was going out, conditions there were less humid and there was more habitat.",
+   "key_sha256": "d59c501cba3edae14d5df428a650e9c15d50877557b65a86f0b683ba6b2440d7",
+   "note": "Matches \"Subfossil remains are […]\"; \"One place\" keeps the sense of \"e.g.\".",
+   "rests_on": [
+    "wp:Conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "range-shrank",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The range apparently shrank by about 8000 BC at the latest.",
+   "key_sha256": "7a4c69ee95bd148ec9d0bea5796bff61501ca0fda7c863b8a12e442967be3eb8",
+   "note": "Matches \"Range contraction apparently […]\"; \"apparently\" and \"about\" are kept.",
+   "rests_on": [
+    "wp:Conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "habitat-lost",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Habitat lost: 85%",
+   "key_sha256": "050982e9e227cc95bd4c7f224bea6557f333a4f8e78d9474f871ca5989d54a3c",
+   "note": "Matches \"habitat has been […]%\".",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "birds-lost",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fewer birds since 1800: about 97%",
+   "key_sha256": "09175dab4cbd0e567cc1d79c0d202e28e464c3dbdbdd989da78faf4cadcc7a55",
+   "note": "Matches \"their population has […]\"; the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "threats",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Loss of habitat can easily harm this bird. The causes are a mix of oil contamination, droughts, land turned into farms, and woody plants moving in. The fall in its numbers since 1800 is put down in part to hunting without limits.",
+   "key_sha256": "d6d45aa41c19bc8d102df7e53926a6070813f8cfe2c751f7135c0f51b6770b29",
+   "note": "The source says 'it is vulnerable […]'. 'Can easily harm' adds an ease that the grounds do not state. The causes and 'in part due […]' since 1800 match.",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "patches",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only around 0.1% of the patches of fitting habitat that remain are joined up well enough to keep even a smallest population of these birds going.",
+   "key_sha256": "0b5086708b3669f3fb051ec01e2dc7a50b4f216246cadf8e427c8829baff7f02",
+   "note": "This matches 'only around 0.1 […]', with the hedge 'around' kept.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "law",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A law, the Endangered Species Act, has listed the bird twice: in 2014, which a challenge in court undid in 2015, and by a rule in force from March 2023. A judge threw that listing out in March 2025. A formal delisting on 26 February 2026 took away all the Act’s protection.",
+   "key_sha256": "be00b4f79f6a7330c51c3834c73462b6d462baf0012c698a5737286324d5ef92",
+   "note": "The grounds give the 2014 listing vacated in 2015 after a legal challenge, and the 2022 rule (both DPSs) in force from March 27, 2023. They also give Judge Counts vacating both DPS listings on March 29, 2025, and the formal delisting published February 26, 2026 […]'.",
+   "rests_on": [
+    "wp:Threatened_and_endangered_species_listings/p1/s1",
+    "wp:Threatened_and_endangered_species_listings/p1/s4",
+    "wp:Threatened_and_endangered_species_listings/p1/s5",
+    "wp:Threatened_and_endangered_species_listings/p5/s4"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "fun-roads",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds have been seen using things that people built, such as oil platforms or roads, for their leks.",
+   "key_sha256": "4314c8781f16717dcfaf1e16879deabd34948affdec8eccade8ea82dbec3160a",
+   "note": "The source says 'the use of […]' for leks.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "fun-water",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food generally gives it enough water to stay alive.",
+   "key_sha256": "972e642d5aa6f57d561feecf2df6b567bbf3fb356aaf68603135ed25ba26b604",
+   "note": "The source says 'Generally, this diet […]'; 'generally' is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "fun-drink",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It will rarely take a drink where there is no cover, unless it really has to.",
+   "key_sha256": "c48c4dd8c60e477a209dd0a4e6526700ff4611f2239b4ab7b4d7eb17617eb3b0",
+   "note": "The source says 'they will rarely […]'.",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "nf-wingspan",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia’s article as it stood on 29 November 2026 and the statements of Wikidata’s item Q19551: neither gives a wingspan.",
+   "key_sha256": "11430f31b37ea090aa7555040451275aa712f15a04b6f9249d6e1e63e7203738",
+   "note": "No sentence, box row or caption of the article gives a wingspan. Only length and weight are given. The Wikidata statements have no P2050, only P141, P181 and two P2067 mass values."
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects” and a cherry for “fruits”.",
+   "key_sha256": "d06fe20997b01fd741808dcbd7a0311b6605b3227c15708c7081e593b7161f3a",
+   "note": "The beetle picture stands under 'insects' and the cherry under 'fruits', both judged 'stand-in'.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s. It shows five states whole; the first line below places the bird in only a part of each of them.",
+   "key_sha256": "510f4afbd5f019f5fb32a0429c131802a703f22f33726d0331433a6012aa30f7",
+   "note": "The map's 'Lives: Colorado, Kansas, Oklahoma, New Mexico, Texas' all rest on one sentence. That sentence names only parts: western Kansas, western Oklahoma, the […]. Filling whole for a named part with the line saying so agrees with T11 (and T4).",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colorado” is filled and listed under “Lives”, for these words of Wikipedia’s: “southeastern Colorado”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c0214624ed28d0d108b3ba2c9e3420ef7257f7c8ef8f3c8badd1e265d64fe29e",
+   "note": "The sentence says part of the population lives in 'southeastern Colorado'. Under T11 a writer may fill the land whole for a named part, with the line under the map saying so, so the fill under Lives goes against neither T5 nor T10 as read by T11.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Kansas” is filled and listed under “Lives”, for these words of Wikipedia’s: “western Kansas”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "59d0ac67841aee860353743462db4c12f9760d06f39fc140396c33eca2be01b2",
+   "note": "\"About half of […]\" says the bird lives in a named part of Kansas. T10 lets a writer fill the land whole for a named part, so filling Kansas under \"Lives\" is drawn as the rulings allow.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Oklahoma” is filled and listed under “Lives”, for these words of Wikipedia’s: “western Oklahoma”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "30c99f8b7021731676f92ca8052f7ce9a66037fb73c82fb2c89c0a8849a12946",
+   "note": "\"the other half […]\" says the bird lives in a part of Oklahoma. Filling Oklahoma whole under \"Lives\" is allowed by T10 and the 6 Dec rule (T4).",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern New Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "5e9ad8410a21ca68755b0b230a18369d29694d505807caaa5fb6a6381bd43bd9",
+   "note": "\"eastern New Mexico\" is named among the places where the other half of the population lives. Under T10 the part may fill the land whole under \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Texas” is filled and listed under “Lives”, for these words of Wikipedia’s: “the Texas Panhandle”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ff638f1a0697ffc73368be3626e8266bfeac21f6fc7aee7dd3bc5c895abc91fe",
+   "note": "\"the Texas Panhandle […]\" is named as part of where the bird lives. Under T10 a named part may fill Texas whole under \"Lives\", with the line under the map saying so.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "af6f51592b67fbde62c8e6351fc4e1e774071e5e98c04bbb71776fa09565ebfc",
+   "note": "The sentence says \"Considered 'vulnerable' by […]\", the same Red List status as Wikidata's. It gives no year, so no newer year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "68e171b7313bd000f5b6268f758e53d94705e57aa27533cc39f61a616e6a7cd1",
+   "note": "\"listed as threatened […]\" in 2014, vacated in 2015, is a US law listing, not a Red List status. The sentence states no other Red List status and no newer Red List year.",
+   "rests_on": [
+    "wp:Threatened_and_endangered_species_listings/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d8dc36010af024a4518e00f6d0041f90e80b38ade9807be12d73eef137680a2d",
+   "note": "\"would be listed […] ... as endangered\" speaks of proposed listings of two population segments under US law, not of an IUCN Red List status of the species.",
+   "rests_on": [
+    "wp:Threatened_and_endangered_species_listings/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ef51c84f6da98cec86b26ef18b372a5f36040b44c154543f383849425071204b",
+   "note": "The USFWS rule of 2022 lists the Southern DPS as endangered and […]. Those are ESA listings of population segments, not Red List statuses of the bird.",
+   "rests_on": [
+    "wp:Threatened_and_endangered_species_listings/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "85de732791bd55d3bf437ed8b55ff806ee082ff906ca2c56c9fa23bc28b7697d",
+   "note": "The sentence speaks only of a veto threat and a House vote on July 27. It states no Red List status at all, so none other than Wikidata's.",
+   "rests_on": [
+    "wp:Threatened_and_endangered_species_listings/p5/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "status-read-6",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "cb3c26ef102613ca0c3d557cd27e439d9009665aa30cf20c81a326b362231873",
+   "note": "The 2025 court vacatur and the 2026 \"formal delisting in […]\" concern ESA protections, not the IUCN Red List. The sentence states no other Red List status and no newer Red List year.",
+   "rests_on": [
+    "wp:Threatened_and_endangered_species_listings/p5/s4"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The booming display",
+   "key_sha256": "62800cca9390173b30ecf0b549da082a18dc87be5b8fc4cd559bd5fabcf964de",
+   "note": "Wikipedia says the bird is \"known for […]\". The parts below, on the gular sacs and on the leks, are about that display, so the title fits them.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adults, by Wikipedia",
+   "key_sha256": "e273a778f47fac12a1771604b67208413b7835c1b711e8c3845c8a896224f0bd",
+   "note": "The sentence says \"Adults range from … 22.1 to 28.7 […]\", which is Wikipedia's figure for adults.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male, by Wikidata",
+   "key_sha256": "fd51a61f9e2ac8917b098953598edb1f23c85a3fd971b31cc7636e3ae8e1f669",
+   "note": "Wikidata gives \"mass: 743 gram; sex or gender: male organism; role: adult weight\". The row names Wikidata and the male rightly.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female, by Wikidata",
+   "key_sha256": "dd8a10ab892382bd19c4cdb07cd1eca1f252cd41b1223ecdb0881e574a897a30",
+   "note": "Wikidata gives \"mass: 628 gram; sex or gender: female organism; role: adult weight\". The row names Wikidata and the female rightly.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "0282b19cfc5b01dc199540a85fbc94aba0bfc1f14c0fce026d5a8cc7e3fb01fc",
+   "note": "Below the title stand the length, the weights, the stripes, the size compared with its relative and the male's comb-like feathers, which are all size and look. The line that it belongs to the grouse tribe is not about its look, but the title claims nothing the grounds do not carry.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "lead-boom",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Lekking is what this bird is known for, and in particular the booming call that goes with its mating displays.",
+   "key_sha256": "48257f0c5b27e79ee697d877fa1f5f6d0adc6f5f88d7923bca1fac4dcf8f0ba1",
+   "note": "The line restates 'known for its […]' without adding anything.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "threats",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The bird can be harmed when its habitat is destroyed. The causes are a mix of oil contamination, droughts, land turned into farms, and woody plants moving in. The fall in its numbers since 1800 is put down in part to hunting without limits.",
+   "key_sha256": "224c583d229ad22facf465ca38008881fff094698f24800d37767703aaf7a594",
+   "note": "'Vulnerable to habitat […]' carries the first two sentences. 'Population has declined […]' carries the third, with the hedge 'in part' kept and no figure given.",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tympanuchus pallidicinctus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The booming display",
+   "key_sha256": "2ac5de13377b1265f4c1379d168247896fb32d8d7da657c79249cbd941fe286a",
+   "note": "The part under the title covers mating displays: the 'booming' call […] them, the gular sacs inflated for them, and the places chosen for leks. 'The booming display' names that subject and claims nothing more.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Behavior/p1/s2"
+   ]
+  }
+ ]
+}

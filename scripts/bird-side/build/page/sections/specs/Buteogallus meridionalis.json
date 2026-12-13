@@ -1,0 +1,447 @@
+{
+ "bird": "Buteogallus meridionalis",
+ "slug": "savanna-hawk",
+ "name": "Savanna Hawk",
+ "sources": {
+  "wikipedia": "Savanna_hawk",
+  "wikidata": "Q600791"
+ },
+ "why": [
+  "The lead is the long legs: the article singles them out, with the upright way the bird perches and its hunting on foot. The article is short, so the page is short too.",
+  "The few words of Wikipedia’s that a page of this length may show go to the length, the weeks to fledging and two food words; the weights and the clutch are Wikidata’s, and the old book of Argentina adds its measures, its colours and one bird’s meal."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The long legs",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This large bird of prey stands on strikingly long legs, and it sits very upright on its perch.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It also goes hunting on foot.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "46–61",
+        "unit": "cm",
+        "as": "46–61 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1880s book says:",
+        "stat": {
+         "id": "len-book",
+         "word": "size1",
+         "from": "whole length 20·0 inches",
+         "to": "tail 8·3"
+        }
+       }
+      },
+      {
+       "kicker": "How heavy, a female",
+       "stat": {
+        "id": "weight-f",
+        "wd": "P2067:3"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight-f",
+        "label": "Female"
+       },
+       {
+        "label": "Male",
+        "stat": {
+         "id": "weight-m",
+         "wd": "P2067:2"
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "An adult’s body is rufous, mottled with grey above and finely barred with black below.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its wings are long and broad, with black flight feathers; black and white bands cross the tail, and the legs are yellow.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A young bird looks much the same, but it is darker and duller above and paler below, where the bars are coarser, and it has a whitish stripe over the eye.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look-book",
+      "say": "An 1880s book on the birds of Argentina describes the bird as slaty grey above and clear rusty red below, with a broad white band across the middle of its black tail; it calls the feet yellowish brown.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is open savanna and the edges of swamps.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1880s book on the birds of Argentina found it in the woods and marshes along the Plata basin.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "small mammals"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "large insects"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “small mammals” and a beetle for “large insects”. Both are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It also eats fish, eels among them, crabs and spiders, frogs and toads, snakes and lizards, small birds, and roots.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1880s book on the birds of Argentina tells of one female, full of food, whose stomach held only young grasshoppers.",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Wikipedia’s article, too, names grasshoppers among the large insects it eats.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wd": "P7725"
+       }
+      },
+      {
+       "kicker": "Weeks until it fledges",
+       "stat": {
+        "id": "fledge",
+        "fig": "6.5–7.5",
+        "unit": "weeks",
+        "as": "6.5 to 7.5 weeks",
+        "on": [
+         "wp:Reproduction/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It builds in a palm tree: a nest of sticks, with grass for a lining.",
+      "on": [
+       "wp:Reproduction/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "egg1",
+      "say": "The single egg is white.",
+      "on": [
+       "wp:Reproduction/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Usually it perches high up in the open and swoops on prey from there.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "When it calls, it gives a loud scream.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "ARG",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "the northern portion of the Argentine Republic",
+       "to": "the northern portion of the Argentine Republic"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "along the Plata basin",
+       "to": "along the Plata basin"
+      },
+      "why": "the basin of a river, not a land; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "ranging south to Buenos Ayres",
+       "to": "ranging south to Buenos Ayres"
+      },
+      "why": "the southern end of the range, a limit; and no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Argentina is filled whole, though the book places the bird only in the northern part of that land and along the Plata basin, south to Buenos Ayres. The Plata basin is a basin, not a land, and Buenos Ayres is named as the southern limit of the range: neither is drawn.",
+    "on": [
+     "habitat1"
+    ]
+   },
+   "map_note": {
+    "text": "Argentina is filled whole from a book of 1888–89, though the book places the bird only in the north of that land and along the Plata basin, and Wikipedia’s sentence takes the breeding range no further south than central Argentina. That sentence tells the range only by its ends: Panama, Trinidad, Bolivia and Uruguay are named in it only as ends of the range and are not filled, and the lands between the ends are not named. California, where the bird has only been reported, is not filled.",
+    "of": [
+     "map1",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds from Trinidad and Panama in the north as far south as central Argentina, Uruguay and Bolivia.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1880s book placed it in the north of Argentina and along the basin of the Plata, south as far as Buenos Ayres.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It has also been reported from California: in Alameda County in 1973 and in San Diego County in 1974.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Where grass is burning, several of these hawks may gather.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It used to be placed in another genus, Heterospizias.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1880s book on the birds of Argentina has it under that older name, Heterospizias meridionalis, and calls it the Brown Buzzard.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikipedia’s article gives one weight, 845 g.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "it is Wikidata’s weight of a female, less the fraction of a gram; the page shows Wikidata’s two weights, which tell male from female, and does not set the same number beside them a second time"
+  },
+  {
+   "say": "Wikidata also holds a mass of 74 gram, marked “birth weight”.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "the item does not say whether this is the egg or the chick; a page cannot name it"
+  },
+  {
+   "say": "The article writes the bird’s scream out in letters.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "a sound is not written out in letters on a page; the line says only that the bird screams loudly when it calls"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The legs: Wikipedia calls them yellow, the 1880s book calls the feet yellowish brown. Both stand on the page, each with its source.",
+  "The weight: the article has one figure, 845 g; Wikidata has 764 g for a male and 845.8 g for a female, from a paper on avian body sizes. The page shows Wikidata’s pair on a ruler and does not show the article’s figure, which is the female’s to the gram.",
+  "The clutch: the article and Wikidata agree on one egg. The figure on the face is Wikidata’s, which costs none of the article’s few words; the line under it rests on the article.",
+  "Wikidata’s wingspan (130.5 cm) and its days on the eggs (39) rest on a work that this site links and never copies; neither is shown. No note says that a wingspan was not found, because the item has one.",
+  "The length: the 1880s book’s whole length of 20·0 inches is about 51 cm and lies inside the article’s span; the book’s words stand under the figure as the book prints them, in inches.",
+  "The map, Argentina: the book names the northern part of the land and the Plata basin south to Buenos Ayres; the set has no part of Argentina, so the land is filled whole and the line under the map says so. The article ends the breeding range in the middle of Argentina; that end adds nothing to the book’s fill.",
+  "The map, the ends of the range: the article tells the breeding range only by its ends and names no land between them. The page first filled the four lands named as ends beside Argentina (Panama, Trinidad, Bolivia, Uruguay). A second reader doubted Panama, Bolivia and Uruguay, because words that only limit a range are not drawn; with those three out, the reader of the line under the map doubted that Trinidad alone stayed filled, since the sentence names it in the same way. All four are now left plain, and the line under the map says that they are named only as ends. The case is open for a decision.",
+  "The map, Trinidad: the sentence names the island, and the set has the island as an area of its own; while the place stood, that area was filled and not the country with Tobago, and its reader held it.",
+  "The map, California: the article has two reports from that state, of 1973 and 1974, and no more; the state is not filled, and the sentence gives the map no word.",
+  "The book’s account is of the bird in Argentina alone, under the name Heterospizias meridionalis and the English name Brown Buzzard; the page tells both in its part on names."
+ ],
+ "status_read": []
+}

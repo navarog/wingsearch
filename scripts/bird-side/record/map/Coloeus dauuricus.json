@@ -1,0 +1,34 @@
+{
+ "bird": "Coloeus dauuricus",
+ "fills": [
+  {
+   "area": "su-CHI",
+   "kind": "lives",
+   "words": "China",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PRK",
+   "kind": "winters",
+   "words": "Korea",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KOR",
+   "kind": "winters",
+   "words": "Korea",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "JPN",
+   "kind": "winters",
+   "words": "Japan",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

@@ -1,8 +1,7 @@
 @if (stats$ | async; as stats) {
-  <div class="stats-container" [ngClass]="{mobile: mobile}">
-    <!-- The rulings toggle used to live here, but at 71px it was what pushed the habitat
-         column out of the 652px panel header. It is in the search form's right-hand column
-         now (`.rulings-wrapper`), which had room. -->
+  <div class="stats-container">
+    <!-- The rulings toggle used to live here, among the counts. It is in the search form's
+         right-hand column (`.rulings-wrapper`), which had room for it. -->
     <!-- Each count is a button: the keyboard reaches it, Space and Enter press it, and a screen
          reader is told its count and its picture's name, and whether it is pressed. A count of a
          kind of card is pressed while that kind is in the list. Its tooltip says what the next
@@ -41,7 +40,7 @@
     <!-- A habitat has three states (search/three-states.ts): it is pressed while it filters, its
          name says "excluded" where the birds must not live there, as a food's does, and it is
          described by the line of its state, which also says what the next press does. -->
-    <div class="habitat-container" [ngClass]="{mobile: mobile}" role="group"
+    <div class="habitat-container" role="group"
       [attr.aria-label]="words('Filter birds that can live in a specific habitat')"
       appTip="Filter birds that can live in a specific habitat">
       <button type="button" appCount="filter-habitats" countOf="forest" class="stats-entry"

@@ -1,0 +1,1001 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male marsh warbler weaves striking copies of many other birds’ voices into his own song. That song is what the bird is best known for.",
+   "key_sha256": "fb130ecdbc1318f832c008106b1675637b61d72192d66c345c2c1d1a96c3a730",
+   "note": "Matches 'Each male marsh […]' and 'best known for […]'. Leaving out the rare females is an allowed omission.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "copies",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Species one male copies, on average: 75 species",
+   "key_sha256": "6c42efd0f3374126449125a54a0eca8f8484b197b17b7d787c07a532ca356aec",
+   "note": "'On average, each […]' gives the same number, unit and hedge.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He copies rather more African birds than northern ones.",
+   "key_sha256": "0552b78838a4aece3cad8c8aca69f2284d9c3ccdbaaf7086b8ae1eb0025815e8",
+   "note": "'with rather more […]' keeps its 'rather'. The sentence's 'on average' governs the 75 count, and the comparison still holds in the line.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All this learning seems to happen early: in the summer when he hatches, in Asia or Europe, and during his first winter in Africa. What he hears in later years he does not add.",
+   "key_sha256": "dc92439824568ed7fb452563482556409f069498298fb358bf9c799b6abcbce1",
+   "note": "'All learning seems […]'; the line keeps 'seems'. 'calls of birds […]' matches the last sentence.",
+   "rests_on": [
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most often he copies other passerines. But calls of birds of other kinds, such as waders, pigeons and hornbills, have been noted in his song too.",
+   "key_sha256": "915c24384c65e999dc59adacecbf22bd7d3787f5da8808e2a9398296501922a8",
+   "note": "Matches 'Other passerines are […].'",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the male does not skulk like the Reed-Warbler: he boldly pours out a song far more melodious and imitative than those of the other birds of his genus.",
+   "key_sha256": "ac75656860c2fa77280708b84072558aff68b9cebba4902b99cb95cde51545ba",
+   "note": "Saunders, An Illustrated Manual of British Birds, 1899, is a book of 1899: 'not skulking like the Reed-Warbler, but boldly pouring out a song far more melodious and imitative than that of its congeners'. 'Other birds of his genus' fairly renders 'congeners'.",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A warbler of medium size. Male and female look alike.",
+   "key_sha256": "2a4bf12879d718e43d1716ff501af06f23b9fc5415f4bba441ec5b1ca91b9dfd",
+   "note": "Matches 'This is a […]' and 'The sexes are […].'",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks very much like several of its relatives, the reed warbler among them, and can easily be mixed up with them. The male’s song helps to tell it apart: no other bird of the genus copies other birds to any real extent.",
+   "key_sha256": "86b3415d81f941b936d207e1d4ef2ef8fe91ee0ee5c4c70b2a622b5f3f60d7d8",
+   "note": "Matches 'very similar in […]' and 'no other member […]'.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In western Europe it breeds mainly among rank plants where the soil is damp or flooded for part of the year. It is especially drawn to tall herbs such as meadowsweet, nettles and willowherbs, and to low woody plants such as young osiers.",
+   "key_sha256": "24e37189a814845ad1a4623293b13ed3b7a2b82e6ae3a5937737b178ce5ab6c1",
+   "note": "Matches 'In western Europe ... breeds mainly in […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pure beds of reed, the reed warbler’s favourite home, it tends to avoid.",
+   "key_sha256": "7e4ab71bbac1e2e18df6e4a540e318f80df6aee3477d35da8908b51b75ba529b",
+   "note": "Matches 'tends to avoid […]'; the line keeps 'tends'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it does not frequent reeds, and often breeds in cornfields far from any water but a small brook, though usually in some swampy thicket or osier-bed.",
+   "key_sha256": "25fa21300001904ad214736e64bff468b2c74bc875d283108f60d5813df8540d",
+   "note": "Matches Saunders 1899: 'does not frequent reeds, but often breeds in cornfields, far away from any water except a small brook, though usually in some swampy thicket or osier-bed'. The 'often' and 'usually' are kept and the source year is right.",
+   "rests_on": [
+    "voice7"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Africa it winters mainly in dry places with plenty of plants.",
+   "key_sha256": "57d385a36a8a78da0cf38b2216876753045a331b2298a426ce05538684c7ff08",
+   "note": "'in Africa winters […]'. The hedge 'mainly' is kept, and 'plenty of plants' is a plain rendering of 'well-vegetated'.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "alt-geo",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high up it is found in Georgia: up to 3,000 m",
+   "key_sha256": "d0d7a6955644b1144d7efcba2e054d46cc41662f23a1ccaee6f55790c7a566af",
+   "note": "'occurs at altitudes […]'. The figure, unit, 'up to' and place all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "alt-win",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high up it uses scrub, thickets and wood edges: up to 2,400 m",
+   "key_sha256": "3be3604dc6017e8d924538a46b889c2adfab3cd5af96cf0e240ff5bcb3af8375",
+   "note": "'from moist scrub […]'. The figure and 'up to' match. The name drops 'moist' and 'dense' but claims no more than the sentence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects are most of its food. Some spiders are taken too, and a small number of snails.",
+   "key_sha256": "8d0fff938f098e2c0832041b8c442586bc9e24af027973d255e0cd75bfd7a4da",
+   "note": "'mostly insectivorous, but […]'. 'Most of its food', 'some' and 'a small number' keep the hedges.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Generally it picks insects off the plants; sometimes it takes them from the ground or snatches them in mid-air.",
+   "key_sha256": "b9863a27d799c0d874082087a21b9e93d8ecd46357b57db3856c8688c481a67c",
+   "note": "'generally gleans insects […]'. The hedges 'generally' and 'sometimes' are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In autumn it may eat a few berries.",
+   "key_sha256": "5aeb22ac84f01f5847239fee1acfd5e9054de1fc1083c32d7c7677d6adbb30ba",
+   "note": "'In autumn small […]'. 'May' and 'a few' are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–6 eggs",
+   "key_sha256": "7b9d8bd7de15064963a9d65e90c328c982b31fa1a5c87a584f800883db1d9372",
+   "note": "'Three to six […]' matches 3–6 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "season",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The breeding season, in mainland Europe at least: 52–55 days",
+   "key_sha256": "485a9419c6f0347768818db7dcca5045c25ab8762635921753cccfa008bc88ff",
+   "note": "'In continental Europe […]'. The span and the 'at least' qualifier are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It builds a cup-shaped nest, mostly out of leaves and plant stems, usually in thick growth and at no fixed height.",
+   "key_sha256": "6ab9cdac7f3ae5cb35ac78d947cef5bb9b35cd4d594cbaa215ebf3ec564e90bb",
+   "note": "'a cup, made […]'. 'Mostly' and 'usually' are kept, and 'at no fixed height' renders 'at varying heights'.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the nests never hang over the water, though they are often close to it, in low bushes or among rank meadow-sweet, cow-parsnip and nettles.",
+   "key_sha256": "131f6ebdb7d58b88f19823a5da340d548cbd3c4543fabdadcd2f808aab9dc9d6",
+   "note": "Matches \"The nests never overhang the water, although often close to it, in low bushes, or among rank meadow-sweet, cow-parsnip and nettles\" (Saunders, 1899).",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the eggs: their ground colour is much whiter than in the Reed-Warbler’s, with spots and blotches of olive-brown and violet-grey.",
+   "key_sha256": "90f528390f86875ea6d8707833e177a263a51bace8977f3e046ffbdcae84fd20",
+   "note": "Matches \"much whiter in their ground-colour than those of the Reed-Warbler, with spots and blotches of olive-brown and violet-grey\" (Saunders, 1899).",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually has just one mate. Yet the birds tend to take a new mate every year, and they do not necessarily come back to nest where they nested before.",
+   "key_sha256": "adcabca48be422f374290b4310ef3a0a32a1bcc3cfc511e3747395b66748394f",
+   "note": "Keeps \"usually monogamous\" and \"tend to choose […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where they breed, each defends a territory. The territories often lie in groups, as loose colonies.",
+   "key_sha256": "20fbbed16059f453c717e8d3c0a84ef46da277d44f5ba485da436122353f434d",
+   "note": "Keeps \"territorial, with territories […]\" on the breeding grounds.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females may sing a simple song with no copies in it. Only very occasionally does a female sing the copying song.",
+   "key_sha256": "3c239b674a3416166e0fab6223a8fbd730a12e6142d2100f71c323203820e8ee",
+   "note": "Keeps \"Females may utter […] the imitative song \"very occasionally by females\".",
+   "rests_on": [
+    "wp:Description/p2/s7",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "England is filled whole, though the book tells of the bird only in Somersetshire, near Bath, in Gloucestershire and in Oxfordshire. Russia is filled in its European part: the book names South-western Siberia apart, as an end of the range. Africa is filled whole for the book’s “many parts of Africa”.",
+   "key_sha256": "c221c0d5c7d3e0945a84b3bdcdf272597281b43fcb84c4fb8ff5e8a32ee1b21b",
+   "note": "This describes the legend and the map rightly. England is filled from Somersetshire (Taunton), Bath, Gloucestershire and Oxfordshire. Russia (in Europe) is filled, with \"to South-western Siberia\" listed as not drawn. Africa is filled under Winters for \"wintering in many parts of Africa\".",
+   "rests_on": [
+    "nest1",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding lands lie in the middle latitudes, across Europe and into western Asia. They start at the English Channel and stop about 70 degrees east.",
+   "key_sha256": "107713da8ff038c7b37cba9c8fca3dfec0d10b2288905a27ce9a0c44f7c0dc91",
+   "note": "Matches \"breeds in the […]\", keeping \"about\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says Denmark, and Revel in Estonia, appear to be the northern limits of where it breeds. Wikipedia’s article says the range has grown northward in recent decades: more and more of the birds breed in north-west Russia and in Scandinavia.",
+   "key_sha256": "f88a1362969526fd502f682c59f9be06c3eac6c445d53600b42bbc586d59bbf4",
+   "note": "The book says \"Denmark, and Revel in Esthonia, appear to be the northern limits of the breeding-range\" (1899). The article says \"In recent decades […]\".",
+   "rests_on": [
+    "nest3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main winter home is the south-east of Africa, from Cape Province up to Zambia and Malawi in the north.",
+   "key_sha256": "c63b02197529211bac366cb414e636a859cf1fe284bfca9c1b8a9ae8c12efe91",
+   "note": "\"winters mainly in […]\": the hedge \"mainly\" is kept as \"main winter home\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the way from Europe to Africa they tend to go by the Middle East. Many cross Arabia and come to Africa at the Red Sea coast of Sudan.",
+   "key_sha256": "5909963d7fcd4890c6c9711b7261edfc2d442dd063aae140669248fb9195ee78",
+   "note": "Matches \"tend to migrate […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across the world its numbers are believed to be going up. It is a common bird in much of the range where it breeds, and in some areas it is spreading.",
+   "key_sha256": "bd85dc9bae5652ba97252fd4430124f25d369849b88abf31bc23329320927637",
+   "note": "The line keeps the hedge of 'is believed to […]' as 'believed to be going up', and 'common over much […]' is carried faithfully.",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "con-pop",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By an estimate, there are 10 to 27 million marsh warblers in all.",
+   "key_sha256": "3ee7800e23bc3408161fa4240430c9c97fc1f5df18f2d0a0af8be036a85bb0e0",
+   "note": "'It is estimated […]': the line keeps the hedge and the span.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Britain it was never a widespread bird. From the 1930s on it vanished from many areas, and by now it has all but died out there as a breeding bird. Why it declined is not fully understood.",
+   "key_sha256": "5cde4ed63a12840991bcb194141f62a7e34b69ac205305996f19c4c05d7f6ba9",
+   "note": "'never widespread', 'disappeared from many […]' and 'not completely understood' all match the line.",
+   "rests_on": [
+    "wp:Conservation/p2/s1",
+    "wp:lead/p2/s3",
+    "wp:Conservation/p2/s6"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "pairs",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs recorded in Worcestershire each year, by the 1970s: 40–70 pairs",
+   "key_sha256": "50c47746a09fa1ae5e2afbc1b3e5a67a4872bacc84f42db2509d21362eefced9",
+   "note": "'By the 1970s … only in Worcestershire […]': the figure, the unit and the name of the row all match.",
+   "rests_on": [
+    "wp:Conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once the young can fend for themselves, the grown birds usually soon leave the breeding grounds. The young follow about two weeks behind them.",
+   "key_sha256": "ee2247e6cd8b9c248da0083ebe50e8ff9dd17154a90f5282052101e06969d560",
+   "note": "'Adults usually leave … soon after their […]': the line keeps both 'usually' and 'about'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may breed on brownfield sites in towns where suitable plants grow: in Berlin, for instance.",
+   "key_sha256": "283696ba205914d519240e395487816afc15ea4e6aa32792a6794207f1a122c7",
+   "note": "'It may breed […]': the line keeps 'may' and names only Berlin, as an example.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where its range ends in the north and west, as in England, the birds tend not to arrive until late May or early June.",
+   "key_sha256": "8c741b851974412cfb28cfd63a2827793a4f255f644d0544a512b6cfe5e118ae",
+   "note": "'On the western […]': the line keeps the hedge 'tend' and the time.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s5"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Palustris, the second word of its scientific name, means “marshy” in Latin.",
+   "key_sha256": "5645d2252cb24b0e97a56ff8b9bb2271fe9f801cacb67d82940527558d311c56",
+   "note": "'The specific palustris […]'', and the binomial is given as Acrocephalus palustris, so palustris is the second word.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that in French it is called the ‘Verderolle’, and finds the name fitting.",
+   "key_sha256": "b1e692a2f88d56236d099980f8373ac948adaa1033f1a225e57946051b5e3fb4",
+   "note": "The ground is Saunders, An Illustrated Manual of British Birds, 1899, p. 82: 'The ‘Verderolle,’ as it is appropriately named in French'. A book of 1899 is the right kind of source and year, and 'appropriately named' carries 'finds the name fitting'.",
+   "rests_on": [
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: the weight of a grown bird. Read for it: Wikipedia, “Marsh warbler”, the revision of 1 June 2026: no sentence, list, table, caption or box gives a weight. Wikidata, item Q210422, as it stood on 3 December 2026: one mass, 1.85 gram, marked “birth weight”; none of a grown bird. Saunders, 1899, pp. 81–82: none.",
+   "key_sha256": "ba8356557587ea4800d30217924a3837bd12c1c6a3a00aff0f1d7d987f8daf53",
+   "note": "No sentence, list, caption or box of the article gives a weight. Wikidata's only mass is 1.85 gram, marked 'birth weight'. The Saunders passages (pp. 81–82) give a length and a wing but no weight."
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mainly a lowland bird.",
+   "key_sha256": "bad674951a74b7dac69da535773f9dace2aa5b4f9f8a45ccc42556ce52928dd9",
+   "note": "\"It is principally […]\" carries \"mainly a lowland bird\", and the hedge is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Insects” and “berries” are Wikipedia’s words.",
+   "key_sha256": "a46abf2f16ddd6cfe261c0a813a4e8dc40e0d85b181c734c359bfe2eaa8229bf",
+   "note": "The beetle picture is held as a stand-in for \"insects\". Both \"insects\" and \"berries\" appear in the Wikipedia sentences given.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Denmark, and Revel in Esthonia”, and the map does not draw it: the book gives the two as limits: they “appear to be the northern limits” of where it breeds.",
+   "key_sha256": "a8663a74b6b502f6123f4ed7ed226a42a701b9489ede4955252fcbadc79b4270",
+   "note": "The book says Denmark and Revel \"appear to be the northern limits of the breeding-range\", so they are limits and are rightly not drawn.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to South-western Siberia, Turkestan and Persia”, and the map does not draw it: ends of the range (“eastward it extends … to”): the book says how far east it goes.",
+   "key_sha256": "ac318a758a9b88dc0d4d3d7c7057c526a9c282bffd3d9115e7fe0ca3991899a6",
+   "note": "\"eastward it extends across Russia to South-western Siberia, Turkestan and Persia\" gives how far east the range goes, which is an end of the range.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far south as Natal”, and the map does not draw it: a limit (“as far south as”): the book says how far south in Africa it winters.",
+   "key_sha256": "63076aeb8f8d592be69e0c6619686caa07cb9540f65b3568188810618aa5a730",
+   "note": "\"the bird wintering in many parts of Africa, as far south as Natal\" is a southern limit of the winter range within Africa.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “South of the Baltic it is generally distributed in suitable localities throughout Europe, except in the extreme west”, and the map does not draw it: Europe with two parts taken out, each told by a direction (south of a sea, not the extreme west); the book names no single land of it here.",
+   "key_sha256": "f0814e2a8834e99316a3ce7f01a05d36141e51967e6ba3d430cb04328b74d91d",
+   "note": "\"South of the Baltic ... throughout Europe, except in the extreme west\" is told by directions and names no single land, as the line says.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “undoubtedly breeds in Picardy, and as far west as Normandy”, and the map does not draw it: the book names the two to say how far west it breeds (“as far west as”), and names no country with them.",
+   "key_sha256": "fec608df0ebeba202b89d05854de9153b53b7844116fa4775d3228726a92e434",
+   "note": "\"breeds in Picardy, and as far west as Normandy\" gives a western limit, and the sentence names no country.",
+   "rests_on": [
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Spanish Peninsula”, and the map does not draw it: the book says that no specimens have yet come from there.",
+   "key_sha256": "a2c6f7f4e2063294ef32831ee14e9e849b6d8f81eda3442a7c2287552cdf222c",
+   "note": "\"as yet no specimens are forthcoming from the Spanish Peninsula\" says no specimens have yet come from there.",
+   "rests_on": [
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for France and Georgia, which sentences of Wikipedia’s add. The book’s Europe south of the Baltic is not drawn, so the map is empty between France and Russia. Africa is filled whole as winter land; the line below on the winter says where in Africa the bird mainly winters.",
+   "key_sha256": "dd04f3ba2a7e0ec9336bcb5c29b1043b7aca11bbad998ce130224eb3c8f34936",
+   "note": "England, Russia and Africa rest on the 1899 book. France rests on Wikipedia's \"northern France\" and Georgia on Wikipedia's \"in Georgia\". Europe south of the Baltic is listed as not drawn, and Africa is filled under Winters while the Wikipedia line gives \"winters mainly in […]\".",
+   "rests_on": [
+    "nest1",
+    "nest3",
+    "nest3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “first noticed in England as a spring-visitor”. The legend’s word rests on: “several nests have since been found”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ee54eee5acec2b9d7bd50fcebdd9afa85f5ef5ee1e7d37535919effbc673af4a",
+   "note": "The book names England and says the bird is found there (\"first noticed in England as a spring-visitor\"), and \"several nests have since been found near Bath, as well as in Gloucestershire\" carries Breeds. The book means only part of England (Somersetshire, Bath, Gloucestershire, Oxfordshire), which is no fault under the rule.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “the breeding-range of the Marsh-Warbler; while eastward it extends across Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d2537794249e173648f5bde1a38b8787fe85ea40e43ca8e3fb328a10fea1916a",
+   "note": "The book says the breeding range \"eastward ... extends across Russia to South-western Siberia\", so it names Russia as part of the breeding range. Setting Siberia apart fits the European area; that the book may mean only a part of it is no fault under the rule.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Africa” (a continent of the map’s set; it holds: Angola, Ilemi Triangle, Burundi, Benin, Burkina Faso, Botswana, Central African Republic, Ivory Coast, Cameroon, Democratic Republic of the Congo, Republic of the Congo, Comoros, Cape Verde, Djibouti, Algeria, Egypt, Eritrea, Canary Islands, Ethiopia, Mayotte, Gabon, Ghana, Guinea, The Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Malawi, Namibia, Niger, Nigeria, Madeira, Rwanda, Western Sahara, Sudan, South Sudan, Senegal, Sierra Leone, Somalia, São Tomé and Príncipe, Eswatini, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa (main part), Zambia, Zimbabwe) is filled whole and listed under “Winters”, for these words of the book: “the bird wintering in many parts of Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e56ca57f430ee113cc05d25275f93fec9857e14df01500603934433030d43849",
+   "note": "\"the bird wintering in many parts of Africa\" names Africa as a winter home. It means only parts of it, which is no fault under the rule; \"as far south as Natal\" is a limit, not a separate fill.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “France (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “northern France”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "46a7410f1ea3d8480b69dd6bf46cf4b31b066e811a5b277e007db35a5bf665ff",
+   "note": "The sentence says \"breeds, or has […]\". The hedge \"or has bred\" leaves open that breeding there is only past, so the plain \"Breeds\" fill may say more than the grounds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Georgia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Georgia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b37ffcb4ed6bc1ce8e7dfd60158c9fe548456f68514453143fba902e190da73a",
+   "note": "\"occurs at altitudes […]\" states that the bird occurs in Georgia, without a hedge on its presence there, which carries \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a653e85888e0fa680e7293536323a9102a4db1d01cc06357c579ea6697a7a025",
+   "note": "The sentence says \"the IUCN categorises […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The copycat song",
+   "key_sha256": "b74e0f921090841609c38904456dc98f7124554d50866b9c9947863815368801",
+   "note": "The grounds say it \"is best known […]\" and that it incorporates \"imitations of […]\". \"The copycat song\" claims no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s3",
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, in an 1899 book",
+   "key_sha256": "afe0c0427d14add3336edb58c698a82c1d959d17c39eeba7a456df19320c88c4",
+   "note": "The 1899 book gives \"Length 5·25 in.\", which is 13.3 cm. The label names the right kind of source and year.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "0cf14b0baf9a144b5e0275d900d3ccaabece09a9dcbf25170e53ece1b3ff6e14",
+   "note": "Wikidata gives \"wingspan: 20 centimetre\", and \"Wings spread\" names a wingspan.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "6f7e22e8d634723e16404ff528e26560c52480d1016c8be2cd0bd10da4e0e856",
+   "note": "The 20 cm figure comes from Wikidata's item Q210422, \"wingspan: 20 centimetre\".",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "686dac9029c1ad8e704db29c13eba51dd89e6693429a27b46d1f3e986740ccd5",
+   "note": "The row stands over \"Length 5·25 in.\" (13.3 cm), and \"Its length\" names that figure.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "2dcca76e5f8d1a7df5a994caaabcb90d8bb6c883a3ca9cc6a75c6e06239b4432",
+   "note": "Wikidata gives 'wingspan: 20 centimetre', and 'Its wings, spread' names the wingspan, not the wing length.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c7d6d5c376fa271aa9f2eb22fd99bfe13a94e8b06d7bfbc1a13bf549945130b6",
+   "note": "Under the title stand the length (5·25 in.), the wingspan (20 cm), 'medium-sized', 'sexes are alike […]' and the similarity to relatives. All of these are size or look, so the title claims nothing more.",
+   "rests_on": [
+    "number1",
+    "wd:P2050",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:lead/p2/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "ff140f7daabb41cdcfe7342e47b691ae601fa9828e707ff8ec266c4d83bcd095",
+   "note": "The quotation is from Howard Saunders, An Illustrated Manual of British Birds, 1899, so 'An 1899 book' names the right kind of source and year.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on",
+   "key_sha256": "74c960ca85d85d55744e11ad1a286318bd369b8f13f0461c466b79306c7160c4",
+   "note": "Wikidata says 'egg incubation period: 13 day', and 'Days the eggs are sat on' is a plain wording of the incubation period.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "b41d355679ffb4a81971fa9720e1ee5c097d0693208c2ac3342be88bbb8f0376",
+   "note": "The 13 days figure comes from Wikidata's item Q210422 ('egg incubation period: 13 day'), so 'Wikidata's figure' is right.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', which is what the page shows after these words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "England is filled whole, though the book tells of the bird only in Somersetshire, near Bath, in Gloucestershire and in Oxfordshire. Russia is filled in its European part: the book names South-western Siberia apart, as an end of the range. Africa is filled whole for the book’s “many parts of Africa”.",
+   "key_sha256": "62d345d0e3aab535f1d15109530df467ed936db3da51eadb8634de19c1ba0918",
+   "note": "The book names Somersetshire (Taunton), near Bath, Gloucestershire and Oxfordshire for England. It says the range 'extends across Russia to South-western Siberia', so Siberia is the end of the range. The line rightly calls 'many parts of Africa' a fill of Africa whole; all of this matches the map's legend.",
+   "rests_on": [
+    "nest1",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Georgia, which a sentence of Wikipedia’s adds. The book’s Europe south of the Baltic is not drawn, so the map is empty between England and Russia. Africa is filled whole as winter land; the line below on the winter says where in Africa the bird mainly winters.",
+   "key_sha256": "df9e3a310e6c6f62c1a47e58c4334da7a0df6e0bbca99ce6790ebe6de49ac9f2",
+   "note": "The map fills England, Russia (in Europe) and Africa from the 1899 book, and Georgia from Wikipedia's 'occurs at altitudes […]'. 'South of the Baltic … throughout Europe' is listed as not drawn, so nothing is filled between England and Russia. The winter line keeps the hedge of 'winters mainly in […]' as 'main winter home'.",
+   "rests_on": [
+    "nest1",
+    "nest3",
+    "nest3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "which",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "England is filled whole, though the book tells of the bird only in Somersetshire, near Bath, in Gloucestershire and in Oxfordshire. Russia is filled in its European part: the book names South-western Siberia apart, as an end of the range. Africa is filled whole for the book’s “many parts of Africa”.",
+   "key_sha256": "dfb5b1450b0efbb0cf4ac8ee16c860c311be6f5a1df6a32d0c1f46ad48828f97",
+   "note": "The book names Somersetshire (Taunton), Bath, Gloucestershire and Oxfordshire for England. It gives 'to South-western Siberia' only as an eastward limit, which is not drawn. It speaks of 'many parts of Africa' without naming any part, so filling Africa whole follows T7/T8, and the line says each of these things correctly.",
+   "rests_on": [
+    "nest1",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Georgia, Norway and Sweden, which sentences of Wikipedia’s add. Norway, drawn as its main part, and Sweden are filled for the word Scandinavia. The book’s Europe south of the Baltic is not drawn, so the lands south of that sea between England and Russia stay plain. Africa is filled whole as winter land; the line below on the winter says where in Africa the bird mainly winters.",
+   "key_sha256": "f6988267902af30efff8278d3bc41011da5ee8fc864cd7020a4dda91f45ca014",
+   "note": "The legend shows the 1899 book's fills plus Georgia, Norway (main part) and Sweden from Wikipedia, with Scandinavia under entry T3. 'South of the Baltic… throughout Europe' is listed as not drawn, and no land between England and Russia is filled (Kaliningrad is unfilled per T16). The winter line rests on 'winters mainly in […]'.",
+   "rests_on": [
+    "nest1",
+    "nest3",
+    "nest3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the areas “Norway (main part)” and “Sweden” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Scandinavia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it. This place rests on an entry of the map’s list of ruled words, “Scandinavia”, and not on the rule of names. The source’s words name a peninsula that two lands share, and the map’s set has no area of that name. The map’s owner has ruled (7 Dec 2026) that these words are drawn as “Norway's main part and Sweden”: the main part of Norway (without Svalbard and Jan Mayen) and Sweden are filled, each whole, and no other land. The entry’s standing: the owner of the pages, 7 Dec 2026 (the table of words, row 6). Judge the place by the entry.",
+   "key_sha256": "ec3e086a1e6c6c23babb0490a337517ef891cae49d4616cb8ee43b04118e058e",
+   "note": "'increasing numbers of […]' gives Scandinavia as a breeding place with no hedge. Entry T3 draws it as Norway's main part and Sweden, which is what the map does under 'Breeds'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Acrocephalus palustris",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1d913ee45a769800049470ed08241584ac87e0cf22e9d63981f10978574b4edf",
+   "note": "Under the title stand the length, wingspan, weight, 'medium-sized warbler', 'sexes are alike' and the likeness to relatives, all of size and look. The song line serves telling the bird apart, and the title claims nothing beyond what stands under it.",
+   "rests_on": [
+    "number1",
+    "wd:P2050",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "ds:anage:15:00759:Adult weight (g)",
+    "wp:lead/p2/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  }
+ ]
+}

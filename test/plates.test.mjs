@@ -533,7 +533,7 @@ const CUT_ON_12_DECEMBER_CARDS_230_499 = ['230', '499']
 // The files told under "The plates that were edited on 11 and 12 December 2026" in the folder's README:
 // their pictures were cut on 11 December, and what the table has of them that is not of 4 Dec is of 5 and 11 December.
 const EDITED_ON_11_AND_12_DECEMBER = ['296', '436', '631', '668', '680', '684', '687', '695']
-// The files told under "The plate that was edited on 12 December 2026" in the folder's README:
+// The files told under "The plate that was edited on 12 December 2026: card 321" in the folder's README:
 // their pictures were cut on 11 December, and what the table has of them that is not of 4 Dec is of 11 December.
 const EDITED_ON_12_DECEMBER = ['321']
 const nameProblems = (records, lines = decisions.species, entries = speciesEntries) => foundByName.flatMap(id => {
@@ -2304,20 +2304,39 @@ test('the Emu\'s plate is held back while its record stands on the ground that r
 
 // The guide's lists of the plates that were looked at with a batch and not taken say what was so then. A plate of
 // such a list that came into the pack since is named in the list's first sentence as one that came in later, and no
-// other plate is: it is in the pack, or it is held back to be looked at again, which only a plate of the pack is.
+// other plate is: it is in the pack, or it is a plate of the pack that is held back to be looked at again. That
+// reason is the one by which a plate of the pack is held back by one line, and the sentence that it came in stands
+// while it is out. A plate of such a list whose bird has a record since that did not come in is named there as one
+// whose bird got a record later that is held back: a record that is held back for another reason, and a record that
+// was held back to be looked at again before the site ever showed its plate. No file says of a record which of the
+// two it is, so such a record is named here, with why.
+const HELD_BEFORE_IT_WAS_SHOWN = {
+    37: 'the Black-Crowned Night-Heron: the edit of the print its record is of was faulted in the change that brought the record',
+    60: 'the Canada Goose: the change that brought its record held the plate back with it, for what is not known of the print and no kind of note says',
+}
 const IN_WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve']
-const notTakenProblems = (guide, records = everything, lines = held) => {
-    const cameIn = id => id in records && (!(id in lines) || /^The plate is to be looked at again\./.test(lines[id].why))
+const notTakenProblems = (guide, records = everything, lines = held, neverShown = HELD_BEFORE_IT_WAS_SHOWN) => {
+    const outForALook = id => id in lines && /^The plate is to be looked at again\./.test(lines[id].why) && !(id in neverShown)
+    const cameIn = id => id in records && (!(id in lines) || outForALook(id))
+    const heldSince = id => id in records && id in lines && !outForALook(id)
     const lists = [...guide.matchAll(/\*\*What was not taken\.\*\*((?:[^\n]+\n)+)\n((?:- the [^\n]+\n)+)/g)]
     return lists.flatMap(([, head, list]) => {
-        const later = [...list.matchAll(/^- the ([^(\n]+?) \(card (\d+)\)/gm)].filter(([, , id]) => cameIn(id)).map(([, bird]) => bird).sort()
-        const said = head.replace(/\s+/g, ' ').match(/\((\w+) of them, ([^()]*?), came into the pack later/)
+        const birds = [...list.matchAll(/^- the ([^(\n]+?) \(card (\d+)\)/gm)]
+        const later = birds.filter(([, , id]) => cameIn(id)).map(([, bird]) => bird).sort()
+        const kept = birds.filter(([, , id]) => heldSince(id)).map(([, bird]) => bird).sort()
+        const flat = head.replace(/\s+/g, ' ')
+        const said = flat.match(/\((\w+) of them, ([^()]*?), came into the pack later/)
         const named = said ? [...said[2].matchAll(/the (.+?)'s(?:,| and|$)/g)].map(([, bird]) => bird).sort() : []
-        const start = head.replace(/\s+/g, ' ').trim().slice(0, 50)
+        const saidHeld = flat.match(/the birds? of (\w+) of them, ([^()]*?), got a record later, [^()]*?held back/)
+        const namedHeld = saidHeld ? [...saidHeld[2].matchAll(/the (.+?)(?:,| and|$)/g)].map(([, bird]) => bird).sort() : []
+        const start = flat.trim().slice(0, 50)
         return [
             ...difference(later, named).map(bird => `"${start} …": the ${bird}'s plate is in the list and came into the pack later, and the sentence does not say so`),
             ...difference(named, later).map(bird => `"${start} …": the sentence says that the ${bird}'s plate came into the pack later, and it did not`),
             ...(said && said[1] !== IN_WORDS[later.length] ? [`"${start} …": "${said[1]} of them" came into the pack later, and ${later.length} did`] : []),
+            ...difference(kept, namedHeld).map(bird => `"${start} …": the ${bird}'s plate is in the list and its bird got a record later that is held back, and the sentence does not say so`),
+            ...difference(namedHeld, kept).map(bird => `"${start} …": the sentence says that the ${bird} got a record later that is held back, and it did not`),
+            ...(saidHeld && saidHeld[1] !== IN_WORDS[kept.length] ? [`"${start} …": the birds of "${saidHeld[1]} of them" got a record that is held back, and those of ${kept.length} did`] : []),
         ]
     }).concat(lists.length >= 2 ? [] : [`the guide has ${lists.length} lists of plates that were not taken with their batch, and it had two`])
 }
@@ -2337,11 +2356,70 @@ test('the guide says of every plate that was not taken with its batch and came i
         /the sentence says that the Greylag Goose's plate came into the pack later, and it did not/)
     assert.match(notTakenProblems(guide.replace('(three of them, the California Scrub-Jay', '(four of them, the California Scrub-Jay')).join('\n'), /"four of them" came into the pack later, and 3 did/)
     // A plate of the pack that is held back to be looked at again came in all the same; one that is held back for
-    // another reason did not.
+    // another reason did not, and the sentence then has to say that its bird got a record that is held back.
     const again = { ...held, 325: { bird: 'Plains-Wanderer', why: 'The plate is to be looked at again. Its ground.' } }
     assert.deepEqual(notTakenProblems(guide, everything, again), [])
     const other = { ...held, 325: { bird: 'Plains-Wanderer', why: 'The cut loses the bird. Its ground.' } }
-    assert.match(notTakenProblems(guide, everything, other).join('\n'), /the sentence says that the Plains-Wanderer's plate came into the pack later, and it did not/)
+    const told = notTakenProblems(guide, everything, other).join('\n')
+    assert.match(told, /the sentence says that the Plains-Wanderer's plate came into the pack later, and it did not/)
+    assert.match(told, /the Plains-Wanderer's plate is in the list and its bird got a record later that is held back, and the sentence does not say so/)
+    assert.match(told, /"three of them" came into the pack later, and 2 did/)
+    // The same for the first plate that each sentence names as one that came in, whichever plates those are: the
+    // trial reads them from the guide and types no card, so it holds while one of them is itself out for a look.
+    const firstNamed = [...guide.matchAll(/\*\*What was not taken\.\*\*((?:[^\n]+\n)+)\n((?:- the [^\n]+\n)+)/g)].flatMap(([, head, list]) => {
+        const said = head.replace(/\s+/g, ' ').match(/\((\w+) of them, the (.+?)'s(?=,| and)[^()]*?, came into the pack later/)
+        const item = said && [...list.matchAll(/^- the ([^(\n]+?) \(card (\d+)\)/gm)].find(([, bird]) => bird === said[2])
+        return item ? [{ id: item[2], bird: said[2], count: said[1] }] : []
+    })
+    assert.ok(firstNamed.length >= 2, 'at least two of the guide\'s lists name plates that came into the pack later')
+    for (const { id, bird, count } of firstNamed) {
+        assert.ok(id in everything, `card ${id} has a record`)
+        assert.deepEqual(notTakenProblems(guide, everything, { ...held, [id]: { bird, why: 'The plate is to be looked at again. Its edit.' } }), [])
+        const out = notTakenProblems(guide, everything, { ...held, [id]: { bird, why: 'The cut loses the bird.' } }).join('\n')
+        assert.match(out, new RegExp(`the sentence says that the ${bird}'s plate came into the pack later, and it did not`))
+        assert.match(out, new RegExp(`"${count} of them" came into the pack later, and ${IN_WORDS.indexOf(count) - 1} did`))
+    }
+    // The Black-Crowned Night-Heron's record (card 37) is of another print than the one its list names, and is held
+    // back to be looked at again: the sentence as it once stood said that the plate came into the pack.
+    // Two more plates of that list have a record since (the Canada Goose's, card 60, and the Daurian Jackdaw's, card
+    // 455), and the list's sentence speaks of all three. So what follows is tried on the list as it stood when the
+    // Night-Heron's was its one such plate: the sentence with that bird's clause alone, and the records without the
+    // two that came after it. The guide as it is, with all three, is held by the test's first line.
+    assert.ok('37' in everything && '37' in held, 'this part of the test is about a record that is held back: card 37')
+    const alone = guide.replace(/(Ten more plates were looked at with it and were not taken then )\([^()]*\)/,
+        '$1(the bird of one of them, the Black-Crowned Night-Heron, got a record later, of another print, which is held back to be looked at again, as its line says)')
+    assert.notEqual(alone, guide)
+    const before = Object.fromEntries(Object.entries(everything).filter(([id]) => id !== '60' && id !== '455'))
+    assert.deepEqual(notTakenProblems(alone, before), [])
+    const cameInWords = alone.replace(/\(the bird of one of them, the Black-Crowned Night-Heron, got a record later, [^()]*\)/,
+        "(one of them, the Black-Crowned Night-Heron's, came into the pack later, by another print of the bird, as its line says)")
+    assert.notEqual(cameInWords, alone)
+    assert.deepEqual(notTakenProblems(cameInWords, before).map(problem => problem.replace(/^"[^"]*": /, '')), [
+        "the sentence says that the Black-Crowned Night-Heron's plate came into the pack later, and it did not",
+        '"one of them" came into the pack later, and 0 did',
+        "the Black-Crowned Night-Heron's plate is in the list and its bird got a record later that is held back, and the sentence does not say so",
+    ])
+    // And with the plate in the pack the sentence about a record that is held back is the one that is untrue.
+    const { 37: _, ...without } = held
+    assert.deepEqual(notTakenProblems(alone, before, without).map(problem => problem.replace(/^"[^"]*": /, '')), [
+        "the Black-Crowned Night-Heron's plate is in the list and came into the pack later, and the sentence does not say so",
+        'the sentence says that the Black-Crowned Night-Heron got a record later that is held back, and it did not',
+        'the birds of "one of them" got a record that is held back, and those of 0 did',
+    ])
+    assert.match(notTakenProblems(alone.replace('(the bird of one of them, the Black-Crowned', '(the bird of two of them, the Black-Crowned'), before).join('\n'),
+        /the birds of "two of them" got a record that is held back, and those of 1 did/)
+    // The card's name in the list above is what tells its record from a plate of the pack that is out for a look:
+    // without the name its record counts as a plate that came in, and the guide's sentence, which is true, is faulted.
+    assert.deepEqual(notTakenProblems(alone, before, held, {}).map(problem => problem.replace(/^"[^"]*": /, '')), [
+        "the Black-Crowned Night-Heron's plate is in the list and came into the pack later, and the sentence does not say so",
+        'the sentence says that the Black-Crowned Night-Heron got a record later that is held back, and it did not',
+        'the birds of "one of them" got a record that is held back, and those of 0 did',
+    ])
+    // A record that is named there has a line that begins as the line of a plate that is out for a look begins:
+    // a name beside any other line, or beside no line, tells nothing apart and is taken out of the list.
+    for (const id of Object.keys(HELD_BEFORE_IT_WAS_SHOWN)) {
+        assert.match(held[id]?.why ?? '', /^The plate is to be looked at again\./, `card ${id} is named as held back before the site showed its plate`)
+    }
 })
 
 // The notes count the plates that are held back for their painted scene, in the sentence after the one that counts
@@ -5905,7 +5983,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     assert.deepEqual(difference(CUT_ON_12_DECEMBER_CARDS_610_677, forBirdsWithoutAPlate), [], 'a plate cut on 12 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(CUT_ON_12_DECEMBER_CARDS_230_499, forBirdsWithoutAPlate), [], 'a plate cut on 12 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(EDITED_ON_11_AND_12_DECEMBER, forBirdsWithoutAPlate), [], 'a plate told under "The plates that were edited on 11 and 12 December 2026" that is no file found by the bird\'s name')
-    assert.deepEqual(difference(EDITED_ON_12_DECEMBER, forBirdsWithoutAPlate), [], 'a plate told under "The plate that was edited on 12 December 2026" that is no file found by the bird\'s name')
+    assert.deepEqual(difference(EDITED_ON_12_DECEMBER, forBirdsWithoutAPlate), [], 'a plate told under "The plate that was edited on 12 December 2026: card 321" that is no file found by the bird\'s name')
     const cutOn5December = difference(forBirdsWithoutAPlate, [...CUT_ON_7_DECEMBER, ...CUT_ON_9_DECEMBER, ...CUT_ON_10_DECEMBER, ...CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT, ...EDITED_ON_11_AND_12_DECEMBER, ...CUT_ON_11_DECEMBER, ...CUT_ON_12_DECEMBER_FROM_CARD_465, ...CUT_ON_10_DECEMBER_CARDS_354_562_649, ...EDITED_ON_12_DECEMBER, ...CUT_ON_12_DECEMBER_CARD_37, ...CUT_ON_12_DECEMBER_FROM_CARD_60, ...CUT_ON_12_DECEMBER_CARDS_455, ...CUT_ON_12_DECEMBER_CARDS_610_677, ...CUT_ON_12_DECEMBER_CARDS_230_499])
     // The files of Wikimedia Commons, renditions and file pages, that the table has of another day than the first.
     const commonsFiles = table.filter(row => ['rendition', 'page'].includes(row.what) && /^https:\/\/(commons|upload)\.wikimedia\.org\//.test(row.address))
@@ -5940,10 +6018,10 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     assert.deepEqual(fetchedOfCard37CutOn12December.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
         ['2026-12-12: Black-Crowned Night-Heron, page', '2026-12-12: Black-Crowned Night-Heron, rendition'],
         'the file whose picture was made on 12 December: these are the rows the fetch table has of it, each with its day')
-    // The files told under "The plate that was edited on 12 December 2026": what the table has of them that is not of 4 December is of 11 December, and of no other day.
+    // The files told under "The plate that was edited on 12 December 2026: card 321": what the table has of them that is not of 4 December is of 11 December, and of no other day.
     const filesOfEditedOn12December = commonsFiles.filter(row => EDITED_ON_12_DECEMBER.includes(row.card_id) && !row.log_time_utc.startsWith('2026-12-04T'))
     assert.deepEqual(filesOfEditedOn12December.filter(row => !/^2026-12-(?:11)T/.test(row.log_time_utc)).map(row => row.address), [],
-        'a file of a plate told under "The plate that was edited on 12 December 2026" that is of another day than 4 December or 11 December')
+        'a file of a plate told under "The plate that was edited on 12 December 2026: card 321" that is of another day than 4 December or 11 December')
     // The files of the plates whose pictures were cut on 10 Dec 2026 are held here, each row with its day, and are left out of the
     // rows above: their file pages are of 9 Dec 2026, and a rendition is of that day or of the day this list gives.
     const fetchedForCards354And562And649 = commonsFiles.filter(row => CUT_ON_10_DECEMBER_CARDS_354_562_649.includes(row.card_id))
@@ -6037,7 +6115,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             + '; (\\w+) file pages? on 11 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 11 December[^()]*'
             + '; (\\w+) file pages? on 11 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 12 December[^()]*'
             + '; (\\w+) file pages? on 9 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 10 December[^()]*'
-            + '; (\\w+) files on 11 December, of the (\\w+) plate told under "The plate that was edited on 12 December 2026" in the folder\'s README'
+            + '; (\\w+) files on 11 December, of the (\\w+) plate told under "The plate that was edited on 12 December 2026: card 321" in the folder\'s README'
             + '; (\\w+) file pages? and (\\w+) renditions? on 12 December, of the (\\w+) files? whose pictures? (?:was|were) made on 12 December, the Black-Crowned Night-Heron\'s'
             + '; (\\w+) file pages? on 11 December and (\\w+) renditions? on 11 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 12 December[^()]*'
             + '; (\\w+) file pages? on 9 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 12 December[^()]*'
@@ -6068,7 +6146,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             + ', and those of the (\\w+) files? that follows? on 11 December'
             + ', and those of the (\\w+) files? that follows? on 12 December'
             + ', and those of the (\\w+) files? that follows? on 10 December'
-            + ', and that of the (\\w+) plate told under "The plate that was edited on 12 December 2026" on 11 December'
+            + ', and that of the (\\w+) plate told under "The plate that was edited on 12 December 2026: card 321" on 11 December'
             + ', and (?:that|those) of (\\w+) more files?, the Black-Crowned Night-Heron\'s, on 12 December'
             + ', and those of the (\\w+) files? that follows? on 12 December'
             + ', and those of the (\\w+) files? that follows? on 12 December'

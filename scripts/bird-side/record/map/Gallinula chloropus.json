@@ -1,0 +1,70 @@
+{
+ "bird": "Gallinula chloropus",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "Throughout the rest of Europe it is more or less common",
+   "fact": "map1",
+   "why": "“generally distributed throughout the British Islands”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "GBR",
+   "kind": "all-year",
+   "words": "generally distributed throughout the British Islands, and is, as a rule, stationary",
+   "fact": "map2"
+  },
+  {
+   "area": "su-ESC",
+   "kind": "all-year",
+   "words": "resident in the Canaries, Madeira and the Azores",
+   "fact": "map3"
+  },
+  {
+   "area": "su-PMD",
+   "kind": "all-year",
+   "words": "resident in the Canaries, Madeira and the Azores",
+   "fact": "map3"
+  },
+  {
+   "area": "su-PAZ",
+   "kind": "all-year",
+   "words": "resident in the Canaries, Madeira and the Azores",
+   "fact": "map3"
+  },
+  {
+   "area": "con-asia",
+   "kind": "lives",
+   "words": "Asia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "con-africa",
+   "kind": "lives",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PLW",
+   "kind": "lives",
+   "words": "Palau",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Africa north of the Sahara",
+   "why": "a part of a continent, told by a direction from a desert; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "From Ceylon and the Philippines northward our Moor-hen is resident in Asia up to the main island of Japan, and it breeds as far north as Lake Baikal in Siberia",
+   "why": "limits (“from … northward”, “up to”, “as far north as”): the book gives the ends of its range in Asia, and the map’s one area for Asia holds lands beyond them",
+   "fact": "nd2"
+  }
+ ]
+}

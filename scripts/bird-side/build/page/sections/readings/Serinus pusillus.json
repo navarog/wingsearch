@@ -1,0 +1,433 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Serinus pusillus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its forehead is red, and the front parts of its body are sooty.",
+   "key_sha256": "1fb91725501c58d9041742e6c32d563011a2c0a15fcf8771e74c4e1c07b6d5d3",
+   "note": "Grounds: \"The foreparts are […].\" The line says the same in plainer words.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds look like very dark redpolls.",
+   "key_sha256": "272fd9fe427a2bdc8c5739074dfe9c9a5b59741439d12c96a13bddb9495eefcc",
+   "note": "Grounds: \"adults resembling very […].\" \"Grown birds\" means adults.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its plumage varies, though.",
+   "key_sha256": "1b26509c56a9722dc3d2f543d73c477eac391fde98388c7006e65476ca68d569",
+   "note": "Grounds: \"The bird is […].\" \"Varies\" keeps that sense, and \"though\" adds no claim.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 11–12 cm",
+   "key_sha256": "86b728bdc9d6687462f93a1a0869c81426677d0cfd2a7e531ac9abbd7b2a329b",
+   "note": "Grounds: \"is 11–12 […].\" The number, unit and span match, and the figure is the bird's length.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a small bird, one of the passerines.",
+   "key_sha256": "20614b0fe2e23a997abf3d20e3d94737a08aff5aa9b5429affb13215ae931a03",
+   "note": "Grounds: \"is a small […].\" Leaving out the family is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The head of a young bird is buff-brown.",
+   "key_sha256": "2d2dd68f5523df71a3a5b69017d2477fc296c77094100078a076fc2b8c3cd3a5",
+   "note": "Grounds: \"juveniles have buff […].\"",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes high mountain country best.",
+   "key_sha256": "d7e0810533ee363912bf66cc4e8e4ef02b061697fe058d535e64a34c4fc0ae63",
+   "note": "Grounds: \"It prefers high […].\" \"Likes best\" keeps the sense of \"prefers\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When not breeding, it is typically seen searching among patches of thistles.",
+   "key_sha256": "eef6ae764c78efedbb888e29ae9ec017e1b18783d245b42ba4d77c4db0824690",
+   "note": "Grounds: \"Outside the breeding season ... typically seen searching […].\" The hedge \"typically\" is kept.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In captivity it thrives on small seeds, among them millet and the seed of canary grass.",
+   "key_sha256": "055aafa588d36fa7b7d996efec545f4270ca12b5d091a8faa04fe16865cf9600",
+   "note": "Grounds: \"will breed in […].\" The diet is stated in the same sentence about captivity, so \"in captivity\" is carried.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Except when it is breeding, it is found in small flocks.",
+   "key_sha256": "322063bc33411c2f9ba5b510b5a12b88789a4fe61f75d8662ada48b0041e21fa",
+   "note": "Grounds: \"Outside the breeding […].\" \"Except when it is breeding\" says the same.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is quick and shrill, and is like a linnet’s.",
+   "key_sha256": "91c2cd23bbd036a847806a17ee8ff79f9e4018ec4dc81bf79c95c5bfedf44f21",
+   "note": "\"a rapid, shrill […]\" carries quick, shrill and like a linnet's.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Turkey and Iran are filled whole, though the sentence speaks only of their higher mountains. Ladakh is filled whole too.",
+   "key_sha256": "47adc51212fa643d17c16d427ee0b689f5e03999d48a3481a146d1c86142ab2f",
+   "note": "The legend fills Turkey and Iran under Breeds and Ladakh under Lives. The sentence says \"the higher mountains […]\", so the line rightly notes that the fill covers more than the sentence names.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the Caucasus. In Turkey and in Iran its breeding places are the higher mountains.",
+   "key_sha256": "225a2fcb88b61854572634d26f27387523b29ea4f344d211bc73852510090f8b",
+   "note": "\"breeds in the […]\" carries both parts of the line.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found as well in the Himalayas of India: in Ladakh and in other parts.",
+   "key_sha256": "5ca21bfff0a89833f149f97330bb082a19bc4549c309093793cdb9e3da601997",
+   "note": "\"also found in […]\" matches the line.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter, stray birds now and then reach the Greek islands of the eastern Aegean.",
+   "key_sha256": "adf1eb26c8938f277fc33d6db12a219fb3bc7f8dc691021beeca21b66bb8f7c5",
+   "note": "\"vagrants occasionally reaching […]\": \"now and then\" keeps the hedge \"occasionally\".",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a cage bird it is popular.",
+   "key_sha256": "668a05d683a9ba4ba712eaadee9297b2ab54b3b596afbbd3c945eeeb1cbfd472",
+   "note": "\"It is a […]\" matches the line.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In captivity it will breed.",
+   "key_sha256": "5dcb94509d97b8310db897d5b5a3f6fb2790c5c564b6685a1c35979882a171ae",
+   "note": "\"The bird will […]\" matches the line.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It takes a bath every day, if it can get at water.",
+   "key_sha256": "afc8c55c2e5ffe82bab99fa706cf0d6d1ff0f8b3c4d9d5271518c00b79e4fd17",
+   "note": "\"They bathe daily […]\" keeps the condition.",
+   "rests_on": [
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then, cage birds that got away are found all over Europe.",
+   "key_sha256": "3ab32c224dbd56621c8f0c72c375548bd25b04bd709bdbe23a023d07334b20d1",
+   "note": "\"escapees from captivity […]\": \"now and then\" keeps the hedge \"occasionally\".",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The article gives it two English names: red-fronted serin and fire-fronted serin.",
+   "key_sha256": "75431c3aacec510f0fd4ba1eaf3094881d962d81e75d6b7eed951c3d62e2c0a8",
+   "note": "\"The red-fronted […]\" gives exactly these two English names.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In science it is Serinus pusillus, a member of the finch family, Fringillidae.",
+   "key_sha256": "130e64fecea746a14044f0017dfedf36c04cde2e1e92751cf39c8e66080ed045",
+   "note": "The sentence gives \"Serinus pusillus\" and \"in the finch […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Red-fronted serin”, the revision of 16 October 2026: nothing in it gives one. Wikidata, item Q621833, revision 2557329743: no wingspan among its statements.",
+   "key_sha256": "662715f58963bd7dcd5c211f28f904921ebae54913d19a962cf3d85ddf30604d",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan; the only figure is the length of 11–12 cm. Wikidata has no P2050 statement."
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: the weight of a grown bird. Read for it: Wikipedia, “Red-fronted serin”, the revision of 16 October 2026: nothing in it gives a weight. Wikidata, item Q621833, revision 2557329743: one mass, 1.43 gram, marked “birth weight”; none of a grown bird.",
+   "key_sha256": "2fdc9471dcf76ad55a916e2223c55566353b37a09f28bc85d740fe89f6ad8e38",
+   "note": "The article gives no weight anywhere. Wikidata's only mass is 1.43 gram, marked \"birth weight\"."
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how many eggs it lays. Wikidata has only a number with a fraction, 3.9, which a page may not show as a count. Read for it: Wikipedia, “Red-fronted serin”, the revision of 16 October 2026: nothing in it speaks of eggs or of a nest. Wikidata, item Q621833, revision 2557329743: one “litter size”, 3.9, which is no whole number.",
+   "key_sha256": "a9824642bdcb6e17bfa93e03b6c7dfbf50ea2a0d9f3c0b2a5964c45fa6e380c0",
+   "note": "The article says only \"will breed in […] names no eggs or nest. Wikidata's only figure is litter size 3.9."
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Red-fronted serin”, the revision of 16 October 2026: no sentence speaks of either. Wikidata, item Q621833, revision 2557329743: the status alone.",
+   "key_sha256": "48ad432e36470d1559f5ff515a2fb450606796a0657e47bd1675caf5285ec092",
+   "note": "No sentence speaks of a threat or of a rise or fall in numbers. The box gives only \"Least Concern (IUCN 3.1)\", and Wikidata gives only P141."
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Turkey and Iran are filled whole, though the bird breeds in their higher mountains. Of India, Ladakh alone is filled: the rest of the Himalayas in India is not drawn. The Caucasus has no fill of its own. Greece, which only strays reach, is not filled; nor is Europe, where escaped cage birds are found now and then.",
+   "key_sha256": "5f02df233ea2f5970ba3ee69b355fc38c1ededac49b279f2d207ca3c094c1f43",
+   "note": "This matches \"breeds in the […]\" and \"escapees ... occasionally found throughout Europe\". The map fills only Ladakh, Turkey and Iran.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Turkey”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "181d19b2ab849fb64b8727696390c912aa4df0b233df3697bde4d646277f8707",
+   "note": "\"breeds in ... the higher mountains […]\": the bird breeds in a part of Turkey, and the stated clause lets a part fill the whole land.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Iran”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "3e0742c7c4744a8300087b2f2f3eb9fee90d5ea915a6f5dd64bd74045b501678",
+   "note": "\"breeds in ... the higher mountains of ... Iran\": the bird breeds in a part of Iran, and the stated clause lets a part fill the whole land.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ladakh” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ladakh”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9b0e40b6d9ba5999821b197c758269a725deb11ddba17f07c647c4421ff1c98e",
+   "note": "\"This bird is […]\" names Ladakh as a place where the bird lives, without a hedge.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The red forehead",
+   "key_sha256": "09c447b439fd7a74ae8220bd08abd12c6ac12bae38e2104d1c740de4d6c31160",
+   "note": "\"the forehead is red\" stands under the title. The title claims nothing beyond the plumage lines it heads.",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "87cad49f3126f1077c806188a76db217b471e0e4d8569327176fb8263bd49c11",
+   "note": "The title stands over the length \"11–12 cm […]\", \"a small passerine bird\" and \"juveniles have buff […]\". All three are about size and look, and the title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call, as Wikipedia writes it",
+   "key_sha256": "3298e86e31f153eceecd40c41221cb414ee60658244eb9a8d70d7d080e59c853",
+   "note": "Wikipedia writes \"The call is […]\\\"\", so the words under the title are its own rendering of the call, as the title says.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Serinus pusillus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\" and the page shows \"bowl\" under the label \"On the game card, the nest is:\". The label claims nothing more than the card says.",
+   "rests_on": [
+    "card:nest"
+   ]
+  }
+ ]
+}

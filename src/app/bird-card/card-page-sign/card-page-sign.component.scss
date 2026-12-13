@@ -1,9 +1,7 @@
-// What the empty sheet of a card's page says while the page waits for its files. The colours are the
-// page's ink and its soft brown, which reach 4.5 to 1 on the sheet's paper.
-$ink: #4a4139;
-$soft: #73675d;
+// What the empty page of a card says while it waits for its files, on the page's ground. The face is
+// one the device has, so that the sign needs no file.
 
-// A third of the way down the window, over the sheet, and no part of the page's layout. It takes no
+// A third of the way down the window, over the page, and no part of the page's layout. It takes no
 // press, so the page under it scrolls and is left as it is without the sign.
 :host {
     position: absolute;
@@ -25,8 +23,8 @@ $soft: #73675d;
 .sign {
     margin: 0;
     text-align: center;
-    font: 400 20px/1.3 system-ui, sans-serif;
-    color: $ink;
+    font: 400 var(--ws-t-lead)/1.3 system-ui, sans-serif;
+    color: var(--ws-ink);
     opacity: 0;
 }
 
@@ -44,8 +42,8 @@ $soft: #73675d;
 .sign-line {
     display: block;
     margin-top: 4px;
-    font-size: 15px;
-    color: $soft;
+    font-size: var(--ws-t-small);
+    color: var(--ws-ink-2);
 }
 
 @keyframes sign {

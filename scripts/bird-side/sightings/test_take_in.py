@@ -91,6 +91,9 @@ def a_copy(run=None):
 
 REGION = 'mainland Australia and Tasmania'
 FILED = 'records filed under T. guttata, Australia only'
+# The legend's line of every name the table of names joins for a region alone, in the order they were added to the approved list
+FILED_LINES = (FILED, 'records filed under P. ruber, the Americas only', 'records filed under A. novaeseelandiae, Australia and New Zealand only',
+               'records filed under M. javanica, South-East Asia to Australia only')
 SECOND = {'key': '0005678-261209123456789', 'doi': '10.15468/dl.xyz789', 'licence': 'http://creativecommons.org/licenses/by/4.0/legalcode'}
 SEVEN = ('acorn-woodpecker', 'australian-zebra-finch', 'coopers-hawk', 'red-cockaded-woodpecker', 'red-crossbill', 'sri-lanka-frogmouth',
          'swainsons-hawk')
@@ -487,7 +490,8 @@ class TheWayIn(unittest.TestCase):
         doc = served(into, 'australian-zebra-finch')
         self.assertEqual((doc['labels'][3:5], len(doc['labels'])), (['Records in a hexagon', FILED], 14))
         self.assertEqual(len(served(into, 'acorn-woodpecker')['labels']), 13)
-        self.assertEqual(sightings_site.Site().regions, {'Taeniopygia guttata': REGION})
+        self.assertEqual(sightings_site.Site().regions['Taeniopygia guttata'], REGION)
+        self.assertEqual(sorted(sightings_words.filed_under_line(*of) for of in sightings_site.Site().regions.items()), sorted(FILED_LINES))
         for name, how, sentences in (
                 # the table of names joins the name for the region alone: a record that does not say so is refused
                 ('australian-zebra-finch', lambda r: r.pop('filed_under'),
@@ -822,13 +826,13 @@ class TheApprovedWords(unittest.TestCase):
         of_a_piece += [sightings_words.RULE, sightings_words.NON_COMMERCIAL, sightings_words.COUNTED_BY, sightings_words.BASE_CREDIT]
         # and last, the legend's line for each name the table of names joins for a region alone
         filed = sorted(sightings_words.filed_under_line(name, region) for name, region in sightings_site.Site().regions.items())
-        self.assertEqual(filed, [FILED])
-        self.assertEqual(lines[-len(filed):], filed)
+        self.assertEqual(filed, sorted(FILED_LINES))
+        self.assertEqual(lines[-len(filed):], list(FILED_LINES))
         lines = lines[:-len(filed)]
         self.assertEqual(lines[-len(of_a_piece):], of_a_piece)
         self.assertEqual(lines[:-len(of_a_piece)], ['Sightings', 'Range (books)', 'Previous map', 'Next map', 'Map', 'Map shown: {view}'])
         with open(os.path.join(a_run_of_two(), 'australian-zebra-finch.html'), encoding='utf-8', newline='') as f:
-            self.assertEqual(sightings_site.labels_of(f.read()), of_a_piece[:4] + filed + of_a_piece[4:])
+            self.assertEqual(sightings_site.labels_of(f.read()), of_a_piece[:4] + [FILED] + of_a_piece[4:])
         for name in FOUR:                                            # and a piece says them in this order
             with open(os.path.join(a_run(), name + '.html'), encoding='utf-8', newline='') as f:
                 self.assertEqual(sightings_site.labels_of(f.read()), of_a_piece)

@@ -1,0 +1,100 @@
+{
+ "bird": "Spinus magellanicus",
+ "fills": [
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Brazil and Argentina",
+   "fact": "map1"
+  },
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "extremely common throughout the entire length of the Argentine country",
+   "fact": "map2"
+  },
+  {
+   "area": "VEN",
+   "kind": "lives",
+   "words": "Venezuela",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "COL",
+   "kind": "lives",
+   "words": "Colombia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-ECD",
+   "kind": "lives",
+   "words": "Ecuador",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PER",
+   "kind": "lives",
+   "words": "Peru",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BOL",
+   "kind": "winters",
+   "words": "Bolivia",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GUY",
+   "kind": "lives",
+   "words": "every mainland South American country",
+   "fact": "mapw6",
+   "source": "wikipedia",
+   "why": "Not filled a second time here: Brazil and Argentina, which a book of 1888–89 names; Venezuela, Colombia, the mainland of Ecuador and Peru, each named in another sentence; and Bolivia, which stands under “Winters” for the sentence on a subspecies that mostly moves there in winter.",
+   "why_fact": "mapw6w"
+  },
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "every mainland South American country",
+   "fact": "mapw6",
+   "source": "wikipedia",
+   "why": "Not filled a second time here: Brazil and Argentina, which a book of 1888–89 names; Venezuela, Colombia, the mainland of Ecuador and Peru, each named in another sentence; and Bolivia, which stands under “Winters” for the sentence on a subspecies that mostly moves there in winter.",
+   "why_fact": "mapw6w"
+  },
+  {
+   "area": "su-CHL",
+   "kind": "lives",
+   "words": "every mainland South American country",
+   "fact": "mapw6",
+   "source": "wikipedia",
+   "why": "Not filled a second time here: Brazil and Argentina, which a book of 1888–89 names; Venezuela, Colombia, the mainland of Ecuador and Peru, each named in another sentence; and Bolivia, which stands under “Winters” for the sentence on a subspecies that mostly moves there in winter.",
+   "why_fact": "mapw6w"
+  },
+  {
+   "area": "URY",
+   "kind": "lives",
+   "words": "every mainland South American country",
+   "fact": "mapw6",
+   "source": "wikipedia",
+   "why": "Not filled a second time here: Brazil and Argentina, which a book of 1888–89 names; Venezuela, Colombia, the mainland of Ecuador and Peru, each named in another sentence; and Bolivia, which stands under “Winters” for the sentence on a subspecies that mostly moves there in winter.",
+   "why_fact": "mapw6w"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from Brazil to Patagonia",
+   "why": "the two ends of a stretch (“from … to …”), not places of their own; Brazil is filled for the book’s other line, and no area of the map’s set is called Patagonia",
+   "fact": "nd1"
+  },
+  {
+   "words": "In the Buenos-Ayrean district",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd2"
+  }
+ ]
+}

@@ -1,0 +1,804 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "cap1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "A white cap marks this small bird out: no other member of its family, the Paridae, has one.",
+   "key_sha256": "2a45d35f128948513021d9bfc515bddf5ee423e0850ea9181fd9fd4c4977668f",
+   "note": "The ground says it is 'the only […]'. The line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "cap2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is a bird of Eurasia. Two birds are its nearest cousins: the African blue tit and the blue tit.",
+   "key_sha256": "4290e91d699df944c7fd184424d1ee1136e35bed08468629ea20702226ea96bf",
+   "note": "'a species of […]' and 'Its closest cousins […]' carry both sentences.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "cap3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "You cannot mistake it for another bird, the article says.",
+   "key_sha256": "4bbf3bd0eed475f78acce88f65442cf75af4f9335d456339514d688f31147d51",
+   "note": "'This ... bird is unmistakable' carries 'You cannot mistake it for another bird'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "How long: 12–13 cm",
+   "key_sha256": "34d76b174d92659ddf6c9fbf15282c51a0d2d214392c4b244f1b79a75b005c00",
+   "note": "'This 12–13 cm ... bird' gives the same number, unit and span, and it is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "White: the head, the underparts, the wing bars and the corners of the tail. Blue: the upperparts.",
+   "key_sha256": "218e2ab543c1e5be6838675983a28b55e555cc4048c9ac50123f411f0388487e",
+   "note": "'Its head, tail […]' is followed exactly.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "A dark line through the eye stands out.",
+   "key_sha256": "9c54151b6026f1a0a2ef31b06dd71d0ac5905cdc094fe4ffae9b7cf88c21264e",
+   "note": "'a distinctive dark […]' is fairly put as a dark line that stands out.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1837 book describes a band of deep blue from the eye round the back of the head, a blue-grey back and deep blue tail feathers with white tips.",
+   "key_sha256": "dfc59960bfb14ab94bb4469c9c2defabeef00e23c92e1a8b5ff9eb4f363854bf",
+   "note": "Gould's 1837 Birds of Europe gives 'a band of deep blue extends from the eye round the back part of the head', 'the back and rump are fine blue grey' and 'the tail-feathers fine deep blue with white tips'. The source and year are right.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Feet and bill, the same book says, are lead colour.",
+   "key_sha256": "6c33634ebb8e23f271d96a3076993595c7e7d79f9c1b26abc9986592f6dabf3a",
+   "note": "The same book says 'feet and bill lead colour'.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its home is woodland, deciduous or mixed, and also scrub and marshes, in temperate and subarctic lands.",
+   "key_sha256": "eb3ac8a4b61f54969073db5783dd388ce877bed3fe6f1fa7bcc9de0a9148235b",
+   "note": "'found in temperate […]' is restated without additions.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1837 book says that, like the rest of its family, it keeps to woods and forests, generally to their most secluded parts.",
+   "key_sha256": "7f042729e5fd6223d142998bdb8e6bf7e776dbaeb5a2210f55cea2e777661b8c",
+   "note": "Gould 1837 says 'Like the rest of its family it dwells in woods and forests, generally in the most retired parts'. 'Most secluded' is a plain rewording, and the hedge 'generally' is kept.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its food is mainly eggs, the larvae of bugs, seeds, insects and small invertebrates.",
+   "key_sha256": "bced0cec5b62217d846f434ef8b4d757542fb5de7940525d87848b1ef488394c",
+   "note": "'primarily consists of […]': 'mainly' keeps the hedge, and the list matches.",
+   "rests_on": [
+    "wp:Habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "Eggs in a clutch: about 10 eggs",
+   "key_sha256": "b2846489eff05b286d63027ea935322753f294cd4d1831621236684c56dca7bd",
+   "note": "'laying approximately 10 eggs': 'about 10' keeps the hedge.",
+   "rests_on": [
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "Days on the eggs: 13–14 days",
+   "key_sha256": "608be3a356950ced93aea7429a0af4d4116d30912dcb36608db2d7e174b7d272",
+   "note": "'incubates them for […]': the span and the unit match.",
+   "rests_on": [
+    "wp:Behavior_and_Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "feed",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "Chicks are fed: 20 days",
+   "key_sha256": "01046d1c7db437dfa3994e45d461eb727415fbe71e845d0ad9308a4810185efa",
+   "note": "'she feeds the […]': the figure and what it measures match.",
+   "rests_on": [
+    "wp:Behavior_and_Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The nest is in a hole in a tree.",
+   "key_sha256": "44923e46eca265f04d5928413612b3639ef7c31b8c5d868a81c8ced92cc643f8",
+   "note": "'It nests in […]'.",
+   "rests_on": [
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is made of moss, leaves and all kinds of stems and fibres, from plants or not.",
+   "key_sha256": "ffbb99b1031666a43fdb98912889ff0a9ae19a08957ef39832858b37cb67d181",
+   "note": "'constructed from moss […]'.",
+   "rests_on": [
+    "wp:Behavior_and_Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "White eggs with reddish speckles; the female sits on them.",
+   "key_sha256": "9ba7664e620b5fc98d78a987ddfa2f095dcf30879035e7fb2d36cc745cf2ebab",
+   "note": "'about ten white […]': the female lays and incubates.",
+   "rests_on": [
+    "wp:Behavior_and_Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The breeding season opens in late March or early April. The first eggs come in early April; by early June the young have left the nest.",
+   "key_sha256": "40fe9398758024a81c1ba5552dc074dfcf55af716b2cb3f48d3d275d7212ff46",
+   "note": "'begins between late […]'. 'By early June' is a fair reading of fledging then.",
+   "rests_on": [
+    "wp:Behavior_and_Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Tits are all very active birds, and this one is no different.",
+   "key_sha256": "359b0dce752757ada4467c43e0e4ed7017e47db25809e22c275f3c11763faff2",
+   "note": "'Like all tits […]'.",
+   "rests_on": [
+    "wp:Behavior_and_Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It may mix with other kinds of bird. Often enough it is seen beside goldcrests and firecrests, or with warblers of much the same size: the greenish warbler and the wood warbler are two of them.",
+   "key_sha256": "d4261771afaa818622dd20eafb0f78b2ab668fbc265f2722a97b207aa27fe166",
+   "note": "'may mingle with […]'. 'Often enough' is a fair rendering of 'not uncommon'.",
+   "rests_on": [
+    "wp:Behavior_and_Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It does not crowd into colonies, yet it rarely strays far from others of its kind. One nest may be a few tens of metres from the next, or a few hundred.",
+   "key_sha256": "898841a8abf2697c11fc607505513b1f6c5a12ea18044f7d009ffd5ed0b03bee",
+   "note": "Grounds: nests 'spaced anywhere from […]'. They 'do not live […]'. 'Crowd into colonies' fairly renders 'highly social colonies'.",
+   "rests_on": [
+    "wp:Behavior_and_Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its calls are like the blue tit’s. One of them is a scolding sound.",
+   "key_sha256": "6122117694ed8e549233bfff5aedb659c80ea15ef8ce6d40bbac78d752cd27e1",
+   "note": "'The calls are […]' carries both sentences.",
+   "rests_on": [
+    "wp:Calls/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "People have described its song as something between the crested tit’s and the blue tit’s.",
+   "key_sha256": "31d5c9795a36cc0759bae5136cc4bb3b50d565cb5d6c296da8e0249f1c7848e3",
+   "note": "'has been described […]'. Swapping the order of the two tits changes nothing.",
+   "rests_on": [
+    "wp:Calls/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The 1837 book calls the bird a native of Siberia, and the Asian part of Russia is filled whole for that word. Russia, Poland and Germany stand in the book only as lands the bird strays into, and are not drawn from it.",
+   "key_sha256": "4840a71f0e90a643ae8b91686d339dd918527907de36de8677059649751c1707",
+   "note": "The legend fills Russia (in Asia) for 'a native of Siberia', as entry T2 rules. The map lists the book's stray-words ('strays into ... Russia and Poland', 'penetrate so far south as Germany') as 'Named in the book, not drawn'. Russia in Europe is filled from Wikipedia's words, not from the book, so the line is correct.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It breeds and stays all year in Pakistan, Manchuria, the north-west of China, Central Asia and the whole of Russia.",
+   "key_sha256": "02e1ff7509bb51b17f5fcec5b875468ab5d257547ee629096d230a74cc598521",
+   "note": "'widespread and common […]' carries 'breeds and stays all year', and 'throughout' carries 'the whole of Russia'.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Migration is not its way: most of the birds stay where they are, as residents.",
+   "key_sha256": "ae791be6794170f9917db3255e7bad2b32d341bc48244cd2822a5273753ed1d8",
+   "note": "'It is a […]': the hedge 'most' is kept.",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "Elsewhere in Europe there are only some records of it, among them from Austria, Poland, Sweden and Finland.",
+   "key_sha256": "01b214046c499c657ec901974a0b7202657350d17e02ce66fb14f1415ac13c7a",
+   "note": "The source says 'There are some […]'. The line adds 'only', which the grounds do not state, though it may fairly be read from the contrast with 'resident breeder'.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1837 book calls it a native of Siberia. From there, it says, the bird often strays into the north of Europe, into Russia and Poland, and has been known to get as far south as Germany.",
+   "key_sha256": "5beb482583910dd34c76f351ccb69ba46cbe0f2f8c9bafd4cda9bb02679f8128",
+   "note": "Gould 1837: 'a native of Siberia, whence it frequently strays into the northern parts of Europe, such as Russia and Poland, and it has been known to penetrate so far south as Germany'. The source kind and year are right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls it widespread and common where it breeds.",
+   "key_sha256": "1acc46fa337efe1d21b0ba3f94ffab965f3f533cd594646f60724785c4f18490",
+   "note": "'It is a […] ...' carries 'widespread and common where it breeds'.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "A sitting bird stays put. Disturbed, it defends itself, with hissing and biting for example.",
+   "key_sha256": "f8e5d1940e7643b51565fa9ed3614a32ed9fdc1f26095804a7b91c06b9a7ce5b",
+   "note": "'a close sitter […]'. The 'such as' is kept as 'for example'.",
+   "rests_on": [
+    "wp:Habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "In western Russia it quite often breeds with the blue tit. The birds that come of it are called Pleske’s tits, and were once counted as a species of their own.",
+   "key_sha256": "d1ae76b425aabfee4649cb3b4c00bacb0660f66527adbaacb5fd4183ac722cf3",
+   "note": "The source says \"not infrequently hybridizes\". \"Quite often\" can be read as stronger than that understatement. The rest (western Russia, Pleske's tit, once considered a […]) matches.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "In 1837 a book on the birds of Europe had to say that nothing was yet known of its nest or eggs.",
+   "key_sha256": "fda0c0f5c85e572b3829a8e32161c0cebd686f14e7800b3646c2c01cee0052c2",
+   "note": "Gould, The Birds of Europe, vol. 3, 1837: \"Nothing is at present known respecting its nest or eggs.\" The kind of source and the year match.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book’s reason: naturalists had had very little to do with the remote countries where it lives.",
+   "key_sha256": "92ed7ab3652dded550532492f55ff51bc5db3e011c6cb2bd9c5d95c9d4581357",
+   "note": "The book says its history is obscure \"when we consider how little intercourse naturalists have hitherto had with the remote countries which it inhabits\". The line gives that reason in plainer words.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Peter Simon Pallas described it in 1770.",
+   "key_sha256": "11812a6ea35c5d0c794634542e8d032bb3d0e46f60bb47e8875f78b867064611",
+   "note": "The source says it \"was described in […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "For many years its scientific name was Parus cyanus. The 1837 book uses that name, and adds a French one: Le Mésange azurée.",
+   "key_sha256": "ffb041c17524ed6daae6ba6b9b85d125dfab8ca08e4f3cea6f72cd4ed0df97af",
+   "note": "The article says \"For many years […]\". Gould's heading reads \"Parus cyanus, Pall. Le Mésange azurée.\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "In 2005 a study of the tits’ DNA pointed to Cyanistes as an early branch off the line of the other tits. So it is better treated as a genus of its own than as a part of Parus.",
+   "key_sha256": "a95124702d1b29e186ad2ee16ef0ea6129abf24448d87753febb9adfb1f66617",
+   "note": "The 2005 mtDNA cytochrome b analysis found Cyanistes \"an early offshoot […]\". The line keeps this in plainer words.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Central Asia’s birds, called the yellow-breasted tit, are sometimes counted as a subspecies of this one.",
+   "key_sha256": "8f312eecf88eed10ec9ca50a1b7b9920067c05c2c546d5363924420cf43f6c82",
+   "note": "The source says the central Asian population, the yellow-breasted tit, \"is sometimes included […]\". The hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Azure tit”, the revision of 27 August 2026: nothing in it gives one. Wikidata, item Q499283, revision 2569435095: no mass. Gould, 1837, vol. 3, the account of the Azure Tit: the plumage is described and no measure is given.",
+   "key_sha256": "1cd73129d77a51e4e26c9f10c70d17593a9c269724b994381c6f20429b5bf859",
+   "note": "No sentence, box row, caption or list of the article gives a weight. Wikidata has no P2067 statement. Gould's passages give plumage only."
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Azure tit”, the revision of 27 August 2026: nothing in it gives one. Wikidata, item Q499283, revision 2569435095: no wingspan. Gould, 1837, vol. 3, the account of the Azure Tit: the plumage is described and no measure is given.",
+   "key_sha256": "13203293ae0b959d6254aeb54e6ce2f3cf3f00a4ee110f4d6e598e59f55946d9",
+   "note": "The article gives only the length \"12–13 cm\" and no wingspan in any part. Wikidata has no P2050 statement. Gould's passages give no measure."
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "56effe2e38422f4057e8482070c9db5d09ba5e5f486557bae87da3c18b84bb1d",
+   "note": "The picture under \"insects\" is a scarab beetle, judged a stand-in for the word. The line says only that it stands for \"insects\", which is listed in the diet sentence.",
+   "rests_on": [
+    "wp:Habitat/p1/s5",
+    "wp:Habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "Both are the female’s work, as the article tells it.",
+   "key_sha256": "dfef2b85bd66c0029ab6a20466fcccfbf7807efc512646d118c4b1f41184828d",
+   "note": "The sentence says \"The female ... incubates them for […]\". Both the days on the eggs and the days of feeding are hers.",
+   "rests_on": [
+    "wp:Behavior_and_Reproduction/p1/s1",
+    "wp:Behavior_and_Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “it frequently strays into the northern parts of Europe, such as Russia and Poland”, and the map does not draw it: the book says the bird “strays into” these lands: lands of a stray, not lands it lives in.",
+   "key_sha256": "c6560b619a503fed70d2e968cc7ed7fb767c2a84ffc7928129f47b7a9bdea3bd",
+   "note": "Gould, 1837: \"it frequently strays into the northern parts of Europe, such as Russia and Poland\". The bird strays there and does not live there, so these words are not drawn. That goes against no entry (T2, T3).",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “it has been known to penetrate so far south as Germany”, and the map does not draw it: the book says only that the bird “has been known to penetrate” so far: a stray, and the far end of its straying.",
+   "key_sha256": "902126a439e0ad5c75a1a52c28d309c769a7dff79a38378761b8a8bf9ef9b6dd",
+   "note": "\"it has been known to penetrate so far south as Germany\" speaks of a straggler and of a limit of its straying. Such words are not drawn (T2), so leaving Germany plain is right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "The Asian part of Russia is filled from an 1837 book, which names Siberia. The European part of Russia, the north-west and the north-east of China (the sentence says Manchuria) and Pakistan are marked for a sentence of Wikipedia’s. Central Asia, named in the first line below, is a region and not one land, and is not drawn. The lands of Europe where the bird has only been recorded, or where the old book has it stray, stay plain.",
+   "key_sha256": "f304ca521525871c0286793693c654e1d92d25fa6c91a47fe4d879ddbd175ba3",
+   "note": "Most of the line holds: Siberia for Asian Russia (T2), and \"Russia\", \"northwest China\", \"Manchuria […]\" from the Wikipedia sentence, with Central Asia not drawn. But the old book has the bird stray into Russia, and European Russia is filled, so \"where the old book has it stray, stay plain\" is not wholly so. The sentence also says \"throughout Russia\" (T6), yet Kaliningrad is left unfilled (T14) and the line does not say so.",
+   "rests_on": [
+    "range1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “a native of Siberia”. This place rests on an entry of the map’s list of ruled words, “Siberia”, and not on the rule of names. The source’s word names the part of Russia that lies in Asia; the map’s set has a district of today under a like name (“Siberian (Russia)”), which is not that land. The map’s owner has ruled (7 Dec 2026): “Siberia” as drawn, which is Russia in Asia. The part of Russia that lies in Asia is filled whole, and no other land. The entry’s standing: the owner of the pages, 7 Dec 2026 (the table of words). Judge the place by the entry.",
+   "key_sha256": "6957edaf6577eacce9f35835bd21e4485ea6a930e878264897fb28f156ca92f4",
+   "note": "\"a native of Siberia\" gives the land as a place where the bird lives. The owner's entry (T2) draws \"Siberia\" as Russia (in Asia), filled whole, so the fill under \"Lives\" is right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Russia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e7b4f2f27ab44f5322a9cd78d5d5cc0919cce9b1d91bceff0f9bc03f2839bbd3",
+   "note": "\"a widespread and […]\" names Russia as a place of the bird, with no hedge. Filling Russia (in Europe) under \"Lives\" is right.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Northwest China (People's Republic of China)” is filled and listed under “Lives”, for these words of Wikipedia’s: “northwest China”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1f5a2b754a01563d0ecdfa08fc85839cfaf00413b05a35c2973b85216585b25b",
+   "note": "\"resident breeder throughout ... northwest China\" names the area as a place of the bird. The area Northwest China (T15) is that land.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Northeast China (People's Republic of China)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Manchuria”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "94940ebcf2996474a763681c91da34ed0083b0199bf6220b9b5a5130cc632ee1",
+   "note": "\"resident breeder throughout ... Manchuria\" names the land as a place of the bird. Northeast China (Heilongjiang, Jilin, Liaoning, T16) is the map's area for Manchuria.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Pakistan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Pakistan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "803d0000eb874ac7f16da2b78466c0b6f26fa14fd44807dae15f5a95e9da30d2",
+   "note": "\"resident breeder throughout ... Pakistan\" names Pakistan as a place of the bird, so it is filled under \"Lives\".",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "The white cap",
+   "key_sha256": "5bd4133b0708872cb90fe3afd385922425eee0bde4205ab28b0d33f3571235e1",
+   "note": "The article says the bird \"is the only […]\". The title names that mark and claims nothing more of what stands under it.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "Its length",
+   "key_sha256": "ff5a330d94c45ab6f8fa1efdfabf80415a76c114acf8b7da8dada97b9f19fd57",
+   "note": "The sentence says only \"This 12–13 […]\"; it never names the figure as length. That is the usual sense, but the grounds do not state it.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "13500bcb7012d768f537e4fc51ef249ed557829a2753f32528705f171df94ce2",
+   "note": "Everything under the title is size (12–13 cm) or plumage and colour, from the Wikipedia sentences and Gould's 1837 description. \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "size1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the eggs",
+   "key_sha256": "0e1268fd729cba622979d113847618ed8ce5102910e3f84c1eb71347a796f319",
+   "note": "The figure 13–14 days is the time the female incubates the eggs (\"incubates them for […]\"), so \"On the eggs\" fits what stands under it.",
+   "rests_on": [
+    "wp:Behavior_and_Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the label only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "which",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "The 1837 book calls the bird a native of Siberia, and the Asian part of Russia is filled whole for that word. Russia, Poland and Germany stand in the book only as lands the bird strays into, and are not drawn from it.",
+   "key_sha256": "43d19b2155a216949cb49a4543db4044bd7cef2755ef1586db3b46d66ed4e836",
+   "note": "The book says \"a native of Siberia\", and T2 has the owner's ruling that this fills Russia (in Asia) whole. Russia and Poland stand only as lands it \"frequently strays into\", and Germany only as how far it has \"penetrate[d]\"; the map lists these words as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "Some records of it come from elsewhere in Europe too, among them from Austria, Poland, Sweden and Finland.",
+   "key_sha256": "9ad10a33b5db0125bac6955e7480f792b5451f236a3aab5ad962b51151552a46",
+   "note": "The grounds say \"some records of […]\". The line keeps \"some\" and the \"including\".",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "In western Russia it breeds with the blue tit, and not rarely. The birds that come of it are called Pleske’s tits, and were once counted as a species of their own.",
+   "key_sha256": "989d897019c6b90f0345029b8da2b5ed8f3eb753a039a7eada7a3d8127d8d468",
+   "note": "The grounds say \"not infrequently hybridizes […]\" and that the birds are called […]\". \"Not rarely\" and \"breeds with\" are plainer words for the same thing.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "902",
+   "verdict": "true",
+   "line": "The Asian part of Russia is filled from an 1837 book, which names Siberia. The rest of Russia (its European part and Kaliningrad), the north-west and the north-east of China (the sentence says Manchuria) and Pakistan are marked for a sentence of Wikipedia’s; the old book has the bird only stray into Russia in Europe. Central Asia, named in the first line below, is a region and not one land, and is not drawn. Austria, Poland, Sweden and Finland (some records, the article says) and Germany (reached by a stray, the old book says) stay plain.",
+   "key_sha256": "2bdee36cceb34a86d171831641f4095e7e0dddbd500930523779a5885f7f2e80",
+   "note": "Russia (in Asia) is filled for \"native of Siberia\" (T2), and the other Russian areas, Northwest and Northeast China and Pakistan are filled for the Wikipedia sentence. The note says Manchuria stands behind the Northeast China fill. Central Asia is not filled, and the strays and the \"some records\" lands stay unfilled, as the map's legend and its not-drawn list show.",
+   "rests_on": [
+    "range1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "902",
+   "verdict": "true",
+   "line": "On the map the areas “Russia (in Europe)” and “Kaliningrad” are filled and listed under “Lives”, for these words of Wikipedia’s: “Russia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f2c13b07d076e234264cd80f74162a8ed7c2ba22ff06f66a2bd96c7c6676c636",
+   "note": "The sentence calls the bird a \"common resident breeder […]\" and names only the land. T5 and T6 rule that a land named only as the land is filled whole, so the European part and Kaliningrad are rightly filled under \"Lives\".",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanistes cyanus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "902",
+   "verdict": "true",
+   "line": "The bird",
+   "key_sha256": "7e52e12b402da27bd9b5d02ef28540f2aa3e81d63f2c53f0e4e797d10e7eff0a",
+   "note": "The row name \"The bird\" stands over \"12–13 cm\", from \"This 12–13 […]\". The figure is said of the bird, and the label claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  }
+ ]
+}

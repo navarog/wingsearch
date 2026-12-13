@@ -1,0 +1,909 @@
+{
+ "bird": "Pithecophaga jefferyi",
+ "slug": "philippine-eagle",
+ "name": "Philippine Eagle",
+ "sources": {
+  "wikipedia": "Philippine_eagle",
+  "wikidata": "Q185213"
+ },
+ "why": [
+  "The lead is its length: the article’s first claim for this bird is that no living eagle is counted longer, and it gives lengths for males, for females and for the longest one measured, which stand on one ruler. The title says the length and not the record, since a reader doubted a title that claimed the record without its hedge.",
+  "The article is long, so the page keeps to what a child would ask: how big it is, what it catches, how a pair raises its one chick, where the last ones live and why they are so few. The pairs on two islands stand as a ruler under the map."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "An eagle about a metre long",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "By length and by wing area, this is counted as the biggest eagle alive. Only two eagles are heavier: Steller’s sea eagle is one, the harpy eagle the other.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Males, on average",
+        "stat": {
+         "id": "len-male",
+         "fig": "95",
+         "unit": "cm",
+         "as": "95 cm",
+         "on": [
+          "wp:Description/p1/s7"
+         ]
+        }
+       },
+       {
+        "label": "Females, on average",
+        "stat": {
+         "id": "len-female",
+         "fig": "105",
+         "unit": "cm",
+         "as": "105 cm",
+         "on": [
+          "wp:Description/p1/s7"
+         ]
+        },
+        "other": true
+       },
+       {
+        "label": "The longest one measured",
+        "stat": {
+         "id": "len-longest",
+         "fig": "112",
+         "unit": "cm",
+         "as": "112 cm",
+         "on": [
+          "wp:Description/p1/s9"
+         ]
+        }
+       }
+      ],
+      "note": "Averages from museum specimens. The longest was a captive bird; wild ones may not grow so long."
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "86–102",
+         "unit": "cm",
+         "as": "generally measures 86 to 102 cm",
+         "on": [
+          "wp:lead/p1/s2"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "Its wings, tip to tip",
+        "stat": {
+         "id": "span",
+         "fig": "184–220",
+         "unit": "cm",
+         "as": "184 to 220 cm",
+         "on": [
+          "wp:Description/p2/s5"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Males, on average",
+        "stat": {
+         "id": "weight-male",
+         "fig": "4.5",
+         "unit": "kg",
+         "as": "4.5 kg",
+         "on": [
+          "wp:Description/p2/s3"
+         ]
+        }
+       },
+       {
+        "label": "Females, on average",
+        "stat": {
+         "id": "weight-female",
+         "fig": "6.0",
+         "unit": "kg",
+         "as": "6.0 kg",
+         "on": [
+          "wp:Description/p2/s3"
+         ]
+        },
+        "other": true
+       },
+       {
+        "label": "Weights usually given",
+        "stat": {
+         "id": "weight",
+         "fig": "4.04–8.0",
+         "unit": "kg",
+         "as": "4.04 to 8.0 kg",
+         "on": [
+          "wp:lead/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Dark brown above and white below, with a shaggy crest of long brown feathers on the back of its neck, like a mane.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "Eyes blue-grey, legs yellow, the big high-arched beak bluish-grey.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "A forest bird, found above all on steep ground, from the lowlands up into mountains more than 1,800 m high.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "To bring up one chick a pair needs a large range of its own, so the loss of forest hits this bird very hard.",
+      "on": [
+       "wp:Ecology_and_behavior/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In the forests of the Philippines it evolved with no other predators around, and became the top hunter there.",
+      "on": [
+       "wp:Ecology_and_behavior/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its chief prey is usually the Philippine flying lemur, about as big as a tree squirrel. In some places it may make up about 90% of the eagle’s food.",
+      "on": [
+       "wp:Diet/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "food2",
+      "say": "On Luzon, where no flying lemurs live, it hunts mainly macaques, reptiles and a giant cloud rat.",
+      "on": [
+       "wp:Diet/p2/s4",
+       "wp:Diet/p2/s5"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Smallest prey: a bat",
+       "stat": {
+        "id": "prey-small",
+        "fig": "10",
+        "unit": "g",
+        "as": "10 g",
+        "on": [
+         "wp:Diet/p2/s1"
+        ]
+       },
+       "whose": "found at a nest"
+      },
+      {
+       "kicker": "Largest: a Philippine deer",
+       "stat": {
+        "id": "prey-large",
+        "fig": "14",
+        "unit": "kg",
+        "as": "14 kg",
+        "on": [
+         "wp:Diet/p2/s1"
+        ]
+       },
+       "whose": "found at a nest"
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It does catch monkeys, but it takes whatever prey is plentiful and easy to get.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food4",
+      "say": "Civets, squirrels, rats, snakes, monitor lizards and big birds such as owls and hornbills are taken too.",
+      "on": [
+       "wp:Diet/p2/s6",
+       "wp:Diet/p2/s7",
+       "wp:Diet/p2/s8",
+       "wp:Diet/p2/s9",
+       "wp:Diet/p2/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1",
+        "unit": "egg",
+        "as": "typically lays one egg",
+        "on": [
+         "wp:Reproduction/p3/s10"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days on the egg",
+       "stat": {
+        "id": "incub",
+        "fig": "58–68",
+        "unit": "days",
+        "as": "58 to 68 days",
+        "on": [
+         "wp:Reproduction/p3/s13"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The egg is usually laid late in the afternoon or at dusk. Now and then two eggs have been reported.",
+      "on": [
+       "wp:Reproduction/p3/s10"
+      ]
+     },
+     "more": {
+      "id": "eggs2",
+      "say": "Mother and father both keep the egg warm; she takes most of the daytime and the whole night.",
+      "on": [
+       "wp:Reproduction/p3/s14"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest looks like a huge platform of sticks. It can measure about 1.5 m across and has a lining of green leaves.",
+      "on": [
+       "wp:Reproduction/p3/s4",
+       "wp:Reproduction/p3/s6"
+      ]
+     },
+     "more": {
+      "id": "nest2",
+      "say": "Normally it sits in a tall forest tree whose crown is open, around 30 m up or even higher.",
+      "on": [
+       "wp:Reproduction/p3/s3",
+       "wp:Reproduction/p3/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "The young eagle first flies at four or five months old, but both parents go on caring for it: 20 months in all.",
+      "on": [
+       "wp:Reproduction/p4/s3",
+       "wp:Reproduction/p4/s5"
+      ]
+     },
+     "more": {
+      "id": "young2",
+      "say": "So a pair can nest only every other year, unless its last nesting failed.",
+      "on": [
+       "wp:Reproduction/p4/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It hunts in two main ways: perched near the top of the forest, hardly moving, watching for prey; or gliding from perch to perch.",
+      "on": [
+       "wp:Diet/p3/s1",
+       "wp:Diet/p3/s2",
+       "wp:Diet/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A pair sometimes hunts monkeys as a team: one eagle perches close by to hold the troop’s attention while its mate swoops in from behind.",
+      "on": [
+       "wp:Diet/p3/s6"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "A macaque is often about as big as the eagle, or bigger; one eagle is reported to have broken a leg in a fall with a big male.",
+      "on": [
+       "wp:Diet/p3/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "A female is ready to breed at five years old, a male at seven. Once two have paired, they stay together for life.",
+      "on": [
+       "wp:Reproduction/p1/s2",
+       "wp:Reproduction/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "In courtship the two soar together, the male dives after the female, and she turns over in mid-air so that each shows the other its claws.",
+      "on": [
+       "wp:Reproduction/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Young eagles have been seen at play: clutching knotholes with their claws, attacking lifeless things for practice, trying to hang head down.",
+      "on": [
+       "wp:Ecology_and_behavior/p3/s1",
+       "wp:Ecology_and_behavior/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "PHL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "the Philippines"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "The Philippines are filled whole, though the sentence goes on to name four islands, and of Luzon the east alone, as where the eagle can be found.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled from a sentence of Wikipedia’s that names the Philippines: the whole country is coloured. That sentence, like the line below, names four islands where the eagle can be found; the map does not show them one by one.",
+    "of": [
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives nowhere but the Philippines, and there on four big islands: Mindanao, Leyte, Samar and the east of Luzon.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Mindanao",
+        "stat": {
+         "id": "pairs-mindanao",
+         "fig": "82–233",
+         "unit": "pairs",
+         "as": "between 82 and 233 breeding pairs",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Samar",
+        "stat": {
+         "id": "pairs-samar",
+         "fig": "6",
+         "unit": "pairs",
+         "as": "six pairs",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s3"
+         ]
+        },
+        "other": true
+       }
+      ],
+      "note": "Leyte is given two pairs and Luzon a few."
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Leyte’s eagles may be gone: none has been seen since a typhoon wrecked the forests in 2013. Two rescued eagles from Mindanao were set free there in 2024.",
+      "on": [
+       "wp:Reintroduction_to_Leyte/p1/s1",
+       "wp:Reintroduction_to_Leyte/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "the same status, given in 1994 by BirdLife International together with the IUCN.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Eagles left",
+       "stat": {
+        "id": "pop",
+        "fig": "180–600",
+        "unit": "birds",
+        "as": "180 to 600 eagles",
+        "on": [
+         "wp:Conservation/p2/s15"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its greatest danger is the loss of its forest, which is logged for timber and cleared for farms.",
+      "on": [
+       "wp:lead/p2/s5",
+       "wp:Conservation/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Mining, pollution, pesticides and poaching harm it too, and now and then one is caught in a trap set for deer.",
+      "on": [
+       "wp:Conservation/p2/s3",
+       "wp:Conservation/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Killing one is a crime, punished with as much as 12 years in prison and heavy fines. Yet since 2019 over 20 eagles have needed rescue, most of them with gunshot wounds.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:lead/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "A foundation in Davao City breeds the eagle in captivity: first in 1992, and 31 times by 2025.",
+      "on": [
+       "wp:Conservation_2/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In 2019 a pair of these eagles went on loan to a bird park in Singapore. Before they travelled, two passports were printed specially for them.",
+      "on": [
+       "wp:Philippine_Eagle_Diplomacy/p1/s1",
+       "wp:Philippine_Eagle_Diplomacy/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Eight to ten days before her egg is due, the female stops eating, drinks a lot of water and lets her wings droop. It is called egg lethargy.",
+      "on": [
+       "wp:Reproduction/p3/s8",
+       "wp:Reproduction/p3/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A captive eagle at a centre in Davao City lived 46 years.",
+      "on": [
+       "wp:Ecology_and_behavior/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its first name was the monkey-eating eagle: people of Samar, where it was first found, said it ate monkeys and nothing else.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The first word of its scientific name, Pithecophaga, is made of Greek words for monkey and eater.",
+      "on": [
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It proved to eat many other animals, and two other eagles shared the name. So in 1978 a proclamation by President Ferdinand Marcos renamed it the Philippine eagle.",
+      "on": [
+       "wp:Taxonomy/p2/s4",
+       "wp:Taxonomy/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Filipino speakers today mostly call it háribon, a name joined from two words that mean bird king.",
+      "on": [
+       "wp:Names/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Since 1995 it has been the Philippines’ official national bird, and the country’s 1,000-peso banknote shows it.",
+      "on": [
+       "wp:National_symbol_of_the_Philippines/p1/s1",
+       "wp:lead/p2/s3",
+       "wp:National_symbol_of_the_Philippines/p2/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An average female is as long as the longest harpy eagle or Steller’s sea eagle on record.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "says the lead’s claim a second time; the ruler shows the lengths"
+  },
+  {
+   "say": "By one belief the male is roughly a tenth the smaller of the two, as a rule.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "the rulers of males and females show it; the article calls the difference uncertain"
+  },
+  {
+   "say": "The bill is 7.22 cm long on average and vies with that of Steller’s sea eagle as the biggest of any living eagle.",
+   "on": [
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4"
+   ],
+   "why": "would be a fourth tile of Size; left out to keep the page near 55 statements"
+  },
+  {
+   "say": "Its lower leg, 12.2 to 14.5 cm, shares the record length among eagles; its tail is 42 to 45.3 cm, or 50 cm by another source.",
+   "on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s5"
+   ],
+   "why": "measures for a grown-up reader; two sources differ on the tail"
+  },
+  {
+   "say": "Neighbouring pairs on Mindanao were found about 13 km apart, as a mean.",
+   "on": [
+    "wp:Ecology_and_behavior/p1/s4"
+   ],
+   "why": "a good figure, left out for length; the areas given beside it stand as plain km in the pinned text"
+  },
+  {
+   "say": "Little old forest is left where it lives: the article gives the area as 9,220.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "the pinned sentence writes the area in km, with acres in brackets; a figure in km² would not stand in it"
+  },
+  {
+   "say": "Its commonest sound is a loud, high whistle whose pitch bends at the end; young ones beg for food with a run of high calls.",
+   "on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ],
+   "why": "Behaviour is full; weighed against the hunting, the pair and the play, and left out"
+  },
+  {
+   "say": "Going from perch to perch it often moves down through the branches, then flies back to the treetops and begins again.",
+   "on": [
+    "wp:Diet/p3/s4"
+   ],
+   "why": "a detail of the second way of hunting, which the page tells"
+  },
+  {
+   "say": "One pair brought a cobra to its nest; now and then it takes hens, cats, young pigs and small dogs.",
+   "on": [
+    "wp:Diet/p2/s10",
+    "wp:Diet/p2/s12"
+   ],
+   "why": "single cases and farm animals; the wild prey is told"
+  },
+  {
+   "say": "The first specimen examined had monkey remains in its stomach, which may be where the belief about monkeys began.",
+   "on": [
+    "wp:Diet/p1/s4"
+   ],
+   "why": "the belief itself is told in Food and in Its names"
+  },
+  {
+   "say": "The flier Charles Lindbergh made several journeys to the Philippines from 1969 to 1972 and helped win the government over to protecting the eagle.",
+   "on": [
+    "wp:Conservation/p2/s7",
+    "wp:Conservation/p2/s8"
+   ],
+   "why": "a child of ten may not know the name; Conservation is full"
+  },
+  {
+   "say": "The first eagle bred in captivity and set free, in 2004 on Mindanao, died of an electric shock in January 2005; one freed in 2008 was shot and eaten.",
+   "on": [
+    "wp:Conservation/p2/s11",
+    "wp:Conservation/p2/s12"
+   ],
+   "why": "the fates of single birds; the page says that eagles are shot"
+  },
+  {
+   "say": "Of the two eagles freed on Leyte in 2024, the male died at sea; the female was alive and hunting that October.",
+   "on": [
+    "wp:Reintroduction_to_Leyte/p1/s3",
+    "wp:Reintroduction_to_Leyte/p1/s5"
+   ],
+   "why": "the fates of single birds, whose names the article sets in quotation marks"
+  },
+  {
+   "say": "A wild eagle’s life is put at 30 to 60 years; another captive one lived 41 years in a zoo in Rome.",
+   "on": [
+    "wp:Ecology_and_behavior/p4/s1",
+    "wp:Ecology_and_behavior/p4/s2"
+   ],
+   "why": "the estimate for wild birds sits oddly beside the sentence that wild birds live less long than captive ones; the 46 years stand as a fun fact"
+  },
+  {
+   "say": "The second word of its scientific name honours Jeffery Whitehead, father of John Whitehead, who first studied the bird in 1896.",
+   "on": [
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "Its names has four tiles; the first name and the renaming matter more to a child"
+  },
+  {
+   "say": "In a Visayan story of how the world began, the bird Manaul sets sea and sky at war and ends the war by dropping boulders, which become the islands.",
+   "on": [
+    "wp:Folklore/p2/s1",
+    "wp:Folklore/p2/s2",
+    "wp:Folklore/p2/s5",
+    "wp:Folklore/p2/s6"
+   ],
+   "why": "a legend of a bird that stands for two eagles, not a fact of this species; the name is told"
+  },
+  {
+   "say": "Zoos abroad have held about 50; the first came to London in 1909 and the last died at Antwerp in 1988.",
+   "on": [
+    "wp:Conservation_2/p1/s1",
+    "wp:Conservation_2/p1/s2",
+    "wp:Conservation_2/p1/s4"
+   ],
+   "why": "a history of zoos; the passports are the better story for a child"
+  },
+  {
+   "say": "A study of its DNA in 2005 found snake eagles to be its nearest kin, not the harpy eagle, as its bones had suggested in 1919.",
+   "on": [
+    "wp:Evolutionary_history/p1/s1",
+    "wp:Evolutionary_history/p1/s2"
+   ],
+   "why": "the family tree; no room for it in Its names"
+  },
+  {
+   "say": "Its nests have no enemy but people: civets and macaques, which rob other nests, seem to keep away from places where eagles are busy.",
+   "on": [
+    "wp:Reproduction/p4/s7"
+   ],
+   "why": "Nesting is full"
+  },
+  {
+   "say": "The youngest eagle seen to make a kill did so 304 days after it hatched.",
+   "on": [
+    "wp:Reproduction/p4/s4"
+   ],
+   "why": "Nesting is full; the 20 months of care say more"
+  },
+  {
+   "say": "Its flight is fast and nimble, more like a small hawk’s than like that of other big birds of prey.",
+   "on": [
+    "wp:Ecology_and_behavior/p2/s1"
+   ],
+   "why": "cut for length; the two ways of hunting say more of how it moves"
+  },
+  {
+   "say": "The parents are not close by when the young play, so it seems they do not teach them to hunt.",
+   "on": [
+    "wp:Ecology_and_behavior/p3/s3"
+   ],
+   "why": "cut for length; the play itself is told"
+  },
+  {
+   "say": "Among its many native names are bánoy in Tagalog and manaul in the Visayan languages; Manaul is also a bird of legend in old Bisaya stories.",
+   "on": [
+    "wp:Names/p1/s1",
+    "wp:Names/p1/s2",
+    "wp:Folklore/p1/s1"
+   ],
+   "why": "cut for length; the name used most today is told"
+  },
+  {
+   "say": "It lives only in forests of the Philippines, and no more than a few hundred are left.",
+   "on": [
+    "wp:lead/p1/s1",
+    "wp:Conservation/p2/s15"
+   ],
+   "why": "stood in the lead at first; Range and Conservation tell both"
+  },
+  {
+   "say": "People once believed it ate almost nothing but monkeys.",
+   "on": [
+    "wp:Diet/p1/s1"
+   ],
+   "why": "told once, in Its names"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "Weight: the opening gives 4.04 to 8.0 kg; the Description gives 4.7 to 8.0 kg as the full span reported for adults, averages of 4.5 kg (males) and 6.0 kg (females), and one male of 4.04 kg. The page shows the opening’s span, named as the weights usually given, and the two averages.",
+  "Length: 86 to 102 cm is what is usually reported; a survey of museum specimens found averages of 95 and 105 cm, the second above the usual span. Both stand, each on its own sentence.",
+  "Numbers: the article has 180 to 500 (what the IUCN believed, no year), about 600 (for 2015) and 180 to 600 (called current, no year). The page shows the last as a figure; “a few hundred” in the lead is our reading of it.",
+  "Leyte: one sentence gives the island two pairs; a later part says the last records are older than the typhoon of 2013 and that the bird may be gone there. The note under the ruler and the line below it tell both.",
+  "Captive breeding: one sentence has the first chicks hatched in 1992 by artificial insemination and a first naturally bred one in 1999; another calls the chick of 2025 the first from a natural pair. The page says only that the eagle was bred first in 1992 and 31 times by 2025.",
+  "National bird: the Taxonomy part speaks of a national emblem declared in 1995, the part on the symbol gives 4 July 1995 for the national bird. The page says 1995.",
+  "Areas: the pinned text writes four areas in km, with acres or square miles in brackets (the old forest left, the whole range, a pair’s territory). No figure is made of them.",
+  "Breeding season: the sentence names July and then speaks of two ends of a span; what span is meant cannot be told, and the page gives no season.",
+  "Wingspan: Wikidata has 193 cm from a source that this site links and never copies, and the game card prints the same number; neither is shown. The article’s 184 to 220 cm stands.",
+  "The map: the Philippines are filled whole (clause: named) for the sentence that calls the bird endemic there. The same sentence names four islands; the map’s set has no area for an island of the country, so by the guide’s part on a part of a land the land is filled whole, and the line under the map says so. A second reader doubted the word “only” for the four islands in the two lines under the map (the sentence says where the eagle can be found, not that it is found nowhere else in the country); both lines now say what the sentence says.",
+  "AnAge: no line was asked for. The page has from the article a weight, the eggs in a clutch, the days of sitting, the age of first breeding and the age a captive bird reached (46 years; AnAge has at least 41).",
+  "Words in quotation marks: the article sets in them the words that a zoological society’s list is named for (not shown), the names of single eagles and of a mascot (not shown), the new name of 1978 and the meanings of háribon and of the Greek name (told in our own words, without marks). No sentence writes a call out in letters.",
+  "Bisaya and Visayan: the article uses both words (the languages are Visayan, the folklore is Bisaya); the page keeps each where its sentence has it.",
+  "The Luzon rat: its sentence gives the rat’s full name, which begins with Northern Luzon; the page says a giant cloud rat.",
+  "Food pictures: none. The main prey, the flying lemur, has no picture in the build. Squirrel with “tree squirrels”, rat with “rats” and snake with “snakes” were tried, and taken out because no reader of pictures has held those pairs and the checker refuses a page with an unread pair; the foods stand in a line."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s1",
+   "why": "the same status as Wikidata’s (critically endangered); the sentence names no year"
+  },
+  {
+   "on": "wp:lead/p2/s4",
+   "why": "the same status as Wikidata’s, credited to the Red List; no year; it adds that numbers are falling"
+  },
+  {
+   "on": "wp:Conservation/p1/s2",
+   "why": "names the IUCN only for a count of birds; it states no status and no year of listing"
+  },
+  {
+   "on": "wp:Conservation/p1/s4",
+   "why": "a zoological society’s list of distinct and endangered species, not the Red List; the sentence states no Red List status and no year"
+  },
+  {
+   "on": "wp:Conservation/p2/s1",
+   "why": "says what threatens the bird; it states no status and no year. The first line on dangers rests on it"
+  },
+  {
+   "on": "wp:Conservation/p2/s14",
+   "why": "the same status as Wikidata’s, said in passing in a sentence on the law; no year"
+  },
+  {
+   "on": "wp:Reintroduction_to_Leyte/p1/s1",
+   "why": "about one island: it says the bird may be gone from Leyte; no Red List status and no year of listing"
+  }
+ ]
+}

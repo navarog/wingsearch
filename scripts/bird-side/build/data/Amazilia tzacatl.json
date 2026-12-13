@@ -1,0 +1,46 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Amazilia tzacatl",
+ "common": "Rufous-Tailed Hummingbird",
+ "card": {
+  "id": 2020,
+  "common": "Rufous-Tailed Hummingbird",
+  "set": "americas",
+  "points": 0,
+  "wingspan_cm": 0,
+  "egg_limit": 0,
+  "nest": "none",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [],
+  "fact_line": null,
+  "power": null,
+  "color": "white",
+  "predator": false,
+  "card_type": "Hummingbird",
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/hummingbirds.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Amazilia tzacatl.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 98,
+  "volumes_not_searched": 0,
+  "headings_found": 14,
+  "lines_to_read": 18,
+  "read_by_a_person": "Read on the text layer, 11 Dec 2026, every leaf the look names. One heading in a volume of the build is this bird’s: “A. tzacatl … Rieffer’s Hummingbird. Dusky-tailed Hummingbird.” in Coues’s Key (1903), vol. 2, leaf 33, a short entry of the Key: the plumage, the measures, one line of where it is found, and five lines on the names it went by in the Key’s earlier editions. It tells nothing of how the bird lives, and it is not cited. Godman’s Biologia Centrali-Americana, a catalogue by the list of held books, heads “10. Amazilia riefferi.” (the Archive’s item cu31924000110480, leaf 309): older names with where each was printed. Every other line the look names is another bird’s heading (the Rufous Hummingbird and a tailed hummingbird in the Key; the Golden-tailed Humming-bird in Sclater and Hudson; the Racket-tailed Humming-bird in Sharpe; the Rufous Hummingbird in the National Geographic Society’s Book of Birds (1918), a book that is out; other species of the genus in the Biologia; Xantus’ Humming-bird in Elliot) or a line of a list at the end of the Key. So the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

@@ -1,0 +1,478 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Is it a finch? Is it a bunting? For a long time nobody could say where this bird belongs.",
+   "key_sha256": "07669e46cb09af2bd8869e0648c703846615268b40230590ee1232038498e2e9",
+   "note": "The ground says 'Its taxonomic affinities […]' and names bunting and rosefinch names. The finch-or-bunting question is carried by the 2000 sentence.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "In 2000 came a proposal: it is neither. It would be the only bird of a family of its own, the Urocynchramidae.",
+   "key_sha256": "5729282d92ba15c0fd65b66bd2476b1df72237aae0dc7c8c4efeb076696fd20f",
+   "note": "The ground says 'In 2000 it […]'.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Janusz von Domaniewski had put the same idea forward in 1918, in German writing on birds, and Wolters did so again in 1979.",
+   "key_sha256": "9b8ed8020fb50d1b522694644ef5f2d2500cc4716763e081451548846b04442f",
+   "note": "The ground says the idea was 'originally proposed in […]'.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "One feather marks its family: the outer primary (a flight feather of the wing). In finches and buntings it is only a tiny stub. In this bird it is two-thirds as long as the primary beside it.",
+   "key_sha256": "963a10ccf8e1fbb78ab5f283bec74a2a2a709de40044ad23906b450ad81d9904",
+   "note": "The ground says 'diagnostic for the […]'. 'Only a tiny stub' is a plain rendering of 'vestigial'.",
+   "rests_on": [
+    "wp:Description_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "A book finished in 1883 judged that it belongs close to the Siberian Grosbeak, a bird it is like in the tail, in spite of its bunting-like bill.",
+   "key_sha256": "605b4d341f5f393868ddf6badb85b6ebff9c58d5b77de65f582abb3ae97bf454",
+   "note": "The book is The Birds of Asia, 1850–83, so 'finished in 1883' fits. It says 'the proper place for the bird … will be in close proximity to the latter bird [Siberian Grosbeak], notwithstanding its Bunting-like bill', and that in the tail it resembles that bird.",
+   "rests_on": [
+    "kin1"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "look1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The bird is small. It looks much like another bird, the long-tailed rosefinch.",
+   "key_sha256": "0e0684a6b7f26ee7eb553ac42878e3e3d99fed711083e5a75bc2e3c8f1fdb0fc",
+   "note": "The ground says 'a small bird […]'.",
+   "rests_on": [
+    "wp:Description_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "look2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its long tail is stepped: the feathers at its edges are much shorter than the middle ones. Typical finches have nothing like it.",
+   "key_sha256": "5f9da5769906754ea00566b2290c6df958bf31bddbd36bf39a5f69d13ec7434f",
+   "note": "The ground says 'long and – quite […]'. 'Stepped' renders 'graduated'.",
+   "rests_on": [
+    "wp:Description_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "look3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Male and female differ: throat, breast and belly of the male are bright pink.",
+   "key_sha256": "c986b974cf1caea5c7cba94c5f18f5d4a7df590818fe9a3c882683ec20d04027",
+   "note": "The ground says 'The sexes are […]'.",
+   "rests_on": [
+    "wp:Description_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Male and female alike wear brown feathers with streaks on the back and on the wings.",
+   "key_sha256": "a2fe9f37ea93bdf53bee0073441ec9affe2407b4af1f744a0518c3d68bf72cf2",
+   "note": "The ground says 'Both sexes have […]'.",
+   "rests_on": [
+    "wp:Description_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "look4",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Rosefinches have thicker bills than this bird.",
+   "key_sha256": "e73a317c0b4f5539132cbd510506b88308a7d1c1b98d5ac0d2cee47fcaf65d0f",
+   "note": "The ground says 'The bill is […]', which the line restates from the other side.",
+   "rests_on": [
+    "wp:Description_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "How high it lives: 3,050–5,000 m",
+   "key_sha256": "cedfcca6e641b51116ae6c4d6eaddf798caf5bf85a9dc571d9ec7dc4f88c2477",
+   "note": "The sentence says it 'lives at elevations […]'. The number, unit and span match, and the name 'How high it lives' fits.",
+   "rests_on": [
+    "wp:Description_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is a bird of the mountains.",
+   "key_sha256": "c1fe458752fafddca19fd878e8db3c0444bca05373b81c2ab2c2c8ca24877a16",
+   "note": "'endemic to the […]' carries 'a bird of the mountains'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "In the breeding season these birds usually live in pairs.",
+   "key_sha256": "9182737ee36d3eac8d12993f488a25a2d5c33f65d6ba6b503ca1daa3deef540d",
+   "note": "'usually in pairs […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Description_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "In winter it usually goes about in small flocks.",
+   "key_sha256": "448a1f7634cc5ce3773cf1111dbfdbb6afa30784bbce5705a08fa1b2077155be",
+   "note": "'usually ... in small flocks […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Description_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Przhevalsky said its song is like the song of buntings.",
+   "key_sha256": "f836f8a9a2e5ecfccd6c90c812daf526c51ac97328c4d86feb406326677edefa",
+   "note": "'Przhevalsky described the […].'",
+   "rests_on": [
+    "wp:Description_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It has been studied little in the wild, and not much is known of how it behaves.",
+   "key_sha256": "39dd7d51f9225766b588123fbc5efc55bd36c01727ca88d21be274f421ed7b8c",
+   "note": "'has not been […]' is said here in plainer words.",
+   "rests_on": [
+    "wp:Description_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "China is filled whole, though the sentence puts the bird only in the mountains of its central west.",
+   "key_sha256": "7c90c33679225704b960d4ee7804bf1e692603cb14817bf442c71a638ecc1cc7",
+   "note": "The legend and the map show People's Republic of China filled under Lives (T12: China, Hainan), and the sentence says 'mountains of central […]'. The line says truly that the whole land is filled for a named part, which T11 lets the line under the map say.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It lives nowhere but in China.",
+   "key_sha256": "a499edfbb749f0cce6519e067f57c3755a5b432fe1eac54bf8f1d9e93f998600",
+   "note": "Wikidata gives 'endemic to: People's Republic of China', and the article says 'endemic to the […]'.",
+   "rests_on": [
+    "wd:P183",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its home there is the mountains of the central west.",
+   "key_sha256": "e371dc9c3a39cf08bdca793bbf328750f0a88c7bc31e6511732317fcf35d3b96",
+   "note": "'endemic to the […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "con1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "What people do is not thought to put it in danger.",
+   "key_sha256": "3997919633147bf23a8a23488defa41d0083028d1945a6f44e3fa5f7433d20af",
+   "note": "'It is not […]'. The hedge 'not thought' is kept.",
+   "rests_on": [
+    "wp:Description_and_ecology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "A book finished in 1883 pictured two males and a female, as large as life. The female was drawn from a description.",
+   "key_sha256": "67e01f01ee1d4b773300d7e4e9f4cad1728474f3ae7ced816a6ff704725b81bc",
+   "note": "The ground says 'two males, in different positions, and a female, of the natural size, the drawing of the latter having been made from description'. The volume is dated 1850–83, which carries 'finished in 1883'.",
+   "rests_on": [
+    "plate1"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Two more of its names are Przevalski’s pinktail and Przevalski’s finch.",
+   "key_sha256": "fcc8fe07b7602ee5d0e74b2dfc58e04fe392f708f7851ad601f57ce0bce5746d",
+   "note": "The lead sentence gives 'Przevalski's finch' and 'Przevalski's pinktail' as names of the bird.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "While its kin was unclear it was also called Przewalski’s rosefinch and the pink-tailed bunting.",
+   "key_sha256": "c5d56f1876a68309469ccd7d7be7d4099c3ad14e9db6150e85f362380844400e",
+   "note": "The ground reads 'Its taxonomic affinities […].'",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It was named for Mikhail Pyltsov, a Russian explorer. He went with Nikolai Przhevalsky on the journey on which the bird was collected.",
+   "key_sha256": "2be2a244ee334f041410b92c150bcc27b7a8ab98774aacba128a00988dd747f2",
+   "note": "The ground reads 'named after Mikhail […]'. 'The journey on which the bird was collected' is a plain rewording.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "A book finished in 1883 calls it Pylzoff’s Rose Bunting.",
+   "key_sha256": "e1b287c74d3dfa03f1e1d65ddc991a1529545af9d8478b2c3dc6b10b208b21ed",
+   "note": "The book's heading reads 'UROCYNCHRAMUS PYLZOWI, Prjev. Pylzoff's Rose Bunting', in vol. 5, dated 1850–83.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The man who gave it the genus name Urocynchramus did so for the odd shape of its bill, that book says: it is like a bunting’s.",
+   "key_sha256": "c7e68b0f278ae4fe699d3028ac13ee08bcf4441bb6ca121d9ede45073eddf702",
+   "note": "The ground reads 'he has bestowed upon the bird a new generic title (Urocynchramus) on account of the peculiar shape of the bill, which is like that of a Bunting'. The line names no man, so it claims nothing the passage leaves unsaid.",
+   "rests_on": [
+    "kin1"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Przevalski’s finch”, the revision of 13 November 2026: no sentence gives one. Wikidata, item Q1585404, revision 2544881331: no mass. The two passages in hand of The Birds of Asia, vol. 5 (1850–83): no measure.",
+   "key_sha256": "f619ab0bb933eb02514ce16221d02b0ee17102350e5713b79f9eaaa8134ac321",
+   "note": "No sentence, box row or list item of the article gives a weight. Wikidata has no P2067, and the book passages give no measure."
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Przevalski’s finch”, the revision of 13 November 2026: no sentence gives one. Wikidata, item Q1585404, revision 2544881331: no wingspan. The two passages in hand of The Birds of Asia, vol. 5 (1850–83): no measure.",
+   "key_sha256": "94bedf63a9a8e127621164302666db5607d0b68d064722c2f5eb253ccf302d7f",
+   "note": "The article and its box give no wingspan, Wikidata has no P2050, and the book passages give no measure."
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: the number of eggs in a clutch. Read for it: Wikipedia, “Przevalski’s finch”, the revision of 13 November 2026: no sentence speaks of eggs or of a nest. Wikidata, item Q1585404, revision 2544881331: no clutch. The two passages in hand of The Birds of Asia, vol. 5 (1850–83): nothing on eggs.",
+   "key_sha256": "4bf437e0b1db317774b039fa1d9ca630c0725f2358b369122d9190afc5adfdf5",
+   "note": "The article mentions only 'the breeding season' and nothing of eggs or a nest. Wikidata has no P7725, and the book passages say nothing of eggs."
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The map is filled from a sentence of Wikipedia’s and shows China whole. The bird lives only in a part of it, the mountains of the central west, as the lines below say.",
+   "key_sha256": "823b398f16a26d8c331bb545297c5fb13bfd2103a1839aabf4f5a9042b9786b1",
+   "note": "The map fills the People's Republic of China whole (T12: China, Hainan) from 'endemic to the […]'. The line says the bird lives only in the central-west mountains, as T10/T11 ask the line under the map to do where a part is filled as the whole land.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” is filled and listed under “Lives”, for these words of Wikipedia’s: “central-west China”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "61bb0766b9db7e52bf09ab82bdb645d35acff996e1b6def231ac23071c12260c",
+   "note": "'endemic to the […]' says the bird lives in a part of China. T4 and T10 allow a named part to fill the land whole, so the fill under 'Lives' agrees with the rulings.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "901",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "461cb5d96988a4770fbabcccfc2ff6374b6f0b203c51f2250157d8ee9b6fce50",
+   "note": "The sentence states only 'least concern on […]' and gives no year. It names no other status and no newer year.",
+   "rests_on": [
+    "wp:Description_and_ecology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Finch, bunting or neither?",
+   "key_sha256": "cc011c004b4e4e70fc60060d77b97eaa8c524ef4925bddae63c0f114e081d523",
+   "note": "'Its taxonomic affinities […]' and 'regarded neither as […]' carry the title's question. The title claims nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:Description_and_ecology/p1/s6",
+    "kin1"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b719d0a4bc9c9d9e3881ddd14d149536c1d2ce1efd3dac13ffef6e0de865c06c",
+   "note": "'a small bird […]' together with the tail, plumage and bill sentences carries 'Size and look'.",
+   "rests_on": [
+    "wp:Description_and_ecology/p1/s1",
+    "wp:Description_and_ecology/p1/s2",
+    "wp:Description_and_ecology/p1/s3",
+    "wp:Description_and_ecology/p1/s4",
+    "wp:Description_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "How high up",
+   "key_sha256": "53f17fcd8b86ef08a06faea7ac896dc1e08c57a0d76278a958436ec742b3cd07",
+   "note": "'lives at elevations […]' is a height above sea level, so 'How high up' names the figure rightly.",
+   "rests_on": [
+    "wp:Description_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Urocynchramus pylzowi",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The card prints 'nest: bowl', and the label introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  }
+ ]
+}

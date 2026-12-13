@@ -1,4 +1,4 @@
-import { test, expect, pressesMissed, searchBox, tiles } from './fixtures'
+import { test, expect, pressesMissed, searchBox, tiles, firstPage } from './fixtures'
 
 // What a visitor who comes for the first time is shown: the historical plates on the cards of the
 // birds that have one, with nothing opened to say so and nothing stored, and in the footer one
@@ -43,7 +43,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
         }).observe(document, { childList: true, subtree: true })
       })
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
 
       // The first card is on the first screen and is painted, some of the cards with a plate. Nothing has opened.
       await expect(page.locator('.card-grid .content-wrapper[style*="birds-plates/"]').first()).toBeVisible()

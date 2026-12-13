@@ -5,31 +5,119 @@
    "same": false,
    "differences": [
     {
-     "words_have": "carolinen'sis (straight upright apostrophe as stress mark)",
-     "picture_has": "carolinen′sis (slanting stress mark, a prime-like stroke after the syllable)",
-     "class": "accent"
+     "words_have": "Parus Carolinensis, Aud.",
+     "picture_has": "Parus carolinensis, Aud.",
+     "class": "capital"
     }
    ],
-   "note": "The stress mark stands at the same place as in the words; only its form differs (print: slanting stroke like a prime; words: straight apostrophe). Everything else agrees. The English name is set in capitals and small capitals (large C, C), which agrees with the capitals of the words.",
-   "words": "P. carolinen'sis. (Lat. of Carolina.) Carolina Chickadee.",
-   "then": "kept: the mark after the stressed syllable is the book's stress mark, a slanted stroke; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+   "note": "The second line is set in capitals and small capitals: PARUS has a full capital P, but the C of CAROLINENSIS is a small capital of the same height as the letters after it, so the print has a small c. The rest agrees: CAROLINA TITMOUSE. / PLATE CXXVII.—MALE AND FEMALE. with full capitals M and F.",
+   "words": "CAROLINA TITMOUSE. Parus Carolinensis, Aud. PLATE CXXVII.—Male and Female.",
+   "then": "corrected: looked at on the cut-out of the heading’s lines at the scan’s full size; the C of “CAROLINENSIS” is a small capital of the height of the letters after it, where the P of “PARUS” is a full capital, so the reader was right and the pick’s fix now reads “Parus carolinensis”; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Three printed lines: 'CAROLINA TITMOUSE.' in capitals, 'PARUS CAROLINENSIS, Aud.' in small capitals with a larger P and italic 'Aud.', 'PLATE CXXVII.—MALE AND FEMALE.' with small capitals after M and F; all letters, the comma, the three full stops and the long dash agree with the words. Before 'PARUS' stands a faint cross '+', paler and greyer than the type and unevenly drawn; it looks like a reader's pencil mark, not print, and is not in the words. A brown stain stands to the right of 'FEMALE.', outside the words.",
+    "words": "CAROLINA TITMOUSE. Parus carolinensis, Aud. PLATE CXXVII.—Male and Female."
+   }
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "WILSON, NUTTALL and SWAINSON in capitals and small capitals; no comma after NUTTALL.",
+   "words": "It was not until 1833 that I discovered the difference as to size and habits between this bird and the Black-cap Titmouse, which inhabits the Middle and Northern States, and which has been so well described by Wilson, Nuttall and Swainson."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "This new species, the Carolina Titmouse, is a constant inhabitant of the Southern States, in which I have traced it from the lower parts of Louisiana through the Floridas as far as the borders of the Roanoke river, which separates North Carolina from Virginia; and it is now ascertained that this species reaches eastward as far as the State of New Jersey, where it has been procured by my friend Edward Harris."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "In general it is found only in the immediate vicinity of ponds and deep marshy and moist swamps, rarely during winter in greater numbers than one pair together, and frequently singly."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "The other species moves in flocks during the whole winter, frequenting the orchards, the gardens, or the hedges and trees along the roads, entering the villages, and coming to the wood-piles of the farmers. The southern species is never met with in such places at any time of the year, and is at all seasons a shyer bird, and more difficult to be obtained."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "Its notes are also less sonorous, and less frequent, than those of the Titmouse found in the Middle and Northern Districts."
+  },
+  "winter1-1": {
+   "same": true,
+   "words": "My friend John Bachman is of opinion that the smaller species partially retires from South Carolina during winter, in consequence of the small number met with there at that season."
   },
   "nest1-1": {
-   "same": true,
-   "words": "Nesting like P. atricapillus; eggs similar, rather smaller."
+   "same": false,
+   "differences": [
+    {
+     "words_have": "winter of 1831-32, I find",
+     "picture_has": "winter of 1831–32, I find",
+     "class": "punctuation"
+    }
+   ],
+   "note": "The mark between 1831 and 32 is a short dash about as wide as one of the figures, longer than the hyphens this book sets inside words (Black-cap, wood-piles, cup-shaped in the other cut-outs); the words have a hyphen. Not certain: there is no hyphen in this cut-out to measure it against, and I judged its length by eye. All else agrees.",
+   "words": "On referring to my journals, written in the Floridas, in the winter of 1831-32, I find that they are mentioned as being much more abundant than in the Carolinas, and as breeding in the swamps as early as the middle of February.",
+   "then": "corrected: looked at on the cut-out of the lines at the scan’s full size; the stroke between “1831” and “32” is about as wide as a figure and longer than the hyphens the page sets inside words, so the reader was right and the passage is now built with the dash between two figures (“1831–32”), listed among the differences; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "All words, the five commas and the final full stop agree. One mark not certain: the dash between '1831' and '32' is a short horizontal stroke about as wide as one figure, which looks like the en dash the words have, but at this size I cannot rule out that the print has a plain hyphen there. The cut-out also shows 'number met with there at that season.' before the first word given; not compared.",
+    "words": "On referring to my journals, written in the Floridas, in the winter of 1831–32, I find that they are mentioned as being much more abundant than in the Carolinas, and as breeding in the swamps as early as the middle of February."
+   }
   },
-  "smaller-1": {
+  "nest2-1": {
    "same": true,
-   "note": "In 'smaller' the m is broken or worn and looks like 'ın' (a stroke and an n); it reads as m.",
-   "words": "Averaging smaller than P. atricapillus, with relatively as well as absolutely shorter tail, which is rather shorter than wings; wings and tail very little edged with whitish."
+   "note": "Brown-headed stands across a line end (Brown-/headed), so the picture alone cannot show whether the hyphen belongs to the word; the words keep it. A stain lies over the second s of supposed; the word is still readable.",
+   "words": "The Carolina Titmouse breeds in the holes abandoned by the Brown-headed Nuthatch; but I have not yet examined either its eggs or its nest, having at first carelessly supposed the bird to be identical with the northern species, as my predecessors had done."
   },
-  "len-1": {
+  "name1-1": {
    "same": true,
-   "words": "Length about 4.50"
+   "note": "attention is divided atten-/tion at the line end. A speck stands over the i of 'it' in 'named it so'.",
+   "words": "I have named it so, partly because it occurs in Carolina, and partly because I was desirous of manifesting my gratitude towards the citizens of that State, who by their hospitality and polite attention have so much contributed to my comfort and happiness, whenever it has been my good fortune to be among them."
   },
-  "range-1": {
+  "size1-1": {
    "same": true,
-   "words": "S. Atlantic and Gulf States; N. to New Jersey, Illinois, and Missouri."
+   "note": "The print does read 'A nest was presented to me by Dr. BACHMAN, who found it ..., is cup-shaped'.",
+   "words": "A nest was presented to me by Dr. Bachman, who found it in a hollow stump, at the height of about four feet from the ground, is cup-shaped, two inches in diameter at the mouth internally, three externally, its depth two inches."
+  },
+  "lining1-1": {
+   "same": true,
+   "words": "It is composed of fine wool, cotton, and a few fibres of plants, felted together so as to be of uniform thickness throughout. The eggs are pure white."
+  },
+  "look1-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "a band of greyishwhite, from",
+     "picture_has": "a band of greyish-/white, from (greyish- ends the line, white, begins the next)",
+     "class": "punctuation"
+    }
+   ],
+   "note": "The words give greyishwhite as one unhyphened word. In the print it stands across a line end, greyish-/white, which by the rule for line ends would be one word; but four lines lower in this same cut-out the same compound is printed inside a line as greyish-white with its hyphen (and so are greyish-blue, bluish-grey, ash-grey), so the hyphen is the word's own and the words leave it out here. Reported as a difference for that reason; at this one spot the picture alone cannot prove it. The comma after white is a little blotted but reads as a comma. All else agrees.",
+   "words": "Bill black. Iris dark brown. Feet bluish-grey. The whole upper part of the head and the hind neck pure black, as is a large patch on the throat and fore neck. Between these patches of black, there is a band of greyishwhite, from the base of the bill down the side of the neck, becoming broader and greyer behind. Back and wing-coverts ash-grey, tinged with brown. Quills brown, margined with greyish-blue, as is the tail, which is more tinged with grey. Lower parts greyish-white, tinged with brown, the sides more deeply tinted.",
+   "then": "corrected: looked at on the cut-out of the lines at the scan’s full size; “greyish-” ends a line and “white,” begins the next, and the same word stands as “greyish-white” inside a line four lines lower, so the reader was right and the pick now has the fix that gives the word its hyphen back; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "All eight lines agree with the words in letters, hyphens, commas and full stops. 'greyish-' ends the third line and 'white,' begins the fourth, so the print itself cannot show whether that hyphen belongs to the word or to the line end; the same compound is printed 'greyish-white' with a hyphen inside the seventh line, as the words have it. The 's' of 'patches' (third line) is slightly broken but reads as 's'. A small speck stands in the margin well to the right of 'throat' at the end of the second line; it looks like a spot on the paper, not a full stop.",
+    "words": "Bill black. Iris dark brown. Feet bluish-grey. The whole upper part of the head and the hind neck pure black, as is a large patch on the throat and fore neck. Between these patches of black, there is a band of greyish-white, from the base of the bill down the side of the neck, becoming broader and greyer behind. Back and wing-coverts ash-grey, tinged with brown. Quills brown, margined with greyish-blue, as is the tail, which is more tinged with grey. Lower parts greyish-white, tinged with brown, the sides more deeply tinted."
+   }
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The fraction is a small stacked 1 over 4; the print goes on with a comma after inches.",
+   "words": "Length 4¼ inches"
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Same line as number1-1; the fraction is a small stacked 1 over 4.",
+   "words": "Length 4¼ inches"
+  },
+  "number2-2": {
+   "same": true,
+   "note": "The figure is 6, followed in the print by a semicolon.",
+   "words": "extent of wings 6"
+  },
+  "female1-1": {
+   "same": true,
+   "note": "Adult Female. stands on its own line above the sentence.",
+   "words": "Adult Female. The female is similar to the male, but somewhat fainter in its tints."
   }
  }
 }

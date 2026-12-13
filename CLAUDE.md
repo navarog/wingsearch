@@ -29,6 +29,7 @@ npm run i18n:pages     # build a language's texts of the part about the bird fro
 node scripts/i18n/sheets.mjs <built site>   # a workbook of every text of each language, for readers, into <built site>/translations: the last step of build-pages and build-preview; `--check` writes nothing (see "The translation memory, and the files built from it")
 node scripts/images/pwa-icons.mjs   # makes every file of the site's logo, the installed app's icons and the tab's icon, from its drawing; `--check` writes nothing (see "The site's logo")
 node scripts/images/share-picture.mjs   # draws the picture a shared link shows, src/assets/ogimage.jpg, in the tests' browser; `--check` writes nothing (see "The picture a shared link shows")
+node scripts/art-wanted/art-wanted.mjs <list.tsv>   # takes a new list of the birds for which no free painted plate was found; `--mend`, `--check` and `--count` beside it (see "The sign that asks for hand-made art")
 node scripts/readme/check.mjs   # holds the front README and its two pages, docs/plates.md and docs/credits.md, to what GitHub is known to show and to the files of the repository (see "The front README and its two pages")
 node scripts/readme/pictures.mjs   # makes the two pictures of the site that the front README shows, from a build, in the tests' browser (see "The front README and its two pages")
 npm run preview        # build + serve an exact production replica (see below)
@@ -160,8 +161,14 @@ and a bonus card's dialog,
 which has neither.
 Its specs of a card's page go by a list of their own of the birds that have the part, with one bird in it, so none of them changes when a bird gets its page.
 `src/app/bird-card/pack-beak/pack-beak.component.spec.ts` holds the line about the beak of a bird's Fan Art Pack card to the birds whose pack card faces another way, and to its words and symbols.
-`bird-card-detail.component.spec.ts` also renders the page of a bird's card (its parts and their order, what is left out, the fold, the click beside the sheet, the plate's place),
-`src/app/bird-card/card-tiles/card-tiles.component.spec.ts` holds the tiles under that fold and the power in words as their last row,
+`bird-card-detail.component.spec.ts` also renders the page of a bird's card (its parts and their order in the two containers,
+what is left out,
+the pair of its bar,
+the click beside the sheet,
+the plate's place),
+`src/app/bird-card/card-tiles/card-tiles.component.spec.ts` holds the tiles of the card in words,
+each with its label,
+and the power in words as the last of them,
 `src/app/store/card-words.spec.ts` holds what the page's tiles and power say to the card data,
 and `src/app/page-plate/page-plate.spec.ts` holds the page's plate to a stand-in pack of two plates (see "A bird's page").
 `src/app/page-plate/plate-frame.spec.ts` holds the frame of that plate:
@@ -183,17 +190,33 @@ the list in the card's place for a card the visit started on,
 one step for a wish that is made twice,
 and the list when the step back is not heard of.
 `src/app/display/display.component.spec.ts` holds that no kind of card closes itself and that Escape and a click on the backdrop ask to leave it,
-`src/app/bird-card/card-page-bar/card-page-bar.component.spec.ts` holds the bar of a card's page to its one control and to an Enter that is held on it,
+and a list that begins anew to taking a page of cards anew (see "One reducer does everything"),
+and the list behind a card's page to being pinned once more when the list has been drawn,
+by the pin the page was opened with,
+and not behind a page that has closed by then (see "A bird's page"),
+`src/app/bird-card/card-page-bar/card-page-bar.component.spec.ts` holds the bar of a card's page to "Back",
+a word,
+as its one way out,
+to the link to the list before it,
+to the pair "Card" and "Bird" (two buttons in a named group, neither marked when the page opens, the count's one name for both),
+to an Enter that is held on "Back",
 with Shift or another such key or without,
-pressing the cross once and nothing after it,
-and to saying of the cross's name and of the card's name when they are English,
+pressing it once and nothing after it,
+and to saying of its words and of the card's name when they are English,
+`src/app/bird-card/card-page-head/card-page-head.component.spec.ts` holds the head of a card's page:
+the kind of card,
+the set by its mark and its name,
+a promo pack by two marks,
+the one heading of the first rank,
+the scientific name and after it the native name,
+and its words saying when they are English,
 and `src/app/bird-card/card-page-sign/card-page-sign.component.spec.ts` holds the sign of a page that waits:
 its half second by the stylesheet's clock,
 its line told to a screen reader once,
 and its name and its line saying when they are English.
 `search.component.spec.ts` also renders the real search template,
-to cover the toggle's keyboard handling,
-the counts standing in the header from the width the row holds them at and inside the panel in a narrower window,
+to cover the keys in the search row,
+the six counts in their one row at the head of the form,
 and the rows of filter buttons,
 with the names of their buttons in a stand-in German (the language's where it has them, English that says so where not),
 and `src/app/store/filter-choice.spec.ts` holds what a click in such a row does (see "The rows of filter buttons").
@@ -211,6 +234,41 @@ and to an Enter that is held on it choosing no bonus card,
 whether the field held a chosen card,
 a card and a text or only a text,
 with the Enter after it a press of its own.
+It holds the filters' frame as well (see "The band, the search row and the filters' frame"),
+with a stand-in for the window's width:
+open in a wide window and closed in a narrow one when the form is made,
+the line above the filters that says when the search row holds them,
+a window that crosses the width,
+the two buttons that show and hide the filters,
+with what each says of itself and what the count is told,
+which is nothing while the form is drawn,
+the page brought to the row and the keyboard handed to the region where they open in the list's place,
+the page brought to that row when something is typed from below it,
+and to where the list begins at the search row's foot,
+and no further,
+when a filter is pressed from below that,
+with the keyboard left where it is,
+and left where it stands at that place or above it,
+while the filters stand in the list's place,
+and for a chip of a sentence that is removed,
+a language or a bird display that is picked,
+a scroll and a step back,
+the button that shows the cards,
+Escape,
+the page's heading,
+either Reset,
+the search field with its name and its description,
+and the button that clears it.
+`src/app/band/band.component.spec.ts` holds the band:
+the site's name with what the site is as one link to the list,
+its name for a screen reader,
+the logo's bird kept from a screen reader and drawn from the logo's own file,
+the doors as a navigation that begins with "Cards" and draws what the shell hands in after it,
+which page the door "Cards" says a visitor is on,
+at a card's address,
+on the rules question page and at that page's address while the site has no such page,
+what the count is handed,
+and its words in a stand-in language that has some of them.
 `src/app/stats/stats.component.spec.ts` holds the six counts of the list to being buttons named by their count and their picture,
 a count of a kind of card to saying whether it is pressed,
 a habitat's count to its three states,
@@ -230,7 +288,7 @@ at the visits address alone,
 with no field but the name's,
 and nothing for a string that is no name of the list,
 everything that can ever be sent as a list made from the game's limit of guesses and from the list of the controls,
-with that list written out and held under sixty,
+with that list written out and held under seventy,
 the names of a page view,
 the limit of four requests a second,
 which one of a control's own things was used,
@@ -365,7 +423,7 @@ the line about the beak of a Fan Art Pack card,
 the chips of a search read as a sentence with their notes,
 the "Fan art" part,
 the note beside a ruling,
-the power in words under a card's fold,
+the power in words among a card's tiles,
 the name of a ruling's source in a bonus card's dialog and in the list's panel,
 and the line about a plate's upscaled picture under the plate and in the list of credits (see "Internationalization").
 It also holds the part about the bird, which is the other way round: the part says that it is English, and a word of the site's in it that the language has says the site's language.
@@ -492,7 +550,7 @@ and the two specs in `src/app/ruling-finder/` render that page's template and dr
 `src/app/rules-page.spec.ts` holds the flag of the rules question page (see "The rules question page") to each of its doors in the app,
 both ways,
 whatever the flag says:
-the link above the list,
+the door in the band,
 the page's dialog,
 the page's address with a question and without (a page opened at it, Back or Forward onto it and a link inside the app),
 a question in the address,
@@ -643,6 +701,28 @@ a bird's and a hummingbird's card that paint no bird while they wait and print t
 a card of the list's first screen painting its bird in the turn it is drawn in,
 a card that is not the list's painting its bird at once,
 and a card that follows a change of the display once it paints.
+`src/app/art-wanted/art-wanted.spec.ts` holds the sign that asks for hand-made art (see "The sign that asks for hand-made art"):
+which cards carry it,
+a card of the list that has no plate,
+with the plates as the display and with no other,
+and with a list of the spec's own a card of the list that has a plate,
+which carries none;
+the sign as one link to the bird-art form with the card's English name and its id,
+in a tab of its own,
+named by its words,
+the bird and what the link does;
+its words in a language that has them and the mark on them in one that has not;
+the list's template,
+where the sign follows the card's control in the tile and no link stands inside a control;
+a bird's page,
+where it follows the card in the card's place and is gone once the players' file has a picture of the bird;
+the tile and the card's place of a card that hand-made art is asked for,
+which are a positioned box,
+and of every other card,
+which are none;
+and a card that is drawn by itself,
+as the daily puzzle draws one,
+which has none.
 `src/app/app.component.spec.ts` holds the footer's line about the painted birds:
 its sentence,
 which is said whatever the display,
@@ -699,6 +779,21 @@ and the font files of the tree are under 5 MB together.
 `test/jost-ukrainian.test.mjs` holds Jost's two `ukrainian` files to the six letters Jost lacks and nothing else,
 under a `unicode-range` of only those six,
 and to saying in their own name table that they are a changed Jost and what was changed.
+`test/look-tokens.test.mjs` holds the list of the new look's tokens,
+`src/_tokens.scss` (see "The tokens and the words of the new look"):
+the list is one `:root` rule and nothing else,
+with no word of a colour scheme and no query,
+every name begins with `--ws-` and is declared once,
+the two lists of faces name the script's property before the generic family,
+`src/styles.scss` loads the fonts first and the list second and no other stylesheet loads it,
+no other file under `src` declares or sets a property whose name begins with `--ws-`,
+in a stylesheet,
+a template or code,
+and every `var(--ws-…)` under `src` names a token the list declares;
+it plants a fault of each kind in memory,
+one at a time,
+and fails on one that is not found,
+and holds a comment that names a token to being no use of it.
 `test/offline-pictures.test.mjs` does the same for the pictures the service worker fetches by itself (the `first-screen-pictures` group of `ngsw-config.json`):
 every picture a template,
 a component or a stylesheet can draw is in the group,
@@ -1095,8 +1190,18 @@ and it holds the table of `i18n/README.md` that tells translators where the rows
 `test/sentence-search-rows.test.mjs` holds the `Other` sheet of every workbook,
 and the language file made from it,
 to having each key once and every row the chips of a sentence read (see "Internationalization").
+`test/look-words.test.mjs` holds the words of the new look,
+`scripts/look/strings.json` (see "The tokens and the words of the new look"):
+the file lists each string once,
+by a reading of the file's own text,
+which the test tries on a string that stands twice and on two that differ only in the kind of space,
+each with a note for its translator;
+every string is a row of the `Other` sheet of the template and of every language's workbook,
+once,
+and a key of every language file;
+and none is also the English name of a row of another sheet.
 `test/data-corrections.test.mjs` holds the points of the bonus cards that were read on a printed card to that card,
-and five birds to a value that was read on no printed card (the points of one, and a habitat, a food cost or a facing of four others),
+and six birds to a value that was read on no printed card (the points of one, a habitat, a food cost or a facing of four others, and the facing of a sixth),
 and the appendix entry about caching food to Mountain Chickadee,
 for which the publisher's appendix was not read,
 and the appendix entries of 44 birds to the words of the printed appendix,
@@ -1138,6 +1243,11 @@ the Purple Martin (card 192) faces left,
 and Gould's Finch (card 289) faces right.
 The data said the other value of each from October 2025 to December 2026.
 No printed card was read for any of the four, and the test's comments say so.
+The sixth is the Inca Tern (card 638, Americas expansion), which the test holds to facing neither way.
+It was reported on 12 December 2026 by a visitor, asked how the printed card shows the bird, that the bird faces straight ahead (issue 114).
+By the printed rules of the Oceania expansion (p. 11) a beak that points straight ahead counts for neither side.
+The data said right from January 2026, when the card came, to December 2026.
+The printed card itself was not read, and the test's comment says so.
 The appendix entry about caching food stands on Mountain Chickadee (card 171),
 which caches a seed,
 and not on Mourning Dove (card 172),
@@ -1355,9 +1465,31 @@ with the reading tried on a planted condition;
 only the list hands its bird and hummingbird cards the wish to wait for their picture until they are near;
 and the link previews are drawn for a visitor whose stored choice is the silhouettes,
 which the store's first state honours.
+`test/art-wanted.test.mjs` holds the list of the birds for which no free painted plate was found (see "The sign that asks for hand-made art"):
+every entry is a bird's or a hummingbird's card under the name the card data has for its id,
+none has a plate and none stands twice,
+and a fault is named with the command that mends it;
+it tries the check on lists with one fault each,
+and runs `scripts/art-wanted/art-wanted.mjs` on copies in a folder of temporary files:
+a list it mends,
+a name it stops at,
+a new list it takes,
+one it refuses,
+a list without the line that names its columns and a list without a row,
+which it refuses too,
+and the number it prints;
+the app imports the list and nothing fetches it,
+no build copies it as a file,
+and only a spec can try another list;
+the sign is one link of its own,
+drawn by the list's template and by a bird's page and by nothing else,
+never inside a card's control,
+with nothing of it counted;
+its words are a row of every language file;
+and this guide names the list and its commands.
 `test/card-page.test.mjs` holds three things about a bird's page that are about files beside the app:
 every word the page hands to the translation is a row of `other` in every language file,
-with the fold's line translated in all eleven and the tiles handing over no word of their own,
+with the heading over the card in words translated in all eleven and the tiles saying their labels through the lookup,
 no group the worker fetches by itself reaches a plate or the plates' credits,
 and the plates' pictures are kept as a data group and not as hashed files (see "A bird's page"),
 and every colour and the measure that the stylesheet of a part of the page names as the page's own does has the page's value.
@@ -1430,6 +1562,11 @@ the upscaler's script reads its weights as numbers only and reaches nothing but 
 nothing but the plate of a card's page names a larger picture;
 no preload and no list of the service worker names one;
 and the numbers this file and the folder's README give for them are the records'.
+It holds the guide's one sentence on the room that is left under the 40 MB to the pack's two numbers:
+what a larger picture weighs,
+the pack's mean rounded to a kilobyte,
+and how many more of that weight the bound has room for,
+rounded to a whole picture.
 It runs the import on changed copies:
 a picture without a record,
 a record without its picture,
@@ -1713,6 +1850,9 @@ says that some were and gives no number.
 It plants each of those faults in a copy of the pack's state and fails on one that is not found, and runs the import on one edited plate, as it is and broken.
 It holds the number that the folder's README and this file give of plates whose painted scene was taken away to the records:
 the edited plates from Wikimedia Commons from which a background was taken away.
+And it holds the number of plates from books that the two texts say had their scene taken away to the plates each sentence names,
+each a leaf of a book whose edit took a background away,
+and the two texts to naming the same plates.
 With `PLATES_FETCHED=<folder>` and the cutter's three packages it runs `scripts/plates/style/plate_style.py check`,
 which makes every edited picture again from its scan,
 its record and its masks and compares the bytes,
@@ -1749,12 +1889,16 @@ a page that draws no map with a list for the map beside it,
 one that does not say so,
 and a page with its map that says no land was found for one,
 the map's mark and a stroke on the map,
+the box of a map that no book fills that speaks of a book beside its list of what the bird's book names and the map does not draw,
+and such a box without that list,
 a script,
 a handler,
 a link that runs a script and a rule in a map's style for the page around the part.
 Where the build has its module of an open data set (`build/dataset/`) the test also names the faults of a line that rests on a row of one,
 and where it has none the script says that it planted none of them.
-A part that is not written, a page without a map and a line of an open data set are each made in memory where no page of the repository has one.
+A part that is not written,
+a page without a map,
+a line of an open data set and a map that no book fills whose box lists what the bird's book names are each made in memory where no page of the repository has one.
 A fault that changes one statement,
 one text or one file is found only by a finding that names that place,
 and the script tries that measure on itself:
@@ -1792,6 +1936,10 @@ and the part's browser tests to having no hook for all the tests of their file,
 with which the runner would hand them to its workers and the workflow's shards in a few large pieces.
 It holds the check to writing the passed pages that are asked for and no others, each the page of its SHA-256, and the browser tests to asking for them bird by bird.
 And it holds the room the page keeps for a plate's credit above the part to the room of the plate's narrowest column, to the pixel.
+And it holds every place of this file that says that room in pixels,
+for a bird's page and for a hummingbird's,
+to the two numbers of the page's stylesheet,
+which it tries on this file with an older room in one place.
 For the part's texts in a language (see "The part's texts in a language") it holds every English text that a bird's file of texts can hold to being a text of that bird's record,
 and to standing between quotation marks nowhere on that bird's page,
 with planted texts,
@@ -1812,6 +1960,7 @@ and its own town and years in the bracket that follows its title,
 so that in an item of the list that names two books the years of one do not pass for the other's,
 a later edition is named after its title by its words and its years,
 the list names no book that no page quotes,
+a line of a page's Sources that is the open data set's is no book's,
 every such book has its record in the build,
 in `build/tools/works.json` or as a file of `build/tools/in/works/`,
 and the guide of `scripts/bird-side` names both places;
@@ -1819,6 +1968,14 @@ it tries its reading on the list without each of its titles,
 with a book more,
 with the years of two books of one item exchanged,
 on a made-up item of two books and on a line of Sources that it cannot read.
+It also holds the open data set whose figures some pages give to the texts that go through the pages' sources one by one,
+while a served page has a line of it in its Sources:
+the page of credits and the guide's list of licences name it in a sentence with its licence,
+the front README's paragraph on what of the pages is under another licence names it in a sentence with its licence,
+and the front README's sentence on what the page of credits names has its name;
+it tries that reading on each text without the name,
+on a sentence that names the data set beside another sentence with the licence,
+on a README whose paragraph begins another way and on pages without such a line.
 `test/part-proposals.test.mjs` holds a part that is not written to the files beside the app:
 every section that a served page marks as not written names the form this site has,
 which is a file of the repository,
@@ -1852,12 +2009,20 @@ which goes by a number of the table of keys,
 the table of names (every card's own name, a name for one card and no second, a table that says otherwise, which is refused, and the one changed cell that joins a name that waits for a person's yes),
 a card's own name that waits where the repository's review of the species says it is another bird's today or a part of the card's bird,
 which gives its card no square until one cell says yes,
-a card's own name that waits where the look at its map found another card's bird under it,
+a card's own name under which the look at its map found another card's bird,
+which is joined for one region alone,
+a card's own name that holds two groups of the checklist,
+which is joined for the lands of the card's group alone,
+a card's own name that is joined for a region,
+whose row has to say why,
 a name of an old book,
 which names its leaf,
 the words read there and every step of its tie,
 a name with lines in two files,
 the region of a name that is a card's in one region alone (named places inside it and outside, its edges on whole and half degrees and on no border of a state, the squares outside it counted apart),
+the boxes of each later region against the lands the map base draws (the Americas, Australia with New Zealand, and South-East Asia to Australia),
+a region over the meridian of 180 degrees,
+which has a box on each side of it,
 the request the tool writes and the request that follows it,
 and the proposal from GBIF's own list of names,
 which joins nothing;
@@ -1882,8 +2047,10 @@ the frame's style sheet to the tool's own rules for its piece and to no rule for
 the frame's code to no `innerHTML`,
 the frame's words to the first lines of the sightings' approved list,
 every line of that list to being a row of every language file,
-but for the legend's line of a name that is joined for a region,
-which it holds to standing last in the list and to a row of the table of names,
+but for the legend's lines of the names that are joined for a region,
+four today,
+which it holds to standing last in the list,
+each to a row of the table of names,
 the service worker's lists to naming no file of the sightings,
 and what the site serves to saying nothing of made-up counts,
 with a record of a download saying in its one field for it that its counts are not made up and speaking of made-up counts nowhere else.
@@ -1904,6 +2071,13 @@ no map is drawn from the lines of a name that waits for a person's yes,
 or of a name the table of names does not join for the card,
 and no card that is a race of a species has a map;
 the legend's line of a name that is joined for a region stands on that card's map and on no other;
+a map of such a name says the region in its record as the table of names says it and has no hexagon outside the region,
+where a hexagon is held by the half-degree squares of the region's boxes that it can be made of,
+because a record keeps hexagons and no squares;
+the American Flamingo's map rests on its own name in the Americas alone,
+and the Greater Flamingo's on no line of that name;
+the page of credits says of as many maps as the records say a region that they hold the records of their name in one region alone;
+and it gives all of them no reason that only some of them have;
 and no element of a map has a stroke but the coast's.
 Each of those looks is tried first on copies it makes in memory with one fault each, and fails on a fault it does not name.
 The scripts are plain Python with no package and make no request; on a machine without `python3` their tests are skipped and say so, and in the workflow they are never skipped.
@@ -1944,7 +2118,10 @@ every page of the build names the tab's icon,
 the manifest,
 the `apple-touch-icon` and the theme colour as `src/index.html` does,
 each at an address that is a file of the build under the page's own `<base href>`;
-the service worker fetches the manifest and the tab's icon with every version and no icon of the installed app by itself;
+the service worker fetches the manifest and the tab's icon with every version and,
+of the icons of the installed app,
+the one that a card's page draws,
+the one that the band draws and no other;
 and no file of the build,
 whatever its name or folder,
 is a file of the logo the site had before or the drawing itself.
@@ -2045,12 +2222,13 @@ during and after),
 that on a first visit every control of the open filter panel takes its own taps,
 and so does every chip of a sentence,
 at its middle and at its cross,
-that the chips and the links under the search panel never lie over one another and the list starts below them all (`e2e/chips-and-links.spec.ts`, at twelve widths),
+that the chips and the doors of the band never lie over one another and the list starts below the chips (`e2e/chips-and-links.spec.ts`, at twelve widths),
 the rows of filter buttons (`e2e/filter-buttons.spec.ts`: a newcomer's clicks against the card data, every row, the way back, the keyboard, what a screen reader is told, old addresses),
-the search bar and the filter panel with the keyboard alone (`e2e/filters-keyboard.spec.ts`:
+the search row,
+the row under it and the filters with the keyboard alone (`e2e/filters-keyboard.spec.ts`:
 Tab to every control in the order of the screen,
-the six counts in the search row or inside the open filters as the window's width says,
-each whole in the window and taking a press at its middle at six widths on either side of that width,
+the six counts at the head of the open filters,
+each whole in the window and taking a press at its middle at six widths,
 Space and Enter on it and the list's counts before and after,
 the three states of a food and of a habitat's count,
 said and told,
@@ -2193,7 +2371,7 @@ the place given up when the credits cannot be fetched,
 and the next page asking again;
 the place given up in sight when the credits fail once the page is shown,
 on a page that ends with its plate (a card with a plate and with neither the part about the bird nor a map of its sightings),
-which from 1200px takes the sheet from three columns to two,
+which from 860px takes the container "Bird" from two columns to one,
 each of the three for a visitor who chose nothing and for one who chose the silhouettes;
 nothing in the page moving when the credit and the boxes arrive after the page is drawn,
 at six widths,
@@ -2266,36 +2444,70 @@ a condition longer than any language has and a table taller than any card's,
 each with its ground first,
 and the first of them at one size on a first visit,
 after a reload and from the list.
+`e2e/egg-rows.spec.ts` holds a bird's card to laying its eggs two to a row (see "The tokens and the words of the new look"):
+for each number of eggs from three to six,
+the first two birds of the build's card data that hold that many,
+by their card numbers,
+each in its tile of the list and on its own page:
+the card draws as many eggs as the bird holds,
+no row holds more than two (eggs whose tops are within 2px of each other are a row),
+no egg lies over another and none reaches out of the card;
+and its reading is held to made-up boxes with a third egg in a row,
+an egg over another,
+an egg out of the card and an egg too few.
 `e2e/card-page.spec.ts` holds the page of a bird's or a hummingbird's card (see "A bird's page"):
 a visitor's first request for a card's address,
-what the first screen holds at 1280×800 and 1920×1080,
-the fold over what the card says at both sizes (closed when the page opens, the power in words as its last row and nowhere else beside the drawn card),
-that on a first visit the fold's line takes a press at its middle and just inside each end at 1280,
+what the first screen holds at 1280×800 and 1920×1080 (the name, the card in words, the start of the appendix entry, and the card, whole from 900px of height and but for its foot at 800px),
+the card in words open under its heading at both sizes (a label over every value, the power as its last tile and nowhere else beside the drawn card),
+that on a first visit the line about the beak of the bird's Fan Art Pack card has nothing lying over it at 1280,
 1000 and 390px,
-that the line under it about the beak of the bird's Fan Art Pack card has nothing lying over it there,
-with the fold closed and open,
 and every link,
-button and fold line of the page a press at its middle,
-the two folds and the row of bonus cards on a phone,
-that nothing moves while the page loads (also at the widths where the card is narrowest and widest, with the symbols, the fonts and the species links held back),
+button and fold line of the page takes a press at its middle,
+a bonus card's page with "Back" and no pair,
+the fold of the related rulings and the row of bonus cards on a phone,
+that nothing moves while the page loads (at seven widths, with the symbols, the fonts and the species links held back),
 that a page that is shown stays shown when the visitor's language arrives after it,
 that the species links are one line at every width,
 when the bar names the card,
-the bar's one cross at four widths (its size, its place, the device's font),
-the keyboard (the first Tab is the cross; Enter, Space and Escape leave the card for its tile),
-that on a first visit the cross takes a press at its middle and just inside each end at 1280,
+the bar with "Back",
+the pair and the card's name at four widths (their size, their place, nothing of them moving),
+the keyboard (Tab reaches "Back"; Enter, Space and Escape leave the card for its tile),
+that on a first visit "Back" takes a press at its middle and just inside each end at 1280,
 1000 and 390px,
-and that the first screen of a bird that has a historical plate holds the plate in a column of its own beside what the card says,
-where the page of a bird without one has two columns.
+and that the page of a bird that has a historical plate holds the plate in a column of its own in the container "Bird",
+where the page of a bird without one has no such column.
+`e2e/look-card-page.spec.ts` holds the look of a card's page (see "The look of a card's page"),
+by one look that names what is not so,
+on a bird with the part about the bird and a plate,
+a bird with neither,
+a bird of a promo pack,
+a bird whose beak faces neither way,
+a hummingbird and a bonus card,
+each opened by its address and from the list:
+the ground and no picture behind the page,
+no box around the page that holds more than it shows,
+the bar,
+the head,
+the two containers with their parts in their order;
+the pair (neither button marked at opening,
+a press that brings its container's head up to the bar and gives the container the focus,
+the keyboard,
+the marks following the page as it is scrolled,
+a page that goes on to another card);
+Tab down the whole page and up again never leaving the keyboard on a control under the bar;
+the bar's name and its link to the list at 559,
+560,
+859 and 860px;
+and the look tried on planted faults.
 `e2e/way-back.spec.ts` holds where a card leads when it is left (see "Leaving a card"):
 it opens a card from the list,
 from a rules question,
 over the daily puzzle (from a guess's row and from the reveal's card),
 from a ruling's link in a card over the puzzle,
 from another card's page,
-from a bonus card's dialog,
+from a bonus card's page,
 by its own address and in a new tab,
-leaves it by the cross,
+leaves it by "Back" in the bar,
 by Escape and by Back,
 and requires the place the visitor came from as it was,
 no entry added to the history and no way back onto the card that was left;
@@ -2315,13 +2527,14 @@ with a views address,
 one view of a card counted for a step back to the card before,
 by each way out,
 and none for the list or for a card over the puzzle;
-and one step for the second press of a double press of the cross and for Escape,
+and one step for the second press of a double press of "Back" and for Escape,
 Enter or Space that is held,
 for Enter held with Shift,
 from the second of two cards and over the puzzle,
-and for Enter held on the cross of a bonus card's dialog.
+and for Enter held on "Back" of a bonus card's page.
 `e2e/card-page-sign.spec.ts` holds a page whose files are late:
-the cross in the bar in every frame,
+"Back" in the bar in every frame,
+the bar's boxes and the page's layout standing still when its faces arrive,
 the card's name and "Loading…" on the empty sheet once the page has been seen for half a second and not before,
 told to a screen reader once,
 nothing of it on a page that is shown sooner,
@@ -2454,6 +2667,9 @@ the first time and again,
 and is whole on one sheet with its credit under it,
 on fourteen of the pages that go to paper whole and have a plate,
 spread evenly over their list;
+that the six prints of a page are held to one place,
+and only a plate that the spec serves as upscaled to beginning the next sheet from the screen with its larger picture,
+on made-up places;
 that the plate follows a screen whose device pixels change under an open page,
 with each file in its own place;
 that the list,
@@ -2485,7 +2701,7 @@ nothing reaching sideways,
 no text left to a font of the device,
 and the page left as any card's page is,
 by Escape,
-the bar's cross or a click beside the sheet;
+"Back" in the bar or a click beside the sheet;
 that the looks at the pictures,
 the boxes and the way out each name a planted fault;
 for three birds that differ,
@@ -2526,7 +2742,7 @@ On a bird that also has a map of recorded sightings its tests go to the range ma
 Nearly every bird of the part has such a map,
 so what its tests compare there is said in `e2e/README.md`:
 the range map's own words against the record,
-an arrow of the frame held to the sheet itself,
+an arrow of the frame held to the container "Bird" itself,
 and the passed page against the page of a visitor to a site whose list of sightings names no bird,
 because a passed page has no frame.
 `e2e/map-two-views.spec.ts` holds the frame that a bird's two maps share (see "The map of recorded sightings"),
@@ -2542,7 +2758,7 @@ the chips saying which view is on,
 the map of either view at one place,
 and nothing but what stands under the Range section moving at a switch;
 the range view being the markup of the bird's own file;
-the arrows in the sheet's margin at four widths,
+the arrows in the room the container "Bird" keeps at its sides at four widths,
 on a bird whose page has a plate and on one whose page has none;
 an arrow at the middle of the lower of the bird's two maps,
 whichever view is on,
@@ -2676,24 +2892,21 @@ the way Back and Forward go on to it,
 and the same page in a window made another size.
 Its head says what was measured to be the same on that road as on a page loaded for every look, and a test takes it for nothing else.
 `e2e/readable-text.spec.ts` holds the page's own text to 4.5 to 1 against its ground (see "Grey text, and what switched off looks like").
-`e2e/bonus-card-cross.spec.ts` holds the cross that closes a bonus card,
+`e2e/bonus-card-cross.spec.ts` holds what leaves a bonus card,
+"Back" in the bar of its page,
 from the pixels a browser paints (the same section):
-the cross to 3 to 1 on its disc,
-and the disc,
-by its face or by its rim,
-to 3 to 1 on every pixel round it,
-with the list behind it at its top,
+its word to 4.5 to 1 on its fill and its edge to 3 to 1 on the bar round it,
+with the list behind the page at its top,
 at a card's coloured band and at the background between two rows of cards;
 what the keyboard shows on it;
-the cross and the disc held to the same 3 to 1 under the pointer and under a press;
+the same lines under the pointer and under a press;
 its size and its name;
 a press at its middle on a first visit at 1280,
 1000 and 390px;
-the disc whole above the card on a phone 320,
+"Back" whole in the window on a phone 320,
 360 and 390px wide,
-as the card opens and with the card scrolled under the disc,
-by its pixels and by what every point of it takes of a press;
-and the two other crosses that close a dialog,
+as the page opens and with the page scrolled under the bar;
+and the other ways out of a dialog that are drawn in that manner,
 each on a ground of its own.
 `e2e/fan-art-filter.spec.ts` reads the flag of the Fan Art Pack filter and holds the build to the state it says (see "The Fan Art Pack").
 Hidden:
@@ -2712,9 +2925,9 @@ and on a first visit the foot of the panel takes its own presses.
 Shown: the switch with its count, the address and the typed phrase.
 `e2e/rules-page.spec.ts` reads the flag of the rules question page and holds the build to the state it says (see "The rules question page").
 Without the page:
-the puzzle's link has the row above the cards alone,
-with its words,
-its symbol,
+the band has no door to it and no gap for one,
+its doors being "Cards" and the puzzle's alone,
+the puzzle's with its words,
 its size and its target;
 nothing on the list,
 a search,
@@ -2731,17 +2944,17 @@ the list's title and no entry added,
 and Back leads to where the visitor came from;
 Back onto an entry of the open page that holds the address shows the list too;
 and on a first visit at 1280x800,
-900x800 and 390x844 the puzzle's link takes its own presses.
-With the page: the link before the puzzle's, and the address showing the page with its question.
+900x800 and 390x844 the puzzle's door takes its own presses.
+With the page: the door before the puzzle's, and the address showing the page with its question.
 The page's own tests (`e2e/rules-question.spec.ts`) and the tests of other files that open the page run only with the page:
 the rules question page as a place of `e2e/ruling-note.spec.ts`,
 `e2e/translated-rulings.spec.ts` and `e2e/english-in-parts.spec.ts`,
 the cards opened from a question in `e2e/way-back.spec.ts`,
 the question in the address in `e2e/view-address.spec.ts`,
 the page's cross in `e2e/bonus-card-cross.spec.ts`,
-the row of links made two lines in `e2e/chips-and-links.spec.ts`,
+the doors made to stand one under the other in `e2e/chips-and-links.spec.ts`,
 and the page in the walks of `e2e/count.spec.ts`.
-The tests of the row of links under the search panel hold the links the site has:
+The tests of the doors of the band hold the doors the site has:
 `e2e/chips-and-links.spec.ts`,
 `e2e/chips-first-visit.spec.ts`,
 `e2e/sentence-search.spec.ts`,
@@ -2768,6 +2981,99 @@ each asked for once,
 and moving no card;
 a visitor who chose the silhouettes asked to wait the same way and sent no plate;
 and a page on its way to paper painting every card that still waits.
+`e2e/look-list.spec.ts` holds the list's look on the build (see "The list on the page's ground"):
+the page on a plain ground in the page's ink and on no picture;
+a card's name and the line after the last card standing on the ground itself,
+read from the pixels a browser paints behind them,
+where the bird's picture behind the page's head reached down behind the list until the page had its band (under the first rows at 640x900 and 560x900,
+and in a list of one card at 600x960,
+560x900 and 1024x1366);
+a card with its edge on that ground and a tile with no fill and no shadow of its own;
+a tile's name,
+its ring for the keyboard,
+and Enter and Space opening its card;
+the cards in a row at sixteen widths of window,
+with the gaps of a narrow and of a wide list,
+and at five widths with the class that says the filters stand beside the list;
+the name under a bird's,
+a hummingbird's and a bonus card's tile on a narrow screen and none on a wide one,
+in English,
+German and Japanese,
+as the name the tile says,
+hidden from a screen reader and part of what a press opens;
+an Automa card's name in words;
+the sign that asks for hand-made art in its room on the card,
+from 26% to 49% of the card's height,
+with the card's name under the card and without,
+at eight widths;
+the line over the window's foot that says how many of the cards are shown,
+which takes no press,
+is told to no screen reader and goes on with the list;
+the line after the last card,
+for many cards and for one,
+and neither line for a list without a card;
+both lines counting cards and never rulings;
+a ruling's panel and the note of a guess on the page's surface;
+the last row whole after no,
+one and two scrolls at six sizes of window,
+made whole when the window's width changes how many cards stand in a row,
+and holding what is left at the list's end;
+and on a first visit at 1280,
+1000 and 390px,
+with the line about the browser's language on the page,
+the line over the window's foot apart from every control above the list and from the footer's,
+a press at that line finding the list's own,
+each card of the first row taking a press wherever the window shows it,
+and nothing stored.
+`e2e/art-wanted.spec.ts` holds the sign that asks for hand-made art on the build (see "The sign that asks for hand-made art"),
+on cards it finds by the list and by the files of the build:
+a bird and a hummingbird of the list that have no plate carrying the sign in the list,
+with the form's address,
+the link's name and a tab of its own;
+no sign on a bird without a plate that is not on the list,
+on a bird with a plate,
+or on a bird of the list that has a plate,
+for which the test answers the request for the site's script with another list in it;
+the tile and the card's place of a bird without the sign being no positioned box;
+the sign after the card's control in the tile,
+and no link inside a card's control;
+a bird's page with the sign on its card,
+and without it once a made-up player's picture of the bird is there,
+while the bird's card in the list keeps it;
+no sign with the silhouettes or Robbie's birds chosen,
+by a stored choice and by a choice made in the panel;
+a press and Enter on the sign opening the form in a tab of its own,
+in a browser profile of the test's own where the form's address is answered by the test,
+with the list left where it is,
+and a press at the card's middle or beside the sign opening the bird's page;
+Tab reaching the card and then its sign,
+which shows a ring;
+every card that carries the sign,
+in the list and on its page,
+at two sizes of each project,
+and in the list under a finger in a window 990px wide,
+where the list draws its smallest cards,
+with the sign and that ring on none of the card's marks,
+the sign not on the card's middle,
+inside the card,
+of a size for a mouse or a finger and with all of its words;
+the words standing out from their ground;
+in German the English words saying that they are English,
+and a long made-up translation staying on the card;
+on a first visit at 1280x800,
+1000x800 and 390x844 the sign taking a press at its middle and just inside each end,
+with no cookie written;
+a first visit asking for the same files with the sign on its first screen as without it,
+and the build holding no file of the list;
+under the published name,
+with the counter answered by a stand-in,
+a press on the sign telling the count without cookies nothing,
+beside a card whose own press is counted;
+the daily puzzle with no sign in a row or on the card of its reveal;
+and a guessed bird's card that the puzzle opens over itself,
+which is that bird's page,
+with the sign on its card where the bird carries it and none where the bird has a plate,
+at the puzzle's address.
 `e2e/languages.spec.ts` is about the languages:
 `<html lang>` and `<html dir>` at the start and after a switch,
 the mark on what is English inside another language and none on the English site,
@@ -2777,7 +3083,7 @@ and a Turkish name in Turkish capitals beside an English one in English capitals
 the button among the filters,
 with its flag and its name,
 the button a finger's size with its name whole on phones from 320px wide,
-and the search field's label whole in the header there,
+and the search field's own words whole in the search row there,
 the panel hung from the button with two columns,
 a flag at the start of every row,
 and the sheet on a phone,
@@ -2792,13 +3098,10 @@ above its button where the room is there and under it where it is there,
 and on a first visit the button,
 the beaks and the Expansions field beside it and every part of the open picker taking a press at its middle at three sizes.
 `e2e/language-in-filters.spec.ts` holds the build as it is to the picker's place (see "The language picker"):
-the header of the filter panel holding the search field,
-that field's own button,
-on the desk the six counts,
-which are buttons,
-and the arrow,
-and nothing of the language,
-twenty presses in a row at the arrow and at three more places of the header outside the search field each opening or closing the filters,
+the search row holding the search field with that field's own button,
+the row under it the filters' button and Reset,
+and neither they nor the band anything of the language,
+twenty presses in a row at each of four places of the filters' button each showing or hiding the filters,
 with a mouse and with a finger,
 the picker after the beaks and before the Expansions field,
 no page wider than its window with the filters closed,
@@ -2806,35 +3109,102 @@ open and with the picker open,
 at 1280x800,
 390x844 and 320x640,
 the open panel inside the window at those sizes,
-and under its button and going with it where the page is scrolled,
+under its button and going with it where the page is scrolled,
+and going with its button where the filters scroll by themselves beside the list,
 every language's flag loaded in the open picker,
 before its name,
 in a row of one line,
 and a pick by its row showing the page in that language and its flag on the button,
 with the filters left open.
-`e2e/search-row-counts.spec.ts` holds the search row to what it has room for (see "The search field sits inside the filter panel's header"):
-at ten widths of window from 599 to 1280px,
-the width the counts come into the row at and the one before it among them,
+`e2e/search-row-counts.spec.ts` holds the six counts to their one row at the head of the filters (see "The band, the search row and the filters' frame"):
+at ten widths of window from 320 to 1920px,
+the width the filters come to stand beside the list at and the one before it among them,
 a test a width,
-no count cut off,
-none under the arrow's drawing or over the search field,
+the six counts in one row,
+none cut off or outside the form,
 each taking a press at its middle,
+the search row holding its field,
 the page no wider than its window,
-and a press at the arrow opening and closing the filters;
-the counts in the row from that width and inside the filters below it,
-on a page that is loaded so and on one whose window changes;
+the filters not scrolling sideways,
+and a press at the button showing and hiding the filters;
+the counts in that row on a page that is loaded at any width and on one whose window changes;
 the row with the widest numbers each count can show,
-at that width,
-at 849,
-850 and 1280px;
-a press on each count in the row being that count's own;
-the counts inside the filters taking the same room under the whole list,
+at 320,
+360 and 390px,
+at that width and at 1280px;
+a press on each count being that count's own and leaving the filters open;
+the counts taking the same room under the whole list,
 a short one and one without a bird,
-at 640px and at the last width at which they stand there;
-and on a first visit at 620 and 700px,
-each count in the open filters and the arrow taking their presses.
-`e2e/search-row-scrollbar.spec.ts` holds that width in a browser that draws its scrollbars, where the row is narrower than the window, with the widest numbers.
-`e2e/search-row.ts` is the measure the two share: where the search field, the counts and the arrow's drawing lie, and what is wrong with a count's place.
+at 640 and at 1280px;
+and on a first visit at 620,
+700 and 1280px,
+each count in the open filters and the button that shows the filters taking their presses.
+`e2e/search-row-scrollbar.spec.ts` holds the width at which the filters come to stand beside the list in a browser that draws its scrollbars,
+where the page is narrower than the window and the sidebar has a scrollbar of its own,
+with the widest numbers,
+and the search row to having no scrollbar.
+`e2e/search-row.ts` is the measure the two share: where the search field, the counts and their row lie, and what is wrong with a count's place.
+`e2e/look-band.spec.ts` holds the band on the build (see "The band, the search row and the filters' frame"):
+the band as the first thing of the page,
+with its doors as the build has them,
+each as wide as the next and a finger's height,
+and the door "Cards" saying which page a visitor is on;
+the logo's bird kept from a screen reader,
+drawn from the logo's own file on the band's colour;
+the site's name as a link to the list from 1024px of window and not before,
+with the search field under the doors there;
+Birdle's door with its line from 420px of window and its whole name for a screen reader at every width,
+leading to the puzzle,
+whose page has no band;
+the page that Birdle's address is served with standing at one place from its first frame to the puzzle,
+with the large name above it from 850px;
+the page that a card's address is served with having no room and no painting above its summary before the stylesheet is there,
+with the stylesheet and the app's scripts held back,
+and standing where it stood when the stylesheet comes;
+that the link with the site's name and the door "Cards" keep a search and filters,
+add no entry and bring the page to its top;
+what the count is told of them,
+which is nothing while they are drawn;
+the order of Tab and the ring;
+every text of the band standing out from its ground;
+and the band in German and in Japanese at three sizes.
+`e2e/look-filters-frame.spec.ts` holds the search row,
+the row under it and the filters' frame on the build (the same section):
+the field with its name,
+its description and the button that clears it;
+the row staying at the window's top with its button "Filters" while the band is out of sight and the filters are closed;
+a card that Tab or Shift+Tab comes to lying clear of that row;
+the row under it with its three things,
+the count of cards as the page's one heading and Reset;
+the sidebar from 1080px,
+open when the page opens,
+staying under the search row and scrolling by itself,
+with the class the list carries beside it;
+the wheel over the sidebar in a window 800px tall,
+which goes on to the page until the sidebar's foot is in the window and is the sidebar's alone from there;
+the filters in the list's place in a narrower window,
+with the foot that stays and shows the cards,
+the keyboard handed over and back,
+and no cards taken while the list is not drawn;
+Escape,
+after an open list of the form has had the key;
+a window that crosses the width;
+that whether the filters are open is kept nowhere;
+every control of the open filters whole inside the frame at 1280x800 and at 360x640;
+a food's picture inside its button beside the list,
+with the reach of the keyboard's ring free on either side,
+and the strike of a food that must not be there across the picture;
+the parts of the page in the order of Tab;
+what the count is told,
+and that it is told nothing for the filters that stand open when the page opens or for a window that changes its width;
+every text,
+edge and ring standing out from its ground,
+the heading and Reset by the pixels of the page's picture under them;
+the rows in German and in Japanese;
+and on a first visit at three sizes the list under the row with the count of cards,
+with nothing of the shell's between them,
+the controls of the two rows taking their own presses,
+and no cookie written.
 `e2e/first-visit.spec.ts` holds a first visit's language with lists of its own (see "A first visit's language, and what is kept of a choice"):
 a browser whose language the site shows by itself,
 with the line and its two ways;
@@ -2848,7 +3218,7 @@ no line for a browser set to English,
 for a language that is only listed,
 and on the build as it is;
 every part beside the line taking its own presses on a first visit at three sizes;
-and the list standing still when the line goes,
+and the list going up by the line and no further when the line goes,
 in a window from 850px wide.
 `e2e/made-up-languages.ts` is how those two bring a list of languages the build does not have: it answers the request for the site's script with the script as it was built but for that list.
 `e2e/first-visit-off-list.spec.ts` holds a first visit that opens off the list (see "A first visit's language, and what is kept of a choice"),
@@ -2893,12 +3263,25 @@ at 390px wide in windows 568,
 667,
 700 and 844px tall and at 1280x800 and 1280x600,
 each with the footer as it is and with the footer made 120px taller by a style of the test's own,
-one scroll to the page's end brings 18 more cards and no more in the three seconds after them,
+one scroll to the page's end brings a page of cards more and no more in the three seconds after them,
 the page stands where it stood with some of the new cards in the window,
-and a second scroll to the end brings the next 18;
+and a second scroll to the end brings the next page;
 and for a search that finds one card and one that finds none,
 a scroll takes nothing,
-with the same scroll over the whole list as the control.
+with the same scroll over the whole list as the control;
+and at 1280x800,
+1920x1080 and 390x844,
+a search or a filter once the list has taken a page leaves a list that takes its next pages,
+to its last card;
+and at 1280x800 from 2400px down the list and at 390x844 from 6000px down it,
+a name typed,
+a filter pressed and a letter typed with the filters hidden each show the new result from its first card,
+with the count of cards in the window after the typing and after the phone's filter,
+and in the row just above the window's list after a filter pressed beside the list,
+where the pressed button stands where it stood and a second press at the same place takes the filter away again,
+the keyboard still in the search field after the typing,
+the page at the same place a second later and one page of cards more at the most,
+and a search typed at the page's top or 30px down it moves nothing.
 `e2e/translated-rulings.spec.ts` holds a language's translated rulings (see "The translation memory, and the files built from it"),
 with a language that is made up,
 built by the repository's builder when the test runs and answered in the place of German's files:
@@ -2935,7 +3318,7 @@ a mouse on its way from the mark to a box that stands under a ruling's open Engl
 which arrives in the box,
 and one that rests on that way,
 the open note of a bird's page keeping off the page's bar at six sizes of the window from 320 to 1280px wide,
-with the cross leaving the card while the note is open,
+with "Back" leaving the card while the note is open,
 the open note of a ruling whose English text is open leaving "English original" its press near the bar at the same six sizes,
 the note closing when the page is scrolled until its mark is under the bar,
 on a ruling that is shown in translation and on one that is shown in English,
@@ -2949,18 +3332,18 @@ its sentences,
 the tint,
 the box inside the window and over none of the card's texts,
 and what each row hands to the form;
-the open box over none of the drawn card at four sizes of the window from 761 to 819px wide,
+the open box over none of the drawn card at four sizes of the window from 860 to 877px wide,
 where the column beside the card is narrower than the box;
-the open box over none of the plate's column at 1536×730 and at 1920×880,
-where that column is as wide as the box and the window too low for the box under its mark,
+the open box hanging under its mark at 1536×730 and at 1920×880,
+where the window is too low for the box under its mark,
 opened by a press,
 by the keyboard and under the mouse alone,
-with every link of the plate's credit taking a press;
-the box of a bonus card's dialog beside what holds the card's texts at 1536×730;
+over none of the plate and of the drawn card;
+the box of a bonus card's page hanging under its mark at 1536×730;
 the keyboard coming to the mark of a hummingbird's page in sight under the page's bar at 1536×730,
 on the page as the browser leaves it and on a page that stands with the mark half under the bar;
 the open box closing when the page is scrolled until its mark is under the page's bar,
-and the cross leaving the card after it;
+and "Back" leaving the card after it;
 no mark on a card that is printed throughout,
 none on a tile,
 and none on the build as it is;
@@ -2981,10 +3364,10 @@ each a button and no link,
 each fetching one file at a press,
 which is the build's workbook byte for byte under a name that says where it is from;
 a press on the note's line closing a box that is open;
-the button inside the note's line in a bonus card's dialog,
-with nothing else of the dialog in that line,
+the button inside the note's line on a bonus card's page,
+with nothing else of the page in that line,
 at the project's size and in a window 850px wide,
-where its words take two lines and the dialog's column is full;
+where its words are one line as at every width;
 the keyboard in the note and in the picker;
 no button and no request on an English page;
 the line that says a file could not be fetched,
@@ -3003,7 +3386,7 @@ of the results and of the solved page says that it is English,
 a bird's German name and a sentence the language has say nothing,
 the text to share has its one line of words in the language where the language has it,
 the tab's title has its words in the language and keeps its two names,
-the name of the cross of a guessed bird's card says that it is English,
+the word "Back" in the bar of a guessed bird's card says that it is English,
 and nothing once the language has its row,
 and nothing says which bird it is before the game is over (no request, the language file's included, not the address, the title or an event).
 `e2e/english-in-parts.spec.ts` opens one view of each part that says its texts through its component,
@@ -3329,7 +3712,7 @@ is drawn by the font of the names and asks for no script's font;
 a page in Japanese asks for its script's file once,
 and a visitor who has read the site in Japanese has the font when they come back without a connection;
 in Japanese no character of a tile,
-of a card's page with its folds open,
+of a card's page with its fold open,
 or of the open filter panel is left to a font of the device,
 which the look is held to on a tile whose lists of families leave Japanese to the device,
 and no text reaches sideways out of its box;
@@ -3602,6 +3985,7 @@ takes 6.7 minutes of tests on that machine and 8.7 by that most,
 with two more shards over 8 and sixty-six under 3,
 which no run of the workflow had timed when it was reckoned.
 The two runs of 11 Dec 2026 that were read (below) ran that list: the slowest shard's job took 6 min 33 s on the pull request's checks and 7 min 28 s on the push.
+With 630 birds the list is about a twentieth longer again (12 Dec 2026), by the tests of `e2e/bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 **No browser test should take a minute or more in the workflow.**
 `e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.
 `node scripts/ci/slow-browser-tests.mjs <log of a run>` lists a run's slow tests from its log (`gh run view <run id> --log`);
@@ -3639,6 +4023,10 @@ which runs no shard,
 it is the job the deploy waits for.
 The check has not been cut.
 The workflow's own runs have timed the job since: on the two runs of 11 Dec 2026 that were read it took 11 min 50 s and 10 min 21 s with 568 birds, where the build job took 7 min 18 s and 6 min 47 s.
+With 630 birds one machine took 16 minutes over the file on 12 Dec 2026,
+less than the 20 and a half with 568:
+the two were not measured under the same load,
+and no run of the workflow has timed the job with 630.
 **A push to master runs no browser test.**
 The job of the shards has `if: github.event_name != 'push'`,
 so a push skips it,
@@ -3747,8 +4135,8 @@ Things that hold this together:
   and what a person sees for the moment before the bundle runs (~300 ms locally);
   after boot the page is exactly the home page with the card open over it,
   as before:
-  a bird's or a hummingbird's page,
-  or a bonus card's dialog.
+  a bird's,
+  a hummingbird's or a bonus card's page.
   The summary is styled by `.card-summary` in `styles.scss`.
 - **It is a copy of the shell, not a prerender.**
   Nothing runs the app on a server, so nothing in the app has to be server-safe.
@@ -3946,6 +4334,7 @@ An exact name match (an English name on a translated site) is shown without the 
 Pagination is manual: `SLICE_WINDOW = 18`.
 Results are split into `displayedCards` (rendered) and `displayedCardsHidden` (rest);
 `ngx-infinite-scroll` in [src/app/display/display.component.ts](src/app/display/display.component.ts) dispatches `scroll` to move the next 18 across,
+made up to a whole row of the list (see "The list on the page's ground"),
 and `scrollDisabled` flips true when the hidden list empties.
 **The list listens for a scroll only while it has cards it does not show.**
 `applySearch` sets `scrollDisabled` by the same rule as `scroll` does, so a result that fits the first page, an empty one among them, is not armed.
@@ -3968,6 +4357,59 @@ The one such change that was found, the cookie question leaving the search form,
 With the page at its end, or with part of the list in view, nothing differs, and a phone turned on its side ends where it ended.
 **Whatever the shell's template puts under the list is covered by that rule; a thing put under the list in another way needs the same.**
 `e2e/list-end.spec.ts` holds both points.
+**A list that begins anew takes cards anew.**
+The library remembers the height the list had when it last took a page, for as long as its element is in the page, and takes no page at that height again.
+A search or a filter can leave a list as tall as it was then: a first page of cards again, with nothing above the list that is taller for it.
+Such a list took no more cards at any scroll, the page's end included, whatever was filtered after it.
+Beside the filters that was the ordinary walk: a small scroll, at which the first page of cards beside the filters takes its second, a press on a filter, and a scroll on.
+At every width a letter typed into the search field did it, once the list had taken its second page: the field stays at the window's top and nothing above the list changes for a letter.
+On a phone a press on a filter did not: showing the filters brings the page to the row with the count, which is a scroll with the list not drawn, and after it the library remembered another height.
+So the library does not listen at the cards' own element:
+it listens at the list's end,
+a line of no height after the cards (`.list-edge` in `display.component.html`),
+and the template makes that line anew for every result.
+The line is drawn from a list of one that is tracked by the counts of the result (`displayedStats`), which each search makes and which a page of cards that the list takes leaves as they are.
+So within one result the library's rule holds as it did, and the first scroll near the end of a new result takes a page whatever was taken before.
+`display.component.spec.ts` holds it with the library's own directive, and `e2e/list-end.spec.ts` walks it.
+**A result that begins anew is seen from its first card.**
+The search row stays at the window's top and the filters stay beside the list, so a visitor changes the search or a filter from anywhere down the list.
+A new result begins with one page of cards, which is shorter than where the page stood.
+Left there, a browser showed the end of the short page: for a result of a few cards the footer and no card, with the count out of the window.
+For a long result it ran the page down the new list by itself.
+A browser that holds a page by a thing in view goes on bringing that thing to where it was, each such step was an arrival at the page's end, and the list took a page of cards at each.
+From 2400px down at 1280x800 a filter left the page at 2400px of the new list, with five pages of cards taken in 0.6 s.
+So when the visitor changes the search text or a filter while the page stands below where the list begins,
+the form brings the page up to that place (`fromItsFirstCard()` in `search.component.ts`, which `onQueryChange()` calls).
+**Which place goes by where the change was made, so that what was pressed stays under the pointer.**
+A change in the search row, which stays where it is, brings the page to the row with the count of cards, as showing the filters in a narrow window does.
+A change in the filters brings it to where the list begins at the search row's foot, and no further.
+Beside the list the search row holds the filters from that place on, so the filters stand where they stood.
+Brought to the row with the count, the filters stood 50px lower than a moment before: after "fish" pressed from 2400px down at 1280x800, a second press at the same place was a press on "white power".
+A chip of a search read as a sentence that is removed moves nothing: the chips stand above the list, so the list begins under the chip that was pressed.
+The page is set there in one step, for every visitor, so nothing is animated for one who asks for less motion.
+The keyboard stays where it is: a visitor who types goes on typing, and a filter that a key pressed keeps the keyboard.
+**The step up is a scroll, so it can bring one page of cards.**
+Where the new result's first page ends near the window's lower edge, the list takes its second page when it hears that scroll, and no more.
+**Nothing moves** where the page stands at that place or above it,
+nothing while the filters stand in the list's place,
+where no list is drawn and a control would leave the finger,
+and nothing for a scroll,
+for a card that is opened or closed,
+for a language or a bird display that is picked,
+or for Back and Forward,
+which the browser puts where it kept the entry's page.
+The page is brought up before the address is written,
+so the entry a step back leads to has that place as its own:
+after a name typed from 2400px down,
+Back shows the whole list from its first card,
+and Forward the one card again.
+**What it costs**: after a filter pressed beside the list from down it, the count of cards is not in the window.
+It stands in the row just above the list's first card, behind the search row, and is told to a screen reader as at every change.
+**Left as it is**: a language picked from down the list.
+The list begins anew in the language's order when its file arrives,
+the page is not brought up,
+and the browser runs it down the new list as it did after a filter (from 2400px down at 1280x800: 90 cards after two seconds, the page at 2400px).
+`search.component.spec.ts` holds when the page is brought up, how far and when not, and `e2e/list-end.spec.ts` types and presses from down the list.
 
 Step 1 goes through a lazy wrapper.
 `birdCardsSearch`/`bonusCardsSearch` in [src/app/store/cards-search.ts](src/app/store/cards-search.ts) no longer return a FlexSearch index — they return an object with a `search` method that builds one on first use,
@@ -4217,68 +4659,51 @@ because a phone opens its keyboard for a focused text box,
 over the result the tap was made to see.
 A click from the keyboard or a screen reader has no press before it and gets the focus move.
 
-The chips sit in `.search-area`, a wrapper around the expansion panel.
-From 850px up the room the panel used to keep below it as a margin (`--room-below`, 300px, or 100px with the filter panel open) is the chips' own `min-height`,
-so the first row of cards does not move when chips appear,
-and chips that need more than the room push the cards down.
-They were positioned absolutely into the margin before, and the third row covered the cards.
-**The foot of that room is the links'**:
-the link to the daily puzzle,
-and before it the link to the rules question page while the site has that page,
-in one row (`.list-links`; see "The rules question page" and "The daily puzzle").
-`app.component.scss` pulls that row up into the room by 52px, a link's 36px and the 16px under it, while the form's row shows nothing.
-**While the row shows anything the links are not pulled up: they follow the form, and so the chips, in the flow**, 12px under it.
-Nothing is kept free for the links then, so chips and links cannot lie on each other however many lines either takes.
-The shell's stylesheet cannot see into the form,
-so the form says on itself whether its row shows anything,
-with the class `with-chips` (`showsRow()` in `understood.component.ts` is the one answer, for the row and for the form).
-`--room-foot`, 64px, is what the shell tells the form of the links: the 52px they are pulled up by and those 12px.
-It is not the height of their row.
-The row's least height is the room less that foot whether it shows anything or not, and an empty row has the foot as padding, which is what the links are pulled up into.
-A least height that changed when the first chip appeared would slide over 225 ms, as it does with the panel.
-So the cards start where they did when chips appear:
-under the closed panel a row can be 236px tall before anything moves,
-and under the open panel,
-where the room is 100px,
-one row of chips (52px) already pushes the links and the cards down,
-by 16px.
-Before the puzzle's link came the one link was pulled up whatever the row showed, into a foot the row kept free under its chips; that rested on the foot being as tall as what was pulled into it.
-Below 850px the row is in the flow and pushes the links and the cards down.
+The chips stand above the list and across its column, under the row with the count of cards (see "The band, the search row and the filters' frame").
+The form draws them in the box that holds everything above the list (`.below-panel`, the first thing of the form's `section.results`), and the list follows that box in the flow.
+So the first row of cards starts lower by what the chips take, however many lines that is, and goes up again when the sentence is deleted.
+Until December 2026 the chips stood in the room that the filter panel kept free under itself,
+with the row of links to Birdle and to the rules question page in that room's foot,
+so that the cards did not move when chips appeared.
+The room went with the panel, and the links are doors of the band, where no chip can reach them.
+In a window narrower than 1080px the chips are not drawn while the open filters stand in the list's place, like everything above the list.
+The form still says on itself whether its row shows anything,
+with the class `with-chips` (`showsRow()` in `understood.component.ts` is the one answer, for the row and for the form):
+the line of a first visit reads it.
 `e2e/chips-and-links.spec.ts` holds the chips,
-and the links to places of their own at twelve widths from 320 to 1440px,
+and the doors of the band to places of their own at twelve widths from 320 to 1440px,
 on a first visit,
 with nothing typed,
 one chip,
 six chips,
 a "Not used" note and sixteen chips:
 none lies over another,
-each link takes a press at its middle,
+each door takes a press at its middle,
 at the middle of each edge and at the corners of its shape,
 nothing lies over the corners of its box,
-and the list starts below all of them;
-from 850px the links and the first card are where they were before the chips appeared,
-also,
-while the row has two links,
-with the links made to stand one under the other.
+and the list starts below the chips;
+from 850px the doors are where they were before the chips appeared,
+the list starts under the chips,
+and all is where it was once the sentence is deleted,
+also with the doors made to stand one under the other.
 They live in their own component because their styles took `search.component.scss` past the 6 kB at which the build warns about a component stylesheet.
-The row's own box is styled there too, as `:host` rules of `understood.component.scss`: its least height and the foot it keeps free.
-They were in the form's stylesheet until the form gained the rules of the "Bird display" select's field and the build warned about it again.
-The form's stylesheet keeps how tall the room is (`--room-below`); a rule for the row that has to know the form's state says so with `:host-context()`.
 
 A chip is at most as wide as the row and a long word in a label or a note breaks (`overflow-wrap: anywhere`), so nothing reaches out of the row sideways either.
+Nothing above the list slides: the filters are shown and hidden in one step, and no box above the list has a transition.
 `e2e/chips-first-visit.spec.ts` types sentences on a first visit at six sizes from 850×800 to 1440×900 and at 390×844,
 and asks what a click at the middle and at the cross of every chip,
 and at the middle of every note would hit;
-it also holds the first link under the form and the first card where they were before the chips appeared,
-and the link under the row,
-taking its own presses,
-with sixteen chips too.
-`e2e/sentence-search.spec.ts` holds the row, the link and the list one under the other, with the panel closed and open, at the two usual sizes and at 900px wide.
-`e2e/panel-slides.spec.ts` opens and closes the filters on a first visit,
+it also holds the row beside the open filters in a window from 1080px and out of sight in a narrower one,
+the first door of the band after "Cards" to its own presses with sixteen chips too,
+and,
+when the first chip appears,
+the doors where they were and the first card lower by the row of chips and no further.
+`e2e/sentence-search.spec.ts` holds the row and the list one under the other, with the filters closed and open, at the two usual sizes and at 900px wide.
+`e2e/filters-in-one-step.spec.ts` hides and shows the filters on a first visit,
 at the three wide sizes and on the German site at 1000×800,
-and reads where the list starts and where the panel ends in every frame:
-the list never goes against the panel,
-the room under the panel stays between what it was and what it comes to,
+and reads where the list starts in every frame:
+the list never moves up or down,
+nothing slides,
 and the list ends where it began.
 
 `sentence-search.eval.spec.ts` measures all of this through the reducer on the 398 queries of `sentence-search.fixture.json`,
@@ -4395,12 +4820,9 @@ One sentence is then to be put right by hand, because it says what the line says
 The flag stands in front of the page's four doors.
 Three ask it through `rulesPage()`, and the page tool reads the line:
 
-- **The link above the list** (`hasRulesPage` in `AppComponent`, an `@if` around `<app-ruling-finder-link>` in `app.component.html`).
-  Without the page no element is drawn and no room is kept: the puzzle's link has the row `.list-links` alone, and the row's rules are what they were.
-  From 589px the puzzle's link stands in the middle of the page (at 1280 and at 900px wide 162.6px further left than beside the other link), and the cards start where they started.
-  On a phone the row is one row of 48px where it was two, and the cards start 48px higher.
-  Those were measured at 1280×800, 900×800 and 390×844, on a first visit and after the answer, on a build of the commit before the flag and on one with it.
-  The link's component is also the one thing that opens the page, so without the link nothing does.
+- **The door in the band** (`hasRulesPage` in `AppComponent`, an `@if` around `<app-ruling-finder-link>` in `app.component.html`).
+  Without the page no element is drawn and no room is kept: the band's doors are "Cards" and the puzzle's, each half of the row.
+  The link's component is also the one thing that opens the page, so without the door nothing does.
 - **What the app takes for the page's address** (`isRulingsUrl()` in `store/router.ts`, which says no of every address while the site has no page).
   The dialog,
   the question kept in the address (`ViewAddressService`),
@@ -4540,7 +4962,7 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
 [src/app/ruling-finder/](src/app/ruling-finder/) is the page:
 
 - **A dialog over the list, driven by the address alone.**
-  `RulingFinderLinkComponent` (the link under the search panel) keeps the dialog open exactly while the router's address is `/rulings`, with the question the address asks.
+  `RulingFinderLinkComponent` (the door in the band) keeps the dialog open exactly while the router's address is `/rulings`, with the question the address asks.
   A click on the link, a shared link, Back and Forward are therefore one path, and closing the dialog is navigating to `/`.
 - **The question is `?ask=`, and `ViewAddressService` keeps it, not the router.**
   The page hands it over with `ask()` 400 ms after the typing rests (Safari allows 100 history changes in 30 seconds), and it is written in place of the entry that is there.
@@ -4646,16 +5068,16 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   Closed by the person, or opened on another question, it starts at the top.
 - **Leaving a card goes back to where it was opened from.**
   A card that was opened from a result is left by a step back in the history (see "Leaving a card"),
-  so its cross,
+  so "Back" in its bar,
   Escape,
   a click beside the sheet and Back all return to the entry of the question,
   with the question in its address and the reader's place as it was,
   and the list is one press further,
   by the question's own Close.
   No entry is added, so Back from the question does not lead to the card that was just left.
-  The bar of the card's page says nothing of where it leads: it has one cross on every card.
-  A card that is loaded anew is still a card that was opened on the site, because the mark that says so is the history entry's own: its cross leads to the question.
-  A card opened from a result in a tab of its own has nothing behind it, and its cross puts the list in its place.
+  The bar of the card's page says nothing of where it leads: it has the one word "Back" on every card.
+  A card that is loaded anew is still a card that was opened on the site, because the mark that says so is the history entry's own: its "Back" leads to the question.
+  A card opened from a result in a tab of its own has nothing behind it, and its "Back" puts the list in its place.
 - **Its words are rows of the translation sheets; the rulings are searched in English.**
   The page's own texts go through the lookup like every text of the site (see "Internationalization"),
   each a whole sentence with its places:
@@ -4675,20 +5097,12 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   so they stay English in every language (they are in `NOT_WORDS` of `test/interface-words.test.mjs`, by name),
   and the hint under the field says to ask in English.
   The card links carry the names of the language in use, marked where a name is the English one, and the search knows a card by both names.
-- **The link costs a line on a phone.**
-  Below 850px it is a 48px row between the search panel and the cards.
-  It shares its row with the link to the daily puzzle (`.list-links` in `app.component.html`, see "The daily puzzle"):
-  the two are side by side from 589px,
-  and below that the puzzle's link is a second row under it.
-  From 850px the row sits in the foot of the space the search panel keeps free,
-  and the cards start where they always did:
-  `app-search + .list-links` in `app.component.scss` pulls the row up by a link's own height and the margin under it,
-  and only while the form's row of chips shows nothing:
-  while that row shows anything the links follow the form in the flow,
-  so that chips and links cannot lie on each other (the form says so with `with-chips`; see "Reading a search as a sentence").
+- **The link is a door of the band**, between "Cards" and the puzzle's, and takes no room of its own (see "The band, the search row and the filters' frame").
+  The shell makes it and hands it to the band, before the puzzle's door, because its component has to hear of an address before the list does (the point about the two dialogs, above).
+  Until December 2026 it stood in a row under the search panel with the puzzle's link, which the shell pulled up into the room the panel kept free.
   `e2e/rules-question.spec.ts` checks at 1280,
-  900 and 390px that the link stands between the search panel and the cards on a first visit,
-  and that a press at the middle and just inside each end of the link and of every control of the page the link opens lands on that control.
+  900 and 390px that the door stands above the search field and the cards below it on a first visit,
+  and that a press at the middle and just inside each end of the door and of every control of the page the door opens lands on that control.
 
 ### The note beside a ruling
 
@@ -4880,7 +5294,7 @@ So every ruling, in every place the site shows one, has a small mark after its s
   Only where the window has no room under the button either is the box at its mark, as it is on a ruling that is shown in English.
   A ruling that is shown in English has its note where it always was.
 - **No box stands over the bar of a card's page** (`barOver()` in `note-box.ts`).
-  A box is drawn over everything, the page's bar and its cross too, and over the cross it takes the press that was to leave the card.
+  A box is drawn over everything, the page's bar and what leaves the card too ("Back" in the bar, a cross until the page's new look), and over that it takes the press that was to leave the card.
   So where a bar stays over the page that the mark scrolls in,
   the room for a box begins at the bar's foot and not at the window's top:
   the box of a translated ruling's note stands over what is above its ruling only where that is under the bar.
@@ -5107,7 +5521,11 @@ There is no compile-time locale build.
   On a button that closes a dialog (`matDialogClose`) `appLabel` also hands the name to that directive's own `aria-label` input:
   Material writes the attribute there itself and takes off one that was put on any other way,
   which left both Close buttons without a name until the browser tests said so.
-  Those two, the cross of a card's page and the cross of a bonus card's dialog, no longer close a dialog themselves (see "Leaving a card"), so no button of the site has both today.
+  Those two were the cross of a card's page and the cross of a bonus card's dialog,
+  and neither is there any more:
+  a card's page is left by "Back" in its bar,
+  which closes no dialog itself (see "Leaving a card"),
+  so no button of the site has both today.
   A text kept in a table in code is marked `phrase('…')` ([src/app/phrase.ts](src/app/phrase.ts)),
   which does nothing but name it for the test,
   and the template hands it over with `[appWords]="pack.display"`.
@@ -5573,17 +5991,11 @@ It is the last step of `build-pages` and of `build-preview`, plain Node with no 
 
 The language is chosen among the filters: a button in the open filter panel, where the language select stood, and the panel it opens ([src/app/language-picker/](src/app/language-picker/)).
 The picker took the place of that select, which showed a flag for each language and its name only in the open list.
-For a time its button stood in the search row, at the row's end before the arrow that opens the filters.
-The search row is the header of the filter panel, and the header is one button that opens and closes the filters (see "The search field sits inside the filter panel's header").
+For a time its button stood in the search row, which was then the header of the filter panel: one button that opened and closed the filters.
 With the language's button in it, less of the row was left for that.
 On a phone 390px wide a finger's tap opened the filters on 44px of the row's width,
-and does on 98px without the button (a tap every 2px across the row's middle in the tests' browser, which gives a tap that lands a few pixels beside the search field to the field).
-**So the header holds nothing of the language**:
-the search field,
-the counts where they fit,
-and the arrow,
-and a press on it outside the search field and the counts opens or closes the filters,
-every time.
+and on 98px without the button (a tap every 2px across the row's middle in the tests' browser, which gives a tap that lands a few pixels beside the search field to the field).
+So the button went among the filters, and the search row holds nothing of the language (see "The band, the search row and the filters' frame").
 A visitor who does not read English finds the button in the open filters, as they found the select.
 
 - **The button** stands in the filters' right-hand column, after the beaks and before the Expansions field, at every width (`search.component.html`).
@@ -5595,7 +6007,12 @@ A visitor who does not read English finds the button in the open filters, as the
   and a line under them.
   It is a button and no `mat-select`.
   Its box is 50px high, as the select's field was, so the open filters are as tall as they were with the select (measured at 1280x800 and at 390x844).
-  From 461px of window it is at least 144px wide, as wide as the Expansions field under it; in a narrower window that column is a row that wraps, and the button takes the room of its words.
+  In a form wider than 412px it is at least 144px wide,
+  as wide as the Expansions field under it;
+  in a narrower form,
+  which the form of the sidebar and of a phone is,
+  that column is a row that wraps,
+  and the button takes the room of its words.
   A finger has its 44 by 44px on it at every width.
   Its name for a screen reader is one sentence, `Language: Deutsch` (a row with the place `{name}`), so its label and its name are not read, and its flag has an empty `alt`.
   The name on the button says its own language (`lang`, `dir`) only while the page is not in it yet: its file is on the way, or could not be fetched.
@@ -5604,20 +6021,7 @@ A visitor who does not read English finds the button in the open filters, as the
   `pickLanguage` in `e2e/fixtures.ts` opens the filters for a pick and closes them after it,
   and a test that only reads the language in use reads the button's text (`languageName`),
   which is there while the filters are closed too.
-- **The header is the one the site had before the picker.**
-  The search field is 300px wide, 70% of the window at the most, with 16px after it.
-  The counts are 16px apart and stand in the row where the row has room for them, which is from 706px of window (`STATS_IN_THE_ROW`; see "The search field sits inside the filter panel's header").
-  On a build of the commit before the picker and on one with the picker in the filters,
-  the header,
-  the search field,
-  the counts and the arrow had the same boxes at 1280x800,
-  1000x800,
-  600x800,
-  390x844 and 320x640.
-  That was also the row with what it cannot hold:
-  the counts stood in it from 600px of window,
-  where the three counts of the habitats were cut off at the row's end and the last count lay under the arrow.
-  While the button stood in the row the counts stood there from 640px, beside a search field that gave them room.
+- **The search row holds nothing of the language**, as the panel's header held nothing of it once the button had left it.
   The globe that the button showed in the row is no icon of the icon font any more (see "Fonts are files of the site").
 - **The panel** has a search field on top, which takes the keyboard when the panel opens and finds a language by its own name, by its English name or by the start of its code.
   Under it are "Your languages": the one in use, the browser's languages that the site has, and English, always.
@@ -5633,8 +6037,7 @@ A visitor who does not read English finds the button in the open filters, as the
   "All texts in this language as a spreadsheet" (see "The translation memory, and the files built from it").
   The rows are drawn only while the panel is open, so a closed picker adds no `lang` to a page.
   The panel's search field is in the page while the panel is closed too, among the filters.
-  So the page holds two search fields,
-  and a test that means the site's own names it by its form field (`mat-expansion-panel-header mat-form-field input`) or by its role and name (`searchBox` in `e2e/fixtures.ts`).
+  So the page holds two search fields, and a test that means the site's own names it by its place (`app-search .perch input`) or by its role and name (`searchBox` in `e2e/fixtures.ts`).
 - **It is a `popover`**, placed by the component in the window's coordinates (`place()`), so nothing of the filters it stands in can cut it off.
   From 600px of window it hangs from the button, its far edge at the button's, 640px wide with two columns that read across and then down.
   The width is what a row of a column needs for its flag, both names and the tag "partly translated" in one line; it was 560px while a row had no flag.
@@ -5714,13 +6117,7 @@ the browser's languages and the choice;
   `edition` names the publisher of the printed edition in the language, where the game's publisher names one, and `read` says who read a sample of the language's texts and when.
   `offer` is the one sentence that offers the language to a visitor, in the language itself.
 - **A language that has shipped with an edition or a reader behind it is shown by itself** to a visitor whose browser asks for it (`shownByItself()`).
-  One line under the search panel says so,
-  in that language once its words are here:
-  "Shown in German, the language of your browser.",
-  with two buttons,
-  "English",
-  which is always that word,
-  and "Keep German".
+  One line above the list says so, in that language once its words are here: "Shown in German, the language of your browser.", with two buttons, "English", which is always that word, and "Keep German".
 - **A language that has shipped without either is offered.**
   The page stays English, and one line offers the language with one button that carries the language's own name.
   The line is the language's `offer` where the list has one, marked with the language and its direction: the page is English then, and the language's own file is not there to say it.
@@ -5741,16 +6138,16 @@ the browser's languages and the choice;
   and Norwegian Bokmål and `no` are one.
   The site goes by the first of the browser's languages that it has whole, and English is one of those: a browser that asks for English before German is shown English and no line.
 - **The line is a line of the page and not a banner** ([src/app/first-visit/](src/app/first-visit/)).
-  It stands in the row's box under the search panel, above the chips (the form hands it to `app-understood` as content), so it has the row's room.
+  It stands in the row's box above the list, above the chips (the form hands it to `app-understood` as content), across the list's column (see "The band, the search row and the filters' frame").
   Its buttons are 44px high on every screen.
   It goes by the language whose words are on screen, so "Shown in German" is there once the page is, and not while the German file is on its way or when it could not be fetched.
   It is gone once the visitor has said which language they want (`ViewAddressService.saidLanguage`):
   a choice they keep,
   a pick in this page view,
   or an address that named the language when the page opened.
-  From 850px the list stays where it is when the line goes; below, the line is in the flow and the list moves up by it.
+  The line is in the flow at every width: the list moves up by it when it goes.
 - **A page view that opens off the list is English until the list is seen.**
-  The line and the picker stand in the list's form: the line under the search panel, and the picker among the filters, which a visitor opens for it (see "The language picker").
+  The line and the picker stand in the list's form: the line above the list, and the picker among the filters, which a visitor in a narrow window opens for it (see "The language picker").
   The daily puzzle is drawn in that form's place, and a card's page and the rules question page lie over it, so a page view that opens there has neither in reach.
   The rules question page is such a page only while the site has it (see "The rules question page"):
   the kind of page is `pageKind()`,
@@ -5831,9 +6228,9 @@ No language file of the site has such a text today, so no card of today's eleven
   On a bird's page that is after the appendix entry,
   at the end of `.how`;
   on a hummingbird's page,
-  which has no such part,
-  at the end of `.head`;
-  in a bonus card's dialog under the card's texts and before its rulings.
+  which has no appendix entry,
+  `.how` holds the mark alone;
+  on a bonus card's page it stands under the appendix entry and before the rulings.
   The box opens downward from there, over what follows the card's texts and over none of them.
   Under the card,
   the other place a line can be added,
@@ -5853,42 +6250,29 @@ No language file of the site has such a text today, so no card of today's eleven
   the box stands beside it,
   at the window's foot,
   beginning where the holder of the card's texts ends (`clear`),
-  and nothing moves:
-  a bonus card's dialog at 1280×800,
-  at 1000×800 and at 1536×730.
+  and nothing moves.
   **The room beside the mark is the box's only where no other part of the page stands there** (`freeBeside()` in `note-box.ts`).
   A part that stands with the holder of the card's texts, in what holds them both, and reaches into the box's width after that holder has that room, at whatever height it stands.
-  On the page of a bird that has a historical plate that part is the plate's column.
-  From 1456px of window the box's 440px fit after the column of the card's texts there,
-  and until 9 December 2026 a box that had no room under its mark stood in them,
+  Both rules were made for the page before its new look.
+  A bonus card's dialog had the room beside its mark, in the dialog's other half, and its box stood there at 1280×800, at 1000×800 and at 1536×730.
+  A bird's page had a column for its plate beside the column of the card's texts from 1200px,
+  and until 9 December 2026 a box that had no room under its mark stood in that column,
   over the plate and the plate's credit,
   whose link to the scan then took no press.
-  For the bird with four such texts that was every window up to 909px tall, and 1536×730 is one.
-  The box now hangs under its mark in such a window as it does in a narrower one,
-  48px before the plate's column,
-  and a press or the keyboard moves the page for it (below):
-  by 179px at 1536×730 and by 29px at 1920×880 for that bird.
-  The holder of a bonus card's texts stands alone in its half of the dialog, so that box stands beside its mark as it did.
-  There it stands in the dialog's other half:
-  over the empty room beside the carousel of compatible bonus cards,
-  and in a window narrower than 1400px over part of that carousel as well (190 of its 200px at 1000×800, 72 of its 256px at 1280×800),
-  which holds no control.
-  So does the box of a bird's page that has no plate's column,
-  in a window from 1960px wide that is too low for it under its mark:
-  after the column of the card's texts there is the sheet's own margin and then the window's ground beside the sheet,
-  and the box lies over nothing of the page.
+  **On a card's page as it is now nothing stands beside the column of the card's texts but the card** (see "The look of a card's page"):
+  the plate is in the page's second container,
+  a bonus card's page is laid out as a bird's,
+  and after the column come the container's edge and the ground beside the page.
+  So in every window that was tried the box hangs under its mark, on a bonus card's page too, and a press or the keyboard moves the page for it (below).
+  The room beside the mark is as wide as the box only in a window wider than about 2070px, where the box would stand over the ground beside the page (worked out from the page's 1180px; not tried).
   Under its mark the box hangs back from the mark, its far edge at the mark's.
   **A box that is narrower than the window keeps to the column of the card's texts**:
   it begins no further back than the holder of those texts begins (`clear`),
   and is no wider than the window has room from there.
-  On a bird's page of two columns the drawn card stands beside that column, and the column is narrower than the box's 440px in a narrow window (351px at 761px, 409px at 819px).
-  Hung back from the mark by its whole width, the box lay over the card in a window of 761 to 819px, by 59px at 761px and by 10px at 810px.
-  It now begins where the column begins, and is 401px wide at 761px, 408px at 768px and 440px from 800px.
-  From 1200px the page of a bird that has a historical plate has a third column,
-  for the plate (see "A bird's page"),
-  and the column of the card's texts is narrower than the box once more,
-  from 1200 to 1223px (416px at 1200px).
-  There the box begins where the column begins as well and ends up to 24px past the column's end, in the 34px between that column and the plate's: at 1200px it ends 10px before the plate.
+  The drawn card stands beside that column from 860px, and the column is narrower than the box's 440px in a window of 860 to 877px (429px at 860px).
+  Hung back from the mark by its whole width, the box would lie over the card there.
+  It begins where the column begins, and ends past the column's end, in the container's own margin.
+  (Before the page's new look the card stood beside the column from 761px, and the box lay over the card in a window of 761 to 819px, by 59px at 761px, until it kept to the column.)
   A phone's box is as wide as the window lets it be and has no column to keep to: it is where it was.
   Where it has neither,
   a press or the keyboard's focus moves the page up by what the box lacks,
@@ -5896,16 +6280,22 @@ No language file of the site has such a text today, so no card of today's eleven
   and lends the scroller an empty element at its end for as long as the box is open,
   so that a page that ends too soon can be moved that far.
   Under the mouse alone nothing moves, and a box that would have less than 120px is not shown.
-  Measured on the build,
-  with the longest box there is (a bird with four such texts: 440 by 410px at 1280×800, 374 by 491px at 390×844):
+  `e2e/translation-note.spec.ts` holds it on the build,
+  with the longest box there is (a bird with four such texts):
   the box is whole and inside the window,
-  over none of the card's texts and not over the card's cross,
+  over none of the card's texts,
   on every kind of card at 1280×800,
   1000×800 and 390×844,
-  and over none of the drawn card at 761×800,
-  768×1024,
-  800×800 and 819×800 on a bird with three such texts,
+  and over none of the drawn card at 860×800,
+  864×1024,
+  870×800 and 877×800 on a bird with three such texts,
   on the bird with four and on a hummingbird.
+  **The mark stands lower on the page than it did**:
+  the card in words stands open above the appendix entry,
+  so the window has less room under the mark when the page opens,
+  a press moves the page for the box more often,
+  and under the mouse alone the box shows only where the window has its 120px under the mark (the tests bring the mark near the bar before they hover).
+  What follows was measured on the page before its new look, where the box was 440 by 410px at 1280×800 and 374 by 491px at 390×844.
   At 1280×800 and 1000×800 nothing moved for the four cards with one to three such texts;
   for the bird with four the page moved by 87 and 50px,
   and by 383 and 318px with the longest appendix entry of the card data in its place.
@@ -5926,10 +6316,12 @@ No language file of the site has such a text today, so no card of today's eleven
   The keyboard that goes on to it from the box has left the note, and a box that the keyboard showed closes.
   It is not in the box: the box is about the card's texts, and `e2e/translation-note.spec.ts` holds it to a button for each row and one more.
   On a bird's page the button is one line from 320px of window.
-  In a bonus card's dialog it takes two lines wherever the dialog's card is narrow, and the note's line is 39px tall there where it was 28px.
-  That is a window up to 390px wide and one of 600 to 900px; at 414 to 599px and from 999px it is one line (measured at fourteen widths from 320 to 1280px).
-  From 850px the line is an item of a column that is full there, and such an item is squeezed down to a least height that it names for itself.
-  So the line does not shrink (`flex-shrink: 0`): squeezed to its mark's 28px, it let the button's two lines reach 5px out of it above and below at 850 and 900px.
+  On a bonus card's page it is one line as well, at every width from 320 to 1100px (measured at seventeen widths, 11 Dec 2026).
+  While a bonus card opened in a dialog of its own the button took two lines wherever the dialog's card was narrow,
+  and from 850px the line was an item of a column that was full there:
+  squeezed to its mark's 28px,
+  the line let the button's two lines reach 5px out of it above and below at 850 and 900px.
+  So the line does not shrink (`flex-shrink: 0`), and the rule stays for a line whose button takes two lines again.
   The page's parts each name the site's face themselves, so the note's stylesheet has one variable for the face of its box and of this line.
 - **The footer has a sentence,
   in a language that has a machine's text and in no other** (`app-translation-footer`, `hasMachineText` in `machine-texts.ts`):
@@ -6009,7 +6401,11 @@ not a routed component.
 A dialog is open exactly while the address names its card: it does not close itself, and what a visitor closes it with is a step back to where the card was opened from (see "Leaving a card").
 A card opened from the daily puzzle is not one of these dialogs: the puzzle opens it over itself, at the puzzle's address (see "The daily puzzle").
 A link in such a card to another card leaves the puzzle for that card's address, and that card, when it is left, leads back to the puzzle with the first card open over it.
-A bird and a hummingbird card open the same component, `BirdCardDetailComponent`, as a dialog the size of the window (see "A bird's page"); a bonus card opens the smaller dialog it always had.
+A bird and a hummingbird card open the same component,
+`BirdCardDetailComponent`,
+as a dialog the size of the window (see "A bird's page");
+a bonus card opens `BonusCardDetailComponent` in the same way,
+as a page (see "The look of a card's page").
 A card of the same kind as the open one goes to the open dialog's `showCard()`,
 which replaces `data`,
 scrolls the dialog back to the top (the dialog's content scrolls, not the card) and marks the OnPush view for a check:
@@ -6032,8 +6428,8 @@ The dialogs open with `autoFocus: 'dialog'` (focus on the container,
 so nothing shows a ring after a mouse click,
 and MatDialog's `restoreFocus` takes it back to the tile) and `ariaLabelledBy` a heading of each detail template,
 which follows `showCard()`:
-visually hidden in the bonus card's dialog,
-the page's own `h1` on a bird's page (hidden there on a phone, where the card carries the name).
+the page's own `h1`,
+in the head of every card's page.
 `aria-modal` is left at MatDialog's `false` on purpose: MatDialog already sets `aria-hidden` on everything outside the dialog.
 The rulings' icon-only source links are named "Ruling source: BoardGameGeek":
 the words are a row of the `Other` sheet (`appLabel="Ruling source: {source}"`) and the site's name comes from `RulingSourcePipe`;
@@ -6041,19 +6437,16 @@ a site added to `rulings.tsv` needs an entry there,
 and `ruling-source.pipe.spec.ts` fails until it has one.
 `ApplinkDirective` intercepts clicks on `applink="/card/<id>"` attributes injected into ruling text by the data pipeline, turning them into router navigations.
 
-The bonus card's dialog contributes no surface of its own — the card art is the dialog — so `.card-detail-panel` is `pointer-events: none` and the card,
-the carousel and the close button turn it back on individually.
-That is what lets a click anywhere else in the panel reach the backdrop and navigate back,
-and it is the constraint on anything added to that dialog:
-a full-width wrapper that takes pointer events would silently stop the click-outside-to-close.
-A bird's page is the other case: its scroller covers the whole pane and has to take pointer events, so it leaves the card itself on a click on its own background ("A bird's page").
-Below 600px the pane is widened to the viewport (`styles.scss`, `!important` because `MatDialog` writes the config's width inline) while the card keeps its own `80vw`,
-which is what puts the close button in a corner of the viewport rather than on the card's own corner.
+A card's page covers the whole pane.
+The pane lets clicks through (`.card-detail-panel` is `pointer-events: none`) and the page's scroller takes them back,
+so the page leaves the card itself on a click on its own background,
+the ground beside the sheet ("A bird's page").
+A bonus card's page does the same: it has no layout of its own in `styles.scss` any more, and no button in a corner.
 
 ### Leaving a card
 
-A card's page has one control in its bar, the cross at the right end, and a bonus card's dialog has its cross in the corner.
-**The cross,
+A card's page has one control for leaving it, the word "Back" in its bar, on every kind of card (see "The look of a card's page").
+**"Back",
 Escape,
 a click beside the card and the browser's Back all lead to where the visitor came from**:
 the list as it was (its search, its filters, its place, the tile with the focus),
@@ -6065,20 +6458,19 @@ or the card before this one.
 - **A card closes when the address leaves it, and in no other way.**
   `DisplayComponent` opens a card's dialog with `disableClose` and closes it with `closeAll()` when the address stops naming a card.
   What a visitor closes a card with asks `WayBackService.leave()` instead:
-  the cross of the page's bar and a click beside the sheet (`BirdCardDetailComponent.leave()`),
-  the bonus dialog's cross and a click beside its card,
+  "Back" in the page's bar and a click beside the sheet (`leave()` of `BirdCardDetailComponent` and of `BonusCardDetailComponent`),
   and Escape and a click on the backdrop (`leftByTheVisitor()` in `DisplayComponent`).
   Before, the dialog closed first and the app then navigated to an address it remembered, which added an entry: Back from there led onto the card that had just been closed.
 - **Leaving is the browser's own step back** (`Location.back()`) for a card that was opened on the site.
-  So the cross,
-  Escape and Back cannot disagree,
+  So "Back" in the bar,
+  Escape and the browser's Back cannot disagree,
   no entry is added,
   Forward leads to the card again,
   and where the step ends is the browser's to know:
   nothing in the app remembers where a card was opened from.
   From a card that was reached from another card's page the step ends at that card, and the page that is open shows it (`showCard()`).
 - **A card the visit started on has nothing of the site behind it** (a shared link, a search engine, a bookmark, a new tab): a step back would leave the site, or do nothing.
-  There the cross and Escape put the list in the card's place (`navigateByUrl('/', { replaceUrl: true })`): the list as a first visit shows it, or with the view the card's address held.
+  There "Back" and Escape put the list in the card's place (`navigateByUrl('/', { replaceUrl: true })`): the list as a first visit shows it, or with the view the card's address held.
   Back is left to the browser, and leaves the site.
   The other way would be to add the list as a new entry, as the app did before; Back from the list then leads onto the card that was closed.
 - **Which of the two a card is,
@@ -6093,22 +6485,19 @@ or the card before this one.
   a browser keeps a limited number of entries and a visitor can clear them,
   and then the mark is there and the page behind it is not.
 - **One wish, one step.**
-  After a step from a card to the card before it the same cross is under the pointer, so the second press of a double press would go one card further than was meant.
+  After a step from a card to the card before it the same "Back" is under the pointer, so the second press of a double press would go one card further than was meant.
   `leave()` is handed the press,
   and takes the second and later presses of a multiple press (`MouseEvent.detail`) and the repeats of an Escape that is held for the wish the first was;
   a wish made again before the address has moved counts once as well.
-  Enter and Space on the cross come as clicks, which do not say what key they came from.
+  Enter and Space on "Back" come as clicks, which do not say what key they came from.
   Space clicks once, when it is let go.
   A browser clicks whatever button has the keyboard at every repeat of an Enter that is held.
-  When the repeats come the keyboard is on the cross of the card before, or back on the button the card was opened with.
-  So an Enter that pressed a cross presses nothing else while it is held: its repeats are cancelled wherever they land, until Enter is let go (`enterPressesOnce()` in `src/app/held-enter.ts`).
-  Both crosses hand their keys to it,
-  the one in the bar of a card's page and the one in the corner of a bonus card's dialog,
-  and it takes Enter with Shift held for the Enter it is:
-  a browser clicks at that too.
+  When the repeats come the keyboard is on "Back" of the card before, or back on the button the card was opened with.
+  So an Enter that pressed "Back" presses nothing else while it is held: its repeats are cancelled wherever they land, until Enter is let go (`enterPressesOnce()` in `src/app/held-enter.ts`).
+  The bar hands its keys to it, on every kind of card's page, and it takes Enter with Shift held for the Enter it is: a browser clicks at that too.
   With Control, Alt or Meta held Enter clicks nothing in Chromium and the card stays; the rule is made for such an Enter all the same, and ends when Enter is let go.
   Without that, an Enter held for a second went from the second of two cards to the list, and over the daily puzzle it left the card and opened it again from the guess's row.
-  From a bonus card that was reached from a bird's page it went past the page to the list where the key repeats fast: the dialog keeps the keyboard on its cross while it fades out.
+  From a bonus card that was reached from a bird's page it went past the page to the list where the key repeats fast: the dialog keeps the keyboard on its "Back" while it fades out.
   One other button of the site has the rule,
   the cross of the bonus cards field in the filter panel,
   and there the repeats are heard by nothing as well (see "Every control of the panel takes the keyboard").
@@ -6116,7 +6505,7 @@ or the card before this one.
   So of a quick run of presses only the first is a step, and a visitor who means two steps has to pause between them.
 - **A card over the daily puzzle is not open by an address** but by a mark in its entry's state (see "The daily puzzle").
   So the puzzle hands the page its own way out (`leave` of `CardPageData`) and opens the dialog with `disableClose`, as the list does.
-  The cross, Escape and a click beside the sheet are then each the step back (`leaveCard()` in `daily-page.component.ts`), and the card closes when the browser has arrived at the entry before its own.
+  "Back", Escape and a click beside the sheet are then each the step back (`leaveCard()` in `daily-page.component.ts`), and the card closes when the browser has arrived at the entry before its own.
   The rule of one wish is the list's (`ownWish`), and a step that is not heard of within the same second closes the card where it stands and takes the mark off its entry.
   The puzzle's card used to close first and step back afterwards.
   The two orders end at the same entry and,
@@ -6128,34 +6517,186 @@ or the card before this one.
   A link in such a card to another card leaves the puzzle for that card's address;
   that card is one of the list's,
   opened on the site,
-  and its cross steps back to the puzzle with the first card open over it.
+  and its "Back" steps back to the puzzle with the first card open over it.
 - **What a page opens over itself is no step, and takes Escape first.**
   A name of the row of the part about the bird scrolls the page,
   a small "i" of that part and the mark beside a ruling each open a box,
   and "Plate credits" opens a list over the page:
   none of them adds an entry to the history.
   While one of them is open Escape is its own, because the key ends there before the card hears it: the box or the list closes, the page stays, and the next Escape leaves the card.
-  Back leaves the card with a box, a note or the list still open, in one step, and so does the cross with a box or a note open; Forward shows the card with nothing open.
+  The browser's Back leaves the card with a box, a note or the list still open, in one step, and so does "Back" in the bar with a box or a note open; Forward shows the card with nothing open.
   A click beside the sheet closes an open box of the part about the bird and leaves the page where it is (`boxOpen()`),
   and the next click leaves the card;
   with a note open the one click closes the note and leaves the card,
   because a press anywhere else closes a note.
-  A place of the part about the bird that is opened by its address (`card/<id>#range`) is a card the visit started on: the cross and Escape put the list in its place, at the list's own address.
+  A place of the part about the bird that is opened by its address (`card/<id>#range`) is a card the visit started on: "Back" and Escape put the list in its place, at the list's own address.
   Every link of a page that leaves the site opens a tab of its own, so none is a step of the card's tab.
 - **The count without cookies is told what it is told at Back.**
-  A step back from a card to the card before it shows a card again, so with a views address it is one view of a card, by the cross and by Escape as by Back.
+  A step back from a card to the card before it shows a card again, so with a views address it is one view of a card, by "Back" in the bar and by Escape as by the browser's Back.
   A card that is left for the list, the rules question or the puzzle it was opened over is none: that page never left (see "The count without cookies").
   A build without a views address sends none of it.
+
+### The look of a card's page
+
+A card's page, of every kind of card, is a bar, a head and one or two containers on the page's ground.
+`src/app/bird-card/card-page-frame.scss` is the frame: what scrolls, the bar, the sheet and the containers.
+The page of a bird or a hummingbird card (`BirdCardDetailComponent`) and the page of a bonus card (`BonusCardDetailComponent`) both list it before their own stylesheet.
+**A bonus card opens as such a page too**: `DisplayComponent.openPage()` opens all three kinds with `cardPageDialog()`, and a bonus card's page is named by its own heading (`bonus-dialog-title`).
+What "Routing and card detail" says of the address, of Back and Forward, of the focus and of the tab's title holds for it as for a bird's page.
+`e2e/look-card-page.spec.ts` reads the page of a bird with the part about the bird and a plate,
+of a bird with neither,
+of a bird of a promo pack,
+of a bird whose beak faces neither way,
+of a hummingbird and of a bonus card by one look,
+which names what is not so,
+and tries that look on planted faults.
+
+- **Every colour, size of type, face, corner and shadow of the frame and of the parts it dresses is a token of `src/_tokens.scss`** (`var(--ws-…)`).
+  `test/card-page.test.mjs` holds the frame's stylesheet and the stylesheets of the bar,
+  the head,
+  the tiles,
+  the line about the pack card's beak,
+  the row of bonus cards,
+  the sign of a page that waits and the two pages to writing no colour of their own and to naming only tokens the file has.
+  The parts that are not dressed here keep their look and stand on the container's surface:
+  the part about the bird,
+  the maps,
+  the plate's frame and credit,
+  the fan art,
+  the two ways to a form,
+  the notes.
+- **The bar** (`app-card-page-bar`) stays at the page's top (`position: sticky`), in the band's colour and ink, at least `--ws-bar-h` high: 60px, and 64px with the pair in it.
+  It holds, in the order of the document and of the Tab key: from 860px of window a link to the list, then "Back", then on a bird's page the pair "Card" and "Bird", then the card's name.
+  **The link to the list** is the logo's bird and the site's name in the head face, named "Wingsearch: all cards" for a screen reader.
+  The bird is no new picture:
+  it is the bird's part of the installed app's icon `assets/icons/pwa/192-any-perch.png`,
+  shown through a box of its size (`background-position`),
+  and the service worker fetches that file by itself,
+  as it fetches every picture a page draws,
+  so the bar has its bird without a connection (see "The icons of the installed app").
+  **"Back" is a word, and it is what the cross was**: it tells the page that it was pressed (`left`), and the page leaves the card as "Leaving a card" says, by the same service.
+  No card's page has a cross any more,
+  and everything "Leaving a card" says of the cross is so of "Back":
+  one wish is one step,
+  and an Enter that is held on it presses nothing else (`enterPressesOnce()`).
+  **In a window from 860px the first stop of the Tab key is the link to the list, and "Back" the second**; in a narrower window "Back" is the first (`tabToBack()` in `e2e/fixtures.ts`).
+  **The pair is two buttons in a group named "Go to a part of this page"**, each naming the container it leads to (`aria-controls`).
+  Only a bird's page has it (`paired`): a hummingbird's and a bonus card's bar is "Back" and the name.
+  **The card's name** is in the bar from 560px of window, comes into sight when the page's heading has gone under the bar, and is hidden from a screen reader, which has the heading.
+  What is watched is the page's `h1` at every width (`headingWatcher()` in `card-page-dialog.ts`).
+- **Nothing in the bar moves when a face arrives or a button is marked.**
+  The bar is shown before the page's fonts are here, so a font of the device draws its words first, wider or narrower than the site's face.
+  So "Back" and the pair's buttons stand in boxes with a least width in their own letters' size (5.5em and 5em), which a short word is inside in either face, plain and bold.
+  The site's name stands in a box as wide as the name is in the head face (5em), and what a device's wider font draws past it is cut.
+  A word stands in the middle of its line,
+  so a face with taller letters begins higher:
+  with a line as tall as the letters' size the bar's words stood 3px higher when the site's face came,
+  which a browser reports as a layout shift,
+  and with the line 1.6 times the size it is 2px,
+  which it does not.
+  Those were measured in the tests' browser, whose device font is one font; `e2e/card-page-sign.spec.ts` holds the bar's boxes and the page's layout shifts on a page whose files are late.
+  A translation of "Back" or of the pair's words that is longer than its least width makes its box follow the face again.
+- **A press on a button of the pair brings that container's head up to the bar's lower edge and gives the container the focus** (`jump()` in `BirdCardDetailComponent`):
+  a screen reader says the container's name,
+  and the keyboard goes on from there.
+  Nothing of the page is hidden for it.
+  **Neither button is marked when a page opens**, from the list or by the card's address, and neither on the next card an open page goes on to.
+  As the page is scrolled,
+  the button of the container whose top has reached the bar is marked (`mark()`, `aria-current="true"`):
+  "Card" from there until the container "Bird" reaches the bar,
+  "Bird" from there on,
+  and neither above the container "Card".
+  A marked button is filled, bold and underlined, so that it is told by more than a colour.
+  On a page with a pair the container "Bird" is at least as tall as the window under the bar, so that its head can reach the bar whatever it holds.
+  A press while the page is still held back is kept and done when the page is shown: what is not shown takes no focus.
+- **The head** (`app-card-page-head`, [src/app/bird-card/card-page-head/](src/app/bird-card/card-page-head/)) stands on the ground above the containers.
+  Its first line says the kind of card ("Bird card", "Hummingbird card", "Bonus card"),
+  then the mark of the card's set by its file (`assets/icons/png/expansion-indicators/`; a promo pack has the mark all packs share, which is named, and its own),
+  then the set's name as the filters name it.
+  Under it are the card's name, the page's one `h1`, in the head face, the scientific name and, where the card data has one, the native name.
+  The heading is in sight on a phone as well, where it used to be for a screen reader alone.
+  The page's dialog has the keyboard when the page opens, as before.
+- **The container "Card"** (`section#page-card`, named by its heading) holds the card and what the card says.
+  From 860px the card, at most 400px wide, stands beside the rest (`.cols`: `.rail` and `.rest`); in a narrower window it stands above it, 88% of the container wide and 400px at the most.
+  `.rail` is the card and under it the species links, whose place is held as before.
+  `.rest` begins with **"The card in words", which stands open under its heading**: the fold is gone.
+  `app-card-tiles` is a list of labelled tiles (`dl`):
+  "Points",
+  "Habitat",
+  "food cost",
+  "Nest",
+  "Egg limit",
+  "Wingspan",
+  "Beak direction" and "Continents" with their number,
+  each with the card's own symbols and numbers as its value,
+  and last the power,
+  labelled by its colour,
+  with the words of its kind and its text.
+  Under the tiles is the line about another beak on the Fan Art Pack's card, on the birds that have one, then the appendix entry and the note on a card's texts that are not printed.
+  Under the two columns, as wide as the container, are the compatible bonus cards and then the rulings; a hummingbird's bonus cards stand beside its card.
+  The related rulings are still a fold on a phone, with their number in its line.
+  A hummingbird's and a bonus card's page has no card in words, as before.
+  **A bonus card's page** has the same bar without a pair,
+  the head,
+  and the container "Card" alone:
+  the card,
+  beside it the appendix entry,
+  the note and the rulings,
+  and under them the compatible bonus cards as a grid of cards,
+  each with its name and its share.
+- **The container "Bird"** (`section#page-bird`) holds what the site has of the bird,
+  in this order:
+  the way to propose a page about the bird,
+  the fan art,
+  the bird's plate with its credit,
+  and last the part about the bird itself.
+  Every bird's and every hummingbird's page has it, because every such page has the fan art.
+  The order is the one the parts had:
+  the part about the bird is last because its arrival then moves nothing,
+  and the way to propose a page stands before the fan art because everything from the fan art on can move under a reader.
+  **From 860px a page with a plate has a column for it at the container's right,
+  320px wide**,
+  beside the way to propose a page and the fan art,
+  and the part about the bird stands under both,
+  as wide as the container.
+  Every part has its row by name there, and the plate's column reaches over one row more, which takes what the plate is taller than the parts beside it.
+  So those parts are as tall as what they hold,
+  and a plate's place that is given up,
+  because its credits could not be had,
+  moves nothing above it or beside it:
+  only the fan art has the container's whole width then.
+  The room of the plate's credit is held in that column,
+  381px on a bird's page and 182px on a hummingbird's,
+  and below 860px,
+  where the plate follows the fan art,
+  on a page that goes on with the part about the bird.
+- **The headings.**
+  The card's name is the `h1`, the two containers' names are `h2`, the parts of the container "Card" are `h3` and a ruling's own heading is `h4`.
+  The fan art and the way to propose a page keep the `h2` they had, under the container's.
+- **Behind the page is the ground, `--ws-ground`, and no picture**, on what scrolls and on the dialog's backdrop.
+  The page inside is at most 1180px wide.
+  From 761px the room beside it, 20px or more, is the ground's own and no part of the page: a click there leaves the card.
+  In a narrower window the page is as wide as the window and nothing is beside it, on a bonus card's page as well, whose dialog had a tenth of the window at either side.
+- **Three measures say how far a container's content stands from the window's edge** (`--page-side`, `--box-edge`, `--box-side` in the frame): 16px together up to 760px and 58px from 761px.
+  That is what the part about the bird is laid out for at every width (see "The bird side of a bird's page"), and `test/bird-side.test.mjs` reads the three from the frame.
+  **A change of one of them changes the width the part is drawn at.**
+- **What takes the keyboard is brought into view under the bar** (`scroll-padding-top` on what scrolls):
+  `e2e/look-card-page.spec.ts` walks a whole page with Tab,
+  down and up again,
+  and fails on a control that has the keyboard under the bar.
+- **The count** is told a press on the pair by one name, `card-page-jump`, and which of the two it was (`card`, `bird`), and a press on the link to the list as `list-link`.
+  "Back" is not counted, as the cross was not.
+  The fold over the card in words is gone, and its name with it (see "The count without cookies").
 
 ### A bird's page
 
 A bird's or a hummingbird's card opens as a page: the card as the app draws it, and beside and under it what the card says, at the size of the window.
 It holds what the dialog held and nothing new about the bird.
-A bonus card keeps its dialog.
+A bonus card's page is laid out the same way (see "The look of a card's page").
 
 - **It is still the dialog.**
   `DisplayComponent.openPage()` opens `BirdCardDetailComponent` (one component for both kinds; the hummingbird's own is gone) with `MatDialog` at the overlay's size,
-  panel classes `card-detail-panel card-page-panel` and the site's background as its backdrop (`.card-page-backdrop`, the picture `body` already has).
+  panel classes `card-detail-panel card-page-panel` and the page's ground as its backdrop (`.card-page-backdrop`, `--ws-ground`, with no picture).
   So the address, Back and Forward, `closeAll()`, the page pinned behind it, the return of the focus to the tile and the tab title are the code they were, and their tests did not change.
   The size is `100%`, the overlay's.
   **While a page is open the window has one scrollbar, the page's.**
@@ -6172,8 +6713,20 @@ A bonus card keeps its dialog.
   after asking for a measure,
   which is what makes the browser put the list's scrollbar back while the list is still held.
   The rule is not tied to Material's own class,
-  because a page reached from a bonus card's dialog through a ruling's link is open without it (Material pins the list once, for the dialog that was open first).
+  because a page reached from a bonus card's page through a ruling's link is open without it (Material pins the list once, for the dialog that was open first).
   Playwright starts Chromium with `--hide-scrollbars`, so no other test of a card's page and no screenshot sees a scrollbar; `e2e/card-page-scrollbar.spec.ts` starts it without.
+  **The list is pinned once more when it has been drawn.**
+  A dialog pins what is behind it only where that is taller than the window as the dialog opens.
+  The router can come to a card's address before the list is drawn: from the daily puzzle, whose page stands in the list's place.
+  In a window that the band,
+  the search row,
+  the row under it and the footer do not fill,
+  the page was then no taller than the window:
+  at 1280×800 nothing was pinned,
+  and the list grew to its first page under the open card.
+  So `openPage()` hands the dialog a pin of its own (the CDK's block strategy, which a dialog has anyway) and asks it once more after the next pass, when the list is drawn.
+  That does nothing where the page is pinned already, nothing for a page that has closed by then, and what it pins the dialog lets go of when it closes.
+  `e2e/daily-card.spec.ts` holds the list to being pinned behind a card that a ruling's link in a card over the puzzle leads to.
 - **The page scrolls, not the dialog.**
   `.detail-container.card-page` (the `matDialogContent`) covers the pane and is the one scroller at every width; `app-card-page-bar` is `position: sticky` in it.
   Three things follow.
@@ -6191,19 +6744,20 @@ A bonus card keeps its dialog.
   because a browser reports a click on the nearest element that holds both ends of a drag:
   a selection dragged out of the sheet and let go beside it is a click on the scroller,
   and so is one begun in the margin beside the sheet and let go on the text.
-- **The sheet is a grid of parts, and an empty part is not rendered, heading and all.**
-  `.rail` (the card, and under it the species links),
-  `.head` (the name, native and scientific names, the fold over what the card says, and under it, on the birds that have one, the line about another beak on the Fan Art Pack's card),
-  `.how` (the appendix entry),
-  `app-bonus-strip`,
-  `.rulings`,
-  on a card the site has no part "The bird" for `app-propose-page` (the way to propose one; see "A bird's page proposed by players"),
+- **The sheet is a head and two containers, and an empty part is not rendered, heading and all** (see "The look of a card's page" for their order).
+  The container "Card" holds `.rail` (the card, and under it the species links),
+  `.rest` (`.in-words`, the card in words with the line about another beak on the Fan Art Pack's card under its tiles, and `.how`, the appendix entry),
+  `app-bonus-strip` and `.rulings`.
+  The container "Bird" holds,
+  on a card the site has no part "The bird" for,
+  `app-propose-page` (the way to propose one; see "A bird's page proposed by players"),
   `app-fan-art` (the one part every page has; see "The Fan art part of a bird's page"),
   the plate,
   and for some birds `app-bird-side` at the end (the next two sections).
-  Two columns from 761px (the card's is 380px from 1200px, `clamp(260px, 36%, 330px)` below), one column up to 760px (`PHONE` in the component; the same number is in the four stylesheets).
+  The card stands beside the rest from 860px, in a column of `clamp(260px, 38%, 400px)`, and above it in a narrower window.
+  Up to 760px the related rulings are a fold and the bonus cards a row that scrolls (`PHONE` in the component).
   A hummingbird card has no numbers, power or appendix entry, so its bonus cards stand beside the card instead.
-  Running text is held to `$measure` (540px, about 75 characters a line at the text's size): without a plate the column beside the card is wider than reads well.
+  Running text is held to `$measure` (540px, about 75 characters a line at the text's size): the column beside the card is wider than reads well.
   On a phone the related rulings (the general ones a card shares with others, which 643 of the 707 birds have) are folded in a `<details class="related">`,
   closed at first:
   its line is the heading the part has on a wide screen with the number of rulings after it,
@@ -6218,22 +6772,28 @@ A bonus card keeps its dialog.
   A colour on the sheet changed the card on the page and, through `card-previews.mjs`, every link-preview picture; the parts with text of their own set their own.
   `e2e/card-page.spec.ts` compares the card's colour with the dialog's.
 - **The tiles** (`app-card-tiles`): points, habitat, food cost, nest, egg limit, wingspan, beak direction, continents.
-  Each is the card's own symbols and numbers and **no word**: the site has no translated word for what they are, so a label under a tile would be a new row that every language shows in English.
-  The wingspan is the number over the card's arrow, and a beak that faces neither way is both beak symbols drawn faint, with `Beak direction: Neither` (two rows the sheets had) for a screen reader.
+  Each is a label, a row of the `Other` sheet, over the card's own symbols and numbers (a `dt` and a `dd` of one `dl`).
+  The wingspan is the number beside the card's arrow, and a beak that faces neither way is both beak symbols drawn faint, with "Neither" (a row the sheets had) for a screen reader.
+  **A tile is a positioned box**, because that word is said and not drawn: it is taken out of the flow, and what is taken out of the flow is laid out against the nearest positioned box above it.
+  With none inside the page that was the dialog around the page:
+  the word stood as far down the dialog as the tile stands down the page,
+  and in a window lower than that the dialog held more than it showed and scrolled beside the page.
+  Under the closed fold the word was not laid out at all; the tiles stand open, so on the 30 birds that face neither way it is.
+  **Whatever else of a card's page is taken out of the flow needs a positioned box of the page above it**: `e2e/look-card-page.spec.ts` fails on a box around the page that holds more than it shows.
+  The label of the last of the eight says how many continents the card's map colours in.
   [src/app/store/card-words.ts](src/app/store/card-words.ts) writes the values as text with `[icon]` markers for `IconizePipe`,
   and `card-words.spec.ts` checks every bird's food cost against the way the card component writes it.
-  The symbols and numbers are sized in `cqw` of the row (`container-type: inline-size`),
-  because a tile is a quarter of its row at every width and the widest food cost (five symbols) has to fit a tile 84px wide on a phone.
-  The tiles are inside a `<details class="fold">` under the line "The card in words", closed when the page opens, at every width: the card beside or above them says the same.
-- **The power is on the page once beside the drawn card: the last row under that fold.**
-  It used to stand in a box of its own under the tiles (`.how > .power`), so every reader saw it twice, on the card and under it.
-  It is now the last `<li>` of the tiles' list (`.power`, as wide as the four tiles together):
+  The tiles are a grid of as many columns as fit at 132px, which is two on the narrowest phone, and the symbols are drawn at one height, 24px, and 20px in the food cost, the widest value.
+  They stand open under the heading "The card in words", at every width.
+  They were under a fold of that name, closed when the page opened, until the new look: the page then said nothing of the card twice, and now says the card in words beside the drawn card.
+- **The power is on the page once beside the drawn card: the last tile.**
+  It used to stand in a box of its own under the tiles (`.how > .power`).
+  It is now the last tile of the list (`.power`, as wide as the row):
+  a label that names its colour as the filters name it,
   the words the card opens its power with (`POWER_TITLES`, rows the sheets have, which say what kind of power it is) and its text from the card data,
-  so the row adds no string and follows the language as the card does.
-  The row is on the tiles' paper for every kind of power: the words say the kind, no colour does.
-  The tiles stood open beside the card from 761px until then, and are under the fold there too, because the page is to say nothing of the card twice.
-  A bird without a power has no such row, and a hummingbird's page has no fold.
-  The fold is one element that stays while the page moves to the next card, so a reader who opened it finds it open on the card a ruling's link leads to.
+  so the tile follows the language as the card does.
+  The tile is on the tiles' ground for every kind of power: the words say the kind, no colour does.
+  A bird without a power has no such tile, and a hummingbird's page has no card in words.
   That the drawn card shows the whole power was measured before the box was taken away,
   on every bird with a power:
   at 320,
@@ -6243,8 +6803,8 @@ A bonus card keeps its dialog.
   and with the historical plates chosen;
   no power reached past its band,
   and the smallest letters were 10px (Japanese and Portuguese, on a phone 320px wide).
-  `e2e/every-card.spec.ts` holds every bird's row to saying what its drawn card says.
-- **Under the fold, 39 birds have a line about another beak** (`app-pack-beak`, [src/app/bird-card/pack-beak/](src/app/bird-card/pack-beak/)).
+  `e2e/every-card.spec.ts` holds every bird's tile to saying what its drawn card says.
+- **Under the tiles, 39 birds have a line about another beak** (`app-pack-beak`, [src/app/bird-card/pack-beak/](src/app/bird-card/pack-beak/)).
   The Fan Art Pack's card of those birds has a beak that counts another way than the card's own (see "The Fan Art Pack"),
   and the page says so where it tells the card's facts:
   "Beak direction",
@@ -6252,39 +6812,21 @@ A bonus card keeps its dialog.
   each with its beak symbols or "Neither",
   and "The beak filter uses the regular card."
   It stood in the "Fan art" part until 6 December 2026, under a heading and a credit of the pack's card that had no picture over them (see "The Fan art part of a bird's page").
-  It is outside the fold and in sight when the page opens: the fold holds what the drawn card says, and this is about a card that is not drawn.
+  It stands under the tiles, with the card's facts, and is about a card that is not drawn.
   Every other bird's page, and every hummingbird's, has nothing there.
   Its words are rows the sheets had, read through `words()`, and its styles are in a stylesheet of its own, because the page's is near the size at which the build warns.
-  That stylesheet writes the page's ink, its soft brown and its measure again, as the other parts of the page do theirs; `test/card-page.test.mjs` holds each copy to the page's value.
+  That stylesheet names the page's tokens for its colours and writes the page's measure again; `test/card-page.test.mjs` holds that copy to the page's value.
   The page written at build time says the same in one sentence of words, after the card's facts (`describePackBeak` in `tools/card-pages/card-pages.mjs`).
-- **The bar has one control: the cross at its right end.**
-  It is the character `×` in a font the device has (`system-ui`),
-  and not an icon of the icon font:
-  the icon font is a file,
-  and while it was on its way the bar stood without its control,
-  or spelt the icon's name out in letters,
-  so a page that waited for its files could not be left by it.
-  The cross is drawn with the bar, from the bar's first frame.
-  A screen reader is told `Close`, a row of the `Other` sheet, said with `appLabel`.
-  No language has that row translated, so in another language the name is English and the cross says so (`lang="en" dir="ltr"`).
-  The cross in the corner of a bonus card's dialog is named the same way.
-  The bar closes nothing: it tells the page that the cross was pressed (`left`), and the page leaves the card (see "Leaving a card").
-  The cross is a box of 48px above 760px and of 44px up to there, where the bar is 48px tall, and takes touches over Material's 48px either way.
-  Its middle is where the close icon had its middle at every width, and the bar is as tall as it was with two controls (52px, and 48px up to 760px).
-  The cross in the corner of a bonus card's dialog is sized by that dialog's own stylesheet (see "Grey text, and what switched off looks like"):
-  `styles.scss` used to trim every icon button of a card's dialog to 40px below 600px,
-  the bar's too at first,
-  and has no such rule now.
-  The bar had a way back in words at its left end ("All cards", "Back to the question", "Back to Birdle"); it is gone, and the card's name, when the bar shows it, begins at the bar's left edge.
+- **The bar's way out is the word "Back"** (see "The look of a card's page" for the whole bar).
+  It is a row of the `Other` sheet, set in the site's face, and a font of the device draws it until that face is here: the bar never stands without it, and a page that waits for its files can be left.
+  The bar closes nothing: it tells the page that "Back" was pressed (`left`), and the page leaves the card (see "Leaving a card").
+  Until the new look the bar had one control, a cross at its right end: the character `×` in a font of the device, named `Close` for a screen reader.
+  No card's page has a cross now, a bonus card's neither.
   `Back to the question` is still a row of the `Other` sheets, and no page shows it.
 - **The bar names the card only while the page's heading is out of view.**
-  An `IntersectionObserver` rooted in the scroller,
-  with the bar's height taken off the top,
-  watches the `h1`;
-  on a phone the `h1` is for screen readers only,
-  so what is watched there is the name printed on the card (`.card-content .title-border`).
+  An `IntersectionObserver` rooted in the scroller, with the bar's height taken off the top, watches the `h1`, at every width: the heading is in sight on a phone as well.
   The name's place in the bar is always laid out and only its `opacity` and `visibility` change, so nothing moves when it appears; with reduced motion it has no transition.
-  The watched element is looked up again after every pass, because the card component is replaced with the card.
+  The watched element is looked up again after every pass.
 - **Its words go through the lookup,
   like every text of the site** (see "Internationalization"),
   and never through `| translate`:
@@ -6293,7 +6835,7 @@ A bonus card keeps its dialog.
   the words of a plate's credit are the plates' own rows,
   see the plate below).
   That includes the headings that used to be English in every language ("Appendix entry", "Official rulings", "Compatible bonus cards").
-  The bar hands over one, the name of its cross, and the sign of a page that waits one, its line.
+  The bar hands over five ("Back", the two words of its pair, the pair's name and the name of its link to the list), and the sign of a page that waits one, its line.
 - **The plate is one question**: `PagePlates.plateOf(id)` ([src/app/page-plate/](src/app/page-plate/)) answers with a picture and its credit, or `null`.
   **It does not follow the "Bird display" choice**:
   every visitor is shown the plate of a card the pack has one for,
@@ -6301,33 +6843,35 @@ A bonus card keeps its dialog.
   and the answer is `null`,
   with nothing requested,
   for a card without one (`plateOf()` is the one place that decides who is shown a plate on a page; see "The historical plates").
-  The choice paints the cards, the page's own card among them (`showsPlate` and `cardArtUrl` in `asset-packs.ts`): the plate stands beside that card or after what it says and never in its place.
+  The choice paints the cards,
+  the page's own card among them (`showsPlate` and `cardArtUrl` in `asset-packs.ts`):
+  the plate stands in the page's second container,
+  under what the card says,
+  and never in the card's place.
   A visitor who has chosen nothing has the plates on the cards too (see "The display a visitor starts with"),
   so on the page of a bird that has a plate that visitor's card is painted with the plate,
   cut to the card,
-  and the plate stands whole beside it;
+  and the plate stands whole further down the page;
   the card is another picture for a visitor who chose the silhouettes or Robbie's birds.
   Which cards have a plate is the `plates` entry of `extra-assets.json`,
   the pictures are `assets/cards/birds-plates/<id>.webp` and the credits `assets/data/plates.json`,
   fetched when the first plate is shown (`PlatesService`, which the credits list reads too).
-  Without a plate the part is left out and the sheet is two columns (1152px at most).
-  With one the sheet has a third column for it (1376px at most) from 1200px,
-  and below that the plate stands after everything the card says:
-  at the end of the page,
-  or before the bird side on a page that has one.
-  That is some way down:
-  on the 600 pages that have a plate,
-  as they open,
-  the plate's frame begins 1.5 to 3.3 heights of the window down the page at 390×844 (1.9 on the middle one),
-  0.8 to 3.0 at 768×1024 (1.9) and 1.1 to 3.9 at 1000×800 (2.5),
-  measured on 13 Dec 2026.
+  Without a plate the part is left out.
+  With one the plate stands in the container "Bird":
+  from 860px in a column of its own at the container's right,
+  320px wide,
+  beside the way to propose a page and the fan art,
+  and in a narrower window after the fan art.
+  The part about the bird follows it on a page that has one (see "The look of a card's page").
+  That is some way down the page, under everything the card says.
   - **The answer comes in two steps, so that nothing moves.**
     At once the plate's place, without a credit (`credit: null`), and the credit when the file is there; if the file cannot be fetched the answer turns to `null` and the place is given up.
     A file that fails at once, as it does without a connection, takes the place away before the page is shown.
     One that fails once the page is shown takes it away in sight:
-    from 1200px the sheet goes from three columns to two,
-    and the card and the text beside it grow wider under the reader (at 1280px the card from 330 to 380px and the text's column from 496 to 640px);
-    below 1200px nothing above the plate moves.
+    from 860px the fan art,
+    which stood beside the plate's column,
+    has the container's whole width,
+    and at no width does anything above the plate move.
     The place cannot be kept for a credit that never comes, and the page does not wait for the file.
     The card beside the place is painted all the same, with the plate for a visitor whose display is the plates: a card's picture needs no file of credits.
     `app-page-plate` holds the picture's place,
@@ -6336,8 +6880,8 @@ A bonus card keeps its dialog.
     a picture is never shown without its credit.
     For a visitor whose cards are painted with the plates, which is one who has chosen nothing, the file is the one the card above is painted with, and is downloaded for the card either way.
     For a visitor who chose the silhouettes or Robbie's birds it is a download of the page's plate alone,
-    and putting the `<img>` in late saves it on a page whose plate never comes into view:
-    below 1200px that is a page that is not read down to its plate.
+    and putting the `<img>` in late saves it on a page whose plate never comes into view,
+    which is a page that is not read down to its plate.
   - **The frame has the shape of the bird, not of the picture.**
     A plate's picture is the card's picture box,
     446 by 684 pixels,
@@ -6374,13 +6918,12 @@ A bonus card keeps its dialog.
     **The picture is drawn larger than before**,
     by a factor of 1.1 to 1.9,
     and it has no more pixels than it had:
-    in the 270px column an eighth more CSS pixels than the file has at the most,
-    in the 320px column a third more,
+    in the 320px column a third more CSS pixels than the file has at the most,
     and on a phone 358px wide half as many again.
-    The plate is at its widest, 400px, on a screen of about 432 to 760px (a large phone, a phone held sideways), and there it is two thirds more.
+    The plate is at its widest, 400px, in a window of about 432 to 859px (a large phone, a phone held sideways, a small tablet), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (467 of the 600; see "The larger picture" under "The historical plates"):
+    where the plate has one (467 of the 599; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -6418,6 +6961,16 @@ A bonus card keeps its dialog.
     three times each from one device pixel and from two,
     and reads from the printed file which picture lies where (`e2e/pdf-pictures.mjs`):
     the bird is on the same place of the same sheet in all six.
+    One kind of plate is held to less across the two screens: a plate that the spec serves as upscaled has the line "Upscaled for Wingsearch" in its credit on the screen that is given the larger picture.
+    Its plate with its credit is a line taller from that screen, and where that line no longer fits into what is left of a sheet the two begin the next sheet.
+    The test holds such a plate to one place of one sheet in the three prints from each screen,
+    to beginning the sheet after the other screen's,
+    with its frame at that sheet's top,
+    and to being as far from the sheet's sides and as tall from both.
+    The Purple Finch's page (card 591) is such a page: from two device pixels its plate begins the fourth sheet, and from one it stands on the third.
+    Which pages the test prints follows the list of the birds that have the part,
+    so no printed page need be such a page,
+    and a test of its own tries the rule for the six prints of a page on made-up places.
     Tried in headless Chromium only: not with a print dialog, and not in Firefox or Safari.
     **On paper the plate stays whole on one sheet, with its credit under it** (`break-inside: avoid` on the plate's `figure`).
     A page that is printed whole, which is one with the bird side, was cut where a sheet ended: through the plate, which was then drawn on two sheets, or between the plate and its credit.
@@ -6460,19 +7013,28 @@ A bonus card keeps its dialog.
     The one thing a screen that is given an upscaled picture has more is the credit's line "Upscaled for Wingsearch",
     after the words the credit always had;
     where the plate has a column of its own the room held for the credit is enough for it,
-    and below 1200px the plate is the last part of the page.
+    and in a narrower window the plate is the last part of a page that has no part about the bird.
     **Nothing but this component names a larger picture**: the tiles of the list, the card on its page and the daily puzzle draw the card's pictures on every screen, and a test holds each.
   - **Where the plate has a column of its own, the room of its credit is held too** (`--caption-room`, set in `bird-card-detail.component.scss` and read by the plate's `figcaption`).
-    That column is often the tallest of the three (in English on 245 of the 357 cards the pack first had, at 1200px),
-    and the credit arrives after the page is drawn,
-    so without the room the bonus cards and the rulings under the first rows moved down when it came.
-    The room is the height of the longest credit in any language:
-    381px on a bird's page,
-    in the 270px column (1200 to 1423px) and in the 320px one alike,
-    and 201 and 182px on a hummingbird's page,
-    whose credit has no sentence about a beak.
+    That column is often taller than the parts beside it, and the credit arrives after the page is drawn, so without the room the part about the bird under them moved down when it came.
+    The room is the height of the longest credit in any language: 381px on a bird's page and 182px on a hummingbird's page, whose credit has no sentence about a beak.
+    The column is 320px wide at every width from 860px.
+    Until the plate stood in the page's second container it was a column of the sheet,
+    270px wide in a window of 1200 to 1423px and 320px in a wider one,
+    and the heights below that name a narrow column were measured in that one:
+    no plate is drawn 270px wide beside other parts now.
     The longest of a bird's page is the credit of the Plain Chachalaca's plate (card 660),
-    380.0px in both columns (in the narrow one in German, Japanese, Dutch and Ukrainian, and in the wide one in German and Japanese only).
+    380.0px in the column,
+    in German and Japanese,
+    measured on the page as it is now in a window 860px wide and in one 1424px wide (12 Dec 2026).
+    Below 860px it is no taller:
+    380.0px on a phone 320px wide,
+    where the plate is 288px wide,
+    in German,
+    Japanese and Dutch,
+    304.7px on a phone 390px wide and 285.8px in a window 859px wide,
+    where the plate is 400px wide.
+    In the sheet's narrow column it came to those 380.0px as well, in German, Japanese, Dutch and Ukrainian.
     It is one of the eight plates from Cassin's *Illustrations*: the book's title takes three lines, and after the ground comes the sentence about the copyright notice in the source's record of the book.
     And it is one of those of the eight that were edited after the cut, which a credit says in a line more (21px; see "A plate can be edited after the cut" under "The historical plates").
     Its line names two things that were done, "background removed, edges softened", and takes two lines in either column (19px more).
@@ -6511,8 +7073,8 @@ A bonus card keeps its dialog.
     and that much paper stays empty under it;
     under a hummingbird's credit without the licence's line it is 59px more than before those plates.
     `e2e/plates.spec.ts` holds the longest credits in every language to those numbers and measures that nothing moves; a translation that makes a credit taller fails there, and the number is then raised.
-    Below 1200px the plate comes after everything the card says, and on a page that ends there no room is held.
-    A page that goes on with the bird side holds the room of the 270px column there too, at every width (see "The bird side of a bird's page").
+    Below 860px the plate comes after the fan art, and on a page that ends there no room is held.
+    A page that goes on with the bird side holds a bird's room there too, at every width (see "The bird side of a bird's page").
   - **The credit under the picture** is the artist,
     the work and the year;
     for a plate whose painted scene was left out,
@@ -6547,7 +7109,7 @@ A bonus card keeps its dialog.
   what the sheet holds is laid out but `visibility: hidden` (not `display: none`: a font is only asked for by a text that is laid out),
   so a visitor sees the bar and the empty sheet,
   and then the page as it will stay.
-  The bar is not held back: its cross is set in a font the device has, so it is there from the bar's first frame, and a page that waits can be left.
+  The bar is not held back: "Back" is a word, which a font of the device draws until the site's face is here, so it is there from the bar's first frame, and a page that waits can be left.
   **A sheet that is still empty after half a second says so.**
   While the sheet is held back the page has `app-card-page-sign` in it ([src/app/bird-card/card-page-sign/](src/app/bird-card/card-page-sign/)):
   the card's name and "Loading…",
@@ -6607,7 +7169,7 @@ A bonus card keeps its dialog.
   as when a page opens,
   and the page gives it back when it is shown,
   if what had it is still in the page and the visitor has not moved it since.
-  The cross of the bar is never hidden, so a focus that is on the cross stays there.
+  The bar is never hidden, so a focus that is on one of its controls stays there.
   **The page also waits for the file of the players' pictures** (`assets/data/community-art.json`, asked for once a visit):
   the "Fan art" part draws those pictures from it,
   and until then a bird the site has no other picture of says that it has none,
@@ -6624,11 +7186,12 @@ A bonus card keeps its dialog.
   The request goes on, and the part shows what it brings when it comes (see "The Fan art part of a bird's page").
   Not waited for: the bird's picture and the other backgrounds, which take no room, and the plate's picture, the pictures of the "Fan art" part and the species links, whose places are held.
   **What is under a closed fold is waited for too.**
-  The tiles and the power in words are in the sheet while their fold is closed, and a browser asks for their symbols all the same, so they are among the `<img>` the page waits for.
-  A reader who opens the fold gets its rows whole.
-  `e2e/card-page.spec.ts` opens the fold at the end of each load of a bird with a power and requires every symbol of the power's row in the frame that first draws it,
-  no request for a symbol or a font after that,
-  and the row in its place some frames later.
+  On a phone the related rulings are in the sheet while their fold is closed, and a browser asks for their symbols all the same, so they are among the `<img>` the page waits for.
+  A reader who opens the fold gets its rulings whole.
+  The card in words stands open,
+  so its symbols are waited for like the card's own:
+  `e2e/card-page.spec.ts` requires every symbol of the power's tile on the page as it is first shown,
+  and no request for a symbol or a font after that.
   **A part added to the sheet that arrives after the page is shown needs its place held, as the links have theirs.**
   The bird side is the one part that has none, because it is the last part of the sheet (see "The bird side of a bird's page").
   `e2e/card-page.spec.ts` holds the symbols back for one card,
@@ -6643,7 +7206,7 @@ A bonus card keeps its dialog.
   and then the faces the Polish words ask for:
   once the page is shown,
   no later frame may be without the sheet's content.
-  And it moves an open page to another card with the focus on the cross, which must keep it, and with the focus on a link of the sheet, after which it must be in the page.
+  And it moves an open page to another card with the focus on "Back", which must keep it, and with the focus on a link of the sheet, after which it must be in the page.
   It compares the place of every element before the links and after,
   because the browser's layout-shift entries are not enough alone:
   they leave out the first move of an element that was first drawn as the dialog began to fade in,
@@ -6663,9 +7226,9 @@ A bonus card keeps its dialog.
   a line of another kind goes between the two,
   inside `.card-wrapper`,
   and is then as wide as the card:
-  380px from 1200px (330px beside a plate up to 1423px),
-  260 to 330px from 761px,
-  and on a phone 88% of the screen less its 32px of padding,
+  from 860px 38% of what the container holds,
+  260px at the least and 400px at the most (283px at 860px, 400px from 1169px),
+  and in a narrower window 88% of what the container holds,
   at most 400px (315px on a screen 390px wide).
   **The species links are a title and one line of links at every width, 74px in all**, because the page holds exactly that for them until they are known (`.rail.links-pending`).
   They used to wrap:
@@ -6673,7 +7236,8 @@ A bonus card keeps its dialog.
   and on a card 400px wide a hummingbird's two links stood beside their title and gave 28px up.
   `SpeciesLinksComponent` now sets a line that is longer than the card is wide in smaller letters (`fitLine`, at once and not in a later frame, so the line is never drawn at the larger size first):
   13.5px on a phone 320px wide,
-  14px at 761px,
+  15.5px at 860px,
+  where the card beside the rest is at its narrowest,
   the stylesheet's 15 or 16px wherever the line fits,
   and 11px for the longest line there is (a "Wikipedia (English)" after the other two, in another language, on the narrowest card).
   A card that was drawn before its links were known keeps the place whether or not it turns out to have links (`.rail.links-late`):
@@ -6694,7 +7258,7 @@ and some hummingbirds' pages too (`src/assets/data/bird-side/index.json` says wh
 the bird itself,
 after everything the card says,
 in ten sections in one order (a lead, size and look, habitat, food, nesting, behaviour, range with a map, conservation, fun facts, its names) and then the sources.
-Some have fewer that stand, because their sources say nothing for a part: most of those have nine, and a few have eight or seven.
+Some have fewer that stand, because their sources say nothing for a part: most of those have nine, a few have eight or seven, and two have four.
 Such a page says so in the part's place,
 with the part's heading and one fixed line,
 or tells the part as one with another under a title of the two,
@@ -6702,7 +7266,7 @@ as a Range titled "Where it lives" tells the habitat,
 and then shows no line.
 Every statement has what it rests on behind a small "i".
 Every other card's page is as it was and asks for nothing of the part.
-A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 556 of the birds that have the part have one.
+A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 616 of the birds that have the part have one.
 The first layout of this part, for three birds and from old books alone, is gone: the same three birds have the part in sections now.
 The pages come in batches, and nothing here is written for a number of them: a test that goes over the birds reads the index, so a batch adds tests and no line.
 
@@ -6718,8 +7282,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   a book's words are the book's own,
   proved letter for letter against its scan;
   a figure of an open data set (AnAge, CC BY 3.0) is the number of one cell of its row,
-  set into a fixed pattern of this site's words that names the data set,
-  and no page has such a line yet.
+  set into a fixed pattern of this site's words that names the data set ("AnAge lists 1 clutch a year.").
   What comes into the repository is a hand-over: the build, the pages, each bird's list for the map, the map base and the record.
   **`python3 -I scripts/bird-side/take-in.py <hand-over>` is the one way in**,
   and no file it writes is changed by hand:
@@ -6761,6 +7324,8 @@ The pages come in batches, and nothing here is written for a number of them: a t
   a line that no second reader has read true on the words it has today,
   a mark of a source that is not what the record says,
   a map that is not what the rule draws from the bird's list,
+  a box "About this map" of a map that no book's words fill that speaks of a book anywhere but in its sentence on the mark "Wikipedia" and in its list of what the bird's book names and the map does not draw,
+  or that has not that list once with as many places as the bird's list for the map names,
   a page without a map that does not say so in its Range,
   a row of names at the top that is not the parts that stand,
   a part that is marked as not written and has a statement on the page or a line of the record,
@@ -6782,7 +7347,13 @@ The pages come in batches, and nothing here is written for a number of them: a t
   wherever that line stands among the statement's lines,
   and names a line of another kind of source beside it.
   The pinned archive of the data set is in no repository and the check reads none.
-  No page has such a line yet.
+  Pages have such lines since the batch of 12 December 2026,
+  which brought 51 of them on 23 pages:
+  an adult weight in the part about the size,
+  a clutch,
+  an incubation,
+  the clutches of a year and the age of maturity in the part about nesting,
+  and the longest life on record in the part about conservation.
   It also puts each page together again from the repository's pieces and holds it to the SHA-256 of the page that was handed over.
   `scripts/bird-side/test_check.py` plants faults in memory and fails on one the check does not name, at the statement, the text or the file where the fault has such a place.
   `scripts/bird-side/test_take_in.py` holds the way in itself, on a hand-over it makes of the repository's own pages.
@@ -6825,11 +7396,11 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `src/assets/data/bird-side/index.json` (scientific name to file name) is imported, so `BirdSideService.sideOf()` answers `null` at once for every other bird and no request is made.
   That list is the one thing of the part that every visitor downloads,
   and it grows with the pages:
-  at 568 birds it is 24.9 kB,
-  and the first load is 7.0 kB more than it was at 392 birds (2.6 kB gzipped),
+  at 630 birds it is 27.6 kB,
+  and the first load is 2.5 kB more than it was at 568 birds (0.9 kB gzipped),
   some 40 bytes a bird.
   Keyed by scientific name, like the species links, because ids are positional.
-  A bird's own file (56 to 128 kB, 7 to 21 kB gzipped) is fetched when its page opens,
+  A bird's own file (16 to 133 kB, 3 to 21 kB gzipped) is fetched when its page opens,
   and with the first of a visit the part's style sheet,
   `assets/bird-side/part.css` (35 kB, 6 kB gzipped),
   as a `<link>`.
@@ -6903,7 +7474,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   On the Eurasian Wryneck's page the box also holds the address of an archived copy of that source,
   a word that is longer than a box is wide on any screen:
   it scrolls sideways by 316px at 390px and by 124px in a window 1280px wide.
-  The Willow Tit's box holds such an address too, and scrolls by 327px and by 135px.
+  The Willow Tit's box holds such an address too, and scrolls by 327px and by 135px, and so does the Crested Tit's, by 323px and by 131px.
   One box that scrolls is behind another statement:
   on the Pheasant Coucal's page a habitat of Wikidata's has an address of the IUCN Red List as its source,
   and its box scrolls sideways by 47px at 390px.
@@ -7025,25 +7596,32 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `take-in.py` takes such a page, and refuses a list beside it, a page that draws a map without its list, and the lands of a map on a page that draws none.
   `check.py` holds such a page to saying so once, in its Range and in its record, and to holding nothing of a map, the map's credit in its sources included; a page with a map must not say it.
   The frame draws such a part as it is: it finds no map and asks for no lands.
-  A map of recorded sightings of such a bird would stand in a section of its own at the part's end (`framed()`), which was read in the code and not tried.
+  A map of recorded sightings of such a bird stands in a section of its own at the part's end, after the sources, under the heading "Sightings", with no chip and no arrow (`framed()`).
   The browser tests of the maps go by the birds that have a list for the map (`WITH_A_MAP` in `e2e/bird-side.spec.ts`).
-  **No page of the repository is such a page yet**: the rule was tried on a page that the tests make of one that has a map.
+  **Two pages of the repository are such pages**, since the batch of 12 December 2026.
+  The article of one names a land of the map's set and does not say that the bird lives there:
+  its note begins "Not shown:",
+  and the box behind it says where the name stands and why the map does not show it.
+  That bird has a map of recorded sightings, which stands at the part's end as said.
+  The article of the other names no land of the set: its note begins "Looked for, and not found:", and the page has no map of either kind.
+  The count without cookies is told `view-bird-maps-sightings` by the first and `view-bird-maps-none` by the second, each beside `view-bird-part`.
 - **What a page with the part costs** (measured on 6 Dec 2026 at a server that answers as Pages does, gzip and `max-age=600`, for the Trumpeter Swan, the Red Junglefowl and the Sri Lanka Frogmouth):
   opened and not scrolled,
   15 to 21 kB more than a page without the part (the bird's file and the style sheet);
   read to the end,
   258 to 334 kB,
   of which the lands are 243 kB and a book's picture up to 70 kB.
-  For all 568 birds of 10 December 2026,
+  For all 630 birds of 12 December 2026,
   by the sizes of the files gzipped as Pages serves them:
   opened and not scrolled,
-  13 to 26 kB;
+  9 to 26 kB;
   read to the end,
-  258 to 404 kB,
-  with a book's picture of up to 134 kB.
+  254 to 403 kB where the page has a map,
+  with a book's picture of up to 134 kB,
+  and 9 kB on the one page that has no map and no picture.
   A second visit inside the browser's ten minutes asks the server for nothing, and after them every file is answered with a 304.
   The next bird of the same visit costs its own file.
-  A page without the part asks for no file of it, and for the same files with 568 birds as with 392: what it pays is the list in the bundle (above).
+  A page without the part asks for no file of it, and for the same files with 630 birds as with 568: what it pays is the list in the bundle (above).
   The bundle had become 26 kB smaller (4 kB gzipped) when the first layout went.
 - **Nothing of the part is fetched ahead of time.**
   No page of the build names one of its files,
@@ -7066,10 +7644,13 @@ The pages come in batches, and nothing here is written for a number of them: a t
   **A part added after the bird side, or the bird side moved up the sheet, would move with its arrival.**
   `e2e/bird-side.spec.ts` holds both orders on three birds, and with the historical plates chosen on the one of them that has a plate.
 - **Under a plate, the room of the plate's credit is held.**
-  A bird's plate stands above the part below 1200px, for every visitor, and its credit arrives after the page is drawn (see "A bird's page").
-  So on a sheet that has the part (`.sheet:has(> .bird-side)`) the page holds the credit's room below 1200px as well: the room of the plate's narrowest column, the 270px one, at every width.
+  A bird's plate stands above the part at every width, for every visitor, and its credit arrives after the page is drawn (see "A bird's page").
+  From 860px the plate has a column of its own in the container "Bird", and that column holds the credit's room on every page.
+  Below 860px the plate follows the fan art,
+  and there a container that goes on with the part (`.with-plate .bird-box:has(> .bird-side) > .hero`) holds the credit's room as well:
+  the room the plate's column has for a bird's page.
   The number is that column's own for a bird's page, written a second time at the end of `bird-card-detail.component.scss`.
-  A hummingbird's page that has the part holds the same room, the bird's, which is more than a hummingbird's credit takes.
+  A hummingbird's page that has the part holds the same room below 860px, the bird's, which is more than a hummingbird's credit takes.
   `test/bird-side.test.mjs` fails when they differ, so **a plate import that raises the column's room raises the room there in the same commit**.
   `e2e/bird-side.spec.ts` holds the credit back,
   lets it go and requires every part of the sheet to begin where it began:
@@ -7335,11 +7916,17 @@ On the English site nothing is different: the part's files are the same byte for
 ### The map of recorded sightings
 
 A bird's page can show where the bird has been reported since 2000: hexagons on the base the range maps use, darker for more records, drawn from the downloads of one request for GBIF's counts.
-**724 of the 747 bird and hummingbird cards have such a map**, from the downloads of 9 and 10 December 2026: three files of counts, which one run of the tool over every card read as one.
-556 of them are birds that have the part "The bird": their page has the frame in the Range section, with the sightings first and the range map one press away.
-The other 168 have no part, and their page ends with the map alone.
-23 cards have no map: 18 fall back by the rule, with too few hexagons or too few records in them, 3 have lines only under a name that waits for a person's yes, and 2 are a race of a species.
-12 of the 23 have the part and show their range map alone, as before, and the pages of the other 11 are what they were.
+**727 of the 747 bird and hummingbird cards have such a map**, from the downloads of 9 and 10 December 2026: three files of counts, which one run of the tool over every card read as one.
+616 of them are birds that have the part "The bird":
+the page of 615 has the frame in the Range section,
+with the sightings first and the range map one press away,
+and one,
+whose Range draws no map,
+ends its part with the map alone.
+The other 111 have no part, and their page ends with the map alone.
+20 cards have no map: 18 fall back by the rule, with too few hexagons or too few records in them, and 2 are a race of a species.
+14 of the 20 have the part: 13 show their range map alone, as before, and one shows no map; the pages of the other 6 are what they were.
+The maps were 724 until 12 December 2026, when three own names that had waited were settled and joined (below).
 What is here is the tool that writes the request and draws the maps,
 the one way they come in,
 the check,
@@ -7350,8 +7937,11 @@ whose own tests are held on made-up counts.
 the run's pictures on sheets of 24,
 beginning with the maps whose records lie furthest from the lands of their range map,
 and each map of a name that the table of names joins by a person's yes or for a region by itself.
-One map drew another card's bird, and its name waits (the American Flamingo's, below).
-The look was made by a language model from the run's pictures and tables; no person has looked at the maps.
+One map drew another card's bird beside its own (the American Flamingo's, below), and its name waited until it was joined for the Americas alone.
+A map that was drawn anew after that look was looked at before it was taken in as well:
+the three that came on 12 December 2026 and the one that was narrowed then,
+each beside the map it had been where it had one.
+Each look was made by a language model from the run's pictures and tables; no person has looked at the maps.
 **The browser tests of other files that spoke of a bird's page as it was without a map say what is so with one**: `e2e/README.md` names them, after the frame's own tests.
 [scripts/bird-side/sightings/README.md](scripts/bird-side/sightings/README.md) is the guide, in the order of a download, and [RULES.md](scripts/bird-side/sightings/RULES.md) beside it has the rules.
 
@@ -7455,22 +8045,41 @@ The look was made by a language model from the run's pictures and tables; no per
   **A card's own name waits in the same way where the repository's review of the species (`scripts/species/overrides.json`) says that the name is another bird's today,
   or a part of the card's bird,
   and GBIF's list of names holds another name of the split**:
-  the Barn Owl's (card 22),
-  the Yellow Warbler's (707),
-  the Australasian Pipit's (264) and the Rufous-Naped Wren's (672),
+  the Barn Owl's (card 22) and the Yellow Warbler's (707),
   each row with the review's words.
   Such a card has a map only from another name of its bird that the table joins.
   For the Barn Owl and the Yellow Warbler that is the name the review gives for the card's bird of today (`Tyto furcata`, `Setophaga aestiva`),
   a row of the kind `ebird` with a yes of its own,
   answered on 10 December 2026.
   A request that follows the full one asks for that name, and the card's map is drawn from its lines alone, while the card's own name goes on waiting beside it.
-  For the Australasian Pipit and the Rufous-Naped Wren nothing was confirmed, and they have no map.
-  **A card's own name also waits where the look at its map found another card's bird under it**:
-  the American Flamingo's (601),
-  whose hexagons lay in Africa and Europe as well as in the Americas,
+  **Three own names that waited are joined since 12 December 2026,
+  each settled by the card's printed name against the checklist**,
+  as answered on that day:
+  the Australasian Pipit's (card 264),
+  the Rufous-Naped Wren's (672) and the American Flamingo's (601).
+  The checklist is eBird's taxonomy, the file that `scripts/species/ebird-match.json` names.
+  Each row's cell says `confirmed on 2026-12-12`,
+  and its source has a ground of its own after the ground it had:
+  what the card prints,
+  the checklist's code,
+  category and names for the birds it speaks of,
+  what was chosen,
+  and that the choice was made by a language model and no person held it.
+  The Pipit's and the Wren's cards print the name of a species as it was before the checklist parted it, so every part is the card's bird and the lines under the card's name are the card's.
+  The Pipit's name is joined for "Australia, Tasmania and New Zealand" alone, because the name also holds squares in other lands.
+  The Wren's is joined whole: its lines lie from Mexico to Costa Rica, but for stray squares.
+  **Both maps lack what GBIF files under the other names of the split**,
+  which no download holds:
+  `Anthus australis` for the Pipit,
+  and `Campylorhynchus humilis` and `Campylorhynchus capistratus` for the Wren.
+  The Wren's map is thin south of Mexico; whether the two other names hold what it lacks there was not checked, because no download holds them.
+  A request that follows the full one for those names would bring what GBIF files under them, as one did for the Barn Owl.
+  **The American Flamingo's own name had waited because the look at its map found another card's bird under it**:
+  its hexagons lay in Africa and Europe as well as in the Americas,
   where the flamingo of Africa and Europe is another card's bird (the Greater Flamingo, 138).
-  Its row says which look, where the hexagons lay and which card the other bird is, and the review says nothing of the name.
-  A name of an old book that Wikispecies alone ties to the card's bird waits in the same way.
+  The checklist has the card's bird as a species of its own, so the name is the card's, and the doubt was only what GBIF files under it.
+  It is joined for "the Americas" alone, and its squares elsewhere are counted apart; the Greater Flamingo's map is drawn from its own name, `Phoenicopterus roseus`, and its files are what they were.
+  A name of an old book that Wikispecies alone ties to the card's bird waits in the same way as a name of GBIF's list.
   The tool's README has, under "What the rule does not stop", what nothing here sees: a split the review does not speak of, or a name under which GBIF files a second bird.
   **The lines of a whole species are never the lines of a card that is one race of it**: the request asks for the species, because a download has no line under a race's name, and such a card has no map.
   **A name can be a card's in one region alone.**
@@ -7483,6 +8092,26 @@ The look was made by a language model from the run's pictures and tables; no per
   A square of the name outside the boxes is counted apart and is never drawn or added to the card's numbers.
   An island that lies in a square of the coast's own box is in, no edge lies on the border of a state, and nothing of a region is drawn on any map.
   The legend of such a map has one line more, "records filed under T. guttata, Australia only", and a piece carries it exactly when its record says the name and the region.
+  **Four names are joined for a region,
+  and three of them are a card's own name**:
+  the Zebra Finch's,
+  the American Flamingo's ("the Americas only"),
+  the Australasian Pipit's ("Australia and New Zealand only") and Horsfield's Bushlark's (card 297, "South-East Asia to Australia only").
+  A card's own name that is joined for a region says why in its row, in a ground of its own, and the tool refuses the table otherwise.
+  Horsfield's Bushlark was narrowed on 12 December 2026,
+  as answered on that day (narrow a card where it can be done honestly, the way the Zebra Finch's is, with the legend saying so):
+  the checklist has the card's scientific name as one species with two groups,
+  GBIF files both under it,
+  and the card's bird is the group of "South-East Asia, New Guinea and Australia".
+  Over land its western edge lies in a gap of the name's own squares, 12.5 degrees wide, and the edge's reason says so.
+  **Four cards that were looked at for the same were left as they are,
+  because no honest region parts the card's bird from what its name also holds**:
+  the Red Junglefowl's (417),
+  the Common Teal's (375),
+  the Sandwich Tern's (564) and the House Wren's (153).
+  A file of counts has no column for a subspecies or for whether a bird was kept, so nothing narrows a map by either.
+  **No box lies across the meridian of 180 degrees**: a region that reaches over it has a box on each side, as the Americas have for the Aleutian Islands and New Zealand for the Chatham Islands.
+  **A region says where a record lies and not which bird it was**: a kept or stray bird of another kind inside a region is drawn, and a bird of the card's kind outside it is counted apart.
 - **GBIF's own list of names gives a proposal and joins nothing.**
   `sightings_names.py`,
   with that list (a small download of its own: a line for every name GBIF files records of birds under) and a run's folder,
@@ -7535,8 +8164,8 @@ The look was made by a language model from the run's pictures and tables; no per
   when the first card's page opens,
   and for a bird's file when its page opens.
   With every one of the 747 cards on it the list is 32.6 kB (11.3 kB gzipped).
-  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 568 birds is 9.1 kB gzipped.
-  With the 724 birds it names it is 31.7 kB (11.2 kB gzipped), and that request is the one thing the page of a card without a map asks for that it did not ask for before there were maps.
+  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 630 birds is 9.9 kB gzipped.
+  With the 727 birds it names it is 31.9 kB (11.2 kB gzipped), and that request is the one thing the page of a card without a map asks for that it did not ask for before there were maps.
   A list or a file that cannot be had leaves the page as it is without the map, and the next page asks again.
 - **One frame, two views** (`MapFrame` in `map-frame.ts`).
   On a page that has the part,
@@ -7553,7 +8182,11 @@ The look was made by a language model from the run's pictures and tables; no per
 - **The controls.**
   Two chips above the frame, real buttons in a group named "Map" that say which is on with `aria-pressed`, as the rows of filter buttons do.
   They are not tabs: tabs promise that the arrow keys go from one to the other and that one stop of the Tab key holds them all, and no other control of the site works so.
-  From 761px an arrow stands at either side, in the sheet's margin, so that a view is as wide with them as without: buttons named "Previous map" and "Next map", which go round the two views.
+  From 761px an arrow stands at either side,
+  in the room the page's container keeps at its sides,
+  so that a view is as wide with them as without:
+  buttons named "Previous map" and "Next map",
+  which go round the two views.
   They stand at the middle of the lower of the bird's two maps, at one height whichever view is on, so that the arrow that was pressed stays under the pointer.
   A bird's two maps need not have one shape, because the tool picks the frame of a map of sightings by its own rule; where they have one, that is the middle of both.
   The frame tells the stylesheet the shape (`--mf-ratio`, from the maps' own `viewBox`),
@@ -7598,6 +8231,7 @@ The look was made by a language model from the run's pictures and tables; no per
   They are put into the map of the view that is on when it comes near, and at a switch the component moves them from the map that had them into the map that is shown, between that map's two marks.
   So no id stands twice in a page, whichever view is on, and a land that a range map fills keeps its colour there and back.
 - **A bird with sightings and no part gets the frame alone**: `app-bird-side` is then drawn for the map only, last on the sheet, under a small heading "Sightings", with no chip and no arrow.
+  So does a bird that has the part and whose Range draws no map: the frame is then the last section of the part, after its sources (see "A page can be without a map").
   A piece is set by the rules of the part's style sheet, `assets/bird-side/part.css`, which such a page would not have.
   So the service hands a map out only with that sheet, fetched as it is for a part, and the frame's own rules are in the component's stylesheet.
 - **A piece goes through the same lists as a part** (`readPart()`): anything out of them and the piece is not drawn, the page is the page without it, and the console says why.
@@ -7623,10 +8257,16 @@ The look was made by a language model from the run's pictures and tables; no per
   the component hands them to the translation as it does a part's `labels`.
   Each is a row of the `Other` sheet and of every language file, as a part's fixed words are: `scripts/bird-side/add-labels.py` reads the pages' list and then this one.
   None is translated today, so every language shows them in English, inside the part's `lang="en"`; a word that a language has says that language (`relabel()`).
-  **One line of the list is a bird's name and a place's**: the legend's line of a name that is joined for a region, "records filed under T. guttata, Australia only", the last line of the list.
-  `add-labels.py` makes a row of the sheets of it as of every line of the list, for a translator who wants the place's name in the language.
-  No language has translated it, and every language shows it as it is written.
-  `test/bird-sightings.test.mjs` leaves lines of that shape out of what it asks the language files for, and holds them to being exactly the lines that the table's rows with a region make.
+  **Four lines of the list are a bird's name and a place's**:
+  the legend's lines of the names that are joined for a region,
+  the last lines of the list,
+  from "records filed under T. guttata, Australia only" on.
+  `add-labels.py` makes a row of the sheets of such a line as of every line of the list, for a translator who wants the place's name in the language.
+  The first of the four is a row of every language file; **the three that came after it are no rows yet**, and the script's next run makes them rows.
+  No language has translated one, and every language shows them as they are written.
+  `test/bird-sightings.test.mjs` leaves lines of that shape out of what it asks the language files for,
+  holds them to being exactly the lines that the table's rows with a region make,
+  and says how many of them are no row yet.
 - **On paper** the frame is the view that is on, with its lands, without chips and arrows.
 - **Offline.**
   No file of the sightings is in a list of the service worker:
@@ -7713,7 +8353,7 @@ a template or a language file.
   and `e2e/fan-art-section.spec.ts` holds everything outside that part to its place then;
   the block stood after the fan art at first and that test went red,
   the block 352px lower.
-  A plate's credit arrives after the page is drawn, and below 1200px a page that ends with its plate holds no room for it.
+  A plate's credit arrives after the page is drawn, and below 860px a page that ends with its plate holds no room for it.
   Nothing that the page asks for its parts arrives above the block after the page is shown, so in English the block never moves.
   In another language the words above it can change when the language file arrives after the page is shown (see "A bird's page"), and the block then begins somewhere else.
   That was measured with the language file held back until the page was shown, in German, Polish and Japanese, at 1280px and on a phone 390px wide.
@@ -7827,20 +8467,16 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
 - **A view of its own, not a dialog over the list.**
   `birdle` is a route that renders `AppComponent`, like `card/:id` and `rulings`; `AppComponent.onDaily` then draws the puzzle in place of the search panel and the list.
   A page scrolls as a page does, which is what keeps the guess box above a phone's keyboard; and a visitor who opens a shared link does not load and draw the list behind it.
-  The link to it is `DailyLinkComponent`, between the search panel and the cards, in the row `.list-links` of `app.component.html`.
-  It has that row alone while the site has no rules question page (see "The rules question page"):
-  in the middle of the page at every width,
-  and on a phone one row of 48px,
-  so that the cards start 48px lower than without it.
-  With that page its link stands in the same row, before the puzzle's.
-  The two stand side by side in a window from 589px wide and one under the other in a narrower one, so on a phone they are two rows of 48px and the cards start 96px lower than without them.
-  From 850px the row sits in the empty room under the closed panel,
-  so the cards start where they did:
-  `app-search + .list-links` in `app.component.scss` pulls the row up by a link's height and the 16px under it,
-  and takes away the 12px a link keeps above itself (without that the cards started 12px lower).
-  While the search form shows chips under its panel the row is not pulled up: it follows the form in the flow, 12px under the chips (see "Reading a search as a sentence").
-  `e2e/daily.spec.ts` holds a first visit at three sizes of the window: the links of that row and every control of the puzzle's page take a tap at their middle.
-  It also holds the row: one row at 1280 and 850px, which takes no room from the cards, and at 390px a row of 48px for each link the row has.
+  The link to it is `DailyLinkComponent`, a door of the band at the head of the list's page, which the shell makes and hands to the band (see "The band, the search row and the filters' frame").
+  It is the last door: after "Cards", and after the door of the rules question page while the site has that page (see "The rules question page").
+  It says the puzzle's name and after it the line "Guess today's bird", which is not drawn in a window narrower than 420px.
+  It takes no room from the cards at any width.
+  Until December 2026 it stood in a row between the search panel and the cards, which cost the cards a row of 48px for each link on a phone.
+  `e2e/daily.spec.ts` holds a first visit at four sizes of the window:
+  the doors of the band take a tap at their middle,
+  with the filters open as well,
+  and at three sizes every control of the puzzle's page does.
+  It also holds the doors: one row of the band at 1280, 850 and 390px, with the cards where a later visit finds them.
   It names the controls of each state of the puzzle's page, so **a control added to the puzzle's page fails there until it is named.**
 - **Not in the first load.**
   `AppComponent.loadDaily()` imports `daily-page.component` when the address is the puzzle's,
@@ -7980,14 +8616,17 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   The puzzle's components are standalone and the card's page is the app module's, so the page is made by its class (`MatDialog.open`) and no template of the puzzle names it.
   The page is handed its way out (`leave` of `CardPageData`),
   and its dialog closes nothing by itself:
-  the cross of its bar,
+  "Back" in its bar,
   a click beside the sheet and Escape each ask the puzzle to leave the card (see "Leaving a card").
   The page has no step to the bird before or after, here as on the list.
   - **The address stays `/birdle`, and the card is a history entry of its own.**
     `showCard()` in `daily-page.component.ts` adds an entry with the same address whose state names the bird (`CARD_MARK`).
     It goes through Angular's `Location`, which ends at the browser's own two functions, and it hears of Back and Forward through `Location` as well (see "View in the address" for why nothing else may).
     Back closes the card, Forward opens it again, and one more Back leaves the puzzle.
-    The cross, Escape and a click beside the sheet go Back (`leaveCard()`), and the entry that step ends at closes the card, so every way out ends on the puzzle's entry and none leaves an entry behind.
+    "Back" in the bar,
+    Escape and a click beside the sheet go Back (`leaveCard()`),
+    and the entry that step ends at closes the card,
+    so every way out ends on the puzzle's entry and none leaves an entry behind.
     In a tab whose history begins on the card's entry there is nothing to go back to: the card closes where it stands and the mark is taken off that entry (`cardClosed()`).
     A page loaded again on the card's entry shows the puzzle with the card open, because a browser keeps an entry's state; the game is in `localStorage` either way.
     The card's own address, `/card/<id>`, is the list's: the puzzle is not on the page there, and a page loaded again on it would show the list.
@@ -8125,88 +8764,262 @@ Under the card, a bird's and a hummingbird's page links to the real species: eBi
   Every such decision is in `scripts/species/overrides.json` with its reason; three birds whose card does not say which half it is get **no links at all** rather than a guess.
   Wikipedia has mostly followed the splits, which is why those three get no Wikipedia link either.
 
-### The search field sits inside the filter panel's header
+### The band, the search row and the filters' frame
 
-`mat-expansion-panel-header` in `search.component.html` holds the search field, its clear button, and in a window wide enough for them the count chips.
-It holds nothing of the language: the language picker's button stood at its end for a time and stands among the filters (see "The language picker").
-The header is a button:
-it opens or closes the panel on a click and on **every Enter and Space keydown that reaches it**,
-its own or one from anything inside it,
-and it cancels the key as it does,
-so the control the key was meant for never acts on it.
-That is how a visitor who typed a name and pressed Enter got the filters opened over the result,
-and why the clear button could not be pressed from the keyboard at all (it opened the panel and cleared nothing).
-
-So nothing inside the header may let its clicks or those two keys through.
-The keys stop at `mat-panel-title` (`onKeyDown`), for everything in it at once: a key comes from the control that has the focus, never from the header's empty space.
-Clicks cannot be stopped there,
-because a click on that empty space is how the panel is opened,
-so each control stops its own:
-the field's `mat-form-field` in the template,
-the count chips in `StatsComponent`.
-The chips are buttons (see "Every control of the panel takes the keyboard"):
-the browser clicks one at Enter and at Space,
-so the key that stops at the title is not cancelled there,
-or the chip would not be pressed.
-A chip that was clicked with a mouse has the focus, in a browser that gives a clicked button the focus, so an Enter or Space after that click presses the chip again.
-While the chips could not take the focus it stayed on the header, and that key opened the panel.
-**A control added to the header has to go inside the title and stop its own clicks**, or it will open the panel.
-And it takes its room from what opens the panel: the language picker's button was such a control, and is among the filters for that reason.
-**The counts stand in the header only where it has room for them**,
-which is from 706px of window (`STATS_IN_THE_ROW` in `src/app/search/stats-in-the-row.ts`, a file that imports nothing, so that the browser tests read the number).
-In a narrower window they stand inside the open panel, above the rows of filter buttons, as they always did on a phone.
-The number is a sum that was measured on a build.
-The header holds its two paddings of 24px,
-the search field's 300px with the 16px after it,
+The list's page begins with a band,
+under it the search field in a row that stays at the window's top,
+under that a row with the button that shows the filters and the count of cards,
+and then the filters and the list.
+The filters stand in a frame of their own: beside the list in a wide window and in the list's place in a narrow one.
+Until December 2026 the filters were a Material expansion panel whose header held the search field and,
+where they fitted,
 the six counts,
-and the arrow,
-whose box is 8px wide and whose drawing reaches 1.7px past the box on either side.
-The counts are 299.81px wide with the numbers of the whole list,
-in every language of the site,
-and 314.81px with the widest numbers each of them can show:
-Pangolin draws `20` wider than `61` and `200` wider than `707`,
-so a list that a search has made shorter can need more of the row than the whole list.
-That is 689px of the header's own width, where the whole list's numbers need 674px.
-The form goes by the window's width (`window.innerWidth`),
-and a browser that draws its scrollbar as part of the window leaves the header that much less:
-15px in the tests' browser,
-and the other 17px of the number are for that.
-So with the widest numbers the last count ends 19px before the arrow's box at 706px, 4px in the tests' browser with its scrollbar drawn, and 13px in the 700px panel of a window from 850px.
-**Not covered:** a scrollbar wider than 17px, and a letter size that the visitor's own settings make larger; no scrollbar but the tests' browser's was measured.
-Until this the counts stood in the header from 600px of window,
-as they had before the picker:
-up to 671px a part of each of the three habitat counts was cut off at the header's end,
-up to 643px none of the three took a press at its middle,
-and up to 673px the last count lay under the arrow's drawing.
-**Whatever is added to the header, or made wider in it, changes that sum**, and `e2e/search-row-counts.spec.ts` fails until the number has followed.
-The search field's part of the header is larger than its box.
-The line under the field holds the field's hint,
-which is part of the field and keeps its clicks,
-and a finger's tap that lands within a few pixels of the field is given to the field by the browser (measured in the tests' browser as a phone).
+and the links to Birdle and to the rules question page were a row under that panel.
+The panel, its header and that row are gone; the form inside the filters is the form the panel held, control for control.
+Birdle's page has no band and is as it was.
 
-Enter in the field does nothing on a desktop, because the list already follows the typing.
-Where the main pointer is a finger (`(pointer: coarse)`) the field also gives up the focus, which is what puts an on-screen keyboard away so that the list shows.
-A tablet with a hardware keyboard and no mouse is such a device too,
-by what that media query means (tried in a desktop browser set to a touch screen, not on a tablet):
-there Enter takes the focus out of the field as well,
-and a tap,
-or Shift+Tab and then Tab,
-brings it back.
-Only the plain Enter does this,
-the one the header used to act on:
-Enter with Shift,
-Ctrl,
-Alt or Meta held does nothing,
-as before,
-and an Enter that belongs to an input method (`isComposing`, or `keyCode` 229) is left alone,
-because it picks a candidate.
-`search.component.spec.ts` and `e2e/enter-in-search.spec.ts` hold all of this, the header's own Enter, Space and click included.
-A headless browser has no on-screen keyboard, so the tests see the focus go, not the keyboard.
-Not checked on a phone: whether Android marks its keyboard's Enter as composing while the word just typed is still underlined.
-If it does, the field keeps the focus there and the keyboard stays up, and the `isComposing` half of that test is the place to look.
+- **The band** (`app-site-band`, [src/app/band/](src/app/band/)) is drawn by the shell above the search form, in the band's colour, no wider than 1480px inside.
+  From 1024px of window it holds the site's name with "Unofficial fan site" under it, which together are one link to the list.
+  Its name for a screen reader is one row, "Wingsearch, unofficial fan site: all cards".
+  Beside it stands the logo's bird, a background picture that a screen reader is not told of (`aria-hidden`).
+  **The bird is cut from the logo's own file**:
+  `assets/icons/pwa/512-maskable-perch.png`,
+  the icon of the installed app in which the drawing has the size it was drawn in,
+  of which the band shows the rectangle that holds the bird;
+  what is beside the bird in that rectangle is the logo's ground,
+  which is the band's colour.
+  The file's address is bound from the component (`BAND_LOGO`) and not written in the stylesheet, so that the file has one address (see "Two asset pipelines").
+  Then come the doors, a `nav` named "Parts of the site": one pill with a door for each part.
+  "Cards" is the band's own door and says `aria-current="page"` on every page the band is drawn on but the rules question page.
+  The other doors are made by the shell and handed to the band as its content,
+  because the rules link opens and closes its page and has to hear of an address before the list does:
+  the link to the rules question page,
+  first,
+  only while the site has that page (the `@if` on `hasRulesPage` in `app.component.html`; without the page there is no door and no gap),
+  and "Birdle",
+  which is `app-daily-link` as it was:
+  its target,
+  its name for the count and what it says.
+  Birdle's door says the puzzle's name and after it "Guess today's bird",
+  which is not drawn in a window narrower than 420px and is cut with an ellipsis where the door has no room for all of it;
+  a screen reader is told the whole line at every width.
+  The picture of a die that the link had is gone.
+  Every door is as wide as the next, and 44px high or more.
+  **With the door of the rules question page the band has three doors, and that door's words are cut at every width.**
+  The door keeps the link's icon and its one row of the sheets, "Rules question?
+  Find the closest rulings", and ends them with an ellipsis where it has no room: on a phone 390px wide it reads "Rules…", and at 1280px "Rules question?
+  Find t…"; a screen reader is told the whole line.
+  Birdle's line has 39px at 420px then, and is whole from about 670px.
+  A shorter word for that door would be a new row of the sheets, and none was made while the site has no such page.
+  **The link with the site's name and the door "Cards" lead to the list's own address.**
+  On the list the router is at that address already, whatever is searched for and filtered, because the view is no part of what the router routes on (see "View in the address").
+  So a press there takes nothing of the visitor's search or filters away and writes nothing to the address: it brings the page to its top.
+  From a card's page or the rules question page the band is behind a dialog and cannot be pressed.
+- **The search row** (`.fieldrow` in `search.component.html`) is `position: sticky` at the window's top, in the band's colour, `--ws-field-h` tall.
+  It holds the field, in a pill, inside an element with `role="search"`.
+  The field is the control it was: a text field bound to `query.main`, so the search, the address (`find`) and the count's `search-typed` are what they were.
+  Its name is "Search birds and bonus cards", which is also its placeholder, and it is described by the hint under the row, "Name, scientific name or power text."
+  (`aria-describedby`).
+  While it holds text the pill has a button that clears it, named "Clear", after which the keyboard is in the field.
+  **Enter in the field does nothing on a desktop, because the list already follows the typing.**
+  Where the main pointer is a finger (`(pointer: coarse)`) the field gives up the focus, which puts an on-screen keyboard away so that the list shows.
+  Only the plain Enter does this:
+  Enter with Shift,
+  Ctrl,
+  Alt or Meta held does nothing,
+  and an Enter that belongs to an input method (`isComposing`, or `keyCode` 229) is left alone,
+  because it picks a candidate.
+  `e2e/enter-in-search.spec.ts` holds it.
+  Not checked on a phone: whether Android marks its keyboard's Enter as composing while the word just typed is still underlined.
+  **While the band has scrolled away and the filters are closed, the row holds a button "Filters"** (`.dockbtn`), so that the filters are one press away from anywhere down the list.
+  The form knows that the band has scrolled away from an `IntersectionObserver` on a line of no height at the band's end (`docked`).
+  The button is in the page at every moment and drawn only then, so that the keyboard can be handed back to it.
+  It takes its room from the field:
+  beside it the field's own words are whole from 360px of window,
+  by 1px there,
+  and in a narrower window they are longer than the field (by 39px at 320px) and end in an ellipsis.
+  At the page's top they are whole from 320px.
+  From 1024px the field stands under the doors, in the middle one of three columns that the band has as well.
+- **A control that takes the keyboard is never under the row.**
+  The row lies over the page's top, and a browser that brings a focused control into view stops as soon as the control is inside the window.
+  So everything under the row keeps the row's height and 12px free above itself when it is brought into view:
+  `scroll-margin-top` on what stands in the page after the row,
+  the footer too,
+  written from the form's stylesheet with `::ng-deep`.
+  **The room is on what is brought into view and never on the page** (`scroll-padding-top` on `html`).
+  The row's own controls stand inside such a room,
+  a browser brings a control that takes the keyboard out of it,
+  and with the room on the page the page went up under a visitor who had scrolled down the list and came to the field or to the row's button with the keyboard:
+  by 818px for the field and by 409px for the button,
+  from 900px down the list at 1280x800.
+  The controls of the filters keep 72px free under themselves in the same way, for the filters' own foot, which stays (below), in the list's place and in the sidebar alike.
+- **The row under the search row** (`.found`) holds three things.
+  The button that shows and hides the filters says "Filters" or "Hide filters", with `aria-expanded` and `aria-controls`.
+  **The count of cards the list holds is the page's one `h1`**, "{n} cards" or "1 card", told politely to a screen reader when it changes (`aria-live="polite"`, `aria-atomic`).
+  The count is the list's birds, hummingbirds and bonus cards; a ruling among them is no card.
+  "Reset" is the form's Reset, with the icon font's `filter_alt` after the word, and does and counts what the Reset inside the filters does.
+  The row has room after the heading for what is set, which is not drawn yet: no box stands there.
+- **The filters are a region of the page and no dialog**: an `aside` named "Filters" with that word as its heading (`id="site-filters"`), which nothing holds the Tab key in.
+  It is in the page while it is closed too, and not drawn then.
+  **A slider's handles go to their places at once when the filters are shown.**
+  The filters are not laid out while they are hidden, so a slider learns its width when they are shown.
+  Its own slide, which is for a press on its track, then took the upper handle of each slider from the start of the track to its place in 0.3 to 0.4 s, every time the filters were shown.
+  So the form says for a fifth of a second that the filters were just shown (`settling`), and a slider has no slide meanwhile.
+  **Whether the filters are open is kept nowhere**: not in a cookie, not in a store and not in the address.
+  - **From 1080px of window** (`FILTERS_BESIDE` in `src/app/search/filters-beside.ts`,
+    a file that imports nothing,
+    so that the browser tests read the number) the open filters are a sidebar 320px wide at the list's left.
+    The sidebar stays under the search row while the page scrolls and scrolls by itself where it is taller than the window has room.
+    It never scrolls sideways.
+    **The wheel over the sidebar is the sidebar's alone only once the search row holds the sidebar under itself** (`overscroll-behavior: contain` under the class `is-held`).
+    With the page at its top the sidebar's box begins under the band and the two rows, and in a window 800px tall it ends 161px under the window's lower edge.
+    Kept to itself there, the wheel stopped at the sidebar's own end with "Bird display" and the foot's Reset out of sight, until the pointer was moved off the sidebar.
+    So the wheel goes on to the page when the sidebar has come to its own end, and the page brings the rest of the sidebar into the window.
+    The form knows where the search row holds the sidebar from a second line of no height (`.filters-line`, `filtersHeld`),
+    which stands above the filters by what the search row holds them under itself and has left the window at its top from there on.
+    The filters are open when the page opens.
+    Its foot holds Reset alone.
+    Escape does not close it: it covers nothing.
+  - **In a narrower window** the filters are closed when the page opens.
+    Open,
+    they stand in the list's place:
+    the list,
+    and what stands above the list (the chips of a search read as a sentence and the first visit's line),
+    is not drawn until they close,
+    and the page is brought to the row with the count.
+    Their foot stays at the window's lower edge (`.dock`, `position: sticky`) with "Show {n} cards", which closes the filters and shows the list, and Reset.
+    Opened there, the keyboard is handed to the region; Escape closes the filters and hands the keyboard back to the button that opened them.
+    An open list of the form (the Expansions list, the bonus cards' suggestions) takes Escape for itself first.
+    **A list that is not drawn takes no cards**:
+    to the library that tells of a scroll near the list's end a list without a box always ends in view,
+    so `DisplayComponent.onScroll` does nothing while the list has no box.
+  - **A window that crosses that width opens or closes the filters**: wider, they open beside the list, and narrower, they close.
+    Nothing is counted for it.
+  - **The list says on its own element whether the filters stand beside it**:
+    `app-display` has the class `beside-filters` exactly while the filters are open in a window from 1080px (`beside()` of the form, which the shell binds),
+    and never while they are closed or stand in the list's place.
+    The list then has less of the window's width, and its own stylesheet sets fewer cards across by that class: four, and five in a window from 1400px (see "The list on the page's ground").
+    Beside the filters a tile is 165.5px wide at 1080px,
+    215.5px at 1280px,
+    245.3px at 1399px,
+    193.2px at 1400px and 217.2px at 1920px:
+    never narrower than the narrowest tile of the list across the page,
+    which is 151.66px wide,
+    at 990px.
+    The list's first page is 20 cards there, and with the filters hidden, where six stand in a row again, the list makes its 20 up to 24.
+    No browser test reads the bonus cards' tiles beside the filters: `e2e/room-on-a-bonus-card.spec.ts` hides the filters and reads the list across the page.
+  - **The frame keeps 12px at the window's sides, 8px in a window narrower than 360px and 20px from 700px, and the list keeps its own sides.**
+    The two rows and what stands above the list stand inside the frame's sides.
+    The list reaches out of them by what the frame keeps free (`--frame-side` in `filters-frame.scss`), to the 5px from the window's sides that its own stylesheet gives it.
+    So across the page a card is as wide as the list's rules make it at every width of window:
+    185px at 390px,
+    152px at 660px,
+    153.3px at 1000px and 200px at 1280px,
+    each measured beside a build without the frame.
+    Inside the frame's sides a card was up to 12px narrower (173px at 390px, 146px at 660px, 146.7px at 1000px).
+    That is too narrow in some windows for the sign that asks for hand-made art:
+    under a finger the sign is 44px tall,
+    and on a hummingbird's card 147px wide,
+    in a window 330px wide,
+    its foot lay 0.6px under its room.
+    Beside the filters the list's left side is the room after the sidebar, and its right side is 5px from the window's as everywhere.
+- **Inside the frame is the form as it was**, with the six counts of the list in one row at its head (`.counts-row`): the three kinds of card side by side and the three habitats one under the other.
+  The counts stood in the panel's header where it had room for them,
+  from 706px of window,
+  and inside the open panel below that;
+  they have one place now,
+  and the number that said which (`STATS_IN_THE_ROW`) is gone.
+  **The form's layout goes by the form's own width and not by the window's** (`container: filters / inline-size` on `.filters-form`).
+  The form is 288px wide inside the sidebar, whatever the window, and as wide as the page leaves it in the list's place, up to 700px.
+  The steps of its stylesheets that went by the window (460px and 620px) go by the form now,
+  at the widths the form had at those windows:
+  `@container filters (max-width: 412px)` and `(max-width: 572px)`.
+  Every control of the form is whole inside the frame at 288px and in a window 360px wide.
+  **In the form beside the list a food's picture stands inside its button** (`@container filters (max-width: 300px)` in `filter-rows.scss`).
+  A food's picture asks for 30px and for 8px beside it, and eight foods have 33.75px each there.
+  The picture then reached out of its button at the right, by 4px, to where the keyboard's ring is drawn round the button, and the ring lay on the picture, where it does not show against every colour.
+  So a picture takes its button's width less 4px on either side there,
+  which is how far a ring reaches:
+  25.75px with eight foods,
+  and its 30px with seven,
+  which is the row without the Oceania expansion's nectar.
+  The strike of a food that must not be there is as long as that picture and lies across its middle.
+  In a wider form a food's picture is as it was:
+  in a window of 320 to 337px,
+  where the form is 304 to 321px wide,
+  it still reaches out of its button at the right,
+  by 2.25px at the most (worked out from the rules; not measured).
+  **Other sections of this guide still call the filters "the filter panel" or "the panel"**,
+  and give a window's width for a step of the form's layout (up to 460px, from 461px, up to 620px):
+  they speak of the form inside this frame,
+  and the widths are the form's own now,
+  48px less.
+  A place or a height that such a section gives for the open panel at a window's size was measured while the form stood in the panel, and was not measured again in the frame.
+  In a window narrower than 360px the page keeps 8px at its sides and not 12px, so that the form is as wide as the six counts with the widest numbers they can show.
+  The row under the search row has 8px between its three things there,
+  and not 14px,
+  so that it is one line with the longest count the list has:
+  "Hide filters",
+  "808 cards" and Reset were 2px wider than the page at 320px,
+  and a row that took a second line for the whole list gave it up when a filter made the count shorter,
+  which moved every control of the open filters up by 52px under a finger.
+- **What stands above the list stands under the row with the count, across the list's column, at every width.**
+  The form lays it out in one box above the list (`.below-panel`): the line of a first visit about its language, and the chips of a search read as a sentence.
+  They are in the flow: what one of them takes, the list starts lower by, and the list goes up by it when it leaves.
+  The room that the panel kept free under itself, into which the row of links was laid, is gone with the panel.
+  A press on "Filters" is not needed to see either of them, and in a narrow window they are out of sight only while the filters stand in the list's place.
+  **What is added above the list goes into `.below-panel`**, where the form lays one thing under the other, and gets a test of that kind on a first visit.
+  The list follows that box as an item of the same column (`.results`), so the margin that the list's grid keeps above its first row lies inside the list's own box (see "The list on the page's ground").
+- **The order of Tab is the order of the screen**:
+  the band's link,
+  the doors,
+  the search field,
+  the button that clears it,
+  the buttons of the row under it,
+  the filters' controls while they are open,
+  what stands above the list,
+  and the list.
+- **What is counted.**
+  The old names stay with their controls: `search-typed`, `filter-reset` for either Reset, `birdle-link` and `rules-link` for the doors.
+  `filters-opened` is sent for a visitor's press that opens the filters,
+  by the row's button or by the search row's,
+  and for nothing else:
+  not for the filters that are open when the page opens,
+  not for a window that changes its width.
+  A press that hides them is `filters-hidden`,
+  "Show {n} cards" is `filters-show-cards`,
+  the button that clears the search field `search-cleared`,
+  the band's link `home-link` and the door "Cards" `cards-link` (see "The count without cookies").
+- **Every colour, face, type size and corner of the band, the two rows and the frame is a token of the new look** (`src/_tokens.scss`); the widths and the steps of the window are their own.
+  The one type size that no token has is the site's name in the band.
+  The controls inside the form keep the look they had.
+- **Not done.**
+  A browser without `:has()` (Firefox before 121) draws the site's old title above the band in a window from 850px wide,
+  and keeps no room at the page's foot for the filters' foot;
+  neither was tried in such a browser.
+  The page that a card's address is served with, before the app starts, has no band.
+  From 850px it has no large name and no painted flycatcher above it either,
+  which a reader without scripts and a crawler get as well:
+  the name is the band's on the list's page,
+  and the app draws the list's page behind a card.
+  **The page that Birdle's address is served with keeps both**,
+  as Birdle's page does (`where-no-puzzle` in `styles.scss`):
+  it is told by the address it names as its own in its head and by the summary it holds until the app starts.
+  Without them there, the summary stood 212px higher than the page that takes its place, and the page jumped when the app started.
+  **Each selector of that rule begins with the box itself (`.flycatcher`), and says what the page is after it.**
+  A page is first drawn before its stylesheet is there,
+  by the rules that the build writes into every page's head,
+  and the build keeps a rule there by what is left of its selector once everything from the first `:` to the last bracket is taken away:
+  what is left has to be something that the shell holds.
+  A selector that began with the page (`html:not(…) .flycatcher…`) left `html`,
+  which the build does not find,
+  because it looks through what the page's own element holds:
+  so the rule was not written into the pages.
+  A card's served page then stood under the room and across the painting until the stylesheet arrived, and its summary jumped up when it did, by 51px at 1280x800 and by 68px at 1920x1080.
+  `e2e/look-band.spec.ts` holds a card's served page with the stylesheet held back.
+  A visitor whose service worker answers Birdle's address gets the shell, which holds no summary: there the name is drawn with the puzzle's page, and nothing that was drawn moves.
 
-The nesting itself, a text field inside a button, is still there.
-Taking the field out of the header is a visible change of its own.
+`src/app/band/band.component.spec.ts` and `search.component.spec.ts` hold the band and the frame, and `e2e/look-band.spec.ts` and `e2e/look-filters-frame.spec.ts` hold them in a browser.
 
 ### Grey text, and what switched off looks like
 
@@ -8249,51 +9062,51 @@ So:
   2.2 to 1 apart.
   The spec holds 2 to 1 between off and on in each of the three that the build draws: the Fan Art Pack's switch only while the site has that filter (see "The Fan Art Pack").
 - **The ground is not always the panel's.**
-  The panel's header is `#dbdcd8` while the keyboard is on it, which it is after the panel was opened from the keyboard, and an option of a select is `#e4e4e4` while it is the one the keyboard is on.
-  `#666666` is 4.17 to 1 on that header, which is why the counts are `#606060`.
+  An option of a select is `#e4e4e4` while it is the one the keyboard is on.
+  While the filters were a panel its header was `#dbdcd8` while the keyboard was on it,
+  and `#666666` is 4.17 to 1 on that,
+  which is why the counts,
+  which stood in that header,
+  are `#606060`;
+  they have kept that colour in the filters' frame.
 - **Not held to the line:** the faces of the cards, which follow the printed cards, and text on a picture.
-  The power in words on a bird's page is on no picture: it is the last row under the fold, on the tiles' paper whatever its kind, and is held to the line like any other text.
+  The power in words on a bird's page is on no picture: it is the last tile of the card in words, on the tiles' ground whatever its kind, and is held to the line like any other text.
   The footer's text is not looked at.
-  One place is known to be under 3 to 1 and is left as it is: the site's name over the background.
-- **The cross that closes a bonus card has a ground of its own, because the dialog has none.**
-  A bonus card's dialog has no surface,
-  so its cross stands on whatever lies behind the dialog:
-  the dimmed list,
-  a card's coloured band,
-  the site's background,
-  and on a desktop the corner of the carousel's title.
-  It was white at half strength: 1.54 to 1 over the dimmed search panel on a phone, and 1.04 to 1 where it lay over the carousel's title.
-  What can lie there runs from black to that title's paper with every brightness between, so no one colour is 3 to 1 on all of it.
-  The cross is white on a dark disc, which is the button itself (15 to 1, whatever is behind), and the disc has a white rim of 2px.
-  Where the ground is light the disc's face stands out from it by 3 to 1 or more,
-  and where it is dark the rim does;
-  the face alone on a dark ground is under 3 to 1,
-  and so is the rim alone on a light one.
-  That covers a ground of any brightness for as long as the face's luminance is 0.066 or less,
-  so the dialog's stylesheet also sets how strong the layer is that Material lays over a button under the pointer,
-  the keyboard and a press.
-  Under a press, the strongest of the three, the cross is 9.8 to 1 on the face and the disc 3.15 to 1 on the grey that suits it least.
-  The disc is 48px where it was,
-  and 44px below 600px,
-  2px from the window's corner,
-  where the box was 40px;
-  it is above the card (`z-index`),
-  which it reaches a few pixels into on a screen narrower than about 360px,
-  and whose edge passes under it once the card is scrolled,
-  on every phone from 320 to 390px wide (7px of the disc at 390px).
-  The keyboard shows on it as a rim of 5px, drawn inside the disc, so that the pane cannot cut it off.
-  `e2e/bonus-card-cross.spec.ts` reads these from the pixels:
-  the cross on its disc and the disc on what lies round it,
+  The site's name was under 3 to 1 over the picture the page stood on;
+  it is in the page's ink now,
+  which is 10.8 to 1 on the page's plain ground by the two colours,
+  and the spec still does not read it:
+  to its measure the name stands on a picture,
+  the bird's behind the page's head;
+  `e2e/look-list.spec.ts` holds the name's colour against the ground's token,
+  at 3 to 1,
+  where the name is drawn,
+  and not the pixels behind it;
+  where the tips of the bird's wing feathers reach the name is told in "The list on the page's ground".
+- **What leaves a bonus card is "Back" in its page's bar, on a ground of its own.**
+  A bonus card's dialog had no surface, and the cross that closed it stood on whatever lay behind the dialog: the dimmed list, a card's coloured band, the site's background.
+  No one colour is 3 to 1 on all of that, so the cross was white on a dark disc with a white rim.
+  A bonus card opens as a page now, with the bar every card's page has (see "The look of a card's page"), and the cross is gone with the dialog.
+  The bar is opaque,
+  so "Back" stands on the bar whatever the list behind it shows:
+  its word is 11.9 to 1 on its fill,
+  its edge 4.25 to 1 on the bar,
+  and the ring the keyboard shows round it 6.09 to 1 on the bar (read from the pixels on 11 Dec 2026).
+  It is 44px high.
+  `e2e/bonus-card-cross.spec.ts` reads these from the pixels,
+  with the list behind the page at several places:
+  the word on its fill and the edge on the bar round it,
   left alone,
   under the pointer,
   under a press and with the keyboard on it,
-  and the disc whole above the card.
-  Of its size it holds 42px or more each way, inside the window.
-  Of the site's other dialogs two draw a cross,
+  and "Back" whole in the window above the page that scrolls under the bar,
+  on phones 320,
+  360 and 390px wide.
+  Its last test holds the other ways out of a dialog that are drawn in that manner,
   each on a ground of its own:
-  the rules question page (the same symbol, `#666666` on the page's paper, 5.3 to 1) and a bird's page (a character in the page's ink on its bar, 9.2 to 1);
-  the others close with the word "Close",
-  and the same spec holds the two.
+  "Back" of a bird's page,
+  and the cross of the rules question page while the site has that page (`#666666` on the page's paper, 5.3 to 1);
+  the other dialogs close with the word "Close".
 - **The reader follows a text's ancestors only.**
   A ground that something else darkens (the layer Material lays over a chip with the keyboard on it, the shadow of an open list) is not seen; for such a place look at the pixels.
 
@@ -8372,20 +9185,27 @@ The three kinds:
   up to 620px the slot is 14px wide,
   which is what the power pictures give up on a phone.
   The beaks' one stands before them, since the row is centred and has no room after.
-- **A row's tooltip is on the row, not on its group of buttons.**
-  A Material tooltip stands under the middle of what it is on, stays while the mouse is on the tooltip itself, and takes the clicks where it lies.
-  The row is as wide as its column, so its tooltip stands where it always stood.
-  On the group it stood under the middle of the buttons, over the buttons of the row below, and a mouse moved from yellow down to the ground nest pressed the tooltip and not the nest.
+- **A row's tooltip is on the row, and no tooltip of the form takes a press.**
+  A Material tooltip stands under the middle of what it is on, and left to itself it stays while the mouse is on the tooltip and takes the clicks where it lies.
+  The form is one column wherever it stands,
+  and 288px wide beside the list,
+  so a control's tooltip lies on the control under it:
+  a mouse moved from yellow down to the ground nest crossed the row of foods,
+  whose tooltip lay on the nests,
+  and pressed the tooltip and not the nest.
+  So the form's own view has Material's setting for a tooltip that lets presses through (`disableTooltipInteractivity`, in the `viewProviders` of `SearchComponent`):
+  a tooltip of the form goes when the mouse leaves what it is on,
+  and a press where it lies is a press on what is under it.
+  The setting is the form's alone.
+  The list, which the shell hands to the form, and every other part of the site have tooltips that stay under the mouse.
+  **What it costs**: a tooltip of the form cannot be kept by bringing the mouse onto it.
+  The tooltip is on the row and not on the row's group of buttons from the time the filters were a panel of two columns,
+  where a row was as wide as its column and its tooltip stood clear of most buttons of the row below.
   The way back is inside the row and has a tooltip of its own,
   so it puts the row's away while the mouse is on it (`(mouseenter)="powerTip.hide(0)"`),
   or the two would show together;
   the row's comes back when the mouse has left the row and entered it again.
-  Where it always stood, a row's tooltip still lies over some buttons of the row below (at 1280px the colours' over nectar, wild food and no food, the foods' over the button for no nest).
-  Letting clicks through a tooltip is a setting for the whole site (`disableTooltipInteractivity` in `MAT_TOOLTIP_DEFAULT_OPTIONS`), and is not set.
-  A promo pack's tooltip lies the same way on what stands under the packs from 461px, which is the "Bird display" field: on its top 24px, and on its top 40px where the pack's name takes two lines.
-  With the mouse brought straight down from "Birds of Continental Europe" a press at the field's middle lands on that tooltip and the list stays shut until the mouse has left the tooltip;
-  from the five other packs the list opens (read with a mouse at 1280, 1000, 860, 700 and 500px wide).
-  While the field was hidden the same tooltips lay on Reset, which stood in that place.
+  A promo pack's tooltip lies the same way on the "Bird display" field under the packs, and a press on the field under it opens the field's list.
 - **The names are texts of the translators' sheet**, like every other name in this panel (the tooltips, the sliders' handles; see "Internationalization").
   A button's `name` in the component's lists is marked `phrase()` and the template hands it to `appLabel`,
   so the button says the name in the visitor's language,
@@ -8398,21 +9218,17 @@ The three kinds:
 - **A control added to a row** goes into its `.choices` group as one more entry of the row's list, with its `name` marked `phrase()` and a row in the `Other` sheet.
   A new row of one-value buttons needs a `choose` call, a `...Filters()` getter for its mark and its way back, and an entry in `clearRow`.
 
-**On a phone the count chips stand above these rows, inside the panel, and must take the same room under every list.**
-They stand there in every window narrower than the search row needs to hold them,
-which is below 706px (`STATS_IN_THE_ROW`),
-in two lines,
-the three kinds and under them the habitats (`.habitat-container.mobile` in `stats.component.scss`, `flex-basis: 100%`).
-Left to wrap by themselves,
-the habitats joined the kinds' line whenever the numbers were short enough to fit (at 325 to 436px wide),
-and the first click in a row now makes the list short:
-every row then stood 33px higher,
-and a second tap,
+**The count chips stand above these rows, at the head of the form, and must take the same room under every list.**
+They are one row at every width: the three kinds side by side and after them the three habitats one under the other (see "The band, the search row and the filters' frame").
+The row is as tall under a short list as under the whole one, so a click that makes the list short moves no button under it.
+While the chips wrapped by themselves on a phone,
+the habitats joined the kinds' line whenever the numbers were short enough to fit,
+and after the first click in a row every row stood 33px higher:
+a second tap,
 aimed at where a button had been,
 set the eggs slider or a food.
-From 437px the full list's chips used to fit on one line and are two lines now, so they take 33px more of the panel there.
-`e2e/filter-buttons.spec.ts` taps twice at the places the buttons had when the panel opened, and holds the rows in place at widths from 320 to 599px.
-`e2e/search-row-counts.spec.ts` holds them in place at 640px and at the last width at which the chips stand there.
+`e2e/filter-buttons.spec.ts` taps twice at the places the buttons had when the filters opened, and holds the rows in place at widths from 320 to 599px.
+`e2e/search-row-counts.spec.ts` holds them in place at 640 and at 1280px.
 
 **The rows' rules are in a stylesheet of their own**,
 `src/app/search/filter-rows.scss`,
@@ -8431,16 +9247,21 @@ the lists a newcomer's clicks give;
 
 ### Every control of the panel takes the keyboard
 
-The search bar and the open panel hold 49 controls before anything is filtered:
-the panel's header,
+The search row,
+the row under it and the open filters hold 50 controls before anything is filtered,
+and 51 where the filters stand in the list's place:
 the two text fields,
+the button that shows and hides the filters,
+the Reset of the row under the search row,
 the six counts of the list,
 the 27 buttons of the rows,
 the eight handles of the sliders,
 the rulings switch,
 the language picker's button,
 the list of expansions,
-the "Bird display" list and Reset.
+the "Bird display" list,
+the button that shows the cards where the filters stand in the list's place,
+and the filters' own Reset.
 The Fan Art Pack's switch is one more, between the promo packs and the "Bird display" list, while the site has that filter (see "The Fan Art Pack").
 Tab reaches each of them, in the order of the screen, and each shows where the keyboard is.
 Seven were elements with a click on them until 8 December 2026: the six counts (`StatsComponent`) and the rulings switch.
@@ -8506,8 +9327,11 @@ Tab passed them by, and a screen reader was told a number and nothing else.
   `opacity: 0.5` is on the button itself there (`e2e/filter-buttons.spec.ts` reads it on the button),
   so the ring is at half strength too,
   and black at half strength is 3.9 to 1 (a browser draws it `#797a77` or `#7a7b78` on the panel, 3.98 or 3.92 to 1).
-  The header's ring is inside its edge, because the panel cuts off what reaches out of it.
-  The panel's header,
+  The search field,
+  the button that clears it and the buttons of the row under the search row are the frame's and show the ring of the new look,
+  3px of the focus token,
+  the field's inside its pill (see "The band, the search row and the filters' frame").
+  The header of the panel that the filters were,
   Reset and the two crosses that clear a field used to show a shade of their own ground (1.3 to 1.4 to 1),
   and the buttons of the rows the browser's own ring,
   which is another ring in every browser.
@@ -8551,27 +9375,15 @@ Tab passed them by, and a screen reader was told a number and nothing else.
   until Enter is let go.
   Cancelled alone is not enough there: Material's list chooses at an Enter whether or not the key was cancelled.
   Space clicks when it is let go and is left alone, and the Enter after the one that was let go is a press of its own, which chooses the marked card as it does when Tab came to the field.
-- **A press on a count in the header is the count's.**
-  The click stops at the count and the key stops at the header's title (see "The search field sits inside the filter panel's header"), so neither opens or closes the panel as well.
-- **Where the counts stand follows the window's width.**
-  They stand in the search row from the width at which the row holds them, and inside the open panel in a narrower window (`STATS_IN_THE_ROW` in `src/app/search/stats-in-the-row.ts`, `canFitStats`).
-  "The search field sits inside the filter panel's header" has the width and how it was measured.
-  The counts are made anew when a window crosses that width.
-  Either way they are the six stops of Tab after the search field: in the row they follow the field, and in the panel they stand above the bonus cards field.
-  **No count that Tab stops on is out of sight.**
-  While the counts stood in the row from 600px,
-  a part of each habitat's count was cut off at the row's end in a window up to 671px wide,
-  and a count that is a button is a stop of Tab whether it can be seen or not.
-  `e2e/filters-keyboard.spec.ts` walks the counts at six widths on either side of that width and holds each to standing where the width says,
-  whole in the window,
-  with nothing cut off,
-  a press at its middle its own,
-  and the search field where it stood,
-  because a browser moves a row sideways when the keyboard comes to a control that the row cuts off.
-  The keyboard's place on a count is lost at that crossing, as it is on any element that leaves the page.
+- **The counts are six stops of Tab at the head of the open filters**, at every width, after the Reset of the row above them and before the bonus cards field.
+  A press on a count is the count's alone, and the filters stay as they are.
+  While the filters were a panel the counts stood in its header where the header had room for them,
+  a press on one had to be kept from opening the panel,
+  and a count that the header cut off was a stop of Tab that could not be seen.
+  They have one place now (see "The band, the search row and the filters' frame").
+  `e2e/filters-keyboard.spec.ts` walks the counts at six widths and holds each to standing at the head of the open filters, whole in the window, with nothing cut off, and a press at its middle its own.
   A picture of the whole page makes the headless browser of the tests report a window of 1 by 1 for a moment,
-  which is such a crossing:
-  a test that takes one loses its counts,
+  which to the form is a window that became narrow and wide again,
   so `e2e/filters-keyboard.spec.ts` takes pictures of the window only.
 - **The language picker's button is a stop of the walk, and the picker's own in everything else** (see "The language picker").
   It stands among the filters, after the beaks and before the list of expansions, and is the stop between them at every width.
@@ -8706,7 +9518,7 @@ on "Cookie settings",
 on a request to Google and on a script,
 a frame or a picture of another host.
 `e2e/consent-placement.spec.ts` keeps its name and holds that every control of the open filter panel takes its own taps on a first visit and that a card is on the first screen.
-`e2e/panel-slides.spec.ts` holds what `e2e/question-leaves.spec.ts` held of the room under the panel: it slides with the panel, both ways.
+`e2e/filters-in-one-step.spec.ts` holds what `e2e/question-leaves.spec.ts` held of the filters being hidden and shown: the list stays where it is and nothing slides.
 **Many browser tests still put the old answer into the browser before a load** (`consent=granted` or `consent=denied`):
 the cookie means nothing any more,
 the site removes it at its start,
@@ -8804,9 +9616,9 @@ Those requests are the whole count: no script of the counter's is loaded.
   sixteen names of a guess,
   the two ends,
   the two paths,
-  the 56 names of controls,
+  the 62 names of controls,
   the 7 names of screens,
-  the 8 names of what a page meets and a name for every member of the 30 families),
+  the 8 names of what a page meets and a name for every member of the 31 families),
   and holds the service to it whatever it is handed.
   **No name holds anything typed, a value a slider or a field was set to, a ruling's id, the puzzle's number, a day, or the bird of a guess or of a day of Birdle.**
   **Nor an error's text, an address, a file's name, the browser's own languages, or anything that is kept in the browser.**
@@ -8859,7 +9671,7 @@ Those requests are the whole count: no script of the counter's is loaded.
   and the language.
   **Handing the service anything else, or adding a field, changes what the pages may truthfully say** (the last point).
 - **A control that is used is counted by a name of its own, once for a page load.**
-  `CONTROL_NAMES` in the service is the one list of the names, 56 names, and `ControlName` is its type: what `used()` takes and what a template hands over.
+  `CONTROL_NAMES` in the service is the one list of the names, 62 names, and `ControlName` is its type: what `used()` takes and what a template hands over.
   A name is small letters and hyphens.
   **A control's fixed name says which control was used and nothing more**: nothing that was typed, no ruling's id, no value a slider or a field was set to, no bird and no day.
   It goes to the visits address as an event (`e=true`), as a guess of Birdle does, the first time its control is used after a page has loaded.
@@ -8872,6 +9684,8 @@ Those requests are the whole count: no script of the counter's is loaded.
   filters or a language that an address or a cookie brings,
   a card or a rules question opened by its address,
   the how-to-play sheet a newcomer is shown,
+  the filters that stand open when a page opens in a wide window,
+  and a window whose width opens or closes them,
   Back and Forward,
   a note that shows under the mouse or with the keyboard's focus,
   and the list as it is scrolled.
@@ -8879,13 +9693,16 @@ Those requests are the whole count: no script of the counter's is loaded.
   What a use is follows the kind of control:
   something typed for a text field (the browser's `input` event),
   a handle moved to another value for a slider (`userChange`),
-  the panel opened for the header of the filter panel,
   an option that the visitor picks for the Expansions list and for the list of the bonus field (Material says which change is the visitor's),
   and a click for everything else,
   which is also what a browser makes of Enter and Space on a button,
   a link and a fold's line,
   and what the site's own key handlers make of them on a tile and on a filter's button.
   The directive reads nothing of its element but which kind of element it is, and it listens outside Angular's zone, because counting draws nothing.
+  It still knows the header of a Material expansion panel, which says its name when the panel is opened: the filters were such a panel until December 2026, and no template has one now.
+  **The two buttons that show and hide the filters are counted by the form itself** (`toggleFilters()` in `search.component.ts`),
+  because one button says two names:
+  `filters-opened` for a press that shows the filters and `filters-hidden` for one that hides them.
   The part about the bird is markup from a file and has no template.
   So `BirdSideComponent` tells the service itself,
   from the one click listener it has (`pressed()`):
@@ -8932,10 +9749,12 @@ Those requests are the whole count: no script of the counter's is loaded.
   So is a link of a card's page where the card's own number is not sent: over Birdle `link-source` and `link-species` say no second name (below).
   **Not counted**,
   each because of what it is:
-  the ways out of a card (the cross, Escape, a click beside the sheet and Back, which the browser does not tell apart from Forward);
-  the buttons that clear a field or put a row back,
+  the ways out of a card ("Back" in the bar, Escape, a click beside the sheet and the browser's Back, which the browser does not tell apart from Forward);
+  the button that clears the bonus cards field and the buttons that put a row back,
   and the cross of a chosen bonus card's chip,
-  which undo a control that is counted;
+  which undo a control that is counted (the button that clears the search field has a name of its own, `search-cleared`);
+  Escape,
+  which closes the filters where they stand in the list's place;
   a press on a field that types nothing,
   Enter in the search field,
   and what is typed into the bonus field,
@@ -9014,12 +9833,29 @@ Those requests are the whole count: no script of the counter's is loaded.
   A press of the middle button on a link opens the link and is no click to a browser, so it is not counted; a click with Control held is.
   The scrolling of the list is not counted either: no press makes it.
   **A phone and a desk are not told apart**: no name says how the page was laid out.
-  The same control has the same name at every width, and the one name a wide window never sends is `related-rulings-fold`, because that fold is drawn up to 760px only.
+  The same control has the same name at every width.
+  Four names are sent from windows of some widths only:
+  `related-rulings-fold`,
+  whose fold is drawn up to 760px,
+  `filters-show-cards`,
+  whose button is drawn below 1080px,
+  `list-link`,
+  whose link is drawn from 860px,
+  and `home-link`,
+  whose link is drawn from 1024px.
+  And `filters-opened` is sent less from a wide window, where the filters stand open when the page opens and a press that shows them follows one that hid them.
   **The list of fixed names is to stay short.**
-  `count.service.spec.ts` and `test/count.test.mjs` hold the names of controls under sixty and write the names of screens and of what a page meets out.
-  **The list has 56 names**: a control that would be the sixtieth meets both tests, and the limit is then raised on purpose, in both, or a name is given up.
+  `count.service.spec.ts` and `test/count.test.mjs` hold the names of controls under seventy and write the names of screens and of what a page meets out.
+  **The list has 62 names.**
+  The limit was "under sixty" while the list had 59 names,
+  and was raised by one,
+  on purpose,
+  when the bar of a card's page brought the pair's name and the name of its link to the list and took the name of the fold over the card in words away,
+  which made 60.
   Three names left the list with the cookie question (asked on 12 Dec 2026): `consent-accepted`, `consent-declined` and `cookie-settings`.
   Nothing sends them any more, so a number beside one of them in the counter is from the days between 11 Dec 2026 and the day the question left the site.
+  That left 57, and the limit was raised to seventy, on purpose and in both tests, when the band's two links and the three buttons of the filters' frame got their names.
+  The next time the list meets the limit, the limit is raised on purpose again, in both, or a name is given up.
   The members are as many as the site's data has, and a card that is added brings its name with it.
   **To count another control**:
   add its name to the list,
@@ -9030,7 +9866,8 @@ Those requests are the whole count: no script of the counter's is loaded.
   Four names of the list are at the edge of the sentence's words:
   `search-typed`,
   which says that something was typed into the search field and what the search came to,
-  the two folds of a card's page and `bird-map-switched`.
+  the fold of a card's page,
+  the bar's link to the list and `bird-map-switched`.
   `e2e/count-controls.spec.ts` then wants the control pressed in one of its walks (`e2e/controls-walk.ts`) or by a test of `e2e/count-met.spec.ts`,
   which `e2e/count-more.ts` lists,
   and fails until the two send every name of the list between them.
@@ -9042,7 +9879,7 @@ Those requests are the whole count: no script of the counter's is loaded.
   the list hears that a card was picked and the option says which card it was,
   so the test the list names for them picks a card and holds the field's name and the card's number after it.
 - **A family says which one of the site's own things it was.**
-  A family is a fixed name and the values the site's data has for it, 30 families in [src/app/count-families.ts](src/app/count-families.ts) (the last table below).
+  A family is a fixed name and the values the site's data has for it, 31 families in [src/app/count-families.ts](src/app/count-families.ts) (the last table below).
   A member's name is the fixed name, a hyphen and the member in small letters, digits and hyphens (`wild (food)` is `wild-food`, `promoCA` is `promo-ca`).
   **A member comes from a list of the site and never from the visitor**:
   the keys the search form's own query has,
@@ -9558,8 +10395,11 @@ Those requests are the whole count: no script of the counter's is loaded.
 
 | Name | What sends it | Where | Handed over in |
 | --- | --- | --- | --- |
-| `search-typed` | Something typed into the search field | The search panel | `src/app/count-search.ts`, `src/app/search/search.component.html` |
-| `filters-opened` | The filter panel opened, by a press on its header or by Enter or Space there | The search panel | `src/app/search/search.component.html` |
+| `search-typed` | Something typed into the search field | The search row | `src/app/count-search.ts`, `src/app/search/search.component.html` |
+| `search-cleared` | The button that clears the search field | The search row, while the field holds text | `src/app/search/search.component.html` |
+| `filters-opened` | A press that shows the filters, by a pointer or by Enter or Space: on the button "Filters" of the row under the search row, or on the one the search row holds once the band has scrolled away | The row under the search row, and the search row | `src/app/search/search.component.ts` |
+| `filters-hidden` | A press on the same button of the row under the search row while the filters are open, where it says "Hide filters" | The row under the search row | `src/app/search/search.component.ts` |
+| `filters-show-cards` | The button "Show {n} cards", which closes the filters and shows the list | The foot of the filters, in a window narrower than 1080px | `src/app/search/search.component.html` |
 | `bonus-filter` | A bonus card picked from the list of the field "Search birds by applicable bonus cards" | The filter panel | `src/app/search/search.component.html` |
 | `filter-power` | A button of the row of power colours | The filter panel | `src/app/search/search.component.html` |
 | `filter-food` | A button of the row of foods | The filter panel | `src/app/search/search.component.html` |
@@ -9572,16 +10412,17 @@ Those requests are the whole count: no script of the counter's is loaded.
 | `filter-rulings` | The switch that shows the rulings among the cards | The filter panel | `src/app/search/search.component.html` |
 | `filter-expansions` | A set switched on or off in the Expansions list | The filter panel | `src/app/search/search.component.html` |
 | `filter-packs` | A button of the row of promo packs | The filter panel | `src/app/search/search.component.html` |
-| `filter-card-kinds` | A count chip of a kind of card: birds, hummingbirds or bonus cards | The search panel's header, and the filter panel in a window too narrow for them there | `src/app/stats/stats.component.html` |
-| `filter-habitats` | A count chip of a habitat: forest, grassland or wetland | The search panel's header, and the filter panel in a window too narrow for them there | `src/app/stats/stats.component.html` |
-| `filter-reset` | The Reset button | The filter panel | `src/app/search/search.component.html` |
+| `filter-card-kinds` | A count chip of a kind of card: birds, hummingbirds or bonus cards | The head of the filter panel | `src/app/stats/stats.component.html` |
+| `filter-habitats` | A count chip of a habitat: forest, grassland or wetland | The head of the filter panel | `src/app/stats/stats.component.html` |
+| `filter-reset` | A Reset button: the one of the row under the search row, or the one at the foot of the filters | The row under the search row, and the filter panel | `src/app/search/search.component.html` |
 | `language-opened` | The button of the language picker, which opens the picker | The filter panel | `src/app/language-picker/language-picker.component.html` |
 | `language-spreadsheet` | The button "All texts in this language as a spreadsheet", which fetches the texts of the language the site is shown in as a file | The foot of the language picker on a page that is not English; and the note on a card's texts that are not printed and the line under the footer's sentence about them, which no language of the site has today | `src/app/language-sheet/language-sheet.component.html` |
 | `card-opened-bird` | The tile of a bird pressed | The list | `src/app/display/display.component.html` |
 | `card-opened-hummingbird` | The tile of a hummingbird card pressed | The list | `src/app/display/display.component.html` |
 | `card-opened-bonus` | The tile of a bonus card pressed | The list | `src/app/display/display.component.html` |
 | `card-link` | A link to a card pressed: in a ruling's text, or under a ruling in the list of the cards it applies to | Wherever a ruling is shown | `src/app/applink.directive.ts`, `src/app/ruling-card/ruling-card.component.html`, `src/app/ruling-finder/ruling-finder.component.html` |
-| `card-words-fold` | The line "The card in words", opened or closed | A bird's page | `src/app/bird-card/bird-card-detail/bird-card-detail.component.html` |
+| `card-page-jump` | A button of the pair "Card" and "Bird" | The bar of a bird's page | `src/app/bird-card/card-page-bar/card-page-bar.component.html` |
+| `list-link` | The logo's bird and the site's name, a link to the list | The bar of a card's page, from 860px | `src/app/bird-card/card-page-bar/card-page-bar.component.html` |
 | `related-rulings-fold` | The line of the related rulings, opened or closed | A bird's or a hummingbird's page on a phone | `src/app/bird-card/bird-card-detail/bird-card-detail.component.html` |
 | `ruling-note` | The mark "About this text" beside a ruling pressed | Wherever a ruling is shown | `src/app/ruling-note/ruling-note.component.html` |
 | `bird-part-jump` | A link to another place of the part about the bird: a name of its row, or a reference in it | A bird's page that has the part | `src/app/bird-side/bird-side.component.ts` |
@@ -9590,8 +10431,10 @@ Those requests are the whole count: no script of the counter's is loaded.
 | `link-species` | A link to the bird on another site: eBird, All About Birds or Wikipedia | Under the card of a bird's page, and at the end of the part about the bird | `src/app/bird-side/bird-side.component.ts`, `src/app/species-links/species-links.component.html` |
 | `link-source` | A link to where something comes from: a ruling's source, a plate's scan or its licence, the credit of a picture of "Fan art", a source of the part about the bird, the one who drew Robbie's birds | A card's page, a bonus card's dialog, a ruling among the cards, the rules question page, the list of plate credits, the note of Robbie's birds | `src/app/bird-card/bird-card-detail/bird-card-detail.component.html`, `src/app/bird-side/bird-side.component.ts`, `src/app/bonus-card/bonus-card-detail/bonus-card-detail.component.html`, `src/app/fan-art/fan-art.component.html`, `src/app/page-plate/page-plate.component.html`, `src/app/plates/plate-credits-dialog.component.html`, `src/app/ruling-card/ruling-card.component.html`, `src/app/ruling-finder/ruling-finder.component.html`, `src/app/ruling-note/ruling-note.component.html`, `src/app/search/asset-pack-dialog/asset-pack-dialog.component.html` |
 | `fan-art-submit` | The link "Submit your art" | The "Fan art" part of a bird's page | `src/app/fan-art/fan-art.component.html` |
-| `rules-link` | The link to the rules question page (only while the site has the rules question page; off on the default branch since 11 Dec 2026) | Under the search panel | `src/app/ruling-finder/ruling-finder-link.component.html` |
-| `birdle-link` | The link to Birdle | Under the search panel | `src/app/daily/daily-link.component.html` |
+| `home-link` | The link with the site's name, which leads to the list | The band at the page's head, in a window from 1024px wide | `src/app/band/band.component.html` |
+| `cards-link` | The door "Cards", which leads to the list | The band at the page's head | `src/app/band/band.component.html` |
+| `rules-link` | The door to the rules question page (only while the site has the rules question page; off on the default branch since 11 Dec 2026) | The band at the page's head | `src/app/ruling-finder/ruling-finder-link.component.html` |
+| `birdle-link` | The door to Birdle | The band at the page's head | `src/app/daily/daily-link.component.html` |
 | `birdle-sheet` | "How to play" or "Results", and "Your results" of a game that is over | Birdle | `src/app/daily/daily-page.component.html`, `src/app/daily/daily-reveal.component.html` |
 | `birdle-hint` | The button that shows a hint | Birdle | `src/app/daily/daily-page.component.html` |
 | `birdle-share` | The button "Share" of a game that is over | Birdle | `src/app/daily/daily-page.component.ts`, `src/app/daily/daily-reveal.component.html` |
@@ -9617,7 +10460,7 @@ Those requests are the whole count: no script of the counter's is loaded.
 
 | Screen | What is drawn | Reached by |
 | --- | --- | --- |
-| `view-list` | The list of cards, with the search panel | The site's own address or any address the app has no page for, a card that is left for the list, the way back from the rules question page or from Birdle, and the address the rules question page had while the site has no such page |
+| `view-list` | The list of cards, with the search form | The site's own address or any address the app has no page for, a card that is left for the list, the way back from the rules question page or from Birdle, and the address the rules question page had while the site has no such page |
 | `view-rulings` | The rules question page (only while the site has the rules question page; off on the default branch since 11 Dec 2026: its address is then counted as `view-list`) | Its link under the search panel, its address, Back and Forward |
 | `view-card-bird` | The page of a bird's card | A tile of the list, a link to the card, the card's address, Back and Forward |
 | `view-card-hummingbird` | The page of a hummingbird's card | A tile of the list, a link to the card, the card's address, Back and Forward |
@@ -9650,6 +10493,7 @@ Those requests are the whole count: no script of the counter's is loaded.
 | `bird-part-jump-<section>` | 10: `lead`, `size`, `habitat`, `food`, `nesting`, `behaviour`, `range`, `conservation`, `fun`, `names` | The sections the row of names leads to in the files of `src/assets/data/bird-side/` | `bird-part-jump` |
 | `bird-part-box-<section>` | 11: `lead`, `size`, `habitat`, `food`, `nesting`, `behaviour`, `range`, `conservation`, `fun`, `names`, `sources` | The ids of the sections in the files of `src/assets/data/bird-side/` | `bird-part-box` |
 | `bird-map-switched-<view>` | 2: `seen`, `range` | The type `View` of `src/app/bird-sightings/map-frame.ts` | `bird-map-switched` |
+| `card-page-jump-<container>` | 2: `card`, `bird` | `PAGE_PARTS` in `src/app/bird-card/card-page-parts.ts` | `card-page-jump` |
 | `search-typed-<kind>` | 4: `text`, `names`, `sentence`, `nothing` | `SEARCH_KINDS` in `src/app/count-families.ts` | `search-typed` |
 | `bird-display-<display>` | 3: `silhouette`, `robbie`, `plates` | `SILHOUETTES`, `ROBBIE` and `PLATES` in `src/app/store/asset-packs.ts`, the displays every build's list has | `bird-display` |
 | `language-picked-<code>` | 12: `de`, `da`, `en`, `es`, `fr`, `ja`, `lt`, `nl`, `pl`, `pt`, `tr`, `uk` | `code` in `i18n/languages.json` | `language-picked` |
@@ -10000,14 +10844,17 @@ The page keeps the `flex-shrink: 0` on its card for the same reason.
 
 The grid is plain CSS grid for the same reason.
 `mat-grid-list` positioned every tile from JavaScript — `ngAfterContentChecked` ran `_layoutTiles()` over the whole tile list on every change detection pass — so scrolling the full 808-card result in re-measured 808 tiles per pass.
-`.card-grid` is `display: grid` with `gap: 16px` and a `repeat(n, minmax(0, 1fr))` per breakpoint,
+`.card-grid` is `display: grid` with a gap and a `repeat(n, minmax(0, 1fr))` per breakpoint,
 the breakpoints being exactly `min(floor(innerWidth / 165), 6)` (a media query and `window.innerWidth` both measure the viewport including its scrollbar, so the column counts are unchanged).
-`.card-tile` is `aspect-ratio: 28 / 43`,
+The card's place in a tile,
+`.card-face`,
+is `aspect-ratio: 28 / 43`,
 which is 2.1% shorter than `rowHeight="28:43"` actually produced:
 Material derived the height from the un-guttered column width and then subtracted the gutter share,
 so a 218.33px-wide tile came out 342.44px instead of 335.29px.
-Note the 165px in those breakpoints is not a real minimum — the formula ignores the gaps, so crossing 990px *shrinks* the cards, from 183px at 5 columns to 150px at 6.
+Note the 165px in those breakpoints is not a real minimum — the formula ignores the gaps, so crossing 990px *shrinks* the cards, from 185px at 5 columns to 152px at 6.
 That quirk is preserved, not fixed.
+The gaps, what a tile is and what stands under a card on a narrow screen are in "The list on the page's ground".
 
 One caveat on comparisons:
 the old measured heights were integer `offsetHeight`,
@@ -10046,17 +10893,27 @@ The one real download saved is the bonus-card expansion indicators, which had no
 The logo is a round bird sitting on a search field, drawn on a teal ground.
 It is one drawing, `scripts/images/logo.svg`, 512 units wide.
 The icons of the installed app show it on that ground, and the tab's icon shows it on nothing.
+The band at the head of the list's page shows its bird, on that ground, which is the band's colour.
 The picture that a shared link shows has it on that ground too, above the site's name.
 The logo was drawn as code by an AI model for this site in December 2026; it is original work, not modelled on the game's art or logo or on another brand; the site's owner chose it on 9 Dec 2026.
 It is the one picture of the public site that a model made (see "The AI-made pack is for a local build only").
 Until then the logo was a black magnifying glass with a hummingbird on no ground, a PNG of 512 px, and no file of the repository says who drew it.
 
 - **Three places show it,
-  and no page draws it**:
+  and no page draws it whole**:
   the tab's icon,
   `src/favicon.ico`,
   the icons of the installed app (next section) and the picture that a shared link shows,
   `src/assets/ogimage.jpg` (the section after that).
+  Two parts of a page draw a part of it.
+  The bar of a card's page shows the bird of one of the installed app's icons, in a window from 860px wide (see "The look of a card's page").
+  The band at the head of the list's page shows the bird of another, at every width.
+  **The band draws no file of its own**:
+  its bird is a background picture of `512-maskable-perch.png`,
+  the installed app's icon in which the drawing has the size it was drawn in,
+  of which the band shows the rectangle that holds the bird (see "The band, the search row and the filters' frame").
+  So the band's bird is the script's, like every file of the logo, and follows the drawing with that icon.
+  **An icon that is renamed is renamed for the band as well** (`BAND_LOGO` in `src/app/band/band.component.ts`), and the build test fails until the service worker's list names the file the band draws.
   The head of every page names the first two, because every page of the build is a copy of the shell.
   The third is named by the head of the home page and of the two pages that have no picture of their own,
   the rules question page (the list's page under that name while the site has no such page) and Birdle;
@@ -10259,9 +11116,16 @@ What is here follows the documents, and they leave open which colour a given lau
   asked through its debugging interface,
   handed back no icon and held `no-acceptable-icon` against installing.
   In the load after it the five new icons answered 200 and it held nothing of the kind.
-- **The service worker fetches the manifest with every version and no icon by itself.**
+- **The service worker fetches the manifest with every version and, of the icons, the two that a page draws.**
   The manifest is a file of the `app` group.
-  The icons are files of the lazy `assets` group: no page draws one, and a phone asks for them when the site is installed, with a connection.
+  `192-any-perch.png` is a line of the `first-screen-pictures` group:
+  the bar of a card's page shows the logo's bird from it,
+  and a picture that a page draws is fetched by the worker itself,
+  or a card opened without a connection asks for it in vain.
+  `512-maskable-perch.png` is a line of the group as well,
+  because the band at the head of the list's page draws its bird from it (22 kB; see "The site's logo"):
+  a visitor without a connection has the band with its bird.
+  The other icons are files of the lazy `assets` group: no page draws one, and a phone asks for them when the site is installed, with a connection.
   A browser that can offer the install asks for one on a plain visit as well, to see whether the site can be installed.
   Measured at the server, Chromium with a profile of its own asked for `192-any-perch.png` (11 kB) and for no other icon, and the tests' browser for none.
   When Safari asks for the `apple-touch-icon`, on a visit or when the site is added, is in no document that was read, and it was not measured.
@@ -10450,6 +11314,10 @@ Two consequences that have already bitten once each:
 which have no copy under `assets/` because of the exclusion above,
 and 10 pictures that only stylesheets reference (268,264 bytes).
 Two of the ten were the cookie question's, so `media/` no longer has them (111,684 bytes less).
+A third was the page's background,
+`background.webp`:
+no stylesheet draws it since the page and a card's page stand on a plain ground,
+so `media/` no longer has it and the worker's list does not name it.
 The pictures' `assets/` twins still ship,
 unrequested;
 that is ~270 kB of artifact and no download,
@@ -10634,7 +11502,16 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   had the new stylesheet and none of the fonts it asks for.
   A new visitor's browser already has the first seven in its cache when the worker installs, so those cost them nothing (measured: seven font files at the server, as without the group).
   The eighth is a download the worker adds to a first visit, so that a card opened without a connection has its notes in the site's face and not in the device's.
-  `e2e/offline-fonts.spec.ts` fails if the first screen or the first card's dialog starts to load a font the group lacks, or the group names one they no longer load.
+  **In a window narrower than 1080px one of the seven is the worker's download as well,
+  or the visitor's when the filters are first shown**:
+  Pangolin (75 kB),
+  the face of the six counts and of the filters' labels.
+  The filters are closed there when the page opens and are not laid out while they are closed (see "The band, the search row and the filters' frame"),
+  and a browser asks for a face only when a text set in it is laid out.
+  While the filters were a panel their closed form was laid out, and every first screen asked for the face.
+  `e2e/offline-fonts.spec.ts` fails if the first screen or the first card's dialog starts to load a font the group lacks,
+  or the group names one they no longer load;
+  it shows the filters before it reads the first screen's fonts.
   It also holds what a page shows of a letter whose file the group does not name: Jost's long vowels are such letters (see "What it costs" above).
   (2) Every other font (the other italics, the subsets another language uses) is in the lazy group,
   which keeps a file only once a request for it has passed through the worker,
@@ -10662,6 +11539,79 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   Every `.txt` in that folder is served, which is why the icon list beside the icon font is `material-icons.list`.
 - **Adding or updating a font**: put the file in `src/assets/fonts` with its licence text, add its README row (with its SHA-256, which the test compares with the file), and declare it in `_fonts.scss`.
   Never point a stylesheet at another host, and never let a script fetch font files from one; take them from a package.
+
+### The tokens and the words of the new look
+
+The site's new look is built part by part, and its parts take what they share from one list, [src/_tokens.scss](src/_tokens.scss).
+The list is one `:root` rule of custom properties.
+They are the colours of the band, of the page and of the cards' print, two lists of faces, the sizes of text, the steps of space, the corners, the shadows and two measures.
+`src/styles.scss` loads it second, directly under the fonts (`@use 'tokens';`), so the fonts' rules still open the built stylesheet and the list follows them, each token once.
+The build also writes the list's rule into the styles it puts into each page's own file.
+With the 54 tokens the list began with, the stylesheet was 1,320 bytes larger for it and every page of the build 1,266 bytes (about 0.5 kB gzipped).
+A token that is added is paid for once in each page.
+**The list by itself changes no look: a part looks new once its rules take from it.**
+The list of cards and a card's page do (see "The list on the page's ground" and "The look of a card's page"), and a part that is not drawn anew looks as it did.
+It is one list, so that each change that draws a part of the new look brings rules and none brings a list of its own.
+
+- **Every name begins with `--ws-`**, so that it meets no custom property a part of the site has already.
+  `--ink`, `--line`, `--text` and `--soft` are the part about the bird's own, and Material's begin with `--mat-`.
+  A search for `--ws-` finds the list and every rule that takes from it.
+- **A rule of the new look takes its colours, its sizes of text, its faces, its corners and its shadows from the list, and writes no colour out.**
+  It says `color: var(--ws-ink)` and never `#462c08`.
+  A value the list lacks is added to the list, in the change that needs it, and is not written into a part's stylesheet.
+  A rule from before the new look keeps what it has until its part is drawn anew.
+- **Only the list declares a token.**
+  No stylesheet of a part, no template and no file of code declares or sets a property whose name begins with `--ws-`, so a token has one value wherever it is read.
+  A part that needs a value of its own in one place gives its property a name of its own.
+- **Only light values exist.**
+  The list has one value for a token and asks for no colour scheme: the site has one theme, a light one.
+  A dark value would be a change of the whole site, and is not a part's to bring.
+- **The two lists of faces are written the site's way**, with the script's property before the generic family (`--ws-f-text`, `--ws-f-head`).
+  So a text that a token sets is drawn by its script's font like every other (see the next section).
+- **What a colour is for.**
+  By the list's own values, each of the page's five text colours is 4.5 to 1 or more on each of the page's three grounds.
+  The five are `--ws-ink`, `--ws-ink-2`, `--ws-ink-3`, `--ws-accent` and `--ws-warm-ink`, and the grounds `--ws-ground`, `--ws-surface` and `--ws-sunken`.
+  So is each `on-` colour on the colour it is named for, and the accent and the warm ink on their soft colours.
+  The least are `--ws-warm-ink` on `--ws-sunken` (4.55) and on `--ws-warm-soft` (4.72), and `--ws-ink-3` and `--ws-accent` on `--ws-sunken` (4.79 each).
+  Three colours are for no text and for no edge of a control: `--ws-line` (1.40 on `--ws-ground`), `--ws-warm` (1.84) and `--ws-band` (1.77).
+  The five power colours and the print's paper and ink are the cards' own.
+  The print's ink on the brown power is 2.79 to 1, which is a card's face and no text of a page.
+  **A colour that is added to the list has its pairs reckoned in the change that adds it.**
+- `test/look-tokens.test.mjs` holds the list, where it is loaded and every use of a token under `src` (see "Tests").
+
+**The words of the new look are rows already.**
+[scripts/look/strings.json](scripts/look/strings.json) lists every text the new look says that the site had no row for, each with a note for its translator.
+`scripts/look/add-strings.py` adds the ones a workbook lacks to the `Other` sheet of the template and of every language's workbook and makes the language files again.
+It is the plates' script with the strings of its own folder, as the count's is, and can be run again.
+On a newer `master`, take the workbooks, the memories and the language files as `master` has them and run it once more.
+The list of cards and a card's page show the texts they say, no page shows the others yet, and none is translated.
+So the note of a text that no page shows begins by saying so, and the change that first shows a text takes that sentence off its note.
+
+- **A part of the new look says its texts by these keys, letter for letter, and adds no row where the list has one.**
+  A workbook cannot be merged, so two changes that each add rows collide; with the rows there first, a part's change touches no workbook.
+  A text the list lacks is added to `strings.json`, and the script is run.
+- **Where the site had a row for a thing, the new look says that row**, and the list holds no second wording of it.
+  `Beak direction`, `Clear`, `Reset` and the names of the foods, the habitats and the nests are such rows.
+  A row that the sheets write in small letters (`birds`, `food cost`) is shown with a capital by the style that draws it, not by a second row.
+- **One against many is two rows**, as the daily puzzle has it: `{n} cards` and `1 card`, `{n} eggs` and `1 egg`.
+  The places (`{n}`, `{m}`, `{lo}`, `{hi}`, `{name}` and others) are filled after the lookup.
+- **A row that the site once took out does not come back under its old name.**
+  The fold under a card that opens its plate's credit is `Credit of the plate`.
+  `Plate credit` was the name of a button the plates once had, and `test/plates.test.mjs` keeps that row out of every language file.
+- `test/look-words.test.mjs` holds the list to the workbooks and the language files (see "Tests").
+
+**A card lays its eggs two to a row, and the new look keeps that.**
+A bird's card draws one egg for each egg the bird can hold, under its nest (`.eggs .egg` in `bird-card.component.scss`).
+An egg takes up to 30% of the column's width and keeps 5% free on either side.
+So an egg with its margins is two fifths of a row, two eggs fill four fifths, and a third has no room: six eggs are three rows of two, and five are two rows of two and one egg.
+A third egg fits a row once an egg with its margins takes a third of the column or less.
+Measured on the built site on 11 Dec 2026, an egg with its margins took 39.9 to 40.0% of its column, and no row held three.
+That was in the list and on a card's page, at 1280×800, 390×844, 360×640, 844×390 and 1920×1080, for the first two birds with six, five, four and three eggs.
+`e2e/egg-rows.spec.ts` holds the card to it where a browser draws it (see "Tests"), and a rule that gives an egg a smaller share turns it red.
+**No other place lays eggs side by side.**
+Birdle's tile shows one egg over the number (`.eggs .icons img` in `daily-tile.component.scss`).
+The tile of the egg limit in the card in words of a card's page shows the number and one egg, and the filter panel one egg beside the eggs slider.
+Birdle's reveal and a link's preview picture draw the card itself, and so its eggs by the card's rule.
 
 ### A script that the text families do not hold has a font of its own
 
@@ -10743,7 +11693,7 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   `test/fonts.test.mjs` fails on a list without the property, with the line and what to write.
   Left as they are:
   a list of generic families alone,
-  which asks for a font of the device on purpose (`system-ui, sans-serif`, for the cross of a card's page and the sign of a page that waits),
+  which asks for a font of the device on purpose (`system-ui, sans-serif`, for the sign of a page that waits),
   and the part about the bird,
   which says that it is English and whose style sheet is taken in (`STACKS_LEFT` in the test).
   Not left: the mark of a part whose texts are shown in a language, whose box holds the site's own words and names the property as the site's two other notes do (see "The part's texts in a language").
@@ -10850,7 +11800,9 @@ Two things keep the pictures now, the same two as for the fonts:
   It holds every symbol under `assets/icons/` that something draws (food, nests, habitats, points, the expansion marks),
   the two card backs the filter panel shows,
   the footer's picture in both sizes,
-  and the stylesheets' pictures in `media/` (the page and footer backgrounds, the five power colours):
+  the installed app's icon that the bar of a card's page shows the logo's bird from,
+  the one that the band draws its bird from,
+  and the stylesheets' pictures in `media/` (the footer's background and the five power colours, and the page's background while a stylesheet drew it):
   115 files,
   769 kB,
   on the build that first had the group.
@@ -10875,8 +11827,10 @@ Two things keep the pictures now, the same two as for the fonts:
   and a visitor keeps those of the pages they have read.
   The files of the maps of recorded sightings (`assets/data/bird-sightings/`): a data group of their own as well, with room for every bird's file and the list.
   A language's texts of the part about the bird (`assets/data/bird-texts/`): a data group of their own too, and a visitor keeps those of the pages they have read in the language.
-  The icons of the installed app (`assets/icons/pwa/`):
-  no page draws them,
+  The icons of the installed app (`assets/icons/pwa/`),
+  but for the one that the bar of a card's page shows the logo's bird from and the one that the band draws its bird from,
+  which are lines of the group:
+  no page draws the others,
   a phone asks for them when the site is installed,
   and a browser that can offer the install asks for one of them on a visit (see "The icons of the installed app").
   And seven symbols that are in the folder and that nothing draws, which are the `!` lines of the group.
@@ -10915,11 +11869,11 @@ the plate's frame stands empty over the plate's whole credit:
 the worker answers the picture with 504 (a screen that is given the larger picture asks for that first, gives it up and asks for the card's),
 the `<img>` stays in the frame without a picture,
 and nothing is drawn in its place.
-On a phone 390px wide that is an empty frame of 358 by 545px for the Alpine Swift, and at 1280px one of 270 by 411px.
+On a phone 390px wide that is an empty frame of 358 by 545px for the Alpine Swift, and at 1280px one of 320 by 487px.
 It is left as it is,
 as a place of the "Fan art" part whose picture did not arrive keeps its credit;
 whether the place should be given up then is for the site's owner to rule,
-and giving it up would move the page in sight from 1200px,
+and giving it up would move the page in sight from 860px,
 as a file of credits that fails late does.
 **Which visitor meets the empty frame follows the display.**
 A visitor who has chosen nothing is shown the plates on the cards of the list,
@@ -10968,12 +11922,15 @@ So:
   800,000 bytes,
   and it is there to be noticed:
   the list was 768,777 bytes when it was written,
-  which left room for one more expansion's two symbols at the Americas' sizes (28 kB) and not for two,
-  and it is 789,895 bytes since the cards' symbols are drawn exactly,
+  which left room for one more expansion's two symbols at the Americas' sizes (28 kB) and not for two.
+  It is 786,344 bytes now.
+  The cards' symbols are drawn exactly,
   all but the five nests,
-  which leaves 10,105 bytes:
-  less than one more expansion's two symbols need at those sizes,
-  and room for the smaller of the two (6 kB) alone.
+  which made the list 21,118 bytes larger;
+  it holds the icon that the bar of a card's page shows the logo's bird from (10,688 bytes) and the one that the band draws its bird from (22,439 bytes);
+  and it no longer holds the page's background picture (36,678 bytes),
+  which no stylesheet draws.
+  That leaves 13,656 bytes: no room for one more expansion's two symbols at those sizes.
   A symbol that is drawn cannot be left out of the list, so past the cap either raise it on purpose or move a large picture that is not a symbol (the footer's) to `LEFT_TO_THE_VISIT`.
 - **A picture anywhere else** (a new background in a stylesheet, an `<img>` in a template) fails the test until it has a line in the group, or an entry in the test's `LEFT_TO_THE_VISIT` with the reason.
   The list's size is capped because the worker of every visitor fetches the whole list: what the page has just loaded is answered by the browser's cache, and the rest is a download.
@@ -11038,39 +11995,20 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
     the tests of the other state are skipped,
     so the browser tests of the filter shown run only on a build made with the flag set,
     which CI does not make.
-  - **In the panel** the switch's row goes, and what follows the promo packs is the "Bird display" field, with Reset after it (see "Asset packs").
-    Until the field was in the panel for every search text,
-    nothing took the row's place:
-    from 461px the open panel was 42px shorter without the switch and Reset stood 42px further up,
-    and up to 460px Reset went up beside the promo packs wherever it fitted there.
-    With the field,
-    from 461px the field stands under the promo packs and Reset under the field,
-    and the nest symbols and the four sliders,
-    which share the left-hand column's height,
-    stand further apart for it (at 1280x800 each slider 16.6px further from what is above it than while the field was hidden).
-    The promo packs stand 8px nearer to the Expansions list there than with the switch drawn: the room under their marks is then taken from their row's own margin (see "The rows of filter buttons").
-    Up to 460px the right-hand column is a row that wraps:
-    up to 435px the field starts the line that Reset ends,
-    and from 436 to 460px the field fits beside the promo packs and Reset is alone on the line under it.
-    `margin-left: auto` keeps Reset at the right end of whichever line it is on, because a lone item of that row stands at the left.
-    Reset stood there at some widths while the switch was drawn:
-    from 454 to 460px,
-    alone under the line of the packs and the switch,
-    and up to 417px,
-    alone under the switch and the "Bird display" field,
-    which was then drawn only for one search text.
-    At those widths it now ends its line like everywhere else, which at 454 to 460px is 307 to 313px further right.
-    The widths were read in the test browser at every pixel from 320 to 470px and follow the fonts.
-    Those with the switch drawn were read while the language select stood in the panel's right-hand column.
-    The language picker's button stands there now and is as wide as the name of the language in use,
-    so those widths follow the language as well,
-    and they were not read again;
-    the two of the field without the switch were read again with the button there,
-    in English,
-    and were 451 and 452px while the select stood there;
-    `e2e/fan-art-filter.spec.ts` holds the rule,
-    Reset at the right end of its line up to 460px,
-    and not the widths.
+  - **In the form** the switch's row goes, and what follows the promo packs is the "Bird display" field, which ends the form (see "Asset packs").
+    Reset follows the field in the order of Tab and stands in the foot of the filters' frame, at the foot's right end, at every width (see "The band, the search row and the filters' frame").
+    While the filters were a panel Reset stood in the form itself,
+    after the field,
+    and where it stood by the window's width was read for that panel:
+    under the field from 461px,
+    and up to 460px,
+    where the right-hand column is a row that wraps,
+    at the right end of whichever line it was on.
+    The promo packs stand 8px nearer to the Expansions list than with the switch drawn: the room under their marks is then taken from their row's own margin (see "The rows of filter buttons").
+    `e2e/fan-art-filter.spec.ts` holds the field to following the promo packs,
+    the foot to following the field,
+    and Reset to ending the foot on one line with the button that shows the cards,
+    at every width up to 460px.
   - **What the flag does not hide**:
     the card data's three columns and `fan-art.ts`,
     the strings and their rows in the language files and the workbooks,
@@ -11083,7 +12021,7 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
   Unlike the sets it is **not** kept in a cookie, because it narrows rather than describing a collection, and Reset clears it.
   `displayedStats.fanArtCards` is the count on its toggle.
 - A bird's page shows both beak directions where they score differently: 39 birds, judged by left/right the way the beak filter reads a card, so the Great Crested Grebe's `LL` → `L` does not count.
-  The line stands with the card's facts, under the fold (see "A bird's page").
+  The line stands with the card's facts, under the tiles of the card in words (see "A bird's page").
   **The page shows nothing else of the pack's card.**
   Until 6 December 2026 its "Fan art" part had a small heading "Fan Art Pack" with the card's flavour text under it,
   which on most cards is the credit of the card's artist,
@@ -11316,23 +12254,23 @@ so the field's box in the row is as tall as with a short name and nothing beside
 That rule is the field's only beside the Fan Art toggle (`.fan-art-wrapper + .assetPack-wrapper`):
 while the toggle is not drawn (see "The Fan Art Pack") the field has its 144px on every screen,
 with the name on one line.
-Up to 435px it starts the line that Reset ends.
-From 436 to 460px it fits beside the promo packs and stands there, and Reset is alone on the line under it, at the right end; the open panel is then 3px shorter than at 435px.
-(Those two widths were read in English with the language picker's button in that column; while the language select stood there they were 451 and 452px.)
-**With the field in it the open panel is taller than it was while the field was hidden**: by 66px at 1280x800 and at 390x844 and by 26px at 320x568, measured on a first visit.
-From 461px the field stands where Reset stood, under the promo packs, and Reset under the field.
-The right-hand column holds the language picker's button too and is the taller of the panel's two columns there, so the panel grows by the field's whole row.
-**At 1280x800 Reset then ends 24px under the window's lower edge while the page is at its top**, where it ended 43px above it: the page has to be scrolled that far for the whole button.
-(While the language's control stood in the search row the left-hand column was the taller one, the panel grew by 35px, and Reset ended 26px above that edge.)
-From 379 to 460px Reset stood beside the promo packs while the field was hidden and is on the line under them now,
-so the panel is taller by more there (66px up to 435px, 63px from 436px) than up to 378px (26px).
-The closed panel and the first card are where they were.
+The field ends the form: Reset, which followed it while the filters were a panel, stands in the foot of the filters' frame (see "The band, the search row and the filters' frame").
+In a form up to 412px wide the right-hand column is a row that wraps,
+and the field stands beside the promo packs where it fits there and on the line under them where it does not;
+the widths at which it fits were read while the filters were a panel,
+and not again.
+While the filters were a panel,
+the open panel was taller with the field in it than while the field was hidden,
+by 66px at 1280x800 and at 390x844 and by 26px at 320x568,
+and at 1280x800 Reset ended 24px under the window's lower edge while the page was at its top;
+in the frame Reset is in a foot that stays in view,
+and those heights were not read again.
 `e2e/plates.spec.ts` holds each pack's name,
 in every language that has one,
 to being whole at 1280,
 390 and 320px,
-the Fan Art toggle (while it is drawn),
-Reset and the panel to standing where they stand with "Silhouettes" chosen,
+the field and the Fan Art toggle (while it is drawn) to standing in the form where they stand with "Silhouettes" chosen,
+the form to being as large as with that name,
 and the field's box at 320px to being as tall as at 390px,
 where the name has one line.
 
@@ -11347,6 +12285,7 @@ a card that has a plate is painted with it,
 in the list,
 on the card of its page and in the daily puzzle,
 and a card without one keeps its silhouette (see "The historical plates" for how many cards have one).
+Where no free painted plate was found for a bird, that silhouette carries a sign that asks for hand-made art (see "The sign that asks for hand-made art").
 Until December 2026 it was the silhouettes, and the plates were a pack to be chosen.
 `DEFAULT_ASSET_PACK` in `asset-packs.ts` is the one constant that says so.
 
@@ -11439,6 +12378,10 @@ So a bird or a hummingbird card of the list paints its bird when the card comes 
   At 390×844 it asks for 10 pictures (226 kB) and for 6 more when the page is scrolled one screen down, and at 320×568 for 2 (34 kB) and then for 1 more.
   The scroll at 390×844 brought 4 more while the cookie question was the tall box, under which the list started 190px lower.
   Without the wait each of the three sizes asked for all 18.
+  **That measure was of a list across the page.**
+  In a window from 1080px the list opens beside the filters, four cards to a row, and its first page is five rows.
+  At 1280×800 the fifth row is further than a window's height below the window: a first visit asks for 16 pictures there, and for the other 4 when the page is scrolled.
+  `e2e/near-screen.spec.ts` holds the 16; their bytes were not measured.
   With the worker, a second load inside the ten minutes for which a browser may keep a file of Pages asks the server for no picture.
   After them the worker asks the server again for each plate the list shows, because the plates are a `freshness` group, and is answered with a 304; a silhouette it has kept is not asked for again.
 - **So a returning visitor's plates wait for the server, where a kept silhouette is drawn at once.**
@@ -11457,6 +12400,310 @@ So a bird or a hummingbird card of the list paints its bird when the card comes 
 - **Not done.**
   The list behind an open card's page is painted like any list: its cards near the window are covered by the page and ask for their pictures all the same, on a card's own address too.
   On a first visit that starts on a card's own address those were 18 pictures at 1280×800 (460 kB, where the silhouettes were 26 kB) and 10 at 390×844 (226 kB), in the same measure.
+
+### The list on the page's ground
+
+The list of cards stands on the page's plain ground: each card with a fine edge, and nothing else of a tile's own around it.
+Its rules are `src/app/display/display.component.scss`, and every colour, corner and shadow in them is a token of `src/_tokens.scss` (`--ws-…`): none is written out there.
+
+- **The page has a ground and an ink, and no picture.**
+  `body` in `src/styles.scss` is `--ws-ground` with the text colour `--ws-ink`, which is 10.8 to 1 on it.
+  Until then the page stood on a picture, `assets/background.webp`, in the browser's own black.
+  The file is still there and nothing draws it: the backdrop of a card's page is the page's ground as well, and the footer has a picture of its own.
+  **A text that names no colour of its own takes the page's ink now**, wherever it stands on the page: the footer's plain words do, which were black.
+  The cards do not (next point).
+  The site's large name is in the ink as well: it was the search panel's pale colour, which is 1.1 to 1 on the ground.
+  It stood above the search panel, and is drawn above Birdle's page alone since the list's page has its band.
+- **A tile paints nothing of its own.**
+  A tile,
+  `.card-tile`,
+  holds the control that a press opens,
+  which is still the `mat-card`,
+  with its `routerLink`,
+  `appPressToOpen`,
+  its name for a screen reader and `appCount` (see "Routing and card detail").
+  On a card that hand-made art is asked for the tile holds the sign as well, after the control (see "The sign that asks for hand-made art").
+  The control has the class `opens`, and Material's fill, shadow and padding are off it, the first two by the two tokens Material reads them from.
+  It holds the card's place, `.card-face`, and under that the card's name, `.card-name`.
+  **The card's place gives the card what the `mat-card` gave it**:
+  the card's paper (`--ws-print-paper`),
+  the card's corners (`--ws-r-card`),
+  and a box of its own,
+  against which the card places its wingspan's symbol.
+  The card's own wrapper has neither paper nor corners.
+  The place is 28 wide for every 43 tall, and the card fills it.
+  The card used to be 2px less tall than its tile: in a window 1280px wide it is 200 by 307.14px, where it was 198.33 by 302.56px.
+  **The page's ink stops at the card's place** (`color: initial`).
+  A card takes the colour of some of its texts from what is around it (its name, its power, its flavour text, a bonus card's condition), and on the list that was the browser's black.
+  It stays that, so a card is drawn as it was.
+  The edge is a `::after` of the card's place, `1.5px solid var(--ws-ink-3)`, drawn over the card: it takes no room and no press.
+  It is 5.5 to 1 on the ground and 6.1 to 1 on the card's paper.
+  A browser draws a border in whole pixels of its own: in the tests' browser the edge is 1px wide at one, two and three device pixels to a CSS pixel.
+  What a phone's own browser makes of the 1.5px was not looked at.
+  The keyboard's ring is `3px solid var(--ws-focus)`, 2px off the control, under `:focus-visible` alone.
+  It was drawn inside the card, in a blue of its own, while the control cut off what reached out of it.
+- **The list has the ground as its own fill, from its first row down.**
+  Until the list's page had its band it drew a bird's picture behind its head,
+  as large as the window let it (`.flycatcher` in `src/styles.scss`, which is not the list's),
+  and that picture reached down behind the list.
+  A tile has no fill, so without one a card's name and the line after the last card stood on the picture, and could not be read where it is dark.
+  In a window 495 to 659px wide,
+  where three cards stand in a row with their names,
+  the first row's names lay on the bird's tail:
+  8 to 15% of what was painted behind such a name was under 4.5 to 1,
+  and the darkest of it 1 to 1.
+  The line after a short list lay on it there too, and in a tall or a wide window (measured at 900x1200, 1024x1366, 1920x1200 and 2560x1440).
+  So `app-display` paints `--ws-ground` behind everything it holds, and the bird's picture ended at the top edge of the first row.
+  **On the list's page no picture is painted behind the list any more**:
+  the band took the place of the page's head,
+  and the bird's picture is Birdle's page's alone (see "The band, the search row and the filters' frame").
+  The fill stays, for whatever is painted behind the list again.
+  The fill begins 20px under the top of the list's box:
+  the list is an item of a column,
+  the search form's `.results`,
+  as it was an item of the shell's,
+  so the grid's margin above the first row lies inside its box.
+  It is written as a picture of one colour (`linear-gradient`), because a plain colour cannot begin part of the way down a box.
+  The box begins directly under what stands above the list: `e2e/filters-in-one-step.spec.ts` holds its top to its place under the row with the count of cards, and the first row to those 20px under it.
+  A list that holds nothing paints nothing (`:host:has(.card-grid > *)`).
+  **A text that is added to the list stands on that fill.**
+  **A text put on the page in another way, outside `app-display`, stands on whatever is painted there**, and is measured by its pixels as these are.
+  The site's large name is such a text, and not the list's.
+  It was measured on the list's page while that page drew it:
+  in a window 850 to about 950px wide and taller than about 830px the tips of the bird's wing feathers reached the foot of its first letter,
+  under 1% of the name's box was under 4.5 to 1 there,
+  and the name read whole;
+  the picture and the name's place were left as they are,
+  and Birdle's page draws both.
+- **How many cards stand in a row goes by the window's width,
+  as it did**:
+  one under 330px,
+  two from 330px,
+  three from 495px,
+  four from 660px,
+  five from 825px and six from 990px,
+  in a list 1400px wide at the most.
+  Between two rows are 12px and between two cards of a row 10px in a window under 660px, and 16px and 14px from 660px; they were 16px everywhere.
+  The narrowest card is 151.66px wide, at 990px.
+  When the list came onto the ground the first card started where it had started, 616px down the page at 1280×800 and 152px at 390×844.
+  Under the band and its two rows it starts 268.8px down the page at 1280×800 and 248.9px at 390×844.
+  **With the class `beside-filters` on the list's element, `app-display`, four cards stand in a row** with 18px and 16px between them, and five in a window from 1400px.
+  It is for a list that is narrower than its window because the filters stand beside it.
+  The search form sets the class, through the shell, exactly while the filters stand open beside the list, which is from 1080px of window (see "The band, the search row and the filters' frame").
+- **Under 660px a card's name stands under the card**, in the page's text face at 15px and weight 600, centred, and broken anywhere where a word is wider than the card.
+  There a card's own print is small: the name printed on a card 185px wide, on a phone 390px wide, is set at 11.9px in a narrow face.
+  It is the name the tile's control says to a screen reader (`name()` in the component), so it is hidden from one (`aria-hidden`), and it is inside the `mat-card`, so a press on it opens the card.
+  A name the language lacks is the English one and says so (`[appEnglish]`), under the card as on it.
+  A row is as tall as its tallest tile: a name of one line makes a tile 24px taller than its card, and one of two lines 42px.
+  The longest names of the card data take two lines under a card 185px wide and three under one 155px wide, in English, and no more than two in German and Japanese.
+  From 660px the name is not drawn (`display: none`).
+  **An Automa card's name is said in words**: `Automa: Autwitcher`, by the text `Automa: {name}`, under the card and to a screen reader.
+  The card data writes `[automa] Autwitcher`, which the card draws as a symbol and which the tile's control used to say to a screen reader letter for letter.
+  **A sign on such a card keeps to the card.**
+  The sign that asks for hand-made art is drawn in the card's tile and laid out in shares of the tile (see "The sign that asks for hand-made art"),
+  and under 660px the tile is taller than its card by the name.
+  So there the list's stylesheet measures the sign's room from the tile's top by the tile's width, which is the card's: 26% of the card's height down, and 70% of the width by 23% of the height.
+  By the tile's height the room stood 6px lower on the card under a name of one line and 11px under a name of two,
+  and on a phone 330px wide the sign of the hummingbird card that carries one reached 3.6px past the card's middle,
+  where a press is the card's.
+- **Two lines say how much of the list is shown**, both from `count$` of the component: the cards on the page and the cards found, rulings left out of both.
+  `.shown-pill`, "18 of 808 cards", stays 10px over the window's foot, in the middle, while the list's end is further down, and rests under the list's end once that is in view.
+  It is `position: sticky` in the list's own box, so it never lies over what stands above the list or under it.
+  It lies over the cards and takes no press (`pointer-events: none`): the card under it does.
+  Nothing of the page lies over it.
+  It is for the eye alone (`aria-hidden`).
+  `.list-end` follows the last card once every card found is on the page: "All 12 cards are shown.", a plain paragraph.
+  A list of one card says "The one card is shown." and "1 of 1 card", and a list without a card has neither line.
+  While a list has drawn only rulings and its cards are still to come, the pill says "0 of 808 cards".
+  **Nothing is said aloud when the list takes its next cards**, as nothing was: no part of the list is a live region.
+  How many cards a search found is what the page's heading says,
+  "{n} cards",
+  in the row under the search row,
+  which is told politely when it changes (see "The band, the search row and the filters' frame").
+  The counts of the three kinds of card say it by kind,
+  as buttons named by their count ("707 birds"; see "Every control of the panel takes the keyboard"):
+  they stand at the head of the filters,
+  and are told once those are open.
+  The four texts go through the lookup like every text of the site, the two with a number as `{n} of {m} cards` and `All {n} cards are shown.`.
+  Neither line is what the browser holds the page by (`overflow-anchor: none`): both stand under the cards the list takes next (see "One reducer does everything").
+- **The last row is whole while cards are still to come.**
+  The list says with `scroll` how many cards stand in a row of it (`across`), which it reads from the grid as the browser laid it out, and the reducer takes its 18 made up to the next whole row.
+  That is 18 where two, three or six cards stand in a row and 20 where four or five do.
+  When the window's width changes how many stand in a row, or the list is drawn anew with a last row that is not whole, the list asks for what the row lacks and no more (`rowOnly`).
+  It hears of the width from a `ResizeObserver` on the grid.
+  At the list's end the last row holds what is left.
+  **A ruling is no card of a row**: it spans the list, and the rulings come before the cards.
+  So "whole" is said of the cards: a page that holds the last rulings and the first cards is made up until its cards fill their rows.
+  Without `across` the reducer takes 18, as it did.
+  In the windows of `e2e/list-end.spec.ts` a page of cards is the 18 it was where two cards stand in a row, on the phone, and 20 at the desk, where four stand in a row beside the open filters.
+- **A ruling's panel and the note of a guess are panels of the page**: on `--ws-surface`, in the page's ink, with an edge of `--ws-edge` and the corners `--ws-r-panel`.
+  Their words, their place and the note's `role="status"` are what they were.
+- **A browser test that waits for the list's first page waits for 18 cards,
+  or for 20 in a window 660 to 989px wide and in a window from 1080px,
+  where the filters stand open beside the list when the page opens** (`firstPage()` in `e2e/fixtures.ts`).
+  With the filters hidden there, six cards stand in a row again, and a list that has taken its 20 makes them 24.
+  `e2e/look-list.spec.ts` holds all of this on the build, and `display.component.spec.ts` and `app.reducer.spec.ts` what the component and the reducer do for it.
+
+### The sign that asks for hand-made art
+
+A bird for which no free painted plate was found keeps its silhouette,
+and the silhouette carries a sign:
+"Draw this bird for Wingsearch?",
+a link to the bird-art form with the bird filled in ([src/app/art-wanted/](src/app/art-wanted/)).
+It is shown to a visitor whose display is the historical plates, in the list and on the bird's page, and nowhere else.
+
+- **Which birds: a list in the repository, and the plates.**
+  `src/app/art-wanted/art-wanted.json` lists the cards for which no free painted plate was found: their ids, and each card's English name by its id.
+  A card carries the sign where it is on the list and the historical plates have no picture of it (`artWanted()` in `art-wanted.ts`).
+  So a card that gets a plate loses its sign by that alone.
+  A bird without a plate that is not on the list has no sign, and the site says nothing of such a bird: not that a plate was looked for, and not that none was found.
+  A plate that is held back is no plate of the pack, so a bird with such a record can be on the list, and then carries the sign.
+  The name the file has for each id is there because ids are positions (see "Card IDs are positional and load-bearing"):
+  card data that was made again and moves an id is seen by the name,
+  and mended by it.
+- **The list is written by one command, never by hand**: `node scripts/art-wanted/art-wanted.mjs <list.tsv>` takes a new list.
+  A new list is a text file with tabs between its columns and a first line that names them: a column `card_id`, and where it has a column `name`, the card's English name in it.
+  The command refuses a list with an id that is no bird's or hummingbird's card, or with a name that is not that card's, and then writes nothing; it leaves out a card that has a plate, and says which.
+  It refuses a list whose first line is a card's row,
+  and a list with no row under its first line,
+  as well:
+  the first line is never read as a row,
+  and a list of ids without it lost its first card without a word.
+  `node scripts/art-wanted/art-wanted.mjs --mend` writes the list again as the tree stands:
+  without the cards that have a plate,
+  with a card that stood twice written once,
+  and with an entry whose name is another card's now moved to that card.
+  **Run it after an import of plates and after card data was made again.**
+  `--check` changes nothing and names each fault, and `test/art-wanted.test.mjs` fails on the same faults, with the command.
+  `node scripts/art-wanted/art-wanted.mjs --count` prints how many cards carry the sign.
+  The script is plain Node, with no package and no request.
+- **The list travels in the bundle, and a visit asks for nothing because of the sign.**
+  `art-wanted.ts` imports the list's ids by name (`import { ids }`),
+  so the site's script holds the ids alone,
+  and neither the names nor what the file says of itself,
+  and the first cards of the list have their signs when the page is first drawn.
+  The sign is words in the site's own text face: it has no picture and no icon, which would be a file.
+  **Do not move the list under `src/assets`, and do not fetch it.**
+- **With the plates as the display, and with no other** (`showsArtSign()`).
+  There a silhouette among the plates is a bird without one, which is what the sign is about.
+  A visitor who chose the silhouettes or Robbie's birds, or a local build's pack, is shown every card as it was.
+  The link previews are drawn for a visitor whose stored choice is the silhouettes, so no preview has a sign.
+  The daily puzzle draws a bird's picture in a row and a card by itself in its reveal, and the sign is no part of a card: neither has one.
+  A guessed bird's card that the puzzle opens over itself is that bird's page (see "The daily puzzle"), and has the sign on its card as the bird's page has it anywhere.
+  It goes by the guessed bird alone, so it says nothing of the day's bird.
+  Neither has a bonus card's dialog, or the page a card's address is served with before the app starts.
+- **The sign is a link of its own, beside the card's control and never inside it.**
+  A card of the list is one control that opens the bird's page (a `mat-card` with `role="button"`),
+  and a link inside a button is a control that a screen reader and the keyboard cannot tell from the button.
+  So `display.component.html` draws `app-art-wanted` in the card's tile after the card's control,
+  and the sign lies over the silhouette:
+  a press on the sign opens the form,
+  a press anywhere else on the card opens the page,
+  and Tab comes to the card and then to its sign.
+  On a bird's page `bird-card-detail.component.html` draws it after the card, inside `.card-content`.
+  **After the card, in both**: `tools/card-pages/card-previews.mjs` copies the first thing in `.card-content` into a link's preview picture, and that has to be the card.
+  The link opens a tab of its own with `rel="noopener noreferrer"`,
+  and its address is `submitArtUrl()`,
+  the address of the link in the "Fan art" part:
+  the card's English name and its id,
+  and nothing of the visitor.
+  Its name for a screen reader is its words, the bird's name as the visitor's cards print it, and "(opens GitHub in a new tab)".
+- **The sign's room is a share of the card that no mark of a card reaches, above the card's middle.**
+  Whoever draws the sign gives it a box that is the card's:
+  the card's tile in the list and the card's place on a bird's page are a positioned box where the card is one that hand-made art is asked for (the class `asks-for-art`),
+  and the sign's element is laid out in shares of that box:
+  from 25% to 95% of its width and from 26% to 49% of its height.
+  In the list under 660px the tile is taller than its card,
+  by the card's name under it,
+  and the list's stylesheet measures the room by the tile's width,
+  so that it is the same share of the card (see "The list on the page's ground").
+  Measured on every card of the list,
+  in the list and on its page,
+  in windows from 320 to 1280px wide:
+  the left column of a bird card (points, nest, eggs, beak) ends at 19.2% of the width,
+  the name box of a bird card at 22.4% of the height at the most,
+  and that of a hummingbird card at 27.3%.
+  The sign stands at the top of that room, under the card's name, as wide as its words and never wider or taller than the room.
+  On a hummingbird card it begins at 30% of the height, under that card's taller name box.
+  **The room ends above the card's middle, because a card of the list is a control, and a control takes a press at its middle.**
+  The sign stood at the foot of a taller room at first, over the card's middle, and a press on the card as a whole opened the form and not the bird's page.
+  The room takes no press (`pointer-events: none`), so a press beside the sign is the card's.
+  The letters follow the card's height (`cqh` of the room) between 11 and 16px, and on a small card the words take two lines.
+  **The words give way and the target does not**:
+  a longer translation takes more lines,
+  up to three on a bird card and two on a hummingbird card,
+  which is what the room holds on the smallest card,
+  and then ends in dots,
+  while the link keeps 44px of height below 600px and on a coarse pointer,
+  and 24px elsewhere.
+  The words are `#33627a` on white, 6.63 to 1, inside a dashed line of the same colour, so that the sign reads as the site's own and not as a part of the printed card.
+  The keyboard shows on it as a ring of 3px,
+  2px away,
+  with white inside it;
+  the room's edges keep that ring off the card's marks,
+  by 3.3px on the smallest bird card the list draws (151.7px wide) and by 1.3px on a hummingbird card of that size.
+  The sign ends 11.9px or more above the middle of a bird card and 2.6px or more above the middle of a hummingbird card.
+  Both numbers are of the smallest cards the list draws, 151.7px wide, under a finger in a window 990px wide, where the sign is a finger's 44px tall.
+  On a phone 330px wide, where a card is 155px wide, they are 13.1 and 3.6px, and under a mouse on a card 151.7px wide, where the sign is 36px tall, 19.8 and 10.5px.
+  **A mark that is added to a card,
+  or moved,
+  and reaches into the room fails `e2e/art-wanted.spec.ts`**,
+  which reads every card that carries the sign at two sizes of the desktop and at three of the phone,
+  the third a finger in a window 990px wide;
+  so does a sign that reaches its card's middle.
+- **Only the box of a card that carries the sign is a positioned one.**
+  A browser paints a positioned box in a later pass than what follows it on the page.
+  While the card's place on every bird's page was positioned,
+  the card's shadow lay over the tops of the letters under the card,
+  the species links' title,
+  a few pixels a shade off on every bird's page,
+  whatever the display.
+  So the class `asks-for-art` is on the tile and on the card's place of a card that hand-made art is asked for and on no other, and a card without the sign is laid out and painted as it was.
+  The same file's rule for a page that waits (`:host:has(> .arriving)`) tells of a like effect of a positioned box on a phone's browser.
+  Measured on 11 Dec 2026 against a build without the sign,
+  on the page and the list as they then were,
+  with no threshold:
+  the page of a bird that is not on the list,
+  with a plate and without,
+  at 1280x800 and on a phone 390px wide,
+  and the list with the silhouettes and with Robbie's birds chosen,
+  differ in no pixel.
+  The page of a bird of the list keeps its positioned box whatever the display: with the silhouettes chosen it has no sign, and 40 pixels of that strip differed at 1280x800, by 2 of 255 at the most.
+  On a card's page as it looks since,
+  where the card is 400px wide at 1280x800,
+  the strip was read again on 12 Dec 2026,
+  with the class taken off the card's place by hand:
+  824 pixels differ at 1280x800,
+  by 6 of 255 at the most,
+  and 689 on a phone 390px wide,
+  by 4.
+- **The list follows the list alone; a bird's page follows what the page knows.**
+  The list asks for no file to learn whether a player has sent a picture of a bird.
+  A bird's page has the players' file (see "The Fan art part of a bird's page"),
+  and where that file has a picture of the bird the page's card carries no sign (`sent`),
+  while the bird's card in the list keeps its sign until the list is written again.
+  While the file has not answered, and when it could not be fetched, the page's card has the sign.
+- **The page's "Fan art" part is as it was.**
+  It says that there is no fan art of the bird yet, and has the link "Submit your art" to the same address.
+  At 1280x800 and at 390x844 the two do not stand in one window:
+  on every page that carried the sign when that was measured (12 Dec 2026, on a card's page with its bar and its two containers),
+  the part's link ends 1261px or more below the sign's top at 390x844,
+  and 1039px or more at 1280x800.
+  At 1920x1080 and at 768x1024 they stand in one window on none of those pages either.
+  In a taller window they can.
+  At 2560x1440 a scroll brings the sign and the link into sight together, under the page's bar, on six of the 38 pages, and they are both in sight as the page opens on none.
+  At 1920x1200 a scroll brings both into sight on one page.
+  Those counts go up as birds of the list get the part "The bird": a page that has the part has no block above its fan art that offers to propose one, and its link is that much nearer to the sign.
+- **Its words are one row of the `Other` sheet**, `Draw this bird for Wingsearch?`, which `scripts/art-wanted/add-strings.py` adds to the template and to every workbook.
+  No language has the row translated,
+  so every other language shows it in English,
+  marked as English on the words' own element:
+  the link's name holds the bird's name in the visitor's language,
+  so the mark cannot stand on the link.
+  `i18n/README.md` tells translators what the sign is, and to promise nothing in it.
+- **Nothing is counted**: the sign carries no `appCount` and stands inside no element that carries one.
+  The count without cookies is told nothing of it.
+  The card beside it is counted when it is opened, and so is a press on the link of the "Fan art" part, which leads to the same form.
 
 ### The AI-made pack is for a local build only
 
@@ -11531,17 +12778,17 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 The asset pack `plates`: "Historical plates", the last option of the public site's "Bird display" select, and what a visitor who has chosen nothing is shown (see "The display a visitor starts with").
-600 public-domain plates from old bird books (563 birds, 37 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
-16.5 MB,
+599 public-domain plates from old bird books (562 birds, 37 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+16.4 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
-a plate for 600 of the 747 bird and hummingbird cards (80.3%).
-467 of the 600 plates have a larger picture for a card's page as well,
+a plate for 599 of the 747 bird and hummingbird cards (80.2%).
+467 of the 599 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
-35.3 MB,
+35.2 MB,
 which no list names and only that page asks for ("The larger picture" below).
-489 are files of Wikimedia Commons and 111 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+487 are files of Wikimedia Commons and 112 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 39 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
-Another 12 plates have a record and are held back ("A plate can be held back" below).
+Another 14 plates have a record and are held back ("A plate can be held back" below).
 With the plates as the display, a bird that has a plate is painted with it in the list and on its card, and every other card keeps its silhouette.
 **The page of a bird that has a plate shows the plate whole with its credit under it to every visitor, whatever is chosen**, and the page of a card without one has no plate.
 With the silhouettes or Robbie's birds chosen the list and the cards ask for nothing of the pack, and the page of a bird that has a plate asks for the credits, the boxes and that plate's picture.
@@ -11608,7 +12855,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `assets/data/plates.json` (215 kB, 20 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (45 of the 600 show no work,
+  artist · work · year (45 of the 599 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
@@ -11644,7 +12891,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 347 of the 600),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 347 of the 599),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -11793,7 +13040,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   right or both.
   On the pages of the birds that have a plate and whose beak faces neither way such a visitor's card then draws no beak icon (21 birds when they were counted on 8 Dec 2026),
   and the credit's "The beak icon shows the printed direction." speaks of an icon that is not there;
-  the direction is under the fold "The card in words".
+  the direction is one of the tiles of "The card in words".
   The Great Crested Grebe's page is not one of them: its mark, `LL`, counts as facing left and only left (`LeftBeakDirections`), and its card draws the icon that faces left.
   It was a twenty-second until that icon's function, `getBeakDirectionIcon()`, gave what `beakDirectionIcons()` gives everywhere else: it read a table of its own, which had no `LL`.
   The sentence is a row of the translators' sheets and was left as it is: what it should say is for the site's owner to rule.
@@ -12027,9 +13274,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which is what ties the plate to the card.
   `check-fetched.py` finds the first two in the fetched files; the third was read on the fetched picture when the record was written, and no script reads it, which the script says with a count.
   **An old book prints old names.**
-  Where the words a plate prints hold neither the card's English name nor its scientific name (64 of the plates from books that have a record),
+  Where the words a plate prints hold neither the card's English name nor its scientific name (65 of the plates from books that have a record),
   `species` in `decisions.json` has a line that says which name ties the plate to the bird and where it stands;
-  for 43 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume,
+  for 44 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume,
   the volume's own list of illustrations for card 65,
   and a second book for nineteen cards).
   Cassin's Finch's plate (65) prints no name of a bird,
@@ -12351,13 +13598,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  467 of the 600 plates have a larger picture: 467 from the scan's own pixels and none enlarged by an upscaler.
-  133 keep the card's picture:
+  467 of the 599 plates have a larger picture: 467 from the scan's own pixels and none enlarged by an upscaler.
+  132 keep the card's picture:
   9 whose scans have hardly more of the bird than the card's picture,
   and of which an enlarged picture did not pass what is below,
-  and 118 that were edited after the cut and have no larger picture of their edit.
+  and 117 that were edited after the cut and have no larger picture of their edit.
   The other 6 came into the pack after the larger pictures were made and have none yet (cards 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-  Together they are 35.3 MB, 75 kB a plate and 220 kB at the most.
+  Together they are 35.2 MB, 75 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
     without the card-shaped canvas:
     the cutter's cut-out,
@@ -12388,8 +13635,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `plate_style.py check` makes every one again byte for byte, and with `--green` it measures the picture's colours and its opacity at its own size against the scan's.
     The import holds the file to its entry and refuses an upscaler's name on it; it reads no scan, so it cannot tell whether the pinned picture is the edit's.
     `cut-plate.py --check` cuts no such picture and fails on an entry that pins the cutter's own cut-out.
-    111 of the 229 plates that were edited after the cut have the larger picture of their edit.
-    15 have a scan that gives none worth its file.
+    111 of the 228 plates that were edited after the cut have the larger picture of their edit.
+    14 have a scan that gives none worth its file.
     **Each of the other 214 was looked at before it came in**,
     because a larger picture shows a fault of a mask's edge two to three times as large as the card does:
     as a phone with three device pixels draws it,
@@ -12696,7 +13943,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and on 5 December the Marsh Seedeater's file itself,
   and on 10 December the Ruddy Turnstone's rendition;
   two files on 11 December,
-  of the one plate told under "The plate that was edited on 12 December 2026" in the folder's README;
+  of the one plate told under "The plate that was edited on 12 December 2026: card 321" in the folder's README;
   one file page and one rendition on 12 December,
   of the one file whose picture was made on 12 December,
   the Black-Crowned Night-Heron's;
@@ -12729,7 +13976,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and those of the one file that follows on 11 December,
   and those of the two files that follow on 12 December,
   and those of the three files that follow on 10 December,
-  and that of the one plate told under "The plate that was edited on 12 December 2026" on 11 December,
+  and that of the one plate told under "The plate that was edited on 12 December 2026: card 321" on 11 December,
   and that of one more file,
   the Black-Crowned Night-Heron's,
   on 12 December,
@@ -12747,7 +13994,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `scripts/plates/fetched.tsv` lists every file with its address,
   the time,
   its size and its SHA-256,
-  the pages of people and books a record quotes and the one page of Wikispecies included.
+  the pages of people and books a record quotes and the pages of Wikispecies included.
   A record names its two rows and quotes, under `read`, the page's words for the artist, the work, the date, each year of death, where the scan comes from, and the licence and whom it asks to be named.
   What no fetched page states is not shown:
   no work,
@@ -12764,7 +14011,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   or what a look at the cut showed (`seen`).
   The next run of the import takes its picture out of the pack, and its credit and its place in the index go with it; the counts on the site are computed from those.
   Taking the line out and running the import with the folder that holds the picture brings the plate back, and only the picture the record pins.
-  12 are held back:
+  14 are held back:
   3 whose file was changed after the scan was made (the page says so, in its file history or, for card 303, in its "Other versions" field),
   1 whose file carries a copyright notice in its embedded data (one that names the library that gave the scan with "all rights reserved", in data that dates itself to 2012),
   2 whose page says that the plate shows another bird than the card's (the Emu's,
@@ -12778,7 +14025,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the scan's right edge cuts the lower figure's tail and wing),
   1 whose cut loses a pale bird with the paper,
   1 whose bird cannot be taken out of its painted scene whole,
-  and 4 held to be looked at again.
+  and 6 held to be looked at again.
   The Emu's record has the note that lets a credit name the other bird (`another-bird`),
   and its plate is held back for a second thing,
   which its line says after the page's words:
@@ -12937,7 +14184,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   files of Wikimedia Commons,
   whose bird stands in a vignette of ground,
   water and sky that the survey's cutter kept (the American Oystercatcher, the Common Kingfisher, the Snowy Owl).
-  132 plates of that kind have had their scene taken away since (the American White Pelican's,
+  131 plates of that kind have had their scene taken away since (the American White Pelican's,
   the Anhinga's and the American Bittern's first,
   and fifty-seven more that the table of the folder's README names,
   the House Sparrow's,
@@ -12996,16 +14243,16 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the Masked Lapwing's,
   the Rufous-Collared Sparrow's and the Spoon-Billed Sandpiper's,
   three of which had no painted scene either,
-  and one of the first import that was held back until the answers of 11 December 2026,
-  the Kākāpō's,
-  which had a painted scene,
-  and six told under "The plates that were edited on 11 and 12 December 2026" in the folder's README,
+  and two of the first import that were held back until the answers of 11 December 2026,
+  the Kākāpō's and the Common Tailorbird's,
+  one of which,
+  the Common Tailorbird's,
+  had no painted scene either,
+  and four told under "The plates that were edited on 11 and 12 December 2026" in the folder's README,
   the Horsfield's Bronze-Cuckoo's,
   the Ruddy Ground Dove's,
-  the Southern Lapwing's,
-  the Spotted Nothura's,
-  the Stork-Billed Kingfisher's and the Strange-Tailed Tyrant's,
-  five of which had no painted scene either,
+  the Southern Lapwing's and the Stork-Billed Kingfisher's,
+  three of which had no painted scene either,
   and one whose picture was cut on 11 December 2026,
   the Little Tinamou's,
   which had no painted scene either,
@@ -13019,7 +14266,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and one of the first import that was held back until the answers of 11 December 2026,
   the Eurasian Magpie's,
   which had a painted scene,
-  and one told under "The plate that was edited on 12 December 2026" in the folder's README,
+  and one told under "The plate that was edited on 12 December 2026: card 321" in the folder's README,
   the Peaceful Dove's,
   which had no painted scene either,
   and two that were held back until the answers of 11 December 2026,
@@ -13055,7 +14302,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   next point):
   each is a row of the table of edited plates in the folder's README whose credit adds "background removed",
   and that table names every plate that was edited.
-  So have thirteen plates from books,
+  So have fourteen plates from books,
   the Red-Breasted Merganser's,
   the Common Goldeneye's,
   the Tundra Swan's,
@@ -13064,10 +14311,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the Greater Flamingo's,
   the Red-Legged Partridge's,
   the Eurasian Marsh-Harrier's,
+  the Northern Gannet's,
   the Purple Gallinule's,
   the Black Rail's,
   the Plain Chachalaca's,
-  the Clay-Colored Thrush's and the Snowy Albatross',
+  the Clay-Colored Thrush's and the Snowy Albatross's,
   and a painted landscape and a block of painted water were taken away from two more,
   the Greater Roadrunner's and the Great Cormorant's.
   Whether a plate was among the 22 was written down for seven files of Wikimedia Commons alone,
@@ -13352,6 +14600,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
 `images/` (card art),
 `flags/` (the flag pictures of the languages, each with where it is from),
 `plates/` (the historical plates pack),
+`art-wanted/` (the list of the birds for which no free painted plate was found),
 `ci/` (what a run of the workflow's browser tests took, from its log),
 `readme/` (the check of the front README and the pictures it shows) — with Python deps in `scripts/requirements.txt` and an orientation map in [scripts/README.md](scripts/README.md).
 **But for two scripts,
@@ -13375,6 +14624,9 @@ in memory,
 which needs Node and nothing else,
 on the committed record and on changed copies in a temp folder,
 `slow-browser-tests.test.mjs` runs `ci/slow-browser-tests.mjs` on the log of a run that it makes up in a temp folder,
+`art-wanted.test.mjs` runs `art-wanted/art-wanted.mjs`,
+which needs Node and nothing else,
+on the committed list and on changed copies in a temp folder,
 `readme.test.mjs` runs the check of `readme/check.mjs`,
 which needs Node and nothing else,
 on the front README and its two pages and on changed copies in memory,
@@ -13393,7 +14645,7 @@ and on the build `tools/card-pages/share-picture.test.mjs` has that script draw 
 in the browser that draws the cards' link previews,
 and writes no file);
 the committed JSON under `src/assets/data/` is the only contract between `scripts/` and the app,
-with four additions:
+with five additions:
 the four scripts in `fonts/` make five font files,
 which are committed too:
 the icon font and the two `jost-ukrainian` files (see "Fonts are files of the site"),
@@ -13404,6 +14656,9 @@ which are committed as well (see "The site's logo");
 which is committed as well (see "The picture a shared link shows");
 and `plates/plate-boxes.mjs` writes the heights of the plates' frames into `src/app/page-plate/plate-frames.json`,
 which is part of the bundle (see "A bird's page").
+The fifth is the list of the birds for which no free painted plate was found,
+`src/app/art-wanted/art-wanted.json`,
+which `art-wanted/art-wanted.mjs` writes and which is part of the bundle too (see "The sign that asks for hand-made art").
 **One script is run where a build begins**: `i18n/pages.mjs` (`npm run i18n:pages`), with which `start`, `build`, `build-local`, `build-pages` and `build-preview` begin.
 It makes a language's texts of the part about the bird from the language's pages memory, into `src/assets/data/bird-texts/`, which is not committed (see "The part's texts in a language").
 It is plain Node with no package and makes no request, and with no pages memory, which is today's state, it writes nothing.
@@ -13674,6 +14929,7 @@ because it leaves a link for every SVG it reads where it keeps its temporary fil
 
 Players send a picture of a bird through an issue form, `.github/ISSUE_TEMPLATE/bird-art.yml`.
 A bird's page shows the pictures in its "Fan art" part, which also has the link to the form (see "The Fan art part of a bird's page"); the pack holds none yet.
+The sign on the silhouette of a bird for which no free painted plate was found leads to the form as well (see "The sign that asks for hand-made art").
 What is here is the form, where the pictures go, and the only way in.
 
 - **The pack is `src/assets/cards/birds-community/<card id>.webp` and `src/assets/data/community-art.json`**, `{ about, pictures: { "<id>": record } }`.
@@ -13846,6 +15102,11 @@ and the fonts.
   and `Some were then edited for the site` (which `test/plate-style.test.mjs` reads after the full stop of the sentence before it, in the same line) are in `docs/plates.md`.
   The share of the cards that have a plate is in the README's "Bird pictures", in the words that test holds for the README and for this file.
   The list of the old books is in `docs/credits.md`, in one line, and `test/bird-side-books.test.mjs` reads it there.
+  The open data set of the birds' pages is named in the README twice,
+  in its sentence on what `docs/credits.md` names and,
+  with its licence,
+  in the paragraph of "License" on the pages about the birds,
+  and the same test holds both while a page has a line of it.
   "What is counted" and "License" are in the README, every word as the tests of the count, of the plates, of the players' pictures and of the flags hold them.
   **So a change that brings plates changes three files**: the numbers in `docs/plates.md`, the share in `README.md`, and this file.
 - **A count on one of the two pages is counted from the repository's data, and never copied from an older text.**
@@ -13883,9 +15144,19 @@ and the fonts.
   with its sentence:
   a change that brings maps changes it there,
   and `test/readme.test.mjs` holds its numbers to the list of the maps that the site serves and to the number of the bird and hummingbird cards.
+  The same part of that page says how many maps hold the records of their name in one region alone,
+  in a line that begins with the number;
+  `test/bird-sightings.test.mjs` holds that number to the records that say a region,
+  so a change that joins a name for a region,
+  or frees one,
+  changes the line there.
+  The line gives one reason for all of them,
+  that the name also holds records elsewhere:
+  that a name holds another bird there is said by some rows of the table of names and not by all,
+  and the test fails on a line that says it of every map.
 - **The README shows two pictures of the site,
   files of `docs/readme`**:
-  the top of the American Crow's page (the card, and the plate with its credit) and the map of recorded sightings further down that page.
+  the top of the American Crow's page (its head, the card, painted with the bird's plate, and what the card says) and the map of recorded sightings further down that page.
   `node scripts/readme/pictures.mjs` makes both from a build (`npm run build-pages`),
   in the browser the tests use;
   it draws nothing,

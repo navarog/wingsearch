@@ -37,6 +37,25 @@
     min-width: 0;
 }
 
+// The foods in a form as narrow as the one beside the list. A food's picture asks for 30px and for
+// 8px beside it, and eight foods have 33.75px each there, so a button is narrower than what its
+// picture asks for. The picture then reached out of its button at the right, by 4px, to where the
+// keyboard's ring is drawn round the button, and the ring lay on the picture, where it does not
+// show against every colour. There a picture takes its button's width less 4px on either side,
+// which is how far a ring reaches, and the strike of a food that must not be there is as long as
+// that picture and lies across its middle.
+@container filters (max-width: 300px) {
+    .foods .food-image {
+        width: calc(100% - 8px);
+        margin: 0 4px;
+    }
+
+    .foods .exclude::before {
+        left: 50%;
+        max-width: 36px;
+    }
+}
+
 .row-clear {
     position: relative;
     flex: none;
@@ -66,13 +85,14 @@
     }
 }
 
-// Up to this width a row can be as wide as the room it has (five powers on a phone, the nests
-// beside the right-hand column on a small tablet), and there is no empty space after it. The
-// button's place then takes 14px from the row's buttons, and the button's other 18px lie in the
-// panel's 24px of padding.
-@media screen and (max-width: 620px) {
+// Up to this width of the form a row can be as wide as the room it has (five powers on a phone
+// and beside the list, the nests beside the right-hand column on a small tablet), and there is no
+// empty space after it. The button's place then takes 18px from the row's buttons, and the
+// button's other 14px lie in the 14px that the filters keep free beside the form: a pixel more,
+// and the filters would scroll sideways.
+@container filters (max-width: 572px) {
     .row-clear {
-        width: 14px;
+        width: 18px;
     }
 }
 
@@ -121,7 +141,7 @@
     padding-bottom: 8px;
 }
 
-@media screen and (min-width: 461px) {
+@container filters (width > 412px) {
     .packs:not(:has(+ .fan-art-wrapper)) {
         margin-top: 2px;
     }

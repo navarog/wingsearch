@@ -1,0 +1,42 @@
+{
+ "bird": "Psophodes olivaceus",
+ "fills": [
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "many parts of New South Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-VIC",
+   "kind": "lives",
+   "words": "Victoria",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-QLD",
+   "kind": "lives",
+   "words": "Queensland",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "those at Maitland, Manning, Illawarra",
+   "why": "places the book names for their brushes; no area of the map’s set has any of these names",
+   "fact": "nd1"
+  },
+  {
+   "words": "the cedar-brushes of the Liverpool range",
+   "why": "a range of mountains, not a land; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "to which portion of the Australian continent it appears to be confined",
+   "why": "the book names the continent only to say that the bird appears to keep to one portion of it, New South Wales, which is filled",
+   "fact": "nd3"
+  }
+ ]
+}

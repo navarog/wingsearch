@@ -1,0 +1,549 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The grown male is dark blue. His head and the upper side of his wings carry touches of bright blue.",
+   "key_sha256": "8171f07b1ab09caceb618e99386a95f30a6f9194dbbe109da7729c52c801b71a",
+   "note": "Grounds: 'Adult males exhibit […]'. 'Upper side of his wings' is a plain wording of 'upper-wings'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "His face, tail and wings are marked with black.",
+   "key_sha256": "95ab94101aeadb4f6b621ec3bb6641b2ebbc23760ea758f4db8bc3c2176d8e60",
+   "note": "Grounds: 'black on the […]' of adult males.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The female is brown, and so are the young birds.",
+   "key_sha256": "f626616423ffa15518f391bcf103b384fdbf4618834c6b93fe372d567191dc09",
+   "note": "Grounds: 'The females and […].'",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Male and female alike have a big, thick bill and black legs.",
+   "key_sha256": "ab96277caf6ab4b7b961bdeadee260b9396652ed44b95cf7c10c4373e2bea5cc",
+   "note": "Grounds: 'Both sexes show […].'",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "len",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "How long: 15 cm",
+   "key_sha256": "fc8e997ff185bf92b5aa48345877dc9c477a33c1746a92c46ae282d5a7cecad5",
+   "note": "Grounds: 'These birds are […].' The number, the unit and the name of the figure all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It lives in open or half-open places along edges, where scrub grows thick, as in thickets.",
+   "key_sha256": "c03039dd60bc240a8944353d791679676f7bf224f8aaf2d66c03918885ffb107",
+   "note": "Grounds: 'occur in open […]'. The line keeps 'such as' as 'as in'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It prefers the edges of farm fields or plantations, of swamps and of secondary forests.",
+   "key_sha256": "6cbb913d3104a62fe0d86608afa3d90418238448ed98469e511ad6a5f663bfd2",
+   "note": "Grounds: 'preferably at the […]'. 'Prefers' keeps the hedge 'preferably'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The birds of south-western Colombia prefer semi-arid desert and the borders of dry forest.",
+   "key_sha256": "53187d7762e2394fd4c3abcfc902d4e1f190ecdc997278c1104a15edb76a8600",
+   "note": "Grounds: 'An isolated population […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "food1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Fruits, flowers and seeds are its main food.",
+   "key_sha256": "a618990fddad61f9ab17443ab68a2a0ba2a3bc6edc4038d23f8129f7a8c4e831",
+   "note": "Grounds: 'Feeds mainly on […]'. 'Main food' keeps the hedge 'mainly'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "food2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "When it gets the chance, it also looks for insects.",
+   "key_sha256": "19aafd40e91fb14c767540485d1d6404730f11c796f6b8356755a972a5e0290e",
+   "note": "Grounds: 'but opportunistically forages […]'. 'When it gets the chance' renders 'opportunistically'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–3 eggs",
+   "key_sha256": "7fa3b1dc08f176a17e6c44bc2996f8c971e1f8f2d8052a7ada54fae398b44206",
+   "note": "The ground says \"a clutch of […]\", which matches the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "Days until hatching: 13–15 days",
+   "key_sha256": "6cb1d6826cb87ef7b678e3264ea49d61a72a60c417da1d3501039534ce0e14a4",
+   "note": "The ground says \"hatch between 13 […]\", so the span, unit and name all hold.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The days are counted from the laying of the eggs until the chicks hatch.",
+   "key_sha256": "69ee5f4bc71ecbcf92fed6ab07ba52ebd12533107de6b163b429ed068fec589c",
+   "note": "\"13 and 15 […]\" counts from laying to hatching, as the line says.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The nest is shaped like a cup and is built among thick plants.",
+   "key_sha256": "80d96f0a31898b22daaf7291fb81ac316433c79bdf1618476e321071436c43b5",
+   "note": "The ground says \"build cup nests […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It may be near the ground or as much as 5 m above it.",
+   "key_sha256": "9514f879c95b6babec190d2acff42bc21c0d5de1f230c3a090ba1d927998b6ef",
+   "note": "The ground says \"close to the […]\". \"As much as 5 m\" keeps the \"up to\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "season",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It generally breeds in the months from September to February, all over its range.",
+   "key_sha256": "1e322a6efe915e2b019171516c85f7d8b69e36db1395a6b2bf44a64463ba02fb",
+   "note": "The ground says \"Throughout its range […]\", and the hedge \"generally\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is a bird that stays put: the only moves noted are short, local ones.",
+   "key_sha256": "7ac5fa6deb98aabf32a948ee4e43905610ddcfa829a36d2c9c4b6580f6634253",
+   "note": "The ground says \"sedentary, only noted […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Each bird lives alone, and it is often territorial.",
+   "key_sha256": "66940bdab91f1c9119fecc5bd7f02218ea8b1e8fa8481b573be599bf92f123d3",
+   "note": "The ground says \"Individuals of this […]\", and \"often\" is kept.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It rarely keeps company with others of its own kind, or gathers loosely in flocks of mixed species.",
+   "key_sha256": "849266d129a5d6a1400e56193deb9ae1e7402cef4562b75a38f06d807dfc2ead",
+   "note": "The ground says \"rarely associating with […]\". The line keeps \"rarely\" and the same structure.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The subspecies of different regions differ somewhat in body form and in behaviour.",
+   "key_sha256": "57a59ca88c49e0f67693d51f05065a19a66bcfc0f81d13fe6fecb07ad17d1f2b",
+   "note": "The ground says \"some morphological and […]\", and \"somewhat\" keeps the hedge \"some\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Brazil is filled whole, though the sentence names only its north-east and its centre. Argentina, Paraguay and Bolivia are filled whole too: the sentence names them as the lands the range reaches.",
+   "key_sha256": "4d0d719462e56915a4f42cb905d937605b1be9613f3ce2e8b555fe5cf32873cd",
+   "note": "The legend fills Brazil, Argentina, Paraguay and Bolivia under Lives. The sentence names only \"northeast and central Brazil\" and has the range extend \"to Bolivia, Paraguay […]\", so the line describes both rightly. Brazil whole stands by T11 (\"The owner's Brazil answer and the rule of 6 Dec stand\").",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It lives in the east and the middle of South America. A group cut off from these lives in the north of the continent.",
+   "key_sha256": "61b648d99fbab1ce1a9f72e3cdb675a3f34b220781227ee2fca865701df41234",
+   "note": "\"eastern and central […]\" is carried as said.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The range is broken into pieces. It runs from Brazil’s north-east and centre to Argentina, Paraguay and Bolivia, and all through the Gran Chaco.",
+   "key_sha256": "2886abede4bcc310117b0028732f1c114ea8126eb9dd1c349bfc6a30045b53e5",
+   "note": "\"distribution ... is disjunct; their […]\" is carried in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "One group lives apart from the rest in south-western Colombia: in the Dagua region and all through the Cauca valley, between the Central and Western cordilleras.",
+   "key_sha256": "acce85179299df7db0951a40bcb390fc84be07548fa5aff803e8bcc02043f59d",
+   "note": "\"isolated population ... southwestern Colombia, between […]\" is carried; the line leaves out the habitat, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Northern Venezuela has another group, in the mountains from Falcón to the regions of Sucre, Monagas and Lara.",
+   "key_sha256": "25e6a0500e7701417529028989a3ab907938f8e622f645e4e5046f1a6f3539a3",
+   "note": "\"Another population is […]\" is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Science calls it Cyanoloxia brissonii. Its family is Cardinalidae, and it is one of the grosbeaks.",
+   "key_sha256": "3a09931a4db5003a49812c02ab67223805727e666abbae3b04490d37fd8fa07a",
+   "note": "\"Cyanoloxia brissonii ... a species of […]\" is carried.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Ultramarine grosbeak”, the revision of 15 November 2026: no sentence gives one. Wikidata, item Q28837198, revision 2567903605: no mass among the statements read.",
+   "key_sha256": "1ec09b4cccdc8a01bad7fe17c01a5b1bb5b45f7a8d94084af79cf0279b07a32e",
+   "note": "No sentence, list or box of the article gives a weight; the box has only taxonomy and status. The Wikidata text has no P2067 statement."
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Ultramarine grosbeak”, the revision of 15 November 2026: no sentence gives one. Wikidata, item Q28837198, revision 2567903605: no wingspan among the statements read.",
+   "key_sha256": "dde9277bc16d590156cdf0bb8ceca635413af5153241059a88a396d9dc709abb",
+   "note": "The article gives only a length, \"15 cm long\", and no wingspan. Wikidata has no P2050 statement."
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "The map is filled from one sentence of Wikipedia’s, which tells the range only by its ends. Brazil is filled whole, though the sentence names only its north-east and centre. The Gran Chaco is no area of the map and is not drawn. Colombia and Venezuela are left plain: the lines below tell of groups there that are cut off from the rest.",
+   "key_sha256": "3abd824625a913adfe7182a5d3ad1eceb426d8605ee6b55210516cdaae27bd39",
+   "note": "The facts stated are right: one sentence fills the map, Brazil is filled whole by T11, and the Gran Chaco is not drawn. But the reason it gives for leaving Colombia and Venezuela plain (groups \"cut off from the rest\") is not the ground T10/T11 give, which is that a part the map cannot draw, or a small part, stays unfilled with the line saying which; the reason may mislead.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f5bd1f3e430ee90c31ddb39f2638bb248fb9b93c8c1dbb8b68a072741f00fa9b",
+   "note": "The sentence names \"northeast and central Brazil\" as range. Under T11 (\"The owner's Brazil answer and the rule of 6 Dec stand\"; \"a writer fills the land whole for a named part\"), Brazil filled whole under Lives is as the ruling says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "On the map the area “Argentina” is filled and listed under “Lives”, for these words of Wikipedia’s: “Argentina”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "c2e2c328a35b449c91c5711b5b0a558d12e1caf24cb2ea0173ae8ab7ce4db819",
+   "note": "The sentence says the range 'extends from […]'. Argentina stands as an end of the range, and the page's own clause calls it that. Words given only as a limit of a range are not drawn, and it is unclear whether 'extends … to' places the bird in Argentina or only bounds its range there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "On the map the area “Paraguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “Paraguay”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "980adce05ff00c58a012c98c8ae97db8624e78fabbed3aa73fc039141ec014cb",
+   "note": "Paraguay is named only in 'range extends from … Brazil to Bolivia […]', as an end of the range. Limits of a range are not drawn, and it is unclear whether the words say the bird lives in Paraguay.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "46ae5dab7839b12ba845d7afd3619ccfa2fc54cc8775d325469489691e083cfc",
+   "note": "Bolivia is named only in 'range extends from … Brazil to Bolivia …', as an end of the range. Whether these words say the bird lives in Bolivia, rather than giving a limit of its range, is unclear.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Blue male, brown female",
+   "key_sha256": "853126a2388b24f264cecd4e0cd4cb311a945e773211573d276404974d7cdaf4",
+   "note": "The grounds say 'Adult males exhibit […]' and 'The females and […].' The title claims no more than this.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "eed4e34a8b9a5e2174e94d7d4e7df4ae27516a46fad3277a40cc3dec62aac0d7",
+   "note": "The grounds say 'These birds are […].' The row name 'Its length' is what the figure is.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', which is what the label stands over.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "which",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "Brazil is filled whole, though the sentence names only its north-east and its centre. Argentina, Paraguay and Bolivia are filled whole too: the sentence names them as the lands the range reaches.",
+   "key_sha256": "9f3810bee2a81b485c7e895dfa960a9b4416299c9bb6669379d013fef3ae6a8c",
+   "note": "The sentence names only 'northeast and central Brazil', and the line says so while noting Brazil is filled whole, which T11 allows ('a writer fills the land whole for a named part'). It also rightly says the sentence names Bolivia, Paraguay and Argentina as where the range extends 'to', which is what the legend shows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "902",
+   "verdict": "doubt",
+   "line": "The map is filled from one sentence of Wikipedia’s, which tells the range only by its ends. Brazil is filled whole, though the sentence names only its north-east and centre. The Gran Chaco is no area of the map and is not drawn. Colombia and Venezuela are left plain: the lines below name only a part of each, Colombia’s south-west and Venezuela’s northern mountains. The map cannot draw those parts by themselves, and the birds there live apart from the rest.",
+   "key_sha256": "973e97631e25907dddbab5323a9ff977cbc49f4d2163ff6469fa5b8d85add6ef",
+   "note": "'Tells the range only by its ends' says more than the sentence, which also has the range 'throughout the Gran Chaco' and calls it 'disjunct'. Leaving Colombia and Venezuela plain for undrawable parts fits T10/T11, and 'isolated population' and 'Another population' support 'apart from the rest', though only loosely for Venezuela.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "902",
+   "verdict": "doubt",
+   "line": "On the map the areas “Argentina”, “Paraguay” and “Bolivia” are filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia, Paraguay, and Argentina”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "8ced89565775ae2dc6144cc316da4bb64945247adcd2cc3d596a8cdea070b4e7",
+   "note": "The words 'extends from ... Brazil to Bolivia […]' give these lands as the far end of the range. Words given only as a limit of a range are not drawn, whatever an entry says. It is unclear whether 'extends ... to' carries that the bird lives in these lands rather than only reaching them.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "which",
+   "kind": "say",
+   "round": "903",
+   "verdict": "true",
+   "line": "Brazil is filled whole, though the sentence names only its north-east and its centre. Argentina, Paraguay and Bolivia are not filled: the sentence names them only as the lands the range reaches.",
+   "key_sha256": "64dc459e75ac0251824c36a90ed930d0ddb154175bec52c5fa618a5d0de38a54",
+   "note": "The sentence says the range \"extends from […]\". The line rightly says Brazil is filled whole for its named parts, which T11 (with T4/T5) allows, and that the other three lands are only where the range reaches, a limit that is not drawn. The legend and the picture show Brazil alone.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanoloxia brissonii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "903",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s. That sentence has the range run from Brazil’s north-east and centre to Argentina, Paraguay and Bolivia. Brazil is filled whole, though only parts of it are named. The other three lands are named only as the far end of the range, and they are left plain. The Gran Chaco, which the sentence names too, is no area of the map and is not drawn. Colombia and Venezuela are left plain as well: the lines below name only a part of each, Colombia’s south-west and Venezuela’s northern mountains, and the map cannot draw those parts by themselves.",
+   "key_sha256": "dcb903c3443869369d250d741224d9ffd49be5a012c0356cff37d48b3a6d065b",
+   "note": "This matches the sentence \"from northeast and […]\" and the map's \"Lives: Brazil\". The Gran Chaco is not a drawn area. Leaving south-western Colombia and northern Venezuela's mountains unfilled, with the source's words under the map, is what T10 and T11 say.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  }
+ ]
+}

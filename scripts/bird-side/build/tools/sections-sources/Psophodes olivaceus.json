@@ -1,0 +1,26 @@
+{
+ "bird": "Psophodes olivaceus",
+ "files": {
+  "sections/wikipedia/Eastern_whipbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Eastern_whipbird",
+   "fetched": "2026-12-07T14:19:17Z",
+   "bytes": 157630,
+   "sha256": "a9265019209bea54f9c03ca6bd7eb7ecea643cb714254930d3a9e14508ea7991",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q898027.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q898027.json",
+   "fetched": "2026-12-05T03:01:46Z",
+   "bytes": 115294,
+   "sha256": "6feeb024504495465ccadb0e95a57c697a0b288f17751401e2431e95049d928a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q898027.html": {
+   "url": "https://www.wikidata.org/wiki/Q898027",
+   "fetched": "2026-12-07T14:19:22Z",
+   "bytes": 417304,
+   "sha256": "752dacc15dd93da747b9c0c8d8ce6fce7720bea9391bf3c3376b68f5df596889",
+   "licence": "CC0 1.0"
+  }
+ }
+}

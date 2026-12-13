@@ -1,0 +1,26 @@
+{
+ "bird": "Sarcoramphus papa",
+ "files": {
+  "sections/wikipedia/King_vulture.html": {
+   "url": "https://en.wikipedia.org/wiki/King_vulture",
+   "fetched": "2026-12-06T17:06:15Z",
+   "bytes": 403828,
+   "sha256": "70b90dacf5d3a3cf0bcba271869b0c04beb6babb38ddfc809c9f1a00426b6d1b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q192705.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q192705.json",
+   "fetched": "2026-12-05T05:32:48Z",
+   "bytes": 144391,
+   "sha256": "10e11919d222e4079b5e39319041d6e76778349e3fcd53452b3859f0659022ad",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q192705.html": {
+   "url": "https://www.wikidata.org/wiki/Q192705",
+   "fetched": "2026-12-06T17:06:30Z",
+   "bytes": 515206,
+   "sha256": "26a34448a086452b2c34b0918cb43f60ceab49d5f7fb5a99a04732e8e8a9c442",
+   "licence": "CC0 1.0"
+  }
+ }
+}

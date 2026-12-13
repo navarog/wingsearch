@@ -6,42 +6,28 @@ $switched-on: #333333;
 $switched-off: #707070;
 $switched-off-symbol: #8e8e8e;
 
-@media screen and (min-width: 850px) {
-    .search-area {
-        // The room kept under the panel for the background illustration. The row of chips stands in
-        // it rather than above it, so the cards do not move when the row appears. It is a least
-        // height, not a fixed one: chips that need more than the room (under the open filter panel,
-        // where the room is 100px and the rules link has its foot, already one row of them) push the
-        // cards down instead of covering them. What the row does with the room is in its own
-        // stylesheet (understood.component.scss): this one is at the size at which the build warns.
-        --room-below: 300px;
-    }
-
-    .search-area.expanded {
-        --room-below: 100px;
-    }
-
-    mat-expansion-panel {
-        max-width: 700px;
-        margin: 0 auto;
-        background-color: #f5f6f1;
-    }
+// The form's box: what tells the steps of this stylesheet how wide the form is. The form stands in
+// a sidebar beside the list or across the page in the list's place (filters-frame.scss), so its
+// layout goes by its own width and not by the window's. The type is what Material's panel gave
+// the form while the form stood in one: the form's fields and labels take their sizes from it.
+.filters-form {
+    container: filters / inline-size;
+    max-width: 700px;
+    margin: 0 auto;
+    font: 400 14px/20px Roboto, "Helvetica Neue", var(--script-face, sans-serif), sans-serif;
+    letter-spacing: normal;
 }
 
-// The row of chips, in a box of its own under the panel.
+// The six counts of the list, in one row at the head of the form: the three kinds of card side by
+// side and the three habitats one under the other, as wide as the form and no wider.
+.counts-row {
+    height: 75px;
+    margin-bottom: var(--ws-s2);
+}
+
+// The row of chips, in a box of its own above the list and across its width.
 .below-panel {
     display: flow-root;
-}
-
-mat-panel-title > mat-form-field {
-    margin-bottom: 20px;
-    width: 300px;
-    max-width: 70vw;
-    margin-right: 16px;
-}
-
-mat-panel-title {
-    justify-content: space-between;
 }
 
 .long-field {
@@ -213,7 +199,9 @@ mat-select-trigger {
     }
 }
 
-@media screen and (max-width: 460px) {
+// A narrow form: up to 412px, which is the form of a window 460px wide while the form stood in the
+// panel (the panel kept 24px at either side of it).
+@container filters (max-width: 412px) {
     // No fixed widths here: the row wraps, so both fields can take the same width they have on
     // desktop instead of being squeezed to 80px/48px and clipping their contents.
     .expansion-wrapper {
@@ -434,7 +422,7 @@ button {
 // at the right end of whichever line it is on. Reset goes beside the promo packs where it fits there
 // and otherwise has a line of its own, or one the field starts; a lone item of this row stands at
 // the left, which is where Reset stood at some widths while the toggle was drawn.
-@media screen and (max-width: 460px) {
+@container filters (max-width: 412px) {
     .fan-art-wrapper + .assetPack-wrapper {
         flex: 1 1 94px;
         width: auto;

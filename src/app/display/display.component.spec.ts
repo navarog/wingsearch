@@ -8,13 +8,20 @@ import { DisplayComponent, HOME_TITLE } from './display.component'
 import { selectCard } from '../store/router'
 import { tryRulesPage } from '../store/rules-page'
 import { RouterTestingModule } from '@angular/router/testing'
-import { NO_ERRORS_SCHEMA } from '@angular/core'
+import { ApplicationRef, ElementRef, NO_ERRORS_SCHEMA } from '@angular/core'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { TranslatePipe } from '../translate.pipe'
 import { WORDS } from '../words.directive'
+import { scroll } from '../store/app.actions'
 import { initialState } from '../store/app.reducer'
-import { AppState } from '../store/app.interfaces'
+import { AppState, BirdCard, BonusCard, RulingCard } from '../store/app.interfaces'
 import { WayBackService } from '../way-back.service'
+import { artWanted } from '../art-wanted/art-wanted'
+import { InfiniteScrollDirective } from 'ngx-infinite-scroll'
+
+// The list's own element, for a list that is made and not drawn: the list asks its element
+// whether it is drawn when it hears a scroll.
+const listElement = () => ({ provide: ElementRef, useValue: new ElementRef(document.createElement('app-display')) })
 
 // A card's dialog as `MatDialog.open` hands it back: what the list listens to, and nothing more.
 // `closed` is what ends it; `keys` and `backdrop` are what the visitor does to it.
@@ -22,7 +29,9 @@ class FakeCardDialog {
   closed = new Subject<void>()
   keys = new Subject<KeyboardEvent>()
   backdrop = new Subject<MouseEvent>()
-  constructor(public config: { id: string, data: unknown, disableClose?: boolean, closeOnNavigation?: boolean }) {}
+  constructor(public config: {
+    id: string, data: unknown, disableClose?: boolean, closeOnNavigation?: boolean, scrollStrategy?: { enable(): void }
+  }) {}
   afterClosed = () => this.closed
   keydownEvents = () => this.keys
   backdropClick = () => this.backdrop
@@ -53,6 +62,7 @@ describe('DisplayComponent title', () => {
         { provide: Router, useValue: { navigate: () => {}, events: NEVER } },
         { provide: ActivatedRoute, useValue: {} },
         { provide: WayBackService, useValue: { leave: () => {} } },
+        listElement(),
       ]
     })
     title = TestBed.inject(Title)
@@ -132,6 +142,7 @@ describe('DisplayComponent, the list behind a card\'s page', () => {
         { provide: Router, useValue: { navigateByUrl: () => {}, events: NEVER } },
         { provide: ActivatedRoute, useValue: {} },
         { provide: WayBackService, useValue: { leave: () => {} } },
+        listElement(),
       ]
     })
     TestBed.runInInjectionContext(() => new DisplayComponent()).ngOnInit()
@@ -157,12 +168,46 @@ describe('DisplayComponent, the list behind a card\'s page', () => {
     expect(held()).toBe('')
   })
 
-  it('is left alone by a bonus card\'s dialog', () => {
-    card$.next(anatomist)
+  // A bonus card opens as a page of the window's size too, so the list behind it is held the same way.
+  it('is held at its width while a bonus card\'s page is open as well, and let go when the page has closed', () => {
     expect(held()).toBe('')
+    card$.next(anatomist)
+    expect(held()).toBe(`${document.body.getBoundingClientRect().width}px`)
     close('1')
     expect(held()).toBe('')
   })
+
+  it('stays held from a bird\'s page to a bonus card\'s page, until the last of them has closed', () => {
+    card$.next(osprey)
+    const width = held()
+    card$.next(anatomist)
+    close('0')
+    expect(held()).toBe(width)
+    close('1')
+    expect(held()).toBe('')
+  })
+
+  // A dialog pins what is behind it only where that is taller than the window as the dialog opens, and the
+  // router can come to a card's address before the list is drawn (from the daily puzzle). So the list hands
+  // the page a pin of its own, and asks it once more when the list has been drawn.
+  for (const [kind, card, id] of [['a bird\'s', osprey, '0'], ['a bonus card\'s', anatomist, '1']] as const) {
+    it(`is pinned once more behind ${kind} page when the list has been drawn, once, by the pin the page was opened with`, () => {
+      card$.next(card)
+      const pinned = spyOn(open.get(id).config.scrollStrategy, 'enable')
+      TestBed.inject(ApplicationRef).tick()
+      expect(pinned).toHaveBeenCalledTimes(1)
+      TestBed.inject(ApplicationRef).tick()
+      expect(pinned).withContext('a later pass asks nothing').toHaveBeenCalledTimes(1)
+    })
+
+    it(`is not pinned behind ${kind} page that has closed before the list was drawn`, () => {
+      card$.next(card)
+      const pinned = spyOn(open.get(id).config.scrollStrategy, 'enable')
+      close(id)
+      TestBed.inject(ApplicationRef).tick()
+      expect(pinned).not.toHaveBeenCalled()
+    })
+  }
 })
 
 // A card is open exactly while the address names it, and only the address closes it. So a card's
@@ -221,6 +266,7 @@ describe('DisplayComponent leaving a card', () => {
         { provide: WayBackService, useValue: { leave } },
         // The lookup the component asks for the words of its note.
         TranslatePipe,
+        listElement(),
       ]
     })
     TestBed.runInInjectionContext(() => new DisplayComponent()).ngOnInit()
@@ -345,6 +391,168 @@ describe('DisplayComponent leaving a card', () => {
   })
 })
 
+// The library that tells of a scroll near the list's end takes a list without a box for one that
+// always ends in view. In a narrow window the open filters stand in the list's place, and a scroll
+// of the page is then a scroll of the filters: a list that is not drawn takes no cards.
+describe('DisplayComponent, a scroll near the list\'s end', () => {
+  let around: HTMLElement
+  let dispatch: jasmine.Spy
+  let list: DisplayComponent
+
+  beforeEach(() => {
+    // What the list stands in, as the search form's results hold it.
+    around = document.body.appendChild(document.createElement('section'))
+    const host = around.appendChild(document.createElement('app-display'))
+    dispatch = jasmine.createSpy('dispatch')
+    TestBed.configureTestingModule({
+      providers: [
+        TranslatePipe,
+        { provide: Store, useValue: { select: () => of([]), dispatch } },
+        { provide: MatDialog, useValue: {} },
+        { provide: Router, useValue: { events: NEVER } },
+        { provide: ActivatedRoute, useValue: {} },
+        { provide: WayBackService, useValue: { leave: () => {} } },
+        { provide: ElementRef, useValue: new ElementRef(host) },
+      ]
+    })
+    list = TestBed.runInInjectionContext(() => new DisplayComponent())
+    // The list's grid, which the list asks how many cards stand across: three here.
+    const grid = host.appendChild(document.createElement('div'))
+    grid.style.cssText = 'display: grid; grid-template-columns: repeat(3, 40px)'
+    ;(list as unknown as { grid: ElementRef<HTMLElement> }).grid = new ElementRef(grid)
+  })
+
+  afterEach(() => around.remove())
+
+  it('takes the next cards while the list is drawn, and tells the store how many stand across', () => {
+    list.onScroll()
+
+    expect(dispatch.calls.allArgs()).toEqual([[scroll({ across: 3 })]])
+  })
+
+  it('takes no cards while the list is not drawn, and takes cards again once it is', () => {
+    around.style.display = 'none'
+    list.onScroll()
+    list.onScroll()
+
+    expect(dispatch).not.toHaveBeenCalled()
+
+    around.style.display = ''
+    list.onScroll()
+
+    expect(dispatch.calls.allArgs()).toEqual([[scroll({ across: 3 })]])
+  })
+})
+
+// The library that tells of a scroll near the list's end remembers the height the list had when it
+// last took a page of cards, and takes no page at that height again. A result that is as tall as
+// the list was then is one the library would take nothing for, at any scroll: eighteen cards again
+// after a filter, where nothing above the list is taller for it. The template makes the list's edge,
+// where the library listens, anew for every result. These
+// specs draw the template with the library's own directive, on stand-ins for the cards, and scroll
+// the page the specs run in.
+describe('DisplayComponent, a list that begins anew', () => {
+  let fixture: ComponentFixture<DisplayComponent>
+  let store: MockStore
+  let dispatch: jasmine.Spy
+  let room: HTMLElement
+  let stood: number
+
+  const cards = [1, 2, 3].map(id => ({ id, CardType: 'Bird', 'Common name': `Bird ${id}` })) as unknown as AppState['displayedCards']
+  // A result: its counts are an object of its own, as every search makes one.
+  const result = (app: Partial<AppState> = {}) => {
+    const displayedStats = { ...initialState.displayedStats }
+    store.setState({ app: { ...initialState, displayedCards: cards, scrollDisabled: false, displayedStats, ...app } })
+    fixture.detectChanges()
+  }
+  // A scroll down the page by a few pixels, and the time the library takes to tell of it. The first
+  // one brings the list to the window's top, so that the list's end is in the window whatever else
+  // the page the specs run in holds above the list.
+  let steps = 0
+  const scrollOn = async () => {
+    const list = fixture.nativeElement.getBoundingClientRect().top + window.scrollY
+    window.scrollTo(0, list + 4 * ++steps)
+    window.dispatchEvent(new Event('scroll'))
+    await new Promise(done => setTimeout(done, 120))
+  }
+  // The pages of cards the list took: a last row that the list makes whole (`rowOnly`) is none.
+  const taken = () => dispatch.calls.allArgs().filter(([action]) => action.type === scroll().type && !action.rowOnly).length
+
+  beforeEach(() => {
+    TestBed.configureTestingModule({
+      imports: [RouterTestingModule, InfiniteScrollDirective],
+      declarations: [DisplayComponent, ...WORDS],
+      providers: [
+        TranslatePipe,
+        provideMockStore({ initialState: { app: initialState } }),
+        { provide: MatDialog, useValue: jasmine.createSpyObj('MatDialog', ['open', 'closeAll', 'getDialogById']) },
+      ],
+      schemas: [NO_ERRORS_SCHEMA],
+    })
+    store = TestBed.inject(MockStore)
+    store.overrideSelector(selectCard, undefined)
+    dispatch = spyOn(store, 'dispatch')
+    stood = window.scrollY
+    steps = 0
+    fixture = TestBed.createComponent(DisplayComponent)
+    // Room under the list, so that the page can be scrolled.
+    room = document.body.appendChild(document.createElement('div'))
+    room.style.height = '4000px'
+  })
+
+  afterEach(() => {
+    room.remove()
+    window.scrollTo(0, stood)
+  })
+
+  it('takes a page of cards once while the list is as tall as it was, which is the library\'s rule', async () => {
+    result()
+
+    await scrollOn()
+    expect(taken()).toBe(1)
+
+    await scrollOn()
+    await scrollOn()
+    expect(taken()).toBe(1)
+  })
+
+  it('takes a page of cards again for a new result that is as tall as the list was when it took one', async () => {
+    result()
+    await scrollOn()
+    expect(taken()).toBe(1)
+
+    result()
+    await scrollOn()
+    expect(taken()).toBe(2)
+
+    await scrollOn()
+    expect(taken()).toBe(2)
+  })
+
+  it('keeps what the library remembers for a page of cards that the list takes, whose counts are the result\'s', async () => {
+    const displayedStats = { ...initialState.displayedStats }
+    result({ displayedStats })
+    await scrollOn()
+    expect(taken()).toBe(1)
+
+    result({ displayedStats, displayedCards: [...cards] })
+    await scrollOn()
+    expect(taken()).toBe(1)
+  })
+
+  it('takes nothing for a new result that has no cards to take', async () => {
+    result()
+    await scrollOn()
+    expect(taken()).toBe(1)
+
+    result({ scrollDisabled: true })
+    await scrollOn()
+    result({ scrollDisabled: true })
+    await scrollOn()
+    expect(taken()).toBe(1)
+  })
+})
+
 // Only the note above the grid: whether it appears, and what it says. NO_ERRORS_SCHEMA keeps the card
 // components and the infinite scroll directive out of it, so nothing here renders a card.
 describe('DisplayComponent suggestion note', () => {
@@ -395,5 +603,210 @@ describe('DisplayComponent suggestion note', () => {
     })
 
     expect(note.textContent.trim()).toBe('Keine Karte passt zu “fischadlr”. Stattdessen die ähnlichsten Namen.')
+  })
+})
+
+// The list in the site's new look: what a tile is, the two lines under the list, and the last row
+// made whole. NO_ERRORS_SCHEMA keeps the card components out of it: a card's place is drawn, with
+// an element of the card's name in it that draws nothing.
+describe('DisplayComponent, the tiles and the lines under the list', () => {
+  let fixture: ComponentFixture<DisplayComponent>
+  let store: MockStore
+  const all = [...initialState.displayedCards, ...initialState.displayedCardsHidden] as (BirdCard | BonusCard)[]
+  const bird = all.find(card => card.CardType === 'Bird') as BirdCard
+  const hummingbird = all.find(card => card.CardType === 'Hummingbird') as BirdCard
+  const bonus = all.find(card => card.CardType === 'Bonus' && !card['Bonus card'].startsWith('[')) as BonusCard
+  const automa = all.find(card => card.CardType === 'Bonus' && card['Bonus card'].startsWith('[automa]')) as BonusCard
+  const ruling = {
+    CardType: 'Ruling', id: '20200101', name: 'Action', text: 'A ruling.', source: 'European Expansion', cards: [],
+  } as unknown as RulingCard
+  const second = { ...ruling, id: '20200102', text: 'Another ruling.' } as RulingCard
+
+  const element = (): HTMLElement => fixture.nativeElement
+  const show = (shown: unknown[], hidden: unknown[] = [], app: Partial<AppState> = {}) => {
+    store.setState({ app: { ...initialState, displayedCards: shown, displayedCardsHidden: hidden, ...app } })
+    fixture.detectChanges()
+  }
+  const pill = () => element().querySelector('.shown-pill')
+  const end = () => element().querySelector('.list-end')
+  const tile = (n: number) => element().querySelectorAll<HTMLElement>('.card-grid .card-tile')[n]
+
+  beforeEach(() => {
+    TestBed.configureTestingModule({
+      imports: [RouterTestingModule],
+      declarations: [DisplayComponent, ...WORDS],
+      providers: [
+        TranslatePipe,
+        provideMockStore({ initialState: { app: initialState } }),
+        { provide: MatDialog, useValue: jasmine.createSpyObj('MatDialog', ['open', 'closeAll', 'getDialogById']) },
+      ],
+      schemas: [NO_ERRORS_SCHEMA],
+    })
+    store = TestBed.inject(MockStore)
+    store.overrideSelector(selectCard, undefined)
+    fixture = TestBed.createComponent(DisplayComponent)
+  })
+
+  describe('a tile', () => {
+    for (const [kind, card, name, counted] of [
+      ['a bird', bird, bird['Common name'], 'card-opened-bird'],
+      ['a hummingbird', hummingbird, hummingbird['Common name'], 'card-opened-hummingbird'],
+      ['a bonus card', bonus, bonus['Bonus card'], 'card-opened-bonus'],
+    ] as const) {
+      it(`of ${kind} is what a press opens: the card in its place and the card's name under it, said once`, () => {
+        show([card])
+        const opens = tile(0).querySelector('mat-card')
+        // The element that is pressed is the one that was: it leads to the card, takes the keys,
+        // is named after the card and is counted. It is the tile's one element, but for the sign
+        // that follows it on a card that hand-made art is asked for.
+        expect([...tile(0).children].map(child => child.localName))
+          .toEqual(card.CardType !== 'Bonus' && artWanted(card.id) ? ['mat-card', 'app-art-wanted'] : ['mat-card'])
+        expect(opens.getAttribute('aria-label')).toBe(name)
+        expect(opens.getAttribute('appcount')).toBe(counted)
+        expect(opens.hasAttribute('apppresstoopen')).toBe(true)
+        expect(opens.getAttribute('tabindex')).toBe('0')
+        // In it: the card's place with the card, and then the name, which a screen reader is not told twice.
+        expect([...opens.children].map(child => child.className)).toEqual(['card-face', 'card-name'])
+        expect(opens.querySelector('.card-face').children.length).toBe(1)
+        expect(opens.querySelector('.card-face').firstElementChild.tagName.toLowerCase())
+          .toBe(kind === 'a bird' ? 'app-bird-card' : kind === 'a hummingbird' ? 'app-hummingbird-card' : 'app-bonus-card')
+        const under = opens.querySelector('.card-name')
+        expect(under.textContent).toBe(name)
+        expect(under.getAttribute('aria-hidden')).toBe('true')
+        // English on the English site says nothing of its language.
+        expect(under.hasAttribute('lang')).toBe(false)
+      })
+    }
+
+    it('says the mark of a bonus card of the Automa\'s own as a word, to a screen reader and under the card', () => {
+      show([automa])
+      const plain = automa['Bonus card'].replace('[automa] ', '')
+      expect(tile(0).querySelector('mat-card').getAttribute('aria-label')).toBe(`Automa: ${plain}`)
+      expect(tile(0).querySelector('.card-name').textContent).toBe(`Automa: ${plain}`)
+    })
+
+    it('says in another language that a name the language lacks is English, and nothing of a name it has', () => {
+      const translated = { ...bird, 'Common name': 'Fischadler', translated: ['Common name'] }
+      const english = { ...hummingbird, translated: [] as string[] }
+      show([translated, english], [], { language: 'de' })
+      expect(tile(0).querySelector('.card-name').hasAttribute('lang')).toBe(false)
+      expect(tile(0).querySelector('.card-name').textContent).toBe('Fischadler')
+      expect(tile(0).querySelector('mat-card').getAttribute('aria-label')).toBe('Fischadler')
+      expect(tile(1).querySelector('.card-name').getAttribute('lang')).toBe('en')
+      expect(tile(1).querySelector('.card-name').getAttribute('dir')).toBe('ltr')
+    })
+
+    it('leaves a ruling as it was: a panel that spans the list, with no name under it', () => {
+      show([ruling, bird])
+      const first = element().querySelector('.card-grid').firstElementChild
+      expect(first.className).toBe('ruling-tile')
+      expect(first.querySelector('.card-name')).toBeNull()
+      expect(element().querySelectorAll('.card-grid .card-tile').length).toBe(1)
+    })
+  })
+
+  describe('the two lines under the list', () => {
+    it('say how many of the cards found are shown, while cards are still to come', () => {
+      show(all.slice(0, 18), all.slice(18))
+      expect(pill().textContent).toBe(`18 of ${all.length} cards`)
+      expect(end()).toBeNull()
+      // The small line is not read out: the list's count is the search form's to tell.
+      expect(pill().getAttribute('aria-hidden')).toBe('true')
+      expect(element().querySelector('[role="status"], [aria-live]')).toBeNull()
+    })
+
+    it('say that every card is shown once the last has come, after the list', () => {
+      show(all.slice(0, 12))
+      expect(end().textContent).toBe('All 12 cards are shown.')
+      expect(pill().textContent).toBe('12 of 12 cards')
+      // After the list, in this order, and neither is a live region.
+      expect([...element().children].map(child => child.className)).toEqual(['card-grid', 'list-edge', 'list-end', 'shown-pill'])
+      expect(end().hasAttribute('role')).toBe(false)
+      expect(end().hasAttribute('aria-live')).toBe(false)
+      expect(end().hasAttribute('aria-hidden')).toBe(false)
+    })
+
+    it('say it of one card in words of their own', () => {
+      show([bird])
+      expect(end().textContent).toBe('The one card is shown.')
+      expect(pill().textContent).toBe('1 of 1 card')
+    })
+
+    it('are not there when no card was found, with a guess\'s note or without', () => {
+      show([])
+      expect(pill()).toBeNull()
+      expect(end()).toBeNull()
+      // The grid, and the line of no height at the list's edge that hears a scroll near it.
+      expect(Array.from(element().children, child => child.className)).toEqual(['card-grid', 'list-edge'])
+    })
+
+    it('count cards and not rulings', () => {
+      show([ruling, second, bird, hummingbird], [bonus])
+      expect(pill().textContent).toBe('2 of 3 cards')
+      show([ruling, second], all.slice(0, 5))
+      expect(pill().textContent).toBe('0 of 5 cards')
+      show([ruling, second])
+      expect(pill()).toBeNull()
+      expect(end()).toBeNull()
+    })
+
+    it('follow the language, and say that they are English where the language lacks them', () => {
+      const translatedContent = { 'All {n} cards are shown.': { Translated: 'Alle {n} Karten werden gezeigt.' } }
+      show(all.slice(0, 12), [], { language: 'de', translatedContent })
+      expect(end().textContent).toBe('Alle 12 Karten werden gezeigt.')
+      expect(end().hasAttribute('lang')).toBe(false)
+      expect(pill().textContent).toBe('12 of 12 cards')
+      expect(pill().getAttribute('lang')).toBe('en')
+    })
+  })
+
+  describe('the last row', () => {
+    const scrolls = (dispatch: jasmine.Spy) =>
+      dispatch.calls.allArgs().map(([action]) => action).filter(action => action.type === '[App] Scroll')
+    const across = (columns: number) =>
+      element().querySelector<HTMLElement>('.card-grid').style.setProperty('grid-template-columns', `repeat(${columns}, minmax(0, 1fr))`)
+
+    it('is made whole when the store shows a page that ends in a short row, while cards are still to come', () => {
+      show([])
+      across(5)
+      const dispatch = spyOn(store, 'dispatch')
+
+      show(all.slice(0, 18), all.slice(18))
+      expect(scrolls(dispatch)).toEqual([jasmine.objectContaining({ across: 5, rowOnly: true })])
+
+      // A whole row asks for nothing, and neither does a short row that is the list's last.
+      dispatch.calls.reset()
+      show(all.slice(0, 20), all.slice(20))
+      show(all.slice(0, 18))
+      show([ruling, ...all.slice(0, 5)], all.slice(5))
+      expect(scrolls(dispatch)).toEqual([])
+
+      // Rulings are no cards of a row.
+      show([ruling, second, ...all.slice(0, 4)], all.slice(4))
+      expect(scrolls(dispatch)).toEqual([jasmine.objectContaining({ across: 5, rowOnly: true })])
+    })
+
+    it('is made whole when the cards across change under a list that stays', async () => {
+      show([])
+      across(5)
+      show(all.slice(0, 20), all.slice(20))
+      const dispatch = spyOn(store, 'dispatch')
+      expect(scrolls(dispatch)).toEqual([])
+
+      // A wider window, or the filters gone from beside the list: six across, and 20 cards end a row of two.
+      across(6)
+      const until = Date.now() + 2000
+      while (!scrolls(dispatch).length && Date.now() < until) await new Promise(done => requestAnimationFrame(done))
+      expect(scrolls(dispatch)[0]).toEqual(jasmine.objectContaining({ across: 6, rowOnly: true }))
+    })
+
+    it('ends the page a scroll takes: the list tells the store how many cards stand across', () => {
+      show(all.slice(0, 18), all.slice(18))
+      across(4)
+      const dispatch = spyOn(store, 'dispatch')
+      fixture.componentInstance.onScroll()
+      expect(scrolls(dispatch)).toEqual([jasmine.objectContaining({ across: 4 })])
+      expect(scrolls(dispatch)[0].rowOnly).toBeUndefined()
+    })
   })
 })

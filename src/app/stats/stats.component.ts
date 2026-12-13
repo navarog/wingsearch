@@ -5,8 +5,8 @@ import { Store } from '@ngrx/store'
 import { TranslatePipe } from '../translate.pipe'
 import { enterOnce, stateLine } from '../search/three-states'
 
-// Two of these can be on a page in turn (in the panel's header, or in the panel on a phone): the
-// lines that describe a habitat's count are named apart.
+// The lines that describe a habitat's count are named apart for each of these that is drawn, so
+// that two on one page, as a spec has them, do not share an id.
 let drawn = 0
 
 @Component({
@@ -16,9 +16,6 @@ let drawn = 0
   styleUrls: ['./stats.component.scss']
 })
 export class StatsComponent {
-
-  @Input()
-  mobile: boolean
 
   @Input()
   statsControls: {

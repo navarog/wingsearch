@@ -1,0 +1,26 @@
+{
+ "bird": "Molothrus aeneus",
+ "files": {
+  "sections/wikipedia/Bronzed_cowbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Bronzed_cowbird",
+   "fetched": "2026-12-07T14:23:42Z",
+   "bytes": 158389,
+   "sha256": "4d3e7173f47f77c3c993b1d1cae10546758b6c23a7803fbea08f0abc3d733c6e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1190592.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1190592.json",
+   "fetched": "2026-12-05T02:38:33Z",
+   "bytes": 131220,
+   "sha256": "6c6e7f013943fee0d9c3769fc6bf9060aefb0bc4b9bd6ca9718a00c82ece52b3",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1190592.html": {
+   "url": "https://www.wikidata.org/wiki/Q1190592",
+   "fetched": "2026-12-07T14:23:47Z",
+   "bytes": 477373,
+   "sha256": "14f4b96e83a2549d19d444b385852571be6349a6662ac30eb23e899e815c0edc",
+   "licence": "CC0 1.0"
+  }
+ }
+}

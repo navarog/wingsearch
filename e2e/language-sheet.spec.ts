@@ -1,7 +1,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { Download, Locator, Page } from '@playwright/test'
-import { test, expect, tiles, drawsCard, pressesMissed, openFilters, languageButton } from './fixtures'
+import { test, expect, tiles, drawsCard, pressesMissed, openFilters, showList, languageButton } from './fixtures'
 import { languageFile, manyLanguages, withLanguages, SITE_LANGUAGES } from './made-up-languages'
 
 // "All texts in this language as a spreadsheet": a button that fetches the workbook of the language
@@ -310,10 +310,13 @@ test('without a connection a press says that the file could not be fetched, and 
   await expect(failed(button)).toHaveText('')
 })
 
-// A bonus card's dialog: the note's line is an item of a column there, and the column can be full,
-// which it is in a window some 850px wide. The dialog's card is narrow in such a window, so the
-// button's words take two lines. The line is as tall as its button all the same: squeezed to the
-// height of its mark, it let the button's two lines reach out of it above and below.
+// A bonus card's page. While a bonus card opened in a dialog of its own, the note's line was an item
+// of a column that could be full, which it was in a window some 850px wide; the dialog's card was
+// narrow there, the button's words took two lines, and the line, squeezed to the height of its mark,
+// let them reach out of it above and below. The page gives the line the whole width of its column
+// and no column of a fixed height: the words are one line at every width from 320 to 1100px
+// (measured at seventeen widths, 11 Dec 2026). The window of 850px is kept, and held to that one
+// line: where a change makes it two again, the line has to be as tall as its button.
 test.describe('in a bonus card\'s dialog', () => {
   const sizes: [string, { width: number, height: number } | undefined][] =
     [['at the project\'s size', undefined], ['at 850x800', { width: 850, height: 800 }]]
@@ -346,8 +349,7 @@ test.describe('in a bonus card\'s dialog', () => {
             below: line.nextElementSibling ? edges(line.nextElementSibling).top : null,
           }
         })
-        // The window of 850px is here for the two lines: without them the test would hold nothing new.
-        if (viewport) expect(at.lines, 'the lines the button\'s words take in a dialog this narrow').toBe(2)
+        if (viewport) expect(at.lines, 'the lines the button\'s words take on a bonus card\'s page in a window this wide').toBe(1)
         for (const [what, part] of Object.entries({ button: at.button, mark: at.mark })) {
           expect(part.top, `the ${what}'s top, inside the note's line`).toBeGreaterThanOrEqual(at.line.top - 0.5)
           expect(part.bottom, `the ${what}'s foot, inside the note's line`).toBeLessThanOrEqual(at.line.bottom + 0.5)
@@ -388,6 +390,9 @@ test.describe('a first visit', () => {
         await isTheBuilt(await saved(page, inThePicker(page)))
         await page.keyboard.press('Escape')
         await expect(panel(page)).toBeHidden()
+        // Where the filters stand in the list's place the list is not drawn while they are
+        // shown: they are hidden again, and the page is as it was.
+        await showList(page)
         await isTheBuilt(await saved(page, underTheList(page)))
 
         await page.goto(here(page, `card/${CARD}`))

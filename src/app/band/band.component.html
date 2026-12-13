@@ -1,0 +1,20 @@
+<header class="band">
+  <div class="band-in">
+    <!-- The site's name and what the site is: one link to the list. Its name for a screen reader
+         also says where it leads. Not drawn in a window narrower than 1024px. -->
+    <a class="home" routerLink="/" appCount="home-link" [attr.aria-label]="homeName()" (click)="toTop()">
+      <span class="wordmark">{{ name }}</span>
+      <span class="tagline" appWords="Unofficial fan site"></span>
+    </a>
+    <div class="mid">
+      <!-- The logo's bird: the logo's own file, of which the band shows the part that holds the bird. -->
+      <span class="logobird" aria-hidden="true"><span class="bird" [style.background-image]="logo"></span></span>
+      <nav class="doors" [attr.aria-label]="words('Parts of the site')">
+        <a class="door" routerLink="/" appCount="cards-link" [attr.aria-current]="onCards() ? 'page' : null"
+          (click)="toTop()" appWords="Cards"></a>
+        <!-- The other doors, from the page's shell: the rules question page while the site has it, and Birdle. -->
+        <ng-content></ng-content>
+      </nav>
+    </div>
+  </div>
+</header>

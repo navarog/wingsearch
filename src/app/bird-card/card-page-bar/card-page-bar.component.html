@@ -1,13 +1,22 @@
-<!-- The bar holds the card's name, once the page's own heading has left the screen, and one
-     control: the cross that leaves the card for where the visitor came from. A screen reader has
-     the name from the page's heading, which is also the dialog's name. -->
+<!-- From a wide window on: the logo's bird and the site's name, a link to the list. The picture is
+     for the eye and the name is said by the link's own name. -->
+<a class="home" routerLink="/" appLabel="Wingsearch: all cards" appCount="list-link">
+  <span class="logo" aria-hidden="true" [style.background-image]="logo"></span>
+  <span class="site" aria-hidden="true">Wingsearch</span>
+</a>
+<!-- "Back" is a word of the page's own face, drawn with the bar whatever file is late. The button
+     does not close the page itself: it tells the page, which leaves the card. -->
+<button type="button" class="back" appWords="Back" (keydown)="onKey($event)" (click)="left.emit($event)"></button>
+<!-- The pair: two buttons that lead to the page's two containers. The one whose container has
+     reached the bar is marked; when the page opens neither is. -->
+@if (pair) {
+  <div class="pair" role="group" [attr.aria-label]="words('Go to a part of this page')">
+    <button type="button" class="to-card" aria-controls="page-card" [attr.aria-current]="at === 'card' ? 'true' : null"
+      appWords="Card" appCount="card-page-jump" countOf="card" (click)="jump.emit('card')"></button>
+    <button type="button" class="to-bird" aria-controls="page-bird" [attr.aria-current]="at === 'bird' ? 'true' : null"
+      appWords="Bird" appCount="card-page-jump" countOf="bird" (click)="jump.emit('bird')"></button>
+  </div>
+}
+<!-- The card's name, once the page's own heading has left the screen. A screen reader has the name
+     from that heading, which is also the dialog's name. -->
 <span class="bar-name" [class.shown]="named" aria-hidden="true" [appEnglish]="english">{{name}}</span>
-<!-- The cross is a character of the device's own font, not an icon of the icon font: it is drawn
-     with the bar, whatever file is late, and a late icon font spelt the icon's name out in letters.
-     The button does not close the page itself: it tells the page, which leaves the card. Its name
-     for a screen reader is a row of the Other sheet (`appLabel`), and says that it is English where
-     the language has no word for it. -->
-<button mat-icon-button type="button" class="close" appLabel="Close"
-        (keydown)="onKey($event)" (click)="left.emit($event)">
-  <span class="cross" aria-hidden="true">×</span>
-</button>

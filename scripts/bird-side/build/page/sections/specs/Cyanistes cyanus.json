@@ -1,0 +1,605 @@
+{
+ "bird": "Cyanistes cyanus",
+ "slug": "azure-tit",
+ "name": "Azure Tit",
+ "sources": {
+  "wikipedia": "Azure_tit",
+  "wikidata": "Q499283"
+ },
+ "why": [
+  "The lead is the white cap: the article says no other bird of its family has one. The rest of the look stands with the one measure the sources give, under a title of the two.",
+  "The book of 1837 knew the bird as a Siberian stray whose nest nobody had described. The page sets what that book knew beside what the article tells today: on the map, under Range and among the fun facts."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The white cap",
+   "tiles": [
+    {
+     "line": {
+      "id": "cap1",
+      "say": "A white cap marks this small bird out: no other member of its family, the Paridae, has one.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "cap2",
+      "say": "It is a bird of Eurasia. Two birds are its nearest cousins: the African blue tit and the blue tit.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "cap3",
+      "say": "You cannot mistake it for another bird, the article says.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "12–13",
+        "unit": "cm",
+        "as": "12–13 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "The bird"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "White: the head, the underparts, the wing bars and the corners of the tail. Blue: the upperparts.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A dark line through the eye stands out.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "An 1837 book describes a band of deep blue from the eye round the back of the head, a blue-grey back and deep blue tail feathers with white tips.",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Feet and bill, the same book says, are lead colour.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is woodland, deciduous or mixed, and also scrub and marshes, in temperate and subarctic lands.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1837 book says that, like the rest of its family, it keeps to woods and forests, generally to their most secluded parts.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Habitat/p1/s5",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Habitat/p1/s5",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food is mainly eggs, the larvae of bugs, seeds, insects and small invertebrates.",
+      "on": [
+       "wp:Habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "10",
+        "unit": "eggs",
+        "as": "approximately 10 eggs",
+        "on": [
+         "wp:Habitat/p1/s3"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "13–14",
+        "unit": "days",
+        "as": "13 to 14 days",
+        "on": [
+         "wp:Behavior_and_Reproduction/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "On the eggs"
+       },
+       {
+        "label": "Chicks are fed",
+        "other": true,
+        "stat": {
+         "id": "feed",
+         "fig": "20",
+         "unit": "days",
+         "as": "20 days",
+         "on": [
+          "wp:Behavior_and_Reproduction/p1/s1"
+         ]
+        }
+       }
+      ],
+      "note": "Both are the female’s work, as the article tells it."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is in a hole in a tree.",
+      "on": [
+       "wp:Habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It is made of moss, leaves and all kinds of stems and fibres, from plants or not.",
+      "on": [
+       "wp:Behavior_and_Reproduction/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "White eggs with reddish speckles; the female sits on them.",
+      "on": [
+       "wp:Behavior_and_Reproduction/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The breeding season opens in late March or early April. The first eggs come in early April; by early June the young have left the nest.",
+      "on": [
+       "wp:Behavior_and_Reproduction/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Tits are all very active birds, and this one is no different.",
+      "on": [
+       "wp:Behavior_and_Reproduction/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It may mix with other kinds of bird. Often enough it is seen beside goldcrests and firecrests, or with warblers of much the same size: the greenish warbler and the wood warbler are two of them.",
+      "on": [
+       "wp:Behavior_and_Reproduction/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It does not crowd into colonies, yet it rarely strays far from others of its kind. One nest may be a few tens of metres from the next, or a few hundred.",
+      "on": [
+       "wp:Behavior_and_Reproduction/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its calls are like the blue tit’s. One of them is a scolding sound.",
+      "on": [
+       "wp:Calls/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "People have described its song as something between the crested tit’s and the blue tit’s.",
+      "on": [
+       "wp:Calls/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-RUA",
+      "kind": "lives",
+      "ruled": "Siberia",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "a native of Siberia",
+       "to": "a native of Siberia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "it frequently strays into",
+       "to": "such as Russia and Poland"
+      },
+      "why": "the book says the bird “strays into” these lands: lands of a stray, not lands it lives in"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "it has been known to penetrate",
+       "to": "so far south as Germany"
+      },
+      "why": "the book says only that the bird “has been known to penetrate” so far: a stray, and the far end of its straying"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The 1837 book calls the bird a native of Siberia, and the Asian part of Russia is filled whole for that word. Russia, Poland and Germany stand in the book only as lands the bird strays into, and are not drawn from it.",
+    "on": [
+     "range1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds and stays all year in Pakistan, Manchuria, the north-west of China, Central Asia and the whole of Russia.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Migration is not its way: most of the birds stay where they are, as residents.",
+      "on": [
+       "wp:Habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Some records of it come from elsewhere in Europe too, among them from Austria, Poland, Sweden and Finland.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1837 book calls it a native of Siberia. From there, it says, the bird often strays into the north of Europe, into Russia and Poland, and has been known to get as far south as Germany.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The Asian part of Russia is filled from an 1837 book, which names Siberia. The rest of Russia (its European part and Kaliningrad), the north-west and the north-east of China (the sentence says Manchuria) and Pakistan are marked for a sentence of Wikipedia’s; the old book has the bird only stray into Russia in Europe. Central Asia, named in the first line below, is a region and not one land, and is not drawn. Austria, Poland, Sweden and Finland (some records, the article says) and Germany (reached by a stray, the old book says) stay plain.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "su-RUE",
+      "su-RUK"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Russia"
+     }
+    },
+    {
+     "area": "CN-region-northwest-china",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p2/s1",
+      "from": "northwest China"
+     }
+    },
+    {
+     "area": "CN-region-northeast-china",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Manchuria"
+     }
+    },
+    {
+     "area": "PAK",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Pakistan"
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Wikipedia’s article calls it widespread and common where it breeds.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A sitting bird stays put. Disturbed, it defends itself, with hissing and biting for example.",
+      "on": [
+       "wp:Habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In western Russia it breeds with the blue tit, and not rarely. The birds that come of it are called Pleske’s tits, and were once counted as a species of their own.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In 1837 a book on the birds of Europe had to say that nothing was yet known of its nest or eggs.",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "The book’s reason: naturalists had had very little to do with the remote countries where it lives.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Peter Simon Pallas described it in 1770.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "For many years its scientific name was Parus cyanus. The 1837 book uses that name, and adds a French one: Le Mésange azurée.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In 2005 a study of the tits’ DNA pointed to Cyanistes as an early branch off the line of the other tits. So it is better treated as a genus of its own than as a part of Parus.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Central Asia’s birds, called the yellow-breasted tit, are sometimes counted as a subspecies of this one.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "France and Germany each have records of birds that are part azure tit and part blue tit.",
+   "on": [
+    "wp:Behavior_and_Reproduction/p1/s1"
+   ],
+   "why": "the article ties such birds to escapes and strays; the fun fact tells the mixing once, from the sentence about western Russia"
+  },
+  {
+   "say": "It does not live in close colonies as golden weavers do.",
+   "on": [
+    "wp:Behavior_and_Reproduction/p1/s1"
+   ],
+   "why": "a comparison with another bird; the line on colonies and on how far apart the nests lie says enough"
+  },
+  {
+   "say": "It belongs to the order Passeriformes.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "a name of a large group that tells a child little about this bird"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Azure tit”, the revision of 27 August 2026: nothing in it gives one. Wikidata, item Q499283, revision 2569435095: no mass. Gould, 1837, vol. 3, the account of the Azure Tit: the plumage is described and no measure is given."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Azure tit”, the revision of 27 August 2026: nothing in it gives one. Wikidata, item Q499283, revision 2569435095: no wingspan. Gould, 1837, vol. 3, the account of the Azure Tit: the plumage is described and no measure is given."
+  }
+ ],
+ "doubts": [
+  "Russia: the 1837 book knew the bird in Europe’s Russia only as a stray from Siberia; the article of today has it breed and stay all over Russia. The map fills the Asian part from the book’s Siberia, and the European part with Kaliningrad from the article’s sentence, marked as Wikipedia’s, so that the land stands whole; the Range tells both.",
+  "The book’s words are that the bird often strays into Russia and Poland. Often is more than once or twice, yet a bird that strays is a stray: the page leaves these lands unfilled from the book. Poland stays plain, since the article too has only records there.",
+  "Manchuria is drawn as the north-east of China, the land that old name stands for; the map’s set has no area called Manchuria. Somebody may read the old name wider or narrower.",
+  "Central Asia is named by the article as a region; it is not drawn, and the line under the map says so.",
+  "The sentence that names the breeding lands and the one about records in the rest of Europe stand as one sentence in the pinned text (no space after the full stop); both are cited by the one place.",
+  "The clutch: one sentence gives about 10 in digits, another about ten in words; they agree. Wikidata’s litter size of 8.8 is by its look a mean, and a count with a fraction is not shown.",
+  "The days on the eggs: the article gives 13 to 14. Wikidata’s 13 days rests on a work this site links and never copies, and is not shown.",
+  "The article writes the calls and the song out in letters; the page says only what they are like, in plain words.",
+  "What kind of eggs the bird eats, the food sentence does not say; the page says no more than it does.",
+  "The yellow-breasted tit of central Asia is only sometimes counted with this bird, the article says. The article still names Central Asia and Pakistan for the azure tit, so Pakistan is filled.",
+  "The article names a hybrid by a scientific name in quotation marks; the page uses the English name from the Taxonomy sentence and shows no quoted words of Wikipedia’s."
+ ]
+}

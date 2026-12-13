@@ -1,0 +1,834 @@
+{
+ "bird": "Anthochaera carunculata",
+ "slug": "red-wattlebird",
+ "name": "Red Wattlebird",
+ "sources": {
+  "wikipedia": "Red_wattlebird",
+  "wikidata": "Q607540"
+ },
+ "why": [
+  "The lead is the pair of red wattles, which stand in the bird’s name: the article calls them distinctive, and the 1848 book, whose name for the bird is the Wattled Honey-eater, describes one in words worth quoting.",
+  "Where the sources give numbers they are drawn: the weights of the two sexes, which are Wikidata’s, on one ruler, and the bill against the bristled part of the tongue on another. The map is the book’s three lands with two more from the article; Queensland is left plain, because the article names only a small corner of it."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The red wattles",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "On each side of its neck dangles a distinctive wattle of pinkish red.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p1/s8"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1848 book calls it the Wattled Honey-eater, and says the colonists called it the Wattle Bird. Under the eye it describes silvery white, behind that a bare flesh-coloured spot, and below the spot:",
+      "on": [
+       "H:s",
+       "name8",
+       "look1"
+      ]
+     },
+     "more": {
+      "id": "lead2q",
+      "quote": "look1",
+      "from": "a short pendulous wattle",
+      "to": "pinky blood-red colour"
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A young bird’s wattles are much less prominent, and its eyes are brown. A grown bird has red eyes.",
+      "on": [
+       "wp:Description/p3/s2",
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "33–37",
+        "unit": "cm",
+        "as": "33–37 cm",
+        "on": [
+         "wp:lead/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy, on average",
+       "stat": {
+        "id": "weight",
+        "fig": "100–120",
+        "unit": "g",
+        "as": "100–120 grams",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male’s weight",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:1"
+        }
+       },
+       {
+        "label": "A grown female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:2"
+        }
+       }
+      ],
+      "note": "Both are Wikidata’s figures; the male’s is the larger."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its feathers are mainly grey-brown. The chest is streaked with white, and low on the belly is a large patch of bright yellow.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "big1",
+      "say": "Among the honeyeaters of Australia only the yellow wattlebird is larger. Of all the world’s birds that feed on nectar, it ranks among the largest.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its most common habitat is open forest and woodland where eucalypts are generally the main trees. Forests with plenty of shrubs or grass under the trees hold more of them.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In towns it is plentiful: in gardens, parks and reserves, on golf courses, in orchards and vineyards.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s5"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high up it goes",
+       "stat": {
+        "id": "alt",
+        "fig": "1,900",
+        "unit": "m",
+        "as": "up to 1,900 m",
+        "on": [
+         "wp:Distribution_and_habitat/p3/s6"
+        ],
+        "q": "up to"
+       },
+       "whose": "Above sea level."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/dripping-honey",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "honey",
+        "to": "honey"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "berries",
+        "to": "berries"
+       }
+      }
+     ],
+     "tiles_note": "The three words are an 1848 book’s: it has the bird searching among the flowers for this food, and eating berries occasionally. A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Nectar is its main food. It looks for it mostly in trees: it climbs along the branches, not the trunk, and pushes its bill into the flower-heads.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It usually catches insects, with other small creatures, by hawking: taking them on the wing. Berries and other fruit are eaten as well.",
+      "on": [
+       "wp:Feeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its bill’s length, on average",
+        "stat": {
+         "id": "bill",
+         "fig": "23.5",
+         "unit": "mm",
+         "as": "23.5 millimetres",
+         "on": [
+          "wp:Description/p1/s11"
+         ]
+        }
+       },
+       {
+        "label": "The tongue’s bristled part",
+        "other": true,
+        "stat": {
+         "id": "brush",
+         "fig": "17",
+         "unit": "mm",
+         "as": "17 mm",
+         "on": [
+          "wp:Feeding/p5/s1"
+         ]
+        }
+       }
+      ],
+      "note": "That part of the tongue bears around 120 bristles."
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "The tongue can stretch well past the bill’s tip. Its end is split into a kind of brush, whose bristles, more than a hundred of them, soak nectar up.",
+      "on": [
+       "wp:Description/p1/s14"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p3/s1",
+        "from": "two or three"
+       },
+       "whose": "That is the normal number.",
+       "also": {
+        "label": "An 1848 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size1",
+         "from": "two or three in number",
+         "to": "two or three in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days until hatching",
+       "stat": {
+        "id": "incub",
+        "fig": "16–21",
+        "unit": "days",
+        "as": "16–21 days",
+        "on": [
+         "wp:Breeding/p3/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest has the shape of a cup. Sticks and leaves make the walls; the lining is bark, grass and hair. It sits 2 to 16 metres above the ground, usually in a fork of a tree’s branches, and the tree is generally a eucalypt.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1848 book found nests on the level branches of Angophoras: large and round, made of small sticks and lined with fine grasses.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pinkish with spots of pale brown and lavender, and measure 33 mm by 22 mm.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Normally both parents sit on the eggs. Once hatched, the young need 15–20 days to fledge; then both parents go on feeding them for 2–3 weeks more.",
+      "on": [
+       "wp:Breeding/p3/s3",
+       "wp:Breeding/p3/s9"
+      ]
+     },
+     "more": {
+      "id": "season",
+      "say": "Nesting takes place from July to December, and now and then outside those months when conditions are good. An 1848 book says it breeds in September and October.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "range3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is territorial and aggressive. It defends its nest and its food from other birds: it calls at them, snaps at their tails or flies at them.",
+      "on": [
+       "wp:Behaviour/p2/s1",
+       "wp:Behaviour/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It can mob and chase birds larger than itself too: the Australian magpie, the laughing kookaburra, crows, ravens and currawongs, and even small birds of prey.",
+      "on": [
+       "wp:Behaviour/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "While breeding it lives alone, as a pair or as a small family group. For the winter larger groups form: as many as several hundred birds together.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It is noisy, with a whole range of raucous calls. A pair appears to duet, above all where there is food: he cackles loudly and she whistles.",
+      "on": [
+       "wp:Call/p1/s1",
+       "wp:Call/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "voice2",
+      "say": "An 1848 book has it utter, with its throat puffed out, “a harsh disagreeable note”.",
+      "on": [
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "AU-SA",
+       "AU-WA",
+       "AU-NSW"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habits1",
+       "from": "equally as abundant in Southern and Western Australia",
+       "to": "as in New South Wales"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habits1",
+       "from": "the whole of the southern portion of the continent",
+       "to": "the whole of the southern portion of the continent"
+      },
+      "why": "a part of the continent told by a direction; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habits1",
+       "from": "it does not inhabit Van Diemen’s Land",
+       "to": "it does not inhabit Van Diemen’s Land"
+      },
+      "why": "the book says the bird does not live there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "all the high gum-trees around Adelaide",
+       "to": "most parts of the interior"
+      },
+      "why": "a town, and a stretch of country told by where it lies; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest1",
+       "from": "the Upper Hunter district",
+       "to": "the Upper Hunter district"
+      },
+      "why": "a district; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "New South Wales, South Australia and Western Australia are each filled whole, though the 1848 book speaks of the southern portion of the continent. Its “Southern … Australia” is drawn as South Australia. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "habits1",
+     "habitat1",
+     "nest1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AU-VIC",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Victoria"
+     }
+    },
+    {
+     "area": "AU-ACT",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s3",
+      "from": "Australian Capital Territory"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "New South Wales, South Australia and Western Australia are filled from a book of 1848, whose “Southern … Australia” is drawn as South Australia. Victoria is filled for one sentence of Wikipedia’s, the Australian Capital Territory for another. Of Australia only these five lands are filled, each of them whole, though the bird is one of southern Australia and the first line below names only the south-west of Western Australia. Queensland is left plain: that line names only its south-east. Tasmania, where the yellow wattlebird takes this bird’s place, is not filled; nor is New Zealand, where it is only a rare vagrant.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is native to southern Australia: the south-west of Western Australia, South Australia, Victoria, New South Wales, and Queensland’s south-east.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In Tasmania the yellow wattlebird takes its place.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "An 1848 book says it does not live in Van Diemen’s Land, and that nobody had yet found out how far north it went.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Over much of its range it seems to stay all year, but little is known of its movements. It seems to travel to where banksias and eucalypts are flowering, to feed.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "A stray bird has reached New Zealand only rarely: there are two confirmed records, from 1865 and 1885, and an unconfirmed report from 1938.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Clearing of land and undergrowth harms it, and it has vanished from some places changed in that way. All the same it lives over a wide range and in large numbers, and its decline is not rapid.",
+      "on": [
+       "wp:Interactions_with_people/p1/s1",
+       "wp:Interactions_with_people/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Cats and dogs regularly kill red wattlebirds, and cars hit them on roads.",
+      "on": [
+       "wp:Interactions_with_people/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "anage-life",
+      "ds": "life"
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "People once shot it widely: to eat, for sport, or because they thought it a pest in orchards or vineyards.",
+      "on": [
+       "wp:Interactions_with_people/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "On the holly-leaved banksia it goes for the yellow flower-heads. They hold much more nectar than the older, red ones.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Now and then red wattlebirds raid orchards and vineyards. They pierce the fruit, grapes, figs or olives for example, and take out the juice or the flesh.",
+      "on": [
+       "wp:Interactions_with_people/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The young get manna to eat, which is plant sap that has crystallised. They get insects too: flies, bugs and beetles, for example.",
+      "on": [
+       "wp:Breeding/p3/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The first description of it was printed in 1790, in a journal by the surgeon John White. There it is the “wattled bee-eater”.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Its scientific name joins Greek words for “flower” and “enjoy” with carunculata, from a Latin word for a small bit of flesh.",
+      "on": [
+       "wp:Taxonomy/p1/s8",
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In south-western Australia the local indigenous people gave it names that sound like its calls. Djoongong, doongorok, durdal and wodjalok are four that were recorded.",
+      "on": [
+       "wp:Taxonomy/p2/s3",
+       "wp:Taxonomy/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It has also been called chock, what’s o clock, muttonbird, barkingbird and gillbird.",
+      "on": [
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1848 book found it very numerous in the high gum-trees around Adelaide, and in the apple-tree flats and eucalyptus forests of New South Wales.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the page ran long; the book’s places stand in the box of the map"
+  },
+  {
+   "say": "An 1848 book calls its flight slow and uneven, and seldom long.",
+   "on": [
+    "habits3"
+   ],
+   "why": "the article describes the flight otherwise (see the doubts); Behaviour keeps to what the bird does to other birds, and its voice"
+  },
+  {
+   "say": "An 1848 book says it is usually seen in pairs, and that the males are very pugnacious.",
+   "on": [
+    "habits2"
+   ],
+   "why": "the article’s lines say as much of pairs and of fighting; the page ran long"
+  },
+  {
+   "say": "An 1848 book writes a name of the Aborigines of Western Australia as Djung-gung.",
+   "on": [
+    "range2"
+   ],
+   "why": "the page ran long; the article’s four recorded names stand under Its names"
+  },
+  {
+   "say": "An 1848 book gives the eggs a reddish buff ground colour, thickly dotted with deep chestnut, umber and reddish brown, and measures them in inches and lines.",
+   "on": [
+    "size1"
+   ],
+   "why": "the article’s colours and its measure in millimetres stand on the face; a “line” as a measure would need explaining, and no source in hand explains it"
+  },
+  {
+   "say": "An 1848 book says the sexes can be told apart only by the female’s smaller size.",
+   "on": [
+    "size2"
+   ],
+   "why": "the page ran long; the ruler of Wikidata’s two weights shows the smaller female"
+  },
+  {
+   "say": "It goes first to flowers that give plenty of nectar: banksias, eucalypts, emu bushes and grasstrees.",
+   "on": [
+    "wp:Feeding/p1/s4"
+   ],
+   "why": "the page ran long; the fun fact on the banksia’s yellow flower-heads says the same more sharply"
+  },
+  {
+   "say": "A field study found that nectar took up twice as much of its feeding time as insects did.",
+   "on": [
+    "wp:Feeding/p1/s9"
+   ],
+   "why": "one study in one mountain range; the first Food line says that nectar is the main food"
+  },
+  {
+   "say": "At a place with two kinds of kangaroo paw, 97% of the birds were seen feeding on the one kind that was then at its peak of flowering.",
+   "on": [
+    "wp:Feeding/p2/s3"
+   ],
+   "why": "needs two plant names and two months to be told truly; too long for a fun fact"
+  },
+  {
+   "say": "The pallid cuckoo is often a parasite of its nests, the Pacific koel less commonly.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s1"
+   ],
+   "why": "the sentence does not say how the cuckoo uses the nest, and the page may not add it; Nesting is full"
+  },
+  {
+   "say": "In northern Victoria, in the year 1924, a writer called it very wary, because people prized its meat and shot it.",
+   "on": [
+    "wp:Interactions_with_people/p1/s4"
+   ],
+   "why": "the line on the shooting says the same without the year; the page ran long"
+  },
+  {
+   "say": "In Sydney and in Adelaide the breeding numbers have gone up.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s8"
+   ],
+   "why": "the page ran long; two cities, and no figure"
+  },
+  {
+   "say": "A year brings one or two broods; chicks hatch nearly naked and open their eyes at about a week.",
+   "on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p3/s5",
+    "wp:Breeding/p3/s8"
+   ],
+   "why": "the page ran long; Nesting keeps the clutch, the days to hatching and the weeks of feeding"
+  },
+  {
+   "say": "People have described the male’s cackle as sounding like hiccups, coughing or squawking.",
+   "on": [
+    "wp:Call/p1/s4"
+   ],
+   "why": "the page ran long; the 1848 book’s harsh note stands under the line on the voice"
+  },
+  {
+   "say": "Three subspecies are counted; its nearest relative is Tasmania’s yellow wattlebird.",
+   "on": [
+    "wp:lead/p1/s7",
+    "wp:Taxonomy/p4/s1"
+   ],
+   "why": "needs “subspecies” explained; the yellow wattlebird stands under Size and under Range already"
+  },
+  {
+   "say": "It has been kept in aviaries in Sydney: easy to look after, though with other cage birds it can turn very aggressive.",
+   "on": [
+    "wp:Interactions_with_people/p2/s1",
+    "wp:Interactions_with_people/p2/s2"
+   ],
+   "why": "about keeping birds more than about the bird; three fun facts stand already"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Red wattlebird”, the revision of 26 August 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q607540, as it stood on 15 November 2026: none. Gould, 1848, vol. 4, the passages of the bird’s account on its unnumbered page: none."
+  }
+ ],
+ "doubts": [
+  "The clutch: the article and the 1848 book agree on two or three. The article’s figure stands as Wikipedia’s own words, because in its sentence six words of colour stand between the numbers and the word “eggs”, too many for a figure’s box. The article says “normally”; no line of the page drops that for the eggs’ colour or the sitting. Wikidata’s “litter size” of 2, from a paper on clutch sizes, is not shown.",
+  "The weight: the article gives an average of 100–120 g; Wikidata gives 114 g for a grown male and 99 g for a grown female, from a handbook of Australian birds. The female’s figure lies just under the article’s span. Both are shown, each as its source’s.",
+  "Days on the eggs: Wikidata’s 18 days names the Handbook of the Birds of the World as its source, a work this site links and never copies; it is not shown, and lies inside the article’s 16–21 days.",
+  "The sexes: the article calls them similar in size and gives nearly the same lengths; the 1848 book says only the female’s smaller size tells them apart, and Wikidata’s weights have her lighter. The page shows the weights and does not say which is right.",
+  "The eggs: the 1848 book has a reddish buff ground with chestnut, umber and reddish-brown dots, the article pinkish eggs with pale brown and lavender spots. The article’s stands on the face, the book’s among the candidates. The book’s measure is in inches and lines and is not turned into metric.",
+  "The season: the 1848 book says September and October, the article July to December. Both are shown in one small line, each named.",
+  "The nest’s place: the 1848 book found nests on horizontal branches, and in Western Australia in open bushes; the article says usually a fork of the branches. Each is told as its source’s.",
+  "The flight: the 1848 book calls it slow, uneven and seldom long; the article has the bird fly straight or a little wavily, gliding and flapping by turns. Neither is shown.",
+  "The mouth: yellow inside in the 1848 book, orange in the article. Not shown.",
+  "“Honey” under the first food picture is the 1848 book’s word for what the bird takes from flowers; the lines say nectar, as the article does.",
+  "“Hawking” is the article’s word; the page adds in its own words that it means taking prey on the wing. No source in hand explains the word.",
+  "Van Diemen’s Land: a first wording said that this was Tasmania’s name in 1848. No source in hand says so, a second reader doubted it, and the gloss was taken out; the book’s line now stands right under the article’s line on Tasmania and names the land as the book does.",
+  "Who described it first: the article’s opening names John White, 1790; its Taxonomy adds that George Shaw is thought to have written the descriptions that White’s book prints. The page says only where and when the description was printed.",
+  "The map, the book’s fills: “Southern … Australia” is read as the colony of South Australia (the next passage speaks of Adelaide), “Western Australia” and “New South Wales” as the lands of those names; each is filled whole. The book’s wider words, the whole southern portion of the continent, name no area and are not drawn. Australia is filled in these parts only, not whole.",
+  "The map, New South Wales: a second reader remarked that the colony of that name was larger in 1848 than the state is today. No source in hand says how far it reached; the map fills the area that bears the name now, as the rule of names asks.",
+  "The map, Wikipedia’s fills: Victoria, which the article says the bird is found across; the Australian Capital Territory too, of which it says the bird goes lower down for winter there; in the map’s set that territory is a land of its own inside New South Wales. Both by the clause “named”.",
+  "The map, Queensland: the article names only its south-east, south of two places near the coast. That corner is small beside the state, and the state is left plain, as the ruling on a small part of a large land allows; filled whole it would carry the bird into the tropics. The line under the map says so.",
+  "The map, Tasmania and New Zealand: Tasmania is plain (the book says the bird does not live there; the article has the yellow wattlebird there instead). No “not here” is set: no fill of the book’s covers it. The frame that the map’s rule picks for these fills ends near the north coast of Tasmania, so the picture shows little of the island. New Zealand has only vagrants and is not filled.",
+  "The lead’s first line: a first wording called the wattles the bird’s distinctive mark; a second reader took that for its one mark, so “distinctive” now stands before the wattle, as in the article.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article’s two sentences say the same and name no year.",
+  "A wingspan was looked for and not found; the card prints 49 cm, which is the game’s.",
+  "AnAge: the data set’s row gives an adult weight of 102.55 g and a longest life on record of 13.3 years, in the wild. The weight is not shown, because the page has the article’s average and Wikidata’s two weights; the three do not agree to the gram. No source of the page gives an age, so the longest life stands as the smaller line under the Conservation line on cats, dogs and cars: that part has its four tiles.",
+  "Length: the page stands at the upper end of the guide’s aim; what was cut for it is among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s7",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Interactions_with_people/p1/s2",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year; the first Conservation line takes from it why the bird is not counted as threatened"
+  }
+ ]
+}

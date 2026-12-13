@@ -1,0 +1,1238 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A small bird, one of the New World warblers. An 1888 book sums up its look: mostly cerulean blue above, with a yellow breast and belly.",
+   "key_sha256": "1084f67f3aa9500aeab520b44c51c5844a18cd06005c80ad854049f898dbb501",
+   "note": "The content matches: 'New World warblers', 'this small bird', 'mostly cerulean-blue, the breast and belly yellow'. But the grounds date the volume '1888–89', and calling it 'An 1888 book' narrows that span.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "name3"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The same 1888 book says that its Guarani name, according to Azara, is “Pitiayume”, and that this means little yellow-breast.",
+   "key_sha256": "08792d0e27865550ff95a81686c3622ab6a499d123023f4c4b5be40fc9ae2873",
+   "note": "'Its Guarani name, according to Azara, is “Pitiayume,” which means little yellow-breast' is rendered faithfully. The source is dated '1888–89', so 'the same 1888 book' narrows the year.",
+   "rests_on": [
+    "name3"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 11 cm",
+   "key_sha256": "29fd493489b25dbeeaeab48cf766b210bad19af1074266c0d6433404d244e660",
+   "note": "'about 11 cm […]': the hedge, number and unit are kept, and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 6.5–8.0 g",
+   "key_sha256": "681adf44223aa58124e6f49b24469d1d270d9fa7b077b1407cb3ce2585b3d08d",
+   "note": "'weighs 6.5 to […]': the span and unit match, and the figure is the weight.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "look-m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown males of the subspecies nigrilora are mostly blue-grey on the head and above, with a small black mask, an olive patch on the back and two white wing bars.",
+   "key_sha256": "6ec6209505f8eef4f8e83c182f2c7551b925a8a38d09e8560a3aebbc2b4a80ba",
+   "note": "'Adult males of […]… small black mask', 'upperparts also mostly blue […]', 'white tips… show as two […]'. Leaving out the lores is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "look-u",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Below, such a male is yellow down to the belly, with a strong wash of orange on flanks, upper breast and lower throat. The belly and the coverts under the tail are white.",
+   "key_sha256": "79dae4ff6cee4b7de26ddba7d08ba38bee7ba1964f90230deb31c77c275b9628",
+   "note": "'throat and underparts […]' and 'belly and undertail […]'.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "look-f",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown females look like the males but are duller all over. They have no black mask, and little orange below or none.",
+   "key_sha256": "dd4878626fa0d33f948e185d4c9cbabf9199663a5725afebec7943b6266215a0",
+   "note": "'similar to males […]' and 'lack the black […]'.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in many kinds of country, semi-arid to humid. Most of these are wooded and fairly open.",
+   "key_sha256": "b1b1824a5ba9781ddb4adb6e34ebd41f6fcfcdde36980785f1cc301e1c9e34a5",
+   "note": "'inhabits a variety […]'. 'Wooded' and 'fairly open' are plainer words for the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among them are woodland, gallery forest, secondary forest, and clearings and edges of denser forest.",
+   "key_sha256": "4aaf2138411be461b625a6e35b35481454bae7630f76468506f81cd668c74f45",
+   "note": "'woodlands, the edges […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It turns up less often in scrubland. Very humid evergreen forest of the tropical lowlands it generally shuns.",
+   "key_sha256": "9a4abeef27062ba852c593cb0bc40387529933f7c6627a985480d8d9cd3a2e6a",
+   "note": "'less often occurs […]'. Both hedges are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "alt-mx",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly, in Central America and Mexico: 2,000–2,500 m",
+   "key_sha256": "99be94b114b565dea206a18b081b2b9f3673a9778143ff4813d14fe770286bf3",
+   "note": "The ground says 'mostly ranges between […]. The line keeps the hedge 'mostly', the span and the unit.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s6"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "alt-co",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height reached in Colombia: up to 2,600 m",
+   "key_sha256": "4579ee8e2ac3b3dc2ac00dbc54bf0b626b2984731c907b6cc2fe316ec7b02287",
+   "note": "The ground says 'It reaches 2,600 […]'. 'Up to 2,600 m' is a fair plain rendering of 'reaches'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s8"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "alt-br",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height reached in Brazil: 2,500 m",
+   "key_sha256": "bbc373c766adc0cfd92354559c34272ab7db264af7340a12148f65a9f8347107",
+   "note": "The ground says 'reaches ... 2,500 m […]'. The figure, the unit and the place match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s8"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects are most of its food, as larvae and as adults.",
+   "key_sha256": "3ae08fa9c03910dfa125afb9b8f453a437220c1aa5d84ef7d95fd07d1644f502",
+   "note": "The ground says 'feeds mostly on […]'. The line keeps 'mostly' as 'most of its food'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Berries, other arthropods and the sweet liquid that plant lice give off are eaten too.",
+   "key_sha256": "e7915b94a34581de964675bfc8a727b8424f948267e17ba3efdcf3219d60f2ee",
+   "note": "The ground says 'also feeds on […]'. The line only uses plainer words.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most prey is picked off leaves. It has also been watched catching winged termites in the air.",
+   "key_sha256": "b46582eb3fce128d8201ac88f60c0b01f646fc2cbf1454473d7b61d3421ab48a",
+   "note": "The ground says 'takes most prey […]'. The line keeps 'most' and the observed instance.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: about 3 eggs",
+   "key_sha256": "191884722fd845750254b52fb8e79c1547a6e8f309158e611abdab932cf03f32",
+   "note": "The ground says 'Eight clutches averaged […]'. The figure is an average of eight clutches, but the name 'Eggs in a clutch' presents it as the usual clutch size.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "nest-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high nests were found: 2–13 m",
+   "key_sha256": "e339ce5d446588e89cb8e469225002c3584fb479a4e1640951be384459cb24ad",
+   "note": "The ground says 'Nests have been […] ... above the ground'. The name and the span match.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its nest is mostly a dome: of the nests known, most were hollowed out inside epiphytes, with a lining of hair and fine plant fibres.",
+   "key_sha256": "ae9367ea911b3a70450b364a3772930fd453eeb91bb071f02c86dae2d37bd53c",
+   "note": "The ground says 'Most known nests […]'. The opening clause 'Its nest is mostly a dome' drops 'known' and generalizes from the nests found to the species.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Open cups are known as well, but only a few.",
+   "key_sha256": "1011f2f6a46c70737af1ad0f5427d08255cadaf87b796d412d23c992407f3bfb",
+   "note": "The ground says 'A few open […]'. 'Known as well, but only a few' matches it.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each egg is white, speckled and spotted with dark marks.",
+   "key_sha256": "e21c8cb8ca0846df18db6b6f79edf52cd2758bc6f00210c6f27011e890508510",
+   "note": "Matches \"The eggs are […]\"; \"each egg\" only restates that general description.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female broods; both parents bring food to the nestlings.",
+   "key_sha256": "5bee63fb5123b4bc536b7138728610031a4159227248330ceb855ae0ae23e333",
+   "note": "\"The female along [alone] broods and both […]\". Leaving out \"alone\" is an omission, not an addition.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The males sing. The females apparently do not.",
+   "key_sha256": "cfb83acb01cc5bd2912f9b7a048b215bba8368f6672ba354cfd5bef51f4f79e7",
+   "note": "\"Male tropical parulas […]\". The hedge \"apparently\" is kept.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "voice-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The writer of an 1888 book never heard it sing, nor utter any note but a very feeble chirp.",
+   "key_sha256": "9ed2b9b2a74b02a091ad818300eabd960bc3dad9deac0dad787d7335f8489030",
+   "note": "The words match \"never heard it sing or utter any note beyond a very feeble chirp\". But the grounds date vol. 1 to \"1888–89\" and name two authors (Sclater and Hudson), so \"an 1888 book\" and \"the writer\" are narrower than the grounds show.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The northern subspecies has two general types of song. Further south, songs are more complex and less buzzy.",
+   "key_sha256": "a763a50888a9e8ca6f8680d44bdeef7d9f0958f0d527251567cddb1c83007a76",
+   "note": "\"two general song types\" in the northern subspecies, and further south \"songs […]\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "social",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In nesting time it typically feeds alone or in pairs. At other times it often joins flocks of mixed species.",
+   "key_sha256": "b68f4b8abaf44c6310c66bbaa1660ded968ff19eabe4e40c7882b2f305644d36",
+   "note": "\"typically forages singly […]\" and \"often joins mixed […]. Both hedges are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s6",
+    "wp:Feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "South America is filled whole for the book’s word, but for Chile and the Falkland Islands. Buenos Ayres, which the book names as the southern end of its migration, is not drawn by itself.",
+   "key_sha256": "6f6fc321623fd779bd6097accc31b764af98c1a19e6e356f41f898969ea40ef4",
+   "note": "The legend shows Lives: South America (\"Hab. South America\") and Not here: Chile, Falkland Islands. Buenos Ayres is listed as \"Named in the book, not drawn\", matching \"Its migration extends south to Buenos Ayres\".",
+   "rests_on": [
+    "range1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found in Texas, in Mexico and in every country of Central America, then on through every mainland country of South America, and on Trinidad.",
+   "key_sha256": "9756c18fcee3b9300f9c663d5d4b4ffe2c3fcbae5177b3229ef5668a9d2fa7e9",
+   "note": "\"found in the […]\" and \"range continues in […] ... on Trinidad\". The Chile vagrant hedge is dropped here but is restated in the very next line (rng1b).",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the basin of the Amazon, though, the bird is essentially absent; Chile and the Falkland Islands see it only as a vagrant.",
+   "key_sha256": "58f69d62502b6e11f1791a6d07f31fc9eed1226d638858be1f7c89f22460bd05",
+   "note": "\"essentially absent from […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over most of its range it stays all year. Most that nest in Texas and in Mexico’s far north move south; where they winter is not known. Some stay.",
+   "key_sha256": "f5cd3652d7ae9f56f9558377414c8bad903760e01a5ba7f57d7a9c0206c16cd2",
+   "note": "\"year-round resident […]\"; \"Some remain year-round\".",
+   "rests_on": [
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book says its migration reaches south to Buenos Ayres, and calls it a rare bird there.",
+   "key_sha256": "671225299ffa94725bfb43bbdab632033d21c5a24e200718c0d076afc6a9133a",
+   "note": "The book says \"Its migration extends south to Buenos Ayres … but it is a rare bird\". The grounds date vol. 1 to 1888–89, and \"1888\" fits the start of that span.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The IUCN assesses the “Socorro parula” by itself and judges it Near Threatened; the other tropical parulas it has assessed as Least Concern.",
+   "key_sha256": "c961c214a97c2bd3617342d42d093d863fedcee5490c5039cc4c95da7ae53a19",
+   "note": "The grounds say the IUCN \"has separately assessed […]'\", that \"It is judged […]\", and that S. pitiayumi \"(less […])\" is of Least Concern.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is extremely large. At least 20 million grown birds are estimated to be alive, and that number is believed to be shrinking.",
+   "key_sha256": "5f23c77ba66a82c418b3559f90fce813c5ef52d996a48493e37a6b1d66daac04",
+   "note": "The grounds say \"extremely large range […]\". The line keeps the hedges \"estimated\" and \"believed\".",
+   "rests_on": [
+    "wp:Status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No immediate threat to it has been identified.",
+   "key_sha256": "4473b6afb48dd09ceafe3031bfdb0930037bb4f2e299484e5142ad9a16bb345e",
+   "note": "The grounds say \"No immediate threats […].\"",
+   "rests_on": [
+    "wp:Status/p1/s8"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The range of the “Socorro parula” is very small, and cats and rats gone wild prey on it: that is its main threat.",
+   "key_sha256": "0eae7aaf8bf6f46f9ba2d1c383dfe5705d769bef0ac2a10244259ddc9b070f4e",
+   "note": "The grounds say \"It has a […]\" and \"The primary threat […].\" The line says this of the Socorro parula, as the grounds do.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s3",
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1888 book could find out nothing about its nesting habits.",
+   "key_sha256": "30acda989355fc033f99f9ece64c1acb258e11bc4a59b644081a142176ccc4a8",
+   "note": "The book's writer says \"I have been unable to find out anything about its nesting-habits\". The grounds date vol. 1 to 1888–89, and \"1888\" fits the start of that span.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long the eggs are sat on, and how long the young take to fledge, is not known.",
+   "key_sha256": "448ddba1203484998b4d0352fe9ba96c360e0d0458aebec14af274f0a16b1c56",
+   "note": "The grounds say \"The incubation period […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Texas has several records of crosses between this bird and the northern parula. Most are from after 2010.",
+   "key_sha256": "6e5d6804036747d151b67ad4f6c44674b8835470462190b50488633e428af2ac",
+   "note": "The grounds say \"multiple eBird records […]\". Leaving out \"eBird\" adds nothing.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its first formal description dates from 1817. The name given then was Sylvia pitiayumi.",
+   "key_sha256": "33147c0cde69bba4a2957ac4d519c9a6f7a89290ea73331a778f0aca2b0b9006",
+   "note": "The grounds say \"formally described in […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Later it was placed in the genus Parula, then in Dendroica. Since 2011, lists have merged both into Setophaga, its genus now.",
+   "key_sha256": "5425802f1d30a6a117d784d11038bd5cfe2b68d776381da77a1592e1e9f7e96a",
+   "note": "The grounds say it was \"sequentially […]\" and \"Beginning in 2011 […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Older English names: tropical parula warbler, Pitiaymi warbler, olive-backed warbler and Sennett’s warbler.",
+   "key_sha256": "562196720a1e6e2e266644b5b0517284308d8187a53b2b768f3a605e7b450b2a",
+   "note": "The source says only that it \"has also borne […]. Calling them \"Older\" names adds an age, or a falling out of use, that the sentence does not plainly state.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s6"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book lists it as Parula pitiayumi and calls it the “Pitiayumi Wood-singer”.",
+   "key_sha256": "e1a32a022056b64f06a49fd159130c24b2e92eea2b395ac3cbf017081bbc0cd7",
+   "note": "The book (Sclater and Hudson, vol. 1, 1888–89, p. 20) heads the entry \"PARULA PITIAYUMI (Vieill.). (PITIAYUMI WOOD-SINGER.)\". The line's 1888 is the first year of the volume's span.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Tropical parula”, the revision of 6 October 2026: no sentence, list or caption gives one. Wikidata, item Q27075912: no wingspan. Sclater and Hudson, 1888, p. 20: the folded wing only (“wing 2·05”).",
+   "key_sha256": "e8ef53bc61b0d8cc2da548703a663a69a7b620f6a379dcaedd42f4b5c76a5a82",
+   "note": "The article has only a length (\"about 11 cm\") and a weight, in its sentences, lists and box alike. Wikidata states only P141 and P181, with no P2050, and the book gives \"total length 4·0 inches, wing 2·05, tail 1·55\": a folded wing, not a wingspan."
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high up it lives. In Central America and Mexico it is also fairly common down to 250 m.",
+   "key_sha256": "2c909e5d4fe3824e14051c13dd26d742d01f7f77bf14f0d566bd5b91a5136f82",
+   "note": "Wikipedia says \"mostly ranges between […]\". \"Fairly common down to 250 m\" keeps both the hedge and the figure.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s6",
+    "wp:Distribution_and_habitat/p3/s8",
+    "wp:Distribution_and_habitat/p3/s8"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Caterpillars” is an 1888 book’s word; “insects” and “berries” are Wikipedia’s words.",
+   "key_sha256": "c3f67766d212c0e8aef4ff59fc0cb64e02c1be49e5669f6ef39fc1bfa676ce47",
+   "note": "\"Caterpillars\" is the book's word (\"in quest of small caterpillars\"), while \"insects\" (\"feeds mostly on […]\") and \"berries\" are Wikipedia's. The beetle picture is held to be a stand-in for \"insects\", as the line says.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "voice2",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Its migration extends south to Buenos Ayres”, and the map does not draw it: an end of its travels (“extends south to”), and a name that no area of the map’s set has.",
+   "key_sha256": "d086ffca65ada2c5995b810dac5e0bacca62b51ec618a79ffa1525afe829b1d9",
+   "note": "\"Its migration extends south to Buenos Ayres\" is a limit of its travels. Buenos Ayres is not one of the areas the map items show (Argentina etc.), and the map lists it as \"Named in the book, not drawn\". The full area set is not given in this item.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "South America is filled from a book of 1888; Texas, Mexico, Central America and Trinidad from sentences of Wikipedia’s. Chile and the Falkland Islands are not filled: only vagrants reach them. The Amazon Basin, where the bird is all but absent, is no area of the map and stays filled. Buenos Ayres, the southern end of its migration in the book, is not drawn by itself.",
+   "key_sha256": "c272ec2ce116c375f2f4e5b91b360cd0ac3a4dd94b31c3f316d26ae2dc26cd7c",
+   "note": "This matches the map's own words: \"Lives: South America, Texas, Mexico, Central America, Trinidad (main part). Not here: Chile, Falkland Islands (Malvinas)\". It also matches \"Hab. South America\", the vagrant sentences, and \"essentially absent from […]\". But map-1 says South America is \"filled whole\", which jars with Chile and the Falklands being unfilled.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s3",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0cfc5369bb224288f04ff20e6b432124fec838c34bd56d0535167681ab20de90",
+   "note": "The book says \"Hab. South America.\" and so names the whole area; under the rule the whole continent is filled. The book's words cover Chile and the Falklands too, even if the book may mean only part of the continent.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Texas”, “Mexico” and “Central America” are filled and listed under “Lives”, for these words of Wikipedia’s: “Texas, Mexico, and every Central American country”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a1c19f9732ca2e4f1d9c9347ce186af43974846ceb75e3d17fac01ea1e16139d",
+   "note": "\"It is found […]\" names each land as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Trinidad”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "cb955056a887d3aece544f8291410f3eab966baf0a85691160ac3da7d5da109d",
+   "note": "\"Its range continues ... on Trinidad\" names Trinidad as part of the range, with no hedge; the vagrant hedge belongs only to Chile and the Falklands.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Chile” and “Falkland Islands (Malvinas)” are left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Chile and in […]”.",
+   "key_sha256": "c0f8efa3641a71082fda0a646891f64255550cf3839f254964e7e1b754a07708",
+   "note": "The sentence says the bird 'has also been […]'. That means it has been recorded there as a stray. It does not plainly say it is missing, so 'the bird is missing there' goes against or beyond the words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The little yellow-breast",
+   "key_sha256": "677000c464725f02d69ac53aa8bfe6fe072353370510778b1612ead4e3a6d6ad",
+   "note": "The 1888–89 book says its Guarani name, according to Azara, is 'Pitiayume', 'which means little yellow-breast'. The title only uses that meaning.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "name3",
+    "name3"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book says:",
+   "key_sha256": "86331d4d21689ab690c084ae1c14a9ceef8de44f7bf00cb06f85cbb7eebcd2f1",
+   "note": "The quoted description with 'total length 4·0 inches' is from Sclater and Hudson, Argentine Ornithology, vol. 1, 1888–89. 'An 1888 book' names the right kind of source and the year it began.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "826d5c2e5da6f0d7947cffb96a716edff962a184313f9e542b44b8a0d867c593",
+   "note": "Everything under the title gives length, weight, and plumage of males and females. 'Size and look' claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "size1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The average of eight clutches. Two to five eggs are known.",
+   "key_sha256": "4febba20792cc488b1b4f47575d85d7edfae5ebc251ddf6d81f8ebea12d30ee3",
+   "note": "The ground reads 'Eight clutches averaged […].' The line keeps both the average of eight clutches and the known span of two to five.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints 'nest: wild', and the label introduces just that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An example, as it has been written",
+   "key_sha256": "1a68a2cae0094bd08a1df33e6246311916a3a99d3608b2ed4e2994b3947f489a",
+   "note": "The ground reads 'An example of […]\"'. The label matches.",
+   "rests_on": [
+    "wp:Vocalization/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A small bird, one of the New World warblers: mostly cerulean blue above, with a yellow breast and belly, as a book of 1888–89 sums it up.",
+   "key_sha256": "a74d29ed872b941469a907c5d39c4d0dc6e0b88c9fc3587ea610b4a5c2f5c772",
+   "note": "The book says \"this small bird is mostly cerulean-blue, the breast and belly yellow\". \"New World warblers\" comes from Wikipedia's \"in the family […]\". The book's attribution reads as covering only the description after the colon.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "name3"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1888–89 says that its Guarani name, according to Azara, is “Pitiayume”, and that this means little yellow-breast.",
+   "key_sha256": "3f4b081bbaacb7cf46790e5d39b978d55a012a81bce43a77b037c3e5345845a3",
+   "note": "The book says \"Its Guarani name, according to Azara, is 'Pitiayume,' which means little yellow-breast.\"",
+   "rests_on": [
+    "name3"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Of the nests known, most were domes, hollowed out inside epiphytes and given a lining of hair and fine plant fibres.",
+   "key_sha256": "47697c475e580ce01e1c2fb19fb27179c4dcb52a5e2f258a1a045477efaa8142",
+   "note": "Wikipedia says \"Most known nests […].\" The hedge \"most\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "voice-book",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "One of the writers of a book of 1888–89 never heard it sing, nor utter any note but a very feeble chirp.",
+   "key_sha256": "14a2e0b2048245a446267937a3e152541a70b9880bd85674c1566843222cff81",
+   "note": "The book says \"I have never heard it sing or utter any note beyond a very feeble chirp.\" The \"I\" is one of the two writers.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "South America is filled whole for the book’s word, but for Chile and the Falkland Islands. Buenos Ayres, the southern end of its migration in the book, is not drawn by itself.",
+   "key_sha256": "2e2a9bf1b2ed70cc5de516b22f6833041dde83d77b931c097a4f9fe5f46db5fe",
+   "note": "The book's \"Hab. South America\" is drawn as South America, with Chile and the Falkland Islands left as \"Not here\". The book's \"Its migration extends south to Buenos Ayres\" matches the map's \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "One of the writers of a book of 1888–89 could find out nothing about its nesting habits.",
+   "key_sha256": "fe786a3a84a0be690907215a90805725b9f8ac36076c3490190a333602958291",
+   "note": "The book says \"I have been unable to find out anything about its nesting-habits.\"",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It has also gone by other English names: tropical parula warbler, Pitiaymi warbler, olive-backed warbler and Sennett’s warbler.",
+   "key_sha256": "39e3dfdb989da824cba4b551ecb9bf7608df919780373eb278ae19d2ccb9a676",
+   "note": "Wikipedia gives the same four names: \"Sennett's warbler […].\"",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s6"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1888–89 lists it as Parula pitiayumi and calls it the “Pitiayumi Wood-singer”.",
+   "key_sha256": "940b3b1bbf12500742f4901bdd8f46aaf7c80c371d5195411a3d2dad16abb62a",
+   "note": "The book's heading reads \"PARULA PITIAYUMI (Vieill.). (PITIAYUMI WOOD-SINGER.)\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Caterpillars” is the word of a book of 1888–89; “insects” and “berries” are Wikipedia’s words.",
+   "key_sha256": "d7028b88c869615a1d1d4873b9a3f3d128dbe56d476e189ff8238bbdfacc0424",
+   "note": "The beetle picture is marked a \"stand-in\" for \"insects\", so \"stands for\" fits. \"Caterpillars\" is the book's word (\"in quest of small caterpillars\"); \"insects\" and \"berries\" are in Wikipedia's sentences.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "voice2",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "South America is filled from a book of 1888–89; Texas, Mexico, Central America and Trinidad from sentences of Wikipedia’s. Chile and the Falkland Islands are not filled: only vagrants reach them. The Amazon Basin, where the bird is all but absent, is no area of the map and stays filled. Buenos Ayres, the southern end of its migration in the book, is not drawn by itself.",
+   "key_sha256": "bd643b6dec904cd930ca2fa11182a18004bef190373fac4dc3a5a80109633502",
+   "note": "Wikipedia says \"in Chile only […]\" is fairly rendered as \"all but absent\". The other fills match the book's \"Hab. South America\", Wikipedia's Texas/Mexico/Central America and Trinidad sentences, and \"migration extends south to Buenos Ayres\".",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Chile” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Chile”.",
+   "key_sha256": "d6dc0d2b2ad1b266c06c9eea3da13fa75752f85f4f3b14b04b3e1b538e032e05",
+   "note": "The sentence says only \"in Chile only […]\". That places Chile outside the regular range, but it records the bird there as a stray, so \"the bird is missing there\" says more than the words carry.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Falkland Islands (Malvinas)” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Falkland Islands”.",
+   "key_sha256": "93957a3d7992566255f2a83f80a634de385275c3be10849b031656433562f020",
+   "note": "The sentence says \"as a vagrant […]\". It records strays there rather than saying the bird is missing, so the \"Not here\" listing with \"missing there\" goes beyond the words.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The little yellow-breast",
+   "key_sha256": "d1eefe407b29c78c14923d3d0789f36542d0f50b5839e5bd890ae8d3cf780382",
+   "note": "The book says its Guarani name \"Pitiayume\" \"means little yellow-breast\", and the parts under the title give this name and the yellow breast. The title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "name3",
+    "name3"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1888–89 says:",
+   "key_sha256": "f3b088010feb35eaa0a379de466e4451d5040c318b800345e75821c1d0384268",
+   "note": "The quoted figure \"total length 4·0 inches\" comes from Sclater and Hudson, Argentine Ornithology, 1888–89, so the source is rightly named as a book of 1888–89.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "452291ea62ab76fd948f6c62cd5e8cfc76b52b4cae7964141d6601eb3704b2a2",
+   "note": "\"Eight clutches averaged […]\" is a figure for eggs per clutch.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eight clutches were counted.",
+   "key_sha256": "c79b1473de74b7edc1f7f2b08751e2196a9a1f24930b9156adc6d79cd5dfe95e",
+   "note": "\"Eight clutches averaged […]\" means the figure rests on eight clutches, which the line states plainly.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "South America is filled whole for the book’s word, Chile and the Falkland Islands with it. Buenos Ayres, the southern end of its migration in the book, is not drawn by itself.",
+   "key_sha256": "b4f2efe49fced0aaf538ffce4635e80759446c185f3738610b342276b32321b5",
+   "note": "The book's \"Hab. South America\" and the map's \"Lives: South America\" support South America filled whole, Chile included. \"Its migration extends south to Buenos Ayres\" and \"Named in the book, not drawn\" support the last sentence. But nothing in the grounds shows that the map's South America area takes in the Falkland Islands, so \"the Falkland Islands with it\" is not carried.",
+   "rests_on": [
+    "range1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "South America is filled from a book of 1888–89; Texas, Mexico, Central America and Trinidad from sentences of Wikipedia’s. Chile and the Falkland Islands, which only vagrants reach, are part of the book’s South America and are not taken out. The Amazon Basin, where the bird is all but absent, is no area of the map and stays filled too. Buenos Ayres, the southern end of its migration in the book, is not drawn by itself.",
+   "key_sha256": "740f8eca8a493f571369f73e74fbf33c4f4c4ec4f8a4ad5be5828db78247caab",
+   "note": "The sources (1888–89 book; Wikipedia for Texas, Mexico, Central America, Trinidad), Chile and the Falklands as vagrant only (\"though in Chile […]\" and Buenos Ayres as the migration's southern end all match. The grounds do not show that the map's South America includes the Falklands, or that the Amazon Basin is no area of the map's set.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "South America is filled whole for the book’s word, and nothing is taken out of it. Buenos Ayres, the southern end of its migration in the book, is not drawn by itself.",
+   "key_sha256": "39524d3e592c0a0894b7064edc1d63f64d54c36278686f377ab13a3fe522f847",
+   "note": "The map fills South America from the book's \"Hab. South America\" with nothing taken out. \"Its migration extends south to Buenos Ayres\" is listed under \"Named in the book, not drawn\", so calling it the southern end of the migration fits the grounds.",
+   "rests_on": [
+    "range1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "South America is filled from a book of 1888–89; Texas, Mexico, Central America and Trinidad from sentences of Wikipedia’s. Nothing is taken out of the book’s South America, although the second line below has the bird all but missing in the Amazon Basin, and reaching Chile and the Falkland Islands only as a vagrant. Buenos Ayres, the southern end of its migration in the book, is not drawn by itself.",
+   "key_sha256": "f5a55bafb098c9d8bc49ee91217d2efb53a0e5767b9b94c1b77d346645a23b36",
+   "note": "The book's date (1888–89) and the Wikipedia sentences for Texas, Mexico, Central America and Trinidad match the grounds. \"All but missing\" fairly renders \"essentially absent from […]\", and the Chile and Falkland Islands vagrancy matches \"in Chile only […]\"; Buenos Ayres is shown as not drawn.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "South America is filled whole for the book’s word, and nothing is taken out of it. Buenos Ayres, the southern end of its migration in the book, is not drawn by itself; nor is the New World, which the book names for the bird’s whole group.",
+   "key_sha256": "1e65f1407fdfb5ec76e03de4f3c82f2491686b9d78fdf55bbc873cad41ef3b14",
+   "note": "The book says \"Hab. South America\", and the map fills South America whole under Lives. The map lists \"Its migration extends south to Buenos Ayres\" and \"extensively diffused in the New World\" (said of \"a small group of Wood-warblers\") as named but not drawn, which matches the line.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "605",
+   "verdict": "doubt",
+   "line": "The book names “extensively diffused in the New World”, and the map does not draw it: said of the whole group of Wood-warblers, not of this bird alone; and no area of the map’s set has that name.",
+   "key_sha256": "868be5481e2aac6f48a443cc5caaf149be3d0af4f8d427510af6a9a08acce732",
+   "note": "The book does say the New World of \"a small group of Wood-warblers\", not of this bird alone, and the map does not draw it. But the grounds do not give the map's set of area names, so \"no area of the map's set has that name\" cannot be checked from them.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "South America is filled from a book of 1888–89; Texas, Mexico, Central America and Trinidad from sentences of Wikipedia’s. Nothing is taken out of the book’s South America, although the second line below has the bird all but missing in the Amazon Basin, and reaching Chile and the Falkland Islands only as a vagrant. Buenos Ayres, the southern end of its migration in the book, is not drawn by itself; nor is the New World, which the book names for the bird’s whole group.",
+   "key_sha256": "3bc008b03df276a9960ff6d9720a2fe506016d0288b765f260d979fe752fb411",
+   "note": "\"Hab. South America\" comes from the 1888–89 book. Texas, Mexico and Central America rest on \"It is found […]\", and Trinidad on \"on Trinidad\". \"Essentially absent from […]\" carries \"all but missing\", and Chile and the Falklands are \"only as a vagrant\" and \"as a vagrant\"; the Buenos Ayres and New World points match the map's \"not drawn\" list.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "voice1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "606",
+   "verdict": "doubt",
+   "line": "The book names “extensively diffused in the New World”, and the map does not draw it: said of the whole group of Wood-warblers, not of this bird alone.",
+   "key_sha256": "45494b66a0eab0cf9182f885b025a84a830cb5fb48dc9919130d1613967da3f6",
+   "note": "The book says the bird is 'a southern representative of a small group of Wood-warblers, which is extensively diffused in the New World', so the words are indeed said of a group and not of this bird alone. But the note calls it 'the whole group of Wood-warblers', which can be read as all wood-warblers, where the book means only a small group within them.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "607",
+   "verdict": "true",
+   "line": "The book names “extensively diffused in the New World”, and the map does not draw it: said of a small group of Wood-warblers, not of this bird alone.",
+   "key_sha256": "9f2143dfb8a82c39ea7cc98d22f6abc54dda3db2266eb5d1bb814154e96142f8",
+   "note": "The book says \"a small group of Wood-warblers, which is extensively diffused in the New World\": the words are said of the group, not of this bird alone, so the note is right that the map does not draw them.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "608",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Tropical parula”, the revision of 6 October 2026: no sentence, list or caption gives one. Wikidata, item Q27075912, as it stood on 21 August 2026: no wingspan. Sclater and Hudson, 1888–89, p. 20: the folded wing only (“wing 2·05”).",
+   "key_sha256": "d612edbfbbc4df52dd4ec21985b7faf103968cbbfd223ff304b4fc9317f3f7ee",
+   "note": "No sentence, list, table, caption or box entry of the article gives a wingspan; its only measures are length (about 11 cm), weight and elevations. Wikidata lists only P141 and P181, with no P2050. The book's p. 20 gives only 'total length 4·0 inches, wing 2·05, tail 1·55', a wing length and not a wingspan, as the line says."
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "South of the equator it seems to breed mostly between October and January, at least. In some areas, though, a nest in use has been found in every month.",
+   "key_sha256": "051b32c7c30e0d219d622fc20a48d72d9f70ef448abc6811045e6b0484ac0a7e",
+   "note": "The line keeps the ground's hedges: \"appears to be […]\" becomes \"seems to breed mostly … at least\", and \"in some areas […]\" becomes \"in some areas … a nest in use has been found in every month\". The line reads \"season\" as the breeding season, which the nesting context supports.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "which",
+   "kind": "say",
+   "round": "904",
+   "verdict": "true",
+   "line": "No land is filled from the book: it names South America whole, and the map fills the lands that the article names. Buenos Ayres, the southern end of its migration in the book, is not drawn by itself; nor is the New World, which the book names for the bird’s whole group.",
+   "key_sha256": "0eed10734f4c57908e5cd914bdabc75920ed479d39b525300713d17da9f210b7",
+   "note": "The map lists the book's \"South America\", \"Its migration extends south to Buenos Ayres\" and \"extensively diffused in the New World\" as named in the book, not drawn. Buenos Ayres is only a limit (\"extends south to\"), and the New World is named for the \"small group of Wood-warblers\", so the line states both rightly.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "voice1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "904",
+   "verdict": "true",
+   "line": "The book names “South America”, and the map does not draw it: the book names the continent whole; the article names the lands of it that have the bird, and the map fills those.",
+   "key_sha256": "6724182adf13bddffeea981c4045825af2862e2037dbc8759cfab74ea2c4dade",
+   "note": "The book says only \"Hab. South America.\" The map fills the lands the article names, as its legend shows, and lists South America as named in the book, not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "904",
+   "verdict": "true",
+   "line": "A book of 1888–89 names South America whole. The map fills the lands that sentences of Wikipedia’s name: Texas, Mexico, Central America, Trinidad and the mainland countries of South America, with Ecuador drawn as its main part. Chile and the Falkland Islands, where the second line below has the bird only as a vagrant, are not filled. The Amazon Basin is not taken out of the filled countries, although that line has the bird all but missing there. Buenos Ayres, the southern end of its migration in the book, is not drawn by itself; nor is the New World, which the book names for the bird’s whole group.",
+   "key_sha256": "5e4a6702306d78ba3e57fb1063e08513ea35c625443f04796ff20684f14f0563",
+   "note": "The filled areas match the map's list: Texas, Mexico, Central America, Trinidad (main part) and the mainland countries, with Ecuador (main part). Chile and the Falklands, \"only as a vagrant\", are unfilled; \"essentially absent from […]\" is fairly put as \"all but missing\". Buenos Ayres and the New World are rightly described as not drawn.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "voice1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga pitiayumi",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "904",
+   "verdict": "true",
+   "line": "On the map the areas “Venezuela”, “Colombia”, “Guyana”, “Suriname”, “French Guiana”, “Ecuador (main part)”, “Peru”, “Brazil”, “Bolivia”, “Paraguay”, “Uruguay” and “Argentina” are filled and listed under “Lives”, for these words of Wikipedia’s: “every mainland South American country”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it. This place rests on an entry of the map’s list of ruled words, “Mainland South America”, and not on the rule of names. The source’s words give the bird the mainland of a continent, often less the lands that the same sentence excepts. By the rule of names the continent would be filled as the map’s set has it, with the Galápagos and the Falkland Islands. By a reading of those who wrote the pages, which the owner has not ruled, for these words the thirteen lands of the mainland are filled, each whole, less every land that the sentence itself excepts by name: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador (main part), French Guiana, Guyana, Paraguay, Peru, Suriname, Uruguay and Venezuela. The entry’s standing: not the owner’s ruling: a reading by those who wrote the pages; the owner has not ruled it. Judge the place by the entry. Of the entry’s areas the page leaves out Chile (main part). The entry is drawn less the lands that the sentence itself excepts, and the sentence names each of these: judge whether it excepts them.",
+   "key_sha256": "6f9fa8ef666f21232a3dd2b4b9c2828487a662e703cb0f5f30f39e261dc8282b",
+   "note": "Judged by the T2 entry for \"Mainland South America\", which is a writers' reading the owner has not ruled. The sentence excepts Chile by name (\"though in Chile […]\"), and the page leaves out Chile (main part) while filling the other twelve as the entry lists them, Ecuador as its main part without the Galápagos.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  }
+ ]
+}

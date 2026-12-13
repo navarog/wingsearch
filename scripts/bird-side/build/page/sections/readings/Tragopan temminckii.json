@@ -1,0 +1,672 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The male shows off with horns, bare blue skin on his face and a dark blue lappet that he can blow up.",
+   "key_sha256": "1e87dac3d36e0a978a040c9371aa818d6708eb6d453f4544e297944267c5f919",
+   "note": "The grounds read \"male's display features […]\". The line says only this, in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An old book on the birds of Asia describes his wattles: rich blue, with a row of short scarlet bands in the middle of each side; underneath are a few black feathers that stick out past the edge like a fringe.",
+   "key_sha256": "2f1fb66944e645495423cb72c9a8ca81a03cc9029a2007f46187b3f8d19b5c62",
+   "note": "Gould's The Birds of Asia (1850–83) has \"wattles rich blue, with, in the centre of each side, a series of short bands of scarlet; the undersides … sparsely clothed with black feathers, which, projecting beyond the edge, give them a fringed appearance\". \"A few\" fairly renders \"sparsely\", and the passage is about the male.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The horns, the book says, hang down, are shaped like tubes, and are green and blue.",
+   "key_sha256": "06ce23eea50d400a36ee774f3432bf6ee6f9bba75f1d4021564ad37dba36e314",
+   "note": "Gould has \"the cylindrical pendent horns of verditer green and blue\". This matches hanging down, tube-shaped, and green and blue.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "len",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "How long: about 64 cm",
+   "key_sha256": "5602b49567908fca3b9e1d63ca5689ce7fe9612618fe61f6adca7c8683aaaf05",
+   "note": "The grounds say \"approximately 64 cm long\". The figure, the unit and the hedge are all kept.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "look1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "A male is stocky. His feathers are red and orange with white spots; his bill is black and his legs are pink.",
+   "key_sha256": "701b4c00f330770ed89c5aea4c907220f436aa94712028bac265d722dc96decf",
+   "note": "The grounds read \"stocky red-and […]\". The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An old book on the birds of Asia gives the male a forehead, sides of the head and nape of deep black, a neck and breast of rich chestnut-red, and a bill and feet the colour of horn.",
+   "key_sha256": "ca83ba3caa87e6237895304e89415381d11d249665f9f03128381069d505c6b0",
+   "note": "Gould gives the forehead, sides of the head and nape \"deep black\", the neck and breast \"rich deep chestnut-red\", and the \"bill and feet horn-colour\". The source is named rightly as an old book on the birds of Asia.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "look2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The female is brown with white spots, and the skin round her eye is blue.",
+   "key_sha256": "b6a6b212c348a818d03c2260f48fc41a6a2a2ef04e3f0d66171e8666f552e209",
+   "note": "The grounds read \"females are a […]\". The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The old book calls her mottled all over with brown, black and buff, with a few white marks on the back and grey ones on the breast.",
+   "key_sha256": "37e3fec844c251802b6004ff6dc1be7072fdfe1a3e76e96ac1ddad1473dd1360",
+   "note": "Gould has \"mottled all over with brown, black, and buff, with a few white markings on the centres of the back-feathers, and of grey on those of the breast\". The line matches.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "look3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It looks like the satyr tragopan, but its upper body is red all over and it has an orange collar.",
+   "key_sha256": "db14e81e1f505eaafdd733f04570898b08743485a44017b5f1ce370e57c86ee4",
+   "note": "The grounds read \"resembles the satyr […]\". The line matches.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "food1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its food is mainly grass, berries and plants.",
+   "key_sha256": "bcba4b3647c6e4740a95c105da3e93f20a9e81e3597e8a354163a28b2d6efbaf",
+   "note": "The grounds read \"diet consists mainly […]\". The hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "nst1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "In 1868, an old book on the birds of Asia says, living birds were not only kept in menageries but were breeding there.",
+   "key_sha256": "a39f0436d13d531a7df10551d083a52becc3c925f4c7eb189bb67e3cbdcec96d",
+   "note": "\"Now (1868) living examples not only grace our menageries, but are breeding as freely as … can be expected\" carries the line. The book is dated 1850–83 and the year 1868 is the book's own.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "nst1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "That let bird students study how the birds act in spring, the book says; they found their ways curious and interesting.",
+   "key_sha256": "5eb9fb87aaf164fe79cb61425185729ffe500e048d2ac90fdffea00fd4a513cf",
+   "note": "\"ornithologists have thereby been enabled to study their varied actions and manners during the exciting period of spring, and to ascertain that they are both curious and interesting\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "In the display, an old book on the birds of Asia says, the huge wattle of blue and red drops down all at once, the horns swell, and the feathers of the crown are lowered and spread sideways over the eyes.",
+   "key_sha256": "41b0fbe8cc7330e9aa21e21a7ffaf1aa5f851ab782ac0ef6e22789b8bfeb720a",
+   "note": "\"the sudden descent of the immense wattle of blue and red, the dilatation of the … horns …, and the depression of the feathers of the crown, and their lateral expansion over the eyes\" carries each part of the line.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The writer of the account had watched this too, and tells of the pleasure and delight it gave.",
+   "key_sha256": "34f83de7020922850c1647fef41893784d1f5dcd63357adbd4fb06d4e7716120",
+   "note": "\"These manifestations of excitement I have also witnessed myself; … afforded me much pleasure and delight.\"",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The wattle shoots out and draws back in an instant. The book reports what two keepers at the Zoological Society’s Gardens said of it: one, “like a flash of lightning”; the other, “like brilliant fireworks”.",
+   "key_sha256": "254544115402f138f54dba8e004a34c847201a269946da965ac1bf40dc566a5d",
+   "note": "\"its instant prolongation and contraction\" is said of the appendage that the same passage calls \"the immense wattle\". \"'like a flash of lightning' was the simile of one, 'like brilliant fireworks' that of another\" carries the two keepers.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "The book names only China for the bird, so the whole land is filled; its guess at the hills that carry on from the Himalayas is not drawn. Yunnan, the province from which some living birds had come, is filled as a place of its own. Macao, where birds were kept in a menagerie, and Tibet, named as Yunnan’s neighbour, are not drawn.",
+   "key_sha256": "534cac392cccf9538da0ed98268b6033cb1201094b0a03c7b5c4c4c1132e58a7",
+   "note": "The book's words \"all we know is that it is a native of China\" back the whole-land fill (T5), and the hills, Thibet and Macao do stand under \"not drawn\". But the book also names Yunnan (\"procured from the province of Yunnan\"), which the line itself has filled, so \"names only China for the bird\" says more than the grounds carry.",
+   "rests_on": [
+    "habits1",
+    "range2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It lives in mountains: in central China, in the far north-east of India, in the far north of Myanmar and on to the north-west of Tonkin, in Vietnam.",
+   "key_sha256": "5fe500e79ad480882246d1fe4925e48ed655b2798502a0a63ffaca32b142298e",
+   "note": "\"found across the […]\".",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An old book on the birds of Asia knew very little of where it lives: only that it was a bird of China, probably of the hills that carry on from the great Himalayas.",
+   "key_sha256": "c0b6dc90555e5d422c0a43e89de84ac7856c3a547561591be542f8e043459bb4",
+   "note": "\"our knowledge is extremely scanty; for all we know is that it is a native of China, probably the hills in continuation of the great Himalayas\"; the hedge \"probably\" is kept.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book thought all four known birds of the genus most likely dwell on the southern slopes of those ranges, high up; yet it calls this bird’s own home unknown.",
+   "key_sha256": "1dceb9b2c9c9bb13e87e71ff5db99c178d995bddbedb05c449a9d841b5170bb4",
+   "note": "\"On the southern slopes of these lofty ranges, but at a considerable elevation, all the four known species most likely dwell; … the habitat of the present species is unknown\"; the hedge \"most likely\" is kept.",
+   "rests_on": [
+    "size1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The living birds that a Mr. Bennett saw had been got from the province of Yunnan, which borders on Tibet, the book says.",
+   "key_sha256": "8cc0d719e0be6d479ee9920c67b8a8a89dbdb01fbcfa737b46780bd59f8f4de0",
+   "note": "\"The living specimens seen by Mr. Bennett were procured from the province of Yunnan, bordering on Thibet.\"",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "con1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is widespread, and common all through the large area where it lives.",
+   "key_sha256": "bbe5715f43d842950071a276b156e34c01854fa74b6e75b6d6a8979dc827b421",
+   "note": "The grounds say \"Widespread and a […]\", and the line says the same in plainer words.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "con2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "As estimated for 2024, the whole world holds between 67,000 and 340,000 grown birds.",
+   "key_sha256": "19de7a60b64ac7422efcd7fbb8f2f357c06c6a43891424064a7540aabe1b4c58",
+   "note": "The grounds say \"As of 2024 […]\". The line keeps the estimate hedge, the year and the span, and \"grown birds\" stands for mature individuals.",
+   "rests_on": [
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "For many years this bird was one of the strange things shown in rice-paper drawings sent to Europe, and it was supposed to be entirely made up, an old book on the birds of Asia says.",
+   "key_sha256": "fd98c9a308628e915fb8633fb56ce9e6a95a92c055610e14b9a0ce5e3da64ea7",
+   "note": "Gould's Birds of Asia says the bird \"formed one among the many grotesque objects represented in the rice-paper drawings which had for many years been sent to Europe, but which was supposed to be entirely imaginary\". The line renders this faithfully, and \"an old book on the birds of Asia\" names the right kind of source.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Then a Mr. Reeves noticed living birds in a menagerie at Macao. He did not rest until he had sent specimens to the national collection.",
+   "key_sha256": "fc62131e237044e0db2a8507db9c495d17140611633b73b9333b89ef97d68368",
+   "note": "The book says \"living examples in the celebrated menagerie of the late Mr. Beale, at Macao, attracted the notice of Mr. Reeves, who did not rest until he had sent specimens to the national collection\". The line leaves out Beale but adds nothing.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is also called Temminck’s tragopan. That name and its scientific name remember Coenraad Jacob Temminck, a Dutch naturalist.",
+   "key_sha256": "5f392522af7811ee87dcbdf120ef7796054f0ed0f8e86ac958afe669a4f23b62",
+   "note": "The article names it \"Temminck's tragopan (Tragopan temminckii)\" and says \"common name and […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p5/s1"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Among pheasants it is of middle size; its genus is Tragopan.",
+   "key_sha256": "65f9d3364673fa68c14cb16f5ed18c5ec00aa21cbf8ccb70a78e3f396e6f2835",
+   "note": "The article says it is \"a medium-sized ... pheasant in the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An old book on the birds of Asia has it as Ceriornis temminckii, Temminck’s Horned Pheasant.",
+   "key_sha256": "c5874dab71ff6addad90e7fb34f05220f121decfda6147d48ecaaec8097dcdfd",
+   "note": "Gould's heading reads \"CERIORNIS TEMMINCKII. Temminck’s Horned Pheasant.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Temminck's tragopan”, the revision of 28 November 2026: no sentence gives one. Wikidata, item Q827262: no wingspan. The Birds of Asia, vol. 7, the account of this bird: no measure of the wings among the passages read.",
+   "key_sha256": "9e84c7cdd17be7b3ec5d448bc45a1877c8dd29eb46116ce87b732fd74de89e3b",
+   "note": "No sentence, box row or caption of the article gives a wingspan, and Wikidata has no P2050 statement. The book passages read give no wing measure; size2 describes the plumage only."
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a whole number of eggs in a clutch. Read for it: Wikipedia, “Temminck's tragopan”, the revision of 28 November 2026: no sentence speaks of eggs. Wikidata, item Q827262: a “litter size” of 3.9, a number with a fraction, which is by its look a mean and is not shown as a count. The Birds of Asia, vol. 7, the account of this bird: it says the birds were breeding in menageries and gives no number of eggs.",
+   "key_sha256": "275aadd437b4240e82345e73a5228eb10b6b6d8b0a09fb443d33ad0ae8ad15b3",
+   "note": "The article nowhere speaks of eggs, and Wikidata gives only \"litter size: 3.9\". Gould's nest1 says the birds are \"breeding as freely\" in menageries and gives no number of eggs."
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “probably the hills in continuation of the great Himalayas”, and the map does not draw it: a guess of the book’s, and of hills, which are no land of the map’s set.",
+   "key_sha256": "7033cc4360c98bfab43b09aeb608994710b0ffcd2d28e3b503353166b9e095ea",
+   "note": "The book's words are \"all we know is that it is a native of China, probably the hills in continuation of the great Himalayas\", a hedged guess naming hills, which are no area of the map's set. Leaving it undrawn goes against no ruling given (T1–T13).",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “bordering on Thibet”, and the map does not draw it: named as the neighbour of Yunnan, not as a place of the bird.",
+   "key_sha256": "1d1b3c52a9fe80f276a7f9ca321745ddbebc7d905dbac796080a4d2b122aeb2d",
+   "note": "The book says only that the specimens came from \"the province of Yunnan, bordering on Thibet\". Thibet is named as Yunnan's neighbour, not as a place of the bird, so leaving it undrawn goes against no ruling.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “living examples in the celebrated menagerie of the late Mr. Beale, at Macao”, and the map does not draw it: birds kept in a menagerie there, not birds living wild.",
+   "key_sha256": "03a010b2e54ceac2113d133692d824699e8a359fcb3d83ab314a00a1b70d21c9",
+   "note": "The book's \"living examples in the celebrated menagerie of the late Mr. Beale, at Macao\" are kept birds that drew Mr. Reeves's notice. The book gives no wild range there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “the C. melanocephalus in the north-western provinces of Kumaon, at an elevation of 10,000 feet, and the C. satyra at a similar altitude in Nepaul, Bootan, and Sikhim”, and the map does not draw it: lands the book names for two other birds of the genus, not for this one.",
+   "key_sha256": "8c6a5b6be48f59b48b64e1711cec5f5acf563ed8d97a6c7268fdc8e40e35763a",
+   "note": "The book names Kumaon for C. melanocephalus and Nepaul, Bootan and Sikhim for C. satyra. It says that \"the habitat of the present species is unknown\", so these lands are given for other species of the genus.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The map is filled from an old book on the birds of Asia: China, which the book names whole, and Yunnan, the province some living birds had come from. The north-east of India is marked for a sentence of Wikipedia’s, which names its far part. Myanmar and Vietnam are left plain: that sentence, on which the first line below rests, names only the far north of Myanmar and the north-west of Tonkin, small parts that the map cannot draw by themselves. It also speaks of central China, not of the whole land.",
+   "key_sha256": "572d63286a065ac2fcb19e25470a01915e19c7fb0d14ad91669454f780390e2a",
+   "note": "The book has \"a native of China\" and \"procured from the province of Yunnan\". Wikipedia's sentence names \"far northeast India […]\". T10 and T11 allow a small part to stay unfilled when the line under the map says which, and this line does.",
+   "rests_on": [
+    "habits1",
+    "range2",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “a native of China”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6a4597bff6e73c0148b8fe94b94765cbb6f0eb584b5c1ae5c9708e72b64fb955",
+   "note": "\"all we know is that it is a native of China\" says the bird is found in China and names the land. Filling it whole under Lives follows T4; the hedge \"probably the hills\" bears only on which part of China.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Yunnan” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “procured from the province of Yunnan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "81f2e4cb54a9e502cf283aefdadc965311900aff7677d2f0df7e12b21bfc88e1",
+   "note": "\"The living specimens ... were procured from the province of Yunnan\" names Yunnan as where living birds came from, which places the bird there. Filling it whole under Lives follows the rule; the book likely means only a part of the province, which is no fault.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Northeast (India)” is filled and listed under “Lives”, for these words of Wikipedia’s: “northeast India”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "edcf6435a1b861c489a2f0acc9a9f3aa699a6f047cbb1552f9fb3da528551a89",
+   "note": "\"found across the […]\" says the bird lives in the north-east of India. Under T11 a named part may fill the area whole, so filling Northeast (India) is allowed.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "901",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "45c72f07376a2d20b3fcd94f68cb10838eacfe8dc2ce4049eeafcb099b1f2069",
+   "note": "The sentence says only \"evaluated as Least […]\", with no other status and no year.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Horns and a blue wattle",
+   "key_sha256": "504caaee541a0ecfaeb857101df8b7b8c13bcd6f987433775ddd14dbb3f72386",
+   "note": "Wikipedia names \"horns\" and an \"inflatable dark-blue […] the book gives \"wattles rich blue\". The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "size2",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3530286f2a28177817e5accbdb9b7ec6f2e0429253b9ad598e91567e5682c037",
+   "note": "Under the title stand the length (\"approximately 64 cm\") and descriptions of the plumage of male and female. \"Size and look\" claims nothing more than that.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "size2",
+    "wp:lead/p1/s4",
+    "size3",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the label only introduces that word.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "The display",
+   "key_sha256": "f7f080ecd9ae00f9a21690e22edee154da00a111ce0ce598faf54a7d9daa865f",
+   "note": "Everything under the title comes from Gould's passage on \"the displays of this appendage\": the wattle's descent, the swelling horns and the spread crown feathers. So \"The display\" claims nothing beyond its grounds.",
+   "rests_on": [
+    "habits2",
+    "habits2",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "6464a0b7bff8651c510ba5f0f5a719c5c6faba12eaa4a6f32ba642a97abda8cf",
+   "note": "The part gives the bird's range from Wikipedia (\"found across the […]...\") and what the old book knew of it, which it calls \"extremely scanty\". The title \"Where it lives\" is a plain heading and claims no more than that.",
+   "rests_on": [
+    "habits1",
+    "range2",
+    "wp:lead/p3/s1",
+    "habits1",
+    "range2",
+    "range1",
+    "size1",
+    "habits1",
+    "range2",
+    "range1",
+    "wp:lead/p3/s1",
+    "habits1",
+    "size1",
+    "habits1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "which",
+   "kind": "say",
+   "round": "902",
+   "verdict": "doubt",
+   "line": "The book calls the bird a native of China, so the whole land is filled; its guess at the hills that carry on from the Himalayas is not drawn. Yunnan, the province from which some living birds had come, is filled as a place of its own. Macao, where birds were kept in a menagerie, and Tibet, named as Yunnan’s neighbour, are not drawn.",
+   "key_sha256": "ef37057988e61b5f11ceccc0691cf376fe494b06f09e70d0eaf81f0c8a1ef022",
+   "note": "The China, Himalaya-hills, Yunnan and Macao parts match the book and the map: \"a native of China\" is filled whole, the hedged \"probably the hills…\" is not drawn, \"procured from the province of Yunnan\" is filled, and Macao is outside the filled area (T12: China, Hainan). Saying Tibet is \"not drawn\" is unclear, since the grounds do not show whether the whole-China fill already holds Tibet; the book's words \"bordering on Thibet\" are indeed not drawn.",
+   "rests_on": [
+    "habits1",
+    "range2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "902",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "665fa23852de12607e5083cfadf14df1378c3c50cd8d3af1efb9a09feddfd1f3",
+   "note": "As a section title over the book's and Wikipedia's words on range (\"a native of China\", \"procured from the province of Yunnan\", \"found across the […]…\"), \"Where it lives\" claims nothing beyond them. The lines on other species and the unknown habitat sit within that topic.",
+   "rests_on": [
+    "habits1",
+    "range2",
+    "wp:lead/p3/s1",
+    "habits1",
+    "range2",
+    "range1",
+    "size1",
+    "habits1",
+    "range2",
+    "range1",
+    "wp:lead/p3/s1",
+    "habits1",
+    "size1",
+    "habits1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "which",
+   "kind": "say",
+   "round": "903",
+   "verdict": "true",
+   "line": "The book calls the bird a native of China, so the whole land is filled; its guess at the hills that carry on from the Himalayas is not drawn. Yunnan, the province from which some living birds had come, is filled as a place of its own. Macao, where birds were kept in a menagerie, is not drawn; Tibet is named only as Yunnan’s neighbour, so those words fill nothing by themselves.",
+   "key_sha256": "7edcd4686e068bd8588beddb8501ab58c5b730a145de516d453eec4d376447c7",
+   "note": "The book's words \"a native of China\" fill the whole land, as T4/T5 rule. The hedged \"probably the hills in continuation of the great Himalayas\" is not drawn. Yunnan (\"living specimens … procured from the province of Yunnan\") is filled as its own place in the legend. Macao (\"menagerie of the late Mr. Beale, at Macao\") and \"bordering on Thibet\" stand among the words not drawn, so the line says nothing of the map or the book that is not so.",
+   "rests_on": [
+    "habits1",
+    "range2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tragopan temminckii",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "903",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "b140de20c30f400811d0d859906690547db64d7d15861291cb3b7197afe748be",
+   "note": "The title stands over where the bird lives: Wikipedia's range (\"found across the […]…\"), the book's \"native of China\" and Yunnan, and lines that say plainly the book thought its habitat unknown. The words of other species and of the Macao menagerie are shown as not drawn, so the title claims nothing beyond its grounds.",
+   "rests_on": [
+    "habits1",
+    "range2",
+    "wp:lead/p3/s1",
+    "habits1",
+    "range2",
+    "range1",
+    "size1",
+    "habits1",
+    "range2",
+    "range1",
+    "wp:lead/p3/s1",
+    "habits1",
+    "size1",
+    "habits1",
+    "range2"
+   ]
+  }
+ ]
+}

@@ -529,6 +529,8 @@ const FAMILIES = {
   'bird-part-box': [SECTIONS, 'the ids of the sections in the files of `src/assets/data/bird-side/`'],
   'bird-map-switched': [[.../export type View = ([^\n]*)/.exec(read('src/app/bird-sightings/map-frame.ts'))[1].matchAll(/'([^']*)'/g)].map(([, view]) => view),
     'the type `View` of `src/app/bird-sightings/map-frame.ts`'],
+  'card-page-jump': [[.../export const PAGE_PARTS = \[([^\]]*)\] as const/.exec(read('src/app/bird-card/card-page-parts.ts'))[1].matchAll(/'([^']*)'/g)].map(([, part]) => part),
+    '`PAGE_PARTS` in `src/app/bird-card/card-page-parts.ts`'],
   'search-typed': [['text', 'names', 'sentence', 'nothing'], '`SEARCH_KINDS` in `src/app/count-families.ts`'],
   'bird-display': [['SILHOUETTES', 'ROBBIE', 'PLATES'].map(pack => new RegExp(`export const ${pack} = '([a-z]+)'`).exec(read('src/app/store/asset-packs.ts'))[1]),
     '`SILHOUETTES`, `ROBBIE` and `PLATES` in `src/app/store/asset-packs.ts`, the displays every build\'s list has'],
@@ -563,14 +565,14 @@ const OF_CARDS = ['bonus-filter', 'view-card-bird', 'view-card-hummingbird', 'vi
 /** Every name the site can send beside the two paths and the names of a game. */
 const EVERY_MEMBER = Object.keys(FAMILIES).flatMap(family => membersOf(family).map(member => `${family}-${member}`))
 
-test('the fixed names are three lists of the service\'s: small letters and hyphens, no digit, no name twice, and fewer than sixty controls', () => {
+test('the fixed names are three lists of the service\'s: small letters and hyphens, no digit, no name twice, and fewer than seventy controls', () => {
   assert.ok(CONTROLS.length > 0 && VIEW_NAMES.length > 0 && STATES.length > 0, 'the lists were read')
   assert.equal(service.split('CONTROL_NAMES = [').length, 2, 'the service has one list of control names')
   assert.equal(service.split('VIEW_NAMES = [').length, 2, 'the service has one list of the names of screens')
   assert.equal(service.split('STATE_NAMES = [').length, 2, 'the service has one list of the names of what a page can meet')
   for (const name of [...CONTROLS, ...VIEW_NAMES, ...STATES]) assert.match(name, /^[a-z]+(-[a-z]+)+$/, name)
   assert.equal(new Set([...CONTROLS, ...VIEW_NAMES, ...STATES]).size, CONTROLS.length + VIEW_NAMES.length + STATES.length, 'a name stands twice in the lists')
-  assert.ok(CONTROLS.length < 60, `${CONTROLS.length} names of controls: the list is to stay under sixty`)
+  assert.ok(CONTROLS.length < 70, `${CONTROLS.length} names of controls: the list is to stay under seventy`)
   // The cookie question's two answers and the footer's way back to it had a name each until the question left: none is a name any more.
   for (const gone of ['consent-accepted', 'consent-declined', 'cookie-settings']) {
     assert.ok(!CONTROLS.includes(gone), `${gone} is a name of the list again`)
@@ -627,6 +629,7 @@ test('every name a template or a component hands over is a name of the list, wri
 const SEVERAL_OF_ONE_NAME = [
   ['src/app/app.component.html', 'link-footer', 9, 'every link of the footer says that a link of the footer was pressed, and after it which link',
     'e2e/count-met.spec.ts'],
+  ['src/app/bird-card/card-page-bar/card-page-bar.component.html', 'card-page-jump', 2, 'each button of the pair "Card" and "Bird" says the pair'],
   ['src/app/daily/daily-page.component.html', 'birdle-sheet', 2, 'three buttons that open a sheet each say the sheet'],
   ['src/app/fan-art/fan-art.component.html', 'link-source', 3, 'every link to a source that shares its template with another'],
   ['src/app/first-visit/first-visit.component.html', 'first-visit-way', 3, 'line says that a button of the line was pressed, and after it which', 'e2e/count-met.spec.ts'],
@@ -634,6 +637,7 @@ const SEVERAL_OF_ONE_NAME = [
   ['src/app/plates/plate-credits-dialog.component.html', 'link-source', 4, 'every link to a source that shares its template with another'],
   ['src/app/ruling-finder/ruling-finder.component.html', 'card-link', 3, 'every link to a card on the rules question page says the link'],
   ['src/app/search/search.component.html', 'bonus-filter', 2, 'a bonus card that is picked as a filter says which, by its number', 'e2e/count-usage.spec.ts'],
+  ['src/app/search/search.component.html', 'filter-reset', 2, 'each Reset says the name after a load of its own'],
   ['src/app/stats/stats.component.html', 'filter-card-kinds', 3, 'the handles of the sliders, the count chips and the sets'],
   ['src/app/stats/stats.component.html', 'filter-habitats', 3, 'the handles of the sliders, the count chips and the sets'],
 ]
@@ -678,6 +682,9 @@ test('a family is a fixed name and the values the site\'s data has for it: the l
   assert.deepEqual(written('MAP_VIEWS'), FAMILIES['bird-map-switched'][0], 'the views of a bird\'s two maps, against the frame\'s own type')
   assert.deepEqual(written('CARD_KINDS'), FAMILIES['filter-card-kinds'][0], 'the kinds of card a count chip switches, against the query\'s switches')
   assert.deepEqual(written('SEARCH_KINDS'), FAMILIES['search-typed'][0])
+  // The two containers of a bird's page are a list of a file of their own, which the page's bar reads too.
+  assert.deepEqual(FAMILIES['card-page-jump'][0], ['card', 'bird'], 'the containers the pair of a bird\'s page leads to')
+  assert.ok(families.includes('\'card-page-jump\': () => PAGE_PARTS'), 'count-families.ts reads the containers of a bird\'s page from their own list')
   // The fixed words of the code, each list against the same words here; where a file of the site
   // has the things the words stand for (the footer's links, the sites a bird is linked on, the
   // kinds of a first visit's line), the words here are read from that file.

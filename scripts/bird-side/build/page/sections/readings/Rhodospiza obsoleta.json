@@ -1,0 +1,593 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This large brown finch wears a rosy-pink slash on each of its wings.",
+   "key_sha256": "693c4c56f8433086874358049587f2bcf8ef160ccd4ca165f9eef570f6ccb5e4",
+   "note": "The grounds say \"a large brown […]\"; the line says no more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 calls it the Rosy-winged Finch, and describes the centre of the wings as rosy red.",
+   "key_sha256": "c73c7c1bd947d282d0afe9f2844258a34359c613c303ac1dabc46bccfa957b77",
+   "note": "Gould's Birds of Asia (1850–83) names it \"Rosy-winged Finch\" and gives \"centre of the wings rosy red\".",
+   "rests_on": [
+    "H:s",
+    "size23"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, on average: 26 cm",
+   "key_sha256": "f94d0163cfba8ea956862833d711250335c07a5291a8d8b5ff034152072b4340",
+   "note": "The sentence gives \"an average wingspan […]\": the number, the unit and the hedge \"average\" all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "len-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1850–83 gives its total length as 5 inches.",
+   "key_sha256": "ab7761df359bf51a68c9ccf689e826cb3777379b25a81289727ec839254f5730",
+   "note": "The book gives \"Total length 5 inches\", and the source is the 1850–83 work.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is stout and black. Its flight feathers and tail feathers are black and white.",
+   "key_sha256": "eb975f5c6299a96edec62b26b6832e4b679c8436d84cd9af4cacda84145cc721",
+   "note": "The grounds give \"stout black bill […]\". Remiges are the flight feathers and rectrices the tail feathers.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female’s colours are duller than the male’s. Apart from that, grown males and females have a similar pattern of colour.",
+   "key_sha256": "58b9ffac4d3af63f106a2f5d7a671587f45ca230cd7f575f6f29b824a21f8cc8",
+   "note": "The source says \"The female is […]\"; the line follows it faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 says the male in summer plumage has a very narrow reddish brown band across his forehead, while the female’s face is uniform.",
+   "key_sha256": "fab8dd662e9b3b781aacb400b4d4cba1d703f7be1cf573e16148eba49e549976",
+   "note": "The book says \"The male, in summer plumage, has a very narrow reddish brown band across the forehead, while in the female the face is uniform\"; the line matches it.",
+   "rests_on": [
+    "size23"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The description in the book of 1850–83, which starts with the male in summer plumage, gives the crown, the upper side of the body, the chest and the flanks as greyish brown, and the centre of the belly as white.",
+   "key_sha256": "c37eb54b5c6ae0a5b6b8a17f892a5c9038330aa3f9cd5e3041cd29e7cede0ecc",
+   "note": "The book gives \"crown of the head and upper surface of the body, chest, and flanks greyish brown; centre of the abdomen ... white\". The line says only that the description starts with the male, not that these colours are the male's alone.",
+   "rests_on": [
+    "size23"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is indeed a bird of the desert, in places where water is easy to get.",
+   "key_sha256": "344fcf3b46e20501bc209ca15a5290d55c9a06c33cbb11e30db8a01a2cc0d7ba",
+   "note": "The source says \"indeed a desert […]\"; the line keeps \"indeed\" and the condition about water.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Low mountains, foothills and farmed valleys are other places to find it.",
+   "key_sha256": "b67857ee698d64489c0bf73b0fbfbe0d179a1b389db403f8743d0d1a17a8c14d",
+   "note": "The source says \"can also be […]\"; \"farmed valleys\" is a plainer word for cultivated valleys.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An orchard with plenty of water, set in dry country, makes an ideal home for it.",
+   "key_sha256": "3893925b4b6f68e087047b59ebe5914ce95b4a7cbf33578af3d870f716a91448",
+   "note": "The source says 'the well-watered […]'. The line restates this plainly.",
+   "rests_on": [
+    "wp:Ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds are what it eats, plus an insect now and then.",
+   "key_sha256": "51052dcab52f567ef95367100c2a3e08e8fc54a5b71a7a8a1d81f5fd2d3f229d",
+   "note": "The source says 'It feeds on […]'. 'An insect now and then' keeps that hedge.",
+   "rests_on": [
+    "wp:Ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–6 eggs",
+   "key_sha256": "6564ef9a6c3f4aa4a3f5501c379b47ebd6a7a62d7c104440d6c77c7777072cc0",
+   "note": "The source says 'the female lays […] ... eggs'. The figure and its name match.",
+   "rests_on": [
+    "wp:Ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is in a tree, often a fruit tree in an orchard. Spring is nesting time.",
+   "key_sha256": "38933f5c032c620cbf5519bd0e70c333dffaecbe7d3eca09b15e69ce4265f33f",
+   "note": "The source says 'Nesting occurs in […]'. 'Often' is kept.",
+   "rests_on": [
+    "wp:Ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pale green with light speckles. The female lays them and sits on them.",
+   "key_sha256": "feb914bf5ba5a6bc529e56672fd69a7e6d0c8a6973627696a41795f096fc8207",
+   "note": "The source says 'the female lays […]'. 'Sits on them' is a plain word for incubates.",
+   "rests_on": [
+    "wp:Ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is no traveller: it does not migrate, except for local moves.",
+   "key_sha256": "06289b0bfab9418c17d4281effdf87c464e9157bdd3809fbf2b71423bd7ad31f",
+   "note": "The source says 'does not migrate […]'. 'No traveller' only restates this, and the line keeps the local exception.",
+   "rests_on": [
+    "wp:Ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To the writer of a book of 1850–83 it appeared so stationary that it never crosses the Himalayas towards the south.",
+   "key_sha256": "bc4b693d21aa50efba2bd0e297e78e7e9ad45ebf972a4e22a3f20b529f934f07",
+   "note": "Gould, The Birds of Asia, 1850–83, says 'so stationary does it appear to be, that it never crosses the Himalayas towards the south'. The line keeps both the book's kind and its years, and the hedge 'appear'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it feeds, it can be met in big flocks of desert finches alone, or in mixed flocks of finches.",
+   "key_sha256": "8198bc29f6018c334e881634cc6fa7c882997a12a8b9088bb58484902b3f592a",
+   "note": "The source says 'feeding in large […]'. The line matches.",
+   "rests_on": [
+    "wp:Ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Central Asia is filled whole, though the book speaks of its great plains. The highlands of Asia, the Himalayas, Russia, Siberia and England, which the book also names, are not drawn.",
+   "key_sha256": "4fd1c7be1e4bd54babd59b0c9256728fb7f989c232fe0819148284abac189670",
+   "note": "The map fills Central Asia under Lives, which rests on 'inhabiting the great plains of Central Asia'. The line rightly says the book means only the plains, and that the highlands of Asia, the Himalayas, Russia, Siberia and England are named but not drawn.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is the south of Eurasia.",
+   "key_sha256": "df83aec4e779bfee0e5cd568c95b12eadafce63f4358d6c1cdb3e27e911bd7b5",
+   "note": "The source says 'found in southern Eurasia'. 'The south of Eurasia' matches.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 places it on the great plains of Central Asia. Its writer says that to state its range over the highlands of Asia is beyond his power.",
+   "key_sha256": "add8eeb2ff5ef9beb07921d9d192cb29e98f71c010d77a040991a5ebdb18fcff",
+   "note": "The book says 'inhabiting the great plains of Central Asia' and 'To state the range of the present bird over the highlands of Asia is beyond my power'. It is cited as John Gould, 1850–83.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1850–83 says it but seldom comes down to the lower countries of Russia and Siberia, on the north.",
+   "key_sha256": "1bc7823f9706b4355cd7701d216c069045f5d70972137985ec2a7b6fc8c737f2",
+   "note": "The book says 'but seldom descends to the lower countries of Russia and Siberia on the north'. The line keeps the hedge 'seldom'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It gathers near settlements of people, out in the country and in remote places.",
+   "key_sha256": "ebcd3019f2813b19a020a35e43a3fd09618e1a5741a93e801942c0bdbded8786",
+   "note": "The ground says it 'congregates near rural […]'. The line puts this in plainer words and adds nothing.",
+   "rests_on": [
+    "wp:Ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 says it appeared as familiar to the Kirghiz, and to other people of those desert countries, as the Greenfinch and the Chaffinch are to the people of England.",
+   "key_sha256": "648254f012332141785f7c512764edd9e988b1cc5eb607c47e65c2b2c1ec52fb",
+   "note": "The book says 'it appears to be as familiar to the Kirghiz and other inhabitants of those desert countries as the Greenfinch and Chaffinch are to the people of England'. The line keeps the hedge 'appears'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The greenfinches, genus Chloris, are closer relatives of this bird: research by Zamora and others (2006) revealed it. The signs are its DNA, its voice and a black eye-stripe.",
+   "key_sha256": "a3a9f94542173d379cc58ef01ecb9889ba4c9838632237de3ff2d68a003a9928",
+   "note": "The ground says 'more closely related […]', found by Zamora et […]). The signs it names are 'DNA sequence analysis […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genes seem very close to those of the ancestor that the greenfinches share.",
+   "key_sha256": "e233aafd63c6a7df4348fd8263182d111164604e3c3bfcea7459fcf2d3888acc",
+   "note": "The ground says 'Genetically, it seems […].' The line keeps the hedge 'seems'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "About 6 million years ago, the ancestor it shares with the greenfinches was alive.",
+   "key_sha256": "a6e1186fbbad7583b1c83601b3d9f6d3e25b3534b56d5c160ecdf3976853e305",
+   "note": "The ground says the common ancestor 'lived around 6 […]'. The line's 'about' matches 'around'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Perhaps the greenfinches come from a form that lived in desert, and grew their green feathers only later. Or perhaps the ancestor they share with this finch lived in half-dry country, and its line split in two: a true desert branch, which this finch stands for today, and a woodland branch, the greenfinches.",
+   "key_sha256": "4d9d917956323814d8a67dad438f5d87710c246b5a20a10f0ee6167db0b2ad49",
+   "note": "The line keeps both alternatives and their hedges ('It may be that … or that'). It renders 'semiarid' as 'half-dry' and keeps the split into a desert lineage and a woodlands lineage.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill changes colour with the seasons, a book of 1850–83 says: black in the height of summer, yellowish horn-colour in winter plumage.",
+   "key_sha256": "35bb6e7b4896d0ab4a8c7f2b566a4832a0020d05815ac8471c42ef874732b399",
+   "note": "The book says the bill 'is totally different at opposite periods of the year'. It gives the bills as 'black' in specimens 'killed in the height of summer' and 'yellowish horn-colour' 'In the winter plumage'.",
+   "rests_on": [
+    "size22",
+    "size21",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lichtenstein’s desert finch is another name that is sometimes used for it.",
+   "key_sha256": "81c06c0af77360836f57be8380f90acf61a58ff7c95e623278d75fb62f7a6633",
+   "note": "The ground says it is 'sometimes called Lichtenstein's […]'. The line keeps the hedge 'sometimes'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its classification is confused: in the past it was put in Carduelis, in Fringilla, in Rhodopechys and in Bucanetes.",
+   "key_sha256": "c195e62e66a0c7317ffd0b13902fc22178d56a6ac5007f956f7489f30521487b",
+   "note": "The line restates \"Its taxonomy is […]\". Only the order of the genera differs.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The heading of a book of 1850–83 reads Erythrospiza obsoleta, Rosy-winged Finch.",
+   "key_sha256": "5b830f88a69f09f3ba9685974d623970b7fc72485d4b629bfad16518e4592e98",
+   "note": "The heading in Gould, The Birds of Asia, vol. 5, 1850–83, reads \"ERYTHROSPIZA OBSOLETA. Rosy-winged Finch.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how much it weighs. Read for it: Wikipedia, “Desert finch”, the revision of 15 November 2026: no sentence gives a weight. Wikidata, item Q900715, as it stood on 14 November 2026: no mass. Gould, 1850–83, vol. 5, the passages held of its account: the only measure is a total length.",
+   "key_sha256": "8d3e7a0bb614796287bcc2235b30f858ed5c6860fa3d3f206b2a2525aa3d8180",
+   "note": "No sentence, list, table or box of the article gives a weight; it gives only a wingspan. Wikidata has only P141 and P7770 and no mass, and the held Gould passages measure only \"Total length 5 inches\"."
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Desert finch”, the revision of 15 November 2026: no sentence speaks of either. Wikidata, item Q900715, as it stood on 14 November 2026: the status alone. Gould, 1850–83, vol. 5, the passages held of its account: nothing on either.",
+   "key_sha256": "54a8775e9d6cef72198cebafab1adf946b6cb2138748aab6642559e512c6c825",
+   "note": "The article speaks of no threat or trend; it has only the box's \"Least Concern (IUCN 3.1)\". Wikidata gives only the status (P141), and the Gould passages say nothing on either."
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “To state the range of the present bird over the highlands of Asia is beyond my power”, and the map does not draw it: the writer says that to state the bird’s range over these highlands is beyond his power.",
+   "key_sha256": "8a2cb906b1f811fa23d20f945ef0cabfbd572aad15ef345a3cbf26084d8c794c",
+   "note": "The book says \"To state the range of the present bird over the highlands of Asia is beyond my power\"; the note gives these words faithfully.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as familiar to the Kirghiz and other inhabitants of those desert countries”, and the map does not draw it: the Kirghiz are named as a people who know the bird, not as a land.",
+   "key_sha256": "5a3ba6ac324742a658417c562c6a3ab90e6847f03abf1ca433ecd78ff7c21684",
+   "note": "\"as familiar to the Kirghiz and other inhabitants of those desert countries\" names a people to whom the bird is familiar, not a land.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it never crosses the Himalayas towards the south”, and the map does not draw it: a range of mountains, named as a limit that the bird does not pass.",
+   "key_sha256": "f90983960761daab9285d106530e996d9ddac0fb94fb37848fb9942d2fe42b27",
+   "note": "\"it never crosses the Himalayas towards the south\" names a mountain range as a limit the bird does not pass.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “but seldom descends to the lower countries of Russia and Siberia on the north”, and the map does not draw it: the book says the bird but seldom goes down to these two lands: a hedge, and a land named with a hedge is not filled.",
+   "key_sha256": "758bb3b611a3e96a0ddbae174183f23a702f2c3a13aa19bcb6d691df9bbbf60a",
+   "note": "\"but seldom descends to the lower countries of Russia and Siberia on the north\" is hedged by \"but seldom\", so leaving these lands unfilled is right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as the Greenfinch and Chaffinch are to the people of England”, and the map does not draw it: England is named only to compare: two other birds are familiar to its people, and the book does not place this bird there.",
+   "key_sha256": "4d149e91aac8b9ebb05c1bb480776f6d3a1a37fed35e43107544a579f0c4ef12",
+   "note": "\"as the Greenfinch and Chaffinch are to the people of England\" is only a comparison; the book does not place this bird in England.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1850–83, which has the bird “inhabiting the great plains of Central Asia”: Central Asia is filled whole. Southern Eurasia, named in the first line below, is not drawn: its sentence names no single land. The highlands of Asia are not drawn: the book’s writer says he cannot state the bird’s range over them. Russia and Siberia are not filled: the book says the bird “but seldom descends” to them. The Himalayas, which it “never crosses”, are not drawn. England is not filled: the book names it only in a comparison with two other birds. The Kirghiz, whom the book names, are a people, not a land: nothing is filled for that name.",
+   "key_sha256": "b94514ed4e8848557624bae30f6ffb67fea1bf816cf2b9dbc8a347dde7f8a1ef",
+   "note": "\"inhabiting the great plains of Central Asia\" carries a Lives fill of Central Asia; that the book means only its plains is no fault under the rule. The other places are rightly not drawn: Southern Eurasia, the highlands (\"beyond my power\"), Russia and Siberia (\"but seldom\"), the Himalayas (\"never crosses\"), England (comparison) and the Kirghiz (a people).",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "wp:lead/p1/s1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central Asia” (a subregion of the map’s set; it holds: Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan) is filled whole and listed under “Lives”, for these words of the book: “inhabiting the great plains of Central Asia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6d39fdbeca4383a612fdb1d9d24487fc886c2e9ee364248f7b5130380e6a9b86",
+   "note": "The book says it is \"one of the most charming of the insessorial birds inhabiting the great plains of Central Asia\". That names Central Asia and says the bird lives there. The book likely means only its plains, and its older \"Central Asia\" was a broader term, but a partial meaning is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The rosy wing",
+   "key_sha256": "804290a5714385d031be3e3c5546a7188d3c6df085fb9615de28f396072be7c4",
+   "note": "\"a slash of […]\" and the book's \"Rosy-winged Finch\" with \"centre of the wings rosy red\" carry the title \"The rosy wing\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "H:s",
+    "size23",
+    "wp:Description/p1/s1",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How it looks",
+   "key_sha256": "582d61bba969e2b85bfc026deebf9485ba1cc68fb12e5e3c00098bd1df4e8329",
+   "note": "Everything under the title describes the plumage and bill (\"stout black bill\", \"more dull in color\", the book's plumage description), so \"How it looks\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "size23",
+    "size23"
+   ]
+  },
+  {
+   "bird": "Rhodospiza obsoleta",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the line only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  }
+ ]
+}

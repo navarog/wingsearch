@@ -24,7 +24,9 @@ footer {
 // taller window, where the list's own box is in view and is the anchor: the new cards are where the
 // footer was, and the footer under them. (The daily puzzle's page has no list, and its footer is as
 // it was.)
-app-display ~ * {
+// The list is the last thing in the search form, which lays it out (search.component.html), so
+// what stands under the list is what stands under the form.
+app-search ~ * {
     overflow-anchor: none;
 }
 
@@ -93,45 +95,6 @@ app-display ~ * {
 @media screen and (min-width: 720px) {
     footer {
         flex-wrap: nowrap;
-    }
-}
-
-// The links to the rules question page and to the daily puzzle, side by side where the screen has
-// room for both and one under the other where it has not (a phone).
-.list-links {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-}
-
-// Their row goes into the foot of the room the search form keeps under its panel
-// (ruling-finder-link.component.scss and daily-link.component.scss).
-//
-// Pulled up, a link gives up the 12px it keeps above itself: the 52px are its height and the 16px
-// under it, so the cards start where they did before there was a link.
-//
-// The form has a row of its own in that room (how a sentence was read). While that row shows
-// anything the links are not pulled up: their row follows the form, and so the chips, in the flow,
-// 12px under it. Nothing is kept free for the links then, so the two cannot lie on each other
-// however many lines the chips or the links take.
-// `--room-foot` tells the form how much of the room is the links' either way: the 52px they are
-// pulled up by, and those 12px. It is not the height of their row. The form makes the room that
-// much shorter for its own row, so the cards start where they start with nothing typed.
-@media screen and (min-width: 850px) {
-    app-search {
-        --room-foot: 64px;
-    }
-
-    app-search + .list-links {
-        margin-top: -52px;
-
-        > * {
-            margin-top: 0;
-        }
-    }
-
-    app-search.with-chips + .list-links {
-        margin-top: 12px;
     }
 }
 

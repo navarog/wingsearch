@@ -1,6 +1,7 @@
 // Jost, Open Sans, Pangolin and Material Icons, served from the site itself. Loaded first, so
 // their rules open the built stylesheet; the note at the top of _fonts.scss says why.
 @use 'fonts';
+@use 'tokens';
 
 // Custom Theming for Angular Material
 // https://material.angular.dev/guide/theming
@@ -132,8 +133,9 @@ html, body, .flycatcher { height: 100%; }
 body { 
     margin: 0; 
     font-family: Roboto, "Helvetica Neue", var(--script-face, sans-serif), sans-serif;
-    background-image: url('assets/background.webp');
-    background-size: cover;
+    // The page stands on a plain ground, in the page's ink.
+    background-color: var(--ws-ground);
+    color: var(--ws-ink);
 }
 
 .flycatcher {
@@ -157,12 +159,46 @@ body {
     .wingsearch-title {
         display: unset;
         font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
-        color: #f5f6f1;
+        // On the page's plain ground the name is in the page's ink: its light colour was made for the picture the page stood on.
+        color: var(--ws-ink);
         font-size: 140px;
         line-height: 140px;
         width: 100%;
         text-align: center;
         padding-bottom: 3vh;
+    }
+}
+
+// The site's name stands in the band at the head of the list's page (src/app/band), which begins at
+// the window's top. The large name above the page, the room over it and the painted flycatcher,
+// which stood in the room the search panel kept under itself, are Birdle's page's, which has no
+// band: they are there once the app draws that page (its wait, or the page itself), and nowhere else
+// but on the page that Birdle's address is served with. That page holds a summary until the app
+// starts and names Birdle's address as its own in its head. Without the name there, the summary
+// stood 212px higher than the page that takes its place, and the page jumped when the app started.
+// Each of the two selectors begins with the box itself, and says what the page is after it. The
+// build writes into every page's head the rules that the page needs before the stylesheet is
+// there, and it keeps a rule by what its selector begins with: one that began with the page
+// (`html:not(…) .flycatcher…`) was left out, and a card's served page then stood under the room
+// and the painting until the stylesheet arrived, and jumped up when it did.
+@mixin where-no-puzzle {
+    .flycatcher:not(:has(app-daily-page, .daily-wait, .card-summary)),
+    .flycatcher:not(:has(app-daily-page, .daily-wait)):not(html:has(> head > link[rel="canonical"][href$="/birdle"]) *) {
+        @content;
+    }
+}
+
+@include where-no-puzzle {
+    background-image: none;
+}
+
+@media screen and (min-width: 850px) {
+    @include where-no-puzzle {
+        padding-top: 0;
+
+        .wingsearch-title {
+            display: none;
+        }
     }
 }
 
@@ -236,30 +272,8 @@ body {
     }
 }
 
-// On mobile the dialog pane is `80vw`, which is exactly the width of the card inside it -- so the
-// close button, absolutely positioned at the surface's top-right, sat on the card's own top-right
-// corner, and the scrolling content had no room beside the card at all. The pane spans the viewport
-// instead. The card keeps its own `80vw`, so all this adds is 10vw of empty gutter either side, and
-// those gutters stay click-through -- the pane is `pointer-events: none` and only the card and the
-// carousel turn it back on -- so tapping beside the card still closes the dialog and navigates back.
-//
-// 599px rather than 600px because `calculateLayout()` switches to the mobile template below 600.
-@media screen and (max-width: 599px) {
-    // `!important` because `MatDialog` writes `width`/`max-width` inline on the pane from the config
-    // it was opened with.
-    .card-detail-panel {
-        width: 100vw !important;
-        max-width: 100vw !important;
-    }
-
-    // Which leaves the corner beside the card and above it to the cross that closes the card. The
-    // cross's own rules, its size on a phone among them, are the bonus card dialog's
-    // (bonus-card-detail.component.scss).
-}
-
-// A bird's or a hummingbird's page is the same dialog at the size of the window. Behind it the site's
-// own background stands in place of the dimmed list (the picture is the one `body` has, so it is not
-// fetched again), and the page is as wide as the overlay at every width.
+// A card's page is the same dialog at the size of the window. Behind it the page's ground stands in
+// place of the dimmed list, and the page is as wide as the overlay at every width.
 .card-detail-panel.card-page-panel {
     width: 100% !important;
     max-width: 100% !important;
@@ -277,9 +291,7 @@ html:has(.card-page-panel) {
 }
 
 .card-page-backdrop {
-    background-color: #9fd6cf;
-    background-image: url('assets/background.webp');
-    background-size: cover;
+    background-color: var(--ws-ground);
 }
 
 // The rules question dialog (src/app/ruling-finder). The pane is the overlay's, so it is sized here
@@ -458,14 +470,6 @@ mat-form-field.mat-mdc-form-field {
 // instruction rather than a hint.
 .mat-mdc-form-field-hint {
     color: rgba(0, 0, 0, 0.6);
-}
-
-// The panel header was `subheading-1` (15px/400) in v9 and is `subtitle-2` (14px/500) now, and the
-// main search field inherits its size from it. Changing the level itself would drag the chips and
-// the table headers along with it, so it is set here.
-html {
-    --mat-expansion-header-text-size: 15px;
-    --mat-expansion-header-text-weight: 400;
 }
 
 strong[applink] {

@@ -1,0 +1,766 @@
+{
+ "bird": "Eudocimus ruber",
+ "slug": "scarlet-ibis",
+ "name": "Scarlet Ibis",
+ "sources": {
+  "wikipedia": "Scarlet_ibis",
+  "wikidata": "Q467996"
+ },
+ "why": [
+  "The article opens with the colour: a bird shaped like most other ibises that cannot be mistaken, because it is scarlet. So the lead is the colour and where it comes from (red crustaceans in the food, a change that takes about two years), with the 1840s book’s own words for the plumage beside it. The packet names no figure of the book, so the page has no picture.",
+  "The 1840s book (Audubon) knows the bird only as a stray in the United States: three birds seen in Louisiana, the plumage of old and young, and a plain admission that its writer never watched its habits. So the article carries the page, the book stands where it has something of its own, and the map is filled from the article’s sentences alone; what the book names is told in the two lines under the map."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Scarlet, almost all over",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A grown scarlet ibis is scarlet almost all over. In shape it is like most other ibises, but its brilliant colour means nobody can mistake it.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Only its wingtips differ: a rich inky black, now and then dark blue, on the longest wing feathers alone.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A book of the 1840s, which names the bird Ibis rubra, calls the plumage “bright scarlet, excepting the quills, which are white, and the terminal portion of the outer four primaries, which are bluish-black”.",
+      "on": [
+       "H:s",
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A young bird is a blend of brown, grey and white. Eating a great many red crustaceans turns it scarlet as it grows.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "The change starts at the young bird’s second moult, about when it begins to fly. Its back turns first; the colour spreads bit by bit over the body and grows stronger for about two years.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "The red comes from its food: so many shrimps and other red shellfish give it more than enough astaxanthin, the key ingredient of its red colouring.",
+      "on": [
+       "wp:Feeding/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size, look and age",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "55–63",
+         "unit": "cm",
+         "as": "55–63 centimetres",
+         "on": [
+          "wp:Description/p3/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A male’s weight, typically",
+       "stat": {
+        "id": "weight",
+        "fig": "1.4",
+        "unit": "kg",
+        "as": "typically weigh about 1.4 kilograms",
+        "on": [
+         "wp:Description/p3/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "sexes",
+      "say": "Males are a little larger than females. Their bills are longer too: by around 22% on average.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "life",
+      "say": "It lives about sixteen years when wild, and twenty when kept in captivity.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bill",
+      "say": "Its bill is long, narrow and curved downward. Bill and feet are red; at times, though, the bill is blackish, above all toward its end.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "young-book",
+      "say": "The 1840s book describes a young bird in its first plumage: bill and feet “brownish-grey”, the head, neck and upper parts brownish-grey as well, the lower parts white.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It gathers in flocks in wetlands and in other marshy places, mud flats, shores and rainforest among them.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It likes wet, muddy ground such as swamps. To roost it goes up among the leaves of trees, and mostly prefers young mangroves by the water for their handy shelter.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "The Llanos are remote, fertile plains of tropical grassland, a safe haven from what people do. Scarlet ibises have formed dense populations there.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "People tend to imagine that it eats shrimp and nothing else. Yet a study in the Llanos found insects to be much of its diet, most of them scarabs and ground beetles.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It does eat a lot of shrimp all the same, and other fare of that kind: crayfish and other crustaceans, small crabs, molluscs and ragworms.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Now and then it also takes seeds and fruits, small fish, small snakes and frogs.",
+      "on": [
+       "wp:Feeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It pushes its long, thin bill under plants or into soft mud to probe for food.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "It has also been watched following white-faced whistling ducks and farm livestock, to catch the insects they stir up.",
+      "on": [
+       "wp:Feeding/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "three to five smooth, matte eggs",
+        "on": [
+         "wp:Breeding/p2/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "19–23",
+        "unit": "days",
+        "as": "typically incubate for 19–23 days",
+        "on": [
+         "wp:Breeding/p2/s3"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A pair builds a simple nest, typically a loose platform made of sticks.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "For safety they build up in trees, high over the water. Where they can, the birds nest on an island, where predators are less of a danger to chicks and eggs.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "court",
+      "say": "To attract a female, a male performs a variety of rituals: high flights, head rubbing, bill popping, shaking and preening.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Her eggs are smooth and matte: three to five in a clutch.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Once a courtship has succeeded, the pair stays faithful and lives together, and both share the care of the young.",
+      "on": [
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a sociable bird: thirty or more live together as a flock. A pair nests near other pairs, in one and the same tree.",
+      "on": [
+       "wp:Social_behavior/p1/s1",
+       "wp:Social_behavior/p1/s2",
+       "wp:Social_behavior/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Flocks often crowd together for protection, in large colonies several thousand birds strong.",
+      "on": [
+       "wp:Social_behavior/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Most of the time it walks or wades. Yet as a flyer it is very strong: highly migratory, and long flights come easily to it. Flocks on the move fly in a classic V.",
+      "on": [
+       "wp:Description/p3/s5",
+       "wp:Description/p3/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Seven species of ibis live on the wetland plains of the Llanos. There scarlet ibises are the most aggressive: they set upon other species and rob them of food.",
+      "on": [
+       "wp:Feeding/p3/s1",
+       "wp:Feeding/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "The writer of the 1840s book had heard that its habits are very like the White Ibis’s. Having had no chance to watch them himself, he judged it better to say nothing.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "VEN",
+      "COL",
+      "GUY",
+      "SUR",
+      "su-GUF",
+      "BRA"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Brazil",
+      "to": "Venezuela"
+     }
+    },
+    {
+     "area": "su-TTD",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Relationship_with_humans/p2/s1",
+      "from": "Trinidad"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "The map fills the main part of Trinidad for the word “Trinidad”; a sentence of the article names the Caroni Swamp of Trinidad as a local habitat of the scarlet ibis, and an important one. Louisiana and the United States, which the 1840s book names, are not drawn: the book calls the bird “Accidental”, and its writer had not met with more than three birds at liberty in the whole of the United States.",
+    "on": [
+     "wp:Relationship_with_humans/p2/s1",
+     "range4",
+     "range2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s: the six lands that one sentence lists, and Trinidad. Not filled: the Caribbean and South America as wholes (the first line below gives the bird a part of the one and the tropical part of the other); the islands in the Netherlands Antilles, since the map has no area of that name; Tobago, where a line of this page tells of no documented record in the past fifteen years; and the United States, Louisiana, Florida and the Gulf Coast, which this page names for three birds that an 1840s book calls “Accidental”, for a possible stray of long ago, and for eggs that people put into nests there.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng3",
+     "rng3b",
+     "nam3b",
+     "ff2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in tropical South America and on part of the Caribbean. Native flocks are found in Venezuela, Colombia, Guyana, Suriname, French Guiana and Brazil; in Trinidad and Tobago; and on islands in the Netherlands Antilles.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The largest populations live in the Llanos, a region in the west of Venezuela and the east of Colombia.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A book of the 1840s, The Birds of America, calls it “Accidental”. Its writer had not met with more than three at liberty in the whole of the United States: “Three specimens seen by me in Louisiana.”",
+      "on": [
+       "range4",
+       "range2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "It may well have reached the Gulf Coast as a natural stray, in the 1800s or earlier.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Brazil, for its part, has the bird on the country’s own list of endangered species.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "All around the world it is a protected species.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Several local populations seem to be shrinking. Yet the world totals remain fairly large, and the present rate of loss is not seen as a threat to the survival of the species.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In French Guiana, though, established populations have lately lost birds, and that has become a worry for conservationists.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "On Trinidad, the Caroni Swamp is an important home for it: a wetland reserve of 199 hectares, first set aside in 1953 just to give the scarlet ibis a habitat.",
+      "on": [
+       "wp:Relationship_with_humans/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Zoos often add beetroot and carrot to its food, so that its feathers keep their bright colour.",
+      "on": [
+       "wp:Feeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In 1962, eggs of the scarlet ibis were put into white ibis nests in a park in Florida. The birds that resulted crossbred easily, and “pink ibises” are still seen now and then.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The American white ibis has exactly the same bones, beaks and claws as the scarlet ibis, and its feathers are arranged the same way. Colour is their one marked difference.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "By tradition they count as two species; some scientists class them as one.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s3",
+       "wp:Taxonomy/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus classified the species first, in 1758, as Scolopax rubra. Later it was named Guara rubra, and in the end Eudocimus ruber. The Latin word ruber means “red”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It is sometimes called the red ibis. Guará, its name in Tupi–Guarani, is part of what several municipalities along Brazil’s coast are named.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Trinidad and Tobago has two national birds, and this is one: the scarlet ibis stands for Trinidad, the cocrico for Tobago. The country’s coat of arms shows both.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Relationship_with_humans/p1/s1",
+       "wp:Relationship_with_humans/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "On Tobago, no record of a scarlet ibis has been documented in the past fifteen years.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s2",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern), beside the protection that the first line of Conservation tells; the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The article calls it the world’s one wading bird that is red.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "a round claim of one sentence, with no hedge; the page shows the colour in the lead and does not rest a superlative on it"
+  },
+  {
+   "say": "The article puts the wingspan at around 54 cm.",
+   "on": [
+    "wp:Description/p3/s4"
+   ],
+   "why": "less than the bird’s own length of 55 to 63 cm, and the game card prints 100 cm; not shown, and the sources say so (not_found)"
+  },
+  {
+   "say": "The article speaks of a gestation of five or six days before the laying.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "the sentence does not say from what the days are counted, and its word is an odd one for a bird"
+  },
+  {
+   "say": "In south-eastern Brazil colonies form in the middle of September and nest building starts as November begins; eggs were laid in three waves, early in November, late in December and late in January.",
+   "on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ],
+   "why": "of one region only; Nesting has its four tiles"
+  },
+  {
+   "say": "Outlying colonies have been found on the coasts of five states of Brazil, São Paulo and Rio de Janeiro among them; of late, colonies can be seen down to the coast at Joinville and to São Francisco do Sul, an island.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "left out for length; Brazil is filled whole on the map either way (see doubts)"
+  },
+  {
+   "say": "Stray birds have turned up in Panama, Ecuador and Belize, on Jamaica, Grenada, Dominica, Cuba and Aruba, and have even been sighted in the United States.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ],
+   "why": "eight more lands that the line under the map would have to name as left out; the page tells of strays in the United States from the 1840s book"
+  },
+  {
+   "say": "One scarab, the beetle Dyscinetus dubius, was a large share of the diet in the study of the Llanos; water bugs and water beetles are eaten too.",
+   "on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s4"
+   ],
+   "why": "left out for length; the first line of Food names scarabs and ground beetles"
+  },
+  {
+   "say": "Bill, feet and the bare parts of the head are “pale lake” in the 1840s book.",
+   "on": [
+    "size1"
+   ],
+   "why": "a colour word a child would not know, and no source in hand explains it"
+  },
+  {
+   "say": "In flight it holds its long legs and neck stretched out.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Its range is very large, with colonies over vast stretches of South America and on islands of the Caribbean.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "the first line of Range says where it lives, land by land"
+  },
+  {
+   "say": "In captivity the two ibises often cross; in the wild, two researchers found them pairing where their ranges meet, in the Llanos and on the coast of Colombia and Venezuela, with pale orange hybrids.",
+   "on": [
+    "wp:Taxonomy/p3/s3",
+    "wp:Taxonomy/p3/s4",
+    "wp:Taxonomy/p3/s5"
+   ],
+   "why": "the third fun fact and the line under it say that some count the two as one species; the detail is left out for length"
+  },
+  {
+   "say": "Two short stories are named after it: James Hurst’s of 1960 and Margaret Atwood’s, in a book of 1983.",
+   "on": [
+    "wp:Relationship_with_humans/p3/s1",
+    "wp:Relationship_with_humans/p3/s2"
+   ],
+   "why": "about stories, not about the bird"
+  },
+  {
+   "say": "In the Llanos the bare-faced ibis, a relative, lives beside it.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It regularly joins mixed flocks, for the added safety of numbers: ducks, herons, egrets, spoonbills and storks are common company when it feeds and flies.",
+   "on": [
+    "wp:Social_behavior/p2/s2"
+   ],
+   "why": "Behaviour has its four tiles, and the page had passed sixty statements"
+  },
+  {
+   "say": "Nearly every modern record in North America is of birds that people brought in, or that had escaped.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "one more land for the line under the map to name; the fun fact of the Florida eggs tells of birds people put there"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan. Wikipedia gives one figure for it, and that figure is shorter than the bird’s own length.",
+   "looked": "Wikipedia, “Scarlet ibis”, the revision of 7 December 2026: one sentence of its section Description puts the wingspan at around 54 cm, which is less than the 55 to 63 cm that the same section gives for the bird’s length; so this page does not show it. Audubon, 1840–44, vol. 6, pp. 53–54: none. Wikidata, item Q467996, as it stood on 23 November 2026: none.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead; no picture file was opened.",
+  "The book’s year: the citation gives 1840–44 for the work (volume 6), so the lines say “a book of the 1840s” and name no single year.",
+  "The book’s name for the bird: its heading has “Ibis rubra, Linn.” beside the English name of today. The older scientific name is told once, in the lead, where the page first quotes the book.",
+  "The wingspan: the article has around 54 cm, which is less than its own 55 to 63 cm for the length; the game card prints 100 cm. A page shows nothing of the card but the nest, so the two cannot stand side by side; the article’s figure is not shown, and a note in the sources says so and why. A reader may rule that it should be shown as the article’s all the same.",
+  "The nest: the game card prints “ground”; the article has the nests up in trees, high over the water, and on islands where the birds can. Both are shown, the card’s named as the card’s.",
+  "The weight is the article’s for males alone (typically about 1.4 kg); no source in hand gives a female’s.",
+  "The life span: the article writes the two ages in words (sixteen and twenty), which the generator does not read as a figure; they stand in a line, with the article’s hedge.",
+  "The ruler: the checker asks for a bar on a page that shows figures. The article’s figures share no unit but the length and the wingspan (which is not shown), and the days on the eggs with a “gestation” of five or six days that the page does not use; so the one ruler has one row, the length.",
+  "Food: the game card prints fish and invertebrates; the article has insects as much of the diet in one study, shrimp and other crustaceans, and small fish only now and then. The card’s food is not shown on a page.",
+  "The map has no fill from the book. The 1840s book names Louisiana and the United States, both areas of the map’s set, but for three birds it calls “Accidental”: a straggler’s places, which the rule of names does not fill. The line under the legend names them as not drawn, with the book’s word for the bird there, and the line under the map names them too. The article names the United States too, for sightings, and North America for birds brought in or escaped: hedged, and not filled either.",
+  "The map, places from sentences: one sentence lists six lands with native flocks: Venezuela, Colombia, Guyana, Suriname, French Guiana and Brazil (one place of six areas, clause “named”; French Guiana as its own area, not as France). The areas stand in another order than the sentence’s, so that the map’s description in words does not follow the article.",
+  "The map, Trinidad and Tobago: the list sentence names the country; another sentence names Trinidad for the Caroni Swamp, and a third says there is no documented record on Tobago for fifteen years. Where sentences name parts of a land that the map’s set has, the parts are filled and not the land: Trinidad is filled (clause “part”: the sentence names a swamp there) and Tobago is left plain; the line under the map says so.",
+  "The map, Brazil: one sentence names the land alone; another names five coastal states (all areas of the set) for outlying colonies. The states are not taken as the parts to fill in place of the land: outlying colonies are populations cut off from the rest, which the rule does not fill, and filling only them would leave out the Brazil of the native flocks. Brazil is filled whole. This is a question for the builder.",
+  "The map, the Netherlands Antilles: the list sentence names its islands without saying which. The map’s set has no area of that name; it has Curaçao, the Caribbean Netherlands and Sint Maarten, which lie far apart, and Aruba, which the article lists among the lands of vagrants. Nothing is filled for the name, and the line under the map says so. This too is a question for the builder.",
+  "The Caribbean and South America are areas of the map’s set (a subregion, a continent). The opening gives the bird the tropical part of South America and a part of the Caribbean; neither is filled as a whole, and the line under the map says so.",
+  "S3: the article states the same Red List status as Wikidata and no year (two sentences, in status_read). A third sentence says Brazil has the bird on its own list of endangered species: a country’s own listing, shown beside the status as the second line. The same sentence’s other half, the losses in French Guiana, is a line of Conservation.",
+  "The lead’s word astaxanthin is the article’s; the page calls it the key ingredient of the red colouring, for the article’s key component of the red pigmentation, and leaves out the word carotenoid.",
+  "Food pictures: the page shows one, a beetle under “insects” (a stand-in, named under the pictures; the pair was read before). Shrimp and small crabs have no picture, and no word of the article’s stands for them as a food word: the one sentence of the article that lists them as what the bird eats names, among the works in its footnotes, one that this site links and never copies, so the page tells both in its own words, in the second line of Food. Another sentence has the word shrimp (the one on the red colouring), but the packet’s list of pictures holds no pair of a picture with that very word; a shrimp and a crab were read for this page by a reader of pictures and held to fit, and are not shown.",
+  "Not used from Wikidata: the range map image (a file, with no source of its own).",
+  "The article’s claim that this is the only red wading bird in the world is not shown; it is a superlative of one sentence, kept under candidates.",
+  "The book’s own title: every citation of the 1840s book carries the full title, and its words on where the drawings were made are, by chance, the last five words of one sentence of the article (the one on vagrants). Nothing in the spec can change either. The checker of this build does not hold a book’s title, in a citation of that book, against the article, and it holds the page.",
+  "AnAge (Build 15) offers four lines for this bird, and the page shows none. Three are not asked for, since the page has the article’s figure of the same measure, and they differ from it: an adult weight of 615 g (the article: a male typically about 1.4 kg), a clutch of 2 eggs (the article: three to five) and an incubation of 23 days (the article: typically 19–23). The fourth, the longest life on record (33.2 years, in captivity), was asked for under Conservation and refused by the generator, because the part on size, look and age tells the article’s life span (about sixteen years for a wild bird, twenty for a captive one); the page’s own line stays.",
+  "Length: 56 statements; the words on the face (about 1,400) are above the guide’s aim, a quarter of them in the Range: the legend, the line under it and the line under the map, which has to name every land the page names and the map leaves out. The line under the legend grew through three rewordings after a second reader’s doubts."
+ ]
+}

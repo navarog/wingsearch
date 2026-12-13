@@ -1,7 +1,8 @@
 import { Browser, BrowserContext, Page } from '@playwright/test'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { RULES_PAGE } from '../src/app/store/rules-page'
-import { test, expect, searchBox, tiles, birdTile, openFilters, languageName, pickLanguage } from './fixtures'
+import { test, expect, searchBox, tiles, birdTile, openFilters, filtersOpen, showList, languageName, pickLanguage, firstPage } from './fixtures'
+import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 import { device } from './device'
 
 // The view in the address: the search text and every filter are kept in the query string, so a
@@ -42,7 +43,10 @@ async function settled(page: Page, expected: string | RegExp) {
   // The address is written inside the press or the key, and the list that goes with it is drawn in the
   // page's next pass, which comes before the second frame: what is read after this is the list of that address.
   await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
-  await expect(tiles(page).first()).toBeVisible()
+  // In a narrow window the open filters stand in the list's place: the list is in the page, with the
+  // cards of that address, and is drawn once the filters close.
+  if (await filtersOpen(page) && (page.viewportSize()?.width ?? 0) < FILTERS_BESIDE) await expect(tiles(page).first()).toBeAttached()
+  else await expect(tiles(page).first()).toBeVisible()
 }
 
 const escape = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
@@ -56,7 +60,7 @@ async function freshVisitor(browser: Browser, baseURL: string): Promise<BrowserC
 
 test('the plain address stays plain', async ({ page }) => {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await openFilters(page)
 
   expect(address(page)).toBe('')
@@ -67,7 +71,7 @@ test('the plain address stays plain', async ({ page }) => {
 
 test('a filtered view survives a reload', async ({ page }) => {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   const everything = await figures(page)
 
   await searchBox(page).fill('heron')
@@ -78,6 +82,7 @@ test('a filtered view survives a reload', async ({ page }) => {
   await page.keyboard.press('ArrowRight')
   await page.keyboard.press('ArrowRight')
   await settled(page, '?find=heron&food=fish&nest=platform&eggs=2-6')
+  await showList(page)
   await expect(birdTile(page, 'Great Blue Heron')).toBeVisible()
   const filtered = await list(page)
   expect(filtered.figures).not.toEqual(everything)
@@ -85,6 +90,7 @@ test('a filtered view survives a reload', async ({ page }) => {
   await page.reload()
 
   await settled(page, '?find=heron&food=fish&nest=platform&eggs=2-6')
+  await showList(page)
   await expect(birdTile(page, 'Great Blue Heron')).toBeVisible()
   expect(await list(page)).toEqual(filtered)
   // The form says what the list shows.
@@ -107,13 +113,13 @@ test('the address copied from one browser opens the same list in the same order 
   await settled(page, '?power=brown&nest=wild&points=0-5&promo=asia,ca,europe,nz,us')
   const copied = page.url()
   const mine = await list(page)
-  expect(mine.names.length).toBe(18)
+  expect(mine.names.length).toBe(firstPage(page))
 
   const other = await freshVisitor(browser, baseURL)
   const theirs = await other.newPage()
   await theirs.goto(copied)
 
-  await expect(tiles(theirs)).toHaveCount(18)
+  await expect(tiles(theirs)).toHaveCount(firstPage(theirs))
   expect(theirs.url()).toBe(copied)
   expect(await list(theirs)).toEqual(mine)
   await other.close()
@@ -121,7 +127,7 @@ test('the address copied from one browser opens the same list in the same order 
 
 test('Back undoes the last filter and Forward puts it back', async ({ page }) => {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   const everything = await figures(page)
   await openFilters(page)
 
@@ -156,11 +162,12 @@ test('Back undoes the last filter and Forward puts it back', async ({ page }) =>
 
 test('a search is one step back however many letters it has, and so is a slider however far it moves', async ({ page }) => {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   const everything = await figures(page)
 
   await searchBox(page).pressSequentially('osprey')
   await settled(page, '?find=osprey')
+  await showList(page)
   await expect(birdTile(page, OSPREY.name)).toBeVisible()
   await openFilters(page)
   await page.getByRole('slider', { name: 'Fewest points' }).focus()
@@ -182,12 +189,13 @@ test('a search is one step back however many letters it has, and so is a slider 
   await page.goForward()
   await settled(page, '?find=osprey')
   await expect(searchBox(page)).toHaveValue('osprey')
+  await showList(page)
   await expect(birdTile(page, OSPREY.name)).toBeVisible()
 })
 
 test('Back from the first view leaves the site', async ({ page }) => {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await openFilters(page)
   await toggle(page, 'ground nest')
   await settled(page, '?nest=ground')
@@ -210,6 +218,7 @@ test('a card opened from a filtered list keeps the view, and closing it leaves t
   await settled(page, '?find=osprey&food=fish')
   const filtered = await list(page)
 
+  await showList(page)
   await birdTile(page, OSPREY.name).locator('mat-card').click()
   await expect(dialog(page).locator('.card-content .title')).toHaveText(OSPREY.name)
   await settled(page, `card/${OSPREY.id}?find=osprey&food=fish`)
@@ -219,13 +228,13 @@ test('a card opened from a filtered list keeps the view, and closing it leaves t
   await expect(dialog(page).locator('.card-content .title')).toHaveText(OSPREY.name)
   await settled(page, `card/${OSPREY.id}?find=osprey&food=fish`)
 
-  await dialog(page).getByRole('button', { name: 'Close', exact: true }).click()
+  await dialog(page).getByRole('button', { name: 'Back', exact: true }).click()
   await expect(dialog(page)).toHaveCount(0)
   await settled(page, '?find=osprey&food=fish')
   expect(await list(page)).toEqual(filtered)
   await expect(searchBox(page)).toHaveValue('osprey')
 
-  // The cross was a step back, so the card is the entry Forward leads to. Forward and Back between
+  // "Back" in the bar was a step back, so the card is the entry Forward leads to. Forward and Back between
   // the list and the card, as before the view was in the address.
   await page.goForward()
   await expect(dialog(page).locator('.card-content .title')).toHaveText(OSPREY.name)
@@ -238,7 +247,7 @@ test('a card opened from a filtered list keeps the view, and closing it leaves t
 
 test('a link to a card with a view opens the card over the filtered list', async ({ page }) => {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   const everything = await figures(page)
 
   await page.goto(`card/${OSPREY.id}?habitat=wetland&nest=platform`)
@@ -248,7 +257,7 @@ test('a link to a card with a view opens the card over the filtered list', async
   const behind = await figures(page)
   expect(behind).not.toEqual(everything)
 
-  await dialog(page).getByRole('button', { name: 'Close', exact: true }).click()
+  await dialog(page).getByRole('button', { name: 'Back', exact: true }).click()
   await expect(dialog(page)).toHaveCount(0)
   await settled(page, '?habitat=wetland&nest=platform')
   expect(await figures(page)).toEqual(behind)
@@ -268,7 +277,7 @@ test('the card page the build wrote opens the same way with a view after its add
   await expect(page).toHaveTitle(/Osprey/)
   await expect(dialog(page).locator('.card-content .title')).toHaveText(OSPREY.name)
   await settled(page, `card/${OSPREY.id}?habitat=wetland&nest=platform`)
-  await dialog(page).getByRole('button', { name: 'Close', exact: true }).click()
+  await dialog(page).getByRole('button', { name: 'Back', exact: true }).click()
   await settled(page, '?habitat=wetland&nest=platform')
 })
 
@@ -276,6 +285,7 @@ test('a link in a ruling to the card that is open adds no step to the history', 
   await page.goto('./?habitat=wetland')
   await searchBox(page).fill('avocet')
   await settled(page, '?find=avocet&habitat=wetland')
+  await showList(page)
   await birdTile(page, AVOCET.name).locator('mat-card').click()
   await settled(page, `card/${AVOCET.id}?find=avocet&habitat=wetland`)
   const steps = await page.evaluate(() => history.length)
@@ -293,7 +303,7 @@ test('a link in a ruling to the card that is open adds no step to the history', 
 
 test('an address that is broken or half right shows what it can, without an error', async ({ page }) => {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   const everything = await list(page)
 
   // Nothing in it can be read: the whole list, and the address is tidied to the plain one.
@@ -314,7 +324,7 @@ test('an address that is broken or half right shows what it can, without an erro
   await page.goto('./?q=osprey&nest=platform')
   await settled(page, '?q=osprey&nest=platform')
   await expect(searchBox(page)).toHaveValue('')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
 
   // Not even a query string that cannot be decoded stops the page.
   await page.goto('./?find=%E0%A4%A&nest=%')
@@ -395,6 +405,7 @@ test.describe('the language', () => {
 
     await searchBox(page).fill('Fischadler')
     await settled(page, '?find=Fischadler&lang=de')
+    await showList(page)
     await expect(birdTile(page, 'Fischadler')).toBeVisible()
     // Choosing the language was not a step: Back undoes the search, and the site stays German.
     await page.goBack()
@@ -406,6 +417,7 @@ test.describe('the language', () => {
     const other = await freshVisitor(browser, baseURL)
     const theirs = await other.newPage()
     await theirs.goto(page.url())
+    await showList(theirs)
     await expect(birdTile(theirs, 'Fischadler')).toBeVisible()
     expect(await names(theirs)).toEqual(await names(page))
     await other.close()
