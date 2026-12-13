@@ -23,10 +23,14 @@ check: every landed page is in the folder with the bytes that landed; --but name
 differ (they are the ones the checker and the browser prove). Ends with 1 when a landed page has other bytes or is
 missing. The checker (page/test_sections.py) holds the same, as a test. Standard library only.
 
+After write, and after again, the checker is run once more on the pages of the list (README-BATCH.md, step 8): its
+test of landed pages holds a page only from the moment a list names it, and check does not run that test.
+
 A page that landed without one of the parts of the one order shows, since 9 Dec 2026, one fixed line in that part's
 place (page/sections.py, UNWRITTEN). Such a page is held to the bytes that landed with what the line adds taken out
 (without_the_line): the line's parts and the sheet of the line's look, and nothing else. check counts it as landed and
-says how many pages it held that way.
+says how many pages it held that way. A page that lands on a build that shows the line is listed by write with the
+line in it, like any other page, and is held to all of its bytes: check and the checker take the whole bytes first.
 """
 import argparse
 import hashlib

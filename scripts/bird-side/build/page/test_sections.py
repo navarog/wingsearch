@@ -531,12 +531,18 @@ class ThePage(unittest.TestCase):
             if rel not in want:
                 continue
             held += 1
-            # a page that landed without a part of the one order shows the fixed line in its place today: it is held to the
-            # bytes that landed with what the line adds taken out, and to nothing more than that (tools/batch_landed.py)
+            # A page that landed on a build that shows the fixed line landed with the line in it (tools/batch_landed.py write
+            # lists a page by all of its bytes): it is held to those bytes, whole. A page that landed before the line was shown,
+            # without a part of the one order, shows the line in that part's place today: it is held to the bytes that landed
+            # with what the line adds taken out, and to nothing more than that. The file on the disk is held the same way
+            # below, and so is tools/batch_landed.py check. Either way the parts that show the line are the parts the page is
+            # without, and no other.
             was, parts = batch_landed.without_the_line(page)
             self.assertEqual(parts, b.unwritten, '%s: the parts that show the fixed line are not the ones the page is without' % rel)
-            show(hashlib.sha256(was.encode('utf-8')).hexdigest() == want[rel], '%s: the generator does not make the bytes that landed%s' % (
-                rel, ' (the fixed line of %s taken out)' % ', '.join(parts) if parts else ''))
+            whole = hashlib.sha256(page.encode('utf-8')).hexdigest() == want[rel]
+            but_for_the_line = hashlib.sha256(was.encode('utf-8')).hexdigest() == want[rel]
+            show(whole or but_for_the_line, '%s: the generator does not make the bytes that landed%s' % (
+                rel, ' (neither whole, nor with the fixed line of %s taken out)' % ', '.join(parts) if parts else ''))
             show(sha(page_path(b)) == want[rel] or bool(parts and batch_landed.landed_but_for_the_line(page_path(b), want[rel]) == parts),
                  '%s: the file is not the bytes that landed' % rel)
             rel = 'sections/map/%s.json' % b.name

@@ -1,0 +1,895 @@
+{
+ "bird": "Troglodytes troglodytes",
+ "slug": "eurasian-wren",
+ "name": "Eurasian Wren",
+ "sources": {
+  "wikipedia": "Eurasian_wren",
+  "wikidata": "Q25740"
+ },
+ "why": [
+  "The lead is the song of a very small bird: the article gives the male a song of unusual length and has his body quiver as he sings, and the 1873 book hears a sprightly warbling song from a perch close to people. The two figures beside it say how small the singer is.",
+  "The bird has a book and no picture, so the page opens with its lead. Where the sources give numbers they are drawn (the length against the spread wings, the clutch, the days on the eggs). The male’s spare nests stand under Nesting, the book’s cock-nests beside the article’s. The map takes Europe and Asia from the article and North Africa from the book, because the book’s Europe leaves out Iceland."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The tiny singer",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male of this very small bird has a remarkably long song: he strings tinkling trills together, one after another, for several seconds.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Vocal_behaviour/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "9–10",
+        "unit": "cm",
+        "as": "9 to 10 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "10",
+        "unit": "g",
+        "as": "around 10 g",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A male may sing from a low perch in full view, and the effort makes his whole body quiver. The song may come in any season of the year, but it is noticed most in spring.",
+      "on": [
+       "wp:Vocal_behaviour/p1/s8",
+       "wp:Vocal_behaviour/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1873 book has it often perch on some upright spray or stone, close to a person, and pour out its “sprightly warbling song”.",
+      "on": [
+       "voice1",
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "13–17",
+         "unit": "cm",
+         "as": "13–17 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It usually holds its short tail cocked up. Its wings are rounded, its body plump and sturdy.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its upper side is rufous brown and its underside greyer. Faint bars of darker grey and brown mark it, the wings and tail too.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look4",
+      "say": "Male and female look alike.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look4b",
+      "say": "An 1873 book notes one outward difference: the female is somewhat smaller.",
+      "on": [
+       "sexes1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It makes its home in a great variety of places. Typically that is any ground with bushes and low cover, farmed or wild: reed beds, woods, plantations, thickets, hedgerows, gardens.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It also lives in more open places: among clumps of gorse or brambles, on rough pasture and moorland, on slopes strewn with boulders, on sea cliffs and rocky coasts.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Mouse-like, it is easily lost from sight while it hunts for food. Yet it turns up everywhere, from the edge of the sea to the top of the highest moors.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The caterpillars are named among the food of the young; of seeds the article says only that some are taken."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of its food is insects: chiefly the larvae of moths and butterflies, and also aphids and the larvae of beetles, flies and caddisflies.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It eats spiders as well, and takes some seeds.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "An 1873 book calls it an insect-eater that lives on the creatures found in gaps in bark; spiders and their eggs, it says, are no small part of these.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p3/s1",
+        "from": "five or six",
+        "to": "eggs"
+       },
+       "also": {
+        "label": "An 1873 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest8",
+         "from": "from six to nine in number",
+         "to": "from six to nine in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "14–15",
+        "unit": "days",
+        "as": "14 to 15 days",
+        "on": [
+         "wp:Breeding/p3/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "cock1",
+      "say": "In his territory a male builds several nests, called “cock nests”. None is lined until a female picks one to use; she then lines it generously with feathers.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "cock1b",
+      "say": "An 1873 book finds the cock-nests less neatly built than the nest the eggs are sat on, and seldom lined with finer materials or feathers.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a neat dome with its entrance at the side, made of dead leaves, lichen, moss and grass: whatever can be had nearby. Often it sits in a hole of a wall or of a tree trunk, or in a cracked rock.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white, speckled with reddish brown in varying amounts, mostly at the broad end. Only the female sits on them.",
+      "on": [
+       "wp:Breeding/p3/s2",
+       "wp:Breeding/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The young fledge after about 16 days, and two broods are usual.",
+      "on": [
+       "wp:Breeding/p3/s4",
+       "wp:Breeding/p3/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is always busy, forever on the move after insects, out in the open or in thick growth. It moves in quick jerks and probes into crevices.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "For the most part it keeps near the ground, though it sometimes goes higher, into the canopy.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Vocal_behaviour/p1/s1",
+      "from": "a sharp, repeated",
+      "to": "\"tic-tic-tic\""
+     },
+     "lead_in": "Its most common call, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "fly1",
+      "say": "On migration it can keep up a long flight: ringed birds show that wrens can readily cross the North Sea, which is over 500 km wide.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "roost1",
+      "say": "In winter it often spends the night in old nests, snug holes and other dark hideaways. In strong weather, wrens roost together in small groups to protect themselves.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1",
+       "wp:Behaviour_and_ecology/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "sub-northern-africa",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range4",
+       "from": "visits North Africa",
+       "to": "visits North Africa"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "inhabits all parts of Europe",
+       "to": "does not visit Iceland"
+      },
+      "why": "the book’s Europe leaves out Iceland, and the map’s set has Europe only whole, with Iceland; Europe is filled here for a word of Wikipedia’s"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range4",
+       "from": "but not India",
+       "to": "of the Himalayas"
+      },
+      "why": "the book says its wren is missing from India, and it gives the Himalayas, a range of mountains, to two other wrens"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Northern Africa is filled whole for the “North Africa” of a book of 1873. Europe is filled for a word of Wikipedia’s, whose article has forms of this wren on Iceland and on the Faroe Islands too; the book says its wren does not visit Iceland. India and the Himalayas, which the book gives to other birds, are not drawn.",
+    "on": [
+     "range3",
+     "range4",
+     "wp:lead/p2/s1",
+     "wp:Subspecies/p3/s3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "con-europe",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Europe"
+     }
+    },
+    {
+     "area": "CYP",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s5",
+      "from": "Cyprus"
+     }
+    },
+    {
+     "area": "sub-eastern-asia",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p2/s6",
+      "from": "eastern Asia"
+     }
+    },
+    {
+     "area": "AFG",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Afghanistan"
+     }
+    },
+    {
+     "area": "IRN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p2/s1",
+      "from": "northern Iran"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "A book of 1873 fills Northern Africa, which its bird “visits”; words of Wikipedia’s fill the rest: Europe, Cyprus, Afghanistan, Iran and Eastern Asia. Each land is filled whole: Northern Africa, though the first line below says only the Maghreb; Iran for its north; Eastern Asia for forms that live in eastern Asia, as far as Japan. Beyond these lands Asia is not drawn: the article gives the wren a belt of Asia, not the whole of it. Western Asia, where one form breeds eastwards to Syria, is not filled, and neither is Syria.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is the only wren of the Old World. It lives in Europe, in Africa (the Maghreb), and in a belt of Asia that runs from Afghanistan and the north of Iran as far as Japan.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In the north of its range, and above all the north-east, it migrates; in the west and the south it stays where it is.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "One form of the wren breeds in Europe and, in Western Asia, eastwards to Syria. Other forms replace it on Iceland, the Faroe Islands, Cyprus and other islands; still others live in southern Russia and in eastern Asia, as far as Japan.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Distribution_and_habitat/p2/s4",
+       "wp:Distribution_and_habitat/p2/s5",
+       "wp:Distribution_and_habitat/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1873 book says its Common Wren inhabits all parts of Europe and also visits North Africa, but visits neither Iceland nor India.",
+      "on": [
+       "range3",
+       "range4"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "In its place, says the book, India has two other birds of the Himalayas, T. Nipalensis and T. punctatus. Wikipedia’s article, though, counts the wren of Iceland as a form of this same bird.",
+      "on": [
+       "range4",
+       "wp:Subspecies/p3/s3",
+       "wp:Distribution_and_habitat/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Three things lie behind that status: its range is extremely large, its numbers are going up, and worldwide its population is large.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The wrens that breed in Europe are estimated at between 32.7 and 56.5 million pairs.",
+      "on": [
+       "wp:Status/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1873 book passes on a count from the notes of a Mr. Weir: in the course of a single day, the young birds were fed no less than 278 times.",
+      "on": [
+       "name3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A male wren can have two or more mates at once, each with eggs or chicks in a nest in his territory. One male was recorded with four.",
+      "on": [
+       "wp:Breeding/p4/s1",
+       "wp:Breeding/p4/s2",
+       "wp:Breeding/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "A female prefers to mate with a male that has built many nests.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The farthest that a ringed wren has been found from its ringing place is 1,524 km: ringed at Rossitten in Kaliningrad, Russia, it turned up in England, at Bosham in West Sussex.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus described it in 1758 as Motacilla troglodytes. The second word comes from an Ancient Greek word meaning “cave-dweller”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1873 book finds the name Troglodytes not unfitting, since the wren goes into holes and caverns and the hollow stems of decayed trees.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1873 book heads its account Troglodytes europæus, the Common Wren. In the English-speaking parts of Europe people commonly call it just the wren.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Wikipedia’s article names it Nannus troglodytes. With two North American wrens it once stood in the genus Troglodytes; in 2026 AviList and the American Ornithological Society recognised Nannus as a genus.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s4",
+       "wp:lead/p2/s5",
+       "wp:Taxonomy/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Its German name, Zaunkönig, means “king of the fence”; its Dutch name, winterkoning, means “winter king”.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s5",
+       "wp:Relationship_with_humans/p1/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its bill is dark brown, rather long and thin; its legs are pale brown, and its feet have strong claws with a big hind toe.",
+   "on": [
+    "wp:Description/p1/s5",
+    "wp:lead/p1/s3"
+   ],
+   "why": "the page ran long; the look keeps the tail, the shape and the colours"
+  },
+  {
+   "say": "Young birds have fainter bars and mottled underparts.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "For its weight, its voice is said to be ten times as loud as a cockerel’s.",
+   "on": [
+    "wp:Vocal_behaviour/p1/s5"
+   ],
+   "why": "the article itself marks this sentence as lacking a source; the game card prints the same claim, and a page shows only the card’s nest"
+  },
+  {
+   "say": "Folklore in Europe makes the wren the birds’ king: a fable has it ride high on an eagle’s back; once the eagle tired, it flew out above him.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s1",
+    "wp:Relationship_with_humans/p1/s2"
+   ],
+   "why": "a note of the article’s says that such legends may have grown around other small birds once called wrens, the goldcrest above all; the German and Dutch names stand under Its names"
+  },
+  {
+   "say": "On 26 December, the day of Saint Stephen, wren-boys used to catch a wren and carry it round the town; the 1873 book points to an account of customs tied to the bird in Ireland.",
+   "on": [
+    "wp:Relationship_with_humans/p3/s2",
+    "name3"
+   ],
+   "why": "about people’s customs, not about the bird; and the article’s note on which small bird the old wren stories meant"
+  },
+  {
+   "say": "Suetonius has a wren, chased by other birds into the Roman Senate, foretell the death of Julius Caesar.",
+   "on": [
+    "wp:Relationship_with_humans/p4/s1",
+    "wp:Relationship_with_humans/p4/s2",
+    "wp:Relationship_with_humans/p4/s3"
+   ],
+   "why": "an omen told by an old writer, about people more than about the bird"
+  },
+  {
+   "say": "An excited or annoyed wren lets its call run on into a churr that is rather like clockwork running down.",
+   "on": [
+    "wp:Vocal_behaviour/p1/s2"
+   ],
+   "why": "the voice has the lead and a block; Behaviour is full"
+  },
+  {
+   "say": "Its song can be taken for the dunnock’s, whose warble is weaker and shorter and has no repeated trills.",
+   "on": [
+    "wp:Vocal_behaviour/p1/s9",
+    "wp:Vocal_behaviour/p1/s10"
+   ],
+   "why": "a comparison that needs the other bird known; and these two sentences stand right before the reference told of in the doubts"
+  },
+  {
+   "say": "In courtship the male displays and postures: he sings with tail and wings half open or drooping, or lifts and lowers his wings quickly several times.",
+   "on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "the page ran long; the spare nests and the mates say more of his courting"
+  },
+  {
+   "say": "Brambles, a hedge, ivy on a bank or thatch may hold a nest too, and so may the abandoned nest of a house sparrow, a swallow, a house martin or a dipper.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "the page ran long; the line on the nest keeps the holes and the cracked rock"
+  },
+  {
+   "say": "On average an egg is around 16.6 mm by 12.7.",
+   "on": [
+    "wp:Breeding/p3/s2"
+   ],
+   "why": "two numbers in one phrase cannot stand as a figure, and the page ran long"
+  },
+  {
+   "say": "The young are fed largely on the larvae of moths; cabbage moth caterpillars and the larvae of crane flies have been identified. The male is not on record as feeding them inside the nest; after they fledge he does.",
+   "on": [
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Breeding/p3/s4"
+   ],
+   "why": "the page ran long; the note under the food pictures names the caterpillars"
+  },
+  {
+   "say": "The St Kilda wren is greyer above and whiter below; the wrens of Shetland and Fair Isle are darker.",
+   "on": [
+    "wp:Subspecies/p3/s2"
+   ],
+   "why": "needs the island forms told one by one; Range names three of the islands"
+  },
+  {
+   "say": "28 subspecies are accepted at present.",
+   "on": [
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "the word subspecies would need explaining to a child of ten; Range speaks of forms"
+  },
+  {
+   "say": "It and the Pacific wren are estimated to have last shared an ancestor about 4.3 million years ago.",
+   "on": [
+    "wp:Taxonomy/p4/s1"
+   ],
+   "why": "hard for a child of ten"
+  },
+  {
+   "say": "It was once counted as one species with the winter wren and the Pacific wren of North America, under the name northern wren.",
+   "on": [
+    "wp:lead/p2/s4",
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "the page ran long; Its names says that two North American wrens once shared its genus"
+  },
+  {
+   "say": "Conrad Gessner called it Passer troglodyte, in Latin, as early as 1555.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "Its names has four tiles; Linnaeus’s name of 1758 is the one that lasted"
+  },
+  {
+   "say": "In Europe it is almost as well known as the robin.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "a comparison with another bird; the page ran long"
+  },
+  {
+   "say": "Britain’s uplands have it; it goes about gardens and farms and is just as plentiful in thick woods and reed-beds.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ],
+   "why": "Habitat says as much of its whole range"
+  },
+  {
+   "say": "Though it lives on insects, it can stay where the climate is moderately cold, or even snowy, by looking for them on bark and fallen logs.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long; Habitat keeps three lines"
+  },
+  {
+   "say": "Its flights are short, swift and direct, usually not kept up for long, and its tiny round wings whir.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ],
+   "why": "the page ran long; Behaviour keeps the crossing of the North Sea"
+  },
+  {
+   "say": "A disputed form, the Daito wren, died out around 1940, if it ever was a form of its own.",
+   "on": [
+    "wp:Subspecies/p4/s1"
+   ],
+   "why": "the article itself doubts that it was more than a stray of another form"
+  },
+  {
+   "say": "Japan calls the wren king of the winds; a tale lets it bring down a boar, which the hawks had failed to do, by getting into the boar’s ear.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s7"
+   ],
+   "why": "a folk tale, not a fact about the bird"
+  },
+  {
+   "say": "An 1873 book calls it both shy and familiar: it dives into a thicket and runs mouse-like under the herbage, or creeps through the gaps of a stone wall.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the article’s own mouse-like bird stands under Habitat; the page ran long"
+  },
+  {
+   "say": "An 1873 book: the wren is equally known to the wealthiest noble and to the dweller in the most remote Highland bothy; people at the Land’s End and in the Outer Hebrides alike are cheered by it.",
+   "on": [
+    "habits1",
+    "voice2"
+   ],
+   "why": "the book’s praise of a familiar bird; the lead keeps to the song"
+  },
+  {
+   "say": "An 1873 book has it build round, domed structures to roost in through the long and severe nights of winter, and takes the spare nests of a garden’s one pair to be in part roosting-places for the male.",
+   "on": [
+    "nest1",
+    "nest3"
+   ],
+   "why": "the article gives the spare nests another reason, the female’s choice; told in the doubts"
+  },
+  {
+   "say": "An 1873 book says it seldom resorts to the branches of high trees and rarely flies high in the air.",
+   "on": [
+    "food1"
+   ],
+   "why": "the article’s line on keeping near the ground says as much"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The names: the card and the head of this page say Troglodytes troglodytes; the article now writes Nannus troglodytes and says that Nannus was recognised as a genus in 2026; the 1873 book’s heading is Troglodytes europæus, Common Wren. Its names tells all three.",
+  "The book’s bird: Gould’s Common Wren is the wren of Europe and North Africa. He sets the wren of Iceland and two wrens of the Himalayas apart from it; the article counts Iceland’s wren as a subspecies of this bird and has no sentence on India or the Himalayas. The page tells the book’s words as the book’s (Range, third line) and says the difference for Iceland once, there.",
+  "A sentence not used: the second sentence of the third paragraph of Taxonomy gives the meaning of the genus name Nannus in quotation marks, and its reference is the Key to Scientific Names at Birds of the World, a site of the Cornell Lab. No line of the page rests on it, and the page gives no meaning for Nannus.",
+  "The paragraph on the voice ends with a reference to the Handbook of the Birds of the World (volume 10, 2005), the printed forerunner of that site. It stands after the two sentences on the dunnock, which the page does not use. Which earlier sentences of the paragraph it covers the article does not show; the page tells three of them (the long song, the season, the perch) in its own words. The call in the block is from the first sentence, whose reference is a handbook of British birds of 1943.",
+  "The loud voice: the article says the bird is ten times louder than a cockerel for its weight and marks its own sentence as needing a source; the game card prints the same claim. Not shown.",
+  "The clutch: the article has five or six, with a range of three to eleven; the 1873 book six to nine. Both are shown. Wikidata’s litter size of 6.3 is no whole number and is not shown.",
+  "The wingspan: the article’s 13–17 cm stands on the face. Wikidata’s 15 cm (its source is the British Trust for Ornithology’s BirdFacts) lies inside it and is not shown; the card prints 15.",
+  "The sexes: the article calls them alike; the 1873 book finds the female somewhat smaller. Both are shown.",
+  "The spare nests: the article has the male build several and the female choose one, which only then is lined; the 1873 book takes the extra nests of a garden’s one pair for roosting-places of the male as well as for eggs. The page shows the article’s account and the book’s remark on how the cock-nests are built; the book’s reason is among the candidates.",
+  "Folklore: a note of the article’s (no sentence that a page can cite) says that the name wren once covered other very small birds and that the legends may have grown around those, the goldcrest above all. So the wren as king of birds, the eagle’s fable and the wren hunt are not shown as facts of this bird; the German and Dutch names, which are this bird’s names today, are. Several sentences of that part of the article carry its own mark that a source is needed.",
+  "The 278 feeds: the book does not give the count as its own; it sends the reader to notes of a Mr. Weir printed in Macgillivray’s History of British Birds. The fun fact says so.",
+  "The longest ringing recovery: the article names the two places 1,524 km apart; the page says that the bird was found that far from its ringing place, which is what a recovery is.",
+  "The map, Europe: the book says its wren inhabits all parts of Europe but does not visit Iceland. The map’s set has Europe only whole, with Iceland, and a second reader is told to refuse a book’s fill whose area holds a land the book sets apart. So the continent is filled for the article’s word Europe (clause “named”), and the book’s words stand among the places not drawn, with the reason. The outcome is that of the ruling for a book’s Europe as a whole: Europe is drawn and the Faroe Islands are named under the map. The set’s Europe takes in Iceland and the Faroe Islands (the article has a subspecies on each), Svalbard and Jan Mayen (no source names them) and Russia west of the Urals.",
+  "The map, Northern Africa: the book’s North Africa is read as the set’s subregion Northern Africa (Morocco, Algeria, Tunisia, Libya, Egypt, Sudan, Western Sahara), filled whole as “Lives”, as on the Black Redstart’s page. The article names Africa too, but only the Maghreb and the north-west; Egypt and Sudan are filled for the book alone. Left to the builder as a decision.",
+  "The map, Asia: the article’s opening gives a belt of Asia that begins with the north of Iran and with Afghanistan and ends at Japan; another sentence has subspecies in eastern Asia, to Japan. Eastern Asia is an area of the set (China, Mongolia, the two Koreas, Japan, Taiwan, Hong Kong, Macau) and is filled whole for that name (clause “named”). Afghanistan is filled as the western end of the belt (clause “end”): it touches China and so joins the other fills. Iran is filled whole for its north (clause “part”, after a second reader doubted the clause “end” for it); it touches Afghanistan. The middle of the belt is not drawn: no sentence names a land of it. Left to the builder as a decision: the words are not those of the ruling on Asia down to the Himalayas, and without Eastern Asia the two ends would stand apart and stay plain.",
+  "The map, Western Asia and Syria: one sentence has the first-named subspecies breed in Western Asia, with Syria as its eastern limit. The set’s Western Asia runs on to Iraq and Arabia, beyond that limit: a region named with a limit that cuts it, as in the ruling’s row on Asia and the Himalayas, and a part that is small beside its land. It is left unfilled. Syria, an end that would stand apart (Turkey lies between it and Europe), is not filled either. The line under the map says so. Left to the builder as a decision.",
+  "The map, Cyprus: filled whole, as an island, for the sentence that lists it among the lands where other subspecies replace the first. The set also has a main part of Cyprus, which is the island without its north; that would draw a line across the island, and the sentence names the island.",
+  "The map, inside Europe: the lands that sentences name in Europe (Norway, Sweden, Finland and Russia as northern limits; Sicily, Italy, France, Spain and the south of Russia as southern limits; Corsica, Sardinia, the Balearic Islands, Portugal and Spain for other subspecies; Britain, Ireland, Scotland, England, Germany, Sweden and Norway in the sentences on ringing and on island forms) all lie inside the filled Europe, whose members are the main parts of Spain, France, Portugal and the Netherlands and Russia west of the Urals. None is a place of its own. Shetland, Fair Isle, the Hebrides, St Kilda and Crete are no areas of the set.",
+  "The map, no places of this bird: North America (named for the winter wren and the Pacific wren, which the article counts apart), Japan in the sentence on a folk tale, and the islands of the Daito wren (a disputed form that died out).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article states the same status and names no year.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and the diel cycle, whose source is given only as an item number.",
+  "Length: 59 statements and about 1,340 words on the face, above the guide’s aim; the Range, with the map’s legend and the two lines under it, takes about 400 of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

@@ -4742,7 +4742,7 @@ It holds the address that Wikidata names as its source, a word with no place to 
 The Eurasian Wryneck's box and the Willow Tit's also hold the address of an archived copy of that source,
 which is 316 and 327px wider than the box at 390px and 124 and 135px wider in a window 1280px wide:
 they are the boxes that are pinned for the wide window too (`KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW`).
-So is the Crested Tit's box, which holds such an address as well (323 and 131px), and the Marsh Warbler's is of the first kind (2px).
+So is the Crested Tit's box, which holds such an address as well (323 and 131px), and the Marsh Warbler's and the Lesser Whitethroat's are of the first kind (2px each).
 One pinned box is behind another statement, a habitat of Wikidata's on the Pheasant Coucal's page: its source is an address of the IUCN Red List, which is 47px wider than the box at 390px.
 The box behind the conservation status on the Baird's Sparrow's page and on the Neotropic Cormorant's is of that kind, 49 and 51px wider.
 A third kind is the box of a passage of a book that runs over two pages of its scan:
@@ -5731,6 +5731,7 @@ which is 1 min 52 s and 1 min 8 s a job on average.
 On the push that merged it, which still ran the shards, the slowest shard's job took 7 min 28 s.
 The last shard ended 21 min 38 s after the first job of the pull request's run began, and 21 min 12 s after the push's.
 The list of 12 Dec 2026, with 630 birds, is about a twentieth longer again, by the tests of `bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
+The list of 13 Dec 2026, with 655 birds, is about a fiftieth longer again, nearly all of that tests of `bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
 `test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out, and they test the build job's build),
 to the shards running on every pull request (the job has the one `if` that skips it on a push and no other,

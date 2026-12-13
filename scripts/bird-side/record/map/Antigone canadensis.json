@@ -1,0 +1,56 @@
+{
+ "bird": "Antigone canadensis",
+ "fills": [
+  {
+   "area": "CAN",
+   "kind": "lives",
+   "words": "Temperate North America",
+   "fact": "map1",
+   "why": "the book has the bird in temperate North America; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Temperate North America” is drawn as Canada and the United States (main part)",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "Temperate North America",
+   "fact": "map1",
+   "why": "the book has the bird in temperate North America; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Temperate North America” is drawn as Canada and the United States (main part)",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "Mexico",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-FL",
+   "kind": "all-year",
+   "words": "Florida",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-GA",
+   "kind": "all-year",
+   "words": "Georgia",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CUB",
+   "kind": "all-year",
+   "words": "Cuba",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "rare or irregular in the East except Florida and Georgia, abundant in the West and some of South",
+   "why": "parts of the continent told by directions; Florida and Georgia, which the book sets apart, are filled for a sentence of Wikipedia’s",
+   "fact": "nd1"
+  }
+ ]
+}

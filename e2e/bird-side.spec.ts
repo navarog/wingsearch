@@ -282,7 +282,7 @@ async function picturesLost(page: Page) {
  * longer word than any box is wide: they scroll sideways by 316 and 327px on the phone, and by 124 and 135px in
  * a window 1280px wide, where they are the boxes that do (`KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW`).
  * The Crested Tit's box holds such an address too, and scrolls by 323px on the phone and by 131px in a wide
- * window; the Marsh Warbler's is of the first kind (2px).
+ * window; the Marsh Warbler's and the Lesser Whitethroat's are of the first kind (2px each).
  * One box is behind another statement: the Pheasant Coucal's behind a habitat of Wikidata's, whose source is an
  * address of the IUCN Red List with a comma after it; it scrolls sideways by 47px on the phone.
  * The Twite's and the Parrot Crossbill's box behind the wingspan is of the first kind (3 and 2px). The Baird's
@@ -312,6 +312,7 @@ const KNOWN_TO_SCROLL: Record<string, string[]> = {
   'green-pheasant': ['p-green-pheasant-beh1'],
   'crested-tit': ['p-crested-tit-span'],
   'marsh-warbler': ['p-marsh-warbler-span'],
+  'lesser-whitethroat': ['p-lesser-whitethroat-span'],
 }
 const KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW: Record<string, string[]> = {
   'eurasian-wryneck': ['p-eurasian-wryneck-span'],

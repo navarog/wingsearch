@@ -1,0 +1,76 @@
+{
+ "bird": "Ictinia mississippiensis",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "the southern United States",
+   "fact": "map1"
+  },
+  {
+   "area": "MEX",
+   "kind": "winters",
+   "words": "pass on to Mexico during October, and return again in the latter part of April",
+   "fact": "map2"
+  },
+  {
+   "area": "ARG",
+   "kind": "winters",
+   "words": "northern Argentina",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BRA",
+   "kind": "winters",
+   "words": "southern Brazil",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CRI",
+   "kind": "lives",
+   "words": "Belize, Costa Rica, El Salvador",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BLZ",
+   "kind": "lives",
+   "words": "Belize, Costa Rica, El Salvador",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SLV",
+   "kind": "lives",
+   "words": "Belize, Costa Rica, El Salvador",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAN",
+   "kind": "lives",
+   "words": "Panamá",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from Guatemala north",
+   "why": "an end of the range (“from …”): the name tells where the range begins in the south",
+   "fact": "nd1"
+  },
+  {
+   "words": "east of the Rocky Mountains",
+   "why": "a limit (“east of …”), told by a range of mountains: it says how far west the bird goes in the United States",
+   "fact": "nd2"
+  },
+  {
+   "words": "occurring regularly as far north as Georgia, southern Illinois, Indian Territory, and Kansas, and casually to Iowa and Wisconsin",
+   "why": "the first four names are a limit: they tell how far north the bird occurs regularly (“as far north as …”); to Iowa and Wisconsin it comes casually, not regularly",
+   "fact": "nd3"
+  }
+ ]
+}
