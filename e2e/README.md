@@ -2822,8 +2822,11 @@ With the file held back past the limit,
 the page shows itself with the plate's place empty over the room,
 says so (`credit-late`),
 and when the credit comes every part of the sheet must begin where it began,
-with no layout shift,
 at each of those widths.
+The credit is let go at the size the page was opened at,
+with the credit's place brought to the window's middle,
+and from then until the page is at rest with its credit the browser must report no layout shift.
+The test reads every shift of that stretch, also one that the browser takes for the answer to an input, because the window was made that size shortly before.
 With files that never answer the first page must be held for its limit and the next pages must not, each with the room held; once the credits are here the page that is opened must hold none.
 The next card opened from a page must have its credit when it is shown.
 A file that cannot be fetched must give the plate's place up before the page is shown.

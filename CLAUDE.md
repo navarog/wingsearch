@@ -7337,6 +7337,13 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   when the language file has arrived (the page tells it by the card's id).
   A page that is still held back goes on waiting, now for the symbols and the faces its translated words ask for, within the limit it began with.
   A page that is already shown is not taken away for it: its words change where they stand, and what moves then moves in sight, as everything did before pages were held back.
+  **What follows a plate moves then by what the plate's credit grows in the language.**
+  A page that is shown with its credit holds no room under it (the plate, above), and until 13 December 2026 the room took such a credit's growth up.
+  Measured on that day on the Acorn Woodpecker's page in German,
+  with the language file held back until the English page was shown:
+  at 1280px the part about the bird moved down by 56.5px where it had stood still,
+  and at 320px by 62.3px where it had moved by the 24.6px of the words above the plate.
+  No test holds a page to a language file that comes late under its plate.
   The page does not wait for the language file itself.
   That is left open:
   it would be one more thing to wait for within the same limit,

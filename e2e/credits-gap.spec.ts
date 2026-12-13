@@ -253,6 +253,34 @@ const watchThePlate = () => {
   requestAnimationFrame(look)
 }
 
+type Moved = { at: number, what: string }
+/**
+ * Runs in the page before anything of it does, and writes down every layout shift the browser reports: when it
+ * happened, by the page's own clock, and what moved. A test reads the shifts of a stretch of time in which it did
+ * nothing to the page itself, so it reads every one of them, also one the browser takes for the answer to an
+ * input: a window that the test made another size shortly before is such an input to the browser.
+ */
+const watchTheShifts = () => {
+  const shifts: Moved[] = []
+  const note = (entries: PerformanceEntry[]) => {
+    for (const entry of entries as (PerformanceEntry & { sources?: { node?: Node }[] })[]) {
+      const moved = (entry.sources ?? []).map(({ node }) => node instanceof Element ? node : node?.parentElement)
+      shifts.push({
+        at: entry.startTime,
+        what: moved.map(el => el ? `${el.tagName.toLowerCase()}.${el.getAttribute('class') ?? ''}` : '(gone)').join(', ') || '(not named)',
+      })
+    }
+  }
+  const observer = new PerformanceObserver(list => note(list.getEntries()))
+  observer.observe({ type: 'layout-shift', buffered: true })
+  // The browser hands its reports over when it next has the time: a reader takes what is still waiting.
+  Object.assign(window, { shiftsSoFar: () => (note(observer.takeRecords()), shifts) })
+}
+/** The layout shifts the browser reported between two moments of the page's own clock. */
+const shiftsBetween = (page: Page, since: number, until: number) => page.evaluate(([from, to]) =>
+  (window as unknown as { shiftsSoFar: () => Moved[] }).shiftsSoFar().filter(({ at }) => at >= from && at <= to), [since, until])
+const pageClock = (page: Page) => page.evaluate(() => performance.now())
+
 /** The file of credits, held back for every page that asks until `arrive()` lets it go. */
 async function heldCredits(page: Page) {
   const file = { asked: 0, held: false, arrive: () => {} }
@@ -323,6 +351,7 @@ for (const card of [PICKS[0], mostFirst(BIRDS)[0], mostFirst(HUMMINGBIRDS).at(-1
     test.setTimeout(90_000)
     const sizes = isMobile ? LATE_WIDTHS.phone : LATE_WIDTHS.desktop
     await page.addInitScript(watchThePlate)
+    await page.addInitScript(watchTheShifts)
     const file = await heldCredits(page)
     await page.goto(`card/${card.id}`)
     await allButTheCredit(page, file)
@@ -335,8 +364,16 @@ for (const card of [PICKS[0], mostFirst(BIRDS)[0], mostFirst(HUMMINGBIRDS).at(-1
       before.set(width, await atRest(page))
     }
     await resizeTo(page, sizes[0][0], sizes[0][1])
+    // The credit comes with its place in the window's middle and what follows the plate in the window under it:
+    // a browser reports a layout shift only of what is in the window.
+    await page.locator('.card-page app-page-plate figcaption').evaluate(place => place.scrollIntoView({ block: 'center' }))
+    await atRest(page)
+    const since = await pageClock(page)
     file.arrive()
     await shows(page, card.id, { plate: true })
+    await atRest(page)
+    expect(await shiftsBetween(page, since, await pageClock(page)),
+      `${card.name} at ${sizes[0][0]}px: the layout shifts the browser reports from when the credit is let go until the page is at rest with it`).toEqual([])
     const after = new Map<number, Under>()
     for (const [width, height] of sizes) {
       await resizeTo(page, width, height)
@@ -403,7 +440,10 @@ test('files of credits that do not answer hold the first page for its limit and 
     return found
   }
   const firstPage = await emptyPlace(first)
-  expect((await pageWaits(page)).at(-1), 'the first page waits for the files as long as a page waits for anything').toBeGreaterThanOrEqual(WHOLE_WITHIN - 100)
+  // The page's own three seconds began before the pass that drew it, and this clock begins when that pass is seen:
+  // the number is the three seconds less that pass, which a slow machine makes long. Half a second of room tells
+  // the first page from the pages after it, which are shown within a few hundred milliseconds.
+  expect((await pageWaits(page)).at(-1), 'the first page waits for the files as long as a page waits for anything').toBeGreaterThanOrEqual(WHOLE_WITHIN - 500)
 
   // The requests are still out. They have had their time: the pages after the first are not held for them.
   for (const card of next) {
