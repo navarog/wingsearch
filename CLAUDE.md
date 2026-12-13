@@ -7327,7 +7327,8 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   the stylesheet's 15 or 16px wherever the line fits,
   and 11px for the longest line there is (a "Wikipedia (English)" after the other two, in another language, on the narrowest card).
   A card that was drawn before its links were known keeps the place whether or not it turns out to have links (`.rail.links-late`):
-  three birds have none,
+  one bird has none,
+  the Rufous-Naped Wren,
   and so has every card when the file cannot be fetched,
   and giving the place up then moved everything under the card by 74px.
   A card reached once the file is here knows at once and has no place if it has no links.
@@ -8849,8 +8850,23 @@ Under the card, a bird's and a hummingbird's page links to the real species: eBi
   *Tyto alba* is now the Western Barn Owl,
   not found in North America,
   so the core-set Barn Owl is overridden to American Barn Owl.
-  Every such decision is in `scripts/species/overrides.json` with its reason; three birds whose card does not say which half it is get **no links at all** rather than a guess.
-  Wikipedia has mostly followed the splits, which is why those three get no Wikipedia link either.
+  Every such decision is in `scripts/species/overrides.json` with its reason.
+  **Where a card names a species as it was before a split,
+  and its English name and its lands cover every species of the split,
+  the scientific name printed on the card picks the species that kept it** (answered on 13 December 2026):
+  the Australasian Pipit links the New Zealand Pipit and the Olive-Backed Sunbird the Garden Sunbird.
+  Each is one species of the split and not the whole of the card's bird, which the entry's reason says.
+  One bird gets **no links at all** rather than a guess, the Rufous-Naped Wren, whose card does not say which species of its split it is.
+  The rule of the name is not applied to it:
+  its scientific name went with the Veracruz Wren,
+  the card marks Central America,
+  and which species of the split the card means waits until the two others have been looked at;
+  its entry is as it was.
+  Wikipedia has mostly followed the splits, which is why it gets no Wikipedia link either.
+  **An entry may stand for its Wikipedia link alone.**
+  The Western Rockhopper Penguin's eBird code is the one its scientific name finds by itself,
+  but the Wikidata item that carries that code is a subspecies' and has no English article,
+  so its entry says `"wikipedia": "card name"` and the article is the one of the card's own scientific name.
 
 ### The band, the search row and the filters' frame
 
