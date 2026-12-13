@@ -78,6 +78,15 @@ records came into the pack as "one" whose field names a second person, the one w
 stone and the one who engraved it; nothing had counted. A name the field gives in plain words has
 no box and is not counted: that is still for whoever writes the record.
 
+A record can hold notes on what is not known of its plate ("notes", answered on 12 December 2026).
+The words a note quotes from a fetched page ("quotes") are looked up like the words under "read":
+on the plate's own page, in the field of a book's record that the quote names, or in the fetched
+page whose address the quote gives under "in". A note that says the scan ends before the figure
+does ("scan-cuts-figure") gives a measure, the size of the scan and the box of the figure in it,
+and the import holds the box to touching the edge the note names. The import reads no file, so
+this script reads the size of the fetched scan from the file's own header: the edge the box
+touches is then an edge of the scan as it was fetched, and not of a size somebody typed.
+
 Words that a record quotes from the plate itself ("on": "plate": the line that names who drew it,
 the name under the bird) are printed in the picture and in no text. This script counts them and
 does not read them; they are for a reader with the picture at hand.
@@ -183,6 +192,41 @@ def embedded_rows(raw):
     return [(words(name), words(value)) for name, value in rows]
 
 
+def image_size(raw):
+    """The size in pixels of a JPEG, a PNG, a GIF or a WebP, read from the file's own header: (width, height), or None."""
+    if raw[:8] == b'\x89PNG\r\n\x1a\n' and raw[12:16] == b'IHDR':
+        return (int.from_bytes(raw[16:20], 'big'), int.from_bytes(raw[20:24], 'big'))
+    if raw[:6] in (b'GIF87a', b'GIF89a'):
+        return (int.from_bytes(raw[6:8], 'little'), int.from_bytes(raw[8:10], 'little'))
+    if raw[:4] == b'RIFF' and raw[8:12] == b'WEBP':
+        if raw[12:16] == b'VP8X':
+            return (1 + int.from_bytes(raw[24:27], 'little'), 1 + int.from_bytes(raw[27:30], 'little'))
+        if raw[12:16] == b'VP8 ' and raw[23:26] == b'\x9d\x01\x2a':
+            return (int.from_bytes(raw[26:28], 'little') & 0x3fff, int.from_bytes(raw[28:30], 'little') & 0x3fff)
+        if raw[12:16] == b'VP8L' and raw[20:21] == b'\x2f':
+            bits = int.from_bytes(raw[21:25], 'little')
+            return (1 + (bits & 0x3fff), 1 + ((bits >> 14) & 0x3fff))
+        return None
+    if raw[:2] == b'\xff\xd8':
+        # A JPEG is a row of segments; the one that begins a frame (SOF0 to SOF15, but for the three that are tables)
+        # holds the height and the width.
+        at = 2
+        while at + 9 < len(raw):
+            if raw[at] != 0xff:
+                return None
+            marker = raw[at + 1]
+            if marker == 0xff:
+                at += 1
+                continue
+            if 0xc0 <= marker <= 0xcf and marker not in (0xc4, 0xc8, 0xcc):
+                return (int.from_bytes(raw[at + 7:at + 9], 'big'), int.from_bytes(raw[at + 5:at + 7], 'big'))
+            if marker in (0xd8, 0x01) or 0xd0 <= marker <= 0xd7:
+                at += 2
+                continue
+            at += 2 + int.from_bytes(raw[at + 2:at + 4], 'big')
+    return None
+
+
 def squash(words):
     """Words without spaces and without the marks that say which way text runs."""
     return re.sub(r'[\s\u200b\u200e\u200f\u2060\ufeff]+', '', words)
@@ -213,6 +257,13 @@ def quotes(records, decisions):
                     continue   # printed on the plate: see on_the_plates()
                 of_record = page.startswith(ARCHIVE_RECORD) and 'in' not in entry
                 yield f'{key} read.{name}', entry.get('in', page), entry['words'], entry.get('field', '') if of_record else None
+        # The words a note quotes from a fetched page, looked up like the words under "read".
+        for note in record.get('notes') or []:
+            for entry in note.get('quotes') or [] if isinstance(note, dict) else []:
+                if not isinstance(entry, dict) or 'on' in entry:
+                    continue
+                of_record = page.startswith(ARCHIVE_RECORD) and 'in' not in entry
+                yield f'{key} notes ({note.get("kind")})', entry.get('in', page), entry.get('words', ''), entry.get('field', '') if of_record else None
         says = record.get('pageSays') or {}
         if page.startswith(ARCHIVE_RECORD) and 'licence' in says:
             yield f'{key} pageSays.licence', page, says['licence'], says.get('licenceField', '')
@@ -272,6 +323,25 @@ def main():
             problems.append(f"{row['address']}: no file of {row['bytes']} bytes with SHA-256 {row['sha256']}")
         elif row['what'] != 'rendition':
             by_address[row['address']] = path
+
+    # A note that says the scan ends before the figure does gives the scan's size, and the size is the fetched scan's.
+    measured = 0
+    for key, record in records.items():
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != 'scan-cuts-figure':
+                continue
+            path = found.get(((record.get('fetched') or {}).get('rendition') or {}).get('sha256'))
+            if path is None:
+                continue    # the missing file is named above
+            measured += 1
+            said, size = (note.get('measure') or {}).get('scan'), image_size(path.read_bytes())
+            if size is None:
+                problems.append(f'{key} notes (scan-cuts-figure): the size of the fetched scan could not be read from its header '
+                                f'({record["fetched"]["rendition"]["address"]})')
+            elif list(size) != said:
+                problems.append(f'{key} notes (scan-cuts-figure): the fetched scan is {size[0]} by {size[1]} pixels and the note\'s measure says '
+                                f'{said}: the edge the figure\'s box touches is an edge of the scan as it was fetched '
+                                f'({record["fetched"]["rendition"]["address"]})')
 
     words_of, fields_of, checked = {}, {}, 0
     for who, address, words, field in quotes(records, decisions):
@@ -434,7 +504,8 @@ def main():
           f'{quoted_changes} pages say what their records quote of a change of the file after the scan was made, where the records say it stands. '
           f'{embedded_quoted} rows of embedded data that records quote are rows of the tables on their pages; {copyright_rows} rows of those '
           f'tables speak of a copyright, and each is quoted by its record or is of a plate that is held back. '
-          f'{histories} file histories list the number of versions their records say.')
+          f'{histories} file histories list the number of versions their records say.'
+          + (f' {measured} scans have the size the notes on a figure that the scan cuts say.' if measured else ''))
 
 
 if __name__ == '__main__':
