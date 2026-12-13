@@ -142,12 +142,14 @@ export const CARD_FILES: readonly FileKind[] = ['bird-part', 'sightings', 'plate
  * 11 Dec 2026: the families whose member is something the card has (the kind of a source, the
  * site a bird is linked on, which of the two forms the page leads to), and the controls that only
  * some cards' pages have (a plate's credits, the note on texts that are not printed, a translated
- * ruling's English text). Where a card's own number is not sent, none of them is: a press there
+ * ruling's English text, the sign that asks for a hand-made picture and the link to the form in
+ * the place it opens). Where a card's own number is not sent, none of them is: a press there
  * says what it said before, the fixed name of a link, and nothing more of the card.
  */
 export const CARDS_MEMBERS: readonly Family[] = ['link-source', 'link-species', 'bird-page-form']
 export const SOME_CARDS_CONTROLS = [
   'plate-credits', 'translation-note', 'translation-english', 'ruling-original', 'correction-link',
+  'art-wanted-sign', 'art-wanted-form',
 ] as const
 
 /**

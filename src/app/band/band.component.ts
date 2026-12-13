@@ -1,5 +1,6 @@
-import { Component, inject } from '@angular/core'
+import { Component, inject, input } from '@angular/core'
 import { Store } from '@ngrx/store'
+import { CountService } from '../count.service'
 import { State, isRulingsUrl, selectUrl } from '../store/router'
 import { TranslatePipe, phrase } from '../translate.pipe'
 
@@ -15,17 +16,18 @@ export const SITE_NAME = 'Wingsearch'
 export const BAND_LOGO = 'assets/icons/pwa/512-maskable-perch.png'
 
 /**
- * The band at the head of the list's page: the site's name with "Unofficial fan site", which
- * together are one link to the list, the logo's bird, and the doors to the parts of the site.
- * The first door, "Cards", is the band's own. The others are handed in by the page's shell
- * (app.component.html): the link to Birdle, and before it the link to the rules question page
- * while the site has that page. They are made by the shell, in the shell's order, because the
+ * The band at the head of the page, the list's and Birdle's alike: the site's name with "Unofficial
+ * fan site", which together are one link to the list, the logo's bird, and the doors to the parts
+ * of the site. The first door, "Cards", is the band's own. The others are handed in by the page's
+ * shell (app.component.html): the link to Birdle, and before it the link to the rules question
+ * page while the site has that page. They are made by the shell, in the shell's order, because the
  * rules link opens and closes its page and has to hear of an address before the list does.
  *
  * The link to the list and the door "Cards" lead to the list's own address. On the list the router
  * is at that address already, whatever is searched for and filtered (the view is no part of what
  * the router routes on), so a press moves nothing in the address and takes nothing away: it brings
- * the page to its top.
+ * the page to its top. On Birdle they are the way to the list, and the band is the one way between
+ * the two pages.
  */
 @Component({
   standalone: false,
@@ -35,15 +37,23 @@ export const BAND_LOGO = 'assets/icons/pwa/512-maskable-perch.png'
 })
 export class BandComponent {
   private translate = inject(TranslatePipe)
+  private count = inject(CountService)
   private url = inject<Store<State>>(Store).selectSignal(selectUrl)
+
+  /**
+   * Whether the page under the band is Birdle's. The shell says it, which draws that page: read from
+   * the address at once, before the router has looked at it, so the band never says of the list that
+   * a visitor is on it while the puzzle is drawn.
+   */
+  readonly puzzle = input(false)
 
   readonly name = SITE_NAME
   readonly logo = `url(${BAND_LOGO})`
   readonly homeWords = phrase('Wingsearch, unofficial fan site: all cards')
 
-  /** Whether the page is the cards': every page the band is drawn on but the rules question page. */
+  /** Whether the page is the cards': every page the band is drawn on but Birdle's and the rules question page. */
   onCards(): boolean {
-    return !isRulingsUrl(this.url() || '')
+    return !this.puzzle() && !isRulingsUrl(this.url() || '')
   }
 
   /** What a screen reader calls the link to the list: the site's name, what the site is and where the link leads. */
@@ -59,5 +69,18 @@ export class BandComponent {
   /** The list is where the visitor is: the page goes to its top. */
   toTop() {
     window.scrollTo(0, 0)
+  }
+
+  /**
+   * The door "Cards" was pressed. One door says two names to the count without cookies, so the band
+   * tells it and no `appCount` on the door does: on Birdle the door is the way back to the list,
+   * which had that name while it was a link of the puzzle's own page, and on the list it is the
+   * door of the page a visitor is on. Which page it is, is read at the press, before the router
+   * has gone anywhere.
+   */
+  toCards() {
+    const onPuzzle = this.puzzle()
+    this.count.used(onPuzzle ? 'birdle-to-list' : 'cards-link')
+    this.toTop()
   }
 }

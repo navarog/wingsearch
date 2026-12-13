@@ -17,7 +17,6 @@ export const WORDS = {
   // it is `DAILY_NAME` of daily-route.ts, the same in every language.
   heading: 'Guess today\'s bird',
   number: 'No. {n}',
-  allCards: 'All cards',
   howToPlay: 'How to play',
   howToPlayName: 'How to play {name}',
   results: 'Your results',
