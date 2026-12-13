@@ -1,7 +1,6 @@
 import { TestBed } from '@angular/core/testing'
 import { provideMockStore } from '@ngrx/store/testing'
 import { BonusCardOptionComponent, Run, scoringSteps } from './bonus-card-option.component'
-import { listRoom, LIST_LEAST, LIST_TALLEST, LIST_UNDER_FROM, rowLacks } from './option-list-room.directive'
 import { IconizePipe } from '../iconize.pipe'
 import { TranslatePipe } from '../translate.pipe'
 import { WORDS } from '../words.directive'
@@ -225,72 +224,5 @@ describe('BonusCardOptionComponent', () => {
       const row = render(byName('Anatomist'))
       expect(row.querySelectorAll('[lang], [dir]').length).toBe(0)
     })
-  })
-})
-
-// The room of the field's open list, as plain sums (option-list-room.directive.ts). Where the list
-// stands in a window is a browser's to say: e2e/bonus-options.spec.ts.
-describe('the room of an open list', () => {
-  it('is the room under the field where that is as much as Material\'s own list, and the larger of the two rooms where it is less', () => {
-    expect(LIST_UNDER_FROM).toBe(256)
-    // Under the field: as much as the window has, up to the tallest.
-    expect(listRoom(256, 600)).toBe(256)
-    expect(listRoom(300, 600)).toBe(300)
-    expect(listRoom(393, 0)).toBe(393)
-    expect(listRoom(900, 0)).toBe(LIST_TALLEST)
-    // Less than that under the field: the list opens upward, and has the room above the field.
-    expect(listRoom(255, 327)).toBe(327)
-    expect(listRoom(100, 227)).toBe(227)
-    expect(listRoom(100, 900)).toBe(LIST_TALLEST)
-    // Less on both sides: the larger of the two, and never less than the least.
-    expect(listRoom(200, 180)).toBe(200)
-    expect(listRoom(100, 120)).toBe(LIST_LEAST)
-    expect(listRoom(-20, -5)).toBe(LIST_LEAST)
-    // A whole number of pixels.
-    expect(listRoom(301.4, 0)).toBe(301)
-    expect(listRoom(120, 326.6)).toBe(327)
-  })
-
-  it('is never more than the room on the side the list opens to, between the least and the tallest', () => {
-    for (let under = 0; under <= 700; under += 37) for (let above = 0; above <= 700; above += 41) {
-      const room = listRoom(under, above)
-      const has = under >= LIST_UNDER_FROM ? under : Math.max(under, above)
-      expect(room).withContext(`${under}px under, ${above}px above`).toBe(Math.max(LIST_LEAST, Math.min(LIST_TALLEST, has)))
-    }
-  })
-})
-
-describe('what a row lacks to be whole in its list', () => {
-  it('is nothing for a row that is whole, to a hundredth of a pixel', () => {
-    expect(rowLacks(100, 400, 100, 250)).toBe(0)
-    expect(rowLacks(100, 400, 250, 400)).toBe(0)
-    expect(rowLacks(100, 400, 99.995, 250)).toBe(0)
-    expect(rowLacks(100, 400, 250, 400.005)).toBe(0)
-  })
-
-  it('is whole pixels down for a row that ends under the list, and up for one that begins above it', () => {
-    // Material scrolls by the row's place in whole pixels: such a row ends up to a pixel outside the list.
-    expect(rowLacks(100, 400, 252.78, 400.78)).toBe(1)
-    expect(rowLacks(100, 400, 252.03, 400.03)).toBe(1)
-    expect(rowLacks(100, 400, 300, 402)).toBe(2)
-    expect(rowLacks(100, 400, 99.5, 250)).toBe(-1)
-    expect(rowLacks(100, 400, 97.2, 250)).toBe(-3)
-    // After the move the row is whole.
-    for (const [top, bottom] of [[252.78, 400.78], [99.5, 250], [97.2, 250], [300, 402]]) {
-      const by = rowLacks(100, 400, top, bottom)
-      expect(rowLacks(100, 400, top - by, bottom - by)).withContext(`${top} to ${bottom}`).toBe(0)
-    }
-  })
-
-  it('brings a row that is taller than the list to the list\'s top', () => {
-    expect(rowLacks(100, 400, 28, 400)).toBe(-72)
-    expect(rowLacks(100, 400, 130, 502)).toBe(30)
-    expect(rowLacks(100, 400, 100, 472)).toBe(0)
-    // And a row that the list has less than a pixel to spare for: a list scrolls by whole pixels.
-    expect(rowLacks(100, 400, 100.6, 400.2)).toBe(1)
-    expect(rowLacks(100, 400, 97.3, 396.9)).toBe(-3)
-    expect(rowLacks(100, 400, 100.3, 399.9)).toBe(0)
-    // With a pixel to spare the row is made whole.
-    expect(rowLacks(100, 400, 102.5, 401.5)).toBe(2)
   })
 })

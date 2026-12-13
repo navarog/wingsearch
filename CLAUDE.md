@@ -95,10 +95,22 @@ words alone,
 two numbers in a step,
 a run of letters without a space,
 a picture's mark never parted);
-each text saying whether it is English;
-and,
+and each text saying whether it is English.
+`src/app/bonus-card-option/option-list-room.directive.spec.ts` holds the room of that list:
 as plain sums,
-the room of the open list and what a row lacks to be whole in it.
+how tall the list may be by the room under its field and above it,
+and what a row lacks to be whole in the list;
+and the directive on a stand-in for Material's list,
+with a field at the window's foot:
+the room up to the lowest thing it is told of,
+less the gap,
+the least and the tallest,
+nothing for a thing without a height or one that does not end above the field,
+the room under a field that has it,
+the room given again at a resize and at a scroll of anything but the list and not once the list has closed,
+and the list moved by what the row the keyboard came to lacks after Material's own scroll,
+down and up,
+with a row taller than the list shown from its top.
 `src/app/store/cards-search.spec.ts` holds the text search in every script (see "The index reads the letters of every script"):
 a Cyrillic word that is not searched as the Latin letter o,
 in any language,
@@ -9667,7 +9679,11 @@ and the words of a step were broken on 37 cards.
   and is read by the second only once it is added there.
   **No rule gives a row or one of its parts a height, and nothing but the note is cut.**
 
-`src/app/bonus-card-option/bonus-card-option.component.spec.ts` holds what a row says, and `e2e/bonus-options.spec.ts` reads the rows, their states, the keys and the list's room in a browser.
+`src/app/bonus-card-option/bonus-card-option.component.spec.ts` holds what a row says,
+`option-list-room.directive.spec.ts` beside it the list's room,
+and `e2e/bonus-options.spec.ts` reads the rows,
+their states,
+the keys and the list's room in a browser.
 
 ### Cookies, consent, and preferences
 
