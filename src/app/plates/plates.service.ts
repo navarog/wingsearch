@@ -298,7 +298,7 @@ export const NOTE_NAME_TIE_LIST =
 export const NOTE_NAME_TIE_PAGE =
   phrase('The plate letters this bird {name}, and the page of this plate gives it this card\'s scientific name.')
 export const NOTE_NAME_TIE_CATEGORY =
-  phrase('The plate letters this bird {name}, and only a category of the page of this plate ties it to this card\'s bird.')
+  phrase('The plate letters this bird {name}, and the page of this plate files it under this card\'s bird.')
 export const NOTE_NAME_TIE_BOOK =
   phrase('The plate letters this bird {name}, and its own book also gives it this card\'s scientific name.')
 export const NOTE_NAME_TIE_UNLETTERED =

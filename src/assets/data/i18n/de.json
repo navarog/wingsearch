@@ -7337,13 +7337,13 @@
     "The plate letters this bird {name}, and the page of this plate gives it this card's scientific name.": {
       "Translated": null
     },
-    "The plate letters this bird {name}, and only a category of the page of this plate ties it to this card's bird.": {
-      "Translated": null
-    },
     "The plate letters this bird {name}, and its own book also gives it this card's scientific name.": {
       "Translated": null
     },
     "The plate bears no name. Its book names the bird {name}, which Wikispecies, written by volunteers, lists for this card's bird.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}, and the page of this plate files it under this card's bird.": {
       "Translated": null
     }
   },

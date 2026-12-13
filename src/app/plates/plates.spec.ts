@@ -578,7 +578,7 @@ describe('historical plates', () => {
         const tied = {
           list: 'The plate letters this bird Ardea minor, a name that Wikispecies, which volunteers write, lists for this card\'s bird.',
           page: 'The plate letters this bird Ardea minor, and the page of this plate gives it this card\'s scientific name.',
-          category: 'The plate letters this bird Ardea minor, and only a category of the page of this plate ties it to this card\'s bird.',
+          category: 'The plate letters this bird Ardea minor, and the page of this plate files it under this card\'s bird.',
           book: 'The plate letters this bird Ardea minor, and its own book also gives it this card\'s scientific name.',
           unlettered: 'The plate bears no name. Its book names the bird Ardea minor, which Wikispecies, written by volunteers, '
             + 'lists for this card\'s bird.',

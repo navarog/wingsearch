@@ -88,7 +88,7 @@ test('the page takes its words from the translation, and the test finds them', (
     'The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives.',
     'The plate letters this bird {name}, a name that Wikispecies, which volunteers write, lists for this card\'s bird.',
     'The plate letters this bird {name}, and the page of this plate gives it this card\'s scientific name.',
-    'The plate letters this bird {name}, and only a category of the page of this plate ties it to this card\'s bird.',
+    'The plate letters this bird {name}, and the page of this plate files it under this card\'s bird.',
     'The plate letters this bird {name}, and its own book also gives it this card\'s scientific name.',
     'The plate bears no name. Its book names the bird {name}, which Wikispecies, written by volunteers, lists for this card\'s bird.'],
     'the nine sentences of a credit\'s notes');

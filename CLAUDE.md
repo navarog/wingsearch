@@ -1621,7 +1621,8 @@ It runs `check-fetched.py` on a folder it makes with such notes:
 quoted words that the fetched page of Wikispecies or the text of the plate's book does not hold are refused,
 and so is a quoted category that the made-up file page is not filed under,
 or has only among its hidden categories,
-while a category that has no page of its own is taken by the name its link shows.
+while a category that has no page of its own is taken by the name its link shows,
+and so are words that a note quotes as the page's own where the made-up page has them only as a category or as the title of a page that uses the file.
 It holds a file found by the bird's name whose page gives only another name to the two steps of before or to a `name-tie-list` note,
 a plate from a book that prints neither name of its card to a line under `species` or to such a note,
 and a file that only a category ties and that letters another name to saying so,
@@ -12877,7 +12878,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the note's kind names what the tie rests on.
   `name-tie-list`: the page that Wikispecies has for the card's bird lists the name the plate letters.
   `name-tie-page`: words of the file's own page, in a field that is no category, give the card's scientific name.
-  `name-tie-category`: only a category of the file's page gives it; the note quotes the category and nothing else, and the credit says that only a category ties the plate.
+  `name-tie-category`: only a category of the file's page gives it; the note quotes the category and nothing else, and the credit says that the plate's page files it under the card's bird.
   `name-tie-book`: a text of the plate's own book gives the name the plate letters and the card's scientific name.
   `name-tie-unlettered`:
   the leaf of a book letters no name;
@@ -12895,6 +12896,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and such a note beside `printedName`,
   `nameOfAnother` or `another-bird`.
   `check-fetched.py` refuses quoted words that the fetched page does not hold, and a quoted category that the fetched page is not filed under.
+  It also refuses words that a `name-tie-page` note quotes as the page's own where the fetched page has them only among its categories or as the title of a page that uses the file.
   The ways a name was tied before stand:
   the words of a file's own page,
   the two steps that end at `scripts/species/wikidata.json`,
@@ -12903,7 +12905,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   A file that comes in after the rule,
   that only a category ties and that letters another name has the note `name-tie-category`;
   `test/plates.test.mjs` types the three files of the pack that came in before it (cards 256, 459 and 612).
-  No plate came in with these kinds themselves.
+  No plate came in with these kinds themselves: the plates whose record has such a note came in later, and the folder's README names each where it tells of its batch.
   **A plate can come in as it was shown, with a fault that stays** (answered on 11 December 2026 for seven plates and on 12 December 2026 for those that were shown then).
   To the import and to the tool it is a plate like any other: its record pins its edit, its picture is made again byte for byte, and no check of a picture asks less of it.
   The folder's README names each such plate in a list under a line that counts them and says when it was answered, with the fault that stays, and `test/plates.test.mjs` holds every such list to that.

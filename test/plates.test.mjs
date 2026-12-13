@@ -3515,7 +3515,7 @@ const NOTE_SENTENCES = {
     'maker-unsure': ['NOTE_MAKER_UNSURE', 'The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives.'],
     'name-tie-list': ['NOTE_NAME_TIE_LIST', 'The plate letters this bird {name}, a name that Wikispecies, which volunteers write, lists for this card\'s bird.'],
     'name-tie-page': ['NOTE_NAME_TIE_PAGE', 'The plate letters this bird {name}, and the page of this plate gives it this card\'s scientific name.'],
-    'name-tie-category': ['NOTE_NAME_TIE_CATEGORY', 'The plate letters this bird {name}, and only a category of the page of this plate ties it to this card\'s bird.'],
+    'name-tie-category': ['NOTE_NAME_TIE_CATEGORY', 'The plate letters this bird {name}, and the page of this plate files it under this card\'s bird.'],
     'name-tie-book': ['NOTE_NAME_TIE_BOOK', 'The plate letters this bird {name}, and its own book also gives it this card\'s scientific name.'],
     'name-tie-unlettered': ['NOTE_NAME_TIE_UNLETTERED', 'The plate bears no name. Its book names the bird {name}, which Wikispecies, written by volunteers, lists for this card\'s bird.'],
 }
@@ -4059,6 +4059,39 @@ test('the words that tie a name are on the fetched pages, and a category a note 
         hidden.fetched.rendition.sha256 = sha256(rendition)
         assert.match(check(id, hidden, [[id, 'rendition', hidden.fetched.rendition.address, rendition], [id, 'page', hidden.fetched.page.address, page]]).stderr,
             new RegExp(`^${id} notes \\(name-tie-category\\): 'Files from a made-up collection' is no category the fetched page is filed under`))
+
+        // The other kind of a file's own page says more: that the page's own words give the card's scientific name. The
+        // field beside a quote of a file's page is typed and nothing reads it, so the words themselves are held: they
+        // stand on the fetched page outside its categories and outside its lists of the pages that use the file.
+        const scientific = plate.scientific, regExp = words => words.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+        const ofThePage = quotes => {
+            const changed = structuredClone(plate)
+            changed.notes = [{ kind: 'name-tie-page', name: lettersAnother(id), readings: [lettersAnother(id), lettersAnother(id)], quotes }]
+            return changed
+        }
+        const onThePage = (changed, made) => {
+            changed.fetched.page.sha256 = sha256(made)
+            changed.fetched.rendition.sha256 = sha256(rendition)
+            return check(id, changed, [[id, 'rendition', changed.fetched.rendition.address, rendition], [id, 'page', changed.fetched.page.address, made]])
+        }
+        const said = `An illustration of ${scientific}, from a made-up book`
+        // In the page's own words, on a page that is also filed under the category: the note passes and is counted.
+        const inItsWords = onThePage(ofThePage([{ field: 'Description', words: said }]), filePage(['Birds in art', category], `<p>${escaped(said)}</p>`))
+        assert.equal(inItsWords.status, 0, inItsWords.stderr)
+        assert.match(inItsWords.stdout, / 1 passages that notes quote as a page's own words for a name's tie stand on their pages outside the categories and the lists of the pages that use the file\.$/m)
+        // The name as the page has it in a category alone, quoted under a field that is typed "Description": refused.
+        assert.ok(category.includes(scientific), 'the category of the made-up page gives the card\'s scientific name')
+        const onlyFiled = onThePage(ofThePage([{ field: 'Description', words: scientific }]), filePage(['Birds in art', category]))
+        assert.notEqual(onlyFiled.status, 0, 'a page tie that quotes words of a category went unnoticed')
+        assert.match(onlyFiled.stderr, new RegExp(`^${id} notes \\(name-tie-page\\): '${regExp(scientific)}' stands on the fetched page only among its categories and the titles of the pages `
+            + 'that use the file, or not at all: the note says that the page\'s own words give the card\'s scientific name; where only a category of the page gives it, the note is "name-tie-category" '))
+        // The same for a name that the page has only as the title of a page that shows the file, on Wikimedia Commons or on another wiki.
+        const used = `<h2 id="filelinks">File usage on Commons</h2><div id='mw-imagepage-section-linkstoimage'><p>The following page uses this file:</p><ul class="mw-imagepage-linkstoimage">`
+            + `<li><a href="/wiki/${encodeURIComponent(scientific.replaceAll(' ', '_'))}" title="${escaped(scientific)}">${escaped(scientific)}</a></li></ul></div>`
+            + `<h2 id="globalusage">File usage on other wikis</h2><div id="mw-imagepage-section-globalusage"><ul class="plainlinks"><li>Usage on a.example<ul><li><a class="external" href="https://a.example/wiki/x">${escaped(scientific)}</a></li></ul></li></ul></div>`
+        const onlyUsed = onThePage(ofThePage([{ field: 'Description', words: scientific }]), filePage(['Birds in art'], used))
+        assert.notEqual(onlyUsed.status, 0, 'a page tie that quotes the title of a page that uses the file went unnoticed')
+        assert.match(onlyUsed.stderr, new RegExp(`^${id} notes \\(name-tie-page\\): '${regExp(scientific)}' stands on the fetched page only among its categories and the titles of the pages that use the file, or not at all: `))
     } finally {
         rmSync(folder, { recursive: true, force: true })
     }

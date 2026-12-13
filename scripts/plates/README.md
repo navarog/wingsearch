@@ -2491,7 +2491,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `year-not-known` | no fetched page and no lettering gives its year | what was read for the year, named | "year not known", where the year stands in the credit's first line; no sentence |
 | `name-tie-list` | it letters another name than its card's, and the page of Wikispecies for the card's bird lists that name | the name as each of two readers read it on the plate, and the words of that page, quoted | "The plate letters this bird …, a name that Wikispecies, which volunteers write, lists for this card's bird." |
 | `name-tie-page` | it letters another name, and its own page gives the card's scientific name in its own words | the two readings, and the words of a field of the file's page that is no category, quoted | "The plate letters this bird …, and the page of this plate gives it this card's scientific name." |
-| `name-tie-category` | it letters another name, and only a category of its own page ties it to the card's bird | the two readings, and the category, quoted whole | "The plate letters this bird …, and only a category of the page of this plate ties it to this card's bird." |
+| `name-tie-category` | it letters another name, and only a category of its own page gives the card's scientific name | the two readings, and the category, quoted whole | "The plate letters this bird …, and the page of this plate files it under this card's bird." |
 | `name-tie-book` | it letters another name, and its own book gives that name and the card's scientific name | the two readings, and words of a text of the plate's own book, quoted | "The plate letters this bird …, and its own book also gives it this card's scientific name." |
 | `name-tie-unlettered` | the leaf letters no name; its own book names the bird, and the page of Wikispecies for the card's bird lists that name | what each of two readers found lettered on the leaf, and the words of a text of its own book and of that page, quoted | "The plate bears no name. Its book names the bird …, which Wikispecies, written by volunteers, lists for this card's bird." |
 
@@ -2653,9 +2653,14 @@ second way to tie it, beside the two steps that end at `scripts/species/wikidata
 ```
 
 For a file of Wikimedia Commons. Every quote is of the file's own page, with its field, and one
-of them, in a field that is no category, holds the card's scientific name.
+of them, in a field that is no category, holds the card's scientific name. The field beside a
+quote of a file's page is typed and nothing reads it, so `check-fetched.py` holds the words
+themselves: what such a note quotes from a field that is no category stands on the fetched page
+outside its categories and outside its two lists of the pages that use the file. A name that
+the page has only as a category it is filed under, or as the title of a page that shows the
+file, is no word of the page's own, and a note that quotes it so is refused.
 
-**`name-tie-category`: only a category of the file's page ties the plate.**
+**`name-tie-category`: only a category of the file's page gives the card's scientific name.**
 
 ```json
 "notes": [{ "kind": "name-tie-category", "name": "Lyncornis mindanensis", "readings": ["Lyncornis mindanensis", "Lyncornis mindanensis."],
@@ -2664,7 +2669,10 @@ of them, in a field that is no category, holds the card's scientific name.
 
 For a file of Wikimedia Commons whose page gives the card's scientific name in no words of its
 own. The note quotes categories of the page and nothing else, each by its whole name, and one of
-them holds the card's scientific name. The import refuses the kind where the record quotes words
+them holds the card's scientific name. The credit says what the page does, that it files the
+plate under the card's bird, and no more: such a page can name the bird in its other words, by
+its English name or by an older scientific name, so the credit does not say that nothing but
+the category ties the plate (it said "only a category" until 13 December 2026). The import refuses the kind where the record quotes words
 of the page, under `read.name`, that give the card's scientific name in another field: then a
 category is not all that ties the plate, and the note is `name-tie-page`. `check-fetched.py`
 holds each quoted category to the list of categories the fetched page is filed under: words that
@@ -3823,7 +3831,7 @@ Five plates came into the pack on 12 December 2026, after it was answered on 12 
 - the Great Grey Owl (479): small wedges of the scan's paper stay in the smallest closed gaps between the needles of the two fir sprigs (about two dozen, a few pixels of the card each), and the first letter of the signature, which is not legible, stays inside the wash of the branch's broken end
 - the Qupanuaq (491): a small wedge of the scan's paper stays in the hind-claw loop of the lower bird's right foot (about 3 by 3 pixels of the card), and the thin white edge of one wing feather of the upper bird is half clear
 
-**Where a plate letters another name than its card's** ("How a name is tied", above), its record says in a note which name the plate letters and what ties it, and its credit says the same: the Daurian Jackdaw's (card 455) letters *Corvus (Monedula) daauricus*, and only a category of its file page ties it to the card's bird (`name-tie-category`, which quotes the category "Coloeus dauuricus (illustrations)").
+**Where a plate letters another name than its card's** ("How a name is tied", above), its record says in a note which name the plate letters and what ties it, and its credit says the same: the Daurian Jackdaw's (card 455) letters *Corvus (Monedula) daauricus*, and only a category of its file page gives the card's scientific name (`name-tie-category`, which quotes the category "Coloeus dauuricus (illustrations)"); the page's description names the bird in English, "An illustration of a Daurian Jackdaw", and the credit says that the page files the plate under the card's bird.
 
 **One plate found by the bird's name** (card 455). It is a file of Wikimedia Commons that the search by the bird's name found ("The plates found by the bird's name", below), and what that chapter says of such a record holds for it: it quotes, under `read.name`, the words of its own file page that give the card's scientific name, its file history was read (one version, the upload its page lists), and it has a `grade` and none of the survey's readings. The file page is in `fetched.tsv` as fetched on 9 December 2026 and the rendition as fetched on 5 December 2026, each once; the table of the file's embedded data on the page has no row that speaks of a copyright or of terms of use.
 
