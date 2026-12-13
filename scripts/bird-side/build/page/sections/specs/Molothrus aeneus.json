@@ -1,0 +1,448 @@
+{
+ "bird": "Molothrus aeneus",
+ "slug": "bronzed-cowbird",
+ "name": "Bronzed Cowbird",
+ "sources": {
+  "wikipedia": "Bronzed_cowbird",
+  "wikidata": "Q1190592"
+ },
+ "why": [
+  "The lead is the one thing the article says most about: this cowbird lays in other birds’ nests and lets them raise its young. Nesting then holds what is left of that story: two host birds by name and the days in the nest.",
+  "The article is short, so the page is short. The two lengths stand in a line and not as figures, and the foods in a line and not under pictures, because a page may show very few of Wikipedia’s own words here; the ruler of male and female weights is made of Wikidata’s two figures."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Eggs in other birds’ nests",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Other birds’ nests are where this cowbird lays its eggs.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "Such a bird is called an obligate brood parasite, and every cowbird is one.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The birds that own the nest feed the young cowbird, and their own young lose by it.",
+      "on": [
+       "wp:Ecology/p1/s2",
+       "wp:Ecology/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "size1",
+      "say": "By Wikipedia’s article a male is 20 cm long and 68 g in weight. A female is a little smaller: 18.5 cm and 56 g.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight of an adult male",
+        "stat": {
+         "id": "weight-male",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "Weight of an adult female",
+        "stat": {
+         "id": "weight-female",
+         "wd": "P2067:3"
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The male’s plumage is green-bronze and glossy black.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "Dull black is the female’s colour; her underbelly and her eyes are brown.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Young birds are coloured much like females, but their feathers have grey fringes.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "You tend to find it on farmland, in brush and at feedlots.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "When it is not breeding, very open places are where it is found.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Seeds and insects make up most of what it eats.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Days in the nest",
+       "stat": {
+        "id": "nestdays",
+        "fig": "10–12",
+        "unit": "days",
+        "as": "10–12 days",
+        "on": [
+         "wp:Ecology/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The young grow fast, and then they leave the nest.",
+      "on": [
+       "wp:Ecology/p1/s4",
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Among the birds that get its eggs are the white-naped brush finch and Prevost’s ground-sparrow.",
+      "on": [
+       "wp:Ecology/p1/s3",
+       "wp:Ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It looks for food in the open, and often does so in pastures, close to cattle.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Outside breeding time it goes into thick woods to roost.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "Each of the five states is filled whole; the sentence names them as the northern start of the breeding range. Central America is drawn as its seven lands, Belize to Panama.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding range starts in five U.S. states (Louisiana, Texas, New Mexico, Arizona and California) and runs south through Central America as far as Panama.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "North America is its native home.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from one sentence of Wikipedia’s: five U.S. states and the seven lands of Central America, where the bird breeds. Mexico lies between them, but the sentence does not name it, so the map leaves it plain. The second line below calls the bird native to North America; the map does not fill the whole continent for that.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-LA",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Louisiana"
+     }
+    },
+    {
+     "area": "US-TX",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Texas"
+     }
+    },
+    {
+     "area": "US-NM",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "New Mexico"
+     }
+    },
+    {
+     "area": "US-AZ",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Arizona"
+     }
+    },
+    {
+     "area": "US-CA",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "California"
+     }
+    },
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "SLV",
+      "HND",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "breeds",
+     "ruled": "Central America",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Central America"
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The male’s eyes are red in the breeding season. For the rest of the year they are brown.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When it is breeding it adds snails to its food, as a source of calcium.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Its names and kin",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another name for it is the red-eyed cowbird.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It is an icterid, and a small one.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "It has three subspecies.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The bronze-brown cowbird, found only on Colombia’s Caribbean coast, used to be counted as a cut-off population of this bird.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata lists a mass of 4.15 g that it marks as a birth weight.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "by its mark the weight of a newly hatched bird; the article says nothing of it, and a lone small number is not worth a child’s while"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Bronzed cowbird”, the revision of 17 November 2026: no sentence gives one. Wikidata, item Q1190592, revision 2537795274: no wingspan."
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "the number of eggs in a clutch.",
+   "looked": "Wikipedia, “Bronzed cowbird”, the revision of 17 November 2026: it says that the bird lays in other birds’ nests and gives no number of eggs. Wikidata, item Q1190592, revision 2537795274: no clutch."
+  },
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Bronzed cowbird”, the revision of 17 November 2026: no sentence speaks of a threat or of the bird’s numbers. Wikidata, item Q1190592, revision 2537795274: its statements name no threat and no count of birds."
+  }
+ ],
+ "doubts": [
+  "The map and the continent: the article’s opening calls the bird native to North America, and the map’s set has that continent as an area. It is not filled: the sentence on the breeding range gives narrower lands (five states, Central America), and a fill of the whole continent would colour Canada and Alaska for a word said in passing. A case to decide.",
+  "The five states stand in the sentence after the word “from”: they are the northern end of the breeding range. They are filled with the clause “end”. They join one another, but not the fills of Central America, because the article names no land between (Mexico is named nowhere in it) and the map stays plain there. A case to decide: whether such an end, a block of five states that the sentence gives as where the bird breeds, is filled.",
+  "Central America is drawn as the seven lands from Belize to Panama, as the build’s list of region words has it, with the clause “named”: the range runs through it. Panama, the southern end, is one of the seven and has no place of its own.",
+  "Colombia is named only for the bronze-brown cowbird, another bird today by the article’s words; it is no place of this bird and is not filled.",
+  "Weights: the article gives a male 68 g and a female 56 g, Wikidata 68.9 g and 56.9 g (its source is a paper on avian body sizes). Both are shown: the article’s in a line, Wikidata’s on the ruler. The article’s could not be figures: its five sentences on the bird’s look are footnoted to a work this site links and never copies, so none of their words is shown as Wikipedia’s own, and the whole article leaves room for 12 such words.",
+  "Wikidata’s third mass, 4.15 g, is marked as a birth weight; it is not shown.",
+  "The last sentence of the article’s part on ecology begins with “They”, right after the sentence that names two hosts. The page reads it as said of the young cowbirds (the sentence before those is about the young cowbird); a reader may see it otherwise.",
+  "The second name, red-eyed cowbird, and the male’s red eyes: the article does not say that the one comes from the other, and neither does the page.",
+  "The game card also prints a wingspan (36 cm), a habitat and foods; a page shows only the card’s nest type, so these are not shown.",
+  "AnAge has a row for this bird, rated low: no line of it is asked for."
+ ],
+ "status_read": []
+}

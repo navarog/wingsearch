@@ -1,0 +1,14 @@
+{
+ "bird": "Athene blewitti",
+ "readings": [
+  {
+   "icon": "lorc/frog",
+   "word": "frogs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a frog sitting, seen from the front: two round bulging eyes on top of the head, wide mouth line, plump body, folded hind legs at the sides and webbed feet spread out below (could also be: a toad (same shape; frog is likelier))",
+   "verdict": "fits",
+   "note": "The picture is plainly a sitting frog seen from the front (bulging eyes, folded hind legs, webbed feet), which is the very thing the word names.",
+   "round": "721"
+  }
+ ]
+}

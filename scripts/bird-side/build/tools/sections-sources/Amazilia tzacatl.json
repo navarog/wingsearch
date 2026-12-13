@@ -1,0 +1,26 @@
+{
+ "bird": "Amazilia tzacatl",
+ "files": {
+  "sections/wikipedia/Rufous-tailed_hummingbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Rufous-tailed_hummingbird",
+   "fetched": "2026-12-07T12:35:29Z",
+   "bytes": 157457,
+   "sha256": "f0ffee42ba554d01097d0dd10aab684e5015d5a4e56aa5bf101d81595881bf96",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q901824.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q901824.json",
+   "fetched": "2026-12-05T05:40:11Z",
+   "bytes": 128138,
+   "sha256": "e1850f64219e083dec776a4b18fa4eb50ca82503fa45c165162e58359340348f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q901824.html": {
+   "url": "https://www.wikidata.org/wiki/Q901824",
+   "fetched": "2026-12-07T12:35:44Z",
+   "bytes": 463260,
+   "sha256": "b2843216ecec2361178f7aae3b0ae03bb2082524f026a4b9b741d5d6e2fe3f75",
+   "licence": "CC0 1.0"
+  }
+ }
+}

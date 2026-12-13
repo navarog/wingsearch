@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Aphelocoma californica",
+ "common": "California Scrub-Jay",
+ "card": {
+  "id": 583,
+  "common": "California Scrub-Jay",
+  "set": "promoUS",
+  "points": 3.0,
+  "wingspan_cm": 39,
+  "egg_limit": 3.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "wild": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "The brain-to-body mass ratio of scrub-jays rivals those of chimpanzees and cetaceans.",
+  "power": "When another player discards [wild]/[egg]/[card] to upgrade an action, cache 1 matching [wild] from the supply on, lay that [egg] on, or tuck that [card] behind this bird, respectively.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Aphelocoma californica.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 49,
+  "volumes_not_searched": 0,
+  "headings_found": 37,
+  "lines_to_read": 62,
+  "read_by_a_person": "Read on the text layer, 11 Dec 2026, every leaf the look names. One heading in a volume of the build is this bird’s: “A. californica. (Of California.) California Jay.” in Coues’s Key (1903), vol. 1, leaves 554 and 555, a short entry of the Key: the plumage set against two other jays’, the measures, the words “The general habits, nest, and eggs are the same”, and four lines of where it is found. It tells nothing of its own on how the bird lives, and it is not cited. Audubon’s Birds of America (1840–1844), vol. 4, leaves 209 to 211, has an account under the heading “Ultramarine Jay. Garrulus ultramarinus, Bonap.”: the heading names another species than the card’s, nothing on those leaves gives the card’s name or its older name Garrulus californicus, and what it tells of habits is in the words of Thomas Nuttall; it is not taken for an account of this bird. Further headings of the bird stand in texts that are no volumes of the build: catalogues by the list of held books (the British Museum’s Catalogue of Birds, vol. 3, leaf 131; Godman’s Biologia Centrali-Americana, leaf 541; the Reports of Explorations and Surveys, vol. 10 (1855), leaf 827, “Cyanocitta californica, Vigors. California Jay.”, with four sentences under it on its habits and its nest), and the National Geographic Society’s Book of Birds (1918), leaf 38, “California Jay”, a book that is out. Every other line the look names is another bird’s heading (the Florida Jay in the Key and in Audubon; birds under other genera with the same species word; other jays in the Catalogue) or a line of an index or of a list. So the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

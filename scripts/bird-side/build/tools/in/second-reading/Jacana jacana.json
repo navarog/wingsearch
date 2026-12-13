@@ -1,0 +1,73 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in two lines of capitals; '(Linn.).' then '(COMMON JACANA.)'.",
+   "words": "385. PARRA JACANA (Linn.). (COMMON JACANA.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Print sets 'Description.—Head' with the dash closed up (width of spaces only); 'chest-nut' divided at the line end. Raised points in 10·5, 5·8 and 2·2 as in the words. The cut-out goes on with 'Female similar.', after the last word given.",
+   "words": "Description. — Head and neck purplish black; back and wings bright chestnut; primaries and secondaries pale greenish yellow tipped with brown; flanks dark chestnut; breast dark black; abdomen purplish; tail chestnut tipped with black; wattles on head and base of bill red, rest of bill yellow; feet olive; whole length 10·5 inches, wing 5·8, tail 2·2."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 10·5 as in the words.",
+   "words": "length 10·5 inches"
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The line begins with 'Hab.', which stands before the first word given.",
+   "words": "South America from Venezuela down to Buenos Ayres."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "In the southern part of the Plata district the Jacana is migratory, arriving from the north in Buenos Ayres early in October, either singly or in small parties."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The h of 'their' and of the last 'the' in the first line is a little broken and looks like b; no doubt about the words.",
+   "words": "In their migration they appear to follow the course of the Plata; and, though some individuals are found breeding inland, they are for the most part confined to the littoral marshes."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "The Jacanas journey by very easy stages, frequently alighting to rest by the way; for they are so incapable of sustained flight that boys on the pampas occasionally take them, pursuing them on horseback till the birds drop down exhausted."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "Colon after 'surface' and semicolon after 'rapidly' in the print, as in the words.",
+   "words": "The Jacana flies swiftly, in a straight line and close to the surface: the wings flutter rapidly; and there are frequent intervals of gliding."
+  },
+  "habits3-1": {
+   "same": true,
+   "words": "When rising it presents a most novel appearance, as the lovely pale green of the wings is quite concealed when the bird is at rest; the beauty of its flight is thus greatly enhanced by the sudden display of a hue so rare and delicate."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'all together' as two words and 'slow-moving' with a hyphen in the print, as in the words.",
+   "words": "When several of these birds live in company, occasionally they all in one moment leave their feeding, and with quick excited notes, and clustering together in a close group, go through a singular and pretty performance, all together holding their wings outstretched and agitated, some with a rapid fluttering, others with a slow-moving leisurely motion like that of a butterfly sunning itself."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Shortly after arriving they pair, and build a simple nest with few materials, usually on the floating weeds."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Curly apostrophe in 'Snipe’s'; hyphens in 'deep-brown' and 'yellowish-brown', as in the words.",
+   "words": "The eggs are four, in shape like Snipe’s eggs, and have deep-brown spots on a pale yellowish-brown"
+  },
+  "nest3-2": {
+   "same": true,
+   "words": "ground."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "During incubation the male keeps guard at some distance from the nest, and utters a warning cry at the approach of an intruder; the female instantly flies from the nest, but in rising renders herself very conspicuous."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "When the nest is approached the parent birds hover about, occasionally fluttering as if wounded, all the time keeping up a clamour of hurried angry notes somewhat resembling the barking cries of the Black-collared Stilt."
+  }
+ }
+}

@@ -1,0 +1,632 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "This large bird of prey stands on strikingly long legs, and it sits very upright on its perch.",
+   "key_sha256": "cebab4fac5c609c3aecb5e3bbb2ad706b1680f8410edcb9c194bab306ca7a102",
+   "note": "The grounds say 'a large raptor', 'perches very vertically […]'. The line says no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It also goes hunting on foot.",
+   "key_sha256": "acfb2af754906dc3f88359b50a84b81c464d23dba55bbab101ae9040a0be8cd1",
+   "note": "The grounds say it 'will also hunt […]'. The line keeps the 'also' and adds nothing.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "How long: 46–61 cm",
+   "key_sha256": "f1b467800b4ffc7db773a40a5d76ec262f0244a7cab0afc7e56e2c5c53507645",
+   "note": "The grounds say '46–61 cm […]'. The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An adult’s body is rufous, mottled with grey above and finely barred with black below.",
+   "key_sha256": "76783fa37f8fd77b03decbfd2d9cdf842b3c389923ae5dad850200598390ca09",
+   "note": "The grounds say 'The adult has […]'. The line restates this faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its wings are long and broad, with black flight feathers; black and white bands cross the tail, and the legs are yellow.",
+   "key_sha256": "d5b4977b6abdbcbd60606532e05ad664a9f598dabad0cdc42c272981bec91c4f",
+   "note": "The grounds say 'flight feathers of […]' and 'The legs are yellow'. Everything in the line is carried.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "A young bird looks much the same, but it is darker and duller above and paler below, where the bars are coarser, and it has a whitish stripe over the eye.",
+   "key_sha256": "c56cff5c7ac3b2f8a8787d945bc01e6e679becacff70ea6cfc518bcdabbe0643",
+   "note": "The grounds say immatures are 'similar to […]'. The line matches.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "look-book",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1880s book on the birds of Argentina describes the bird as slaty grey above and clear rusty red below, with a broad white band across the middle of its black tail; it calls the feet yellowish brown.",
+   "key_sha256": "6dcb427450940194ce06ffdf4a0bac325cb4882ba26b7a388f2374e05501b7c7",
+   "note": "The book (Sclater and Hudson, Argentine Ornithology, 1888–89) says 'Above slaty grey', 'beneath clear ferruginous red', 'tail black, with a broad median white band' and 'feet yellowish brown'. The line calls it an 1880s book, which is right; it leaves out the black bars below, which is allowed.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its home is open savanna and the edges of swamps.",
+   "key_sha256": "fe5e09099c98e9a49e59bf549920297fe79c10e148ec6b9c12fe665dc6086f12",
+   "note": "The grounds say it is 'found in open […]'. The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1880s book on the birds of Argentina found it in the woods and marshes along the Plata basin.",
+   "key_sha256": "6246a0a02878b152f507d2fa5863f1c748e5b35c3c6fe8d77934fff587188dcc",
+   "note": "The book (1888–89) says it 'is also found in the woods and marshes along the Plata basin'. The line leaves out the northern Argentine range, which is allowed, and adds nothing.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It also eats fish, eels among them, crabs and spiders, frogs and toads, snakes and lizards, small birds, and roots.",
+   "key_sha256": "043fa71e98ec0e16855708058db735435dc3c5bfd08d53c6f74d5bc592d2ad8c",
+   "note": "The grounds list 'small birds, lizards […]'. Every item the line names is in that list, and 'eels among them' fits 'eels, other fish'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1880s book on the birds of Argentina tells of one female, full of food, whose stomach held only young grasshoppers.",
+   "key_sha256": "d2b3e22fff80d3df4ec56a1dc7b62861fd6748b128f682128e1b3cf8e879d92c",
+   "note": "The book is Sclater and Hudson's Argentine Ornithology, 1888–89, which fits 'an 1880s book on the birds of Argentina'. Its words are: 'The stomach of a gorged female examined contained only young grasshoppers.'",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Wikipedia’s article, too, names grasshoppers among the large insects it eats.",
+   "key_sha256": "c035d230b23666bbdd376277103d88c08359269bc2f54ced39473315d97307f8",
+   "note": "The article lists 'large insects (such […])' among the bird's foods.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It builds in a palm tree: a nest of sticks, with grass for a lining.",
+   "key_sha256": "f0b265013aa180f175cf33e1d1b0e995cd4bf0b77ea9ce2d0de2a76180f2b199",
+   "note": "The article says: 'The nest is […].'",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "egg1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The single egg is white.",
+   "key_sha256": "c52f36614753ffed100f5c1bd48424c06ef32238f3023170852aa391014e4aed",
+   "note": "The article says: 'The clutch is […].'",
+   "rests_on": [
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "fledge1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The young bird takes six and a half to seven and a half weeks to fledge.",
+   "key_sha256": "7647efcc6b404fe8b83bf7d39bf5e7b18b19c45b617ad673378392b7cdac2b48",
+   "note": "The article says: 'the young take […] egg, so speaking of one young bird is fair.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Usually it perches high up in the open and swoops on prey from there.",
+   "key_sha256": "7eb3948d2ae5e456f89e8ced1ae8e243dea8e8dfbe73d895da5e3f5265626ca0",
+   "note": "The article says: 'It usually sits […].' The line keeps 'usually' and only leaves out the other ways it hunts.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "When it calls, it gives a loud scream.",
+   "key_sha256": "5fe32b8b2665a6cae646ffbbf15ee060e94292319fc4c6c28b346f8c6161a747",
+   "note": "The article says: 'The call is […].'",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Argentina is filled whole, though the book places the bird only in the northern part of that land and along the Plata basin, south to Buenos Ayres. The map has no area of its own for the basin or for Buenos Ayres, so neither is drawn.",
+   "key_sha256": "bca0da5a6a4fa0614ce30e69089ffe991a01aaf9421e07932a6f242775b3f021",
+   "note": "The book places the bird in 'the northern portion of the Argentine Republic' and 'along the Plata basin, ranging south to Buenos Ayres'. Filling Argentina whole for a named part follows T11 and T4, and the line says so. The basin and Buenos Ayres are rightly not drawn, and 'south to Buenos Ayres' is in any case only a limit of the range.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It breeds from Trinidad and Panama in the north as far south as central Argentina, Uruguay and Bolivia.",
+   "key_sha256": "ca0abaf35e5b43138496a72bec5aae7108fa722216a908e2ebc25988411a7704",
+   "note": "The article says: 'It breeds from […].' The line keeps the same span.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1880s book placed it in the north of Argentina and along the basin of the Plata, south as far as Buenos Ayres.",
+   "key_sha256": "3f828d91df3a017c54c3de80b8c8f1b010cdf1fa002ec9a135a7816b5e649205",
+   "note": "The book (1888–89) says the bird 'inhabits the northern portion of the Argentine Republic, and is also found ... along the Plata basin, ranging south to Buenos Ayres'. The line leaves out 'woods and marshes', which is no fault.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It has also been reported from California: in Alameda County in 1973 and in San Diego County in 1974.",
+   "key_sha256": "5bfee7e8bc88d1ab9a5a997fd227ac508be336a775277ab83d55b726a94c3b3b",
+   "note": "The grounds say \"reports of it […]\". The line matches, and keeps \"reported\" for \"reports\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Where grass is burning, several of these hawks may gather.",
+   "key_sha256": "80ff951d1c86f267a835f836ef6dc381991c1e4ac520aafb4cf576b36a059bec",
+   "note": "The grounds say \"several birds may […]\". The line keeps the \"may\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It used to be placed in another genus, Heterospizias.",
+   "key_sha256": "937122512d5427419400dd72c1c5079495eea80b79059431377dedff342b8678",
+   "note": "The grounds say \"It was formerly […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1880s book on the birds of Argentina has it under that older name, Heterospizias meridionalis, and calls it the Brown Buzzard.",
+   "key_sha256": "ebd8fe39fe9a42ead4d90f7b31b3260dfa266cf3f4df7ed9ec5673059e85a2c6",
+   "note": "The book is Sclater and Hudson, Argentine Ornithology, 1888–89, which fits \"an 1880s book\" on the birds of Argentina. It prints \"HETEROSPIZIAS MERIDIONALIS (Lath.). (BROWN BUZZARD.)\".",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals” and a beetle for “large insects”. Both are Wikipedia’s words.",
+   "key_sha256": "6015c407dbac7db13d045ac585bf8d349d8d185fd76a2aa2e213ba284ab6e465",
+   "note": "Both \"small mammals\" and \"large insects\" are in the Wikipedia sentence. The pictures are a rat (a small rodent) and a flying beetle, each held as a stand-in for its word.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “along the Plata basin”, and the map does not draw it: the basin of a river, not a land; no area of the map’s set has that name.",
+   "key_sha256": "2e8f64c0269feb8b3a376b11af1f972b04b581bda5629f3946f60dfd97e4bf89",
+   "note": "The book has the bird \"in the woods and marshes along the Plata basin\". That is a river basin, not a land of the map's set, so leaving it undrawn fits T7, T10 and T1.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “ranging south to Buenos Ayres”, and the map does not draw it: the southern end of the range, a limit; and no area of the map’s set has that name.",
+   "key_sha256": "64763a602dedabe073365b290446cc87ad892c81c7a1cdfa031fbf384366b06b",
+   "note": "\"ranging south to Buenos Ayres\" is the southern limit of the range, and limits are not drawn. The line says nothing against any ruling.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "Argentina is filled whole from a book of 1888–89, though the book places the bird only in the north of that land and along the Plata basin, and Wikipedia’s sentence takes the range no further than central Argentina: the map has no area for a part of Argentina. The island of Trinidad, Panama, Bolivia and Uruguay are marked for that sentence, which tells the breeding range only by its ends; the lands between the ends are not named and stay plain. California, where the bird has only been reported, is not filled.",
+   "key_sha256": "36ce5af73cae4e577186d2b3e659a2ca23176eda65d88156383a108abb861a15",
+   "note": "Each part matches its grounds: the book's \"northern portion of the Argentine Republic\" and the Plata basin, Argentina filled whole (T4, T11), and Wikipedia's \"from Panama and […]\". Trinidad is drawn as its main part (T12), and California is only \"reports\" and lies outside the picture's extent.",
+   "rests_on": [
+    "habitat1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "habitat1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the northern portion of the Argentine Republic”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a62aecfe3c6b06dd3526bedddd9f4ab31bbeaa96eb69d8bbe6550d50a9b44fd0",
+   "note": "The book says the bird \"inhabits the northern portion of the Argentine Republic\", which names Argentina as a place where it lives. Filling the whole land for that part follows T4, T5 and T11; I note that the book means only the north.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Trinidad”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "3206eab00836abf74b3d6fa9466c4ae042b50eabd0c2ecda3bcd5e8a3cdae9e6",
+   "note": "The sentence says \"It breeds from […]\", so the bird breeds in Trinidad. The fill as Trinidad (main part), with Tobago left as an area of its own, follows T12.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "On the map the area “Panama” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Panama”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "eae9b9b95286e4ba960a4b5ac3d0e3aed59d0c471025c7ff105f6bf1e59d994d",
+   "note": "The sentence says \"It breeds from Panama … south to …\", so Panama is named as the northern end of the breeding range. Ends of a range given only as a limit are not drawn, and the page's own clause fills a land for being an end, so it is unclear the sentence carries a fill under \"Breeds\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "On the map the area “Bolivia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "4117d81625bd2f437d9806a741d2cb08da0f6bee80f8fc9bbb9019c2ba115eeb",
+   "note": "Bolivia stands only in \"south to Bolivia […]\", a limit of the breeding range. \"South to …\" limits are not drawn, so it is unclear the fill under \"Breeds\" is carried. No ruling of T1–T10 settles it.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "On the map the area “Uruguay” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Uruguay”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "aed9d9aaf24ad182ecbcb6176ac8b8b1af582fa06819d5e99aaa36adb19c15de",
+   "note": "Uruguay is named in \"south to Bolivia […]\", as a limit of the breeding range rather than plainly as a land where it breeds. The fill under \"Breeds\" rests on a clause that fills ends of a range.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "The long legs",
+   "key_sha256": "0f723a90f41735694eac80001d7470d550435aa4e9c8c2b7cda272556140bdb0",
+   "note": "The grounds say \"its legs are […]\", and the part speaks of what the bird is known for, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s2",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1880s book says:",
+   "key_sha256": "07af47cd987740d3ed5839bd558bd1690c6b2e2e5847ae62832952019d973d27",
+   "note": "The quoted source is Sclater and Hudson, Argentine Ornithology, a book of 1888–89, so \"An 1880s book\" is the right kind of source and decade.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "How heavy, a female",
+   "key_sha256": "7df85de6f92e8a293f8df028eaeb7278e56433748aa8b100577ca19d235c28c9",
+   "note": "Wikidata gives \"mass: 845.8 gram\" for a \"female organism\" as \"adult weight\", which matches the title.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Female",
+   "key_sha256": "91dafc3c2555f5d9c721b57affad1f775b2d49aa83c77cee2efe9f62bbbc8b9b",
+   "note": "The 845.8 g figure is marked \"sex or gender: female organism\" in Wikidata, so the row name \"Female\" is right.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Male",
+   "key_sha256": "d6eaab65afac7c32e362018801e3b25038a2591416efe7f8e1b1f0cd64bf626f",
+   "note": "The 764 g figure is marked \"sex or gender: male organism\" in Wikidata, so the row name \"Male\" is right.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3282619e5f844c8b73800516ae9c4841966f2078be8c68755dc9a1805611cd00",
+   "note": "Everything under the title is length, weight and plumage description, so \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "size1",
+    "wd:P2067:3",
+    "wd:P2067:2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p2/s1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "6d4fbf9dfdc9e0f69d2ef69e429b3e8e6629151f2569847086dbd24ecaafc491",
+   "note": "Wikidata gives \"litter size: 1\", stated in a source on avian clutch size, so \"Eggs in a clutch\" fits the figure.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The label introduces the game card's nest entry, and the card prints \"nest: platform\", which matches the page's \"platform\"; the label claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "902",
+   "verdict": "doubt",
+   "line": "Argentina is filled whole, though the book places the bird only in the northern part of that land and along the Plata basin, south to Buenos Ayres. The map has no area of its own for the basin or for Buenos Ayres, so neither is drawn.",
+   "key_sha256": "75c4cc5cefecb18b4d9351cc223a554680035d2afced4b646fca7a786e166396",
+   "note": "Filling Argentina whole for 'the northern portion of the Argentine Republic' follows T4, T5 and T11, and the map lists 'along the Plata basin; ranging south to Buenos Ayres' as not drawn. But the reason the line gives, that the map has no area of its own for them, is not in the grounds: the map's set is not given, and 'ranging south to Buenos Ayres' is a limit of the range, which is not drawn for that reason.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "902",
+   "verdict": "doubt",
+   "line": "Argentina is filled whole from a book of 1888–89, though the book places the bird only in the north of that land and along the Plata basin, and Wikipedia’s sentence takes the range no further than central Argentina: the map has no area for a part of Argentina. That sentence tells the breeding range only by its ends. Of the lands it names as ends, the island of Trinidad is marked; Panama, Bolivia and Uruguay are named only as ends of the range and are not filled, and the lands between the ends are not named. California, where the bird has only been reported, is not filled.",
+   "key_sha256": "8b2b1709314c81371eecfe99a630274bba68adadb51767c0f91be667e7118c1c",
+   "note": "The sentence 'It breeds from […]' names Trinidad as an end just as it names Panama. The line sets Panama, Bolivia and Uruguay apart as 'named only as ends' while Trinidad is marked, and the grounds carry no difference between them. Also, 'the map has no area for a part of Argentina' is not shown by the grounds, which do not give the map's set.",
+   "rests_on": [
+    "habitat1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "habitat1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "903",
+   "verdict": "true",
+   "line": "Weeks until it fledges: 6.5–7.5 weeks",
+   "key_sha256": "2ac1b14e4964506fddb53e85c173bfac03604c8b73c315e23066f60f709f0141",
+   "note": "The source says \"the young take […]\". The span, the unit and the name of the figure all match.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "903",
+   "verdict": "true",
+   "line": "Argentina is filled whole, though the book places the bird only in the northern part of that land and along the Plata basin, south to Buenos Ayres. The Plata basin is a basin, not a land, and Buenos Ayres is named as the southern limit of the range: neither is drawn.",
+   "key_sha256": "b3524d3f7dbc07c768b38ef2f3bfac8c074ed44b44562b4961738d60f343df21",
+   "note": "The book's words are \"inhabits the northern portion of the Argentine Republic … along the Plata basin, ranging south to Buenos Ayres\". Filling Argentina whole for a named part follows T4, T5 and T11. The Plata basin is not a land, and \"ranging south to\" is a limit, so neither is drawn, as the map's own words say.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Buteogallus meridionalis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "903",
+   "verdict": "true",
+   "line": "Argentina is filled whole from a book of 1888–89, though the book places the bird only in the north of that land and along the Plata basin, and Wikipedia’s sentence takes the breeding range no further south than central Argentina. That sentence tells the range only by its ends: Panama, Trinidad, Bolivia and Uruguay are named in it only as ends of the range and are not filled, and the lands between the ends are not named. California, where the bird has only been reported, is not filled.",
+   "key_sha256": "f5c80b0014300c1d1c7ab1b2bd74783f5ebae00a92ca8ec2fa3641523e45d891",
+   "note": "The book is of 1888–89 and gives \"northern portion\" and the Plata basin. Wikipedia's sentence \"from Panama and […]\" gives only the ends of the range, and those limits are not drawn. California rests on \"There are also […]\", and the map shows only Argentina.",
+   "rests_on": [
+    "habitat1",
+    "wp:lead/p1/s3",
+    "habitat1",
+    "wp:lead/p1/s4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,698 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "A small perching bird, grey on top. The male is orange underneath, shading to yellow on his belly, with orange on his rump, wing patches and tail edges.",
+   "key_sha256": "f03a956b7eee68b9bbe83466bc9f2d3211ba7cfbe7976d18d738dc45d87e8389",
+   "note": "'small passerine bird' and the male's 'grey… upperparts and head […]' carry the line. The female is also 'grey above', so 'grey on top' holds for the bird.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The male’s head and upperparts are grey, not glossy black, and that sets him apart from most of the other common minivets.",
+   "key_sha256": "5e3d5045f1b2508c4930a53d5b57f683efbcc6b86c49941d6fadc7412661f39e",
+   "note": "This restates 'differs from most […] keeps the 'most'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The female is grey on top as well. Her underparts and face are yellow, and so are her rump, wing patches and tail edges.",
+   "key_sha256": "1dbc124bcb9980467e8c146d1cc7630391247b51ea05e226aa4a2665e26841d2",
+   "note": "This matches 'grey above, with […]'.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Ceylon describes a bird with a breast of flame-red or scarlet, a dark ashy head and back, and a black face and throat.",
+   "key_sha256": "e8c825237c5c57a9ba33d1eb7ea585067a186ee994f75cf6656186e3f389e046",
+   "note": "Legge's 1880 'A History of the Birds of Ceylon' has 'head above, hind neck, and back dark ashy', 'lores, face… chin and throat… black' and 'breast, and flanks flame-red or scarlet'. The line rightly says only 'a bird'.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "How long: 16 cm",
+   "key_sha256": "290b674aa60141b536e63bbd7bf02cbfdf4bf245d0d00b2e1dc47b75d274dad5",
+   "note": "'The small minivet […]' gives the same number, unit and name, with no hedge.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its wings are long, and its beak is dark and strong.",
+   "key_sha256": "49392d3ce0580ecc201a339e07b027e51d2035584a635b0198f1f6bf637aeb9c",
+   "note": "This matches 'with a strong […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The bird varies a lot from race to race. In the northwest of the Indian subcontinent the male is pale grey on top and whitish underneath, except for his throat and flanks.",
+   "key_sha256": "ca61fd687f81ffdebdd6473dd63badf33aedd9011b6498ff70e9d280c119a2e3",
+   "note": "'There is much […]' and the male of the northwest […] being 'pale grey above […]' carry the line.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "In peninsular and southern India the male has darker upperparts and more scarlet below. Females are a brighter yellow underneath in the southern race, too.",
+   "key_sha256": "7a9ff0633c21027ede817945b4795cc12349fa00e3a7e543e220103c8eb6be0c",
+   "note": "The male of peninsular and […]', and 'The female of […]'.",
+   "rests_on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its home is scrub and thorn jungle.",
+   "key_sha256": "4015d924618a5c1ce363cbaac150f2fc3a0d464fbafcf77890ac3c6ff6989c7a",
+   "note": "The ground has it as a 'resident breeding bird […]'. The line leaves things out but adds nothing.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Ceylon says it is often found in open places of many kinds, but does not like the inside of heavy forests.",
+   "key_sha256": "3b4ce74e2f1e3a5a95b4a954896d364df1a8df0ec1e6048a26ccf41c9f9c043f",
+   "note": "Legge 1880 (p. 367) says it 'frequents a variety of open situations, but does not like the interior of heavy forests'. 'Often found' is a fair plain wording of 'frequents'.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book says it is found in the grounds around villages, among lone groves, in bushy jungle dotted with large trees, in woods round paddy fields and in forest near the edges of tanks and rivers.",
+   "key_sha256": "4eea271f63cecbafa8d343fb49eaea58ef84952888b513170b9314180eefd5f2",
+   "note": "Matches 'compounds about native villages, among isolated groves, in bushy jungle dotted with large trees, in woods surrounding paddy-fields, and in forest near the edges of tanks and rivers'. 'Grounds around villages' is a plainer word for 'compounds'.",
+   "rests_on": [
+    "habitat5"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It may often be seen in the cinnamon gardens and in the farmed, though woody, country next to them, the book says.",
+   "key_sha256": "9198b492fa3e7db3278146219a539c4cd4a5fb11f6bf606323f45de1493e8966",
+   "note": "Keeps the hedge 'may often be seen in the cinnamon-gardens and in the adjacent cultivated, though woody, country'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It takes insects in the trees, either from its perch or by flycatching.",
+   "key_sha256": "6194cdde07261ca51472e14ec25c40f8de40b41db05a56f3e2b26bf26e3a36fc",
+   "note": "Restates 'catches insects in […]'.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1880 book says it often launches out into the air to catch an insect flying past.",
+   "key_sha256": "5f70d857b110da83910746ff2c1ff7cff8096b02bab99dd72f6b06de3153ad71",
+   "note": "The grounds give an 1880 book and say it 'often launches out into the air to capture a passing insect'. The line keeps 'often'.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–4 eggs",
+   "key_sha256": "7b5afa74d40a4f4fe7362f8049fa4100ac56a10e2f83d64270841d89822f878c",
+   "note": "'two to four […]' gives 2–4 eggs.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its nest has the shape of a cup.",
+   "key_sha256": "d7083bebaf4fa5bf869498eb765214586d2d6a258144ed27ba16acd0766e17b3",
+   "note": "'The nest is […]'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The eggs are spotted, and it is the female who sits on them.",
+   "key_sha256": "f0c9123de761681ec64b6b36c629031851e5e89e022760bbdfbec5d427fef927",
+   "note": "'spotted eggs are […]'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The writer of an 1880 book on the birds of Ceylon had reason to believe that the bird breeds in the Western Province in May and June, but never managed to get its nest.",
+   "key_sha256": "c05c36920c3947ce18ee0f844c2f8fd91d54dbbac0e59a85b27d95f575682510",
+   "note": "Matches 'I have reason to believe that this bird breeds in the Western Province in May and June, but I was never fortunate enough to obtain its nest'. The grounds show it is Legge's 1880 Birds of Ceylon.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "nest2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "In India, the same book says, it nests in June, July and August.",
+   "key_sha256": "84d66c2ddbec457cade371b55263aecc5c3642cd5bdf1026578005eec4d8b92e",
+   "note": "Matches 'In India it nests during the months of June, July, and August', from the same book.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "These birds will gather in small flocks.",
+   "key_sha256": "5d8698461916242989277578ac2a0ba58c5fc234501a3caa58717bafb24e94c0",
+   "note": "Matches 'The small minivet […]'.",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1880 book says it may sometimes be seen in the company of another species that the book describes.",
+   "key_sha256": "fecc8a2f6d5bc6d87b949e5b9cf59dbd3731bac00710a4de199a974bc6f38e63",
+   "note": "The book says \"It may sometimes be seen in company with the preceding species\". The preceding species is one the book describes, and the hedge \"may sometimes\" is kept.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Sri Lanka, the book’s Ceylon, is filled whole, though the book finds the bird more numerous in the northern half and not so frequent in the damper south-west. Colombo, Jaffna and the Western Province are named in the book and not drawn: the map’s set has no areas for them. India is filled whole for the book’s words that the bird nests in India; “the continent” names no land and is not drawn.",
+   "key_sha256": "ae917572328f7b7b27d1ad1f3aae0de5ee54c17923364ef8566493ccb82fe997",
+   "note": "\"Generally diffused throughout Ceylon\" names the whole land, so filling Sri Lanka whole follows T4/T5, and the book's qualifiers are stated correctly. \"In India it nests\" names only the land, so filling India whole (with Andamans, Nicobars and Lakshadweep, per T12) follows T5. Colombo, Jaffna, the Western Province and \"the continent\" are correctly listed as not drawn, as the map's note shows.",
+   "rests_on": [
+    "range3",
+    "range4",
+    "nest1",
+    "nest2",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is found across the tropical south of Asia. Its range begins on the Indian subcontinent and reaches east as far as Indonesia.",
+   "key_sha256": "ccf68fac6d575820b8cc34c27be7391d9cda999776fdb519d9eef0e38685faef",
+   "note": "This restates \"found in tropical […]\" without adding anything.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is a resident, and it breeds where it lives.",
+   "key_sha256": "3b5744da98aefc8d01857b58a921bff6649ddae84e1f4496642a423b3dbb627d",
+   "note": "\"Resident breeding bird\" carries both that it is resident and that it breeds where it is resident. The habitat is left out, which is allowed.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1880 book found it spread generally over the whole of Sri Lanka, which the book calls Ceylon, but more numerous in the northern half, from Colombo to Jaffna, than south of Colombo.",
+   "key_sha256": "3f2ee457fca6c746575700be35a4e3ffff24943a83bdc58a23f05bc8abb89d54",
+   "note": "This matches \"generally diffused throughout Ceylon, but it is more numerous in the northern half, from Colombo to Jaffna, than to the south of the former place\". The 1880 book is named correctly.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "In the damper parts of the island’s south-west it was not so frequent, the book says.",
+   "key_sha256": "0589b8376dd4c90f2776e3fa5b8fa1a32ffc27e4de2ee7f51b5ba79af18467d2",
+   "note": "This matches \"In the damper portions of the south-west of the island it is not so frequent\". The past tense fits the book's account.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls it a common bird that is found widely.",
+   "key_sha256": "6f7c7386fab9c8bd12267887b4385328e253b9346c304c40a608b291682edd30",
+   "note": "This matches \"a widespread and […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Ceylon says that on the continent this bird has a wider range than any other bird of its genus.",
+   "key_sha256": "f438d7816a5f39c3aa7ab9f97c53b0b9129ca73925832aeda226bbc1cb081654",
+   "note": "\"More extended range than any of its congeners\" means the same as wider than any other bird of its genus, and the qualifier \"on the continent\" is kept.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Ceylon calls it the Little Minivet.",
+   "key_sha256": "af2c922244c58ca624b26a4baffc9555190dcf372901d932eb63a6119259da0f",
+   "note": "The book's heading reads \"(THE LITTLE MINIVET.)\", and it is the 1880 History of the Birds of Ceylon.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The scientific name over the book’s account is Pericrocotus peregrinus.",
+   "key_sha256": "3e16ff22d4228b8c6e7c94a40d816b1d9fb459b353cfde59d9bfeefed2c9b418",
+   "note": "The book's heading reads \"PERICROCOTUS PEREGRINUS.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Wikipedia’s article gives its scientific name as Pericrocotus cinnamomeus.",
+   "key_sha256": "4d99316b916d7f785bd74bc0bd5e1d93266d5a898c8d9febc5aa797b578d799f",
+   "note": "The lead gives \"The small minivet […])\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Two races that the article names are P. c. pallidus and P. c. malabaricus.",
+   "key_sha256": "e0ea1ed02c6e6177ea12111c250f024789dc9919c24ffd48fff6de031cf0282f",
+   "note": "Description/p3/s2 names \"P. c. pallidus\" and \"P. c. malabaricus\" as races.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Small minivet”, the revision of 23 November 2026: no weight is given. Wikidata, item Q244251: no mass among the statements read. Legge, 1880: the passages of the account in hand (p. 367 and an unnumbered page) give none.",
+   "key_sha256": "58148d4d1860bb6aa1c40336d1706a0103d6367e688348f09c7cfd6dcdb3e617",
+   "note": "No weight stands anywhere in the article's sentences, box, captions or lists. Wikidata has only P141 and P7725, and no mass. The book passages give no weight."
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Small minivet”, the revision of 23 November 2026: the article tells only that the wings are long. Wikidata, item Q244251: no wingspan among the statements read. Legge, 1880: the passages of the account in hand (p. 367 and an unnumbered page) give none.",
+   "key_sha256": "a4d6266501b758381d5b1d069aa102856112c92194a6bc4977bcef416badfead",
+   "note": "The article says only \"long wings\" (Description/p1/s1) and gives no wingspan in any part. Wikidata has no P2050 statement, and the book passages give none."
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "A flying beetle stands for “insects”, which is Wikipedia’s word.",
+   "key_sha256": "4d33cb6e9e0a5cd46d0757af6b5e3507b0fcf8d82e935850622546748aed4eb3",
+   "note": "\"insects\" is Wikipedia's word (\"catches insects in trees\"). The note says the picture only stands for it, which agrees with the reader's verdict of \"stand-in\".",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “the northern half, from Colombo to Jaffna”, and the map does not draw it: a half of the island marked off by two towns; no area of the map’s set has these names, and the island is filled whole.",
+   "key_sha256": "02e56b489cc35c84befe47b3bc76ef6112f3dc64fc21ebd854431415addf7743",
+   "note": "\"the northern half, from Colombo to Jaffna\" is a part of Ceylon marked off by towns, so no area of the set has that name. The map fills Sri Lanka whole under Lives, as T4 and T5 allow.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “the south-west of the island”, and the map does not draw it: a part of the island for which the map’s set has no area; the island is filled whole.",
+   "key_sha256": "f4c464563d76e0d850f94f9cfae926f3fc7e2bd9ffc61b86b13d3657bfe0e65f",
+   "note": "\"the south-west of the island\" is a part of Ceylon that the set has no area for. Sri Lanka is filled whole, as T10 and T11 allow.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “the Western Province”, and the map does not draw it: a province of the island; the map’s set has no area for it, and the island is filled whole.",
+   "key_sha256": "26fa6180bec2b9ec30288f1172ae03d47eeda799fb300a8e0738a16cb3cdf708",
+   "note": "\"the Western Province\" is a province of Ceylon, and the book's breeding there is hedged (\"reason to believe\"). It is not drawn, and the island is filled whole.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “On the continent”, and the map does not draw it: the words name no land; no area of the map’s set has that name.",
+   "key_sha256": "e542361f03a1594fd15623fc68bf46486e8dd4cc873377e387599d18541c49f1",
+   "note": "\"On the continent\" names no land of the set, so leaving it undrawn is correct.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "Sri Lanka and India are filled from an 1880 book. India is filled whole as a breeding land, because the book says the bird nests there; Sri Lanka only as a land where it lives, because the book’s writer never got a nest there. Indonesia is filled for a sentence of Wikipedia’s that names it as the eastern end of the range. That sentence tells the range only by its two ends and names no land between them, so the rest of the Indian subcontinent and the lands between it and Indonesia stay plain.",
+   "key_sha256": "1b46fcedc0c04229b32cd0d8e918c0f0f91ff18fd886d3eb3b8a167233fd0699",
+   "note": "The Sri Lanka and India parts match the book (\"generally diffused throughout Ceylon\"; \"In India it nests\"; a nest never obtained in the Western Province). But Indonesia rests on \"from the Indian […]\", which gives it only as the limit of the range. Such words are not drawn, so the line presents as sound a fill that goes against the reading rule for limit words.",
+   "rests_on": [
+    "range3",
+    "nest2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “generally diffused throughout Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8706bdbc1ac9b1cba78fa2cff6b073d576ed75727b58f031b9f87bf86b85ad10",
+   "note": "The book says the bird is \"generally diffused throughout Ceylon\". Ceylon is the older name of Sri Lanka, and being found there carries the \"Lives\" fill of the whole land.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In India it nests”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "57d073924473823a257998b0fd6ec2c71f35fce320eb1b51224ed9b5ab4d6c3d",
+   "note": "\"In India it nests during the months of June, July, and August\" says the bird nests in India, which carries \"Breeds\". India is not a far land named only by the book, since the article also names the Indian subcontinent, so T7 does not stop the fill.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "901",
+   "verdict": "false",
+   "line": "On the map the area “Indonesia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Indonesia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "c62ee0e379e2fd037290b7cc8c10b2835fc1254a37e9413e2c0fe6c222ccb4d5",
+   "note": "\"from the Indian […]\" gives Indonesia only as a limit of the range (\"east to …\"). The rules say such words are not drawn, and no ruling (T1–T10) makes an end of a range a place to fill.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "Grey, not black",
+   "key_sha256": "df533d23d14b424e9d3f7dd93a02bf5316bbb822680079d1c00a5278f38c02d0",
+   "note": "The grounds say the male has \"grey, not glossy […]\", but the title drops \"glossy\" and the limit to upperparts and head. Under it also stands the 1880 book's bird with a black face, throat and wings, so the title can be read as saying the bird has no black.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "298c0643ad2f62add7aae90da57d39f93f41798e8d5062ae261f9c1e78267ecd",
+   "note": "\"The small minivet […]\": the row name \"Its length\" fits the figure of 16 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3c5e7bc3f3db9436ff3dfbe3fb5215998d8d398bd813723096ec0d0b7816cabf",
+   "note": "Under the title stand the length (16 cm), the beak and wings, and the plumage of the races, all of which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", which the words before it introduce correctly.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "which",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "Sri Lanka, the book’s Ceylon, is filled whole, though the book finds the bird more numerous in the northern half and not so frequent in the damper south-west. Colombo, Jaffna and the Western Province are named in the book and not drawn: the map’s set has no areas for them. India is filled whole for the book’s words that the bird nests in India; “the continent” names no land and is not drawn.",
+   "key_sha256": "dc4572ad3d4adaf28d43ea7135a62038291f5bbc23a32f88f0bbed5f6deebde5",
+   "note": "Sri Lanka is filled whole for \"generally diffused throughout Ceylon\", and the line keeps the book's \"more numerous in the northern half\" and \"not so frequent\" in the south-west. India is filled whole for \"In India it nests\" (T5, T12). The map lists Colombo to Jaffna, the Western Province and \"On the continent\" as named and not drawn, as T10 and T11 allow. The grounds do not show the map's set itself, so \"the map's set has no areas for them\" rests only on that not-drawn list.",
+   "rests_on": [
+    "range3",
+    "range4",
+    "nest1",
+    "nest2",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "902",
+   "verdict": "doubt",
+   "line": "Sri Lanka and India are filled from an 1880 book. India is filled whole as a breeding land, because the book says the bird nests there; Sri Lanka only as a land where it lives, because the book’s writer never got a nest there. Indonesia stays plain: the sentence of Wikipedia’s behind the first line below names it only as the eastern end of the range. The lands between the Indian subcontinent and Indonesia stay plain as well, since that sentence names none of them.",
+   "key_sha256": "1455ce3855c8f07241fa58c8e3f8687d981832b2cedf065313a6eead4c8c0e18",
+   "note": "The line says Sri Lanka is filled only as a land where it lives \"because the book's writer never got a nest there\". The book does say \"I have reason to believe that this bird breeds in the Western Province\". That hedged breeding claim covers only a part, which the map leaves undrawn (T10), so the reason the line gives is not shown by the grounds. The rest holds: Indonesia appears only as the limit \"east to Indonesia\", and the sentence names no lands in between.",
+   "rests_on": [
+    "range3",
+    "nest2",
+    "wp:lead/p1/s2",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "902",
+   "verdict": "true",
+   "line": "Grey on top",
+   "key_sha256": "e7ea994edb60355c8308d9a46ea13749c5f28a2c96a22ad077c473adf5550889",
+   "note": "Wikipedia gives the male \"grey ... upperparts and head\" and the female \"grey above\". The 1880 book's \"head above, hind neck, and back dark ashy\" does not go against \"Grey on top\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Pericrocotus cinnamomeus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "903",
+   "verdict": "true",
+   "line": "Sri Lanka and India are filled from an 1880 book: Sri Lanka as a land where the bird lives, for the book’s words that it is generally spread throughout the island, and India whole as a breeding land, for the book’s words that it nests there. Indonesia stays plain: the sentence of Wikipedia’s behind the first line below names it only as the eastern end of the range. The lands between the Indian subcontinent and Indonesia stay plain as well, since that sentence names none of them.",
+   "key_sha256": "59f83b73104d2b708f294d078cb1b4b2201fc7c24e5411ae21727af91d25fae4",
+   "note": "Legge's 1880 book says the bird is \"generally diffused throughout Ceylon\" (Sri Lanka, Lives) and \"In India it nests\" (India, Breeds), filled whole as T4 and T5 rule and as T12 shows. The Wikipedia sentence \"from the Indian […]\" gives Indonesia only as the limit of the range and names no land in between, so leaving those plain is right.",
+   "rests_on": [
+    "range3",
+    "nest2",
+    "wp:lead/p1/s2"
+   ]
+  }
+ ]
+}

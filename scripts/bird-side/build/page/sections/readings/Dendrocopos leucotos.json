@@ -1,0 +1,811 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A Eurasian woodpecker whose lower back is white. Its scientific name ends in leucotos, a word that joins the Greek for “white” and for “-backed”.",
+   "key_sha256": "5f2e94f9dcf58748b738143e949a2efe8cf46ceb5384ba6de727e10c2e370b52",
+   "note": "Grounds say \"a Eurasian woodpecker\", \"a white lower back\", and that leucotos combines Greek leukos \"white\" and -nōtos \"-backed\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 24–26 cm",
+   "key_sha256": "4a792a659ea8d166dc1fffe0d27f9c94122fe86d0ba7ddeb87d654fe50d4707d",
+   "note": "The sentence gives \"24–26 cm long\" as the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 38–40 cm",
+   "key_sha256": "10277593d0c4b6e1002165f7d3b861a191f20442de3e97d83e8ca5125da71887",
+   "note": "The sentence gives \"wing-span 38 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No spotted woodpecker of the western Palearctic is larger.",
+   "key_sha256": "01278481f1b6039841fdb1eb37d439192127a9afd32c4857319c16bf15d4f615",
+   "note": "\"It is the […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says it is a larger bird than the one it calls P. major.",
+   "key_sha256": "90829ab8a50a740941f8cdc91c8cd2ac806c0421c78890d7423f05f1fb3f73e4",
+   "note": "Gould 1873: \"The P. leuconotus is a larger bird than P. major\".",
+   "rests_on": [
+    "size3",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book calls the white rump a conspicuous mark of the adult bird.",
+   "key_sha256": "72dfcc5ece9c5311d817441be12e546e977c03402b9d7c2c3e28f24318b8f44c",
+   "note": "Gould 1873: \"the white rump, so conspicuous a character in the adult P. leuconotus\".",
+   "rests_on": [
+    "size2",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its plumage is like the great spotted woodpecker’s, except that its wings have white bars instead of spots.",
+   "key_sha256": "c223c6f9b2864881862ab2387a22feac78a832d030031335edf94707505b40be",
+   "note": "\"similar to the […]\". The line leaves out the white lower back, which is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s crown is red, a female’s black.",
+   "key_sha256": "a3675004e62b2187e8eb30f4abe8fb6798c6670a4b0a17c0d476071620c7ba39",
+   "note": "\"The male has […].\"",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book has the male’s crown and the upper part of his nape scarlet.",
+   "key_sha256": "8bed7adc22ba18de742a86e6d69fdc0f82997ca78c2d748758bfcfb49979b143",
+   "note": "Gould 1873: the male of P. leuconotus has \"the crown and upper part of the nape of a scarlet hue\".",
+   "rests_on": [
+    "size3",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says the young bird is marked on its flanks with long, somewhat obscure streaks.",
+   "key_sha256": "5b0fe1a4766b6f8a68ecd8f3bafd59d6d1e3352ae8f9f7527960150752ef0980",
+   "note": "Gould 1873: the young of P. leuconotus is \"decorated with somewhat obscure lengthened striæ on the flanks\".",
+   "rests_on": [
+    "size4",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It needs large stretches of mature deciduous forest with a great deal of dead wood, standing and lying alike.",
+   "key_sha256": "1be68e90e3d421d5edcdf3d9badc5705f90953ddf64da37b0c98be1eb1fa7aa4",
+   "note": "Matches 'requiring large tracts […]'.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird is scarce.",
+   "key_sha256": "8e19a60d46a797af4cbdd393bcd0d340314787375ccd02bf74a0a7857277c58f",
+   "note": "The sentence says 'It is a […]'.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book, citing Meyer, says that in Livonia it visits gardens and places near houses.",
+   "key_sha256": "cb1d2a6366ea86338ec0b289aac3a059a8092b88f7fc8ca5fd00a39a4772f449",
+   "note": "Gould's The Birds of Great Britain, 1873, says 'According to Meyer … in Livonia, where it visits gardens and places in the neighbourhood of houses'. A book of 1873 is the right kind of source and year.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it lives on beetles that bore into wood, and on their larvae.",
+   "key_sha256": "d04ccfa86f61e11685039c82cc69ff534eb9d8c2ed8ac945c862100ff6094db9",
+   "note": "'Lives predominantly on […]': 'mostly' keeps the hedge 'predominantly'.",
+   "rests_on": [
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also eats berries, seeds, nuts and other insects.",
+   "key_sha256": "dc396a0b663e167ced54bb78b56e340ec1773f582890b60a0f3f29efa2b2901b",
+   "note": "The sentence goes on 'as well as […]'.",
+   "rests_on": [
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "21e29320f94f19be3fdb64e1f575aba1a15309fbbd544264c1dc91913d7366d2",
+   "note": "'It lays three […]' gives 3–5 eggs, and the name says what the figure is.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 10–11 days",
+   "key_sha256": "d68e98da17a5c0465c8053202911436c659ec4700a4a46e655fee36b66e20941",
+   "note": "'Incubates for 10 […]' matches the figure, and the name says what it is.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it breeds, it digs a nest hole into the trunk of a decaying tree.",
+   "key_sha256": "3ae96054b70f24f6966a5ae81ef2c9fca91dc3a636fe873b1d39df395a302455",
+   "note": "'In the breeding […]'.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Roughly 7 cm across and 30 cm deep: that is the size of the hole.",
+   "key_sha256": "1b23ce3ee557233b499965555ee4dc65de60a77256345c485c232bfc9e4dc0fa",
+   "note": "'About 7 cm […]': the line keeps the hedge as 'roughly'.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs are white.",
+   "key_sha256": "3526475a310b0d933bff288e1a30ee1ae5faadb8c17764251261df5b92163141",
+   "note": "The sentence says 'three to five […]'.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males drum very loudly.",
+   "key_sha256": "a4ea1c312aa5f4282930020315493c06914d93d02a0c0138062dbf6ebd55c973",
+   "note": "The grounds say \"Drumming by males […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls include a kweek, which is the longer, and a soft kiuk.",
+   "key_sha256": "4a3a5b187327172f03dbe9beb1bd7a07266c17533125bc494626610c5829dc89",
+   "note": "The grounds say \"calls include a […]\"; the line only changes the order.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A wild bird can live three to four years. Kept in captivity, one can last about eleven years.",
+   "key_sha256": "a83a8fdddeb81a6fa24e6cbf402c6231b2786a7db9e30f8b84090fb4a633fbc9",
+   "note": "The grounds say \"can survive between […]\" in the wild and \"approximately eleven years\" in captivity; the hedges \"can\" and \"about\" are kept.",
+   "rests_on": [
+    "wp:Life_Span/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Germany is filled whole, though the book’s words are “rare in Eastern Germany”; Norway is drawn as its main part. Livonia, Moscow, Bohemia, Southern Austria, the Hautes-Pyrénées and the lands where the book says the bird appears to be quite unknown are not drawn.",
+   "key_sha256": "ff3e1c62ee98d356fe52f3071b75a91b6b8d0ae1be931ec0600c4161f8a9b845",
+   "note": "The legend puts \"rare in Eastern Germany\" on Germany and shows \"Norway (main part)\". Livonia, Moscow, Bohemia, Southern Austria, the Hautes-Pyrénées and the \"quite unknown\" lands stand under \"Named in the book, not drawn\". The line leaves out the Hebrides, which is no fault.",
+   "rests_on": [
+    "range4",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One race lives in northern and central Europe, another in Turkey and the Balkans.",
+   "key_sha256": "cb546be7eb5d5123c6bd24001b32e14217c21b76caa818dd7ccdcf4481577c31",
+   "note": "The grounds say \"D. l. leucotos […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ten more races live to the east of these, as far as Japan and Korea.",
+   "key_sha256": "1ad3b78cba13b55c095f432f316698ce1bdac834c78fbf9803347297de726a5a",
+   "note": "The grounds say \"Ten further races […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book gives its native home as Sweden, Norway, Finland and other parts of Scandinavia.",
+   "key_sha256": "9869af32e80c027285c433602d1f14983cb5065272729b25d2d26e37c5fa0133",
+   "note": "Gould's 1873 book says \"The native home of the P. leuconotus is Sweden, Norway, Finland, and other parts of Scandinavia\".",
+   "rests_on": [
+    "range4",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Nordic countries its numbers have gone down.",
+   "key_sha256": "1dfd23ec5631067dc780d7f6637a9d137beb582af70d825fd5fe46abb8281cf4",
+   "note": "The grounds say \"Numbers have decreased […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Because its numbers fell in Sweden, the government there has enacted protection for it in a national plan, the Biodiversity Action Plan.",
+   "key_sha256": "2fd8d3622b43306ccd09bc3a386b7446e2acb48fa149022d3a694840274680e9",
+   "note": "The grounds say \"its population decline […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book on the birds of Great Britain figures this woodpecker as “one of our accidental visitors”.",
+   "key_sha256": "4734f19f11ba5933e1ed72089223568c504bbb3da2c4fb444399705fab7fa2e9",
+   "note": "Gould's 1873 Birds of Great Britain says \"I have therefore no hesitation in figuring the bird as one of our accidental visitors\". The line reports that act of figuring, which the book states without a hedge.",
+   "rests_on": [
+    "range3",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After a careful comparison, its writer judged one specimen to be a young bird of this species: doubtless, he says, one of those killed from a great flight of woodpeckers that twice visited the Hebrides. Most of that flight, he thought, were in all probability the same.",
+   "key_sha256": "346f73fbcd72c056fef37aad2cb5aac4785171e500f1125e2417389907aba563",
+   "note": "Gould's 'after a careful comparison… it really is a young specimen of P. leuconotus', 'doubtless one of the specimens killed from among the great flight… on two recent occasions over the Hebrides' and 'in all probability the greater number of the individuals… were of the same species' carry each part, hedges kept.",
+   "rests_on": [
+    "name5",
+    "name6",
+    "range3",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On one specimen the white rump is missing, an 1873 book says; yet lift the long black feathers of its back, and a large amount of white will be found beneath.",
+   "key_sha256": "05df10d7a44afba9ab21fa24a36b779e10e33b3590ea119e32ae102bd88fabeb",
+   "note": "Gould 1873: 'the white rump… is absent from Mr. Gurney's specimen; but if the long black feathers of the back be lifted, a large amount of white will be found beneath.'",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Matthäus Bechstein, a German naturalist, described it in 1802 and named it Picus leucotos.",
+   "key_sha256": "b479249eedf0436b8b7803a67308aad8d4013191285dadf39d4bedf423ec5278",
+   "note": "'described by the […].'",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus today is Dendrocopos, a genus that Carl Ludwig Koch, a German naturalist, introduced in 1816.",
+   "key_sha256": "422b425585d170944a39cc1ec266b0887e0b4c7d47bb6680f93817ba2add03e3",
+   "note": "'now placed in […].'",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has twelve recognised subspecies. One, owstoni, is sometimes counted as a species of its own, the Amami woodpecker.",
+   "key_sha256": "852dfd9fffaf46b644edb7ab3f9d6dc0efa3d3049175837fbff5fe2e597d7528",
+   "note": "'Twelve subspecies are recognised' and 'D. l. owstoni […]', with the hedge 'sometimes' kept.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account Picus leuconotus, Bechst., and White-backed Woodpecker; Wikipedia’s article gives Bechstein’s name for it as Picus leucotos.",
+   "key_sha256": "252312671360aea6ae0562506c2bc8d34f0d90ea253661c940fa41dd47c5d0f9",
+   "note": "The heading 'PICUS LEUCONOTUS, Bechst. White-backed Woodpecker.' in Gould 1873 and the article's 'under the binomial […]' match the line.",
+   "rests_on": [
+    "H:s",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “White-backed woodpecker”, the revision of 3 March 2026: no sentence, list or caption gives one. Wikidata, item Q207290, as it stood on 28 November 2026: no mass. Gould, 1873, the unnumbered page of the account: none in the passages held.",
+   "key_sha256": "254e628d39ea0d4cefc316e06f279d638c875f5e58a522aef323153c4a9c83e2",
+   "note": "No weight stands in the article's sentences, lists or box. Wikidata's statements hold no P2067 mass. Gould's passages say only 'a larger bird than P. major', which is no weight."
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A scarab beetle stands for “beetles”.",
+   "key_sha256": "b0d1413512e3479d5b61c7448df67369591f9a3b3d1916a03b6f6ecd80430ef4",
+   "note": "The picture is judged a 'stand-in' that 'looks like an Egyptian scarab', and the line says just that, under the article's word 'beetles'.",
+   "rests_on": [
+    "wp:Ecology/p1/s3",
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it appears to be quite unknown in Denmark, the Low Countries, the greater part of France, Spain, and Italy”, and the map does not draw it: the book says the bird appears to be quite unknown in these lands.",
+   "key_sha256": "be58efc50cf5e577c2d64549c07e15047a559852f94c2a4e9797e803cd1248b1",
+   "note": "Gould: 'it appears to be quite unknown in Denmark, the Low Countries, the greater part of France, Spain, and Italy'. The note keeps the hedge 'appears' and quotes the part 'greater part of France'.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “not uncommon in Livonia”, and the map does not draw it: the passage gives the name Livonia and says no more of where that place lies.",
+   "key_sha256": "a83a60c77f2d1beb4ee40ac494fd4066f3b1eea9a015492156f2c3441624ef9e",
+   "note": "The passage says only 'According to Meyer it is not uncommon in Livonia, where it visits gardens…' and does not say where Livonia lies.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it has been taken in the neighbourhood of Moscow”, and the map does not draw it: the book says that the bird has been taken there: specimens caught, not a statement that it lives there.",
+   "key_sha256": "7b58fad5b41e63289588d33b73bc052ec6ac738fbc38e8da35f23486ecd7f327",
+   "note": "The book says only \"it has been taken in the neighbourhood of Moscow\", which reports a bird obtained there and does not say it lives there. Leaving Moscow undrawn and the note's reading both match.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “has been captured in Bohemia and in Southern Austria”, and the map does not draw it: the book says that the bird has been captured there: specimens caught, not a statement that it lives there.",
+   "key_sha256": "51d6fa4b46d5c8b707a8c131b024301782ec1c189ffad53cd185ce31de952baa",
+   "note": "The book's words are \"has been captured in Bohemia and in Southern Austria\". The note correctly reads this as captures, not residence.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it is said to breed in the Hautes-Pyrénées”, and the map does not draw it: the book gives this as a thing that is said (“it is said”), not as a statement of its own.",
+   "key_sha256": "5e1e27faf85251cea890282f5cb095e7b58946d290d3e573534a68c697b13c8d",
+   "note": "The book's words are \"it is said to breed in the Hautes-Pyrénées\", a hedged report that the note rightly keeps as hearsay.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the great flight of Woodpeckers which visited and dispersed themselves on two recent occasions over the Hebrides”, and the map does not draw it: a flight of woodpeckers that visited those islands on two occasions; in another passage the book’s writer figures the bird as one of “our accidental visitors”.",
+   "key_sha256": "508eed1ea0ed58045a2fed33caccb4e45c4eab883e9846e43af200695ba82fe9",
+   "note": "The book speaks of \"the great flight of Woodpeckers which visited ... on two recent occasions over the Hebrides\" and figures the bird as \"one of our accidental visitors\". The note dropping \"recent\" is an omission, not a fault.",
+   "rests_on": [
+    "name5",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1873: Sweden, Norway (its main part) and Finland as the bird’s native home, Poland for “tolerably common in Poland”, and Germany whole for “rare in Eastern Germany”. Turkey is filled for a sentence of Wikipedia’s. Not filled: the lands where the book says the bird appears to be quite unknown (Denmark, the Low Countries, the greater part of France, Spain and Italy). Moscow, Bohemia, Southern Austria and the Hautes-Pyrénées are not filled: the book’s words for them are “has been taken”, “has been captured” and “it is said to breed”. Livonia, which the book also names, is not drawn. No part of Great Britain is filled, and the Hebrides are not drawn: the book figures the bird as an accidental visitor. The Balkans, named in the first line below, are not drawn; Korea and Japan, named under it as the far end of the range, are not filled. Northern and central Europe, named in that first line, and the Nordic countries, named under Conservation, are not filled as a whole.",
+   "key_sha256": "a5faea6476377074902ac3ccbdb6c9b684ae7aaf128f551ef6fc352928df9b50",
+   "note": "The note matches the map's own list: Lives: Sweden, Norway (main part), Finland, Poland, Germany, Turkey, with the other named places not drawn. Each fill or omission is tied to the right words: \"native home\", \"tolerably common in Poland\", \"rare in Eastern Germany\", Wikipedia's \"lilfordi found in […]\", and \"quite unknown in\".",
+   "rests_on": [
+    "range4",
+    "range1",
+    "range1",
+    "wp:Distribution/p1/s1",
+    "range4",
+    "range1",
+    "range1",
+    "range1",
+    "range1",
+    "name5",
+    "range3",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s4",
+    "range3",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “The native home of the P. leuconotus is Sweden, Norway, Finland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f13c270024481777a1f8de6e21c77e2e9b52ff454cce69c33463ccaec70c2ec3",
+   "note": "\"The native home of the P. leuconotus is Sweden\" says the bird is found there, which supports a fill under Lives.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “The native home of the P. leuconotus is Sweden, Norway, Finland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6ee66e6310267ed612152946006d558786374627186e673a16612af9385c3947",
+   "note": "\"The native home ... is Sweden, Norway\" names Norway as home ground, so filling its main part under Lives is supported.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Finland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “The native home of the P. leuconotus is Sweden, Norway, Finland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "750c493eb928cf9cd1226031921bc86a0ce58b65cac425d97514df3722ac5177",
+   "note": "\"The native home ... is Sweden, Norway, Finland\" names Finland as home ground, which supports Lives.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Poland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “is tolerably common in Poland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fd9ef25444712c31dfc5c206d8d8ff1c14408503327d5d50e9142f76f72343c7",
+   "note": "\"Is tolerably common in Poland\" says the bird is found there. The book's 1873 Poland is likely only part of today's area, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “rare in Eastern Germany”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "656a4bf66c6a144903de9dc37b2e790a9f38d326bd41778610e54ec4ac82dc95",
+   "note": "\"Rare in Eastern Germany\" says the bird is found there, though rarely, and not as a straggler. The book means only the eastern part, and the rule allows the whole area to be filled.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” is filled and listed under “Lives”, for these words of Wikipedia’s: “Turkey”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5a8e740f76eda7dcaffff5ad107745c79331229a3f77a61a3650af5dc21ac014",
+   "note": "The sentence says \"the race D […]\", without a hedge. A race of the bird being found there means the bird lives in Turkey, which carries the \"Lives\" fill.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The white back",
+   "key_sha256": "048adf566e007fea43e86ba2c4a407310ea3cd46264316756413da1065504d56",
+   "note": "The part rests on \"a white lower back\" and on the epithet leucotos meaning \"white\" plus \"-backed\". The title claims nothing more than those grounds say; the size lines beneath it do not make it false.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Taxonomy/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "size3",
+    "H:s",
+    "size2",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How it looks",
+   "key_sha256": "2bb8eab4e21da9b470927438a544cf5781a24cbfcaf42fa72eb4a20745c73244",
+   "note": "Everything under the title is about the bird's appearance: plumage, crown colour, the 1873 book's scarlet nape, and the young's streaked flanks.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "size3",
+    "H:s",
+    "size4",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The card prints \"nest: cavity\", and the words introduce exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sounds and life span",
+   "key_sha256": "0b710ed22cbe0624be1c60c26e7017975027986266c88e18633c6f12c299966f",
+   "note": "Under it stand the drumming and calls (\"soft kiuk and […]\") and the survival of \"three and four years\" wild and \"approximately eleven years\" in captivity. These are sounds and life span, as the title says.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Life_Span/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "One of its calls is soft; another is longer.",
+   "key_sha256": "2ea192aa369e1b581aa21eb93caf13f96ffd4418650b12af458cd064d04067a4",
+   "note": "The grounds say 'calls include a […]'. The line keeps 'one of' and adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "How it looks",
+   "key_sha256": "105991917e232ce6bcd11a9807591fe151d2df77e62884c5fdc32fb20019b752",
+   "note": "Under the title stand plumage, crown colour, the young bird's flank streaks and adult weight. Weight is a measure of the body, so the title claims nothing the grounds do not carry.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "size3",
+    "H:s",
+    "size4",
+    "H:s",
+    "ds:anage:15:01408:Adult weight (g)"
+   ]
+  },
+  {
+   "bird": "Dendrocopos leucotos",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Sounds and life span",
+   "key_sha256": "b528b50c4f7c65d9e3d765633e64af1669be2f6b97caad4e0a701c3a404da62e",
+   "note": "Under the title stand loud drumming by males, the soft and longer calls, and survival of three to four years in the wild and about eleven in captivity. Both parts of the title are covered, and nothing more is claimed.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Life_Span/p1/s1"
+   ]
+  }
+ ]
+}

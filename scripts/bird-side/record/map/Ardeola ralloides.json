@@ -1,0 +1,221 @@
+{
+ "bird": "Ardeola ralloides",
+ "fills": [
+  {
+   "area": "sub-southern-europe",
+   "kind": "lives",
+   "words": "generally distributed in suitable localities throughout Central and Southern Europe, from spring to autumn",
+   "fact": "map1"
+  },
+  {
+   "area": "MDG",
+   "kind": "lives",
+   "words": "obtained it in Madagascar",
+   "fact": "map4"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "all-year",
+   "words": "numerous and resident in North Africa—including Egypt",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-western-africa",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-middle-africa",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ERI",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "DJI",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SOM",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ETH",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SDS",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "B17",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KEN",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "UGA",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "RWA",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BDI",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TZA",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SYC",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "COM",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-MYT",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MWI",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ZMB",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MOZ",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ZWE",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MUS",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-REU",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-southern-africa",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "only a straggler to Poland, Northern Germany, Denmark, Holland, Belgium and the north of France",
+   "why": "the book has it in these lands only as a straggler, and a straggler’s land is not filled",
+   "fact": "nd1"
+  },
+  {
+   "words": "the valley of the Loire, where I believe it breeds",
+   "why": "the valley of a river, which is no area of the map’s set; and the book only believes that it breeds there",
+   "fact": "nd2"
+  },
+  {
+   "words": "South of that line and of the Alpine ranges",
+   "why": "a direction, told by a line and by a range of mountains; not a land",
+   "fact": "nd3"
+  },
+  {
+   "words": "Central and Southern Europe",
+   "why": "of these words only Southern Europe is an area of the map’s set, and it is drawn; no area is named Central Europe",
+   "fact": "nd4"
+  },
+  {
+   "words": "From the Canaries",
+   "why": "a starting point (“From …”): one end of the stretch where the book finds the bird, not a place of its own",
+   "fact": "nd5"
+  },
+  {
+   "words": "it inhabits that vast continent as far south as Namaqua Land, the Transvaal and Natal",
+   "why": "a part of a continent, told by a limit (“as far south as”): the three names after it are the southern ends of the range, not places of their own",
+   "fact": "nd6"
+  },
+  {
+   "words": "Persia appears to be its eastern limit in Asia",
+   "why": "a limit: the book names the land only as the eastern end of the range, and with “appears to be”",
+   "fact": "nd7"
+  }
+ ]
+}

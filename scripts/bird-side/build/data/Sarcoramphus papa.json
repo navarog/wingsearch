@@ -1,0 +1,47 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sarcoramphus papa",
+ "common": "King Vulture",
+ "card": {
+  "id": 641,
+  "common": "King Vulture",
+  "set": "americas",
+  "points": 1.0,
+  "wingspan_cm": 185,
+  "egg_limit": 1.0,
+  "nest": "wild",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "The king vulture follows other birds to a carcass, then uses its size and powerful bill to dominate.",
+  "power": "Lay 1 [egg] on each bird with [rodent] in its food cost.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Sarcoramphus papa.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 3,
+  "lines_to_read": 11,
+  "read_by_a_person": "Read on the text layer, 11 Dec 2026, every leaf the look names, and the leaves 181 and 182 of Coues’s Key (1903), vol. 2, which the bird’s row of the list names and the look does not search (a book of North America; the card names Central and South America). One heading there is this bird’s: “G. papa … King Vulture.”, on leaf 181, a short entry of the Key: the bare head and its colours, the plumage of the adult and the young, the measures, the eggs, one line of where it is found, and a note that its place in the Key rests on two birds the writer believed he saw in Arizona in 1865. It tells nothing of how the bird lives, and it is not cited. The British Museum’s Catalogue of Birds, vol. 1 (1874), leaf 40, has “1. Cathartes papa.”: a catalogue’s entry. The other headings the look names are other birds’ (the Condor in the Catalogue and in Sclater and Hudson’s Argentine Ornithology, a vulture of the Old World) or stand in lists of names and of plates (Gray’s Genera of Birds, vol. 3; Ridgway). So the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

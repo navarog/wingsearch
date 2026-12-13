@@ -1,0 +1,977 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not every Variable Oystercatcher looks the same. The feathers on its front can be pied, mottled or all black: that is what “variable” in its name is about.",
+   "key_sha256": "8891edb785d7759dbb82416273a69ab46e82eac1c55ae2caed6167cfcb15fb73",
+   "note": "Grounds: \"'Variable' refers to […].\" The line says only this, in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The difference is put down to how far north or south a bird lives. The northernmost birds wear significantly more white than birds from the south.",
+   "key_sha256": "0ba0da34496a08e7da731bed1ba0b7b52ebaac60d30d17d4393f26cbdcfbdd6b",
+   "note": "\"Attributed to the […]\" is matched by \"put down to how far north or south a bird lives\". \"Northernmost ... significantly more white ... than those of […]\" is kept as written.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Stewart Island every one of them is black.",
+   "key_sha256": "bb67bdb295ee7b11a992d587c645fc1eda1aef88bf71d7c3488d8c43e42b60c5",
+   "note": "Grounds: \"All Stewart Island […].\"",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pied bird, black and white, is easily mistaken for a South Island pied oystercatcher, which is another kind. In the Variable the black is less clearly marked off from the white.",
+   "key_sha256": "81024a13370f99afa251ef515bcd51e7cc0f2ad2eec8d94290d8307a63bf361c",
+   "note": "\"If they are […]\" carries the first sentence. The comparison with the South Island […] shows it is another kind. \"Less definition between […]\" carries the last sentence.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book describes the grown male’s plumage as glossy brownish black all over, with a faint metallic shine on back and wings.",
+   "key_sha256": "0725812ddcac8070d22905c375321ff93e9ca03dd505d0d9c823c0549ddf2a2d",
+   "note": "Buller, A History of the Birds of New Zealand, 1873: \"Adult male. The whole of the plumage glossy brownish black, with faint metallic reflections on the back and wings.\" The kind of source and the year are right.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "lead4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book met, “not unfrequently”, birds with a white belly and a dull whitish bar on the wings. It thought it “not unlikely” that these were hybrids.",
+   "key_sha256": "c147aa74dc2bf5b9b6f71ff939155241abe3bbda23ff52de9c8c629f72743547",
+   "note": "Same 1873 book: \"Examples are not unfrequently met with exhibiting a white abdomen and a dull whitish bar on the wings. It is not unlikely that this is due to hybridism.\" Both hedges are kept.",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, bill to tail: 42–47 cm",
+   "key_sha256": "bb4d0d5fe6b3e8d1ad243ee2a58574c31841ea69d650fd593e819e4bc61a4820",
+   "note": "Grounds: \"range from 42 […]\". The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: about 678 g",
+   "key_sha256": "e148cc017c997bc254113ee0b35c782951fd7e327de32cd9ecd082f597776ae2",
+   "note": "Grounds: \"Males are around […]\". The hedge \"around\" is kept as \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: about 724 g",
+   "key_sha256": "746cb1b07c2dd80644aec042bfaa0a274d002921a09ad816c0ed366788d67467",
+   "note": "Grounds: \"females slightly larger […]\". The hedge is kept and the figure is given to the female.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its legs are pink and its bill is orange-red; an orange ring runs round the eye.",
+   "key_sha256": "1fb17fb19c11ee41cf32cd7535f9d58d38d44f73743fc6b5e700af20d7f6c16f",
+   "note": "Grounds: \"They have pink […].\"",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill is long and thin, shaped rather like a needle. In the breeding season it turns a darker, deep red.",
+   "key_sha256": "391239ce545452883d5d1dc62d009bdbc4b96a289687d9cd8b801b4212158ad7",
+   "note": "Grounds: 'Similar to a […].' The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The body is short and sturdy, with a thick neck. Male and female have the same colours and look much alike, but the female tends to be a little bigger.",
+   "key_sha256": "f33e83f120e4b716b5be27921f04995f791e3ae10418e48d14d30dc5b715c244",
+   "note": "Grounds: 'short, sturdy body […]' and 'both sexes have […].' The line keeps the hedge 'tend to'.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its preferred home is the coast, in a wide range of kinds; which kind depends on what the bird is doing and on what is available.",
+   "key_sha256": "15587c4b8e5758c204cac706f6f7491216135a7cea3eddb77e0f35796ca6cf1a",
+   "note": "Grounds: 'preferred habitat is […].' The line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It generally keeps within 30 km of the coast.",
+   "key_sha256": "888cb4b77c76d2d46f901ce51a6c2ff1f03c77e235acbd3e4448c1bf90d89a30",
+   "note": "Grounds: 'generally never found […].' 'Generally keeps within 30 km' says the same and keeps the hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes sandy coasts best. Gravel beaches and places strewn with boulders it avoids.",
+   "key_sha256": "0dc628a6820a79f78e52e8ce9e8c2289c1ec1291c969cfae1d9046ce7cadda24",
+   "note": "Grounds: 'prefer sandy coastal […].' The line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds have been known to gather in paddocks of short grass, and sometimes they look for food in pastures after rain. Generally, though, they stay around the beaches, estuaries and shorelines of the coast.",
+   "key_sha256": "39598349a419166308664ea3ef52893065f67cb0b7cc2fddc3a8404d141d2750",
+   "note": "Grounds: 'known to congregate […].' The hedges 'known to', 'sometimes' and 'generally' are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food is a range of things: worms, crustaceans, molluscs, small animals without backbones, and sometimes small fish.",
+   "key_sha256": "b86cb48f9a75a78713554e985b6cbf6834fc6b6ab2ec9c1f1cf304fabb607d2d",
+   "note": "Grounds: 'diet consists of […].' The order is changed, but 'sometimes' is kept and nothing is added.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The molluscs it eats are mainly bivalves. To open one, the bird stabs with its bill and twists. Some birds have been seen hammering them open.",
+   "key_sha256": "be2cac4845423fc1a12909948e9dbfe7e96fb89faea9a57049ff9b96ef46f2fe",
+   "note": "Grounds: 'mainly bivalves… using the bill […]' and 'Some birds have […].' The line matches.",
+   "rests_on": [
+    "wp:Feeding/p1/s5",
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds by day and by night, but not in the two hours before high tide or the two hours after it. Then, as the tide ebbs, the birds start to feed.",
+   "key_sha256": "0aea4d1da435117cd454ed64e542e7a7dc90ccb0570dbc0f9195930cd7014e4c",
+   "note": "Grounds: 'diurnal and nocturnal […]' and 'start feeding as […].' The line matches.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It finds food mainly by sight. In the dark, or when the ground hides the food, it probes at random with its bill.",
+   "key_sha256": "806cc53e07d1f9528affbf23a00db03790a87b2d5647ccdc065be2bbe35cb34a",
+   "note": "Grounds: 'located mainly by […].' The line keeps 'mainly'.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2–3 eggs",
+   "key_sha256": "5075c8ca92c1175fa8be22431f35e8c2326ffd732469c7ff6b55d6b4dd822385",
+   "note": "\"They usually lay […]\": the number, the span and the hedge \"usually\" are all kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "clutch-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch The article also says:: up to 5 eggs",
+   "key_sha256": "1d073d4f6a75e769400bef40a4fc172d122015d9d9ea0ae0bed04e985367d6dc",
+   "note": "\"they can lay […]\" carries \"up to 5 eggs\". The row's label is garbled (\"The article also says::\"), but it claims nothing beyond the sentence.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the eggs hatch: 25–32 days",
+   "key_sha256": "f4c1f31814c22bc1a179f1df9fd2a69c503ded19e1f4c12762dab2fd634af2bd",
+   "note": "\"Eggs hatch in […]\": the figure and the span match.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Days the fledging lasts: about 20–50 days",
+   "key_sha256": "2359c60aec26f3934511bcdfa6d6bf5f3cbf26cf3b46acdab1823a63c77c71fc",
+   "note": "\"approximately 20–50 […]\": \"about\" keeps the hedge, but dropping \"can be longer\" lets 50 days read as an upper limit the source does not set.",
+   "rests_on": [
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a scrape in the sand or shingle: among rocks of the shore, or on a sand dune. It is sometimes lined with a little seaweed.",
+   "key_sha256": "5163c8c5fcc09161d329921f2af8379baab83249f725e94897622413cc8c40d5",
+   "note": "\"nest on the […]\": all of it is carried, and \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually some plants stand round the scrape and hide it. The coasts it nests on are sandy, and usually a long way from any muddy harbour.",
+   "key_sha256": "4ad42838219032e42c3cf06926d3be4155933a06b99add33b1152cccde8536b0",
+   "note": "\"usually surrounded by […]\" and \"sandy coasts, usually […]\": both hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s5",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically an egg is the colour of stone, with little patches of brown all over. The laying months are September to December, and mother and father both sit on the eggs.",
+   "key_sha256": "2fba6b92c0714876a980f3630b719d9e37acc47220f2ef2c9b1a961ed5ce3f87",
+   "note": "\"typically stone coloured […] \"incubated by both parents\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick is well hidden by its colour. At about 6 weeks it can fly, and it begins to find food for itself inside the territory of its parents.",
+   "key_sha256": "4eb8b23cbf720380926c58317f1a1b9c2005530c57890f8d9a661ef4ba748ea3",
+   "note": "\"well camouflaged by […]\" and \"begin foraging by […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s7",
+    "wp:Breeding/p2/s10"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male that has found a possible mate puts on a display, to impress her and to scare off other males. He bows or ducks several times, tilting and dipping his head, and gives piping calls.",
+   "key_sha256": "3cae43707aaac97150c57e1c5ea20007b23bb9115fe536a3bd84a3367a7a3d69",
+   "note": "\"After finding a […]\" and \"several 'bowing' or […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once a female has chosen a male, the two keep to each other until the mating season is over, and potentially for several years running after that. A breeding pair defends its territory, at times aggressively.",
+   "key_sha256": "abeb05a319b0589a215fef77b6957fd15cf9945dc45b6ab7ab02c64000bf3872",
+   "note": "\"remains monogamous during […]\" and \"defend their territory […]\": the hedges \"potentially\" and \"at times\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book calls it “less gregarious”: it was met with generally either singly or in pairs.",
+   "key_sha256": "2aa33ef13d944e6e0eff4c66b43f94df6237bbcd60560e8f7f810de044b06813",
+   "note": "The book says \"less gregarious, being met with generally either singly or in pairs\". The line keeps the quote and the hedge \"generally\", and it names the 1873 book correctly.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its flight call is a “kleep kleep”, high in pitch.",
+   "key_sha256": "e8421790df26b0a91e512976830eae74b45cb68acad72599cf81314a54ecf56a",
+   "note": "\"When in flight […]\" carries the line.",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually by early August the young birds part from their parents and form a loose flock with other youngsters. They stay together until about 2 years old, then scatter to find territories and breeding partners of their own.",
+   "key_sha256": "12b6016caad939a661a7b5f422ad945e65e68e13c130518279ce68efc2f4ea63",
+   "note": "\"usually early August ... join other juveniles […]\". The hedges \"usually\" and \"about\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Zealand is filled whole: an 1873 book calls the bird far more abundant in New Zealand than the Pied Oyster-catcher and says it has never yet been recorded elsewhere. These words of it name no smaller place.",
+   "key_sha256": "23a38b9e31227b435ddacdf891bea499c79b81321d7e9f9caf1ca0b0cc15bb69",
+   "note": "The book says \"far more abundant in New Zealand ... never yet been recorded elsewhere\", which names New Zealand as where it is found and so carries 'Lives'. The quoted words name no smaller place.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Zealand is the only land where it lives. It is found round most of the coast of the North Island, the South Island and Stewart Island, and on some islands offshore.",
+   "key_sha256": "60655841292d7358d44f28c725a93d424cd682760d406afba87b6973351aa75c",
+   "note": "\"endemic to New Zealand\" carries \"only land\". \"around most of […]\" carries the rest.",
+   "rests_on": [
+    "wd:P183",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outlying islands off the coast in the west are the exception.",
+   "key_sha256": "5323c674fc03df5f3f8911030a9b54f4d6433213e1a6f85a17ec01bb1e2c23ec",
+   "note": "\"with the exception […]\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the western coasts it lives more thinly. The birds are concentrated in Fiordland, Nelson/Marlborough, Greater Wellington, the Bay of Plenty, the Coromandel Peninsula and Northland.",
+   "key_sha256": "0214b8950b6357c2d7ee05a73f491f1ea208b786a1eb4f292c1bb613a8d829ee",
+   "note": "\"occur in lower […]\" and \"concentrated in these […]\" carry the line. The same six areas are named.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not migrate and leads a settled life. That is the likely reason why it has stayed a bird of New Zealand alone.",
+   "key_sha256": "bdf0839edbffb19ef83828092aa6b3280d301da64800f4cd58622eb5ba502787",
+   "note": "\"has likely remained […]\" carries the line. The hedge is kept as \"likely\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its national status is “At Risk, Recovering”.",
+   "key_sha256": "7f5072aed5efd702580bd089910465bf95c011fbc19f73dca49f641b60649676",
+   "note": "\"has the national […]\\\"\" carries the line. Leaving out the regional status is an omission, not a fault.",
+   "rests_on": [
+    "wp:Conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in all, as now estimated: 4,000–5,000 birds",
+   "key_sha256": "159a3d13925ccdbaabc8260252c67f77b14b3f0711ed872661d56cbb4a23f690",
+   "note": "\"currently estimated to […]\". The figure, its span and the hedge \"estimated\" match.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over several generations past its numbers have grown, and they are expected to keep rising.",
+   "key_sha256": "1ad2c070f3555a4280c224d6761105159d055ea94f80a0077db505249862f406",
+   "note": "Matches \"has increased in […].\"",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Until 1922 people shot it for food, and its numbers dropped significantly.",
+   "key_sha256": "8d52ae9107ec1210e0ce98e0c1a80f74d921367e84d0fb67b47b4ef8691efca0",
+   "note": "Matches \"Up until 1922 ... was shot for […].\"",
+   "rests_on": [
+    "wp:Predators,_parasites,_and_diseases/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests and chicks are taken mainly by dogs, mustelids, skuas, Australian magpies, swamp harriers, silver gulls and kelp gulls, and possibly by rats. Grown birds fall prey to mammals, possums and dogs for example.",
+   "key_sha256": "85b078adbb6d41781a6cab932a975f90e2c1be5285be8aaf6144e6fe7cfe9343",
+   "note": "The line keeps \"mainly\" and \"possibly rats\" for nest and chick predators. Adult predators are \"mammalian predators such […]\", and \"for example\" keeps the \"such as\".",
+   "rests_on": [
+    "wp:Predators,_parasites,_and_diseases/p1/s2",
+    "wp:Predators,_parasites,_and_diseases/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People’s activity disturbs the bird and damages nests. Losing coastal dunes, which it needs for breeding, is likely to hit all populations hard; oil spills and fishing nets are threats too.",
+   "key_sha256": "4192af6d2897e7ee7231c5ec531753e83316635db48d2d38fc8950988d24e2c6",
+   "note": "Matches \"disturbance from human […]\". It keeps the hedge \"likely to have […]\" and adds nothing to \"Fishing nets and […]\".",
+   "rests_on": [
+    "wp:Predators,_parasites,_and_diseases/p1/s4",
+    "wp:Predators,_parasites,_and_diseases/p1/s5",
+    "wp:Predators,_parasites,_and_diseases/p1/s6"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the birds banded across New Zealand, some were as much as 32 years old.",
+   "key_sha256": "c718e66481e6fe21ae591e70eadcd258e0992d85c20c3ae381d9a7dd3c8052a2",
+   "note": "The ground says \"individuals as old […]\", so the plural is carried. The ambiguity about age at banding is the source's own.",
+   "rests_on": [
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Smudgies” is a name sometimes given to the mottled ones.",
+   "key_sha256": "74fe22170835f7b69e709da4fed7e328d1f8fca76c3ad1d66a777e769dca0276",
+   "note": "Matches \"When mottled they […]'\", and the line keeps \"sometimes\".",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One parasite, the cestode Taenia increscens, is found on Variable Oystercatchers and on nothing else.",
+   "key_sha256": "f8592c2bbfeac19cf84e5db760deeedbeca6bc21ea8d4828c5332c74f262ffe8",
+   "note": "Matches \"Taenia increscens, a […].\"",
+   "rests_on": [
+    "wp:Predators,_parasites,_and_diseases/p1/s7",
+    "wp:Predators,_parasites,_and_diseases/p1/s8"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Such parasites do the bird no harm. They are expected only to use up a little of what it takes in.",
+   "key_sha256": "42af8a0160c58dcd0b6809b0970ed9db27cc167475b3f957d4ba3b23017a1271",
+   "note": "Matches \"These parasites do […].\"",
+   "rests_on": [
+    "wp:Predators,_parasites,_and_diseases/p1/s10"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Māori it is called tōrea-pango.",
+   "key_sha256": "6607489e18bb92ff822d1a211cd232dd14c271166c2a45f255fbab301ee4dbbe",
+   "note": "Matches \"The Māori name […].\"",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book gives the native name as Torea-pango.",
+   "key_sha256": "c9702229709e227444115b9a47a51750f32beecedaa75a35203db30942a494ae",
+   "note": "The ground is Buller's book \"A History of the Birds of New Zealand, 1873\", which gives \"Native name.—Torea-pango.\"",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People also know these birds as “red bills”.",
+   "key_sha256": "5d793af077d9a53cb2f8c5b866e3e6b2d932a79bfed2c163d53115c654f7d29b",
+   "note": "The ground says \"They are also […]'\", and the line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account “Black Oyster-catcher”.",
+   "key_sha256": "b8d24257c389542268c90e93c29a3a4b8132434b86ee4c248ecb04a5a18f86e4",
+   "note": "Buller's 1873 book, p. 225, heads the account \"HÆMATOPUS UNICOLOR. (BLACK OYSTER-CATCHER.)\". The year and the kind of source match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Variable oystercatcher”, the revision of 1 December 2026: no sentence, list, table or caption gives one. Wikidata, item Q974671, as it stood on 14 November 2026: no wingspan. Buller, 1873, p. 225: the folded wing only (“wing, from flexure, 10·5”).",
+   "key_sha256": "22af229ea753dffec95ed3b697f2bf08697e5db8c52fa737cc035f2c20e5fbe3",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. Wikidata has no P2050. Buller gives only \"wing, from flexure, 10·5\", as the line says."
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two weights of grown birds are from Wikipedia’s article; the weight at birth is Wikidata’s figure.",
+   "key_sha256": "198d5eed17330217c3b9cb9ac70dfc291c6ef83967f39f84ea5cacc98b4b06f7",
+   "note": "The 678 g and 724 g weights are from the article's sentence \"Males are around […] … around 724 grams\". The 48.2 g birth weight is Wikidata's P2067 statement with the role birth weight.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A shrimp stands for “crustaceans”, which is Wikipedia’s word.",
+   "key_sha256": "ac48c74999b1eba9cff640587e09969a6425f657f104679312582e343c430a11",
+   "note": "\"crustaceans\" is the article's word in \"Their diet consists of … crustaceans\". The picture is named delapouite/shrimp, though no reader has checked it against the word.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The article adds that the second of the two can take longer.",
+   "key_sha256": "c4bc34d7586c54a7e3b8cdfe288a20dd4deb0ed3f1421069de49e9f511accbf1",
+   "note": "Of the two figures, the second is the fledging period, which \"lasts for approximately […]\". The hatching figure has no such addition.",
+   "rests_on": [
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1873, which names New Zealand as a whole; so the whole land is filled. The first line below says more exactly where the bird lives: round most of the coast of the North Island, the South Island and Stewart Island.",
+   "key_sha256": "2ab0efd991f689817977bfda152af09bd3abbb3262366a654d4d2028d3ac3f88",
+   "note": "The book says \"far more abundant in New Zealand\" and names the whole land, and the map fills \"Lives: New Zealand\". The article's \"around most of […]\" carries the line below.",
+   "rests_on": [
+    "range1",
+    "wd:P183",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “far more abundant in New Zealand”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "eff8b415f68036e814fe00941474e09c2e0a6235b18cab46ef2c03baa94da4fe",
+   "note": "The book says the bird is \"far more abundant in New Zealand\" and \"has never yet been recorded elsewhere\". This names the area and says the bird is found there, which fits \"Lives\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3bebfa3eafbf9adeb524fad7632cafa621af868301a19052084d3b28fdf79dc2",
+   "note": "\"considered of least […]\" states no status other than least concern and gives no year, so it is no newer year.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "bc3f02771aa098c73de560826a35ae9d10b206f46871b119255a2f0e2f4e2ef6",
+   "note": "The sentence speaks only of conservation efforts and of legislation for other coastal birds. It states no Red List status and no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Black, pied or mottled",
+   "key_sha256": "63799bcfc68bd994e7fe992a13315f9615ebbbd9815c2b69edc9eddffcafae47",
+   "note": "The grounds say the frontal plumage \"ranges from pied […]\", so the title claims no more than what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "look1",
+    "look2"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight at birth (Wikidata)",
+   "key_sha256": "56287a1690518b105bcef4f13fd54147a4d5b4a4039835b3ac9284262b722d13",
+   "note": "Wikidata gives \"mass: 48.2 gram\" with the role \"birth weight\", which matches the row name and its marking as Wikidata's.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "25d57047674a7dd482a3deb42fe9853fc9eb932e4c9a3f879d4d1a58def1b45a",
+   "note": "Under the title stand length, weights, colours of legs, bill and eye ring, bill shape and body build. All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wd:P2067:1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until hatching",
+   "key_sha256": "8f36d36ec2d205b0d4491ee9bb2d803765fa1eab9e23cbc31857ac13fe245def",
+   "note": "\"Eggs hatch in […]\" is what the row name says the figure is.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the words only introduce what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "c8dbfee018c24d63704d005cd89f137bf106059c2371c047da59bdbffd3f24f5",
+   "note": "Under the title stand the courtship display, pairing, territory defence, the 1873 note on gregariousness, the \"kleep kleep\" flight call and the young forming flocks. All of these are behaviour and voice.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7",
+    "nest1",
+    "wp:Voice/p1/s1",
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Fledging days; it can take longer: about 20–50 days",
+   "key_sha256": "9337b0a6cbcad5c5ef3007ee7b03edea34a4c2adcfee4a15039384db5e72277c",
+   "note": "The source says \"approximately 20–50 […]\". The line keeps the number, unit and span, keeps the hedge as \"about\", and keeps \"it can take longer\".",
+   "rests_on": [
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The article adds that the second of the two can take longer.",
+   "key_sha256": "c76748a541656b522393333e31fe5509ef58565a700b9b9949fbe62e154c3143",
+   "note": "The second of the two figures on the page is the fledging period, which the article says \"can be longer\". The note says this of the fledging period only, not of the hatching figure.",
+   "rests_on": [
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "610",
+   "verdict": "true",
+   "line": "A shrimp stands for “crustaceans”, which is Wikipedia’s word.",
+   "key_sha256": "29d3914f148950d000ec856474ba23cba298641570acfaef685ce0463decff0d",
+   "note": "The sentence lists \"crustaceans\" in the diet, and the picture is described as a shrimp that fits the word. The line claims only that the shrimp stands for Wikipedia's word \"crustaceans\".",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Its flight call is high in pitch.",
+   "key_sha256": "e06888e26c2c95a97452a16e329a0e627ad37955fb191009fe17ae7bc869c771",
+   "note": "The ground says 'When in flight […]', which carries a flight call that is high in pitch.",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haematopus unicolor",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "7890b0f285d937b6ca2f9c59ad6332423bb3efdb78dc64c6a815acf40a72eb5b",
+   "note": "Everything under the title is behaviour (display, pairing, territory defence, being 'less gregarious', juveniles flocking) or voice (piping calls, the high pitched flight call), so 'Behaviour and voice' claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7",
+    "nest1",
+    "wp:Voice/p1/s1",
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,694 @@
+{
+ "bird": "Fregata ariel",
+ "slug": "lesser-frigatebird",
+ "name": "Lesser Frigatebird",
+ "sources": {
+  "wikipedia": "Lesser_frigatebird",
+  "wikidata": "Q870775"
+ },
+ "why": [
+  "The lead is its size: the article and the 1848 book both single it out as the smallest of its family, and the page opens with its length set against its wings on one ruler.",
+  "The page has no picture, for the packet names no figure of the book. Food is told in lines, because the build holds no picture of a fish or a squid. The few birds of the South Atlantic stand under the map, which leaves Brazil plain."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The smallest frigatebird",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No frigatebird is smaller than this one.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "An 1848 book says its smaller size tells it from all the other birds of its genus.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "66–81",
+         "unit": "cm",
+         "as": "66–81 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Wingtip to wingtip",
+        "stat": {
+         "id": "span",
+         "fig": "155–193",
+         "unit": "cm",
+         "as": "155–193 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is lightly built, and its feathers are brownish black. The wings are long and narrow, and the tail is forked deep.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male",
+        "stat": {
+         "id": "weight-m",
+         "fig": "625–875",
+         "unit": "g",
+         "as": "625–875 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A female",
+        "stat": {
+         "id": "weight-f",
+         "fig": "760–955",
+         "unit": "g",
+         "as": "760–955 grams",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        },
+        "other": true
+       }
+      ],
+      "note": "Females are the heavier birds."
+     }
+    },
+    {
+     "line": {
+      "id": "look-m",
+      "say": "The male is nearly all black. His flank has a white patch that runs on under the wing like a spur, and the upper wing has a pale bar.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "look-mb",
+      "say": "An 1848 book adds a green gloss on his head, a deep red throat pouch and a bluish, horn-coloured bill.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-f",
+      "say": "On the female, head and neck are black, collar and breast white; she has the spur under the wing too. A thin red ring runs round her eye.",
+      "on": [
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "look-fb",
+      "say": "The 1848 book calls her browner than the male, without his coloured plumes on the back, and with a light brown mark along the wing.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-y",
+      "say": "Young birds are harder to tell apart. A good clue is the white spur in the armpit.",
+      "on": [
+       "wp:Description/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "look-yb",
+      "say": "An 1848 book describes a nestling “clothed in white down”, with its first dark brown feathers just grown on the back.",
+      "on": [
+       "size4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives over warm seas, in the tropics and the subtropics.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "To breed it goes to remote islands.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1848 book found it rather plentiful over the seas that wash the tropical shores of Australia.",
+      "on": [
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "hab2q",
+      "quote": "habitat1",
+      "from": "rather abundantly dispersed",
+      "to": "Torres’ Straits"
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mostly it eats flying fish and squid, which it scoops off the top of the sea.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Frigatebirds catch their fish on the wing, at the surface of the ocean.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Frigatebirds also rob other seabirds. They chase boobies and tropicbirds flying home from the sea until the victim throws up its catch, then swoop and seize it before it can hit the sea.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:lead/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Females seem to do it more often. It probably brings in only a small part of what they eat.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1",
+        "unit": "egg",
+        "as": "One egg",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Weeks until it hatches",
+       "stat": {
+        "id": "incub",
+        "fig": "6–7",
+        "unit": "weeks",
+        "as": "6–7 weeks",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "On Christmas Island the nest is in a tree. Male and female both build it, and both sit on the egg and feed the young bird.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "In the Australian region, May to December seems to be the season for breeding.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "After the egg hatches, the chick is not left by itself for about seven more weeks: other birds, other frigatebirds among them, might attack and eat it.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "It stays in the nest some six months more until it can fly, and its parents go on feeding it long after that.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Frigatebirds are made for the air: their skeleton is very light.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "They can climb about in the bushes and trees where they nest, but they cannot walk and they rarely swim.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "To court a female, the male blows up the big red pouch on the front of his throat.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "The display also has calls of several kinds, a rattling of the bill and a spreading of the wings.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "the seas washing the shores",
+       "to": "the seas washing the shores"
+      },
+      "why": "the open sea, not a land: the map fills land only"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "the tropical parts of the Australian continent",
+       "to": "the tropical parts of the Australian continent"
+      },
+      "why": "the book puts the bird over the seas along these shores, not on the land itself; the land is left plain"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "Torres’ Straits",
+       "to": "Torres’ Straits"
+      },
+      "why": "a strait, a water between two lands; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The 1848 book places the bird over the seas along the tropical shores of Australia, above all at Torres Strait. Those are waters, not lands, and the map can fill land only: nothing is filled from the book. Christmas Island is filled for a sentence of Wikipedia’s, which names it as a breeding place.",
+    "on": [
+     "habitat1",
+     "wp:Distribution/p1/s2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-CXR",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s2",
+      "from": "Christmas Island"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Only Christmas Island is filled, as a breeding place, for a sentence of Wikipedia’s. The 1848 book places the bird over the seas along the tropical shores of Australia, not on the land, and nothing is filled from it. Australia is left plain, though one row below names islands off its north coast: the sentence gives the bird only those islands, a small part that the map cannot draw by itself. The oceans, the Pacific island groups and the islet beside Trindade, which the lines below name, are not drawn. Brazil is left plain: the first line names only the sea off its coast.",
+    "of": [
+     "mapw1",
+     "nd1",
+     "nd3",
+     "pairs-aus",
+     "rng1",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found across the Indian Ocean and the Pacific, and also off Brazil, on the Atlantic side.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "By report, no frigatebird of the seas round Australia is commoner there or found more widely there.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Aldabra Islands, at least",
+        "stat": {
+         "id": "pairs-ald",
+         "fig": "6,000",
+         "unit": "pairs",
+         "as": "6,000 pairs",
+         "on": [
+          "wp:Status/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Islands off northern Australia",
+        "stat": {
+         "id": "pairs-aus",
+         "fig": "15,000",
+         "unit": "pairs",
+         "as": "15,000 pairs",
+         "on": [
+          "wp:Status/p1/s2"
+         ]
+        },
+        "other": true
+       }
+      ],
+      "note": "Both numbers count pairs that breed there."
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Its biggest colonies lie in the middle of the Pacific, on the Line Islands and the Phoenix Islands.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "A tiny group hangs on in the South Atlantic: possibly fewer than 20 breeding pairs. Its known breeding range has shrunk, in effect, to one rocky little islet beside Trindade.",
+      "on": [
+       "wp:Status/p2/s4",
+       "wp:Status/p2/s12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Within Brazil the bird is rated critically endangered.",
+      "on": [
+       "wp:Status/p2/s14"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The whole world is thought to hold several hundred thousand of these birds.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Large numbers and a wide range are the reason given for its status.",
+      "on": [
+       "wp:Status/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "A nest on the ground is easy prey for animals that people brought in, such as cats gone wild.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "On three islands, Jarvis, Howland and Baker, the cats were removed; colonies then started again and grew.",
+      "on": [
+       "wp:Status/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "anage-life",
+      "ds": "life"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "From the mainland, the best chance of seeing one comes just before a tropical cyclone. Once the storm dies down, the birds are gone again.",
+      "on": [
+       "wp:Distribution/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In 1965 not one of these birds nested on Baker Island. Around 1970 the island’s wild cats were removed and the birds came back; the count for 2002 was about 16,200.",
+      "on": [
+       "wp:Status/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "George Gray, an English zoologist, first described it in 1845 and named it Atagen ariel. His bird had been collected on Raine Island, in Queensland, Australia.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1848 book calls it Attagen ariel, the Small Frigate Bird.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Frigatebirds probably owe their name to the way they harass other seabirds for food.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Five closely related kinds of frigatebird make up the genus Fregata, and that genus has a family all to itself.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "It is split into three subspecies. A study of 2017 advised counting the Atlantic one as a species by itself, Fregata trinitatis.",
+      "on": [
+       "wp:Subspecies/p1/s1",
+       "wp:Subspecies/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The opening gives its length as around 75 cm.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the page shows the span of 66 to 81 cm from the description instead; one length is enough"
+  },
+  {
+   "say": "The female is a little larger than the male.",
+   "on": [
+    "wp:lead/p2/s3"
+   ],
+   "why": "the two weights on the ruler show it with numbers"
+  },
+  {
+   "say": "Saint Helena and Fernando de Noronha had breeding birds once; only old bones, some hundreds of years in age, are left of them.",
+   "on": [
+    "wp:Status/p2/s2",
+    "wp:Status/p2/s3"
+   ],
+   "why": "a long story of birds that are gone; the line on the last South Atlantic group says what matters today"
+  },
+  {
+   "say": "Trindade lost its forest, goats kept it from growing back, and the island’s wild cats were gone by 1998.",
+   "on": [
+    "wp:Status/p2/s6",
+    "wp:Status/p2/s8"
+   ],
+   "why": "about the island more than about the bird"
+  },
+  {
+   "say": "In 1975–1976 Storrs Olson saw 15 nests on the islet; in 2014 at least six birds were seen there.",
+   "on": [
+    "wp:Status/p2/s10",
+    "wp:Status/p2/s11"
+   ],
+   "why": "the line on the South Atlantic group gives the sum of these counts"
+  },
+  {
+   "say": "The four other frigatebirds are the great, the Christmas, the magnificent and the Ascension frigatebird.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "a list of other birds"
+  },
+  {
+   "say": "The 1848 book gives the male black eyes and dark reddish brown feet.",
+   "on": [
+    "size2"
+   ],
+   "why": "the line on the male already holds three of the book’s colours"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The map, Australia: the 1848 book puts the bird over the seas along the tropical shores of the Australian continent, not on the land. First drawn by the rule of names (GUIDE3, the map of a bird with a book): the land named filled whole as “Lives” (AUS, because the book names none of its far parts by themselves), the seas and Torres Strait not drawn. The second reader of round 701 read that fill false: the book has the bird over the seas and not in the land, and the whole land also holds Tasmania and Macquarie Island, which the tropical parts do not cover. The fill was taken out and the book’s words stand in not_drawn. Open for whoever decides on maps: whether a sea bird’s seas along the shores of a land fill that land.",
+  "The map, Australia from the article: no sentence names Australia outright as a place of the bird. One speaks of Australian seas, with a hedge; one of pairs on islands off its north coast; one names Queensland for the first specimen, in a sentence about the naming. None is drawn, and the line under the map says that no land is filled for the seas.",
+  "The map, Brazil: the opening sentence names the coast of Brazil, and the Status part tells that the only birds there are a tiny group, cut off from the rest, on one islet beside Trindade. A land named for a cut-off population is not filled, and the narrower of the two holds: Brazil stays plain, and the line under the map says so.",
+  "The map, islands the set does not have by name: the Aldabra Islands, the Phoenix Islands, the Line Islands, the islands Jarvis, Howland and Baker, Raine Island, Fernando de Noronha and Trindade. No sentence names the land each belongs to, so none is filled. Saint Helena, which the set has, is named only for birds that vanished long ago, and stays plain.",
+  "Christmas Island is filled as “Breeds” for the article’s sentence on remote breeding islands; a second sentence (on nests in trees) names it too.",
+  "Several sentences of the article speak of frigatebirds in general (how they feed and rob, that they cannot walk, the light skeleton, the name). The page says “frigatebirds” or “they” in those lines, not “this bird”.",
+  "Length: the opening says around 75 cm, the description 66 to 81 cm. The page shows the span.",
+  "Weight: Wikidata gives 754 g for a male and 858 g for a female (adult weight, with a reference) and 66 g at birth; both adult weights lie inside the article’s spans, which the page shows. AnAge’s adult weight of 806 g was not asked for, because the page has weights from the article.",
+  "Clutch: Wikidata’s litter size of 1 agrees with the article’s one egg; the page shows the article’s.",
+  "The old name: the article writes Atagen ariel for the name of 1845, the 1848 book’s heading Attagen ariel. The page gives each with its source.",
+  "The status tile’s second line is Brazil’s own rating (critically endangered), which the article states without naming the list. The sentence on what the South Atlantic birds would be rated if they were split off is not shown; it is named in status_read.",
+  "The pairs on the ruler: the article says at least 6,000 pairs for Aldabra; the generator has no hedge word for “at least”, so the row’s name carries it.",
+  "No food picture: the build has no icon of a fish or a squid, and no other picture stands for them."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p2/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p2/s13",
+   "why": "a rating under an “if”: what the South Atlantic birds would be if they were counted as a species of their own; no Red List status of this bird and no year of a listing"
+  }
+ ]
+}

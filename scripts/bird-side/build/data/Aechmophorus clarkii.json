@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Aechmophorus clarkii",
+ "common": "Clark's Grebe",
+ "card": {
+  "id": 74,
+  "common": "Clark's Grebe",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 61,
+  "egg_limit": 2.0,
+  "nest": "wild",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Clark was a 19th-century surveyor who collected specimens for the Smithsonian.",
+  "power": "Draw 1 [card]. If you do, discard 1 [card] from your hand at the end of your turn.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Aechmophorus clarkii.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 49,
+  "volumes_not_searched": 0,
+  "headings_found": 4,
+  "lines_to_read": 14,
+  "read_by_a_person": "Read on the text layer, 11 Dec 2026, every leaf the look names. One heading is this bird’s: “Æ. clark’i ? … Clark’s Grebe.” in Coues’s Key to North American Birds (1903), vol. 2, leaf 534, from line 24. What stands under it is the entry of a key: the bill, the colours of the head, neck and body of an adult female in breeding plumage, the crest, the measures, and the remark that it grades up to the Western Grebe, with which the entry doubts it is a species of its own. It says nothing of where the bird lives, feeds or nests. It is the short entry of a book that gives other birds an account, and no account. “Podiceps clarkii” in Godman’s Biologia Centrali-Americana (leaf 450) is one line of older names in the catalogue’s entry of the Western Grebe. The bird is written without a book, and the entry is not cited."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

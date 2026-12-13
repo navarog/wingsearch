@@ -1,0 +1,327 @@
+{
+ "bird": "Tangara chilensis",
+ "slug": "paradise-tanager",
+ "name": "Paradise Tanager",
+ "sources": {
+  "wikipedia": "Paradise_tanager",
+  "wikidata": "Q1543890"
+ },
+ "why": [
+  "The lead is the colours: nearly every sentence the article has on the bird itself tells one of them, so they stand together at the top, and what the article says lies behind them is the fun fact.",
+  "The article is seven sentences long, so the page is thin: Food and Behaviour are not written, Nesting holds Wikidata’s clutch and the card’s nest, and the few words of Wikipedia’s own that so short an article allows go to the six lands of the map; the length is told in a line."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The colours",
+   "tiles": [
+    {
+     "line": {
+      "id": "col1",
+      "say": "This songbird is brilliant with many colours at once.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "col2",
+      "say": "Its upper body is black, its underparts are sky blue, and its head is light green.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "col2b",
+      "say": "Its rear end is all red in some subspecies, and yellow and red in others.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "col3",
+      "say": "It has grey legs and a black beak.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "tiles": [
+    {
+     "line": {
+      "id": "len1",
+      "say": "It is 13.5 to 15 cm long: a medium-sized songbird.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "Its weight"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in humid forests, both tropical and subtropical.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wd": "P7725"
+       }
+      }
+     ]
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "Each of the six lands is filled whole, Ecuador with its islands far out in the Pacific. The sentence that names them places the bird in the west and north of the Amazon Basin, a region the map cannot draw.",
+    "on": [
+     "wp:lead/p2/s1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its native home is the Amazon rainforest.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In South America it lives in the west and north of the Amazon Basin.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The countries where it is found: Venezuela, Colombia, Ecuador, Peru, Brazil and Bolivia.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from one sentence of Wikipedia’s, which names six lands. Each is filled whole, Ecuador with its islands far out in the Pacific, though the lines below place the bird in the Amazon rainforest and in the west and north of the Amazon Basin.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "VEN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Venezuela"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Ecuador"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Peru"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Brazil"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Bolivia"
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its vivid colours have been linked to what lies beneath them: feather layers without colour, black or white.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Layers like these make what are called structural colours more brilliant.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name is Tangara chilensis. Yet the bird does not live in Chile.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In inches the bird is 5.3 to 6 long.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the same length as the line under Its size gives; the page keeps to metric measures"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Paradise tanager”, the revision of 15 November 2026: no sentence gives one. Wikidata, item Q1543890, revision 2565234882: no wingspan."
+  },
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird, or how its numbers are doing.",
+   "looked": "Wikipedia, “Paradise tanager”, the revision of 15 November 2026: its seven sentences tell the bird’s look, its length and where it lives, and nothing of a threat or of its numbers. Wikidata, item Q1543890, revision 2565234882: the status alone."
+  }
+ ],
+ "doubts": [
+  "The length is told in a line and not as a figure: the article has 130 words, so the page may show six of Wikipedia’s own, and the six names in the map’s legend spend them all.",
+  "The map: the one sentence that names lands gives six, each outright as a place of the bird, and each is filled whole by the clause “named”. The same sentence sets the bird in the west and north of the Amazon Basin, of which the map’s set has no area, so the fills are wider than the bird’s range in each land; the two lines of the map say so.",
+  "Ecuador is filled whole, its islands far out in the Pacific with it: the sentence names the land alone, as it names the five beside it, though it sets the bird in the Amazon Basin. Both lines of the map say that the islands are filled too.",
+  "South America stands in that sentence only as the continent the Amazon Basin lies in; the continent is not filled, since the lands themselves are named beside it.",
+  "Chile: the article says the bird is missing there. The land is simply left plain; the map has no wider fill out of which a “Not here” could take it. The fact stands under Its names.",
+  "The second sentence of the opening holds two sentences that the pinned text runs together without a space; the colours of head, underparts and upper body and the feather layers both rest on that one place.",
+  "The article calls the red or yellow-and-red part the bird’s behind; the page says “rear end” and does not name a body part the article does not name.",
+  "Wikidata’s “litter size” of 2, with a study of clutch sizes as its source, is shown as the eggs in a clutch; the article gives no clutch.",
+  "Wikidata’s mass of 21 gram is marked as an adult weight; the article gives no weight.",
+  "Wikidata’s range map has no source and is a file of someone else’s: not shown, and nothing was read from it.",
+  "The game card prints a wingspan of 20 cm, forest as habitat, and invertebrates and fruit as food. Of the card only the nest is shown; the article says nothing of food, so Food is not written."
+ ],
+ "status_read": []
+}

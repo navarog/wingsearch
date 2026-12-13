@@ -33,98 +33,79 @@
  "headings": [
   {
    "id": "s",
-   "volume": "coues1903-1",
-   "leaf": 551,
-   "page": "495",
+   "volume": "audubon1840-4",
+   "leaf": 193,
+   "page": "107",
    "lines": [
     [
-     551,
-     18
+     193,
+     1
     ],
     [
-     551,
-     19
+     193,
+     3
     ]
    ],
    "parts": [
     {
-     "leaf": 551,
-     "page": "495",
-     "text_layer": "C. stel'leri. (To G. W. Steller. Fig. 335.) Steller's Jay. Mountain Jay. Pine Jay.",
-     "text": "C. stel'leri. (To G. W. Steller. Fig. 335.) Steller’s Jay. Mountain Jay. Pine Jay.",
+     "leaf": 193,
+     "page": "107",
+     "text_layer": "STELLER’S JAY. .Garrvuus STELLERI, Gmel. PLATE CCXXX.—Aputr.",
+     "text": "STELLER’S JAY. Garrulus Stelleri, Gmel. PLATE CCXXX.—Adult.",
      "differences": [
       {
-       "text_layer": "Steller's",
-       "scan": "Steller’s"
+       "text_layer": ".Garrvuus STELLERI",
+       "scan": "Garrulus Stelleri"
+      },
+      {
+       "text_layer": "Aputr.",
+       "scan": "Adult."
       }
      ]
     }
    ],
    "level": "species",
-   "speaks_of": "C. stelleri, “Steller’s Jay”",
-   "scan": "https://archive.org/details/keytonorthameric01coue/page/n548/mode/1up",
+   "speaks_of": "“Steller’s Jay”, Garrulus Stelleri, Gmel.: the card’s bird under an older genus",
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n152/mode/1up",
+   "page_from": "read on the picture",
    "checks": {
     "words_script": "proved",
-    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
     "words_second_reading": "read against the picture a second time; the same"
    }
   }
  ],
  "items": [
   {
-   "id": "range1",
+   "id": "habitat4",
    "kind": "quotation",
-   "volume": "coues1903-1",
-   "leaf": 551,
-   "page": "495",
+   "volume": "audubon1840-4",
+   "leaf": 194,
+   "page": "108",
    "lines": [
     [
-     551,
-     37
+     194,
+     17
     ],
     [
-     551,
-     44
+     194,
+     18
     ]
    ],
    "heading": "s",
    "parts": [
     {
-     "leaf": 551,
-     "page": "495",
-     "text_layer": "Pacific coast region, from portions of California tlirougli Oregon, Washington, and British C<dum- K,o. 3&-,. - Steller's Jay. bia to Cook Inlet, Alaska, especially in ]>ine belts, as of the (\"oast and Casca<k' ranges; but E. to the Rocky Mts., where inosculating witii mncwlopha.",
-     "text": "Pacific coast region, from portions of California through Oregon, Washington, and British Columbia to Cook Inlet, Alaska, especially in pine belts, as of the Coast and Cascade ranges; but E. to the Rocky Mts., where inosculating with macrolopha.",
-     "differences": [
-      {
-       "text_layer": "tlirougli",
-       "scan": "through"
-      },
-      {
-       "text_layer": "C<dum- K,o. 3&-,. - Steller's Jay. bia",
-       "scan": "Columbia"
-      },
-      {
-       "text_layer": "]>ine",
-       "scan": "pine"
-      },
-      {
-       "text_layer": "(\"oast",
-       "scan": "Coast"
-      },
-      {
-       "text_layer": "Casca<k'",
-       "scan": "Cascade"
-      },
-      {
-       "text_layer": "witii mncwlopha",
-       "scan": "with macrolopha"
-      }
-     ]
+     "leaf": 194,
+     "page": "108",
+     "text_layer": "Rocky Mountains, Columbia river, and North-west coast. Common. Migratory.",
+     "text": "Rocky Mountains, Columbia river, and North-west coast. Common. Migratory.",
+     "differences": []
     }
    ],
-   "scan": "https://archive.org/details/keytonorthameric01coue/page/n548/mode/1up",
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n153/mode/1up",
+   "page_from": "read on the picture",
    "scans": [
-    "https://archive.org/details/keytonorthameric01coue/page/n548/mode/1up"
+    "https://archive.org/details/birdsofamericafr04audu/page/n153/mode/1up"
    ],
    "cut": {
     "start": false,
@@ -132,44 +113,344 @@
    },
    "checks": {
     "words_script": "proved",
-    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
     "words_second_reading": "read against the picture a second time; the same"
    }
   },
   {
-   "id": "look",
+   "id": "size1",
    "kind": "quotation",
-   "volume": "coues1903-1",
-   "leaf": 551,
-   "page": "495",
+   "volume": "audubon1840-4",
+   "leaf": 194,
+   "page": "108",
    "lines": [
     [
-     551,
-     19
+     194,
+     36
     ],
     [
-     551,
-     26
+     194,
+     38
     ]
    ],
    "heading": "s",
    "parts": [
     {
-     "leaf": 551,
-     "page": "495",
-     "text_layer": "J 9: Whole head, neck, and back sooty blackish, little if any lighter on throat, and with little if any blue on forehead or about eyes; this sooty color passing insensibly on rump and breast into dull blue.",
-     "text": "♂ ♀: Whole head, neck, and back sooty blackish, little if any lighter on throat, and with little if any blue on forehead or about eyes; this sooty color passing insensibly on rump and breast into dull blue.",
+     "leaf": 194,
+     "page": "108",
+     "text_layer": "The feathers on the top of the head and occiput linear-oblong, slightly recurved, and forming an erectile crest an inch and a half in length.",
+     "text": "The feathers on the top of the head and occiput linear-oblong, slightly recurved, and forming an erectile crest an inch and a half in length.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n153/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n153/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "audubon1840-4",
+   "leaf": 195,
+   "page": "109",
+   "lines": [
+    [
+     195,
+     17
+    ],
+    [
+     195,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 195,
+     "page": "109",
+     "text_layer": "Length to end of tail 13 inches",
+     "text": "Length to end of tail 13 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n154/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n154/mode/1up"
+   ],
+   "label": "Length to end of tail, adult male",
+   "value": "13",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "33.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "audubon1840-4",
+   "leaf": 195,
+   "page": "109",
+   "lines": [
+    [
+     195,
+     22
+    ],
+    [
+     195,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 195,
+     "page": "109",
+     "text_layer": "Length to end of tail 12 inches",
+     "text": "Length to end of tail 12 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n154/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n154/mode/1up"
+   ],
+   "label": "Length to end of tail, female",
+   "value": "12",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "30.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female1",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 195,
+   "page": "109",
+   "lines": [
+    [
+     195,
+     20
+    ],
+    [
+     195,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 195,
+     "page": "109",
+     "text_layer": "The female is similar to the male, and scarcely inferior in colouring, but somewhat smaller.",
+     "text": "The female is similar to the male, and scarcely inferior in colouring, but somewhat smaller.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n154/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n154/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 195,
+   "page": "109",
+   "lines": [
+    [
+     195,
+     5
+    ],
+    [
+     195,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 195,
+     "page": "109",
+     "text_layer": "Bill and feet black. Iris hazel. Head and neck, with the fore part and middle of the back brownish-black, of a lighter tint on the back, and on the throat streaked with dull grey; the feathers on the forehead tipped with bright blue; the hind part of the back, the rump, and the upper tail-coverts light blue; as are the lower tail-coverts, the sides and lower parts of the rump, the sides of the body, and the whole of the breast; the middle of the abdomen paler, the tibial feathers, and the lower wing-coverts dusky, tinged with blue.",
+     "text": "Bill and feet black. Iris hazel. Head and neck, with the fore part and middle of the back brownish-black, of a lighter tint on the back, and on the throat streaked with dull grey; the feathers on the forehead tipped with bright blue; the hind part of the back, the rump, and the upper tail-coverts light blue; as are the lower tail-coverts, the sides and lower parts of the rump, the sides of the body, and the whole of the breast; the middle of the abdomen paler, the tibial feathers, and the lower wing-coverts dusky, tinged with blue.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n154/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n154/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 195,
+   "page": "109",
+   "lines": [
+    [
+     195,
+     12
+    ],
+    [
+     195,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 195,
+     "page": "109",
+     "text_layer": "Wings blue, the secondary coverts and quills rich indigo and ultra-marine, narrowly barred with black, the outer coverts of the primaries pale; the inner webs of the primaries and outer secondaries dusky; tail blue, with numerous narrow, inconspicuous dusky bars; the lower surface of the wings and tail dusky.",
+     "text": "Wings blue, the secondary coverts and quills rich indigo and ultra-marine, narrowly barred with black, the outer coverts of the primaries pale; the inner webs of the primaries and outer secondaries dusky; tail blue, with numerous narrow, inconspicuous dusky bars; the lower surface of the wings and tail dusky.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n154/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n154/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 195,
+   "page": "109",
+   "lines": [
+    [
+     195,
+     28
+    ],
+    [
+     195,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 195,
+     "page": "109",
+     "text_layer": "He further states that it is gregarious, like the Blue Jay, and corroborates some of the particulars above given.",
+     "text": "He further states that it is gregarious, like the Blue Jay, and corroborates some of the particulars above given.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n154/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr04audu/page/n154/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "audubon1840-4",
+   "leaf": 195,
+   "page": "109",
+   "lines": [
+    [
+     195,
+     30
+    ],
+    [
+     195,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 195,
+     "page": "109",
+     "text_layer": "Two eggs presented to me by Mr. Nurraxt measure an inch and an eighth in length, and seven-eighths in breadth.",
+     "text": "Two eggs presented to me by Mr. Nuttall measure an inch and an eighth in length, and seven-eighths in breadth.",
      "differences": [
       {
-       "text_layer": "J 9:",
-       "scan": "♂ ♀:"
+       "text_layer": "Nurraxt",
+       "scan": "Nuttall"
       }
      ]
     }
    ],
-   "scan": "https://archive.org/details/keytonorthameric01coue/page/n548/mode/1up",
+   "scan": "https://archive.org/details/birdsofamericafr04audu/page/n154/mode/1up",
+   "page_from": "read on the picture",
    "scans": [
-    "https://archive.org/details/keytonorthameric01coue/page/n548/mode/1up"
+    "https://archive.org/details/birdsofamericafr04audu/page/n154/mode/1up"
    ],
    "cut": {
     "start": false,
@@ -178,86 +459,6 @@
    "checks": {
     "words_script": "proved",
     "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
-    "words_second_reading": "read against the picture a second time; the same"
-   }
-  },
-  {
-   "id": "bars",
-   "kind": "quotation",
-   "volume": "coues1903-1",
-   "leaf": 551,
-   "page": "495",
-   "lines": [
-    [
-     551,
-     26
-    ],
-    [
-     551,
-     32
-    ]
-   ],
-   "heading": "s",
-   "parts": [
-    {
-     "leaf": 551,
-     "page": "495",
-     "text_layer": "Wings and tail richer blue, crossed with numerous black bars, not on secondary coverts. Bill and feet black.",
-     "text": "Wings and tail richer blue, crossed with numerous black bars, not on secondary coverts. Bill and feet black.",
-     "differences": []
-    }
-   ],
-   "scan": "https://archive.org/details/keytonorthameric01coue/page/n548/mode/1up",
-   "scans": [
-    "https://archive.org/details/keytonorthameric01coue/page/n548/mode/1up"
-   ],
-   "cut": {
-    "start": false,
-    "end": false
-   },
-   "checks": {
-    "words_script": "proved",
-    "words_scan": "read against the picture of the page; no difference from the text layer",
-    "words_second_reading": "read against the picture a second time; the same"
-   }
-  },
-  {
-   "id": "size",
-   "kind": "quotation",
-   "volume": "coues1903-1",
-   "leaf": 551,
-   "page": "495",
-   "lines": [
-    [
-     551,
-     35
-    ],
-    [
-     551,
-     37
-    ]
-   ],
-   "heading": "s",
-   "parts": [
-    {
-     "leaf": 551,
-     "page": "495",
-     "text_layer": "Size of the Eastern Blue Jay, or rather larger.",
-     "text": "Size of the Eastern Blue Jay, or rather larger.",
-     "differences": []
-    }
-   ],
-   "scan": "https://archive.org/details/keytonorthameric01coue/page/n548/mode/1up",
-   "scans": [
-    "https://archive.org/details/keytonorthameric01coue/page/n548/mode/1up"
-   ],
-   "cut": {
-    "start": false,
-    "end": false
-   },
-   "checks": {
-    "words_script": "proved",
-    "words_scan": "read against the picture of the page; no difference from the text layer",
     "words_second_reading": "read against the picture a second time; the same"
    }
   }
@@ -266,10 +467,15 @@
   "new_layout": {
    "all": {
     "items": [
-     "range1",
-     "look",
-     "bars",
-     "size"
+     "habitat4",
+     "size1",
+     "number1",
+     "number2",
+     "female1",
+     "look1",
+     "look2",
+     "habits2",
+     "size5"
     ]
    }
   }
@@ -277,40 +483,204 @@
  "left_out": [],
  "dropped": [
   {
+   "item": "range1",
+   "leaf": 193,
+   "parts": [
+    [
+     "Of this Jay,",
+     "56th parallel."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 193,
+   "parts": [
+    [
+     "It also frequents",
+     "a specimen."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 193,
+   "parts": [
+    [
+     "Mr. Nurratv’s account",
+     "Wallah Wallah."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 193,
+   "parts": [
+    [
+     "Here they were",
+     "Blue Jay."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 193,
+   "parts": [
+    "They are, however, far more bold, irritable, and familiar."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 193,
+   "parts": [
+    [
+     "So intent are",
+     "the mouth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 193,
+   "parts": [
+    [
+     "They were first",
+     "Mountain Chains."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 193,
+   "parts": [
+    [
+     "They feed on",
+     "Oregon Territory."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
    "item": "nest1",
-   "leaf": 551,
+   "leaf": 193,
    "parts": [
     [
-     "Ilaliits, nest, and",
-     "and (>(')1."
+     "In the month",
+     "pale green"
+    ],
+    {
+     "leaf": 194,
+     "p": [
+      "colour, with small",
+      "and entreaties."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 194,
+   "parts": [
+    [
+     "But though I",
+     "same place."
     ]
    ],
    "why": "proposed by the chooser and not kept"
   },
   {
-   "item": "range2",
-   "leaf": 551,
+   "item": "nest3",
+   "leaf": 194,
    "parts": [
     [
-     "Apr. 1880, j).",
-     "the .V. 0."
+     "The nest as usual",
+     "black root-fibres."
     ]
    ],
    "why": "proposed by the chooser and not kept"
   },
   {
-   "item": "name1",
-   "leaf": 551,
+   "item": "nest4",
+   "leaf": 194,
    "parts": [
-    "U. Committee: see Auk, .Ian. 18!>0, p. (15 and p. 91.)"
+    [
+     "I saw the nest",
+     "four eggs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 194,
+   "parts": [
+    [
+     "Wings of moderate",
+     "the second,"
+    ],
+    {
+     "leaf": 195,
+     "p": [
+      "and three-twelfths shorter",
+      "are undulated."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 195,
+   "parts": [
+    [
+     "Length to end",
+     "its claw 3."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 195,
+   "parts": [
+    [
+     "Length to end of tail 12",
+     "claw +4."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 195,
+   "parts": [
+    [
+     "Mr. Townsenp informs",
+     "portend good."
+    ]
    ],
    "why": "proposed by the chooser and not kept"
   }
  ],
  "uses": [
-  "range1",
-  "look",
-  "bars",
-  "size"
+  "habitat4",
+  "size1",
+  "number1",
+  "number2",
+  "female1",
+  "look1",
+  "look2",
+  "habits2",
+  "size5"
  ]
 }

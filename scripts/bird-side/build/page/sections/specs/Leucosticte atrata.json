@@ -1,0 +1,497 @@
+{
+ "bird": "Leucosticte atrata",
+ "slug": "black-rosy-finch",
+ "name": "Black Rosy Finch",
+ "sources": {
+  "wikipedia": "Black_rosy_finch",
+  "wikidata": "Q1305251"
+ },
+ "why": [
+  "The lead is how hard this bird is to reach: the article comes back to it three times (the high breeding ground, how little it has been studied, how few people ever got to a nest).",
+  "The article is short and gives no measure, so Size stands on Wikidata’s weight and on the look of the bird; Nesting takes the open data set’s lines beside the two things the article tells of the nest."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Hard to reach",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This finch lives high in the mountains in the west of the United States, up where no trees grow.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Because it breeds among rocks and cliffs high above the trees, few birds of North America have been studied less.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Its nests are so hard to get to that by 2002 only three researchers had reached one.",
+      "on": [
+       "wp:Behavior/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "A grown bird"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird has a black head, back and breast, and pink on its wings, rump and belly.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The back of its head has a grey patch.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its legs are short and black, and its long tail is forked.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Grey-crowned rosy finches are brown in the body where this bird is black.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in mountain country higher than the trees go, among rocks and cliffs.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It also makes use of sheltered spots, such as caves, mine shafts, rafters and gaps in cliffs.",
+      "on": [
+       "wp:Behavior/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behavior/p1/s12",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behavior/p1/s12",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its main foods are insects and the seeds of grasses and weeds.",
+      "on": [
+       "wp:Behavior/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It often feeds where the snow is melting: that lays food bare, and new plants are sprouting there.",
+      "on": [
+       "wp:Behavior/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It usually picks its food from the ground, snowfields included. It may also fly up and catch an insect in the air.",
+      "on": [
+       "wp:Behavior/p1/s12",
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a cup, built in a hole in a cliff.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "anage-clutch",
+      "ds": "clutch"
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Stems and grass make up the nest. Its lining is of feathers, hair and fine grass.",
+      "on": [
+       "wp:Behavior/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "anage-incubation",
+      "ds": "incubation"
+     }
+    },
+    {
+     "line": {
+      "id": "anage-clutches",
+      "ds": "clutches"
+     }
+    },
+    {
+     "line": {
+      "id": "anage-maturity",
+      "ds": "maturity"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In the breeding season a male defends his mate’s territory. It is more than the nest: it is any place she goes to.",
+      "on": [
+       "wp:Behavior/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Rosy finches commonly behave this way.",
+      "on": [
+       "wp:Behavior/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Small flocks often feed together, and grey-crowned rosy finches now and then join them.",
+      "on": [
+       "wp:Behavior/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Its call has a buzzing sound.",
+      "on": [
+       "wp:Behavior/p1/s13"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "su-USB",
+     "kind": "lives",
+     "rule": "part",
+     "ruled": "Western U. S.",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "western United States"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "The United States without Alaska and Hawaii is filled whole, though the sentence names only its western part.",
+    "on": [
+     "wp:lead/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from one sentence of Wikipedia’s, which names the western United States. The whole land without Alaska and Hawaii is coloured, though the bird lives only on high mountains in the west. Where the birds go after their short journey, told in a line below, is not drawn.",
+    "of": [
+     "mapw1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range lies between those of two cousins: grey-crowned rosy finches to the west and north, brown-capped rosy finches to the east and south.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Most birds travel a short way to lower ground and further south. In April they are back in the high mountains.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Of all the birds in its genus, this one is the most limited in range.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In Utah, a team of the state’s wildlife division put it among the animals that most need protecting there. The reason given: too little is known for sure about where it breeds.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "anage-life",
+      "ds": "life"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In the breeding season males and females alike grow a pouch in the throat. They carry food to the chicks in it.",
+      "on": [
+       "wp:Behavior/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Only one other genus of North American birds, Pinicola, shows this.",
+      "on": [
+       "wp:Behavior/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Birdwatchers are fond of photographing it.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "DNA shows that the rosy finches are very close relatives, and one kind is easily taken for another.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The American bird scientist Robert Ridgway was the first to classify it, in 1874.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its close relatives, the grey-crowned and brown-capped rosy finches, were classed as one species with the Asian rosy finch from 1983 to 1993.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its genus, Leucosticte, is the genus of the mountain finches: the three rosy finches of North America and four Asian ones.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "No subspecies of it are recognized.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "In French it is called roselin, in German Rußschneegimpel, and in Spanish pinzón montano negro.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Some have held it and the other rosy finches to be one superspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "a word of science that a child of ten would not follow; the page tells the plainer half of the sentence under Its names"
+  },
+  {
+   "say": "The brown-capped kind has no grey patch on its head.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the sentence breaks off at that point and cannot be read with certainty; only its first half is told"
+  },
+  {
+   "say": "Its English name is also written with a hyphen, as rosy-finch.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "a matter of spelling, not worth a line"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Black rosy finch”, the revision of 17 October 2026: it gives no measure of the bird at all. Wikidata, item Q1305251, revision 2533998563: a status and a mass, no wingspan."
+  }
+ ],
+ "doubts": [
+  "The weight: Wikidata gives 25 gram, marked as an adult’s weight; the open data set (AnAge) lists 24 g. The page shows Wikidata’s as its figure and does not ask for AnAge’s line of a weight.",
+  "No length of the bird stands anywhere in the article; the page gives none.",
+  "The fourth sentence of the Description is broken in its second half (what it says of the brown-capped kind); only what it says of the grey-crowned one is told.",
+  "The sentence on sheltered places follows the one on what nests are made of, and does not say what the places are used for; the page tells it under Habitat and names no use.",
+  "The sentence on the years 1983 to 1993 can be read with or without this bird among those classed with the Asian one; the line names only the two relatives it names outright.",
+  "The call: its sentence writes the sound out in letters, inside quotation marks. The page says only that the call buzzes.",
+  "Utah’s listing stands in the article in quotation marks; the page tells it in its own words and shows none of the quoted ones. It is a state’s listing, not the Red List’s.",
+  "The map: the opening sentence gives the bird the western part of the United States. It is drawn as the build’s list of ruled words has those words: the main part of the land, without Alaska and Hawaii, filled whole (clause: a part). The set also has a region named West, which holds Alaska and Hawaii; it is not used.",
+  "Utah is named only in a sentence about a state’s listing, not outright as a place of the bird; it has no fill of its own and lies inside the fill of the main part.",
+  "The French name is given as the article gives it, one word.",
+  "A note that no threat and no count of birds was found in the article was written and taken out again: a second reader doubted it, because titles in the article’s list of further reading speak of a declining breeder and of disturbance. The page says nothing of threats."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Distribution_and_habitat/p2/s1",
+   "why": "a listing by one state, Utah, not the Red List; the sentence names no Red List status and no year"
+  }
+ ]
+}

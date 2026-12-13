@@ -1,0 +1,620 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1985 three explorers found a bird new to science, on a river in eastern Peru.",
+   "key_sha256": "2bc8b0734ca0dc9cd890554a67b1c358a647dbac8b2099459cba98b01aa96d22",
+   "note": "Grounds: 'discovered in 1985 […] eastern Peru' and 'The new species'. Calling them 'explorers' and the bird 'new to science' are plainer words for the same facts.",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p1/s1",
+    "wp:Taxonomy_and_naming/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three people found it together: Irma Franke, John P. O’Neill and Charles A. Munn.",
+   "key_sha256": "999e867832ea99dcc5fd49492fecd3d53b72f40cf55a60d73cbcbc530801c27e",
+   "note": "The same sentence names all three as the discoverers, 'by John P […]'. 'Together' adds nothing beyond a joint discovery.",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The river they were exploring was the Manú, in the national park of the same name.",
+   "key_sha256": "e483646d09b70df48f455d25b65535efa69c183fbfd966a8a98d0d2eca4bfd27",
+   "note": "Grounds: 'while exploring the […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "They named it after a colleague, Barbara D’Achille, a journalist and conservationist.",
+   "key_sha256": "351eed8f0a637e3208c4c3fc1634dc2a2cd56c33ab0f5ab9382650a176e0e524",
+   "note": "Grounds: 'The new species […].' The passive 'was named' does not say who named it, so 'They named it' may say more than the grounds.",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its upper side is bright green, from the nape down over the rump to the tail.",
+   "key_sha256": "4cc67f9b5c582df8ac2b09265cf5423a32e6b8ab56efa7fcaa4645642ac5f788",
+   "note": "Grounds: 'The upper parts, nape, ... rump, upper-tail […].'",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The forehead and the front of the crown are pale blue.",
+   "key_sha256": "e4eb8d3cad5691cd0b8916ee07e52a3657536912d390e1cfd2ae7052a215745e",
+   "note": "Grounds: 'The forehead, anterior […].' Leaving out the lores is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Underneath it is a paler green with more yellow in it: on the breast, the belly and below the tail.",
+   "key_sha256": "7213a7b7399d3da10656e134729ccce71ba4191939e4813376cdb14352210c71",
+   "note": "Grounds: 'The malar area […].' Leaving out the malar area is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "So far nobody has described a difference between males and females.",
+   "key_sha256": "f0cbb4f6955a7ccf4953fd3095af9ae228a9ff9cda2203ff47e433886d249181",
+   "note": "Grounds: 'No sexual dimorphism […].'",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is forest in the lowlands, close to rivers and to bamboo.",
+   "key_sha256": "ad5c2b72f238cd01fa8dd7c271549159702a9effb01297f357b2666543c09096",
+   "note": "Grounds: 'It is found […].'",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the most part it lives in forests that grow along rivers.",
+   "key_sha256": "1a4ee03f970f49b7a201e577f50469d316978f59bc258bd25ad8464cca58c19e",
+   "note": "Grounds: 'It largely occupies […].' 'For the most part' keeps the hedge 'largely'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Above all it is found where two kinds of tree make up the forest.",
+   "key_sha256": "e49f685ddb6c6265838442b533725da6198973a14b34f4e3b5aa9d841f2f038d",
+   "note": "The grounds say it 'largely occupies […]'. The line drops 'riparian' and the two named species, so 'two kinds of tree' could be read as any two trees.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually feeds on the ground, looking for seeds, or at places where rivers have left minerals.",
+   "key_sha256": "c21ece23e8b6050b20a0a43c2f8bcd005d6f1d9383fc5150fb8d25fc26ad15ac",
+   "note": "'generally tends to […]' is carried by 'usually feeds on the ground… or at places where rivers have left minerals'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above all it takes the seeds that Guadua bamboos leave behind.",
+   "key_sha256": "63f84a9974b078d1da2ab439455afeb9ae65083f63bbf05aaf20055f15b89edd",
+   "note": "'especially on the […]' matches 'Above all… seeds that Guadua bamboos leave behind'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A burrow seen in a cluster of bromeliads was possibly a nest of this bird.",
+   "key_sha256": "ac2ddc39696ff92d954b48319c8b3a57d754c63e184e493eed20361647bc0a18",
+   "note": "'One possible nest […]'. The hedge is kept as 'possibly'.",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in a flock: 5–12 birds",
+   "key_sha256": "4858867d2151b579a646fd4f323eda87a3da22157875444d20a99d4ba28850be",
+   "note": "'in flocks of […]'. The figure and the name match.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The researchers who described the bird found it in flocks of this size again and again.",
+   "key_sha256": "6fa270b9c1884f5b62d9e03628b6ebed0dfc15ff588ed0a86a82d0baeafd270e",
+   "note": "'consistently measured to […]' carries 'again and again'.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The sounds a flock makes are rather like squawking or peeping.",
+   "key_sha256": "89c997f7597726e437979d0103ff33d775b0c9b98339e6104224d4daec2bdcb4",
+   "note": "'Flocks make sounds […].'",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Peru, Bolivia and Brazil are each filled whole, though the bird has only a patchy spread there. Another sentence names parts: southern Peru and north-west Bolivia.",
+   "key_sha256": "8f44303869fa462288173ec39832a2bd25db60f6a5e3fc54dbd7ae3edf761976",
+   "note": "The legend fills Peru, Bolivia and Brazil as Lives, from 'patchy distribution throughout […]'. The other sentence does name 'southern Peru to […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a native of the west of the Amazon basin, and lives from southern Peru as far as north-western Bolivia.",
+   "key_sha256": "9678c6edbdd9f830a4c2610572c9389253b01e6fc6cc965b550440690185fd03",
+   "note": "'native to the […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is spread in patches over Peru, Bolivia and Brazil.",
+   "key_sha256": "e6411327a1a1a3e3101d78fb9017c7318c8f5ec77a05be6bdf42501447677cbe",
+   "note": "'patchy distribution throughout […]'. Leaving out the majority in Peru is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of the birds live in Peru.",
+   "key_sha256": "477b48e8895dbcf7fd6331cad2129ab8d5f1c58914d147497b0b5c57938046c9",
+   "note": "The grounds say \"Brazil, Bolivia, and […]\", so most of the birds are in Peru.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main trouble it faces is that industry breaks up its habitat and spoils it.",
+   "key_sha256": "f07c6f0582a2f8cdb47f096168fb4bd67b120e51c1fd502dcacfd25a69433038",
+   "note": "The grounds say it \"faces primarily habitat […]\". \"Main trouble\" matches \"primarily\", and \"breaks up\" and \"spoils\" match fragmentation and degradation.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mining above all, and the roads that go with it.",
+   "key_sha256": "7001c192cc2eb295ddd015fe75b2228ac286abec7986d882a8f952c31b4191e6",
+   "note": "\"Especially mining, and […]\" is rendered fairly as \"mining above all, and the roads that go with it\".",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats clay.",
+   "key_sha256": "099c25f1bdb25ad48184849b83a138a0013b61f08c3ba66c4408976a7285c0a4",
+   "note": "The grounds say \"with the Manu […]\".",
+   "rests_on": [
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Clay licks are narrow layers laid bare in a sheer river bank. For this bird they are an important source of sodium and other minerals.",
+   "key_sha256": "82732349e101f57e9628d00419f75861663ad0f3aff657d47fb24adf70e2530c",
+   "note": "The grounds say clay licks are \"narrow horizons exposed […]\" and an \"important source of nutrients\" where it consumes \"sodium and other minerals\".",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It turned up to eat clay once in two or three days, around the middle of the day, and ate for about 30 minutes.",
+   "key_sha256": "dcde45f73d437de4a8b6b68aaa17092a1e3cd51259c9136efc5a78104b2ebd92",
+   "note": "The grounds say it \"appeared every two […]\" and was \"eating clay for […]\". The hedge \"about\" is kept as \"around\" and \"about\".",
+   "rests_on": [
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Groups of tui parakeets, cobalt-winged parakeets and dusky-billed parrotlets appeared with it.",
+   "key_sha256": "4bfd594574c2f1a474841c66c02e0b48fcb8d60ce4aa53a89bc4e593f05e52b5",
+   "note": "The grounds say it appeared \"with groups of […] ..., tui parakeet ..., and cobalt-winged parakeet\".",
+   "rests_on": [
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls this bird the Manu parrotlet, and gives Amazonian parrotlet as its other name.",
+   "key_sha256": "8303ed928fdd278f3474be7d1aefa6d0e18c30442771e864e4d95954f3ef5276",
+   "note": "The grounds say \"The Manu parrotlet […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name, Nannopsittaca dachilleae, means d’Achille’s dwarf parrot.",
+   "key_sha256": "647e80dc1d4a61920b1a739060b40d6a607b7a7ec68286840700ca914a754ef1",
+   "note": "The grounds say \"hence the 'dwarf […]'\".",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p2/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nannopsittaca is made of Latin and Greek words for a dwarf and for a parrot; dachilleae is the surname d’Achille in a Latin form.",
+   "key_sha256": "23d44628149429f8ff11d2cc6b33d3f1c97006aba6513c601aab5150fb1a5f46",
+   "note": "The grounds give \"Latin nānus dwarf […]\" and \"dachilleae a Latinized […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Manu parrotlet”, the revision of 3 October 2025: no sentence gives one, and nothing else the article shows does. Wikidata, item Q1269126 (revision 2577242377): no wingspan.",
+   "key_sha256": "8424faff2aba8eed06bbd298a5e442a90b742c2ebcda11410802de1100879458",
+   "note": "No sentence, box row or list item of the article gives a wingspan, and the Wikidata statements list no P2050."
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how many eggs it lays. Read for it: Wikipedia, “Manu parrotlet”, the revision of 3 October 2025: no sentence speaks of eggs, and nothing else the article shows does. Wikidata, item Q1269126 (revision 2577242377): no statement about eggs.",
+   "key_sha256": "18ea2beaa46032d7d0dc7ad1fec52dccf8c7a761eba096c3ed1cf016e2801c52",
+   "note": "The article speaks only of 'One possible nest... a burrow among […]' and never of eggs. Wikidata has no P7725 or egg statement."
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only from a sentence of Wikipedia’s that names three countries; each is filled whole. The bird’s spread in them is patchy, and the first line below names parts only: southern Peru and north-western Bolivia. The lines below name no part of Brazil. The Amazon basin has no fill of its own.",
+   "key_sha256": "b6e93c6e30dead6873a103ace9eb67a1be60ba83d05ecf153bf1ee15c22ac9b2",
+   "note": "The map fills Peru, Bolivia and Brazil from 'a patchy distribution […]'. The lead's 'from southern Peru […]' names parts only and no part of Brazil, and the Amazon basin is not filled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "64280f544162278545d2b15fb9c37482f5a74e0e8eb99071c611f5a6da5772cc",
+   "note": "'patchy distribution throughout ... Peru, with the […]' names Peru as a place where the bird lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fe7621e0e465ac36a39d3b7e1172c73b2775b4529a35eebe483e257c6b3b3a92",
+   "note": "'patchy distribution throughout […]' names Bolivia as a place where the bird lives, with no hedge on its presence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8873a59fdedb95311162f1c8a8b08c07fece995865619f8c07ccd1b8e640dea1",
+   "note": "'patchy distribution throughout Brazil' names Brazil as a place where the bird lives. 'Patchy' speaks of how it is spread, not whether it is there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c18fba9d2749c2a75bcb2913800a636a13fc5dca75c759987f6073d57d35c41d",
+   "note": "'It is classified […]' states the same status and no year, so it gives nothing newer than 2021.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Discovered in 1985",
+   "key_sha256": "db91c472f211a21696a0e95b533e9ba7ef17402f06edac9116ef7973c1d678c9",
+   "note": "'The Manu parrotlet […]' carries the title.",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p1/s1",
+    "wp:Taxonomy_and_naming/p1/s2",
+    "wp:Taxonomy_and_naming/p1/s1",
+    "wp:Taxonomy_and_naming/p1/s1",
+    "wp:Taxonomy_and_naming/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "74c5373abcda21dce170c3bfa5f38a52edcd9f415cf4d6f6e816a3ed91d0a74e",
+   "note": "Wikidata's 'mass: 42 gram' is a weight, so 'How heavy' fits the figure it names.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure, for a grown bird.",
+   "key_sha256": "90c47c7551bf088c2599656182944d3d89d3d4405f8c3a0d7784711814fa21a1",
+   "note": "The figure is Wikidata's and is marked 'object of statement has role: adult weight', which is a grown bird's weight.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a5238ce583cac28fc1baeac1b98edf65a5ed37f70e29cc0c52c6d6dbc919a1fa",
+   "note": "The title stands over an adult weight of 42 gram and the plumage colours (bright green upper parts, pale blue forehead, paler yellowish green underparts). 'Size and look' claims nothing beyond these.",
+   "rests_on": [
+    "wd:P2067",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', and the words before it say only that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nest and flocks",
+   "key_sha256": "0392fd5854ded75d743ba142c1aa24efe9c12fedf0f294a9324f4a6df007a6e8",
+   "note": "The title stands over 'One possible nest […]', the flocks of 5 to 12 birds and their sounds, and the card's 'nest: cavity'. As a topic name it does not claim a confirmed nest.",
+   "rests_on": [
+    "wp:Behavior/p1/s3",
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2",
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The new bird was named after a colleague of the scientists, Barbara D’Achille, a journalist and conservationist.",
+   "key_sha256": "476ede6235b0e6df27d476d417be96c181caba1191f95c4e2221121c6fa4dfdf",
+   "note": "The grounds say the species \"was named […]\". The line says the same, with the two roles in the other order.",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Above all, those riverside forests that are made up of two particular kinds of tree, one of them a cecropia.",
+   "key_sha256": "9497b006353a8713268642b0f85eb93d0db3422d406e935fdcea3cc4a4c5cb29",
+   "note": "\"Above all\" renders \"especially those that […]\". The two named trees, one a Cecropia, match the grounds, and the line claims no exclusivity that would lose the hedge \"largely\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nannopsittaca dachilleae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Discovered in 1985",
+   "key_sha256": "c0b96b9087c2fc35fd36dd788645b899318e6c1afd5e730c17d76fca46e511a9",
+   "note": "The grounds say \"The Manu parrotlet […]\", and the lines under the title (the finders, the river, the naming) all concern that discovery.",
+   "rests_on": [
+    "wp:Taxonomy_and_naming/p1/s1",
+    "wp:Taxonomy_and_naming/p1/s2",
+    "wp:Taxonomy_and_naming/p1/s1",
+    "wp:Taxonomy_and_naming/p1/s1",
+    "wp:Taxonomy_and_naming/p1/s2"
+   ]
+  }
+ ]
+}

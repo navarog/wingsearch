@@ -1,0 +1,26 @@
+{
+ "bird": "Calidris virgata",
+ "files": {
+  "sections/wikipedia/Surfbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Surfbird",
+   "fetched": "2026-12-07T12:38:15Z",
+   "bytes": 206054,
+   "sha256": "6d1fba7f6e0c68f9dc195333ed1d461af24e704c1cd0cab5182d167a13db8d4a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q28070835.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28070835.json",
+   "fetched": "2026-12-05T05:52:07Z",
+   "bytes": 86349,
+   "sha256": "551522f692cc08edf6e0e6bcbc0259403200ec84a663cdeb50d583bc7b457f55",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28070835.html": {
+   "url": "https://www.wikidata.org/wiki/Q28070835",
+   "fetched": "2026-12-07T12:39:02Z",
+   "bytes": 350415,
+   "sha256": "37497f752105f3a164f549a3d9efbcb858e8501b52734a1342ac821b7f1b3b28",
+   "licence": "CC0 1.0"
+  }
+ }
+}

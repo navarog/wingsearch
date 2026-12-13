@@ -1,0 +1,815 @@
+{
+ "bird": "Haematopus unicolor",
+ "slug": "variable-oystercatcher",
+ "name": "Variable Oystercatcher",
+ "sources": {
+  "wikipedia": "Variable_oystercatcher",
+  "wikidata": "Q974671"
+ },
+ "why": [
+  "The lead is the plumage that gave the bird its name: the article has it pied, mottled or all black, with more white in the north, and the 1873 book, which heads its account Black Oyster-catcher, already met birds with a white belly. The page has no picture: the leaves of the book’s account hold no figure.",
+  "Where a source gives numbers they are drawn: male against female and the weight at birth, the days to hatching against the fledging period, the count of birds. How it opens shellfish stands under Food, the display under Behaviour. The map is the 1873 book’s, New Zealand whole; the lines under it say which coasts."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Black, pied or mottled",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Not every Variable Oystercatcher looks the same. The feathers on its front can be pied, mottled or all black: that is what “variable” in its name is about.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The difference is put down to how far north or south a bird lives. The northernmost birds wear significantly more white than birds from the south.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "On Stewart Island every one of them is black.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A pied bird, black and white, is easily mistaken for a South Island pied oystercatcher, which is another kind. In the Variable the black is less clearly marked off from the white.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "An 1873 book describes the grown male’s plumage as glossy brownish black all over, with a faint metallic shine on back and wings.",
+      "on": [
+       "look1"
+      ]
+     },
+     "more": {
+      "id": "lead4b",
+      "say": "The same book met, “not unfrequently”, birds with a white belly and a dull whitish bar on the wings. It thought it “not unlikely” that these were hybrids.",
+      "on": [
+       "look2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long, bill to tail",
+       "stat": {
+        "id": "len",
+        "fig": "42–47",
+        "unit": "cm",
+        "as": "42 to 47 cm",
+        "on": [
+         "wp:Description/p1/s8"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "678",
+         "unit": "g",
+         "as": "around 678 grams",
+         "on": [
+          "wp:Description/p1/s7"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "724",
+         "unit": "g",
+         "as": "around 724 grams",
+         "on": [
+          "wp:Description/p1/s7"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Weight at birth (Wikidata)",
+        "stat": {
+         "id": "w-b",
+         "wd": "P2067:1"
+        }
+       }
+      ],
+      "note": "The two weights of grown birds are from Wikipedia’s article; the weight at birth is Wikidata’s figure."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its legs are pink and its bill is orange-red; an orange ring runs round the eye.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The bill is long and thin, shaped rather like a needle. In the breeding season it turns a darker, deep red.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The body is short and sturdy, with a thick neck. Male and female have the same colours and look much alike, but the female tends to be a little bigger.",
+      "on": [
+       "wp:Description/p1/s8",
+       "wp:Description/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its preferred home is the coast, in a wide range of kinds; which kind depends on what the bird is doing and on what is available.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It generally keeps within 30 km of the coast.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It likes sandy coasts best. Gravel beaches and places strewn with boulders it avoids.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Birds have been known to gather in paddocks of short grass, and sometimes they look for food in pastures after rain. Generally, though, they stay around the beaches, estuaries and shorelines of the coast.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s4",
+        "from": "crustaceans"
+       }
+      }
+     ],
+     "tiles_note": "A shrimp stands for “crustaceans”, which is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food is a range of things: worms, crustaceans, molluscs, small animals without backbones, and sometimes small fish.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "The molluscs it eats are mainly bivalves. To open one, the bird stabs with its bill and twists. Some birds have been seen hammering them open.",
+      "on": [
+       "wp:Feeding/p1/s5",
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It feeds by day and by night, but not in the two hours before high tide or the two hours after it. Then, as the tide ebbs, the birds start to feed.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "It finds food mainly by sight. In the dark, or when the ground hides the food, it probes at random with its bill.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "usually lay 2-3 eggs",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "The article also says:",
+        "stat": {
+         "id": "clutch-max",
+         "fig": "5",
+         "unit": "eggs",
+         "as": "eggs but they can lay up to 5",
+         "on": [
+          "wp:Breeding/p2/s2"
+         ],
+         "q": "up to"
+        }
+       }
+      },
+      {
+       "kicker": "Days until the eggs hatch",
+       "stat": {
+        "id": "incub",
+        "fig": "25–32",
+        "unit": "days",
+        "as": "25–32 days",
+        "on": [
+         "wp:Breeding/p2/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "Days until hatching"
+       },
+       {
+        "label": "Fledging days; it can take longer",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "20–50",
+         "unit": "days",
+         "as": "approximately 20–50 days",
+         "on": [
+          "wp:Breeding/p2/s8"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "The article adds that the second of the two can take longer."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a scrape in the sand or shingle: among rocks of the shore, or on a sand dune. It is sometimes lined with a little seaweed.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Usually some plants stand round the scrape and hide it. The coasts it nests on are sandy, and usually a long way from any muddy harbour.",
+      "on": [
+       "wp:Breeding/p2/s5",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Typically an egg is the colour of stone, with little patches of brown all over. The laying months are September to December, and mother and father both sit on the eggs.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A chick is well hidden by its colour. At about 6 weeks it can fly, and it begins to find food for itself inside the territory of its parents.",
+      "on": [
+       "wp:Breeding/p2/s7",
+       "wp:Breeding/p2/s10"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A male that has found a possible mate puts on a display, to impress her and to scare off other males. He bows or ducks several times, tilting and dipping his head, and gives piping calls.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Once a female has chosen a male, the two keep to each other until the mating season is over, and potentially for several years running after that. A breeding pair defends its territory, at times aggressively.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "An 1873 book calls it “less gregarious”: it was met with generally either singly or in pairs.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Its flight call is high in pitch.",
+      "on": [
+       "wp:Voice/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Usually by early August the young birds part from their parents and form a loose flock with other youngsters. They stay together until about 2 years old, then scatter to find territories and breeding partners of their own.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "NZL",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "far more abundant in New Zealand",
+       "to": "far more abundant in New Zealand"
+      }
+     }
+    ],
+    "not_drawn": []
+   },
+   "which": {
+    "id": "which",
+    "say": "New Zealand is filled whole: an 1873 book calls the bird far more abundant in New Zealand than the Pied Oyster-catcher and says it has never yet been recorded elsewhere. These words of it name no smaller place.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1873, which names New Zealand as a whole; so the whole land is filled. The first line below says more exactly where the bird lives: round most of the coast of the North Island, the South Island and Stewart Island.",
+    "of": [
+     "map1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "New Zealand is the only land where it lives. It is found round most of the coast of the North Island, the South Island and Stewart Island, and on some islands offshore.",
+      "on": [
+       "wd:P183",
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Outlying islands off the coast in the west are the exception.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "On the western coasts it lives more thinly. The birds are concentrated in Fiordland, Nelson/Marlborough, Greater Wellington, the Bay of Plenty, the Coromandel Peninsula and Northland.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It does not migrate and leads a settled life. That is the likely reason why it has stayed a bird of New Zealand alone.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Its national status is “At Risk, Recovering”.",
+      "on": [
+       "wp:Conservation/p1/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Birds in all, as now estimated",
+        "stat": {
+         "id": "pop",
+         "fig": "4,000–5,000",
+         "unit": "birds",
+         "as": "4,000–5,000 individuals",
+         "on": [
+          "wp:Conservation/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Over several generations past its numbers have grown, and they are expected to keep rising.",
+      "on": [
+       "wp:Conservation/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Until 1922 people shot it for food, and its numbers dropped significantly.",
+      "on": [
+       "wp:Predators,_parasites,_and_diseases/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Nests and chicks are taken mainly by dogs, mustelids, skuas, Australian magpies, swamp harriers, silver gulls and kelp gulls, and possibly by rats. Grown birds fall prey to mammals, possums and dogs for example.",
+      "on": [
+       "wp:Predators,_parasites,_and_diseases/p1/s2",
+       "wp:Predators,_parasites,_and_diseases/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "People’s activity disturbs the bird and damages nests. Losing coastal dunes, which it needs for breeding, is likely to hit all populations hard; oil spills and fishing nets are threats too.",
+      "on": [
+       "wp:Predators,_parasites,_and_diseases/p1/s4",
+       "wp:Predators,_parasites,_and_diseases/p1/s5",
+       "wp:Predators,_parasites,_and_diseases/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Among the birds banded across New Zealand, some were as much as 32 years old.",
+      "on": [
+       "wp:Breeding/p3/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "“Smudgies” is a name sometimes given to the mottled ones.",
+      "on": [
+       "wp:Description/p2/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "One parasite, the cestode Taenia increscens, is found on Variable Oystercatchers and on nothing else.",
+      "on": [
+       "wp:Predators,_parasites,_and_diseases/p1/s7",
+       "wp:Predators,_parasites,_and_diseases/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "Such parasites do the bird no harm. They are expected only to use up a little of what it takes in.",
+      "on": [
+       "wp:Predators,_parasites,_and_diseases/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In Māori it is called tōrea-pango.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1873 book gives the native name as Torea-pango.",
+      "on": [
+       "name2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "People also know these birds as “red bills”.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1873 book heads its account “Black Oyster-catcher”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1873 book on the grown male: irises and bare eyelids crimson, bill coral-red with yellowish horn-coloured tips, toes pale red.",
+   "on": [
+    "look1"
+   ],
+   "why": "the page ran long; the article’s colours of legs, bill and eye ring are shown"
+  },
+  {
+   "say": "When it has rained hard, it sometimes goes inland to look for earthworms.",
+   "on": [
+    "wp:Feeding/p1/s7"
+   ],
+   "why": "the page ran long; Habitat already has the bird looking for food in pastures after rain"
+  },
+  {
+   "say": "The same moves mark out a territory when it is not mating time; grown birds then prefer to live alone.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "the page ran long; the display itself is shown"
+  },
+  {
+   "say": "When breeding is over, Variable Oystercatchers may be seen inside flocks of South Island pied oystercatchers, or at the edges of such flocks.",
+   "on": [
+    "wp:Breeding/p3/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "An 1873 book found it far more abundant in New Zealand than the Pied Oyster-catcher, yet never recorded anywhere else.",
+   "on": [
+    "range1"
+   ],
+   "why": "the line under the map’s legend tells the same words of the book"
+  },
+  {
+   "say": "What age the species reaches on average is not known.",
+   "on": [
+    "wp:Breeding/p3/s5"
+   ],
+   "why": "the page ran long; the age of the oldest birds is the fact a child would repeat"
+  },
+  {
+   "say": "It is one of the waders; its family is called Haematopodidae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the page ran long; a family name says little to a child of ten"
+  },
+  {
+   "say": "The Variable’s white rump patch is the smaller one: a mere band where the tail begins, not a broad wedge running up the back.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "a fine mark for the field; the lead keeps to one difference between the two kinds"
+  },
+  {
+   "say": "A South Island pied oystercatcher is the slightly smaller bird, at about 550 grams.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "a weight of another bird; the ruler keeps to this one"
+  },
+  {
+   "say": "It is called polymorphic: it comes in differing genetic forms.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "a hard word for a child of ten; the lead says the same in plain words"
+  },
+  {
+   "say": "Nobody runs a conservation programme for it; laws made for other shore birds in danger help it along.",
+   "on": [
+    "wp:Conservation/p1/s3"
+   ],
+   "why": "Conservation has four tiles already"
+  },
+  {
+   "say": "The Wellington region regards it as “Regionally Vulnerable”.",
+   "on": [
+    "wp:Conservation/p1/s5"
+   ],
+   "why": "a listing of one region: by the rules at most an ordinary line, and Conservation is full"
+  },
+  {
+   "say": "A tapeworm found in a bird handled for research in Tasman Bay is told as the first in any wild bird species.",
+   "on": [
+    "wp:Predators,_parasites,_and_diseases/p1/s9"
+   ],
+   "why": "it does not fit the sentences beside it, which know such parasites from this bird already; not shown"
+  },
+  {
+   "say": "Avian pox has been recorded in it; it seems to be no problem and seldom kills.",
+   "on": [
+    "wp:Predators,_parasites,_and_diseases/p1/s12"
+   ],
+   "why": "a disease that does little; the page ran long"
+  },
+  {
+   "say": "Adults may start to moult while the chicks grow, at some time from December to July.",
+   "on": [
+    "wp:Breeding/p2/s9"
+   ],
+   "why": "a detail of the feathers; Nesting is full"
+  },
+  {
+   "say": "It is thought to be mature at around 3 years; most begin to breed when 3 to 6 years old.",
+   "on": [
+    "wp:Breeding/p3/s4"
+   ],
+   "why": "the page ran long; the line on the young stops at the flock they leave"
+  },
+  {
+   "say": "The parents guard the nest by turns; hatching and fledging are over by February or March.",
+   "on": [
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "the months of fledging add little beside the days on the ruler"
+  },
+  {
+   "say": "An 1873 book could not tell its eggs from those of the species it describes before this one.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the book does not name that species in the passage; the article’s egg colours are shown"
+  },
+  {
+   "say": "An 1873 book measures a male’s wing, tail, bill, leg and toe in inches.",
+   "on": [
+    "size1"
+   ],
+   "why": "the passage is no figure of the proved data but for the length, which stands behind the “i” of the length"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Variable oystercatcher”, the revision of 1 December 2026: no sentence, list, table or caption gives one. Wikidata, item Q974671, as it stood on 14 November 2026: no wingspan. Buller, 1873, p. 225: the folded wing only (“wing, from flexure, 10·5”)."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia gives 42 to 47 cm, the 1873 book 19 inches for a male, which is 48.3 cm and lies above Wikipedia’s span. Wikipedia’s stands on the face (the newer source wins a figure of the living bird); the book’s is behind the “i”.",
+  "The weight: the article’s two figures for grown birds are shown. Wikidata has two masses, 48.2 gram marked as a birth weight and 725 gram marked as an adult weight; the first is shown as Wikidata’s on the ruler, the second agrees with the article’s female and is not shown.",
+  "Wikidata’s “litter size” is 2.4: a count with a fraction, by its look a mean, and not shown. The clutch is the article’s, which says it twice (usually two or three; at most five).",
+  "Growing up: the article has chicks flying at about 6 weeks and, in another sentence, a fledging period of roughly 20 to 50 days that can be longer. The page shows both, the period on the ruler and the weeks in a line.",
+  "The article sets the time when the young leave their parents at the start of the first fall of their lives and adds the month, early August. In New Zealand August is not autumn; the page gives the month and leaves the season out.",
+  "The other oystercatcher: the article’s is the South Island pied kind, the 1873 book’s the Pied Oyster-catcher. The page keeps each source’s own name and does not say that they are one bird.",
+  "The book’s line on habits (the same as another species’, less gregarious, the eggs not to be told apart) rests on a species the passage does not name; the page takes from it only that the bird was met singly or in pairs.",
+  "The Māori name: Wikipedia writes tōrea-pango, the 1873 book Torea-pango. The page gives both, each with its source.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says least concern too and names no year; its national status (At Risk, Recovering) is shown beside Wikidata’s as Wikipedia’s. The regional listing for Wellington is not shown.",
+  "The map: the 1873 book names New Zealand and no smaller place, so the land is filled whole as “Lives” (the set’s NZL), with the far islands the map’s set counts as New Zealand’s, where no source in hand places the bird. The article names the North Island and the South Island, which lie inside the book’s fill with the same legend word; a sentence may not name a filled land again, so no place is added from the article. Stewart Island, the Coromandel Peninsula and Fiordland are no areas of the map’s set; Northland, the Bay of Plenty, Wellington, Nelson and Marlborough are named as areas where the birds are concentrated, for which the legend has no word. The line under the map says that the land is filled whole and where the bird lives.",
+  "The cestode: the article’s sentence says it is found only on Variable Oystercatchers; the page says so in the article’s word and does not call it a tapeworm, which that sentence does not.",
+  "Not used from Wikidata: the range map image and the picture (files of someone else’s; a page reads nothing from a map of someone else’s)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s2",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation/p1/s3",
+   "why": "it speaks of laws that protect other coastal birds; it states no Red List status of this bird and no year"
+  }
+ ]
+}
