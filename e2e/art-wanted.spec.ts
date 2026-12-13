@@ -611,12 +611,17 @@ for (const [project, sizes] of Object.entries({ desktop: [[1280, 800], [990, 800
       test.skip(test.info().project.name !== project, 'this size is the other project\'s')
       await returning(context, baseURL, { language: 'de' })
       await page.setViewportSize({ width, height })
+      // The page is answered with German as its workbook alone has it (made-up-languages.ts), and a card
+      // is looked for by the name that file prints for it: the build's own file can have a name more,
+      // which a translation run brought.
+      const answered = languageFile('de', { other: { [WORDS]: LONG } })
       await page.route(/\/assets\/data\/i18n\/de\.json(\?|$)/, route =>
-        route.fulfill({ contentType: 'application/json; charset=utf-8', body: languageFile('de', { other: { [WORDS]: LONG } }) }))
+        route.fulfill({ contentType: 'application/json; charset=utf-8', body: answered }))
+      const printed: { birds: { [id: string]: { 'Common name'?: string | null } } } = JSON.parse(answered)
 
       const wrong: string[] = []
       for (const card of [BIRD, HUMMINGBIRD].filter(Boolean)) {
-        const german = { ...card, name: nameIn('de', card) }
+        const german = { ...card, name: printed.birds[card.id]?.['Common name'] || card.name }
         await page.goto('./')
         await searchBox(page).fill(german.name)
         const tile = tileOf(page, german)

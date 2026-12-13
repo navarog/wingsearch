@@ -3277,7 +3277,9 @@ So do the tests that use a language for something else than its translation (`wo
 the address that carries a language in `e2e/view-address.spec.ts`,
 `e2e/sentence-search.spec.ts` and `e2e/fan-art-filter.spec.ts`,
 the card links of the rules question page in `e2e/rules-question.spec.ts`,
-and the card around the made-up words of `e2e/room-on-a-bonus-card.spec.ts`.
+the card around the made-up words of `e2e/room-on-a-bonus-card.spec.ts`,
+the language that is picked for its code in `e2e/count-controls.spec.ts`,
+and the language a visitor comes back with in `e2e/returning-visitor.spec.ts`.
 **A test of the build as it is reads the words it expects from the build's language file**,
 and finds a control whose name follows the language by its place:
 the search field is `searchBox` of `e2e/fixtures.ts`,
@@ -12481,7 +12483,6 @@ the form to being as large as with that name,
 and the field's box at 320px to being as tall as at 390px,
 where the name has one line.
 A language whose name for the plates is longer than the 144px hold is named in that spec with the width (`NAME_CUT`), and the field ends its name with an ellipsis there.
-A language whose word on Reset is too long for Reset to end the field's line at 320px is named there too (`RESET_UNDER`), and Reset then ends a line of its own under the field.
 
 `src/app/store/asset-packs.ts` is the one place that knows where a card's art is (`cardArtUrl`),
 which pack a visitor gets before choosing (`DEFAULT_ASSET_PACK`) and which display a stored choice asks for (`displayFor`).
