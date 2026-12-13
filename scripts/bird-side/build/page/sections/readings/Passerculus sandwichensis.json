@@ -1,0 +1,862 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small sparrow lives in open grassland in North America. It is widespread there, and abundant.",
+   "key_sha256": "2ee88ee4811f8c0ea4afe9bae7d9dd6291dbbd1dd1bc803cd0e5c9d8f55a296f",
+   "note": "The grounds say \"a small New […]\" and \"a widespread and […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 11–17 cm",
+   "key_sha256": "35a5b5dabb18a7be732f503fef5bed3fc0c1ff2897f548a4d60bdd2ac6d3e6f3",
+   "note": "The grounds say \"The total length […]\". The figure, unit and span match, and a range carries the \"can range\" hedge.",
+   "rests_on": [
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 18–25 cm",
+   "key_sha256": "a9e9b5ea22dc3e8efc5c15ce8259cbcb6dc71f4d7e74efa5feef0abac0099873",
+   "note": "The grounds say \"wingspan ranges from […]\", which the line gives as wings spread.",
+   "rests_on": [
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book calls it “one of the most abundant of our Finches”, and one of the hardiest too: it stands the winter of the book’s “Middle Districts”.",
+   "key_sha256": "57f4f82b62fed54a6851fbc989171903423ffe789bcba86c10160990e01d72d7",
+   "note": "The grounds quote Audubon, 1840–44: \"one of the most abundant of our Finches\" and \"one of the hardiest, standing the winter of our Middle Districts\". \"An 1840s book\" fits that date.",
+   "rests_on": [
+    "range1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That book names the bird the Savannah Bunting, and in its text the Savannah Finch.",
+   "key_sha256": "eaa672036e254beceb45b0ef6302903f84cde71dee1f1332628a31f22e914a8a",
+   "note": "The book's heading reads \"SAVANNAH BUNTING\", and its text on p. 69 says \"The nest of the Savannah Finch\".",
+   "rests_on": [
+    "H:s",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight: 15–29 g",
+   "key_sha256": "3554858847a1c0cc8ec9ab587e74b2c2c9cdb6617619e8b27653fc821669c86e",
+   "note": "The grounds say \"body mass from […]\".",
+   "rests_on": [
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "bsize2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "So an 1840s book measures it, in inches. That length is about 14 cm.",
+   "key_sha256": "c5ced488b8aed622e955b4c889e6703565c36ce9c7f219b7efae652dccd3d11a",
+   "note": "The 1840–44 book gives \"Length 5½ inches\", which is 13.97 cm, so \"about 14 cm\" holds. \"So\" points to measures that stand beside the line on the page, which the grounds give.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its back is brown with dark streaks, as is typical of sparrows. Its underparts are whitish, with brown or blackish streaks on the breast and flanks.",
+   "key_sha256": "81babb0caedaf7977d23c984b1583dfeadc032fa8375577b1beb687d49d96ae5",
+   "note": "The grounds say \"typically sparrow-like […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whitish stripes run over the crown and above each eye, sometimes with some yellow in them, more often close to the beak. The cheeks are brown, the throat white.",
+   "key_sha256": "ec0522aa65026a42b86c658609d89e8a4289a09d426cd63246a3d413017d36af",
+   "note": "The grounds say \"whitish crown and […])\" and \"The cheeks are […]\". The hedges are kept.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its forms differ mainly in how dark their plumage is. In general those of Alaska and the interior are the palest, and those of the south-western coasts the darkest.",
+   "key_sha256": "df1f71dfb2708a1dc0107f25e51d01c7d192b50cf05a189f3fefa7ba80f75e4a",
+   "note": "'vary principally in […]' and 'generally follows Gloger's […]' carry the line, hedges kept.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found on grazed grassland with low growth too, in winter above all.",
+   "key_sha256": "5288fce32383a8a00079dff0c870c45a475684356504d707ad621b0caae668a3",
+   "note": "'particularly in winter […]' is matched, and 'in winter above all' keeps the 'particularly'.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book: in winter it is often seen on wide open plains, thinly covered with tall grasses or low clumps of trees and briars.",
+   "key_sha256": "1a43d76e0b0ee241efc94beb491c76edb1f27b25339b3922b11aad25bc62b948",
+   "note": "'often seen in open plains of great extent, scantily covered with tall grasses or low clumps of trees and briars' during winter. The Audubon vol. 3 of 1840–44 is an 1840s book.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book has it “crowding our old fields and open woods of the south from October to April”.",
+   "key_sha256": "dfc9ab66e95a8567707d555e3282bb5edd360cb32e164e0687f5e827003b436e",
+   "note": "The quote 'crowding our old fields and open woods of the south from October to April' matches Audubon's words exactly. The book is dated 1840–44.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Belding’s Savannah sparrows stay all year in salt marshes on the Pacific coast of California.",
+   "key_sha256": "4ccf25e99ca0118fc3883b8d33f5bdc01c95daacc1d03542568f72feb4b5f457",
+   "note": "'all-year residents […]' is matched.",
+   "rests_on": [
+    "wp:Large-billed_sparrows/p2/s1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds are its main food. In the breeding season it eats insects as well.",
+   "key_sha256": "6ef57daaba0f5a2399ba0b674ae554a598c376dc3b12316fb8d5846e222caccc",
+   "note": "'mainly eat seeds […]' is matched, with 'mainly' kept as 'main food'.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It finds its food on the ground, or among low bushes.",
+   "key_sha256": "2f7034a842bf1c9220cd60a9d5ce36a93fa47196741b6e866febb3918de752b2",
+   "note": "'forage on the […]' is matched.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book: the nest is placed on the ground, at the foot of a tuft of rank grass or of a low bush.",
+   "key_sha256": "f72843936878d00cc0fbef6451dea53a04e6adb6cae2c0e2e7e6d2bb37e494f8",
+   "note": "'placed on the ground at the foot of a tuft of rank grass, or of a low bush'. The book is Audubon, 1840–44.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is formed of dry grasses and sunk in the soil or among the grass; the inner part is finished with straw and finer blades.",
+   "key_sha256": "99fd65ff551ae6925414434e09ac32d020b258deb5dc3ec9494b327b1abf9270",
+   "note": "'formed of dry grasses, and is imbedded in the soil, or among the grass, the inner part being finished with straw and blades of a finer texture' is matched in plainer words.",
+   "rests_on": [
+    "habitat5",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book: the eggs are of a pale bluish colour, softly mottled with purplish-brown.",
+   "key_sha256": "241cbca1376cbc2ab02cc9189a825ca01cf1c5129da636c02754030bd611d132",
+   "note": "'of a pale bluish colour, softly mottled with purplish-brown' is matched. The book is Audubon, 1840–44.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "brood1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book: in what it calls the Middle States the bird generally breeds twice in a season; eastward of Massachusetts, never more than once.",
+   "key_sha256": "e7c4bcb206c09d3da6e1af6d3dfc5f0abe13c43ceae6c1356e49a5c240d31ac7",
+   "note": "The book says \"It generally breeds twice every season in the Middle States, but never more than once to the eastward of Massachusetts\", and the 1840–44 volume matches \"1840s book\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While breeding, these birds are typically met with in pairs or as families. For the winter migration they gather into flocks.",
+   "key_sha256": "3ab92917364dfc9d7d3360ea7f1a6cdcda28b28205c592ccfca54fe97c8225c9",
+   "note": "The source says \"typically encountered as […]\", and the hedge \"typically\" is kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book: during winter it keeps company with the Field Sparrow and the Bay-winged Sparrow.",
+   "key_sha256": "5ae536cabc644b020ffbc03cc925fef4a186cabfeabbc7e4033f04f1bfb93f20",
+   "note": "The book says \"During winter it associates with the Field Sparrow and Bay-winged Sparrow\"; the line only leaves out the rest of the sentence.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "song",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song mixes chirps with trills. On the wing it gives a thin call, which the article writes “seep”.",
+   "key_sha256": "a256f6972af191db30589352eeedb7c054a28bf17457a66a875c30b740b15ab1",
+   "note": "The sources say \"The song is […]\" and \"The flight call […]\".",
+   "rests_on": [
+    "wp:Behavior/p1/s6",
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "voice-q2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "So wrote the author of an 1840s book, who would not call its notes a song.",
+   "key_sha256": "d3ffbdbf1aeca23827fc8dc9ae91fbeda58962d3e9ac69bdf9f50321133fe9bc",
+   "note": "The book says \"this little Finch cannot be said to have a song\", which carries \"would not call its notes a song\"; the 1840–44 volume matches \"1840s book\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book: in spring, when disturbed and forced from its perch, it flies quite low over the ground “in a whirring manner”, and alights again as soon as it has the chance.",
+   "key_sha256": "250ffde975cc9a1811ccbc68e99f6d271f223a17dfabb3a6f69ad2be7cde88ee",
+   "note": "The line follows \"In spring, when disturbed and forced from its perch, it flies quite low over the ground in a whirring manner, and re-alights as soon as an opportunity offers\" closely.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole, as “Lives”: the sentences name its north, its middle and its Pacific coast for breeding, and its south for the winter. Mexico is “Lives” too: one sentence has the bird wintering there, another breeding there. For “Central America” six lands are filled; Guatemala is marked “Breeds”.",
+   "key_sha256": "2abae2fad9263a298ba2ddab51834ab320139c792a4cc2785f0044ac6b60d7b6",
+   "note": "The sentences name \"northern, central and […]\" for breeding and \"southern United States\" for wintering, Mexico for both, and the legend lists six Central American lands under Winters with Guatemala under Breeds, as the line says.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in Alaska and Canada, in the north, the middle and along the Pacific coast of the United States, and in Mexico and Guatemala.",
+   "key_sha256": "be0fc78504392f266061b84e7b096e1032d33ab4924198633edca407cdacb725",
+   "note": "The source says \"breeds in Alaska […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The breeders of the Pacific and of Mexico stay all year. The others migrate: their winter range begins in the south of the United States, runs on through the Caribbean and Central America, and ends in the north of South America.",
+   "key_sha256": "f6e3dae934f292f08b33b47ee7459a78b6c14db613411c88952b62429b2d4330",
+   "note": "The source says \"The Pacific and […]\"; the line only swaps the order of the two middle regions.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "rngb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "So an 1840s book sums up where the bird is found. It also says that it is extremely abundant during winter in all the Southern States, breeds from Maryland eastward, and ranges as far north as Labrador.",
+   "key_sha256": "bbb1d4df555542ead0b2cab51808e9ad94fb65dbc923a0033cec833a1f031bff",
+   "note": "The book has \"From Texas to the Columbia river ... to Nova Scotia\", \"Extremely abundant during winter in all the Southern States\", \"Breeds from Maryland eastward\" and \"ranging as far north as Labrador\" (p. 68), all in the 1840–44 volume.",
+   "rests_on": [
+    "habitat9",
+    "range6",
+    "range7",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Taken in the broad sense, the species is counted as threatened by the IUCN.",
+   "key_sha256": "a05c0c6f897da61c7580ceae89d79d7246283f3cbc0471385559e53f50b3b6a6",
+   "note": "The grounds say 'Sensu lato, the […]'. The line restates this with no change.",
+   "rests_on": [
+    "wp:Behavior/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its subspecies are sorted into several groups, and some of the groups have at times been counted as species of their own.",
+   "key_sha256": "4758a47b1b014747e330c558c055cf9addc330679bf5df5bc1cf07e2ca944f8f",
+   "note": "The grounds say the subspecies are 'divided into […]'. 'At times' keeps the hedge.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Ipswich sparrow was formerly counted as a species, as a rule; the large-billed sparrows, too, are sometimes treated as one.",
+   "key_sha256": "e24415aaf470cf1a25829d33a59be134eb594d5ac174c8cc5d9b70826bafff07",
+   "note": "'Formerly usually considered […]' is carried by 'formerly counted as a species, as a rule'. 'The large-billed […]' carries the second clause, hedge kept.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Large-billed_sparrows/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book likens its notes to a cricket’s: perched on a fence rail, the top of a stone, or a tall grass or bush, the bird is “mimicking as it were the sounds of the common cricket”.",
+   "key_sha256": "2d82144443188719ecc98a310edcbfaddba39c5ad606f0755dfcce55dc91b28b",
+   "note": "Audubon's Birds of America, vol. 3, 1840–44, says 'perched on a fence rail, the top of a stone, or a tall grass or bush, mimicking as it were the sounds of the common cricket'. The quote is exact and '1840s book' fits.",
+   "rests_on": [
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A specimen of it was collected in May 1778, on the third voyage that James Cook made to the Pacific.",
+   "key_sha256": "546be766edd60cf8bae51361bf2e89463351df1660e016568a726fdee00f7c0a",
+   "note": "The grounds say the specimen was 'collected in May 1778 ... during James Cook's […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The specimen itself no longer exists. But William Ellis drew the bird in colour on the voyage, and London’s Natural History Museum holds his drawing today.",
+   "key_sha256": "148aec867928a79050836413d2de558795bab0f5c921bbe3d617898e5384d4c8",
+   "note": "The grounds say 'The specimen has […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1840s book believed that it crosses the broad Gulf of St. Lawrence without resting.",
+   "key_sha256": "3fc112684b9f84b2f65158ba26799f91169a19813980a02acd6207fc6968733d",
+   "note": "Audubon (1840–44) writes 'it crosses, I believe, without resting, the broad expanse of the Gulf of St. Lawrence'. The line keeps the hedge as 'believed'.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its English name comes from Savannah, in Georgia. Alexander Wilson, who first saw it on the coast near there, gave it the name in 1811.",
+   "key_sha256": "b251a29271e174b8c818bd7e8aa295fbd683605f26b033258e98e50c0ac3a53d",
+   "note": "The grounds say 'The common name […]', the name was 'introduced in […] Alexander Wilson, and 'Wilson had first […]'.",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word sandwichensis in its scientific name is for Sandwich Sound in the south of Alaska, which is called Prince William Sound now: the first specimen came from there.",
+   "key_sha256": "5c22c3967f56770d6c55cad07b3d1837d038b4c7c9f6117fa103cf286594b900",
+   "note": "The grounds say 'sandwichensis is Latin […]'.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, described it formally in 1789. He put it with the buntings and named it Emberiza sandwichensis.",
+   "key_sha256": "f67c2f4906371e3fcd03ff7a1ca5d5cbf277037794cee702051f64f5c8155404",
+   "note": "The grounds say it was 'formally described […]', who 'placed it with […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1840s book prints its scientific name as Emberiza savanna. Today it is the only species in a genus of its own, Passerculus, which Charles Bonaparte, a French naturalist, introduced in 1838.",
+   "key_sha256": "b2a6a9aad0f63368dbd34b7fc2abdb3024eddb6b63539c146b26d49dd1a112a2",
+   "note": "The book prints 'EMBERIZA SAVANNA, Wils.' (vol. 3, 1840–44), and the article says it 'is now the […].'",
+   "rests_on": [
+    "H:s",
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "subsp",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Subspecies recognised: about 17 subspecies",
+   "key_sha256": "e26b5e9d85f18e7107c33dab276283e27f9f36b9da5b3cb9e7ae9fa295cbc08c",
+   "note": "'Around 17 subspecies […]' is carried by 'about 17 subspecies', and the hedge is kept.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "b8d37e9231332b8dd84c2a08d842194bec37d99604d6c96b3d9af86d3948dea5",
+   "note": "The picture under 'insects' is a scarab beetle that was judged a 'stand-in', so the line rightly says the beetle stands for insects.",
+   "rests_on": [
+    "wp:Behavior/p1/s2",
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled only for sentences of Wikipedia’s. The north of South America, where the second line below ends the winter range, is not drawn. Nor are the places of the 1840s book filled for its words: Labrador, Nova Scotia, Texas and Maryland stand there as ends of its range, the Columbia is a river, and the “Southern States” are a group of states, not a land of the map.",
+   "key_sha256": "261f53d628330a3a004dd785d3d1b4a865a25c852c595e5beb9b1f9f2f9e82a4",
+   "note": "The picture spans '177° W to 2° W, 86° N to 4° N', which takes in the north of South America, so 'is not drawn' can only mean 'not filled'. The rest holds: Texas, Nova Scotia, Labrador ('as far north as') and Maryland ('from Maryland eastward') are limits, the Columbia is a river, and the 'Southern States' are a group of states.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat9",
+    "habitat9",
+    "range6",
+    "range7",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7e89ef7fe567854f4c443bc1032d917b348ef8f9506ed5a50234d180f582d2f1",
+   "note": "'This passerine bird […]' names Alaska as a breeding place with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9d17b87e3849ae2553adc009d14588aa97e4a052d46f366393d1e4f93cd514bb",
+   "note": "'breeds in Alaska, Canada' names Canada as a breeding place with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Guatemala” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Guatemala”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ad4c7d6d4e71290eeab0960127e3b4c28622762a8f0846c26b8c56787b7c3b5d",
+   "note": "'breeds in ... Mexico and Guatemala' names Guatemala as a breeding place with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "cb30ef9186e4ada98ae39d8ef37d86a50de41c243c288c31b8d80240876ec6fb",
+   "note": "'breeding in ... the northern United […] ... the southern United States' places the bird in parts of the US, which under the stated part-fills-whole clause carries 'Lives'.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3639e505083df90cafbbdc3ca0e7a9e34ca7b02af1f62a1454a073729fb577ee",
+   "note": "'wintering in Mexico' names Mexico as a place where the bird is found, which carries the general 'Lives'.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Honduras”, “El Salvador”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Winters”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9801188d0d0a5d444c304c1d748af7177b478c30412374d330a20595cf48e9ed",
+   "note": "'wintering from the […]' names Central America as a winter place. The six countries listed lie in it, and Guatemala is filled separately as 'Breeds'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “Winters”, for these words of Wikipedia’s: “Caribbean”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b70320745632f183c87568cf5db12b7441f8ef6385b76f9368d8f79d70689a7d",
+   "note": "The sentence says the migratory populations are \"wintering from the […]\". That names the Caribbean as a wintering area without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small, plentiful and hardy",
+   "key_sha256": "6780421c8102aa91887d78340183f7926ef3c56adfbc654fae15ee5e6011a7e5",
+   "note": "\"small New World sparrow\" carries small, \"widespread and abundant\" carries plentiful, and the 1840s book's \"one of the hardiest\" carries hardy.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s7",
+    "wp:Description/p2/s7",
+    "range1",
+    "habitat1",
+    "H:s",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s adult weight",
+   "key_sha256": "0eba7be1e60cddc24848339e5d75580e564619a9160a08a1f45afcd19568cf1e",
+   "note": "Wikidata gives \"mass: 19.5 gram\" marked with the role \"adult weight\", so the row name matches what stands under it.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "531cc90792157bbf2f2b195358926f912b2705a2170d6949b2fa45f2013165b0",
+   "note": "Under the title stand the length, wingspan and mass figures and the plumage descriptions (\"dark-streaked brown back\", \"whitish underparts\", the crown stripes). It claims nothing beyond size and appearance.",
+   "rests_on": [
+    "wp:Description/p2/s7",
+    "wd:P2067",
+    "size2",
+    "size2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:lead/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "7d87a275459df81dbc9d9b102839d15a3969fabfeaa64af5fefb8d484f0bc952",
+   "note": "The book says \"The eggs, from four to six in number\", which is the number of eggs laid in the nest, so \"Eggs in a clutch\" fits the figure.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From an 1840s book.",
+   "key_sha256": "485f495e608420f8b9bb26f56394e7ad82f3af94a845c7d37c5d6de5a35a3f6e",
+   "note": "The figure comes from Audubon's The Birds of America, vol. 3, 1840–44, p. 69, which is a book of the 1840s.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "25b74f821e635eebcfc3f50ae2fc4a29db278314a6dcb96451232b3beeb47b0a",
+   "note": "Under the title stand behaviour (\"pairs or family groups\", \"flocks for the […]\", winter company, the low \"whirring\" flight) and voice (\"chirps and trills\", \"thin seep\", Audubon on its notes). The title claims nothing more.",
+   "rests_on": [
+    "wp:Behavior/p1/s3",
+    "habitat3",
+    "wp:Behavior/p1/s6",
+    "wp:Behavior/p1/s4",
+    "voice1",
+    "voice1",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. The north of South America, where the second line below ends the winter range, is not filled. Nor are the places of the 1840s book filled for its words: Labrador, Nova Scotia, Texas and Maryland stand there as ends of its range, the Columbia is a river, and the “Southern States” are a group of states, not a land of the map.",
+   "key_sha256": "fb8e6633ae8478c09e30e61ccb06e7365d1ddac0a5f021d78beae6a9cacfc18b",
+   "note": "The map's Winters list stops at Panama and the Caribbean, so northern South America (\"to northern South America\") is indeed left unfilled. The book's places are given only as limits (\"From Texas\", \"to Nova Scotia\", \"as far north as Labrador\", \"from Maryland eastward\"), \"the Columbia river\" is a river, and \"all the Southern States\" is a group of states that the map's set does not hold as a land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat9",
+    "habitat9",
+    "range6",
+    "range7",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "The male and the female look the same, but the species as a whole varies quite a lot in its looks.",
+   "key_sha256": "4770ab7fccd6c70078481b7dcc83fab6edd8bd965e847fc8ab7e181e56e6cb89",
+   "note": "'Sexually monomorphic' carries 'the male and the female look the same', and 'quite variable in appearance' carries 'varies quite a lot in its looks'.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passerculus sandwichensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "621",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4b5ad0870295e45d9b2e0825c20fa2fccbf2378abb05dcf6eb118a9a7be3b924",
+   "note": "Everything under the title is size (mass, length, wingspan from the article, Wikidata and Audubon's 1840–44 book) or look (plumage, sameness of the sexes, variation), so 'Size and look' claims nothing more than the grounds hold.",
+   "rests_on": [
+    "wp:Description/p2/s7",
+    "wd:P2067",
+    "size2",
+    "size2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:lead/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  }
+ ]
+}

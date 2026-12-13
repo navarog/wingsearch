@@ -1,7 +1,7 @@
 import { HttpClient } from '@angular/common/http'
 import { Injectable, inject } from '@angular/core'
-import { Observable, combineLatest, of } from 'rxjs'
-import { catchError, map, shareReplay, startWith } from 'rxjs/operators'
+import { Observable, combineLatest, of, race, timer } from 'rxjs'
+import { catchError, first, map, shareReplay, startWith } from 'rxjs/operators'
 import { PLATE_PACK, PlateCredit, PlatesService } from '../plates/plates.service'
 import { PlateBox, heightAt } from './plate-frame'
 
@@ -40,6 +40,14 @@ export interface PlateFrame {
 type PlateBoxes = Record<string, PlateBox>
 
 /**
+ * How long a page that is about to show itself is kept waiting for a plate's credit, counted from
+ * when a page first waited for the files the credit comes in. It is the page's own limit
+ * (`WHOLE_WITHIN` of `BirdCardDetailComponent`, which a spec holds this to), so the first page of
+ * a visit is not shown sooner for it, and no later page waits for files that have had that long.
+ */
+export const CREDIT_WITHIN = 3000
+
+/**
  * Whether a card's page shows a plate, and what its credit is: the one question the page asks,
  * and `plateOf()` is the one place that decides who is shown a plate there. It is every visitor,
  * on the page of every card the pack has a plate for: the answer does not ask what is chosen as
@@ -59,6 +67,33 @@ export class PagePlates {
   private pack = inject(PLATE_PACK)
 
   private file: Observable<PlateBoxes> | null = null
+
+  /**
+   * The requests a page last waited for a credit of, and when a page first waited for them. A
+   * request that failed is forgotten where it is made, so the next page waits for a new one.
+   */
+  private waited: { files: unknown[], since: number } | null = null
+
+  /**
+   * For a page that is about to show itself: whether what `plateOf()` answers for the card is
+   * settled, answered once. `true` at once for a card the pack has no plate for and for a plate
+   * whose credit is here; `true` when the credit comes, or when the files answer that there is
+   * none; `false` when the files have not answered `CREDIT_WITHIN` after a page first waited for
+   * them. Such files go on, later pages do not wait for them, and `plateOf()` has the credit when
+   * it comes.
+   */
+  settled(id: number): Observable<boolean> {
+    if (!this.pack.cards[id])
+      return of(true)
+    const files = [this.credits.credits(), this.frameHeight(id) === null ? null : this.boxes()]
+    if (!this.waited || files.some((file, n) => file !== this.waited.files[n]))
+      this.waited = { files, since: Date.now() }
+    // A clock that was set back must not make the wait longer than the limit.
+    const left = Math.min(Math.max(this.waited.since + CREDIT_WITHIN - Date.now(), 0), CREDIT_WITHIN)
+    const answered = this.plateOf(id).pipe(first(plate => !plate || !!plate.credit, null), map(() => true))
+    // An answer that is already there is handed over at once, before the timer is looked at.
+    return race(answered, timer(left).pipe(map(() => false)))
+  }
 
   plateOf(id: number): Observable<Plate | null> {
     if (!this.pack.cards[id])

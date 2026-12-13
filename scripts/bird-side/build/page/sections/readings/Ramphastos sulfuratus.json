@@ -1,0 +1,1251 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its large, bright bill is green in the main, with orange sides and a red tip. Another name for the bird is the rainbow-billed toucan.",
+   "key_sha256": "52633063037d1dc28d5b21c87da0f79b674b10684907e169941693c970dba6df",
+   "note": "Matches \"The bill is […]\" and \"also known as […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "bk1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1834 book calls this bird Ramphastos carinatus, the Sharp-billed Toucan. It gives the upper half of the bill as green, with a spot of “orange yellow” on each side; the lower half is “blue shaded with green”, and the tips are red.",
+   "key_sha256": "634227e6e18036353dad07d6dafd47ea4a47e7bfac867f461b81ead6545a486a",
+   "note": "The grounds carry the 1834 Gould monograph and \"RAMPHASTOS CARINATUS... Sharp-billed Toucan\". \"Upper mandible green, with a spot of orange yellow on each side\", \"lower mandible blue shaded with green\" and \"tips red\" match; \"upper/lower half\" is a plainer word for mandible.",
+   "rests_on": [
+    "H:s",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "bk1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book gives these measures: “Total length, 20 inches; bill, 6.”",
+   "key_sha256": "9c0ccec2992e2592c71b46e6d8b596c1391b88c252167dbbcee7f391a5a70d96",
+   "note": "The line quotes the grounds exactly: \"Total length, 20 inches; bill, 6.\"",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length, bill included: about 42–55 cm",
+   "key_sha256": "742c581cbc9570f138de3870b3b8ceeeb815482d87d7c4189e37325216a8b75d",
+   "note": "\"Including its bill […]\": the figure, unit and hedge all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill, on average: about 12–15 cm",
+   "key_sha256": "caee8c41d6bb9cc804ef4c4e67edb174b950688f1e367718f820c67bcb50c1c8",
+   "note": "\"The... bill averages around […]\": the average and the hedge are kept.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "light",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill seems big and unwieldy. In fact it is spongy, hollow bone under a coat of keratin, a protein that is hard and very light.",
+   "key_sha256": "139dad0900a5f4483885bb8152741fa4810c413a266896875873715a03fb1e8f",
+   "note": "Matches \"seems large and cumbersome... spongy, hollow bone […]\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typical weight: about 380–500 g",
+   "key_sha256": "b4046cc2decb3042cdd41941eb78c2c962cf1c03708161465442622497814ade",
+   "note": "\"typically weighs about […]\": the hedges \"typically\" and \"about\" are kept.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its feathers are black. Neck and chest are yellow; at the foot of the yellow runs a narrow band of red, and the feathers under the tail are red too.",
+   "key_sha256": "84473f176aaa6502459892985a97ffec69b05d5256dc0f891bf6a25b85c68a4b",
+   "note": "Matches \"mainly black, with […]\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "spot",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1834 book found the orange spot on the side of the bill almost missing in some birds, split into a row of small spots in others, or widened into a broad band nearly as long as the bill.",
+   "key_sha256": "46d4ad5e4a9ba1ac8b434e30d08c1c791447294de17f54562157d5593d614555",
+   "note": "Matches \"in some examples... almost wanting... divided into a succession of small ones, or dilated into a broad band, occupying nearly the whole length of the mandible\". The mandible's length is the bill's length.",
+   "rests_on": [
+    "keel1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "feet",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feet are blue, and the tail has red feathers at its end.",
+   "key_sha256": "256c922a5873ef6325ddef599a7710ddd4427ee705ac1a4fa23aee17453ba9d7",
+   "note": "Matches \"It has blue […].\"",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "feet-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1834 book calls the toes violet, like the bare skin round the eye, and the eyes light green.",
+   "key_sha256": "edbbc0bbeb696869440d93c974288d35158021472565bf175d1cc758d527df2b",
+   "note": "Gould 1834 says \"naked skin round the eye, tarsus, and toes violet; eyes light green\". The source and year match, and leaving out the tarsus is no fault.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "toes",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On each foot two toes point forwards and two backwards. This may help it to stay on branches and to jump from one to the next.",
+   "key_sha256": "82e98d13a176c3d1bd9bfb56145d704c3b34f620ee5aefeab1a527f6f4e39c70",
+   "note": "The grounds give \"two toes face […]\" and \"this may help […]\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a bird of tropical forests. It roosts up in the canopy of rainforests: tropical, subtropical and lowland ones.",
+   "key_sha256": "075f52be6b5f7f4eba03a689382c78da02d36ac197536a2080b45de817ab2bd7",
+   "note": "The grounds say it \"is found in […]\" and \"roosts in the […]\". The line adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Altitude of its forests: up to 1,900 m",
+   "key_sha256": "b4060800c67119fde0abb3e64265266b3dac6c6e3c63e485b8d7d7c2cb408abb",
+   "note": "The sentence says it roosts in rainforests \"up to […]\". The line keeps the number, the unit and \"up to\", and the forests are the ones the sentence names.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "roost",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several toucans often roost together in a hole in a tree. A single hole could take five or six of them, in cramped quarters.",
+   "key_sha256": "c6b51dae121e785b838858373d52f2d3ea32f1de9f1bebc0701cdc1c7cc0c332",
+   "note": "The grounds say it \"roosts in […]\" and that \"five or six […]\" in \"cramped living quarters\". The hedges \"often\" and \"could\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its food is fruit of many kinds. It may also take lizards, insects, eggs and nestlings.",
+   "key_sha256": "fb5a0c2882d25fba3b0d086038614bd49194152c2dff1b484daf3a3c18be03a4",
+   "note": "The grounds say the diet \"consists mostly of […]\" and \"may also include […]\". The hedges \"mostly\" and \"may\" are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "carrion",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2018 researchers in Costa Rica watched one eat carrion: possibly the first time a toucan was seen to do so.",
+   "key_sha256": "2e0c33a6b3f586a4145fe411420ef1e89ff607abe468b00d69d91742e5ec461c",
+   "note": "The grounds say it is \"possibly the […]\". The line keeps the year, the place and \"possibly\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It takes a fruit apart with its bill, then throws its head back and swallows the fruit whole.",
+   "key_sha256": "20a927b6ae0285ec387bc172d7adcea97c0bc4299036a01270da8286ac79234d",
+   "note": "The grounds say it \"uses its […]\". The line is a plain restatement.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "seeds",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its meals matter to the plants. Large seeds that the birds have digested and thrown up are more likely to sprout than seeds that were not eaten.",
+   "key_sha256": "d10b1b1510c491af65d68655b5e371f10087bb8775a750cdcf30274242b8e142",
+   "note": "The grounds say \"large seeds digested […]\". The line matches this.",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–4 eggs",
+   "key_sha256": "43b0ca1cec12ff1000ae8f26f0d670e7d92d7647ecb606b7ce085f19d0c639fe",
+   "note": "The grounds say \"The female keel […]\". The span and what it counts match the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days to hatching: about 15–20 days",
+   "key_sha256": "6c60496445780ee6c708ae0e8a01c1480657cfefefede47fab2dec8421a5a7a9",
+   "note": "\"hatch approximately 15 […]\". The line keeps the number, the span and the hedge as \"about\".",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "eyes",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks’ eyes stay shut: about 3 weeks",
+   "key_sha256": "10965f6ffd2ac632cba290d02a6fe3915fc5faa8668c75e4302fc4472beb2d6f",
+   "note": "\"have their eyes […]\". The line matches the figure and keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "innest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Time in the nest: about 8–9 weeks",
+   "key_sha256": "3e486e94b6e7c358345f6affca7967067695502eb94928b3f1f0ac621a5e8935",
+   "note": "\"stay in their […]\". The figure, the span and the hedge are kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a hole in a tree, either a natural one or one that was already made.",
+   "key_sha256": "476f8d76d31e9897f4f5835f2929e3789953a33400ecd57f86fe9031d15062d3",
+   "note": "\"in a natural […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks have pads on their heels, formed well enough to help them on the nest’s bottom, which is covered in seeds.",
+   "key_sha256": "4093e1fa8935f9362496a5d2a099d5075cf584419d125e063eab13231bdfad05",
+   "note": "\"adequately formed heel […]\". The line is a faithful paraphrase.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white. Both parents take turns sitting on them, and later take turns again to feed the chicks.",
+   "key_sha256": "d76cd151cadb7c0c6d29c5cec1beba9c021b27425dd529ddc1710aec18e6c7a3",
+   "note": "\"white eggs\", \"both taking […]\" and \"again take turns […]\". The line leaves out the 1–4 count, which is allowed.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a very social bird, rarely seen alone. Small flocks of about six to twelve fly through the lowland rainforest.",
+   "key_sha256": "88f92c0445c2f004c7af5304e615f19fba265eb6cc71916a503eba3c3bc45770",
+   "note": "\"very social birds […]\" and \"small flocks of […]\". The hedge is kept as \"about\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "flight",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies slowly, in waves: six to ten fast wing beats, then a glide. In the glide the beak reaches forward and dips, as if it were pulling the bird along.",
+   "key_sha256": "fe6b159d5c22d8cd0ce76d4317c9a5c2287d8c76c5473c30886b17799f718c5f",
+   "note": "\"slow and undulating […]\". The line matches.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "loud",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call of a louder male carries for a kilometre.",
+   "key_sha256": "e78029b6e898765a336b483f9997a7d5d44c24806521d7a2b7a36c625dd807ad",
+   "note": "\"A louder male […]\". Saying the call carries for a kilometre restates this.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mexico is filled whole, though the book speaks of its southern provinces. Jamaica is not drawn: the book says only that a bird was brought from there.",
+   "key_sha256": "750a0b65324d5dbba271afa447f69591877e2328bc165568409aa634d6290360",
+   "note": "The book says \"the southern provinces of Mexico, which may be considered its true and natural habitat\" (Lives; that it covers only part of Mexico is no fault under the rule, and the note says so). It also says \"brought to this country from Jamaica, where it was in all probability received from the adjacent continent\", which supports not drawing Jamaica.",
+   "rests_on": [
+    "habits1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives from southern Mexico through Central America to Colombia and Venezuela, in the far north-west of South America.",
+   "key_sha256": "d0c6d0d0a789b8695f0a1239186832f61ec79fce570db7da007e84150c4162f3",
+   "note": "The grounds say \"native to southern […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Belize, one of its homes, has it as national bird.",
+   "key_sha256": "10a9576b0beab155e8ad7d2d82b94f7fb33b23b1fe9303cce6ba423533e42a2a",
+   "note": "The grounds say \"This includes Belize […]\" and \"It is the […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are falling moderately fast. It is losing its living space, faster in recent years, and people hunt it and trap it for the trade in wild animals.",
+   "key_sha256": "85c64994bca97c0c764aff3c89156a17dd3df1e1cb302ac60f48ca4c109c2dd1",
+   "note": "The grounds say \"moderately rapid population […]\".",
+   "rests_on": [
+    "wp:Status/p1/s3",
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sold against the law, one bird could bring as much as $2,000 in 2015.",
+   "key_sha256": "10bfe9b61ef617a146b84da8c0ae21826f95a266a86e49bbb4db84e782becdda",
+   "note": "The ground says \"In 2015 ... could fetch up […]\", so the hedge \"up to\" is kept as \"as much as\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "dec-past",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estimated loss, past three generations: 10–19%",
+   "key_sha256": "7c8ed7908446b431a4ac7306a27666d406a2f7b6b6a1f76ccec9b9f157b5406c",
+   "note": "The ground says \"decline rate ... of the past […]%\", and the line keeps \"estimated\".",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "dec-fut",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estimated loss still to come: 20–29%",
+   "key_sha256": "c25243294a88949540e45e6a814aa412171e017bef7ae5828fdc510553ed3960",
+   "note": "The ground says \"future population declines […]%\", and the line keeps \"estimated\".",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They “play ball”: a fruit is tossed up by one bird and caught by another.",
+   "key_sha256": "aac6391e0d5365d1f25fa305582cc9cafdba664f9d43185615e707d2e567b3aa",
+   "note": "The ground says \"They 'play ball […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They often “duel” with their bills too, and fruit gets thrown into one another’s mouths.",
+   "key_sha256": "f9492d6d4068392be1cfdde5ea04b43462b4f55f8e1e5f082379a93cc76834af",
+   "note": "The ground says \"Birds often \\\"duel […]\", and the line keeps \"often\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "To fit into a small sleeping hole, it folds its tail up over its body and lays its big beak along its back.",
+   "key_sha256": "65c2ddab2178fb11220e8f850485a129c86b026eda4bdf6ae6ae684aa45ff481",
+   "note": "The ground speaks only of \"these small holes\" and does not say they are for sleeping, so \"sleeping hole\" adds a purpose the given words do not carry. The folding of the tail and tucking of the beak match the ground.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A remark passed on by the 1834 book: one drawing of such a bird from life is worth ten from dead ones, because after death the bills always lose their beautiful colours.",
+   "key_sha256": "582b88bca174d1824019feb5b20012a2efa2e14931227b112f0dbd7314e9f2d9",
+   "note": "Gould's 1834 Monograph says \"he observes, that the drawing from life of one bird of this genus is worth ten from dead specimens, as the bills always lose, after death, their natural beautiful hues\". The line rightly gives this as a remark the book passes on.",
+   "rests_on": [
+    "drawing1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s writer concluded that the season has a great effect on the colours of the beak, and that they are surely at their finest at pairing time.",
+   "key_sha256": "5265d9c7102f530c2a648af663b2ffb85bd99970ad131b5ea30e0a841bf6a7b8",
+   "note": "Gould: \"I am led to conclude that the colours of the beak are greatly influenced by the season of the year, and are doubtless in the finest and most brilliant state during the time of pairing.\" The line keeps the claim and its \"doubtless\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also goes by the name sulphur-breasted toucan.",
+   "key_sha256": "64a323b56f40c2be592d7677ca299fa3abe4ee6f933583635e38a998593c37c9",
+   "note": "The lead says the bird is \"also known as […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1834 book is certain that a man named Edwards saw this bird alive in 1759, and described it as the Yellow-breasted Toucan.",
+   "key_sha256": "a276e0e945d1d890acb9d29324524ba6c661513b25eb132790460335bd424bf5",
+   "note": "Gould: \"It is certain that Edwards saw this bird in a living state in the year 1759, and described it under the name of the Yellow-breasted Toucan.\" The book is Gould's of 1834.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "By his account it had been brought from Jamaica; the book thinks it had most likely come to Jamaica from the mainland nearby.",
+   "key_sha256": "0ccf10aaa74afd875902dd7e8776baed3d2d7d36f3647c8fe84bc47b08c360fa",
+   "note": "The words \"where it was in all probability received from the adjacent continent\" stand inside \"he states that…\", so they may be Edwards' view and not the book's own. The line gives the guess to the book; the hedge itself (\"most likely\") is kept.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The people of Mexico, the same book says, call it Pito canoa.",
+   "key_sha256": "d2a36317bcb538c58aabdf5d774e7d604dbd1efa841f869949c0ca8ab6e069d1",
+   "note": "Gould: \"It is called Pito canoa by the inhabitants of Mexico.\"",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Keel-billed toucan”, the revision of 7 December 2026: it gives the length of a wing, and no span of the two. Wikidata, item Q47501, revision 2578836382: no wingspan. Gould, 1834, the bird’s account on an unnumbered page: the passages held give a total length and a bill only.",
+   "key_sha256": "e9c4e0cad99e88ee4fe94aa9f7d3b4044ec7f6d8b247be03a8ccfb18012f0c1f",
+   "note": "The article gives only \"wing length typically […]\" and no span in any sentence, list, table or box. Wikidata has no P2050. The book passages give only \"Total length, 20 inches; bill, 6.\""
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits” and a beetle for “insects”.",
+   "key_sha256": "65dba0f27537b88f4285e68f732d4deb850f1dbc7c58af7a0c0fae0b6c347160",
+   "note": "Both pictures were judged stand-ins for their words. The cherries stand for \"fruits\", and the scarab beetle for \"insects\", which the lead lists among the foods.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chicks hatch with no feathers. In the nest their bills finish growing.",
+   "key_sha256": "1e798ef556fad0d97e164bf2a28b76dfc9b7cbc88a2f14c3331297459c6253a2",
+   "note": "\"When the chicks […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “brought to this country from Jamaica, where it was in all probability received from the adjacent continent”, and the map does not draw it: the book says only that one bird was brought from Jamaica, and thinks it had come there from the mainland: not a place where the bird lives; “the adjacent continent” is no name of a land.",
+   "key_sha256": "7d30135aec784f82aa0b89fe3f59d44a7d12353eb0c61070c477546dab180537",
+   "note": "The book says the bird \"was brought to this country from Jamaica, where it was in all probability received from the adjacent continent\". It says nothing of the bird living in Jamaica, and \"the adjacent continent\" names no land.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mexico is filled from a book of 1834; the book and Wikipedia both speak of its south only. Central America (the seven lands from Guatemala and Belize to Panama), Colombia and Venezuela are filled for words of Wikipedia’s. Of South America the bird has only the far north-west, yet Colombia and Venezuela are filled whole. Jamaica, named under Its names, is not filled: the book says only that a bird was brought from there.",
+   "key_sha256": "9f0dfdd567adcb218ebdb5ea8cec448a1a004aacf9ad75dfabfa067d9d084a6b",
+   "note": "Gould names \"the southern provinces of Mexico\" and Wikipedia \"southern Mexico\". \"Central America\" stands over the seven lands filled from Guatemala and Belize to Panama, and \"far northwest of […] \"to Venezuela and Colombia\" over the two lands filled whole. The book only says a bird was brought from Jamaica.",
+   "rests_on": [
+    "habits1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are estimates; the first is the rate as of 2021.",
+   "key_sha256": "05af003c3425bf47384d5ea058c461ff2fc2c2dca02c6a05e697e7cc2adfd89f",
+   "note": "The sentence says \"The decline rate […]%\" and that \"future population declines […]%\". So both figures are estimates, and the first is the rate as of 2021.",
+   "rests_on": [
+    "wp:Status/p1/s4",
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the southern provinces of Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7be07802cc95251f21f4f2954f4e2f9dcca0fabe986f064bb92399b9dd534511",
+   "note": "Gould (1834) says the specimens \"are from the southern provinces of Mexico, which may be considered its true and natural habitat\", so the bird is found there. The book means only the south of Mexico, which the rule allows.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Guatemala”, “Belize”, “El Salvador”, “Honduras”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "75e5b61895469eb108ec75184fab569ad79809d099f3912dfb0af8f23dd6538a",
+   "note": "\"native to southern […]\" names only the region as a whole. The 6 Dec 2026 ruling speaks of a name holding two areas, and it is unclear whether it carries a fill of seven countries the sentence never names one by one.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "82e6c450be9119c92e36bb6a06c6f3b4ccc913cf0894b410aac54310aeee9b97",
+   "note": "\"can be found […]\" says where the bird can be found, and Colombia stands as an end of that span. Read as inclusive, like its start \"Southern Mexico\", the sentence places the bird in Colombia.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "301926285870595f9e7f079936f498b317b42233fa114f1c1c69758ac9d6148e",
+   "note": "\"can be found […]\" says where the bird can be found, and Venezuela stands as an end of that span. Read as inclusive, the sentence places the bird in Venezuela.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d4fdf63f012a733c669e724b6f083c39cbda61a58fbfe8a364649b60354b0871",
+   "note": "The sentence says only \"listed as a […]\": no other Red List status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length in an 1834 book",
+   "key_sha256": "2d55ee72fc06e335203352d8cd6376a275c6f946d6075f5aa78cd401b7df001b",
+   "note": "Gould's 1834 monograph gives \"Total length, 20 inches\", which is 50.8 cm.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The rainbow bill",
+   "key_sha256": "96a9c0ddb4056fc41995983f0c975b894c58cb328208722eaaa54d0fb2feab3f",
+   "note": "The part under the title is about the bill: \"The bill is […]\", and the bird is \"also known as […]\". The title claims no more than that.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s1",
+    "H:s",
+    "look1",
+    "size1",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "number1",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "5f1a8aff151a1c6e10a0e64932b6ceb7ec59a74f95f94e58283b2b63f0f89ae7",
+   "note": "What stands under the title is weight (\"about 380–500 g\") and plumage, feet and bill colours, which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p3/s1",
+    "keel1",
+    "wp:Description/p3/s3",
+    "look1",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls, in Wikipedia’s words",
+   "key_sha256": "db9aa7354caa356d3b84ad2796b0ce398f08d6207faa83b5d8cdcb63a0f95ec1",
+   "note": "The words under the label are taken from Wikipedia's sentence \"Calls by the […]\"\", so \"Its calls, in Wikipedia's words\" is accurate. The label names the topic and does not claim these are its only calls.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Mexico is filled whole, though the book speaks of its southern provinces. Jamaica is not drawn: the book says only that a bird was brought from there.",
+   "key_sha256": "06a24d48d01a2898b55661822d97909183fd6f151299fcbd327a1c151ac900c1",
+   "note": "Gould's words \"the southern provinces of Mexico\" are rightly marked as narrower than the whole of Mexico that is filled. \"He states that it was brought to this country from Jamaica, where it was in all probability received from the adjacent continent\" gives only an import, so Jamaica is rightly left undrawn.",
+   "rests_on": [
+    "habits1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "To fit into a small hole in a tree, it folds its tail up over its body and lays its big beak along its back. It sleeps in this position.",
+   "key_sha256": "a75e20be1ee55a7a208c6e3f54278764a1365a4cf766c3ecb9a8df3a2f00560b",
+   "note": "\"In order to […]\" matches the first sentence. \"This position also […]\" carries that they sleep in this position.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s3",
+    "wp:Behaviour_and_ecology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book tells, after him, that it had been brought from Jamaica, where it had most likely been received from the mainland nearby.",
+   "key_sha256": "207a747ef634d4c2752bb9b9c2424c2a9dbb28120d657c958248d8edabfa9bcc",
+   "note": "\"He states that it was brought to this country from Jamaica, where it was in all probability received from the adjacent continent\" is rendered faithfully: \"in all probability\" becomes \"most likely\" and \"adjacent continent\" becomes \"mainland nearby\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “brought to this country from Jamaica, where it was in all probability received from the adjacent continent”, and the map does not draw it: the passage says only that one bird was brought from Jamaica, where it had probably been received from the mainland: not a place where the bird lives; “the adjacent continent” is no name of a land.",
+   "key_sha256": "dfcb1bf797afb2001aa2658be6a569075c831449915293ed80fd19a9a2c6ff02",
+   "note": "The passage speaks of one naturalist's \"details and figure\" and says \"it was brought ... from Jamaica, where it was in all probability received from the adjacent continent\". That is an import, not a place where the bird lives, and the hedge is kept as \"probably\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Mexico is filled from a book of 1834, though the book and Wikipedia speak of its south only; Belize is filled for a sentence of Wikipedia’s. Central America is not filled as a whole: the map’s area of that name takes in Mexico, which the book already fills. Colombia and Venezuela, the far end of the range in the north-west of South America, would stand apart and are left plain. So are Costa Rica, named under Food for one sighting, and Jamaica: the book says only that a bird was brought from there.",
+   "key_sha256": "7a9b2f7d02d8b61fbebf08ade97555e9f4a3ca74228cfcdd5365f500884112a1",
+   "note": "The grounds support Mexico (\"southern provinces of Mexico\", \"southern Mexico\"), Belize and Jamaica. Nothing in them shows that the map's area \"Central America\" takes in Mexico, or that the Costa Rica carrion sighting stands under Food, so those claims are not carried.",
+   "rests_on": [
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Food_and_feeding/p2/s3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Belize” is filled and listed under “Lives”, for these words of Wikipedia’s: “Belize”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6248192d9f552cf13d45588b2f507bbfbffbbb5aa70830dd547f459b609f15b0",
+   "note": "\"This includes Belize […]\" names Belize, but on its own it does not show what \"This\" is. It also says chiefly that the bird is Belize's national bird, so it is unclear that the sentence states the bird lives there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Mexico is filled whole, though the book speaks of its southern provinces. Jamaica is not drawn: the book says only that a bird was brought from there.",
+   "key_sha256": "07b2a2261fe98770d095b882b6b7ef8312b4cf676d213060c9e1262d4b0159df",
+   "note": "The book says \"the southern provinces of Mexico\", and the map fills Mexico, as the line admits. Of Jamaica the book says only \"brought to this country from Jamaica, where it was in all probability received from the adjacent continent\", and the map lists it as not drawn.",
+   "rests_on": [
+    "habits1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1834 and shows Mexico alone; the book and Wikipedia both speak of its south only. Central America, Belize, Colombia and Venezuela, named in the two lines below, are not filled. Nor are Costa Rica, where one bird was watched eating carrion, and Jamaica: the book says only that a bird was brought from there.",
+   "key_sha256": "6fdefe09c3a4bda16759894e171db03650b5b3c9a3b5ce4bc779bb54048691ab",
+   "note": "The book (1834) names \"the southern provinces of Mexico\" and Wikipedia \"southern Mexico\"; the map fills only Mexico. Central America, Belize, Colombia and Venezuela stand in the page lines; Costa Rica is named only for the 2018 carrion sighting, and Jamaica only as where a bird was brought from.",
+   "rests_on": [
+    "habits1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Food_and_feeding/p2/s3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "605",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1834 and shows Mexico alone; the book and Wikipedia both speak of its south only. Central America, Belize, and Colombia and Venezuela in the far north-west of South America, named in the two lines below, are not filled. Nor are Costa Rica, where one bird was watched eating carrion, and Jamaica: the book says only that a bird was brought from there.",
+   "key_sha256": "e717d0d27801b8c661428b1ad3a6ab0ef0400d642c72a8b2fba4f5b06708292a",
+   "note": "Most of the note holds: the 1834 book says only 'the southern provinces of Mexico', Wikipedia says 'southern Mexico', the map lives only on Mexico, and Jamaica is where 'it was brought … from'. But 'one bird was watched eating carrion' adds a count: the grounds say only that 'the keel-billed […]', and they do not say how many birds were seen.",
+   "rests_on": [
+    "habits1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Food_and_feeding/p2/s3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "carrion",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "In 2018 researchers in Costa Rica saw this toucan eating carrion: possibly the first time a toucan was seen to do so.",
+   "key_sha256": "f8bd36e32e0a4eabc0111c0c8b40dbf2d6cd64f1248de5093679ce7a7b396858",
+   "note": "The ground says the bird is \"possibly the […]\". The line keeps the hedge \"possibly\", the year and the place.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1834 and shows Mexico alone; the book and Wikipedia both speak of its south only. Central America, Belize, and Colombia and Venezuela in the far north-west of South America, named in the two lines below, are not filled. Nor are Costa Rica, where the bird was watched eating carrion, and Jamaica: the book says only that a bird was brought from there.",
+   "key_sha256": "8843275cc28eb853c513febf5cf92cdb7edf8764615778853dd408b0091321e6",
+   "note": "The map's rule gives \"Lives: Mexico\" only, from Gould's 1834 book (\"southern provinces of Mexico\"), and Wikipedia says \"southern Mexico\", so both speak of the south only. The other lands named are not filled, and the book says of Jamaica only that \"it was brought to this country from Jamaica\", likely received from the mainland, so the note claims nothing more than its grounds.",
+   "rests_on": [
+    "habits1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Food_and_feeding/p2/s3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "608",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits” and a beetle for “insects”.",
+   "key_sha256": "4be60bae000f3addf7868104df7d3d1c00d5ac19a5bc7c7ac67094257590bae8",
+   "note": "The picture under “fruits” shows cherries and the one under “insects” a scarab beetle, both held as stand-ins. The note says only that they stand for those words, not that the bird eats cherries or beetles. Leaving out the snake picture is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "bk1",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "An 1834 book calls this bird Ramphastos carinatus, the Sharp-billed Toucan. It gives the upper half of the bill as green, with a spot of “orange yellow” on each side; the lower half is “blue shaded with green”, and the tips are red.",
+   "key_sha256": "21ba225b56467b506f2ecd02a9736a3fde314b9561e11a6d2b43f48ac81682e6",
+   "note": "The book's own words: \"upper mandible green, with a spot of orange yellow on each side\", \"lower mandible blue shaded with green; tips red\". The line's \"upper half\" and \"lower half\" are plainer words for the mandibles.",
+   "rests_on": [
+    "H:s",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "bk1b",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "The same book gives these measures: “Total length, 20 inches; bill, 6.”",
+   "key_sha256": "523cbd3bbcd941633d36ce1f0baaeff24a790098e6746ce3fdd8fde787472c3f",
+   "note": "The line quotes \"Total length, 20 inches; bill, 6\" word for word.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "spot",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "The 1834 book found the orange spot on the side of the bill almost missing in some birds, split into a row of small spots in others, or widened into a broad band nearly as long as the bill.",
+   "key_sha256": "ecfaf27ce4249aab7e83e958859f89d01a6b991b9a62a6cc7c42b391d65a5b04",
+   "note": "The book says \"In some examples the orange spot ... is almost wanting, and in others divided into a succession of small ones, or dilated into a broad band, occupying nearly the whole length of the mandible\". The line's \"nearly as long as the bill\" is a plain rendering of that.",
+   "rests_on": [
+    "keel1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "feet-b",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "The 1834 book calls the toes violet, like the bare skin round the eye, and the eyes light green.",
+   "key_sha256": "640303c5423750f5cc948dd05ee97a8715d8fe830b897322fc7699cbb300f2b9",
+   "note": "The book says \"naked skin round the eye, tarsus, and toes violet; eyes light green\".",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "which",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "Mexico is filled whole, though the book speaks of its southern provinces. Jamaica is not drawn: the book says only that a bird was brought from there.",
+   "key_sha256": "08e2ff8422b092d949b36a0b22ffee9de9d114dde88ab6a7b19a078972e40e51",
+   "note": "Filling Mexico whole for \"the southern provinces of Mexico\" follows the rulings T4, T5 and T11. Jamaica is named only as the place the bird \"was brought ... from\", and was \"in all probability received from the adjacent continent\", so leaving it undrawn is right.",
+   "rests_on": [
+    "habits1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "A remark passed on by the 1834 book: one drawing of such a bird from life is worth ten from dead ones, because after death the bills always lose their beautiful colours.",
+   "key_sha256": "43077267472037811089cbd8acfba26046f973ad1df6d63356334bd9181f4ea2",
+   "note": "The book reports a remark (\"he observes\") that \"the drawing from life of one bird of this genus is worth ten from dead specimens, as the bills always lose, after death, their natural beautiful hues\".",
+   "rests_on": [
+    "drawing1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "The book’s writer concluded that the season has a great effect on the colours of the beak, and that they are surely at their finest at pairing time.",
+   "key_sha256": "ce2e0a966b6b0d09614cf2ef730856b3f154095faabf2593912c032dfcdf602f",
+   "note": "The writer says he is \"led to conclude that the colours of the beak are greatly influenced by the season of the year, and are doubtless in the finest and most brilliant state during the time of pairing\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "The 1834 book is certain that a man named Edwards saw this bird alive in 1759, and described it as the Yellow-breasted Toucan.",
+   "key_sha256": "32f87d90246087babdd6c13cfbc29625ef94d4760371f766ebfb8673e3730eab",
+   "note": "The book says \"It is certain that Edwards saw this bird in a living state in the year 1759, and described it under the name of the Yellow-breasted Toucan\".",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "The book tells, after him, that it had been brought from Jamaica, where it had most likely been received from the mainland nearby.",
+   "key_sha256": "1bf7ac4bdeb8c343ae59d78ffd7acdf3a051aa131bb8c6370976fae193d6d088",
+   "note": "The book reports that \"he states that it was brought to this country from Jamaica, where it was in all probability received from the adjacent continent\". \"Most likely\" keeps the hedge of \"in all probability\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "The people of Mexico, the same book says, call it Pito canoa.",
+   "key_sha256": "609d3763da143ffa5f2c6b47ed165b6953da6554ef9b35d19cdc54e454558ea8",
+   "note": "The book says \"It is called Pito canoa by the inhabitants of Mexico\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "4002",
+   "verdict": "true",
+   "line": "The book names “brought to this country from Jamaica, where it was in all probability received from the adjacent continent”, and the map does not draw it: the passage says only that one bird was brought from Jamaica, where it had probably been received from the mainland: not a place where the bird lives; “the adjacent continent” is no name of a land.",
+   "key_sha256": "b7aae0ce925d119ec1a30a8b88996bf55e8dfe6ed0dcf6deda93ba101a0488c9",
+   "note": "Gould says \"it was brought to this country from Jamaica, where it was in all probability received from the adjacent continent\". That is a specimen brought from there, not a place where the bird lives. The line keeps the hedge (\"probably\"), and leaving the words undrawn goes against no ruling.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "4002",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1834 and shows Mexico alone; the book and Wikipedia both speak of its south only. Central America, Belize, and Colombia and Venezuela in the far north-west of South America, named in the two lines below, are not filled. Nor are Costa Rica, where the bird was watched eating carrion, and Jamaica: the book says only that a bird was brought from there.",
+   "key_sha256": "959fe1dab9c807950093851fc9d7be98fc95cd955c9be8ff8e071cf1781f075b",
+   "note": "The map shows only Mexico, filled from Gould's \"southern provinces of Mexico\". Wikipedia says \"southern Mexico\" too, and the line rightly says the lands named in the lines beside the map are not filled. A map may show less than its lines (T1, T8), and the Central America entry (T12) does not oblige a fill. Costa Rica (carrion) and Jamaica (\"brought to this country from Jamaica\") are described correctly.",
+   "rests_on": [
+    "habits1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Food_and_feeding/p2/s3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "4002",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the southern provinces of Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3fa8eb5cee8434237d302119c2af58eefa117e621d78297f19a096b1cdc239b6",
+   "note": "Gould: specimens \"are from the southern provinces of Mexico, which may be considered its true and natural habitat\". The book names Mexico as where the bird is found, so \"Lives\" fits. Filling the whole land for a part follows the rule and T4/T5.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "4002",
+   "verdict": "true",
+   "line": "Length in an 1834 book",
+   "key_sha256": "a837875787244dd69eda0b15cbea24fd0e8e88e1096ef2392d65d02b49b66c33",
+   "note": "Gould 1834: \"Total length, 20 inches\". 50.8 cm is the exact conversion, and the label names the right kind of source and year.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "4002",
+   "verdict": "true",
+   "line": "The rainbow bill",
+   "key_sha256": "eb5457cba4d3df4a72a7148aff14dfdefd04b84f4b193f954d798b266d981581",
+   "note": "Wikipedia: \"also known as […]\", and the bill is […]\". The content under the title concerns the bill and its colours, so the title claims nothing beyond its grounds.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s1",
+    "H:s",
+    "look1",
+    "size1",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "number1",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos sulfuratus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "4002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1a9818501452904ef85eb4e8148f4f4dbab1ac88f7913684f9de500fa1324137",
+   "note": "The section holds weight (\"about 380–500 g\"), plumage colours, bill and feet colours, and foot structure. All of this is size and appearance, as the title says.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p3/s1",
+    "keel1",
+    "wp:Description/p3/s3",
+    "look1",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ]
+  }
+ ]
+}

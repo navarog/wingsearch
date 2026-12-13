@@ -1,0 +1,833 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A large tyrant flycatcher. It defends its territory aggressively against intruders, even far bigger birds such as hawks, caracaras, toucans or magnificent frigatebirds.",
+   "key_sha256": "dd7a6fd9c47cc1fb45fb21582bff53f557df11451faab01c7615cad83d82763d",
+   "note": "The grounds say \"is a large […]\" and \"aggressively defend their […]\". The line only changes the order of the birds.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says the violent and bold temper that most tyrant-birds show in the breeding season is perhaps carried further in this species than in any other.",
+   "key_sha256": "2334f2a62a10d84b34b356542d6c75d9d958f57f4587d6eba8af65a72fe0c758",
+   "note": "The line keeps \"most Tyrant-birds\", \"during the breeding-season\" and the hedge \"perhaps carried to a greater degree in this species than in any other\". The year 1888–89 matches the citation.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One of the writers of a book of 1888–89 often spent hours watching a male attack every bird, big or little, that came near its nest tree.",
+   "key_sha256": "1861ee51e64b7f4a2f21807cb3ad540881b1d25e96bfdf6b2e6145505d1a2382",
+   "note": "The book says \"I have frequently spent hours watching the male… every bird, big or little, approaching the sacred tree where its nest was placed\". \"Often\" stands for \"frequently\", and the book has two writers, so \"one of the writers\" fits.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its species name, melancholicus, is Latin. It means “melancholic”, that is to say “bad-tempered”.",
+   "key_sha256": "36ecedbc84b70436f601587c6d69a50133e19b4f6d47127f3995636414ae334b",
+   "note": "The ground says \"The specific epithet […]\")\" of the binomial Tyrannus melancholicus.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult’s length: 22 cm",
+   "key_sha256": "60785f6b007577d11fc02504d15b53b531571cfde9df035295646fe461475c65",
+   "note": "The sentence says \"An adult tropical […]\", with no hedge.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult’s wings, spread: 38–41 cm",
+   "key_sha256": "de00278db95e67c21a182e262b36a2a2797dd8079e89a3ca4dbfc56d663872b8",
+   "note": "The sentence says \"has a wingspan […]\" of an adult. \"Wings, spread\" names the wingspan, and the span matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 39 g",
+   "key_sha256": "2b92a0a5c31ebcb3f8bba4fdddb35660a84d92901aa57238f6f154f01e668452",
+   "note": "The sentence says the adult \"weighs 39 g […])\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its head is pale grey, with a darker mask over the eyes, an orange stripe on the crown and a heavy grey bill.",
+   "key_sha256": "392d283b13e5dd4622caa789b8b578b79e9bbd8741ec51761ac1986a004c4525",
+   "note": "The ground says \"The head is […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 describes a concealed crest of scarlet and yellow on the head.",
+   "key_sha256": "29035742c8268db6850a298502d880592aafa0ccc8d7533384d9fe8619e676d9",
+   "note": "The book says \"head with a concealed vertical crest of scarlet and yellow\". The year 1888–89 matches.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The back is greyish green; the wings and the forked tail are brown. The throat is pale grey, the breast olive, the rest of the underside yellow.",
+   "key_sha256": "82dc9ce5e58f45e3193c7e6ec73b51560281c8c910e6eb6b72318a539ab2660c",
+   "note": "The grounds say \"back is grayish […]\" and \"throat is pale […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in semi-open country with shrubs and trees, gardens and roadsides included.",
+   "key_sha256": "e9b5f4b346f129cb5c731696be0269b9e106598f62a6b8f77c85d829d6c710cc",
+   "note": "Matches \"semi-open areas […]\" as breeding habitat.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It ranks among the most conspicuous and most widespread birds of scrub, farmland, forest edge and open forest.",
+   "key_sha256": "0343caad1b0471458b709cfdc790a3be4f371edcb8d24a9de0673a549c7bef14",
+   "note": "\"one of the […]\". Leaving out the range is allowed.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From an open perch that stands out, usually high up in a tree, it makes long, acrobatic flights to snatch insects from the air. Sometimes it hovers and picks food off plants.",
+   "key_sha256": "b3dbed66f9b1f10089363d13291ea6ec927050b1a6990e366223cc3a91e255cd",
+   "note": "\"prominent open perch […]\". The hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The insects it catches include dragonflies, grasshoppers, moths, butterflies, termites, wasps, bees and beetles.",
+   "key_sha256": "194075a2dcc098637ee725de73233d9d3f2d72bee4ccbe3067ea461a26a3447f",
+   "note": "The same eight insect groups as \"beetles, bees, wasps […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also takes some fruit and berries, common guava and gumbo-limbo among them, even where the habitat is disturbed.",
+   "key_sha256": "97bddd9dd8b5ea8e16439721adf3ff86e5a58c485b84859ed37d53f7d764f904",
+   "note": "\"also eat some […] … common guava … gumbo-limbo … foraging for these […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2–4 eggs",
+   "key_sha256": "359af262bc0ac96689d2253e9a7b7d126fb32b0b6cc74e13d74e5091fadc8d51",
+   "note": "\"the typical clutch […]\". \"Usually\" fairly renders \"typical\".",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: about 16 days",
+   "key_sha256": "b281b40230732e4f0196ab0bad79ef34a2be31e2eda07e6d0c3c6d0f33002b1c",
+   "note": "\"The female incubates … for approximately 16 days\". \"About\" keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Further days until fledging: 18–19 days",
+   "key_sha256": "3a2e9079dc2f408b1fc4538edfe4ed80baeae51108d90fdd203f09e46383bc9c",
+   "note": "\"the nestlings fledge […]\".",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest: bulky, shallow and sloppy-looking, of twigs, vines, rootlets, grasses and weeds, lined with hair or unlined.",
+   "key_sha256": "77778e832d216f10d526ddc70992f48d71c73c0bdf13ba142f0965ac9b13c2c5",
+   "note": "\"The female builds […].\"",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest site is typically a fork well up in a tree, as high as 20 m, but at times only a few metres up, above water.",
+   "key_sha256": "ce3ce9a8b286fca8db625509a7785382445be47bbee4d8683ef9b4608b209428",
+   "note": "\"typically a fork […]\". The hedges and the figure are kept.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "nest2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says a tall tree is usually chosen, and the nest is “not unfrequently” on its very topmost twigs, “as if in defiance of birds of prey”.",
+   "key_sha256": "74c3be651c2c8ea708318871632bb097df8e8050dc2095cae2d90a9227725da8",
+   "note": "The book says \"A tall tree is usually selected for the nest, which is not unfrequently placed on the very topmost twigs … as if in defiance of birds of prey\"; the line keeps both hedges, and the 1888–89 book is named rightly.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs, which are pale pink or whitish with dark blotching in varying amounts.",
+   "key_sha256": "89ecbc57b52d03cee5eac8965129fafc88022e46fbe19b6826ce5ce2c70a85df",
+   "note": "\"The female incubates\" and \"The eggs are […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p5/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It seems to be monogamous. In most parts of its range, pairs stay together all year round.",
+   "key_sha256": "00506011f2642ec1d22d5db529cb25317bd44335ce8f93a3c4fff2d91cd4e9f0",
+   "note": "\"appear to be monogamous\" is kept as \"seems to be\". \"In most parts […]\" keeps its hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is a twittering trill, pitched high. At dawn the male sings a more complex form of it.",
+   "key_sha256": "be8b9f846fee5b5846cb0f98a8015fb6f273ce5747339aa665929ead03d5b912",
+   "note": "\"The call is […]\" matches the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 tells of “shrill, angry cries”, heard incessantly after the birds arrive.",
+   "key_sha256": "1b0cc72c88839aa69c25719081c2ff5987a70245fcac0dbc4a8c663d44738de4",
+   "note": "The book says \"these birds arrive in September, after which their shrill, angry cries are incessantly heard\". The line leaves out Buenos Ayres and September but adds nothing.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown tropical kingbirds are known to have fallen prey to aplomado falcons. Chestnut-mandibled toucans and swallow-tailed kites have attacked eggs and young.",
+   "key_sha256": "ae4f472e9ba250fc49a0f69546ac466cc5f62de87c4544f9956bb9ded3f243a5",
+   "note": "\"Aplomado falcons have […]\" matches the line.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "South America is filled whole, though the book’s range ends at Buenos Ayres, which is not drawn by itself.",
+   "key_sha256": "6a439742f81e40bbb7c02f97312b053a94b1d7232ebea2c192f8a199e2c3ed55",
+   "note": "The legend fills South America under Lives, and the book says \"down to Buenos Ayres\", which the map lists as \"Named in the book, not drawn\". The note states this truly, including that the fill goes past the book's limit.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range reaches from the south of Arizona and, in Texas, the lower valley of the Rio Grande, through Central America, into South America as far south as eastern Peru and central Argentina. It breeds on Trinidad and Tobago too.",
+   "key_sha256": "b448d861220732f636c3fa7971ea3dfa3ed62bbd383e0636d9136f18a5d2d026",
+   "note": "\"breeds from southern […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After breeding, the birds of the northernmost breeding areas, and of the southern ones, migrate to parts of the range that are warmer.",
+   "key_sha256": "0a888dbdba5e3dbe5a461e90f97a28dac734cbb4a0b505737f7fbc5113ad6037",
+   "note": "\"Birds from the […]\" matches the line.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In most parts of its range it is a permanent resident.",
+   "key_sha256": "e869739be8887c0106f2a86b54d79c386acf61a19420360cda21b00a48d09fe0",
+   "note": "\"In most parts […]\" carries the line, and its hedge is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says these birds arrive in Buenos Ayres in September.",
+   "key_sha256": "aa965598a62a738a81b5d236d036d8de1b37029084e11e6cf7faabc2d5da1086",
+   "note": "The book says \"In Buenos Ayres these birds arrive in September\", and the year 1888–89 matches the citation.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the IUCN’s account its population is growing.",
+   "key_sha256": "9e6b31d44414f933541e3e0e6cf6a39bb5f1c270f067c4ef3754e4607443e383",
+   "note": "The ground says \"their population is […]\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The world’s breeding population is put at around 200 million, by an estimate of Partners in Flight.",
+   "key_sha256": "b8cc9ed07e6e30d80dd65d1ee1df53fe3ca3eaeb426a1855be7d5c536c891ec2",
+   "note": "The ground says \"According to Partners […]\", and the line keeps both \"around\" and \"estimate\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says this species never alights on the ground: its legs are exceedingly short, its feet used for perching only.",
+   "key_sha256": "cc0aae1f73202c2c0cc05f5302e3a79cbf7fea67f969f1805796999c6224e587",
+   "note": "The book says \"the legs are exceedingly short, and the feet are used for perching only, for this species never alights on the ground\".",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says these birds frequently skim over the water like swallows, to drink and to dip their feathers.",
+   "key_sha256": "f3bb5789ee510232fd882bdffb1971674fc28f5de697a63b659242f087e13553",
+   "note": "The book says \"also frequently skim over the water like Swallows to drink and dip their feathers\", and the line keeps \"frequently\".",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Louis Pierre Vieillot, a French ornithologist, described it formally in 1819, under the name Tyrannus melancholicus.",
+   "key_sha256": "827a3407407dc5fba5e91c6e0ee74ee9f74ac47ab42e9a37053c64293df44ca1",
+   "note": "The ground says it was \"formally described […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 lists it as Tyrannus melancholicus, with “Vieill.” after the name, and calls it the “Melancholy Tyrant”.",
+   "key_sha256": "4be0a85cf071244071a239ff71a678b824a7c0b779c63dce65cfc987404d6b6f",
+   "note": "The book prints \"TYRANNUS MELANCHOLICUS, Vieill. (MELANCHOLY TYRANT.)\".",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A scarab beetle stands for “beetles”.",
+   "key_sha256": "ba049d2f5381ae06aa0b723507b21af45a88e2cc8359579aab42c7d4acfb0e2e",
+   "note": "Beetles are among the insects named, and the reader saw the picture as a beetle that \"looks like an Egyptian scarab\", held as a stand-in for the word.",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “down to Buenos Ayres”, and the map does not draw it: the southern end of the range (“down to”), not a place of its own.",
+   "key_sha256": "349a4a77e9cb9c22dc47967708d10bec14a2e632764b1a522edd119c9b412be7",
+   "note": "The book says \"South America down to Buenos Ayres\", so Buenos Ayres is the end of the range, and the map lists it as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mexico, Central America and South America are filled from a book of 1888–89; Arizona, Texas, and Trinidad and Tobago from a sentence of Wikipedia’s. Arizona and Texas are filled whole, though the first line below names only the south of Arizona and, in Texas, the lower valley of the Rio Grande; the rest of the United States is not filled. South America is filled whole, though that line ends the range in eastern Peru and central Argentina. Buenos Ayres, the end of the book’s range, is not drawn by itself.",
+   "key_sha256": "8879f408af7b2d6f8cc839bf166e7f617692099bf11aa00b4c0c3c1230e0c00b",
+   "note": "The map gives \"Lives: Mexico, Central America, South America\" from the book and \"Breeds: Arizona, Texas, Trinidad and Tobago\" from the sentence. The sentence names only \"southern Arizona\" and […]\" and ends the range at \"central Argentina and […]\", as the note says.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Mexico and Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "74d9cc2fb8cf57b44d774e32e67822d01169090be497d114078d5f41342e5064",
+   "note": "The book's habitat line, \"Hab. Mexico and Central and South America down to Buenos Ayres\", names Mexico as a place where the bird is found, which fits \"Lives\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” (a subregion of the map’s set; it holds: Belize, Costa Rica, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador) is filled whole and listed under “Lives”, for these words of the book: “Mexico and Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "08cac695686c5d317786d78c568e8373fa33668a66f852c77fd2953de3d480e3",
+   "note": "The book names both \"Mexico\" and \"Central America\" as habitat, so every land in the subregion as given, Mexico included, is covered.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “Mexico and Central and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a59ddc3c6bb8eb30911bd11144cd7c45e69ede5ca5bb1f53d085f3c80dea4a1f",
+   "note": "The book says \"South America down to Buenos Ayres\", which sets a southern limit. The area as given holds lands beyond that limit, such as the Falkland Islands and southern Chile, which the book's words do not cover.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Arizona” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern Arizona”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "878c46d0e3faa78ae9c226fe643664d32a9129afeccc57d49065a658fd686e86",
+   "note": "The sentence says the bird \"breeds from […]\". That names a part of Arizona as a breeding place, and the page's part-fills-whole clause applies.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Texas” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Texas”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "fc5f8cdeb7267e7883c1d77f4f52cb9ce5fbd27ab843e3a33b2352b9440dbefd",
+   "note": "The sentence says the bird \"breeds from ... the lower Rio […]\". That names a part of Texas as a breeding place.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad and Tobago” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Trinidad and Tobago”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "02d19807bdff54c002ad1bba4c68f3e58585030cdd14329ad8eacb8e06e3e5c3",
+   "note": "The sentence says \"This bird breeds ... on Trinidad and Tobago\", naming the land outright with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "57fe536e69e8e5c8e3f2bd291b30f860b7ff986e830e99d1cd6a7e8f9ce3cc9d",
+   "note": "The sentence says \"of Least Concern ... according to the IUCN\". It gives the same status as Wikidata and states no year.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "76bd4d0449666975b80b9c6cb99b222e5027213557b5b0fe72667fe578133c20",
+   "note": "\"4 out of […]\" is a rating on another scale, not a Red List status, so the sentence states no other Red List status.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bold and violent temper",
+   "key_sha256": "778c935d2a6434cf1c3bd36a7c37e16176758be89310595d54337bbe83f4d290",
+   "note": "The title rests on the book's words \"The violent and bold temper ... carried to a greater degree in this species\", on the male \"attacking ... every bird\", and on the article's \"aggressively defend their territory\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Breeding/p3/s2",
+    "nest1",
+    "nest2",
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has, as adult weight:",
+   "key_sha256": "b16641eab0bf133391534d02faaac560c9ad667ec5555b2e75a81677249d9d67",
+   "note": "Wikidata gives \"mass: 37 gram\" with the role \"adult weight\", which matches the label and the 37 g shown under it.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "0330dc9bdd593479c9bbcc42cc8d5d64345bc26bef1252e5fe8400c57390bc54",
+   "note": "The title stands over the length (22 cm), wingspan (38–41 cm), weight (39 g; 37 g from Wikidata) and the plumage description from the article and the 1888–89 book. All of these are size and look, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wp:Description/p1/s2",
+    "size1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says:",
+   "key_sha256": "c7b0329f965d4f71d49e548c6167bbd3aa658378b6d712294eec82ba567c95f3",
+   "note": "The quotation \"The eggs are four in number\" is from Sclater and Hudson, Argentine Ornithology, vol. 1, 1888–89. The title names that book and year correctly.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The ground \"The game card: nest: bowl.\" matches the words before what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "2ef049d8b30db511aab3b9cba424b3917500964efbac3f4c6016060e7f3d3e77",
+   "note": "Under the title stand monogamy, pairs staying together year-round, the call and the male's dawn song, the book's \"shrill, angry cries\", and predators. The predator lines are interactions rather than strictly behaviour, but the title states no fact the grounds lack.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s2",
+    "voice1",
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Mexico and Central America are filled for the book’s words. South America, named in the book down to Buenos Ayres, is filled for Wikipedia’s sentence instead.",
+   "key_sha256": "56126674bf02cb67f1296264c3e56fac4474f9c2669deac13bc1c717ee4072d7",
+   "note": "The legend lists Lives: “Mexico and Central and South America” (the book’s words) on the map as Mexico, Central America. It lists Breeds: “South America” (Wikipedia’s words), and the map rule says “Named in the book, not drawn: South America down to Buenos Ayres”.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “South America down to Buenos Ayres”, and the map does not draw it: the continent is named with an end, “down to Buenos Ayres”; filled whole for these words, it would hold land beyond that end.",
+   "key_sha256": "64dc6b42152f8aa77a9e4acf0374fbeabe97f3e946bbd14d4fa1ac545228cde7",
+   "note": "The book says “South America down to Buenos Ayres”, and the map says “Named in the book, not drawn”. The reason given, that the words set an end to the continent so a whole fill would go past it, follows from “down to Buenos Ayres”.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Mexico and Central America are filled from a book of 1888–89; Arizona, Texas, South America, and Trinidad and Tobago from a sentence of Wikipedia’s. The two states and South America are each filled whole, though the first line below names only the south of Arizona, the lower valley of the Rio Grande in Texas, and South America as far south as eastern Peru and central Argentina. The rest of the United States is not filled. Buenos Ayres, where the book ends its South America, is not drawn.",
+   "key_sha256": "fd052c636ca5045cbb9c3f6a11fd9c5a4cc90c6be48a1bd992d40d81556d6fbf",
+   "note": "The sources, the whole fills, and the limits “southern Arizona”, “lower Rio Grande […]” and “as far as […]” all match the grounds. But the map fills South America whole, which takes in Buenos Ayres; the grounds only say the book’s span “South America down to Buenos Ayres” is not drawn, so “Buenos Ayres … is not drawn” can be read to say more.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “South America” is filled and listed under “Breeds”, for these words of Wikipedia’s: “South America”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6fd5eeec23ed95a8150fb6e2265fe8aace32285cf52ec916f0858f2fc8a7e62c",
+   "note": "The sentence says the bird “breeds … through Central America […]”, so it breeds in part of South America. The named clause lets a part fill the land whole.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f121a507837dab62a98ad6bd8bbba9c37204404999ace6ec1984ee10e34f1508",
+   "note": "The title stands over length “22 cm”, wingspan “38–41 cm”, weight “39 g” and Wikidata’s adult mass “37 gram”. It also stands over the plumage and bill sentences, all of size and look, so it claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tyrannus melancholicus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Mexico and Central America are filled from a book of 1888–89; Arizona, Texas, South America, and Trinidad and Tobago from a sentence of Wikipedia’s. The two states and South America are each filled whole, though the first line below names only the south of Arizona, the lower valley of the Rio Grande in Texas, and South America as far south as eastern Peru and central Argentina. The rest of the United States is not filled. For the book’s words “South America down to Buenos Ayres” nothing is filled; Buenos Ayres is not drawn by itself.",
+   "key_sha256": "b103e27a3827d32596c617a6d25314ba24eebc18d0802d702e7dcd2dc0728c26",
+   "note": "The map's own words carry the note: \"Lives: Mexico, Central America\" (from the 1888–89 book's \"Hab. Mexico and Central and South America\"), \"Breeds: Arizona, Texas, South America, Trinidad and Tobago\" (from the Wikipedia sentence), and \"Named in the book, not drawn: South America down to Buenos Ayres\". The note's remark that the page line names only \"southern Arizona\", \"the lower Rio […]\" and South America \"as […]\" while the areas are filled whole matches the grounds.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "voice1"
+   ]
+  }
+ ]
+}

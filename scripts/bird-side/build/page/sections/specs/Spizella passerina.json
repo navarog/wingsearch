@@ -1,0 +1,697 @@
+{
+ "bird": "Spizella passerina",
+ "slug": "chipping-sparrow",
+ "name": "Chipping Sparrow",
+ "sources": {
+  "wikipedia": "Chipping_sparrow",
+  "wikidata": "Q645203"
+ },
+ "why": [
+  "The lead is the sparrow that lives close to people: Wikipedia’s article has it in the cities, in large numbers, before house sparrows came, and still around homes where there are none; the 1903 book calls it the most familiar species about houses and in gardens. A child can look for it by the house.",
+  "The article is short (34 sentences) and has the bird’s length, weight and wingspan only in a list, which a page cannot cite. So the figures are the nesting ones (the eggs, the days on them, the height of the nest), and the one ruler sets the height a nest normally stays under against the average. The page has no picture, since the packet names no figure of the book. The map is filled from two sentences of the article; the book’s words on the range fill no land by the rule of names and stand in a line."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A sparrow close to people",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The chipping sparrow is fairly tame. Before house sparrows were brought to North America it lived in cities in large numbers, in much the same role that they have there now.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Behavior/p3/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Where there are no house sparrows, it is still found around people’s homes, and it is relatively unafraid of people.",
+      "on": [
+       "wp:Behavior/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book calls it the most familiar species about houses, in gardens and elsewhere.",
+      "on": [
+       "home"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is gray underneath and orangish-rust on top, all year round.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "moult1",
+      "say": "It moults two times each year.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "In breeding plumage its reddish cap is distinctive. It also has a black line through the eye and a nearly white eyebrow stripe.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Behavior/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look3",
+      "say": "A non-breeding adult is less clearly marked in the face: its eye-line is dark, its eyebrow dusky and its cap brownish.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look4",
+      "say": "A young bird is strongly streaked underneath. Its dark eye-line, like that of a non-breeding adult, reaches both before the eye and behind it.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look4b",
+      "say": "On a young bird the cap and the eyebrow vary, and are generally indistinct.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "A 1903 book calls it smaller than the Tree Sparrow. It gives two measures, a length and an extent, and names no unit beside them.",
+      "on": [
+       "size2"
+      ]
+     },
+     "more": {
+      "id": "size1q",
+      "quote": "size2"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its breeding places differ. Western birds take mainly to forests of conifers; in the east it is parks, gardens, farmland and woodland that they choose.",
+      "on": [
+       "wp:Behavior/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It breeds in open, grassy clearings in woodland and in grass fields with shrubs.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Whatever the season, it searches for food on the ground where there is cover, often by the edge of a field.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Seeds are on its menu the whole year. While it breeds, though, most of what it eats is insects.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Sometimes it takes spiders too.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Mostly it forages on the ground, where it finds seeds and more to eat besides. It clambers about in trees and on plants as well, eating small arthropods and buds.",
+      "on": [
+       "wp:Behavior/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "In spring the seeds of the plant Taraxacum officinale are important food.",
+      "on": [
+       "wp:Feeding/p1/s3",
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–7",
+        "unit": "eggs",
+        "as": "two to seven pale blue to white eggs",
+        "on": [
+         "wp:Breeding/p3/s1"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest",
+         "from": "eggs 4–5",
+         "to": "eggs 4–5"
+        }
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "10–15",
+        "unit": "days",
+        "as": "10 to 15 days",
+        "on": [
+         "wp:Breeding/p3/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Nest height, normally below",
+        "stat": {
+         "id": "high",
+         "fig": "6",
+         "unit": "m",
+         "as": "below 6 metres",
+         "on": [
+          "wp:Breeding/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "Nest height, on average",
+        "other": true,
+        "stat": {
+         "id": "avg",
+         "fig": "1",
+         "unit": "m",
+         "as": "about 1 metre",
+         "on": [
+          "wp:Breeding/p2/s2"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "How high a nest sits. Normally it is off the ground."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Breeding gets going in late April and in May. Often the nest is built in a tree, and that tree is usually a conifer, above all a short, thick, young one; or it is in a bush.",
+      "on": [
+       "wp:Behavior/p2/s4",
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The female builds it in about four days: a loose platform made of rootlets and grass, with an open cup inside, of animal hair and plant fibre.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white to pale blue, with markings of purple, brown or black. An egg is about 17 mm by 12 mm, and it is the female that sits on the eggs.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book: eggs bluish, sparsely speckled with blackish-brown, chiefly about the larger end, and with purplish shell-markings.",
+      "on": [
+       "nest"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "The bird sings a trill.",
+      "on": [
+       "wp:Behavior/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A male starts to sing soon after the female has arrived, to find a mate and court her.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Males come to the breeding grounds first. A female follows one to two weeks behind.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "When a pair has formed, nesting starts. That is about two weeks, or less, after the female arrived.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Winter makes them sociable: they gather in flocks, and sometimes join birds of other species.",
+      "on": [
+       "wp:Behavior/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s2",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": "US-TX",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Breeding/p1/s1",
+      "from": "Texas"
+     }
+    },
+    {
+     "area": "CA-AB",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Breeding/p1/s1",
+      "from": "southern Alberta"
+     }
+    },
+    {
+     "area": "CA-ON",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Breeding/p1/s1",
+      "from": "northern Ontario"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Canada and the United States, without Alaska and Hawaii, are filled whole and marked “Lives” for the book’s “Eastern N. Am.”, though the book ends the range at the Rocky Mountains. Texas, Alberta and Ontario are marked “Breeds”, each whole: a sentence of Wikipedia’s has males arrive to breed in Texas, in the south of the one province and in the north of the other.",
+    "on": [
+     "range",
+     "wp:Breeding/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Canada and the main part of the United States are filled from a book of 1903, for its “Eastern N. Am.”; the other fills are from two sentences of Wikipedia’s, each land whole. One names Mexico as a winter land; the other names Texas, Alberta and Ontario as places where males arrive to breed. The south of the United States, a winter land in the first of those sentences, is not marked as one.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Only part of the birds migrate. Those of the north fly south in the fall, spend the winter in Mexico or in the south of the United States, and fly north again when spring comes.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Males start to reach the breeding grounds in March in the more southern areas, Texas for one. In the south of Alberta and the north of Ontario the first come in mid-May.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book gives its range as eastern North America, north to the subarctic regions, west to the Rocky Mountains and south into Mexico. The book calls it migratory in most regions, but breeding throughout its range.",
+      "on": [
+       "range"
+      ]
+     }
+    }
+   ],
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "CAN",
+       "su-USB"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "Eastern N. Am.",
+       "to": "Eastern N. Am."
+      },
+      "why": {
+       "id": "map1w",
+       "say": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole",
+       "on": [
+        "range"
+       ]
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "N. to subarctic regions",
+       "to": "S. into Mexico"
+      },
+      "why": "three limits (“N. to”, “W. to”, “S. into”): the book says how far the range reaches each way"
+     }
+    ]
+   }
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The bird is found over a wide area, and in most of its range in North America it is common.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "A 1903 book called it extremely abundant.",
+      "on": [
+       "home"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It migrates at night, and as it does so its piercing flight call can be heard.",
+      "on": [
+       "wp:Behavior/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Brown-headed cowbirds are brood parasites, and they often choose this sparrow’s nest. When they do, the nest is usually abandoned.",
+      "on": [
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A 1903 book lists “Hair-bird” among the bird’s names.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "The same book describes its nest: fine dried grass, lined with hair.",
+      "on": [
+       "nest"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A 1903 book heads its account with several English names, among them Social Sparrow and Chip-bird or Chippy.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "That book names the species S. socialis, and explains the Latin word socialis: given to society, sociable.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its scientific name is Spizella passerina. It belongs to the New World sparrows, whose family is called Passerellidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "There are five subspecies of it.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book measures the eggs at about 0.70 by 0.55 and names no unit.",
+   "on": [
+    "nest"
+   ],
+   "why": "a measure without a unit says little to a child; the article’s size of an egg, in millimetres, is in the line on the eggs"
+  },
+  {
+   "say": "After the spring seeds the same sentence lists seeds of more plants: Avena, Chenopodium album, Fallopia convolvulus, Melilotus, Stellaria media and others.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "the sentence gives that list no verb of its own, and a second reader doubted a line that called those seeds important too; the names are in Latin alone"
+  },
+  {
+   "say": "A 1903 book has it nest in trees or shrubbery.",
+   "on": [
+    "home"
+   ],
+   "why": "the article’s line on the nest says as much and more"
+  },
+  {
+   "say": "It is a passerine bird.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "a word that needs explaining to a child; Its names keeps the family"
+  },
+  {
+   "say": "Wikidata calls the bird diurnal (diel cycle: diurnality).",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "a hard word for a child, and its source is given only as an item number"
+  },
+  {
+   "say": "The card prints a wingspan of 23 cm.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "a page shows the card’s nest type alone, named as the card’s"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the bird’s weight as Wikipedia has it. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Chipping sparrow”, the revision of 17 October 2026: a list under the heading “Description” has a line for the weight; no sentence gives one, and this page cites sentences alone, so the figure is not shown. Wikidata, item Q645203, as it stood on 15 November 2026: no mass. Coues, 1903, vol. 1, p. 436: none.",
+   "stands": true
+  },
+  {
+   "id": "nf-wingspan",
+   "what": "wingspan",
+   "none": "its wingspan as Wikipedia has it. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Chipping sparrow”, the revision of 17 October 2026: a list under the heading “Description” has a line for the wingspan; no sentence gives one, and this page cites sentences alone, so the figure is not shown. Wikidata, item Q645203, as it stood on 15 November 2026: no wingspan. Coues, 1903, vol. 1, p. 436: an “extent” without a unit, shown under Size and look in the book’s own words.",
+   "stands": true
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Chipping sparrow”, the revision of 17 October 2026: no sentence says whether its numbers rise or fall. The article calls the bird common in most of its range, and says that cowbirds often cause a nest to be abandoned. Wikidata, item Q645203, as it stood on 15 November 2026: nothing on it. Coues, 1903, vol. 1, p. 436: the book calls the bird extremely abundant, and says nothing of numbers rising or falling."
+  }
+ ],
+ "doubts": [
+  "The map, the book: nothing is filled from the 1903 book. By the rule of names its “Eastern N. Am.” is a part of a continent told by a direction (the set has no such area), and “N. to subarctic regions”, “W. to Rocky Mts.” and “S. into Mexico” are a row of three limits, each with its direction. So the map has the shape of a map without a book, and the book’s words on the range stand in the last line of Range, which names the book. 7 Dec 2026 (the three rulings of that day): the owner ruled that “Eastern N. Am.” is drawn as Canada and the United States. The two are filled as “Lives” for the book’s words (the main part of the United States, as on the pages of batch 2); the fill names the ruling as its ground, as the generator lets a fill do, and that ground is handed to the second reader. The three limits are listed as not drawn.",
+  "The map, the article: two sentences fill it. Mexico (clause “named”) is “Winters”, for the sentence on the partial migration. The main part of the United States (clause “part”: that sentence says the south) is “Lives” and not “Winters”: that sentence has northern birds winter in its south, the sentence on the males’ arrival has the bird breed in Texas, one of its states, a land has one kind on the map, and “Lives” is true of both. It was “Winters” at first; a second reader of the whole page found that the map alone then showed a winter guest of that country, and the kind was changed. Texas (clause “named”: the sentence gives it as one of the more southern areas), Alberta and Ontario (clause “part”: the south of the one, the north of the other) are “Breeds”, for the sentence on the males’ arrival at the breeding grounds. The United States are taken as the main part, without Alaska and Hawaii, because the sentence speaks of the south. 7 Dec 2026 (the three rulings of that day): the article’s fill of the main part of the United States as “Lives” is gone, since the book’s fill now shows that land with the same word and the generator does not name a land twice; Mexico, Texas, Alberta and Ontario keep their fills. The line under the legend and the line under the map were written again for the map as it now is.",
+  "The map shows more and less than the bird’s range: the whole main part of the United States as a land of the bird, where the sentences name its south and Texas, and only three lands as breeding lands, where both sources have the bird breed far more widely. The line under the legend says the first, and why the kind is “Lives”; the line under the map says that the three are the lands one sentence names, why the United States are “Lives”, and that the book’s range is not drawn. 7 Dec 2026 (the three rulings of that day): with the book’s fill the map shows Canada whole as well, east and west of the Rocky Mountains, where the book ends the range; the line under the legend says so.",
+  "Mexico: the 1903 book takes the range south into Mexico and has the bird breed throughout its range; the article names Mexico as a land where northern birds spend the winter. The map shows “Winters”, for the article’s sentence; the book’s words stand in the line under it.",
+  "The clutch: Wikipedia has two to seven eggs, the 1903 book 4–5, which lies inside that span. Both are shown.",
+  "The egg’s size: Wikipedia has about 17 by 12 mm. The book’s measure (about 0.70 by 0.55, no unit; as inches it would be near 18 by 14 mm) is among the candidates.",
+  "Length, weight and wingspan: the article has them only in a list under Description, which a page does not cite; the book gives a length and an extent without a unit (by the book’s habit inches, which the passage does not say). So Size and look has no figure, and the book’s measures stand in the book’s own words. The card prints a wingspan of 23 cm, which a page does not show.",
+  "The eyebrow: the article’s sentence on the breeding plumage says “supercilium”; the page says “eyebrow stripe”, since the article’s next sentence calls the same mark an eyebrow.",
+  "The cap out of breeding plumage: one sentence of the article calls it brownish, another brown. The page says brownish.",
+  "The plants: the article names the plants whose seeds the bird eats by their scientific names alone. The page keeps the one name it shows and adds no English one, which no source in hand gives. The sentence goes on to list seeds of five more plants without a verb of its own; a first wording called them important too, a second reader doubted it, and the list now stands among the candidates.",
+  "The cowbirds: the article’s word for what cowbirds do to this bird is “brood parasitized”. The page keeps the term “brood parasites” and does not spell out what such birds do, since the sentence does not.",
+  "The status: Wikidata’s Least Concern, of the Red List’s edition 2021.3. No sentence of the article speaks of a status.",
+  "The lead: closeness to people is taken as what the bird is known for; both sources carry it. The trill that the name “chipping” may point to is in neither source as the reason for the name, and stands under Behaviour and voice.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and the diel cycle (among the candidates).",
+  "Length: 58 statements and 1070 words on the face, above the guide’s aim of 800; the map with its legend and its lines takes about 280 of them. Nothing was added for length: the page cites 33 of the article’s 34 sentences, the last being the one word that heads its list of measurements."
+ ],
+ "status_read": []
+}
