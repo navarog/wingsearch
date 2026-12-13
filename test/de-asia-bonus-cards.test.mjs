@@ -12,10 +12,13 @@
 //   * `Note` is the entry of the German appendix, character for character (by its SHA-256: it
 //     was moved, not written again);
 //   * `VP` is the points line the German card prints, for the two cards whose line was read on a
-//     German card (PRINTED below, with where), and is empty on the other nine. For an empty field
-//     the site shows the English one, so those nine show the English points line under their
-//     German name and condition. That is on purpose: a line somebody made up is not a printed
-//     line, and it does not go into the workbook as if it were one;
+//     German card (PRINTED below, with where). On the other nine the workbook's cell is empty: a
+//     line somebody made up is not a printed line, and it does not go into the workbook as if it
+//     were one. So such a card has no points line of its own in the language file, and the site
+//     shows the English one under the German name and condition, or it has a line that the file
+//     itself says is not this card's printed line: a machine's (`m`), or the printed line of
+//     another German card that prints the same English line (`o`). A line without such a mark is
+//     taken for the card's printed line, and is a fault here;
 //   * the two conditions that were read on the same cards say what the card prints.
 //
 // The language file is made from i18n/de.xlsx by `npm run i18n` (scripts/i18n: the workbook is
@@ -93,6 +96,8 @@ const faults = (german, english) => {
     const vp = card.VP ?? ''
     const note = card.Note ?? ''
     const printed = PRINTED[id]
+    // What the file says of a line that is not this card's printed line (scripts/i18n/build.mjs).
+    const marked = [...(card.m ?? []), ...(card.o ?? [])].includes('VP')
 
     if (sha256(note) !== entry)
       bad.push(note === ''
@@ -104,7 +109,9 @@ const faults = (german, english) => {
       bad.push(`${id} ${name}: VP holds the card's appendix entry, ${vp.length} characters of it. It belongs in Note`)
     else if (printed && vp !== printed.VP)
       bad.push(`${id} ${name}: VP is ${JSON.stringify(vp)}, and the card prints ${JSON.stringify(printed.VP)} (${printed.read})`)
-    else if (!printed && vp !== '')
+    else if (printed && marked)
+      bad.push(`${id} ${name}: VP is the line the card prints, and the file marks it as a line that is not this card's printed line`)
+    else if (!printed && vp !== '' && !marked)
       bad.push(`${id} ${name}: VP is ${JSON.stringify(vp)}, which was not read on a German card. `
         + 'Leave the cell empty, or read the line on a German card and add it to PRINTED in this file with where it was read')
 
@@ -132,7 +139,7 @@ test('the eleven ids are still the eleven cards', () => {
   }
 })
 
-test('de: each of the eleven has its appendix entry as its note, and a points line only where one was read on a German card', () => {
+test('de: each of the eleven has its appendix entry as its note, and a points line of its own only where one was read on a German card', () => {
   assert.deepEqual(faults(GERMAN, ENGLISH), [],
     'correct each in i18n/de.xlsx and make the file again (scripts/transform/run.py language-to-json)')
 })
@@ -142,6 +149,8 @@ test('de: each of the eleven has its appendix entry as its note, and a points li
 test('the check finds each fault planted in a copy of the file', () => {
   const copy = () => structuredClone(GERMAN)
   const entryOf = id => GERMAN[id].Note
+  // A line as a workbook's cell gives it: with no mark that says it is not the card's printed line.
+  const typed = (card, line) => Object.assign(card, { VP: line, m: (card.m ?? []).filter(field => field !== 'VP'), o: (card.o ?? []).filter(field => field !== 'VP') })
   const planted = {
     'the appendix entry in the place of the points, as it was': [german => {
       german[1039].VP = entryOf(1039)
@@ -153,9 +162,13 @@ test('the check finds each fault planted in a copy of the file', () => {
     'the entry of another card': [german => { german[1041].Note = entryOf(1042) }, /^1041 .*character for character/],
     'no entry': [german => { delete german[1045].Note }, /^1045 .*Note is empty/],
     'a points line that nobody read on a card': [german => {
-      german[1042].VP = '3 Vögel in Folge: 3[point]; 4 Vögel in Folge: 5[point]; 5 Vögel in Folge: 8[point]'
+      typed(german[1042], '3 Vögel in Folge: 3[point]; 4 Vögel in Folge: 5[point]; 5 Vögel in Folge: 8[point]')
     }, /^1042 .*was not read on a German card/],
-    'the English line written into the German file': [german => { german[1049].VP = ENGLISH[1049].VP }, /^1049 .*was not read on a German card/],
+    'the English line written into the German file': [german => { typed(german[1049], ENGLISH[1049].VP) }, /^1049 .*was not read on a German card/],
+    'a line of the nine that has lost the mark that says whose it is': [german => {
+      typed(german[1041], german[1041].VP || '2 - 3 Arten: 3[point]; 4 Arten: 5[point]; 5 Arten: 8[point]')
+    }, /^1041 .*was not read on a German card/],
+    'a printed line marked as a machine\'s': [german => { german[1040].m = ['VP'] }, /^1040 .*the file marks it as a line that is not this card's printed line/],
     'a printed line with other points': [german => { german[1040].VP = '2[point] pro Vogel' }, /^1040 .*the card prints "3\[point\] pro Vogel"/],
     'a printed line lost': [german => { german[1045].VP = null }, /^1045 .*VP is "", and the card prints/],
     'the full stop back on a condition': [german => { german[1040].Condition += '.' }, /^1040 .*Condition is /],
@@ -174,7 +187,9 @@ test('the check finds each fault planted in a copy of the file', () => {
   // And an English card without points, under a German card that leaves the line to it.
   const english = structuredClone(ENGLISH)
   english[1043].VP = ''
-  assert.match(faults(GERMAN, english).join('\n'), /^1043 .*the English card has none to show in its place$/)
+  const german = copy()
+  typed(german[1043], null)
+  assert.match(faults(german, english).join('\n'), /^1043 .*the English card has none to show in its place$/)
 })
 
 // ---- The workbook, and the script that changed it -------------------------------------------------

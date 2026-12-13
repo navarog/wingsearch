@@ -1,18 +1,25 @@
 import { Locator } from '@playwright/test'
 import { test, expect, tiles, birdTile, searchBox, openFilters, pickLanguage, firstPage } from './fixtures'
 import { tile } from './filter-controls'
+import { workbooksAlone } from './workbook-only'
 
 // The languages, in a browser. The page says which language it is shown in (`<html lang>` and
 // `<html dir>`), and what is English inside another language says so of itself. A link and a cookie
 // from before Danish and Japanese took the codes browsers know them by still show their language:
 // the site wrote `dk` and `jp` for years, into links people have kept and into a cookie that lasts
 // 180 days.
+//
+// What is English inside another language is shown with a language as its workbook has it
+// (workbook-only.ts): German lacks the search field's label there and Turkish the words under a
+// slider, whatever a translation run has added to either since.
 
 /** The language file a visit asked for, by its name: `de.json`. */
 const languageFiles = (requests: string[]) =>
   requests.filter(url => /\/assets\/data\/i18n\//.test(url)).map(url => new URL(url).pathname.split('/').pop())
 
-test('the page says which language it is shown in, and marks what is English inside another one', async ({ page }) => {
+test('the page says which language it is shown in, and marks what is English inside another one', async ({ page, context }) => {
+  // German's file as its workbook alone has it, which is how this test is answered the file.
+  await workbooksAlone(context, 'de')
   const html = page.locator('html')
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(firstPage(page))
@@ -62,6 +69,7 @@ test('a name is set in the capitals of the language it is in', async ({ page, co
   // Turkish has two letters i, and the capital of the dotted one keeps its dot. A browser makes
   // capitals by the language a text is said to be in, so the page has to say Turkish, and a name the
   // cards have in English only has to say English. `innerText` is the text as it is drawn.
+  await workbooksAlone(context, 'tr')
   await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: 'tr', url: baseURL }])
   const name = page.locator('#bird-dialog-title')
   const drawn = () => name.evaluate((el: HTMLElement) => el.innerText)
@@ -89,6 +97,8 @@ test('an English word under a tile of the filters keeps an English capital on th
   // first letter a capital. The Turkish file has no word for "invertebrate". A capital made by the
   // stylesheet follows the language a text says it is in, so a word that did not say that it is
   // English would begin with the Turkish capital of its letter: `İnvertebrate`.
+  // (Turkish's file as its workbook alone has it: a translation run has a word for it.)
+  await workbooksAlone(context, 'tr')
   await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: 'tr', url: baseURL }])
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(firstPage(page))

@@ -422,6 +422,13 @@ test('the builder\'s command says the same, and writes nothing', () => {
 test('a language file that was changed by hand is found', t => {
   const folder = scratch(t)
   for (const code of ['de', 'uk']) fs.copyFileSync(path.join(at.languageFiles, `${code}.json`), path.join(folder, `${code}.json`))
+  // A language that has translated rulings has a second file, which the builder holds as well.
+  for (const code of ['de', 'uk']) {
+    const rulings = path.join(at.rulingsFiles, `${code}.json`)
+    if (!fs.existsSync(rulings)) continue
+    fs.mkdirSync(path.join(folder, 'rulings'), { recursive: true })
+    fs.copyFileSync(rulings, path.join(folder, 'rulings', `${code}.json`))
+  }
   const check = () => Object.fromEntries(Object.entries(runBuild({ at, out: folder, codes: ['de', 'uk'], check: true })).map(([code, { differs }]) => [code, differs.length]))
   assert.deepEqual(check(), { de: 0, uk: 0 })
   // One letter of one text, and nothing else.
@@ -465,6 +472,8 @@ const printed = { from: 'official', source: 'i18n/zz.xlsx, sheet Birds: printed 
 const machine = { from: 'machine', by: 'a model', run: 'a run', glossary: 1 }
 const people = by => ({ from: 'community', by })
 const noFlags = Object.fromEntries(FLAGS.map(flag => [flag, null]))
+/** The English card's four flags: what a bird that the workbook says nothing of counts by. */
+const englishFlags = name => Object.fromEntries(FLAGS.map(flag => [flag, english(name)[flag] ?? null]))
 
 // Three cards that print one English power text, and more that print it too.
 const [sharedPower, [first, second, third, fourth]] = (() => {
@@ -491,12 +500,13 @@ test('a built entry says who wrote each of its texts, in the short form', () => 
   assert.deepEqual(birds.get(idOf(first)), { 'English name': first, 'Common name': 'Gedruckter Name', 'Power text': 'Maschinentext', 'Flavor text': 'Gedruckt', Note: null,
     ...noFlags, Anatomist: 'X', m: ['Power text'] })
   // A name from a list that people keep gets its capital here; the memory keeps the list's letters.
+  // The workbook says nothing of the second, the third and the fourth card: their flags are the English card's.
   assert.deepEqual(birds.get(idOf(second)), { 'English name': second, 'Common name': 'Name von leuten', 'Power text': 'Maschinentext', 'Flavor text': null, Note: null,
-    ...noFlags, c: { 'Common name': 'Wikidata' }, m: ['Power text'] })
+    ...englishFlags(second), c: { 'Common name': 'Wikidata' }, m: ['Power text'] })
   assert.deepEqual(birds.get(idOf(third)), { 'English name': third, 'Common name': 'Maschinenname', 'Power text': 'Maschinentext', 'Flavor text': 'Von einer Leserin', Note: null,
-    ...noFlags, m: ['Common name', 'Power text'], c: { 'Flavor text': 'a reader' } })
+    ...englishFlags(third), m: ['Common name', 'Power text'], c: { 'Flavor text': 'a reader' } })
   // A card that has nothing but a machine's text is in the file all the same.
-  assert.deepEqual(birds.get(idOf(fourth)), { 'English name': fourth, 'Common name': null, 'Power text': 'Maschinentext', 'Flavor text': null, Note: null, ...noFlags, m: ['Power text'] })
+  assert.deepEqual(birds.get(idOf(fourth)), { 'English name': fourth, 'Common name': null, 'Power text': 'Maschinentext', 'Flavor text': null, Note: null, ...englishFlags(fourth), m: ['Power text'] })
   // The interface: a row a machine translated says so, a row by the workbook's translators does not.
   assert.deepEqual(file.get('other').get('GAME END'), { Translated: 'Ende' })
   assert.deepEqual(file.get('other').get('Reset'), { Translated: 'Zurück' })
@@ -509,6 +519,47 @@ test('a built entry says who wrote each of its texts, in the short form', () => 
   assert.equal(counted.machine, birds.size + 2)
   // And the file as the site is given it reads back the same.
   assert.deepEqual(JSON.parse(dump(file)).birds[idOf(third)], birds.get(idOf(third)))
+})
+
+test('a bird that the workbook says nothing of counts for the four bonus cards as its English card does', () => {
+  // The four flags are cells of the workbook, and the site takes them from the language file for
+  // every bird the file has an entry for. Before a run's texts a bird without a cell had no entry
+  // and counted by its English name; with them it has one, and must go on counting as it did.
+  const counts = [...site.birds.values()].filter(card => FLAGS.some(flag => card[flag]) && String(card['Flavor text'] ?? '').trim() !== '')
+  const [a, b, c, d, e] = counts.map(card => card['Common name'])
+  assert.ok(e, 'the English cards have five birds that count for one of the four bonus cards')
+  const flavor = name => english(name)['Flavor text']
+  const other = FLAGS.find(flag => !english(b)[flag])
+  assert.ok(other, 'the second bird does not count for every one of the four')
+  const lines = [
+    // a: a machine's text and nothing of the workbook.
+    { kind: 'flavor', en: flavor(a), t: 'von der Maschine', ...machine },
+    // b: a printed text of the workbook, and one flag there, which is not one of the English card's.
+    { kind: 'flavor', en: flavor(b), t: 'gedruckt', ...printed },
+    { kind: 'flag', en: other, ctx: b, t: 'X', ...printed },
+    // c: a printed text of the workbook and no flag: the cells are empty, so the bird counts for none.
+    { kind: 'flavor', en: flavor(c), t: 'gedruckt, ohne Kreuz', ...printed },
+    // d: a flag of the workbook and a machine's text: the workbook speaks of the bird.
+    { kind: 'flag', en: other, ctx: d, t: 'X', ...printed },
+    { kind: 'flavor', en: flavor(d), t: 'von der Maschine', ...machine },
+    // e: no line at all.
+  ]
+  const birds = build(site, memoryOf(lines)).file.get('birds')
+  const flags = name => Object.fromEntries(FLAGS.map(flag => [flag, birds.get(idOf(name))[flag]]))
+  assert.deepEqual(flags(a), englishFlags(a), 'a bird with a machine\'s text alone has the English card\'s flags')
+  assert.ok(FLAGS.some(flag => flags(a)[flag] === 'X'))
+  assert.deepEqual(flags(b), { ...noFlags, [other]: 'X' }, 'a bird of the workbook has the workbook\'s flags and no other')
+  assert.deepEqual(flags(c), noFlags, 'an empty cell of the workbook says that the bird does not count')
+  assert.deepEqual(flags(d), { ...noFlags, [other]: 'X' }, 'a flag of the workbook is the workbook speaking of the bird')
+  assert.equal(birds.has(idOf(e)), false, 'a bird without a line is not in the file: the English flags alone make no entry')
+  // A printed text that was typed in for another card (shared, "o") is not the workbook speaking of this one.
+  const [key, cards] = [...site.cardsWith].find(([one, all]) => one.startsWith('power\u0000') && all.length >= 2 && all.some(name => FLAGS.some(flag => english(name)[flag])))
+  const counting = cards.find(name => FLAGS.some(flag => english(name)[flag]))
+  const typedFor = cards.find(name => name !== counting)
+  const shared = build(site, memoryOf([{ kind: 'power', en: key.split('\u0000')[1], t: 'gedruckt', ...printed, on: [typedFor] }]), { shared: true }).file.get('birds')
+  assert.deepEqual(shared.get(idOf(counting)).o, ['Power text'])
+  assert.deepEqual(Object.fromEntries(FLAGS.map(flag => [flag, shared.get(idOf(counting))[flag]])), englishFlags(counting))
+  assert.deepEqual(Object.fromEntries(FLAGS.map(flag => [flag, shared.get(idOf(typedFor))[flag]])), noFlags, 'the card it was typed in for is the workbook\'s')
 })
 
 test('a card\'s own line is taken before the plain one', () => {
@@ -625,7 +676,8 @@ test('a printed text is given to the cards it was typed in for, and with `shared
   assert.deepEqual([first, second, third, fourth].map(card => typed.has(idOf(card))), [true, true, false, false])
   const shared = build(site, memory, { shared: true }).file.get('birds')
   assert.equal(shared.get(idOf(first)).o, undefined)
-  assert.deepEqual(shared.get(idOf(third)), { 'English name': third, 'Common name': null, 'Power text': 'gedruckt', 'Flavor text': null, Note: null, ...noFlags, o: ['Power text'] })
+  // The workbook says nothing of the third card itself, so its flags are the English card's.
+  assert.deepEqual(shared.get(idOf(third)), { 'English name': third, 'Common name': null, 'Power text': 'gedruckt', 'Flavor text': null, Note: null, ...englishFlags(third), o: ['Power text'] })
 })
 
 test('a name gets its capital by the rules of its language', () => {

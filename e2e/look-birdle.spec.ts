@@ -955,7 +955,11 @@ for (const [code, width, height] of [['de', 360, 640], ['de', 390, 844], ['ja', 
     test.skip(isMobile !== (width < 600), 'each size in the project that has its kind of screen')
     await context.addCookies([{ name: 'language', value: code, url: baseURL }])
     await page.setViewportSize({ width, height })
-    await openDaily(page)
+    // The sheet a newcomer is shown is closed by its button's place: the button's name is the language's
+    // own where the language has the puzzle's words, and English where it has not.
+    await openDaily(page, at(), { keepHelp: true })
+    if (await helpSheet(page).evaluate((sheet: HTMLDialogElement) => sheet.open)) await helpSheet(page).locator('button.done').click()
+    await expect(helpSheet(page)).toBeHidden()
     await expect(page.locator('html')).toHaveAttribute('lang', code)
     await drawn(page)
     await page.evaluate(() => document.fonts.ready)

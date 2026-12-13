@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
 import { Page } from '@playwright/test'
 import { test, expect, expectPath, searchBox, tiles } from './fixtures'
 
@@ -8,9 +10,11 @@ import { test, expect, expectPath, searchBox, tiles } from './fixtures'
 // under the card, no points, and the English entry under "Appendix entry".
 //
 // Three of the eleven are opened here, in German: the two whose points line was read on a German
-// card, and one of the nine that have no German line and show the English one in its place. Each
-// is opened the two ways a bonus card can be, from the list and at its own address (a bonus card
-// has its page either way), and held to four things:
+// card, and one of the nine whose line was read on none. Such a card has no points line in the
+// workbook, so it shows the line the language file has for it from elsewhere (a machine's, which
+// the file marks as one), and the English line where the file has none. Each is opened the two
+// ways a bonus card can be, from the list and at its own address (a bonus card has its page either
+// way), and held to four things:
 //   - the card's points are the lines below, each number with the point symbol, and nothing else;
 //   - its condition is the card's, with a symbol where the card prints one;
 //   - under "Appendix entry" stands the German entry, the one the language file has for the card;
@@ -31,6 +35,20 @@ interface Card {
   english: string
 }
 
+const SITE = process.env.E2E_SITE || 'dist/wingsearch'
+const data = (file: string) => JSON.parse(readFileSync(join(SITE, 'assets', 'data', file), 'utf8'))
+/** The German file of the build. */
+const GERMAN = data('i18n/de.json')
+/** The English points line of card 1039, which the card shows while the German file has none for it. */
+const ENGLISH_1039 = [['5 to 6 birds:', '4'], ['7+ birds:', '7']]
+/** A points line of the card data as the card draws it: for each scoring line its words and its number. */
+const drawnPoints = (line: string): string[][] => line.split(/;\s*/).map(scoring => {
+  const [, words, points] = /^(.*:)\s*(\d+)\[point\]$/.exec(scoring.trim())
+  return [words, points]
+})
+/** A heading of the page as German says it: the German file's words where it has them, the English ones where not. */
+const heading = (english: string): string => GERMAN.other[english]?.Translated?.trim() || english
+
 const CARDS: Card[] = [
   {
     id: 1040, name: 'Bewahrer gefährdeter Arten', why: 'a points line read on a German card',
@@ -47,9 +65,9 @@ const CARDS: Card[] = [
     english: 'Count how many fish and rodent tokens',
   },
   {
-    id: 1039, name: 'Vogelzüchter', why: 'no German points line, so the English one',
+    id: 1039, name: 'Vogelzüchter', why: 'no points line read on a German card, so the line the language file has for it, or the English one',
     condition: 'Vögel mit vollen Nestern', symbols: [],
-    points: [['5 to 6 birds:', '4'], ['7+ birds:', '7']],
+    points: GERMAN.bonuses[1039].VP ? drawnPoints(GERMAN.bonuses[1039].VP) : ENGLISH_1039,
     entry: 'Zähle die Anzahl deiner Vögel, auf denen die maximal mögliche Anzahl an Eiern liegt',
     english: 'Count the number of birds',
   },
@@ -146,7 +164,7 @@ async function shown(page: Page, card: Card, how: string) {
 
   // Under "Appendix entry": the German entry, whole, as the language file the site served has it.
   await expect(note(page), `${how}: one appendix entry`).toHaveCount(1)
-  await expect(note(page).locator('> h3')).toHaveText('Appendix entry')
+  await expect(note(page).locator('> h3')).toHaveText(heading('Appendix entry'))
   const entry = oneLine(await note(page).locator('> h3 + div').innerText())
   expect(entry.startsWith(card.entry), `${how}: the entry begins "${entry.slice(0, 60)}"`).toBe(true)
   expect(entry, `${how}: the English entry`).not.toContain(card.english)
@@ -180,7 +198,9 @@ test.beforeEach(async ({ context, baseURL }) => {
 
 for (const card of CARDS) {
   test(`German bonus card ${card.id}, ${card.why}: opened from the list`, async ({ page }) => {
-    await page.goto('./')
+    // The list of the bonus cards alone: a word of the card's name can stand in the texts of more
+    // birds than the list first shows, and the bonus cards come after the birds.
+    await page.goto('./?kind=bonus')
     // The German name finds the card only once the German file is there, so this waits for it.
     await searchBox(page).fill(card.name)
     const tile = tiles(page).filter({ has: page.locator('app-bonus-card .title', { hasText: new RegExp(`^\\s*${card.name}\\s*$`) }) })
