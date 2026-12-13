@@ -13527,7 +13527,7 @@ What the visitor had stands after the load, as far as the points below say.
   and the worker is registered when it always was.
   The timers and the listeners are outside Angular's zone, because a timer inside it keeps the app from settling, and the worker is registered only once the app has settled.
   Without a connection the worker says that there is no new version, and nothing follows.
-  **Each asking is one request for the worker's manifest**, which the worker asks for under an address of its own each time, so the host sends the file whole: 146 kB, and 34 kB gzipped, on 13 Dec 2026.
+  **Each asking is one request for the worker's manifest**, which the worker asks for under an address of its own each time, so the host sends the file whole: 155 kB, and 36 kB gzipped, on 13 Dec 2026.
   The worker's own look,
   once it has had nothing to do for five seconds after a load,
   is as it was,
