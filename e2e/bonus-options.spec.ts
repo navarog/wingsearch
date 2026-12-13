@@ -431,6 +431,7 @@ test.describe('a press on a row', () => {
   async function press(page: Page, place: string): Promise<string> {
     await page.evaluate(listAtRest)
     const row = page.locator(OPTION).filter({ has: page.locator(place) }).first()
+    await expect(row, `a row of the open list that has ${place}`).toBeVisible()
     const name = (await row.locator('.name').textContent()).replace(/\s+/g, ' ').trim()
     const at = await row.locator(place).first().evaluate(async part => {
       part.scrollIntoView({ block: 'center', behavior: 'instant' })
