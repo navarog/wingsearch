@@ -121,14 +121,13 @@ test('the page stands on a plain ground, in the page\'s ink, and on no picture',
     .toBeGreaterThanOrEqual(4.5)
   expect(contrast(numbers(await styleOf(page, '.card-tile .card-name', 'color')), ground), 'a card\'s name, on the ground')
     .toBeGreaterThanOrEqual(4.5)
-  // The site's large name stands on the ground where the window is wide enough for it: large type,
-  // 3 to 1. The list's page has its name in its band; the large one is drawn above the daily puzzle.
-  await expect(page.locator('.wingsearch-title')).toBeHidden()
+  // The site's large name stood on the ground above the daily puzzle, from 850px of window. No page
+  // has it any more: the list's page and the puzzle's have the site's name in their band.
+  await expect(page.locator('.wingsearch-title')).toHaveCount(0)
   await page.goto('./birdle')
   await expect(page.locator('app-daily-page')).toBeVisible()
-  if (await page.locator('.wingsearch-title').isVisible())
-    expect(contrast(numbers(await styleOf(page, '.wingsearch-title', 'color')), ground), 'the site\'s name, on the ground')
-      .toBeGreaterThanOrEqual(3)
+  await expect(page.locator('.wingsearch-title')).toHaveCount(0)
+  await expect(page.locator('app-site-band header.band')).toBeVisible()
 })
 
 /**

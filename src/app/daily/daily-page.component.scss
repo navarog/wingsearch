@@ -131,7 +131,9 @@
     padding: var(--ws-s2) 8px 0;
     font-size: 9.5px;
     line-height: 16px;
-    font-weight: 600;
+    // The weight the names' widths were measured at (the phone's rule below): heavier, "Wingspan"
+    // and "Points" stand nearer than the gap between two tiles on a screen 360px wide.
+    font-weight: 500;
     color: var(--ws-ink-2);
     white-space: nowrap;
 }

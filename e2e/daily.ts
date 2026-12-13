@@ -144,8 +144,9 @@ export const stored = (page: Page) => page.evaluate(() => localStorage.getItem('
  * Presses Tab until `selector` has the focus.
  *
  * From the closed how-to-play sheet the keyboard goes through the footer first, whose links and
- * buttons each take a press, and then round to the page's top: sixteen presses to the guess box
- * with the footer's eleven links and buttons of today. The limit only ends a walk that never arrives.
+ * buttons each take a press, and then round to the page's top, through the band's doors and the
+ * two buttons of the puzzle's head: seventeen presses to the guess box on a phone, with the
+ * footer's eleven links and buttons of today. The limit only ends a walk that never arrives.
  */
 export async function tabTo(page: Page, selector: string, most = 24) {
   for (let presses = 0; presses < most; presses++) {

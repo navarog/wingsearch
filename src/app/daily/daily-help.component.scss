@@ -29,9 +29,12 @@ app-daily-legend {
     margin: 0 0 var(--ws-s3);
 }
 
+// The notes under what the tiles say, in the look's fine type: at that size the sentence about the
+// count is two lines on a phone 390px wide, and the sheet shows all it says on a screen 844px tall
+// (e2e/count.spec.ts).
 .more {
-    font-size: var(--ws-t-small);
-    line-height: 1.35;
+    font-size: var(--ws-t-fine);
+    line-height: 1.4;
     margin-bottom: var(--ws-s2);
 }
 

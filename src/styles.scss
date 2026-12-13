@@ -141,7 +141,20 @@ body {
 // The site's name stands in the band at the page's head (src/app/band), which begins at the window's
 // top on the list's page and on Birdle's alike. No page has a large name above it, room over that
 // name or a painted bird behind its head: the box around the app (`.flycatcher`, which was named for
-// that painting) is as tall as the window and nothing else.
+// that painting) is as tall as the window and paints nothing.
+//
+// From 850px it is a column, as it was while it laid the large name over the page, and that is
+// kept for the list's sake. In a column the app's own box is as tall as what it holds; in a
+// narrower window it is as tall as the window, and what it holds reaches out of it. The list takes
+// its next cards by where its end stands, and was measured so at each width: without the column a
+// window that is made wide at the list's end took a page of cards that nothing asked for
+// (e2e/look-list.spec.ts, "the last row is made whole").
+@media screen and (min-width: 850px) {
+    .flycatcher {
+        display: flex;
+        flex-direction: column;
+    }
+}
 
 // The plain-HTML card summary that tools/card-pages writes into <app-root> of every
 // card/<id>.html. A person sees it only until Angular boots and empties <app-root>; it is
