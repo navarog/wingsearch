@@ -512,8 +512,12 @@
    "card": "Australasian Pipit",
    "set": "oceania",
    "method": "override",
-   "reason": "eBird split Australasian Pipit into New Zealand Pipit (Anthus novaeseelandiae) and Australian Pipit (Anthus australis). The card is from the Oceania expansion, which covers both countries, and names the pre-split species; nothing on it picks one. No eBird link rather than a guess.",
-   "code": null
+   "reason": "eBird split Australasian Pipit into New Zealand Pipit (Anthus novaeseelandiae) and Australian Pipit (Anthus australis). The card is from the Oceania expansion, which covers both countries, and names the pre-split species; nothing on it picks one by its English name or its range. Its scientific name does: Anthus novaeseelandiae is now the New Zealand Pipit alone, so the links go to that species (answered on 13 December 2026). It is one of the two species the card's bird was split into, not the whole of it: the Australian Pipit is as much the card's bird, and the map of recorded sightings goes on counting both, as far as they are filed under the card's name.",
+   "code": "auspip3",
+   "ebirdName": "New Zealand Pipit",
+   "ebirdSci": "Anthus novaeseelandiae",
+   "wikidata": "Q782023",
+   "wikidataBy": "eBird name"
   },
   "Anthus pratensis": {
    "card": "Meadow Pipit",
@@ -1764,8 +1768,12 @@
    "card": "Olive-Backed Sunbird",
    "set": "asia",
    "method": "override",
-   "reason": "eBird split Olive-backed Sunbird; Cinnyris jugularis is now Garden Sunbird, and the old code olbsun4 went to Ornate Sunbird (Cinnyris ornatus), with Sahul Sunbird (Cinnyris frenatus) split off as well. The card lists Asia and Oceania, the range of all three together, so nothing on it picks one. No eBird link rather than a guess.",
-   "code": null
+   "reason": "eBird split Olive-backed Sunbird; Cinnyris jugularis is now Garden Sunbird, and the old code olbsun4 went to Ornate Sunbird (Cinnyris ornatus), with Sahul Sunbird (Cinnyris frenatus) split off as well. The card names the pre-split species and lists Asia and Oceania, the range of all three together, so neither its English name nor its range picks one. Its scientific name does: the links go to Garden Sunbird, which kept the name printed on the card (answered on 13 December 2026). It is one of the species the card's bird was split into, not the whole of it.",
+   "code": "olbsun31",
+   "ebirdName": "Garden Sunbird",
+   "ebirdSci": "Cinnyris jugularis",
+   "wikidata": "Q766717",
+   "wikidataBy": "eBird code"
   },
   "Circus aeruginosus": {
    "card": "Eurasian Marsh-Harrier",
@@ -2661,12 +2669,14 @@
   "Eudyptes chrysocome": {
    "card": "Western Rockhopper Penguin",
    "set": "americas",
-   "method": "scientific name",
+   "method": "override",
+   "reason": "The card, eBird (Western Rockhopper Penguin, rocpen2) and Wikipedia name one bird here, and the code is the one the card's scientific name finds by itself. The entry is here for the Wikipedia link alone: the Wikidata item that carries the eBird code is the item of the subspecies Eudyptes chrysocome chrysocome, which has no English article, so the link follows the card's own scientific name to the item of the species and its articles (answered on 13 December 2026).",
+   "wikipediaFrom": "card name",
    "code": "rocpen2",
    "ebirdName": "Western Rockhopper Penguin",
    "ebirdSci": "Eudyptes chrysocome",
-   "wikidata": "Q5850295",
-   "wikidataBy": "eBird code"
+   "wikidata": "Q688641",
+   "wikidataBy": "card name"
   },
   "Eudyptula minor": {
    "card": "Little Penguin",
