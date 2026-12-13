@@ -12,6 +12,8 @@ the map: each is tied to what it rests on, and a visitor finds that behind the s
   the sentence it rests on, and the record keeps the SHA-256 of that sentence, not the sentence.
   Wikipedia's own words stand only in a block marked "Wikipedia · CC BY-SA 4.0", with the link.
 - **Wikidata** gives the conservation status and a few figures, each with the item it was read from.
+  Where its item gives a bird no status with a reference, the page says so in the build's fixed words,
+  in a tile of its own, and states none; `check.py` takes such a page in the build's form alone.
 - **Old books** in the public domain give passages, figures and pictures: the words given as a book's
   are the book's own, proved letter for letter against the scan.
 - **The card** gives what the game prints.

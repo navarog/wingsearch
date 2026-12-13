@@ -20,7 +20,9 @@ take-in.py wrote and nothing else, and says of every bird's page:
                 map that rests on a sentence of Wikipedia's;
   the sources   a line of a book is the proved passage, and exact words stand in it; a line of Wikipedia's keeps the
                 revision, the place and the hash of its sentence and none of its words, and its box names both; the
-                status is Wikidata's, with what it means; what the card prints is what the site's card data says;
+                status is Wikidata's, with what it means, or, where Wikidata gives the bird none with a reference,
+                the page says so in the build's fixed words, in the one tile the build writes for it, and states
+                none; what the card prints is what the site's card data says;
                 a line of an open data set is made by one of the build's fixed patterns that a second reader read
                 true, stands in the part of its fact, writes out no person, and has in brackets the fixed sum;
   the map       the drawing is what the rule makes of the list beside the page, on the base that draws no border;
@@ -86,6 +88,18 @@ READ_IN_THE_FIRST_LAYOUT = 'read in the first layout (the map and its lines are 
 # How a section says that its part is not written: the mark on the section, beside its id (page/sections.py). Such a
 # section holds the part's heading and one fixed line, and the part has no name in the row of names at the page's top.
 NOT_WRITTEN = re.compile(r'\sdata-unwritten="[a-z]+"')
+
+# A page that shows no status (Wikidata gives the bird none with a reference): its tile as the build's generator writes
+# it (page/sections.py, no_status), which is the small title, the note that none was found, the line that says where it
+# was looked for and the link to the item as it stood; and the “i” that the generator gives every note of what was not
+# found (page/make.py, info). Each `%s` is a place the generator fills. test_check.py holds both to the generator's lines.
+NO_STATUS_TILE = '<div class="sx-tile sx-status" data-status="none">%s<p class="sx-means">%s</p><p class="whose">%s <a href="%s" data-label>%s</a></p></div>'
+THE_I_OF_A_NOTE = '<span class="tie">\u00a0<button type="button" class="i" popovertarget="%s" aria-label="%s"><span aria-hidden="true" data-label>%s</span></button></span>'
+# How an “i” and its box are named: by these words and the first words of what they belong to (page/make.py, info).
+WHERE_THIS_IS_FROM = 'Where this is from: '
+# An item of Wikidata's as it stood: the address the build links (the item's permalink), as it stands in a page's markup.
+AN_ITEM_AS_IT_STOOD = r'https://www\.wikidata\.org/w/index\.php\?title=(Q\d+)&amp;oldid=\d+'
+A_DAY = r'\d{1,2} [A-Z][a-z]+ \d{4}'
 
 # The elements and the attributes the pages are made of. The site puts the part into its page as it is, past the
 # framework's own cleaner, so this list is the gate: anything else stops the check.
@@ -260,6 +274,14 @@ def markup_problems(part, boxes):
     for style in reader.styles:
         bad += map_style_problems(style)
     return bad
+
+
+def as_pattern(form, *places):
+    """A line of the generator's as a pattern: its own letters, and a pattern in the place of each `%s`."""
+    letters = form.split('%s')
+    if len(letters) != len(places) + 1:
+        raise ValueError('the line has %d places, and %d patterns were given for them' % (len(letters) - 1, len(places)))
+    return ''.join(re.escape(own) + place for own, place in zip(letters, places + ('',)))
 
 
 def fits(line, present):
@@ -559,13 +581,23 @@ class Check:
                     self.dataset(who, of_it, part, wrong)
             elif kind != 'none':
                 wrong('source', '%s: a source of no listed kind (%s)' % (who, kind))
+        # The status is Wikidata's: one line of the record, read from Wikidata. Or the page shows none: where Wikidata's
+        # item gives the bird no status with a reference, the record has, in the place of that line, one line in the
+        # build's fixed words that none was found (no_status below). A page has the one or the other.
         status = [r for r in facts if r['kind'] == 'wd' and r['entry'] == 'wd:P141']
-        if len(status) != 1 or status[0]['source_kind'] != 'wikidata':
-            wrong('source', 'not one status, read from Wikidata')
+        none = [r for r in facts if r['kind'] == 'none' and r['shown'] == sections.NO_STATUS]
+        if none and status:
+            wrong('source', 'a status, read from Wikidata, and a line in the build’s words that Wikidata gives none: a page shows the one or the other')
+        elif none:
+            self.no_status(slug, p, part, facts, none, wrong)
+        elif len(status) != 1 or status[0]['source_kind'] != 'wikidata':
+            wrong('source', 'not one status, read from Wikidata, and no line in the build’s words that Wikidata gives none with a reference')
         else:
             word = status[0]['shown']
             means = sections.STATUS_MEANS.get(word.lower())
             page_labels = [t for _, t in p.of('data-label')]
+            if html.escape(sections.NO_STATUS) in part or sections.NO_STATUS_FROM in page_labels or '<div class="sx-tile sx-status" data-status="none">' in part:
+                wrong('source', 'the page says that Wikidata gives no status with a reference, and its record has the status “%s”' % word)
             if means is None or means not in page_labels:
                 wrong('source', 'the page does not say what the status “%s” means, in the build’s words' % word)
             if sections.STATUS_FROM not in page_labels:
@@ -616,6 +648,66 @@ class Check:
             wrong('card', '%s is no card of the site' % name)
         elif common != [card['Common name']] or [t for i, t in p.of('data-card') if i == 'scientific'] != [name]:
             wrong('card', 'the page’s names are not the card’s (%s, %s)' % (card['Common name'], name))
+
+    def no_status(self, slug, p, part, facts, none, wrong):
+        """A page that shows no status. Where Wikidata's item gives the bird none with a reference, the build writes no
+        status: the Conservation part says so, as a thing looked for and not found, in fixed words of the build's, in a
+        tile of its own (page/sections.py, no_status). The pinned item is not here: that it has no such statement is
+        held where the sources are, by the build's checker. What that checker holds of such a page is held here, from
+        the page and its record and in the build's own names: the record has one line that none was found, in the
+        Conservation part, and its note names the item and the day in the build's words; the page has one tile of the
+        status, marked “none”, in its Conservation part, written as the generator writes it and holding nothing else,
+        with the build's two fixed lines and the link to that item as it stood; a box says what the record says was
+        read for it; the page nowhere says what a status means, where one was read or of which year it is; and no
+        line of the page's own states a status. Every other page without a status is a page that lost its status."""
+        sections, E = self.sections, html.escape
+        row = none[0]
+        if len(none) != 1 or row['part'] != 'conservation' or row['source_kind'] != 'none':
+            wrong('source', 'no status: not one line of the record, in the Conservation part, that none was found')
+        looked = row['note'].partition('read for it: ')[2]
+        read_in = [m.group(1) for m in (re.fullmatch(as_pattern(words, r'(Q\d+)', A_DAY), looked) for words in sections.NO_STATUS_LOOKED.values()) if m]
+        item = read_in[0] if read_in and row['note'].startswith('nothing was found; read for it: ') else None
+        if item is None:
+            wrong('source', 'no status: the line %s of the record does not say in the build’s words what was read for one (Wikidata’s item and the day)' % row['fact'])
+        elif (row['fact'], self.first.norm(looked)) not in p.of('data-looked'):
+            wrong('source', 'no status: no box of the page says what the line %s of the record says was read for it' % row['fact'])
+        marked = re.findall(r'<div class="sx-tile sx-status" data-status="([^"]*)">', part)
+        conservation = re.search(r'<section class="part[^"]*" id="conservation"[^>]*>(.*?)</section>', part, re.S)
+        if marked != ['none'] or not conservation or '<div class="sx-tile sx-status"' not in conservation.group(1):
+            wrong('source', 'no status: the page has not one tile of the status, marked “none”, in its Conservation part')
+        else:
+            at = part.index('<div class="sx-tile sx-status"')
+            tile = part[at:part.find('</div>', at) + len('</div>')]
+            link = re.search(r'<a href="%s" data-label>' % AN_ITEM_AS_IT_STOOD, tile)
+            fine = True
+            if 'data-fact="%s">%s</span>' % (row['fact'], E(sections.NO_STATUS)) not in tile:
+                fine = False
+                wrong('source', 'no status: the tile does not say in the build’s words that Wikidata gives none (%s)' % row['fact'])
+            if 'data-label>%s</span>' % E(sections.NO_STATUS_FROM) not in tile:
+                fine = False
+                wrong('source', 'no status: the tile does not say that it was looked for on Wikidata alone')
+            if item and (link is None or link.group(1) != item):
+                fine = False
+                wrong('source', 'no status: the tile does not link the item the record says was read (%s), as it stood' % item)
+            # ... and the tile is those lines as the generator writes them, and nothing beside them: its small title,
+            # the note with its “i”, which is named by the note's first words, the second line and the link.
+            the_i = as_pattern(THE_I_OF_A_NOTE, re.escape('p-%s-%s' % (slug, row['fact'])), '([^"]*)', '[^<]*')
+            written = re.compile(as_pattern(
+                NO_STATUS_TILE, '<p class="kicker" data-label>[^<]*</p>',
+                re.escape('<span class="st" data-fact="%s">%s</span>' % (row['fact'], E(sections.NO_STATUS))) + the_i,
+                re.escape('<span data-label>%s</span>' % E(sections.NO_STATUS_FROM)), AN_ITEM_AS_IT_STOOD, '[^<]*')).match(part, at)
+            name = html.unescape(written.group(1)) if written else ''
+            named = name.startswith(WHERE_THIS_IS_FROM) and len(name) > len(WHERE_THIS_IS_FROM) and sections.NO_STATUS.startswith(name[len(WHERE_THIS_IS_FROM):].rstrip('…'))
+            if fine and not (written and named):
+                wrong('source', 'no status: the tile is not written as the build writes it: its small title, the note with its “i”, the line that it was '
+                                'looked for on Wikidata alone and the link to the item, and nothing else')
+        of_a_status = set(sections.STATUS_MEANS.values()) | {sections.STATUS_FROM, getattr(sections, 'STATUS_READ_NOTE', None), getattr(sections, 'STATUS_ALSO', None)}
+        if ([t for _, t in p.of('data-label') if t in of_a_status] or any(key.startswith('wd:P141') for _, key, _ in p.marked)
+                or any(tie['value'].startswith('wd:P141') for tie in p.ties)):
+            wrong('source', 'no status: the page says what a status means, where one was read or of which year it is, and shows none')
+        for r in facts:
+            if r['kind'] == 'say' and sections.STATUS_SENTENCE.search(r['shown']):
+                wrong('source', 'no status: the line %s of the page states a status, and Wikidata gives none with a reference' % r['fact'])
 
     def dataset(self, who, lines, part, wrong):
         """A statement that rests on a row of an open data set, held from its lines of the record and from the page
