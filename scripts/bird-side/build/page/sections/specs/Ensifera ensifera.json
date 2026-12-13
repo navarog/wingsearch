@@ -309,13 +309,13 @@
      }
     },
     {
-     "wp": {
+     "line": {
       "id": "call",
-      "wpq": "wp:Vocalizations/p1/s1",
-      "from": "a low",
-      "to": "trrr"
-     },
-     "lead_in": "The sound it makes, in Wikipedia’s words"
+      "say": "It makes a low, guttural sound with a slight trill.",
+      "on": [
+       "wp:Vocalizations/p1/s1"
+      ]
+     }
     },
     {
      "line": {
