@@ -3417,7 +3417,14 @@ one line right under the row with one chip and with eight,
 with the first card at one place for both,
 a tap on each chip,
 a finger that drags the rail sideways and the page up,
-and no chip drawn while the filters stand in the list's place.
+and no chip drawn while the filters stand in the list's place;
+and on paper,
+at the widths of three sheets,
+every chip whole under the row's three things,
+in as many lines as they take,
+with none cut off or faded,
+after a rail that was moved to its end,
+and no room taken with nothing set.
 `e2e/filter-heads.spec.ts` holds the heads of the filters' groups (the same section):
 the head of "Food cost" with no picture,
 its name once,
@@ -9550,6 +9557,11 @@ Two things are new: a number of the eggs or of the food cost is pressed by itsel
   a chip's ring is whole,
   and a chip stands where it would stand without the rail.
   Nothing counts the chips that are out of view and nothing folds them away: the row has no "+N" and no button for more.
+  **On paper the chips are no rail** (`@media print` in the chips' stylesheet).
+  The row's rule that puts the rail into the row is for a screen alone (`@media screen` in `filters-frame.scss`): a rule for paper there took that stylesheet past the size at which the build warns.
+  A sheet cannot be moved sideways, and a rail that is printed shows the chips that fit one line and cuts the rest.
+  So on paper, at every width of sheet, the chips stand under the row's three things, as wide as the row, in as many lines as they take: each chip whole, with its words whole, and no end faded.
+  The first row of cards begins under the last line of them.
   A press on a chip takes its filter off, and the keyboard goes to the chip that then stands in its place, to the last one, or with none left to the button that shows the filters.
   A range is one chip, the flightless birds alone are one, a set of steps is one, the way the beak points is one, and each chosen bonus card is one.
   The beak's chip stands exactly while the beak's group is not "both", and its press does what a press on the tile that is on does.

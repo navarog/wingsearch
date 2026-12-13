@@ -428,9 +428,14 @@
         --frame-side: 20px;
         padding-top: var(--ws-s4);
     }
+}
 
-    // From here the rail of chips stands in the row itself, right of Reset, and takes what the
-    // row's three things leave: they keep their size, and Reset never leaves the row.
+// From here the rail of chips stands in the row itself, right of Reset, and takes what the
+// row's three things leave: they keep their size, and Reset never leaves the row.
+// On a screen alone. On paper the chips cannot be moved sideways: at every width of sheet they
+// are lines of their own under the row's three things, as in a narrow window, and stand there in
+// as many lines as they take (filter-chips.component.scss).
+@media screen and (min-width: 700px) {
     .found {
         flex-wrap: nowrap;
 

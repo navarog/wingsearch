@@ -4050,7 +4050,25 @@ lower than with none by that line;
 every chip takes a tap at its middle and just inside each end once it is brought into view;
 with the open filters in the list's place no chip is drawn;
 and a finger that goes sideways over the chips moves the rail and one that goes up moves the page (touches sent through the browser's debugging interface).
+On paper (print media, in the desktop project) the chips are no rail.
+At 559,
+794 and 1123px,
+the widths of an A5 sheet upright and of an A4 sheet upright and on its side at 96px an inch,
+with twelve chips and the rail moved to its end on the screen first:
+a chip for each filter,
+nothing that cuts the chips off or fades them,
+no chip's words cut short,
+every chip inside the sheet,
+more than one line of them,
+no chip over another,
+all of them under the row's three things,
+which are one line,
+and above the first card;
+and back on the screen they are the one line they were.
+With nothing set the chips draw no box on paper and the row is as tall as on the screen.
+The tests read the page under print media in a window as wide as the sheet; no PDF is made.
 The file is red on a build from before the chips stood in the row, and on a build whose rail may wrap, or whose list keeps its 20px above the first row beside the filters.
+Its tests of the paper are red on a build whose rail is a rail on paper too.
 
 [filter-heads.spec.ts](filter-heads.spec.ts) is about the heads of the filters' groups, on both screens.
 A head is the group's name in words, and three heads have a symbol of the game before the word: an egg before "Eggs", a feather before "Points" and a pair of wings before "Wingspan".

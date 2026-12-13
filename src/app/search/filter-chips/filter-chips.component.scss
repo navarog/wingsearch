@@ -56,6 +56,28 @@ $fade: 24px;  // How far in from an end of the rail the chips fade while more st
     width: max-content;
 }
 
+// On paper nothing can be moved sideways, so the rail is no rail there: the chips stand in as
+// many lines as they take, each whole, and no end fades. (The row puts them under its three
+// things on paper: filters-frame.scss.)
+@media print {
+    :host(.rail),
+    :host(.rail.more-before),
+    :host(.rail.more-after),
+    :host(.rail.more-before.more-after) {
+        overflow: visible;
+        mask-image: none;
+    }
+
+    .set {
+        flex-wrap: wrap;
+        width: auto;
+    }
+
+    .tag {
+        max-width: 100%;
+    }
+}
+
 .tag {
     display: inline-flex;
     align-items: center;

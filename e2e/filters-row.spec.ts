@@ -487,3 +487,74 @@ test.describe('in a window narrower than the filters beside the list', () => {
     })
   }
 })
+
+// On paper nothing can be moved sideways and nothing fades: a sheet shows what it shows. So there
+// the chips are no rail: they stand under the row's three things in as many lines as they take,
+// each whole. The widths are those of sheets at 96px an inch: A5 upright, A4 upright and A4 on
+// its side, which is wide enough for the filters beside the list.
+for (const [width, height, sheet] of [[559, 794, 'A5 upright'], [794, 1123, 'A4 upright'], [1123, 794, 'A4 on its side']] as const) {
+  test.describe(`on paper, ${sheet} (${width}px wide)`, () => {
+    test.use({ viewport: { width, height } })
+    test.skip(({ isMobile }) => isMobile, 'a sheet\'s width, in the desktop project')
+
+    /** The chips as a sheet has them: boxes, what cuts or fades them, and whether a chip's words are cut short. */
+    const onPaper = (page: Page) => chipsRail(page).evaluate(rail => {
+      const round = ({ left, right, top, bottom }: DOMRect) => ({ left, right, top, bottom })
+      const style = getComputedStyle(rail)
+      const tags = Array.from(rail.querySelectorAll('button.tag'))
+      return {
+        box: round(rail.getBoundingClientRect()),
+        chips: tags.map(chip => round(chip.getBoundingClientRect())),
+        cuts: [style.overflowX, style.overflowY].join(' '), mask: style.maskImage,
+        most: rail.scrollWidth - rail.clientWidth,
+        short: tags.filter(chip => { const words = chip.querySelector('.tag-words'); return words.scrollWidth > words.clientWidth + 1 }).length,
+      }
+    })
+
+    test('every chip is whole: the chips stand under the row in as many lines as they take, and none is cut off or fades', async ({ page }) => {
+      await open(page, TWELVE)
+      // On the screen they are one line, wider than the rail, which a visitor has moved to its end.
+      const screen = await railNow(page)
+      expect(lines(screen.chips), 'on the screen: the lines the chips stand in').toBe(1)
+      expect(screen.most, 'on the screen: how much wider than the rail the chips are, in px').toBeGreaterThan(100)
+      await chipsRail(page).evaluate(rail => { rail.scrollLeft = rail.scrollWidth })
+      await expect.poll(() => railNow(page), 'on the screen: the rail at its end').toMatchObject({ before: true, after: false })
+
+      await page.emulateMedia({ media: 'print' })
+      const paper = await onPaper(page)
+      expect(paper.chips, 'a chip for each filter').toHaveLength(TWELVE.chips)
+      expect({ cuts: paper.cuts, mask: paper.mask, most: paper.most }, 'what cuts the chips off or fades them, and how far they reach past their box')
+        .toEqual({ cuts: 'visible visible', mask: 'none', most: 0 })
+      expect(paper.short, 'chips whose words are cut short').toBe(0)
+      expect(Math.min(...paper.chips.map(chip => chip.left)), 'the chips begin inside the sheet').toBeGreaterThanOrEqual(0)
+      expect(Math.max(...paper.chips.map(chip => chip.right)), 'the chips end inside the sheet').toBeLessThanOrEqual(width)
+      expect(lines(paper.chips), 'the lines the chips stand in').toBeGreaterThan(1)
+      const over = paper.chips.flatMap((a, i) => paper.chips.slice(i + 1).filter(b =>
+        a.left < b.right - 0.5 && b.left < a.right - 0.5 && a.top < b.bottom - 0.5 && b.top < a.bottom - 0.5))
+      expect(over, 'chips that lie over another chip').toEqual([])
+      // Under the row's three things, which are one line and whole on the sheet, and above the first card.
+      const things = await rowThings(page)
+      expect(lines(things), 'the row\'s three things stand in one line').toBe(1)
+      expect(Math.max(...things.map(thing => thing.right)), 'the row\'s things end inside the sheet').toBeLessThanOrEqual(width)
+      expect(Math.min(...paper.chips.map(chip => chip.top)), 'the chips begin under the row\'s things')
+        .toBeGreaterThanOrEqual(Math.max(...things.map(thing => thing.bottom)))
+      expect(Math.abs(paper.chips[0].left - things[0].left), 'the first chip begins where the row begins').toBeLessThan(0.5)
+      const card = await tiles(page).first().boundingBox()
+      expect(card.y, 'the first card begins under the last line of chips').toBeGreaterThanOrEqual(Math.max(...paper.chips.map(chip => chip.bottom)))
+
+      // Back on the screen the chips are the rail they were.
+      await page.emulateMedia({ media: 'screen' })
+      await expect.poll(async () => lines((await railNow(page)).chips), 'back on the screen: the lines the chips stand in').toBe(1)
+      expect((await railNow(page)).most, 'back on the screen: the chips are wider than the rail').toBe(screen.most)
+    })
+
+    test('with nothing set the chips take no room, and the row is as tall as on the screen', async ({ page }) => {
+      await open(page, NONE)
+      const screen = await stands(page)
+      await page.emulateMedia({ media: 'print' })
+      await expect(chipsRail(page), 'with nothing set the chips draw no box').toBeHidden()
+      expect(lines(await rowThings(page)), 'the row\'s three things stand in one line').toBe(1)
+      expect((await stands(page)).row, 'the row\'s height, in px').toBe(screen.row)
+    })
+  })
+}
