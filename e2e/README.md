@@ -2462,13 +2462,21 @@ and "point icon" for every feather.
 A condition that is a table is left out of that look: a browser puts no cell of a table into the name of the option it stands in, on the site before as now.
 **The list's room**:
 at each window,
-with the page as a press on the field leaves it and with the field brought to the window's foot,
+with the page as a press on the field leaves it,
+with the field brought to the window's foot and with the field brought high into the window,
+under the search row,
 the list lies on neither its field,
-the row with the count of cards nor the search row,
+the row with the count of cards,
+the search row nor the filters' foot,
 and inside the window;
-with the field at the window's foot it opens upward.
+with the field at the window's foot it opens upward,
+and with the field high in the window it opens under the field,
+with the filters' foot in the window under it,
+beside the list too.
 The desktop adds 1280x600, 1080x800 and 1920x1080 to its windows for that.
-A last test makes the list 440px tall whatever room it has, at 1280x800, where the list opens upward 335px under the row with the count of cards, and the look has to name that row.
+A last test makes the list 440px tall whatever room it has.
+At 1280x800, where the list opens upward 335px under the row with the count of cards, the look has to name that row.
+On the phone, at 390x844, where the list opens under the field 339px above the filters' foot, it has to name that foot.
 On a busy machine with four workers the test of a language took 2.5 to 5.5 s, the walk with the arrows 9 s, and the test of the planted faults, the longest, 16 s.
 
 [de-bonus-cards.spec.ts](de-bonus-cards.spec.ts) opens three bonus cards of the Asia expansion in German,

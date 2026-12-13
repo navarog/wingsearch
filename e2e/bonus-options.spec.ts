@@ -540,13 +540,14 @@ test('the name of a row for a screen reader is the card: its name, its condition
 
 // The open list is as tall as the window has room beside the field. Where it opens upward it ends
 // under the row with the count of cards and under the search row, which stays at the window's top;
-// it never lies on its field and never leaves the window.
+// where it opens under the field it ends above the filters' foot, which stays at the lower edge of
+// the window or of the sidebar; it never lies on its field and never leaves the window.
 test.describe('the open list keeps to its room', () => {
   /** Where the open list stands, and what it lies on that it must not. */
   const room = (page: Page) => page.evaluate(() => {
     const box = (selector: string) => document.querySelector(selector).getBoundingClientRect()
-    const [list, own, found, row] = [box('.mat-mdc-autocomplete-panel'), box('mat-form-field.long-field .mat-mdc-text-field-wrapper'),
-      box('app-search .found'), box('app-search .fieldrow')]
+    const [list, own, found, row, foot] = [box('.mat-mdc-autocomplete-panel'), box('mat-form-field.long-field .mat-mdc-text-field-wrapper'),
+      box('app-search .found'), box('app-search .fieldrow'), box('app-search .dock')]
     const upward = list.bottom <= own.top + 1
     const faults: string[] = []
     if (!upward && list.top < own.bottom - 1) faults.push(`the list (from ${list.top}px) lies on its field (to ${own.bottom}px)`)
@@ -556,7 +557,10 @@ test.describe('the open list keeps to its room', () => {
       if (above.height && above.bottom <= own.top && above.bottom > 0 && list.top < above.bottom - 0.5)
         faults.push(`the list (from ${list.top}px) lies on ${name} (to ${above.bottom}px)`)
     }
-    return { upward, height: list.height, faults, foundInSight: found.bottom > row.bottom }
+    // What stays under the field, in the window: its top is under the list's foot.
+    const footInSight = foot.height > 0 && foot.top >= own.bottom && foot.top < innerHeight
+    if (footInSight && list.bottom > foot.top + 0.5) faults.push(`the list (to ${list.bottom}px) lies on the filters' foot (from ${foot.top}px)`)
+    return { upward, height: list.height, faults, foundInSight: found.bottom > row.bottom, footInSight }
   })
   /** The list opened by the keyboard with the page where it is. */
   const openWhereItIs = async (page: Page) => {
@@ -565,7 +569,7 @@ test.describe('the open list keeps to its room', () => {
     await page.evaluate(listAtRest)
   }
 
-  test('as a visitor first meets the field, and with the field at the window\'s foot', async ({ page }) => {
+  test('as a visitor first meets the field, with the field at the window\'s foot, and with the field high in the window', async ({ page }) => {
     for (const size of [...windows(), ...(test.info().project.name === 'desktop' ? [[1280, 600], [1080, 800], [1920, 1080]] as [number, number][] : [])]) {
       // The page not scrolled: a press brings the field into sight by the least scroll.
       await visit(page, size)
@@ -573,6 +577,8 @@ test.describe('the open list keeps to its room', () => {
       const first = await room(page)
       expect(first.faults, `${size.join('x')}, the page as a press on the field leaves it`).toEqual([])
       expect(first.height, `${size.join('x')}: the list is at least as tall as the least it keeps`).toBeGreaterThanOrEqual(160)
+      // Where the filters stand in the list's place their foot stays at the window's lower edge.
+      if (size[0] < 1080) expect(first.footInSight, `${size.join('x')}: the filters' foot is in the window under the field`).toBe(true)
 
       // The field at the window's foot: the list has to open upward.
       await page.keyboard.press('Escape')
@@ -585,25 +591,43 @@ test.describe('the open list keeps to its room', () => {
       const low = await room(page)
       expect(low.upward, `${size.join('x')}, the field at the window's foot: the list opens upward`).toBe(true)
       expect(low.faults, `${size.join('x')}, the field at the window's foot`).toEqual([])
+
+      // The field high in the window, under the search row: the list opens under it, and the
+      // filters' foot is in the window under it, beside the list too, where the page has gone
+      // far enough for the search row to hold the filters.
+      await page.keyboard.press('Escape')
+      await page.evaluate(() => (document.activeElement as HTMLElement)?.blur())
+      await page.locator(FIELD).evaluate(async own => {
+        scrollTo({ top: 600, behavior: 'instant' })
+        own.scrollIntoView({ block: 'start', behavior: 'instant' })
+        await new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done)))
+      })
+      await openWhereItIs(page)
+      const high = await room(page)
+      expect(high.upward, `${size.join('x')}, the field high in the window: the list opens under it`).toBe(false)
+      expect(high.footInSight, `${size.join('x')}, the field high in the window: the filters' foot is in the window under it`).toBe(true)
+      expect(high.faults, `${size.join('x')}, the field high in the window`).toEqual([])
     }
   })
 
   // The planted change: the list made as tall as it may ever be, whatever room it has. In a window
   // of 1280x800 the list opens upward from a field that stands 335px under the row with the count
-  // of cards, and a list of 440px lies across that row.
+  // of cards, and a list of 440px lies across that row. On a phone of 390x844 it opens under a
+  // field that stands 339px above the filters' foot, and a list of 440px lies across that foot.
   test('a list that is made taller than its room is named', async ({ page }) => {
-    test.skip(test.info().project.name !== 'desktop', 'the list opens upward beside the row with the count of cards in a wide window')
-    await visit(page, [1280, 800])
+    const wide = test.info().project.name === 'desktop'
+    await visit(page, wide ? [1280, 800] : [390, 844])
     await openBonusList(page)
     const before = await room(page)
-    expect(before.upward, 'the list opens upward here').toBe(true)
-    expect(before.foundInSight, 'the row with the count of cards is in sight above the field').toBe(true)
+    expect(before.upward, wide ? 'the list opens upward here' : 'the list opens under the field here').toBe(wide)
+    if (wide) expect(before.foundInSight, 'the row with the count of cards is in sight above the field').toBe(true)
+    else expect(before.footInSight, 'the filters\' foot is in the window under the field').toBe(true)
     expect(before.faults).toEqual([])
     await page.addStyleTag({ content: `${PANEL} { max-height: 440px !important }` })
     await page.evaluate(() => dispatchEvent(new Event('resize')))
     await page.evaluate(listAtRest)
     const after = await room(page)
     expect(after.height, 'the planted list').toBeGreaterThan(before.height)
-    expect(after.faults.join('; '), 'what the look says of the planted list').toContain('lies on the row with the count of cards')
+    expect(after.faults.join('; '), 'what the look says of the planted list').toContain(wide ? 'lies on the row with the count of cards' : 'lies on the filters\' foot')
   })
 })

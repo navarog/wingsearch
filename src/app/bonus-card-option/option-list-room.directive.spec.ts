@@ -7,9 +7,10 @@ import {
 } from './option-list-room.directive'
 
 // The room of a field's open list (the bonus cards field's): how tall the list may be, as plain
-// sums, what a row lacks to be whole in the list, and the directive that gives the list its room
-// and moves it by what the active row lacks, on a stand-in for Material's list. Where the list
-// stands in a window of the site is a browser's to say: e2e/bonus-options.spec.ts.
+// sums, above the field and under it, what a row lacks to be whole in the list, and the directive
+// that gives the list its room and moves it by what the active row lacks, on a stand-in for
+// Material's list. Where the list stands in a window of the site is a browser's to say:
+// e2e/bonus-options.spec.ts.
 
 describe('the room of an open list', () => {
   it('is the room under the field where that is as much as Material\'s own list, and the larger of the two rooms where it is less', () => {
@@ -37,6 +38,36 @@ describe('the room of an open list', () => {
       const room = listRoom(under, above)
       const has = under >= LIST_UNDER_FROM ? under : Math.max(under, above)
       expect(room).withContext(`${under}px under, ${above}px above`).toBe(Math.max(LIST_LEAST, Math.min(LIST_TALLEST, has)))
+    }
+  })
+})
+
+describe('the room of an open list under a field that has something at the window\'s foot', () => {
+  // The third number is the room Material sees under the field, down to the window's foot. The
+  // first is the room down to what stays there, which is less.
+  it('is the room under the field where the room above is no larger', () => {
+    expect(listRoom(331, 60, 401)).toBe(331)
+    expect(listRoom(229, 161, 299)).toBe(229)
+    expect(listRoom(200, 200, 270)).toBe(200)
+  })
+
+  it('is the room above the field only where a list that tall does not fit under the field down to the window\'s foot', () => {
+    // 327px do not fit into the 178px under the field: Material puts the list above it.
+    expect(listRoom(110, 327, 178)).toBe(327)
+    expect(listRoom(170, 242, 238)).toBe(242)
+    // 240px fit into the 270px down to the window's foot: Material would put the list under the
+    // field, across what stays at the window's foot. So the list has the room under the field.
+    expect(listRoom(200, 240, 270)).toBe(200)
+    expect(listRoom(170, 200, 238)).toBe(170)
+    expect(listRoom(170, 238, 238)).toBe(170)
+    // The least a list keeps counts as the list's height in that.
+    expect(listRoom(100, 130, 170)).toBe(LIST_LEAST)
+    expect(listRoom(100, 130, 150)).toBe(LIST_LEAST)
+  })
+
+  it('is, without the third number, what it is where nothing stays at the window\'s foot', () => {
+    for (let under = 0; under <= 500; under += 23) for (let above = 0; above <= 500; above += 29) {
+      expect(listRoom(under, above, under)).withContext(`${under}px under, ${above}px above`).toBe(listRoom(under, above))
     }
   })
 })
@@ -86,7 +117,8 @@ const standIn = () => ({
 
 // A field 40px tall at the window's foot, so that the list has no room under it and opens upward;
 // and above it two things that can be named: `.near`, whose foot is `gap` px above the field's
-// top, and `.far`, whose foot is 60px further up. A third lies on the field.
+// top, and `.far`, whose foot is 60px further up. A third lies on the field. A fourth, `.foot`,
+// stays at the window's lower edge, `footHeight` px tall, and is under a field that stands higher.
 @Component({
   standalone: false,
   template: `
@@ -94,6 +126,7 @@ const standIn = () => ({
     <div class="near" style="position: fixed; left: 0; width: 50px" [style.height.px]="nearHeight()"
       [style.top.px]="fieldTop() - gap() - nearHeight()"></div>
     <div class="on-the-field" style="position: fixed; left: 0; width: 50px; height: 30px" [style.top.px]="fieldTop() - 10"></div>
+    <div class="foot" style="position: fixed; left: 0; width: 50px" [style.height.px]="footHeight()" [style.top.px]="footTop()"></div>
     <mat-form-field style="position: fixed; left: 0; width: 200px; display: block" [style.top.px]="fieldTop()">
       <div class="mat-mdc-text-field-wrapper" style="height: 40px"></div>
       <mat-autocomplete [appListRoom]="clearOf()"></mat-autocomplete>
@@ -104,6 +137,8 @@ class FieldComponent {
   readonly nearHeight = signal(20)
   readonly fieldTop = signal(window.innerHeight - 40)
   readonly clearOf = signal('.near, .far')
+  readonly footHeight = signal(20)
+  readonly footTop = signal(window.innerHeight - 20)
 }
 
 describe('OptionListRoomDirective', () => {
@@ -203,6 +238,67 @@ describe('OptionListRoomDirective', () => {
     const under = window.innerHeight - 40 - LIST_GAP
     expect(under).withContext('the spec\'s window is tall enough for a list under the field').toBeGreaterThanOrEqual(LIST_UNDER_FROM)
     expect(opened()).toBe(`${Math.min(LIST_TALLEST, Math.round(under))}px`)
+  })
+
+  it('gives the list that opens under the field the room down to the highest thing it is told of under the field, less the gap', () => {
+    const field = fixture.componentInstance
+    field.fieldTop.set(0)
+    // The window under the field, less the 20px of what stays at its foot.
+    const toTheFoot = window.innerHeight - 40 - 20 - LIST_GAP
+    expect(toTheFoot).withContext('the spec\'s window is tall enough for a list under the field').toBeGreaterThanOrEqual(LIST_UNDER_FROM)
+    field.clearOf.set('.near, .far, .foot')
+    expect(opened()).toBe(`${Math.min(LIST_TALLEST, Math.round(toTheFoot))}px`)
+    list.closed.next()
+    // A thing that begins higher under the field leaves the list less.
+    field.footHeight.set(60)
+    field.footTop.set(window.innerHeight - 60)
+    expect(opened()).toBe(`${Math.min(LIST_TALLEST, Math.round(toTheFoot - 40))}px`)
+    list.closed.next()
+    // Not named, it is not there to the list.
+    field.clearOf.set('.near, .far')
+    expect(opened()).toBe(`${Math.min(LIST_TALLEST, Math.round(toTheFoot + 20))}px`)
+  })
+
+  it('goes by nothing under the field that has no height, that lies on the field or that begins under the window', () => {
+    const field = fixture.componentInstance
+    field.fieldTop.set(0)
+    const toTheWindow = `${Math.min(LIST_TALLEST, Math.round(window.innerHeight - 40 - LIST_GAP))}px`
+    field.clearOf.set('.foot, .on-the-field')
+    field.footHeight.set(0)
+    expect(opened()).withContext('a thing without a height').toBe(toTheWindow)
+    list.closed.next()
+    field.footHeight.set(20)
+    field.footTop.set(window.innerHeight + 5)
+    expect(opened()).withContext('a thing that begins under the window').toBe(toTheWindow)
+  })
+
+  it('gives the list the room above the field only where a list that tall does not fit under the field down to the window\'s foot', () => {
+    const field = fixture.componentInstance
+    field.clearOf.set('.foot')
+    // A field a little above the window's middle, and 60px under it something that stays to the
+    // window's foot. Above the field is more room than those 60px, but a list as tall as that room
+    // fits under the field by Material's rule, which goes down to the window's foot: Material
+    // would put it there, across the thing. So the list has the room under the field, which is
+    // the least a list keeps.
+    // As much room above the field as Material sees under it: (the window - the field's 40px + the gap) / 2.
+    const middle = Math.floor((window.innerHeight - 40 + LIST_GAP) / 2)
+    const under = (fieldTop: number) => {
+      field.fieldTop.set(fieldTop)
+      field.footTop.set(fieldTop + 40 + LIST_GAP + 60)
+      field.footHeight.set(window.innerHeight - field.footTop())
+      return { above: fieldTop - LIST_GAP, toFoot: window.innerHeight - fieldTop - 40 }
+    }
+    const high = under(middle - 2)
+    expect(high.above).withContext('the spec\'s window is tall enough for these sums').toBeGreaterThan(LIST_LEAST)
+    expect(high.above).toBeLessThan(LIST_UNDER_FROM)
+    expect(high.above).withContext('a list as tall as the room above fits under the field').toBeLessThanOrEqual(high.toFoot)
+    expect(opened()).toBe(`${LIST_LEAST}px`)
+    list.closed.next()
+    // The field a little under the window's middle: a list as tall as the room above it does not
+    // fit under it, Material puts it above the field, and the list has that room.
+    const low = under(middle + 10)
+    expect(low.above).withContext('a list as tall as the room above does not fit under the field').toBeGreaterThan(low.toFoot)
+    expect(opened()).toBe(`${low.above}px`)
   })
 
   it('gives the open list its room again at a resize and at a scroll of anything but the list, and not after it has closed', () => {

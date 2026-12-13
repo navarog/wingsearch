@@ -13,12 +13,18 @@ export const LIST_GAP = 8
 
 /**
  * How tall the open list of a field may be, in px, by the room the window has `under` the field and
- * `above` it, up to what the list must not lie on. Where the room under the field is as much as
- * Material's own list is tall, the list has that room; with less, it has the larger of the two.
+ * `above` it, each up to what the list must not lie on. Where the room under the field is as much
+ * as Material's own list is tall, the list has that room; with less, it has the larger of the two.
+ *
+ * Material puts a list above its field only where the list does not fit under it, and to Material
+ * the room under a field goes down to the window's foot (`toFoot`), whatever stands there. So
+ * the list has the room above the field only where a list that tall does not fit under the field
+ * by that rule: where it would, it has the room under the field.
  */
-export function listRoom(under: number, above: number): number {
-  const room = under >= LIST_UNDER_FROM ? under : Math.max(under, above)
-  return Math.round(Math.max(LIST_LEAST, Math.min(LIST_TALLEST, room)))
+export function listRoom(under: number, above: number, toFoot = under): number {
+  const tall = (room: number) => Math.round(Math.max(LIST_LEAST, Math.min(LIST_TALLEST, room)))
+  if (under >= LIST_UNDER_FROM || above <= under) return tall(under)
+  return tall(above) > toFoot ? tall(above) : tall(under)
 }
 
 /**
@@ -42,11 +48,13 @@ export function rowLacks(top: number, bottom: number, rowTop: number, rowBottom:
  * The open list of a field is as tall as the window has room beside the field.
  *
  * Material's list has one height, 256px, wherever its field stands. A row of the bonus cards' list
- * is as tall as its card, so more room shows more than one row. But a list that opens upward grows
- * upward: over whatever stands above the field. So the list is given its height when it opens, and
- * again when the window or what the field stands in is scrolled or resized: the room under the
- * field, or the room above it up to the lowest thing that `appListRoom` names (a selector: what
- * stays in sight above the field, and what the list does not lie on).
+ * is as tall as its card, so more room shows more than one row. But a taller list lies on more of
+ * the page: one that opens upward grows upward, over whatever stands above the field, and one that
+ * opens under the field reaches down to whatever stays at the window's foot. So the list is given
+ * its height when it opens, and again when the window or what the field stands in is scrolled or
+ * resized: the room under the field, or the room above it, each up to the nearest thing that
+ * `appListRoom` names (a selector: what stays in sight above the field and under it, and what the
+ * list does not lie on).
  *
  * Where the list goes, under the field or above it, stays Material's to decide: under where it
  * fits there, else above. The height is chosen so that it fits where it goes.
@@ -62,7 +70,7 @@ export function rowLacks(top: number, bottom: number, rowTop: number, rowBottom:
   selector: 'mat-autocomplete[appListRoom]',
 })
 export class OptionListRoomDirective implements OnDestroy {
-  /** What stands above the field and the open list does not lie on, as a selector. */
+  /** What stays in sight above the field and under it and the open list does not lie on, as a selector. */
   @Input('appListRoom') clearOf = ''
 
   private readonly list = inject(MatAutocomplete)
@@ -127,13 +135,17 @@ export class OptionListRoomDirective implements OnDestroy {
     const field = this.host.nativeElement.closest('mat-form-field')?.querySelector('.mat-mdc-text-field-wrapper')
     if (!panel || !field) return
     const box = field.getBoundingClientRect()
-    // What the list must not lie on: the lowest foot above the field of what is named, and the window's top.
+    // What the list must not lie on: above the field the lowest foot of what is named, and the window's
+    // top; under the field the highest top of what is named, and the window's foot.
     let ceiling = 0
-    for (const above of Array.from(this.clearOf ? document.querySelectorAll(this.clearOf) : [])) {
-      const { bottom, height } = above.getBoundingClientRect()
-      if (height && bottom <= box.top) ceiling = Math.max(ceiling, bottom)
+    let floor = window.innerHeight
+    for (const thing of Array.from(this.clearOf ? document.querySelectorAll(this.clearOf) : [])) {
+      const { top, bottom, height } = thing.getBoundingClientRect()
+      if (!height) continue
+      if (bottom <= box.top) ceiling = Math.max(ceiling, bottom)
+      else if (top >= box.bottom) floor = Math.min(floor, top)
     }
-    const height = `${listRoom(window.innerHeight - box.bottom - LIST_GAP, box.top - ceiling - LIST_GAP)}px`
+    const height = `${listRoom(floor - box.bottom - LIST_GAP, box.top - ceiling - LIST_GAP, window.innerHeight - box.bottom)}px`
     if (panel.style.maxHeight !== height) panel.style.maxHeight = height
   }
 }

@@ -99,6 +99,7 @@ and each text saying whether it is English.
 `src/app/bonus-card-option/option-list-room.directive.spec.ts` holds the room of that list:
 as plain sums,
 how tall the list may be by the room under its field and above it,
+with something that stays at the window's foot and without,
 and what a row lacks to be whole in the list;
 and the directive on a stand-in for Material's list,
 with a field at the window's foot:
@@ -107,6 +108,9 @@ less the gap,
 the least and the tallest,
 nothing for a thing without a height or one that does not end above the field,
 the room under a field that has it,
+down to the highest thing it is told of under the field,
+nothing for such a thing without a height or one that begins under the window,
+the room above the field only where a list that tall does not fit under it,
 the room given again at a resize and at a scroll of anything but the list and not once the list has closed,
 and the list moved by what the row the keyboard came to lacks after Material's own scroll,
 down and up,
@@ -2588,6 +2592,7 @@ and what the count is told of it;
 the name of a row for a screen reader;
 and the open list keeping to its room,
 under the row with the count of cards and under the search row where it opens upward,
+and above the filters' foot where it opens under the field,
 with a list that is made taller than its room named.
 `e2e/egg-rows.spec.ts` holds a bird's card to laying its eggs two to a row (see "The tokens and the words of the new look"):
 for each number of eggs from three to six,
@@ -9804,13 +9809,30 @@ and the words of a step were broken on 37 cards.
   the larger of the room under the field and the room above it,
   440px at the most and 160px at the least (`listRoom()`).
   Where the list goes, under the field or above it, is still Material's to decide: under where it fits there, and above otherwise.
-  **Above the field the room ends 8px under the lowest of what `appListRoom` names**,
-  which is the search row and the row with the count of cards:
-  a list that opens upward grows upward,
-  and at 1280x800 a taller list lay across the row with the count.
-  The two are named by their selectors, `app-search .fieldrow` and `app-search .found`, and read when the list opens.
-  At 1280x800 the list is 327px tall and opens upward, with its top 8.5px under that row's foot; at 1920x1080 it is 306px, under the field; on a phone 390px wide it is 393px, under the field.
-  On the site before, a list of 256px lay 20px across that row in a window 1280x600.
+  **On either side of the field the room ends 8px before the nearest thing that `appListRoom` names**:
+  above the field the search row and the row with the count of cards,
+  and under it the filters' foot,
+  which stays at the window's lower edge where the filters stand in the list's place and at the sidebar's foot beside the list.
+  A list that opens upward grows upward, and at 1280x800 a taller list lay across the row with the count.
+  A list that opens under the field grows downward, and on a phone a list that reached to the window's lower edge lay across the button that shows the cards.
+  The three are named by their selectors, `app-search .fieldrow`, `app-search .found` and `app-search .dock`, and read when the list opens.
+  **To Material the room under a field goes down to the window's lower edge, whatever stays there.**
+  So the list has the room above the field only where a list that tall does not fit under the field by that rule.
+  Where it would fit there, Material would put it under the field, across the filters' foot, so the list has the room under the field.
+  At 1280x800 the list is 327px tall and opens upward,
+  with its top 8.5px under that row's foot;
+  at 1920x1080 it is 306px,
+  under the field;
+  on a phone 390px wide it is 331px,
+  under the field,
+  and ends 8px above the filters' foot.
+  On the site before, a list of 256px lay 20px across that row in a window 1280x600, and 19px across the filters' foot on a phone of 320x640.
+  **Where a window has less than the least on both sides of the field, the list lies on what it is told of.**
+  In a window 1024px wide and 400px tall the list is 160px tall and lies 43px across the filters' foot, where the list of 256px before it ended 77px under the window's lower edge.
+  On a phone that is held on its side Material lays the list out by a rule of its own,
+  from 8px under the window's top to the field's top,
+  across the search row,
+  as it did before (measured at 844x390, 667x375 and 568x320).
 - **The row the keyboard is on is whole in the list.**
   Material scrolls the list to the row an arrow key comes to by the row's place and height in whole pixels,
   and a row that is as tall as its text is seldom a whole number of pixels tall,
@@ -9821,9 +9843,15 @@ and the words of a step were broken on 37 cards.
   Such rows are there:
   in the list beside the filters the Japanese Cartographer's row is 351px tall,
   which is more than the list has at 1280x800 and at 1920x1080,
-  and at 320x640,
-  where the list is 291px tall,
-  the German Avid Asian Avian Admirer's and the Polish Rare Species Lister's are taller than the list as well.
+  and on a phone of 320x640,
+  where the list is 229px tall,
+  four or five rows of every language are taller than the list.
+  In English those are the three Rangers' rows,
+  by 2px,
+  and the Automa's Avid Asian Avian Admirer's,
+  by 8px:
+  each by less than the 12px a row keeps free under its texts,
+  so every text of them is in the list's view.
   The rest of such a row is reached by scrolling the list.
 - **A text added to a row** is a part of its own under the others, with `appEnglish`.
   The Karma spec holds a row's parts to the card's four,
