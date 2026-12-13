@@ -41,6 +41,12 @@
       "fits": "^wingsearch:language-files$",
       "readme": null,
       "note": "No walk meets this one: the app writes it only where a language's file cannot be fetched and the service worker still has the file under the language's former code (src/app/store/app.effects.ts)."
+    },
+    {
+      "kind": "sessionStorage",
+      "fits": "^wingsearch\\.new-version$",
+      "readme": "A note that the page loaded itself anew for a new version of the site: one entry of the tab's own storage, `wingsearch.new-version`, with which version it was, when, where the list stood and whether the search field had the keyboard; it is written when the page loads itself anew, is sent nowhere, and is gone when the tab is closed.",
+      "note": "No walk meets this one: the app writes it only when the service worker says that a new version is ready or that it cannot recover (src/app/new-version/new-version.service.ts), and e2e/new-version.spec.ts reads it there."
     }
   ],
   "walks": {
