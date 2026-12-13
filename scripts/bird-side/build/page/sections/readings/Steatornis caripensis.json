@@ -1,0 +1,1257 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird feeds at night, on fruit. Like a bat, it steers by echolocation, which few birds can do.",
+   "key_sha256": "ab9c9e2a27fad890381924815090a3dca58a4a52c5cd057ff3d36e0939163a4a",
+   "note": "The grounds say they are \"nocturnal feeders […]\" and \"navigate by echolocation […]\". The line only leaves things out.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "khz",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pitch of its clicks: about 2 kHz",
+   "key_sha256": "1c44caa2bae79d2993ef20a8413c1cc6f7db9470200d4f9f6b6c671903376d95",
+   "note": "The grounds say \"a high-pitched […]\". The figure, its unit and the hedge \"about\" all match.",
+   "rests_on": [
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other bird in the world flies, eats fruit and is active by night, all three.",
+   "key_sha256": "79395ccbe8721f0de20851c5ca55665d471c3a5b66630973faf5b4c56fb5fac6",
+   "note": "The grounds say \"the only nocturnal […] line restates this faithfully.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1921 book calls it “the Guacharo, or Oil-bird”: “strictly a bird of the night”, which “breeds only in the darkest caves”.",
+   "key_sha256": "fdef8982dc03a4adaf9f938ecc4a2dbe9675c8c304af2790102a69e33403a033",
+   "note": "Sharpe's Wonders of the Bird World is a 1921 book, and the quoted words \"the Guacharo, or Oil-bird\", \"strictly a bird of the night\" and \"breeds only in the darkest caves\" all stand in it.",
+   "rests_on": [
+    "H:s",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food by sight as well, with eyes specially fitted for that. When the light gets poor enough, it adds echolocation: a series of sharp clicks.",
+   "key_sha256": "48a3a61f40f25de81b6f23e062793b6a2f1379b29430560cebefb2de508425f2",
+   "note": "The grounds say \"specially adapted vision […]\" and \"supplement sight by […]\". The line carries this without loss.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its length: 40–49 cm",
+   "key_sha256": "6fe9a38d1191db34b8b114e9fa7a60ca624d977eb058f14477cf166d252ba921",
+   "note": "The sentence says only \"a large, slim […]\". It does not name the figure as length, though that is the usual reading.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 95 cm",
+   "key_sha256": "56e784ae613fab4f5eca7004447c82ae9a6ac35d18a8f6f42f9470c7c0a15b9a",
+   "note": "The grounds say \"with a wing […]\". The figure and what it measures match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "bristle",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bristles round its beak: up to 5 cm",
+   "key_sha256": "0eab9f8690e524a874260d5a351cf11960a314293a167501f9b419383ea2c3ed",
+   "note": "The grounds say \"rictal bristles up […]\". The hedge \"up to\" and the unit are kept.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "w-ad",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird’s weight: 350–475 g",
+   "key_sha256": "d72af0239b52147a947b1243c922ef98450b628f30ccb5277c16d05149e18d26",
+   "note": "The grounds say \"The adult weighs […]\". \"A grown bird\" is the adult, and the span matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "w-ch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A well-fed chick, before it flies: up to 600 g",
+   "key_sha256": "6a1be3a331d27d2cc3903073a6a8922a9b4822b025dea421960f99c7762c30cb",
+   "note": "The grounds say chicks \"can weigh ... up to 600 grams, when their parents […]\". \"Well-fed\", \"before it flies\" and \"up to\" carry the condition and the hedge.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A large, slim bird with a flattened, strongly hooked beak. Most of it is reddish-brown; white spots mark the nape and the wings.",
+   "key_sha256": "dfa0fc22f012e98249bb8fd37af1d292329427fbfc44ed95784aa5cc35cbb674",
+   "note": "Matches \"large, slim bird\", \"flattened, powerfully hooked, beak\" and \"mainly reddish-brown […]\"; \"most of it\" keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It needs two things: caves, where it breeds and often roosts, and forest with trees in fruit.",
+   "key_sha256": "7e53075cac312f9e50ee4e40ef19b02c83c6452dbf82e6e03fa514b74897eab8",
+   "note": "\"needing both caves […]\"; \"often roosts\" keeps \"frequently\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high it ranges, from sea level: 3,400 m",
+   "key_sha256": "85caafdb267b6f4e2ae37c512960242bd7f4b6259cf3e54879c0f82e2cba9f19",
+   "note": "\"They range from […]\": the number, the unit and the span all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where the fruit trees it wants are found but no fit caves, it will breed and roost in grottos and narrow gorges that have suitable shelves of rock.",
+   "key_sha256": "a9f47cd11ff96f32d765bb0807e819e387ff34ce9518c7ba9510730b0cacc44b",
+   "note": "\"Where suitable caves […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1921 book says that in some places people light a cave with torches on long poles. Then nests can be seen “at a height of fifty or sixty feet up”, some 15 to 18 metres, in holes like funnels at the top of enormous grottoes.",
+   "key_sha256": "1e9d1d9500be50786fc8a86a799580af8e448528710a715c8ad12509a5e37043",
+   "note": "The ground is Sharpe's 1921 book, p. 190: \"In some places the Indians illuminate the cave with torches fixed to long poles... fifty or sixty feet up, in funnel-like holes at the top of enormous grottoes\". \"People\" is a plainer word, and 15–18 m is a fair conversion of 50–60 ft.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a specialist: it eats fruit. It feeds on the oil palm’s fruits and on those of tropical laurels.",
+   "key_sha256": "690202dcde85278a97fa108ad307ace6c18b710f5da7767f4977013d5e07de61",
+   "note": "\"the oilbird is […]\". The line adds no \"only\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One survey, at the Cueva de los Guácharos in Colombia, counted 52 kinds of plants whose fruit it ate. It found a liking for oily fruit, rich in fats: mainly of palms and laurels.",
+   "key_sha256": "f6ac91086e416448410330c0d64f447be65972ec193acbe27513a12039da13ff",
+   "note": "\"A survey in […]\" and \"This mainly consists […]... and laurels\"; the hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s1",
+    "wp:Diet_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1921 book draws on Stolzmann, a naturalist who observed the bird in Peru. He says the birds seize the fruit in full flight, from the ends of the slender boughs it grows on.",
+   "key_sha256": "3cb589c8ea01db73c7e181de8e8e02d2db256752742b5cd8b8af5f35930f6c84",
+   "note": "The ground is the 1921 book: \"observations made by Dr. Stolzmann in Peru\", \"the last-named naturalist says that the fruit is seized by the birds when in full flight from the ends of the slender boughs on which it grows\".",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1921 book says old birds throw up the fruit stones when flying. Of nestlings it reports Stolzmann: they do it with no visible effort; the throat feathers stir slightly, the mouth opens gently, and the stone appears.",
+   "key_sha256": "885f9987fd652f56a4e2226f43b05aa12f51e483b294c938851ff33a0c2ef189",
+   "note": "The 1921 book, pp. 190–191, says \"The old birds throw up the stones when flying\" and \"Stolzmann says... the stones are thrown up by the nestlings without any apparent effort... a slight movement of the feathers of the throat, when the mouth is gently opened, and the stone appears\".",
+   "rests_on": [
+    "range1",
+    "food4"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In its roosting caves, seeds it has brought up often pile up on the floor. Now and then they sprout, but conditions in a cave do not let them mature.",
+   "key_sha256": "12597e59d0dd5b9cccdbe1948082dd35206484c959ec2554ed913c30638fdcfb",
+   "note": "\"seeds that they […]\"; the hedges \"often\" and \"sometimes\" are kept.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–4 eggs",
+   "key_sha256": "2fc044f412dbe81c82818412c40a7770a52f00f19f2cfb77aba3473c7b8cd310",
+   "note": "The sentence says \"2–4 glossy […]\" on the nest, which matches the number and the span.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "egg-l",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An average egg: the larger measure: 41.2 mm",
+   "key_sha256": "fb923a29caa20d4d26aef45a1ad60fa98e91009943fd71820df289b904cb16e4",
+   "note": "The eggs \"average 41.2 millimetres … by 33.2 millimetres\". 41.2 mm is the larger measure and an average.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "egg-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An average egg: the smaller measure: 33.2 mm",
+   "key_sha256": "441b487d5fff365423674859e31e05ba8f596e14e54a8b784a197a8fc5bcd6a2",
+   "note": "The eggs \"average 41.2 millimetres … by 33.2 millimetres\". 33.2 mm is the smaller measure and an average.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in colonies, in caves. The nest is a pile of droppings; usually there is water below it: the sea, or a stream.",
+   "key_sha256": "fb4f9ecb7369678351de26919bd300a5bd807056610ee96ae5d53c4c9ff9d7b0",
+   "note": "\"Colonial cave nesters\" and \"a heap of […]\" are given, and the line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1921 book calls the nest mud-built: a hard structure, shaped like a cheese.",
+   "key_sha256": "6d59c5c4ddf68e09076c2ec438b16416fcbef3ed0b66d95fd9c752cb921a1a4a",
+   "note": "The 1921 Sharpe book speaks of \"the mud-built nest\" and \"a hard structure in shape resembling a cheese\". The kind of source and the year are right.",
+   "rests_on": [
+    "nest3",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are glossy white when laid and soon get stained brown. They are rounded, but the smaller end is distinctly pointed.",
+   "key_sha256": "e1344cf9b1ee19c9e799c7661d4597d66111cc17c767b91a5fb0c6ba088c6e95",
+   "note": "\"Glossy white eggs … which soon become […]\" and \"rounded but with […]\" carry the whole line.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By day oilbirds rest on the ledges of a cave. At night they leave it and look for fruit outside.",
+   "key_sha256": "5ddbf7909a36ba9442c221c9fce5428be969f44b6ace529c7e78ac36d17a5115",
+   "note": "\"During the day […].\"",
+   "rests_on": [
+    "wp:Biology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its long wings let it hover and twist in flight, so that it can steer through the narrow places of its caves. Its feet are small and nearly useless, except for clinging to upright surfaces.",
+   "key_sha256": "47234d2861a7fcffca7a22f3b5f308a290ef9981615a3b65732dfb80fb093db7",
+   "note": "\"Capable of hovering […]\" and \"small and almost […]\" carry the line.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Besides the clicks, oilbirds give various harsh screams inside their caves. Someone coming in with a light sets them off most of all.",
+   "key_sha256": "22259bc294e28f2ee5fbed96397d7f310269b6c09a3e25793d06334397d0e3a6",
+   "note": "The source says entering with a light […]\" the calls. The line's \"most of all\" can be read as a superlative, ranking the light above every other cause, which the source does not say.",
+   "rests_on": [
+    "wp:Description/p5/s1",
+    "wp:Description/p5/s2"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1921 book: when scared, the birds fly round and round the cave, or hide in recesses of the rocks, and from there “call to each other with plaintive cries”.",
+   "key_sha256": "0de9625c012442de6271e535feee9645c2f404656fd1cbcdd3361fcca6bc58f5",
+   "note": "The 1921 Sharpe book says \"When scared, the birds fly round and round the cave, or hide in the recesses of the rocks, whence they call to each other with plaintive cries\". The line follows it and quotes it rightly.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two lands are filled for a 1921 book: the island of Trinidad, where it says the bird is chiefly known, and Peru, where it says a naturalist made his observations of the bird. Peru is filled whole.",
+   "key_sha256": "a71fc122da045b4c791028e1e77ec90b5efa54b83925c0c26c1cdd15158870dc",
+   "note": "The legend fills Trinidad (main part) for “principally known as an inhabitant of the island of Trinidad” and Peru for “the observations made by Dr. Stolzmann in Peru”. The line reports both correctly and says Peru is filled whole, as the map shows. The book names Peru only as the place of Stolzmann's observations of the fruit stones, and the line says just that.",
+   "rests_on": [
+    "name1",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found in the north of South America, the island of Trinidad included. Its lands are Brazil, Bolivia, Peru, Ecuador, Colombia, Venezuela and Guyana, with Trinidad and Tobago.",
+   "key_sha256": "db115dbff4848f77b4740ad2daaa45eeca4dca2a19c8d109d5097922693b96f5",
+   "note": "“found in the […]” and “ranges from Guyana […]” carry both sentences.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1921 book knows it chiefly as “an inhabitant of the island of Trinidad”, which had sent the British Museum most of its specimens.",
+   "key_sha256": "9229cd49331730af5ec245c3cb4c033b7b2edf496c447eaae2a824da347a0766",
+   "note": "“principally known as an inhabitant of the island of Trinidad, whence the British Museum has received most of its specimens” (Sharpe, 1921) carries the line, and the source kind and year are right.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over part of its range it migrates with the seasons: it leaves its breeding caves to look for trees in fruit.",
+   "key_sha256": "bc041f75744eec57e8f8d3f210df7f34fb52b25781e0b52a9d42324c302a682f",
+   "note": "“a seasonal migrant […]”: “over part of its range” keeps the hedge “some”.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As of 2021, the IUCN counts the species as Least Concern.",
+   "key_sha256": "dd470f6fc8b1e08eaaefc1f3d4aebcaeb26d75ea348ead64b0af1fcaf9e78ae7",
+   "note": "“classified as 'Least […]” carries the line.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds in all, an estimate: 20,000–50,000 birds",
+   "key_sha256": "d51be02f7833671842320dd7049781ff0ae56167369a5000832196a7d4da0dd4",
+   "note": "“estimated to be […]”: the line keeps the span and the estimate, and “grown birds” renders “mature individuals”.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "cave",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Guácharo Cave may hold, by some estimates, at least: 15,000 birds",
+   "key_sha256": "db0bef62fee22dfd932ab123b3fe2e8ec26c181bdf881a7be67b572245a8b7c9",
+   "note": "“according to some […]”: the line keeps “may”, “some estimates” and “or more” (as “at least”).",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Guácharo Cave was the first national monument of Venezuela, and a national park has it as its centrepiece.",
+   "key_sha256": "e5afa24f684ad2e27f7312d7efee1f139ee9dbbed5d1cd80944c43281cbcdea4",
+   "note": "“The Guácharo Cave […]” carries the line.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Cueva de los Guácharos of Colombia has also given its name to a national park.",
+   "key_sha256": "256aa38e32632974492db63bbcbe633d40fda27a388bb0c5c520d3cf3e3a0e00",
+   "note": "“Colombia also has […]\"” carries the line; leaving out the place near the Ecuador border is no fault.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "About 130 oilbirds live in Dunston Cave, at Trinidad’s Asa Wright Nature Centre.",
+   "key_sha256": "824eca34e43de5b327d09230c8003b3958b0715ca0f4ce96a69a6e14198ce092",
+   "note": "“Dunston Cave, at […]” carries the line, and “about” is kept.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Do oilbirds ever see daylight? People once thought not. Then birds that were not breeding were given loggers: they roosted just one night in three in a cave or other rock shelter, and the other nights in trees.",
+   "key_sha256": "bbf3faf9a160b298f92cb3c8aa05a0d5f02955b8ea17882cf45a2a62356237f7",
+   "note": "The grounds say it 'was once […]'. GPS/acceleration loggers showed non-breeding birds roosted 'in caves […]'.",
+   "rests_on": [
+    "wp:Biology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eyes are small, yet their pupils are relatively large, and no bird’s eye can gather more light.",
+   "key_sha256": "26badcd50d958c6aea580ec55ee63f4b0e708133e9c26be57fa1e7afc7a77767",
+   "note": "The grounds say 'eyes are small […]'.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The retina of its eye is mostly rod cells, packed more densely than in the eye of any other animal with a backbone. The rods lie in layers: no other bird has that, but deep-sea fish do.",
+   "key_sha256": "abb0ab230efdd89a2214fbcf9ebf7670dc93c652b2be3bca34b623265e33092d",
+   "note": "The grounds say the retina is […]', with 'the highest density […]'. The rods are 'organised in […]'.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fossils suggest that its family once lived more widely around the globe. The first oilbird fossil to be described came from Wyoming, and another species has been found in France.",
+   "key_sha256": "ce52ad6e9cba3229a9af67a6cef99c669859e848c45ca4cbace0b7984fda3c5a",
+   "note": "The grounds say the family was 'once more widely […]' and the 'first fossil […]'. 'Another species… has been discovered […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s5"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name oilbird goes back to an old practice: people caught the chicks and boiled them down to make oil.",
+   "key_sha256": "2202e3d90c35269fd58a18a272fb48600ff5b4b78e57534f9bbf1eaebbb837b1",
+   "note": "The grounds say the name comes from the […]'.",
+   "rests_on": [
+    "wp:Etymology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1921 book tells of huts of palm leaves built near the entrance of the cave, and of the nestlings’ fat melted down in clay pots. The “oil season” fell about midsummer, and the fat was known as “Guacharo butter”.",
+   "key_sha256": "bf77869067197072c81d873494c8889bd088de292a3b71186481001a6869bade",
+   "note": "Sharpe's 1921 book, p. 190, names 'huts of palm-leaves near […] of the cave' and 'melting down the fat of the nestlings in clay pots'. It says the 'oil season… takes place about midsummer' and 'the fat is known as \"Guacharo butter\"'.",
+   "rests_on": [
+    "name2",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Steatornis means “fat bird”, because the chicks are so fat. Caripensis means “of Caripe”: in that town in Venezuela the bird was classified by science in 1799.",
+   "key_sha256": "11ec2bc44d58d385a32124ee0729cf4ed8026b7bbf253eb14486572710feb139",
+   "note": "The grounds say 'caripensis means \"of […]'.",
+   "rests_on": [
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of a 1921 book was sent a young bird from the caves of Trinidad: “such a mass of yellow oily fat” that it took him some little time to find the bird itself.",
+   "key_sha256": "79b078b082294e3f89f9769d44c7b7801e8ace1fbda3a043f2bf5ae33fd17aaf",
+   "note": "Sharpe's 1921 book says the young bird 'sent me… from the caves of Trinidad was such a mass of yellow oily fat'. It adds that 'it was some little time before I could find where the bird itself was concealed'.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Spanish it is a guácharo or a tayo; both words are of indigenous origin.",
+   "key_sha256": "d49f46b7b0d67a60a5065fa7f2430f3659e6cf58344c842eb481ca4daee34dbe",
+   "note": "The grounds say it 'is called a […]'.",
+   "rests_on": [
+    "wp:Etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Little devil” was a name people on Trinidad sometimes gave it, in French: diablotin. Presumably its loud cries earned it.",
+   "key_sha256": "dbed3aa19363ab0330edfbaa386f865976be9b98f24501baa7e7f5080a27eb2d",
+   "note": "The grounds say 'In Trinidad it […]'. The line keeps both 'sometimes' and 'presumably'.",
+   "rests_on": [
+    "wp:Etymology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus, its family and its order each hold just this one living species.",
+   "key_sha256": "6f26071b5f12ef2e19d35a5f164f5570bcc31755a48fefba15f04060d39b82de",
+   "note": "The grounds say \"the only living […]\", and the line says just that.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick can weigh considerably more than a grown bird, when its parents bring it plenty of fruit.",
+   "key_sha256": "a4bebc10a6d7d6290c3c88fb661cc4fe6b42eda7b2572e93feb5c7edee04aec8",
+   "note": "The grounds say \"chicks can weigh […]\". The line drops \"before they fly\" but adds nothing and keeps \"can\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”.",
+   "key_sha256": "8f0fdf9bbdd896c4803b1b782cda0582a47a03b96f30ad14080529778eb8d3f8",
+   "note": "The reader judged the cherry picture a \"stand-in\" for the word \"fruits\", and the line says only that it stands for fruits.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Trinidad and Peru are filled from a book of 1921; Tobago, Guyana, Brazil, Bolivia, Ecuador, Colombia and Venezuela for a sentence of Wikipedia’s, each whole. South America is not filled as a whole: the first line below speaks of its north. Wyoming and France, named under Fun facts for fossils, are no places of the living bird.",
+   "key_sha256": "ceb893e7c94af829eee66bff88aee255790f2704db405a46305dc1f29443dd67",
+   "note": "The note matches the map: \"Trinidad (main part), Peru\" from the 1921 book, and the other lands each whole from \"ranges from Guyana […]\". It rightly calls Wyoming and France fossil sites only, and the lead does say \"northern areas of […]\".",
+   "rests_on": [
+    "name1",
+    "food2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s5"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The numbers of the species are stable.",
+   "key_sha256": "ef7257b8f2c0156a47303740cfced61ee84085c011ee2c434c3922b4aaa0bf8f",
+   "note": "The grounds say \"with a stable population\" (IUCN, as of 2021). Leaving out the year is an omission, not a fault.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “principally known as an inhabitant of the island of Trinidad”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "02dbc26be1c1b5e796d9234e437aeeb546f49bdd263055e4dce77577f0bd9c1a",
+   "note": "The book says \"principally known as an inhabitant of the island of Trinidad\", so it names Trinidad as a place where the bird is found, which carries \"Lives\".",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Peru” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the observations made by Dr. Stolzmann in Peru”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d8674a1c68ddae939a1b260db74d14017c630c1da6c1e09370eab91c2213d773",
+   "note": "The book names Peru only as the place of \"the observations made by Dr. Stolzmann\" on rejected Nectandra stones. It implies but does not plainly say that the bird is found in Peru.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Guyana” is filled and listed under “Lives”, for these words of Wikipedia’s: “Guyana”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "065140614fd77defc180e973066dff3acd8a01500b2a5a9f910b29f9a97c12fa",
+   "note": "The sentence \"The oilbird ranges […] ... to ...\" names Guyana as part of the bird's range, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tobago” is filled and listed under “Lives”, for these words of Wikipedia’s: “Tobago”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "349f780c57fd0b2e5e23f8851f8fe333cf9bab2f52acc288eb3a59ecc6308112",
+   "note": "The sentence says the oilbird \"ranges […]\", naming Tobago as part of its range with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Venezuela”, “Colombia” and “Ecuador” are filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela, Colombia, Ecuador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b7c3267bf88c7e17de404f8cb9f229301de71d43e85d5bf5bcf667c2cce1ae96",
+   "note": "The sentence says the oilbird ranges \"to Venezuela, Colombia, Ecuador\", which names each land as part of its range, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Bolivia” and “Brazil” are filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia and Brazil”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "11edabe3e572e732565c0fb484cc261c4997b9c2a283b6dcf7e8ed8f7ecc14c4",
+   "note": "\"The oilbird ranges from ... to Venezuela, Colombia […]\" names both lands as part of the bird's range, with no hedge, so filling them under Lives is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "High-pitched, and people can hear them.",
+   "key_sha256": "318d67f8f7bbe7a9943a91bfd55eb9686ef5488399f13deca688463a2c9a8671",
+   "note": "\"a high-pitched […]\" carries both \"high-pitched\" and \"people can hear them\".",
+   "rests_on": [
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Finding its way like a bat",
+   "key_sha256": "c1c17e1341270e6e63262b227582b16070bb3d53afbe70984e331975d54a1b59",
+   "note": "\"they navigate by […]\" carries the title. The title claims nothing more of the lines under it.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s7",
+    "wp:lead/p1/s4",
+    "H:s",
+    "name1",
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "03d18ddd1e85e770b53c661e246be383afd0f72742e99f404f808467782b150f",
+   "note": "What stands under the title is the length, wing span, bristle length, weights, beak and colouring (\"large, slim bird […]\", \"mainly reddish-brown\"). All of it is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "\"The game card: nest: wild.\" The words only introduce what the card prints and claim nothing beyond it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "7a2977c03461f67d7ada5a7bed47b46eb66d4e542b2bb102dd6f016d1a3e3a76",
+   "note": "What stands under the title is resting on ledges and leaving at night, flight and feet, and the screams and \"plaintive cries\". These are behaviour and voice, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Biology/p1/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p5/s1",
+    "wp:Description/p5/s2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its size: 40–49 cm",
+   "key_sha256": "113d6b2c54fd92054fa84a2b042844fde5cc39cec82d1e33dfbc9be93fd9a09c",
+   "note": "The sentence gives \"a large, slim […]\". The figure, its unit and its span match, and \"size\" fairly names the bird's measure, not the wing span.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Besides the clicks, oilbirds give various harsh screams inside their caves. A light brought into the cave provokes them especially.",
+   "key_sha256": "e15b6e693e7d4ab3c32a1c1efba582ae9aad4141db17a3011590323ae3bb63ed",
+   "note": "This follows \"In addition to clicks… a variety of […]\" and \"Entering a cave […]\". The line drops only the dusk detail, which is allowed.",
+   "rests_on": [
+    "wp:Description/p5/s1",
+    "wp:Description/p5/s2"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "One land is filled for a 1921 book: the island of Trinidad, where it says the bird is chiefly known. The book also tells of a naturalist’s observations in Peru; Peru is filled for a sentence of Wikipedia’s, not for the book.",
+   "key_sha256": "2eab20aa8ea81d2a75cd00ad87c3ecdb2a00189bf2b7765aa5aaf4ec0d4472f3",
+   "note": "The book says \"principally known as an inhabitant of the island of Trinidad\" and tells of \"the observations made by Dr. Stolzmann in Peru\". The legend gives Trinidad (main part) for the book's words and Peru for Wikipedia's words.",
+   "rests_on": [
+    "name1",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Trinidad is filled from a book of 1921; Tobago, Guyana, Brazil, Bolivia, Peru, Ecuador, Colombia and Venezuela for a sentence of Wikipedia’s, each whole. South America is not filled as a whole: the first line below speaks of its north. Wyoming and France, named under Fun facts for fossils, are no places of the living bird.",
+   "key_sha256": "0d333cb9a1378bf2a812fac18048edf4133a0cd8fd526773d507c5e6b88130dd",
+   "note": "The legend shows Trinidad (main part) from the 1921 book and the other eight lands from the Wikipedia range sentence. The opening line speaks of \"northern areas of […]\", and Wyoming and France are named only for fossils.",
+   "rests_on": [
+    "name1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s5"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the areas “Venezuela”, “Colombia”, “Ecuador […]” are filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela, Colombia, Ecuador […]”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "923b2c3a7d577c1289051412fa47ad9b534be05090b1ec219d0db45d24a94f88",
+   "note": "\"The oilbird ranges […]\" names each land plainly as part of its range, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "a484c5a348a019ddcc844e3d28dd2f9d860b8d050dca4f2bf57b7cbd630e53e4",
+   "note": "Under the title stand resting by day, flight in caves, harsh screams and \"plaintive cries\", which are behaviour and voice. The line on the feet is partly anatomy, but it speaks of their use for \"clinging to […]\".",
+   "rests_on": [
+    "wp:Biology/p1/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p5/s1",
+    "wp:Description/p5/s2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "One land is filled for a 1921 book: the island of Trinidad, where it says the bird is chiefly known. The book also tells of a naturalist’s observations in Peru; Peru is filled for a sentence of Wikipedia’s, not for the book.",
+   "key_sha256": "3a976a88be6634f0dc46c3c1baf4f0f1d8cf7b1aa98303f51be7b6a55b8c4b62",
+   "note": "The 1921 book says it \"is principally known as an inhabitant of the island of Trinidad\" and tells of \"the observations made by Dr. Stolzmann in Peru\". The legend fills Peru for Wikipedia's words \"Venezuela, Colombia, Ecuador […]\", not for the book.",
+   "rests_on": [
+    "name1",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Trinidad is filled from a book of 1921; Tobago, Guyana, Brazil, Bolivia, Peru, Ecuador, Colombia and Venezuela for a sentence of Wikipedia’s, each whole. South America is not filled as a whole: the first line below speaks of its north. Wyoming and France, named under Fun facts for fossils, are no places of the living bird.",
+   "key_sha256": "67f7091dd957806a797b682dd60011f582335124afae6e50e2f07858c6f32dd8",
+   "note": "Trinidad rests on the book's \"principally known as an inhabitant of the island of Trinidad\", and the other lands on \"ranges from Guyana […]\" is not a whole-continent fill, and Wyoming and France are named only for fossils.",
+   "rests_on": [
+    "name1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s5"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the areas “Brazil”, “Bolivia”, “Peru”, “Ecuador”, “Colombia” and “Venezuela” are filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela, Colombia, Ecuador, Peru, Bolivia and Brazil”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fe11b819c9da8035001d350fc6db9ef2090d8865d5bce720b28d4c4eec10b68c",
+   "note": "\"The oilbird ranges from ... to Venezuela, Colombia […]\" names these lands as the bird's range, without a hedge or a cut-off population.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "A 1921 book calls it “the Guacharo, or Oil-bird”: “strictly a bird of the night”, which “breeds only in the darkest caves”.",
+   "key_sha256": "bf4b8e579bdc09cc3852e64bc6257a8cdd3376b37f99b91848acefbb4eca40c9",
+   "note": "The book's words are \"This is the Guacharo, or Oil-bird\" and \"strictly a bird of the night, breeds only in the darkest caves\". Both are quoted faithfully.",
+   "rests_on": [
+    "H:s",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "A 1921 book says that in some places people light a cave with torches on long poles. Then nests can be seen “at a height of fifty or sixty feet up”, some 15 to 18 metres, in holes like funnels at the top of enormous grottoes.",
+   "key_sha256": "66b31a273bd0fde453f70330dde111d796d5d95d561b1b8a71c27367a7ec9ebc",
+   "note": "The book says \"Indians illuminate the cave with torches fixed to long poles\" and nests are seen \"at a height of fifty or sixty feet up, in funnel-like holes at the top of enormous grottoes\". \"People\" is a plainer word, and 15–18 m matches 50–60 feet.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "A 1921 book draws on Stolzmann, a naturalist who observed the bird in Peru. He says the birds seize the fruit in full flight, from the ends of the slender boughs it grows on.",
+   "key_sha256": "378866b8e1675eedee7be974d9c0fa7f735473ab19ee748d497b2aa6b3262823",
+   "note": "The book says \"observations made by Dr. Stolzmann in Peru\" and calls him \"the last-named naturalist\". It says \"the fruit is seized by the birds when in full flight from the ends of the slender boughs on which it grows\".",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "A 1921 book says old birds throw up the fruit stones when flying. Of nestlings it reports Stolzmann: they do it with no visible effort; the throat feathers stir slightly, the mouth opens gently, and the stone appears.",
+   "key_sha256": "0643b626c2eec38d07ffd0ca922e27d2e2f3c2ee1f8dce4dfb47c6727f370dab",
+   "note": "The book says \"The old birds throw up the stones when flying\". It says the stones are thrown up \"by the nestlings without any apparent effort\", with \"a slight movement of the feathers of the throat, when the mouth is gently opened, and the stone appears\". Both are rendered faithfully.",
+   "rests_on": [
+    "range1",
+    "food4"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "A 1921 book calls the nest mud-built: a hard structure, shaped like a cheese.",
+   "key_sha256": "94e96a19371680357748e0d6e5da95868b997e0675afaa5ead34e13035bc24a6",
+   "note": "The book's words are \"the mud-built nest\" and \"a hard structure in shape resembling a cheese\".",
+   "rests_on": [
+    "nest3",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "A 1921 book: when scared, the birds fly round and round the cave, or hide in recesses of the rocks, and from there “call to each other with plaintive cries”.",
+   "key_sha256": "4b9eb25ec7f034a99284dea7db7367dddd70414dcc78878877a02ae52665b697",
+   "note": "The line matches the sentence nearly word for word: \"When scared, the birds fly round and round the cave, or hide in the recesses of the rocks, whence they call to each other with plaintive cries.\"",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "One land is filled for a 1921 book: the island of Trinidad, where it says the bird is chiefly known. The book also tells of a naturalist’s observations in Peru; Peru is filled for a sentence of Wikipedia’s, not for the book.",
+   "key_sha256": "02368ed6f7ab2c844618a28bc24cf68ea67f47b797050a4f91e5ad9ac7569744",
+   "note": "The legend fills Trinidad (main part) under the book's words \"principally known as an inhabitant of the island of Trinidad\". It fills Peru under Wikipedia's words \"Venezuela, Colombia, Ecuador […]\". The book names Peru only for Stolzmann's observations, so the line's account matches the legend and the grounds.",
+   "rests_on": [
+    "name1",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "A 1921 book knows it chiefly as “an inhabitant of the island of Trinidad”, which had sent the British Museum most of its specimens.",
+   "key_sha256": "2ccf7ebb6b6766245d4ce80b77899a5543b750706a6e8d1878a31b9f138e0a6d",
+   "note": "The book says \"principally known as an inhabitant of the island of Trinidad, whence the British Museum has received most of its specimens\".",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "A 1921 book tells of huts of palm leaves built near the entrance of the cave, and of the nestlings’ fat melted down in clay pots. The “oil season” fell about midsummer, and the fat was known as “Guacharo butter”.",
+   "key_sha256": "e24d0fbbc4bcde69831fe70396bc3849336636389804a2fbb8fed8fed37178f9",
+   "note": "The book's words are \"building their huts of palm-leaves near […] of the cave, and melting down the fat of the nestlings in clay pots\" and \"The 'oil season' ... takes place about midsummer, and the fat is known as 'Guacharo butter'\". The line keeps the hedge \"about\".",
+   "rests_on": [
+    "name2",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "The writer of a 1921 book was sent a young bird from the caves of Trinidad: “such a mass of yellow oily fat” that it took him some little time to find the bird itself.",
+   "key_sha256": "af6bbcfaaa0e3694df5b022f152d8733631fc8550affc0ed75c4efd0f0014a9c",
+   "note": "The book says \"The young bird sent me ... from the caves of Trinidad was such a mass of yellow oily fat, that it was some little time before I could find where the bird itself was concealed\".",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "4003",
+   "verdict": "true",
+   "line": "Trinidad is filled from a book of 1921; Tobago, Guyana, Brazil, Bolivia, Peru, Ecuador, Colombia and Venezuela for a sentence of Wikipedia’s, each whole. South America is not filled as a whole: the first line below speaks of its north. Wyoming and France, named under Fun facts for fossils, are no places of the living bird.",
+   "key_sha256": "8b2965be8d9d729bef3cf0c87c288c4af78017dbed35578af480b0b6269e63d7",
+   "note": "The map lists Trinidad (main part) under Lives for the 1921 book's \"inhabitant of the island of Trinidad\". It fills Tobago, Guyana, Venezuela, Colombia, Ecuador […] for the \"ranges from…\" sentence, each whole as T4/T5 rule; Ecuador whole holds the Galapagos (T14). Wyoming and France stand in the article only for fossils, so leaving them out is right.",
+   "rests_on": [
+    "name1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s5"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "4003",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “principally known as an inhabitant of the island of Trinidad”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "010051995a558807efbea7fae412069f54a7f4845e64e600edde4540e9460cbc",
+   "note": "The book says the bird is \"principally known as an inhabitant of the island of Trinidad\": it is found there, which is what \"Lives\" means. The area is the island itself, Trinidad's main part, and T7 does not apply because Wikipedia names Trinidad too.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "4003",
+   "verdict": "true",
+   "line": "Finding its way like a bat",
+   "key_sha256": "7359a2538fbf36a478d757d9abb0801215c26f0d205bb2fe6c39dbaf4518b420",
+   "note": "\"they navigate by […]\" carries the title, which claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s7",
+    "wp:lead/p1/s4",
+    "H:s",
+    "name1",
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Steatornis caripensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "4003",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "c7c7703b76f78c62c1c821e6564b5ada97a071bfd5635b79bd627893dfb6e2c9",
+   "note": "What stands under the title is behaviour (resting on cave ledges by day, flight, use of the feet) and voice (harsh screams, the 1921 book's \"plaintive cries\"), so the title fits and claims nothing more.",
+   "rests_on": [
+    "wp:Biology/p1/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p5/s1",
+    "wp:Description/p5/s2",
+    "voice1"
+   ]
+  }
+ ]
+}

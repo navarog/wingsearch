@@ -1,0 +1,678 @@
+{
+ "bird": "Rupornis magnirostris",
+ "slug": "roadside-hawk",
+ "name": "Roadside Hawk",
+ "sources": {
+  "wikipedia": "Roadside_hawk",
+  "wikidata": "Q426708"
+ },
+ "why": [
+  "The article opens by saying how common this hawk is, and the old book reports the same of Brazil, so the lead is that: often the commonest bird of prey, with its length and weight beside it. The page has no picture, because the packet names no figure of the book.",
+  "The book (Sclater and Salvin, 1869) does not speak of the whole species: its account is of the birds of Brazil, which it counts as a species of their own under the name Asturina nattereri. Every line that rests on it says so, and what the two writers pass on from others (Prince Max., Natterer) is told as reported."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Often the commonest raptor where it lives",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A vocal hawk, and a fairly small one for a bird of prey. Where it lives, it is often the commonest raptor.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "31–41",
+        "unit": "cm",
+        "as": "31–41 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "wt",
+        "fig": "250–300",
+        "unit": "g",
+        "as": "250–300 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1869 book tells of the Brazilian birds it calls Asturina nattereri. It reports Prince Max. of Neuweid: this hawk was one of the commonest birds of prey in every province of Brazil he visited.",
+      "on": [
+       "food1",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "sz1",
+      "say": "Male and female are similar, except in size: he is about 20% smaller than she is.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In most subspecies the tail is crossed by four or five bars of grey, and the underparts and the lower part of the breast have brown and white barring.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "It is mainly brown or mainly grey, depending on the subspecies. Twelve are usually recognised, and their plumage differs a good deal.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A grown bird has whitish or yellow eyes. A young one is browner, and often has a white stripe over the eye and dark streaks running down the upper breast.",
+      "on": [
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "An 1869 book counts the Brazilian birds it calls Asturina nattereri as a species apart. It says they may easily be told from the Guianan bird by the rich rufous colour underneath, above all on flanks and thighs.",
+      "on": [
+       "size21",
+       "H:s",
+       "range1",
+       "voice3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is well suited to most kinds of country within its range. Dense rainforest may be the one exception.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1869 book says the Brazilian birds it calls Asturina nattereri appear to frequent most parts of the country that are varied with bushes, woods and roads.",
+      "on": [
+       "food2",
+       "H:s",
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "It reports from Prince Max. of Neuweid that the Brazilian birds it calls Asturina nattereri were met with in open districts as well as in forests.",
+      "on": [
+       "food1",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "small mammals"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, and a rat for “small mammals”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mostly it eats small mammals, squamates and insects. Among the mammals are young common marmosets and other small monkeys like them, and those it hunts quite often.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It takes small birds as well, though the white-tailed hawk and the aplomado falcon take them far more often than it does.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1869 book, on the Brazilian birds it calls Asturina nattereri: in the crop Prince Max. usually found grasshoppers, and the remains of birds, mice and other small mammals.",
+      "on": [
+       "habitat1",
+       "H:s",
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–2",
+        "unit": "eggs",
+        "as": "one or two eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "37",
+        "unit": "days",
+        "as": "around 37 days",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is bulky, made of sticks and lined with leaves, and sits in a tree near its top.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Sitting on the eggs starts once the first egg has been laid.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It regularly uses “still hunting”, waiting patiently for prey. When it hunts from a perch, it drops or glides down from its high place to catch its prey.",
+      "on": [
+       "wp:Hunting/p1/s1",
+       "wp:Hunting/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Most tries made this way succeed, though how well its hunting goes depends on the habitat.",
+      "on": [
+       "wp:Hunting/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "An 1869 book says the Brazilian birds it calls Asturina nattereri may often be seen perched on a branch of a moderately sized tree, watching for prey.",
+      "on": [
+       "food2",
+       "H:s",
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Its call is a squeak: piercing, and very high in pitch.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "An 1869 book reports that the flight and cry of the Brazilian birds it calls Asturina nattereri are stated to resemble the European Buzzard’s.",
+      "on": [
+       "voice2",
+       "H:s",
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "It often soars, yet it does not hover. On the wing its rather long tail and its wings, short out of proportion, mark it out.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "BRA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Natterer collected a large number of this species in various parts of Southern and Inner Brazil",
+       "to": "Natterer collected a large number of this species in various parts of Southern and Inner Brazil"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "the specimens referred to as obtained by him at Barra do Rio Negro",
+       "to": "more probably referable to the true A. magnirostris"
+      },
+      "why": "the book refers the birds from that place more probably to the true magnirostris, not to the species of its account, and no area of the map’s set has the place’s name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Brazil is filled whole, though the book speaks of its southern and inner parts. Barra do Rio Negro, which it also names, is not drawn.",
+    "on": [
+     "range1",
+     "H:s"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "HND",
+      "SLV",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": "ARG",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "northeastern parts of Argentina"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Brazil is filled whole from a book of 1869, whose words are “Southern and Inner Brazil”, said of the Brazilian birds it calls Asturina nattereri. Mexico, seven lands of Central America and Argentina are filled for sentences of Wikipedia’s, each whole, though Argentina’s sentence names only its north-east. The rest of South America is not filled: the sentence that gives the bird most of the continent east of the Andes names no single land of it. Guiana is not filled: the book names it as the home of the other bird, which it tells apart from the one of its account. Texas is not filled: vagrants turn up there now and then. Barra do Rio Negro is not drawn: the book thinks its birds more probably of another species. Europe, which stands only in another bird’s name, is not filled.",
+    "of": [
+     "map1",
+     "nd1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "look3",
+     "beh3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range starts in Mexico and runs on through Central America into South America.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "rng-wp",
+      "wpq": "wp:Distribution_and_habitat/p1/s1",
+      "from": "most of South America",
+      "to": "Andes Cordillera"
+     },
+     "lead_in": "How much of South America, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In South America it lives from the Caribbean coast in the north down to the north-east of Argentina.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Vagrants turn up in Texas now and then.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Wikipedia’s article calls it common all through its range.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It has become a town bird too. In various cities of its range it is possibly the hawk seen most, or perhaps just the easiest to notice.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Rupornis, the name of its genus, is put together from Ancient Greek words for “dirt” or “filth” and for “bird”.",
+      "on": [
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "At nesting time it gets aggressive: it has been recorded attacking people who passed near the nest.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Mixed-species flocks that it meets while it hunts in open cerrado country are not especially wary of it. They keep an eye on it, but hold it hardly more of a danger than the tiny American kestrel.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Johann Friedrich Gmelin, a German naturalist, formally described it in 1788, under the name Falco magnirostris.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The word magnirostris joins the Latin for “great” with a word for “billed”, and its beak is indeed rather large.",
+      "on": [
+       "wp:Taxonomy/p1/s6",
+       "wp:Description/p1/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Now it is usually put in Rupornis and not in Buteo. Johann Jakob Kaup introduced that genus in 1844, and this hawk is its only species.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1869 book by P. L. Sclater and Osbert Salvin heads its account “Asturina nattereri (Natterer’s Buzzard-Hawk)”. The two writers gave that name to birds from southern and inner Brazil, which they held a species apart from the Guianan bird; for that one they kept the name magnirostris.",
+      "on": [
+       "H:s",
+       "size21",
+       "range1",
+       "voice3"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "The two writers say they called the Brazilian birds of their account nattereri after the naturalist who first appreciated how the two species differ.",
+      "on": [
+       "voice3",
+       "H:s",
+       "range1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "It is smaller than the hawks of the related genus Buteo, though two of them are only slightly larger.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "a comparison with birds the page does not otherwise name; the length and the weight say how big it is"
+  },
+  {
+   "say": "A touch of rufous, a light reddish-brown, is fairly often seen on its wings, most of all in flight.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "Size and look has its four tiles; the book’s line already tells of rufous, on the Brazilian birds"
+  },
+  {
+   "say": "Wikidata gives 35 days on the eggs.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "its source is the Handbook of the Birds of the World, a work this site links and never copies; the article’s figure, around 37 days, stands"
+  },
+  {
+   "say": "The game card prints a wingspan of 79 cm.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "only the card’s nest is shown on a page; no other source in hand gives a wingspan"
+  },
+  {
+   "say": "The book’s two writers say that they thought it better to call the Brazilian bird nattereri.",
+   "on": [
+    "voice3"
+   ],
+   "why": "told under Its names, with the reason they give"
+  },
+  {
+   "say": "The 1869 book says the prey of the Brazilian birds, its Asturina nattereri, consists of all sorts of small animals.",
+   "on": [
+    "food2"
+   ],
+   "why": "the line on what Prince Max. found in the crop says it with the animals’ names"
+  },
+  {
+   "say": "An 1869 book says Natterer collected a large number of the birds it calls Asturina nattereri in various parts of Southern and Inner Brazil; those he is said to have got at Barra do Rio Negro it thinks more probably the true magnirostris.",
+   "on": [
+    "range1"
+   ],
+   "why": "the map’s legend shows the book’s own words for Brazil, and the two lines under the map tell of Barra do Rio Negro; said a third time it only made the part longer"
+  },
+  {
+   "say": "Gmelin built on a bird that the Comte de Buffon, a French polymath, had pictured and described in 1770.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "left out for length: the page is long already, because every line from the book must say whose birds it speaks of"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Roadside hawk”, the revision of 29 November 2026: no sentence, list or caption gives one. Wikidata, item Q426708, as it stood on 14 November 2026: none. Sclater and Salvin, 1869, pp. 173–174: none in the passages held."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Roadside hawk”, the revision of 29 November 2026: no sentence speaks of either. Wikidata, item Q426708, as it stood on 14 November 2026: the status alone. Sclater and Salvin, 1869, pp. 173–174: nothing on either in the passages held."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler. The ruler has one row, the length: no second figure of the same unit is in any source in hand, and the checker asks for a bar where a page shows figures.",
+  "The book’s account is not of the whole species. Its heading is Asturina nattereri (Natterer’s Buzzard-Hawk): the birds of Brazil, which Sclater and Salvin count as a species beside the Guianan bird, for which they keep the name magnirostris. Every line that rests on a passage says that the book speaks of the Brazilian birds under that name; a child reads it nine times, which is heavy, but each line must be true by itself. The wording is “the Brazilian birds it calls Asturina nattereri”: those birds of Brazil that the book gives the name to, not every bird of Brazil. A second reader doubted three lines in round 601 that could be read as all the birds of Brazil, because the book refers the specimens of Barra do Rio Negro more probably to the other species.",
+  "What the article has on a form nattereri stands outside its running text, in the list under the section Subspecies (the tenth entry): a subspecies of that name, with Sclater and Salvin, 1869, as its authors, placed in Brazil’s north-east as far south as Bahia. A list is not cited by a page, so no line says that the book’s species is one of today’s twelve subspecies; the Names part sets the book’s species apart beside the article’s count of twelve subspecies (Size and look), each from its own source.",
+  "That list’s place for nattereri (the north-east down to Bahia) is not the book’s “Southern and Inner Brazil”. The page gives the book’s words as the book’s and does not weigh the two.",
+  "Reported speech in the book: Prince Max. of Neuweid (the book’s spelling) for how common the bird is, where he met it and what he found in the crop; Natterer’s collecting, known from von Pelzeln’s list; flight and cry “stated to resemble” the European Buzzard’s. Each is told as reported. The passage on bushes, woods and roads and on the perch does not say whose observation it is; the page gives it as the book’s, with its “appears” and “may be often seen”.",
+  "The map, the book: Brazil is filled whole for “various parts of Southern and Inner Brazil” (the rule of names; ruling 4 of 7 Dec 2026: a part the set does not have, and not a small one). Barra do Rio Negro is not drawn: the book refers its birds more probably to the other species, and it is no area of the set. The book’s “Guianan representative” is said of the other species of the book, the one it keeps the name magnirostris for; no fill rests on it, and the line under the map names Guiana as not filled. By today’s name that Guianan bird is the card’s own species, so the builder is asked in the hand-back whether Guyana, Suriname and French Guiana should be filled for those words.",
+  "The map, the article: Mexico (clause end: the start of the range, joining Central America), Central America as the seven lands from Belize and Guatemala to Panama (clause named), Argentina (clause end: the range’s south end, joining Brazil; the sentence names its northeastern parts). South America beyond Brazil and Argentina is not filled, and the line under the map says so. The article gives the bird the greater part of the continent east of the Andes (a part the map’s set does not have), which by the rule fills the continent whole (clause part). The continent as one area could not be used: the generator refuses a fill of Wikipedia’s that would paint over the whole of the book’s Brazil. A list of ten other lands of the mainland under those words (without Chile and the islands) was tried in round 601 and doubted by the second reader: the sentence names none of them, and with its word for the greater part it does not say that any one of them holds the bird. So the fill was dropped; the builder is told in the hand-back.",
+  "The block of Wikipedia’s own words in Range (nine words, on how much of South America the bird holds) stands for two reasons. The generator twice refused this site’s own wording of that phrase as too close to the sentence, and the map cannot show the land it names. And the reading of the dropped fill (round 601, map-4) keeps those nine words in the bird’s record of readings, which a writer may not edit; the checker allows a row of the article’s words in that record only where the page shows the words as Wikipedia’s. Should that reading be taken out of the record by a tool, the block may go, and the first line of Range may again say the phrase in this site’s words.",
+  "Length: 51 statements and about 1,170 words on the face, above the 500 to 900 aimed at. Range carries some 300 of them (the legend with its ten lands, the two lines about the map, of which the second must name every land left out, and the block), and nine lines from the book each say whose birds the book speaks of. Cut for length: the book’s line on Natterer’s collecting (the legend shows its words), Buffon’s bird of 1770, the book’s “all sorts of small animals”.",
+  "Texas: the article has only vagrants there, occasionally; not filled, and the line under the map says so. “The Americas” of the article’s first sentence is not used in a line; the map fills the parts the article names.",
+  "Europe is named on the page only inside the name of another bird, the European Buzzard (the book’s comparison); the line under the map says it is not filled.",
+  "Days on the eggs: the article has around 37; Wikidata’s 35 days cites a work this site links and never copies, and is not shown.",
+  "The wingspan: no source in hand but the game card (79 cm) gives one; a note in the sources says it was looked for.",
+  "Squamates: the article’s word for the scaly reptiles (lizards and snakes) stands in the Food line unexplained, because the article does not explain it and a gloss would add what the sentence does not say. No picture stands for it: the pair of a snake and that word has not been read.",
+  "S3: no sentence of the article names a Red List status, the IUCN or a year of listing (the status in the article’s box is not running text); nothing stands beside Wikidata’s status. Conservation has the status and two lines that are not about threats (common; a town bird); a note in the sources says no threat and no trend was found.",
+  "Food pictures: “insects” under the beetle and “small mammals” under the rat are pairs read before, both as stand-ins; the line under the pictures names both."
+ ]
+}

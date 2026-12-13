@@ -1,0 +1,109 @@
+{
+ "bird": "Passerina caerulea",
+ "fills": [
+  {
+   "area": "US-LA",
+   "kind": "lives",
+   "words": "the lower parts of Louisiana",
+   "fact": "map2"
+  },
+  {
+   "area": "US-AL",
+   "kind": "breeds",
+   "words": "Alabama, Georgia, and the Carolinas",
+   "fact": "map3",
+   "why": "“in all which districts they breed”",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "US-GA",
+   "kind": "breeds",
+   "words": "Alabama, Georgia, and the Carolinas",
+   "fact": "map3",
+   "why": "“in all which districts they breed”",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "US-NC",
+   "kind": "breeds",
+   "words": "Alabama, Georgia, and the Carolinas",
+   "fact": "map3",
+   "why": "“in all which districts they breed”",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "US-SC",
+   "kind": "breeds",
+   "words": "Alabama, Georgia, and the Carolinas",
+   "fact": "map3",
+   "why": "“in all which districts they breed”",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "US-TX",
+   "kind": "breeds",
+   "words": "abundant and breeding in the Texas",
+   "fact": "map4"
+  },
+  {
+   "area": "MEX",
+   "kind": "breeds",
+   "words": "Mexico",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-region-midwest",
+   "kind": "breeds",
+   "words": "Midwest and Northeastern United States",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-region-northeast",
+   "kind": "breeds",
+   "words": "Midwest and Northeastern United States",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "our Southern States",
+   "why": "a region named as a whole: the words name no single state",
+   "fact": "nd6"
+  },
+  {
+   "words": "on the Mississippi farther up than the neighbourhood of Natchez",
+   "why": "a limit on a river: the book’s writer never saw the bird farther up the Mississippi",
+   "fact": "nd1"
+  },
+  {
+   "words": "nor is it ever seen in Kentucky, or in any other part of the western country",
+   "why": "the book says the bird is never seen there; these lands get no fill of their own",
+   "fact": "nd2"
+  },
+  {
+   "words": "rarely found beyond the State of New Jersey",
+   "why": "a limit (“beyond”): the book says how far along the Atlantic coast the bird is found; the state gets no fill of its own",
+   "fact": "nd3"
+  },
+  {
+   "words": "From Texas to New Jersey, and up the Mississippi to Memphis",
+   "why": "limits (“from … to”, “up … to”): the ends of the range and a point on a river, not places of their own",
+   "fact": "nd4"
+  },
+  {
+   "words": "extends to the Rocky Mountains",
+   "why": "a limit (“extends to”), and a range of mountains",
+   "fact": "nd5"
+  }
+ ]
+}

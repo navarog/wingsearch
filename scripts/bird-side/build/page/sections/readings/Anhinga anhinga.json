@@ -1,0 +1,1081 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A swimming anhinga shows only its neck above the water and looks like a snake about to strike: hence its name. It is sometimes called the snakebird.",
+   "key_sha256": "85b9256af0a37a551bd516ae5d7470373499d0d613688afed8690b273bb5e6a0",
+   "note": "Grounds: \"only the neck […]\" and \"the origin of […]\". They also say it is \"sometimes called ... snakebird\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 tells how: as an enemy nears, the bird sinks its body deeper and deeper, until it swims off with only head and neck above the surface.",
+   "key_sha256": "1f3ff2d988322a53bd48be193541b479a6d395cac8ce7ebe104dc7dbab5ece9c",
+   "note": "The 1840–44 Audubon book says \"sinks its body deeper ... the nearer the danger approaches, the more does it sink, until at last it swims off with the head and neck only above the surface\".",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Head and neck then somewhat resemble a snake’s head and part of its body: hence, says the book, the name Snake-bird.",
+   "key_sha256": "c4da193705c245771cbd33f3bc1a6ed5c52e9c156be832fe8d3c0696f39f4618",
+   "note": "The book says these parts \"somewhat resemble the head and part of the body of a snake\" and \"from this circumstance ... the name of Snake-bird\". The hedge \"somewhat\" is kept.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its neck is “kinked”: where the eighth neck bone meets the ninth, the joint has the form of a hinge.",
+   "key_sha256": "586e6f0c9163dc4329e3e895bf7c614f1561dffed924deb9c83bb295d6a51fb4",
+   "note": "Grounds: \"a 'kinked' neck […]\". Leaving out \"unique\" is no fault.",
+   "rests_on": [
+    "wp:Description/p6/s1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 75–95 cm",
+   "key_sha256": "cd7d09e52ee499acaf98ff10f2cb9a81812c165bb68bec595b206f1055cfa3e7",
+   "note": "The sentence gives length \"with a […]\". Number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 1.14 m",
+   "key_sha256": "06b52878d970e5691198b571cdb7b74d86ab26fd5640441917cebf183f00c519",
+   "note": "The sentence says \"with a 1.14 […]\". The figure is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, on average: about 1.22 kg",
+   "key_sha256": "db8b8e2d21163226fd9647deff236a01794df3fd6254afcc2df7111497d0c77a",
+   "note": "The sentence says \"weigh on average […]\". \"About\" keeps the hedge \"around\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "fem",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s grown female: 34 inches to the end of the tail, 43 across the wings, weight 2 pounds 15 ounces.",
+   "key_sha256": "0367ba84708df70411d9b59444c684c36a6a2a5ed57dc068f62a687bdd4039db",
+   "note": "Under \"Adult Female\" the book gives \"Length to end of tail 34 inches ... extent of wings 43. Weight 2 lbs. 15 oz.\" The 43 is in the same inch unit.",
+   "rests_on": [
+    "size22"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male is black-green and glossy, his tail glossy black-blue. The upper back and wings have white spots or streaks.",
+   "key_sha256": "497bfecd00cec4cb15c3acd8192d79345f67744524c7a3160f0d932f44981223",
+   "note": "Grounds: \"The male is […]\" and \"The upper back […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the female, neck, head and upper chest are pale grey-buff or light brown.",
+   "key_sha256": "f43e41ee3e16b92e3c38c64f5dca0fb521b059674972f9bd9d9309c13af9f9b7",
+   "note": "Grounds: the female has a \"pale gray-buff […]\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds of its genus live the world over in warm, shallow water and swamplands.",
+   "key_sha256": "bd5628e38d34864e905836c9f27644979140e9694f81b7d37c7f0eb0cf7a326b",
+   "note": "Matches \"Members of the […].\"",
+   "rests_on": [
+    "wp:Distribution_and_migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says it much prefers inland rivers, lakes, bayous or lagoons, always in the lowest, most level country.",
+   "key_sha256": "53e76369d5c6c1f6fcce1acad4dc220988a46e80a7e10b56df75dc2541b86b70",
+   "note": "\"decided preference to rivers, lakes, bayous, or lagoons in the interior, always however in the lowest and most level parts of the country\" carries the line. The 1840–44 book is named rightly.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s writer never met with one fishing in salt water.",
+   "key_sha256": "6d00a6b792bd499243c413289717d5aede9f7087872e4d4cdcb3274ca4520de5",
+   "note": "\"I never met with an individual fishing in salt water.\"",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food is wetland fish of middling size, amphibians, insects, and water animals without backbones.",
+   "key_sha256": "ebed36207e52d4c9a723b1ee3d24b9b7d26bf09629840974328327255378bc0c",
+   "note": "\"moderately sized wetland […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts under water, kicking its webbed feet in pursuit of fish or amphibians, and spears them by shooting its bent neck out fast.",
+   "key_sha256": "522d23af5836ad7ad2c1906cfed9d9ca76c373e6534d43e54c0fe78bb9b83b09",
+   "note": "\"swim underwater by […]\".",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It stalks fish mainly where some plants grow.",
+   "key_sha256": "18fa2729d96f6aaeb45501a295905ddebbcf8c7e3c1d219ed89aa6ca0ddf742b",
+   "note": "The line keeps the hedge in \"mainly where there […]\".",
+   "rests_on": [
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It brings the catch up to the surface, throws it backward and gulps it down head first.",
+   "key_sha256": "bc35ee6b324c63adb4fa8c3ef64d4e24241f28e17fce545764f0d186626ba13f",
+   "note": "\"bring their capture […]\".",
+   "rests_on": [
+    "wp:Diet/p2/s5"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says the nest is always over the water: sometimes in low bushes, at most eight or ten feet above it if the place is secluded, or in the highest trees.",
+   "key_sha256": "266a253fa087055e760fa4b6f8348962e7907c2adab008a0854c1847c7b5b502",
+   "note": "\"sometimes in low bushes ... not more than eight or ten feet above the water, if the place be secluded, or on the lower or top branches of the highest trees, but always over the water\". The 1840–44 book is named rightly.",
+   "rests_on": [
+    "size10"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One nest in the book measured fully two feet across: dry sticks below, and above them green myrtle branches with leaves, Spanish moss and slender roots.",
+   "key_sha256": "72884f16d77a10ec0888ca4e3b0bb79974325d4d741824ff7e1ec396177047b6",
+   "note": "\"measured fully two feet in diameter\". The bottom layer is \"dry sticks\"; the upper layer is \"Green branches with leaves on them, of the common myrtle... Spanish moss, and some slender roots\".",
+   "rests_on": [
+    "size11",
+    "size10"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1840–44 book the eggs average two and five-eighths inches long. They look dull whitish; under a chalky coat the shell, carefully scraped, is light blue.",
+   "key_sha256": "2c4d7ba0e02ebcc9b888494197a9c6c5f15fad56dd921e359c6acc548cfc8209",
+   "note": "\"average two inches and five-eighths in length\" and \"dull uniform whitish colour externally, being covered with a chalky substance, beneath which the shell, on being carefully scraped, is of a light blue\".",
+   "rests_on": [
+    "size13"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick hatches bald; in a few days it gets tan down, which white down replaces within two weeks. The first feathers of a young bird appear at three weeks.",
+   "key_sha256": "7b7de515c42bd9d788e13285f4402e8406c22524aafb01f3407a7eea8a7dba28",
+   "note": "Matches the grounds: 'starts bald but […].'",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2",
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Unlike a duck, it cannot oil its feathers from a gland. Its body feathers are not waterproof and soak through under water.",
+   "key_sha256": "973bce1e87f21f302b45751cd7f51fa1c975e5f5d1b232525279e5199212f3ff",
+   "note": "The grounds say that unlike ducks, which oil their feathers from the uropygial […]'. They also say anhingas 'lack waterproof […]'. Naming only ducks is an omission, not a fault.",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It rests like a cormorant, perched by the water with wings out and feathers fanned, its back to the sun, to dry off and soak up the sun’s heat.",
+   "key_sha256": "28e26855499d3eb4e1d8f6675271ae96b2592cbddf4e765f292f2fa0a49a44b2",
+   "note": "The grounds say 'Like cormorants, anhingas […].'",
+   "rests_on": [
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "With soaked feathers it cannot fly far. Trying to fly while wet, it flaps hard and “runs” a short way over the water.",
+   "key_sha256": "5298bebf2b4ce12b90a941d77ce524bcaf34f95ee29ee42cefc0f0188a8a2157",
+   "note": "The grounds say 'cannot fly for […]' and 'flapping vigorously while […].'",
+   "rests_on": [
+    "wp:Behavior/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 writes the whistling note of birds courting on the wing as “eek, eek, eek”, the first loudest.",
+   "key_sha256": "19a544c10a8670bafeeba1c1fe21aca25ec56cf7594a1c012fa39e03a17cf24b",
+   "note": "Audubon's Birds of America, vol. 6, 1840–44, says that when 'courting on wing … they emit a whistling note … which may be expressed by the syllables eek, eek, eek, the first loudest.' The source kind and year are right.",
+   "rests_on": [
+    "voice7"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Louisiana, Alabama and Georgia are filled whole for their lower parts; the Mississippi, a river, is not drawn.",
+   "key_sha256": "dd9954591fe304e6c61b3ddd99d44650eb9ef7611e6aa47923ef34af20cd23ae",
+   "note": "The legend fills Louisiana, Alabama and Georgia whole under All year for the book's 'lower parts of Louisiana, Alabama, and Georgia'. The map's list 'Named in the book, not drawn' includes 'It rarely ascends the Mississippi', which in the book is the river.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One subspecies is found in Mexico, Cuba, Grenada and the south of the United States; the other in South America, mostly east of the Andes, east to Trinidad and Tobago.",
+   "key_sha256": "4e82868f206a9aba58ca61c011dca197a9b140310ce6300d5a165f9a266f6d72",
+   "note": "The grounds say A. a. leucogaster is found in 'the […] … Grenada'. They say A. a. anhinga is found 'mainly east […] … Trinidad and Tobago'. The line keeps the hedge as 'mostly'.",
+   "rests_on": [
+    "wp:Distribution_and_migration/p1/s2",
+    "wp:Distribution_and_migration/p1/s3",
+    "wp:Distribution_and_migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only birds at the far north or south of the range migrate; in winter they move nearer the equator.",
+   "key_sha256": "e922fc14bcf74ce287ab73bd2e76af5fad89f99745f87481035a422eaa6304fe",
+   "note": "The grounds say 'Only birds living […]' and 'anhingas will travel […].'",
+   "rests_on": [
+    "wp:Distribution_and_migration/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says it rarely goes up the Mississippi beyond the neighbourhood of Natchez.",
+   "key_sha256": "fbfc8346837f39a319c3d8e1c2b50643cdb2811a543f235888da9cb2f111f69f",
+   "note": "Audubon, 1840–44, says 'It rarely ascends the Mississippi beyond the neighbourhood of Natchez.'",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody has estimated how many anhingas there are.",
+   "key_sha256": "baa748e1e81863188853cf8142a0a41eaf25e01aff1131885555d0262dbb1f69",
+   "note": "The grounds say 'The number of […].'",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United States a law protects the anhinga: the 1918 Migratory Bird Treaty Act.",
+   "key_sha256": "6cfb914395db803a10dffa01825d654d5e7bc1e97a1c49f87dd61f3396eda050",
+   "note": "Grounds: \"The US protects […].\" The line says the same.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An anhinga has no nostrils on the outside. It breathes only through its epiglottis.",
+   "key_sha256": "ab5e06ddd69fb0c5142d1724ac808a15a756f163efb33f48667261d6cb5b2060",
+   "note": "Grounds: \"do not have […]\". \"Only\" renders \"solely\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 tells of an anhinga, about seven months old, that swallowed whole, head first, a fish nine and a half inches long and two inches thick.",
+   "key_sha256": "ea81ad980ec15cfdb5cfcee72b949cd00085a270d48a92d3aee0b8c1cd279aeb",
+   "note": "Audubon, 1840–44: a Black Fish \"measuring nine and a half inches, by two inches in diameter\", swallowed \"entire, head foremost\" by a bird \"then about seven months old\". The line keeps the hedge \"about\".",
+   "rests_on": [
+    "size5"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young alligators were among the things the writer of an 1840–44 book found in many anhingas, along with fishes, leeches, tadpoles, water-lizards and water-snakes.",
+   "key_sha256": "26d43ce317fa19bb46b5c05f42ac50a61ce847c61e54ca8ac96e890d82821cb9",
+   "note": "Audubon, 1840–44: \"The substances which I have found in many individuals of this species were fishes ... leeches ... tadpoles ... water-lizards, young alligators, water-snakes\". Every item the line names is in the list.",
+   "rests_on": [
+    "food12"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name comes from a'ñinga, a word of Brazil’s Tupi language; it means “snake bird” or “devil bird”.",
+   "key_sha256": "8ac6382bcef332cd0feb486d8c2bb47a4a28f3fba1162444a3399cb9de0a053c",
+   "note": "Grounds: \"comes from a […]\\\"\". Only the order of the two meanings is swapped.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is sometimes called water turkey, snakebird, darter or American darter.",
+   "key_sha256": "08daea68db93e1b1230f69bc9b0b237d824edf9055c5593512ffdd2a1d8f7f37",
+   "note": "Grounds: \"sometimes called darter […]\". The line keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its long tail, shaped like a fan, resembles a turkey’s: that earned it the name “water turkey”.",
+   "key_sha256": "ba2846e83de35aa6ceff063b73c6fb2f0ec8302de34d52f662ec5f0a4fc27560",
+   "note": "Grounds: \"also called the […]\".",
+   "rests_on": [
+    "wp:Behavior/p2/s5"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 heads its account “American Anhinga or Snake-bird”.",
+   "key_sha256": "0315175e220abaaccab78f85cb3bbe193bef36feb7e75156056d8aed07ea7c65",
+   "note": "The book's heading reads \"AMERICAN ANHINGA OR SNAKE-BIRD\" in Audubon, vol. 6, 1840–44, p. 443.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how many eggs it lays in a clutch. Read for it: Wikipedia, “Anhinga”, the revision of 22 November 2026: no sentence gives a number of eggs, and nothing else in the article does. Audubon, 1840–44, vol. 6, pp. 443–454, the passages kept from the bird’s account: the size and the colour of the eggs, not their number. Wikidata, item Q469940 (revision 2569015377): no clutch; one “litter size”, 3.9, which is no whole number and by its look a mean, so this page does not show it as a count.",
+   "key_sha256": "d7d5ed88259d4c76db2ed17ed491d8758d198314ba382c32eba6e229591fb0f9",
+   "note": "No sentence, list, caption or box row of the article gives a number of eggs. The book passages give only egg size and colour (\"two inches and five-eighths in length\", \"whitish\"). Wikidata has only P7725 litter size 3.9, as the line says."
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book gives inches: 35¾ to the end of the tail, 44 across the wings.",
+   "key_sha256": "fd4d9b6be79eea68f5dba3a01f44487952121ef9ba049cb124ebce30974add6f",
+   "note": "Audubon, p. 454: \"Length to end of tail 35¾ inches ... extent of wings 44\". These match the page's 90.8 cm and 111.8 cm.",
+   "rests_on": [
+    "number1",
+    "number3"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A frog stands for “amphibians”, a beetle for “insects”: both are Wikipedia’s words. No picture here shows a fish.",
+   "key_sha256": "158ba0a1fe30110d942702860bd56b5eb2f2cf7f6c181c4ccce024065c14cadb",
+   "note": "Wikipedia names \"amphibians\" and \"insects\", and the pictures under them are a frog and a beetle (\"stand-in\"). The grounds give only these two pictures, so no fish is shown.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “It rarely ascends the Mississippi beyond the neighbourhood of Natchez”, and the map does not draw it: a river, and a limit on it (“beyond”): the words name the river Mississippi, not the state.",
+   "key_sha256": "050fce91f39ef72b3d4f44e90688157f5be2d4d3257a561be98ffe34cc0dfb0e",
+   "note": "\"It rarely ascends the Mississippi beyond the neighbourhood of Natchez\" names the river with a limit (\"beyond\"), not the state.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “any district to the eastward of that State”, and the map does not draw it: a direction (“to the eastward”); the words name no area of the map’s set.",
+   "key_sha256": "dcd38134b83c730220d5d3667de65ea9c5015954463af9d2c3e7f286d73e4cb1",
+   "note": "\"any district to the eastward of that State\" is a direction from South Carolina and names no area.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the waters of Buffalo Bayou, and the St. Jacinto river”, and the map does not draw it: waters, not lands; Texas, where the book finds them, is drawn.",
+   "key_sha256": "cd47196a5abcb05c8a720547132808a1cf9b216a704d4a2fa306e5f465e3ad35",
+   "note": "Buffalo Bayou and the St. Jacinto river are waters. The map lists Texas under Breeds, so Texas is drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States is filled only in the seven states a book of 1840–44 names, not across its south. The other lands are filled for Wikipedia’s words: South America whole, though its sentence says mostly east of the Andes.",
+   "key_sha256": "4293f6f7a58c96d882e170ba3815cb1e06e42f12bbddee19b08ba38c0d225385",
+   "note": "The map fills seven states from the book: Florida, Louisiana, Alabama, Georgia, South Carolina, North Carolina and Texas, not \"the southern United States\" as a whole. South America is filled whole, though Wikipedia says \"mainly east of […]\".",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_migration/p1/s4",
+    "wp:Distribution_and_migration/p1/s4",
+    "wp:Distribution_and_migration/p1/s4",
+    "wp:Distribution_and_migration/p1/s3",
+    "wp:Distribution_and_migration/p1/s3",
+    "wp:Distribution_and_migration/p1/s2",
+    "wp:Distribution_and_migration/p1/s3",
+    "wp:Distribution_and_migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Florida” (a state of the map’s set) is filled whole and listed under “All year”, for these words of the book: “a constant resident in the Floridas, and the lower parts of Louisiana, Alabama, and Georgia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "51a3ab86d2c80690ac2bedee03457c90d2ee8c8f117f780d47c545a27aad5f30",
+   "note": "\"a constant resident in the Floridas\": \"the Floridas\" is an older name for Florida, and \"constant resident\" carries All year.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Louisiana” (a state of the map’s set) is filled whole and listed under “All year”, for these words of the book: “a constant resident in the Floridas, and the lower parts of Louisiana, Alabama, and Georgia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "396d30ceeaf0021fa44ef34130625611c619df1ed0d049b940f266c221091436",
+   "note": "\"a constant resident in ... the lower parts of Louisiana\" carries All year. The book means only part of the state, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alabama” (a state of the map’s set) is filled whole and listed under “All year”, for these words of the book: “a constant resident in the Floridas, and the lower parts of Louisiana, Alabama, and Georgia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b6c5879638320ed61d7344c830dd21715e0f72e74414e4c99366db07fe8e1554",
+   "note": "\"a constant resident in ... the lower parts of ... Alabama\" carries All year. The book means only part of the state, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Georgia” (a state of the map’s set) is filled whole and listed under “All year”, for these words of the book: “a constant resident in the Floridas, and the lower parts of Louisiana, Alabama, and Georgia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "359d43b86eec2422786e3b3b52ba25163f1a4a414ccebdbbf251830ef6832d56",
+   "note": "\"a constant resident in ... the lower parts of ... Georgia\" (the state, in a book on the United States) carries All year. Only part of it is meant, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Texas” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “I have found it in Texas”. The legend’s word rests on: “where it breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7407f4cdeb005b7e313cf4b9be788de37c1c1e816c0c6d4132ad0a2da1f537b0",
+   "note": "\"I have found it in Texas ... on the waters of Buffalo Bayou, and the St. Jacinto river, where it breeds\" says it nests in Texas. Only part of the state is meant, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “South Carolina” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Few remain during winter in South Carolina”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "91e6dd0f370fcf04273d02ee132e9e173db337bc5c62a7d0ea08192854913da8",
+   "note": "The book says only \"Few remain during winter in South Carolina\". That does say some birds are found there in winter, but it stresses their scarcity. It is unclear whether this carries a whole-state \"Lives\" fill rather than counting as near-absence.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Carolina” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “some proceed as far as North Carolina in spring, and breed along the coast”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6045832b583faf71bfccc72efcf04d7b1be1192f1d82c19a40cac290e7feb165",
+   "note": "\"some proceed as far as North Carolina in spring, and breed along the coast\" is more than a limit: it says the birds nest there. The book means only the coast, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f7b1027caaedd572135b809a5659c908d684dce64485976f715df6f15cf203db",
+   "note": "\"A. a. leucogaster […], …\" names Mexico as a place of the bird, without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Cuba” is filled and listed under “Lives”, for these words of Wikipedia’s: “Cuba”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "61d71ce22576d777e3dd87cceecb1a889a19c79c67a9d6bfd8ef7a2db542e7b0",
+   "note": "\"A. a. leucogaster […] … Cuba\" names Cuba as a place of the bird, without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Grenada” is filled and listed under “Lives”, for these words of Wikipedia’s: “Grenada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "aed07749129d84157f06b9b2a0f09477f7a9fc0ab2fd9a90b5dca71faf28e291",
+   "note": "\"A. a. leucogaster […]\" names Grenada as a place of the bird.",
+   "rests_on": [
+    "wp:Distribution_and_migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “South America” is filled and listed under “Lives”, for these words of Wikipedia’s: “South America”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "20a2d3fbc3f2a1a9a4bf077a51ff3b32e880435244fd937685c832925dc01398",
+   "note": "The sentence says \"mainly east of […]\", so it hedges the range and sets the west of the Andes largely apart. Filling South America whole claims more than those words.",
+   "rests_on": [
+    "wp:Distribution_and_migration/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad and Tobago” is filled and listed under “Lives”, for these words of Wikipedia’s: “Trinidad and Tobago”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "edaf7df1228080144677ac7e549df0bba81d9ad3234c61502c3973016cd65bf6",
+   "note": "\"east to the […]\" reads as a range that reaches to and takes in these islands, so the bird is said to be found there.",
+   "rests_on": [
+    "wp:Distribution_and_migration/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "fc417bd80f8ca3e877e83171746b1cba70cd1796c1fb8b208cd2e19661e6a0d3",
+   "note": "The sentence says only \"they are considered […]\". It names no other Red List status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The snakebird",
+   "key_sha256": "ea9812fccc72c1f783c8f5f5f42684834b44576494d6932a63f21c527486e36d",
+   "note": "The section's grounds say the bird is \"sometimes called … snakebird\" and explain the origin of that name, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s1",
+    "name1",
+    "name1",
+    "wp:Description/p6/s1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length to the tail’s end, in a book of 1840–44",
+   "key_sha256": "87bb2ce7244f8e3199c4a246685b7f841d6210d467086851f47800650e07275f",
+   "note": "Audubon's book (1840–44) gives \"Length to end of tail 35¾ inches\", and 35¾ inches is 90.8 cm. The row name matches the kind of source and the years.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "c50908405ae15efad59afeb08817415c61d4379c231f3eba517dc1519b6465c6",
+   "note": "The row stands over 111.8 cm, which is the book's \"extent of wings 44\" inches converted. That is the spread of the wings, so the label claims nothing more.",
+   "rests_on": [
+    "number3"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "0941373f31b083451462003576965a9a7c287461881b86dac92a2859bb8b184a",
+   "note": "Everything under the title is a length, wingspan or weight figure from the article and the 1840–44 book, or a sentence on male and female plumage. \"Size and look\" covers all of these and claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "number1",
+    "number3",
+    "size22",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The words stand before \"platform\", and the card prints \"nest: platform\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "7c4114c79afc11b1c1f56d280dbaf0c12d20542fcaac0cad9ae88f06c1bfd5e4",
+   "note": "Under the title are the lack of waterproofing, resting with wings spread, the difficulty of flying wet, and the book's courting call \"eek, eek, eek\". These are behaviour and voice, so the title claims nothing the grounds do not carry.",
+   "rests_on": [
+    "wp:Behavior/p1/s3",
+    "wp:Behavior/p2/s2",
+    "wp:Behavior/p2/s1",
+    "voice7"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Louisiana, Alabama and Georgia are filled whole for their lower parts. South Carolina, where the book says only that few stay the winter, is not drawn; nor is the Mississippi, a river.",
+   "key_sha256": "5a0e2a245e898836c7b8385a574327c829af9766899da72b918fd77f8fe32adc",
+   "note": "The book has the Anhinga as \"a constant resident in ... the lower parts of Louisiana, Alabama, and Georgia\". The line says openly that whole states are filled for those lower parts, which the rule allows. \"Few remain during winter in South Carolina\" and \"It rarely ascends the Mississippi\" (a river) are both listed as not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Few remain during winter in South Carolina”, and the map does not draw it: the book says only that few stay there in winter, and nothing more of the bird in that state.",
+   "key_sha256": "4e6dd3e2d5f889b4eaebde78989ad7086b2ca12ddb5d8fa046e7dbd1e0d26fb1",
+   "note": "The book says only \"Few remain during winter in South Carolina, or in any district to the eastward of that State\". It says nothing else of the bird in that state, and the map lists it as named but not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Six states of the United States are filled from a book of 1840–44, not its whole south; Mexico, Cuba and Grenada for Wikipedia’s words. South America, where the first line below puts the bird mostly east of the Andes, is not drawn; nor is Trinidad and Tobago, the eastern end of that range.",
+   "key_sha256": "5feaf277150e04863d36b9e5a20440f9d5a1c93fb5ecbe13f50f788eed87166e",
+   "note": "Six states (Florida, Louisiana, Alabama, Georgia, Texas, North Carolina) are filled from Audubon, vol. 6, 1840–44, and Mexico, Cuba and Grenada from \"A. a. leucogaster […]\" carries both \"mostly east of the Andes\" and \"the eastern end\", and neither area is on the map.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_migration/p1/s4",
+    "wp:Distribution_and_migration/p1/s4",
+    "wp:Distribution_and_migration/p1/s4",
+    "wp:Distribution_and_migration/p1/s2",
+    "wp:Distribution_and_migration/p1/s3",
+    "wp:Distribution_and_migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Louisiana, Alabama and Georgia are filled whole for their lower parts; South America whole, though its subspecies is found mostly east of the Andes. South Carolina (few stay the winter, says the book) and the river Mississippi are not drawn.",
+   "key_sha256": "f2edbf90c3098ca3284fcf7d32924aa52d20ca080d3561252cc938e705a18f17",
+   "note": "The map fills Florida, Louisiana, Alabama and Georgia under All year for “the lower parts of Louisiana, Alabama, and Georgia”, and South America for “mainly east of […]”. Its not-drawn list holds “Few remain during winter in South Carolina” and the Mississippi, which the book names as a river (“ascends the Mississippi”).",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_migration/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Six states of the United States are filled from a book of 1840–44, not its whole south; the other lands for Wikipedia’s words, South America whole though its subspecies is found mostly east of the Andes.",
+   "key_sha256": "c7950b459ff1ade94608adcc9d5c6cf383a9acdf560279dd7697b0240c7b4149",
+   "note": "Six states are filled from the 1840–44 book: Florida, Louisiana, Alabama, Georgia, Texas and North Carolina. Wikipedia says “southern United States”, which the page does not fill whole. Mexico, Cuba, Grenada, South America and Trinidad and Tobago rest on Wikipedia’s sentences, the last two with “mainly east of […]”.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_migration/p1/s4",
+    "wp:Distribution_and_migration/p1/s4",
+    "wp:Distribution_and_migration/p1/s4",
+    "wp:Distribution_and_migration/p1/s3",
+    "wp:Distribution_and_migration/p1/s2",
+    "wp:Distribution_and_migration/p1/s3",
+    "wp:Distribution_and_migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "604",
+   "verdict": "true",
+   "line": "On the map the areas “South America” and “Trinidad and Tobago” are filled and listed under “Lives”, for these words of Wikipedia’s: “mainly east of the Andes in South America, east to the islands of Trinidad and Tobago”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "357bc9a405f6342e81ca4791bf2e3bf39ef9431271434a652096b29ac55f9a6e",
+   "note": "“A. a. anhinga […]” says the bird lives in a part of South America, which the named rule lets fill the whole. “east to the […]” sets the range as reaching those islands, so they are included.",
+   "rests_on": [
+    "wp:Distribution_and_migration/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "A swimming anhinga shows only its neck above the water and looks like a snake about to strike: hence its name.",
+   "key_sha256": "1a456faf8725d4564c1d48f86f4d19858e2e28a90be5177eb738655acaa1e8d3",
+   "note": "The grounds say \"only the neck […]\" and that this is \"the origin of […]\". The line says no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "In everyday talk it has been called “swamp turkey” or “water turkey”.",
+   "key_sha256": "48e0741208c44a72181c766c1a6898aa99afd2a00460d20b1900828886d2ac13",
+   "note": "The grounds say it \"has been […]'\". \"Everyday talk\" is a plain wording of \"colloquially\".",
+   "rests_on": [
+    "wp:Behavior/p2/s4"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "630",
+   "verdict": "true",
+   "line": "The book gives inches: 44 across the wings.",
+   "key_sha256": "d9144e9e355356ae5d0c97a846da50339a9c059afc335d06fda950d70e6d4322",
+   "note": "The book gives \"extent of wings 44\", and the same row of measurements is in inches (\"35¾ inches\"). The page's 111.8 cm equals 44 inches.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number3"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "630",
+   "verdict": "true",
+   "line": "The snake-bird",
+   "key_sha256": "d6e718889250678fa68ccc5d28cfff7bae1557aab9caf7936a3bc1bb8b05bc53",
+   "note": "Audubon says \"the Anhinga has received the name of Snake-bird\", and Wikipedia says the bird \"looks […]\". The title fits what stands under it; the kinked-neck line is related matter and is not claimed by the title.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "name1",
+    "name1",
+    "wp:Description/p6/s1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "630",
+   "verdict": "true",
+   "line": "A book of 1840–44:",
+   "key_sha256": "fb73b532adbbfa5c9490a54bca8a8c7307f634e26e49b6f0272720b27b02871a",
+   "note": "The quotation \"Length to end of tail 35¾ inches\" comes from Audubon's Birds of America, vol. 6, dated 1840–44. That matches \"A book of 1840–44\".",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "630",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "6976b53b747e08c4079dd412dffe376ff49e001a4cd23df07eb0e40cb824ef9d",
+   "note": "The grounds give \"a range of […]\" \"in length\", so the row name \"Its length\" fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "630",
+   "verdict": "true",
+   "line": "Its wings, spread, in a book of 1840–44",
+   "key_sha256": "01a0f0486ebe6fffc90f67cbb5fff1b41316de5602bc0dae7fffa21d3c675aa5",
+   "note": "The book's \"extent of wings 44\" (inches) is the spread wings and equals 111.8 cm, from the 1840–44 book. The grounds shown do not name the sex of this specimen, though a separate female figure of 43 exists.",
+   "rests_on": [
+    "number3"
+   ]
+  },
+  {
+   "bird": "Anhinga anhinga",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "630",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "77d0986840fba388c4fd6fa1d29a764396713eb8344f39b4307deadc50bb02f9",
+   "note": "Under the title stand length, wingspan and weight figures (\"75–95 cm\", \"1.14 m\", \"1.22 kg\") and plumage descriptions of the male and female. \"Size and look\" covers both.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "number3",
+    "size22",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4",
+    "wp:Description/p3/s1"
+   ]
+  }
+ ]
+}

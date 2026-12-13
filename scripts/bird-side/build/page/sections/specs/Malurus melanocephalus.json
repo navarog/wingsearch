@@ -1,0 +1,839 @@
+{
+ "bird": "Malurus melanocephalus",
+ "slug": "red-backed-fairywren",
+ "name": "Red-Backed Fairywren",
+ "sources": {
+  "wikipedia": "Red-backed_fairywren",
+  "wikidata": "Q420379"
+ },
+ "why": [
+  "The bird has its name from the male’s red back, and the article and the 1848 book both dwell on his colours, so the lead is the red back. The packet names no figure of the book: the page has no picture and opens with its lead.",
+  "The book (Gould, 1848) knew this wren from New South Wales alone and calls it the Black-headed Wren; every line that rests on it says so. The article carries the rest: the measures, the nest, the petals, the helpers, and a range that runs across the north and down the east."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The male’s red back",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A male in breeding dress is black on head, body and tail, with brown wings and a bright red back.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "The female is brownish above and paler below. At other times the male, too, is brown above, and white below.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1848 book has the New South Wales birds it calls the Black-headed Wren often perch on a stem of the most prominent grasses, showing the richly coloured back and singing a simple song.",
+      "on": [
+       "voice2",
+       "H:s",
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In the mating season a male may puff up the red feathers of his back and shoulders until they cover part of his wings: a puffball display.",
+      "on": [
+       "wp:Courtship_and_breeding/p1/s1",
+       "wp:Courtship_and_breeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The bird measures",
+        "stat": {
+         "id": "len",
+         "fig": "11.5",
+         "unit": "cm",
+         "as": "11.5 centimetres",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its tail alone",
+        "other": true,
+        "stat": {
+         "id": "tail",
+         "fig": "6",
+         "unit": "cm",
+         "as": "approximately 6 centimetres",
+         "on": [
+          "wp:Description/p1/s2"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Its weight",
+       "stat": {
+        "id": "weight",
+        "fig": "5–10",
+        "unit": "g",
+        "as": "5–10 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Its bill, on average",
+       "stat": {
+        "id": "bill",
+        "fig": "8.6",
+        "unit": "mm",
+        "as": "Averaging 8.6 mm",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "small",
+      "say": "It is the smallest bird of its genus, Malurus.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It prefers heath and savannah, above all where tall grasses and low shrubs give cover.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It avoids dry country. To the south, the white-winged fairywren takes its place.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1848 book calls the New South Wales birds it knew as the Black-headed Wren “a local species”, confined to grassy ravines and gullies.",
+      "on": [
+       "habitat1",
+       "H:s",
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p2/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mainly insects, and a wide variety of them: moths, wasps, cicadas, grasshoppers, bugs, and beetles such as weevils.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It also eats spiders and insects’ eggs and larvae; seeds and other plant matter make only a very small part of its food.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It hunts insects among fallen leaves, in shrubs and at the water’s edge; its main times are morning and late afternoon.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Courtship_and_breeding/p3/s6",
+        "from": "three to four"
+       }
+      },
+      {
+       "kicker": "Time the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "2",
+        "unit": "weeks",
+        "as": "two weeks",
+        "on": [
+         "wp:Courtship_and_breeding/p3/s7"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest, a ball of dried grasses, is hidden in a grass tussock or low shrub and usually lined with finer grasses and hair.",
+      "on": [
+       "wp:Courtship_and_breeding/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The writer of an 1848 book knew the New South Wales birds he calls the Black-headed Wren were breeding around him, yet the nest “completely baffled” his efforts to find it.",
+      "on": [
+       "nest2",
+       "H:s",
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white, spotted with reddish brown; the female alone sits on them. Mating time runs from August to February.",
+      "on": [
+       "wp:Courtship_and_breeding/p3/s6",
+       "wp:Courtship_and_breeding/p3/s7",
+       "wp:Courtship_and_breeding/p3/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It usually hops, taking off and landing on both feet at once. Its flights, in dips and rises, generally go 20 or 30 m at most.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4",
+       "wp:Behaviour_and_ecology/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1848 book calls the flight of the New South Wales birds it knew as the Black-headed Wren “feeble”, but their powers of running and creeping “very considerable”.",
+      "on": [
+       "habits2",
+       "H:s",
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song",
+      "say": "Its usual song is a reel: an opening note, then short bits of song repeated, soft at first, shrill at the end.",
+      "on": [
+       "wp:Vocalizations/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "group",
+      "say": "In parts of its range a pair or small group defends a territory all year.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "group-b",
+      "say": "A group is a pair and one or more helpers, grown young that help raise the chicks; yet helpers have been reported only now and then.",
+      "on": [
+       "wp:lead/p2/s4",
+       "wp:lead/p2/s5",
+       "wp:Behaviour_and_ecology/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "AU-NSW",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habits1",
+       "from": "New South Wales",
+       "to": "New South Wales"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habits1",
+       "from": "I am consequently led to believe that the south-eastern portion of Australia",
+       "to": "limited habitat"
+      },
+      "why": "a belief the writer was led to, not a place he had seen the bird from"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "the valleys under the Liverpool range",
+       "to": "the valleys under the Liverpool range"
+      },
+      "why": "valleys told by a range of mountains, not a land"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "New South Wales is filled whole, though the book calls the bird “a local species”. The south-east of Australia, its writer’s belief, and the valleys under the Liverpool range are not drawn.",
+    "on": [
+     "habits1",
+     "habitat1",
+     "nest1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1848 and shows New South Wales alone: one end of the range that the line below describes. Australia is not filled as a whole: the book’s one state stands, and the line below gives the bird the north and the east coast. Western Australia is not filled: a sentence names only its north, as one end of the range. The book’s “south-eastern portion of Australia”, its writer’s belief, and “the Liverpool range” are not drawn.",
+    "of": [
+     "map1",
+     "nd1",
+     "nd2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives only in Australia, by rivers and the sea: from Cape Keraudren in the north of Western Australia, across the north, and down the east coast to New South Wales’s Hunter River.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Feral cats, red foxes, goannas and rodents may prey on adults and young, as may native birds such as crows, ravens and butcherbirds.",
+      "on": [
+       "wp:Predators_and_threats/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In a fire it retreats to cover that resists burning.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A male picks petals, and sometimes seeds, that are red, and holds them out to another bird.",
+      "on": [
+       "wp:Courtship_and_breeding/p1/s1",
+       "wp:Courtship_and_breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Nine times in ten a female is shown them, which seems to be courtship; otherwise another male is, seemingly as aggression.",
+      "on": [
+       "wp:Courtship_and_breeding/p1/s5",
+       "wp:Courtship_and_breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "To distract a predator from a nest with young, a grown bird may do the “rodent-run”: it runs fast, head and tail low, wings out, feathers fluffed, calling in alarm.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1",
+       "wp:Behaviour_and_ecology/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Once a male has paired, his bill grows darker within three weeks.",
+      "on": [
+       "wp:Courtship_and_breeding/p2/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "John Latham described it in 1801 as Muscicapa melanocephala, a black-headed flycatcher, naming his bird, a male in part moult, for its black head.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1848 book heads its account “Black-headed Wren”, and also gives the name “Scarlet-backed Warbler”, citing Lewin.",
+      "on": [
+       "H:s",
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It is no kin of the true wrens; its family is the Australasian wrens, Maluridae.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Of its two subspecies, the northern is short-tailed with a redder back; the eastern has an orange back and a longer tail.",
+      "on": [
+       "wp:lead/p1/s7"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "An 1848 book says of the New South Wales birds it calls the Black-headed Wren that in winter dress the sexes very nearly resemble each other, but that a male may always be told by the black of his bill and tail-feathers.",
+   "on": [
+    "range1",
+    "H:s",
+    "habits1"
+   ],
+   "why": "the article gives a male out of breeding dress a brown tail; the two sources differ there, and the pair was a riddle for a child; kept under doubts"
+  },
+  {
+   "say": "The book’s male is “deep velvety black” on head, under surface and tail, and “rich orange-scarlet” on the back of the neck, the scapularies and the rest of the upper surface; its female is brown above and paler beneath.",
+   "on": [
+    "size1",
+    "size2",
+    "H:s",
+    "habits1"
+   ],
+   "why": "the first line of the lead gives the colours from the article; a second list of them only made the lead longer"
+  },
+  {
+   "say": "A male has his full breeding dress by his fourth year, which is later than in any other fairywren but the white-winged.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Some males, mostly younger ones, breed while still in the dull dress.",
+   "on": [
+    "wp:lead/p1/s6",
+    "wp:Description/p2/s4"
+   ],
+   "why": "left out for length; the word “eclipse” would need a line of its own"
+  },
+  {
+   "say": "On average it weighs some 8 g.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the span of 5–10 g stands as the figure"
+  },
+  {
+   "say": "The bill is fairly long, narrow and pointed, broader at its base, and wider than deep, as in other birds that probe or pick for insects.",
+   "on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ],
+   "why": "the bill’s average length stands as a figure; its shape was left out for length"
+  },
+  {
+   "say": "The female has a yellowish spot below the eye, and her tail has no blue tint, unlike the females of other fairywrens.",
+   "on": [
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Inland, where the sun is stronger, females are paler above and whiter below (Gloger’s rule).",
+   "on": [
+    "wp:Description/p2/s7"
+   ],
+   "why": "a rule of biology that would need explaining to a child"
+  },
+  {
+   "say": "It favours wet, grassy country of the tropics and subtropics with tall grasses, blady grass among them.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "the first line of Habitat says the same more shortly"
+  },
+  {
+   "say": "The writer of the 1848 book got several pairs in valleys under the Liverpool range, among high grasses, in parts of the gullies studded with small clumps of scrubby trees; in the breeding season he never saw more than a pair together.",
+   "on": [
+    "nest1",
+    "H:s",
+    "habits1"
+   ],
+   "why": "the book’s ravines and gullies stand in Habitat; left out for length"
+  },
+  {
+   "say": "The 1848 book gives the food of its New South Wales birds as “insects of various kinds”.",
+   "on": [
+    "food1",
+    "H:s",
+    "habits1"
+   ],
+   "why": "the article says the same with the kinds named"
+  },
+  {
+   "say": "It adds seed and small fruit to its insects.",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "the line on seeds as a very small part says it"
+  },
+  {
+   "say": "Nests looked at in the southeast of Queensland were 12–15 cm high and 9–12 cm wide, larger and less tidy than northern ones, which average around 10–13 cm by 6–8 cm.",
+   "on": [
+    "wp:Courtship_and_breeding/p3/s4"
+   ],
+   "why": "a ruler of the two heights cost some fifty words of the face with its fixed line"
+  },
+  {
+   "say": "An egg measures 14.5–17 mm by 10–13 mm; the eastern subspecies lays slightly bigger eggs than the northern.",
+   "on": [
+    "wp:Courtship_and_breeding/p3/s6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Building takes about a week, and up to seven days more may pass before laying. The nestlings stay hidden for a week, fly at 11–12 days, and need their parents and helpers for about a month.",
+   "on": [
+    "wp:Courtship_and_breeding/p3/s5",
+    "wp:Courtship_and_breeding/p3/s8",
+    "wp:Courtship_and_breeding/p3/s9",
+    "wp:Courtship_and_breeding/p3/s10"
+   ],
+   "why": "Nesting has its tiles; left out for length"
+  },
+  {
+   "say": "The female does most of the building and the male helps, which is unusual in the genus.",
+   "on": [
+    "wp:Courtship_and_breeding/p3/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The 1848 book has the breeding season of its New South Wales birds probably begin in September and last until January; the article gives August to February.",
+   "on": [
+    "food1",
+    "wp:Courtship_and_breeding/p3/s1",
+    "H:s",
+    "habits1"
+   ],
+   "why": "the book hedges (“probably”) and speaks of one state; the article’s months stand in the line on the eggs"
+  },
+  {
+   "say": "Young hatched early in a season help with the broods that come later.",
+   "on": [
+    "wp:Courtship_and_breeding/p3/s11"
+   ],
+   "why": "the line on helpers says what the article says of them"
+  },
+  {
+   "say": "It is active by day, from dawn on and then in bursts. Resting birds often shelter together, sleep close together in thick cover and preen one another. Wikidata, too, calls it diurnal.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wd:P9566"
+   ],
+   "why": "a fourth tile of Behaviour; left out for length"
+  },
+  {
+   "say": "Its fairly long tail helps it balance; it is mostly held up and seldom still. The 1848 book says its New South Wales birds carry the tail erect.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s6",
+    "voice2",
+    "H:s",
+    "habits1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Feeding birds keep in touch with a quiet “ssst” that hardly carries past 10–15 m; the alarm is a high “zit”.",
+   "on": [
+    "wp:Vocalizations/p1/s3",
+    "wp:Vocalizations/p1/s4"
+   ],
+   "why": "the song stands; left out for length"
+  },
+  {
+   "say": "Where bushfires are frequent it may turn nomad; in tall dry grass of the monsoon country fire or wet-season growth may make birds shift territory more than other fairywrens do. It is no true migrant.",
+   "on": [
+    "wp:lead/p2/s3",
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "left out for length; the retreat from fire stands under Conservation"
+  },
+  {
+   "say": "Each partner may also mate with other birds; older, bright males do so most and father more young.",
+   "on": [
+    "wp:lead/p2/s6",
+    "wp:lead/p2/s7",
+    "wp:Courtship_and_breeding/p2/s4"
+   ],
+   "why": "not a matter for a child’s page, and long to tell fairly"
+  },
+  {
+   "say": "In the mating season more than half the birds of an area are in pairs, apparently because food is scarce.",
+   "on": [
+    "wp:Courtship_and_breeding/p2/s1",
+    "wp:Courtship_and_breeding/p2/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A bill can darken faster than plumage can change, since a moult takes time and goes by the season.",
+   "on": [
+    "wp:Courtship_and_breeding/p2/s9",
+    "wp:Courtship_and_breeding/p2/s10"
+   ],
+   "why": "the third fun fact is shorter without it"
+  },
+  {
+   "say": "The writer of the 1848 book had never seen his Black-headed Wren from anywhere but New South Wales, and was led to believe the south-east of Australia its only home.",
+   "on": [
+    "habits1",
+    "H:s"
+   ],
+   "why": "the legend, the line under it and the line under the map already say it; a line of Range said it a fourth time"
+  },
+  {
+   "say": "It is also on islands near the coast, Groote Eylandt, Fraser, Melville and Bathurst among them.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "islands the map does not draw one by one; the line of Range is long as it is"
+  },
+  {
+   "say": "Between its two ends the range passes the Kimberleys, Arnhem Land, the Gulf Country and Cape York; inland it stops at the Selwyn Range and the upper Flinders River.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "regions, ranges and a river, named without a state: none can be filled, and each would need its reason in the line under the map"
+  },
+  {
+   "say": "It was first collected near Port Stephens, New South Wales; melanocephalus joins Greek words for black and head.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ],
+   "why": "the first line of Its names tells of the black head; left out for length"
+  },
+  {
+   "say": "Other early names were Sylvia dorsalis and Malurus brownii, the second for a bird from central Queensland; Gould named a scarlet-backed bird with a short tail, from the north-west, Malurus cruentatus in 1840 and kept it as a species apart.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s3",
+    "wp:Taxonomy_and_systematics/p1/s4",
+    "wp:Taxonomy_and_systematics/p1/s5"
+   ],
+   "why": "too many names for a child; what it means for the 1848 book is told under doubts"
+  },
+  {
+   "say": "In 1939 Tom Iredale proposed “elfin-wren” as its name, which nobody adopted.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s7"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It was once placed with the Old World flycatchers, later with the warblers, and since 1975 with the Australasian wrens.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ],
+   "why": "the line on the true wrens stands; left out for length"
+  },
+  {
+   "say": "Its nearest kin are two other fairywrens: the white-winged and, in New Guinea, the white-shouldered.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ],
+   "why": "it would bring a land onto the page that is no place of this bird"
+  },
+  {
+   "say": "In north Queensland the two subspecies meet and mix in a wide zone, where males of in-between look are found.",
+   "on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The 1848 book’s list of names has “Scarlet-backed Warbler” from plate xiv of a work of Lewin’s.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the line of Its names gives the name and Lewin; the plate’s number is in the box"
+  },
+  {
+   "say": "Wikidata gives a litter size of 3.5.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a count with a fraction: by its look a mean, which the item does not say; not shown"
+  },
+  {
+   "say": "The game card prints a wingspan of 15 cm.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "the card’s, with no source; a page shows only the card’s nest"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Red-backed fairywren”, the revision of 5 December 2026: no sentence, list, table, caption or box gives one. John Gould, The Birds of Australia, vol. 3, 1848: none in the heading and the eleven passages held. Wikidata, item Q420379, as it stood on 14 November 2026: none."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The book is Gould’s volume of 1848. Its account is headed “Black-headed Wren”, and its writer had seen the bird from New South Wales alone (habits1). By the article, Gould kept the short-tailed northern bird as a species of its own, so the book’s species is narrower than the card’s. Every line that rests on the book therefore speaks of the New South Wales birds it calls the Black-headed Wren, and cites the heading and habits1 with its passage.",
+  "The map. New South Wales is the book’s (habits1: the writer never saw the bird from anywhere else). His belief about the south-east of Australia is a hedge and is not drawn; the valleys under the Liverpool range are not drawn.",
+  "The map, Queensland: not filled. No sentence gives the state to the bird in so many words; five name a part of it while they speak of something else (nests looked at in its southeast; a hybrid zone, a form and an old meeting of the two forms in its north; a specimen from its centre). A fill by the clause “part” was tried twice, for the nests (round 601) and for the hybrid zone (round 602); both times the reader held that the state is named in passing. The fill was taken out, and no line of the page names the state.",
+  "The map, Western Australia: one sentence has the range start at a cape in the state’s north. Not filled: the state is named for one end of the range and would stand apart from the book’s one state (no sentence names the Northern Territory, and Queensland is not filled), and the part is small beside the land (ruling 4 lets it go unfilled). The line of Range names the state and the line under the map says why it is plain.",
+  "The map, Australia: not filled as a whole. A fill of the land for the article’s words would lie over the whole of the book’s New South Wales, which the generator refuses; it was not tried, under either id of the land. The Kimberleys, Arnhem Land, the Gulf Country and Cape York are regions named without a state; they are not on the page (candidates) and nothing is filled for them from a list of my own.",
+  "Winter dress: the 1848 book lets a male in winter dress always be told by black bill and black tail-feathers; the article has the tail brown in males out of breeding dress. The two may speak of different birds (the book’s are of one state). Neither is on the face: both stand under candidates.",
+  "Helpers: the article’s opening makes a group a pair with helpers; its part on behaviour says such breeding is less common than in other fairywrens, that helpers were reported only now and then, and that the bird is little studied. One line of Behaviour gives both.",
+  "The clutch: the article writes it in words, three to four, with the word for eggs far before the number, so it stands as Wikipedia’s words under “Eggs in a clutch”. Wikidata’s litter size of 3.5 has a fraction and is not shown.",
+  "Days on the eggs: the article says two weeks; Wikidata’s 12 days cites a handbook that this site links and never copies, and is not shown.",
+  "The season: the article has mating from August to February; the 1848 book has breeding “probably” from September until January, of its New South Wales birds. The article’s months stand; the book’s are a candidate.",
+  "The length: the sentence says only that the bird measures 11.5 cm, so the row is named “The bird measures”. The bill’s 8.6 mm is an average and keeps the word in its name and in how the figure is written.",
+  "The longest flights, 20 m or 30 m, are told in a line: two numbers joined by “or” are no span for a figure.",
+  "voice1 is a line of the book’s list of names (a name and where it was printed): used under Its names only. Its “Birds of New Holl.” is a book’s title, not a place.",
+  "Food picture: one, “insects” under the flying beetle, a pair read before as a stand-in and named under the picture. No picture waits for a reader.",
+  "A wingspan was looked for and not found in the article, the passages or the item; the card’s 15 cm is the game’s.",
+  "S3: no sentence of the article speaks of a status; status_read is empty and the status tile has no second line.",
+  "Length: the first build had 55 statements and 1,358 words on the face. It was cut before any reading, to 45 statements; the Queensland fill went after two readings. The page has 44 statements and 891 words; 37 facts stand under candidates."
+ ]
+}

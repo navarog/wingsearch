@@ -171,6 +171,15 @@ each with its label,
 and the power in words as the last of them,
 `src/app/store/card-words.spec.ts` holds what the page's tiles and power say to the card data,
 and `src/app/page-plate/page-plate.spec.ts` holds the page's plate to a stand-in pack of two plates (see "A bird's page").
+`src/app/page-plate/credit-wait.spec.ts` holds what a page that waits for the credit of its plate is told,
+with that stand-in pack and a clock of the spec's own:
+at once for a card without a plate and for a credit that is here,
+when the credit comes,
+a file that cannot be fetched as an answer and the next card waiting for a file asked for anew,
+files that do not answer given up at the page's limit and no later card held for them,
+the limit counted from when a page first waited,
+the file of boxes waited for as well,
+and the wait's clock ending with the page that waited.
 `src/app/page-plate/plate-frame.spec.ts` holds the frame of that plate:
 the rule for its height,
 where the picture lies in it,
@@ -633,6 +642,12 @@ and the frame's six words following the language.
 to handing the part both answers once both are known,
 to waiting for a map no longer than the page's own three seconds,
 and to a map that stands alone at the end of the sheet of a bird without the part.
+It holds the page to waiting for the credit of its card's plate before it shows itself,
+to counting a file of credits that cannot be fetched as an answer,
+to showing itself at its limit without the credit and saying so (`credit-late`),
+also once the credit is there,
+to holding no later card of a visit for files that have had their time,
+and to saying of each card anew whether its credit was late.
 Its specs of the part go by a list of their own of the birds that have it, with one bird in it, as the specs of the two forms do, so none of them changes when a bird gets its page.
 A spec that builds `SearchComponent`,
 `AppEffects` or `ViewAddressService` must provide `ADDRESS_BAR` (`FakeAddressBar` in `src/app/view-address.fake.ts`),
@@ -1957,7 +1972,7 @@ the service worker's lists to naming no file of the part,
 and the part's browser tests to having no hook for all the tests of their file,
 with which the runner would hand them to its workers and the workflow's shards in a few large pieces.
 It holds the check to writing the passed pages that are asked for and no others, each the page of its SHA-256, and the browser tests to asking for them bird by bird.
-And it holds the room the page keeps for a plate's credit above the part to the room of the plate's narrowest column, to the pixel.
+And it holds the room that a page which was shown before its plate's credit came keeps for that credit above the part to the room of the plate's narrowest column, to the pixel.
 And it holds every place of this file that says that room in pixels,
 for a bird's page and for a hummingbird's,
 to the two numbers of the page's stylesheet,
@@ -2292,7 +2307,7 @@ the select's closed field showing each pack's name whole at 1280,
 390 and 320px;
 nothing in the page moving when the credit arrives after the page is drawn,
 at six widths,
-and the room held for it being enough for the longest credits in every language;
+and the room that a page holds for a credit that is late being enough for the longest credits in every language;
 on a phone the page's plate put in only when its place comes into view,
 with one request for its file,
 the card's,
@@ -2405,7 +2420,8 @@ each of the three for a visitor who chose nothing and for one who chose the silh
 nothing in the page moving when the credit and the boxes arrive after the page is drawn,
 at six widths,
 for a visitor who chose the silhouettes and on a first visit,
-and for a visitor who chose the silhouettes on every sixth bird whose page goes on with the part about the bird;
+and for a visitor who chose the silhouettes on every sixth bird whose page goes on with the part about the bird,
+each on a page that showed itself without its credit when its limit had run out;
 on a first visit,
 at 1280,
 1000 and 390px,
@@ -2423,6 +2439,38 @@ the longest credit of a plate that was edited after the cut and of one whose pai
 in the language's words,
 with nothing wider than the plate's column,
 nothing cut and nothing over another thing.
+`e2e/credits-gap.spec.ts` holds what stands under the credit of a plate on a page that goes on under its plate (see "A bird's page"),
+on pages it finds in the files the build ships:
+the first card that has a plate and the part about the bird,
+the credits that say the most and the least,
+an edited plate,
+a scan under a licence,
+a plate whose painted scene was left out,
+hummingbirds,
+a bird whose map of recorded sightings stands alone under its plate,
+and five spread over the cards that have both.
+Under a credit that is there when the page is shown no room is left empty:
+the gap from the end of the credit to what follows the plate,
+or from 860px from the lower of the two columns' ends,
+is the ordinary distance to a pixel,
+which the test measures with no room held,
+on both screens and with the window made 375,
+320,
+1440,
+1000,
+860,
+859 and 761px wide,
+and in German.
+A page waits for its credit: with the file of credits held back and everything else there the page is still held back, and no frame shows a plate's place without its credit.
+A credit that comes after its page has shown itself at its limit comes into the room that was held from the first frame shown,
+and nothing under the plate moves,
+at every width the bird pages' test walks.
+Files that do not answer hold the first page for its limit and no page after it, each such page with the plate's place empty over the room, and the page opened once the credits are here holds none.
+The next card opened from a page has its credit when it is shown.
+A file that cannot be fetched gives the plate's place up before the page is shown.
+No credit of a plate with a map alone under it is taller than the room a page holds for a credit that is late.
+And a page that ends with its plate keeps the room of the plate's column from 860px and holds none below it.
+`e2e/credit-room.ts` reads the room of a late credit from an open page, for the tests that hold a credit to it.
 `e2e/ruling-note.spec.ts` holds the note beside a ruling in the four places that show one (see "The note beside a ruling"),
 each on a first visit:
 the mark,
@@ -2649,6 +2697,7 @@ or does not tell it where the bird has one;
 on the page of a card that has a historical plate it also holds the frame of the plate to its bird (in the middle,
 up to the margin,
 and no taller than the bird takes) and the credit to the room the page keeps for it,
+where it keeps one,
 and it fails on a plate on the page of a card that has none and on a card of such a page that is not painted with its plate,
 which a visitor who has chosen nothing is shown there as well;
 then,
@@ -2706,7 +2755,7 @@ the card on its page,
 the list of credits and the daily puzzle ask for the card's pictures only,
 at three device pixels;
 that the line "Upscaled for Wingsearch" and everything else of such a credit take a tap at their middle on a first visit;
-that the room held for a credit is enough with that line;
+that the room a page holds for a credit that is late is enough with that line;
 that the page of a plate that was edited after the cut draws the larger picture of its edit on a phone with three device pixels,
 asked for once and not before the plate is in view,
 and the card's picture alone with one device pixel,
@@ -2759,7 +2808,7 @@ a handler or a link that runs one,
 which is refused whole;
 which fonts the part alone asks for;
 that a bird without the part and without a map of sightings asks for nothing of it;
-that with the historical plates chosen nothing under a page's plate moves when the plate's credit arrives,
+that with the historical plates chosen nothing under a page's plate moves when the plate's credit arrives after the page has shown itself without it,
 on every bird that has the part and a plate,
 read from the two files the build ships;
 that nothing of the part is drawn while its page is held back;
@@ -4115,6 +4164,7 @@ with two more shards over 8 and sixty-six under 3,
 which no run of the workflow had timed when it was reckoned.
 The two runs of 11 Dec 2026 that were read (below) ran that list: the slowest shard's job took 6 min 33 s on the pull request's checks and 7 min 28 s on the push.
 With 630 birds the list is about a twentieth longer again (12 Dec 2026), by the tests of `e2e/bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
+With 655 birds it is about a fiftieth longer again (13 Dec 2026), nearly all of that tests of `e2e/bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 **No browser test should take a minute or more in the workflow.**
 `e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.
 `node scripts/ci/slow-browser-tests.mjs <log of a run>` lists a run's slow tests from its log (`gh run view <run id> --log`);
@@ -4156,6 +4206,7 @@ With 630 birds one machine took 16 minutes over the file on 12 Dec 2026,
 less than the 20 and a half with 568:
 the two were not measured under the same load,
 and no run of the workflow has timed the job with 630.
+With 655 birds one machine took 16 minutes over the file on 13 Dec 2026, and no run of the workflow has timed the job with 655.
 **A push to master runs no browser test.**
 The job of the shards has `if: github.event_name != 'push'`,
 so a push skips it,
@@ -6783,11 +6834,12 @@ and tries that look on planted faults.
   because its credits could not be had,
   moves nothing above it or beside it:
   only the fan art has the container's whole width then.
-  The room of the plate's credit is held in that column,
-  381px on a bird's page and 182px on a hummingbird's,
-  and below 860px,
-  where the plate follows the fan art,
-  on a page that goes on with the part about the bird.
+  The room of the plate's credit is held in that column, 381px on a bird's page and 182px on a hummingbird's, on a page that ends with its plate.
+  A page that goes on under its plate,
+  with the part about the bird or with the bird's map alone,
+  holds that room,
+  in the column and below 860px,
+  only where it had to be shown before the credit came (see "A bird's page").
 - **The headings.**
   The card's name is the `h1`, the two containers' names are `h2`, the parts of the container "Card" are `h3` and a ruling's own heading is `h4`.
   The fan art and the way to propose a page keep the `h2` they had, under the container's.
@@ -6984,13 +7036,14 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   That is some way down the page, under everything the card says.
   - **The answer comes in two steps, so that nothing moves.**
     At once the plate's place, without a credit (`credit: null`), and the credit when the file is there; if the file cannot be fetched the answer turns to `null` and the place is given up.
-    A file that fails at once, as it does without a connection, takes the place away before the page is shown.
+    The page waits for the second step before it shows itself, for as long as it waits for anything (below), so a page is first seen with its credit.
+    A file that fails at once, as it does without a connection, takes the place away before the page is shown, and so does one that fails within the page's three seconds.
     One that fails once the page is shown takes it away in sight:
     from 860px the fan art,
     which stood beside the plate's column,
     has the container's whole width,
     and at no width does anything above the plate move.
-    The place cannot be kept for a credit that never comes, and the page does not wait for the file.
+    The place cannot be kept for a credit that never comes.
     The card beside the place is painted all the same, with the plate for a visitor whose display is the plates: a card's picture needs no file of credits.
     `app-page-plate` holds the picture's place,
     a frame of the shape of what the plate shows (next point),
@@ -7130,11 +7183,53 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     which would be a second picture to lay and to take away.
     The one thing a screen that is given an upscaled picture has more is the credit's line "Upscaled for Wingsearch",
     after the words the credit always had;
-    where the plate has a column of its own the room held for the credit is enough for it,
-    and in a narrower window the plate is the last part of a page that has no part about the bird.
+    where a page holds the credit's room the room is enough for it,
+    and on a page that holds none what follows the plate stands lower by the line.
+    The pack has no such picture,
+    so no page shows it:
+    with one,
+    a larger picture that does not arrive,
+    or a screen that changes,
+    takes the line away,
+    and what follows the plate on a page that was shown with its credit then moves up by the line.
     **Nothing but this component names a larger picture**: the tiles of the list, the card on its page and the daily puzzle draw the card's pictures on every screen, and a test holds each.
-  - **Where the plate has a column of its own, the room of its credit is held too** (`--caption-room`, set in `bird-card-detail.component.scss` and read by the plate's `figcaption`).
-    That column is often taller than the parts beside it, and the credit arrives after the page is drawn, so without the room the part about the bird under them moved down when it came.
+  - **A page that is shown with its credit holds no room under it where something follows the plate,
+    and a page that had to be shown without it holds the room of the longest credit** (`--caption-room`, set in `bird-card-detail.component.scss` and read by the plate's `figcaption`).
+    Something follows the plate on a page that has the part about the bird,
+    and on the page of a bird whose map of recorded sightings stands alone:
+    from 860px under the row of the plate's column,
+    which is often taller than the parts beside it,
+    and below 860px right under the plate.
+    The credit is in a file that is asked for with the first plate of a visit,
+    so on a card's own address it arrives after the page is drawn,
+    and what follows the plate moved down as far as the credit is tall when it came.
+    Until 13 December 2026 every such page held the room of the longest credit under its plate, and under every shorter credit the rest of that room was empty paper above what follows.
+    Measured on that day on each of the 492 pages that have a plate and the part,
+    in English:
+    114 to 258px of it on a phone 390px wide,
+    where the ordinary distance from the credit's last line to the part is 24px,
+    and more than a pixel of it on 478 of them at 1280px (asked on 13 December 2026).
+    **The page waits for the credit now**, as it waits for its symbols and its fonts, within the same three seconds (`holdUntilWhole()`, which asks `PagePlates.settled()`).
+    A page that is shown with its credit holds no room: what follows the plate begins 24px under the credit's last line, or from 860px under the fan art where that ends lower.
+    One rule of the page's stylesheet gives the room up, at every width, and outweighs the rules that hold it.
+    **A page that had to be shown before its credit came says so** (`creditLate` in the component, the class `credit-late` on the page): the files had not answered within the page's limit.
+    It holds the room from the frame it is shown in and goes on holding it once the credit is there,
+    for as long as it shows that card,
+    so nothing under the plate moves when the credit comes;
+    under a shorter credit the rest of the room is empty,
+    as it was on every page.
+    The next card that the page goes on to is asked anew.
+    **Files that do not answer are waited for by the first page that waits,
+    for that page's own limit,
+    and by no page after it** (`CREDIT_WITHIN` of `PagePlates`, counted from when a page first waited for those requests):
+    each such page is shown at once,
+    with the plate's place empty over the room.
+    A file that cannot be fetched is an answer, and the next card waits for a file that is asked for anew.
+    The wait has a clock of its own, which ends with the page that waited.
+    **A page that ends with its plate is as it was**: from 860px its column holds the room, and below 860px it holds none.
+    That is the page of a card with a plate that has neither the part nor a map of sightings, and a page whose part has not come yet.
+    From 860px such a page gives the room up when the part comes under a credit the page was shown with: the plate's box then ends that much sooner, and nothing that was drawn is at another place.
+    `e2e/credits-gap.spec.ts` measures the gap, the wait and the late credit, and `e2e/credit-room.ts` reads the room of a late credit for the tests that hold a credit to it.
     The room is the height of the longest credit in any language: 381px on a bird's page and 182px on a hummingbird's page, whose credit has no sentence about a beak.
     The column is 320px wide at every width from 860px.
     Until the plate stood in the page's second container it was a column of the sheet,
@@ -7188,11 +7283,11 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     the middle one left 78px in the narrow column and 96px in the wide one,
     when the plates from books came and the room was 264px,
     which is 195 and 213px of today's),
-    and that much paper stays empty under it;
+    and that much paper stays empty under it where the room is held;
     under a hummingbird's credit without the licence's line it is 59px more than before those plates.
     `e2e/plates.spec.ts` holds the longest credits in every language to those numbers and measures that nothing moves; a translation that makes a credit taller fails there, and the number is then raised.
     Below 860px the plate comes after the fan art, and on a page that ends there no room is held.
-    A page that goes on with the bird side holds a bird's room there too, at every width (see "The bird side of a bird's page").
+    A page that goes on under its plate and had to be shown before its credit came holds a bird's room there too, at every width (see "The bird side of a bird's page").
   - **The credit under the picture** is the artist,
     the work and the year;
     for a plate whose painted scene was left out,
@@ -7276,6 +7371,13 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   when the language file has arrived (the page tells it by the card's id).
   A page that is still held back goes on waiting, now for the symbols and the faces its translated words ask for, within the limit it began with.
   A page that is already shown is not taken away for it: its words change where they stand, and what moves then moves in sight, as everything did before pages were held back.
+  **What follows a plate moves then by what the plate's credit grows in the language.**
+  A page that is shown with its credit holds no room under it (the plate, above), and until 13 December 2026 the room took such a credit's growth up.
+  Measured on that day on the Acorn Woodpecker's page in German,
+  with the language file held back until the English page was shown:
+  at 1280px the part about the bird moved down by 56.5px where it had stood still,
+  and at 320px by 62.3px where it had moved by the 24.6px of the words above the plate.
+  No test holds a page to a language file that comes late under its plate.
   The page does not wait for the language file itself.
   That is left open:
   it would be one more thing to wait for within the same limit,
@@ -7302,6 +7404,17 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   counted from when the request went out and not from when a page began to wait.
   The first page of such a visit is held for its three seconds and the pages after it are not held for the file at all.
   The request goes on, and the part shows what it brings when it comes (see "The Fan art part of a bird's page").
+  **The page waits for the credit of its card's plate as well**,
+  where the card has a plate (`PagePlates.settled()`):
+  a page that is shown with its credit holds no room for it,
+  and what follows the plate stands right under the credit (the plate, above).
+  The credit is in a file that is asked for with the first plate of a visit,
+  with the file of the plates' boxes,
+  so every card after that has it at once,
+  and a file that cannot be fetched is an answer too.
+  Files that do not answer are waited for by the first page that waits and by no page after it,
+  as the players' file is (`CREDIT_WITHIN`, which `bird-card-detail.component.spec.ts` holds to the page's three seconds):
+  such a page is shown with the room of the longest credit held under its plate.
   Not waited for: the bird's picture and the other backgrounds, which take no room, and the plate's picture, the pictures of the "Fan art" part and the species links, whose places are held.
   **What is under a closed fold is waited for too.**
   On a phone the related rulings are in the sheet while their fold is closed, and a browser asks for their symbols all the same, so they are among the `<img>` the page waits for.
@@ -7384,7 +7497,7 @@ as a Range titled "Where it lives" tells the habitat,
 and then shows no line.
 Every statement has what it rests on behind a small "i".
 Every other card's page is as it was and asks for nothing of the part.
-A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 616 of the birds that have the part have one.
+A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 640 of the birds that have the part have one.
 The first layout of this part, for three birds and from old books alone, is gone: the same three birds have the part in sections now.
 The pages come in batches, and nothing here is written for a number of them: a test that goes over the birds reads the index, so a batch adds tests and no line.
 
@@ -7514,8 +7627,8 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `src/assets/data/bird-side/index.json` (scientific name to file name) is imported, so `BirdSideService.sideOf()` answers `null` at once for every other bird and no request is made.
   That list is the one thing of the part that every visitor downloads,
   and it grows with the pages:
-  at 630 birds it is 27.6 kB,
-  and the first load is 2.5 kB more than it was at 568 birds (0.9 kB gzipped),
+  at 655 birds it is 28.7 kB,
+  and the first load is 1.0 kB more than it was at 630 birds (0.3 kB gzipped),
   some 40 bytes a bird.
   Keyed by scientific name, like the species links, because ids are positional.
   A bird's own file (16 to 133 kB, 3 to 21 kB gzipped) is fetched when its page opens,
@@ -7729,7 +7842,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   read to the end,
   258 to 334 kB,
   of which the lands are 243 kB and a book's picture up to 70 kB.
-  For all 630 birds of 12 December 2026,
+  For all 655 birds of 13 December 2026,
   by the sizes of the files gzipped as Pages serves them:
   opened and not scrolled,
   9 to 26 kB;
@@ -7739,7 +7852,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   and 9 kB on the one page that has no map and no picture.
   A second visit inside the browser's ten minutes asks the server for nothing, and after them every file is answered with a 304.
   The next bird of the same visit costs its own file.
-  A page without the part asks for no file of it, and for the same files with 630 birds as with 568: what it pays is the list in the bundle (above).
+  A page without the part asks for no file of it, and for the same files with 655 birds as with 630: what it pays is the list in the bundle (above).
   The bundle had become 26 kB smaller (4 kB gzipped) when the first layout went.
 - **Nothing of the part is fetched ahead of time.**
   No page of the build names one of its files,
@@ -7761,24 +7874,32 @@ The pages come in batches, and nothing here is written for a number of them: a t
   It is the last part of the sheet, so nothing moves for it.
   **A part added after the bird side, or the bird side moved up the sheet, would move with its arrival.**
   `e2e/bird-side.spec.ts` holds both orders on three birds, and with the historical plates chosen on the one of them that has a plate.
-- **Under a plate, the room of the plate's credit is held.**
+- **Under a plate, the part stands right under the plate's credit, and does not move when a credit comes.**
   A bird's plate stands above the part at every width, for every visitor, and its credit arrives after the page is drawn (see "A bird's page").
-  From 860px the plate has a column of its own in the container "Bird", and that column holds the credit's room on every page.
+  The page waits for the credit before it shows itself,
+  and a page that is shown with its credit holds no room under it:
+  the part begins 24px under the credit's last line,
+  or from 860px under the fan art where that ends lower.
+  A page that had to be shown before its credit came holds the credit's room, so that the part does not move when the credit comes.
+  From 860px the plate has a column of its own in the container "Bird", and that column holds the room.
   Below 860px the plate follows the fan art,
   and there a container that goes on with the part (`.with-plate .bird-box:has(> .bird-side) > .hero`) holds the credit's room as well:
   the room the plate's column has for a bird's page.
   The number is that column's own for a bird's page, written a second time at the end of `bird-card-detail.component.scss`.
   A hummingbird's page that has the part holds the same room below 860px, the bird's, which is more than a hummingbird's credit takes.
   `test/bird-side.test.mjs` fails when they differ, so **a plate import that raises the column's room raises the room there in the same commit**.
-  `e2e/bird-side.spec.ts` holds the credit back,
+  `e2e/bird-side.spec.ts` holds the credit back until the page has shown itself without it,
   lets it go and requires every part of the sheet to begin where it began:
   for every bird at the widths of each layout in English,
   and in every other language for one bird of every twenty on a screen 320px wide,
-  where the test then goes on to the other birds of its twenty and holds each credit to the room that page held before its credit came.
+  where the test then goes on to the other birds of its twenty,
+  whose credit is there with the page,
+  and holds each of those pages to holding no room and each credit to the room that the loaded page held before its credit came.
   The visitor of those tests has the plates stored as their choice,
   so their cards are painted as the cards of a visitor who chose nothing;
   `e2e/display-and-plate.spec.ts` holds a late credit for a visitor who chose the silhouettes,
   on every sixth of those birds.
+  `e2e/credits-gap.spec.ts` holds the page that is shown with its credit.
 - **On paper.**
   A card's page is a dialog the size of the window with a scroller in it, so a printer gets its first screen; that is still so for a page without the part.
   Where a page has it,
@@ -8035,15 +8156,15 @@ On the English site nothing is different: the part's files are the same byte for
 
 A bird's page can show where the bird has been reported since 2000: hexagons on the base the range maps use, darker for more records, drawn from the downloads of one request for GBIF's counts.
 **727 of the 747 bird and hummingbird cards have such a map**, from the downloads of 9 and 10 December 2026: three files of counts, which one run of the tool over every card read as one.
-616 of them are birds that have the part "The bird":
-the page of 615 has the frame in the Range section,
+640 of them are birds that have the part "The bird":
+the page of 639 has the frame in the Range section,
 with the sightings first and the range map one press away,
 and one,
 whose Range draws no map,
 ends its part with the map alone.
-The other 111 have no part, and their page ends with the map alone.
+The other 87 have no part, and their page ends with the map alone.
 20 cards have no map: 18 fall back by the rule, with too few hexagons or too few records in them, and 2 are a race of a species.
-14 of the 20 have the part: 13 show their range map alone, as before, and one shows no map; the pages of the other 6 are what they were.
+15 of the 20 have the part: 14 show their range map alone, as before, and one shows no map; the pages of the other 5 are what they were.
 The maps were 724 until 12 December 2026, when three own names that had waited were settled and joined (below).
 What is here is the tool that writes the request and draws the maps,
 the one way they come in,
@@ -8282,7 +8403,7 @@ Each look was made by a language model from the run's pictures and tables; no pe
   when the first card's page opens,
   and for a bird's file when its page opens.
   With every one of the 747 cards on it the list is 32.6 kB (11.3 kB gzipped).
-  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 630 birds is 9.9 kB gzipped.
+  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 655 birds is 10.2 kB gzipped.
   With the 727 birds it names it is 31.9 kB (11.2 kB gzipped), and that request is the one thing the page of a card without a map asks for that it did not ask for before there were maps.
   A list or a file that cannot be had leaves the page as it is without the map, and the next page asks again.
 - **One frame, two views** (`MapFrame` in `map-frame.ts`).

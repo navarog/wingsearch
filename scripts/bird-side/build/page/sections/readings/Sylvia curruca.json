@@ -1,0 +1,1037 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sylvia curruca",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A small bird with a grey back, a white throat and whitish underparts. Its head is grey too, and a darker patch lies across the eyes like a bandit’s mask.",
+   "key_sha256": "54d369a3c88293fc5b9af5831491cc780fa0d61a5635b5d8700a1a96cef325f4",
+   "note": "Matches \"a grey back […]\".",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Next to the common whitethroat it is a little smaller. That bird has chestnut wings and a head and face of one even colour; this one has neither.",
+   "key_sha256": "67fd716ac3ba5a1bf5c0f73dae3b06dca0ce390f9543366c03d162fcc96a5ce9",
+   "note": "Matches \"slightly smaller than […]\".",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female are almost identical to look at. In many other sylviid warblers they are not.",
+   "key_sha256": "d12777b17fb62e8f7e4ef7ab89c576e82e19c87a207b230ce0bbe032d80fd0d1",
+   "note": "Matches \"Unlike many sylviid […]\"; the hedges 'almost' and 'many' are kept.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes a grown male: the crown smoke-grey, the back brownish-grey, and the underparts white with a faint rosy tinge that fades into buff on the flanks.",
+   "key_sha256": "8f645d18dd8646f9308646999b700612e63e405cf8ba52781127a1da335b55c7",
+   "note": "Saunders 1899: \"Adult male: crown smoke-grey; … back … brownish-grey; … under parts white, with a faint rosy tinge, fading into buff on the flanks\". The year and kind of source are right.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill is blackish, the legs are short, stout and slate-coloured, and the iris of the eye is white, the book goes on.",
+   "key_sha256": "37d55cb96b6efc961f4d30fa91c7af16fc381139811b58967728be546ffe03d2",
+   "note": "Matches \"bill blackish; legs, which are short and stout, slate-colour; iris white\".",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book says the wing has none of the rufous, or reddish, edgings that are so easy to see on the larger species.",
+   "key_sha256": "536352945782b347ae0fd357d70d8a695ce59f6efd1bfcd38024607b0501576f",
+   "note": "\"without the rufous edgings to the secondaries, which are so conspicuous in the larger species\". The line speaks of the wing rather than the secondaries, but it means the same edgings, which are on the secondaries.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in fairly open country and on farmed land that has big bushes to nest in and some trees.",
+   "key_sha256": "2bea6275406eb35b3c08210465e03b0811ef9af719965182f3b0d7a18b9f3d77",
+   "note": "Matches \"fairly open country […]\".",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book finds its nest often in brambles or in small bushes.",
+   "key_sha256": "b7e6667c68a0cc286eb36c30480fcbc94e38f3fda30b8187f222ef9007a9654c",
+   "note": "\"frequently placed in brambles or small bushes\". 'Often' keeps the hedge, and the 1899 book is named rightly.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an insect-eater, as most “warblers” are, and it will take soft fruit as well, berries among it.",
+   "key_sha256": "8e9c33b30c521b12ccde6dda801918982124f6a54869eec1a6174104eec13b3c",
+   "note": "Matches \"Like most 'warblers […]\".",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book gives its food as insects and their larvae, with fruit when it is in season.",
+   "key_sha256": "4d889c83b5621e42cc98fab81c2c1fd86391522a2dc10143e97c4065f7b2bd52",
+   "note": "Matches \"The food consists of insects and their larvæ, and fruit in the season\" (Saunders 1899).",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–7 eggs",
+   "key_sha256": "0f3bac917b17a45780a4a589202d499f31e6623082d422598cc9c5b3f21514ee",
+   "note": "\"3 to 7 […]\" gives the same number, unit and span as the line.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest goes into a low shrub or into brambles.",
+   "key_sha256": "543f8c36211397a2367155cf68d4613795d59b252b7b520428820906dfb7334a",
+   "note": "\"The nest is […]\" says exactly this.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the nest a shallow structure of dried grasses, lined with hair.",
+   "key_sha256": "2116401b2b0a0a2826f27476e00ece6361096f04507479b256dc2153aff013d9",
+   "note": "Saunders, 1899: \"The nest is a shallow structure of dried grasses, lined with hair\"; the source kind and year match.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are laid in May, says an 1899 book: creamy-white, blotched with brown, and with grey under-spots.",
+   "key_sha256": "63c0d87c8fb10ef76e196e455f3fa00f528f142182628128cb090fee9e85b18b",
+   "note": "\"laid in May, are creamy-white, blotched with brown, and with under-spots of grey\" (Saunders, 1899) carries the line.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book adds that the female sits very closely.",
+   "key_sha256": "c0d38108a64fb337d1ed29167c5311d6d97ad63e6f263f327646c3f2ed5c547e",
+   "note": "\"The female sits very closely\" stands in the same 1899 book.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is a fast, rattling run of calls that sound like tet or che. The common whitethroat’s song is a scolding one, and quite different.",
+   "key_sha256": "d07582a38e135a82aa09d6239e8aebacd39a7075891e87015f36ea6057585035",
+   "note": "\"a fast and […]\" carries both sentences.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the male’s song has been written down as “sip, sip, sip”, is often heard in sultry weather, and goes on very late into the summer.",
+   "key_sha256": "4c2e910930cafce3215cfacf057a5b78b473469d1e5904687a13fd75e157fb18",
+   "note": "\"continued very late into the summer, and has been syllabled as sip, sip, sip, frequently uttered in sultry weather\" (1899); \"often heard\" keeps the hedge of \"frequently\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "voice2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The alarm note, in the same book, is “check, check”.",
+   "key_sha256": "6b8fffcbeb2f6fe3bb3039f9abb1524f545bfc7667447e5abc02e8a73eb052db",
+   "note": "\"the alarm-note is check, check\" stands in the same 1899 book.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "trav1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book has it reach England at about the same time as its congener (a bird of the same genus), or a trifle later. It generally leaves in the latter part of September.",
+   "key_sha256": "05664df05710fdc2060f2f6f1237a9b9492728cebf171e5df0ea0811453787af",
+   "note": "\"arrives in England about the same time, or a trifle later\" and \"generally takes place in the latter part of September\" carry the line; the hedges \"about\" and \"generally\" are kept, and the gloss of \"congener\" adds no claim.",
+   "rests_on": [
+    "range1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "trav1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By way of exception, the book says, birds have been caught as late as November.",
+   "key_sha256": "67a6fbe6b1a020062c4d1afac649abc61a3c7b67c19ba9367c52cc8b4986faa2",
+   "note": "\"exceptional captures up to November are on record\" carries \"by way of exception … caught as late as November\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "false",
+   "line": "Europe is filled whole, though the book says less: the greater part of temperate Europe, with the bird rare in the south-west. Norway and Sweden are drawn as “Breeds” for the book’s Scandinavia, and England because the book has it nesting in Somerset and Devon. “About this map” lists what the book names and the map does not draw, Arabia and Palestine among it.",
+   "key_sha256": "12bb06d239e4a3a367f64c1a8bb8a4970ffa3e76d810d5445fa9baf713a57c6b",
+   "note": "The legend rests England's “Breeds” on the book's words “it arrives in England”, not on “it nests in Somerset and Devon”, so the line misstates the page's reason. The rest holds: Europe is filled whole while the book says “the greater part of temperate Europe” and “rare in the south-west”, Norway and Sweden stand for Scandinavia, and Arabia and Palestine are listed as not drawn.",
+   "rests_on": [
+    "range3",
+    "range4",
+    "range1",
+    "nest1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the temperate parts of Europe, though not in the south-west, and in the west and the middle of the Palearctic region.",
+   "key_sha256": "17ea986b98482dfd38bd98e5b58d28387eeec2f057c41d6e8979ae39d8da049c",
+   "note": "The sentence says “breeds in temperate […]”.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a strong migrant. Winter finds it in India, in Arabia, and in Africa just to the south of the Sahara.",
+   "key_sha256": "503ebc2afc6070537277fbaab80dc381441a43bca9d801f4208a8a566f6364d4",
+   "note": "The sentence says “strongly migratory, wintering […]”.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book on British birds calls it tolerably abundant in the southern, eastern and midland counties, and rarer in the west.",
+   "key_sha256": "926284fec000c87f088adf63cb2a9db2b16840fedbfa6cb874ed7dbe0cd98624",
+   "note": "Saunders' 1899 Manual of British Birds says “Tolerably abundant in the southern, eastern and midland counties, it becomes rarer in the west”.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Scotland, it says, the bird was seldom met with in one county and better known in part of another; to the northern counties and the outlying islands it was at most a rare visitor.",
+   "key_sha256": "7660d7e0efd407e588945d9271efcdea6208a0f055733488487afbf4ea86b12a",
+   "note": "The book says “seldom met with in Kirkcudbrightshire, although better known in the eastern part of Dumfriesshire” and “to the northern counties and in the outlying islands it is at most a rare visitor”. It reports this from Mr. R. Service, which the line's “it says” does not misstate.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird is common, and it is widespread.",
+   "key_sha256": "7e8f51180700a46cddce865db2c391773fb87c97eca860fe2053725461561e9f",
+   "note": "The sentence says “a common and […]”.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Going by their names, people commonly assumed that this bird and the common whitethroat were closely related. Scientists who studied the question have known for quite some time that the two are not particularly close.",
+   "key_sha256": "57df5550f8c6c9a4a9309941e5c28cb51a57ed297f70e7d66f3cde7b0e469926",
+   "note": "The grounds say “commonly assumed to […]” and “for quite some […]”.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two other birds are its closest kin: one is Hume’s whitethroat, the other is known as the small whitethroat.",
+   "key_sha256": "e8b223869c0e78b7386e19d1e479f0ee78214c90b2bc88b4806b76db75287ab8",
+   "note": "The sentence says “its closest relatives […]”.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The idea was put forward that the last ice age split the two whitethroats: their ancestor was forced into two pockets of Europe, one south-east and one south-west, and when the ice sheets drew back the two supposedly no longer knew each other as one species.",
+   "key_sha256": "fd41a1f97c4b3aae48cc1b78c919caecdd9941a51a578a76f1665cf9e8189bc8",
+   "note": "The grounds say “It was suggested … forced into two […]” and “supposedly no longer […]”. The line leaves out the chiffchaff comparison, which is allowed.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It rather appears that this bird’s group parted from its closest living relatives longer ago than was assumed, and that what parted them was not ice piling up in Europe but the Arabian region turning dry.",
+   "key_sha256": "637d184c25448e4b129814b96138d856eaf89a7ef51ee45d912d739978037382",
+   "note": "The sentence says “it rather appears […] … not … ice sheets building […]”. Leaving out the parenthesis is allowed.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s4"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its liking for hazel and thorn hedges earned it a name in Lancashire, an 1899 book says: the “Hazel-Linnet”.",
+   "key_sha256": "786a0d430be18ec3c87ce99bfb84a2d46145282aaec1da00b1a92fca96a5a0c8",
+   "note": "Saunders 1899 says 'a predilection being shown for hazel and thorn-hedges, whence the bird's Lancashire name of \"Hazel-Linnet\"'. In the source the liking is about where the nest is placed, and the line is a fair plain rendering of it.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, described it formally in 1758, in his Systema Naturae (the tenth edition). He named it Motacilla curruca.",
+   "key_sha256": "f2247c67fb79abd36202c0a389363c577ffac29f0701d9801914586b234905da",
+   "note": "The ground says 'formally described by […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word curruca is Latin. The Roman poet Juvenal mentions a bird of that name, and it has not been identified.",
+   "key_sha256": "1b97b4be5634d393e830afbe61bb1bcfac1ad63a950676c17aa00b3560455c16",
+   "note": "The ground says 'the Latin word […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conrad Gessner, a naturalist from Switzerland, had used the word for this bird in 1555.",
+   "key_sha256": "d62ac8743e6c7767a6a7b3994358d2de857ccfe6eb5603f93d66ec5030c54c55",
+   "note": "The ground says 'used for the […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Lesser Whitethroat”. As that name implies, it says, this is a smaller bird than its congener.",
+   "key_sha256": "22e05d0cbe179c66b4bf1141ab3e3efbe47a82784d390c273040950bd418568c",
+   "note": "Saunders 1899, p. 43, heads the account 'THE LESSER WHITETHROAT' and says 'as its name implies, is a smaller bird than its congener'.",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how much it weighs. Read for it: Wikipedia, “Lesser whitethroat”, the revision of 18 November 2026: nothing in it gives a weight. Wikidata, item Q110257504, as it stood on 21 November 2026: no mass. Saunders, 1899, pp. 43–44: none.",
+   "key_sha256": "61205cbce81f373730f7df82655ebe77f9427c36ab3d996117440c3240aa18e6",
+   "note": "No sentence, list or box entry of the article gives a weight. The Wikidata statements have no P2067 mass, and the book passages give only lengths."
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Lesser whitethroat”, the revision of 18 November 2026: no sentence speaks of either. Wikidata, item Q110257504, as it stood on 21 November 2026: nothing on either beside the status. Saunders, 1899, pp. 43–44: nothing on either.",
+   "key_sha256": "3575b7c7cf25860b9aea864acc392d8870b040164f74094801db7c4dcf1b263c",
+   "note": "The article speaks of no threat or trend in numbers; its box has only 'Least Concern (IUCN 3.1)'. Wikidata has only P141, and the book speaks of abundance by county, not of a rise or fall."
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first two are an 1899 book’s measures of a grown male; the third is Wikidata’s figure.",
+   "key_sha256": "129cfccc5ec30cf97f60c6b4ba3e1f556a612168ed9ca32bf7ae689eb396fe0a",
+   "note": "'Adult male: … Length 5·25 in.' gives 13.3 cm, and 'wing to the tip of the 3rd and longest primary 2·6 in.' gives 6.6 cm. Wikidata gives 'wingspan: 18 centimetre'.",
+   "rests_on": [
+    "number1",
+    "number2",
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which is an 1899 book’s word; “berries” is Wikipedia’s word.",
+   "key_sha256": "0524cf69e7aa96d983d723d6c51f7b0685faba4c5e446f05a2f614faac7f5c14",
+   "note": "'insects' is in Saunders ('The food consists of insects and their larvæ') and 'berries' is in Wikipedia ('will also take berries'). The beetle picture was judged a stand-in, which the line says.",
+   "rests_on": [
+    "food1",
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Central Africa”, and the map does not draw it: a part of a continent, told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "6dd4d2b9ce71bbfb01f7dab6962444c1d4cdbe82ef81785407415057c8659089",
+   "note": "Saunders says 'winters in Northern and Central Africa'; 'Central Africa' is a part of a continent named by a direction. The map's set is not among the grounds, but no country is plausibly named just 'Central Africa'.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Arabia”, and the map does not draw it: an old name for a whole peninsula, not the name of one area of the map’s set.",
+   "key_sha256": "3b6cdcc1dcf0f246a4a06bf4603c20057f5d6ce152ad8d93d0c84283456dc50a",
+   "note": "The book says the bird 'winters in ... Arabia'. Arabia is a peninsula covering several lands, so it is not the name of one area of the map's set.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Palestine”, and the map does not draw it: the book’s Palestine is an old region, not one area of the map’s set.",
+   "key_sha256": "87c2e30f6f27c2ff454761bbedfc2704d313a5cae8b7ea1f6a8c2462bca49f15",
+   "note": "The book names 'Palestine' among winter places. In an 1899 book this is the old region, which does not match any one modern area of the set.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in Transylvania”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "9570cde71ea01494d86eae1929c5d4ae67e697ca7112c444f23c25e89a191272",
+   "note": "'in Transylvania its numbers far exceed' names a region, not an area of the set. Transylvania is not an older name for any whole area.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “I recently saw an individual in the Western Pyrenees, but a few pass the winter to the east of Málaga, and in some years the species is fairly common on migration about Valencia and Murcia”, and the map does not draw it: one bird seen in a range of mountains, a few in winter to one side of a town, and birds on migration about two more places; no area of the map’s set has any of these names.",
+   "key_sha256": "0d72fa83141a49351d13fe6447b2429caf3b16660007ab1eb2036291413dd5e8",
+   "note": "The sentence names 'an individual in the Western Pyrenees' (a range), 'a few pass the winter to the east of Málaga', and birds 'on migration about Valencia and Murcia'. None of these is the name of an area of the set.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it only visits Cornwall on migration”, and the map does not draw it: the book has the bird there only on migration, and no area of the map’s set has that name.",
+   "key_sha256": "35358672c36ae3aa4031a6fcf0acc30561d62c273e9b1fd40a2c2642bcac61b2",
+   "note": "'it only visits Cornwall on migration' matches the line. Cornwall is a county, not an area of the set.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to the northern counties and in the outlying islands it is at most a rare visitor”, and the map does not draw it: the book has it there as a rare visitor at most, and names no area of the map’s set.",
+   "key_sha256": "36245e301d73bb4d555581a87e78703d48e97b396cf06cc05f57159b420ef742",
+   "note": "'to the northern counties and in the outlying islands it is at most a rare visitor' names no area of the set, and the line keeps the hedge 'at most a rare visitor'.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899; India is added for a sentence of Wikipedia’s. For the winter the book names Northern Africa, which is filled; the second line below puts the African winter to the south of the Sahara and names Arabia, and neither of those is drawn. Europe’s south-west, which the first line below leaves out, lies inside the filled Europe.",
+   "key_sha256": "f2cb63721c929fb5884d83fd0d7789dff5f747d5453918925f556f0c2fabf6f7",
+   "note": "The map lists 'Winters: Northern Africa, Iran, India', and India rests on the Wikipedia sentence. 'Africa just south […]' and 'Arabia' are not drawn, while the filled Europe takes in the south-west that Wikipedia's 'except the southwest' leaves out.",
+   "rests_on": [
+    "range3",
+    "range3",
+    "range1",
+    "range6",
+    "range6",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “it is found in summer over the greater part of temperate Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f235d2a785c933b39b2ce609ea7e46dcd68ea7822e27835e29471c27be53a1c7",
+   "note": "'it is found in summer over the greater part of temperate Europe' names Europe and says the bird is found there, which fits 'Lives'. That the book means only part of Europe is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Scandinavia the Lesser Whitethroat breeds up to about 65°”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "24d4d33fa6801f09fb93d9ae3dcb1f8234f479d762bab3347d2dba642f845d74",
+   "note": "The book's words 'In Scandinavia ... breeds up to about 65°' name Scandinavia, not Norway. Scandinavia is a larger land, not an older or shorter name for Norway, so the words do not name this area.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Scandinavia the Lesser Whitethroat breeds up to about 65°”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7dee7979b32a17204e67b462a7c7c69930dfee57383cdccec20f74e71c4a7ea8",
+   "note": "The book's words 'In Scandinavia ... breeds up to about 65°' name Scandinavia, not Sweden. Scandinavia is a larger land, not an older or shorter name for Sweden, so the words do not name this area.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it arrives in England”. The legend’s word rests on: “it nests in Somerset and Devon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "864a376759d4906f3b0384ab9fa22c45587b23ef46d8467bf2e5568f080fc4e3",
+   "note": "The book says \"it arrives in England\" and \"it nests in Somerset and Devon\". Somerset and Devon are counties of England, so the book says the bird nests in England. It means only a part of England, since it \"only visits Cornwall on migration\", which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Winters”, for these words of the book: “Northern and Central Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ddbb8689eebe7cedff7c7fe051ed20b55474f895384c8be89bcc1508575faaa7",
+   "note": "\"Our typical bird winters in Northern and Central Africa\" names Northern Africa as a wintering place. The book may mean only a part of the subregion, which the rule allows.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "94633b5037afc290f877dc9e5cc10ee8a08a4a7656a829a7c3d28ba90dd1c4e1",
+   "note": "\"winters in ... Persia\": Persia is the older name of Iran, and the book says the bird winters there.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” is filled and listed under “Winters”, for these words of Wikipedia’s: “India”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d40d7bb8c0d7361c2acd6da6721a85ba64540634cb00e578769b4a70dd95fc85",
+   "note": "\"strongly migratory, wintering […]\" names India as a wintering place with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bandit mask",
+   "key_sha256": "c87f8dfc3f8553002aeae06797923c41038c13465242d0b7ea8cfbdfda40a85a",
+   "note": "The article says the bird has \"a darker 'bandit […] the page's text under the title says the same.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of a grown male",
+   "key_sha256": "785b85b8d71359d78add70227930988be5d1eac1d0bd4e3dc39f2f5e10246806",
+   "note": "\"Adult male: … Length 5·25 in.\" is about 13.3 cm, and the row names a grown male.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "His wing, to the longest primary’s tip",
+   "key_sha256": "7a143f650198c62e92b765b92071b61fae4e2b4724d9f31d7dd788c36003ae90",
+   "note": "\"Adult male: … wing to the tip of the 3rd and longest primary 2·6 in.\" is about 6.6 cm, and \"His\" fits the adult male.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "2516c93012ce2b8bac6ca7636a9c606c57fbb1794df8790f14a680e6ddd59e37",
+   "note": "Wikidata gives \"wingspan: 18 centimetre\", and \"Wings spread\" means the wingspan.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "23f66da5e78871f9adcfb174c048ab023f736dc39f2e600e136fc362b570d716",
+   "note": "The part holds the length, the wing and the wingspan, and the 1899 description of the plumage, bill, legs and iris. That is size and look.",
+   "rests_on": [
+    "number1",
+    "number2",
+    "wd:P2050",
+    "size2",
+    "size2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "a13be8eea10131bf426ad855f9f1bad42f6abf7d6457fc3b1b13b1884ccb1279",
+   "note": "The quoted words \"The 5–6 eggs, laid in May…\" are from Howard Saunders, An Illustrated Manual of British Birds, 1899, so \"An 1899 book\" names the right kind of source and year.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on",
+   "key_sha256": "c23bc928032c4cfc14626fc7268b11ac8fe42cc8d449386c6e3c855f435c17e1",
+   "note": "Wikidata gives \"egg incubation period: 11 day\"; \"Days the eggs are sat on\" is a plain name for the incubation period and claims nothing more.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "2abf5ebde9f56586f11a283fd9a7c5fe416c24e9ea757d37d6fd8910f0a726b3",
+   "note": "The 11 days comes from Wikidata's item Q110257504 (\"egg incubation period: 11 day\"), so \"Wikidata's figure\" is accurate.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", which the label introduces exactly.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song, and when it comes and goes",
+   "key_sha256": "eb6069a4ab5b02c677caa6e5ac836a3ce08a620a5eb8cb7cd516fe0ea2f262b6",
+   "note": "The section holds the song (\"fast and rattling […]\", 1899 \"sip, sip, sip\"), the arrival (\"arrives in England about the same time, or a trifle later\") and the departure (\"latter part of September\"). The title claims no more than these.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "voice1",
+    "voice1",
+    "range1",
+    "habits1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "false",
+   "line": "Europe is filled whole, though the book says less: the greater part of temperate Europe, with the bird rare in the south-west. England is drawn as “Breeds” for the book’s “it arrives in England”, and that word of the legend rests on “it nests in Somerset and Devon”. The book’s words on Scandinavia fill nothing by themselves; “About this map” lists them with the other places that are not drawn, Arabia and Palestine among them.",
+   "key_sha256": "237832e45752c97207adfe04e644c1acfdfcd6f4ec7a2c23ef9fbdc8b03eb4ec",
+   "note": "The legend's grounds give \"Breeds: 'it arrives in England'\", so that word rests on 'arrives', not on 'it nests in Somerset and Devon' as the line claims. The rest holds: Europe is filled though the book says 'the greater part of temperate Europe' and 'rare in the south-west', and Scandinavia, Arabia and Palestine are listed as not drawn.",
+   "rests_on": [
+    "range3",
+    "range4",
+    "range1",
+    "nest1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “In Scandinavia the Lesser Whitethroat breeds up to about 65°”, and the map does not draw it: Scandinavia is a name for several lands taken together, and no area of the map’s set has that name.",
+   "key_sha256": "64937108b1c0108f04db4d83730a06052642afd6bf3d8942eb2eda385425dc51",
+   "note": "The grounds show that the Scandinavia words are listed as not drawn, but they do not give the map's set of names. So 'no area of the map's set has that name', and Scandinavia as several lands taken together, cannot be checked from them.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "note-11",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899; India is added for a sentence of Wikipedia’s. The book’s words on Scandinavia fill nothing: they are listed as not drawn, and Norway and Sweden show only as part of the filled Europe. For the winter the book names Northern Africa, which is filled; the second line below puts the African winter to the south of the Sahara and names Arabia, and neither of those is drawn. Europe’s south-west, which the first line below leaves out, lies inside the filled Europe.",
+   "key_sha256": "967e42eb74e6ca141dbd8c70d67266be97dac7891c9e2819d00f8f44891c612c",
+   "note": "The map lists 'Lives: Europe… Winters: Northern Africa, Iran, India' with India from Wikipedia, and Scandinavia, Central Africa and Arabia are among the places not drawn. Wikipedia's 'Africa just south […] 'except the southwest' agree with what the note says of them, and the south-west lies inside the filled Europe.",
+   "rests_on": [
+    "range3",
+    "range3",
+    "range1",
+    "range6",
+    "range6",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book says less: the greater part of temperate Europe, with the bird rare in the south-west. England is listed under “Breeds” for the book’s words “it arrives in England”; the book also says that it nests in Somerset and Devon and only visits Cornwall on migration. “About this map” lists what the book names and the map does not draw: its words on Scandinavia, Arabia and Palestine among the rest.",
+   "key_sha256": "a659f2784d11d17ea081726004371d59c20f0987da11c0e54d9ca2a8912d367a",
+   "note": "The grounds carry each part: \"the greater part of temperate Europe\" and \"rare in the south-west\"; the legend's Breeds entry \"it arrives in England\" for England; \"it nests in Somerset and Devon, it only visits Cornwall on migration\"; and the not-drawn list holds Scandinavia, Arabia and Palestine. The grounds do not show the heading \"About this map\" by that name, though the list it names stands in them.",
+   "rests_on": [
+    "range3",
+    "range4",
+    "range1",
+    "nest1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “In Scandinavia the Lesser Whitethroat breeds up to about 65°”, and the map does not draw it: the book names a whole region here and gives a limit inside it (“up to about 65°”); Scandinavia is not the name of a single land.",
+   "key_sha256": "a265888b8622aaf7d9bde8cd41ff7a9e8cbaa4e85c105bc84aecbd3fda51dcf7",
+   "note": "The book's words \"In Scandinavia the Lesser Whitethroat breeds up to about 65°\" name a region and give a northern limit inside it. The line repeats this faithfully with its hedge \"about\" and adds nothing the grounds do not carry.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "map6w",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "the book has the bird breed in Scandinavia, up to about 65°; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden",
+   "key_sha256": "7b0ef037613dc14d0322a155c53b60fd81b8172328679fa52eb4cdbb20e1183b",
+   "note": "The book says \"In Scandinavia the Lesser Whitethroat breeds up to about 65°\", and the line keeps both the \"about\" and the limit. The drawing of Scandinavia as Norway (main part) and Sweden rests on the named ruling of 7 Dec 2026, which I follow.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "which",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book says less: the greater part of temperate Europe, with the bird rare in the south-west. England is listed under “Breeds” for the book’s words “it arrives in England”; the book also says that it nests in Somerset and Devon and only visits Cornwall on migration. For the book’s “Scandinavia”, where it has the bird breed up to about 65°, Norway (its main part) and Sweden stand under “Breeds”, by a ruling of the map’s owner. “About this map” lists what the book names and the map does not draw: Arabia and Palestine among the rest.",
+   "key_sha256": "ef967fcb7699a1acdd4cef80e55227dae94da9d056450e4760e7a27dc25216e9",
+   "note": "The book's words support each part: \"greater part of temperate Europe\", \"rare in the south-west\", \"nests in Somerset and Devon\", \"only visits Cornwall on migration\" and \"breeds up to about 65°\". The legend does put England under Breeds for \"it arrives in England\", and the map's list of places named but not drawn includes Arabia and Palestine.",
+   "rests_on": [
+    "range3",
+    "range4",
+    "range1",
+    "nest1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "620",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1899; India is added for a sentence of Wikipedia’s. Norway and Sweden stand under “Breeds” for the book’s “Scandinavia”; the rest of Europe is filled for the book’s summer range. For the winter the book names Northern Africa, which is filled; the second line below puts the African winter to the south of the Sahara and names Arabia, and neither of those is drawn. Europe’s south-west, which the first line below leaves out, lies inside the filled Europe.",
+   "key_sha256": "8d7599d680165ce7dd106bd86f18d8c128ec6a435252c6db00af740f73f4596f",
+   "note": "Most of the note matches the legend and the book. However, \"neither of those is drawn\" is unclear for Wikipedia's \"Africa just south […]\": the map fills \"Northern Africa\", and the grounds do not show whether that area takes in the land just south of […] is indeed listed as not drawn.",
+   "rests_on": [
+    "range3",
+    "range1",
+    "range6",
+    "range6",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Scandinavia the Lesser Whitethroat breeds up to about 65°”. The legend’s word rests on: the book has the bird breed in Scandinavia, up to about 65°; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4591b0364f5d3b031302eb440298a2d584e73d8b9248ed98a99060af8360c0b9",
+   "note": "The book says \"In Scandinavia the Lesser Whitethroat breeds\", and by the named ruling Scandinavia is drawn as Norway (main part) and Sweden, so Breeds fits. The book means only the part up to about 65°, which is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Scandinavia the Lesser Whitethroat breeds up to about 65°”. The legend’s word rests on: the book has the bird breed in Scandinavia, up to about 65°; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9a9b272e99d226628442f899eb2ae54e112865dde02a7714e43de12bfb5e504f",
+   "note": "The book says \"In Scandinavia the Lesser Whitethroat breeds up to about 65°\", and the ruling draws Scandinavia as including Sweden, so Breeds fits. The book covers only the part up to about 65°, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Sylvia curruca",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899; India is added for a sentence of Wikipedia’s. Norway and Sweden stand under “Breeds” for the book’s “Scandinavia”; the rest of Europe is filled for the book’s summer range. For the winter the book names Northern Africa, which is filled; the second line below puts the African winter to the south of the Sahara and names Arabia: no area is filled for those words. Europe’s south-west, which the first line below leaves out, lies inside the filled Europe.",
+   "key_sha256": "ca44b8ba0bdd0c2daaf7428cb4af9006c1097a72df1e1eedeb3af4154f8537e4",
+   "note": "Each claim matches the map's grounds: Lives: Europe (so the south-west lies inside it), Breeds: Norway (main part) and Sweden, and Winters: Northern Africa and India. Arabia and Central Africa are listed as named but not drawn. Leaving out England and Iran from the note is an omission, not a fault.",
+   "rests_on": [
+    "range3",
+    "range1",
+    "range6",
+    "range6",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "range3"
+   ]
+  }
+ ]
+}

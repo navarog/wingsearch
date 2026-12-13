@@ -1,0 +1,85 @@
+{
+ "bird": "Setophaga citrina",
+ "fills": [
+  {
+   "area": "US-FL",
+   "kind": "lives",
+   "words": "the northern parts of the Floridas, Georgia, and the two Carolinas",
+   "fact": "map2"
+  },
+  {
+   "area": "US-GA",
+   "kind": "lives",
+   "words": "the northern parts of the Floridas, Georgia, and the two Carolinas",
+   "fact": "map2"
+  },
+  {
+   "area": "US-NC",
+   "kind": "lives",
+   "words": "the northern parts of the Floridas, Georgia, and the two Carolinas",
+   "fact": "map2"
+  },
+  {
+   "area": "US-SC",
+   "kind": "breeds",
+   "words": "It arrives in South Carolina in April, immediately constructs its nest",
+   "fact": "map3"
+  },
+  {
+   "area": "US-LA",
+   "kind": "breeds",
+   "words": "It abounds in Louisiana",
+   "fact": "map4",
+   "why": "“has young quite as soon as in Louisiana”",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "CA-ON",
+   "kind": "breeds",
+   "words": "Ontario",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "winters",
+   "words": "West Indies",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "None, I believe, are ever seen east of the State of New York",
+   "why": "the book says here where the bird is missing; New York is named as the limit of that, not as a place of the bird",
+   "fact": "nd1"
+  },
+  {
+   "words": "along the Mississippi, and by the Ohio nearly to Cincinnati",
+   "why": "two rivers, and a town named as the end of the stretch along one of them (“nearly to”)",
+   "fact": "nd2"
+  },
+  {
+   "words": "From Texas to Virginia",
+   "why": "the two ends of a stretch (“from … to …”): limits, with no land named between them",
+   "fact": "nd3"
+  },
+  {
+   "words": "In the interior, as far as Memphis on the Mississippi",
+   "why": "a limit (“as far as”), and it is a town on a river",
+   "fact": "nd4"
+  },
+  {
+   "words": "The Southern and Western States",
+   "why": "groups of states told by two directions; the words name no single land",
+   "fact": "nd5"
+  }
+ ]
+}

@@ -1,0 +1,864 @@
+{
+ "bird": "Piranga ludoviciana",
+ "slug": "western-tanager",
+ "name": "Western Tanager",
+ "sources": {
+  "wikipedia": "Western_tanager",
+  "wikidata": "Q384342"
+ },
+ "why": [
+  "The lead is the male’s colours: the article’s description of the plumage turns on his red face, and the one passage the 1840s book gives to the look begins with the carmine of the head. The packet names no figure of the book, so the page has no picture. The article gives a length, a weight and a wingspan only in a list, which a page does not cite, so no ruler of the bird’s size can be drawn: the book’s measure stands under Its size in the book’s own words.",
+  "The book’s account as held is short (five passages and the heading), so the article carries the page: the shares of insects and fruit on a ruler, the nest and its figures, the forests of summer and winter, and a range that the article tells by states and provinces. The map is therefore filled in parts of Canada, the United States and Mexico, for sentences alone: the book’s words for the range name two rivers and no land."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The male’s red face",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A grown male’s face is bright red. He is yellow on the shoulder, the nape and the rump, and black on the wings, the tail and the upper back.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "When he is not in breeding plumage, his head is at most tinted reddish and his body is tinged with olive.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "leadq",
+      "quote": "look1",
+      "from": "The head all round is of a beautiful rich carmine",
+      "to": "The head all round is of a beautiful rich carmine"
+     },
+     "more": {
+      "id": "leadq2",
+      "say": "So an 1840s book describes the head. It calls the bird the Louisiana Tanager, and gives the rest of the neck, all the lower parts, two bands on the wing and the rump as “pure bright yellow”.",
+      "on": [
+       "look1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A female has a yellow head and an olive back; her wings and tail are dark. Grown birds have yellow underparts, pale bars on the wings, and a pale, stout, pointed bill.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "tiles": [
+    {
+     "line": {
+      "id": "size1",
+      "say": "It is an American songbird of medium size.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "blen",
+      "quote": "number1"
+     },
+     "more": {
+      "id": "blen2",
+      "say": "So an 1840s book measures it, tail included. That is about 18.4 cm.",
+      "on": [
+       "number1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In the breeding season it is found mainly in conifer forests that are fairly open, and in mixed woods.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Where it winters it lives in woods of pine and of pine and oak, and also in low scrub forest, at forest edges and in coffee plantations.",
+      "on": [
+       "wp:Habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "elev",
+      "say": "It breeds at many heights above the sea. The lowest, in the Northwest, is about 56 m; the highest is 3,050 m.",
+      "on": [
+       "wp:Habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p3/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p3/s1",
+        "from": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects” and a cherry for “fruits”; both words are Wikipedia’s."
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Insects, roughly",
+        "stat": {
+         "id": "sh-ins",
+         "fig": "82",
+         "unit": "%",
+         "as": "~82%",
+         "on": [
+          "wp:Food_and_feeding/p3/s1"
+         ]
+        }
+       },
+       {
+        "label": "Fruits, roughly",
+        "other": true,
+        "stat": {
+         "id": "sh-fru",
+         "fig": "18",
+         "unit": "%",
+         "as": "~18%",
+         "on": [
+          "wp:Food_and_feeding/p3/s1"
+         ]
+        }
+       }
+      ],
+      "note": "Shares of what it eats."
+     }
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "In August, 75% of the insects in tanager stomachs were of one group, mostly wasps and ants. Beetles made up 12%, true bugs 8%, grasshoppers 4% and caterpillars 2%.",
+      "on": [
+       "wp:Food_and_feeding/p3/s6",
+       "wp:Food_and_feeding/p3/s7"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It is a major eater of western spruce budworms, and it has been seen eating the larvae of the Douglas fir tussock moth.",
+      "on": [
+       "wp:Food_and_feeding/p3/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Its fruits include cherries, both wild ones and those people grow, elderberries, mulberries, raspberries, serviceberries and hawthorn apples.",
+      "on": [
+       "wp:Food_and_feeding/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "typically three to five eggs",
+        "on": [
+         "wp:Breeding/p3/s1"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "13",
+        "unit": "days",
+        "as": "about 13 days",
+        "on": [
+         "wp:Breeding/p3/s5"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Days from hatching to fledging, typically",
+       "stat": {
+        "id": "fledge",
+        "fig": "11–15",
+        "unit": "days",
+        "as": "11 to 15 days",
+        "on": [
+         "wp:Breeding/p3/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a flimsy cup. It usually sits in a conifer, out towards the end of a level branch and more than 3 m up.",
+      "on": [
+       "wp:Description/p4/s2",
+       "wp:Nesting/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The female builds it, which takes about four days or more. She uses pine needles, grasses, rootlets and twigs.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are bluish-green, with brown spots. The female sits on them, and both parents feed the young.",
+      "on": [
+       "wp:Description/p4/s3",
+       "wp:Breeding/p3/s5",
+       "wp:Breeding/p3/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It mainly picks its food from the leaves. It looks for food in many kinds of places, but is typically seen doing so up in the forest canopy.",
+      "on": [
+       "wp:Food_and_feeding/p2/s1",
+       "wp:Foraging_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song",
+      "say": "Its song is made of short phrases that do not join up. It recalls an American robin’s, only hoarser and rather monotonous.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "call",
+      "say": "People write its call “pit-er-ick”.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Birds in a migrating group",
+       "stat": {
+        "id": "flock",
+        "fig": "30",
+        "unit": "birds",
+        "as": "up to 30 birds",
+        "on": [
+         "wp:Behavior_and_ecology/p1/s1"
+        ],
+        "q": "up to"
+       },
+       "whose": "It also migrates alone."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "CA-BC",
+      "CA-AB"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Breeding/p1/s6",
+      "from": "British Columbia and Alberta"
+     }
+    },
+    {
+     "area": "US-OR",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Habitat/p2/s2",
+      "from": "Oregon"
+     }
+    },
+    {
+     "area": "MX-BCN",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "northern Baja California"
+     }
+    },
+    {
+     "area": "US-WA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Foraging_habitat/p5/s5",
+      "from": "Washington"
+     }
+    },
+    {
+     "area": [
+      "US-ID",
+      "US-MT"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Foraging_habitat/p5/s6",
+      "from": "northern Idaho",
+      "to": "western Montana"
+     }
+    },
+    {
+     "area": "US-CA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Foraging_habitat/p5/s8",
+      "from": "northern California"
+     }
+    },
+    {
+     "area": "US-AZ",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Stand_structure_and_composition/p2/s8",
+      "from": "Arizona"
+     }
+    },
+    {
+     "area": [
+      "US-TX",
+      "US-NM",
+      "US-CO"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "western Texas",
+      "to": "central Colorado"
+     }
+    },
+    {
+     "area": [
+      "CRI",
+      "NIC",
+      "HND",
+      "SLV",
+      "GTM"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw9",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "central Costa Rica",
+      "to": "Guatemala"
+     }
+    },
+    {
+     "area": "MX-BCS",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw10",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "southern Baja California Sur"
+     }
+    },
+    {
+     "area": "MX-TAM",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw11",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "southern Tamaulipas"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Each land is filled whole. Of many the sentences name only a part: the north of Baja California, of Idaho and of California; the west of Texas and of Montana; the middle of New Mexico, of Colorado and of Costa Rica; the south of Baja California Sur and of Tamaulipas.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p1/s2",
+     "wp:Distribution_and_habitat/p1/s3",
+     "wp:Foraging_habitat/p5/s6",
+     "wp:Foraging_habitat/p5/s8"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. Canada, the United States and Mexico are filled in parts and not whole. Five lands are left plain, though the lines below name a part of each: Alaska (its south-east), the Northwest Territories (their south), Nebraska (its far north-west), South Dakota (parts of its west) and Sonora (its far south-east). The rest of Mexico is not drawn either, nor is North America as a whole. California is marked “Lives”; that some birds winter in its south is not marked. The two rivers of the 1840s book are not drawn, and Louisiana, in the bird’s old name, is a name and no place of the bird.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "mapw9",
+     "mapw10",
+     "mapw11",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b",
+     "rngq",
+     "rngb",
+     "leadq2",
+     "nam2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding forests lie along North America’s west coast. They begin in south-eastern Alaska and end in the north of Baja California, in Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Eastward the range reaches western Texas. From there it runs north through the middle of New Mexico and of Colorado, the far north-west of Nebraska and parts of western South Dakota, and ends in the south of Canada’s Northwest Territories.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its winter range runs from Mexico through Guatemala, El Salvador, Honduras and Nicaragua to the middle of Costa Rica. Southern California keeps some birds for the winter, too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Description/p5/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "In Mexico the winter range reaches north to the south of Baja California Sur and the far south-east of Sonora in the west, and to the south of Tamaulipas in the north-east.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rngq",
+      "quote": "range2"
+     },
+     "more": {
+      "id": "rngb",
+      "say": "That is an 1840s book’s short note on the bird: it names two rivers, and calls the bird common and migratory.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "When a nest fails, the leading cause is a predator.",
+      "on": [
+       "wp:Breeding/p5/s6"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Typical nest robbers among birds are jays, Clark’s nutcrackers, great horned owls and northern pygmy owls. Black bears, bullsnakes and prairie rattlesnakes are reported too.",
+      "on": [
+       "wp:Predators/p2/s1",
+       "wp:Predators/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Brown-headed cowbirds are parasites of its nests. This can happen often, and it can sharply cut the number of young tanagers that fledge from a nest.",
+      "on": [
+       "wp:Predators/p3/s1",
+       "wp:Predators/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "No other tanager breeds as far north.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It has been seen feeding on the nectar of an agave. Reports also tell of it taking eucalyptus nectar, and dried fruit and bird seed that people put out.",
+      "on": [
+       "wp:Food_and_feeding/p3/s3",
+       "wp:Food_and_feeding/p3/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In a part of California where giant sequoias are the main trees, 60% to 75% of its feeding time was spent more than 10 m up, and under 2% of it below 4 m.",
+      "on": [
+       "wp:Foraging_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Alexander Wilson, an American ornithologist, drew it and formally described it in 1811, as Tanagra ludoviciana. His specimen came from the expedition of Lewis and Clark (1804–1806).",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The word ludoviciana comes from a Late Latin word for “Louis”. It points to Louisiana: not the state of today, but the district of New France that the French governed in the 1700s.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1840s book writes its scientific name Pyranga ludoviciana; today its genus is Piranga. The book says that after Wilson’s time no specimen seems to have been got until Mr. Townsend came back from the Columbia river.",
+      "on": [
+       "H:s",
+       "wp:Taxonomy/p1/s5",
+       "name3",
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "It was once counted in the family of the tanagers. Now it and the rest of its genus are classed in the cardinal family, and its plumage and voice are like those of other members of that family.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It seems to prefer big trees and a canopy of middling cover, and it avoids canopy without gaps.",
+   "on": [
+    "wp:Stand_structure_and_composition/p1/s1",
+    "wp:Stand_structure_and_composition/p2/s1",
+    "wp:Stand_structure_and_composition/p2/s2"
+   ],
+   "why": "canopy cover is a hard thing to tell a child of ten in one line, and the page stood at 60 statements; the line on the breeding forests says “fairly open”"
+  },
+  {
+   "say": "After “light” logging at one site in British Columbia it was found at significantly higher densities; in Arizona a pine stand thinned by 20% apparently suited the species.",
+   "on": [
+    "wp:Stand_structure_and_composition/p2/s10",
+    "wp:Stand_structure_and_composition/p2/s11"
+   ],
+   "why": "left out for length; the article gives many such counts from single study sites"
+  },
+  {
+   "say": "On migration it turns up in more kinds of places: desert oases, parks, orchards, land along rivers, and lowland woods of Southern California.",
+   "on": [
+    "wp:Habitat/p1/s2"
+   ],
+   "why": "left out for length; Habitat keeps the forests of summer and of winter"
+  },
+  {
+   "say": "It also hawks for food. In one California forest about 47% of the feeding seen was gleaning and about 40% hawking; in the interior of British Columbia gleaning made up 93.2%.",
+   "on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s4"
+   ],
+   "why": "the article does not explain “gleaning” and “hawking”, and a line of ours may not say more than its sentence; the page says only that it mainly picks food from the leaves"
+  },
+  {
+   "say": "Breeding usually starts in May and goes on into July. Most breeders are two years old or older, though some birds breed in their first year.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "left out for length; Nesting keeps the figures, the nest and the eggs"
+  },
+  {
+   "say": "Nobody has found evidence that it raises a second brood; one more try after a nest had failed is on record.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Young birds have been seen with their parents two weeks and more after they fledged.",
+   "on": [
+    "wp:Breeding/p3/s7"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In ten nests of one county in Colorado that no cowbird had laid in, the average clutch was 3.8 eggs.",
+   "on": [
+    "wp:Breeding/p3/s2"
+   ],
+   "why": "it lies inside the span shown as the figure; one county’s average adds little"
+  },
+  {
+   "say": "Idaho’s nests were 2.4 to 16.8 m up in conifers, 12.3 m on average.",
+   "on": [
+    "wp:Nesting/p2/s15"
+   ],
+   "why": "one of several study sites with nest heights that differ widely; the line on the nest keeps the general figure, more than 3 m"
+  },
+  {
+   "say": "Measured from the trunk, nests lay on average 80% of the way out along the branch.",
+   "on": [
+    "wp:Nesting/p2/s7"
+   ],
+   "why": "the line on the nest already says that it sits towards the end of a branch; the sentence does not name its study site"
+  },
+  {
+   "say": "It can live for several years: banding data hold a wild bird aged 7 years, 11 months.",
+   "on": [
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s3"
+   ],
+   "why": "a record by itself is no fun fact by the rule, and Conservation has its tiles"
+  },
+  {
+   "say": "Hawks of the genus Accipiter and jays are major predators of the grown birds; house cats took some in British Columbia.",
+   "on": [
+    "wp:Predators/p1/s5",
+    "wp:Predators/p1/s6"
+   ],
+   "why": "Conservation keeps the robbers of nests, which the article names as the main cause of failure"
+  },
+  {
+   "say": "Young birds set out on migration later than grown ones. Birds of the north leave as summer ends or autumn begins; farther south some may stay into early November.",
+   "on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2"
+   ],
+   "why": "left out for length; the Range has its three tiles"
+  },
+  {
+   "say": "Stray birds reach the eastern United States, and it has been seen in Panama, far to the south.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "strays and single sightings, told with a hedge: no part of the range, and two more lands the map would leave plain"
+  },
+  {
+   "say": "The place its first specimen is tied to is Kamiah, in Idaho.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the sentence uses a term of taxonomy that the article does not explain; the line on Wilson tells where the specimen came from"
+  },
+  {
+   "say": "The species has no subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "of little use to a child; Its names has four tiles"
+  },
+  {
+   "say": "Wikidata has a weight of 3.37 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "the page can show no weight of a grown bird beside it (the article’s stands in a list), and alone a child would take it for the bird’s weight"
+  },
+  {
+   "say": "An 1840s book says Mr. Townsend forwarded several males in much finer condition than those brought by Lewis and Clarke.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "about the collectors’ skins more than about the bird; the line on the book under Its names tells of Townsend’s return and stops there"
+  },
+  {
+   "say": "An 1840s book: Wilson was the first ornithologist who figured “this handsome bird”.",
+   "on": [
+    "name3"
+   ],
+   "why": "the article’s line on Wilson says the same and gives the year"
+  },
+  {
+   "say": "Fewer nests succeed in some years and studies than in others: over three years in one county of Colorado, between 11.3% and 75.3%.",
+   "on": [
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p5/s4"
+   ],
+   "why": "figures of single studies that vary widely; the page says what the main cause of failure is"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the weight of a grown bird. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Western tanager”, the revision of 20 September 2026: its section Description gives a weight in a list under the heading “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. The passages of Audubon’s account that this page holds (vol. 3, pp. 231–233): none. Wikidata, item Q384342, as it stood on 30 November 2026: one mass, 3.37 gram, marked “birth weight”; none of a grown bird.",
+   "stands": true
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan. Wikipedia gives one only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Western tanager”, the revision of 20 September 2026: its section Description gives a wingspan in a list under the heading “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. The passages of Audubon’s account that this page holds (vol. 3, pp. 231–233): the length alone. Wikidata, item Q384342, as it stood on 30 November 2026: no wingspan.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead; no picture file was opened.",
+  "The book’s year: the citation gives 1840–44 for the work (volume 3), so the lines say “an 1840s book” and name no single year.",
+  "The book’s name for the bird: its heading has “Louisiana Tanager” and the scientific name Pyranga ludoviciana. The English name is told once, in the lead, where the page first quotes the book; the old spelling of the genus stands under Its names.",
+  "The book’s passage on the look does not say whose plumage it describes (a male’s, by the article’s description). The page quotes it for “the head” and does not say “the male”.",
+  "The size: the article gives a length, a weight and a wingspan only in a list under Description (the list has 16 to 19 cm for the length), and a page cites sentences alone. So the only length shown is the book’s, 7¼ inches, about 18.4 cm, which lies inside the list’s span. It stands in a line, in the book’s own words with the centimetres after them in ours, and not as a figure or on a ruler: the checker cannot hold a number written with a fraction sign, so no statement of the kind “number” is used. The weight and the wingspan have their notes in the sources (“Not shown”). The game card prints a wingspan of 30 cm (not shown).",
+  "The clutch: one sentence gives it typically as three to five, another says flatly that four eggs are laid, a third gives 3.8 as the average of ten nests in one county. The span stands as the figure; the line on the eggs gives their colour and no number.",
+  "Days on the eggs: about 13; the same sentence adds that shorter spells have been reported, which the page does not show.",
+  "The days to fledging: the sentence’s “typically” stands before its verb and not before the figure, so the name over the figure carries it. The same holds for the “~” before the two shares of food: the rows are named “roughly”.",
+  "The two heights of breeding: the sentence gives the low one with “about” and the high one after “up to”; the line keeps both hedges in words (“about”, “the highest”).",
+  "The agave: the article’s sentence spells the plant’s English name in a way that does not match the scientific name beside it; the page says “an agave” and no more.",
+  "“Picks its food from the leaves” stands for the article’s term for taking food from foliage; the article’s other term, for catching food in flight, is not explained there and is not used.",
+  "The map rests on sentences alone. The book’s words for the range are two rivers, the Platte and the Columbia: a river is not filled by the rule of names, and a map that no book fills has no list of places not drawn. The words stand as a quotation in the Range and in the line under the map. “Louisiana” in the book’s heading is the bird’s name, not a place where the book puts the bird, and the article says the name means the old French district: not filled.",
+  "The map, parts and not whole lands: the article names states of the United States and of Mexico and provinces of Canada, which the map’s set has. By the rule of 6 Dec 2026 a land of which sentences name such parts is filled in those parts and not whole. So no fill is made for the United States, Canada or Mexico as lands, though one sentence has the bird brood in the north-west of the United States and another has it winter from the middle of Mexico.",
+  "The map, the places from the sentences on the range: Baja California as “Breeds” (clause “part”: its north; it is also the southern end of the breeding range and joins California’s fill); Texas, New Mexico and Colorado as “Lives” (one place, clause “part”: the sentence gives the eastern edge of the range and does not itself say “breeds”); Guatemala, El Salvador, Honduras, Nicaragua and Costa Rica as “Winters” (one place, clause “named”; of Costa Rica the sentence names the middle); Baja California Sur and Tamaulipas as “Winters” (clause “part”: the south of each; they are the northern ends of the winter range and join the fills of Baja California and of Texas).",
+  "The map, the places from other sentences, each a state or province that a sentence names as a place of the bird: British Columbia and Alberta as “Breeds” (brooding there); Oregon as “Breeds” (sites there, in the north of the breeding range); Washington, Arizona, the north of Idaho, the west of Montana and the north of California as “Lives” (seen, counted or common there). These are sentences on studies; a second reader may take such a land as named in passing.",
+  "The map, left plain for a small part (the answer of 7 Dec 2026): Alaska (only its south-east and its south are named), the Northwest Territories (their south, as the northern end), Nebraska (the extreme north-west), South Dakota (areas of the west) and Sonora (the extreme south-east). Filled whole, Alaska and the Northwest Territories would carry the fill to the Arctic. Texas, of which only the west is named, is filled, since the west of Texas is no small part of it: a reader may rule otherwise.",
+  "The map, not filled and not named in a line: Nevada and Utah (each named once, for a study site), Wyoming (named nowhere), Panama (a sighting, told with a hedge) and the eastern United States (strays). So the middle of the breeding range shows a gap between Idaho and Arizona.",
+  "The map, Mexico: only three of its states are filled. The winter range, by the article, runs on through Mexico to Guatemala; no sentence names a state there, so that stretch is plain and the winter fills of Baja California Sur and Tamaulipas stand apart from those of Central America. The line under the map says that the rest of Mexico is not drawn.",
+  "California is filled as “Lives” for a sentence on counts in its north. That some birds winter in Southern California is told in a line and not marked on the map: one area cannot carry two words of the legend.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status (its box does, and a page cites sentences alone); the article says nothing on whether the bird’s numbers rise or fall.",
+  "Not used from Wikidata: the mass of 3.37 gram marked “birth weight” (among the candidates).",
+  "Length: 60 statements, 18 of them in the Range (eleven places of the map). Twenty further facts were weighed and stand under candidates."
+ ]
+}

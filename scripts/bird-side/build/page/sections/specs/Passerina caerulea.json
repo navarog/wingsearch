@@ -1,0 +1,780 @@
+{
+ "bird": "Passerina caerulea",
+ "slug": "blue-grosbeak",
+ "name": "Blue Grosbeak",
+ "sources": {
+  "wikipedia": "Blue_grosbeak",
+  "wikidata": "Q794337"
+ },
+ "why": [
+  "The lead is the male’s deep blue: the article describes the bird by it, the book of 1840–44 opens its description of the grown male with it, and a child can see it. The big bill and the wing bars, which both sexes have, stand beside it.",
+  "The article is short, so the old book carries much of Food, Nesting and Behaviour, each line named as the book’s. Where the two differ (insects or seeds; how far north the bird goes) both are shown. The life span stands under Conservation, which is titled for it; the page has no picture, because the book’s account has none among its text."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The deep-blue male",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male is a deep blue bird, with black and brown in his wings as well.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "The female is brown for the most part, with blue feathers scattered over her upper parts.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Male and female alike can be told by a big, deep bill and two brown bars on the wing.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Those marks and its larger size set it apart from the indigo bunting.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A book of 1840–44 gives the grown male’s general colour as deep purplish-blue, and his chin as black.",
+      "on": [
+       "look1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "14–19",
+        "unit": "cm",
+        "as": "14 to 19 cm",
+        "on": [
+         "wp:Description/p1/s5"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "word": "number1",
+          "from": "7½ inches",
+          "to": "7½ inches"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "26–29",
+        "unit": "cm",
+        "as": "26 to 29 cm",
+        "on": [
+         "wp:Description/p1/s5"
+        ],
+        "others": [
+         {
+          "id": "span-book",
+          "number": "number2"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "26–31.5",
+        "unit": "g",
+        "as": "typically from 26 to 31.5 g",
+        "on": [
+         "wp:Description/p1/s6"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in partly open country with scattered trees, and in scrub, thickets, hedgerows, overgrown fields, farmed land, the edges of woods and woods along rivers.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A book of 1840–44 says it seldom enters deep woods and prefers low ground, or large, level, abandoned fields covered with rank grass and patches of low bushes.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "The 1840–44 book calls it shy and bashful: it withdraws to the edges of the almost stagnant waters stored to water the rice plantations.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "word": "food7",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, which is Wikipedia’s word. “Seeds” is a word of a book of 1840–44."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects make up most of its food. It will also take seeds and grains, wild fruits, spiders and snails.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It looks for food mainly on the ground.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In a book of 1840–44 its food is chiefly seeds of different sorts; in spring and summer it is fond of those of rice and of every kind of grass.",
+      "on": [
+       "food7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest2",
+        "from": "seldom more than four eggs",
+        "to": "seldom more than four eggs"
+       },
+       "whose": "The words of a book of 1840–44."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest sits in a tangle of plants, a bush or a low tree, usually about 1 to 2.5 metres above the ground and often where an open place begins.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A book of 1840–44 has it in the upright fork of a small, slender bush, or fastened to the tall blades of a tuft of rank grass.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The 1840–44 book counts seldom more than four eggs, but two broods raised in a season.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "When the place is silent and the weather calm, says a book of 1840–44, this cautious bird slowly climbs a high tree and sings from its top, while the female sits on her eggs in a low bush close by.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The 1840–44 book calls its song prolonged or quickly renewed, and like the Rice-bird’s. It seldom sings after the breeding season.",
+      "on": [
+       "nest14"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The 1840–44 book writes its common call as a single “chuck”. Males, which arrive before the females, give it often to attract them.",
+      "on": [
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-LA",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "voice2",
+       "from": "the lower parts of Louisiana",
+       "to": "the lower parts of Louisiana"
+      }
+     },
+     {
+      "area": [
+       "US-AL",
+       "US-GA",
+       "US-NC",
+       "US-SC"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "voice2",
+       "from": "Alabama, Georgia, and the Carolinas",
+       "to": "Alabama, Georgia, and the Carolinas"
+      },
+      "why": {
+       "id": "map3w",
+       "quote": "voice2",
+       "from": "in all which districts they breed",
+       "to": "in all which districts they breed"
+      }
+     },
+     {
+      "area": "US-TX",
+      "kind": "breeds",
+      "word": {
+       "id": "map4",
+       "word": "habitat6",
+       "from": "abundant and breeding in the Texas",
+       "to": "abundant and breeding in the Texas"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd6",
+       "word": "voice1",
+       "from": "our Southern States",
+       "to": "our Southern States"
+      },
+      "why": "a region named as a whole: the words name no single state"
+     },
+     {
+      "word": {
+       "id": "nd1",
+       "word": "voice2",
+       "from": "on the Mississippi farther up",
+       "to": "the neighbourhood of Natchez"
+      },
+      "why": "a limit on a river: the book’s writer never saw the bird farther up the Mississippi"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "voice2",
+       "from": "nor is it ever seen in Kentucky",
+       "to": "western country"
+      },
+      "why": "the book says the bird is never seen there; these lands get no fill of their own"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "voice2",
+       "from": "rarely found beyond the State of New Jersey",
+       "to": "rarely found beyond the State of New Jersey"
+      },
+      "why": "a limit (“beyond”): the book says how far along the Atlantic coast the bird is found; the state gets no fill of its own"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range4",
+       "from": "From Texas to New Jersey",
+       "to": "to Memphis"
+      },
+      "why": "limits (“from … to”, “up … to”): the ends of the range and a point on a river, not places of their own"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat6",
+       "from": "extends to the Rocky Mountains",
+       "to": "extends to the Rocky Mountains"
+      },
+      "why": "a limit (“extends to”), and a range of mountains"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Louisiana is filled whole for its lower parts. Kentucky, where the book says the bird is never seen, is left plain. New Jersey, the book’s limit on the coast, has no fill from the book; the Northeast is filled for Wikipedia’s words.",
+    "on": [
+     "voice2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": "sub-central-america",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": [
+      "US-region-midwest",
+      "US-region-northeast"
+     ],
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Midwest and Northeastern United States"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States is filled in its parts only: six states from a book of 1840–44, and the Midwest and Northeast, where Wikipedia has it nesting in much of the land. The book’s “our Southern States” are not drawn, nor is the country’s southern half as a whole, most of which Wikipedia gives the bird. Mexico is filled whole, though Wikipedia names its north.",
+    "of": [
+     "map2",
+     "map3",
+     "map4",
+     "nd6",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Mostly it is a migrant. It nests in the north of Mexico and the south of the United States; for the winter it goes to Central America.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In the last century or two its range has spread north, probably helped by people cutting down forests. It is now regularly seen nesting in much of the Northeastern United States and the Midwest.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The 1840–44 book has it reach the lower parts of Louisiana about the middle of March and leave for the south about the first days of September.",
+      "on": [
+       "voice2",
+       "food4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Oldest known bird",
+        "stat": {
+         "id": "oldest",
+         "fig": "10",
+         "unit": "years",
+         "as": "10 years",
+         "on": [
+          "wp:Lifespan/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "The record before",
+        "other": true,
+        "stat": {
+         "id": "old-before",
+         "fig": "7",
+         "unit": "years",
+         "as": "seven years",
+         "on": [
+          "wp:Lifespan/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Within its range it is an uncommon bird.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "A book of 1840–44 calls it a rather scarce bird in the Southern States, where it spends the spring and summer.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A book of 1840–44 tells of a very tame one: if a gold or silver coin was thrown on the table near it, it took the coin up in its bill and tossed it about, apparently with pleasure.",
+      "on": [
+       "habits4"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "It often sang in the night, and it generally perched on the head-dress of the writer’s wife or on the heads of others in the family.",
+      "on": [
+       "habits4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It picks up gravel from the ground to mix with its food, a book of 1840–44 says.",
+      "on": [
+       "nest14"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus of Sweden described it for science in 1758, under the name Loxia caerulea. Caerulea is Latin for blue.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Linnaeus went by the “blew gross-beak” that Mark Catesby had described and drawn in a book of 1729–1732. Catesby gave Carolina as its place.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A book of 1840–44 heads its account “The Blue Grosbeak” and gives the scientific name Coccoborus cœruleus.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Some scientists once put it in a genus of its own, Guiraca. It now stands in Passerina, among the buntings of North America.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It counts as a medium-sized bird of North America and belongs to the cardinal family.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "plain; the page ran long with its map, and the lead keeps to colour and bill"
+  },
+  {
+   "say": "A very few go on in winter to the north of South America; the farthest south it has been recorded is eastern Ecuador.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "the page ran long, and neither land is one the map draws; Range keeps three lines"
+  },
+  {
+   "say": "Strays have been seen in Eastern Canada and in New England, far to the north.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "vagrants only; a line on them would name two more lands the map does not draw"
+  },
+  {
+   "say": "The record bird of 10 years was caught in Ohio.",
+   "on": [
+    "wp:Lifespan/p1/s2"
+   ],
+   "why": "the state is named in passing, for one bird; the ruler shows the two ages"
+  },
+  {
+   "say": "Seven subspecies are counted.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "the article names none of them in its sentences; little for a child of ten"
+  },
+  {
+   "say": "The genus Passerina was set up by the French ornithologist Vieillot in 1816; the type locality is now given as South Carolina.",
+   "on": [
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "Its names has four tiles already"
+  },
+  {
+   "say": "A book of 1840–44: along the Atlantic coast it is rarely found beyond New Jersey, and it is never seen in Kentucky.",
+   "on": [
+    "voice2"
+   ],
+   "why": "the line under the map’s legend says the same of both lands, and the page ran long once the map was filled in parts"
+  },
+  {
+   "say": "Nobody has estimated how long it lives on average.",
+   "on": [
+    "wp:Lifespan/p1/s1"
+   ],
+   "why": "a thing not known; the ruler shows the two ages that are known, and the page ran long"
+  },
+  {
+   "say": "A study of its DNA in 2001 found the lazuli bunting to be its nearest relative and the bird, larger though it is, to belong inside Passerina.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "hard for a child of ten and no fun fact; Its names says where the bird stands today"
+  },
+  {
+   "say": "A book of 1840–44: the nest is of fine dried grasses, more carefully arranged towards the inside, and lined with a few fibrous roots, dried moss or horse-hair.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the page ran long; Nesting keeps where the nest is put and the eggs"
+  },
+  {
+   "say": "A book of 1840–44: the young of the first broods gather in small flocks of a few families and go mostly to the rice fields, feeding on the grain while it is milky and until it is gathered; the parents join them with the second brood.",
+   "on": [
+    "food4"
+   ],
+   "why": "the page ran long; Food keeps the book’s seeds, rice among them"
+  },
+  {
+   "say": "A book of 1840–44: its flight is long, undulating and rapid, like that of the Rose-breasted species.",
+   "on": [
+    "nest14"
+   ],
+   "why": "the page ran long; Behaviour keeps to the song and the call"
+  },
+  {
+   "say": "A book of 1840–44: it hops on the ground and bathes frequently.",
+   "on": [
+    "nest14"
+   ],
+   "why": "the page ran long; the gravel from the same passage is a fun fact"
+  },
+  {
+   "say": "A book of 1840–44: one or two pairs generally take a field to breed in, and choose one that few other birds use.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the page ran long; Nesting has its four tiles"
+  },
+  {
+   "say": "A book of 1840–44: the birds keep to the districts by the sea, seldom going more than forty or fifty miles inland; yet the bird reaches the Rocky Mountains and was abundant and breeding in Texas.",
+   "on": [
+    "nest14",
+    "habitat6"
+   ],
+   "why": "the book’s two statements pull against each other and against today’s range; told in the doubts, and the Rocky Mountains stand in the map’s box"
+  },
+  {
+   "say": "A book of 1840–44: the males come in small parties of five or six.",
+   "on": [
+    "voice2"
+   ],
+   "why": "the page ran long; the line on the arrival keeps the days between males and females"
+  },
+  {
+   "say": "A book of 1840–44 sums the range up as from Texas to New Jersey and up the Mississippi to Memphis, rather rare, migratory.",
+   "on": [
+    "range4"
+   ],
+   "why": "a row of limits; the map’s box lists them, and the lines say the same from the fuller passages"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "Food: the article has it eating mostly insects, the book of 1840–44 principally seeds (rice and grass seeds in spring and summer). Both stand on the page, each as its source’s; neither is corrected.",
+  "The range then and now: the book has the bird rarely beyond New Jersey on the coast, never in Kentucky, and seldom more than forty or fifty miles from the sea, yet also reaching the Rocky Mountains and abundant in Texas. The article says the range has grown northward and that the bird now nests in a good part of the Northeast and the Midwest. The page shows the article’s range; what the book has of New Jersey and Kentucky stands in the line under the map’s legend.",
+  "The length: the article’s span ends at 19 cm, which it sets equal to 7.5 inches; the book’s grown male is 7½ inches, the same length. The book’s two measures stand behind the “i” of the article’s two figures: the length as the book’s own words (“7½ inches”, not converted), because the build’s checker cannot hold a number with a fraction sign against its conversion (third pass); the extent of wings, 11 inches, as the build’s figure of 27.9 cm.",
+  "The clutch: the article gives none. The book’s words (seldom more than four) stand as the figure, marked as the book’s. The card’s egg limit is not a clutch and is not shown.",
+  "Who sings from the high tree: the book’s passage says “this cautious bird” and sets the sitting female beside it; the page keeps the book’s words and does not say “the male”.",
+  "The tame bird of the fun fact is one caged bird of the book’s writer; the page tells it as his story of one bird. That it often sang at night stands beside Wikidata’s “diurnality”, which is not shown (its source is given only as an item number).",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and the diel cycle.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; one calls the bird uncommon within its range, which the page says in a line.",
+  "The map, a ruling: the book’s “our Southern States” is a region named as a whole. By ruling 3 of 7 Dec 2026 (the row of “Western U. S.”) it was drawn as the United States, a fill of the book’s under “Lives”, and tried once (round 601). The second reader, who is not given the rulings, answered “doubt”: the words show that the bird is found there, but it is unclear that they are a name of the United States. The fill was taken out; the words stand among those named and not drawn, and the line under the map says so. The set’s own area for the South of the United States was not tried for these words: it holds Kentucky, where the book says the bird is never seen.",
+  "The map, the book’s states: Louisiana is “Lives” (the book says only that the bird arrives in its lower parts); Alabama, Georgia and the two Carolinas are “Breeds” for the book’s words that it breeds in all those districts; Texas is “Breeds”. New Jersey (a limit, and an end of the range that would stand apart), Kentucky and the western country (the bird is missing there), Natchez and Memphis on the Mississippi (limits on a river) and the Rocky Mountains (a range of mountains) get no fill from the book.",
+  "The map, Wikipedia’s places: Mexico is filled whole as “Breeds” though the article names its north (clause “part”); Central America is filled as “Winters”. The map’s set counts Mexico under Central America; the finer fill of Mexico keeps it a breeding land. Not added: South America (very small numbers) and Ecuador (one record), Eastern Canada and New England (vagrants), Ohio (one bird, named in passing).",
+  "The map, the United States: it is filled in its parts only, by GUIDE3’s rule of 6 Dec 2026 (the second pass). The book gives six states. A sentence of the article gives the Midwest and the Northeast, parts the map’s set has; each is filled whole as “Breeds” by the clause “part”, since the sentence speaks of a large part of them, and the fill’s reader held it true at the first try (round 607). The first pass had filled the whole land for the sentence on the southern half; that fill is gone, and those words are not drawn beyond the book’s six states. The set’s South cannot be filled for a sentence: it would paint over the book’s states, and the generator refuses it. What follows from the parts: New England is filled with the Northeast, though the article gives it stray birds only; New Jersey, the book’s limit, is filled with the Northeast too; Kentucky, the rest of the south and the south-west stay plain, though the article’s southern half reaches over them.",
+  "The line under the map was worded four times in the first pass, for the whole land, before a second reader held it true (rounds 602 to 605). The faults named: a “most of” left out; an “only” that passed over Central America; the Midwest and the Northeast set among the grounds of a fill that rested on one sentence. In the second pass it was written anew for the map in parts and read true at once (round 607).",
+  "The line under the legend, second pass: it first said that New Jersey is filled as part of the Northeast. Its reader doubted that (round 607): the grounds a reader is given do not say what the map’s Northeast holds. The line now says that New Jersey has no fill from the book and that the Northeast is filled for the article’s words; that was read true (round 608). That New Jersey lies in the set’s Northeast was looked up in the list of the map’s areas.",
+  "The two measures of the book are a grown male’s by the data’s own label; the passage as a reader is given it does not say so, and a second reader doubted row names that said “male”. In the second pass the two measures went behind the “i” of the article’s figures, to save words on the face.",
+  "Length: 55 statements and 1014 words on the face after the second pass, a little over the aim of 1000. The legend of six places and the two lines of the map take about 175 of them; the cuts made for length are among the candidates.",
+  "Words of Wikipedia’s shown: the three figures of size and weight, the two ages, “insects” under a picture and the names in the map’s legend: 27 words, the most a page on this short article may show. The height of the nest is said in a line and not as a figure for that reason.",
+  "The name in the book: Coccoborus cœruleus, Linn., as the heading prints it; the article’s older names are Loxia caerulea and the genus Guiraca. The page gives each with its source."
+ ],
+ "status_read": []
+}

@@ -1,0 +1,1233 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Long toes spread this bird’s weight over a wide patch. That helps it walk out onto plants that float on the water.",
+   "key_sha256": "f5925bd1043a8c885cad3dc9de423ab9a689cc2289b1580b9c418f9a943119d7",
+   "note": "The ground says long toes 'help them walk […]'. 'Wide patch' is a plainer wording of 'large surface area'.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book calls it surprising how lightly and easily the bird walks on floating plants: the water is scarcely disturbed.",
+   "key_sha256": "688eac5d4a2fffd0580699bf28500243fd98778fd24df4c665315ce1341e14d3",
+   "note": "The ground says 'The lightness and ease with which it walks on the floating plants are surprising, for in proceeding they scarcely produce any perceptible disturbance of the water'. The book is Audubon's vol. 5, dated 1840–44, so '1840s book' fits.",
+   "rests_on": [
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book pictures it gliding over the leaves that cover a lake, helped by its lengthened toes. It also says the bird often lands on low branches over the water and walks along them lightly and gracefully.",
+   "key_sha256": "06175d6c2fc0cd4427daa2cb4de9b4937c41875f3d862d0dab379270a389f9da",
+   "note": "The book has 'gliding sylph-like over the leaves that cover the lake, with the aid of her lengthened toes' and 'It often alights on the low branches of trees and bushes growing over the water, and walks lightly and gracefully over them'. The hedge 'often' is kept.",
+   "rests_on": [
+    "nest2",
+    "food3"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The way its toes are arranged also helps it cling to the stems of plants.",
+   "key_sha256": "de0171a75c89d50875fe51a43467d37c59e8ae03c9fe418c8805f757bf3f73c9",
+   "note": "The ground says 'an anisodactyl toe […]'.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 26–37 cm",
+   "key_sha256": "dde0911de185ce30d5c7ab5ade725a4504e744f57b2936ad2359117d67f315e3",
+   "note": "The sentence says 'measuring 26–37 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 50–61 cm",
+   "key_sha256": "c8f7eab847fa9248058b63ea44c5dab18d7bb9ad7b34ab3e4c3c51a955f55de1",
+   "note": "The sentence says 'spanning 50–61 […]', which is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight: 141–305 g",
+   "key_sha256": "76da746ebc3dfeb40f916e7c15aeb2834fc6918de686fe76adde6394d3f68843",
+   "note": "The sentence says 'weighing 141–305 g'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male, on average: 257 g",
+   "key_sha256": "4f6c36980647772188be15044cd068b005442d4f3d219374b588bcfe5a500e04",
+   "note": "The sentence says 'Males, averaging 257 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female, on average: 215 g",
+   "key_sha256": "25853eb6affce8904e7aa7aa0dde1e06980a3d6e6fa187fa770ae7fe5bc4e1b0",
+   "note": "The sentence says 'females, at 215 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is purple-blue, and in good light its feathers shine green and turquoise.",
+   "key_sha256": "61a315c6e41bbd6df668f34c14fc91f2ae4f6679809844be13c0429ad7c91840",
+   "note": "The ground says 'An adult purple […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird’s forehead carries a pale blue shield, which joins a bill of red and yellow. Its legs and feet are bright yellow.",
+   "key_sha256": "1251b3e8d24bc47fb995525f80f4569c47a9b2725e677e147fe20bc5234800ec",
+   "note": "The grounds say \"Adults also have […]\" and \"Adults have bright […].\" The line says no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird is light brown, touched with green-bronze on back and wings. Its legs and feet are brown.",
+   "key_sha256": "7eee0dcaf70336bfb7e7a2d9e76d4752881e15896e77136bdc7fafd598c9dd4c",
+   "note": "The grounds say \"Juvenile birds are […].\" \"Touched with\" keeps the sense of \"hints of\".",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is the freshwater marsh, where plants stand thick.",
+   "key_sha256": "359a252ec8acb1d1c8433c94c607f8ecf484dad04ec3cc8e6d6bf4d030f8858a",
+   "note": "The grounds say \"freshwater marsh with […].\" \"Where plants stand thick\" is a plainer wording of the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book says that in summer the birds move with their broods to prairies or large savannahs beside the bayous or lakes where they bred. They stay there, in grass that is generally thick and tall, until early September, when heat and drought have dried the plants up.",
+   "key_sha256": "23f9d39e5661b25c71092d2a072638721e466c6fa3806864fec882e7aeeae0a8",
+   "note": "The source is Audubon, vol. 5, 1840–44, so \"An 1840s book\" fits. The line follows \"remove with their broods to the prairies or large savannahs bordering the bayous or lakes on which they have bred … generally covered with thick and tall grass, until the beginning of September\" and the heat and drought; it only leaves out the food and concealment reason.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats plants and animals alike, and it feeds on the ground.",
+   "key_sha256": "7f1825953514eaf3802082e038f371e6ef9203b02b9b3759f9458c5dde22631b",
+   "note": "The grounds say \"omnivorous ground feeders\" and \"a variety of […]\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among its foods are leaves, seeds and fruits of plants that grow in water or on land, and animals such as insects and their larvae, spiders, snails, earthworms, frogs and fish.",
+   "key_sha256": "321a42abad6001abd6e6fe850ab6ecd112221dbfdc437c451b3585e248aea571",
+   "note": "\"Among its foods\" keeps the hedge of \"Some of the […]\". Every item the line lists stands in the source sentence; leaving out \"other invertebrates\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also known to take eggs and young from other kinds of bird, the jacana for one.",
+   "key_sha256": "0ff82cb42ad12cf4b5199f365eb64bd8bffe7ebf8e3ee8e690e4ab877956e010",
+   "note": "The grounds say \"have also been […]\", and the line keeps \"known to\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 5–10 eggs",
+   "key_sha256": "b7fc3cca94a9257c7c650efa367422ee4cec5c72540560c47395aac4fbd388f2",
+   "note": "The grounds say \"They lay between […]\", which gives the 5–10 span as a clutch count.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest floats. It lies in thick plants along the shallow edges of lakes and rivers and the shores of marshes.",
+   "key_sha256": "5b2d42494a98a84cf408bf3ad6f3e03161fac227f70424cc655bbbd2c05b729b",
+   "note": "The grounds say \"The floating nest […].\"",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book says the nest is generally among rushes: the birds gather many of them, fasten them two or three feet up, and set the nest there. It is flattish, made of the most delicate rushes, and about fifteen inches across in all.",
+   "key_sha256": "7910d7034cc3be7092751d104425aec33b1681ab753bee056b1844874bf8b8b3",
+   "note": "The line keeps \"generally placed among a kind of rushes\", \"fasten them at the height of two or three feet\", \"most delicate rushes\", \"flattish\" and \"entire breadth is about fifteen\". The 1840–44 date fits \"1840s book\", and inches are implied by \"eight or ten inches\" in the same sentence.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colour: pale pink or buff, with spots of purple and brown.",
+   "key_sha256": "0792431c18389edd40cfd1ccf698bac7d32d7ac670a22639381dcbfd9599a854",
+   "note": "The source says the eggs 'are buff or […]'. The line matches.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book says the chicks are quite black at first and covered with down, and fully fledged by the first of June.",
+   "key_sha256": "47370e8070b72408e9af185ba679ba21cec3591c807ef9217b655f3876a2810f",
+   "note": "Audubon (1840–44): 'The young are at first quite black, and covered with down. They are fully fledged by the first of June.' The source kind and years are right.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight its legs hang down, and it usually goes only a short way.",
+   "key_sha256": "5592682aebed1126a795585b8b7124a5b8192575a1ee1375993f44f1d1f4fc9c",
+   "note": "'When they fly […]' and 'They usually fly […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book says it runs with great speed and dives just as well, often making off under water with nothing but its bill above.",
+   "key_sha256": "aa4fb0de5f70378edd9efefe4966473f83dba9770149a2d3a2d66b06fae02b25",
+   "note": "Audubon: 'It runs with great speed, and dives with equal address, often moving off under water with nothing but the bill above.' The hedge 'often' is kept.",
+   "rests_on": [
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Courting takes place when mates that were apart wander near each other. Both then give their main display together: each stands bent a little forward, its neck stretched out and its wings held nearly at a right angle to its body.",
+   "key_sha256": "f03a47960d8cd27998fc05f47adbc3ca6e666e25232c57f41fd861d8d67255a0",
+   "note": "The grounds give courtship when a separated pair 'wander close to […]', and the principal display 'performed by both […]': 'slightly bent forward', 'neck outstretched', wings at 'an almost […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After that, one bird or both strut across the other’s path with wings half lowered, or the two bow deeply as they draw near.",
+   "key_sha256": "4b9ef3eff9a45bd8b9a8a304192e1e6abec68087604b8ed37fb097c4bf5e6031",
+   "note": "'one or both […]'. The line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book likens its notes to the delicate whistling of the Blue-winged Teal. At one period, it says, the calls are heard almost without a break all night, and by day any musical or striking noise draws them out.",
+   "key_sha256": "90d78f3f43e50367ae6b9f9b445c77611741918c8116accaa4ffcab086495a86",
+   "note": "Audubon: notes 'resemble the delicate whistling sounds of the Blue-winged Teal'; 'At this period their calls are almost incessantly heard during the whole night, and are elicited during the day by any musical or remarkable noise.'",
+   "rests_on": [
+    "nest5",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Florida, Alabama, Texas, Louisiana, Georgia and South Carolina are each filled whole, though the book speaks of the lower parts of Alabama and of southern Georgia, and calls the bird rare in South Carolina. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "df5ef5e7b4143fbefcb6bc966955789633af306ff5e1c2df96ce05643f17d403",
+   "note": "The map grounds show Florida, Alabama, Texas, Louisiana, Georgia and South Carolina filled. The book's words are 'the lower parts of Alabama', 'southern portions of Georgia' and 'in South Carolina it is rare', and the map lists 'Named in the book, not drawn'. The line describes this correctly.",
+   "rests_on": [
+    "range1",
+    "habitat2",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This is a bird of the Americas. In the breeding season the United States has it in its south-eastern states.",
+   "key_sha256": "2b639a457d6c0971cbfec732885cd750e7a5b224a142b065ba3166876df32622",
+   "note": "'found in the Americas' and 'found in the […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It stays all year in the Caribbean, in southern Florida, on the Gulf and Pacific coasts of Mexico, and in some parts of Central America.",
+   "key_sha256": "ba4b41fa1a9a88080d251586b3c13c91dbc99544ca23dc82f259e47b58478c04",
+   "note": "'resident species in […]'. The line's 'some parts' fits 'parts'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding season, parts of Central America have it further inland. On migration it can be found in South America too.",
+   "key_sha256": "06017966c8cdd441b4d422a09cee9eff1796be53142185b39d6a08665bede980",
+   "note": "The grounds say 'found more inland […]' in the non-breeding season and 'can also be […]'; the line keeps both.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the rails, this species is the one most given to straying. Single birds have been recorded as far off as Iceland and Labrador to the north, Tierra del Fuego to the south, the Galápagos Islands and California to the west, and Portugal, Great Britain and Cape Verde to the east. An 1840s book says it not seldom alights on ships at sea.",
+   "key_sha256": "8670556c5bc26392557fb147a3c421e76bc980ea09aae0483de42d4110744a4a",
+   "note": "The grounds give 'greatest pattern of […]' and 'individuals recorded' at the places named, each in the stated direction. Audubon's 1840–44 vol. 5 has 'not unfrequently alights on ships at sea', which 'not seldom' renders faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "range9"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book says that people in Louisiana thought little of its flesh. It also says the bird is easily kept alive on bread soaked in milk: the writer knew several that stayed in good health for years on that food.",
+   "key_sha256": "d9c07deb7e42ed493225de8b9a3e1f5f34df7a71bae8b8682c17a1a005e33690",
+   "note": "'its flesh is not held in much estimation' in Louisiana, and 'easily kept alive if fed with bread soaked in milk ... several that remained in good health for years', from Audubon 1840–44.",
+   "rests_on": [
+    "voice4",
+    "food4"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "South Africa’s Cape Province has recorded this bird of the Americas twenty-one times; most of those birds were juveniles.",
+   "key_sha256": "007bc74d18f6c86455b012a0183f840686b3133582e4c8b87ce76a8dc73dee22",
+   "note": "The grounds say 'recorded in the […]' and 'found in the Americas'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair defends its nest and territory, and its young stay on there to help care for their brothers and sisters.",
+   "key_sha256": "f494789d706ce010f85ffd8f5946925ad9ce1d00a75a342fef37d565d52ccf42",
+   "note": "'nest and territories […]'. Leaving out 'monogamous' is not a fault.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1840s book says he had a thousand times more pleasure watching this bird flirt its tail on the broad leaves of the water-lily than sitting in the corner of a crowded room.",
+   "key_sha256": "fd25a52de35810168fd16568efe717297f3f4db3f0ca90a04c422b6728742a45",
+   "note": "'a thousand times more pleasure while looking at the Purple Gallinule flirting its tail while gaily moving over the broad leaves of the water-lily, than ... sitting in the corner of a crowded apartment'. This is Audubon, 1840–44.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a rail, of the family Rallidae, and belongs to the order Gruiformes: a name that means “crane-like”. Cranes and crakes are in that order too.",
+   "key_sha256": "e454134e1710db810a3abc2707cf079686c7ee2ecb8b4dc395e6e4b074169952",
+   "note": "The grounds say 'rail species, placing […]' and 'order Gruiformes, meaning […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Locally it has another name: yellow-legged gallinule. The species part of its scientific name means “of Martinique”.",
+   "key_sha256": "c76f6da79711b1dd6b5883e3b8bd1b9ac9564835a4dcefcf90541b5eaea4ba0b",
+   "note": "The grounds say 'also known locally […]' and 'The specific name […]\"'.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book heads its account “Purple Gallinule”, and says that in Louisiana the bird is called Rale Bleu.",
+   "key_sha256": "480af51581da8fd953dfe631421d32cfdb4017814e9fb9ec5e02e8d8f3ad0ee4",
+   "note": "The account is headed 'PURPLE GALLINULE. Gallinula martinica', and the book says 'In Louisiana, where it is called Rale Bleu'. Both are in Audubon, 1840–44.",
+   "rests_on": [
+    "H:s",
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “American purple gallinule”, the revision of 27 November 2026: no sentence names a threat or says whether its numbers rise or fall. Wikidata: nothing on either beside the status. Audubon, 1840–44, vol. 5, pp. 128–131: it says that the bird’s flesh was not much esteemed in Louisiana, and names no threat.",
+   "key_sha256": "5cbcbcd3b44855aa0a36514641ef7c3c020e9523e38e33550a0c9333ba1926ae",
+   "note": "No sentence, list, caption or box row of the article names a threat or a population trend; the box gives only 'Least Concern (IUCN 3.1)'. Wikidata has only P141, and the Audubon passages speak only of the flesh not being much esteemed."
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males are a little larger than females.",
+   "key_sha256": "13c6a85ff8374fc4ee38c75a1e3927c20b947c763e0564924b8a2e90785b47e4",
+   "note": "The grounds say \"Males, averaging 257 g … are slightly larger […]\", which carries \"a little larger\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits” and a beetle for “insects”.",
+   "key_sha256": "0bd8525cc3062b4abbba4217b9d6d2aad9bd9e13d0392e63bf993c4273498748",
+   "note": "The pictures under \"fruits\" (cherries) and \"insects\" (a scarab beetle) are both judged \"stand-in\" for their words, which is what the line says.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “resident in the United States, although peculiar to our southern districts”, and the map does not draw it: the book narrows the land at once to its southern districts, a direction and no name of an area; the states it names are drawn, not the whole land.",
+   "key_sha256": "add720ca9fad86320af8f59fe33faaeea9ade935160fefd9c6967406b44e8d0c",
+   "note": "The book says \"resident in the United States, although peculiar to our southern districts\": a narrowing by direction, not an area. The states it names separately (the Floridas, Alabama and others) are what is drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Beyond the Carolinas eastward, it is only met with as an accidental straggler”, and the map does not draw it: beyond that limit the book knows the bird only as a straggler, and “the Carolinas” stand here as the limit.",
+   "key_sha256": "89673bd04c632d3e057b3b0835d798f3a56ead7811754e5fc5ed5874f7e5241e",
+   "note": "\"Beyond the Carolinas eastward, it is only met with as an accidental straggler\": the Carolinas serve as a limit, and beyond it the bird is a straggler, so not drawing it fits the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “ascends the Mississippi beyond Memphis, where indeed it is but rarely seen; but between Natchez and the mouths of the great river”, and the map does not draw it: a river, with two towns on it as limits; the Mississippi is here the river, not the state of that name.",
+   "key_sha256": "091d3c36ffe4ba48bde0f9fc44d606c24fc519cbb7a4ebad32aef3c055f5c12a",
+   "note": "\"ascends the Mississippi beyond Memphis … between Natchez and the mouths of the great river\": the Mississippi is the river, and Memphis and Natchez are towns on it used as limits.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from Texas to South Carolina. Stragglers are seen as far as Massachusetts. Up the Mississippi to Memphis”, and the map does not draw it: the two ends of a stretch (“from … to …”), a state where only stragglers are seen, and a river up to a town; the states are drawn where the book names them by themselves.",
+   "key_sha256": "8be370c17aaa488995cda32de659a992b9093a0b55c97c2c779b3f1839262186",
+   "note": "\"from Texas to South Carolina\" gives the two ends of a stretch, \"Stragglers are seen as far as Massachusetts\" is stragglers only, and \"Up the Mississippi to Memphis\" is a river up to a town. Texas and South Carolina are drawn from other words where the book names them by themselves.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United States, six states are filled from a book of the 1840s; the other lands are filled for sentences of Wikipedia’s. Mexico is filled whole for its two coasts, Central America whole for parts of it, and South America whole, though a line below has the bird there on migration. Of the Americas, named in the first line below, only these lands are filled. The far places where single birds have strayed, named in the last line below, are not drawn.",
+   "key_sha256": "d919d3078318ae4c084b2b8eadc13070dd6dd324662eab67ebde143216df7301",
+   "note": "The map lists six states from the book (Alabama, Georgia, South Carolina, Texas, Louisiana, Florida). Mexico is filled for \"the Gulf and […]\", Central America for \"parts of Central […] South America for \"within South America […]\". The vagrant places (Iceland, Galápagos and others) are not among the filled lands.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "range9"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Florida” (a state of the map’s set) is filled whole and listed under “All year”, for these words of the book: “in the Floridas”. The legend’s word rests on: “a constant resident in the United States, although peculiar to our southern districts, where I have met with it at all seasons”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d4ac7dfa3295f523f11cbd7b00225187c97884a8d0044735ddad237d298dcb7e",
+   "note": "\"in the Floridas\" is an older name holding Florida, and the book says the bird is \"a constant resident … where I have met with it at all seasons\", which carries \"All year\". The words cover the southern districts as a whole rather than Florida alone, and \"the Floridas\" also reached a little beyond the present state; this is a partial area, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alabama” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the lower parts of Alabama”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "747f9b68b0dc19f1ae6eac2fd312c99e9f1337ea760a0df902d0ec5fdb422705",
+   "note": "\"the lower parts of Alabama … that I have observed its habits\" says the bird is found there. The book means only part of the state, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Texas” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “as far as Texas, where it breeds, as well as in Louisiana”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "80b26e4644173023d23659a89427f08cf4a2c91d1dfb8773de25905aaf2773ea",
+   "note": "Although \"as far as Texas\" is a limit, the book goes on \"where it breeds\", which says the bird nests in Texas and carries \"Breeds\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Louisiana” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “as far as Texas, where it breeds, as well as in Louisiana”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a3c12192c915fcd01b7ca99637bd1f1ddd19875799286d25ad36152b9f5b74a6",
+   "note": "In “as far as Texas, where it breeds, as well as in Louisiana, where I observed it coming from the south in May, 1837”, “where it breeds” is said of Texas. For Louisiana the book only says it saw the bird arriving, so it is unclear that it says the bird nests there.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Georgia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “The southern portions of Georgia are also furnished with it”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b641b260b4784859b55ee77fbc1b1bb136d422130b28fce00fa729899d85a01c",
+   "note": "“The southern portions of Georgia are also furnished with it” says the bird is found in Georgia. The book means only the south, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “South Carolina” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in South Carolina it is rare”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2a61dd5bd2dde8a3ac66bbcd211d10aa988f5d996e0bd1c8c72738d1065c2d56",
+   "note": "“In South Carolina it is rare” says the bird is there but rare. It is unclear whether this counts as being found there or as being only a straggler, which the rule does not fill.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “All year”, for these words of Wikipedia’s: “Gulf and Pacific […]”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "43539b281ee756adca676a9b74a506ab4c65eec061edff85fa956c751db1b27b",
+   "note": "“They are resident […]” names a part of Mexico as a place where the bird stays all year. The part clause fills the whole area.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” is filled and listed under “All year”, for these words of Wikipedia’s: “parts of Central America”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6f52e09f6481fb8b417ada5f9a264489310e72e02334877253cef937073fb097",
+   "note": "“resident species in ... parts of […]” says the bird stays all year in a part of the area. The part clause fills the whole area.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “All year”, for these words of Wikipedia’s: “Caribbean”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ca0572e0e02da1d012b629865b752867e9314d9d34d3a51f4ee7bf2528b4822d",
+   "note": "“They are resident […] ... the Caribbean” names the Caribbean as a place where the bird stays all year, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “South America” is filled and listed under “Lives”, for these words of Wikipedia’s: “South America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "666a397f8ba2ac4e81fc4a5bc4c90798349aceb4c3d06cf330c71c3f3ba6496f",
+   "note": "“They can also […]” is hedged (“can”) and speaks only of birds passing through on migration. It may not carry “Lives”.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Walking on floating plants",
+   "key_sha256": "f3445458120264d45304deb9f95146585d0e9570c55ba656a1dd871465f36fb2",
+   "note": "Everything under the title is about walking on floating plants or on stems: “long toes that […]” and Audubon’s “walks on the floating plants”. The low branches and the clinging to stems are close to that theme, and the title claims no more.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "habits4",
+    "nest2",
+    "food3",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a1dc0a99532c74d1c0522b0efadbacc8eb04f15dd5821bfe6cbcbf94991e4f96",
+   "note": "Everything under the title is about size (length, wingspan, weight) or look (plumage, shield, bill, legs). The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p2/s3",
+    "wp:Description/p1/s7",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book says:",
+   "key_sha256": "34ffbbdf423c1b2f6258523fd693b6db737536baf83e96a65fd68e744b71721b",
+   "note": "The ground is Audubon, The Birds of America, vol. 5, 1840–44, a book of the 1840s. It does say “from five to seven, rarely more”.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The card prints \"nest: platform\", and the label only introduces that value without claiming more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "64706225fa8ce9303960c651ef5f55d31cc82cc5e2fa6959c651778ec6448c10",
+   "note": "Everything under the title is behaviour or voice: flight with legs hanging, running and diving, the courtship display and bowing, and the whistling calls heard all night.",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5",
+    "habits4",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6",
+    "nest5",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and people",
+   "key_sha256": "2d6c1599507a4bb560038680afe326ec2639c9e228785e5d02a809686f543897",
+   "note": "Under the title stand the IUCN status \"least concern\" from Wikidata with its reference, and Audubon's lines on how Louisiana people regard its flesh and on keeping it alive on bread soaked in milk. That is conservation and people.",
+   "rests_on": [
+    "wd:P141",
+    "voice4",
+    "food4"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Florida, Alabama, Louisiana, Texas and Georgia are each filled whole, though the book speaks of the lower parts of Alabama and of Louisiana and of southern Georgia. South Carolina, where the book calls the bird rare, is left plain. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "8848d2fe25f5a0dc780d83d47d90b4c9a4ec2bfe03391ed9edd38bd437a4cf3a",
+   "note": "The legend fills Florida, Alabama, Louisiana, Texas and Georgia, for \"the lower parts of Alabama\", \"in Lower Louisiana\" and \"The southern portions of Georgia\". South Carolina (\"in South Carolina it is rare\") is not among the filled areas and does stand under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1",
+    "habitat2",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “in South Carolina it is rare”, and the map does not draw it: the book says only that the bird is rare in that state; the map’s rule does not say whether a land where a bird is rare is filled, and the state is left plain.",
+   "key_sha256": "e27c3c686bb34a3f691d0f2950cd4ce3b0eb0dfae541f910cfe7e12716d4832f",
+   "note": "The sentence says only \"but in South Carolina it is rare\", and the map leaves the state unfilled. The book's p.131 also names South Carolina, but only as a limit (\"from Texas to South Carolina\"), and that line is not among this note's grounds.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "In the United States, five states are filled from a book of the 1840s; the other lands are filled for sentences of Wikipedia’s. Mexico is filled whole for its two coasts, and Central America whole for parts of it. South America, where a line below has the bird on migration, is not drawn, and the book’s words on South Carolina fill nothing. Of the Americas, named in the first line below, only these lands are filled. The far places where single birds have strayed, named in the last line below, are not drawn.",
+   "key_sha256": "5105cd7e6017634f3e3217cb273cfce7fc10b6e3f8db90ad68630cfcaf602415",
+   "note": "The map fills five states for the book's words and Mexico, Central America and […] for \"Gulf and Pacific […]\". South America (\"within South America […] the vagrant places (Iceland, Labrador, California and the rest) are not drawn, and South Carolina fills nothing.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "range9"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Louisiana” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Lower Louisiana”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "127911fef8d5a0e4667c03285465eda06d81e604eb049ed7915a3aae759846c6",
+   "note": "\"in Lower Louisiana, that I have observed its habits\" places the bird there, under \"a constant resident\", so Lives fits. The book means only the lower part of the state, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Texas” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “as far as Texas, where it breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "863a7636d904d48ab5a9b354441c80002142c79719b72ad86313509f504947d7",
+   "note": "\"as far as Texas\" alone would be a limit, but \"where it breeds\" says the bird nests in Texas, which carries Breeds. The book means only the Gulf coast side, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "The book names “resident in the United States, although peculiar to our southern districts”, and the map does not draw it: the book narrows the land at once to its southern districts, a direction and no name of an area; five states that it names are drawn, not the whole land.",
+   "key_sha256": "8eb2618bac700ddd6051997d55083bf87ff3f6144eabf91e09770d87581a2750",
+   "note": "The grounds do bear out that “peculiar to our southern districts” narrows “the United States” by direction and names no area. Nothing given shows which lands the map draws, so “five states that it names are drawn” is unchecked. The book names the Floridas, Alabama, Louisiana and the Carolinas, and it names the Carolinas only as the limit for stragglers.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "The book names “from Texas to South Carolina. Stragglers are seen as far as Massachusetts. Up the Mississippi to Memphis”, and the map does not draw it: the two ends of a stretch (“from … to …”), a state where only stragglers are seen, and a river up to a town; Texas is drawn for other words of the book.",
+   "key_sha256": "0c8cd7ab4bf7fcd57839ee949dae04083c173acb1f32e628facdbe4d96b8b24a",
+   "note": "The reading is borne out: “from Texas to South Carolina” gives two ends, “Stragglers are seen as far as Massachusetts” is a straggler limit, and “Up the Mississippi to Memphis” is a river up to a town. That “Texas is drawn for other words of the book” is not shown by the grounds.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "605",
+   "verdict": "doubt",
+   "line": "The book names “resident in the United States, although peculiar to our southern districts”, and the map does not draw it: the book narrows the land at once to its southern districts, a direction and no name of an area.",
+   "key_sha256": "e502e8757758098bfdddb122fd83a39e544e4c9077acc2f715b9d343c66ff49f",
+   "note": "The book says the bird is \"a constant resident in the United States, although peculiar to our southern districts\". That names the United States as an area where it is resident. Under the rule, meaning only part of an area is no fault, so calling the words \"a direction and no name of an area\" is open to question.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The book names “from Texas to South Carolina. Stragglers are seen as far as Massachusetts. Up the Mississippi to Memphis”, and the map does not draw it: the two ends of a stretch (“from … to …”), a state where only stragglers are seen, and a river up to a town.",
+   "key_sha256": "ae47b904da0b7442f60b15eb747cb7584b11290fe7623f6d6ec2520a7f8b4d47",
+   "note": "The book says \"Breeds and resides from Texas to South Carolina\", which are the two ends of a stretch. It then says \"Stragglers are seen as far as Massachusetts\" (only stragglers) and \"Up the Mississippi to Memphis\" (a river up to a town). The note describes each part correctly.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "606",
+   "verdict": "doubt",
+   "line": "The book names “resident in the United States, although peculiar to our southern districts”, and the map does not draw it: the book itself says the bird is peculiar to the southern districts of that land, and beyond the Carolinas only an accidental straggler; so the whole land is not filled.",
+   "key_sha256": "364ee624b711239c4fb8edaa695cbe89f110d5b25f6427bad8061f546c320367",
+   "note": "The book does say the bird is \"peculiar to our southern districts\", so leaving the whole United States unfilled is sound. But the book says \"Beyond the Carolinas eastward\", and the line drops \"eastward\"; read plainly, the line would make the bird a straggler in Alabama and Louisiana too, where the book says it lives.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "607",
+   "verdict": "true",
+   "line": "As winter comes near, the book says, they all leave the savannahs for the close neighbourhood of ponds, bayous or rivers, where experience makes them shy, watchful and cunning.",
+   "key_sha256": "e252be4be609d5c9fcd5d376bc486f7f6f76fcfe9e6d25726ffbca0d5d28e964",
+   "note": "The book says \"On the approach of winter, all the Purple Gallinules leave the savannahs, and betake themselves to the immediate vicinity of ponds, bayous, or rivers, where through experience they become shy, vigilant, and cunning.\" The line keeps all of it in plainer words.",
+   "rests_on": [
+    "habitat5"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "607",
+   "verdict": "true",
+   "line": "Florida, Alabama, Louisiana, Texas and Georgia are each filled whole, though the book speaks of the lower parts of Alabama and of Louisiana and of southern Georgia. South Carolina, where the book calls the bird rare, is left plain. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "7e40749f41e75aeb5e9783ca5800ea6d3d04e5653d36759cf72a06c674b11d17",
+   "note": "The map rule fills Florida, Alabama, Louisiana, Texas and Georgia, against the book's \"in the Floridas\", \"the lower parts of Alabama\", \"in Lower Louisiana\", \"as far as Texas\" and \"The southern portions of Georgia\". South Carolina (\"in South Carolina it is rare\") stands under \"Named in the book, not drawn\", which lists the book's other places.",
+   "rests_on": [
+    "range1",
+    "habitat2",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "607",
+   "verdict": "true",
+   "line": "In the United States, five states are filled from a book of the 1840s; the other lands are filled for sentences of Wikipedia’s. Mexico is filled whole for its two coasts, and Central America whole for parts of it. South America, where a line below has the bird on migration, is not drawn, and the book’s words on South Carolina fill nothing. Of the Americas, named in the first line below, only these lands are filled. The far places where single birds have strayed, named in the last line below, are not drawn.",
+   "key_sha256": "8ea49186ff4bfa45566457794686cbee4bdccfe2de7911af961ae357711b4f28",
+   "note": "The five states are filled from Audubon's book (1840–44), and Mexico, Central America and […] from the Wikipedia sentence on \"Gulf and Pacific […]\". South America (\"within South America […] the vagrant places are not on the map's list, and South Carolina is only among the places not drawn.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "range9"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "609",
+   "verdict": "true",
+   "line": "Florida, Alabama, Louisiana, Texas and Georgia are each filled whole, though the book speaks of the lower parts of Alabama and of Louisiana and of southern Georgia. South Carolina, where the book calls the bird rare, is left plain. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "a3fc606d21264db4423dff2d665c418557da19367cffc92b08fa17c5d62f9ec4",
+   "note": "The book does say \"the lower parts of Alabama\", \"Lower Louisiana\" and \"The southern portions of Georgia\", and \"in South Carolina it is rare\". The map's rule shows those five states filled, South Carolina among the places \"named in the book, not drawn\", and that list is what \"About this map\" gives.",
+   "rests_on": [
+    "range1",
+    "habitat2",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "609",
+   "verdict": "true",
+   "line": "In the United States, five states are filled from a book of the 1840s; the other lands are filled for sentences of Wikipedia’s. Mexico is filled whole for its two coasts, and Central America whole for parts of it. South America, where a line below has the bird on migration, is not drawn, and the book’s words on South Carolina fill nothing. Of the Americas, named in the first line below, only these lands are filled. The far places where single birds have strayed, named in the last line below, are not drawn.",
+   "key_sha256": "f20cb24e6795f1cbe09bd27194d1aa1a04e2c5b32d6a2a7a504da039e2e7b6ef",
+   "note": "Five states are filled from the 1840–44 book, and Mexico (\"Gulf and Pacific coast\") and Central America (\"parts of\") from Wikipedia. South America (\"during […] the vagrant places (Iceland, Labrador, Tierra del Fuego, Galápagos, California, Great Britain, Portugal, Cape Verde) are not among the filled lands, and South Carolina stands among the places not drawn.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "range9"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "609",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “All year”, for these words of Wikipedia’s: “coast of Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e26dfe8d5030e4e9a80768692f885fcbe3743c652bc21429f95ca1c352187681",
+   "note": "\"They are resident […]\" says the bird stays there all year. The sentence names only the coasts, a part of Mexico, which the stated rule lets fill the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "map7w",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "the book calls the bird rare in South Carolina; by a ruling of the map’s owner of 7 Dec 2026 a land that a book calls rare for a bird is filled, since rare is not a straggler",
+   "key_sha256": "701e1c35d561b098833b93cc7bb87c0873151f09d457b0da4723847f43059277",
+   "note": "The book says \"in South Carolina it is rare\", so the bird is called rare there and not a straggler. The 7 Dec 2026 ruling is not in the grounds; I took it as the item names it, as the instructions say to do.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "Florida, Alabama, Louisiana, Texas and Georgia are each filled whole, though the book speaks of the lower parts of Alabama and of Louisiana and of southern Georgia. South Carolina is filled too, though the book calls the bird rare there: by a ruling of the map’s owner, rare is not a straggler. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "b0c083406f36ae5b6e42b23716c113471e8371919b3a8111095cc2e875e4da78",
+   "note": "The book names \"the Floridas\", \"the lower parts of Alabama\", \"Lower Louisiana\", \"Texas, where it breeds\", \"southern portions of Georgia\" and \"in South Carolina it is rare\". The map fills each of these whole and lists the other named places under \"Named in the book, not drawn\", as the line says.",
+   "rests_on": [
+    "range1",
+    "habitat2",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "In the United States, six states are filled from a book of the 1840s, South Carolina among them, where the book calls the bird rare; the other lands are filled for sentences of Wikipedia’s. Mexico is filled whole for its two coasts, and Central America whole for parts of it. South America, where a line below has the bird on migration, is not drawn. Of the Americas, named in the first line below, only these lands are filled. The far places where single birds have strayed, named in the last line below, are not drawn.",
+   "key_sha256": "f8dc8524bb2ba0daff9b72d019776e1a79f5fab70b85538f86e479599aeb0965",
+   "note": "Six states (Florida, Alabama, Louisiana, Texas, Georgia, South Carolina) are filled from the 1840–44 book. Mexico, Central America and […] are filled for Wikipedia's \"Gulf and Pacific […] the far vagrant places are not on the map.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "habitat2",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "range9",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “South Carolina” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in South Carolina it is rare”. The legend’s word rests on: the book calls the bird rare in South Carolina; by a ruling of the map’s owner of 7 Dec 2026 a land that a book calls rare for a bird is filled, since rare is not a straggler. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c0f823cf043bf21b9eb7e88d58160e5a7be362df51493c6ad2ba92ee9c4c79b3",
+   "note": "\"In South Carolina it is rare\" says the bird is found there, rarely, not that it is only a straggler. The book's p. 131 line \"Breeds and resides from Texas to South Carolina\" also bears out the word \"Lives\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Porphyrio martinicus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "620",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "6f9377ca30d3afbeadb8c3b140dba01fceb6a811481346072e0772bcb0d4dd43",
+   "note": "Under the title stand flight (\"legs hang down\", \"short distances\"), running and diving, the courtship display and the calls (\"delicate whistling\", \"incessantly heard during the whole night\"). All of these are behaviour or voice.",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5",
+    "habits4",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "nest5",
+    "voice3"
+   ]
+  }
+ ]
+}

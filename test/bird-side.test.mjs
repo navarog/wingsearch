@@ -211,8 +211,9 @@ test('one generator and one record', () => {
       assert.ok(file in manifest.files, `${file} was written by take-in.py`)
 })
 
-// A bird's page that has the part goes on under its plate below 860px, so the page holds the
-// room of the plate's credit there as it does where the plate has a column of its own, from 860px.
+// A bird's page that has the part goes on under its plate below 860px, so a page that had to be
+// shown before its plate's credit came holds the room of that credit there, as it does where the
+// plate has a column of its own, from 860px. (A page that is shown with its credit holds none.)
 // The number is written twice in the page's stylesheet, once for that column and once for the pages
 // that go on. A plate import that raises the column's number and not the other leaves the part to
 // move again by the difference, for the longest credits only, which no page of today may show: so

@@ -1,0 +1,1175 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pine nuts are its main food. In late summer and in fall it buries seeds in the ground. When winter and spring come, it gets them back by memory.",
+   "key_sha256": "41e3d3836169cfd85908c458d6c37611495290efaa4977052c2f7163ae035152",
+   "note": "\"subsists mainly on […].\" The line keeps the hedge \"mainly\" as \"main food\" and only leaves out \"omnivore\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In one season a single bird can hide up to 98,000 seeds. How many depends on the crop of cones and on the kind of tree.",
+   "key_sha256": "ebfd45d49506117772a1ffe55739b1a7a610d5d61bfbe5a4dc3a79817a3bd1ba",
+   "note": "\"Depending on the […].\" \"Up to\" matches \"as many as\".",
+   "rests_on": [
+    "wp:Food/p2/s3"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A store is usually in the ground and holds 1 to 15 seeds, 3 or 4 on average.",
+   "key_sha256": "88be24837efdfcb818d10f4ec50e0cb56750121d460613a846dae4a2e14736a7",
+   "note": "\"usually in the ground ... in caches of […])\": the hedge, the span and the average are all kept.",
+   "rests_on": [
+    "wp:Food/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "mem",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can find a store again after: up to 9 months",
+   "key_sha256": "9f0e882c5c60f3b8760009b081da196f7952088465a3db709382e20260e09cdb",
+   "note": "\"able to relocate […]\": the figure, the unit and \"up to\" match.",
+   "rests_on": [
+    "wp:Food/p2/s5"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every Clark’s nutcracker has a pouch under its tongue. It can hold about 50 to 150 seeds, more or fewer by their size, and makes it easier to carry seeds from store to store.",
+   "key_sha256": "426ee9f4886c3ff969afc24a5430e4fb309e001b9384759777e1addb98cabdaa",
+   "note": "\"All Clark's nutcrackers […].\" \"About\" keeps \"around\", and \"more or fewer by their size\" keeps \"depending on the […]\".",
+   "rests_on": [
+    "wp:Food/p1/s6"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is roughly as big as a jay. The nutcrackers of its genus that live in Europe and Asia are slightly bigger.",
+   "key_sha256": "7679442a3fd9a8efedc1c2d931315186ae11ea2590b9b4d1a8097f92071ff5e3",
+   "note": "\"roughly the size […]\" means the Eurasian nutcrackers of its genus are slightly bigger.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives its “extent” as 22.00, its wing as 7.00 to 8.00 and its tail as 4.00 to 5.00. It names no unit there.",
+   "key_sha256": "f36d1eca7a5199fec7c36e6fe4692cb96f5b8df383a7f9a3fcaa1eeb389d2a1f",
+   "note": "The ground cites Coues, Key to North American Birds, 1903, and reads \"extent 22.00; wing 7.00–8.00; tail 4.00–5.00\". No unit is given in the quoted words, so \"names no unit there\" holds.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grey feathers cover its head, back and belly. The wings are black, with white tips on the feathers called secondaries. In flight the tail is easy to tell: black feathers in the middle, white ones on both sides of them.",
+   "key_sha256": "3fa93c0beefccbceffcd87cf3e49d7f5a57febb8c250448ff2b11a04f2b459dd",
+   "note": "\"head, back, belly […]\" and \"easily distinguishable in […].\"",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is black, long and pointed. The shape is specialised for one job: taking the scales off pine cones.",
+   "key_sha256": "1548d8617815ed2a1b55ee8b1a4c0cce8fcf8022008909c2b2ea6d59a1031622",
+   "note": "\"a long, black […].\"",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high up, mainly: 900–3,900 m",
+   "key_sha256": "d704a695a6bdac3b3a80546ab40e4f44901fb828e57c86c05bdb3255b20f4e8e",
+   "note": "\"mainly found in […]\": the span, the unit and the hedge \"mainly\" all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives mainly in mountains, in forests of conifers.",
+   "key_sha256": "11ac788c906db11e8d1406b77bf5fc8dcf0f60668cf74203cbba9a9c264f2887",
+   "note": "\"mainly found in mountains ... in conifer forest\" carries the line, and the hedge \"mainly\" is kept. The altitudes are only left out.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book places it in the “coniferous belt of the West” and has it sometimes gathering by thousands in the pine woods there, roving in search of food.",
+   "key_sha256": "5f19a97bef672268f8e32d8b4cf0ef228f7217ce02e9f239db9cebe9396a9e9b",
+   "note": "Coues 1903, pp. 490–491: \"Coniferous belt of the West\" and \"sometimes congregating by thousands in the pineries of the West, roving in search of food\". The source kind, the year and the hedge \"sometimes\" all match.",
+   "rests_on": [
+    "habits1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not usually migrate. But with the seasons it changes its height: higher up in summer, when it breeds, and lower down in winter.",
+   "key_sha256": "124dc1a3b5b40606e4bb0a04f8bced5b449e654d62e2586110c7edab4f5e9a2a",
+   "note": "\"not typically migratory […]\" matches the line, with \"typically\" given as \"usually\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some populations stay high up all year, if their stores of food are big enough.",
+   "key_sha256": "60a23151864fc0c01f1baa37953ce32839511170bd47f44556a7b9a254b0172d",
+   "note": "\"Some populations ... will remain year […]\" matches the line, and both \"some\" and the condition are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pine seeds matter most to it as food. Chief among them are the large seeds of two white pines of cold, high places: the whitebark pine and the limber pine.",
+   "key_sha256": "9cf7a008aa7bfcac346ef0fda7776850670be4d22bf49ca42127644bcd6d2aa0",
+   "note": "\"most important food resources ... seeds of pines ..., principally two cold […]: whitebark pine and limber pine\" matches the line, with \"principally\" given as \"chief among them\".",
+   "rests_on": [
+    "wp:Food/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Few conifers that are not pines have seeds it eats regularly; the Douglas fir is one. When it moves to lower ground it also makes much use of pinyon pine seeds.",
+   "key_sha256": "7bf29c8e2d568cd92e733bd93a1962aab26d86da07f7e5d78641d6490af3d72d",
+   "note": "\"one of the […]\" and \"During migrations to […]\" are faithfully put.",
+   "rests_on": [
+    "wp:Food/p1/s3",
+    "wp:Food/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like other corvids it takes what it can get. Its food also includes many kinds of insects, rodents, amphibians, nestlings and eggs, and carrion.",
+   "key_sha256": "0be2658f9dc61a98c3378d22039203bbded1770fa77471079e70a704e4a20bb6",
+   "note": "\"like other Corvids […]\" matches the line.",
+   "rests_on": [
+    "wp:Food/p3/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–6 eggs",
+   "key_sha256": "be6680f7cfea9e35b7f8126f9f137ebd49e48fee4c11a62d11dbacb439943451",
+   "note": "\"Two to six […]\" gives 2–6, and the eggs laid per nest are the clutch.",
+   "rests_on": [
+    "wp:Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 18 days",
+   "key_sha256": "b906d1f658efce6f3692974ebadb604380b5457bd2791f13c0e16b1469b32e74",
+   "note": "\"incubation occurring over […]\" gives \"about 18 days\", and the hedge is kept.",
+   "rests_on": [
+    "wp:Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young fledge after: 3–4 weeks",
+   "key_sha256": "a8719ea960addd028be1f8dc6ed798ffee25af6dab552b44e650f312213d1cda",
+   "note": "\"Nestlings fledge between […]\" gives the same span and unit.",
+   "rests_on": [
+    "wp:Nesting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually nests in early spring, in a pine or in a conifer of another kind.",
+   "key_sha256": "2bb8444d4fb570aa8bd072c7c8f7854b32c6f40cc015bc88ae6828ee92511b7e",
+   "note": "The line keeps the hedge of \"usually nests in […].\"",
+   "rests_on": [
+    "wp:Nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds the nest usually on a level bough, not very high up. Comparatively few nests were known by then, it says: they had been taken in Colorado and Oregon, with eggs in April and May.",
+   "key_sha256": "fa66ad9ccbc7ef4632ea0f9f3e77eaf6ccf0dac39fc8e25b215009b1d10e29b1",
+   "note": "\"usually on a horizontal bough at no great elevation\" and \"the comparatively few nests thus far known have been taken in Colorado and Oregon, containing eggs in April and May\" carry the line, and the source is the 1903 Coues book.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female both sit on the eggs, and both develop brood patches. Still, the female spends significantly more time sitting than the male does.",
+   "key_sha256": "5f66d7785ac9e6066579d93738d10f6bcf4f94c106bf019aeb8ddf3d67ee3efb",
+   "note": "The line matches \"both the male […].\"",
+   "rests_on": [
+    "wp:Nesting/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the eggs as light greyish green, speckled and blotched with brown and lilac.",
+   "key_sha256": "b3da93dc9cebe84aec555137afb0faa3ab472852f5ae3c44daf46cd5a5792f8e",
+   "note": "The line matches \"light grayish-green, speckled and blotched with brown and lilac\" in the 1903 book.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All through the winter it depends heavily on what it fetches from its stores. It will dig a store up even from under heavy snow.",
+   "key_sha256": "f108ca8b2710ab4f1e2d1790dfb69307e0c97cae007cf9e30a7551c1d179de12",
+   "note": "The line matches \"heavily dependent on […].\"",
+   "rests_on": [
+    "wp:Food/p2/s6"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For its stores it favours steep mountain slopes that face south: there the snow melts earliest.",
+   "key_sha256": "692633fdb1931d83a8d1d297d79b3d5ddb65bb65c52186316a0b3916065214ac",
+   "note": "The line matches \"favor cache sites […].\"",
+   "rests_on": [
+    "wp:Food/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Short-term memory tests with pictures show that its memory for what it sees is nothing special, while its memory for places is especially good. The skill it uses to get its stores back appears to have evolved for just that.",
+   "key_sha256": "26e542913834a3e92bd44e663339e52e106341e2390d5529e187cd9b4795bdb4",
+   "note": "The line matches \"Short-term pictoral […].\"",
+   "rests_on": [
+    "wp:Food/p2/s7"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Corvids, of which this bird is one, typically have no songs. But they make from eight to thirteen calls, which vary.",
+   "key_sha256": "9954b5a8fe5d16c5261a2147222f08c70c953e2bfe6188a13e8d1cb3390add24",
+   "note": "The line matches \"do not typically […]\" and \"between eight and […].\"",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Colorado and Oregon are filled whole: the 1903 book says the comparatively few nests known by then were taken there. The book’s own range is a belt of forest in “the West” with limits each way; no land is filled for it. Nor for Arizona, South Dakota, Wyoming, Montana and Idaho, where its writer saw the bird: the book names them as the ends of a stretch.",
+   "key_sha256": "357dc610f249ded22e53387f75260415a81e19635aa458ea9e11f130dc07507e",
+   "note": "Colorado and Oregon as Breeds rest on \"nests thus far known have been taken in Colorado and Oregon\"; the book means only parts of them, which is no fault under the rule. But in \"from Arizona to the Black Hills of S. Dakota, the National Yellowstone Park in Wyoming, the Bitter Root valley of Montana, and the Salmon River region of Idaho\", only Arizona and South Dakota are the ends of a stretch; Wyoming, Montana and Idaho are places in a list of where the writer saw the bird, so calling all five \"the ends of a stretch\" misdescribes the book.",
+   "rests_on": [
+    "nest1",
+    "habits1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is in western North America, in the mountains. In the north the range begins in British Columbia and the west of Alberta; in the south it ends in Baja California and the middle of New Mexico.",
+   "key_sha256": "d1c470dbb5ca7433a7ddccf2ececb58f48e97915efa8497733d0ed33ed93ba1c",
+   "note": "The line matches \"native to the […]\" and \"from British Columbia […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A small population lives cut off from the rest in north-eastern Mexico: on Cerro Potosí, a peak 3,700 m high, in Nuevo León.",
+   "key_sha256": "815f291ab2f48b4ce29686cc79449bf3139e4efbec28246adbfbeda413b66312",
+   "note": "The source says \"small isolated population […]\". The line matches it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In years when the pines bear very few seeds it may leave its usual range. Then it may go as far as Alaska in the north and the Great Plains in the east. Strays have turned up as far to the east as Ontario and Pennsylvania.",
+   "key_sha256": "1198bd6f7e52e5f9f23e2f387bb77e40b2685be2b6fa0b761eddc81f5076a239",
+   "note": "\"particularly poor\" mast years, \"may leave its […]\" and the vagrants to \"Pennsylvania and Ontario\" are all kept, hedges included.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has its range reach north to northern Alaska, inside the Arctic Circle, and has the bird come casually to Kansas, Nebraska, Missouri and Arkansas.",
+   "key_sha256": "59a5bfb12e41578ed3ebfe963a585150c1af759d0329ad97befdccd3cc1988a9",
+   "note": "Coues, Key to North American Birds, 1903, says \"N. to northern Alaska, within the Arctic circle\" and \"casually to Kansas, Nebraska, Missouri, and Arkansas\". The year 1903 is shown in the grounds.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the main spreader of the whitebark pine’s seeds. Surplus seeds stay in its stores; they may be able to sprout and become new trees.",
+   "key_sha256": "405e4314de26b71b84317d9f877a73ed2f81c571b67ba56ab95513d3ee06d117",
+   "note": "\"primary seed disperser […]\" and \"surplus seed is […]\" carry the line, hedge included.",
+   "rests_on": [
+    "wp:Whitebark_pine_mutualism/p1/s1",
+    "wp:Food/p2/s4"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whitebark pine is declining all over its range. The causes: white pine blister rust, which infects the trees, widespread outbreaks of the mountain pine beetle, and what suppressing fires has done in the long term.",
+   "key_sha256": "a495821e0c26948c1357f5e14f80bc46813113b04018008de6ad34feaf91cd84",
+   "note": "\"in decline throughout […]\" match the line.",
+   "rests_on": [
+    "wp:Whitebark_pine_mutualism/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Should the whitebark pine die out, the bird will lose an important food. It may then no longer be seen where that tree is the main source of seeds, as in Glacier National Park.",
+   "key_sha256": "1b81d9f69ae5f444b55f7692efa09ec766881a0da32fc835ef71cd71ff3769c2",
+   "note": "\"If whitebark pine […]\" match the line, hedge kept.",
+   "rests_on": [
+    "wp:Whitebark_pine_mutualism/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When William Clark first described the bird, he mistook it for a woodpecker.",
+   "key_sha256": "95d79266c47dc24f9728b1e9db2fb496e82bf7ef2e7b90b5ce16ba36af4957e7",
+   "note": "\"In William Clark's […]\" carries the line.",
+   "rests_on": [
+    "wp:Etymology_and_history/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of a 1903 book saw something in its flight and its other actions that reminds one of a woodpecker.",
+   "key_sha256": "3241f56a86ff619878940195317809b1a3ce0fd7683d683c3b749bd1abd29dd3",
+   "note": "Coues, 1903, wrote \"something in its flight and other actions to remind one of a Woodpecker\". The book and year are right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It regularly hides more seeds than it actually needs. That is its insurance against animals that steal seeds, squirrels for example, and against times when other food is scarce.",
+   "key_sha256": "6aa6db01fbf83dab185b92197d83cab23a6e26855e22a23695ddf5b80a375126",
+   "note": "\"regularly store more […]\" match the line.",
+   "rests_on": [
+    "wp:Food/p2/s4"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In rare cases it may attack grown birds and eat them.",
+   "key_sha256": "edd5ae6cdc42eb20ae153fa52765ec69a29709ca5c73cf8f4ad8fff218f1ec7a",
+   "note": "\"In rare cases […]\" carries the line, and \"in rare cases\" and \"may\" are kept.",
+   "rests_on": [
+    "wp:Food/p3/s2"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name means, word for word, “nutcracker of the Columbia”. William Clark first observed the bird in 1805 beside the Salmon River, which flows into the Columbia River.",
+   "key_sha256": "c52c714a2a2dfafa537a1c8df0d69d374ca21997fcf010139a175b62b44ca4ff",
+   "note": "The grounds say \"literally means 'nutcracker […]'\" and \"William Clark first […]\"; \"flows into\" is a plain wording of \"tributary\".",
+   "rests_on": [
+    "wp:Etymology_and_history/p2/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives the day and the place of the discovery: 22 August 1805, near the site of Salmon City, Idaho.",
+   "key_sha256": "9b773e9334dbf40569554ee40aa3226c1e61489241b5fb758ee99472d41c70f8",
+   "note": "The 1903 Coues book says \"discovered by Capt. Wm. Clark near the site of Salmon City, Idaho, Aug. 22, 1805\"; the day, the place and the year of the book all match.",
+   "rests_on": [
+    "found1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is Clark’s crow.",
+   "key_sha256": "c2d746d64c03a26d2446e197532ed61e8db25bd83f532f2b226429b185caf6fa",
+   "note": "The grounds say \"also known as […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In built-up places they will also eat human food left unattended, and some people know them as “camp robbers”.",
+   "key_sha256": "80ed72209b23af12be7a1e55e485f1678bd2bddc9fd39172a4a5cb44055344ef",
+   "note": "The grounds say \"will also eat […]'\"; \"some people\" keeps the source's \"to some\".",
+   "rests_on": [
+    "wp:Food/p3/s4"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s writer had more than once known it to be mistaken for the Rocky Mountain Jay. That, he thinks, is probably why it shares that bird’s names “Moose-bird”, “Meat-bird” and “Camp-robber”.",
+   "key_sha256": "60911f8d38f25bbfd286e3f68bf84db8978c1a052bf69f3cdc25f3b5635e3e7d",
+   "note": "The book says \"I have more than once known it to be mistaken for the Rocky Mountain Jay … whence probably the reason why it shares with the latter the names\"; the line keeps the hedge \"probably\" and the three names.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both weights are Wikidata’s: one for a grown male, one for a grown female.",
+   "key_sha256": "b0f9e2e482a91f763887f86a1450730c74e143af894477f11f588f2dbd2db392",
+   "note": "Wikidata gives 137 gram marked male, adult weight, and 123 gram marked female, adult weight, as the page shows.",
+   "rests_on": [
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A rat stands for “rodents”.",
+   "key_sha256": "31854293f4948bdbe6c3b31cdc28bd853267c9ef6bccf701ab13e0fe4416f9cc",
+   "note": "\"seeds\" (\"seeds of pines\") and \"rodents\" both stand in the Wikipedia sentences; the rat picture is judged a \"stand-in\" for \"rodents\".",
+   "rests_on": [
+    "wp:Food/p1/s1",
+    "wp:Food/p3/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Coniferous belt of the West”, and the map does not draw it: a belt of forest in a region told by a direction, not a land. The map’s set has a “West (United States of America)”, which holds Alaska and Hawaii too; the book’s “the West” is not matched to it.",
+   "key_sha256": "ce4df92f5d0527866e51aadb14c7323aa9dd65b366a3469f45fb37f26dd8d3f1",
+   "note": "That the belt is a region told by a direction is carried by \"Coniferous belt of the West\". But the grounds do not show the map's set, so the claim that it has a \"West (United States of America)\" holding Alaska and Hawaii cannot be checked.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to northern Alaska, within the Arctic circle, S. to Mexico and Lower California, W. to the Coast Ranges, E. regularly to the eastern spurs and foot-hills of the Rocky Mts., as the Black Hills of S. Dakota”, and the map does not draw it: limits (“N. to”, “S. to”, “W. to”, “E. … to”): the book says how far the range reaches each way, not that the bird lives all through Alaska, Mexico or Lower California; the Coast Ranges, the Rocky Mountains and the Black Hills are mountains and hills, not lands.",
+   "key_sha256": "4be54739c2089f08bdde0ee312ab5a9a77e15caf1414ac7c3bebfc0a3ede9b8b",
+   "note": "The book's words are limits (\"N. to … S. to … W. to … E. regularly to\"), and the Coast Ranges, the Rocky Mts. and the Black Hills are ranges and hills; the note reads them rightly.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “casually to Kansas, Nebraska, Missouri, and Arkansas”, and the map does not draw it: the book says it comes there only casually: a straggler, not a bird that lives there.",
+   "key_sha256": "3481e4ada8fe2bf9d6425d2432cfb6a5806425a9a3aa7c325a60595ac870ee60",
+   "note": "The book says \"casually to Kansas, Nebraska, Missouri, and Arkansas\", which marks these as stray occurrences, not places where the bird lives.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “from Arizona to the Black Hills of S. Dakota, the National Yellowstone Park in Wyoming, the Bitter Root valley of Montana, and the Salmon River region of Idaho”, and the map does not draw it: the ends of a stretch (“from … to”) over which the writer saw the bird, which are limits; and South Dakota, Wyoming, Montana and Idaho are each named only for one district: hills, a park, a valley, the region of a river.",
+   "key_sha256": "3260e24e240e7df18c898e7be4e3027aaaa92a55a5b183bae6ad6c8738505362",
+   "note": "The book says \"I have observed this bird in many parts of the West\", so Arizona is a place where the bird was seen, not only a limit. The page's rule fills the whole area \"also where the book means only a part of it\", so naming Wyoming, Montana and Idaho only for one district is not a reason under that rule for leaving them unfilled.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map shows less than the range. Colorado and Oregon are filled from a 1903 book. New Mexico is filled for a sentence of Wikipedia’s that names its middle as a southern end of the range. British Columbia, Alberta and Baja California, the other ends in the first line below, would stand apart from these fills and are left plain. So are Nuevo León, Alaska, Ontario and Pennsylvania, which the lines below name for a cut-off population, for wandering birds and for strays.",
+   "key_sha256": "816cd518a0f7099920de5d8e46938470aaf9c6ae69f448814463f30025b5f6e4",
+   "note": "Colorado and Oregon are filled from Coues 1903 (\"nests ... taken in Colorado and Oregon\"), and New Mexico from \"central New Mexico […]\". The other places are left plain as the grounds show: Nuevo León for a \"small isolated population\", Alaska for \"may ... travel as far […] Ontario and Pennsylvania for \"Vagrants\".",
+   "rests_on": [
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colorado” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “nests thus far known have been taken in Colorado and Oregon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "523acf30e9bd1432c2eed00c896ba9f37e45c003e74067e3b86f282550396813",
+   "note": "\"the comparatively few nests thus far known have been taken in Colorado and Oregon\" says the bird nests in Colorado, which carries Breeds. The book likely means only parts of the state, which is no fault under the rule.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Oregon” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “nests thus far known have been taken in Colorado and Oregon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ee618434b5c05e5bcf9dcd79af9d5e98dd52b10a3c2e608f124673393327524a",
+   "note": "\"nests thus far known have been taken in Colorado and Oregon\" says the bird nests in Oregon, which carries Breeds. The fill covers the whole state where the book may mean only a part, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “central New Mexico”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "ea7e4a2ffe742e3c2589345401440f392fa99c9fca71a958cd3a3a36f57e1c6e",
+   "note": "\"present in western […]\" places the bird in New Mexico as far as its middle, which carries Lives. Only part of the state is meant. That New Mexico joins the other fills is not shown by the grounds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hidden seeds",
+   "key_sha256": "0489b97e1264ae0bd2bbde0e6619fe07f3a67f05b40c6fb3cfc593249511ff86",
+   "note": "Everything under the title is about burying and finding seeds: \"burying seeds in […]\", \"relocate caches\", and the pouch for transporting seeds \"between caches\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Food/p2/s3",
+    "wp:Food/p2/s1",
+    "wp:Food/p2/s5",
+    "wp:Food/p1/s6"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s weight",
+   "key_sha256": "f87e0856e60670f3ceda79d8092e5cbd968e2986d9bf58c6a1bdbffc3cf18f0a",
+   "note": "Wikidata gives \"mass: 137 gram; sex or gender: male organism; ... adult weight\".",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female’s weight",
+   "key_sha256": "fe47574cf581dfc515c9f644363745570d237617938de76f749d45a379fc6775",
+   "note": "Wikidata gives \"mass: 123 gram; sex or gender: female organism; ... adult weight\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8f4bbf5b9c4fd0082a114619aa7d463eee1d028c24a5a4eb4894e623c97f66b4",
+   "note": "What stands under the title is weights, \"roughly the size […]\", the book's measurements, the grey plumage, the black wings and tail, and the bill, all of which are size and look.",
+   "rests_on": [
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:Description/p1/s1",
+    "size1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "148018aa3f561b360c0a2d8d7914b6670be7661b74b828841fdee580d79cd118",
+   "note": "The quotation is from \"Elliott Coues, Key to North American Birds, vol. 1, 1903\", which is a book of 1903.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the page shows \"platform\" under this label, so the label claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How the calls are generally written, in Wikipedia’s words",
+   "key_sha256": "5502758b563b437a431c5cff6fc74f4238b2c251c5de63b69c26c955e36dbe7f",
+   "note": "The source says the calls are \"generally phonetically described […]'\", and the label keeps the hedge \"generally\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "77c8397a99006a7949ef671589970fd12e98a2dace85ee9fba535db24c1e9588",
+   "note": "The lines under the title cover caching habits and memory, which are behaviour, and the corvids' lack of songs and their \"eight and thirteen […]\", which are voice. The title claims nothing the grounds do not carry.",
+   "rests_on": [
+    "wp:Food/p2/s6",
+    "wp:Food/p2/s2",
+    "wp:Food/p2/s7",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Colorado and Oregon are filled whole: the 1903 book says the comparatively few nests known by then were taken there. Arizona, South Dakota, Wyoming, Montana and Idaho are filled whole too, as states where the book’s writer saw the bird, though he names only the Black Hills in South Dakota, the Yellowstone Park in Wyoming, the Bitter Root valley in Montana and the Salmon River region in Idaho. The book’s own range, a belt of forest in “the West” with limits each way, fills no land.",
+   "key_sha256": "ebf4f7b6bf4dcb3354535614ec0c3c3ff4a8d46929b3229e0b44083e0e257817",
+   "note": "Colorado and Oregon rest on \"the comparatively few nests thus far known have been taken in Colorado and Oregon\", and the four named places in South Dakota, Wyoming, Montana and Idaho are given rightly. Arizona appears only as the start of a span, \"from Arizona to the Black Hills\", so it is unclear that the book says the writer saw the bird in Arizona itself.",
+   "rests_on": [
+    "nest1",
+    "habits1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Coniferous belt of the West”, and the map does not draw it: a belt of forest in a region told by a direction, not a land; the book names no land here.",
+   "key_sha256": "a2be528c5c2529b99309f1d7a3258e495fafc03e83945db70ad43668ea4deb21",
+   "note": "\"Coniferous belt of the West\" names a forest belt and a direction, not a land. The map's list puts it under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Seven states of the United States are filled from a 1903 book. For a sentence of Wikipedia’s, which the first line below rests on too, four more lands are filled as the ends of the range: British Columbia, Alberta, Baja California and New Mexico, each whole, though the sentence names the west of Alberta and the middle of New Mexico. Lands between these fills that no source in hand names are left plain, so the map shows less than the range. Nuevo León, Alaska, Ontario and Pennsylvania, which the lines below name for a cut-off population, for wandering birds and for strays, are not filled.",
+   "key_sha256": "0c424ed175ec398116f81d8db17b89089a7033e8c8ce8462ce37c0f49b8fbfff",
+   "note": "Seven states are filled from the book: Colorado, Oregon, Arizona, South Dakota, Wyoming, Montana and Idaho. The four Wikipedia ends, with \"western Alberta\" and \"central New Mexico\" noted, match the sentence, and Nuevo León (\"small isolated population\"), Alaska, Ontario and Pennsylvania are indeed left out of the map's list.",
+   "rests_on": [
+    "nest1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Arizona” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “I have observed this bird in many parts of the West, from Arizona to the Black Hills of S. Dakota, the National Yellowstone Park in Wyoming, the Bitter Root valley of Montana, and the Salmon River region of Idaho”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "31aef2de0e1e70ae9e166ea66135d1144a3306e2921e4ca82511baf163123b8b",
+   "note": "\"from Arizona to the Black Hills of S. Dakota\" uses Arizona as one end of the span of the writer's observations. It is unclear whether this says the bird was found in Arizona or only marks a limit.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “South Dakota” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “I have observed this bird in many parts of the West, from Arizona to the Black Hills of S. Dakota, the National Yellowstone Park in Wyoming, the Bitter Root valley of Montana, and the Salmon River region of Idaho”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3191f9bba70b6374f3557f25bc1c23096e511f9b0e765fb1f25f34ab4dd0e8ce",
+   "note": "\"I have observed this bird ... the Black Hills of S. Dakota\" says the bird was seen there. The book means only the Black Hills, a part of the state, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Wyoming” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “I have observed this bird in many parts of the West, from Arizona to the Black Hills of S. Dakota, the National Yellowstone Park in Wyoming, the Bitter Root valley of Montana, and the Salmon River region of Idaho”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "54691621b76fc70893657a5f7f25f9b4504c519812a1f6d5fc2cc6c8ff43f477",
+   "note": "\"the National Yellowstone Park in Wyoming\" is a place where the writer observed the bird. It is only a part of Wyoming, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Montana” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “I have observed this bird in many parts of the West, from Arizona to the Black Hills of S. Dakota, the National Yellowstone Park in Wyoming, the Bitter Root valley of Montana, and the Salmon River region of Idaho”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0d8747df8c34df6866b48128c7bf77e122dbdbee914b36421fb2479e1ecc17c7",
+   "note": "\"the Bitter Root valley of Montana\" is a place where the writer observed the bird. It is only a part of Montana, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Idaho” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “I have observed this bird in many parts of the West, from Arizona to the Black Hills of S. Dakota, the National Yellowstone Park in Wyoming, the Bitter Root valley of Montana, and the Salmon River region of Idaho”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d30b10d190132199425633b95b87401c36156d7d31260da1f3715db560dab18d",
+   "note": "\"the Salmon River region of Idaho\" is a place where the writer observed the bird. It is only a part of Idaho, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the areas “British Columbia”, “Alberta”, “Baja California” and “New Mexico” are filled and listed under “Lives”, for these words of Wikipedia’s: “British Columbia and […]”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "65c95918602bbdfa76e6fbadcd7e3eb6c169e2e6b5f2b1e1a1aa1162a9f72b73",
+   "note": "\"This species is […]\" says the bird is present in these lands as the ends of its range. For Alberta and New Mexico the sentence names only the west and the centre, though each is filled whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Colorado and Oregon are filled whole: the 1903 book says the comparatively few nests known by then were taken there. South Dakota, Wyoming, Montana and Idaho are filled whole too, as states where the book’s writer saw the bird, though he names only the Black Hills in South Dakota, the Yellowstone Park in Wyoming, the Bitter Root valley in Montana and the Salmon River region in Idaho. Arizona, where his row of places begins (“from Arizona to”), is not filled. The book’s own range, a belt of forest in “the West” with limits each way, fills no land.",
+   "key_sha256": "c675b35cae28965ef963b4ab1c7db900301d7d4c62a274f76427a883dc5b0e4f",
+   "note": "The book says \"the comparatively few nests thus far known have been taken in Colorado and Oregon\" and \"I have observed this bird ... from Arizona to the Black Hills of S. Dakota, the National Yellowstone Park in Wyoming, the Bitter Root valley of Montana, and the Salmon River region of Idaho\". The map's rule text lists Arizona and the book's range belt under \"Named in the book, not drawn\", as the line says.",
+   "rests_on": [
+    "nest1",
+    "habits1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “from Arizona”, and the map does not draw it: the start of a stretch (“from … to”) over which the writer saw the bird: a limit. The book does not plainly say that he saw it in Arizona itself.",
+   "key_sha256": "527f83e4ec30ed52e6eea222aab1be6f07701d69c266d6ea01e8d9c5206d5ce0",
+   "note": "\"I have observed this bird in many parts of the West, from Arizona to ...\" can be read as taking in Arizona as a place where he saw the bird. Calling it only a limit, and saying the book does not plainly place him in Arizona, is a reading the words do not settle.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Six states of the United States are filled from a 1903 book. For a sentence of Wikipedia’s, which the first line below rests on too, three more lands are filled as ends of the range: British Columbia, Alberta and New Mexico, each whole, though the sentence names the west of Alberta and the middle of New Mexico. Baja California, the fourth end, would stand apart from the other fills and is left plain. Lands between the fills that no source in hand names are left plain as well, so the map shows less than the range. Nuevo León, Alaska, Ontario and Pennsylvania, which the lines below name for a cut-off population, for wandering birds and for strays, are not filled.",
+   "key_sha256": "f076bd88a8d57dd7ae31bc682b575ea75692749ed50b7d0864a171392e8e4815",
+   "note": "Colorado, Oregon, South Dakota, Wyoming, Montana and Idaho make six states from the book. Wikipedia says \"from British Columbia […]\", and the map's list leaves out Baja California, Nuevo León (\"small isolated population\"), Alaska (\"may ... travel as far […] Ontario and Pennsylvania (\"Vagrants\"), as the note says.",
+   "rests_on": [
+    "nest1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “South Dakota” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the Black Hills of S. Dakota, the National Yellowstone Park in Wyoming, the Bitter Root valley of Montana, and the Salmon River region of Idaho”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2f6120a3ada4f62aff0041ddc7c0e1a0e9a03d05e0ce733e52d4f5ab9ed56719",
+   "note": "\"I have observed this bird ... the Black Hills of S. Dakota\" names the area and says the bird is found there. The book means only a part of South Dakota, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “Wyoming” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the Black Hills of S. Dakota, the National Yellowstone Park in Wyoming, the Bitter Root valley of Montana, and the Salmon River region of Idaho”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "873cfe525bcc1dddab2db91bcfa43fab9b27ffd679b2c449be243ef911a6ff32",
+   "note": "\"I have observed this bird ... the National Yellowstone Park in Wyoming\" says the bird is found there. It covers only part of Wyoming, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “Montana” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the Black Hills of S. Dakota, the National Yellowstone Park in Wyoming, the Bitter Root valley of Montana, and the Salmon River region of Idaho”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "11423a2eec34003f8c64fe8a3be5effa8e4b9ebd67e43d5ceb58d2af6270b02b",
+   "note": "\"I have observed this bird ... the Bitter Root valley of Montana\" says the bird is found there. It covers only part of Montana, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “Idaho” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the Black Hills of S. Dakota, the National Yellowstone Park in Wyoming, the Bitter Root valley of Montana, and the Salmon River region of Idaho”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f785822a84a39216d442749c5ef7a78ddb6aa16b15d4e4b9bab5187788d1f59e",
+   "note": "\"I have observed this bird ... the Salmon River region of Idaho\" names Idaho as a place where the bird was seen, not only a river. It covers only part of Idaho, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the areas “British Columbia” and “Alberta” are filled and listed under “Lives”, for these words of Wikipedia’s: “British Columbia and […]”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "ae177296dc5374a7b48feed698f5418de24f7e589a88fa76295595e0b24dc09f",
+   "note": "\"This species is […]\" says the bird lives there, as the northern end of its range. Only western Alberta is named, yet the whole of Alberta is filled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book names “from Arizona”, and the map does not draw it: the start of a stretch (“from … to”). The words leave open whether the writer saw the bird in Arizona itself or names it only as where the stretch begins.",
+   "key_sha256": "ccce5aae1f619386a38dcc6866ddd09041bce0b1f372e8aa6d23708ffc8a5723",
+   "note": "The book says \"I have observed this bird in many parts of the West, from Arizona to the Black Hills of S. Dakota\". Arizona does stand as the start of a \"from … to\" stretch, so the note is right that the words leave open whether he saw the bird in Arizona itself, and it claims nothing more.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Colorado and Oregon are filled whole: the 1903 book says the comparatively few nests known by then were taken there. South Dakota, Wyoming, Montana and Idaho are filled whole too, as states where the book’s writer saw the bird, though he names only the Black Hills in South Dakota, the Yellowstone Park in Wyoming, the Bitter Root valley in Montana and the Salmon River region in Idaho. Arizona, where his row of places begins (“from Arizona to”), is not filled. The book’s own range, a belt of forest in “the West” with limits each way, fills no land.",
+   "key_sha256": "cc452d3feee1e6a46cc003735b31850108d6a8a2ae2f8da9bed87358623a1e8f",
+   "note": "The book says \"the comparatively few nests thus far known have been taken in Colorado and Oregon\" and \"I have observed this bird ... the Black Hills of S. Dakota, the National Yellowstone Park in Wyoming, the Bitter Root valley of Montana, and the Salmon River region of Idaho\". The map's rule lists Arizona (\"from Arizona\") and the belt with its limits as named but not drawn, so the line matches its grounds and admits that only parts of the four states are named.",
+   "rests_on": [
+    "nest1",
+    "habits1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "Six states of the United States are filled from a 1903 book. For a sentence of Wikipedia’s, which the first line below rests on too, three more lands are filled as ends of the range: British Columbia, Alberta and New Mexico, each whole, though the sentence names the west of Alberta and the middle of New Mexico. Baja California, the fourth end in that sentence’s row, would stand apart from the other fills and is left plain. Lands between the fills that no source in hand names are left plain as well, so the map shows less than the range. Nuevo León, Alaska, Ontario and Pennsylvania, which the lines below name for a cut-off population, for wandering birds and for strays, are not filled.",
+   "key_sha256": "d4780887ff43f144852b5dcf7a1de2d62c13ba9610b4e61d21531651ff53ba52",
+   "note": "Six states come from the book: Colorado, Oregon, South Dakota, Wyoming, Montana and Idaho. British Columbia, Alberta and New Mexico are filled for \"British Columbia and […]\", and the note admits the west and middle limits. Baja California, Nuevo León (\"isolated population\"), Alaska (\"may ... travel\") and Pennsylvania and Ontario (\"Vagrants\") are not among the map's fills, as the note says.",
+   "rests_on": [
+    "nest1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "605",
+   "verdict": "true",
+   "line": "On the map the areas “British Columbia”, “Alberta” and “New Mexico” are filled and listed under “Lives”, for these words of Wikipedia’s: “British Columbia and western Alberta in the north to Baja California and central New Mexico”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "a67adfa445a309450166c8060d27a81775f4fb146e8d55299c2d60ddd24107ea",
+   "note": "\"This species is […] ... central New Mexico\" names these lands as ends of the range where the bird is present, which carries \"Lives\". The sentence covers only the west of Alberta and the middle of New Mexico, but it does say the bird lives in each land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga columbiana",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "950",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "9d11287e2b3657ffca08fb3068949f81a7a922f6bbf2c24f7e73dcb424741ff2",
+   "note": "The section covers caching and retrieval of stores, cache-site choice and spatial memory, which is behaviour, and the corvid calls, 'between eight and […]', which is voice. The title claims nothing beyond these statements.",
+   "rests_on": [
+    "wp:Food/p2/s6",
+    "wp:Food/p2/s2",
+    "wp:Food/p2/s7",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2"
+   ]
+  }
+ ]
+}

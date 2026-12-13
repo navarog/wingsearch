@@ -1,0 +1,828 @@
+{
+ "bird": "Lagopus muta",
+ "slug": "rock-ptarmigan",
+ "name": "Rock Ptarmigan",
+ "sources": {
+  "wikipedia": "Rock_ptarmigan",
+  "wikidata": "Q205930"
+ },
+ "why": [
+  "The lead is the change of plumage: Wikipedia has the bird’s camouflage follow the seasons, white for winter and grey and brown after a moult, and the 1903 book describes the summer plumage and the black stripe on the head. The page has no picture: the figure on the leaf of the book’s account shows another bird, so the page opens with its lead.",
+  "Where the sources give numbers they are drawn: length, tail and spread wings on one ruler, and two long journeys of Greenland’s birds on another. The book’s account is thin (nine passages); it stands in the lead, Habitat, Nesting, Its names and the map, and the article carries the rest. The map is the 1903 book’s for Alaska, Greenland and Iceland, with Norway, Sweden, Svalbard and Russia in Asia from sentences of Wikipedia’s; Canada is not filled, because the book names only “Arctic America”."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "White in winter",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird’s camouflage changes with the seasons. Its winter feathers are white; in spring or summer it moults into grey and brown ones.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In winter the whole plumage is white but for two black marks: a line at the eye and the outer feathers of the tail.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A 1903 book says the black stripe on the head usually shows at all seasons, though the female may lack it.",
+      "on": [
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book describes the summer plumage of male and female: barred with blackish-brown and brownish-yellow, mostly in rather coarse zigzags, except on much of the wings and on the tail.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "34–36",
+        "unit": "cm",
+        "as": "34–36 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "54–60",
+        "unit": "cm",
+        "as": "54–60 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "440–640",
+        "unit": "g",
+        "as": "440–640 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its tail",
+        "stat": {
+         "id": "tail",
+         "fig": "8",
+         "unit": "cm",
+         "as": "8 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds on rocky mountainsides and on tundra. In winter it can be told from the willow ptarmigan by where it lives: its own preference is for higher places and barer ones.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Description/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Its home is remote, so only a few animals hunt it, notably the gyrfalcon, the golden eagle and the arctic fox. People can get surprisingly close to it.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A 1903 book calls the bird “the Rocker” and says it is “so characteristic” of the Barren Grounds.",
+      "on": [
+       "eggs1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s5",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s5",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "“Berries” and “seeds” are Wikipedia’s words; the seeds it names are those of bistort."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "What it eats can differ tremendously from one region to another. In Alaska its staple food in winter is buds of aspen, with buds and catkins of dwarf birch and willow.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "In spring those birds change over to the shrubs of crowberry and of lingonberry.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Its food is most varied in early summer, when it eats willow leaves, plus leaves and flowers from Dryas and from locoweed. Between late summer and autumn it also takes birch buds, berries and the seeds of bistort.",
+      "on": [
+       "wp:Feeding/p1/s4",
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "The chicks eat snails, larvae and insects.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "eggs1",
+        "from": "usually 6–10, rarely more",
+        "to": "usually 6–10, rarely more"
+       },
+       "whose": "From a 1903 book."
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "wd": "P7770"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book says that in the Barren Grounds the eggs are laid in June and July.",
+      "on": [
+       "eggs1"
+      ]
+     },
+     "more": {
+      "id": "nest1",
+      "say": "The book adds that in North America the lands where it has its nest are practically the same as those where it is found at all.",
+      "on": [
+       "range5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Voice and display",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Males make a whole set of throaty snores and rattles. In the breeding season these are most often meant for other males.",
+      "on": [
+       "wp:Sounds_and_displays/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Courtship in the air: a male flies forward fast on quickly beating wings, then glides upward with his tail fanned out. The last, sung part of his cry comes as he glides back down.",
+      "on": [
+       "wp:Sounds_and_displays/p2/s1",
+       "wp:Sounds_and_displays/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "On the ground a male guards his space with calls and by chasing other males. Males that hold a territory rarely come to blows with each other.",
+      "on": [
+       "wp:Sounds_and_displays/p3/s1",
+       "wp:Sounds_and_displays/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "GRL",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "including some parts of Greenland",
+       "to": "including some parts of Greenland"
+      }
+     },
+     {
+      "area": "su-USK",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range3",
+       "from": "in the U. S. except Alaska",
+       "to": "in the U. S. except Alaska"
+      }
+     },
+     {
+      "area": "ISL",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range2",
+       "from": "Iceland",
+       "to": "Iceland"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "not S. to the U. S.",
+       "to": "not S. to the U. S."
+      },
+      "why": "the book says the bird is missing there: it does not come so far south"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "supposed not to occur from N. Labrador northward",
+       "to": "for some other Rock Ptarmigan"
+      },
+      "why": "from the north of Labrador northward the book supposes the bird to be missing; of the Aleutian islands it allows only some, and no area of the map’s set has their name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "N. Asia",
+       "to": "N. Asia"
+      },
+      "why": "a part of a continent, told by a direction; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range3",
+       "from": "S. of the Gulf of St. Lawrence",
+       "to": "S. of the Gulf of St. Lawrence"
+      },
+      "why": "a limit: the book says the bird has never been found south of that gulf"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "eggs1",
+       "from": "In the Barren Grounds",
+       "to": "In the Barren Grounds"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range2",
+       "from": "Arctic America",
+       "to": "Arctic America"
+      },
+      "why": "a part of a continent, its arctic north; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Greenland is filled whole though the book says “some parts”: that is more land than the book means. Of the United States only Alaska is filled, as the book has it. The book’s “Arctic America” is not drawn, so Canada has no fill. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "range2",
+     "range3",
+     "eggs1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "su-NOR",
+      "SWE"
+     ],
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Norway, Sweden"
+     }
+    },
+    {
+     "area": "su-RUA",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "the Siberian Far East"
+     }
+    },
+    {
+     "area": "su-NSV",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Energy_storage_and_assimilation/p3/s2",
+      "from": "Svalbard"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Greenland, Alaska and Iceland are filled from a book of 1903, each whole; the book means less of Greenland. Canada is not filled: the book has no name of a land for it. It has “Arctic America”, limits at Labrador and at the Gulf of St. Lawrence, and the Barren Grounds, and none of these is an area of the map’s set. For sentences of Wikipedia’s the map adds Norway (main part), Sweden and Svalbard, and the part of Russia that lies in Asia: filled whole, though the sentence names only the far east of Siberia. Finland and Russia in Europe are not filled: the sentence does not name them, though its range runs from Sweden east to Siberia. Scotland, Bulgaria and Japan are not filled, though cut-off groups of the bird live on mountains there. The Pyrenees, the Alps and the book’s Barren Grounds are not drawn: the map’s set has no such areas.",
+    "of": [
+     "nd6",
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "nd5",
+     "rng1",
+     "rng1b",
+     "mov1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds across the Arctic and Subarctic, in Eurasia and in North America, Greenland included. Over the Arctic of Eurasia it is widespread, from Norway and Sweden east as far as the far east of Siberia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Cut-off groups also live on mountains: in the Alps, the Pyrenees, Bulgaria and Scotland, among others, and in Japan, where Mount Haku and the Japanese Alps are its only places.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mov1",
+      "say": "Mostly it stays where it lives. The cut-off southern groups, such as those of Japan and Scotland, do no more than move a little downhill in winter, to lower and more sheltered places. Farther north it wanders more, and in the Arctic there is much movement.",
+      "on": [
+       "wp:Migration/p1/s1",
+       "wp:Migration/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Width of the Denmark Strait, which birds crossed",
+        "stat": {
+         "id": "strait",
+         "fig": "300",
+         "unit": "km",
+         "as": "300 km",
+         "on": [
+          "wp:Migration/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "One ringed bird, found farther south",
+        "other": true,
+        "stat": {
+         "id": "ringed",
+         "fig": "1,000",
+         "unit": "km",
+         "as": "over 1,000 km",
+         "on": [
+          "wp:Migration/p1/s3"
+         ],
+         "q": "over"
+        }
+       }
+      ],
+      "note": "In winter, birds were found in Iceland that had minerals from Greenland in their gizzards. The ringed bird had been marked one summer on Disko Island, which lies off Greenland’s west coast; the next winter it turned up in Qaqortoq."
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Iceland banned the hunting of rock ptarmigans in 2003 and 2004, because their numbers were falling.",
+      "on": [
+       "wp:In_culture/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Since 2005 it may be hunted there again, but only on chosen days that are set anew every year, and nobody may trade in the birds.",
+      "on": [
+       "wp:In_culture/p1/s2",
+       "wp:In_culture/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "A rock ptarmigan is ready to breed at six months old, and it is common for it to have up to six chicks. With so high a breeding rate, things such as hunting make very little difference to how large the population is.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "People often say the male’s display cry sounds like a stick dragged quickly over a picket fence, slat after slat.",
+      "on": [
+       "wp:Sounds_and_displays/p2/s2",
+       "wp:Sounds_and_displays/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Most rock ptarmigans carry at most 20 grams of body fat, all year round. Without food, that reserve can help out for 2 days.",
+      "on": [
+       "wp:Energy_storage_and_assimilation/p1/s1",
+       "wp:Energy_storage_and_assimilation/p2/s7",
+       "wp:Energy_storage_and_assimilation/p2/s8"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The rock ptarmigan of Svalbard puts on about 100 grams, which can keep it going through up to 10 days without food.",
+      "on": [
+       "wp:Energy_storage_and_assimilation/p2/s9",
+       "wp:Energy_storage_and_assimilation/p2/s10"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The “p” in ptarmigan is there by mistake. The word is Gaelic, from tarmachan, “croaker”; the p- was put in front by people who wrongly thought it came from Greek.",
+      "on": [
+       "wp:Etymology/p3/s1",
+       "wp:Etymology/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Lagopus, the name of its genus, is made of two Ancient Greek words, for “hare” and for “foot”: the bird has feathered legs.",
+      "on": [
+       "wp:Etymology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The species name muta means “mute”, a nod to the male’s simple, croaking song. For a long time it was wrongly spelt mutus.",
+      "on": [
+       "wp:Etymology/p2/s1",
+       "wp:Etymology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book has the bird as L. rupestris, a name it explains from the Latin for a rock, and as “Rock Ptarmigan” in English.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "The book calls the European bird, which it names “L. mutus or alpinus”, a near relative of this one: not to be told apart in winter plumage, but separable in summer.",
+      "on": [
+       "range4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "In Europe people call it simply the ptarmigan. In Nunavut, in Canada, it is the aqiggiq. In Japan it goes by raichō, a name that means “thunder bird”.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Next to a willow ptarmigan it is the smaller bird, by about ten percent.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the page ran long; a child must know the other bird to make use of it, and Habitat already sets the two side by side"
+  },
+  {
+   "say": "A breeding male is greyish above, with white wings and a white underside.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "the lead keeps to the winter white and to the book’s summer plumage; one more plumage would crowd it"
+  },
+  {
+   "say": "Males have black lores, which the willow ptarmigan lacks; female rock ptarmigans lack them too.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "“lores” would need explaining, and no source in hand explains the word; the book’s black stripe on the head stands in the lead"
+  },
+  {
+   "say": "Its bill is slender, which also tells it from the willow ptarmigan.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "the page ran long; Habitat keeps the difference in where the two live"
+  },
+  {
+   "say": "A 1903 book gives the wing as 7.00–7.50 and the tail as 4.50, and the eggs as about 1.70 × 1.18, all without a unit.",
+   "on": [
+    "size1",
+    "eggs1"
+   ],
+   "why": "figures without a unit could stand only as quotations, and say little to a child; the book’s length, which has its unit, stands behind the “i” of the length"
+  },
+  {
+   "say": "A 1903 book: the eggs are like those of another bird it names, but darker and rather smaller, and fewer on average.",
+   "on": [
+    "eggs1"
+   ],
+   "why": "the other bird stands there under an older name that no source in hand explains; the page ran long"
+  },
+  {
+   "say": "A 1903 book: in winter male and female are like another bird it names, but with a black stripe by the eye.",
+   "on": [
+    "range1"
+   ],
+   "why": "the other bird stands there under an older name that no source in hand explains; the stripe is told from the book’s next passage"
+  },
+  {
+   "say": "Besides red combs at the eyes and a black eye stripe, males have none of the showy plumage of other grouse.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the page ran long; Voice and display keeps to what the male does"
+  },
+  {
+   "say": "At Scarpa Lake in Nunavut, males with two mates were found to have larger combs than males with one.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "one study, hedged by the sentences after it; hard to tell truly in one line"
+  },
+  {
+   "say": "On open display grounds one male or several also display, in the air as well as on the ground, chasing other males in flight.",
+   "on": [
+    "wp:Sounds_and_displays/p1/s2"
+   ],
+   "why": "the courtship flight and the defence on the ground are told already; “lek” would need explaining"
+  },
+  {
+   "say": "On Franz Josef Land, high in Russia’s Arctic, a small group stays through the polar night and feeds on the rich plants at high cliffs where seabirds nest in summer.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "weighed as a fun fact; the map has no area for those islands, and the line under the map is long already"
+  },
+  {
+   "say": "England had the bird in its Lake District into the early 1800s; in Great Britain it is left only in Scotland’s Highlands.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ],
+   "why": "the page ran long; the cut-off group in Scotland is named under the map"
+  },
+  {
+   "say": "In the last ice age it was far more widespread on the mainland of Europe.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "People brought it to South Georgia, New Zealand, the Crozet and the Kerguelen Islands; tries in the Faroes and in Ireland failed.",
+   "on": [
+    "wp:Introductions/p1/s1",
+    "wp:Introductions/p1/s2"
+   ],
+   "why": "the sentence says only that the bird was brought there, not that it lives there now; a list of far islands that the map would have to leave plain"
+  },
+  {
+   "say": "It can store little fat, so in winter it has to feed often.",
+   "on": [
+    "wp:Energy_storage_and_assimilation/p1/s1"
+   ],
+   "why": "the fun fact on the fat reserve says it with the figures"
+  },
+  {
+   "say": "In Iceland its meat is a popular dish at festive meals.",
+   "on": [
+    "wp:In_culture/p1/s1"
+   ],
+   "why": "about people’s cooking; Conservation keeps the hunting ban"
+  },
+  {
+   "say": "Thomas Bewick’s book of 1797 calls it the “White Grouse”.",
+   "on": [
+    "wp:In_culture/p2/s1"
+   ],
+   "why": "Its names has four tiles already"
+  },
+  {
+   "say": "Nunavut has made it its official bird, and so have three prefectures of Japan; Newfoundland and Labrador has it as official game bird.",
+   "on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ],
+   "why": "the page ran long; the names used in Nunavut and Japan are shown"
+  },
+  {
+   "say": "All over Japan the bird is protected.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "the page ran long; the sentence names no law and no year"
+  },
+  {
+   "say": "The article counts 23 subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "a count that needs “subspecies” explained; not for a child of ten"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The book’s bird: the 1903 book treats the American bird as L. rupestris and calls the European “L. mutus or alpinus” a near relative, so its account speaks of North America, Greenland, northern Asia and Iceland only. The article counts the birds of Europe with this species (it says the bird is called simply the ptarmigan in Europe, and that muta was long spelt mutus). The page tells both and does not say in so many words that the book’s two birds are one species today: no source in hand says it outright.",
+  "The length: Wikipedia gives 34–36 cm, the 1903 book 13.00–14.75 inches, which is 33.0–37.5 cm and wider at both ends. Wikipedia’s stands on the face; the book’s is behind the “i”.",
+  "The wingspan: Wikipedia’s 54–60 cm stands alone. Wikidata’s 57 cm (its source is the British Trust for Ornithology) lies inside it and is not shown; the card prints 61, which lies outside it.",
+  "The weight: Wikipedia’s 440–640 g is shown. Wikidata’s two weights (665 g for the male, 555 g for the female) name a link-only work as their source and may not be shown; the male’s lies above Wikipedia’s span.",
+  "The clutch: the article gives no number of eggs, only that up to six chicks are common. The clutch on the face is the 1903 book’s “usually 6–10, rarely more”, said of the Barren Grounds of North America. The two do not sit easily together, and both are shown as what they are.",
+  "Days on the eggs: the article gives no figure. Wikidata’s 22 days (its source: the British Trust for Ornithology) is shown and named as Wikidata’s.",
+  "The nest: no source in hand describes the nest. The line with the word rests on the book’s sentence that in North America the breeding range and the general distribution are practically one; “has its nest” stands there for “breeds”. The card’s nest type is shown as the card’s.",
+  "The winter plumage: the article’s sentence on the black eye line and outer tail feathers follows one on the breeding male, and “its” may mean the male alone. The book says the black stripe may be lacking in the female; the page gives that right under the line.",
+  "The map, Canada: the book’s “Arctic America” names no area of the set, and no row of the ruling of 7 Dec 2026 names these words. They are not drawn, and Canada has no fill; the line under the map says so. As first handed over, the page took them as words of the kind of “Temperate N. Am.” and filled Canada whole, without the main part of the United States; the builder took the fill out, because a second reader did not pass it once its line said plainly what the ruling covers. The question is the report’s DECISION D4.",
+  "The map, Alaska and Greenland: Alaska is filled for the book’s exception (“except Alaska”); the article names Alaska too, for the winter food. Greenland is filled whole for the book’s “some parts of Greenland”; the article names Greenland without a part.",
+  "The map, Europe and Asia: filled for one sentence of Wikipedia’s that gives the two ends of the range across the Arctic of Eurasia. Norway is drawn as its main part (ruling 1 of 7 Dec 2026) and Sweden whole, clause “end”; “the Siberian Far East” is drawn as Russia in Asia (the ruling’s row “Siberia”), clause “end”: only the Bering Strait lies between it and the filled Alaska. Finland and Russia in Europe lie between the two ends and are named by no source: not filled, and the line under the map says so. The book’s “N. Asia” is not drawn (a part of a continent told by a direction).",
+  "The map, Svalbard: filled for a sentence of Wikipedia’s that sets Svalbard beside the other parts of the range; it names Svalbard by itself, so the far part is filled and not Norway whole.",
+  "The map, not filled: Scotland, Bulgaria and Japan (cut-off groups, by the rule of names; of Japan the sentence names only two mountain areas); the Pyrenees, the Alps, the Urals, the Pamir and the Altay (ranges of mountains, no areas of the set), so Spain, France and Italy are not filled either; Franz Josef Land (no area); the lands people brought the bird to (the sentence does not say it lives there now); Nunavut and Newfoundland and Labrador have no fill of their own (inside the filled Canada).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article names no Red List status; it says the bird is protected all over Japan and that Iceland banned hunting for two years.",
+  "The fat reserve: the article says “adipose tissue”; the page says body fat, which the same section’s first sentence uses for it.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s)."
+ ],
+ "status_read": []
+}

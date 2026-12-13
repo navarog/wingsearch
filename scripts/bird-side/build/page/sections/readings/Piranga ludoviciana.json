@@ -1,0 +1,842 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s face is bright red. He is yellow on the shoulder, the nape and the rump, and black on the wings, the tail and the upper back.",
+   "key_sha256": "b7186655ba36f7f4b32e085b6479d8658e86bb493e336e3bbe158ec6359233d8",
+   "note": "The grounds say \"Adult males have […]\"; the line restates this.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When he is not in breeding plumage, his head is at most tinted reddish and his body is tinged with olive.",
+   "key_sha256": "3a25213c6fd4d074f8a051f631da76c3c40c265d60ede2357f90b03199370e61",
+   "note": "The grounds say \"in non-breeding […]\"; \"at most tinted reddish\" keeps the hedge.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "leadq2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "So an 1840s book describes the head. It calls the bird the Louisiana Tanager, and gives the rest of the neck, all the lower parts, two bands on the wing and the rump as “pure bright yellow”.",
+   "key_sha256": "7dd6282c322e2fd298680f0862ed614ce197a94a7f07981497806634d26226e0",
+   "note": "Audubon's Birds of America, vol. 3, 1840–44, has the heading \"LOUISIANA TANAGER\" and the words \"the rest of the neck, all the lower parts, two bands on the wing … together with the rump and upper tail-coverts pure bright yellow\". The line leaves out the tail-coverts, which is allowed.",
+   "rests_on": [
+    "look1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female has a yellow head and an olive back; her wings and tail are dark. Grown birds have yellow underparts, pale bars on the wings, and a pale, stout, pointed bill.",
+   "key_sha256": "c785e28d838cde017d35152d5b1d330ba15cc03c037fb16f39a4baea7df76014",
+   "note": "The grounds say \"Females have a […]\" and \"Adults have pale […].\"",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an American songbird of medium size.",
+   "key_sha256": "b6370637ff6149a68fef30e9b3b92a50274f7fe62f6255c8dd33ff61e3679e2b",
+   "note": "The grounds call it \"a medium-sized […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "blen2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "So an 1840s book measures it, tail included. That is about 18.4 cm.",
+   "key_sha256": "1fe0b4902da57f499c98fa060fcc4bcf432104065cb3405be935f15595bc938e",
+   "note": "The grounds give \"Length to end of tail 7¼ inches\" from the 1840–44 Audubon volume; 7¼ inches is 18.4 cm, and \"about\" is fair for the conversion.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season it is found mainly in conifer forests that are fairly open, and in mixed woods.",
+   "key_sha256": "ca13b6a8bc256384f6eb6a4f8ba77e28e6f24e0e68451b6d56ead13a0cc10837",
+   "note": "The grounds say \"found primarily in […]\" in the breeding season; \"mainly\" keeps \"primarily\".",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it winters it lives in woods of pine and of pine and oak, and also in low scrub forest, at forest edges and in coffee plantations.",
+   "key_sha256": "5c0cfaf84c5379194590f04796c512a843e906e4d1eb2977f6799c8d1244ff46",
+   "note": "The grounds name \"pine … and pine-oak … woodlands, as well […]\" in the wintering range.",
+   "rests_on": [
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "elev",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds at many heights above the sea. The lowest, in the Northwest, is about 56 m; the highest is 3,050 m.",
+   "key_sha256": "987b3198c8cb9da910be2ac5ff079eb9b20c766845120919e1c7ea10d49da10d",
+   "note": "The grounds say it breeds at \"a wide […])\". The line keeps \"about\" on the low figure and ties the Northwest to it, as the source does.",
+   "rests_on": [
+    "wp:Habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "sh-ins",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects, roughly: 82%",
+   "key_sha256": "d91e33b39964d836b4a9d89a53989a8e8c6bab2c3ee31707e88809699a447759",
+   "note": "The grounds give \"a wide range […]%)\"; \"roughly\" renders the \"~\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "sh-fru",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fruits, roughly: 18%",
+   "key_sha256": "188477ae6703da948e66a2b85b22e56f2db3574b9b6a5263c4a2ecdb4826c7f4",
+   "note": "The ground says \"fruits (~18%)\". \"Roughly: 18%\" keeps both the figure and the hedge.",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In August, 75% of the insects in tanager stomachs were of one group, mostly wasps and ants. Beetles made up 12%, true bugs 8%, grasshoppers 4% and caterpillars 2%.",
+   "key_sha256": "497208f6a640a1b57f9f63dc40a41e305cf0e32c30d68aa035109e6b052fbe6a",
+   "note": "\"Hymenopterans, mostly wasps […] August\" and \"The other insects […] (12%) ... true bugs (8%), grasshoppers (4%), and caterpillars (2%)\" match the line. Calling the hymenopterans \"one group\" is just plainer wording.",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s6",
+    "wp:Food_and_feeding/p3/s7"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a major eater of western spruce budworms, and it has been seen eating the larvae of the Douglas fir tussock moth.",
+   "key_sha256": "212a32f76ed6bbef96eeeeb10f5a64b4c1cd92b1c4b170b0b5c0e6f814e0c88c",
+   "note": "\"Major consumers of […]\" and \"have been observed […]\" are rendered faithfully.",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its fruits include cherries, both wild ones and those people grow, elderberries, mulberries, raspberries, serviceberries and hawthorn apples.",
+   "key_sha256": "efafa6048e7b9ca75a91f1b03c9256453a4687a28db7ee0d633e4c2e158b8281",
+   "note": "The list matches the ground item for item: hawthorn apples, raspberries, mulberries, elderberries, serviceberries, and wild and […].",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3–5 eggs",
+   "key_sha256": "5ad10192e1e742ea24ced903ce00c7c599ffd2636778d04755a7676eb6e7aa07",
+   "note": "\"Clutch size is […]\" is carried with the hedge as \"usually 3–5\".",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 13 days",
+   "key_sha256": "188909a46a72273a77cad53187f79de24b05ebc888959ac568d1a9d6936b7845",
+   "note": "\"Incubates the eggs […]\" keeps the hedge \"about\". Leaving out that shorter periods have been reported is an omission, not a claim.",
+   "rests_on": [
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days from hatching to fledging, typically: 11–15 days",
+   "key_sha256": "39c373c71b90b3fd708ee2a45563fcd76f353ceef6acba6602348e4249fa474b",
+   "note": "\"Typically fledge 11 […]\" matches in span, unit and hedge.",
+   "rests_on": [
+    "wp:Breeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a flimsy cup. It usually sits in a conifer, out towards the end of a level branch and more than 3 m up.",
+   "key_sha256": "9b30186dffd954a102cb9433437cd8767d648398a5b57358018aa41b33be8553",
+   "note": "\"Flimsy cup nest\" and \"typically found in […])\" support the line. \"Usually\" carries the hedge over all three parts.",
+   "rests_on": [
+    "wp:Description/p4/s2",
+    "wp:Nesting/p2/s1"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds it, which takes about four days or more. She uses pine needles, grasses, rootlets and twigs.",
+   "key_sha256": "efff6a5445c417d383f02f759588737f0dc44f0f0358063b59a71790f09aad72",
+   "note": "\"Built by the […]\" matches the line, hedge included.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are bluish-green, with brown spots. The female sits on them, and both parents feed the young.",
+   "key_sha256": "6ea0ecdf7e4fbd480d22779c39500abca1084a75e157cf2cc30155dadc1783a8",
+   "note": "\"Bluish-green eggs […]\" and \"The young are […]\" support every part of the line.",
+   "rests_on": [
+    "wp:Description/p4/s3",
+    "wp:Breeding/p3/s5",
+    "wp:Breeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mainly picks its food from the leaves. It looks for food in many kinds of places, but is typically seen doing so up in the forest canopy.",
+   "key_sha256": "381403aac19799d21445a78e37c8821c72602a2cd2675d4d71fa0b28b760813c",
+   "note": "'primarily glean from foliage' and 'forage in many habitats... typically observed foraging […]' carry the line, and both hedges are kept as 'mainly' and 'typically'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s1",
+    "wp:Foraging_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "song",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is made of short phrases that do not join up. It recalls an American robin’s, only hoarser and rather monotonous.",
+   "key_sha256": "9469e17880c419a85fbad1c998768eaaa786273b221e9ebb72ea633fb673f41b",
+   "note": "'song of disconnected […]' is rendered faithfully, and 'recalls' keeps the hedge of 'suggests'.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "call",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People write its call “pit-er-ick”.",
+   "key_sha256": "64fb8a98f70b182894f76c97212c254d370b9d4f8e77cf98a9b4dba202683c40",
+   "note": "'The call is […].' 'People write' is a plain rendering of 'is described as'.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in a migrating group: up to 30 birds",
+   "key_sha256": "59b661180a985b3304f7331a537240d80fcde431bd558a916bbc2f4db99272b0",
+   "note": "'migrate alone or […]': the figure, the 'up to' and the label 'migrating group' all match.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each land is filled whole. Of many the sentences name only a part: the north of Baja California, of Idaho and of California; the west of Texas and of Montana; the middle of New Mexico, of Colorado and of Costa Rica; the south of Baja California Sur and of Tamaulipas.",
+   "key_sha256": "d6c8b677d6bbafb4ab2cb1590826a7a30304483c604a2942ac1c56cd359b1529",
+   "note": "Each partial name matches the sentences: northern Baja California, northern Idaho and northern California; western Texas and western Montana; central New Mexico, Colorado and Costa Rica; southern Baja California […] southern Tamaulipas. The map rule fills whole areas.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Foraging_habitat/p5/s6",
+    "wp:Foraging_habitat/p5/s8"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding forests lie along North America’s west coast. They begin in south-eastern Alaska and end in the north of Baja California, in Mexico.",
+   "key_sha256": "594114421ec53c40f2df51002a3a3f43c648c00ae5e5e2552fcf6946599d8084",
+   "note": "'forests along the […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eastward the range reaches western Texas. From there it runs north through the middle of New Mexico and of Colorado, the far north-west of Nebraska and parts of western South Dakota, and ends in the south of Canada’s Northwest Territories.",
+   "key_sha256": "237e2db1d12762bd203ee57009e677e6d0888070b86ed7bbc1323234f0dd8bbb",
+   "note": "'extend east to […]'. Every part is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its winter range runs from Mexico through Guatemala, El Salvador, Honduras and Nicaragua to the middle of Costa Rica. Southern California keeps some birds for the winter, too.",
+   "key_sha256": "5852876598c9d04e068571f625d3c1778be948994ccd6f469dd086355b4fe3e7",
+   "note": "'from central Costa […]... Mexico' carries the range, and 'Some also winter […]' carries the second sentence with its hedge 'some' kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Description/p5/s2"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Mexico the winter range reaches north to the south of Baja California Sur and the far south-east of Sonora in the west, and to the south of Tamaulipas in the north-east.",
+   "key_sha256": "9cb6bc17bd7c3d9e5e09adc113006f0bc7779491acebb475fa68f65d501373f3",
+   "note": "'to southern Baja […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "rngb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That is an 1840s book’s short note on the bird: it names two rivers, and calls the bird common and migratory.",
+   "key_sha256": "b7b29c9a3112e591f94b9c83ab026d77f5e67dd0cc6e9e16bcbf0c83d61c585c",
+   "note": "Audubon's The Birds of America, vol. 3, dated 1840–44, is a book of the 1840s. Its words 'Platte river. Columbia river. Common. Migratory.' name two rivers and call the bird common and migratory.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a nest fails, the leading cause is a predator.",
+   "key_sha256": "dd5b7163d3127ff814a9efea594bf4e6e7d8956e92683b548f21efeb34d61b12",
+   "note": "\"Nest predation is […]\" carries the line.",
+   "rests_on": [
+    "wp:Breeding/p5/s6"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typical nest robbers among birds are jays, Clark’s nutcrackers, great horned owls and northern pygmy owls. Black bears, bullsnakes and prairie rattlesnakes are reported too.",
+   "key_sha256": "13b75c3e19ad94422a57985456ba8ad5b4fe977bd5d58f6f2bcfcac3d96ef4ef",
+   "note": "The grounds call nutcrackers, both owls and jays \"typical avian predators\", and say black bears, prairie rattlesnakes and bullsnakes are \"other reported nest predators\".",
+   "rests_on": [
+    "wp:Predators/p2/s1",
+    "wp:Predators/p2/s2"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brown-headed cowbirds are parasites of its nests. This can happen often, and it can sharply cut the number of young tanagers that fledge from a nest.",
+   "key_sha256": "ac8d83504b279d2bc491444ec9c4b7f0de630f855a61f65d7f53e7735559c92c",
+   "note": "\"Parasitism rates can […]\" keeps both \"can\" hedges in \"can happen often\" and \"can sharply cut\".",
+   "rests_on": [
+    "wp:Predators/p3/s1",
+    "wp:Predators/p3/s2"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other tanager breeds as far north.",
+   "key_sha256": "7204b2f8ef049f2438c77aa74f2d30626cbbd5e1a1b5be8c418390863e48599a",
+   "note": "\"they are the […]\" means no other tanager breeds as far north.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been seen feeding on the nectar of an agave. Reports also tell of it taking eucalyptus nectar, and dried fruit and bird seed that people put out.",
+   "key_sha256": "c8153f045ce852125e1e00056627f5dc99b00b4ea7489f4860e4c8630a56f04e",
+   "note": "\"observed foraging on […] nectar\" and \"Reports of ... eucalyptus nectar ... human-provided food […]\" carry the line. Leaving out the Russian olive fruits is no fault.",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s3",
+    "wp:Food_and_feeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where giant sequoias are the main trees of a part of California, it spent less than 2% of its feeding time below 4 m, and 60% to 75% of it more than 10 m up.",
+   "key_sha256": "c0427a27a27ace43c7329a8a4a84bf2b9e5dd4a66792263640092e16d8af5f11",
+   "note": "\"in an area […])\" matches the line's figures and setting.",
+   "rests_on": [
+    "wp:Foraging_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Alexander Wilson, an American ornithologist, drew it and formally described it in 1811, as Tanagra ludoviciana. His specimen came from the expedition of Lewis and Clark (1804–1806).",
+   "key_sha256": "b284ac207175391a54f9d9576706667285c657b9dc4a6c48ad8a99bd30e3969f",
+   "note": "\"illustrated and formally […])\" matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word ludoviciana comes from a Late Latin word for “Louis”. It points to Louisiana: not the state of today, but the district of New France that the French governed in the 1700s.",
+   "key_sha256": "429ecd32b769b66413c54ef0a1ff690147d9b0b4892df2b1f50111d9dc48720a",
+   "note": "\"Late Latin ludovicianus […]'\" and \"the 18th […]\" carry the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book writes its scientific name Pyranga ludoviciana. Today its genus is Piranga.",
+   "key_sha256": "5fcf7e7acf96330f60fc4905cc133c0cc345cf96213b562459a86cd514de5e2a",
+   "note": "Audubon's Birds of America, vol. 3, 1840–44 prints \"PYRANGA LUDOVICIANA\", so \"An 1840s book\" fits. The bird \"is now placed […]\".",
+   "rests_on": [
+    "H:s",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was once counted in the family of the tanagers. Now it and the rest of its genus are classed in the cardinal family, and its plumage and voice are like those of other members of that family.",
+   "key_sha256": "095e524b73f05ef66a547ee43abf269328b9b45fbbd321bb946f999a2f51bc2b",
+   "note": "\"Formerly placed in […]\" and \"plumage and vocalizations […]\" match.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: the weight of a grown bird. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Western tanager”, the revision of 20 September 2026: its section Description gives a weight in a list under the heading “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. The passages of Audubon’s account that this page holds (vol. 3, pp. 231–233): none. Wikidata, item Q384342, as it stood on 30 November 2026: one mass, 3.37 gram, marked “birth weight”; none of a grown bird.",
+   "key_sha256": "f283064910c9c2dbdd44871ea43c8e07d0c247b679275ebc83c7fc64b1843d0b",
+   "note": "The weight '0.8–1.3 oz (24–36 g)' stands only in the list under Description ('Measurements:'), not in a running sentence. Wikidata has only the 3.37 g mass marked 'birth weight', and the Audubon passages give no weight."
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: a wingspan. Wikipedia gives one only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Western tanager”, the revision of 20 September 2026: its section Description gives a wingspan in a list under the heading “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. The passages of Audubon’s account that this page holds (vol. 3, pp. 231–233): the length alone. Wikidata, item Q384342, as it stood on 30 November 2026: no wingspan.",
+   "key_sha256": "ee3e581df56f84f0a996a4212227db57e8c37eff8fdff3569788cd42be3e5f96",
+   "note": "The wingspan '11.5 in (29 cm)' stands only in the list under Description. The Audubon passages give only 'Length to end of tail 7¼ inches', and Wikidata has no wingspan statement."
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects” and a cherry for “fruits”; both words are Wikipedia’s.",
+   "key_sha256": "46b77191b0b63f75049fb2b0e20b4e5f05f30af6881cd53a811ee293ca4656cb",
+   "note": "'insects' and 'fruits' are both words of 'Western tanagers eat […]%).' The pictures are a scarab beetle and cherries, marked as stand-ins, so 'stands for' fits.",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s1",
+    "wp:Food_and_feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Shares of what it eats.",
+   "key_sha256": "8ea300d7ce7be8ae3f2d28c0a10d3f383025e7593d2ccfca5b8eae7f968e24c5",
+   "note": "The rows give the shares '~82%' and '~18%' from the Food sentence, and the note claims nothing more than that these are shares of the diet.",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s1",
+    "wp:Food_and_feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Canada, the United States and Mexico are filled in parts and not whole. Five lands are left plain, though the lines below name a part of each: Alaska (its south-east), the Northwest Territories (their south), Nebraska (its far north-west), South Dakota (parts of its west) and Sonora (its far south-east). The rest of Mexico is not drawn either, nor is North America as a whole. California is marked “Lives”; that some birds winter in its south is not marked. The two rivers of the 1840s book are not drawn, and Louisiana, in the bird’s old name, is a name and no place of the bird.",
+   "key_sha256": "0a3bc63cca7e592002d543ec79dc31ef96507838d873086b9b3c5f1ee17c3c78",
+   "note": "The map's lists leave out Alaska, the Northwest Territories, Nebraska, South Dakota and Sonora, though the page lines name a part of each. California is under Lives with no winter mark, and the Audubon rivers and Louisiana are names only, as the note says.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Habitat/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Foraging_habitat/p5/s5",
+    "wp:Foraging_habitat/p5/s6",
+    "wp:Foraging_habitat/p5/s8",
+    "wp:Stand_structure_and_composition/p2/s8",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Description/p5/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range2",
+    "range2",
+    "look1",
+    "H:s",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “British Columbia” and “Alberta” are filled and listed under “Breeds”, for these words of Wikipedia’s: “British Columbia and Alberta”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f4659bf447f7b234a7e2c432d50c994e0e5749e3825b201265b97061d41734a8",
+   "note": "'Brooding can begin […]' says the bird broods, that is breeds, in both lands, with no hedge on where it happens.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Oregon” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Oregon”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5aa588d20a33119705e6092070ae867d903950b40b8ab3ddf8d60acc6b36eaba",
+   "note": "'In the northern […]... observed on sites... in Oregon' places Oregon within the breeding range.",
+   "rests_on": [
+    "wp:Habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Baja California” is filled and listed under “Breeds”, for these words of Wikipedia’s: “northern Baja California”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b70d337216a1c8c6c0b46759c237bc4ba3c6a5facf0a2c2da99754a62ceb81b7",
+   "note": "'The breeding range... south to northern […]' names a part of the land as breeding range. Under the page's rule a part fills the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Washington” is filled and listed under “Lives”, for these words of Wikipedia’s: “Washington”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "510e92db677bd7980ecc632a2a244688cba7db8516e9b26ebd5935d80e2ef367",
+   "note": "'In Washington, western […]... red alder' names Washington as a place where the bird is found, which carries 'Lives'.",
+   "rests_on": [
+    "wp:Foraging_habitat/p5/s5"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Idaho” and “Montana” are filled and listed under “Lives”, for these words of Wikipedia’s: “northern Idaho and western Montana”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "5da336e5969170d04f898253dbff6083acca6c9f70a01a39720a00ef54dcc050",
+   "note": "'detected at the […]' names parts of both lands as places of the bird. Under the rule a part fills the whole land under 'Lives'.",
+   "rests_on": [
+    "wp:Foraging_habitat/p5/s6"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “California” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern California”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "eee90d9ca70ac376aa9cae74ca06b0f33b7b236b48058155c74db9283c0dc4bf",
+   "note": "The sentence says western tanagers \"occurred\" at measured densities in Douglas fir stands \"in northern California\". That is a statement that the bird lives in a part of California, so the part clause fills California under Lives.",
+   "rests_on": [
+    "wp:Foraging_habitat/p5/s8"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Arizona” is filled and listed under “Lives”, for these words of Wikipedia’s: “Arizona”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6662fb5e865eac0e16fb9d4f81297e7e30b51eb99710f4c2aefbed21512c5db6",
+   "note": "\"In Arizona, western […]\" states without hedge that the bird is found in Arizona, which carries Lives.",
+   "rests_on": [
+    "wp:Stand_structure_and_composition/p2/s8"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Texas”, “New Mexico” and “Colorado” are filled and listed under “Lives”, for these words of Wikipedia’s: “western Texas and north through central New Mexico, central Colorado”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ff2604aba7966ed1c1f855b93c4a381fa4bf07d6c528e577592511a39e4011f0",
+   "note": "\"Western tanagers extend […]\" names parts of each land as within the bird's range, so the part clause fills all three under Lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Costa Rica”, “Nicaragua”, “Honduras”, “El Salvador” and “Guatemala” are filled and listed under “Winters”, for these words of Wikipedia’s: “central Costa Rica north through Nicaragua, Honduras, El Salvador, and Guatemala”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "046a464132fe75ce6bdda013da77f354a7d892de0b46d7dcb3b1a7318e060c3c",
+   "note": "\"wintering range stretches […]\" names all five lands as winter range, which carries Winters. For Costa Rica only \"central Costa Rica\" northward is meant, so the part clause rather than the whole-land clause fits it, but the fill still stands.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Baja California Sur” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern Baja California Sur”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f595ec7ac483dfb24b4dc09a852b5ed3e58c876bc3ca27ea6453822e9758a9a3",
+   "note": "The wintering range stretches \"to southern Baja […]\". That names part of the area as winter range, so the part clause fills it under Winters.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tamaulipas” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern Tamaulipas”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c858fa25550589c8e3f2b5bac2668be29a33b4b49bfd514c59b613599e632d1d",
+   "note": "The wintering range stretches \"to southern Tamaulipas […]\". That names part of the area as winter range, so the part clause fills it under Winters.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s red face",
+   "key_sha256": "5411e92f81afb0770122ed104a3a148e6d982708a770d676b7907224791ad420",
+   "note": "\"Adult males have […] the book's \"head all round is of a beautiful rich carmine\" both carry the title. The title claims nothing beyond the male's red face.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "look1",
+    "look1",
+    "H:s",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", which is exactly what stands under the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also migrates alone.",
+   "key_sha256": "e48043529605f96a2c5ea2ce8f98a7fd28897d173cd9c760556b516b22f862d7",
+   "note": "\"Western tanagers migrate […]\" carries both \"also migrates alone\" and the figure \"up to 30 birds\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "In a part of California where giant sequoias are the main trees, 60% to 75% of its feeding time was spent more than 10 m up, and under 2% of it below 4 m.",
+   "key_sha256": "3974b84ffe8bca989c1bd7cd90abfe094d5fc8bebf5a37677bc159f205425425",
+   "note": "The grounds say \"primarily dominated by […])\". The line keeps the figures, units and hedges.",
+   "rests_on": [
+    "wp:Foraging_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Piranga ludoviciana",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "An 1840s book writes its scientific name Pyranga ludoviciana; today its genus is Piranga. The book says that after Wilson’s time no specimen seems to have been got until Mr. Townsend came back from the Columbia river.",
+   "key_sha256": "420696f99a2b53a489bd8d35a3f38eaaaab1446b6c47d3dc618b23b8437d36cd",
+   "note": "The book is Audubon's Birds of America, vol. 3, 1840–44, and prints \"PYRANGA LUDOVICIANA\". Wikipedia says it \"is now placed […]\". \"From his time until the return of Mr. Townsend from the Columbia river no specimen seems to have been procured\" keeps its hedge \"seems\" in the line.",
+   "rests_on": [
+    "H:s",
+    "wp:Taxonomy/p1/s5",
+    "name3",
+    "habitat1"
+   ]
+  }
+ ]
+}
