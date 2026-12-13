@@ -3289,10 +3289,16 @@ what the count is told of the band's link and doors above the puzzle,
 which is nothing while the band is drawn and each of the four names once;
 the order of Tab through the band,
 the puzzle's head and the guess field,
-each stop with the look's ring,
+each link and button with the look's ring,
 with the page's one header,
 one navigation,
 one `main` and one heading of the first rank;
+the guess field with the caret in it,
+which has no outline of its own while its bar's edge is heavier by pixels that differ 3 to 1 from what was there,
+on every side of the bar and nowhere else,
+with no box of the guess box anywhere else,
+the same after a press with a pointer,
+and "Guess" with a ring of its own;
 every text of the puzzle and of its three sheets standing out from its ground,
 the marks of the tiles' states on their bands among them;
 and the band above the puzzle in German and in Japanese at three sizes.
@@ -8735,7 +8741,16 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   which is the sheet's own second shadow:
   a browser from before 2024 hands a `::backdrop` no token of the page.
   A button changes under the pointer only where the pointer can hover (`@media (hover: hover)`), or a tapped pill stayed filled on a phone.
-  The keyboard's ring is the look's on every control: 3px of `--ws-focus`, 2px off, and inside the field's pill, a row and the reveal's card.
+  The keyboard's ring is the look's on every link and button: 3px of `--ws-focus`, 2px off, and inside a row and the reveal's card.
+  **The guess field shows the keyboard by its bar, and draws no line of its own inside the bar** (asked on 13 December 2026).
+  With the caret in the field the bar's edge takes the ring's colour and is 2px heavier:
+  3px of `--ws-edge` without the keyboard,
+  and with it 3px of `--ws-focus` and 2px more of that colour inside them,
+  drawn as a shadow that grows inward and has no blur.
+  So no box of the row moves, nothing is drawn outside the bar, and the 2px are the room between the bar's edge and "Guess", where the heavier edge ends.
+  A press with a pointer in the field shows the same, as a text field does.
+  "Guess" has a ring of its own when the keyboard is on it, and the bar is then as it is without the keyboard (`:has()`; a browser that does not know it draws both).
+  That ring is 2px off the button, which is where the bar's edge lies above, under and after the button: there it lies on the edge, and before the button it is a line of its own on the field's surface.
   The notes of the sheet that says how to play are the look's fine type:
   at the size above it the sentence about the count was three lines on a phone 390px wide,
   and the sheet's last sentence was cut by its button (see "The count without cookies").
@@ -8847,6 +8862,14 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   nothing printed in a tile broken in two or wider than the room a tile has,
   and two neighbouring names at least 4px apart,
   the gap between two tiles.
+  **From the third guess on, the count, the hint's button and "Give up" are one row under the guess field at every width.**
+  The guess box stays at the window's top,
+  and on a screen narrower than 380px a second row of buttons there took a tenth of the screen:
+  the box was 200px tall with three guesses on a screen 320px wide,
+  and is 148px.
+  So below 380px the row's words are the look's fine type and its two buttons give up some of the room at their sides; they keep their height.
+  With one or two guesses the row holds a sentence in the place of the hint's button, and on a phone "Give up" stands under it, as it did.
+  `e2e/look-birdle.spec.ts` holds the row at 320 and at 390px.
 - **Pictures** (`daily-picture.ts`):
   beside a guess,
   the bird in the visitor's chosen "Bird display":

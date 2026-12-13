@@ -3801,13 +3801,31 @@ The stops are the band's link at the desk,
 Birdle's door,
 "How to play",
 "Results" and the guess field,
-each showing the look's ring,
-3px of the focus colour 2px off and inside the field's pill,
+each link and button showing the look's ring,
+3px of the focus colour 2px off,
+the field with no outline of its own,
 and each 44px tall or more;
 the page has one `banner`,
 one navigation,
 one `main` and one heading of the first rank,
 "Birdle".
+The guess field shows the keyboard by its bar.
+With the caret in the field the field has no outline of its own,
+and the bar's edge is the ring's colour and 2px heavier,
+inward:
+the test takes a picture with the caret in the field and one without,
+as [filters-keyboard.spec.ts](filters-keyboard.spec.ts) does for a ring,
+and holds the pixels that differ by 3 to 1 or more to standing two deep on every side of the bar,
+to going round it,
+and to lying nowhere else:
+none further inside the bar than its edge,
+which a line round the field or words that moved would be,
+and none outside it,
+which a glow would be.
+The bar is a pill, so how far in a pixel lies is reckoned from a straight line above and below and from half a circle at each end.
+Every box of the guess box is where it is without the keyboard, to a hundredth of a pixel.
+A press with a pointer in the field shows the same.
+"Guess" has the look's ring when Tab comes to it, the bar is then as it is without the keyboard, and the ring before the button, on the field's surface, is 3 to 1 against what was there.
 Every text of the sheet that says how to play,
 of the band,
 of an empty game,

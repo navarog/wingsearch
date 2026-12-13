@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { Page } from '@playwright/test'
+import { Locator, Page } from '@playwright/test'
+import { PNG } from 'pngjs'
 import { RULES_PAGE } from '../src/app/store/rules-page'
 import { contrast, onPictures, paintedTexts } from './contrast'
 import { counted, leave } from './count-stand-in'
@@ -418,7 +419,8 @@ for (const [width, height, phone] of SERVED) {
 }
 
 // A phone: at 390 and 320px nothing of the page reaches past the window's sides, with an empty
-// game, with three guesses and solved. (e2e/daily.spec.ts holds the tiles' own widths from 320 to
+// game, with three guesses and solved, and with three guesses the count and the two buttons under
+// the field are one row. (e2e/daily.spec.ts holds the tiles' own widths from 320 to
 // 390px with the widest of everything a tile prints, and the guess box above a phone's keyboard.)
 for (const [width, height] of [[390, 844], [320, 568]] as const) {
   test(`at ${width}x${height} the band, the head, the guess field with its button and what the tiles say are whole in the window, and nothing scrolls sideways`, async (
@@ -469,6 +471,18 @@ for (const [width, height] of [[390, 844], [320, 568]] as const) {
     for (const name of wrongGuesses(3)) await guess(page, name)
     await page.evaluate(() => scrollTo(0, 0))
     await whole('three guesses', [...EMPTY.filter(part => part !== 'app-daily-page .start'), 'app-daily-page .guesses', 'app-daily-row', 'app-daily-tile'])
+    // The count, the hint's button and "Give up" are one row under the field: the guess box stays at
+    // the window's top, and a second row of buttons there is a tenth of a small screen. Each button is a finger's height.
+    const under = await page.locator('app-daily-page .guess .moves > *').evaluateAll(parts => parts.map(part => {
+      const box = part.getBoundingClientRect()
+      return { is: part.className || part.tagName, button: part.tagName === 'BUTTON', middle: box.top + box.height / 2, top: box.top, bottom: box.bottom, tall: box.height }
+    }))
+    expect(under.filter(part => part.button).length, 'the hint\'s button and "Give up"').toBe(2)
+    const [above, below] = [Math.max(...under.map(part => part.top)), Math.min(...under.map(part => part.bottom))]
+    for (const part of under) {
+      expect(part.middle > above && part.middle < below, `"${part.is}" stands in the one row under the field (${JSON.stringify(under)})`).toBe(true)
+      if (part.button) expect(part.tall, `how tall "${part.is}" is`).toBeGreaterThanOrEqual(44)
+    }
 
     await guess(page, NAME)
     await expect(reveal(page).locator('.result')).toHaveText('Solved in 4!')
@@ -544,7 +558,7 @@ test('the count is told nothing while the band is drawn above the puzzle, and ea
   await leave(told)
 })
 
-test('Tab goes through the band, the puzzle\'s head and on to the guess field in the order of the screen, each stop with the ring of the look, and a newcomer\'s sheet has the keyboard as before', async (
+test('Tab goes through the band, the puzzle\'s head and on to the guess field in the order of the screen, each link and button with the ring of the look and the field with no line of its own, and a newcomer\'s sheet has the keyboard as before', async (
   { page, isMobile },
 ) => {
   // A first visit: the sheet that says how to play has the keyboard, on its one button, and gives it up when it closes.
@@ -606,9 +620,12 @@ test('Tab goes through the band, the puzzle\'s head and on to the guess field in
     const ofBand = stops.indexOf(stop) < stops.indexOf('How to play')
     expect({ inBand: on.inBand, inPuzzle: on.inPuzzle }, `where "${stop}" stands`).toEqual({ inBand: ofBand, inPuzzle: !ofBand })
     expect(on.shown, `the keyboard shows on "${stop}"`).toBe(true)
-    // The field's ring is drawn inside its pill, which has an edge of its own around it.
-    expect(on.ring, `the ring on "${stop}"`).toEqual(['solid', '3px', field ? '-2px' : '2px'])
-    expect(rgbOf(on.colour), `the ring's colour on "${stop}"`).toEqual(ring)
+    // The field draws no line of its own: its bar shows the keyboard, which the next test holds.
+    if (field) expect(on.ring[0], 'the guess field\'s own outline').toBe('none')
+    else {
+      expect(on.ring, `the ring on "${stop}"`).toEqual(['solid', '3px', '2px'])
+      expect(rgbOf(on.colour), `the ring's colour on "${stop}"`).toEqual(ring)
+    }
     expect(on.tall, `how tall "${stop}" is`).toBeGreaterThanOrEqual(44)
     tops.push(on.top)
   }
@@ -623,6 +640,163 @@ test('Tab goes through the band, the puzzle\'s head and on to the guess field in
   expect(contrast(ring, rgbOf(await token(page, '--ws-ground'))), 'the ring on the page\'s ground').toBeGreaterThanOrEqual(3)
   expect(contrast(ring, rgbOf(await token(page, '--ws-band'))), 'the ring on the band').toBeGreaterThanOrEqual(3)
 })
+
+// The guess field shows where the keyboard is by its bar, and by no line inside the bar. The field
+// is a pill with an edge of its own, and a ring round the input inside it was a second line within
+// that edge. With the caret in the field the input has no outline; the bar's edge takes the ring's
+// colour and is heavier by 2px that grow inward, so no box of the row is anywhere else and nothing
+// is drawn outside the bar. It is read from the pixels as the keyboard's tests read a ring
+// (e2e/filters-keyboard.spec.ts): a picture with the caret in the field and one without, and the
+// pixels that differ between the two by 3 to 1 or more. Every such pixel lies in the bar's edge, on
+// all four sides of it, and none further in: the field's words are where they were. A press with a
+// pointer shows the same, as a text field does. The button at the field's end has a ring of its
+// own when the keyboard is on it, and the bar is then as it is without the keyboard.
+test('with the caret in the guess field the bar itself shows the keyboard, by a heavier edge that grows inward and no line inside it, no box of the row moves, and "Guess" has a ring of its own', async (
+  { page, isMobile },
+) => {
+  await openDaily(page)
+  await page.evaluate(() => document.fonts.ready)
+  // One guess, so that the row under the field holds its count and its buttons.
+  await guess(page, wrongGuesses(1)[0])
+  await expect(rows(page)).toHaveCount(1)
+  const bar = page.locator('app-daily-page .guess .field')
+  const field = guessBox(page)
+  const go = bar.locator('button.go')
+  const [edge, ring, surface] = [rgbOf(await token(page, '--ws-edge')), rgbOf(await token(page, '--ws-focus')), rgbOf(await token(page, '--ws-surface'))]
+
+  /** How the bar's edge and the field's own outline are drawn, as the browser worked them out. */
+  const drawnAs = () => page.evaluate(() => {
+    const [bar, field] = [getComputedStyle(document.querySelector('app-daily-page .guess .field')), getComputedStyle(document.querySelector('#daily-guess'))]
+    return { edge: [bar.borderTopWidth, bar.borderRightWidth, bar.borderBottomWidth, bar.borderLeftWidth], colour: bar.borderTopColor, shadow: bar.boxShadow, outline: field.outlineStyle }
+  })
+  /** Where the boxes of the guess box stand in the window, to a hundredth of a pixel. */
+  const boxes = () => page.evaluate(() => {
+    const box = (part: Element) => { const { x, y, width, height } = part.getBoundingClientRect(); return [x, y, width, height].map(n => Math.round(n * 100) / 100) }
+    const parts = ['.guess', '.guess label', '.guess .field', '#daily-guess', '.guess .go', '.guess .moves', '.guess .moves > *', '.head', 'app-daily-row']
+    return parts.flatMap(selector => [...document.querySelectorAll(`app-daily-page ${selector}`)].map((part, index) => [`${selector} ${index}`, ...box(part)]))
+  })
+
+  // The caret is put in the field. In a window narrower than 700px the page then brings the guess
+  // box to the window's top, so both pictures are taken after that, with the page where it is.
+  await field.focus()
+  await expect(field).toBeFocused()
+  await drawn(page)
+  const withCaret = { style: await drawnAs(), boxes: await boxes() }
+  const seen = await focusDraws(page, field, bar)
+  const without = { style: await drawnAs(), boxes: await boxes() }
+
+  // No line of the field's own, with the caret in it and without.
+  expect(withCaret.style.outline, 'the field\'s own outline with the caret in it').toBe('none')
+  expect(without.style.outline, 'the field\'s own outline without').toBe('none')
+  // The bar's edge: 3px of the look's edge colour without the keyboard, and with it the ring's colour and 2px more, inward, with no blur.
+  expect(without.style.edge, 'the bar\'s edge without the keyboard').toEqual(['3px', '3px', '3px', '3px'])
+  expect(rgbOf(without.style.colour), 'its colour without the keyboard').toEqual(edge)
+  expect(without.style.shadow, 'no shadow without the keyboard').toBe('none')
+  expect(withCaret.style.edge, 'the bar\'s edge with the caret in the field: its own width stays').toEqual(['3px', '3px', '3px', '3px'])
+  expect(rgbOf(withCaret.style.colour), 'its colour with the caret in the field').toEqual(ring)
+  expect(withCaret.style.shadow, 'the 2px more: inward, in the ring\'s colour, with no blur').toMatch(/^rgb\(\d+, \d+, \d+\) 0px 0px 0px 2px inset$/)
+  expect(rgbOf(withCaret.style.shadow), 'the colour of the 2px more').toEqual(ring)
+  // No box moved.
+  expect(withCaret.boxes.map(([part]) => part), 'the boxes that were measured').toEqual(expect.arrayContaining(['.guess .field 0', '#daily-guess 0', '.guess .go 0', '.guess .moves > * 0', 'app-daily-row 0']))
+  expect(withCaret.boxes, 'every box of the guess box with the caret in the field, against without').toEqual(without.boxes)
+
+  // The pixels: the heavier edge is 3 to 1 against what was there, on every side of the bar, goes round it, and nothing else differs.
+  expect(contrast(ring, surface), 'the ring\'s colour against the field\'s surface, which the heavier edge is drawn on').toBeGreaterThanOrEqual(3)
+  expect(Math.min(seen.sides.left, seen.sides.right, seen.sides.above, seen.sides.below),
+    `the heavier edge is two pixels deep on every side of the bar (${JSON.stringify(seen.sides)})`).toBeGreaterThanOrEqual(2)
+  expect(Math.max(seen.sides.left, seen.sides.right, seen.sides.above, seen.sides.below),
+    `and no deeper than its 2px and a pixel that is part edge (${JSON.stringify(seen.sides)})`).toBeLessThanOrEqual(3)
+  expect(seen.strong, 'enough of it to go round the bar').toBeGreaterThanOrEqual(Math.floor(1.4 * (seen.box.width + seen.box.height)))
+  expect(seen.inside, 'pixels that differ inside the bar, further in than its edge: a line round the field, or words that moved').toBe(0)
+  expect(seen.outside, 'pixels that differ outside the bar: a glow, or a shadow that spreads').toBe(0)
+
+  // A press with a pointer in the field puts the caret there, and the bar shows it in the same way.
+  await field.evaluate((el: HTMLElement) => el.blur())
+  await drawn(page)
+  const middle = await field.boundingBox()
+  if (isMobile) await page.touchscreen.tap(middle.x + middle.width / 2, middle.y + middle.height / 2)
+  else await page.mouse.click(middle.x + middle.width / 2, middle.y + middle.height / 2)
+  await expect(field).toBeFocused()
+  await drawn(page)
+  expect(await drawnAs(), 'after a press with a pointer in the field').toEqual(withCaret.style)
+
+  // The button at the field's end. It is a button once the field lists a bird; Tab goes on to it
+  // from the field. Its ring is the look's, 3px and 2px off the button, which is where the bar's
+  // edge lies above, under and after the button: there the ring lies on that edge, and before the
+  // button it is a line of its own on the field's surface. The bar is as it is without the keyboard.
+  await page.keyboard.type(wrongGuesses(2)[1].slice(0, 3))
+  await expect(go).toBeEnabled()
+  await page.keyboard.press('Tab')
+  await expect(go).toBeFocused()
+  await drawn(page)
+  const onButton = await go.evaluate(button => {
+    const style = getComputedStyle(button)
+    return { shown: button.matches(':focus-visible'), ring: [style.outlineStyle, style.outlineWidth, style.outlineOffset], colour: style.outlineColor }
+  })
+  expect(onButton.shown, 'the keyboard shows on "Guess"').toBe(true)
+  expect(onButton.ring, 'the ring on "Guess"').toEqual(['solid', '3px', '2px'])
+  expect(rgbOf(onButton.colour), 'its colour').toEqual(ring)
+  expect(await drawnAs(), 'the bar while the keyboard is on "Guess"').toEqual(without.style)
+  const around = await focusDraws(page, go, go)
+  expect(around.sides.left, `the ring before the button, on the field's surface, is 3 to 1 against what was there (${JSON.stringify(around.sides)})`).toBeGreaterThanOrEqual(2)
+  expect(around.strong, 'enough of it to be seen: the height of the button and more').toBeGreaterThanOrEqual(Math.floor(around.box.height))
+})
+
+/**
+ * What the keyboard's focus draws on and around the bar `around` while `target` has it: the pixels
+ * that differ by 3 to 1 or more between a picture with the focus and one without, how many there
+ * are, how deep they stand on each side of the bar's middle, and how many of them lie inside the
+ * bar further in than its edge (6px and more from its outline) or outside it (a pixel and more).
+ * The bar is a pill: its outline is a straight line above and below and half a circle at each end.
+ * The caret is not drawn in either picture. `target` is left without the focus.
+ */
+async function focusDraws(page: Page, target: Locator, around: Locator) {
+  const screen = page.viewportSize()
+  const box = await around.boundingBox()
+  const margin = 8
+  const clip = { x: Math.max(0, Math.floor(box.x) - margin), y: Math.max(0, Math.floor(box.y) - margin), width: 0, height: 0 }
+  clip.width = Math.min(screen.width, Math.ceil(box.x + box.width) + margin) - clip.x
+  clip.height = Math.min(screen.height, Math.ceil(box.y + box.height) + margin) - clip.y
+  const picture = async () => PNG.sync.read(await page.screenshot({ clip, scale: 'css', animations: 'disabled', caret: 'hide' }))
+
+  const withFocus = await picture()
+  await target.evaluate((el: HTMLElement) => el.blur())
+  await drawn(page)
+  const without = await picture()
+
+  const { width, height } = withFocus
+  const pixel = (shot: PNG, x: number, y: number) => [...shot.data.subarray(4 * (y * width + x), 4 * (y * width + x) + 3)]
+  const differs = (x: number, y: number) => x >= 0 && y >= 0 && x < width && y < height && contrast(pixel(withFocus, x, y), pixel(without, x, y)) >= 3
+  // How far inside the pill's outline the middle of a pixel lies; under 0 it is outside.
+  const [left, top, radius] = [box.x - clip.x, box.y - clip.y, box.height / 2]
+  const within = (x: number, y: number) => {
+    const [px, py] = [x + 0.5 - left, y + 0.5 - top]
+    if (px >= radius && px <= box.width - radius) return Math.min(py, box.height - py)
+    return radius - Math.hypot(px - (px < radius ? radius : box.width - radius), py - radius)
+  }
+  let [strong, inside, outside] = [0, 0, 0]
+  for (let y = 0; y < height; y++) {
+    for (let x = 0; x < width; x++) {
+      if (!differs(x, y)) continue
+      strong++
+      if (within(x, y) >= 6) inside++
+      if (within(x, y) <= -1) outside++
+    }
+  }
+  const [midX, midY] = [Math.round(left + box.width / 2), Math.round(top + box.height / 2)]
+  const deep = (from: number, to: number, at: (i: number) => boolean) => {
+    let pixels = 0
+    for (let i = Math.max(0, from); i < to; i++) if (at(i)) pixels++
+    return pixels
+  }
+  const sides = {
+    left: deep(0, midX, x => differs(x, midY)),
+    right: deep(midX, width, x => differs(x, midY)),
+    above: deep(0, midY, y => differs(midX, y)),
+    below: deep(midY, height, y => differs(midX, y)),
+  }
+  return { strong, inside, outside, sides, box }
+}
 
 // Every text of the puzzle's page and of its three sheets stands out from its ground: 4.5 to 1,
 // and 3 to 1 for large type. The tiles' five states are among them: each state's mark on its band
