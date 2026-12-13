@@ -10430,11 +10430,12 @@ and the words of a step were broken on 37 cards.
   A list that opens upward grows upward, and at 1280x800 a taller list lay across the row with the count.
   A list that opens under the field grows downward, and on a phone a list that reached to the window's lower edge lay across the button that shows the cards.
   The three are named by their selectors, `app-search .fieldrow`, `app-search .found` and `app-search .dock`, and read when the list opens.
+  The row with the count of cards holds the chips of what is set as well, in one line, so a bonus card that is chosen makes that row no taller; the list goes by the row's foot as it finds it.
   **To Material the room under a field goes down to the window's lower edge, whatever stays there.**
   So the list has the room above the field only where a list that tall does not fit under the field by that rule.
   Where it would fit there, Material would put it under the field, across the filters' foot, so the list has the room under the field.
   At 1280x800 the list is 327px tall and opens upward,
-  with its top 8.5px under that row's foot;
+  with its top 8px under that row's foot;
   at 1920x1080 it is 306px,
   under the field;
   on a phone 390px wide it is 331px,
