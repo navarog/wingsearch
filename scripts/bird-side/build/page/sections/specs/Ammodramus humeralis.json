@@ -1,0 +1,515 @@
+{
+ "bird": "Ammodramus humeralis",
+ "slug": "grassland-sparrow",
+ "name": "Grassland Sparrow",
+ "sources": {
+  "wikipedia": "Grassland_sparrow",
+  "wikidata": "Q3314713"
+ },
+ "why": [
+  "The lead is the hiding: of this bird’s ways the short article tells most plainly that it keeps out of sight and that it can be seen when it sings. Each part holds only what the article’s twenty sentences carry.",
+  "The map fills the eleven lands that one sentence names. A short article lets a page show few of Wikipedia’s own words; they are spent on those names, on the length and on two food words, and the height the bird lives at is told in a line."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The sparrow that hides",
+   "tiles": [
+    {
+     "line": {
+      "id": "hide1",
+      "say": "This sparrow keeps out of sight. It feeds down on the ground. When something disturbs it, it flits off into the plants.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "hide2",
+      "say": "One can be seen when it sings from a raised perch.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "13",
+        "unit": "cm",
+        "as": "about 13 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a sturdy sparrow. Its head is big and its tail short.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its legs are fairly long, but its wings are short.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Above, it is brownish-grey with black streaks. Underneath it is dull white, with a greyish or pinkish buff on the breast and sides.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A narrow white ring goes round the eye. One yellow spot sits on the lores, the patch between eye and bill, and another where the wing bends.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its usual home is the tall grassland of the savannah.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It lives on pasture and in cerrado as well.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It also lives on dry savannah, and on tropical or subtropical lowland grassland that is wet or flooded for part of the year.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It lives in lowlands and at heights that reach 1,100 metres. In southern Venezuela it possibly goes higher.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behavior/p1/s3",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behavior/p1/s3",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats seeds: grass seeds, and seeds of other kinds.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It eats small insects as well, especially in the breeding season.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "On the ground it builds a nest in the shape of a cup.",
+      "on": [
+       "wp:Behavior/p1/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Early in the morning and late in the evening it comes into the open to feed.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its song is thin and high: a string of sad-sounding phrases.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "VEN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Venezuela"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "GUY",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Guyana"
+     }
+    },
+    {
+     "area": "SUR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Suriname"
+     }
+    },
+    {
+     "area": "su-GUF",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "French Guiana"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Brazil"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Peru"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Bolivia"
+     }
+    },
+    {
+     "area": "PRY",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw9",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Paraguay"
+     }
+    },
+    {
+     "area": "URY",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw10",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Uruguay"
+     }
+    },
+    {
+     "area": "ARG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw11",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Argentina"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Each of the eleven lands is filled whole: the sentence names the lands and no part of any of them.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is native to South America.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Wikipedia’s article names eleven lands in its range: Venezuela, Colombia, Guyana, Suriname, French Guiana, Brazil, Peru, Bolivia, Paraguay, Uruguay and Argentina.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from one sentence of Wikipedia’s, which names eleven lands as the bird’s range; each is filled whole. The first line below says South America: the lands of that continent which the sentence does not name are left plain.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "mapw9",
+     "mapw10",
+     "mapw11",
+     "rng1",
+     "rng2"
+    ]
+   }
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The bird is common, and its range is very wide.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "No threat in particular is known for it.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The bird gets to its nest along a runway through the plants.",
+      "on": [
+       "wp:Behavior/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The yellow-browed sparrow looks similar, but has a face with more yellow and a voice that is quite different.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name is Ammodramus humeralis, and its family is the Passerellidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The greatest height it lives at, 1,100 m, as a figure with a bar.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "told in a line under Habitat instead: the article is short, and the few words of Wikipedia’s that the page may show are spent on the map’s names, the length and two food words"
+  },
+  {
+   "say": "How the song goes, written out in letters.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "this page writes no song out in letters; the line under Behaviour says in plain words what the song is like"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Grassland sparrow”, the revision of 6 December 2025: no sentence gives one. Wikidata, item Q3314713, revision 2557103733: no weight."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Grassland sparrow”, the revision of 6 December 2025: no sentence gives one. Wikidata, item Q3314713, revision 2557103733: no wingspan."
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "the number of eggs in a clutch.",
+   "looked": "Wikipedia, “Grassland sparrow”, the revision of 6 December 2025: no sentence says how many eggs are laid. Wikidata, item Q3314713, revision 2557103733: only a “litter size” of 3.5, a number with a fraction, which looks like a mean and is not shown as a count."
+  }
+ ],
+ "doubts": [
+  "Where it is native: one sentence of the article gives only the continent’s western half, and the next names lands on the Atlantic side too (Brazil, Uruguay, Argentina, the three small lands of the north-east). The page says South America and fills the lands that are named.",
+  "The map has eleven lands, more than a map from sentences usually takes. The sentence names each of them outright as part of the range, with no part, no end and no hedge, so none could be left out for a reason the article gives. The areas stand from north to south, not in the article’s order.",
+  "French Guiana is drawn as the area the map’s set has under that name (su-GUF).",
+  "South America as a whole is not filled: the article’s words for it are of one half of the continent, which is no area of the set, and the same paragraph gives the lands by name.",
+  "Southern Venezuela stands in the article only with a hedge, for a greater height; the line under Habitat keeps the hedge, and Venezuela is filled for the sentence that names it outright.",
+  "The height (1,100 m) is told in a line and not as a figure: with the eleven names of the legend, the length and the two food words the page already shows 17 of Wikipedia’s own words, which is all that 5% of this article allows.",
+  "Two sentences list habitats and do not list the same ones: the opening has dry savannah, pasture, and lowland grassland that is wet or flooded in some seasons; the body has tall grassland of the savannah, pasture and cerrado. Habitat shows both.",
+  "The article puts one word about the bird’s hiding ways in quotation marks, and writes the song out in letters inside quotation marks. The page says both things in its own words and shows no block of either sentence.",
+  "Wikidata gives a “litter size” of 3.5 with a reference. A count with a fraction is by its look a mean and the item does not say so: it is not shown, and the note on the clutch says so.",
+  "The game card’s data has a wingspan (21 cm); a page shows only the card’s nest type, so the wingspan stands as not found.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article states the same status and names no year in its sentence.",
+  "Its names: the article gives nothing on names beyond the scientific name and the family; the part holds that one line."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s2",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

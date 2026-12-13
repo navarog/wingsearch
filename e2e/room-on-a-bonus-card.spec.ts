@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
-import { test, expect } from './fixtures'
+import { closeFilters, test, expect } from './fixtures'
 import { goOnTo, shows } from './open-page'
 import {
   atRest, BONUS, Drawn, factsOf, inLanguage, judge, LANGUAGES, linesOf, OWN_CARD, readCards, ROW_CARDS, showBonusCard, STRIP_CARDS, TILES,
@@ -162,6 +162,9 @@ for (const language of LANGUAGES) {
 
       await page.goto('./?kind=bonus')
       await inLanguage(page, language)
+      // The list is read across the page, as it was read when the record of the English conditions was
+      // made: in a wide window the filters stand beside the list when the page opens, and are hidden first.
+      await closeFilters(page)
       // The list draws 18 cards and the next 18 when its end comes into view.
       await expect(async () => {
         await page.evaluate(() => scrollTo(0, document.documentElement.scrollHeight))

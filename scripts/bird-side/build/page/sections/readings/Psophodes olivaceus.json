@@ -1,0 +1,726 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "First comes one long, drawn-out note, then a crack like a whip’s, then a few notes more. The bird’s common name comes from that crack.",
+   "key_sha256": "575e5d65fb626557873cbfc5b2aec3d931740ec7c5b78ed475d1926f727cde07",
+   "note": "The grounds say 'a long note […]', and the line keeps all three parts and the name's source.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually two birds make the call together, as a duet. The male sings the long note and the crack, and the female adds the notes that follow.",
+   "key_sha256": "a5d5699899eb72c0d392deb637e9e551811502d513dea56f7c0b9bd05a4f0220",
+   "note": "The grounds say 'usually a duet […]'. The line keeps 'usually' and the split between the sexes.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males sound much the same all over the bird’s range. The females’ notes are reported to differ a great deal.",
+   "key_sha256": "34415eefad737b29ff8c2e9b245407adfa6f223952095363282a718299640bdb",
+   "note": "The grounds say 'male calls are […]' and 'a high degree […]'. The line keeps the hedge 'reported'.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls the bird renowned for its singular note: loud and full, and ending sharply like a whip being cracked.",
+   "key_sha256": "950693f85d95e69606927b4d3ad1eb124a1a0911f736d3624e661c0baab97ca2",
+   "note": "The grounds are Gould's Handbook, 1865, which has 'so renowned for the singularity of its note' and 'loud full note ending sharply like the cracking of a whip'. The kind of source and the year match.",
+   "rests_on": [
+    "voice1",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "About how long: 26–30 cm",
+   "key_sha256": "c0ad08e27d068fcce22aeb364e7cabea077ad4640640f5607d5a03745f1e3a8b",
+   "note": "The sentence gives 'some 26–30 cm ... in length'. 'About' renders 'some', and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "About how heavy: 47–72 g",
+   "key_sha256": "01c24beb34a1acc893288a7a9a60f781ec66cf6e8000b27361ac048865f73b29",
+   "note": "The sentence gives 'some ... 47–72 grams ... in weight'. The hedge 'some' carries over to this figure, and 'about' renders it.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A slim, olive-green bird whose head and breast are black. On its head is a small black crest, and on its cheek a white patch.",
+   "key_sha256": "aed0954aa8dbe5d42a9069ebe2cdc29624964eb640c61a3bf209bbf0fbf74532",
+   "note": "The grounds give 'slim', 'olive green with […]' and 'a small black […]', which is all the line says.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its belly is paler. The tail is long and dark olive green, with white at the tip.",
+   "key_sha256": "16b83c23c6ffff4b206a995c6110a8f5e608277b36a00a16f813f77a62706b15",
+   "note": "The grounds say 'a paler abdomen […]', which matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two sexes wear much the same feathers, but the male is a little larger.",
+   "key_sha256": "b7bab5aecd9e1488b21590e085e08fd0fe74f3f577204d217d7aed7720ec93d3",
+   "note": "The grounds say 'similar in plumage' and 'The male is […]'. The line's 'much the same' and 'a little larger' do not go beyond these.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is wet temperate forest, rainforest as well as wet sclerophyll forest, and generally it is close to water.",
+   "key_sha256": "d33415eeace93936a75491cfb24bdb28712ed91f8b4804838da188edd2178d79",
+   "note": "The grounds say 'wet temperate forests […]'. The line keeps the hedge 'generally'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book found it only in dense brushes, where it generally keeps in the midst of the densest foliage and among the thickest climbing plants.",
+   "key_sha256": "31cdf0353f64fac4007dad4999d952b6f45aaf360d27b9ce21d38f6b4f81bc5c",
+   "note": "Gould 1865 says it \"is to be found only in dense brushes\" and \"generally keeps in the midst of the densest foliage and among the thickest climbing plants\". The line keeps both the \"only\" and the \"generally\".",
+   "rests_on": [
+    "habits1",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats insects, which it gets out of the leaf litter on the ground of the forest.",
+   "key_sha256": "a8ba668e80bffacb4ebb8e5042de9000770f72ed24546402bf86d4faf5edd67b",
+   "note": "The grounds say \"insectivorous, recovering insects […]\", which the line restates.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book tells how: it scratches up the leaves and turns over small stones, and gets almost all its food from the ground.",
+   "key_sha256": "f6cba720f40b8ea29c544759cd05c635ccf8ea87f0c18ec5990b454f05ca7754",
+   "note": "Gould 1865 says its food is \"obtained almost entirely from the ground\" and \"sought for by scratching up the leaves and turning over the small stones\". The line keeps the hedge \"almost\".",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "311afb5cee077fd9657e5b9cb07bfd05a8306a0d98421a9a8101e210f3d26eb2",
+   "note": "The grounds say \"A clutch of […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "nest-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high the nest sits: under 3–4 m",
+   "key_sha256": "163dabe980e3f19659d32a51436dd5fd9eed5a3309b014497767d39b89dab08c",
+   "note": "The nest is \"located in shrubs […] … above the ground\". The figure, unit, span and \"less than\" all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "care-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Care for fledged young: 6 weeks",
+   "key_sha256": "01ffd6f25b815218c3f70532fcda5d121238b78fbf94c09d8e6597e2394e1204",
+   "note": "The male takes \"a more active […]\". The figure is the care of fledged young, though the sentence ties it chiefly to the male.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a loose bowl of sticks and twigs, lined with softer stuff such as grass, in a shrub or a tree.",
+   "key_sha256": "c6494c19d0396936ca68668f3161c2d0d85b0363bada5d5bb40177af2d2d3cd7",
+   "note": "The grounds say \"a loosely built […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding starts late in winter and lasts through spring; there may be several broods in the long season.",
+   "key_sha256": "79745104fef589edbbb74861d4da74982af3cc1d146f0d3efebe762444e2fdee",
+   "note": "The grounds say \"Breeding occurs from […]\" and \"Several broods may […]\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg is pale blue, spotted and splotched with a blackish colour, and measures 28 by 20 mm.",
+   "key_sha256": "065cbfcce31a4bc227df3585d89d4fe9fd69814b60b984d7cd6a16b95ecdc1ba",
+   "note": "The grounds say \"pale blue with […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book had eggs that were greenish white, sparingly dotted with black and greyish black.",
+   "key_sha256": "ade76a2f3abc9c2dc85b3ba419db13d68bb7c58ee2f159a77332d4dace333b5d",
+   "note": "Gould 1865 describes eggs sent to him as \"greenish white, sparingly dotted with black and greyish black\". \"Had eggs\" loosely means the book describes eggs it was sent.",
+   "rests_on": [
+    "eggs1"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs and keeps the nestlings warm. The male helps to feed them, and does more once the young have left the nest.",
+   "key_sha256": "ea424c85ad491997f8c6c8505f4e745ba70ba56c9e0f078694b45b898e5d8c9a",
+   "note": "Grounds: 'The female incubates […]'. The line leaves out the 6 weeks, which is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is generally a shy bird. People hear it far more often than they see it.",
+   "key_sha256": "12bf2d9d84c68606e67f82a47e4fce9ebf7017a1d41042b9dda5c285954ddd06",
+   "note": "Grounds: 'generally shy, and […]'. The hedge 'generally' is kept.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Early morning is when it calls most. It calls through the day as well, a little more around noon and at sunset.",
+   "key_sha256": "3bcca6e45260340a8786d84af63e7a1bda12062bb6837b4d7f0b89eda972e801",
+   "note": "Grounds: 'most frequent in […]'. 'A little more' fairly renders 'small peaks'.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All three states are filled whole, though the sources name parts of them. The brushes and the mountain range that the book names are not drawn; “About this map” lists them.",
+   "key_sha256": "2e5ba5dbbff9fd2646456a01d95d0542c3f68de9ebcec327386ae224a23eef42",
+   "note": "The legend fills New South Wales, Victoria and Queensland, while the sources name 'many parts of New South Wales', 'eastern Victoria' and 'central Queensland'. The brushes at Maitland, Manning, Illawarra and the cedar-brushes of the Liverpool range appear under 'Named in the book, not drawn'. The grounds do not show the heading 'About this map' itself.",
+   "rests_on": [
+    "voice1",
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is native to Australia’s east coast. Its range begins in the east of Victoria and runs north as far as the middle of Queensland.",
+   "key_sha256": "a132086978791d57b16bfbfd2b2ac8e6df39bca89a7680fe9b415c748eb001de",
+   "note": "Grounds: 'native to the […]' and 'from eastern Victoria […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North Queensland’s wet tropics, between Cooktown and Townsville, are home to a northern race. Some know it as the northern whipbird.",
+   "key_sha256": "efe49fa12ba5ed1f33458cd7009d73b4d40d1698136375382bb30a315a3d09db",
+   "note": "Grounds: 'A northern race […]'. 'Some know it' renders 'sometimes known'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book knew it from New South Wales alone: the bird, it says, appears to be confined to that part of Australia.",
+   "key_sha256": "383500e0d812f985271ebdeac53c6dff963034f9df9bc66f0f3b877a5a5b7629",
+   "note": "Grounds: Gould, Handbook, 1865, 'to which portion of the Australian continent it appears to be confined'. The line keeps the hedge 'appears', and the source is a book of 1865 as stated.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At least one study found that it is a specialist in its choice of habitat, and that urbanisation, the growth of towns, threatens it.",
+   "key_sha256": "34604bd4eaac8420c9a43a593c8fc62fcf6446a8a3c4e571fc45ed693a9df49c",
+   "note": "Grounds: 'At least one […]'. The hedge 'at least one study' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1865 found it very abundant in many parts of New South Wales.",
+   "key_sha256": "99adcb2753d497330238360d1a5c688c180f961381644f3ccafdd5e43375f13f",
+   "note": "Grounds: Gould 1865, 'very abundant in many parts of New South Wales'.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is in the movies. Many films use recorded samples of it, The Dark Crystal (1982) and Bush Christmas (1983) among them.",
+   "key_sha256": "cc662407b8a89b680b0bbd346b128f2e58aeea05f661cc895459ea1b7609a27e",
+   "note": "Grounds: 'The call samples […])'. The years match.",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On some of its eggs an 1865 book saw marks like writing: commas, small slanting dashes and “crooked Hebrew-like characters”.",
+   "key_sha256": "a8b3619e52bb4b10cf6f5ae28fd737d0be1a68e311a4453040cb933d6deece56",
+   "note": "Gould 1865 p. 314: \"In some specimens the markings assume the form of commas, small oblique dashes, and crooked Hebrew-like characters\". The comparison with \"the eggs of the Buntings\" shows the specimens are eggs, and \"marks like writing\" is a plain gloss of these words.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1801 John Latham described it twice by mistake, as two different species: working from early colonial pictures, he named a white-cheeked crow and a coachwhip flycatcher.",
+   "key_sha256": "b47b7e8ee30927dea8dce9d99040ae95616480d51a7cd314e7f94e7f708e0b1b",
+   "note": "\"mistakenly described by […]\" carries every part of the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two names became common for it: stockwhip bird and coachwhip bird.",
+   "key_sha256": "bfb2035da09707a201a758d5cce29013924c2e73709118113d99685172dd2797",
+   "note": "\"The bird became […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book heads its account “Coach-whip-bird”, under the scientific name Psophodes crepitans.",
+   "key_sha256": "783f063a67d5acbe70ecca41bfda4fe6865bd3c531e517bc0a03954dd92ad6c8",
+   "note": "Gould 1865 p. 312: \"Sp. 182. PSOPHODES CREPITANS, Vig. and Horsf. Coach-whip-bird.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Djou is an Aboriginal word for the bird, recorded by John Gould. It comes from the Hunter Region, a part of New South Wales.",
+   "key_sha256": "0489fbae9124ec1ab4688a821d019c30d6661b63b4d1fba17b34f28710263d0b",
+   "note": "\"John Gould recorded […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus name, Psophodes, was made from a Greek word that means “noisy”. Its species name, olivaceus, comes from its olive colour.",
+   "key_sha256": "0386b51cf8d932a3cdc83bd85f9bd667e08ff291e5a4a91dcf060329e353f7c8",
+   "note": "\"Its specific name […] ... genus Psophodes ... derived from the […]'\"; the second ground gives the name Psophodes olivaceus.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Eastern whipbird”, the revision of 17 November 2026: no sentence gives one. Wikidata, item Q898027, as it stood on 15 November 2026: no wingspan. Gould, 1865, vol. 1, pp. 312–314: the passages in hand give no spread of the wings.",
+   "key_sha256": "c70e748b979566d961ec768acec71d0d4b3a08e7f0a4ed5f2a344c90a7449db3",
+   "note": "The article gives only a length (26–30 cm), a weight and egg size, and no wingspan anywhere, box included. Wikidata has no P2050, and Gould's passages give no spread of the wings."
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first row is Wikipedia’s span. The other two are Wikidata’s weights.",
+   "key_sha256": "d4e48190def26b4d40ecffb7b424e895b26c3157dd76b0eff3b47e1519bd654b",
+   "note": "Row 1, \"47–72 g\", is the weight range from Wikipedia's \"47–72 grams ... in weight\"; \"span\" here means a range. Rows 2 and 3 are Wikidata's P2067 masses of 68 g (male) and 57 g (female).",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, the word of an 1865 book.",
+   "key_sha256": "a76a2c350f3a1b3e0816411ad97d101b8aaab35f45f0a11f6ca380d5489a2346",
+   "note": "Gould 1865 p. 313: \"The food consists of insects of various kinds\". The picture is a scarab beetle, held as a stand-in for that word.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “those at Maitland, Manning, Illawarra”, and the map does not draw it: places the book names for their brushes; no area of the map’s set has any of these names.",
+   "key_sha256": "29cfc9755a2ad5820d1202f51206d34bbb0f1a9cc2183852744f89a844beb6f9",
+   "note": "Gould: \"dense brushes, such as those at Maitland, Manning, Illawarra\" names these places as examples of brushes. They are localities; the map's set is not among the grounds, but no area-sized land is named in these words.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the cedar-brushes of the Liverpool range”, and the map does not draw it: a range of mountains, not a land; no area of the map’s set has that name.",
+   "key_sha256": "fbc4d89c04df15e0f201c189f6d7b954f56a499e632adaf21170f2dff17b8ccb",
+   "note": "The book's words are \"the cedar-brushes of the Liverpool range\". That is a range of mountains, so the map rightly does not draw it.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to which portion of the Australian continent it appears to be confined”, and the map does not draw it: the book names the continent only to say that the bird appears to keep to one portion of it, New South Wales, which is filled.",
+   "key_sha256": "2126e0493156f230bf6bc4a92fbf39ff3b661871c882b9e1e70585d0307e7ebe",
+   "note": "The book says \"to which portion of the Australian continent it appears to be confined\" of New South Wales. The line keeps the hedge \"appears\", and New South Wales is filled.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "New South Wales is filled from a book of 1865, Victoria and Queensland for a sentence of Wikipedia’s. The sources name parts: “many parts” of the first, the east of the second, the middle and the wet tropics of the north of the third. Australia is not filled whole: the sources name its east coast and these three states.",
+   "key_sha256": "8296ff3b4bad5559ef5acb454f4839feca619a47a7d072de3ae867e6a900497b",
+   "note": "The book says \"many parts of New South Wales\". Wikipedia says \"from eastern Victoria […]\" and \"native to the […]\". The line's account of the named parts and of Australia not being filled whole matches these.",
+   "rests_on": [
+    "voice1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “many parts of New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "82688f09bcbba4154dce338ddb827fc209484e1376c4947c4aaa161a3edc5174",
+   "note": "The book says the bird is \"very abundant in many parts of New South Wales\", which means it is found there. The book means only parts of the state, which is no fault under the rule.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Victoria” is filled and listed under “Lives”, for these words of Wikipedia’s: “Victoria”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ebe679aedddc50279b116ee93f1ea3679035e21a47a87bcc038afbda3a518612",
+   "note": "Wikipedia's words \"It occurs from […]\" say the bird lives in a part of Victoria. That carries the fill under the stated clause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Queensland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Queensland”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "096a879440df803e8e46655a8af0a279fa11f4f78bd2485c2a44d8c8dc4ccc71",
+   "note": "\"North through to […]\" says the range runs into Queensland as far as its middle, so the bird occurs in part of Queensland. The words are not only a bare limit.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whip-crack call",
+   "key_sha256": "2d4a3828d6e52bca116d6c213cc998d3a735d3583ae8cd43c22da219e7571dc5",
+   "note": "The part stands over \"a long note […] the 1865 book's \"renowned for the singularity of its note\". The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s5",
+    "voice1",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male",
+   "key_sha256": "285e089a9a828672fd32071c4f139c1f34994b3dbbf48edc7a3d5d8bd1427cc6",
+   "note": "Wikidata gives \"mass: 68 gram; sex or gender: male organism; role: adult weight\", which is a grown male.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female",
+   "key_sha256": "ea26d3ea4dc9618fb18180bc91e06116e838a930c913f2ed46907c69efb7c9e2",
+   "note": "Wikidata gives \"mass: 57 gram; sex or gender: female organism; role: adult weight\", which is a grown female.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "147f0839a1157044e60ab7b11c7c18bf121af4333374f3f7d89e855c01e08971",
+   "note": "What stands under the title is length (26–30 cm), weight (47–72 g, 68 g, 57 g) and plumage. All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:lead/p1/s5",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book:",
+   "key_sha256": "dd184013b7ce3b582d278277da018863100f177eccdcb505129b7adb90bd77f7",
+   "note": "The grounds cite John Gould, Handbook to the Birds of Australia, vol. 1, 1865, so the label names the right kind of source and year. What stands under it, \"said to lay two\", keeps the book's hedge \"(which is said to lay two)\".",
+   "rests_on": [
+    "eggs1"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the label claims only what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Psophodes olivaceus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "New South Wales is filled from a book of 1865, Victoria and Queensland for a sentence of Wikipedia’s. The sources name parts: “many parts” of the first, the east of the second, the middle of the third and its wet tropics in the north, where Cooktown and Townsville lie. Australia is not filled whole: the sources name its east coast and these three states.",
+   "key_sha256": "0775587174dae6752abd001c3a292a7e6138cc246920de2dba7c5c918bd03452",
+   "note": "Gould 1865 says “very abundant in many parts of New South Wales”, and Wikipedia says “from eastern Victoria […]” and “wet tropics of […]”, so the named parts match. The map's legend lists only these three states, and the article says “east coast of Australia”, so the line is right that Australia is not filled whole.",
+   "rests_on": [
+    "voice1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "voice1"
+   ]
+  }
+ ]
+}

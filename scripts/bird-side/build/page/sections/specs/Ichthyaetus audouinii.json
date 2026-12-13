@@ -1,0 +1,448 @@
+{
+ "bird": "Ichthyaetus audouinii",
+ "slug": "audouins-gull",
+ "name": "Audouin's Gull",
+ "sources": {
+  "wikipedia": "Audouin%27s_gull",
+  "wikidata": "Q519583",
+  "wikidata_status": "Q25676648"
+ },
+ "why": [
+  "The lead is how rare the gull is: the article’s one story with numbers is the low count of the late 1960s and the larger count that came with new colonies, so the two counts stand on one ruler there, beside an 1837 book that found the bird extremely local.",
+  "The article is short and the book gives four passages, so every part is brief. The map fills only the Iberian Peninsula, the one land of the map’s set that a sentence gives the bird; the book’s guess about Africa is told in a line and not drawn."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A rare gull",
+   "tiles": [
+    {
+     "line": {
+      "id": "rare1",
+      "say": "Few gulls in the world were as rare as this one was during the late 1960s.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The late 1960s",
+        "stat": {
+         "id": "pairs-1960s",
+         "fig": "1,000",
+         "unit": "pairs",
+         "as": "1,000 pairs",
+         "on": [
+          "wp:lead/p3/s1"
+         ]
+        }
+       },
+       {
+        "label": "Still rare",
+        "other": true,
+        "stat": {
+         "id": "pairs-later",
+         "fig": "10,000",
+         "unit": "pairs",
+         "as": "about 10,000 pairs",
+         "on": [
+          "wp:lead/p3/s2"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rare2",
+      "say": "Since then it has founded new colonies, but it is still rare.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:lead/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rare3",
+      "say": "An 1837 book called it extremely local. Its author had looked through many foreign collections and had never seen it in one.",
+      "on": [
+       "local1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a large gull, though an adult looks like a European herring gull, only smaller.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p5/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The clearest differences are the white tips of its primary wing feathers and its bill, which is red, short and stubby.",
+      "on": [
+       "wp:lead/p5/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "An 1837 book describes it: head, neck, underside and tail pure white; mantle and wings pale silvery grey; primaries black with white tips; a red bill crossed near the tip by two black stripes.",
+      "on": [
+       "look1"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Leg colour: red in that book, grey-green in Wikipedia’s article.",
+      "on": [
+       "look1",
+       "wp:lead/p5/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "plum1",
+      "say": "A young bird needs four years to get its adult plumage.",
+      "on": [
+       "wp:lead/p5/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "anage-weight",
+      "ds": "weight"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is a bird of the coast and the open sea, and strictly so, because fish are its food.",
+      "on": [
+       "wp:lead/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Small islands are where it breeds.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats fish above all: it is a specialist. Many large gulls scavenge; this one rarely does.",
+      "on": [
+       "wp:lead/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "2–3 eggs",
+        "on": [
+         "wp:lead/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is on the ground, and there it lays its eggs.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "It breeds in a colony with others, or alone.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It will feed by night, often far out at sea.",
+      "on": [
+       "wp:lead/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Close in to beaches it patrols slowly as well.",
+      "on": [
+       "wp:lead/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habits1",
+       "from": "those of the Mediterranean",
+       "to": "those of the Mediterranean"
+      },
+      "why": "the coasts of a sea, not a land; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habits1",
+       "from": "the whole of the coasts of Northern and Western Africa",
+       "to": "the whole of the coasts of Northern and Western Africa"
+      },
+      "why": "the book only supposes it, as probable; a guess is not drawn"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The 1837 book gives the map no land to fill: it speaks of the Mediterranean’s coasts, and of the coasts of Northern and Western Africa only as a probable guess. The main part of Spain and the main part of Portugal are filled right across, without their islands, though the gull is strictly a bird of the coast.",
+    "on": [
+     "habits1",
+     "wp:lead/p1/s1",
+     "wp:lead/p4/s1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found nowhere but the Mediterranean, the Iberian Peninsula and Saharan Africa’s western coast.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1837 book thought it probable that, besides the Mediterranean’s coasts, the whole of the coasts of Northern and Western Africa was its native home.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It seldom wanders from where it breeds. Still, May 2003 brought one record in England and one in the Netherlands, and a bird stayed in Trinidad from December 2016 until April 2017.",
+      "on": [
+       "wp:lead/p6/s1"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map fills the main parts of Spain and Portugal for the Iberian Peninsula, which a sentence of Wikipedia’s names. The Mediterranean and Saharan Africa’s coast, named in the first line below, are no lands the map can fill, and the 1837 book’s guess about Africa’s coasts is not drawn. England, the Netherlands and Trinidad stay plain: only stray birds were recorded there.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "su-ESX",
+      "su-PRX"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "the Iberian Peninsula"
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "AEWA, an agreement to conserve the migratory waterbirds of Africa and Eurasia, applies to this gull.",
+      "on": [
+       "wp:lead/p7/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "anage-life",
+      "ds": "life"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Now and then, patrolling close to a beach, it lets its legs hang down to add drag.",
+      "on": [
+       "wp:lead/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is named after Jean Victoire Audouin, a French naturalist: both its English name and the second word of its scientific name honour him.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The first word, its genus name, joins two Ancient Greek words: one for fish, one for eagle.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "By tradition it was put in the genus Larus, as many gulls were.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1837 book also prints the name La Mouette d’Audouin over its account.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The 1837 book’s plate shows a male in summer plumage, nearly as large as life.",
+   "on": [
+    "plate1"
+   ],
+   "why": "the page shows no plate, so the line would describe a picture the reader cannot see"
+  },
+  {
+   "say": "Wikidata gives a mass of 67 gram, marked as a birth weight.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "a hatchling’s weight; the adult weight of the data set tells a reader more, and the two may not stand side by side"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Audouin's gull”, the revision of 19 June 2026: no sentence gives one. Wikidata: the one wingspan it holds for this bird has a handbook as its only source, and this page does not show it. Gould, 1837, the heading and the four passages in hand: no measure."
+  }
+ ],
+ "doubts": [
+  "The legs: the article has them grey-green, the 1837 book red. One line shows both, each with its source.",
+  "Plumage and maturity: the article gives four years for the adult plumage, the data set (AnAge) maturity at three years. The page keeps the article’s line; the data set’s line of maturity was asked for and may not stand beside it, since it cannot be told whether the two state one thing.",
+  "The map, the Iberian Peninsula: no area of the map’s set has that name. It is drawn as the two lands that make it up, each as its main part (Spain, Portugal), as a land the opening sentence gives the bird. The words can also be read as the western coast of the peninsula alone; then the two lands are filled whole for a part of them. For a decision by whoever decides on maps.",
+  "The map, the Mediterranean and the coast of Saharan Africa: the opening sentence names them, and no area of the map’s set has those names; they stay in the first line of the Range.",
+  "The map, the 1837 book: Northern Africa and Western Africa are areas of the set, but the book only thinks it probable that their coasts are the bird’s home. Nothing is filled for a guess.",
+  "England, the Netherlands and Trinidad are named for stray birds only (one record each, and one bird that stayed some months): not filled.",
+  "Wikidata’s mass (67 gram) is marked as a birth weight and is not shown; the adult weight is the data set’s. Wikidata’s litter size (2.49) has a fraction and is not shown; the clutch is the article’s.",
+  "Wikidata’s wingspan and its days on the eggs name as their only source a handbook that this site links and never copies: neither is shown.",
+  "The larger count of pairs has no year in the article; its row on the ruler is named for what the same sentence says of the bird beside the count, that it is still rare."
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines of capitals: 'PERICROCOTUS PEREGRINUS.' and '(THE LITTLE MINIVET.)'.",
+   "words": "PERICROCOTUS PEREGRINUS. (THE LITTLE MINIVET.)"
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "Small type; all words, hyphens ('ear-coverts', 'tail-feathers', 'tail-coverts', 'flame-red', 'orange-red', 'under tail- and under wing-coverts'), the brackets and the semicolons read as in the words.",
+   "words": "Forehead and head above, hind neck, and back dark ashy; lores, face, ear-coverts, chin and throat, wings, and three central pairs of tail-feathers, with the bases of the remainder, black; upper tail-coverts, a band across the secondaries, and all the primaries but the first four (in all specimens I have seen), breast, and flanks flame-red or scarlet, palest on the wings; two outer rectrices on each side and a terminal spot on the next pair orange-red; abdomen yellowish red, blending into the scarlet of the breast; under tail- and under wing-coverts yellowish red; thighs blackish."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "'Distribution.—The' with the dash closed up, as in the words.",
+   "words": "Distribution.—The Little Minivet is generally diffused throughout Ceylon, but it is more numerous in the northern half, from Colombo to Jaffna, than to the south of the former place."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "It may often be seen in the cinnamon-gardens and in the adjacent cultivated, though woody, country."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "In the damper portions of the south-west of the island it is not so frequent."
+  },
+  "range6-1": {
+   "same": true,
+   "words": "On the continent this bird enjoys a more extended range than any of its congeners."
+  },
+  "habitat4-1": {
+   "same": true,
+   "note": "'Habits.—This' with the dash closed up, as in the words.",
+   "words": "Habits.—This pretty little bird frequents a variety of open situations, but does not like the interior of heavy forests."
+  },
+  "habitat5-1": {
+   "same": true,
+   "words": "It is found in the compounds about native villages, among isolated groves, in bushy jungle dotted with large trees, in woods surrounding paddy-fields, and in forest near the edges of tanks and rivers."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'tsetze, tsetze,' in italics, no accent.",
+   "words": "It associates in small parties, which often consist of several females in company with one male, the whole uttering a weak sibilant note resembling the syllables tsetze, tsetze, and moving on in the pursuit of insects from one tree to another."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "'some-times' divided at the line end.",
+   "words": "It may sometimes be seen in company with the preceding species, and often launches out into the air to capture a passing insect."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'Nidification.—I' with the dash closed up, as in the words.",
+   "words": "Nidification.—I have reason to believe that this bird breeds in the Western Province in May and June, but I was never fortunate enough to obtain its nest."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "In India it nests during the months of June, July, and August."
+  }
+ }
+}

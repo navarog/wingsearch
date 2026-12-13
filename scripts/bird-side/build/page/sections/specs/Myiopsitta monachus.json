@@ -1,0 +1,917 @@
+{
+ "bird": "Myiopsitta monachus",
+ "slug": "monk-parakeet",
+ "name": "Monk Parakeet",
+ "sources": {
+  "wikipedia": "Monk_parakeet",
+  "wikidata": "Q724987"
+ },
+ "why": [
+  "The lead is the nest: Wikipedia’s article sets this bird and one relative apart from all other parrots for their big nests built in the open, and the account in the 1888–89 book is nearly all about those nests, how they grow and who lives in them. The packet sets no figure of the book for this bird, so the lead shows two of the book’s own measures of a nest in large words.",
+  "Where the sources give numbers they are drawn: the length against the spread wings and the book’s length, two counts of feral birds in cities, and the short life in the wild against the long one in captivity. The map shows the native lands only; the story of the birds that people carried abroad is told in lines and figures under it."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The great nest of twigs",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Among parrots, only the monk parakeet, the cliff parakeet and some of the African lovebirds build nests. And only the first two build large ones out in the open, in trees or on things people have made, instead of using holes in trees.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "What some nests came to weigh, in a book of 1888–89",
+       "stat": {
+        "id": "ton",
+        "word": "size2",
+        "from": "a quarter of a ton",
+        "to": "a quarter of a ton"
+       }
+      },
+      {
+       "kicker": "Most pairs in one nest, in the same book",
+       "stat": {
+        "id": "dozen",
+        "word": "nest11",
+        "from": "a dozen",
+        "to": "a dozen"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The book of 1888–89 tells how such a nest grows. A new one, made of nothing but thorny twigs, has two chambers and one pair of birds. Then nest after nest is added to it.",
+      "on": [
+       "nest7",
+       "nest8",
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In the wild a shared nest can get as big as a small car. Each pair has an “apartment” of its own in it, with its own entrance.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1",
+       "wp:Behaviour_and_ecology/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Average length, nominate subspecies",
+        "stat": {
+         "id": "len",
+         "fig": "29",
+         "unit": "cm",
+         "as": "29 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Wingspan, nominate subspecies",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "48",
+         "unit": "cm",
+         "as": "48-centimetre",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Length in a book of 1888–89",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      ],
+      "note": "Wikipedia’s two figures are for the nominate subspecies. The book’s 27.9 cm is its 11·0 inches, said in centimetres."
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Weight, nominate subspecies",
+       "stat": {
+        "id": "weight",
+        "fig": "95–120",
+        "unit": "g",
+        "as": "95–120 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "This parrot is small to medium in size and bright green above. Pale grey with darker scallop marks covers the breast and the forehead; the rest of its underside is yellow to very light green.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Wikipedia’s article gives it an orange bill and a long tail that tapers. The book of 1888–89 calls the bill whitish.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7",
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sex1",
+      "say": "Females tend to come out smaller, by 5–10%. Even so, only a DNA test or a feather test tells the sexes apart reliably.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Few parrots live in the temperate zone. This one does, and it is able to survive cold climates.",
+      "on": [
+       "wp:Invasive_species/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "One reason given is its habit of nesting on electrical equipment that is warm. Such nests can also be a serious fire risk.",
+      "on": [
+       "wp:Invasive_species/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A book of 1888–89 tells of a large colony living in “Tala woods” on the Atlantic coast, and has those woods described as full of the birds’ nests.",
+      "on": [
+       "habitat1",
+       "nest3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "Cherries stand for “fruits” and a beetle stands for “insects”. The three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mainly plants. Most of its food is grains, seeds, fruits and vegetables; it also eats such things as insects and worms.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "A book of 1888–89 says that in summer and autumn the birds fed chiefly on thistles. First they cut the flower to pieces to get at its green kernel; later they ate the seed that had fallen to the ground.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It is among the birds that do the most damage to crops, in its South American home and in the places where people brought it alike.",
+      "on": [
+       "wp:Behaviour_and_ecology/p6/s1"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "In Brazil, Uruguay and Argentina people see it as a major farm pest. Charles Darwin was one of those who noted this.",
+      "on": [
+       "wp:Native_distribution/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–11",
+        "unit": "eggs",
+        "as": "1–11 white eggs",
+        "on": [
+         "wp:Behaviour_and_ecology/p3/s1"
+        ]
+       },
+       "also": {
+        "label": "A book of 1888–89 says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest14",
+         "from": "as many as seven or eight eggs",
+         "to": "as many as seven or eight eggs"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The book of 1888–89 has the nest hang from the end of a branch, firmly woven onto it. The chamber for the eggs has no lining, not even in the breeding season.",
+      "on": [
+       "nest6",
+       "nest8"
+      ]
+     },
+     "more": {
+      "id": "anage-incubation",
+      "ds": "incubation"
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female sits on the eggs without a break. The male brings her food all that time.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The same book has the breeding season begin about November 1 and calls the eggs dull white, long and very thin-shelled.",
+      "on": [
+       "nest14"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "help1",
+      "say": "A pair occasionally has helpers, often its own grown young, which help feed the chicks. For a parrot that is unusual.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "anage-clutches",
+      "ds": "clutches"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a sociable bird and often breeds in colonies. Still, pairs or single birds that nest away from a colony are not uncommon.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1",
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call1",
+      "say": "Its call is throaty and loud, and it screeches too.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "scene",
+      "say": "A book of 1888–89 calls it lively, restless, shrill-voiced and very noisy. When someone walked into a wood full of nests, it says, the chatter stopped at once; then came a whirr of wings and a burst of screams that carried the alarm through the woods.",
+      "on": [
+       "nest1",
+       "nest3",
+       "nest4"
+      ]
+     },
+     "more": {
+      "id": "fly1",
+      "say": "Its flight, the book says, is rapid, with quick flutters of wings that never seem to rise to the level of the body.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "talk1",
+      "say": "Wikipedia’s article calls monk parakeets highly intelligent. As pets they routinely learn words and phrases by the score.",
+      "on": [
+       "wp:As_pets/p1/s1",
+       "wp:As_pets/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "talk1b",
+      "say": "The 1888–89 book found that it cannot learn to speak as distinctly as some larger parrots, and was sure all the same that it shares in the intelligence of the order of birds it belongs to.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "PRY",
+       "URY",
+       "ARG"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "Paraguay, Uruguay, and Argentina",
+       "to": "Paraguay, Uruguay, and Argentina"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest2",
+       "from": "In Buenos Ayres",
+       "to": "In Buenos Ayres"
+      },
+      "why": "the book gives only the name and does not say what kind of place it is, and the page takes it for no land of its map"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "near Cape San Antonio, on the Atlantic coast",
+       "to": "near Cape San Antonio, on the Atlantic coast"
+      },
+      "why": "a cape and a coast, not a land; no area of the map’s set has either name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Paraguay, Uruguay and Argentina are each filled whole, as the book’s line of the range names them. “About this map” lists two places the book names that are not drawn: “Buenos Ayres” and Cape San Antonio.",
+    "on": [
+     "range3",
+     "nest2",
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Brazil/p1/s2",
+      "from": "Brazil"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Paraguay, Uruguay and Argentina are filled from a book of 1888–89 and Brazil for a sentence of Wikipedia’s; no other land of South America is filled. Brazil is filled whole, though the bird’s first range there was only the southwest and the far south. Spain, the United States with Florida, and the rest of Europe and North America are not filled: the book does not name them, and the lines below tell of feral birds there, not of the native range. The book’s “Buenos Ayres” and Cape San Antonio have no area on the map.",
+    "of": [
+     "map1",
+     "mapw1",
+     "nd1",
+     "nd2",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It comes from South America, from the parts with a temperate to subtropical climate.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In Brazil it was at first found only in the southwest and the far south. Lately it has spread there; the birds of downtown Rio de Janeiro, far from the old range, most probably began with escaped pets.",
+      "on": [
+       "wp:Brazil/p1/s1",
+       "wp:Brazil/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "From the 1960s into the 1980s, thousands came to the United States as pets, and many escaped or were set free on purpose. Now populations that keep themselves going live wild in many places, mostly in parts of North America and Europe with a climate like that of its home.",
+      "on": [
+       "wp:United_States/p1/s1",
+       "wp:United_States/p1/s2",
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Of Europe’s feral (wild-living) monk parakeets, over 80% are thought to live in Spain. For Florida alone, estimates of their number lie between 150,000 and 500,000.",
+      "on": [
+       "wp:Europe/p1/s1",
+       "wp:United_States/p1/s3",
+       "wp:United_States/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Madrid, June 2015",
+        "stat": {
+         "id": "madrid",
+         "fig": "10,800",
+         "unit": "birds",
+         "as": "parakeets in Europe, with 10,800",
+         "on": [
+          "wp:Europe/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Chicago, an estimate",
+        "other": true,
+        "stat": {
+         "id": "chicago",
+         "fig": "1,000",
+         "unit": "birds",
+         "as": "1,000 birds",
+         "on": [
+          "wp:Chicago/p1/s1"
+         ]
+        }
+       }
+      ],
+      "note": "Madrid had the largest population in Europe. Chicago has healthy colonies in several of its parks."
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Where it is native, this parakeet is a very common bird.",
+      "on": [
+       "wp:Native_distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Several countries have taken steps to keep feral populations from spreading. In the United States it is common to remove nests, and Spain has banned owning and trading the birds since 2013.",
+      "on": [
+       "wp:Behaviour_and_ecology/p6/s2",
+       "wp:Europe/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Average life, living wild",
+        "stat": {
+         "id": "life",
+         "fig": "6",
+         "unit": "years",
+         "as": "6 years",
+         "on": [
+          "wp:Behaviour_and_ecology/p4/s1"
+         ]
+        }
+       },
+       {
+        "label": "In captivity, it can live",
+        "other": true,
+        "stat": {
+         "id": "life-cap",
+         "fig": "25–30",
+         "unit": "years",
+         "as": "25–30 years",
+         "on": [
+          "wp:Behaviour_and_ecology/p4/s2"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A book of 1888–89 tells of one nest with an opossum living in an upper chamber and a teal sitting on eggs in another. Parakeets had all the other chambers.",
+      "on": [
+       "nest13"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Wikipedia’s article names more lodgers of such nests: American kestrels, pigeons, sparrows and yellow-billed teal among the birds, and mammals such as red squirrels may move in too.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s4",
+       "wp:Behaviour_and_ecology/p2/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In Brooklyn, Queens and the west of Long Island the birds thrive because they prefer to nest in utility poles. They have not spread to Manhattan: there the wires run underground.",
+      "on": [
+       "wp:United_States/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Monk parakeets have “dialects”: groups differ in the way they call. Each bird is also thought to have a voice print of its own, by which the others know it.",
+      "on": [
+       "wp:Behaviour_and_ecology/p7/s2",
+       "wp:Behaviour_and_ecology/p5/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Other names for it are Quaker parrot and monk parrot. The “monk” is in its scientific name as well: the Late Latin word monachus means “monk”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A book of 1888–89 heads its account “Green Parrakeet” and says that in everyday speech the bird was called Cotorra or Catita.",
+      "on": [
+       "H:s",
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The cliff parakeet is the only other species of its genus. It used to be counted as one of the monk parakeet’s subspecies; in 2015 the International Ornithological Committee made it a species of its own.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2",
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In the countryside of South America its numbers have shot up, which seems to go with eucalyptus plantations grown for paper pulp: safe nesting places with few competitors.",
+   "on": [
+    "wp:Native_distribution/p1/s3"
+   ],
+   "why": "hard for a child of ten; Habitat keeps to the cold and to the book’s woods"
+  },
+  {
+   "say": "A study in Barcelona found about 20% of breeding units made up of 3 to 5 birds; sometimes more than one female lays in a nest.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s6",
+    "wp:Behaviour_and_ecology/p2/s7"
+   ],
+   "why": "the page ran long; the helpers at the nest tell a thing of the same kind"
+  },
+  {
+   "say": "A feral colony often starts from very few birds, and an odd way of calling of its founders can become the whole colony’s; around Milford in Connecticut at least three “dialects” are heard.",
+   "on": [
+    "wp:Behaviour_and_ecology/p7/s1",
+    "wp:Behaviour_and_ecology/p7/s4",
+    "wp:Behaviour_and_ecology/p7/s5"
+   ],
+   "why": "the fun fact keeps the dialects short; the town would be one more place for the line under the map to explain"
+  },
+  {
+   "say": "Mexico City had its first record in 1994–95; by 2015 the bird had been reported from 97 cities of Mexico and from every region.",
+   "on": [
+    "wp:Mexico/p1/s1",
+    "wp:Mexico/p1/s2"
+   ],
+   "why": "the range lines tell the same story with the United States and Spain; Range is full"
+  },
+  {
+   "say": "After Mexico banned the trade in its own parrots in 2008, the pet market turned to this bird; some are dyed yellow on head and breast to pass for a rarer parrot.",
+   "on": [
+    "wp:Mexico/p2/s1",
+    "wp:Mexico/p2/s2"
+   ],
+   "why": "about people and their trade more than about the bird"
+  },
+  {
+   "say": "In May 1987 it bred in a suburb of Montreal: the northernmost breeding on the continent on record.",
+   "on": [
+    "wp:Canada/p1/s2"
+   ],
+   "why": "one record; Range is full"
+  },
+  {
+   "say": "A breeding population on Eleuthera lasted from 1985 into the 1990s and was gone by 1996, possibly because of hurricanes.",
+   "on": [
+    "wp:Bahamas/p1/s1"
+   ],
+   "why": "a population that is gone"
+  },
+  {
+   "say": "Populations once reported from Austria, Czechia, Denmark and Germany did not last, probably because it is colder there; others in France, the Netherlands and the UK died out too.",
+   "on": [
+    "wp:Europe/p5/s1",
+    "wp:Europe/p5/s2"
+   ],
+   "why": "lands the bird is gone from; Range is full"
+  },
+  {
+   "say": "Seville’s birds grew from 1,200 to 6,300 between 2013 and 2021; Barcelona’s were put at 5,000 in 2015.",
+   "on": [
+    "wp:Europe/p1/s4",
+    "wp:Europe/p1/s5"
+   ],
+   "why": "the ruler keeps two cities, one of Europe and one of North America"
+  },
+  {
+   "say": "On Puerto Rico it is now the most widespread parrot, commonest in the towns, San Juan first, and on the coastal plains of north and south.",
+   "on": [
+    "wp:Chicago/p2/s2",
+    "wp:Chicago/p2/s4"
+   ],
+   "why": "the page ran long; one more land where people brought it"
+  },
+  {
+   "say": "Athens has breeding colonies in its National Garden; Brussels and the country round it have had groups since the 1970s at least.",
+   "on": [
+    "wp:Europe/p3/s1",
+    "wp:Europe/p4/s1",
+    "wp:Europe/p4/s2"
+   ],
+   "why": "single cities; Range is full"
+  },
+  {
+   "say": "Chicago’s first nest on record dates from 1973; people of one neighbourhood, a mayor among them, stood against removing the birds.",
+   "on": [
+    "wp:Chicago/p1/s3",
+    "wp:Chicago/p1/s4"
+   ],
+   "why": "about people; the ruler shows Chicago’s count"
+  },
+  {
+   "say": "New Zealand and Australia are judged likely to be invaded; Auckland banned selling and breeding the bird in 2022.",
+   "on": [
+    "wp:New_Zealand/Australia/p1/s1",
+    "wp:New_Zealand/Australia/p1/s2",
+    "wp:New_Zealand/Australia/p2/s1"
+   ],
+   "why": "laws and fears; the article does not say that the bird lives wild there"
+  },
+  {
+   "say": "Thirteen states of the United States and Western Australia forbid selling and owning it.",
+   "on": [
+    "wp:As_pets/p4/s1"
+   ],
+   "why": "a list of laws"
+  },
+  {
+   "say": "The United Kingdom announced in 2011 that it would trap the birds, take down nests and shoot where needed.",
+   "on": [
+    "wp:Europe/p3/s2",
+    "wp:Behaviour_and_ecology/p6/s2"
+   ],
+   "why": "a plan of one country; Conservation names two countries already"
+  },
+  {
+   "say": "A pet bird often bonds deeply with one bird or one keeper, usually for life.",
+   "on": [
+    "wp:As_pets/p2/s1"
+   ],
+   "why": "about cage birds"
+  },
+  {
+   "say": "Breeders have produced white, blue and yellow birds; feral ones are usually the wild green.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ],
+   "why": "about cage birds"
+  },
+  {
+   "say": "Buffon described it in 1780 without a scientific name; Boddaert gave it one, Psittacus monachus, in 1783.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "Its names keeps to names a child may meet"
+  },
+  {
+   "say": "Myiopsitta joins a Greek word for mouse to a Neo-Latin one for parrot, for the bird’s grey face and underside.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "the page ran long; the “monk” of the name is told"
+  },
+  {
+   "say": "The sexes differ very slightly in the colour of crown and wing coverts, too little for a human eye.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "too fine a point; the line on the sexes says how they are told apart"
+  },
+  {
+   "say": "The 1888–89 book: some old forest trees carry seven or eight of the huge nests, and fallen twigs and nests cover the ground under them.",
+   "on": [
+    "nest9"
+   ],
+   "why": "the lead shows two of the book’s measures of a nest already"
+  },
+  {
+   "say": "The 1888–89 book: in “Buenos Ayres” it was once far more numerous, and was persecuted there.",
+   "on": [
+    "nest2"
+   ],
+   "why": "an old complaint about the people of the time; the place’s name is the book’s older one, which no ground explains"
+  },
+  {
+   "say": "The 1888–89 book: opossums are often found in a higher chamber; they cannot reach the others, and the parakeets stay.",
+   "on": [
+    "range2"
+   ],
+   "why": "the fun fact tells the best case of it"
+  },
+  {
+   "say": "The 1888–89 book’s description of the plumage: green, the front grey, the wings blackish with slight bluish edges.",
+   "on": [
+    "size1"
+   ],
+   "why": "the article’s colours stand on the face; of the book’s, the bill is shown, where the two differ"
+  },
+  {
+   "say": "Wikidata: diel cycle, diurnality.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "a bare word of the item’s; no sentence and no passage says more of it, and “diurnality” is no word for a child of ten"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 29 cm, as an average and for the nominate subspecies; the 1888–89 book gives 11·0 inches, which is 27.9 cm. Both stand on one ruler, each named for its source.",
+  "The measures of the article (length, wingspan, weight) are said of the nominate subspecies, and the names over them say so. No ground in the packet explains the word “nominate”, so the page does not explain it either.",
+  "The bill: the article calls it orange, the 1888–89 book whitish. Both are on the face, in one small line.",
+  "The wings: the article has dark blue remiges, the book blackish wings with slight bluish edgings. Neither is on the face: “remiges” is a term that no ground explains.",
+  "The clutch: the article has 1–11 eggs, the book “as many as seven or eight eggs”. Both are shown, the article’s as the figure and the book’s words under it.",
+  "The wingspan: Wikipedia’s 48 cm is shown; the card prints 53, which a page does not show.",
+  "How many live in one nest: the book says the pairs never pass a dozen even in the largest nests; the article speaks of colonies that become quite large and of nests as big as a small car, without a count. Both stand in the lead.",
+  "The talking: the book says it cannot learn to speak as distinctly as some larger parrots; the article has pets with large vocabularies. Both are shown side by side; they need not contradict each other.",
+  "The cliff parakeet: the article says that one checklist still kept it as a subspecies of this bird late in 2024, while others count it apart since 2015 and 2020. The line under Its names says “used to be counted” with the article’s own sentence, and names the committee and the year.",
+  "The map, the book: its line of where the bird is found names Paraguay, Uruguay and Argentina; each is filled whole as “Lives” (rule of names). The book also calls the bird a resident of the “Argentine Republic”; “All year” was weighed for Argentina and left, so that the three lands of one line carry one word of the legend. “Buenos Ayres” and Cape San Antonio have no area in the map’s set and are listed under “About this map”.",
+  "The map, why “Buenos Ayres” is not drawn: the plain reason is that the map’s set has no area of that name. Three second readers in a row would not pass a reason worded so, because the set is not among the grounds they are given; the reason now says what the passage shows (the book gives the name and no kind of place) and that the page takes it for no land of its map.",
+  "The map, Brazil: filled whole for the article, by the clause “part”. Its sentence gives the bird’s first range there as only the far south and the southwest, parts for which the set has no area (it has the states of Brazil, and the sentence names none). The ruling of 7 Dec 2026 lets a writer leave a land unfilled where the part is small beside it; Brazil is filled all the same, because another sentence names it alone, beside Argentina and Uruguay, as a land where the bird is a farm pest. The line under the map says which part the article names. The state of Rio de Janeiro is not marked by itself: the birds of that city are a population cut off from the range, and it lies inside the fill.",
+  "The map, the lands where people brought the bird: none is filled. By the rule of names a land named for a cut-off population is not filled, and every feral population of this bird is cut off from its range in South America. That is so for Spain (which the ruling of 7 Dec 2026 would draw as its main part, were it filled), for the United States with Florida, Texas, New York and Connecticut, for Mexico, Puerto Rico, Canada, Greece and Belgium. The writer is not sure that the rule means populations as large and lasting as those of Spain or Florida: one of the first twenty pages fills Missouri and the Philippines for a sparrow that people brought there. Drawn as the guide’s words say. The line under the map names the lands that a line of the page names (Spain, the United States, Florida, Europe, North America) and gives two plain facts as the reason, not the rule.",
+  "The map, lands the article gives as lost or only feared for: the Bahamas, Denmark, Germany, Austria, Czechia, France, the Netherlands and the United Kingdom (populations gone), New Zealand and Australia (a risk, no population). None is on the page or on the map.",
+  "The map, the two other rulings of 7 Dec 2026: no land is named by the old book alone (the article names Argentina, Uruguay and Paraguay for the bird), and the article does not say where the cliff parakeet lives, so nothing is kept from the map on its account.",
+  "The article’s paragraph on Puerto Rico stands under the heading “Chicago” in the reader’s cut of the pinned revision (its places begin wp:Chicago/p2). It is not used on the page; one candidate rests on it.",
+  "Three sentences of the article only head lists of places (Europe, the Middle East, the Americas). The lists are no sentences and are not used.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article states a status of the bird; the one sentence the generator finds speaks of a country that may be invaded.",
+  "The word “feral” is kept from the article and glossed once as “wild-living”; the line under the map uses it for the birds of the lands that are not filled.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality” (among the candidates).",
+  "Food pictures: the three pairs (a sack of grain under “seeds”, cherries under “fruits”, a beetle under “insects”) have each been held by a reader of pictures before; the book’s thistle has no picture and is said in a line.",
+  "Length: 58 statements and about 1,400 words on the face, above the guide’s aim; the map with its legend and its two lines takes about 300 of them, and the lines of the birds abroad are long. The cuts made for length are among the candidates.",
+  "The checker, the book’s title: the full citation of the 1888–89 book stands in the box of every statement that rests on it (27 times on this page), and five words in a row of its title also stand in one sentence of the article, in the name of a handbook of birds (Taxonomy, second paragraph, fourth sentence). Two tests of the checker are red for that alone: no text of a box may share five words in a row with the article, and the words of a page that stand in such rows may be 80 at most (here 152: 135 of them the title’s, 12 the block’s, 5 a figure as written). The citation is the build’s, not the spec’s; nothing in the spec mends it short of taking every statement of the book off the page.",
+  "The voice: the article’s sentence on the call writes the call and the screech out in letters. The page does not show the letters. A line of its own under Behaviour and voice says only what that sentence tells of the sound: loud, throaty, and that the bird screeches. The block of Wikipedia’s own words that showed the call is gone, so the twelve words that the note before this one counts for a block are no longer on the page."
+ ],
+ "status_read": [
+  {
+   "on": "wp:New_Zealand/Australia/p2/s1",
+   "why": "no status of the bird: the sentence says that a country risks being invaded by it"
+  }
+ ]
+}

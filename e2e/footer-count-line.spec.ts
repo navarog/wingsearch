@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
-import { test, expect, searchBox, tiles } from './fixtures'
+import { test, expect, searchBox, tiles, firstPage } from './fixtures'
 import { COUNTS, FOOTER, SAYS, WHAT, WHAT_ADDRESS } from './count-lines'
 
 // The footer's one line about the count without cookies: "Visits are counted with GoatCounter, no
@@ -20,7 +20,7 @@ const LANGUAGES: { code: string, english: string }[] = JSON.parse(readFileSync('
 /** The list on a first visit, in a language that the address names, with its words drawn. */
 async function firstVisit(page: Page, language = 'en') {
   await page.goto(language === 'en' ? './' : `./?lang=${language}`)
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   // The page says which language its words are in once that language's file is here, and draws the
   // words in its next pass: two frames in the page, which that pass comes before, and then the fonts
   // that the words ask for.

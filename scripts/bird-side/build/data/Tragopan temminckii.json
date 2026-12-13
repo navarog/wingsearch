@@ -1,0 +1,539 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Tragopan temminckii",
+ "common": "Crimson-Bellied Tragopan",
+ "card": {
+  "id": 454,
+  "common": "Crimson-Bellied Tragopan",
+  "set": "promoAsia",
+  "points": 3.0,
+  "wingspan_cm": 76,
+  "egg_limit": 3.0,
+  "nest": "platform",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "Also called Temminck’s tragopan, this pheasant displays by unfurling a bright blue lappet.",
+  "power": "Give 1 [wild] from your supply to another player to lay 2 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1883-7",
+   "leaf": 193,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     193,
+     0
+    ],
+    [
+     193,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "unnumbered page",
+     "text_layer": "CERIORNIS TEMMINCKII. Temmuinck’s Horned Pheasant.",
+     "text": "CERIORNIS TEMMINCKII. Temminck’s Horned Pheasant.",
+     "differences": [
+      {
+       "text_layer": "Temmuinck’s",
+       "scan": "Temminck’s"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Ceriornis Temminckii”, “Temminck’s Horned Pheasant”; the heading’s list of older names has “Tragopan Temminckii, Benn.”: the card’s bird under an older genus name",
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n192/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name4",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 193,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     193,
+     7
+    ],
+    [
+     193,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "unnumbered page",
+     "text_layer": "For our first knowledge of the existence of this Chinese species of Certornis we are indebted, as in the case of the Phasianus Reevesii, to the gentleman after whom that bird was named.",
+     "text": "For our first knowledge of the existence of this Chinese species of Ceriornis we are indebted, as in the case of the Phasianus Reevesii, to the gentleman after whom that bird was named.",
+     "differences": [
+      {
+       "text_layer": "Certornis",
+       "scan": "Ceriornis"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n192/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 193,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     193,
+     8
+    ],
+    [
+     193,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "unnumbered page",
+     "text_layer": "It is true that it formed one among the many grotesque objects represented in the rice-paper drawings which had for many years been sent to Europe, but which was supposed to be entirely imaginary, until living examples in the celebrated menagerie of the late Mr. Beale, at Macao, attracted the notice of Mr. Reeves, who did not rest until he had sent specimens to the national collection, and made us acquainted with a bird of which we had previously only seen faulty representations.",
+     "text": "It is true that it formed one among the many grotesque objects represented in the rice-paper drawings which had for many years been sent to Europe, but which was supposed to be entirely imaginary, until living examples in the celebrated menagerie of the late Mr. Beale, at Macao, attracted the notice of Mr. Reeves, who did not rest until he had sent specimens to the national collection, and made us acquainted with a bird of which we had previously only seen faulty representations.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n192/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 193,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     193,
+     13
+    ],
+    [
+     193,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "unnumbered page",
+     "text_layer": "Now (1868) living examples not only grace our menageries, but are breeding as freely as any species of a form differing essentially from every other comprising the avifauna of Europe can be expected to do: it is fortunate that such is the case; for ornithologists have thereby been enabled to study their varied actions and manners during the exciting period of spring, and to ascertain that they are both curious and interesting.",
+     "text": "Now (1868) living examples not only grace our menageries, but are breeding as freely as any species of a form differing essentially from every other comprising the avifauna of Europe can be expected to do: it is fortunate that such is the case; for ornithologists have thereby been enabled to study their varied actions and manners during the exciting period of spring, and to ascertain that they are both curious and interesting.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n192/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 193,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     193,
+     17
+    ],
+    [
+     193,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "unnumbered page",
+     "text_layer": "Of the true habitat of this bird, which is probably the most eastern species of the genus, as the C. melanocephalus is the most western, our knowledge is extremely scanty; for all we know is that it is a native of China, probably the hills in continuation of the great Himalayas.",
+     "text": "Of the true habitat of this bird, which is probably the most eastern species of the genus, as the C. melanocephalus is the most western, our knowledge is extremely scanty; for all we know is that it is a native of China, probably the hills in continuation of the great Himalayas.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n192/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 193,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     193,
+     20
+    ],
+    [
+     193,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "unnumbered page",
+     "text_layer": "On the southern slopes of these lofty ranges, but at a considerable elevation, all the four known species most likely dwell; two of them certainly reside there, namely the C. melanocephalus in the north-western provinces of Kumaon, at an elevation of 10,000 feet, and the C. satyra at a similar altitude in Nepaul, Bootan, and Sikhim; but, as before mentioned, the habitat of the present species is unknown; and we are equally unacquainted with that of C. Cadboti.",
+     "text": "On the southern slopes of these lofty ranges, but at a considerable elevation, all the four known species most likely dwell; two of them certainly reside there, namely the C. melanocephalus in the north-western provinces of Kumaon, at an elevation of 10,000 feet, and the C. satyra at a similar altitude in Nepaul, Bootan, and Sikhim; but, as before mentioned, the habitat of the present species is unknown; and we are equally unacquainted with that of C. Caboti.",
+     "differences": [
+      {
+       "text_layer": "C. Cadboti",
+       "scan": "C. Caboti"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n192/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 194,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     194,
+     4
+    ],
+    [
+     194,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 194,
+     "page": "unnumbered page",
+     "text_layer": "The male has the lores, forehead, a few of the foremost feathers of the crest, a broad stripe over each eye, the ear-coverts, the sides of the head, occiput, and nape deep black; remainder of the crest, neck, and breast rich deep chestnut-red; all the upper surface is also chestnut-red_ in general appearance, but on examination each feather is found to be mottled with black and white, the latter assuming a V-shaped form with the base towards the extremity; at the centre of the tip is a nearly round spot of white encircled by a narrow ring of black, on each side of which the tip is rich deep chestnut; primaries blackish brown, conspicuously mottled on the outer and minutely on the inner web with tawny or deep buff; feathers of the under surface of the body and the under tail-coverts grey, broadly margined with reddish chestnut, which, on the thighs, gradually becomes light red without any grey in the centre; lower part of the tail-coverts deep grey, gradually mingling with the dark dull red of their margins; tail mottled black, brown, and buff; wattles rich blue, with, in the centre of each side, a series of short bands of scarlet; the undersides of the wattles are moreover sparsely clothed with black feathers, which, projecting beyond the edge, give them a fringed appearance; bill and feet horn-colour.",
+     "text": "The male has the lores, forehead, a few of the foremost feathers of the crest, a broad stripe over each eye, the ear-coverts, the sides of the head, occiput, and nape deep black; remainder of the crest, neck, and breast rich deep chestnut-red; all the upper surface is also chestnut-red in general appearance, but on examination each feather is found to be mottled with black and white, the latter assuming a V-shaped form with the base towards the extremity; at the centre of the tip is a nearly round spot of white encircled by a narrow ring of black, on each side of which the tip is rich deep chestnut; primaries blackish brown, conspicuously mottled on the outer and minutely on the inner web with tawny or deep buff; feathers of the under surface of the body and the under tail-coverts grey, broadly margined with reddish chestnut, which, on the thighs, gradually becomes light red without any grey in the centre; lower part of the tail-coverts deep grey, gradually mingling with the dark dull red of their margins; tail mottled black, brown, and buff; wattles rich blue, with, in the centre of each side, a series of short bands of scarlet; the undersides of the wattles are moreover sparsely clothed with black feathers, which, projecting beyond the edge, give them a fringed appearance; bill and feet horn-colour.",
+     "differences": [
+      {
+       "text_layer": "chestnut-red_ in",
+       "scan": "chestnut-red in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n193/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n193/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 193,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     193,
+     30
+    ],
+    [
+     193,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "unnumbered page",
+     "text_layer": "The displays of this appendage made by the bird at that time are most astonishing, and must be seen to be appreciated: so extraordinary are they, that the keepers in the Zoological Society’s Gardens could not help expressing to me their surprise and wonder at its instant prolongation and contraction; “like a flash of lightning ” was the simile of one, “ like brilliant fireworks” that of another. These manifestations of excitement I have also witnessed myself; and the sudden descent of the immense wattle of blue and red, the dilatation of the cylindrical pendent horns of verditer green and blue, and the depression of the feathers of the crown, and their lateral expansion over the eyes, afforded me much pleasure and delight.",
+     "text": "The displays of this appendage made by the bird at that time are most astonishing, and must be seen to be appreciated: so extraordinary are they, that the keepers in the Zoological Society’s Gardens could not help expressing to me their surprise and wonder at its instant prolongation and contraction; “like a flash of lightning ” was the simile of one, “ like brilliant fireworks” that of another. These manifestations of excitement I have also witnessed myself; and the sudden descent of the immense wattle of blue and red, the dilatation of the cylindrical pendent horns of verditer green and blue, and the depression of the feathers of the crown, and their lateral expansion over the eyes, afforded me much pleasure and delight.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n192/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 193,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     193,
+     50
+    ],
+    [
+     193,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "unnumbered page",
+     "text_layer": "The living specimens seen by Mr. Bennett were procured from the province of Yunnan, bordering on Thibet.",
+     "text": "The living specimens seen by Mr. Bennett were procured from the province of Yunnan, bordering on Thibet.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n192/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1883-7",
+   "leaf": 194,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     194,
+     17
+    ],
+    [
+     194,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 194,
+     "page": "unnumbered page",
+     "text_layer": "The female is mottled all over with brown, black, and buff, with a few white markings on the centres of the back-feathers, and of grey on those of the breast.",
+     "text": "The female is mottled all over with brown, black, and buff, with a few white markings on the centres of the back-feathers, and of grey on those of the breast.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n193/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVIIGoul/page/n193/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name4",
+     "range1",
+     "nest1",
+     "habits1",
+     "size1",
+     "size2",
+     "habits2",
+     "range2",
+     "size3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 193,
+   "parts": [
+    "Zool., vol. i. pl. 50.—Bonap."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 193,
+   "parts": [
+    [
+     "Ceriornis Temmincku, G.",
+     "in Coll."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 193,
+   "parts": [
+    "Gallina, p. 41.—Sclat. in- Proc. of Zool."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 193,
+   "parts": [
+    [
+     "The accuracy of",
+     "nuptial season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 193,
+   "parts": [
+    [
+     "One of the earliest",
+     "quite invisible."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name4",
+  "range1",
+  "nest1",
+  "habits1",
+  "size1",
+  "size2",
+  "habits2",
+  "range2",
+  "size3"
+ ]
+}

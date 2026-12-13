@@ -1,0 +1,702 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is called a goose, but it is a small duck: one of the smallest kinds of duck there are.",
+   "key_sha256": "7ab1d12f7a5f966327b5525bbe6ffdcc5879a5899ef9ffd5f4f6c2f0761e4e4b",
+   "note": "The grounds say \"a small perching duck\" and \"one of the […]\". The goose name is the bird's own name.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1865 book found its head very goose-like in shape, most of all the raised upper half of its bill.",
+   "key_sha256": "8466da9cd8e2df900b4ebc3e5c90ab1d9d418de5ad8d36babeee54969f84321e",
+   "note": "Gould 1865 says \"very goose-like in the form of its head, particularly in the elevation of the upper mandible\". \"Raised upper half of its bill\" renders this fairly.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its feet are webbed far across, and the book took that as a sign of a life spent wholly on the water.",
+   "key_sha256": "dd6418a5a29bd5c23f9dc75da5f4418dd91c64ea354b011f80b422e6830ffbfd",
+   "note": "Gould 1865 says \"its largely webbed feet indicate a strictly aquatic mode of life\". The line keeps both the extent of webbing and the inference.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its genus, Nettapus, holds three species: an unusual group of ducks, and a very old one.",
+   "key_sha256": "6f9fd92fe3b93f1f1be18cd585ff2e3f652b97fbe2822b20e18d4a8b60522616",
+   "note": "The grounds say \"one of three […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "How long: 30–36 cm",
+   "key_sha256": "7f84c45a83da32d6624d759d1434008dea0d191ee1a84b8cfe5378ee7bbac53e",
+   "note": "The sentence gives \"Ranging from 30 […] ... in length\". The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "span1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "With its wings spread it is 48 to 60 cm from tip to tip.",
+   "key_sha256": "721e0d25eb6e2d837add8299004f1d35b6c0911fcff28ed0335bff7f8eff3470",
+   "note": "The sentence gives \"a 48 to […] ... wingspan\". The line describes it correctly as the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "span1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its body is compact and its bill is small.",
+   "key_sha256": "331393574f90a18aef0e4a57d30a67ab3870473376d25d1895e4a73bf7753674",
+   "note": "The grounds say \"a small bill […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "In the breeding season the male’s back and neck are mostly dark green. The top of his head is dark grey, and his cheeks are white.",
+   "key_sha256": "a72fb411306d8bd49546d2e25ab8443cffbf63e9e2a22041be6d0e9d51f15356",
+   "note": "The grounds say \"breeding male has […]\". The next sentence says \"The cheeks are white\", which continues the male description.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1865 book describes his chest as white, but with so many greenish-black rings, one inside another, that the white is almost lost.",
+   "key_sha256": "83631c51e9c76573fb8ded8ae8ac55747f2546cd4cd17ac54246c7f6ace79147",
+   "note": "Gould 1865 says \"feathers of the chest ... white, with a number of greenish-black circles one within the other, so numerous that the white is nearly lost\".",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Some small feathers of his wing, the secondary coverts, shine dark green. That shine goes when the breeding season is over, and the plumage turns duller.",
+   "key_sha256": "e16a1b5e325a3fb965edab8d178317a616c685e67b7111832e1f1c7a1bd93129",
+   "note": "The grounds say \"secondary coverts are […]\" and \"This iridescence is […]\". These sentences continue the male description.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The female’s neck is barred, not green. Young birds are less bright, and their heads are mottled with dark brown.",
+   "key_sha256": "809b677de5f3f56e23c8fc797725d99558ad3cea82ec76983fe4c7b72d36d6f7",
+   "note": "The line matches 'the female has […]'. It also matches 'Immature birds are […]'.",
+   "rests_on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It lives on lowland lagoons full of plants, and on other fresh waters that stay all year.",
+   "key_sha256": "c1bf3f4a4f6211ea9d0ed97ed68eb628cc8e26a4ebffe4410b1c91d44b9ff0c0",
+   "note": "'Well-vegetated lowland […]' is rendered in plainer words: 'full of plants' and 'stay all year'.",
+   "rests_on": [
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Gould’s 1865 handbook reports from the notes of Gilbert, who shot two of the birds at Port Essington: he first saw a pair on 16 January, swimming on a quiet, hidden lake closed in on every side by very high grass.",
+   "key_sha256": "487800aab223688a0e2fbacb802bba88898da0577d0e0e24ce846b7228553f33",
+   "note": "The grounds say 'two specimens shot at Port Essington by Gilbert' and 'first saw a pair … on the 16th of January, swimming on a quiet secluded lake, shut in on all sides by very high grass'. The source is Gould's Handbook, 1865.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 8–12 eggs",
+   "key_sha256": "532d0147ad2cb33ed8340e0d5b86af5fdbf7ef210f246ee60dd685a792c8fdf0",
+   "note": "'Eight to twelve […]' matches 8–12 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its nest is in a hollow of a tree.",
+   "key_sha256": "127397ddf1d9cdf3af3e3feaf71da2398eba7c8b86d2f5b91e00612d47c54693",
+   "note": "'Nests in tree hollows' is rendered plainly.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Gould’s 1865 handbook reports a nest of another kind: Gilbert found one built up in long grass, about a foot above the water, with its bottom resting on the surface.",
+   "key_sha256": "92f84a351b5ec10750065755a79839b306c3d4c2194d37c456f6957c30ec438b",
+   "note": "The grounds say 'built up in the long grass about a foot above the water, the bottom of the nest resting on its surface'. The source is Gould's 1865 Handbook. 'Another kind' only sets this account against the tree-hollow line.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The eggs are sat on for 26 days.",
+   "key_sha256": "69e77741b9dfacb5513740b94931bea5470b3281d564d0712f56988e58d92157",
+   "note": "The grounds say 'the incubation period […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The 1865 book says the eggs are white.",
+   "key_sha256": "49a6730950ff7ab4747578ce33fcbe56376be662f3a35c75bf2a862c658e4e3e",
+   "note": "The grounds say 'contained six eggs, which are white'. The source is Gould's 1865 Handbook.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "By Gould’s 1865 account, the nest Gilbert found was made of long dried grasses, a little hollowed for the eggs, with no lining. One that local people brought him later was lined with feathers.",
+   "key_sha256": "62decbd104a24df20704ea3b52bb12ec1dbe56647cdd5c1745234f8303ed95f2",
+   "note": "The grounds say 'composed of long dried grasses, slightly hollowed for the reception of the eggs' and 'in this instance was destitute of any kind of lining'. They also say the one 'afterwards brought him by the natives was interiorly constructed with feathers'.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1865 book calls it extremely shy: at the slightest movement of anything near, it dives and stays under water a long time.",
+   "key_sha256": "539cd19f490dfe51c8dfd928c71d495a2789d31bfe252527cbe272bc3b101c48",
+   "note": "The line follows 'extremely shy species, and at the slightest movement of anything near it, dives and remains under water a long time' nearly word for word. The source is Gould's 1865 Handbook.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The male’s call is a high whistle. The female’s call is lower.",
+   "key_sha256": "907f21c86934d14fbd3080041875be9dd30d921f23fc8801ae57ba59d161c9e9",
+   "note": "The grounds say \"The male has […]\", which is the line in plainer words.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Queensland, the Northern Territory and Western Australia are each filled whole, though the article places the bird only across the north of Australia. The 1865 book names the northern coast of Australia, Port Essington and a peninsula; the map fills nothing for the book’s words.",
+   "key_sha256": "1a2c6ad0931547e358f923e4c364616357bdc0c9dbdc8790b19a84d79f614df6",
+   "note": "The legend fills Queensland, Northern Territory and Western Australia whole, as T4 and T5 rule, and the article says \"across northern Australia\". The map lists \"the northern coast of Australia; Port Essington; the Peninsula\" as \"Named in the book, not drawn\", so nothing is filled for the book's words. Leaving out East Timor is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "range2",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It breeds in the north of Australia and in the south of New Guinea.",
+   "key_sha256": "b91f0d36874361a71a886031c1b1023d93571d5468863d5ecb70d82ceb5a8f54",
+   "note": "The grounds say \"breeds in southern […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "In Australia it lives right across the north: in Queensland, in the Northern Territory and in Western Australia.",
+   "key_sha256": "a51c2c7b29331aeb2de8d0520602a1c2d024800a4f6fee7a69c016f01b221258",
+   "note": "The grounds say \"across northern Australia […])\".",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It commonly gets as far west as Timor-Leste. It is possible that it breeds there, at Lake Iralalara.",
+   "key_sha256": "43bf352adf24ea39bd77e16f621ed99b06e7d684f5789ae5f60fb1051bb5c9ae",
+   "note": "The grounds say \"To the west […]\". The line keeps both \"commonly\" and the hedge \"possibly\".",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It mostly stays in the same region all year, but spreads out in the wet season.",
+   "key_sha256": "b59777702fda6d26f1cd40acb6efaed5b5c83aebe70a6209ea748d0680107ae0",
+   "note": "The grounds say \"largely resident, apart […]\"; \"mostly\" keeps the hedge of \"largely\".",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Gould’s 1865 handbook counts the bird among the finds made when the northern coast of Australia was explored.",
+   "key_sha256": "967e22e46297eec70ae31fa40017fef6a7464826ef15cecec32a9a0512decd37",
+   "note": "Gould 1865 calls the new species one of the \"valuable results of the exploration of the northern coast of Australia\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The handbook reports that Gilbert, who shot two at Port Essington, noted the birds as rare in the Peninsula: only one had been got before his.",
+   "key_sha256": "e08ca8201e3144d69a503760c1b2d087fbc98077c094533552a1a822b8e03940",
+   "note": "The book has \"two specimens shot at Port Essington by Gilbert ... they are rare in the Peninsula, only one specimen having been procured prior to his obtaining these two\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1865 book says that some of its markings unite the two pygmy geese known before it, which differ a great deal from each other in those markings.",
+   "key_sha256": "5a825f4e2977c7fed4fe70ba40a1de8bcdd8bbf39d28256815bde4b4feeb3528",
+   "note": "The book (1865) says the species unites, \"in the character and disposition of some of its markings, the two previously known species ... which differ very considerably in these points\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "John Gould, an ornithologist, first described the bird in 1842.",
+   "key_sha256": "29f51e296f7a1d4cade899e37982192ed3faf975c94acb2a5b47714f5e77b104",
+   "note": "The grounds say \"First described in […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Gould’s 1865 handbook sets his name after the bird’s: Nettapus pulchellus, Gould.",
+   "key_sha256": "ec93f84002adb732f2d48a540d671f7f24c4f25ea4546418d0ef915bc9cedf23",
+   "note": "The 1865 Handbook heads the species \"Sp. 581. NETTAPUS PULCHELLUS, Gould.\", so Gould's name does stand after the bird's.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Pulchellus, the second word of its scientific name, comes from the little form of the Latin word pulcher, which means pretty.",
+   "key_sha256": "e29b35803b7467c39565ccfae0d279d41a4d10586685525fed687f6b0ad3c731",
+   "note": "The article says the specific name \"is […]'\"; \"little form\" is a plain word for diminutive.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1865 book lists two local names: Loon-byte, used by Aborigines of the northern coast of Australia, and Little Goose, used by residents at Port Essington.",
+   "key_sha256": "163111090b168e1852f68747cddd8d06855025fa60177e5f802d1b18910dfd25",
+   "note": "Both names and their users stand in Gould 1865, p. 357: \"Loon-byte, Aborigines of the northern coast of Australia\" and \"Little Goose, Residents at Port Essington\".",
+   "rests_on": [
+    "range1",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The genus name Nettapus was given to the pygmy geese by Brandt of St. Petersburg, the same book says.",
+   "key_sha256": "62279eef1968e04502d68a900390bae230869ee2427e41b5f5bcd956f670614b",
+   "note": "The book says Nettapus is \"a generic name applied to these Pygmy Geese by M. Brandt of St. Petersburg\", which the line keeps.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight of the grown bird that this page may show. Read for it: Wikipedia, “Green pygmy goose”, the revision of 11 October 2026: no sentence gives a weight. Wikidata, item Q783165: two weights of grown birds, each with no source but a work that this site links and never copies, and one weight marked as a birth weight. Gould, 1865, vol. 2, pp. 357–358: no weight.",
+   "key_sha256": "0239dee7c07a80ac77ef0836b90f3a46663139e222b09919feffc077a9fd0b54",
+   "note": "No sentence, list, caption or box row of the article gives a weight, and the Gould passages give none. Wikidata has 365 g (male) and 295 g (female) adult weights, both sourced only to Handbook of the Birds of the World, and one 30 g birth weight, as the line says."
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “the northern coast of Australia”, and the map does not draw it: the book names a coast of the land and no state; the map fills the three states that the article names, and not the land whole.",
+   "key_sha256": "e209e5c78dcdd0655e9e0a367955c9d91ea05e02293c5d049c1e2f6fd47a6adf",
+   "note": "The book's words \"the northern coast of Australia\" name a coast and no state. The map fills Queensland, Northern Territory and Western Australia, which the article names, and not Australia whole; under T10 and T11 an undrawable part stays unfilled with its words under the map.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “Port Essington”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "413844d30513087be9ef16af1a21e318c0b167be0ec572b7421f5b2f67b19f62",
+   "note": "Port Essington is a place of the book's text and no area of the map's set; the line says only that and leaves it undrawn.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “the Peninsula”, and the map does not draw it: the book does not say which peninsula; no area of the map’s set can be told from the word.",
+   "key_sha256": "24f793e2be32c6717835e0df46d4abeb804e95bcc391e743bc7e367b03c132df",
+   "note": "The book says only \"rare in the Peninsula\" and never names which peninsula, so no area of the set can be told from the word. T2 fills rare lands, but there is no area here to fill.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "The map is filled from sentences of Wikipedia’s alone. Australia is filled in three of its states only, the ones the article names; the 1865 book speaks of the land’s northern coast, and its words fill nothing. Timor-Leste is filled as its main part. New Guinea, named in the first line below, is an island that two lands share; the map leaves it plain.",
+   "key_sha256": "1d3eb7e9cd3a06697382f59ae80c71c0428703a0ed601ce312b3b236662f6058",
+   "note": "The fills it describes match the map (\"Lives: Queensland, Northern Territory, Western Australia, East Timor (main part)\"), and New Guinea is left plain. But the article names only the land Timor-Leste (\"commonly reaches Timor-Leste\"), so T5 asks that the whole land be filled; T6 allows a main part only for a European land, and T12 shows Oecussi unfilled. The line also does not say which part is left out, as T11 asks.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "range2",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Queensland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Queensland”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "4ccdb2c984a5d1ce20fd6ed9ee2f4104a14d8bf5c2950a9f7e7f61dcd1cab871",
+   "note": "\"is found ... across northern Australia […])\" says the bird is found in Queensland, not merely that its range ends there. Filling it whole under Lives fits T5; that the bird is only in part of the state is no fault.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Northern Territory” is filled and listed under “Lives”, for these words of Wikipedia’s: “Northern Territory”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "608b331f4c2e66324aba7046f574f9ef319551b5c1f50f3e90611cfa01c2ef29",
+   "note": "The sentence says the bird is found across northern Australia 'through Northern Territory', with no hedge. That makes it a place where the bird lives, and T4/T5 fill a named land whole.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Western Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Western Australia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "57bae7593aae95c701b0211b2e909010c7318a1e0bcbc8b877ae0ad3bd6a833e",
+   "note": "'found ... across northern Australia […] ...)' puts the bird in Western Australia, not merely at a limit beyond it. Filling the whole land for a named land follows T4/T5, though the sentence implies only the north.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “East Timor (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Timor-Leste”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ceb812092abcf80156fdbd9500afbaa42b495e90ec643abac4784df6763748c5",
+   "note": "'it commonly reaches […]' makes Timor-Leste a common place of the bird, so a 'Lives' fill fits; the hedged breeding rightly takes no 'Breeds' fill. This place is filled as it should be. Leaving Oecussi unfilled (T11) sits uneasily with T5, but that is another place of the map and was not judged here.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "A duck called a goose",
+   "key_sha256": "1df93045867ed971fba44e122ee462769f8dc5c1bd3c2e1fb8eba6153cbd86e0",
+   "note": "The grounds call it a 'green pygmy goose' that is 'a small […]' and 'one of the […]', so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "size1",
+    "size1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Length in an 1865 book",
+   "key_sha256": "0dfe41d0e4f0ee8c20c29632c9e69ffb1d5c9975817dec7e048531aea8061d50",
+   "note": "Gould's 1865 Handbook gives 'Total length 12½ inches', which is 31.8 cm, so the row name is right in kind, year and measure.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "7e33c86cdbe567fa713aa07a03dc497736738b8c3c1c8e1488b7437e1b08fc97",
+   "note": "Everything under the title is size (length, wingspan, compact form, small bill) or look (plumage of male, female and young), so the title claims no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "size3",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "One nest in an 1865 book:",
+   "key_sha256": "d8e65e77ce70163d3edf2e877a232a3d7d00e0c7b613e6d54ac8744e23f3b293",
+   "note": "Gould 1865 tells of one nest brought by the natives that 'contained six eggs'. The label speaks of one nest only, so it does not overclaim.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', which is what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "which",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "Queensland, the Northern Territory and Western Australia are each filled whole, though the article places the bird only across the north of Australia. The 1865 book names the northern coast of Australia, Port Essington and a peninsula; the map fills nothing for the book’s words.",
+   "key_sha256": "cc0fd22c1dd9bfb56eb6d06f74b4c640a028799094e92010f3ac4eb3b7ef5f55",
+   "note": "The article says \"across northern Australia […])\". It names those lands only, so under T4/T5 each is filled whole. The map's words list \"Named in the book, not drawn: the northern coast of Australia; Port Essington; the Peninsula\", which matches the line.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "range2",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "902",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s alone. Australia is filled in three of its states only, the ones the article names; the 1865 book speaks of the land’s northern coast, and its words fill nothing. Timor-Leste, which the article names as a land, is filled whole. New Guinea, named in the first line below, is an island that two lands share; the map leaves it plain.",
+   "key_sha256": "d7cb5e47439391674ac048a9587aed09a979a7818a0c068a606b73bd4651e610",
+   "note": "The map's fills are Queensland, Northern Territory, Western Australia and East Timor, all from Wikipedia's sentences; the book's words are \"not drawn\". T12 shows East Timor filled whole (main part and Oecussi). New Guinea, named in \"It breeds in the north of Australia and in the south of New Guinea\", is not among the filled areas, so the line is right that the map leaves it plain.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "range2",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nettapus pulchellus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "902",
+   "verdict": "true",
+   "line": "On the map the area “East Timor” is filled and listed under “Lives”, for these words of Wikipedia’s: “Timor-Leste”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "91486299ef0fa81a25c6292eb8165693d210d1a7223001a7478fa0eb8e05e6a1",
+   "note": "\"it commonly reaches […]\" says the bird is commonly there, which is more than a bare limit of range. The hedge \"possibly\" bears only on breeding, so a fill under \"Lives\" without \"Breeds\" fits. T3 allows such a visitor's land to be filled.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  }
+ ]
+}

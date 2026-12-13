@@ -1,0 +1,151 @@
+// The band at the page's head. Its colours, type and corners are the tokens of the new look
+// (src/_tokens.scss); the widths and the steps of the window are the band's own.
+:host {
+    display: block;
+}
+
+// Every box of the band is measured with its padding and its edge.
+.band,
+.band-in,
+.home,
+.mid,
+.doors,
+.door,
+.doors ::ng-deep > * > a {
+    box-sizing: border-box;
+}
+
+.band {
+    padding: var(--ws-s3) var(--ws-s3) 0;
+    background: var(--ws-band);
+    color: var(--ws-on-band);
+}
+
+.band-in {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 1480px;
+    margin: 0 auto;
+}
+
+.home {
+    display: none;
+    color: var(--ws-on-band);
+    text-decoration: none;
+}
+
+.wordmark {
+    display: block;
+    font: 400 2.8rem/.9 var(--ws-f-head);
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+
+.tagline {
+    display: block;
+    margin-top: var(--ws-s1);
+    font: 400 var(--ws-t-fine)/1.2 var(--ws-f-text);
+}
+
+.mid {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    min-height: 56px;
+    padding: 0 0 6px 66px;
+}
+
+// The logo is the site's file, whole; the band shows its bird: the rectangle x 200 to 426, y 126 to
+// 280 of its 512 by 512. The rest of the file is its own ground, which is the band's colour.
+.logobird {
+    position: absolute;
+    left: 6px;
+    bottom: 0;
+    width: 58px;
+    line-height: 0;
+}
+
+.bird {
+    display: block;
+    width: 100%;
+    aspect-ratio: 226 / 154;
+    background-repeat: no-repeat;
+    background-size: calc(100% * 512 / 226) auto;
+    background-position: 69.93% 35.196%;
+}
+
+// The doors: one pill with a door for each part of the site. The door of the page a visitor is on
+// is filled with the band's ink.
+.doors {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    min-height: 52px;
+    padding: 2px;
+    border: 2px solid var(--ws-band-edge);
+    border-radius: var(--ws-r-pill);
+}
+
+// A door that the shell hands in is a part of its own with a link in it (the link to Birdle, the
+// link to the rules question page): its element takes a door's share of the row, and its link is
+// drawn as the band's own door is. `::ng-deep` because the link is in that part's template.
+// Its share is the share of the band's own door, so that every door is as wide as the next: a door
+// is never narrower than its own two side paddings, which is where its share begins, so the
+// element's begins there too.
+.doors ::ng-deep > app-daily-link,
+.doors ::ng-deep > app-ruling-finder-link {
+    display: flex;
+    flex: 1 1 20px;
+    min-width: 0;
+}
+
+.door,
+.doors ::ng-deep > * > a {
+    display: inline-flex;
+    flex: 1 1 0;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-width: 0;
+    min-height: 44px;
+    padding: 0 10px;
+    border-radius: var(--ws-r-pill);
+    color: var(--ws-on-band);
+    font: 600 var(--ws-t-small)/1.1 var(--ws-f-text);
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.door[aria-current],
+.doors ::ng-deep > * > a[aria-current] {
+    background: var(--ws-on-band);
+    color: var(--ws-band-fill);
+}
+
+.home:focus-visible,
+.door:focus-visible,
+.doors ::ng-deep > * > a:focus-visible {
+    outline: 3px solid var(--ws-focus);
+    outline-offset: 2px;
+}
+
+@media (min-width: 700px) {
+    .band {
+        padding: 14px 20px 0;
+    }
+}
+
+// From here the band has the room for the site's name: the name's column, the doors over the search
+// field's column (search.component.scss has the same three columns), and what is left.
+@media (min-width: 1024px) {
+    .band-in {
+        grid-template-columns: 236px minmax(0, 720px) minmax(0, 1fr);
+        column-gap: 20px;
+        align-items: end;
+    }
+
+    .home {
+        display: block;
+        padding-bottom: var(--ws-s2);
+    }
+}

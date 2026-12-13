@@ -1,0 +1,820 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its natural home is mangrove forest, in the tropics or the subtropics.",
+   "key_sha256": "a08e5863526715403af0339e80c7f013f1568a397a294973ac0d1e7438b6a8d5",
+   "note": "The line matches \"Its natural habitat […].\"",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "John Gilbert, whose words a book of 1848 prints, never saw it anywhere but in swampy places, or among the mangroves that border the deep bays and creeks of the harbours.",
+   "key_sha256": "4a683753b7293881b64473306b7ecd5d76d96306405e337d39813ec4a77cbf73",
+   "note": "The content matches \"I never observed it in any other than swampy situations, or among the mangroves bordering the deep bays and creeks of the harbours\", and Gould's 1848 book is right. But the grounds never name John Gilbert as the \"I\" who speaks.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "To rear its young, Gilbert writes, it chooses small breaks in the mangroves: little coves or bays with a narrow entrance, shut off from every wind.",
+   "key_sha256": "98a9bc65a47c299de27b76f277de8a4d4e64eb29cbd3333fd4ceb478be97eb8d",
+   "note": "The content matches \"small breaks in the mangroves formed by little coves or bays having a narrow entrance, and thus secluded from the effects of every wind, are the situations it chooses for the purpose of rearing its young\". But the grounds do not name Gilbert as the writer.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1848 describes it: the head dark grey, all the upper side brown, the wings and tail a darker brown. Further on in that description:",
+   "key_sha256": "3518bf577ee85e955091d63543eeea98da0e366af5acaf68b5b83b1aa56115e7",
+   "note": "The line matches \"Head dark grey; all the upper surface brown; wings and tail darker brown\" from Gould's 1848 book. The lead-in claims nothing more.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the same description the wing feathers called primaries and secondaries, and the base half of the tail feathers, are edged with wax-yellow.",
+   "key_sha256": "f3b69d998951e26aa2c9466730533658dfa3dfd425a4ee8b86dfbb2402e31ae2",
+   "note": "The line matches \"primaries, secondaries and basal half of the tail-feathers margined with wax-yellow\".",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It gives the irises of the eyes as bright reddish brown, the bill as blackish grey and the feet as bluish grey.",
+   "key_sha256": "e4110beff6725b6a38831f2b0582684c2f976abb9d350fa888bf25a23907f680",
+   "note": "The line matches \"irides bright reddish brown; bill blackish grey; feet bluish grey\".",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "John Gilbert, in the 1848 book, writes that its stomach “was very small, but tolerably muscular”, and that its food was insects generally.",
+   "key_sha256": "dc97864b9d8ca99f8c00cabd8a9b8b1713dda5609df5d9832483fc7d3a5ec421",
+   "note": "The quote \"The stomach was very small, but tolerably muscular, and its food consisted of insects generally\" is faithful and is in the 1848 book. But the grounds do not say Gilbert wrote it.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Gilbert, in the 1848 book: the small nest hangs from the very end of a weak branch that juts out, so that it is over the water and about two feet from it.",
+   "key_sha256": "dc1be4a5d053bca7d4d42ad51e9ee3994fce6b4c64d09df2885c66d14cb87561",
+   "note": "The line matches \"suspended from the extremity of a weak projecting branch ... hangs over and at about two feet from the water\", hedge kept. But the attribution to Gilbert is not in the grounds.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The bird, he adds, always picks a branch with leaves enough to protect the entrance, which is invariably at the top.",
+   "key_sha256": "b17ce4c43010c5e67482aa4ebdc3f5c0cae309004a02c5b0bb0f0d5d7132800a",
+   "note": "The line matches \"the bird always selecting a branch bearing a sufficient number of leaves to protect the entrance, which is invariably at the top\". But \"he\" (Gilbert) is not named in the grounds.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "By Gilbert’s account the nest is a deep cup of narrow strips of soft, paper-like Melaleuca bark, matted together with small plant fibres, which also bind it firmly to the branch. Inside is a slight lining of soft grass.",
+   "key_sha256": "b37cb88e8d144d491176e776178d3504ccc19270c5712b4a334ef0b1a9ef0f68",
+   "note": "The line matches \"deep and cup-like ... narrow strips of the soft paper-like bark of the Melaleucæ, matted together with small vegetable fibres ... firmly bound to the branch; the inside is slightly lined with soft grass\". But the grounds do not name Gilbert.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "nest-fig",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1848 book says of its figures that they are of the two sexes, and the nest of the natural size.",
+   "key_sha256": "71733b5d65400d0fe5c5b584fd78b50539ff6cab48b7e682ddd83253997ddfec",
+   "note": "The 1848 Gould book says: \"The figures are those of the two sexes, and the nest of the natural size.\" The line restates this faithfully.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The eggs, Gilbert writes, are rather long in shape and white, thinly freckled all over with bright chestnut-red, most of all at the larger end. He gives them as “nine lines long and six lines broad”.",
+   "key_sha256": "f3f029e0060b697bd4e600d5f2bba8fff9dc4c4146ed4ba9e60e0eb87b949d72",
+   "note": "The egg details match: \"rather lengthened in form\", \"white, thinly freckled all over with bright chestnut-red, particularly at the larger end\" and \"nine lines long and six lines broad\". But the grounds never name Gilbert as the writer; the passage is first-person in Gould's book, so the attribution is not carried.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "season",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He found three eggs each in a nest of late November and in another of early December, and only two in a third, got towards the end of January.",
+   "key_sha256": "7b42084f3f10bf05c300afb00687573d375087b25726cfb4d004e1f70b0899df",
+   "note": "\"a nest in the latter part of November and another in the early part of December which contained three in each, while a third procured towards the end of January had only two\" is restated faithfully. Who \"he\" is rests on the surrounding lines.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Gilbert, in the 1848 book, calls it an extremely active little bird, constantly flitting from branch to branch and taking irregular flights.",
+   "key_sha256": "1a7b1e35ca29dbf5a8ad752156fb2ac56741d77874286cc73de06c5114a776f7",
+   "note": "\"an extremely active little bird, constantly flitting from branch to branch and taking irregular flights\" matches. The grounds show only Gould's 1848 book and do not name Gilbert as the speaker.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He writes that it also pours out its “agreeable melody” for a length of time without a break, while sitting on the topmost branches of the trees.",
+   "key_sha256": "d1f7a9d6cae85918dd1ad68620c880e0a4b0759e0c4a3ff5a311c0d1adc2bf2c",
+   "note": "\"it also pours forth its agreeable melody for a length of time without intermission while sitting on the topmost branches of the trees\" is restated faithfully.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In the breeding season, Gilbert writes, it shows “considerable pugnacity”: a readiness to fight.",
+   "key_sha256": "7a503defdad74312c1d8d4ba1a25b67a3b70f270ae38fa09c4c52c43b38e3ec4",
+   "note": "\"During the breeding-season it exhibits considerable pugnacity of disposition\" matches, and the gloss is fair. The grounds do not name Gilbert as the writer.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At other times, he says, it is rather familiar and may be easily approached.",
+   "key_sha256": "d73dfc8562d157c8145e7c24c794ffc57411914f5128ea26ad964925c8d8d16b",
+   "note": "\"at other times it is rather familiar and may be easily approached\" is quoted faithfully.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Queensland is filled whole, for a sentence of Wikipedia’s that names it. Nothing else is filled: not the north of Australia as a whole, which the article and the 1848 book name, nor New Guinea, nor the Aru Islands.",
+   "key_sha256": "2134ba77b9640dbf191f6ec312358282d5993f3eb9fe0b8e25d2498848b882d4",
+   "note": "The legend fills only Queensland, for \"It is also […].\" Both the article (\"northern Australia\") and the book (\"northern portion of Australia\") name the north, along with New Guinea and the Aru Islands, and none of these is filled.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in northern Australia, in New Guinea and on the Aru Islands.",
+   "key_sha256": "f83e4ab22047476dde6e0dc223a14412308b2f65e0a7be70312bc4a1a56e5404",
+   "note": "\"It is found […].\" The line restates this faithfully.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Queensland, in Australia, is another of its native lands.",
+   "key_sha256": "33fbc9267d5d6ea073679c5ed5b5cecf9a80b0e443e7e24288d22385b4856e1d",
+   "note": "\"It is also […].\" The line restates this faithfully.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the suburbs of Darwin, in Australia, it is counted among the commonest small birds.",
+   "key_sha256": "dd99821d2adbf413032919061ee09f44904c391e4bf62fec379065128ee2addb",
+   "note": "The grounds say it \"is considered one […]\"; \"counted among the commonest\" keeps that hedge.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Gilbert first met it on Mayday Island in Van Diemen’s Gulf, a book of 1848 tells; afterwards he found it in a large inland mangrove swamp near Point Smith.",
+   "key_sha256": "bf76f06f03887cf48386f447142597bf6c4b6a026af3db6d00465c31701f906f",
+   "note": "Gould's 1848 book quotes Gilbert: \"I first met with it ... on Mayday Island in Van Diemen's Gulf\" and \"afterwards found it ... in a large inland mangrove swamp near Point Smith\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Gould, in his book of 1848, calls the bird a native of the northern portion of Australia.",
+   "key_sha256": "8fcbbee594bfa9b9175043ca38b4ef963a17ffc74d92caab580f81edf171335c",
+   "note": "Gould's 1848 book says \"This new species is a native of the northern portion of Australia.\"",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1848 gives John Gilbert’s words: where he first met the bird it “appeared to be tolerably abundant”, and in a mangrove swamp he came to afterwards he found it “equally numerous”.",
+   "key_sha256": "7d81eaf495abcc2970ee95f5d2d63bf16f464f3efc7aa33138692fc9b40d6d55",
+   "note": "Both quotes are Gilbert's words as Gould's 1848 book gives them: \"where it appeared to be tolerably abundant\" and \"equally numerous in a large inland mangrove swamp\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its song made John Gilbert think of a goldfinch: on its flights, a book of 1848 quotes him, it utters a “pretty Goldfinch-like song”.",
+   "key_sha256": "8300dcc679c8d94ad0af59a577b6166341cd0499c0c85cd3c21b0e9ac00df26d",
+   "note": "The passage says \"taking irregular flights, during which it utters its pretty Goldfinch-like song\", so the content holds. It is first-person (\"I never observed it\") but does not itself name Gilbert as the speaker.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In the breeding season its voice changes. Instead of its usual pretty note, Gilbert writes in the 1848 book, it utters “a chattering and vociferous squeaking”.",
+   "key_sha256": "ce7a74a220ce12b6139fd481e270da5a4351d87aed391964d6445fcbd4c78c71",
+   "note": "The passage says \"During the breeding-season ... instead of its usual pretty note, utters a chattering and vociferous squeaking\", so the content holds. But it does not show that these are Gilbert's words; the separately quoted stomach sentence after it suggests the rest may be Gould's own text.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a book of 1848 the bird is “This new species”.",
+   "key_sha256": "e0507d22d3bd226844c613fabb130d1065814be88e637b0ad8bd0aee88010543",
+   "note": "Gould's 1848 book says \"This new species is a native of the northern portion of Australia.\"",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1848 by John Gould calls it the White-throated Honey-eater. Its heading gives the scientific name as Entomophila albogularis, followed by “Gould”.",
+   "key_sha256": "5fe01de78ddf45ecbc59576f35b4a1aafb8520fecfb8e4887726f0dac108cb04",
+   "note": "The heading reads \"ENTOMOPHILA ALBOGULARIS, Gould. White-throated Honey-eater.\" in Gould's 1848 book.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls it the rufous-banded honeyeater. Its scientific name there is Conopophila albogularis, and its family the Meliphagidae.",
+   "key_sha256": "969612ca309856da8a42ff9a791df6373fb3c4ae168d4f03d8e3ee9954359a90",
+   "note": "The article says \"The rufous-banded […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The ornithologist F. Salomonsen recognised two subspecies of it, named albogularis and mimikae. J. Ford did not agree with that division.",
+   "key_sha256": "a3afc853b8d2e93a5026f7b041618ab821cd98bbe128a711c499dbb552b87610",
+   "note": "The article says \"F. Salomonsen recognized […].\"",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Rufous-banded honeyeater”, the revision of 5 October 2025: no sentence, list, table, caption or box gives one. Wikidata, item Q915993, as it stood on 15 November 2026: none. Gould, 1848, vol. 4, the passages of the bird’s account on its unnumbered page: none.",
+   "key_sha256": "c8233ae1a3b0fbc75bdb5410f11b539d8b32b9b6e99f789e46764aa8641c881d",
+   "note": "No sentence, box row or caption of the article gives a wingspan, and the Wikidata statements hold no P2050. The Gould passages give egg and nest measures but no wingspan; the grounds show the book's year as 1848 and the page as unnumbered, as the line says."
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are Wikidata’s figures: it marks the one as an adult weight, the other as a birth weight.",
+   "key_sha256": "a0a89bed2851f1249f00023d1f73197e13a504f13143f604eabf2670c4d73e3a",
+   "note": "Wikidata gives 11.5 gram marked 'adult weight' and 1.59 gram marked 'birth weight', as the line says.",
+   "rests_on": [
+    "wd:P2067:2",
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which is a word of the 1848 book’s.",
+   "key_sha256": "173cb954ec4b14c5207d32000d8898d354b0a3d889569b73f3e13cd56c47efe8",
+   "note": "The 1848 book's passage has \"its food consisted of insects generally\", so \"insects\" is the book's word. The beetle picture is judged a stand-in for that word.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled for one sentence of Wikipedia’s, which names Queensland; nothing is filled from the 1848 book. Northern Australia as a whole, New Guinea and the Aru Islands, named in the first line below, are not filled. Darwin, Mayday Island and Point Smith, named in the lines after it, have no fill of their own.",
+   "key_sha256": "d21d5b9614d0ecf5b4c4b86ffb8610a3ac9c897675fe4513d6f6d504970c681d",
+   "note": "The map shows 'Lives: Queensland' only, for \"It is also […].\" Nothing in it is filled from the book. Northern Australia, New Guinea, the Aru Islands, Darwin, Mayday Island and Point Smith are not filled.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s4",
+    "habitat1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Queensland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Queensland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1bd666ec6cc362d24f8f9364384bcbb43a8229dd1a9bd99bf0981a90c0c35c03",
+   "note": "\"It is also […]\" names Queensland, without a hedge, as a land where the bird lives.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird of the mangroves",
+   "key_sha256": "b195ad0d5d45692c820e38ef0cbbc8bafa05de27b04fcb63e1ea1b0408d08e80",
+   "note": "The title rests on \"Its natural habitat […]\" and on Gilbert's \"among the mangroves\", with nests in breaks in the mangroves.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "voice1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "13ba849f8e0a7b8f0bc7e95c4ca4310297913af835a6d270c570f1dd5ae18186",
+   "note": "The figure under the name is a mass, \"mass: 11.5 gram\", so 'How heavy' names it rightly.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure, for an adult.",
+   "key_sha256": "e137b6cd638ab3f6350c61b78ceb082c7610530218adf549852ba8b184679b5b",
+   "note": "Wikidata marks the 11.5 gram figure with the role 'adult weight'.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird",
+   "key_sha256": "df38c6584e291418b2adf9df5fcd3faed44e513d93b3eb42f9949ed66ef5b002",
+   "note": "'A grown bird' renders Wikidata's role 'adult weight' for 11.5 gram.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "At birth",
+   "key_sha256": "9057abe517dcd689afd981c155cc4783058b95b5e5029c22d084b53cbd496413",
+   "note": "Wikidata marks the 1.59 gram figure with the role 'birth weight'.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a6f07856e0efa784c965391baebdcf20f8e2bb30c4f3dd4bdb659a39ed651c41",
+   "note": "The title stands over adult and birth masses (11.5 g, 1.59 g) and Gould's 1848 description of the plumage, eyes, bill and feet. That is size and look, and the title claims no more.",
+   "rests_on": [
+    "wd:P2067:2",
+    "wd:P2067:1",
+    "size2",
+    "size2",
+    "size2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "1251492b327c3ffdcd942421967e7159696fa2010b64f55e88e72c849dcf6231",
+   "note": "\"The eggs appear to vary from two to three in number\", counted in nests that \"contained three in each\" or \"had only two\". These are eggs in a clutch; the hedge is carried by the small line beneath.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a book of 1848, where the eggs “appear to vary” so in number.",
+   "key_sha256": "3b55cf9eeffe4749a99a4a08eff8b8ad4abc56294f4eddff6fc46cfbc17593f5",
+   "note": "The book is Gould's Birds of Australia, vol. 4, 1848, and its words are \"The eggs appear to vary from two to three in number\". The line keeps the hedge \"appear to vary\" and gives the right kind of source and year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "6d09703a7f6edbc74e6e12d82888b8ff21e0a4c6b800d8ff9ef42dd82d274c5b",
+   "note": "What stands under it is Wikidata's \"litter size: 2\" (Q915993), so \"Wikidata has:\" claims nothing more.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", which the lead-in introduces exactly.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "eb6c0f8a0203a8b2c643609fd32ec60179b68045fb557266a67ea0c82242e00a",
+   "note": "Under it stand activity, flitting, pugnacity and approachability, along with the \"Goldfinch-like song\" and \"agreeable melody\". That is behaviour and voice. The lines name Gilbert, which the grounds do not show (they cite only John Gould, 1848), but that falls on those lines, not on this title.",
+   "rests_on": [
+    "voice1",
+    "voice1",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "John Gilbert, whose words a book of 1848 prints, never saw it anywhere but in swampy places, or among the mangroves that border the deep bays and creeks of the harbours.",
+   "key_sha256": "3117782b59d200aa3e45997e6ba23317b456b249e7f5be3c3499766d833b200f",
+   "note": "Gould's 1848 book prints Gilbert's words \"I never observed it in any other than swampy situations, or among the mangroves bordering the deep bays and creeks of the harbours\"; the line matches them.",
+   "rests_on": [
+    "habitat1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "To rear its young, Gilbert writes, it chooses small breaks in the mangroves: little coves or bays with a narrow entrance, shut off from every wind.",
+   "key_sha256": "611dfcf7f313ac51076ecb9a282dfe137116422c334dab4696770a4588d0caf5",
+   "note": "Gilbert writes \"small breaks in the mangroves formed by little coves or bays having a narrow entrance, and thus secluded from the effects of every wind, are the situations it chooses for the purpose of rearing its young\"; the line matches.",
+   "rests_on": [
+    "habitat1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "John Gilbert, in the 1848 book, writes that its stomach “was very small, but tolerably muscular”, and that its food was insects generally.",
+   "key_sha256": "70293ec710ea43644c63ebb9ec5192bd44e3e678122e38d7cf4deb4d08e40499",
+   "note": "Gilbert's quotation, opened at \"I first met with it,\" closes after \"The stomach was very small, but tolerably muscular, and its food consisted of insects generally.\" So the 1848 book gives these words as his.",
+   "rests_on": [
+    "habitat1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Gilbert, in the 1848 book: the small nest hangs from the very end of a weak branch that juts out, so that it is over the water and about two feet from it.",
+   "key_sha256": "5c23e6be8502759695e99c35855ea569d21004f584864c3883b676188f70e7c8",
+   "note": "The book says the nest is \"suspended from the extremity of a weak projecting branch in such a manner that it hangs over and at about two feet from the water\"; the line keeps the hedge \"about\".",
+   "rests_on": [
+    "habitat1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The bird, he adds, always picks a branch with leaves enough to protect the entrance, which is invariably at the top.",
+   "key_sha256": "5f43c9d7146c162ec9263e1e8b3587901957643097f3ca93c90256764fcd7458",
+   "note": "The book says \"the bird always selecting a branch bearing a sufficient number of leaves to protect the entrance, which is invariably at the top\"; the line matches.",
+   "rests_on": [
+    "habitat1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "By Gilbert’s account the nest is a deep cup of narrow strips of soft, paper-like Melaleuca bark, matted together with small plant fibres, which also bind it firmly to the branch. Inside is a slight lining of soft grass.",
+   "key_sha256": "88006e3c7692df810fd62196915574a2116a9ff36ebc1c987712f30be6e4882a",
+   "note": "The book says \"deep and cup-like ... narrow strips of the soft paper-like bark of the Melaleucæ, matted together with small vegetable fibres, with which also the nest is firmly bound to the branch; the inside is slightly lined with soft grass\"; the line matches.",
+   "rests_on": [
+    "habitat1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The eggs, Gilbert writes, are rather long in shape and white, thinly freckled all over with bright chestnut-red, most of all at the larger end. He gives them as “nine lines long and six lines broad”.",
+   "key_sha256": "28829d5edfe7f72961d420339503974fab3268a5025fc0b3591d3a6c4bbd776d",
+   "note": "The book says \"rather lengthened in form ... ground colour being white, thinly freckled all over with bright chestnut-red, particularly at the larger end; they are nine lines long and six lines broad\"; the line matches.",
+   "rests_on": [
+    "habitat1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Gilbert, in the 1848 book, calls it an extremely active little bird, constantly flitting from branch to branch and taking irregular flights.",
+   "key_sha256": "07e8c78e591968b112a589e7928a18235fecc7682b4446e0c82a49dd5fce5975",
+   "note": "Gilbert writes \"It is an extremely active little bird, constantly flitting from branch to branch and taking irregular flights\", inside his quotation in Gould's 1848 book.",
+   "rests_on": [
+    "habitat1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In the breeding season, Gilbert writes, it shows “considerable pugnacity”: a readiness to fight.",
+   "key_sha256": "d9688e47340fe27824dca16774c754f1376de642a960af1a63b543e0d128e7d5",
+   "note": "The book says \"During the breeding-season it exhibits considerable pugnacity of disposition\"; glossing pugnacity as \"a readiness to fight\" is a plainer wording, not an addition.",
+   "rests_on": [
+    "habitat1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its song made John Gilbert think of a goldfinch: on its flights, a book of 1848 quotes him, it utters a “pretty Goldfinch-like song”.",
+   "key_sha256": "8ecb8c2b5140eb49d9bbd70a1b8af74041594afe22dc5ce0e2df4f21f9588c1f",
+   "note": "Gilbert writes of \"irregular flights, during which it utters its pretty Goldfinch-like song\", quoted in Gould's 1848 book; the line matches.",
+   "rests_on": [
+    "habitat1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "In the breeding season its voice changes. Instead of its usual pretty note, Gilbert writes in the 1848 book, it utters “a chattering and vociferous squeaking”.",
+   "key_sha256": "65f988e642fafff2a30909ad1d2cd629f3797ce45133700e2f161ffaa2ffbda7",
+   "note": "The 1848 book does say that in the breeding season, \"instead of its usual pretty note,\" it \"utters a chattering and vociferous squeaking.\" But the grounds do not show whether this sentence is still Gilbert's quoted words or Gould's own: it is not in the first person, and the next sentence opens a fresh quotation (“The stomach…”).",
+   "rests_on": [
+    "habitat1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A bird of the mangroves",
+   "key_sha256": "672d46bee07c0dcad85396246824b25dc5e9bf7db807f778a4a5280e98a1d043",
+   "note": "\"Its natural habitat […].\" Gilbert says he \"never observed it in any other than swampy situations, or among the mangroves\" and that it nests in breaks in the mangroves, which carries the title.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "habitat1",
+    "voice1",
+    "habitat1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "93df5635028447c9292b6d40fdda89e6e22c7e88b85cc99edc207cb56aed394c",
+   "note": "The lines under the title speak of behaviour (\"extremely active\", \"flitting\", \"pugnacity\", \"rather familiar and may be easily approached\") and of voice (\"pours forth its agreeable melody\"), so the title claims nothing more.",
+   "rests_on": [
+    "habitat1",
+    "voice1",
+    "voice1",
+    "habitat1",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Conopophila albogularis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "In the breeding season its voice changes. Instead of its usual pretty note, a book of 1848 says, it utters “a chattering and vociferous squeaking”.",
+   "key_sha256": "30aee1a4c03e487b525532c3e2037d5d679fedb05b887adbefaf0df05c5e6201",
+   "note": "Gould's The Birds of Australia, vol. 4, 1848, says that \"during the breeding-season\" and \"instead of its usual pretty note, utters a chattering and vociferous squeaking\". \"Its voice changes\" is a plain restatement, and the kind of source and the year are right.",
+   "rests_on": [
+    "food1"
+   ]
+  }
+ ]
+}

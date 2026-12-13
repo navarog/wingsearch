@@ -1,4 +1,4 @@
-import { test, expect, searchBox, tiles, birdTile, birdCount, openFilters, pickLanguage } from './fixtures'
+import { test, expect, searchBox, tiles, birdTile, birdCount, openFilters, pickLanguage, showList, firstPage } from './fixtures'
 
 // Every test here also runs the guard in fixtures.ts: no uncaught error, no failed request for
 // the site's own files, no request to another host. Each test runs at 1280x800 and at
@@ -12,14 +12,14 @@ test('the page renders cards, not a blank shell', async ({ page }) => {
   await expect(page.locator('app-root app-search')).toBeVisible()
   await expect(searchBox(page)).toBeVisible()
   // The first page of results is 18 cards (SLICE_WINDOW in the reducer).
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(tiles(page).first().locator('app-bird-card .title')).not.toBeEmpty()
   expect(await birdCount(page)).toBeGreaterThan(500)
 })
 
 test('a search finds the card, and clearing it restores the list', async ({ page }) => {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   const everything = await birdCount(page)
 
   await searchBox(page).fill('osprey')
@@ -28,7 +28,7 @@ test('a search finds the card, and clearing it restores the list', async ({ page
 
   await page.getByRole('button', { name: 'Clear', exact: true }).click()
   await expect(searchBox(page)).toHaveValue('')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   expect(await birdCount(page)).toBe(everything)
 })
 
@@ -45,8 +45,11 @@ test('a filter narrows the list', async ({ page }) => {
   await expect(birdTile(page, 'Osprey')).toHaveCount(0)
   expect(await birdCount(page)).toBeLessThan(before)
 
-  // A click on brown adds it to the colours in the list.
+  // A click on brown adds it to the colours in the list. On a phone the open filters stand in the
+  // list's place: the list is back in sight when they close.
   await page.getByRole('button', { name: 'brown power', exact: true }).click()
+  await expect(birdTile(page, 'Osprey')).toHaveCount(1)
+  await showList(page)
   await expect(birdTile(page, 'Osprey')).toBeVisible()
 })
 

@@ -16,7 +16,8 @@ the map: each is tied to what it rests on, and a visitor finds that behind the s
   are the book's own, proved letter for letter against the scan.
 - **The card** gives what the game prints.
 - **An open data set** (AnAge, CC BY 3.0) gives the number of one cell of a bird's row, set into a fixed
-  pattern of this site's words that names the data set; no page has such a line yet.
+  pattern of this site's words that names the data set ("AnAge lists 1 clutch a year."). Pages have such
+  lines since the batch of 12 December 2026.
 
 A bird's page can also show a **map of recorded sightings**, in one frame with the range map of this
 part. That map rests on a sixth kind of source, counts of records that GBIF gives out as a download, and
@@ -24,7 +25,7 @@ it is not made with the pages: it has a tool, a way in, a check, a record and ru
 [sightings/](sightings/README.md). Its record keeps the DOI of the download, its date, its licence, the
 SHA-256 of the file of counts and the bird's key at GBIF; the licence to expect is non-commercial, the
 credit under a map says that this site uses the counts for no commercial purpose, and that has to stay
-true ([sightings/RULES.md](sightings/RULES.md)). 724 of the 747 cards have such a map, from the downloads of
+true ([sightings/RULES.md](sightings/RULES.md)). 727 of the 747 cards have such a map, from the downloads of
 9 and 10 December 2026.
 
 A test fails on a statement without a line of the record, a line without a statement, a changed word,
@@ -182,10 +183,16 @@ reads everything that is about to be committed beside the pinned articles.
 - **Wikidata**: CC0.
 - **The books** and the pictures cut from their pages are in the public domain; `build/tools/works.json`,
   the records of `build/tools/in/works/` (one file a book, for books that `works.json` does not hold;
-  not every one of them is quoted by a page) and
-  `build/figures/figures-made.json` give the ground for each, and a page says it in its sources.
-  The front README names every book a page quotes, and `test/bird-side-books.test.mjs` holds its list
-  to the pages' own Sources and each book to its record.
+  not every one of them is quoted by a page),
+  `build/figures/figures-made.json` and the records of `build/figures/made/` (one file a picture) give
+  the ground for each, and a page says it in its sources.
+  `docs/credits.md`, the page of credits that the front README links to, names every book a page
+  quotes, and `test/bird-side-books.test.mjs` holds its list to the pages' own Sources and each book to
+  its record.
+- **AnAge's figures**, on the pages that have a line of that data set: CC BY 3.0, credited on the page
+  with the build, the entry and the licence's address. The front README's part on licences, its
+  sentence on what the page of credits names, and that page each name the data set, and
+  `test/bird-side-books.test.mjs` holds them to it while a page has such a line.
 - **The food icons** are from the game-icons collection, by Delapouite and Lorc, under CC BY 3.0.
   `build/page/icons.json` names each icon's author and address, `game-icons-license.txt` is the
   collection's own licence file as it was fetched, and a page draws each icon's path unchanged and
@@ -193,7 +200,8 @@ reads everything that is about to be committed beside the pinned articles.
 - **The map base** is made from Natural Earth, which is in the public domain.
 - **The counts of recorded sightings** are GBIF's, under the licence GBIF states for the download they
   come from, which every map's credit names with the download's DOI and date
-  ([sightings/RULES.md](sightings/RULES.md)). No map of them is in the repository yet.
+  ([sightings/RULES.md](sightings/RULES.md)). The maps are in `src/assets/data/bird-sightings/`, each
+  with its record in `sightings/record/`.
 - **The signs' fonts** are made from Source Code Pro and Cantarell, under the SIL Open Font License
   (`src/assets/fonts/README.md`).
 

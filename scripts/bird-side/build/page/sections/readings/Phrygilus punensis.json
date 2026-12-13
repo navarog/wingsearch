@@ -1,0 +1,97 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Phrygilus punensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It belongs to a family of birds called Thraupidae.",
+   "key_sha256": "8b9b45802e06a8e84456e1a9abf8d45dc690bf1b60c3c5a2a7765274126b5b14",
+   "note": "The ground says \"a species of […]\", which the line restates.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phrygilus punensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its natural home is shrubland that lies high up, in tropical or subtropical lands.",
+   "key_sha256": "c09a0c3458120c431ee051cada10b5972f89dbe5c6c26c2a4b06d7dae40d0c0b",
+   "note": "The ground says \"natural habitat is […]\". The line puts this in plainer words and adds nothing.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phrygilus punensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Peru is filled whole: the sentence names the land. Bolivia is left plain, because the sentence names only the west of it and the map has no area for that part.",
+   "key_sha256": "d92aa753d67dc2a8434abc8994a2964d6a7efb648070b126d9277b21372ba434",
+   "note": "The sentence names \"Peru\" whole, so filling it whole follows T4 and T5. It names only \"western Bolivia\", and leaving a part the map cannot draw unfilled follows T10 and T11; the line says this truly.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phrygilus punensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It lives in Peru and in the west of Bolivia.",
+   "key_sha256": "dea74a7f9e8f522f00aa097e36e207bc333ec76de8bb076993e5681b20649348",
+   "note": "The ground says \"found in western […]\", which the line restates.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phrygilus punensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The map is filled from a sentence of Wikipedia’s and shows Peru alone. The west of Bolivia, named in the line below, is not drawn.",
+   "key_sha256": "c8ab4938335def0f4ac71238fcb21b5749ee2b8a184fa80b37ce7fe4ccd5f162",
+   "note": "The map shows only Peru. Leaving \"western Bolivia\" undrawn, with the source's words under the map, is what T10 and T11 ask, and the note says so truly.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phrygilus punensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3120b37d667edf3cad66c138651b0ea0b64756550fb1d52681946ca35b39628e",
+   "note": "The sentence says \"It is found in ... Peru\" without a hedge. Filling Peru whole under Lives agrees with T4 and T5.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phrygilus punensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its bird family",
+   "key_sha256": "118ef62ddf04dceeff632d4c7f8e68acae6fdba4d2c3023076080670bd59fcf8",
+   "note": "The title \"Its bird family\" stands over the line naming the family Thraupidae, which the ground carries. The title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  }
+ ]
+}

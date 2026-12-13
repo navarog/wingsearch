@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Browser, BrowserContext, Page } from '@playwright/test'
 import { ZONE, answerOf, at, guess, openDaily, reveal, rows, wrongGuessThat } from './daily'
-import { test, expect, searchBox, tiles } from './fixtures'
+import { test, expect, searchBox, tiles, firstPage } from './fixtures'
 import { fromOwnServer } from './own-server'
 import { goOnTo, resizeTo, shows } from './open-page'
 import { watchThePage } from './page-watch'
@@ -849,7 +849,7 @@ test.describe('with three device pixels to a CSS pixel', () => {
   }) => {
     await withPlates(context, baseURL)
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight))
     await expect(tiles(page).nth(35)).toBeVisible()
     await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight))
@@ -936,7 +936,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await withMadeUp(context)
       await page.setViewportSize({ width, height })
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       // A visitor who has chosen nothing is shown the plates, and nothing has opened to say so.
       await expect(page.getByRole('dialog')).toHaveCount(0)
       await searchBox(page).fill(RECORDS[id].bird)

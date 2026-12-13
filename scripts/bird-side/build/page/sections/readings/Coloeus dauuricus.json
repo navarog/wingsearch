@@ -1,0 +1,531 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Many grown birds look as if they wear a wide collar. Big creamy-white patches on the underside run up and round the neck.",
+   "key_sha256": "75262dda6b149cc8604e466f36ab3818adf0fd90cb7e5a6004dde4641266752c",
+   "note": "The source says 'many adults have […]'. The line keeps 'many' and restates the rest.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The tail, the wings, the throat and the head are glossy black. The feathers that cover the ears are a grizzled grey.",
+   "key_sha256": "976f1c1c9e151cd7f8b5a6f6f9e4a53b6ff0aaa30b4cc8b490ff8ed9827206fd",
+   "note": "The source says 'The head, throat […]'. The line matches it.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Young birds and darker grown ones look like western jackdaws. But a Daurian Jackdaw has a black iris in its eye, where the Eurasian jackdaw has a grey-white one.",
+   "key_sha256": "a9e0e36ef4b4997db8fc34486f76e000a1d05026074a76f53384aade58a90d9d",
+   "note": "The source says 'Darker adults and […]'. The line matches it.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "How long: about 32 cm",
+   "key_sha256": "c8a9461aed545d981398cacae5a3046e7afd1c67839774b16e184107d90c5ffd",
+   "note": "The source says 'Around 32 cm […] figure, the unit and the hedge 'about' all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "size1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is about as big as the western jackdaw, or slightly smaller, and has the same build.",
+   "key_sha256": "db7fedb9c857cdc877d22f133d655c9b456f23a543a4c9322cb6c5ae3100b2e8",
+   "note": "The source says 'about the same […]'. 'Same build' is a plain wording of 'same proportions'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "size1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Only one other bird of the crow family in the same region is pied, patched dark and pale: the Chinese collared crow. It is much larger, so the two are unlikely to be mixed up.",
+   "key_sha256": "fbc0a6510faa57ab5639a91f37b416a021e9edc03b76a565eee9a1614a89789f",
+   "note": "The source says 'The only other […] ... much larger bird ... confusion is unlikely […]'. The 'only' comes from the source, and 'patched dark and pale' is a gloss of 'pied'.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It lives in open woods, in the valleys of rivers, and on open mountains and hills.",
+   "key_sha256": "7ae90533c0193070f0cc6327961ac4e22c050f6f77452caabb4a325ff19583a8",
+   "note": "The source says 'It inhabits open […]'. The line matches it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It eats much the same things as the western jackdaw. The grains are ones that people grow; eggs and dead animals are on its list too.",
+   "key_sha256": "07d00e3dbb87dad884d411aaa178fbbd2b2d4a47e363891cc1018d9ae7dd3aa1",
+   "note": "The source says 'diet is similar […] ... eggs, carrion'. The line is a plain restatement of part of that list.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It likes best to nest in a hole: a hollow in a tree, a gap in rock or a ruined building.",
+   "key_sha256": "2a93bb864444ac0d8ddebcf237b54287f0d78292060fc0f440743e2195ca778d",
+   "note": "The source says 'tree hollows, rock […]' and speaks of nest sites as 'cavities'. Calling a ruined building a 'hole' is loose, but it adds nothing beyond the source's list of favoured sites.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Where it can find no hole that suits it, it nests in trees.",
+   "key_sha256": "f033092a931fe867d3979795abf3f5ba92c2145fc6595c7dd0f27e406d893347",
+   "note": "The source says 'The species nests […]'. The line matches it.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "Its eggs and the western jackdaw’s eggs are much alike.",
+   "key_sha256": "c0f28df5ff36366ee6c2e7207bdaaefef54ba708069168fd56d625a850ccd657",
+   "note": "The source says only that the eggs are […]\" the western jackdaw's. \"Much alike\" adds a degree of likeness that the grounds do not state.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It likes company, and is often seen together with rooks.",
+   "key_sha256": "6811c21ec92fe541e0848f8f3261c8244c34d76c20f862c65955f2496cd09157",
+   "note": "Matches \"a sociable species […]\", and the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "In its habits it is just like the western jackdaw.",
+   "key_sha256": "8dd15bf13f4b1d3c464fa738c211e68c01f35b9192aeff2b2f937714aa6a14bc",
+   "note": "\"With the same […]\" carries \"just like the western jackdaw\" in its habits.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "China is filled whole, though the sentence says only that the bird ranges through much of it. Mongolia is named as the southern end of one stretch of the range, and it joins China on the map. Korea is filled as the two lands of that name.",
+   "key_sha256": "2f95925b77689de00935cca898e95e7865deff5cb2f3f1f197a6e9f1d29e3623",
+   "note": "T13 says the filled area \"China\" leaves Hainan, a part of the land, unfilled, so \"China is filled whole\" is not strictly so of the map. Mongolia as the southern end (\"south to Mongolia\") and the fill of North Korea and South Korea (main part) match the legend.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "Its home is eastern Asia: much of China, Mongolia, and the south of eastern Siberia.",
+   "key_sha256": "be5582548baa6c3e1d59319a22db439e48fa329cf65121de8703df5e80ff2748",
+   "note": "\"Native to eastern Asia\" and \"throughout much […]\" are carried. But \"south to Mongolia\" can be read as only the limit of the range, so it is unclear that the grounds make Mongolia part of its home.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Birds that live in the north move further south when winter comes.",
+   "key_sha256": "56e5bb362374ce438ab56386d0d4a40a3e0ef967654939faef97e1bb48def0fb",
+   "note": "Matches \"In the north […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Korea gets it as a scarce winter visitor, and Japan as a rare one that comes every year. In Taiwan it is a vagrant, as a bird is called that strays outside its usual range.",
+   "key_sha256": "e2c08f3cf91509af0f267d9d66fd769e8d62cb713c9bfac77fd5ab22afbd9177",
+   "note": "Matches \"scarce winter visitor […]\". The gloss on \"vagrant\" only explains the word and adds no claim about the bird.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Western Europe has a few records of it too.",
+   "key_sha256": "08a8285ea1d50ea9ecbe91092b9ab6165976cdc6fd998eb4b1a5e9ba8cd26950",
+   "note": "Matches \"There are a […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Droppings are among the things it eats.",
+   "key_sha256": "38c1f3f7dafe5147dcfc7a42516e4cb1ef5b3a3441ddd67019cc9e73e6dda6d1",
+   "note": "The diet \"includes ... faeces\", and droppings is a plainer word for faeces.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is named after Dauria, a region in the east of Russia.",
+   "key_sha256": "3a5e2556765a350e3e37348243f5e87a1e7259f9e84b4caa77febc2eec8e113c",
+   "note": "Matches \"The name derives […].\"",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It belongs to the crow family, called Corvidae by scientists, and the western jackdaw is a close relative.",
+   "key_sha256": "0faa99d4b017c78e3ce2824e331deb29f2da46e6eb0da9d9ecb71c769e7bf41e",
+   "note": "The grounds say it is 'a bird […]' and 'closely related to […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: the number of eggs in a clutch. Read for it: Wikipedia, “Daurian jackdaw”, the revision of 19 May 2026: it says of the eggs only that they are like the western jackdaw’s, and gives no number. Wikidata, item Q201461: its one count of a brood has a fraction and is by its look a mean, which the item does not say; this site shows no such count.",
+   "key_sha256": "a2281e0ed2a41f7eb2f5e8a6e982a41bf9c336bc546e1d98497ce3abbd28dd31",
+   "note": "The article says only 'The eggs are […] no list, table, caption or box gives a number. Wikidata's 'litter size: 4.9' is a fraction and is not marked as a mean, as the line says."
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "890ec55fc59c3d2fb398e10a3a60e10b0def85441e9fce7bebd1ba8ef1acdfaf",
+   "note": "The picture under 'insects' is a scarab beetle, held as a stand-in, and 'insects' is in the diet sentence. 'A beetle stands for insects' says just that.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s alone. Russia’s land in Asia is left plain: of Siberia the sentence names only the south of the eastern part, which is small beside that land, and the map could only fill the land whole. Taiwan, where the bird is a vagrant, and Western Europe, with its few records, are left plain too. Eastern Asia is not filled as one region: only the lands that the sentences name one by one are.",
+   "key_sha256": "421a53f4d7b298fd8f93453b94393036234e321b3ec1bd88172fea1975d49973",
+   "note": "The map fills only China and Mongolia (Lives) and Korea and Japan (Winters), all from Wikipedia sentences. Leaving Asian Russia unfilled for 'the southern part […]' as a small part, with the line saying so, is allowed by T12 and T2. Taiwan ('a vagrant') and Western Europe ('a few records') are indeed unfilled, and 'eastern Asia' is not filled as a region.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “China” is filled and listed under “Lives”, for these words of Wikipedia’s: “China”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "117b3db9385cafe2bab19b840914828c14a1b0b940c7772cad33d7020d574b4b",
+   "note": "'throughout much of China' says the bird lives in a large part of China, and by T12 and T5 a named part fills the land whole. Hainan staying unfilled (T13) goes against nothing, since the sentence does not name it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "On the map the area “Mongolia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mongolia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "8cd2f2fc97b03ac5b816e5742c39b4e4c8935034c3ee4c04152b23966e278321",
+   "note": "'south to Mongolia' has the form of a range limit, which is not drawn. Yet the range runs on 'throughout much of China', so Mongolia lies within it. The fill's own clause calls Mongolia an 'end' of the range, so whether it is a place of the bird is unclear.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "901",
+   "verdict": "false",
+   "line": "On the map the areas “North Korea” and “South Korea (main part)” are filled and listed under “Winters”, for these words of Wikipedia’s: “Korea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8bdb6e0c729a17d1a430e73f8079ea5eebd6ea5e27ad1862890add40d596c9f1",
+   "note": "'a scarce winter […]' supports a Winters fill (T3, T4, and the 6 Dec ruling for both Koreas). But the sentence names only the land, and T5 and T6 say 'fill the whole land'; South Korea is drawn as its main part only, leaving Jejudo and Ulleungdo unfilled (T14). The main-part rule T7 is only for European lands.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "901",
+   "verdict": "false",
+   "line": "On the map the area “Japan (main part)” is filled and listed under “Winters”, for these words of Wikipedia’s: “Japan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "41565fa020c50c5d1d16c3e762821af4ca63b4813368bf972688810687579b78",
+   "note": "'a rare annual […]' supports a Winters fill (T3, T4). But the sentence names only the land, and T5 and T6 require the whole land; only 'Japan (main part)' is filled, leaving Honshu, Hokkaido, Kyushu, Shikoku and the other areas unfilled (T15). T7 does not apply to Japan.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "The cream collar",
+   "key_sha256": "3c763bcf9fd6e91ed084a143b44be9632d81225a28fb215ba83124715b13b7cf",
+   "note": "The title names the feature the text under it describes: 'many adults have […]'. The hedge 'many' is kept in the text, and the title itself does not say 'all'.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "fa76c9d65394e2cba4521b7e86a335c4d08d24c7bf1892d75723c2cd3db68125",
+   "note": "The row name 'Its length' stands over 'about 32 cm', and the source says 'Around 32 cm […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "A grown male",
+   "key_sha256": "79323e8d84255bbcf0b0a1a5b887a67c9e82001728379a2c358ac2268124fb8f",
+   "note": "Wikidata gives mass 218 gram, marked sex: male organism, role: adult weight; \"A grown male\" says no more than adult male.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "A grown female",
+   "key_sha256": "f2a4fe78ab78194e01fe8ee5f1ac1585e2529030a1044a3b25ddf6a20342fc67",
+   "note": "Wikidata gives mass 191 gram, marked sex: female organism, role: adult weight; \"A grown female\" says no more than adult female.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\"; the label only says that what follows is the card's nest entry.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "Its eggs are like the western jackdaw’s.",
+   "key_sha256": "4e33734cf5e15b2134b80593a38e1a554456788b206143fb7196b8d2a6067a81",
+   "note": "The line restates \"The eggs are […]\" in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "which",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "China is filled in its main part, without the island of Hainan, though the sentence says only that the bird ranges through much of the land. Korea is filled as the two lands of that name.",
+   "key_sha256": "c7e3e5b982c34d00f5955a32cfb87664399ada9046c963e3b70e4ee227e3dcb8",
+   "note": "The line rightly says the sentence gives only \"throughout much of China\". T13 shows Hainan as not filled, and T12 lets a small part stay unfilled when the line says which. \"Korea\" as North Korea and South Korea follows the 6 Dec 2026 ruling.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "It is native to eastern Asia. Its range runs from the south of eastern Siberia down to Mongolia, and takes in much of China.",
+   "key_sha256": "3a09d31113211331dd80e1a616fe6b3e356dd6c03dd3a48ef10c9b35abd4c62f",
+   "note": "The line follows \"native to eastern Asia\" and \"ranges from the […]\" with nothing added.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "902",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s alone. Russia’s land in Asia is left plain: of Siberia the sentence names only the south of the eastern part, which is small beside that land, and the map could only fill the land whole. Mongolia is left plain as well: the sentence names it only as how far south the range runs from Siberia. Taiwan, where the bird is a vagrant, and Western Europe, with its few records, are left plain too. Eastern Asia is not filled as one region: only the lands that the sentences name one by one are.",
+   "key_sha256": "99ff5cfd7abe87d86592bb333868291b3c3b0f3ea7b9c04676ffeab10c1f9ca7",
+   "note": "Leaving Russia in Asia plain fits T12, since \"the southern part […]\" is small beside that land, and T2 fills Siberia only whole. Mongolia (\"south to Mongolia\", a limit), Taiwan (\"a vagrant\") and Western Europe (\"a few records\") are rightly left plain, and only the lands named one by one are filled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "902",
+   "verdict": "true",
+   "line": "On the map the areas “North Korea” and “South Korea” are filled and listed under “Winters”, for these words of Wikipedia’s: “Korea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1a410af97941b73f1b31422924ba8af8dfec60c9303548cb882e18b885873019",
+   "note": "\"a scarce winter […]\": T3 fills a land where the bird is scarce, and T4 gives it the season word \"Winters\". The 6 Dec 2026 ruling counts Korea as both North Korea and South Korea.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coloeus dauuricus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "902",
+   "verdict": "true",
+   "line": "On the map the area “Japan” is filled and listed under “Winters”, for these words of Wikipedia’s: “Japan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c7a869a6cecfe15c9df5d3a104f30c00cc83cc04a55b30bd043351a24c6d135e",
+   "note": "\"a rare annual […]\": T3 fills a land where the bird is rare, and T4 puts a winter visitor under \"Winters\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  }
+ ]
+}

@@ -2,33 +2,8 @@
     display: block;
 }
 
-// The row's own box in the room under the search panel. How tall that room is (`--room-below`) is
-// the search form's (search.component.scss); what the row does with it is here, because the form's
-// stylesheet is at the size at which the build warns.
-@media screen and (min-width: 850px) {
-    :host {
-        max-width: 700px;
-        // The foot of the room is for the two links that follow the form, and app.component.scss says
-        // how much that is. While the row is empty the foot is padding, and the links are pulled up
-        // into it. The least height is the room less the foot in both cases, so that it does not
-        // change when chips appear: a change of it would slide, as it does with the panel.
-        min-height: calc(var(--room-below) - var(--room-foot, 0px));
-        padding-bottom: var(--room-foot, 0px);
-        margin: 0 auto;
-        // In step with the panel, which opens over the same time.
-        transition: min-height 225ms cubic-bezier(0.4, 0, 0.2, 1);
-    }
-
-    // While the row shows anything the links are not pulled up: they follow the form, and so the
-    // row, in the flow, and the foot is theirs. So the cards start where they did, and a row that
-    // needs more than the rest of the room pushes the links and the cards down.
-    :host-context(app-search.with-chips) {
-        padding-bottom: 0;
-    }
-}
-
-// Under the search panel and the same width, as its lower edge. White below 850px and off-white
-// above, as the panel is.
+// Above the list and across its width (search.component.html). White below 850px and off-white
+// above, as the search panel was that it used to be the lower edge of.
 .understood {
     display: flex;
     flex-wrap: wrap;

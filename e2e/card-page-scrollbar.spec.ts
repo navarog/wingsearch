@@ -50,6 +50,10 @@ test('a card\'s page has one scrollbar, at the window\'s edge, and the list behi
   // into view, so the list's place is taken after it.
   const tile = birdTile(page, WOODPECKER).locator('mat-card')
   await tile.focus()
+  // Where the list begins near the page's top, the focus brings the page back to its top with the tile. The
+  // page is then scrolled on a little, with the tile still whole in the window under the search row.
+  await page.evaluate(() => window.scrollBy(0, 100))
+  await expect.poll(() => page.evaluate(() => window.scrollY)).toBeGreaterThan(0)
   const before = await measure(page)
   const scrollbar = before.window - before.list
   expect(scrollbar, 'this browser draws scrollbars as part of the window').toBeGreaterThan(0)

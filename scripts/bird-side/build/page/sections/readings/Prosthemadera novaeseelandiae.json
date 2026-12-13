@@ -1,0 +1,973 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tūī is known for its calls: noisy, unusual, sometimes soulful, and each bird has its own. Clicks, cackles and wheezing sounds are mixed in with notes like a bellbird’s and with creaks and groans like timber.",
+   "key_sha256": "6933422aed28f90213d8bcfa3062a5e9ef5f3bb90bf385bbba3f038429a17e58",
+   "note": "Matches \"noisy, unusual, sometimes […]\" combining \"bellbird-like notes […]\"; the hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Songs_and_calls/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like parrots, tūī can clearly copy human speech. Māori trained them to repeat complex speech.",
+   "key_sha256": "e52ca8b9521cd0ad31cb3a4a8db44004e99806ea23149a9b5225b52787e82813",
+   "note": "Matches \"resemble parrots in […].\"",
+   "rests_on": [
+    "wp:Songs_and_calls/p2/s2"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says a tūī will learn to say sentences of several words clearly, and to copy a dog’s bark to perfection.",
+   "key_sha256": "6fc4bd07b9b823133e2e002de82617bd60f20c89b32cc7ff6009beab7047bc27",
+   "note": "Buller 1873, p. 89, says \"It will learn to articulate sentences of several words with clearness, and to imitate the barking of a dog to perfection\"; the book and year are named correctly.",
+   "rests_on": [
+    "talk"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tūī re-create other sounds as well, such as car alarms, shattering glass, advertising jingles and classical music.",
+   "key_sha256": "82fa6d13184be45d44737d24c4e20adfcda2cf04d00c9d5af972030e39141fa3",
+   "note": "Same four sounds as the ground: \"glass shattering, car […]\".",
+   "rests_on": [
+    "wp:Songs_and_calls/p2/s3"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book tells of their chime of five notes, and of a peculiar outburst that has been jokingly described in these words:",
+   "key_sha256": "a02b1af92743351a1cbde15331109593533dff1cabe5200da95aa17d5166fbf5",
+   "note": "Buller 1873 names \"their chime of five notes\" and \"a peculiar outburst which has been facetiously described\". \"Jokingly\" is a plain word for \"facetiously\", and leaving out the key-note is only an omission.",
+   "rests_on": [
+    "voice7"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 27–32 cm",
+   "key_sha256": "b6aee92c43341c46d0a769e5c2435ef11c36b57416160406a680d21d9ea7944e",
+   "note": "\"27 to 32 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a nominate male: 65–150 g",
+   "key_sha256": "85cf74c5aa11105335b308c8fd780af648ff5e5629f28a8009cdb52c15c1ed59",
+   "note": "\"Nominate males weigh […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a nominate female: 58–105 g",
+   "key_sha256": "44089ed70385d09c5464fa68734e99dc0a402af4bdc61d11592c47e753396251",
+   "note": "\"and females 58 […]\", said of nominate birds.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "w-cm",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a Chatham male: 89–240 g",
+   "key_sha256": "c7034d5e3c43ea6f3d58210218cdfd0854b8c527afbf4acd5fac002647a56aa9",
+   "note": "\"Males of the […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "w-cf",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a Chatham female: 89–170 g",
+   "key_sha256": "0f348330b839a8d5dd090c7dbbf6c4338c0991fc2a80c106d063043390499a98",
+   "note": "\"and females 89 […]\", said of the Chatham subspecies.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "sub1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two subspecies are recognised. The article calls one the nominate subspecies; the other, that of the Chatham Islands, is on average larger, and heavier.",
+   "key_sha256": "77936d48661f21624e619d48af26b3e092a20ed5983819d861f4df337e289b95",
+   "note": "The grounds say 'Two subspecies are recognised' and 'The Chatham Islands […].' The line keeps the 'on average' hedge.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seen quickly, a tūī seems completely black but for two white marks: a small patch on the wing and a little tuft of feathers at the neck.",
+   "key_sha256": "3fe1365d2fff3f4b92564e36547fbd305a73e85805cb4c622c08e7e610946f07",
+   "note": "The grounds say 'At first glance […].' The line adds nothing.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A closer look shows brown on its back and flanks, and a shine of many colours that changes as the light strikes from another angle. Small feathers with white shafts form a lacy collar on the sides and back of its neck.",
+   "key_sha256": "2abadbea35d1dd349310658b2af5987d395bae321f37b40327a798f9866f3848",
+   "note": "The grounds give 'brown feathers on […]'. The line follows them closely.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Low-lying forest of broadleaf trees is what tūī like best.",
+   "key_sha256": "b5c0b709f8da4627441ff8a1139e5d12c751b692b5c72c7c3b06e1d2f5d58e80",
+   "note": "'Tūī prefer broadleaf […]' is fairly put as 'what tūī like best'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height at which it has been recorded: up to 1,500 m",
+   "key_sha256": "06166ea5d9f246e2e39bc593fde374cab7c4873ce61ab1708d08bcc26131456b",
+   "note": "The grounds say 'have been recorded […]'. The line has the same number, unit and 'up to' hedge, and names the figure correctly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They will also put up with regrowth, exotic plantations, suburbs with plenty of plants, and remnant patches, even quite small ones.",
+   "key_sha256": "a18a3fac5f830e26d75a25fe75e9a7912a75111c64399f547c2e19691fead701",
+   "note": "The grounds say 'They will tolerate […].' The line has the same items, reordered.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tūī’s normal diet is nectar. It frequently eats insects and fruit as well and, less often, seeds and pollen.",
+   "key_sha256": "85321c15963df7e2b04fbc9f313a6952ce62295c89f1927253890ff3495f4705",
+   "note": "The grounds say 'Nectar is the […].' The line keeps both hedges.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1873 book says the tip of its tongue carries a very fine brush for collecting the honey of wild flowers, as in all the true honey-eaters.",
+   "key_sha256": "f571f1966f34a1db23c89aebabfbbc9b8fa42b5edc48e95267fac7ccf40dbc61",
+   "note": "The 1873 book (Buller) has 'a brush of exquisite fineness' at the tongue's termination 'to collect the latter'. 'The latter' points to 'the honey of certain wild flowers'. The line's 'the honey of wild flowers' drops the restricting 'certain'.",
+   "rests_on": [
+    "food3",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some plants have the tūī as their main pollinator, among them kaka beak, kōwhai and flax. The flowers of these three have a shape similar to a tūī’s beak.",
+   "key_sha256": "e4f759ed1edf9825cbea31e2478aa3eca9b2181f954fb2a6dd4c60bb075391af",
+   "note": "The grounds say 'They are the […]' and 'the flowers of […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4 eggs",
+   "key_sha256": "64a05ea06f12d4ceed3f4aaf3169b28e62552fa873016b9720c3422fe5abb829",
+   "note": "The grounds say 'The clutch is […]'. The line has the same number and keeps 'usually'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the female sits on the eggs: 14 days",
+   "key_sha256": "918f2300464c080c820f13ad73833917fdccaf10ec0fed356fe71cd1879f97dd",
+   "note": "\"incubated by the […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Time until chicks fledge: about 20 days",
+   "key_sha256": "876438939a1e80c9a75dad94ab065211bedca82feefed19f126134ee2dc14622",
+   "note": "\"fledge after around […]\": the hedge is kept as \"about\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a shallow cup, large and untidy, made of mosses, grasses and twigs. By one sentence of the article females build it alone; by another both sexes build, with most of the work done by the female.",
+   "key_sha256": "9518cd1bd7bd3b9a30c810f12687660cf6197513762b47ce7a838814ecf58bb0",
+   "note": "The line gives both sentences, \"built by both […]\" and \"Females alone build […]\", and the shape \"large untidy shallow […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Behaviour_and_ecology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "nestb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book found the nest usually in the fork of a bushy shrub, only a few feet above the ground, but also high up, hidden in the leafy top of a forest tree.",
+   "key_sha256": "008b459c0e3e27f56c6e992c341b2ef32c904879fcfbef225dd150dbf420b0df",
+   "note": "Buller's 1873 book: \"usually placed in the fork of a bushy shrub, only a few feet from the ground; but I have also found it at a considerable elevation, hidden among the leafy top of a forest tree.\" The kind of source, the year and the hedge \"usually\" are right.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs are usually white or pale pink in ground colour, with pale red blotches that sit mostly at the bigger end. An average egg is 27.5 mm by 20.3 mm.",
+   "key_sha256": "e3fdf3d4bdc6591de3631d8a299c88820031969ff7e69d56788774c6b7437589",
+   "note": "\"usually have a […]\" and \"average size ... 27.5 mm × 20.3 mm\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs. The young are fed by both sexes, and the parents keep feeding them for a couple of weeks more once they have fledged.",
+   "key_sha256": "033f26fd619c3b038ceb2cf221550ff503b5c69cc3560f5d137b4e9790116fc5",
+   "note": "\"incubated by the […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Males can be extremely aggressive. Flapping loudly and making sounds rather like rude human speech, they chase every other bird, big or small, out of their territory.",
+   "key_sha256": "50b08c5f0f68d399496a4b19168a25b2ce0b24c7e0fcdaa4f1aa7f64acb6fb86",
+   "note": "The source puts the chasing under \"can be extremely […]\". The line's second sentence states \"they chase every other bird\" without that hedge, so it can be read as always.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird often raises its body feathers to look bigger, in a try at scaring a rival. Even magpies and harriers are known to get mobbed by tūī.",
+   "key_sha256": "8340a28d50cbbc6e32953444e1c1c79fcd56106ec0abf6c877509301af91856b",
+   "note": "\"will often erect […]\" and \"have even been […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A tūī’s flight is quite loud. Its wings are short and wide: that lets it turn very well in the dense forest it prefers, but the wings must flap fast.",
+   "key_sha256": "7d604a2344809e9a597c83e4eb36cda03d4f474e549f76d2045f22f7fb6a97e3",
+   "note": "\"powered flight ... quite loud\", \"short wide wings […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "disp1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a mating display a tūī climbs straight up at speed in clear air, stalls, drops into a powered dive, and does it all again. A good deal of this behaviour stands out more in early spring, in September and October, when tūī breed.",
+   "key_sha256": "5ded1a21e8df913c108d7d6f550e68ad6d78dcb6bf1b84399e7db33f4c1bfb51",
+   "note": "\"rising at speed […]\" and \"Much of this […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2",
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The North Island and the Chatham Islands are each filled whole. So is the South Island, though the sentence names its west and south coasts.",
+   "key_sha256": "7f8fe242fe3ae8d5b95fa7ee159bfaf8461d55995458edca983fdbc6fe674f36",
+   "note": "The legend fills North Island, South Island and Chatham Islands under Lives. The sentence's \"the west and […]\" names only part of that island, and the line says so openly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tūī is endemic to New Zealand: a bird of that country and no other. Its wide range takes in the main islands and reaches from the Kermadec Islands, in the subtropics, to the Auckland Islands, which are sub-Antarctic.",
+   "key_sha256": "e4ff9dfbfa62f24d8b37b049338209955fe3d3b77e67eff0f9ac8c3d2294a9d1",
+   "note": "\"an endemic passerine […] \"wide distribution ... ranging from the […]\" carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tūī are found all over the country. The article names above all the North Island, Stewart Island (Rakiura), the Chatham Islands, and the South Island along its west and south coasts.",
+   "key_sha256": "290f0c585d2bf30cb874d9ef93607422acc9add833df2e616ab252a94ab888fe",
+   "note": "\"found throughout the […]\"; \"above all\" renders \"particularly\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Raoul Island of the Kermadecs has tūī too, and so do the Auckland Islands, where the tūī and the New Zealand bellbird are the most southerly of all honeyeaters.",
+   "key_sha256": "ca15027fb25e801f79c606375f0f92cba776780036d04ce68dfc65ca7f768d37",
+   "note": "\"Other populations live […])\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since Europeans settled, tūī numbers have fallen considerably. The main causes: widespread destruction of habitat, and invasive mammals that prey on the birds.",
+   "key_sha256": "a160d75b89ce6112ff57bb73a934600efe9eb68360f2165e0486331a37bc9a48",
+   "note": "\"declined considerably since […]\"; \"main causes\" keeps the source's \"mainly\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book on the birds of New Zealand calls it one of “our most common species”.",
+   "key_sha256": "1c6ded7a2f6e888104ccdcc1356ae09d4147d86b896482642a05e6b5b283db7d",
+   "note": "The book is Buller, A History of the Birds of New Zealand, 1873: \"This bird is one of our most common species\".",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even so, people consider the species secure. In some areas it has recovered, particularly where livestock was removed and the plants could grow back.",
+   "key_sha256": "ac84e04d38a611ed46678b53434c10c060ce1958176a4e7676593baaf8790fee",
+   "note": "\"the species is […]\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Chatham Islands have a subspecies of their own, and it is endangered.",
+   "key_sha256": "6c43e5e313e6172c06687a0f0902aa067e18984bb58ee4811a39406456efcb8a",
+   "note": "\"the Chatham Islands […]\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Introduced species that prey on tūī remain a threat. The article names in particular rats, stoats, cats, blackbirds, brushtail possums, which eat chicks and eggs, and the common myna, which sometimes takes eggs and is a rival for food as well.",
+   "key_sha256": "ee1176d3eb4b7e6e9c0bcc05332d1b9b9c6e7112b80e8dafa4cb3607225556ee",
+   "note": "\"Predation by introduced […]\" carries every name and detail.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Zealand flax is particularly popular with tūī. Its nectar sometimes ferments, and then the birds fly in a way that suggests they might be drunk.",
+   "key_sha256": "8830acedbe667c5ee28f52f0b6943aaf2201f8f753d72ecfe6d9bc2395a049a6",
+   "note": "\"Particularly popular is […]\" carries the line, hedges kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A tūī can make two sounds at once, thanks to its double voice box.",
+   "key_sha256": "f1db70c24408aed31efdf98e33117cbec7cd463eb88de47d36b2ef2944072de4",
+   "note": "\"Their dual voice […]\" carries the line exactly.",
+   "rests_on": [
+    "wp:Songs_and_calls/p3/s3"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tūī sing by night as well, most of all around full moon.",
+   "key_sha256": "4ab21ea52b28ec2a585534aab37414e4acb22f4434106b0e6c38ff425468cabc",
+   "note": "\"Tūī will also […]\": \"most of all around full moon\" keeps the hedge \"especially\".",
+   "rests_on": [
+    "wp:Songs_and_calls/p3/s5"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tūī is a name from the Māori language. Māori has 14 other names for the bird as well; kōkō is one.",
+   "key_sha256": "c37d838308f2594e7ffe4de78fb0c11d51495ad335412bbcb71eb0a5628777f5",
+   "note": "\"The bird's name […]'\" matches the line.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book lists the names Tui and Koko, and Pi-tui or Pikari for the young bird.",
+   "key_sha256": "f8635dac13d4a6eba5f2ce427f9b98b0a41096a17bf703b6b77fe9f8efad3ffd",
+   "note": "Buller 1873, p. 87: \"Tui and Koko; the young bird distinguished as Pi-tui or Pikari\". The source kind and year are right.",
+   "rests_on": [
+    "native"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The parson bird and the mocking-bird are names that early colonists from Europe gave it; nobody uses them now.",
+   "key_sha256": "9ec1334c439b9b3fe87aeb3dd9f3d71de5f114951158f827c52d5203c89fb093",
+   "note": "\"Early European colonists […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s5"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book, which heads its account “Tui or Parson Bird”, explains: the early colonists saw in the white feather tufts at its throat a likeness to the bands of a clergyman.",
+   "key_sha256": "b712b8144248e2791305db2ec4eefea413ec710dd5d54613d2aaf1d5aa1ae722",
+   "note": "Buller 1873 heads the account \"(TUI OR PARSON BIRD.)\" and says the name alludes to \"tufts of white feathers that adorn its throat\" and \"their fancied resemblance to the clerical bands\". \"Saw a likeness\" keeps the sense of \"fancied\".",
+   "rests_on": [
+    "name5",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus is called Prosthemadera, from two Ancient Greek words: prosthema, “appendage”, and dera, “neck”. The tūī is the only species in that genus.",
+   "key_sha256": "51306eccd0cc43d2b0f901e665f1ee1e3422ea8f2163ccc8260d455d61f783b7",
+   "note": "The genus name combines \"prosthema meaning 'appendage […]'\". The source says \"now the only […]\", and the line's present tense \"is\" says no more than that.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s11",
+    "wp:Taxonomy/p1/s10"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The three words are an 1873 book’s. By “honey” it means the honey of certain wild flowers.",
+   "key_sha256": "2eb98230363e1654a242e96e45e0054a485e1f62fa208707b1a49393d5ff0759",
+   "note": "All three words rest on Buller 1873, p. 89: \"ripe berries of various kinds, flies and other insects, and the honey of certain wild flowers\". The note's gloss on \"honey\" matches these words.",
+   "rests_on": [
+    "food2",
+    "food2",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s: the two main islands and the Chatham Islands, each whole. The Kermadec Islands and the Auckland Islands, the two ends of the range in the first line below, are not among the lands filled.",
+   "key_sha256": "651c42120009f5bb467a08e76d2a9bcfa2b1da13f9f8231a08ccc873f9742713",
+   "note": "The map lists Lives only for North Island, South Island and Chatham Islands, filled from the sentence \"found throughout the […] Chatham Islands\". The Kermadec and Auckland Islands, which the page names as the ends of the range, are indeed not filled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s5",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Island (New Zealand)” is filled and listed under “Lives”, for these words of Wikipedia’s: “North Island”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7bc1da62e8d912c96d393408c39f5b7adbf79ffa1997c082365481c43f5d33ef",
+   "note": "\"are found throughout […]\" names the North Island as a place where the bird is found, with no hedge, so \"Lives\" is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Island (New Zealand)” is filled and listed under “Lives”, for these words of Wikipedia’s: “South Island”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e13ebddb4d3505d79128080101c4dac7282e9f81d0bd3ae0fc1e70dfa1ea3f76",
+   "note": "The sentence says tūī \"are found throughout […]\". That carries the South Island as a place where the bird lives; the coasts are a part, but \"throughout the country\" covers the whole island.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Chatham Islands (New Zealand)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Chatham Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f080ce27e3137b133474b04de99998bc3da69336b528516692abe56e4203b905",
+   "note": "The sentence says tūī are found in \"the Chatham Islands […]\". The bird lives there, and that subspecies belongs to the species.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "9b5229c036c89551587bd2aa150954f982e9139d2ff455b40b4e852da908fe36",
+   "note": "\"the species is […]\" names no Red List category and gives no year, so it states no other Red List status.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e1240ef5800eecc2b6e75936e88f4765e4a870d08d88fa6963346255d044d62f",
+   "note": "\"an endangered sub […]\" speaks of a subspecies alone, and does not say it is a Red List status. It states no other Red List status of the species.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The voice",
+   "key_sha256": "2f64a7e57e9b438829703194b66ec5c32bc694a000854d677efd176d9e2d7da8",
+   "note": "Everything under the title is about the bird's calls, its copying of speech and other sounds, and Buller's \"chime of five notes\", so \"The voice\" claims nothing beyond them.",
+   "rests_on": [
+    "wp:Songs_and_calls/p1/s1",
+    "wp:Songs_and_calls/p2/s2",
+    "talk",
+    "wp:Songs_and_calls/p2/s3",
+    "voice7",
+    "voice7"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A male’s length, 1873 book",
+   "key_sha256": "dc8c17b7b2899bc0be6a0a90fd1264e35dd69401de5bf75503309a59a49431e6",
+   "note": "The ground reads only \"Total length 12·75 inches\" (32.4 cm is right). The words shown do not say the measurement is of a male, so \"A male's\" is not carried by what is given.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A male’s spread wings, 1873 book",
+   "key_sha256": "1936b8e70f6ed97ccb15a136e5ed0a7965dca656dbf1683fbc9d1788457a5661",
+   "note": "\"extent of wings 18·5\" fits \"spread wings\" and 47.0 cm. The words shown do not say the bird measured was a male.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1ed3c0951132b2fea99214cd33a61601a913d47313e764084f1d57003cdc211f",
+   "note": "Under the title stand lengths, weights, the size of the subspecies and the plumage (\"appears completely black…\", \"lacy collar\"). \"Size and look\" fits them and claims no more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "len",
+    "ext",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:Taxonomy/p2/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says:",
+   "key_sha256": "336453276be99d66fc62731e99630cbdf00a884c63691ae27c9608ca3d16ea3f",
+   "note": "The quotation \"generally from three to four\" is from Buller's A History of the Birds of New Zealand, 1873, a book, so the year and kind of source are right.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the eggs",
+   "key_sha256": "8cce64023b5e95e0f2c2256c193c4535c90b2ceb9bd6fe016face897ccfdf4c8",
+   "note": "The row shows \"14 days\", from \"The eggs are […]\". \"On the eggs\" claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Until fledging",
+   "key_sha256": "af6c51612183928fa6c4d0497be3f38fb499679089b285e723a45cd321a71eaa",
+   "note": "The row name \"Until fledging\" stands over \"about 20 days\", which rests on \"The chicks fledge […].\" The label claims nothing more than the time to fledging.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The label \"On the game card, the nest is:\" stands over \"bowl\", which matches \"The game card: nest: bowl.\"",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1873 book says the tip of its tongue carries a very fine brush for collecting the honey of certain wild flowers, as in all the true honey-eaters.",
+   "key_sha256": "14e1d5ba4662deff8f4ef491d1c8d58ce7d861e14a3ca8ca419076f0978bec85",
+   "note": "Buller 1873 says the food includes \"the honey of certain wild flowers\". To collect \"the latter\" (the honey), \"the tongue is furnished at its termination with a brush of exquisite fineness, a characteristic common to all the true honey-eaters\".",
+   "rests_on": [
+    "food3",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Males can be extremely aggressive and can chase every other bird, big or small, out of their territory, flapping loudly and making sounds rather like rude human speech.",
+   "key_sha256": "a648adb85cc071d62127606d0d774c207f2641dfddd5fdcd0bbcc5837d6fd949",
+   "note": "The line keeps the hedge of \"Male tūī can […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Length in an 1873 book",
+   "key_sha256": "f31de0e7388ef6202ce92a5f7706b124079b8c586000216408d97fa5166f5200",
+   "note": "Buller 1873 gives \"Total length 12·75 inches\", which is 32.4 cm. The row name \"Length\" and the 1873 book match.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Spread wings in an 1873 book",
+   "key_sha256": "c5227a70df64dcccb50add80554ebb361e0e6e4201aed539039bb06be694dd4d",
+   "note": "Buller 1873 gives \"extent of wings 18·5\" right after a length in inches, so the unit is inches. That is 47.0 cm, and \"Spread wings\" fairly names the extent of wings.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "A bird will often raise its body feathers to look bigger, in an attempt to scare a rival. Even magpies and harriers are known to get mobbed by tūī.",
+   "key_sha256": "479fd923977eae215ef459fcdeaead9cdb8f0a688969296da5bd81a756f2aed5",
+   "note": "The line keeps the hedge in \"Birds will often […]\" (\"often\"; \"scare\" for \"intimidate\"). \"They have even […]\" carries \"are known to get mobbed\", since \"They\" in an article on the tūī means tūī.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "The three words are an 1873 book’s. By “honey” it means the honey of certain wild flowers.",
+   "key_sha256": "8e0e7fc829830b58a7a8ed38f1a34f6b208839915aaaadd5d3c0e7d82f685437",
+   "note": "Buller's 1873 book gives \"ripe berries of various kinds, flies and other insects, and the honey of certain wild flowers\". The three words honey, berries and flies are its words, and \"the honey of certain wild flowers\" is quoted exactly.",
+   "rests_on": [
+    "food2",
+    "food2",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The North Island, the Chatham Islands and the Auckland Islands are each filled whole. So is the South Island, though the article names its west and south coasts.",
+   "key_sha256": "6cf1c282ef888703656fc6d9619d163e00764562f2ac5a5a7893d0aba8b6c41c",
+   "note": "The legend fills North Island, South Island, Chatham Islands and Auckland Islands, and each is named in the sentences ('found throughout the […] … Chatham Islands'; 'in the Auckland Islands'). 'Throughout the country' carries the whole South Island, and the line correctly says that the article names only its coasts, as T10/T11 allow.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The map is filled from two sentences of Wikipedia’s: the two main islands, the Chatham Islands and the Auckland Islands, each whole. New Zealand is filled in these parts only. The Kermadec Islands, named in the first line below, are not among the lands filled.",
+   "key_sha256": "f9b0227a8ce3f11bc8a41fedd25ef9e06a8b8b905e5b07ae2bfff6a071cdeb55",
+   "note": "The map rests on two sentences ('found throughout the […] …' and 'Other populations live … in the Auckland Islands') and fills only the four areas the line names. The Kermadec Islands are named in the first line below ('reaches from the Kermadec Islands') and are not in the map's list of filled areas, so the line says rightly that the map shows less.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s5",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Prosthemadera novaeseelandiae",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Auckland Islands” is filled and listed under “Lives”, for these words of Wikipedia’s: “Auckland Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8e7a55b7a4302c70f26452db94baf71e066fce1ba3bc9988cf9c258c9e2edc57",
+   "note": "'Other populations live … in the Auckland Islands' names the land as a place where the bird lives, with no hedge, so a whole fill under 'Lives' fits T4/T5. 'Other populations' means separate populations of the same bird, not birds that are counted apart.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  }
+ ]
+}

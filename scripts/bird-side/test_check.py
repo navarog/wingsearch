@@ -978,6 +978,123 @@ def f_map_a_book_fills_speaks_of_the_sentence_alone():
     return slug, fixed_words_changed(slug, sections.MAP_LIVES_WORDS, sections.MAP_WITHOUT_A_BOOK[sections.MAP_LIVES_WORDS]), 'do not say whose words fill it'
 
 
+# ---- a map that no book fills, whose box lists what the bird's book names and the map does not draw ----
+# A bird can have a book whose words name no land of the map's set. Its map is then filled for sentences of Wikipedia's
+# alone, and the box “About this map” still lists, under “Named in the book, not drawn”, each place the book names
+# with why it is not drawn. That list is the one place of such a box, beside the sentence on the mark “Wikipedia”,
+# that speaks of a book. Where the repository has such a page the faults are planted on it. Where it has none, one is
+# made here, in memory, of a page whose map no book fills and whose record has exact words of a book: those words
+# become a place of the list, with a ground made up for this test, in the box, in the record and in the list for the
+# map, and the map is drawn again by the rule, whose words for a screen reader name what is not drawn.
+
+NOT_DRAWN_WHY = 'made up for this test: these words name no land of the map’s set'
+NOT_DRAWN_FACT = 'ndmade'
+A_BOOKS_CITE = r'<span data-source="(?!from\b|wikipedia\b|wikidata\b|card\b|naturalearth\b|site\b|icons\b)[a-z0-9-]+"[^>]*>[^<]*</span>'
+NO_BOOK_FILLS_AND_A_LIST = lambda bm: bool(bm.get('fills')) and not BOOK_FILLS(bm) and bool(bm.get('not_drawn'))
+
+
+def the_maps_box(slug, d):
+    """The box “About this map” of a page, as it stands among the page's boxes."""
+    box = [b for b in re.split(r'(?=<div popover id=")', d['boxes']) if b.startswith('<div popover id="p-%s-map"' % slug)]
+    if len(box) != 1 or d['boxes'].count(box[0]) != 1:
+        raise CannotPlant('the box “About this map” of %s is not written as this test knows it' % slug)
+    return box[0]
+
+
+def a_map_no_book_fills_with_its_list():
+    """(slug, the changed files, the file the site is given, the box “About this map”) of a page whose map no book's
+    words fill and whose box lists what the bird's book names and the map does not draw: a page of the repository as it
+    is, with nothing changed, or one made in memory as said above."""
+    try:
+        slug, _ = a_map(NO_BOOK_FILLS_AND_A_LIST)
+        d = doc(slug)
+        return slug, {}, d, the_maps_box(slug, d)
+    except CannotPlant:
+        pass
+    theirs = check.build()
+    note = '<p class="mapnote" data-label>%s</p>' % html.escape(theirs.sections.MAP_WITHOUT_A_BOOK[theirs.sections.MAP_WIKIPEDIA_NOTE])
+    for slug in BIRDS:
+        rel = '%s/map/%s.json' % (pieces.RECORD, NAME[slug])
+        if not REPO.has(rel):
+            continue
+        bm = REPO.json(rel)
+        if not bm.get('fills') or BOOK_FILLS(bm) or bm.get('not_drawn'):
+            continue
+        d = doc(slug)
+        f_head, f_rows = rows(facts(slug))
+        words = [r for r in f_rows if r['source_kind'] == 'book' and r['kind'] == 'word' and on_page(d['part'], r)]
+        cites = re.findall(A_BOOKS_CITE, d['part'] + d['boxes'])
+        drawn = re.findall(r'<svg id="map-%s" class="rangemap".*?</svg>' % re.escape(slug), d['part'], re.S)
+        if (words and cites and len(drawn) == 1 and d['boxes'].count(note) == 1 and re.search(A_RANGE, d['part'], re.S)
+                and not any(r['fact'] == NOT_DRAWN_FACT for r in f_rows)):
+            break
+    else:
+        raise CannotPlant('no page has a map that no book fills and exact words of a book, to make a page of that lists what its book names and the map does not draw')
+    row = words[0]
+    the_list = ('<p class="kicker" data-label>Named in the book, not drawn</p><ul><li>“<span class="st" data-fact="%s">%s</span>” <span data-mapnote="%s">%s.</span> %s</li></ul>'
+                % (NOT_DRAWN_FACT, html.escape(row['shown'], quote=False), NOT_DRAWN_FACT, html.escape(NOT_DRAWN_WHY), cites[0]))
+    bm['not_drawn'] = [{'words': row['shown'], 'why': NOT_DRAWN_WHY, 'fact': NOT_DRAWN_FACT}]
+    block = pieces.base_block(REPO.text(pieces.MAP + '/base.svg'))
+    d['part'] = d['part'].replace(drawn[0], theirs.sections.map_rule.render(bm, 'map-' + slug, shared_css=True).replace(block, pieces.BASE_FROM + pieces.BASE_TO))
+    d['boxes'] = d['boxes'].replace(note, note + the_list)
+    d['labels'] = pieces.fixed_words(REPO.approved_words(), d['part'], d['boxes'])
+    title = re.search(r'<h2 data-label>([^<]*)</h2>', re.search(A_RANGE, d['part'], re.S).group(0))
+    line = dict(row, fact=NOT_DRAWN_FACT, part='range', section=html.unescape(title.group(1)))
+    t_head, t_rows = rows(texts(slug))
+    for r in t_rows:                                      # the map in words, for a screen reader: the rule's own, of the list as it is now
+        if r['mark'] == 'map-words':
+            r['text'] = theirs.sections.map_rule.text_alternative(bm)
+    why = dict(zip(t_head, ('sections/%s.html' % slug, 'data-mapnote', NOT_DRAWN_FACT, NOT_DRAWN_WHY + '.', 'made up for this test')))
+    changed = {app(slug): as_file(d), facts(slug): as_tsv(f_head, f_rows + [line]), texts(slug): as_tsv(t_head, t_rows + [why]), rel: as_file(bm)}
+    return slug, changed, d, the_maps_box(slug, d)
+
+
+def box_changed(slug, changed, d, box, new_box):
+    d = dict(d, boxes=d['boxes'].replace(box, new_box))
+    return dict(changed, **{app(slug): as_file(d)})
+
+
+def f_map_no_book_fills_speaks_of_a_book_beside_its_list():
+    """The list is the one place where such a box may speak of a book: a heading of the box given the word is named."""
+    slug, changed, d, box = a_map_no_book_fills_with_its_list()
+    was = '<p class="kicker" data-label>How the map is made</p>'
+    if box.count(was) != 1:
+        raise CannotPlant('the box “About this map” of %s has not the heading “How the map is made” once' % slug)
+    return slug, box_changed(slug, changed, d, box, box.replace(was, '<p class="kicker" data-label>How the book’s map is made</p>')), 'speaks of a book'
+
+
+def f_map_no_book_fills_and_its_list_has_a_place_more():
+    """The list in the box has as many places as the list for the map names: a place written into the box a second time."""
+    slug, changed, d, box = a_map_no_book_fills_with_its_list()
+    places = check.NOT_DRAWN_LIST.findall(box)
+    first = re.match(r'<li>(?:(?!</?ul>).)*?</li>', places[0], re.S) if len(places) == 1 else None
+    if not first or box.count(places[0]) != 1:
+        raise CannotPlant('the list of what is not drawn does not stand once in the box of %s' % slug)
+    return slug, box_changed(slug, changed, d, box, box.replace(places[0], first.group(0) + places[0])), 'has other places than the list of the map names'
+
+
+def f_map_no_book_fills_and_its_list_is_taken_out_of_the_box():
+    """The list for the map names what the book names and the map does not draw, and the box no longer lists it."""
+    slug, changed, d, box = a_map_no_book_fills_with_its_list()
+    whole = check.NOT_DRAWN_LIST.search(box)
+    if not whole:
+        raise CannotPlant('the box of %s has no list of what is not drawn' % slug)
+    return slug, box_changed(slug, changed, d, box, box.replace(whole.group(0), '')), 'does not list once what the book names and the map does not draw'
+
+
+def a_map_no_book_fills_may_list_what_its_book_names():
+    """The other side of the three faults above: such a page, as the build makes it, is named for nothing but the
+    hashes of what was changed to make it (for nothing at all where it is a page of the repository)."""
+    slug, changed, _, _ = a_map_no_book_fills_with_its_list()
+    return not beyond_the_hashes(check.problems(REPO.with_(changed), only=[slug]))
+
+
+def the_list_is_read_as_the_builds_checker_reads_it():
+    """The pattern by which the check knows the list is the one the build's own checker has (page/test_sections.py)."""
+    theirs = getattr(check.build(), 'NOT_DRAWN_LIST', None)
+    return theirs is not None and (theirs.pattern, theirs.flags) == (check.NOT_DRAWN_LIST.pattern, check.NOT_DRAWN_LIST.flags)
+
+
 def f_no_borders_sentence():
     slug = BIRDS[0]
     return slug, changed_doc(slug, 'boxes', 'This map draws no borders.', 'This map draws the borders of 2026.')
@@ -1191,6 +1308,10 @@ FAULTS = (
     ('the map: the sentence that the map draws no borders changed', ('map',), f_no_borders_sentence),
     ('the map: a map that no book fills given the first sentence of a map a book fills', ('map',), f_map_no_book_fills_speaks_of_the_book),
     ('the map: a map that a book fills says what its kinds mean in the words of a map no book fills', ('map',), f_map_a_book_fills_speaks_of_the_sentence_alone),
+    ('the map: a map that no book fills, whose box lists what the bird’s book names and the map does not draw, speaks of a book in another place of the box', ('map',),
+     f_map_no_book_fills_speaks_of_a_book_beside_its_list),
+    ('the map: the same box lists a place more than the list for the map names', ('map',), f_map_no_book_fills_and_its_list_has_a_place_more),
+    ('the map: the same box without its list, which the list for the map still names', ('map',), f_map_no_book_fills_and_its_list_is_taken_out_of_the_box),
     ('markup: a script', ('markup',), f_script),
     ('markup: a handler on a button (onclick)', ('markup',), f_handler),
     ('markup: a handler on a picture (onerror)', ('markup',), f_handler_on_a_picture),
@@ -1268,6 +1389,9 @@ MEASURES = (
     ('with the data set’s own list of approved words emptied, such a page is named for the fixed words of the line’s box', the_data_sets_own_list_approves_its_words),
     ('a page whose Range shows, in the map’s place, the note that no land was found for the map, with the note’s line of the record and no list '
      'for the map beside it, is named for nothing but its hashes', a_page_without_a_map_is_taken),
+    ('a page whose map no book fills, and whose box “About this map” lists what the bird’s book names and the map does not draw, is named for '
+     'nothing but its hashes', a_map_no_book_fills_may_list_what_its_book_names),
+    ('the check reads that list by the pattern of the build’s own checker', the_list_is_read_as_the_builds_checker_reads_it),
 )
 
 

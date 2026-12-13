@@ -1,6 +1,7 @@
-<a class="finder-link" appCount="rules-link" [routerLink]="path">
+<a class="finder-link" appCount="rules-link" [routerLink]="path"
+  [attr.aria-current]="onPage() ? 'page' : null">
   <mat-icon aria-hidden="true">gavel</mat-icon>
-  <span appSentence="Rules question? {action|Find the closest rulings}">
+  <span class="words" appSentence="Rules question? {action|Find the closest rulings}">
     <ng-template appPart="action" let-words><span class="action">{{words}}</span></ng-template>
   </span>
 </a>

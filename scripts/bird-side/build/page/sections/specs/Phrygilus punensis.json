@@ -1,0 +1,115 @@
+{
+ "bird": "Phrygilus punensis",
+ "slug": "peruvian-sierra-finch",
+ "name": "Peruvian Sierra-Finch",
+ "sources": {
+  "wikipedia": "Peruvian_sierra_finch",
+  "wikidata": "Q843305"
+ },
+ "why": [
+  "The article has two sentences, so the page is thin: the lead says which family the bird is of, and one line each tells its habitat and the lands it is found in.",
+  "Nothing in hand tells its size, its food, its nest or its ways, so those parts are left out; the map shows Peru alone, from the one sentence that names the lands."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Its bird family",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It belongs to a family of birds called Thraupidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its natural home is shrubland that lies high up, in tropical or subtropical lands.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Peru"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Peru is filled whole: the sentence names the land. Bolivia is left plain, because the sentence names only the west of it and the map has no area for that part.",
+    "on": [
+     "wp:lead/p2/s1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in Peru and in the west of Bolivia.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a sentence of Wikipedia’s and shows Peru alone. The west of Bolivia, named in the line below, is not drawn.",
+    "of": [
+     "mapw1",
+     "rng1"
+    ]
+   }
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its scientific name is Phrygilus punensis.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the head of the page prints the name already; a line of its own would only say it twice"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "Where it is found: the sentence sets “western” before Bolivia and names Peru after it. The page reads that as the west of Bolivia and as Peru the whole land; the word could also be meant of both lands.",
+  "The map: the article is so short that the page may show one word of Wikipedia’s own, and a land’s name in the legend counts as such a word. So one land can stand in the legend. Peru, which the sentence names as a land, is filled (clause “named”). Bolivia stays plain: the sentence names only the west of it, the set has no area for that part, and the line under the map says that it is not drawn. With room for a second word Bolivia could have been filled whole, as a land of which a sentence names a part.",
+  "Wikidata gives a mass of 37 gram, marked as an adult weight. Its only source is a work that this site links and never copies, so the figure is not shown and the page has no part on the bird’s size.",
+  "Wikidata’s range map is a file of someone else’s and has no source of its own: nothing is read from it.",
+  "The game card prints a wingspan, a habitat (grassland) and foods; only the card’s nest type may stand on a page, named as the card’s. No source in hand says anything of the nesting, and a part of nothing but the card’s line is no part: the nest type (bowl) is not shown.",
+  "The card’s habitat is grassland, the article’s is shrubland high up. The page shows the article’s."
+ ],
+ "status_read": []
+}

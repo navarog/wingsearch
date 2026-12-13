@@ -4,7 +4,7 @@ import { Locator, Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
 import { ZONE, answerOf, at, atRest, guess, guessBox, helpSheet, openDaily, reveal, rows, wrongGuesses } from './daily'
 import { VIEWS, VISITS, counted, leave as endVisit } from './count-stand-in'
-import { test, expect, expectPath, birdCount, birdTile, searchBox, tiles } from './fixtures'
+import { test, expect, expectPath, birdCount, birdTile, searchBox, tiles, firstPage } from './fixtures'
 
 // Where a card leads when it is closed: back to where the visitor came from. A card's page has one
 // control for it, "Back" in its bar, and so has a bonus card's page; Escape does
@@ -459,7 +459,7 @@ for (const [way, leave] of WAYS.filter(([way]) => way !== 'Back')) {
       await leave(page)
       await expect(dialog(page)).toHaveCount(0)
       await expect.poll(() => address(page)).toBe('')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await expect(searchBox(page)).toHaveValue('')
       await expect(page).toHaveTitle('Wingsearch - Wingspan cards search')
       await expect(pinned(page)).toHaveCount(0)
@@ -510,7 +510,7 @@ test('a card opened in a new tab is left for the list, and the tab it came from 
   await close(tab).click()
   await expect(dialog(tab)).toHaveCount(0)
   await expectPath(tab, '')
-  await expect(tiles(tab)).toHaveCount(18)
+  await expect(tiles(tab)).toHaveCount(firstPage(tab))
   expect(await entries(tab), 'entries of the new tab\'s history').toBe(1)
   await tab.close()
   await expectQuestion(page, rulings)
@@ -531,7 +531,7 @@ test('from a card the visit started on to a second card and out again: the first
   await close(page).click()
   await expect(dialog(page)).toHaveCount(0)
   await expectPath(page, '')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await page.goBack()
   expect(page.url()).toBe('about:blank')
 })
@@ -786,7 +786,7 @@ for (const [way, leave] of WAYS.filter(([way]) => way !== 'Back')) {
       await expect(dialog(page)).toHaveCount(0)
       // The list's own address: nothing of the card is left in it, its place in the part either.
       await expect.poll(() => address(page)).toBe('')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       expect(await entry(page), 'the entry the browser is on').toEqual(was)
       await page.goBack()
       expect(page.url(), 'where Back leads from the list').toBe('about:blank')
@@ -810,7 +810,7 @@ test('a name of the part\'s row opened in a tab of its own, from a card over the
   await cross(tab).click()
   await expect(dialog(tab)).toHaveCount(0)
   await expect.poll(() => address(tab)).toBe('')
-  await expect(tiles(tab)).toHaveCount(18)
+  await expect(tiles(tab)).toHaveCount(firstPage(tab))
   expect(await entries(tab), 'entries of the new tab\'s history').toBe(1)
   await tab.close()
   // The tab it came from still has the card over the puzzle.

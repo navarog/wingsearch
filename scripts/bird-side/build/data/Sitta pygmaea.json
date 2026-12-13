@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sitta pygmaea",
+ "common": "Pygmy Nuthatch",
+ "card": {
+  "id": 193,
+  "common": "Pygmy Nuthatch",
+  "set": "core",
+  "points": 2.0,
+  "wingspan_cm": 20,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "These flocking birds often have “helper” birds bringing food during nesting season.",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, gain 1 [invertebrate] or [seed] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Sitta pygmaea.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 49,
+  "volumes_not_searched": 0,
+  "headings_found": 24,
+  "lines_to_read": 35,
+  "read_by_a_person": "Read on the text layer, 11 Dec 2026, every leaf the look names. Two headings in volumes of the build are this bird’s. Coues’s Key (1903), vol. 1, leaf 334: “S. pygmæa … Pygmy Nuthatch.”, a short entry of the Key: the plumage of the adult and the young, one line of where it is found, the number and the measures of the eggs. Audubon’s Birds of America (1840–1844), vol. 4, leaf 346: “Californian Nuthatch. Sitta pygmea, Vigors.”, where Audubon writes that nothing is known of the habits of the bird and gives the plumage and the measures of one specimen from Upper California: a short entry in a book that gives other birds an account. Neither tells how the bird lives, and neither is cited. Two more headings of the bird stand in texts that the list of held books marks as catalogues and that are no volumes of the build: Godman’s Biologia Centrali-Americana (1879), leaves 109 and 110 (older names, a Latin description, measures, where it is found), and the Reports of Explorations and Surveys, vol. 10 (1855), leaf 620, “37. Sitta pygmaea, Vigors … California Nuthatch.”, with three sentences under it on where the surveyors met the bird. Every other line the look names is another bird’s heading (pygmy owls in Ridgway and in Fisher, a flycatcher in two books, a woodpecker, a flowerpecker, a plover, a sandpiper, a cormorant, four other nuthatches) or a line of an index or of a list of plates. So the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

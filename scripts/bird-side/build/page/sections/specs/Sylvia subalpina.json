@@ -1,0 +1,357 @@
+{
+ "bird": "Sylvia subalpina",
+ "slug": "moltonis-warbler",
+ "name": "Moltoni's Warbler",
+ "sources": {
+  "wikipedia": "Moltoni%27s_warbler",
+  "wikidata": "Q110257513"
+ },
+ "why": [
+  "The lead is how this bird is told from its look-alike: the article’s own point is that the voice is the main difference, and that the bird has been counted as a species only since the 2000s.",
+  "The article gives no measure, no food and nothing of nest or eggs, so the page is thin: the colours stand under Size and look, the voice under Its song, and Food and Nesting are not written. The map is drawn from one sentence."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Told apart by its voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Moltoni’s warbler is much like the western subalpine warbler. The main difference between the two is their voices.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Until the 2000s it was counted as the same species as the subalpine warbler.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Then data on its build, its family tree and where it is found showed that it is a species of its own.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "size1",
+      "say": "This warbler is small.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The male is salmon pink underneath. A male western subalpine warbler is orange there.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its females and young birds look almost exactly like the western subalpine warbler’s.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "title": "Scrubland and savanna",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Mediterranean scrubland is where it breeds.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It spends the winter in semi-dry savanna where acacia is the main plant.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Its song",
+   "tiles": [
+    {
+     "line": {
+      "id": "song1",
+      "say": "Its song is described as quicker and higher in pitch than the western subalpine warbler’s.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song2",
+      "say": "The song is a quick run of notes that sound like an insect.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "song2b",
+      "say": "The bird’s usual dry call is part of the song.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "The main part of Italy is filled whole, though the sentence names only the north of the land. Sicily is not filled.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding places lie round the Tyrrhenian Sea, a part of the Mediterranean: on Sardinia, Corsica and the Balearic Islands, and in the north of Italy.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It winters in the western Sahel, between Niger and northern Nigeria on one side and the Atlantic coast on the other.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It turns up in northwestern Europe as a vagrant, a stray bird.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from one sentence of Wikipedia’s article. The main part of Italy is filled whole, though the sentence names only its north. The winter range in the western Sahel is not drawn: the sentence tells it only by its limits, with Niger and northern Nigeria on one side and the Atlantic coast on the other. Northwestern Europe, where the bird is a vagrant, is left plain.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-ITX",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "northern Italy"
+     }
+    },
+    {
+     "area": "su-FXC",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Corsica"
+     }
+    },
+    {
+     "area": "su-ITD",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Sardinia"
+     }
+    },
+    {
+     "area": "su-ESI",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Balearic Islands"
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "What was once one species, the subalpine warbler, is now counted as three: Moltoni’s warbler, an eastern subalpine warbler and a western one.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The name Moltoni’s warbler honours Edgardo Moltoni, an Italian who studied birds.",
+      "on": [
+       "wp:Etymology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Subalpina, a word in its scientific name, is Latin. It means under the mountains.",
+      "on": [
+       "wp:Etymology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Coenraad Jacob Temminck, a Dutch zoologist, gave the bird its first formal description in 1820.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "He worked from specimens that came from northern Italy.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "It belongs to a family of birds that is often called the typical warblers.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its native home is Italy, with islands in the Tyrrhenian Sea.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the range sentence tells the same with more detail (which islands, which part of Italy), and the Range rests on that one"
+  },
+  {
+   "say": "It was shown to breed in the same area as the subalpine warbler.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "telling, but it needs the idea of two species sharing a breeding area explained; left out to keep the lead short"
+  },
+  {
+   "say": "In 1937 the birds of Sardinia were given a subspecies name built on Moltoni’s.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "a detail of naming history that a reader of ten would not miss; the page already tells whom the name honours"
+  },
+  {
+   "say": "The genus the article files the bird in.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "the family is told under Its names from the opening sentence; no line of this page speaks of the genus"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Moltoni's warbler”, the revision of 15 November 2026: neither its sentences nor its box give one. Wikidata, the pinned item (revision 2561065600): the only statement with a reference of its own is the conservation status."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Moltoni's warbler”, the revision of 15 November 2026: neither its sentences nor its box give one. Wikidata, the pinned item (revision 2561065600): the only statement with a reference of its own is the conservation status."
+  }
+ ],
+ "doubts": [
+  "The article gives no length, weight or wingspan, no food, and nothing of nest, eggs or young. Food and Nesting are left out of the spec. Where the bird breeds (the lands and the scrubland) is told under Range and Habitat as a place and a habitat, not as nesting.",
+  "The third sentence of the article’s Taxonomy writes “subalpine water” where the sense and the name in brackets show that the subalpine warbler is meant; the lead says warbler.",
+  "Italy on the map: the opening sentence calls the bird native to Italy, the range sentence names only the north of the land. The map fills the main part of Italy whole with the clause “part”, since the north is no small part of the land and the set has no area for it; the lines under the map say so. Sicily is not filled.",
+  "Niger and Nigeria on the map: the sentence tells the winter range as the western Sahel between the Atlantic coast on one hand and these two lands on the other. They were first filled as “Winters” with the clause “end”; a second reader read both fills false, since the sentence gives the two lands only as limits of the winter range. Both fills were taken out: the winter range stands in a line of the Range and in the line under the map, and is not drawn.",
+  "The range sentence lists the Balearic Islands among the breeding places round the Tyrrhenian Sea; the page keeps the sea and the list as the sentence gives them.",
+  "The sentence on the song writes the call out in letters, inside quotation marks; the page tells the song in plain words and shows no block of the article’s words.",
+  "No sentence of the article speaks of a conservation status, so nothing stands under status_read.",
+  "The game card prints a nest type, a wingspan, a habitat and foods. A page shows only the card’s nest type, and only beside a Nesting part with a sourced line of its own, which this page does not have."
+ ],
+ "status_read": []
+}

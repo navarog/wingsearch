@@ -10,7 +10,7 @@ import { MORE_CONTROLS, NOT_ON_THE_SITE } from './count-more'
 import { cardOf, cardsOf, isCard, isLanguage, isMember, isMet, isUse, isView, member } from './count-names'
 import { CONTROL_NAMES, COUNTER, Counted, VIEWS, VISITS, counted, kept, leave } from './count-stand-in'
 import { ZONE, answerOf, at, guess, guessBox, helpSheet, reveal } from './daily'
-import { test, expect, languageButton, languagePanel, languageRow, openFilters, searchBox, tiles } from './fixtures'
+import { test, expect, filtersButton, filtersFrame, languageButton, languagePanel, languageRow, openFilters, searchBox, tiles, firstPage } from './fixtures'
 import { SITE_LANGUAGES } from './made-up-languages'
 import { LICENSED_CREDIT, LICENSED_ID } from './made-up-licensed-plate.mjs'
 import { serveMadeUp } from './made-up-sightings'
@@ -37,10 +37,14 @@ const visit = `${VISITS} p=/`
 const WORD = 'zzyzxq'
 
 /** The names the walk of each screen is to send, in the order of first use. Together they are the list. */
-const PANEL = [
-  'search-typed', 'filters-opened', 'bonus-filter', 'filter-power', 'filter-food', 'filter-nest', 'filter-beak', 'filter-packs', 'filter-eggs',
+// The filters are open when a wide page opens, where they stand beside the list, so the walk hides
+// them there before it opens them. On a phone they open in the list's place, with a button at their
+// foot that shows the list again, and the walk hides them at its end.
+const PANEL = (phone: boolean) => [
+  'search-typed', 'search-cleared', ...(phone ? [] : ['filters-hidden']), 'filters-opened',
+  'bonus-filter', 'filter-power', 'filter-food', 'filter-nest', 'filter-beak', 'filter-packs', 'filter-eggs',
   'filter-points', 'filter-wingspan', 'filter-food-cost', 'filter-rulings', 'filter-card-kinds', 'filter-habitats', 'language-opened',
-  'filter-expansions', 'filter-reset',
+  'filter-expansions', 'filter-reset', ...(phone ? ['filters-show-cards', 'filters-hidden'] : []),
 ]
 // The list is loaded three times, once for each kind of card; the source of a ruling is pressed after the first and the third,
 // and after the first a link to a card under a ruling. The link to the rules question page is on the list, and is pressed,
@@ -49,7 +53,8 @@ const LIST = ['link-source', 'card-link', 'card-opened-bird', 'card-opened-hummi
 const PAGE = (phone: boolean) => ['card-page-jump', 'link-species', ...(phone ? ['related-rulings-fold'] : []), 'link-source', 'ruling-note', 'fan-art-submit',
   ...(phone ? [] : ['list-link'])]
 const PART = ['bird-part-jump', 'bird-part-box', 'link-source', 'link-species']
-const BIRDLE = ['birdle-link', 'birdle-sheet', 'birdle-hint', 'birdle-share']
+// The band's link to the list is drawn in a window from 1024px wide; its door "Cards" at every width.
+const BIRDLE = (phone: boolean) => [...(phone ? [] : ['home-link']), 'cards-link', 'birdle-link', 'birdle-sheet', 'birdle-hint', 'birdle-share']
 /** A name no walk sends: the walks do not turn the frame of a bird's two maps, and the test of it makes a map of its own. */
 const MAP = 'bird-map-switched'
 /** The other: the button to a language's spreadsheet is drawn on a page that is not English, and the walks are English. Its test picks a language. */
@@ -99,15 +104,16 @@ test('the walks of this file send every name of the list between them, and the m
   // The controls that came after these walks were written (the footer's links, the picker's
   // field, a first visit's line and so on) are pressed by the tests of count-met.spec.ts, which holds itself to this list of them.
   const elsewhere = Object.values(MORE_CONTROLS).flat()
-  const walked = new Set([...PANEL, ...LIST, ...PAGE(true), ...PAGE(false), ...PART, ...BIRDLE, MAP, SHEET, ...elsewhere])
+  const walks = (phone: boolean) => [...PANEL(phone), ...LIST, ...PAGE(phone), ...PART, ...BIRDLE(phone), MAP, SHEET, ...elsewhere]
+  const walked = new Set([...walks(true), ...walks(false)])
   // Every name of the list but those that no control of the site sends as it is (the link to a page the site does not have, and that page's own).
   expect([...walked].sort()).toEqual(CONTROL_NAMES.filter(name => !NOT_ON_THE_SITE.includes(name)).sort())
-  // The fold of the related rulings is a phone's: a wide page shows those rulings open.
-  expect([...CONTROL_NAMES].filter(name => !new Set([...PANEL, ...LIST, ...PAGE(false), ...PART, ...BIRDLE, MAP, SHEET, ...elsewhere]).has(name)).sort())
-    .toEqual(['related-rulings-fold', ...NOT_ON_THE_SITE].sort())
-  // The link to the list in the bar of a card's page is a wide window's: a phone's bar has "Back" and the pair.
-  expect([...CONTROL_NAMES].filter(name => !new Set([...PANEL, ...LIST, ...PAGE(true), ...PART, ...BIRDLE, MAP, SHEET, ...elsewhere]).has(name)).sort())
-    .toEqual(['list-link', ...NOT_ON_THE_SITE].sort())
+  // The button that shows the list in the filters' place and the fold of the related rulings are a
+  // phone's: a wide page has the filters beside the list and shows those rulings open.
+  expect([...CONTROL_NAMES].filter(name => !walks(false).includes(name)).sort()).toEqual(['filters-show-cards', 'related-rulings-fold', ...NOT_ON_THE_SITE].sort())
+  // The band's link to the list and the link to the list in the bar of a card's page are a wide
+  // window's: a phone's band has the doors alone, and a phone's bar has "Back" and the pair.
+  expect([...CONTROL_NAMES].filter(name => !walks(true).includes(name)).sort()).toEqual(['home-link', 'list-link', ...NOT_ON_THE_SITE].sort())
 })
 
 // One walk through every control of a screen, as a visitor with a pointer makes it, two buttons of
@@ -129,12 +135,12 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
   }
 
   test.describe(where, () => {
-    test('the search and the filter panel: each control\'s name, once', async ({ browser, baseURL }) => {
+    test('the search and the filters: each control\'s name, once', async ({ browser, baseURL, isMobile }) => {
       const told = await visitor(browser, baseURL)
       const said = listens()
       await panel(told.page, said)
-      expect(said.names).toEqual(PANEL)
-      await walked(told, PANEL)
+      expect(said.names).toEqual(PANEL(isMobile))
+      await walked(told, PANEL(isMobile))
     })
 
     test(`the list: a tile of each kind of card, a ruling's source${RULES_PAGE ? ', the link to the rules question page' : ''}`, async ({ browser, baseURL }) => {
@@ -164,12 +170,12 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
       await walked(told, PART)
     })
 
-    test('Birdle: the link to it, its sheets, a hint and Share', async ({ browser, baseURL }) => {
+    test('the band and Birdle: the band\'s link and its door to the list, the link to Birdle, its sheets, a hint and Share', async ({ browser, baseURL, isMobile }) => {
       const told = await visitor(browser, baseURL, ZONE)
       const said = listens()
       await birdle(told.page, said)
-      expect(said.names).toEqual(BIRDLE)
-      await walked(told, BIRDLE)
+      expect(said.names).toEqual(BIRDLE(isMobile))
+      await walked(told, BIRDLE(isMobile))
     })
   })
 }
@@ -222,15 +228,17 @@ test.describe('every button of a row says the row\'s name', () => {
   // to 8) the second took 24 to 28 s of the 30 s every test has, and once, on a busy machine,
   // more (11 Dec 2026).
   for (let at = 0; at < longest; at++)
-    test(`button ${at + 1} of each row of the filter panel, with the handles of the sliders, the count chips and the sets that stand there`, async ({ browser, baseURL }) => {
+    test(`button ${at + 1} of each row of the filters, with the handles of the sliders, the count chips and the sets that stand there`, async ({ browser, baseURL, isMobile }) => {
       const told = await counted(browser, baseURL)
       const { page } = told
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
+      // On a phone the press that opens the filters says so; beside the list they are open with the page.
       await openFilters(page)
+      const opened = isMobile ? ['filters-opened'] : []
       const { names, which } = await pressEach(page, at)
       expect(names.length, `rows with a button number ${at + 1}`).toBeGreaterThan(0)
-      await expect.poll(() => sinceLoad(told), { message: `button number ${at + 1} of each row`, timeout: 10_000 }).toEqual(['filters-opened', ...names])
+      await expect.poll(() => sinceLoad(told), { message: `button number ${at + 1} of each row`, timeout: 10_000 }).toEqual([...opened, ...names])
       // Which button of its row each was follows, once the rows' names have left: every button by its own name.
       for (const name of which) expect(isMember(name), `${name} is a name the site's data makes`).toBe(true)
       await expect.poll(() => sinceLoad(told, true), { message: `which button number ${at + 1} of each row is`, timeout: 15_000 }).toEqual(which)
@@ -399,6 +407,31 @@ test('the two links of a bird\'s page that lead to a form each say the form\'s n
 // test also holds one order over everything the count is told on the way: the visit, Birdle's own
 // line, the language the site is shown in, which is the last thing a page load tells, a control's
 // name and a guess. Birdle's page has no name of a screen: its own line is that count.
+// The form's Reset stands at the foot of the filters, and a second one in the row under the search
+// row, where it is in reach while the filters are closed. Both do the one thing and say the one
+// name, so each is pressed after a load of its own, with a filter in the address for it to take away.
+test('each Reset says the name after a load of its own: the one in the row under the search row and the one at the foot of the filters', async ({ browser, baseURL }) => {
+  const told = await counted(browser, baseURL)
+  const { page } = told
+  const resets: [string, Locator, boolean][] = [
+    ['in the row under the search row', page.locator('app-search .found button.row-reset'), false],
+    ['at the foot of the filters', filtersFrame(page).locator('.dock button[aria-label="Reset all filters"]'), true],
+  ]
+  for (const [where, reset, inFilters] of resets) {
+    await page.goto('./?power=yellow')
+    await expect(tiles(page).first()).toBeAttached()
+    await expect(reset, `one Reset ${where}`).toHaveCount(1)
+    // The foot of the filters is drawn with the filters: a press opens them where the page opened them closed, and says so.
+    const opened = inFilters && (await filtersButton(page).getAttribute('aria-expanded')) !== 'true'
+    if (opened) await openFilters(page)
+    await reset.click()
+    await expect(page, `the Reset ${where} takes the filter out of the address`).not.toHaveURL(/power=/)
+    await expect.poll(() => sinceLoad(told), { message: `the Reset ${where}`, timeout: 10_000 }).toEqual([...(opened ? ['filters-opened'] : []), 'filter-reset'])
+  }
+  await expectOnlyNames(told)
+  await leave(told)
+})
+
 test('Birdle\'s three buttons that open a sheet each say the sheet\'s name after a load of their own, in one order with the visit, Birdle\'s line and a guess', async ({ browser, baseURL }) => {
   const told = await counted(browser, baseURL, { more: ZONE })
   const { page } = told
@@ -533,7 +566,7 @@ test('the two maps of a bird: a chip, an arrow or a finger that turns the frame 
 const SITE = process.env.E2E_SITE || 'dist/wingsearch'
 const WITH_SHEET = SITE_LANGUAGES.find(language => existsSync(join(SITE, SHEETS_FOLDER, `${language.code}.xlsx`)))
 
-test('the button that fetches a language\'s texts as a spreadsheet says its name in one request, once, and nothing of the file or of the language', async ({ browser, baseURL }) => {
+test('the button that fetches a language\'s texts as a spreadsheet says its name in one request, once, and nothing of the file or of the language', async ({ browser, baseURL, isMobile }) => {
   expect(WITH_SHEET, 'a language of the site\'s list that the build has a workbook for').toBeTruthy()
   const { code } = WITH_SHEET
   const told = await counted(browser, baseURL)
@@ -546,16 +579,18 @@ test('the button that fetches a language\'s texts as a spreadsheet says its name
   })
   await page.goto(`./?lang=${code}`)
   await expect(page.locator('html')).toHaveAttribute('lang', code)
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
+  // On a phone the press that opens the filters says so; beside the list they are open with the page.
   await openFilters(page)
+  const opened = isMobile ? ['filters-opened'] : []
   await languageButton(page).click()
   const button = languagePanel(page).locator('app-language-sheet button')
   await expect(button).toHaveCount(1)
   await button.scrollIntoViewIfNeeded()
-  await sent(told, ['filters-opened', 'language-opened'])
+  await sent(told, [...opened, 'language-opened'])
   await page.waitForTimeout(1500)
   // The button is drawn and not pressed: no name of its own, and no file.
-  expect(told.controls()).toEqual(['filters-opened', 'language-opened'])
+  expect(told.controls()).toEqual([...opened, 'language-opened'])
   expect(fetched).toEqual([])
 
   // Pressed three times, each press a file that the browser is handed to save: the name leaves once.
@@ -563,10 +598,10 @@ test('the button that fetches a language\'s texts as a spreadsheet says its name
     const [download] = await Promise.all([page.waitForEvent('download'), button.click()])
     expect(download.suggestedFilename(), `the file of press ${press}`).toBe(sheetFileName(code))
     await expect(button).not.toHaveAttribute('aria-busy', 'true')
-    if (press === 1) await sent(told, ['filters-opened', 'language-opened', SHEET])
+    if (press === 1) await sent(told, [...opened, 'language-opened', SHEET])
   }
   await page.waitForTimeout(1500)
-  expect(told.controls()).toEqual(['filters-opened', 'language-opened', SHEET])
+  expect(told.controls()).toEqual([...opened, 'language-opened', SHEET])
   // The file came from the site itself, by its address there, once for each press.
   expect(fetched).toEqual(Array(3).fill(`GET /wingsearch/${SHEETS_FOLDER}/${code}.xlsx`))
 
@@ -608,14 +643,17 @@ test.describe('what is never in a name', () => {
     const { page } = told
     await staysHere(told.context)
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
 
     // The search field, and the field of the bonus cards.
     await searchBox(page).pressSequentially(`${WORD} osprey`)
     await expect(page).toHaveURL(new RegExp(`find=${WORD}`))
     await searchBox(page).fill('osprey')
-    await openFilters(page)
+    // In a wide window the filters stand open beside the list when the page opens, which says nothing.
+    await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'true')
     const bonus = page.getByRole('combobox', { name: 'Search birds by applicable bonus cards' })
+    // The keyboard is put on the field first, which lifts the field's label off the box the press is made on.
+    await bonus.focus()
     await bonus.click()
     await bonus.pressSequentially(WORD)
     await bonus.fill('anat')
@@ -666,7 +704,7 @@ test.describe('what is never in a name', () => {
     // The picker's field says that something typed into it found a language, by one fixed name, and the pick says that a
     // language was picked and after it which: the site's code for it. Neither holds a letter of what was typed.
     const onTheList = [
-      'search-typed', 'filters-opened', 'bonus-filter', 'filter-wingspan', 'filter-reset', 'language-opened', 'language-searched',
+      'search-typed', 'bonus-filter', 'filter-wingspan', 'filter-reset', 'language-opened', 'language-searched',
       'language-picked', 'card-opened-bird', 'card-link', 'link-source',
     ]
     await sent(told, onTheList)
@@ -796,7 +834,7 @@ test.describe('what is never in a name', () => {
     const told = await counted(browser, baseURL)
     const { page } = told
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     // Tab to the search field and on, an arrow key in it: nothing is used.
     await searchBox(page).focus()
     await page.keyboard.press('ArrowLeft')
@@ -804,9 +842,14 @@ test.describe('what is never in a name', () => {
     await page.waitForTimeout(300)
     expect(told.controls()).toEqual([])
 
-    await page.locator('mat-expansion-panel-header').focus()
+    // The button of the filters, which stand open beside the list when a wide page opens: Enter
+    // on it hides them and Space shows them again, and each says so.
+    await filtersButton(page).focus()
     await page.keyboard.press('Enter')
-    await expect(page.locator('mat-expansion-panel-header')).toHaveAttribute('aria-expanded', 'true')
+    await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'false')
+    await page.keyboard.press('Space')
+    await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'true')
+    await expect(filtersFrame(page)).toBeVisible()
     await page.getByRole('button', { name: 'seed', exact: true }).focus()
     await page.keyboard.press('Space')
     await page.getByRole('button', { name: 'bowl nest', exact: true }).focus()
@@ -814,7 +857,7 @@ test.describe('what is never in a name', () => {
     await page.getByRole('slider', { name: 'Most points', exact: true }).focus()
     // Home on the lower handle moves nothing; an arrow on the upper one does.
     await page.keyboard.press('ArrowLeft')
-    await page.locator('.list-links a.daily-link').focus()
+    await page.locator('app-site-band a.daily-link').focus()
     await page.keyboard.press('Tab')
     await tiles(page).first().locator('mat-card').focus()
     await page.keyboard.press('Enter')
@@ -827,7 +870,7 @@ test.describe('what is never in a name', () => {
     await page.keyboard.press('Enter')
     await expect(sheet.locator('#page-bird')).toBeFocused()
 
-    await sent(told, ['filters-opened', 'filter-food', 'filter-nest', 'filter-points', 'card-opened-bird', 'card-page-jump'])
+    await sent(told, ['filters-hidden', 'filters-opened', 'filter-food', 'filter-nest', 'filter-points', 'card-opened-bird', 'card-page-jump'])
     await expectOnlyNames(told)
     await leave(told)
   })
@@ -848,12 +891,15 @@ test.describe('the six counts of the list and the rulings switch are buttons', (
     ['with Enter', async (page, control) => { await control.focus(); await page.keyboard.press('Enter') }],
   ]
   for (const [way, press] of WAYS)
-    test(`pressed ${way}: the control's name once, and which count it was once, also when each is pressed again`, async ({ browser, baseURL }) => {
+    test(`pressed ${way}: the control's name once, and which count it was once, also when each is pressed again`, async ({ browser, baseURL, isMobile }) => {
       const told = await counted(browser, baseURL)
       const { page } = told
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
+      // On a phone the filters are closed when the page opens, and the press that opens them says
+      // so. Beside the list they are open with the page, which says nothing.
       await openFilters(page)
+      const opened = isMobile ? ['filters-opened'] : []
       const kinds = KINDS.map(([alt, key]) => ({ at: chip(page, alt), which: member('filter-card-kinds', key) }))
       const habitats = HABITATS.map(habitat => ({ at: chip(page, `${habitat} birds`), which: member('filter-habitats', habitat) }))
       const rulings = page.getByRole('switch', { name: /^\d+ Official rulings$/ })
@@ -883,7 +929,7 @@ test.describe('the six counts of the list and the rulings switch are buttons', (
 
       const which = [...kinds, ...habitats].map(each => each.which)
       await expect.poll(() => sinceLoad(told), { message: `the seven controls pressed ${way}, twice each, and a food`, timeout: 15_000 })
-        .toEqual(['filters-opened', 'filter-card-kinds', 'filter-habitats', 'filter-rulings', 'filter-food'])
+        .toEqual([...opened, 'filter-card-kinds', 'filter-habitats', 'filter-rulings', 'filter-food'])
       await expect.poll(() => sinceLoad(told, true), { message: `which count each was, pressed ${way}, and which food`, timeout: 15_000 })
         .toEqual([...which, member('filter-food', 'seed')])
       await expectOnlyNames(told)
@@ -898,7 +944,7 @@ test.describe('a finger', () => {
     const told = await counted(browser, baseURL)
     const { page } = told
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     // A finger dragged up the page: the list scrolls, and no tile under it is opened.
     const cdp = await told.context.newCDPSession(page)
     await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: 195, y: 700 }] })
@@ -913,18 +959,21 @@ test.describe('a finger', () => {
     await expect(page.getByRole('dialog')).toHaveCount(0)
 
     await page.evaluate(() => scrollTo(0, 0))
-    await page.locator('mat-expansion-panel-header').tap({ position: { x: 370, y: 70 } })
-    await expect(page.locator('mat-expansion-panel-header')).toHaveAttribute('aria-expanded', 'true')
-    await expect.poll(() => page.locator('.mat-expansion-panel-content-wrapper, .mat-expansion-panel-content')
-      .evaluateAll(all => all.reduce((count, one) => count + one.getAnimations().length, 0))).toBe(0)
+    // A tap on the button shows the filters, in the list's place, and a second tap hides them
+    // again, which brings the list back: each tap says what it did.
+    await filtersButton(page).tap()
+    await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'true')
+    await expect(filtersFrame(page)).toBeVisible()
     await page.locator('.stats-entry', { has: page.getByAltText('wetland birds', { exact: true }) }).tap()
     await page.getByRole('button', { name: 'seed', exact: true }).tap()
     await page.getByRole('button', { name: 'seed', exact: true }).tap()
-    await page.locator('mat-expansion-panel-header').tap({ position: { x: 370, y: 70 } })
+    await filtersButton(page).tap()
+    await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'false')
+    await expect(tiles(page).first()).toBeVisible()
     await tiles(page).first().tap()
     await expect(page.getByRole('dialog').locator('.sheet')).toBeVisible()
 
-    await sent(told, ['filters-opened', 'filter-habitats', 'filter-food', 'card-opened-bird'])
+    await sent(told, ['filters-opened', 'filter-habitats', 'filter-food', 'filters-hidden', 'card-opened-bird'])
     await expectOnlyNames(told)
     await leave(told)
   })
@@ -942,12 +991,13 @@ test('twenty controls pressed in one moment: every name is sent, in the order of
   await expect(tiles(page).first()).toBeVisible()
   await expect(page.locator('app-ruling-card a[target="_blank"]').first()).toBeAttached()
   for (const kind of ['bird', 'bonus']) await expect(page.locator(`.card-tile app-${kind}-card`).first()).toBeAttached()
-  await openFilters(page)
+  // In a wide window the filters stand open beside the list when the page opens, which says nothing.
+  await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'true')
   await page.getByRole('combobox', { name: 'Expansions' }).click()
   await expect(page.getByRole('option', { name: 'Oceania expansion' })).toBeVisible()
   await expect.poll(told.plain).toEqual([visit])
-  await sent(told, ['filters-opened'])
-  // The visit and the panel's name have left more than a second ago: the next four leave at once.
+  await sent(told, [])
+  // The visit has left more than a second ago: the next four leave at once.
   await page.waitForTimeout(1500)
   const left: { at: number, name: string }[] = []
   page.on('request', request => {
@@ -957,7 +1007,7 @@ test('twenty controls pressed in one moment: every name is sent, in the order of
   // The fourth press is a link that the router follows from the list: the link to the rules
   // question page while the site has that page (src/app/store/rules-page.ts), and otherwise a
   // link to a card under a ruling of the list.
-  await expect(page.locator(RULES_PAGE ? '.list-links a.finder-link' : 'app-ruling-card a.card-link').first()).toBeAttached()
+  await expect(page.locator(RULES_PAGE ? 'app-site-band a.finder-link' : 'app-ruling-card a.card-link').first()).toBeAttached()
   const pressed = await page.evaluate(rulesPage => {
     const names: string[] = []
     const one = (selector: string) => document.querySelector<HTMLElement>(selector)
@@ -971,7 +1021,7 @@ test('twenty controls pressed in one moment: every name is sent, in the order of
       ['link-source', () => one('app-ruling-card a[target="_blank"]').click()],
       ['card-opened-bird', () => one('.card-tile mat-card:has(app-bird-card)').click()],
       ['card-opened-bonus', () => one('.card-tile mat-card:has(app-bonus-card)').click()],
-      rulesPage ? ['rules-link', () => one('.list-links a.finder-link').click()] : ['card-link', () => one('app-ruling-card a.card-link').click()],
+      rulesPage ? ['rules-link', () => one('app-site-band a.finder-link').click()] : ['card-link', () => one('app-ruling-card a.card-link').click()],
       ['filter-power', () => named('pink power').click()],
       ['filter-food', () => named('fish').click()],
       ['filter-nest', () => named('bowl nest').click()],
@@ -985,7 +1035,7 @@ test('twenty controls pressed in one moment: every name is sent, in the order of
       ['filter-wingspan', () => key(one('[role="slider"][aria-label="Smallest wingspan"]'), 39)],
       ['filter-food-cost', () => key(one('[role="slider"][aria-label="Lowest food cost"]'), 39)],
       ['filter-expansions', () => Array.from(document.querySelectorAll<HTMLElement>('mat-option.expansion-option')).pop().click()],
-      ['search-typed', () => one('mat-expansion-panel-header mat-form-field input').dispatchEvent(new InputEvent('input', { bubbles: true }))],
+      ['search-typed', () => one('app-search input.main-field').dispatchEvent(new InputEvent('input', { bubbles: true }))],
       ['filter-reset', () => one('button[aria-label="Reset all filters"]').click()],
       ['language-opened', () => one('app-language-picker .language-button').click()],
     ]
@@ -999,7 +1049,7 @@ test('twenty controls pressed in one moment: every name is sent, in the order of
   expect(pressed.names.length).toBe(20)
   expect(pressed.took, 'the twenty presses were made within a second').toBeLessThan(1000)
 
-  await expect.poll(told.controls, { timeout: 15_000 }).toEqual(['filters-opened', ...pressed.names])
+  await expect.poll(told.controls, { timeout: 15_000 }).toEqual(pressed.names)
   // The twenty names are the first twenty requests after the presses, as they were before a name
   // said which one: which colour, which food and so on wait until every other name has left.
   expect(left.slice(0, 20).map(({ name }) => name), 'the first twenty requests to the counter after the presses').toEqual(pressed.names)
