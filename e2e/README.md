@@ -2436,6 +2436,148 @@ and the Photographer on a bird's page at 768px,
 whose explanation ended in its share of cards.
 On the Rangers' tiles at 1000px the condition is 11px where the stylesheet asks for 12px.
 
+[bonus-options.spec.ts](bonus-options.spec.ts) reads the open list of the bonus cards field among the filters,
+a row a bonus card:
+the card's name,
+what it asks for,
+every step of its scoring and its note,
+one under the other.
+[bonus-options.ts](bonus-options.ts) is the measure:
+it reads every row of the open list in the page (`readOptions`),
+each part's box,
+every run of letters and every picture,
+relative to its row,
+and says what is wrong with a row by what its card has to say (`faultsOf`),
+under eight statements.
+(a) No part of a row lies on another,
+and (b) nothing lies outside its row:
+both by `judge()` of [card-texts.ts](card-texts.ts),
+with the row in the card's place and the name,
+the condition,
+the words of each step,
+the number of each step and the note,
+as far as it is shown,
+as its texts;
+a row wider than the list,
+a row that holds more across than it shows and a list that scrolls sideways are of (b) as well.
+(c) A row is as tall as what it holds: no part holds more than it shows, and the room above the name and under the last part is the row's own room and no more.
+(d) The row says its card: the condition, every step of the card's scoring in the data's order, in the language's own steps, with the pictures the step's marks name, each of them drawn, and the note.
+(e) A number stands beside its step's words: on the line of the word next to it, after the words before it, with its feather beside it.
+(f) The name, the condition and the note have the row's whole width.
+The note is whole where it has two lines or fewer and cut after two, by the rule that draws an ellipsis, where it has more; and no other text is cut or made for a cut.
+What a row has to say is read from the card data and the language's file as the site merges them (`cardsIn`): a text the language lacks is the English one.
+**A language that joins `i18n/languages.json` brings its test with it**: the spec makes a test of every language of that list, and names none.
+The windows are 1280x800 and 772x1024 on the desktop and 390x844,
+360x800 and 320x640 on the phone:
+the list is 288px wide beside the filters,
+700px,
+its widest,
+from 772px,
+and 334,
+304 and 272px on the three phones.
+**The list is read at rest** (`listAtRest`): it opens with a movement of its own, and a row that is read during it is smaller than it is.
+**The measure is tried on planted faults**,
+each put into the page as a stylesheet or the row's code would make it,
+and each has to be named by the statement it breaks:
+a row of a fixed height,
+a number over its words and under them,
+a step broken between its words and its number,
+every step but the first taken out,
+a step that is in the row and not drawn,
+a step without a number left out,
+the note cut after one line,
+not cut at all and cut without the rule,
+a cut on the condition,
+a column at the right,
+the scoring pulled up over the condition,
+a name that leaves its row and a row wider than the list.
+**What the measure cannot see**: whether a picture is the right picture beyond its file's name, and whether a text can be read; the test of the states reads the colours.
+**The ellipsis is read from the pixels.**
+An ellipsis is in no tree of the page: the rule that cuts the note draws it.
+Each note is pictured as it is and again,
+where it stands,
+cut plainly at the same height,
+by a style of its own element:
+a note that is cut differs between the two at the end of its second line and nowhere else,
+and a note that is whole is the same picture twice.
+The plain cut is put on one note at a time,
+because a note that stands a sixty-fourth of a pixel lower can have a line of its letters drawn a pixel lower:
+with the plain cut on every note at once,
+two whole notes down the list differed over a whole line.
+A second test opens the own page of each card whose note the list cuts and holds the note there to its whole text, with no rule that cuts it and every line inside the card.
+**The states are read from the page's picture**:
+the ground 8px inside a row's left edge and 12px under its top,
+at rest,
+under the pointer,
+for the active row and for a row that is pressed and held,
+each against the others by the ratios the site had before the row was drawn anew (1.08, 1.27, 1.17 and 1.26 at the least).
+The ring is held to its rule (3px of the look's ink inside the row, only while the keyboard works the field),
+to 3 to 1 on the row's ground,
+and to lying on nothing:
+every letter and picture of every row is further inside the row than the ring is wide.
+Every text of a row is held to 4.5 to 1 on each ground by [contrast.ts](contrast.ts);
+the ground of a pressed row is a layer of Material's over the row,
+so there each text's colour is held against the picture's ground.
+**The keys**:
+the list is opened by the keyboard,
+and after every arrow,
+down to the last row and back to the first,
+the active row is whole in the list's view,
+to a tenth of a pixel;
+then Enter,
+Escape and the cross.
+A second test makes the list 150px low, so that English rows are taller than it: such a row is shown from its top, to a pixel, and a row that fits is whole.
+**A press** on a row's name,
+on its condition,
+on a step of its scoring and on its note each takes the card:
+one chip more,
+the field emptied,
+the card no row of the list,
+and four cards in the address,
+each once.
+Under the published name, with the counter answered by the stand-in, the four presses tell the field's name once and each card once, by its number.
+After a press that takes a card the list is opened again by a press on the field's own input: the middle of the field is a chip's by then.
+**The name of a row for a screen reader** is read from the browser's accessibility tree:
+the card's name,
+with a picture of the name said before it,
+then the condition,
+every step and the note,
+in that order,
+and "point icon" for every feather.
+A condition that is a table is left out of that look: a browser puts no cell of a table into the name of the option it stands in, on the site before as now.
+**The list's room**:
+at each window,
+with the page as a press on the field leaves it,
+with the field brought to the window's foot and with the field brought high into the window,
+under the search row,
+the list lies on neither its field,
+the row with the count of cards,
+the search row nor the filters' foot,
+and inside the window;
+with the field at the window's foot it opens upward,
+and with the field high in the window it opens under the field,
+with the filters' foot in the window under it,
+beside the list too.
+In each of the three places a letter is typed into the field and taken out again:
+the first letter brings the field's cross on a line of its own,
+so the field ends lower and Material places the list again,
+and the list has to keep to its room with the letter and without it,
+as tall with the field emptied as it opened.
+The test waits for the cross, for other rows than before and for a list that stands still: Material places the list a task after its rows have changed.
+The desktop adds 1280x600, 1080x800 and 1920x1080 to its windows for that.
+A second test types a text that leaves one row (`anat`, which one card has).
+It brings the field so far above the filters' foot that the row lacks 40px there and fits under the field down to the window's foot,
+which is where Material then puts the list:
+the list has to stand under the field,
+cut to its room,
+and end above the foot,
+when it opens with that row and when the text is typed into the open list.
+It runs at 1280x800 and 1280x600 and at the phone's three sizes: at 772x1024 the field stands 425px above the foot with the page at its top and comes no nearer.
+A last test makes the list 440px tall whatever room it has.
+At 1280x800, where the list opens upward 335px under the row with the count of cards, the look has to name that row.
+On the phone, at 390x844, where the list opens under the field 339px above the filters' foot, it has to name that foot.
+On a busy machine with four workers the test of a language took 2.5 to 5.5 s, the walk with the arrows 9 s, and the test of the planted faults, the longest, 16 s.
+
 [de-bonus-cards.spec.ts](de-bonus-cards.spec.ts) opens three bonus cards of the Asia expansion in German,
 each from the list and at its own address:
 the two whose points line was read on a German card (Bewahrer gefährdeter Arten, Gewölleanalytiker) and Vogelzüchter,
@@ -6342,22 +6484,23 @@ npm run build-pages
 npm run visual:diff -- ../wingsearch-base/dist/wingsearch dist/wingsearch visual-diff
 ```
 
-[visual-diff.mjs](visual-diff.mjs) shoots the same fourteen views in both builds,
+[visual-diff.mjs](visual-diff.mjs) shoots the same views in both builds (`VIEWS` in the script is the list),
 one after the other in one browser,
 and writes `visual-diff/index.html` (base, head and the changed pixels side by side),
 `summary.md` and `summary.json`.
 No baseline images are committed: shots taken on two machines differ in font rasterization before anything has changed.
 
 Each shot is the first screen of its view only (1280×800 or 390×844), not the whole page: a change further down, such as in the footer or the cards below the fold, is not seen.
-"0 of 14 views changed" means those fourteen screens are identical, not that nothing changed.
+A summary that says that none of the views changed means that those screens are identical, not that nothing changed.
 
 The views are made repeatable by a fixed viewport, animations and transitions off, the caret hidden, waiting for the network, fonts and every image, and shooting until two shots in a row agree.
 A view that still differs is shot again, up to three times, and the closest pair is kept, because the fitted text in a card occasionally settles one size smaller.
-Comparing a build with itself reports 0 of 14 views changed.
+Comparing a build with itself reports that none of the views changed.
 Two of the views are the daily puzzle with an empty game, at both sizes: the puzzle is the one of the day the pictures are taken on, in both builds, and the sheet a newcomer is shown is closed first.
+The last two are the open list of the bonus cards field, at both sizes: the filters are shown and the field is pressed, and the list is shot as it opens, its first rows.
 
 Like the smoke tests, it refuses every request that leaves the site, so it reaches no other server.
-None of the fourteen views accepts cookies, and both builds are shown at a local address, where the count without cookies is not sent, so a page has no reason to ask another host for anything.
+None of the views accepts cookies, and both builds are shown at a local address, where the count without cookies is not sent, so a page has no reason to ask another host for anything.
 When a page of either build does,
 the request is named under its view in the report and in `summary.md`,
 and the script ends with an error once the report is written:
