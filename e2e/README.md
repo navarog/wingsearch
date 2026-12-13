@@ -1022,7 +1022,8 @@ for a bird,
 a hummingbird and a bonus card,
 in English,
 German and Japanese;
-the tile of a card that hand-made art is asked for must hold its card and nothing else where a name stands under the card and where none does:
+the tile of a card that hand-made art is asked for must hold its card and nothing else,
+with nothing under the card:
 at eight widths it has no sign,
 no link and no box of its own for something laid over the card,
 and a press at the card's middle is the card's,

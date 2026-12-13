@@ -3246,7 +3246,7 @@ an Automa card's name in words;
 the tile of a card that hand-made art is asked for holding its card and nothing else,
 no sign,
 no link and no box of its own,
-with the card's name under the card and without,
+with nothing under the card,
 at eight widths;
 the line over the window's foot that says how many of the cards are shown,
 which takes no press,
@@ -11758,7 +11758,7 @@ Material derived the height from the un-guttered column width and then subtracte
 so a 218.33px-wide tile came out 342.44px instead of 335.29px.
 Note the 165px in those breakpoints is not a real minimum — the formula ignores the gaps, so crossing 990px *shrinks* the cards, from 185px at 5 columns to 152px at 6.
 That quirk is preserved, not fixed.
-The gaps, what a tile is and what stands under a card on a narrow screen are in "The list on the page's ground".
+The gaps and what a tile is are in "The list on the page's ground".
 
 One caveat on comparisons:
 the old measured heights were integer `offsetHeight`,
@@ -13433,7 +13433,7 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   **An Automa card's name is said in words**: `Automa: Autwitcher`, by the text `Automa: {name}`, to a screen reader.
   The card data writes `[automa] Autwitcher`, which the card draws as a symbol and which the tile's control used to say to a screen reader letter for letter.
   **Nothing is laid over a card of the list.**
-  The sign that asks for hand-made art was drawn in the card's tile until 13 December 2026, in a room that the list's stylesheet measured by the tile's width where the name stands under the card.
+  The sign that asks for hand-made art was drawn in the card's tile until 13 December 2026, in a room that the list's stylesheet measured by the tile's width where a name stood under the card.
   That rule is gone with the sign, and no tile is a positioned box.
 - **Two lines say how much of the list is shown**, both from `count$` of the component: the cards on the page and the cards found, rulings left out of both.
   `.shown-pill`, "18 of 808 cards", stays 10px over the window's foot, in the middle, while the list's end is further down, and rests under the list's end once that is in view.
