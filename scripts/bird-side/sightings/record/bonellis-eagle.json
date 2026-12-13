@@ -1,0 +1,773 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Bonelli's Eagle",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  15,
+  29,
+  22,
+  11,
+  1
+ ],
+ "card": 48,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   0,
+   -10,
+   216
+  ],
+  [
+   -1,
+   -9,
+   209
+  ],
+  [
+   1,
+   -9,
+   293
+  ],
+  [
+   -2,
+   -8,
+   236
+  ],
+  [
+   0,
+   -8,
+   14
+  ],
+  [
+   2,
+   -8,
+   1
+  ],
+  [
+   -5,
+   -7,
+   32
+  ],
+  [
+   -3,
+   -7,
+   1993
+  ],
+  [
+   -1,
+   -7,
+   4709
+  ],
+  [
+   1,
+   -7,
+   19
+  ],
+  [
+   3,
+   -7,
+   1
+  ],
+  [
+   5,
+   -7,
+   2
+  ],
+  [
+   -6,
+   -6,
+   578
+  ],
+  [
+   -4,
+   -6,
+   20811
+  ],
+  [
+   -2,
+   -6,
+   6605
+  ],
+  [
+   0,
+   -6,
+   126
+  ],
+  [
+   2,
+   -6,
+   16
+  ],
+  [
+   4,
+   -6,
+   562
+  ],
+  [
+   6,
+   -6,
+   37
+  ],
+  [
+   8,
+   -6,
+   21
+  ],
+  [
+   10,
+   -6,
+   3
+  ],
+  [
+   26,
+   -6,
+   2
+  ],
+  [
+   28,
+   -6,
+   5
+  ],
+  [
+   -5,
+   -5,
+   6020
+  ],
+  [
+   -3,
+   -5,
+   331
+  ],
+  [
+   -1,
+   -5,
+   102
+  ],
+  [
+   1,
+   -5,
+   18
+  ],
+  [
+   3,
+   -5,
+   313
+  ],
+  [
+   5,
+   -5,
+   1454
+  ],
+  [
+   7,
+   -5,
+   995
+  ],
+  [
+   9,
+   -5,
+   47
+  ],
+  [
+   11,
+   -5,
+   9
+  ],
+  [
+   15,
+   -5,
+   68
+  ],
+  [
+   17,
+   -5,
+   954
+  ],
+  [
+   21,
+   -5,
+   1
+  ],
+  [
+   23,
+   -5,
+   3
+  ],
+  [
+   25,
+   -5,
+   50
+  ],
+  [
+   27,
+   -5,
+   83
+  ],
+  [
+   -6,
+   -4,
+   71
+  ],
+  [
+   -4,
+   -4,
+   35
+  ],
+  [
+   -2,
+   -4,
+   1
+  ],
+  [
+   6,
+   -4,
+   548
+  ],
+  [
+   8,
+   -4,
+   2
+  ],
+  [
+   10,
+   -4,
+   106
+  ],
+  [
+   12,
+   -4,
+   749
+  ],
+  [
+   14,
+   -4,
+   121
+  ],
+  [
+   16,
+   -4,
+   4170
+  ],
+  [
+   18,
+   -4,
+   1838
+  ],
+  [
+   20,
+   -4,
+   82
+  ],
+  [
+   22,
+   -4,
+   24
+  ],
+  [
+   24,
+   -4,
+   17
+  ],
+  [
+   26,
+   -4,
+   50
+  ],
+  [
+   28,
+   -4,
+   89
+  ],
+  [
+   -7,
+   -3,
+   13
+  ],
+  [
+   5,
+   -3,
+   4
+  ],
+  [
+   7,
+   -3,
+   32
+  ],
+  [
+   9,
+   -3,
+   7
+  ],
+  [
+   11,
+   -3,
+   3128
+  ],
+  [
+   13,
+   -3,
+   19
+  ],
+  [
+   15,
+   -3,
+   3195
+  ],
+  [
+   17,
+   -3,
+   1916
+  ],
+  [
+   19,
+   -3,
+   36
+  ],
+  [
+   21,
+   -3,
+   45
+  ],
+  [
+   23,
+   -3,
+   40
+  ],
+  [
+   25,
+   -3,
+   315
+  ],
+  [
+   27,
+   -3,
+   10
+  ],
+  [
+   -6,
+   -2,
+   29
+  ],
+  [
+   8,
+   -2,
+   123
+  ],
+  [
+   10,
+   -2,
+   16
+  ],
+  [
+   16,
+   -2,
+   4986
+  ],
+  [
+   18,
+   -2,
+   191
+  ],
+  [
+   22,
+   -2,
+   4
+  ],
+  [
+   24,
+   -2,
+   1
+  ],
+  [
+   17,
+   -1,
+   578
+  ],
+  [
+   27,
+   1,
+   192
+  ],
+  [
+   29,
+   1,
+   289
+  ],
+  [
+   31,
+   1,
+   26
+  ],
+  [
+   28,
+   2,
+   26
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 78,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "FZLR"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Aquila fasciata"
+ ],
+ "records": 70063,
+ "records_beyond": 0,
+ "records_left_out": 1,
+ "scientific": "Aquila fasciata",
+ "slug": "bonellis-eagle",
+ "where": {
+  "countries": [
+   [
+    "Spain (main part)",
+    21856
+   ],
+   [
+    "India",
+    16690
+   ],
+   [
+    "Portugal (main part)",
+    9675
+   ],
+   [
+    "France (main part)",
+    3461
+   ],
+   [
+    "Oman",
+    2140
+   ],
+   [
+    "Morocco",
+    1400
+   ],
+   [
+    "United Arab Emirates",
+    1281
+   ],
+   [
+    "Nepal",
+    1110
+   ],
+   [
+    "Israel",
+    900
+   ],
+   [
+    "Cyprus",
+    769
+   ],
+   [
+    "West Bank",
+    429
+   ],
+   [
+    "Balearic Islands",
+    377
+   ],
+   [
+    "People's Republic of China",
+    324
+   ],
+   [
+    "Indonesia",
+    308
+   ],
+   [
+    "Greece",
+    250
+   ],
+   [
+    "Algeria",
+    205
+   ],
+   [
+    "Denmark (main part)",
+    185
+   ],
+   [
+    "Sweden",
+    184
+   ],
+   [
+    "Turkey",
+    184
+   ],
+   [
+    "Netherlands (main part)",
+    177
+   ],
+   [
+    "Jordan",
+    144
+   ],
+   [
+    "Iran",
+    135
+   ],
+   [
+    "Pakistan",
+    108
+   ],
+   [
+    "East Timor (main part)",
+    92
+   ],
+   [
+    "Sicily",
+    84
+   ],
+   [
+    "Egypt",
+    80
+   ],
+   [
+    "Saudi Arabia",
+    78
+   ],
+   [
+    "Kuwait",
+    74
+   ],
+   [
+    "Djibouti",
+    72
+   ],
+   [
+    "Jammu and Kashmir",
+    39
+   ],
+   [
+    "Tunisia",
+    39
+   ],
+   [
+    "Thailand",
+    37
+   ],
+   [
+    "Lebanon",
+    35
+   ],
+   [
+    "Vietnam",
+    30
+   ],
+   [
+    "Senegal",
+    28
+   ],
+   [
+    "Bhutan",
+    27
+   ],
+   [
+    "Myanmar",
+    23
+   ],
+   [
+    "Germany",
+    19
+   ],
+   [
+    "Belgium",
+    17
+   ],
+   [
+    "Somalia",
+    15
+   ],
+   [
+    "Iraq",
+    10
+   ],
+   [
+    "Hungary",
+    9
+   ],
+   [
+    "Qatar",
+    8
+   ],
+   [
+    "Bulgaria",
+    7
+   ],
+   [
+    "Yemen (main part)",
+    7
+   ],
+   [
+    "Albania",
+    5
+   ],
+   [
+    "Syria",
+    5
+   ],
+   [
+    "Western Sahara",
+    5
+   ],
+   [
+    "Austria",
+    4
+   ],
+   [
+    "Croatia",
+    3
+   ],
+   [
+    "Sardinia",
+    3
+   ],
+   [
+    "Georgia",
+    2
+   ],
+   [
+    "Switzerland",
+    2
+   ],
+   [
+    "Armenia",
+    1
+   ],
+   [
+    "Azerbaijan",
+    1
+   ],
+   [
+    "Corsica",
+    1
+   ],
+   [
+    "Eritrea",
+    1
+   ],
+   [
+    "Gaza",
+    1
+   ],
+   [
+    "Italy (main part)",
+    1
+   ],
+   [
+    "Mauritania",
+    1
+   ],
+   [
+    "Poland",
+    1
+   ],
+   [
+    "Serbia",
+    1
+   ]
+  ],
+  "records": 70063,
+  "sea": 6903,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 78 hexagons hold 70,063 records. Most records lie in Spain (main part) (31%), India (24%) and Portugal (main part) (14%). 10% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 1 record in 1 hexagon. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 1 record in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 1 record in 1 hexagon. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Spain (main part) (31%), India (24%) and Portugal (main part) (14%). 10% lie at sea or on small islands the map does not name."
+ }
+}

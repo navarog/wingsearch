@@ -1,0 +1,26 @@
+{
+ "bird": "Pithecophaga jefferyi",
+ "files": {
+  "sections/wikipedia/Philippine_eagle.html": {
+   "url": "https://en.wikipedia.org/wiki/Philippine_eagle",
+   "fetched": "2026-12-06T17:01:03Z",
+   "bytes": 527103,
+   "sha256": "caad14ecb21a046d1e4675d075aab00d60ff2da95cfcb1f1483d4f402e45001d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q185213.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q185213.json",
+   "fetched": "2026-12-05T05:26:27Z",
+   "bytes": 145838,
+   "sha256": "7a66006070b8ca9a669b637e7c60831d1ac71757bb8c4aadc7bed04d0eb37852",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q185213.html": {
+   "url": "https://www.wikidata.org/wiki/Q185213",
+   "fetched": "2026-12-06T17:01:29Z",
+   "bytes": 500197,
+   "sha256": "5e467f0e28b96b2320894a5759dab8f69455df73b6c1a2572156585af81667c4",
+   "licence": "CC0 1.0"
+  }
+ }
+}

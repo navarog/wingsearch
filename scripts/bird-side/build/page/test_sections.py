@@ -42,7 +42,8 @@ PAGE-TEXTS.tsv):
                 reader and drawn (in the page's own style rules), and "Not here" is a kind of its own; the box
                 "About this map" begins with the sentence that the map draws no borders; a line under the map says
                 what the map is filled from and where it differs from the lines under it;
-  the family    the parts keep the one order, each has a heading and two to four tiles; nesting shows eggs, the
+  the family    the parts keep the one order, each has a heading and one to four tiles; a part that a page is
+                without shows its heading and one fixed line in its place, and nothing else; nesting shows eggs, the
                 clutch and the card's nest; conservation the status, its year, what it means and where it was read;
   the pictures  an icon stands under a food word (or beside a heading) only where a reader who saw the picture
                 before the word said that it fits or is a fair stand-in; a stand-in is named in words under it;
@@ -75,6 +76,7 @@ import sections  # noqa: E402  (first: it names the map tools the pages are draw
 import make  # noqa: E402
 import test_facts as first  # noqa: E402  (the first layout's record test: its reader of a page, its checks of a book's figure)
 sys.path.insert(0, TOOLS)
+import batch_landed  # noqa: E402  (what the fixed line of a part that is not written adds to a page that landed without it)
 import overlap  # noqa: E402
 import sections_readings  # noqa: E402
 import sections_texts  # noqa: E402
@@ -88,7 +90,7 @@ SRC = sections.SOURCES_DIR
 map_rule = sections.map_rule
 first.MARKS = tuple(first.MARKS) + ('data-licence',)          # the mark of a block of Wikipedia's own words
 TEXT_MARKS = tuple(first.TEXT_MARKS) + ('data-licence',)
-HOSTS = {'en.wikipedia.org', 'www.wikidata.org', 'creativecommons.org', 'archive.org', 'ebird.org', 'www.allaboutbirds.org'}
+HOSTS = {'en.wikipedia.org', 'www.wikidata.org', 'creativecommons.org', 'archive.org', 'ebird.org', 'www.allaboutbirds.org', 'genomics.senescence.info'}
 CORNELL = ('All About Birds', 'eBird', 'Birds of the World', 'Cornell', 'Macaulay', 'Merlin')
 PATHS = [r'/home/', r'/local/', r'/tmp/', r'/Users/']       # paths of a machine: never on a page or in its record
 
@@ -106,7 +108,17 @@ MOST_WORDS_OF_WIKIPEDIAS = 40                                   # a block of Wik
 # sentence): this many words at most, and at most this part of the words of the article's running text.
 MOST_WORDS_OF_WIKIPEDIAS_ON_A_PAGE = 80
 MOST_OF_AN_ARTICLE = 0.05
-A_SENTENCE_FROM = 5                                             # a sentence of this many words or more is looked for whole on the page
+# A page of this many statements or more is a full page: until 9 Dec 2026 no page had fewer. The floor of five titles and
+# names in a spec was set by a full page's shape and is asked of a full page alone (least_titles); a thinner page gives
+# what it has, and every page the title of its lead. No page is refused for the number itself.
+FULL_FROM = 26
+A_SENTENCE_FROM = overlap.A_SENTENCE_FROM                       # a sentence of this many words or more is looked for whole on the page
+# The one fixed line of a part that is not written, as its words were agreed on 9 Dec 2026: their SHA-256. The words
+# themselves are the generator's one constant (sections.UNWRITTEN); a change of them is a change of this line too.
+UNWRITTEN_SHA256 = '94e8c21857dcde07ba674cb9848ade05acf56d7287dbf1ed461cb53654374473'
+# Words of promise. No page says of a part that is missing that it will come.
+PROMISE = re.compile(r'\bTBD\b|\bto be (?:written|added|announced|done)\b|\bcoming soon\b|\bcheck back\b|\bstay tuned\b|\bwork in progress\b|\bplaceholder\b'
+                     r'|\bwill be (?:written|added)\b', re.I)
 
 _built = None
 
@@ -156,10 +168,57 @@ def tsv_bytes(columns, rows_):
 
 def plain(markup):
     """The words of a piece of HTML, as a reader of the bytes finds them without the reader tool: notes of
-    references and what is hidden taken out, tags dropped, entities read, spaces made one."""
-    t = re.sub(r'<(sup|style|script)\b.*?</\1>', '', markup, flags=re.S)
-    t = re.sub(r'<[^>]+>', '', t)
-    return first.norm(html.unescape(t))
+    references and what is hidden taken out, tags dropped, entities read, spaces made one. The markup is read by a
+    parser (tools/overlap.py: plain), not by a pattern: a tag ends where the markup ends it."""
+    return first.norm(overlap.plain(markup))
+
+
+# the list of what the book names and the map does not draw, in the box “About this map”: its heading and its items
+NOT_DRAWN_LIST = re.compile(r'<p class="kicker" data-label>Named in the book, not drawn</p><ul>((?:<li>(?:(?!</?ul>).)*?</li>)+)</ul>', re.S)
+
+
+def card_words(card, key):
+    """What a page shows for a value of the card: the card's own word. One case has fixed words: the nest of a card of
+    another kind than a bird card (the data names the kind), which prints no nest type; “the nest is: none” would read as
+    a word about the bird."""
+    if key == 'nest' and card.get('card_type') and str(card[key]) == 'none':
+        return 'The game card prints no nest type.'
+    return str(card[key])
+
+
+def names_of_the_lab_in(text, common):
+    """The names of the Cornell Lab's sites and tools (CORNELL) that stand as words in a text: the words of a page outside
+    its links. One of those names is also a bird's: on the page of the bird whose English name on its card is that very
+    word (the Merlin), the word is the bird's own name and is passed. On every other page it is named as before."""
+    return [name for name in CORNELL if name != common and re.search(r'\b%s\b' % re.escape(name), text)]
+
+
+def look_for_whole(slug, sentences, text, show):
+    """Looks for every sentence of the pinned article that has A_SENTENCE_FROM words or more, whole, in the words of a page
+    (run_of_words of what stands outside the marked blocks), and tells `show` of each: true when it does not stand there.
+    The places of the sentences it looked for, in the article's order."""
+    looked = []
+    for sid, s in sentences.items():
+        if len(overlap.words(s['text'])) < A_SENTENCE_FROM:
+            continue
+        looked.append(sid)
+        show(run_of_words(s['text']) not in text, '%s: the sentence %s of Wikipedia stands whole on the page: “%s …”' % (slug, sid, ' '.join(s['text'].split()[:4])))
+    return looked
+
+
+def not_all_looked_for(slug, sentences, looked):
+    """None when every sentence of the pinned article that has A_SENTENCE_FROM words or more was looked for, and there was
+    one; else the sentence that says what was not. The count is taken a second time, by the tool that the pin's line uses
+    (tools/overlap.py: sentences_from). An article may be short: a page is held to every sentence its article has, and
+    not to a number of them."""
+    want = overlap.sentences_from(sentences, A_SENTENCE_FROM)
+    if not want:
+        return '%s: the pinned article has no sentence of %d words or more: nothing was looked for, and the page is not held against its article' % (slug, A_SENTENCE_FROM)
+    over = [sid for sid in want if sid not in looked]
+    if over or len(looked) != len(want):
+        return '%s: %d sentences of the pinned article have %d words or more, and %d were looked for; passed over: %s' % (
+            slug, len(want), A_SENTENCE_FROM, len(looked), ', '.join(over) or 'none, and one was looked for twice or is none of them')
+    return None
 
 
 def raw_item(b, ref='wd:'):
@@ -201,13 +260,58 @@ def words_in_rows_of_wikipedias(text, sentences, row=overlap.RUN_LIMIT):
     return sum(marked), found
 
 
+# ---- names that are left out of the measure of five words in a row, each in its own place and nowhere else ----
+# A book's title, as the list of works gives it, stands in every citation of that book; the article's title stands
+# in every citation of the article; the card's name stands at the head of the page. Each is a name, set by its
+# source and not by a writer, and a sentence of the article that names the same book or the bird shares its words
+# by need. So the two measures of five words in a row leave out: the title of a work in a text that cites that work
+# (data-source="<the work>"), the article's title in a text that cites the article (data-source="wikipedia"), and
+# the card's name where the page prints it as the bird's name (data-card="common", and the page's <title>). The
+# same words anywhere else on the page (a line, a note, a box, another source's citation) are measured as before,
+# and so is everything else a citation holds.
+LEFT_OUT = 'zqnameleftoutqz'          # stands where a name was left out: a word no article has, so that no row of words runs across the place
+
+
+def name_left_out(b, mark, key):
+    """The name that is left out of the measure in a text of this mark and key, or None."""
+    if mark == 'data-card' and key == 'common':
+        return b.data['common']
+    if mark == 'data-source' and key == 'wikipedia':
+        return b.wp['title']
+    if mark == 'data-source' and key in make.WORKS:
+        return make.WORKS[key]['title']
+    return None
+
+
+def text_measured(b, r):
+    """The text of a row of PAGE-TEXTS.tsv as the measure of five words in a row takes it: the name of its place left out."""
+    name = name_left_out(b, r['mark'], r['key'])
+    return r['text'].replace(name, ' %s ' % LEFT_OUT) if name else r['text']
+
+
+def page_measured(b, page):
+    """The page as the count of Wikipedia's words takes it: the same names left out, each in its own place and nowhere else."""
+    page = page.replace('<title>%s: ' % html.escape(b.data['common']), '<title>%s: ' % LEFT_OUT, 1)
+    marked = list(re.finditer(r'<(\w+)\b[^>]*? (data-card|data-source)="([^"]*)"[^>]*>', page))
+    for m in reversed(marked):                        # from the last to the first, so that the places before it stay where they are
+        name = name_left_out(b, m.group(2), html.unescape(m.group(3)))
+        end = page.find('</%s>' % m.group(1), m.end())
+        if name and end >= 0:
+            page = page[:m.end()] + page[m.end():end].replace(html.escape(name), ' %s ' % LEFT_OUT) + page[end:]
+    return page
+
+
 def titles_and_names(b):
     """Every string a spec gives as a title, a name or a note: (the key it stands under, the string)."""
     found = []
 
     def walk(node):
         if isinstance(node, dict):
+            key = node['card'].get('card') if isinstance(node.get('card'), dict) else None
+            fixed = key in b.data['card'] and card_words(b.data['card'], key) != str(b.data['card'][key])
             for k, v in node.items():
+                if k == 'label' and fixed:
+                    continue                # fixed words stand in this label's place (a card that prints no nest type): it is not on the page
                 if k in ('title', 'kicker', 'whose', 'label', 'lead_in', 'note', 'tiles_note') and isinstance(v, str):
                     found.append((k, v))
                 elif k == 'map_note':
@@ -219,6 +323,14 @@ def titles_and_names(b):
                 walk(v)
     walk(b.spec['parts'])
     return found
+
+
+def least_titles(b):
+    """The fewest titles and names a spec gives: five on a page of %d statements or more, which every page was until
+    9 Dec 2026; one on a thinner page, which gives what it has. Such a page may be three parts, and it may be nine
+    parts of plain lines under the title of its lead alone: neither the number of its parts nor that of its lines
+    says how many titles it has.""" % FULL_FROM
+    return 5 if len(b.facts) >= FULL_FROM else 1
 
 
 _all_sentences = None
@@ -260,7 +372,15 @@ def record_files():
 
 def rests_on_a_book(b):
     """Does a statement of the page rest on a passage of a book?"""
-    return any(not (r[:3] in ('wp:', 'wd:') or r.startswith('card:')) for f in b.facts for r in f['refs'])
+    return any(not (r[:3] in ('wp:', 'wd:', 'ds:') or r.startswith('card:')) for f in b.facts for r in f['refs'])
+
+
+def dataset_labels():
+    """The fixed words that a line of a data set brings onto a page under the mark of a label (the small title of its box,
+    the line on the references, the words of its links): approved in the module's own list, dataset/anage-words-approved.txt,
+    and not a second time among the build's labels. Empty where no page built shows such a line."""
+    built()
+    return sections.dataset_labels()
 
 
 def the_range(b):
@@ -310,6 +430,50 @@ def boxes_of(page):
     for piece in page.split('<div popover ')[1:]:
         out[re.match(r'id="([^"]+)"', piece).group(1)] = '<div popover ' + piece.split('</body>')[0]
     return out
+
+
+def parts_not_written(spec):
+    """The parts of the one order that a spec is without: each shows the fixed line in its place. A part that stands as
+    one with another (the other part's "with") is not among them."""
+    keys = [p['part'] for p in spec['parts']]
+    joined = [k for p in spec['parts'] for k in p.get('with', [])]
+    return [k for k in sections.ORDER if k not in keys and k not in joined]
+
+
+def line_faults(slug, spec, page, sheet):
+    """What is wrong with the fixed line of the parts that are not written, on one page: a list of sentences, empty when
+    nothing is. `sheet` is the text of the sheet of the line's look. Read in the page's markup and in the spec alone."""
+    bad = []
+
+    def show(ok, words):
+        if not ok:
+            bad.append(words)
+    face = page.split('<div popover', 1)[0]
+    keys = [p['part'] for p in spec['parts']]
+    joined = [k for p in spec['parts'] for k in p.get('with', [])]
+    want = parts_not_written(spec)
+    line = sections.E(sections.UNWRITTEN)
+    show(not set(want) & set(sections.ALWAYS), '%s: the page is without a part that stands on every page' % slug)
+    show(not set(joined) & set(keys) and len(joined) == len(set(joined)), '%s: a part stands by itself and as one with another' % slug)
+    got = []
+    for cls, key, marks, inner in re.findall(r'<section class="(part[^"]*)" id="([a-z]+)"([^>]*)>(.*?)</section>', face, re.S):
+        if 'sx-unwritten' in cls.split() or 'data-unwritten' in marks or line in inner:
+            got.append(key)
+            if key in keys or key in joined or key == 'sources':
+                show(False, '%s: the part “%s” stands, and shows the fixed line or its mark' % (slug, key))        # (what else is wrong with it is not said: it is no place for the line)
+                continue
+            show(inner == '<h2 data-label>%s</h2><p class="sx-unwritten-line"><span data-label>%s</span></p>' % (sections.E(sections.PARTS[key][0]), line),
+                 '%s: the part “%s” is not written, and holds something else than its heading and the fixed line' % (slug, key))
+            show(marks == ' data-unwritten="%s" data-propose="%s"' % (key, sections.E(sections.PROPOSE['form'])) and 'sx-unwritten' in cls.split(),
+                 '%s: the part “%s” is not written, and does not carry the marks of such a part, and no other' % (slug, key))
+    show([k for k in got if k in want] == want, '%s: the parts that show the fixed line are %s; the page is without %s' % (slug, ', '.join(got) or 'none', ', '.join(want) or 'none'))
+    show(page.count(line) == len(want), '%s: the fixed line stands %d times, for %d parts that are not written' % (slug, page.count(line), len(want)))
+    show(page.count(sheet) == (1 if want else 0), '%s: the sheet of the fixed line is carried %d times by a page that shows the line %d times' % (slug, page.count(sheet), len(want)))
+    show(sections.PROPOSE['address'] not in page and '/issues' not in page and not re.search(r'href="[^"]*github\.com', page),
+         '%s: the page holds the address of the form, or a link to its host; the site’s frame adds the link' % slug)
+    promise = PROMISE.search(first.norm(plain(face)))
+    show(not promise, '%s: a word of promise on the page: “%s”' % (slug, promise.group(0) if promise else ''))
+    return bad
 
 
 class Shown:
@@ -367,8 +531,14 @@ class ThePage(unittest.TestCase):
             if rel not in want:
                 continue
             held += 1
-            show(hashlib.sha256(page.encode('utf-8')).hexdigest() == want[rel], '%s: the generator does not make the bytes that landed' % rel)
-            show(sha(page_path(b)) == want[rel], '%s: the file is not the bytes that landed' % rel)
+            # a page that landed without a part of the one order shows the fixed line in its place today: it is held to the
+            # bytes that landed with what the line adds taken out, and to nothing more than that (tools/batch_landed.py)
+            was, parts = batch_landed.without_the_line(page)
+            self.assertEqual(parts, b.unwritten, '%s: the parts that show the fixed line are not the ones the page is without' % rel)
+            show(hashlib.sha256(was.encode('utf-8')).hexdigest() == want[rel], '%s: the generator does not make the bytes that landed%s' % (
+                rel, ' (the fixed line of %s taken out)' % ', '.join(parts) if parts else ''))
+            show(sha(page_path(b)) == want[rel] or bool(parts and batch_landed.landed_but_for_the_line(page_path(b), want[rel]) == parts),
+                 '%s: the file is not the bytes that landed' % rel)
             rel = 'sections/map/%s.json' % b.name
             if b.bm is not None:
                 made = (json.dumps(b.bm, indent=1, ensure_ascii=False) + '\n').encode('utf-8')
@@ -393,14 +563,15 @@ class ThePage(unittest.TestCase):
         slugs = [b.slug for b, _ in built()]
         self.assertEqual(len(slugs), len(set(slugs)), 'two pages share a slug')
         for b, _ in built():
-            self.assertEqual(b.slug, sections.slug_of(b.data['common']), '%s: the slug is not made of the card’s name' % b.name)
+            # (the one way; for a page that has landed under the name the old way gave it, that name: sections.name_of_page)
+            self.assertEqual(b.slug, sections.name_of_page(b.data['common']), '%s: the slug is not made of the card’s name' % b.name)
             self.assertEqual((b.spec['bird'], b.data['scientific']), (b.name, b.name))
             if not b.first:
                 self.assertEqual(b.spec['name'].lower(), b.data['common'].lower(), '%s: the spec’s name is not the card’s' % b.slug)
                 used = []
                 for f in b.facts:
                     for r in f['refs']:
-                        if not (r[:3] in ('wp:', 'wd:') or r.startswith('card:')):
+                        if not (r[:3] in ('wp:', 'wd:', 'ds:') or r.startswith('card:')):
                             w = make.work_of(b.entry(r)['volume'])
                             used += [w] if w not in used else []
                 self.assertEqual(b.spec['works'], used, '%s: the page’s books are not those its statements rest on' % b.slug)
@@ -427,14 +598,18 @@ class ThePage(unittest.TestCase):
             self.assertTrue(got['verdict'] == 'true' or len(got.get('kept', '')) > 80, 'the reader’s word on “%s” is “%s”, and no reason says why it is kept' % (line[:80], got['verdict']))
         self.assertEqual(len(read), len(lines), 'the record holds a line the generator does not write')
 
-    def test_a_page_is_not_thin(self):
-        """B1 (ruled 6 Dec 2026): a page with fewer statements than the thinnest of the twenty keeps without its book is no
-        page; the generator refuses it, and the bird is set aside and listed. Counted here in the record."""
-        self.assertEqual(sections.FEWEST_STATEMENTS, 26)
+    def test_a_page_has_the_least_a_page_must_have(self):
+        """A thin page is built and shown (9 Dec 2026): no number of statements is asked of a page. What a page must have is
+        the lead and one more part, each holding a statement that rests on a pinned source: a sentence of the pinned
+        article, a statement of the pinned item, a passage of a book. What the game card prints does not count, and neither
+        does a note of what was looked for and not found. The generator refuses a page with less, and the bird is set
+        aside and listed. Counted here in the record, and not asked of the generator."""
+        self.assertFalse(hasattr(sections, 'FEWEST_STATEMENTS'), 'the generator holds a least number of statements again')
         record = rows('FACTS.tsv')
         for b, _ in built():
-            n = len({r['fact'] for r in record if r['bird'] == b.name})
-            self.assertGreaterEqual(n, sections.FEWEST_STATEMENTS, '%s: %d statements; a page has %d or more' % (b.slug, n, sections.FEWEST_STATEMENTS))
+            pinned = {r['part'] for r in record if r['bird'] == b.name and r['kind'] != 'none' and r['source_kind'] not in ('card', 'none', '')}
+            self.assertIn('lead', pinned, '%s: the lead holds no statement that rests on a pinned source' % b.slug)
+            self.assertGreaterEqual(len(pinned - {'lead', 'sources'}), 1, '%s: no part but the lead holds a statement that rests on a pinned source' % b.slug)
 
     def test_every_row_of_the_sheet_for_translation_stands_on_its_page(self):
         """Note 14 of the second reading of the seventeen. The sheet for translation is made of what a page shows: every row
@@ -448,7 +623,8 @@ class ThePage(unittest.TestCase):
             for r in sections_texts.rows_of(b):
                 n += 1
                 show(first.norm(r['text']) in text or first.norm(r['text']) in alts, '%s: a row of the sheet (%s %s) is not on the page: “%s”' % (b.slug, r['mark'], r['key'], r['text'][:70]))
-        self.assertGreater(n, 150 * len(pages()) // 2)
+        # every page gives the sheet its statements and, beside them, its labels and its other texts (a thin page fewer of each)
+        self.assertGreater(n, sum(len(b.facts) + 20 for b, _ in pages()))
         show.done()
 
     def test_every_text_stands_inside_an_element_that_says_what_it_is(self):
@@ -479,7 +655,7 @@ class ThePage(unittest.TestCase):
         """A title or a name that a spec gives stands on the page under the same mark as the build's fixed words (data-label).
         It is no fixed word: it is not on the approved list. PAGE-TEXTS.tsv holds it (mark “name”), so that a record test
         built on FACTS.tsv, PAGE-TEXTS.tsv and the approved list has every text of the page. (The second reading, finding 7.)"""
-        approved = set(slurp(os.path.join(HERE, 'sections', 'labels-approved.txt')).split('\n'))
+        approved = set(slurp(os.path.join(HERE, 'sections', 'labels-approved.txt')).split('\n')) | dataset_labels()
         record = rows('PAGE-TEXTS.tsv')
         for b, _ in built():
             p = first.Page(page_path(b))
@@ -514,7 +690,7 @@ class ThePage(unittest.TestCase):
             self.assertIn(licence_note(b), first.norm(plain(page)), b.slug)
 
     def test_every_label_is_approved(self):
-        approved = set(slurp(os.path.join(HERE, 'sections', 'labels-approved.txt')).split('\n'))
+        approved = set(slurp(os.path.join(HERE, 'sections', 'labels-approved.txt')).split('\n')) | dataset_labels()
         for b, _ in built():
             p = first.Page(page_path(b))
             on_page = {t for _, t in p.of('data-label')} | set(p.names)
@@ -569,7 +745,8 @@ class ThePage(unittest.TestCase):
     def test_a_bar_is_as_wide_as_its_figure(self):
         for b, _ in built():
             p = first.Page(page_path(b))
-            self.assertTrue(p.bars or not b.figs, '%s shows figures and no bar' % b.slug)
+            # a page whose figures stand on no ruler has no bar (a thin page with one figure: the eggs of a clutch)
+            self.assertTrue(p.bars or not b.figs or '"ruler"' not in json.dumps(b.spec['parts']), '%s shows figures on a ruler and no bar' % b.slug)
             for ref, end, style, part, _ in p.bars:
                 vals = b.figs[ref][0]
                 v = vals[-1] if part == 'upper' else vals[0]
@@ -588,6 +765,8 @@ class TheSources(unittest.TestCase):
                 show(sha(path) == listed['sha256'], '%s is not the listed file: its SHA-256 is %s' % (rel, sha(path)))
         seen = {}
         for r in rows('FACTS.tsv'):                 # every file a line of the record names, with the SHA-256 the line gives
+            if r['source_kind'] == 'dataset':       # the archive of a data set lies in no folder of the build: the test of its lines holds it to the pin
+                continue
             for rel, want in zip(r['text_layer_file'].split(), r['text_layer_sha256'].split()):
                 if rel not in seen:
                     seen[rel] = sha(os.path.join(SRC, rel))
@@ -616,7 +795,7 @@ class TheSources(unittest.TestCase):
                 show(hashlib.sha256(s['text'].encode('utf-8')).hexdigest() == r['sentence_sha256'],
                      '%s: the record’s SHA-256 is not that of the sentence %s of the pinned revision, read anew' % (who, r['entry']))
                 show(str(len(overlap.words(s['text']))) == r['sentence_words'], '%s: the record’s count of words is not that of the sentence %s' % (who, r['entry']))
-                show(first.norm(s['text']) in words, '%s: the sentence %s does not stand in the pinned bytes as plain words' % (who, r['entry']))
+                show(overlap.stands_plain(s['text'], words), '%s: the sentence %s does not stand in the pinned bytes as plain words' % (who, r['entry']))
                 show(str(reading['revision']) == r['source_revision'], '%s: the record names revision %s, the pinned file is %s' % (who, r['source_revision'], reading['revision']))
                 show(reading['permalink'] == r['scan'] and ('oldid=%s' % reading['revision']) in r['scan'], '%s: the link is not the link to the pinned revision' % who)
                 show('Creative Commons Attribution-ShareAlike 4.0' in reading['licence'], '%s: the pinned page does not name the licence CC BY-SA 4.0' % who)
@@ -701,6 +880,59 @@ class TheSources(unittest.TestCase):
                         show(float(value['amount']) == float(st['amount']), '%s: the amount is %s in the entity data' % (who, value['amount']))
                     if f['kind'] == 'wd':
                         show(f['shown'].lower() == b.wd_value(st).lower(), '%s: the page shows “%s”, Wikidata says “%s”' % (who, f['shown'], b.wd_value(st)))
+        show.done()
+
+    def test_every_line_of_a_data_set_is_made_of_the_pinned_cells_by_a_pattern_that_was_read(self):
+        """A line that rests on a row of an open data set (kind `ds`; the folder dataset/) is written by nobody: a fixed
+        pattern makes it of the cells of the bird's row in the pinned archive. Held here for every such line:
+        the record's lines are what the module's own check holds (dataset/anage_record.py, problems: the release, the row,
+        the column, the part, the cells, a person named as a source, the line, a second unit in brackets), read against
+        the archive itself; the page shows the line once, as a line of text, letter for letter as the rule makes it
+        today; its box ends with the five texts of the rule in their order (the small title, the cells, the line on the
+        references, the release with its licence, the two links); the top of the page names the data set among its sources;
+        and **the line's pattern was read true on the words it has today** (dataset/anage-patterns-read.json): while a
+        pattern is unread, or its words have changed since, no page shows a line made by it.
+        The archive lies in no folder of the build: ANAGE_ARCHIVE names its place, and the generator refuses a page with
+        such a line without it, or with another file than the pinned one. A run whose pages show no such line asks for
+        neither the archive nor the folder."""
+        record = [r for r in rows('FACTS.tsv') if r['source_kind'] == 'dataset' or r['kind'] == 'ds' or r['entry'].startswith('ds:')]
+        if not record and not any(f['kind'] == 'ds' for b, _ in built() for f in b.facts):
+            return
+        show, d = Shown(self), sections.dataset()
+        rule, kept, pin = d['rule'], d['record'], d['pin']
+        read = kept.readings()                          # the readings as the file has them today
+        for bad in kept.problems(record, d['table'], pin, read):
+            show(False, '%s %s: the record does not hold (%s): %s' % (bad['bird'], bad['fact'], bad['word'], bad['says']))
+        approved = set(slurp(os.path.join(sections.DATASET, 'anage-words-approved.txt')).split('\n'))
+        show(sections.dataset_labels() <= approved, 'a fixed word of the box or of the credit is not on the module’s approved list (dataset/anage-words-approved.txt)')
+        for b, page in pages():
+            lines = [f for f in b.facts if f['kind'] == 'ds']
+            mine = [r for r in record if r['bird'] == b.name]
+            show(sorted((r['fact'], r['entry']) for r in mine) == sorted((f['id'], ref) for f in lines for ref in f['refs']),
+                 '%s: the record’s lines of the data set are not those of the page’s statements' % b.slug)
+            face, boxes = page.split('<div popover', 1)[0], page.split('<div popover')[1:]
+            show(('<span data-source="from">%s</span>' % html.escape(rule.SOURCES_LINK) in face) == bool(lines), '%s: the top of the page names the data set among '
+                 'its sources exactly where a line rests on it' % b.slug)
+            show(('data-source="anage"' in page) == bool(lines), '%s: a page without a line of the data set names it' % b.slug)
+            for f in lines:
+                who = '%s %s' % (b.slug, f['id'])
+                e = b.entry(f['refs'][0])
+                made, want = e['made'], rule.box(e['made'], e['row'], pin)
+                show(f['shown'] == made['line'] and page.count('data-fact="%s"' % f['id']) == 1
+                     and face.count('<span class="st" data-fact="%s">%s</span>' % (f['id'], html.escape(made['line']))) == 1,
+                     '%s: the page does not show the line once, as a line of text, letter for letter as the rule makes it: “%s”' % (who, made['line']))
+                show(kept.read_true(made['pattern'], read), '%s: the pattern “%s” has no verdict “true” on the words it has today (dataset/anage-patterns-read.json): '
+                     'a page shows no line of a pattern that was not read' % (who, made['pattern']))
+                box = [x for x in boxes if x.startswith(' id="p-%s-%s"' % (b.slug, f['id']))]
+                show(len(box) == 1, '%s: the line has no box of its own' % who)
+                if len(box) != 1:
+                    continue
+                said, tight = plain('<div popover' + box[0]), lambda words: re.sub(r'\s+', '', first.norm(words))
+                show(tight(said).endswith(tight(' '.join(words for _, words, _ in want))), '%s: the box does not end with the texts of the rule in their order (the small title, '
+                     'the cells, the line on the references, the release with its licence, the two links): “…%s”' % (who, said[-260:]))
+                show('data-passage="%s"' % html.escape(f['refs'][0]) in box[0], '%s: the cells of the box do not carry the mark of their place in the data set' % who)
+                show(re.findall(r'<a href="([^"]*)"', box[0]) == [html.escape(address) for _, _, address in want if address], '%s: the box does not link the two '
+                     'addresses the pin names, and those alone' % who)
         show.done()
 
     def test_a_count_of_wikidatas_is_shown_only_as_a_whole_number(self):
@@ -810,14 +1042,15 @@ class TheSources(unittest.TestCase):
                 if r['kind'] == 'number':
                     show(r['shown'] == first.book_figure(e)[0], '%s: the page shows %s, the book’s figure is %s' % (who, r['shown'], first.book_figure(e)[0]))
                     if e.get('conversion'):
-                        show(e['conversion']['value'] == first.product(e), '%s: %s %s times the factor is %s' % (who, e['value'], e['unit'], first.product(e)))
+                        worked, why = first.product_or_why(e)
+                        show(e['conversion']['value'] == worked, '%s: %s' % (who, why or '%s %s times the factor is %s' % (e['value'], e['unit'], worked)))
         show.done()
 
     def test_what_the_card_prints_is_in_the_data(self):
         for b, _ in built():
             for f in b.facts:
                 if f['kind'] == 'card':
-                    self.assertEqual(f['shown'], str(b.data['card'][f['refs'][0][5:]]), '%s %s' % (b.slug, f['id']))
+                    self.assertEqual(f['shown'], card_words(b.data['card'], f['refs'][0][5:]), '%s %s' % (b.slug, f['id']))
 
     def test_a_note_of_what_was_not_found_is_held_against_the_whole_article(self):
         """A note that says a weight or a wingspan was not found is true only when the whole pinned article has none: not in
@@ -1094,7 +1327,8 @@ class TheReadings(unittest.TestCase):
             read = {x['text'] for x in b.said} | {n['text'] for n in b.notes}
             with_figure = {f['label'] for f in b.facts if f['kind'] == 'fig' and f.get('label')}
             found = titles_and_names(b)
-            show(len(found) >= 5, '%s: only %d titles and names found in the spec' % (b.slug, len(found)))
+            # (a full page gives five or more; a thinner one gives what it has, and every page the title of its lead: least_titles)
+            show(len(found) >= least_titles(b) and any(k == 'title' for k, _ in found), '%s: only %d titles and names found in the spec' % (b.slug, len(found)))
             for k, text in found:
                 show(text in read or text in with_figure or any(l.endswith(' ' + text) for l in with_figure),
                      '%s: “%s” (%s) is given to no second reader' % (b.slug, text, k))
@@ -1154,7 +1388,7 @@ class TheWords(unittest.TestCase):
         for b, _ in built():
             sentences = {k: v['text'] for k, v in article(b)['sentences'].items()}
             found = {text for _, text in titles_and_names(b)} | {x['text'] for x in b.said}
-            self.assertGreaterEqual(len(found), 5, b.slug)
+            self.assertGreaterEqual(len(found), least_titles(b), b.slug)
             for text in sorted(found):
                 m = sections.label_measure(text, sentences)
                 show(not m['close'], '%s: a title or a name is close to Wikipedia’s words (a run of %d: “%s”; %.2f in shared runs; %.2f in order): “%s”'
@@ -1202,13 +1436,8 @@ class TheWords(unittest.TestCase):
         for b, page in pages():
             outside = re.sub(r'<blockquote class="sx-wp".*?</blockquote>', ' ', page, flags=re.S)
             text = run_of_words(sections.page_text(outside))
-            checked = 0
-            for sid, s in article(b)['sentences'].items():
-                if len(overlap.words(s['text'])) < A_SENTENCE_FROM:
-                    continue
-                checked += 1
-                show(run_of_words(s['text']) not in text, '%s: the sentence %s of Wikipedia stands whole on the page: “%s …”' % (b.slug, sid, ' '.join(s['text'].split()[:4])))
-            self.assertGreater(checked, 20, '%s: only %d sentences of the article were looked for' % (b.slug, checked))
+            sentences = article(b)['sentences']
+            self.assertIsNone(not_all_looked_for(b.slug, sentences, look_for_whole(b.slug, sentences, text, show)))
         show.done()
 
     def test_no_paragraph_of_wikipedias_stands_whole_on_a_page(self):
@@ -1233,20 +1462,24 @@ class TheWords(unittest.TestCase):
         with one. Let through: how a figure is written in its sentence, which is held to %d words; and the words of
         another source shown as that source's (a book's passage, Wikidata's statement), which may meet Wikipedia's by
         chance or in a title (“Red List of Threatened Species”). A sentence of Wikipedia's shown as a passage is not
-        let through: its key begins with wp.""" % (overlap.RUN_LIMIT, sections.MOST_WORDS_OF_A_FIGURE)
+        let through: its key begins with wp. Left out of the measure, each in its own place alone (name_left_out): a
+        work's title in a citation of that work, the article's title in a citation of the article, the card's name
+        at the head of the page. What else such a text holds is measured.""" % (overlap.RUN_LIMIT, sections.MOST_WORDS_OF_A_FIGURE)
         show = Shown(self)
         record = rows('PAGE-TEXTS.tsv')
         for b, _ in built():
             sentences = {k: v['text'] for k, v in article(b)['sentences'].items()}
             figures = {f['id'] for f in b.facts if f['kind'] == 'fig'}
             mine = [r for r in record if r['page'] == 'sections/%s.html' % b.slug]
-            self.assertGreater(len(mine), 50, b.slug)
+            # (every statement has a row for its source and the page its fixed rows: more rows than statements, and more than
+            # fifty on a full page as before. A plain line of one sentence has one row, so no number of rows a statement is asked)
+            self.assertGreater(len(mine), min(50, len(b.facts)), b.slug)
             for r in mine:
                 if r['mark'] == 'data-conv' and r['key'] in figures:
                     continue
                 if r['mark'] in ('data-passage', 'data-wd', 'data-wikidata', 'data-whose') and not r['key'].startswith('wp:'):
                     continue                           # another source's own words (a book's passage, Wikidata's statement, the card's line): not Wikipedia's, and quoted as that source's
-                m = overlap.measure(r['text'], sentences)
+                m = overlap.measure(text_measured(b, r), sentences)
                 show(m['run'] < overlap.RUN_LIMIT, '%s: a text of the page (%s %s) shares %d words in a row with Wikipedia (%s): “%s”'
                      % (b.slug, r['mark'], r['key'], m['run'], m['run_in'], sections.few(m['run_words'])))
         show.done()
@@ -1255,7 +1488,8 @@ class TheWords(unittest.TestCase):
         """What a page shows of Wikipedia's own words, counted twice. As the generator knows them: the block, the words
         under food pictures, and how each figure is written in its sentence. And as the page on the disk has them: every
         word of the page's text, boxes and all, that stands in a row of five words or more which a sentence of the pinned
-        revision has too (a book's passage or a title may meet one by chance; that is counted as well). Each count is at
+        revision has too (a book's passage may meet one by chance; that is counted as well; a title in its own citation
+        and the card's name at the head of the page are left out: page_measured). Each count is at
         most %d words, and at most %d%% of the words of the article's text.""" % (
             MOST_WORDS_OF_WIKIPEDIAS_ON_A_PAGE, round(100 * MOST_OF_AN_ARTICLE))
         for b, page in pages():
@@ -1266,7 +1500,7 @@ class TheWords(unittest.TestCase):
             self.assertLessEqual(shown, MOST_WORDS_OF_WIKIPEDIAS_ON_A_PAGE, '%s shows %d words of Wikipedia’s' % (b.slug, shown))
             self.assertLessEqual(shown, MOST_OF_AN_ARTICLE * of_the_article, '%s shows %d words of Wikipedia’s, of %d in the article’s text' % (b.slug, shown, of_the_article))
             # and counted in the page on the disk, whatever the generator says it shows: the words that stand in a row a sentence of the article has too
-            in_rows, which = words_in_rows_of_wikipedias(sections.page_text(page), [s['text'] for s in reading['sentences'].values()])
+            in_rows, which = words_in_rows_of_wikipedias(sections.page_text(page_measured(b, page)), [s['text'] for s in reading['sentences'].values()])
             self.assertLessEqual(in_rows, MOST_WORDS_OF_WIKIPEDIAS_ON_A_PAGE, '%s: %d words of the page stand in rows of %d words or more that Wikipedia’s sentences have too: %s'
                                  % (b.slug, in_rows, overlap.RUN_LIMIT, ' | '.join(' '.join(w.split()[:4]) + ' …' for w in which)[:400]))
             self.assertLessEqual(in_rows, MOST_OF_AN_ARTICLE * of_the_article, '%s: %d words of the page stand in rows that Wikipedia’s sentences have too, of %d in the article’s text'
@@ -1322,6 +1556,14 @@ class TheMap(unittest.TestCase):
                 self.assertEqual((html.escape(was) in page, html.escape(now) in page), (book_fills, not book_fills), '%s: the map’s fixed words do not say whose words fill it: “%s …”' % (b.slug, was[:40]))
             if not book_fills:                # … and says of a book only that none fills a place (the one sentence on the mark “Wikipedia”)
                 rest = box.replace(html.escape(sections.MAP_WITHOUT_A_BOOK[sections.MAP_WIKIPEDIA_NOTE]), '')
+                # … and, where the bird's book names places and none of them is drawn, in the list of those places, which the
+                # generator makes from the spec's own: its heading, its items and the pages they are cited from
+                named = (the_range(b).get('map') or {}).get('not_drawn', [])
+                lists = NOT_DRAWN_LIST.findall(rest)
+                self.assertEqual(len(lists), 1 if named else 0, '%s: the box of a map that no book fills does not list once what the book names and the map does not draw' % b.slug)
+                if named:
+                    self.assertEqual(lists[0].count('<li>'), len(named), '%s: the list “Named in the book, not drawn” has other places than the spec names' % b.slug)
+                rest = NOT_DRAWN_LIST.sub('', rest)
                 self.assertNotRegex(rest, r'\bbook', '%s: the box of a map that no book fills speaks of a book' % b.slug)
             with open(os.path.join(OUT, 'sections', 'map', b.name + '.json'), encoding='utf-8') as f:
                 self.assertEqual(json.load(f), b.bm, '%s: the map’s list beside the page is not the page’s' % b.slug)
@@ -1474,20 +1716,42 @@ class TheFamily(unittest.TestCase):
     def test_the_parts_keep_one_order_and_are_short(self):
         for b, page in pages():
             face = page.split('<div popover', 1)[0]
-            ids = re.findall(r'<section class="part[^"]*" id="([a-z]+)"', face)
+            ids = re.findall(r'<section class="part[^"]*" id="([a-z]+)"', face)                    # the parts, written or not, and the sources
+            not_written = re.findall(r'<section class="part[^"]*" id="([a-z]+)" data-unwritten="', face)     # the parts that show the fixed line in their place
             self.assertEqual(ids[0], 'lead', b.slug)
             self.assertEqual(ids[-1], 'sources', b.slug)
             self.assertEqual(ids[:-1], [k for k in sections.ORDER if k in ids], '%s: the parts are not in the one order' % b.slug)
             jump = re.findall(r'<a href="#([a-z]+)" data-label>', re.search(r'<nav class="sx-jump".*?</nav>', face, re.S).group(0))
-            self.assertEqual(jump, ids[:-1], '%s: the row of names at the top is not the parts' % b.slug)
+            self.assertEqual(jump, [k for k in ids[:-1] if k not in not_written], '%s: the row of names at the top is not the parts that stand' % b.slug)
             for m in re.finditer(r'<section class="part[^"]*" id="([a-z]+)"[^>]*>(.*?)</section>', face, re.S):
                 key, inner = m.group(1), m.group(2)
                 self.assertEqual(len(re.findall(r'<h2\b', inner)), 1, '%s %s: one heading' % (b.slug, key))
-                if key == 'sources':
+                if key == 'sources' or key in not_written:
                     continue
                 # the map is one of the Range's tiles; where there is none (B1), the note that stands in its place is a tile already
                 n = len(re.findall(r'<li><div>', inner)) if key == 'fun' else inner.count('class="sx-tile') + (1 if key == 'range' and with_map(b) else 0)
-                self.assertTrue(2 <= n <= (3 if key == 'fun' else 4), '%s %s: %d tiles' % (b.slug, key, n))
+                self.assertTrue(1 <= n <= (3 if key == 'fun' else 4), '%s %s: %d tiles' % (b.slug, key, n))
+
+    def test_a_part_that_is_not_written_says_so_in_the_one_fixed_line(self):
+        """A part of the one order that a page is without shows, in the part's place, the part's heading and one fixed line
+        (9 Dec 2026; RULES-SECTIONS.md, section 6). The line is one constant of the generator, the words that were agreed
+        (held by their SHA-256), and one line of the approved labels. It stands once for every such part and nowhere else:
+        not in a part that stands, not for a part that stands as one with another ("with"), never for the Range or the
+        Conservation part (each has words of its own). The part holds nothing else: no statement, no “i”, no link. It
+        carries the mark data-unwritten with its name, and not data-top, by which a part that stands is known; and the
+        mark data-propose with the file name of the form (the generator's PROPOSE), whose address stands on no page: the
+        site's frame adds the link. The sheet of the line's look is carried by a page that shows the line and by no
+        other. No page promises anything in other words."""
+        self.assertEqual(hashlib.sha256(sections.UNWRITTEN.encode('utf-8')).hexdigest(), UNWRITTEN_SHA256, 'the fixed line is not the words that were agreed')
+        self.assertEqual(slurp(os.path.join(HERE, 'sections', 'labels-approved.txt')).split('\n').count(sections.UNWRITTEN), 1, 'the fixed line is one line of the approved labels')
+        sheet = slurp(os.path.join(HERE, sections.SHEET_UNWRITTEN))
+        show = Shown(self)
+        for b, page in pages():
+            for words in line_faults(b.slug, b.spec, page, sheet):
+                show(False, words)
+            want = parts_not_written(b.spec)
+            show(b.unwritten == want, '%s: the generator says it shows the line for %s; the page is without %s' % (b.slug, ', '.join(b.unwritten) or 'no part', ', '.join(want) or 'no part'))
+        show.done()
 
     def test_nesting_and_conservation_show_what_they_must(self):
         for b, page in pages():
@@ -1497,13 +1761,17 @@ class TheFamily(unittest.TestCase):
                 # a figure of Wikipedia's; where the article has none, a book's or Wikidata's; the name may carry the source's hedge (“Eggs in a clutch, typically”)
                 clutch = [f for f in facts if (f.get('label') or '').startswith('Eggs in a clutch')]
                 # a bird after the twenty may have no number of eggs in any source: then a note says so (kind “clutch”, held against the whole article)
-                no_clutch = not b.first and any(n['what'] == 'clutch' for n in b.spec.get('not_found', []))
+                # (a data set's line of a clutch stands in the note's place: the generator refuses the two together, and the line is the page's line on the eggs)
+                no_clutch = not b.first and (any(n['what'] == 'clutch' for n in b.spec.get('not_found', [])) or any(f['kind'] == 'ds' and f['ds'] == 'clutch' for f in facts))
                 self.assertTrue(no_clutch != bool(clutch) if not b.first else bool(clutch), '%s: nesting shows the clutch, or a note says none was found; not both, not neither' % b.slug)
                 if clutch:
                     self.assertTrue(clutch[0]['kind'] in ('fig', 'number', 'word', 'wd', 'wpw') and clutch[0]['refs'], '%s: nesting without the clutch' % b.slug)
                 self.assertTrue(any(f['kind'] == 'card' and f['refs'] == ['card:nest'] for f in facts), '%s: nesting without the card’s nest' % b.slug)
-                self.assertTrue(no_clutch or any(f['kind'] == 'say' and re.search(r'\b[Ee]ggs?\b', f['shown']) for f in facts), '%s: nesting without a line on the eggs' % b.slug)
-                self.assertTrue(any(f['kind'] == 'say' and re.search(r'\b[Nn]est\b', f['shown']) for f in facts), '%s: nesting without a line on the nest' % b.slug)
+                # a Nesting of one tile (the card's line beside it) shows what there is: the clutch, or one line and the note
+                # that no number of eggs was found. With two tiles or more it is held as every Nesting was before
+                thin = len([t for t in parts['nesting'].get('tiles', []) if 'card' not in t]) == 1
+                self.assertTrue(thin or no_clutch or any(f['kind'] == 'say' and re.search(r'\b[Ee]ggs?\b', f['shown']) for f in facts), '%s: nesting without a line on the eggs' % b.slug)
+                self.assertTrue(thin or any(f['kind'] == 'say' and re.search(r'\b[Nn]est\b', f['shown']) for f in facts), '%s: nesting without a line on the nest' % b.slug)
             self.assertIn('conservation', parts, '%s: no conservation' % b.slug)
             self.assertIn('range', parts, '%s: no map' % b.slug)
             self.assertRegex(page, r'<div class="sx-tile sx-status" data-status="[a-z ]+">', b.slug)
@@ -1522,6 +1790,11 @@ class TheFamily(unittest.TestCase):
                 self.assertIn(html.escape(b.wp['permalink']), sources)
             for ref in [r for f in b.facts for r in f['refs'] if r.startswith('wd:')]:
                 self.assertIn(html.escape(b.wd(ref[3:])['permalink']), sources, '%s: the item %s rests on is not among the sources' % (b.slug, ref))
+            if any(r.startswith('ds:') for f in b.facts for r in f['refs']):      # the data set: named once, in the rule's fixed words, with its two links
+                text, links = sections.dataset()['rule'].sources_line(sections.dataset()['pin'])
+                self.assertEqual(sources.count('<span data-source="anage">%s</span>' % html.escape(text)), 1, '%s: the sources do not name the data set once, in the rule’s words' % b.slug)
+                for _, address in links:
+                    self.assertIn('href="%s"' % html.escape(address), sources, '%s: the sources do not link %s' % (b.slug, address))
 
 
 class ThePictures(unittest.TestCase):
@@ -1610,11 +1883,11 @@ class NothingFromOutside(unittest.TestCase):
             nav = re.search(r'<nav class="sx-links".*?</nav>', page, re.S).group(0)
             # the page's words outside the links, each element's apart (a title that ends in “life” before a name that begins with “Birds” is not “eBird”)
             rest = first.norm(html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'<(sup|style|script)\b.*?</\1>', ' ', page.replace(nav, ''), flags=re.S))))
-            for name in CORNELL:
-                self.assertNotRegex(rest, r'\b%s\b' % re.escape(name), '%s: “%s” stands outside the links' % (b.slug, name))
+            for name in names_of_the_lab_in(rest, b.data['common']):
+                self.fail('%s: “%s” stands outside the links' % (b.slug, name))
             for r in rows('FACTS.tsv'):
                 if r['bird'] == b.name:
-                    self.assertIn(r['source_kind'], ('wikipedia', 'wikidata', 'book', 'card', 'none'), '%s %s: a source of no listed kind' % (b.slug, r['fact']))
+                    self.assertIn(r['source_kind'], ('wikipedia', 'wikidata', 'book', 'card', 'dataset', 'none'), '%s %s: a source of no listed kind' % (b.slug, r['fact']))
         for rel, listed in sections.SOURCES.items():
             self.assertRegex(listed['url'], r'^https://(en\.wikipedia\.org/wiki/|www\.wikidata\.org/)', '%s was fetched from a host that is not listed' % rel)
 

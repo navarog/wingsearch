@@ -1,0 +1,42 @@
+<div class="rng-fields">
+  <label>
+    <span appWords="From"></span>
+    <input #from type="text" inputmode="decimal" autocomplete="off" spellcheck="false" [id]="key + '-from'"
+      [value]="fields().from" (input)="type('from', from.value)" [attr.placeholder]="text('any')"
+      [attr.aria-invalid]="read().badFrom" [attr.aria-describedby]="key + '-say'">
+  </label>
+  <label>
+    <span appWords="To"></span>
+    <input #to type="text" inputmode="decimal" autocomplete="off" spellcheck="false" [id]="key + '-to'"
+      [value]="fields().to" (input)="type('to', to.value)" [attr.placeholder]="text('any')"
+      [attr.aria-invalid]="read().badTo" [attr.aria-describedby]="key + '-say'">
+  </label>
+  <span class="rng-unit" [appWords]="words.unit"></span>
+  <!-- The cross goes with what it clears: it is drawn while a field holds something or the flightless birds are on. -->
+  @if (fields().from || fields().to || read().star) {
+    <button type="button" class="rng-clear" appLabel="Clear" (click)="clear(from)" (keydown.enter)="once($event)">
+      <mat-icon>close</mat-icon>
+    </button>
+  }
+</div>
+<!-- The ranges the cards hold: a press fills both fields. A pill is on while the fields hold its range. -->
+<div class="pills" role="group" [attr.aria-label]="text(words.pills)">
+  @for (pill of pills; track pill.label) {
+    <button type="button" class="pill" [attr.aria-pressed]="pressed(pill)" [attr.aria-label]="pillName(pill)"
+      (click)="press(pill)" (keydown.enter)="once($event)"><span [appEnglish]="pillEnglish(pill)">{{ pillWord(pill) }}</span></button>
+  }
+  @if (key === 'wingspan') {
+    <button type="button" class="pill star" [attr.aria-pressed]="read().star" [attr.aria-label]="starName()"
+      (click)="pressStar()" (keydown.enter)="once($event)"><b aria-hidden="true">*</b><span appWords="flightless"></span></button>
+  }
+</div>
+<!-- What is wrong with what was typed, or that no card holds such a number. Told to a screen reader when it changes. -->
+<p class="fnote rng-say" [id]="key + '-say'" role="status">
+  @if (line(); as told) {
+    <span [appEnglish]="saidEnglish(told.said)">{{ say(told.said) }}</span>
+    @if (told.swap) {
+      <button type="button" class="rng-swap" appWords="Swap them" (click)="swap(from)" (keydown.enter)="once($event)"></button>
+    }
+  }
+</p>
+<p class="fnote" [appWords]="words.note"></p>

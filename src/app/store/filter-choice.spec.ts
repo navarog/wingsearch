@@ -2,12 +2,11 @@ import { appReducer, initialState } from './app.reducer'
 import { search } from './app.actions'
 import { AppState, BirdCard, SearchQuery, isBirdCard, isHummingbirdCard } from './app.interfaces'
 import { birdCards } from './card-data'
-import { choose, everything, showsEverything } from './filter-choice'
-import { defaultQuery, fromParams, serialize, toParams } from './view-address'
+import { BeakSide, beakSide, choose, chooseBeak, chooseStep, everything, showsEverything } from './filter-choice'
+import { RANGE_STEPS, defaultQuery, fromParams, serialize, stepsOf, stepsSet, toParams } from './view-address'
 
 const POWERS = ['brown', 'pink', 'white', 'teal', 'yellow']
 const NESTS = ['bowl', 'cavity', 'ground', 'platform', 'wild', 'none']
-const BEAKS = ['left', 'right']
 
 const colors = (...on: string[]) => Object.fromEntries(POWERS.map(color => [color, on.includes(color)]))
 const lit = (row: { [name: string]: boolean }) => Object.keys(row).filter(name => row[name])
@@ -26,8 +25,6 @@ describe('a click in a row of filter buttons', () => {
             expect(lit(clicks([color]))).toEqual([color])
         for (const nest of NESTS)
             expect(lit(choose(defaultQuery().nest, nest, NESTS))).toEqual([nest])
-        for (const beak of BEAKS)
-            expect(lit(choose(defaultQuery().beak, beak, BEAKS, 'nothing'))).toEqual([beak])
     })
 
     it('adds a value with the next click, and takes one away with a click on a value that is on', () => {
@@ -93,26 +90,99 @@ describe('a click in a row of filter buttons', () => {
         })
     })
 
-    describe('on the beaks', () => {
-        const beak = (names: string[]) => names.reduce((row, name) => choose(row, name, BEAKS, 'nothing'), defaultQuery().beak)
-
-        it('keeps the clicked direction, and the other click brings both back', () => {
-            expect(beak(['left'])).toEqual({ left: true, right: false })
-            expect(beak(['left', 'right'])).toEqual({ left: true, right: true })
-        })
-
-        // Neither left nor right is a list of its own: the birds whose beak points neither way.
-        it('is left with neither when the one direction is switched off, and a click then shows that direction', () => {
-            expect(beak(['left', 'left'])).toEqual({ left: false, right: false })
-            expect(beak(['left', 'left', 'right'])).toEqual({ left: false, right: true })
-        })
-    })
-
     it('has one step back to everything from any row', () => {
         expect(everything(colors())).toEqual(colors(...POWERS))
         expect(everything(colors('pink', 'teal'))).toEqual(colors(...POWERS))
-        expect(everything(choose(choose(defaultQuery().beak, 'left', BEAKS, 'nothing'), 'left', BEAKS, 'nothing')))
-            .toEqual({ left: true, right: true })
+    })
+})
+
+// The way a beak points. The query has two switches, left and right: both on is no filter, one on
+// keeps the birds whose beak points that way, and neither on keeps the birds whose beak points
+// neither way, which is a list of its own. Three tiles say one of the three, or none.
+describe('a press on a tile of the way a beak points', () => {
+    const presses = (sides: BeakSide[]) => sides.reduce((beak, side) => chooseBeak(beak, side), defaultQuery().beak)
+
+    it('keeps the direction that was pressed', () => {
+        expect(presses(['left'])).toEqual({ left: true, right: false })
+        expect(presses(['right'])).toEqual({ left: false, right: true })
+    })
+
+    it('keeps the birds whose beak points neither way by the third tile, which is both switches off', () => {
+        expect(presses(['neither'])).toEqual({ left: false, right: false })
+    })
+
+    it('goes from one to another with one press, and never holds two', () => {
+        expect(presses(['left', 'right'])).toEqual({ left: false, right: true })
+        expect(presses(['left', 'neither'])).toEqual({ left: false, right: false })
+        expect(presses(['neither', 'left'])).toEqual({ left: true, right: false })
+    })
+
+    it('takes the filter away at a press on the one that is on', () => {
+        for (const side of ['left', 'right', 'neither'] as const)
+            expect(presses([side, side])).withContext(side).toEqual({ left: true, right: true })
+    })
+
+    it('says which tile is on from the two switches, and none while both are on', () => {
+        expect(beakSide({ left: true, right: true })).toBeNull()
+        expect(beakSide({ left: true, right: false })).toBe('left')
+        expect(beakSide({ left: false, right: true })).toBe('right')
+        expect(beakSide({ left: false, right: false })).toBe('neither')
+    })
+
+    it('does not change the switches it was given', () => {
+        const beak = { left: true, right: false }
+        chooseBeak(beak, 'neither')
+
+        expect(beak).toEqual({ left: true, right: false })
+    })
+})
+
+// The eggs a bird can hold and what a bird costs: one button a number, each pressed by itself.
+describe('a press on a step', () => {
+    const EGGS = RANGE_STEPS.eggs
+    const presses = (steps: number[], all = EGGS) => steps.reduce((pressed, step) => chooseStep(pressed, step, all), [...all])
+
+    it('keeps the number that was pressed when every number was in the list', () => {
+        for (const step of EGGS)
+            expect(presses([step])).toEqual([step])
+    })
+
+    it('adds a number with the next press, lowest first, and takes one away with a press on one that is on', () => {
+        expect(presses([4, 2])).toEqual([2, 4])
+        expect(presses([4, 2, 6])).toEqual([2, 4, 6])
+        expect(presses([4, 2, 4])).toEqual([2])
+    })
+
+    it('shows every number again when the last one is switched off, and when the last missing one is added', () => {
+        expect(presses([3, 3])).toEqual(EGGS)
+        expect(presses(EGGS)).toEqual(EGGS)
+        expect(presses([0, 1, 2, 3], RANGE_STEPS.foodCost)).toEqual(RANGE_STEPS.foodCost)
+        // After that a press keeps the one that was pressed again.
+        expect(presses([...EGGS, 5])).toEqual([5])
+    })
+
+    it('does not change the numbers it was given', () => {
+        const pressed = [2, 4]
+        chooseStep(pressed, 3, EGGS)
+
+        expect(pressed).toEqual([2, 4])
+    })
+
+    it('is held by the query as a range where the numbers are a whole run, and with its numbers listed where not', () => {
+        expect(stepsSet([2, 3, 4], EGGS)).toEqual({ min: 2, max: 4 })
+        expect(stepsSet([3], EGGS)).toEqual({ min: 3, max: 3 })
+        expect(stepsSet([0, 2, 5], EGGS)).toEqual({ min: 0, max: 5, only: [0, 2, 5] })
+        expect(stepsSet([5, 0, 2], EGGS)).toEqual({ min: 0, max: 5, only: [0, 2, 5] })
+        expect(stepsSet(EGGS, EGGS)).toEqual({ min: 0, max: 6 })
+        expect(stepsSet([], EGGS)).toEqual({ min: 0, max: 6 })
+    })
+
+    it('comes back from the query as the numbers it holds', () => {
+        expect(stepsOf({ min: 2, max: 4 }, EGGS)).toEqual([2, 3, 4])
+        expect(stepsOf({ min: 0, max: 5, only: [0, 2, 5] }, EGGS)).toEqual([0, 2, 5])
+        expect(stepsOf({ min: 0, max: 6 }, EGGS)).toEqual(EGGS)
+        for (const set of [[1], [0, 6], [1, 2, 3], [0, 1, 3, 4, 6], EGGS])
+            expect(stepsOf(stepsSet(set, EGGS), EGGS)).toEqual(set)
     })
 })
 
@@ -173,12 +243,12 @@ describe('the list after a newcomer\'s clicks', () => {
         expect(listed(query).birds).toEqual(['Hoatzin', 'Magnificent Frigatebird', 'Neotropic Cormorant', 'Ruddy Ground Dove'])
     })
 
-    it('answers "which bird with a teal power has the largest wingspan?" with a click on teal and the wingspan slider', () => {
+    it('answers "which bird with a teal power has the largest wingspan?" with a click on teal and a typed wingspan', () => {
         const teal = birds.filter(card => card.Color === 'teal')
         // A wingspan is a number of centimetres, or * on the one bird that counts as any size.
         const span = (card: BirdCard) => Number(card.Wingspan)
         const largest = teal.filter(card => !isNaN(span(card))).reduce((best, card) => span(card) > span(best) ? card : best)
-        // The slider's last step before "max" is 100; a wingspan printed as * passes every range.
+        // "From 100" typed, with the other field empty; a wingspan printed as * passes every range.
         const wide = teal.filter(card => isNaN(span(card)) || span(card) >= 100)
         const list = listed({ ...power(defaultQuery(), 'teal'), wingspan: { min: 100, max: 500 } })
 

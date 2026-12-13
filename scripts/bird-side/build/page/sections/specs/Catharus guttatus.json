@@ -168,6 +168,7 @@
   {
    "part": "habitat",
    "title": "Home and nest",
+   "with": ["nesting"],
    "tiles": [
     {
      "line": {

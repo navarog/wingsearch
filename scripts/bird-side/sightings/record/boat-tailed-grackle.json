@@ -1,0 +1,372 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Boat-Tailed Grackle",
+ "box": [
+  -1884.9,
+  -1198.7,
+  1754.6,
+  1159.9
+ ],
+ "by_step": [
+  7,
+  7,
+  1,
+  7,
+  10
+ ],
+ "card": 579,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -43,
+   -13,
+   3038
+  ],
+  [
+   -41,
+   -13,
+   1656
+  ],
+  [
+   -46,
+   -12,
+   1
+  ],
+  [
+   -44,
+   -12,
+   19477
+  ],
+  [
+   -42,
+   -12,
+   99880
+  ],
+  [
+   -49,
+   -11,
+   44
+  ],
+  [
+   -47,
+   -11,
+   14
+  ],
+  [
+   -45,
+   -11,
+   92
+  ],
+  [
+   -43,
+   -11,
+   86483
+  ],
+  [
+   -56,
+   -10,
+   3
+  ],
+  [
+   -54,
+   -10,
+   60
+  ],
+  [
+   -50,
+   -10,
+   16
+  ],
+  [
+   -48,
+   -10,
+   360
+  ],
+  [
+   -46,
+   -10,
+   94485
+  ],
+  [
+   -44,
+   -10,
+   41060
+  ],
+  [
+   -57,
+   -9,
+   1
+  ],
+  [
+   -55,
+   -9,
+   33
+  ],
+  [
+   -53,
+   -9,
+   69718
+  ],
+  [
+   -51,
+   -9,
+   32122
+  ],
+  [
+   -49,
+   -9,
+   20997
+  ],
+  [
+   -47,
+   -9,
+   216553
+  ],
+  [
+   -45,
+   -9,
+   4479
+  ],
+  [
+   -56,
+   -8,
+   4
+  ],
+  [
+   -54,
+   -8,
+   5863
+  ],
+  [
+   -52,
+   -8,
+   1
+  ],
+  [
+   -50,
+   -8,
+   10
+  ],
+  [
+   -46,
+   -8,
+   685167
+  ],
+  [
+   -44,
+   -8,
+   1021
+  ],
+  [
+   -47,
+   -7,
+   1113
+  ],
+  [
+   -45,
+   -7,
+   5371
+  ],
+  [
+   -37,
+   -5,
+   7
+  ],
+  [
+   -47,
+   -3,
+   4
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-caribbean-sub-northern-america",
+ "hexagon_width": 40,
+ "hexagons": 32,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "4R7KB"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Quiscalus major"
+ ],
+ "records": 1389133,
+ "records_beyond": 0,
+ "records_left_out": 13,
+ "scientific": "Quiscalus major",
+ "slug": "boat-tailed-grackle",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    1039624
+   ],
+   [
+    "Costa Rica",
+    4
+   ],
+   [
+    "Mexico",
+    3
+   ]
+  ],
+  "records": 1389133,
+  "sea": 349502,
+  "states": [
+   [
+    "Florida",
+    758190
+   ],
+   [
+    "South Carolina",
+    45119
+   ],
+   [
+    "Texas",
+    44732
+   ],
+   [
+    "New Jersey",
+    40274
+   ],
+   [
+    "North Carolina",
+    28150
+   ],
+   [
+    "New York",
+    27019
+   ],
+   [
+    "Georgia",
+    25195
+   ],
+   [
+    "Louisiana",
+    24081
+   ],
+   [
+    "Delaware",
+    13028
+   ],
+   [
+    "Maryland",
+    10848
+   ],
+   [
+    "Alabama",
+    9288
+   ],
+   [
+    "Virginia",
+    8237
+   ],
+   [
+    "Connecticut",
+    3006
+   ],
+   [
+    "Mississippi",
+    2363
+   ],
+   [
+    "Pennsylvania",
+    50
+   ],
+   [
+    "Tennessee",
+    44
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 32 hexagons hold 1,389,133 records. Most records lie in the United States of America (75%). In the United States of America most lie in Florida, South Carolina and Texas. 25% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 13 records in 1 hexagon. The picture shows: 177° W to 2° W, 86° N to 4° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 13 records in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 320 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 13 records in 1 hexagon. A hexagon is about 320 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (75%). In the United States of America most lie in Florida, South Carolina and Texas. 25% lie at sea or on small islands the map does not name."
+ }
+}

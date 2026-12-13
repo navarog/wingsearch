@@ -1,0 +1,50 @@
+{
+ "bird": "Nettapus pulchellus",
+ "fills": [
+  {
+   "area": "AU-QLD",
+   "kind": "lives",
+   "words": "Queensland",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-NT",
+   "kind": "lives",
+   "words": "Northern Territory",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-WA",
+   "kind": "lives",
+   "words": "Western Australia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TLS",
+   "kind": "lives",
+   "words": "Timor-Leste",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the northern coast of Australia",
+   "why": "the book names a coast of the land and no state; the map fills the three states that the article names, and not the land whole",
+   "fact": "nd1"
+  },
+  {
+   "words": "Port Essington",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "the Peninsula",
+   "why": "the book does not say which peninsula; no area of the map’s set can be told from the word",
+   "fact": "nd3"
+  }
+ ]
+}

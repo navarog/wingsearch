@@ -1,7 +1,7 @@
 import { BlockScrollStrategy, createBlockScrollStrategy } from '@angular/cdk/overlay'
-import { DOCUMENT, Location, NgTemplateOutlet } from '@angular/common'
+import { DOCUMENT, Location } from '@angular/common'
 import {
-  ChangeDetectionStrategy, Component, DestroyRef, ElementRef, Injector, TemplateRef, afterNextRender, computed, effect, inject, input,
+  ChangeDetectionStrategy, Component, DestroyRef, ElementRef, Injector, afterNextRender, computed, effect, inject,
   signal, untracked, viewChild, viewChildren,
 } from '@angular/core'
 import { toSignal } from '@angular/core/rxjs-interop'
@@ -10,9 +10,9 @@ import { RouterLink } from '@angular/router'
 import { Store } from '@ngrx/store'
 import { take } from 'rxjs/operators'
 import ExtraAssets from '../../assets/data/extra-assets.json'
-import { AnalyticsService } from '../analytics.service'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
 import { cardPageDialog, holdWidthBehind, releaseWidthBehind, wishesToLeave } from '../bird-card/card-page-dialog'
+import { ShareWay } from '../count-families'
 import { CountService } from '../count.service'
 import { AppState, BirdCard, englishOnly } from '../store/app.interfaces'
 import { birdCards as englishBirds } from '../store/card-data'
@@ -20,12 +20,12 @@ import { NOWHERE_AFTER, ownWish } from '../way-back.service'
 import { CountDirective } from '../count.directive'
 import { WordsModule } from '../words.directive'
 import { CLUES, GUESS_LIMIT, allMatch, valuesOf } from './daily-clues'
-import { Game, HINT_AFTER, answerOf, gameOf, guessable, wasSent, withGiveUp, withGuess, withHint, withSent } from './daily-game'
+import { Game, HINT_AFTER, answerOf, gameOf, guessable, withGiveUp, withGuess, withHint } from './daily-game'
 import { DailyHelpComponent } from './daily-help.component'
 import { DailyLegendComponent } from './daily-legend.component'
 import { birdFinder } from './daily-names'
 import { PackIndex, guessPicture } from './daily-picture'
-import { Progress, SENT, STORAGE_KEY, emptyProgress, hasPlayed, openProgressStore, statsOf } from './daily-progress'
+import { Progress, STORAGE_KEY, emptyProgress, hasPlayed, openProgressStore, statsOf } from './daily-progress'
 import { DailyRevealComponent } from './daily-reveal.component'
 import { DAILY_NAME } from './daily-route'
 import { DailyRowComponent } from './daily-row.component'
@@ -77,14 +77,6 @@ interface OpenCard {
  * over. Nothing typed in the guess box is the site's search: it is not sent to the store and
  * never written to the address.
  *
- * **What Analytics is told** is six events, each with `puzzle_number` and nothing but whole
- * numbers, and only for a visitor who accepted: `puzzle_view` once for each puzzle a browser
- * shows; `puzzle_start` at a game's first guess; `puzzle_guess` with `guess_number` for each
- * guess; `puzzle_solved` with `guesses`; `puzzle_gave_up`; `puzzle_share`. A game is counted from
- * its first guess: one that was started before the visitor accepted sends none of the later
- * events, so every count is a part of the count before it. Which of them a puzzle has sent is
- * kept with the game, so a page loaded again sends nothing twice.
- *
  * **What the count without cookies is told** (CountService), for every visitor: of a guess its
  * number in the game and whether it solved the puzzle, and of a game that ends unsolved whether
  * it ran out of guesses or was given up. Never the bird, the puzzle's number or the day. Nothing
@@ -103,18 +95,14 @@ interface OpenCard {
  */
 @Component({
   selector: 'app-daily-page',
-  imports: [NgTemplateOutlet, RouterLink, DailyRowComponent, DailyLegendComponent, DailyRevealComponent, DailyHelpComponent,
+  imports: [RouterLink, DailyRowComponent, DailyLegendComponent, DailyRevealComponent, DailyHelpComponent,
     DailyStatsComponent, WordsModule, CountDirective],
   templateUrl: './daily-page.component.html',
   styleUrls: ['./daily-page.component.scss'],
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class DailyPageComponent {
-  /** The cookie question, while it is unanswered: the shell hands it over and the page gives it its place. */
-  readonly question = input<TemplateRef<unknown> | null>(null)
-
   private readonly store = inject<Store<{ app: AppState }>>(Store)
-  private readonly analytics = inject(AnalyticsService)
   private readonly cookieless = inject(CountService)
   private readonly document = inject(DOCUMENT)
   private readonly injector = inject(Injector)
@@ -241,8 +229,6 @@ export class DailyPageComponent {
   readonly shareNote = signal('')
   readonly shareNoteEnglish = signal(false)
   readonly shareFallback = signal('')
-  /** The puzzle whose results the visitor cleared on this page: Analytics is sent nothing more for it. */
-  private uncounted: number | null = null
   /**
    * What the count without cookies has been told of a puzzle, by its number, as far as this page
    * knows: the highest number of a guess, and that a game of it has ended. In memory only.
@@ -287,13 +273,6 @@ export class DailyPageComponent {
       this.leave()
     })
 
-    // Counted once for each puzzle this browser shows, from the moment the visitor accepts.
-    effect(() => {
-      this.number()
-      if (this.analytics.counting())
-        untracked(() => this.count(SENT.view, 'puzzle_view'))
-    })
-
     // A language file that arrives while a card is open: the card is handed over again in that
     // language, as the list hands over the card of an address.
     effect(() => {
@@ -328,6 +307,9 @@ export class DailyPageComponent {
   showCard(id: number, fromReveal = false) {
     if (this.card || !this.shown(id))
       return
+    // The count is told that a card was opened over the puzzle, by one fixed name: never which
+    // card, which would say a guessed bird or the day's.
+    this.cookieless.used('birdle-card')
     this.location.go(this.location.path(true), '', { [CARD_MARK]: id, ...(fromReveal ? { [FROM_REVEAL]: true } : {}) })
     this.followEntry()
   }
@@ -514,15 +496,6 @@ export class DailyPageComponent {
     this.kept.set(this.keeper.kept)
   }
 
-  /** Sends an event that a puzzle sends at most once, and remembers that it went. */
-  private count(bit: number, name: string, values: Record<string, number> = {}) {
-    const number = this.number()
-    if (!this.analytics.counting() || number === this.uncounted || wasSent(this.progress(), number, bit))
-      return
-    this.analytics.sendEvent(name, { puzzle_number: number, ...values })
-    this.update(progress => withSent(progress, number, bit))
-  }
-
   /**
    * What the count without cookies has been told of the puzzle of `game`. A puzzle this page is
    * first asked about begins with what the game's record holds then: those guesses, and that
@@ -569,11 +542,6 @@ export class DailyPageComponent {
       return
     told.over = true
     this.cookieless.ended('gave')
-  }
-
-  /** Whether this puzzle's game is one Analytics is told about: its first guess was counted. */
-  private counted(): boolean {
-    return this.analytics.counting() && this.number() !== this.uncounted && wasSent(this.progress(), this.number(), SENT.start)
   }
 
   onType(text: string) {
@@ -643,7 +611,6 @@ export class DailyPageComponent {
     const game = this.game()
     if (game.guesses.length === before.guesses.length)
       return
-    const made = game.guesses.length
     this.typed.set('')
     // The box itself as well. When a name and its guess arrive before the page is drawn again, what
     // is typed goes from nothing to the name and back, the page sees no change, and the name would
@@ -657,13 +624,6 @@ export class DailyPageComponent {
     this.freshRow.set(bird.id)
 
     this.countGuess(before, game)
-    if (made === 1)
-      this.count(SENT.start, 'puzzle_start')
-    if (this.counted()) {
-      this.analytics.sendEvent('puzzle_guess', { puzzle_number: number, guess_number: made })
-      if (game.result === 'won')
-        this.count(SENT.solved, 'puzzle_solved', { guesses: made })
-    }
 
     const row = this.rows()[0]
     if (game.result) {
@@ -713,8 +673,6 @@ export class DailyPageComponent {
     if (over || this.game().result !== 'gave')
       return
     this.countGivenUp(before)
-    if (this.counted())
-      this.count(SENT.gaveUp, 'puzzle_gave_up')
     this.say(this.ending(), this.endingEnglish())
     this.finish()
   }
@@ -750,10 +708,15 @@ export class DailyPageComponent {
     const navigator = this.document.defaultView.navigator
     this.shareFallback.set('')
     let note = ''
+    // How the result went out, for the count: one of three words, and nothing of the result. The
+    // press itself is counted by the button, as it always was, so a share sheet that the visitor
+    // closed is a press and no way.
+    let way: ShareWay = 'failed'
     try {
       if (typeof navigator.share === 'function' && (!navigator.canShare || navigator.canShare({ text }))) {
         await navigator.share({ text })
         note = WORDS.sharedDone
+        way = 'sheet'
       }
     } catch (error) {
       // The visitor closed the share sheet: nothing was shared and nothing needs saying.
@@ -764,15 +727,16 @@ export class DailyPageComponent {
       try {
         await navigator.clipboard.writeText(text)
         note = WORDS.copied
+        way = 'copied'
       } catch {
+        this.cookieless.used('birdle-share', way)
         this.shareSays(WORDS.shareFailed)
         this.shareFallback.set(text)
         return
       }
     }
     this.shareSays(note)
-    if (this.counted())
-      this.count(SENT.share, 'puzzle_share')
+    this.cookieless.used('birdle-share', way)
   }
 
   openHelp() {
@@ -789,15 +753,12 @@ export class DailyPageComponent {
   }
 
   /**
-   * Removes everything the browser kept for the puzzle, today's game with it. What Analytics was
-   * sent for today's puzzle is forgotten too, so for as long as the page stays open it is sent
-   * nothing more for it: a game played again on the same page is not counted a second time. The
-   * count without cookies keeps its own "once" for the page (`told`), which is asked here for
-   * what the record holds of today's game before the record goes.
+   * Removes everything the browser kept for the puzzle, today's game with it. The count without
+   * cookies keeps its own "once" for the page (`told`), which is asked here for what the record
+   * holds of today's game before the record goes.
    */
   clearStats() {
     this.toldOf(this.game())
-    this.uncounted = this.number()
     this.keeper.clear()
     this.progress.set(emptyProgress())
     this.kept.set(this.keeper.kept)

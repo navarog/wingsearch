@@ -1,7 +1,7 @@
 import { Locator } from '@playwright/test'
-import { test, expect, tiles, birdTile, searchBox, openFilters, pickLanguage } from './fixtures'
-import { QUESTION } from './count-lines'
-import { workbookFile, workbooksAlone } from './workbook-only'
+import { test, expect, tiles, birdTile, searchBox, openFilters, pickLanguage, firstPage } from './fixtures'
+import { tile } from './filter-controls'
+import { workbooksAlone } from './workbook-only'
 
 // The languages, in a browser. The page says which language it is shown in (`<html lang>` and
 // `<html dir>`), and what is English inside another language says so of itself. A link and a cookie
@@ -17,22 +17,12 @@ import { workbookFile, workbooksAlone } from './workbook-only'
 const languageFiles = (requests: string[]) =>
   requests.filter(url => /\/assets\/data\/i18n\//.test(url)).map(url => new URL(url).pathname.split('/').pop())
 
-/**
- * The texts of the cookie question that the German file has no words for, as this build shows
- * them: in English. The question is its one line and its two choices, each a row of the file, so
- * this follows the file: it is no text while German has all three.
- */
-function englishInTheGermanQuestion(): string[] {
-  // German's file as its workbook alone has it, which is how this test is answered the file.
-  const { other } = workbookFile('de')
-  return [QUESTION, 'Accept', 'Decline'].filter(text => !other[text]?.Translated)
-}
-
 test('the page says which language it is shown in, and marks what is English inside another one', async ({ page, context }) => {
+  // German's file as its workbook alone has it, which is how this test is answered the file.
   await workbooksAlone(context, 'de')
   const html = page.locator('html')
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(html).toHaveAttribute('lang', 'en')
   await expect(html).toHaveAttribute('dir', 'ltr')
   // On the English site nothing says its own language: the page has said it for everything.
@@ -41,19 +31,12 @@ test('the page says which language it is shown in, and marks what is English ins
   await pickLanguage(page, 'Deutsch')
   await expect(html).toHaveAttribute('lang', 'de')
   await expect(html).toHaveAttribute('dir', 'ltr')
-  // What the German file has is German and unmarked: the cookie question and the cards' names.
-  // A text of the question that German lacks says for itself that it is English.
-  await expect(page.locator('app-consent')).not.toContainText(QUESTION)
-  const english = englishInTheGermanQuestion()
-  const marked = page.locator('app-consent [lang]')
-  await expect(marked).toHaveCount(english.length)
-  const says = await marked.evaluateAll(all =>
-    all.map(element => [element.textContent.trim(), element.getAttribute('lang'), element.getAttribute('dir')]))
-  expect(says).toEqual(english.map(sentence => [sentence, 'en', 'ltr']))
+  // What the German file has is German and unmarked: the cards' names.
   await expect(tiles(page).first().locator('app-bird-card .title')).not.toBeEmpty()
   await expect(tiles(page).first().locator('app-bird-card .title [lang]')).toHaveCount(0)
-  // What it has not is shown in English, and says so.
-  await expect(page.locator('[lang="en"][dir="ltr"]', { hasText: /^\s*Search birds and bonus cards\s*$/ }).first()).toBeAttached()
+  // What it has not is shown in English, and says so: the line under the search field. The field's
+  // own words are its name and what it shows while it is empty, which no element says.
+  await expect(page.locator('app-search .hintrow [lang="en"][dir="ltr"]', { hasText: /^\s*Name, scientific name or power text\.\s*$/ })).toBeVisible()
 
   await pickLanguage(page, 'English')
   await expect(html).toHaveAttribute('lang', 'en')
@@ -71,7 +54,7 @@ test('a link from before Japanese was `ja` opens in Japanese', async ({ page, gu
 })
 
 test('a cookie from before Danish was `da` shows Danish', async ({ page, context, guard, baseURL }) => {
-  // The site reads the language cookie only once the cookie question has been answered.
+  // The cookie as the site wrote it for years, beside the answer to a question the site no longer asks.
   await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: 'dk', url: baseURL }])
   await page.goto('./')
 
@@ -109,23 +92,25 @@ test('a name is set in the capitals of the language it is in', async ({ page, co
   await expect.poll(drawn).toBe('AMAZON KINGFISHER')
 })
 
-test('an English word under a slider keeps English capitals on the Turkish site', async ({ page, context, baseURL }) => {
-  // The two ends of the wingspan slider are words set in capitals, and the Turkish file has a word
-  // for neither. The slider draws them as plain text, which cannot say it is English, so capitals
-  // made by the stylesheet followed the page's language: `MİN`.
+test('an English word under a tile of the filters keeps an English capital on the Turkish site', async ({ page, context, baseURL }) => {
+  // The word under a tile is a row of the sheets in small letters, and the stylesheet makes its
+  // first letter a capital. The Turkish file has no word for "invertebrate". A capital made by the
+  // stylesheet follows the language a text says it is in, so a word that did not say that it is
+  // English would begin with the Turkish capital of its letter: `İnvertebrate`.
+  // (Turkish's file as its workbook alone has it: a translation run has a word for it.)
   await workbooksAlone(context, 'tr')
   await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: 'tr', url: baseURL }])
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(page.locator('html')).toHaveAttribute('lang', 'tr')
   await openFilters(page)
 
-  const slider = page.locator('ngx-slider').filter({ has: page.getByRole('slider', { name: 'Smallest wingspan' }) })
-  const ticks = slider.locator('.ngx-slider-tick-value')
-  await expect(ticks.first()).toBeVisible()
-  const drawn = (tick: Locator) => tick.evaluate((el: HTMLElement) => el.innerText.trim())
-  expect(await drawn(ticks.first())).toBe('MIN')
-  expect(await drawn(ticks.last())).toBe('MAX')
-  // The numbers between them are as they were.
-  expect(await drawn(ticks.nth(1))).toMatch(/^\d+$/)
+  const word = tile(page, 'invertebrate').locator('.tile-name')
+  await expect(word).toBeVisible()
+  await expect(word).toHaveAttribute('lang', 'en')
+  await expect(word).toHaveAttribute('dir', 'ltr')
+  const drawn = (text: Locator) => text.evaluate((el: HTMLElement) => el.innerText.trim())
+  expect(await drawn(word)).toBe('Invertebrate')
+  // The numbers beside the words are as they were: the steps of the eggs say 0 to 6.
+  expect(await page.locator('app-search section.fgroup[aria-labelledby="fg-eggs"] .step-n').allInnerTexts()).toEqual(['0', '1', '2', '3', '4', '5', '6'])
 })

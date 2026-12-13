@@ -1,0 +1,656 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Long-Tailed Sylph",
+ "box": [
+  -1025.0,
+  -143.6,
+  347.8,
+  347.8
+ ],
+ "by_step": [
+  27,
+  28,
+  34,
+  12,
+  0
+ ],
+ "card": 2008,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -161,
+   -13,
+   133
+  ],
+  [
+   -168,
+   -12,
+   162
+  ],
+  [
+   -160,
+   -12,
+   144
+  ],
+  [
+   -158,
+   -12,
+   410
+  ],
+  [
+   -156,
+   -12,
+   570
+  ],
+  [
+   -163,
+   -11,
+   165
+  ],
+  [
+   -161,
+   -11,
+   137
+  ],
+  [
+   -168,
+   -10,
+   4
+  ],
+  [
+   -166,
+   -10,
+   15
+  ],
+  [
+   -164,
+   -10,
+   577
+  ],
+  [
+   -162,
+   -10,
+   4
+  ],
+  [
+   -169,
+   -9,
+   3
+  ],
+  [
+   -167,
+   -9,
+   103
+  ],
+  [
+   -165,
+   -9,
+   35
+  ],
+  [
+   -174,
+   -8,
+   129
+  ],
+  [
+   -172,
+   -8,
+   163
+  ],
+  [
+   -168,
+   -8,
+   574
+  ],
+  [
+   -166,
+   -8,
+   22
+  ],
+  [
+   -175,
+   -7,
+   739
+  ],
+  [
+   -173,
+   -7,
+   1676
+  ],
+  [
+   -171,
+   -7,
+   6
+  ],
+  [
+   -169,
+   -7,
+   140
+  ],
+  [
+   -167,
+   -7,
+   26
+  ],
+  [
+   -174,
+   -6,
+   1210
+  ],
+  [
+   -172,
+   -6,
+   6790
+  ],
+  [
+   -170,
+   -6,
+   78
+  ],
+  [
+   -168,
+   -6,
+   448
+  ],
+  [
+   -175,
+   -5,
+   119
+  ],
+  [
+   -173,
+   -5,
+   4347
+  ],
+  [
+   -171,
+   -5,
+   1322
+  ],
+  [
+   -169,
+   -5,
+   1320
+  ],
+  [
+   -167,
+   -5,
+   2
+  ],
+  [
+   -176,
+   -4,
+   4892
+  ],
+  [
+   -174,
+   -4,
+   301
+  ],
+  [
+   -172,
+   -4,
+   38
+  ],
+  [
+   -170,
+   -4,
+   48
+  ],
+  [
+   -177,
+   -3,
+   36
+  ],
+  [
+   -175,
+   -3,
+   461
+  ],
+  [
+   -173,
+   -3,
+   160
+  ],
+  [
+   -171,
+   -3,
+   5
+  ],
+  [
+   -178,
+   -2,
+   7
+  ],
+  [
+   -176,
+   -2,
+   293
+  ],
+  [
+   -174,
+   -2,
+   737
+  ],
+  [
+   -179,
+   -1,
+   115
+  ],
+  [
+   -177,
+   -1,
+   193
+  ],
+  [
+   -175,
+   -1,
+   745
+  ],
+  [
+   -180,
+   0,
+   37
+  ],
+  [
+   -178,
+   0,
+   6845
+  ],
+  [
+   -176,
+   0,
+   2
+  ],
+  [
+   -179,
+   1,
+   829
+  ],
+  [
+   -177,
+   1,
+   6852
+  ],
+  [
+   -175,
+   1,
+   3
+  ],
+  [
+   -178,
+   2,
+   1
+  ],
+  [
+   -179,
+   3,
+   58
+  ],
+  [
+   -180,
+   4,
+   611
+  ],
+  [
+   -178,
+   4,
+   18
+  ],
+  [
+   -181,
+   5,
+   829
+  ],
+  [
+   -179,
+   5,
+   93
+  ],
+  [
+   -180,
+   6,
+   61
+  ],
+  [
+   -178,
+   6,
+   1
+  ],
+  [
+   -181,
+   7,
+   19
+  ],
+  [
+   -179,
+   7,
+   123
+  ],
+  [
+   -177,
+   7,
+   2624
+  ],
+  [
+   -175,
+   7,
+   16
+  ],
+  [
+   -178,
+   8,
+   28
+  ],
+  [
+   -176,
+   8,
+   9
+  ],
+  [
+   -174,
+   8,
+   3
+  ],
+  [
+   -177,
+   9,
+   1
+  ],
+  [
+   -176,
+   10,
+   28
+  ],
+  [
+   -174,
+   10,
+   12
+  ],
+  [
+   -175,
+   11,
+   119
+  ],
+  [
+   -173,
+   11,
+   4
+  ],
+  [
+   -171,
+   11,
+   4
+  ],
+  [
+   -174,
+   12,
+   22
+  ],
+  [
+   -172,
+   12,
+   416
+  ],
+  [
+   -170,
+   12,
+   15
+  ],
+  [
+   -173,
+   13,
+   28
+  ],
+  [
+   -171,
+   13,
+   45
+  ],
+  [
+   -172,
+   14,
+   116
+  ],
+  [
+   -170,
+   14,
+   6
+  ],
+  [
+   -168,
+   14,
+   1
+  ],
+  [
+   -169,
+   15,
+   53
+  ],
+  [
+   -167,
+   15,
+   1641
+  ],
+  [
+   -165,
+   15,
+   2731
+  ],
+  [
+   -163,
+   15,
+   10
+  ],
+  [
+   -166,
+   16,
+   5
+  ],
+  [
+   -164,
+   16,
+   1
+  ],
+  [
+   -162,
+   16,
+   3
+  ],
+  [
+   -161,
+   17,
+   19
+  ],
+  [
+   -159,
+   17,
+   19
+  ],
+  [
+   -160,
+   18,
+   4
+  ],
+  [
+   -158,
+   18,
+   2
+  ],
+  [
+   -156,
+   18,
+   1
+  ],
+  [
+   -159,
+   19,
+   4
+  ],
+  [
+   -157,
+   19,
+   231
+  ],
+  [
+   -156,
+   20,
+   11
+  ],
+  [
+   -154,
+   20,
+   209
+  ],
+  [
+   -152,
+   20,
+   5
+  ],
+  [
+   -153,
+   21,
+   5
+  ],
+  [
+   -151,
+   21,
+   121
+  ],
+  [
+   -149,
+   21,
+   19
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-COL-PER",
+ "hexagon_width": 10,
+ "hexagons": 101,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 0,
+ "keys": [
+  "65S45"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Aglaiocercus kingii"
+ ],
+ "records": 54577,
+ "records_beyond": 0,
+ "records_left_out": 0,
+ "scientific": "Aglaiocercus kingii",
+ "slug": "long-tailed-sylph",
+ "where": {
+  "countries": [
+   [
+    "Colombia",
+    27068
+   ],
+   [
+    "Ecuador (main part)",
+    16266
+   ],
+   [
+    "Peru",
+    8177
+   ],
+   [
+    "Venezuela",
+    2274
+   ],
+   [
+    "Bolivia",
+    633
+   ]
+  ],
+  "records": 54577,
+  "sea": 159,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 101 hexagons hold 54,577 records. Most records lie in Colombia (50%), Ecuador (main part) (30%) and Peru (15%). The darker a hexagon, the more records it holds. The picture shows: 92° W to 57° W, 14° N to 20° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 110 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. A hexagon is about 110 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Colombia (50%), Ecuador (main part) (30%) and Peru (15%)."
+ }
+}

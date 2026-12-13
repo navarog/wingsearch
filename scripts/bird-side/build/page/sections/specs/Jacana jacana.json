@@ -1,0 +1,674 @@
+{
+ "bird": "Jacana jacana",
+ "slug": "wattled-jacana",
+ "name": "Wattled Jacana",
+ "sources": {
+  "wikipedia": "Wattled_jacana",
+  "wikidata": "Q856201"
+ },
+ "why": [
+  "The lead is the long toes: Wikipedia’s article opens with them and with what they are for, and bill, wattle and legs stand beside them as the marks of the bird.",
+  "The 1880s book watched the bird in the Plata district and near Buenos Ayres, so its lines say where; it disagrees with the article on the length and on which parent is at the nest, and both are shown. The map draws few lands, because both sources give the range as a stretch of the continent."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The long toes",
+   "tiles": [
+    {
+     "line": {
+      "id": "l1",
+      "say": "Long toes and long claws help this bird walk through plants that grow in water.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "l2",
+      "say": "It is a wader of the jacana family: easy to see and not to be mistaken for another bird.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "l2b",
+      "say": "It is active by day.",
+      "on": [
+       "wd:P9566"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "l3",
+      "say": "Its yellow bill runs up into a red shield on the head, like a coot’s, and it has a reddish wattle.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "l4",
+      "say": "Dull blue-grey is the colour of the legs and the toes.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "l4b",
+      "say": "An 1880s book on the birds of Argentina gives the feet as olive.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "17–23",
+        "unit": "cm",
+        "as": "17–23 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "In an 1880s book",
+       "stat": {
+        "id": "len-book",
+        "number": "number1"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Wikipedia’s article"
+       },
+       {
+        "of": "len-book",
+        "label": "The 1880s book",
+        "other": true
+       }
+      ],
+      "note": "The two sources do not agree: the old book’s length lies above the article’s span."
+     }
+    },
+    {
+     "line": {
+      "id": "sz3",
+      "say": "The female is the bigger bird, as in most kinds of jacana.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sz4",
+      "say": "A grown bird is mainly black, with a chestnut back and chestnut wing coverts.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "sz4b",
+      "say": "A young bird always shows some white; at first its whole underside is white.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hb1",
+      "say": "In the southern part of the Plata district, where it is a migrant, an 1880s book on the birds of Argentina found it mostly in the marshes of the shore, though some birds bred inland.",
+      "on": [
+       "nest1",
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hb2",
+      "say": "It feeds where plants float: its food is picked from them or from the top of the water.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "crickets"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "The beetle and the cricket pictures are stand-ins for Wikipedia’s words “beetles” and “crickets”."
+    },
+    {
+     "line": {
+      "id": "fd1",
+      "say": "It eats insects and other animals without a backbone, such as ticks and molluscs; also small fish, seeds and roots.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4",
+        "unit": "eggs",
+        "as": "four black-marked brown eggs",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1880s book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "The eggs are four",
+         "to": "The eggs are four"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "ns-eggs",
+      "say": "The eggs are brown with black marks.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ns-eggs-b",
+      "say": "The 1880s book: shaped like a snipe’s eggs, with deep-brown spots on a pale yellowish-brown ground.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "ns-nest",
+      "say": "Its nest floats.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ns-nest-b",
+      "say": "Soon after the birds arrive in Buenos Ayres, the 1880s book says, they build a simple nest of few materials, usually on floating weeds.",
+      "on": [
+       "nest2",
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "ns-male",
+      "say": "It is the male who sits on the eggs. He holds two of them between each wing and his breast.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ns-male-b",
+      "say": "In the 1880s book the male keeps guard some way from the nest and gives a warning cry when an intruder comes; the female then flies from the nest at once.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "bh1",
+      "say": "A female has several mates at once: as many as 4 or 5 males in her harem.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "bh1b",
+      "say": "She helps to guard the nests of as many as four mates.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bh2",
+      "say": "An 1880s book on the birds of Argentina: it flies fast, in a straight line and close to the surface, with quickly fluttering wings and frequent spells of gliding.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bh3",
+      "say": "When several live together, the 1880s book says, they sometimes all stop feeding at one moment and crowd into a close group with quick, excited notes.",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "bh3b",
+      "say": "Then all hold their wings stretched out: some flutter them fast, others move them slowly, like a butterfly sunning itself.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bh4",
+      "say": "When someone comes near the nest, the 1880s book says, the parents hover about, now and then fluttering as if wounded, with a clamour of hurried, angry notes.",
+      "on": [
+       "nest5"
+      ]
+     },
+     "more": {
+      "id": "bh4b",
+      "say": "Its calls are noisy and rattling, and of several kinds.",
+      "on": [
+       "wp:Subspecies/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range1",
+       "from": "from Venezuela",
+       "to": "from Venezuela"
+      },
+      "why": "the northern end of the range, named only as a limit; the ends of a range are not drawn"
+     },
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "South America",
+       "to": "South America"
+      },
+      "why": "the book gives the continent only as the stretch between two ends; the whole continent would be more than its words carry"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "down to Buenos Ayres",
+       "to": "down to Buenos Ayres"
+      },
+      "why": "the southern end of the range, and a part of Argentina that the map’s set does not have by itself; Argentina is left plain"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "voice2",
+       "from": "the southern part of the Plata district",
+       "to": "the southern part of the Plata district"
+      },
+      "why": "a district, not a land; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest1",
+       "from": "the course of the Plata",
+       "to": "the course of the Plata"
+      },
+      "why": "a river, not a land"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habits1",
+       "from": "the pampas",
+       "to": "the pampas"
+      },
+      "why": "plains, not a land; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The 1880s book fills nothing on this map: Venezuela is named only as the northern end of the range, and Buenos Ayres, where the book has the bird arrive and nest, is a part of Argentina that the map cannot draw by itself. The district, the river and the pampas that the book names are no lands of the map. Panama is filled whole, though Wikipedia’s sentence names only its west.",
+    "on": [
+     "range1",
+     "voice2",
+     "nest1",
+     "nest2",
+     "habits1",
+     "wp:lead/p1/s1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rg1",
+      "say": "East of the Andes it is found over much of South America; it also lives in the west of Panama and on Trinidad.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rg1b",
+      "say": "No other jacana is spread over so large an area.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rg2",
+      "say": "An 1880s book on the birds of Argentina gives its range as South America, from Venezuela down to Buenos Ayres (the book’s spelling).",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rg3",
+      "say": "In the south of the Plata district it is a migrant, the book says: it comes from the north to Buenos Ayres early in October, alone or in small parties.",
+      "on": [
+       "voice2"
+      ]
+     },
+     "more": {
+      "id": "rg3b",
+      "say": "On the way the birds seem to follow the course of the Plata; soon after arriving they pair and build.",
+      "on": [
+       "nest1",
+       "nest2"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled for one sentence of Wikipedia’s alone: Panama, whole though the sentence names only its west, and the island of Trinidad. The far larger part of the range, on the continent east of the Andes, is not drawn: the sources name no land of it one by one. A book of 1888–89 names Venezuela only as the northern end of the range, so it is not filled; Buenos Ayres, where that book has the bird arrive and nest, is a part of Argentina that the map cannot draw by itself, and Argentina is left plain.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "nd6",
+     "nd2",
+     "rg1",
+     "rg2",
+     "rg3",
+     "rg3b"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "PAN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "western Panama"
+     }
+    },
+    {
+     "area": "su-TTD",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Trinidad"
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "On the front edge of its wings it carries yellow spurs of bone. With them it can defend its young, and itself.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1880s book on the birds of Argentina: at rest the lovely pale green of the wings is quite hidden, and it shows suddenly when the bird rises.",
+      "on": [
+       "habits3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It cannot fly far without a rest. The 1880s book tells that boys on the pampas sometimes caught one by riding after it on horseback until it dropped, worn out.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nm1",
+      "say": "The name jacana is from the Tupi language: it comes from a word that means a very loud bird.",
+      "on": [
+       "wp:Etymology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nm2",
+      "say": "An 1880s book on the birds of Argentina calls it the Common Jacana, with the scientific name Parra jacana.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nm3",
+      "say": "Six subspecies are known; J. j. jacana is found most widely.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nm3b",
+      "say": "The birds of northern Colombia and western Panama are black where the others are chestnut.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata lists a mass of 9.7 grams, marked as a birth weight.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "the weight of a chick, not of the grown bird; as a figure it would be read as the bird’s weight"
+  },
+  {
+   "say": "The old book likens the angry notes at the nest to the barking cries of the Black-collared Stilt.",
+   "on": [
+    "nest5"
+   ],
+   "why": "a likeness to another bird, which tells a child little"
+  },
+  {
+   "say": "The birds of western Ecuador have white outer wing feathers and some black on the chestnut shoulders.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "a fine point of one subspecies; the part on names has its lines"
+  },
+  {
+   "say": "Set against the size of the body, the two sexes also differ much in the crest on the face, the size of the wings and the length of the wing spur.",
+   "on": [
+    "wp:lead/p1/s5"
+   ],
+   "why": "the sentence is hard to tell plainly: it does not say which sex has the more of each"
+  },
+  {
+   "say": "Its flight feathers are greenish yellow, and easy to see when it flies.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the fun fact on the hidden green of the wings, in the old book’s words, tells the same thing better"
+  },
+  {
+   "say": "Wikidata gives a clutch of 4, with a reference of its own.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "the same number as the article’s and the book’s, which stand on the face; a third source for it adds nothing a child would miss"
+  },
+  {
+   "say": "The old book also measures the folded wing and the tail.",
+   "on": [
+    "size1"
+   ],
+   "why": "measures inside the book’s description, of little use to a child; the length is shown"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight of the grown bird.",
+   "looked": "Wikipedia, “Wattled jacana”, the revision of 23 November 2026: no sentence gives a weight. Wikidata, item Q856201: one mass, 9.7 gram, marked as a birth weight. Sclater and Hudson, 1888–89, vol. 2, pp. 163–165: no weight."
+  },
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Wattled jacana”, the revision of 23 November 2026: no sentence speaks of a threat or of the bird’s numbers. Wikidata, item Q856201: the status alone. Sclater and Hudson, 1888–89, vol. 2, pp. 163–165: nothing of the kind."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia gives a span in centimetres, the 1880s book one length in inches that lies above that span. Both are shown, on one ruler, and the note under it says that they do not agree.",
+  "Who is at the nest: Wikipedia has the male sit on the eggs; in the 1880s book the male keeps guard at a distance and the female flies from the nest. Both are shown, one under the other, each as its source’s.",
+  "The feet: dull blue-grey legs and toes in Wikipedia, olive feet in the 1880s book. Both are shown in the lead.",
+  "The eggs: brown with black marks in Wikipedia, deep-brown spots on a pale yellowish-brown ground in the book. Both are shown; the number, four, is the same in both and in Wikidata, whose figure is not shown beside them.",
+  "The mates: the opening of the article counts as many as 4 or 5 males in a harem; its part on breeding has the female help at the nests of four mates at most. Each line keeps its own sentence’s number.",
+  "Wikidata gives a wingspan and a time on the eggs whose only source is a work this site links and never copies. Neither is shown, and no note says that a wingspan was not found, because the item has one.",
+  "The article’s sentence on the calls stands under the heading Subspecies; it is cited by its place as the pinned revision has it.",
+  "The name: the article gives the Tupi word itself and its meaning in quotation marks. The page tells the meaning in its own words and does not show the word.",
+  "The map, the book: its range is one stretch of the continent between two ends, Venezuela and Buenos Ayres. The continent is not filled. Venezuela was first filled as an end of the range; a second reader read that fill false, because a limit is not drawn, and it was taken out. Buenos Ayres, the southern end and the place the whole account speaks of, is a part of Argentina for which the map’s set has no area; Argentina is left plain. So no word of the book is drawn, and the line under the map says that the two lands are named only as ends. For a decision: whether the lands at the two ends should be filled.",
+  "The map, the article: its opening places the bird over a large part of the continent on the eastern side of the Andes. That is a part of a continent the map cannot draw; it is not filled and the line under the map says so. For a decision.",
+  "The map, the article: Panama is filled whole for its western part, named in the opening. Colombia and Ecuador were first filled whole for parts of them (the north of the one, the west of the other) that a sentence on the looks of two subspecies names as the homes of those birds. A second reader doubted Colombia and read Ecuador false: the sentence is about plumage and names the lands in passing, and the whole of Ecuador holds the Galápagos Islands too. Both fills were taken out; a line of the part on names still tells of the black birds of Colombia’s north. For a decision.",
+  "The map, Trinidad: the article names the island alone, and the set has the island as an area of its own, apart from Tobago; that area is filled."
+ ],
+ "status_read": []
+}

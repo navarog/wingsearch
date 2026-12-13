@@ -1,0 +1,363 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Blyth's Hornbill",
+ "box": [
+  742.2,
+  -413.9,
+  1299.6,
+  649.8
+ ],
+ "by_step": [
+  7,
+  17,
+  13,
+  2,
+  0
+ ],
+ "card": 276,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   77,
+   -1,
+   8
+  ],
+  [
+   79,
+   -1,
+   56
+  ],
+  [
+   78,
+   0,
+   2030
+  ],
+  [
+   80,
+   0,
+   2885
+  ],
+  [
+   82,
+   0,
+   554
+  ],
+  [
+   84,
+   0,
+   47
+  ],
+  [
+   77,
+   1,
+   22
+  ],
+  [
+   79,
+   1,
+   440
+  ],
+  [
+   81,
+   1,
+   96
+  ],
+  [
+   83,
+   1,
+   49
+  ],
+  [
+   85,
+   1,
+   12
+  ],
+  [
+   87,
+   1,
+   732
+  ],
+  [
+   89,
+   1,
+   17
+  ],
+  [
+   93,
+   1,
+   60
+  ],
+  [
+   95,
+   1,
+   10
+  ],
+  [
+   64,
+   2,
+   3
+  ],
+  [
+   78,
+   2,
+   4
+  ],
+  [
+   80,
+   2,
+   5
+  ],
+  [
+   82,
+   2,
+   49
+  ],
+  [
+   84,
+   2,
+   49
+  ],
+  [
+   86,
+   2,
+   165
+  ],
+  [
+   88,
+   2,
+   107
+  ],
+  [
+   90,
+   2,
+   833
+  ],
+  [
+   92,
+   2,
+   425
+  ],
+  [
+   94,
+   2,
+   98
+  ],
+  [
+   96,
+   2,
+   166
+  ],
+  [
+   85,
+   3,
+   5
+  ],
+  [
+   87,
+   3,
+   724
+  ],
+  [
+   89,
+   3,
+   27
+  ],
+  [
+   91,
+   3,
+   315
+  ],
+  [
+   93,
+   3,
+   23
+  ],
+  [
+   97,
+   3,
+   336
+  ],
+  [
+   99,
+   3,
+   235
+  ],
+  [
+   101,
+   3,
+   6
+  ],
+  [
+   88,
+   4,
+   13
+  ],
+  [
+   92,
+   4,
+   102
+  ],
+  [
+   94,
+   4,
+   66
+  ],
+  [
+   98,
+   4,
+   5
+  ],
+  [
+   100,
+   4,
+   97
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-micronesia-sub-south-eastern-asia",
+ "hexagon_width": 30,
+ "hexagons": 39,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 0,
+ "keys": [
+  "4SWG6"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Rhyticeros plicatus"
+ ],
+ "records": 10876,
+ "records_beyond": 0,
+ "records_left_out": 0,
+ "scientific": "Rhyticeros plicatus",
+ "slug": "blyths-hornbill",
+ "where": {
+  "countries": [
+   [
+    "Indonesia",
+    4288
+   ],
+   [
+    "Papua New Guinea (main part)",
+    2535
+   ],
+   [
+    "Solomon Islands",
+    229
+   ],
+   [
+    "Bougainville",
+    90
+   ]
+  ],
+  "records": 10876,
+  "sea": 3734,
+  "states": [
+   [
+    "Maluku Utara",
+    1869
+   ],
+   [
+    "Papua Barat",
+    1456
+   ],
+   [
+    "Papua",
+    779
+   ],
+   [
+    "Maluku",
+    181
+   ],
+   [
+    "Jakarta Raya",
+    3
+   ]
+  ],
+  "states_of": "Indonesia"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 39 hexagons hold 10,876 records. Most records lie in Indonesia (39%), Papua New Guinea (main part) (23%) and the Solomon Islands (2%). In Indonesia most lie in Maluku Utara, Papua Barat and Papua. 34% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. The picture shows: 85° E to 145° W, 39° N to 23° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 330 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. A hexagon is about 330 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Indonesia (39%), Papua New Guinea (main part) (23%) and the Solomon Islands (2%). In Indonesia most lie in Maluku Utara, Papua Barat and Papua. 34% lie at sea or on small islands the map does not name."
+ }
+}

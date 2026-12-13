@@ -1,0 +1,467 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Spotless Starling",
+ "box": [
+  -701.9,
+  -1146.3,
+  1594.1,
+  1594.1
+ ],
+ "by_step": [
+  17,
+  9,
+  3,
+  15,
+  8
+ ],
+ "card": 520,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -2,
+   -18,
+   87
+  ],
+  [
+   2,
+   -18,
+   1
+  ],
+  [
+   -1,
+   -17,
+   2
+  ],
+  [
+   1,
+   -17,
+   2
+  ],
+  [
+   -6,
+   -16,
+   1
+  ],
+  [
+   -4,
+   -16,
+   9
+  ],
+  [
+   -2,
+   -16,
+   4
+  ],
+  [
+   0,
+   -16,
+   3
+  ],
+  [
+   -9,
+   -15,
+   60
+  ],
+  [
+   -7,
+   -15,
+   10
+  ],
+  [
+   -5,
+   -15,
+   9
+  ],
+  [
+   -3,
+   -15,
+   2
+  ],
+  [
+   -1,
+   -15,
+   4
+  ],
+  [
+   -10,
+   -14,
+   1175
+  ],
+  [
+   -8,
+   -14,
+   2771
+  ],
+  [
+   -6,
+   -14,
+   21
+  ],
+  [
+   -4,
+   -14,
+   22
+  ],
+  [
+   -2,
+   -14,
+   5
+  ],
+  [
+   -11,
+   -13,
+   1027
+  ],
+  [
+   -9,
+   -13,
+   119360
+  ],
+  [
+   -7,
+   -13,
+   111799
+  ],
+  [
+   -5,
+   -13,
+   65903
+  ],
+  [
+   -3,
+   -13,
+   1192
+  ],
+  [
+   -1,
+   -13,
+   4457
+  ],
+  [
+   3,
+   -13,
+   1
+  ],
+  [
+   -10,
+   -12,
+   162223
+  ],
+  [
+   -8,
+   -12,
+   278064
+  ],
+  [
+   -6,
+   -12,
+   74849
+  ],
+  [
+   -4,
+   -12,
+   1305
+  ],
+  [
+   -2,
+   -12,
+   1101
+  ],
+  [
+   0,
+   -12,
+   1214
+  ],
+  [
+   2,
+   -12,
+   592
+  ],
+  [
+   -11,
+   -11,
+   1
+  ],
+  [
+   -9,
+   -11,
+   152434
+  ],
+  [
+   -7,
+   -11,
+   58765
+  ],
+  [
+   -5,
+   -11,
+   9
+  ],
+  [
+   -3,
+   -11,
+   340
+  ],
+  [
+   -1,
+   -11,
+   1913
+  ],
+  [
+   1,
+   -11,
+   2912
+  ],
+  [
+   3,
+   -11,
+   1342
+  ],
+  [
+   -10,
+   -10,
+   5755
+  ],
+  [
+   -8,
+   -10,
+   4090
+  ],
+  [
+   -6,
+   -10,
+   12
+  ],
+  [
+   -2,
+   -10,
+   22
+  ],
+  [
+   0,
+   -10,
+   277
+  ],
+  [
+   -13,
+   -9,
+   3
+  ],
+  [
+   -11,
+   -9,
+   2971
+  ],
+  [
+   -9,
+   -9,
+   2264
+  ],
+  [
+   -7,
+   -9,
+   14
+  ],
+  [
+   -12,
+   -8,
+   2
+  ],
+  [
+   -10,
+   -8,
+   5
+  ],
+  [
+   -13,
+   -7,
+   11
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-con-africa-con-europe",
+ "hexagon_width": 40,
+ "hexagons": 52,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 4,
+ "keys": [
+  "6ZZX8"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Sturnus unicolor"
+ ],
+ "records": 1060417,
+ "records_beyond": 0,
+ "records_left_out": 37,
+ "scientific": "Sturnus unicolor",
+ "slug": "spotless-starling",
+ "where": {
+  "countries": [
+   [
+    "Spain (main part)",
+    696619
+   ],
+   [
+    "Portugal (main part)",
+    247450
+   ],
+   [
+    "Morocco",
+    11368
+   ],
+   [
+    "Sicily",
+    2603
+   ],
+   [
+    "Corsica",
+    2086
+   ],
+   [
+    "Sardinia",
+    1794
+   ],
+   [
+    "Tunisia",
+    1740
+   ],
+   [
+    "Balearic Islands",
+    804
+   ],
+   [
+    "France (main part)",
+    472
+   ],
+   [
+    "Algeria",
+    443
+   ],
+   [
+    "Denmark (main part)",
+    87
+   ],
+   [
+    "Germany",
+    15
+   ],
+   [
+    "Italy (main part)",
+    11
+   ],
+   [
+    "Western Sahara",
+    11
+   ],
+   [
+    "Belgium",
+    2
+   ],
+   [
+    "Croatia",
+    1
+   ],
+   [
+    "Sweden",
+    1
+   ],
+   [
+    "United Kingdom",
+    1
+   ]
+  ],
+  "records": 1060417,
+  "sea": 94909,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 52 hexagons hold 1,060,417 records. Most records lie in Spain (main part) (66%), Portugal (main part) (23%) and Morocco (1%). 9% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 37 records in 4 hexagons. The picture shows: 59° W to 100° E, 84° N to 42° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 37 records in 4 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 420 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 37 records in 4 hexagons. A hexagon is about 420 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Spain (main part) (66%), Portugal (main part) (23%) and Morocco (1%). 9% lie at sea or on small islands the map does not name."
+ }
+}

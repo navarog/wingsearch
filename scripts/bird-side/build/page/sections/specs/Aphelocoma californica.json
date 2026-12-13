@@ -1,0 +1,754 @@
+{
+ "bird": "Aphelocoma californica",
+ "slug": "california-scrub-jay",
+ "name": "California Scrub-Jay",
+ "sources": {
+  "wikipedia": "California_scrub_jay",
+  "wikidata": "Q848772"
+ },
+ "why": [
+  "The lead is the food store: the article is at its fullest on how this jay hides food, finds it again and guards it from thieves, so the hiding, the memory and the tricks open the page.",
+  "The bird has no book, so the page has no picture and its map is filled from sentences of the article alone. What the article tells of towns stands under Habitat, and the tests of its mind under Behaviour."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The hidden stores",
+   "tiles": [
+    {
+     "line": {
+      "id": "store1",
+      "say": "It hides food in stores scattered over its territory. Later it finds them again from memory, often after a long time.",
+      "on": [
+       "wp:Food_storing/p1/s1",
+       "wp:Food_storing/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "store2",
+      "say": "It has been shown to remember the places of more than 200 food stores, what food lies in each, and how fast that food goes bad.",
+      "on": [
+       "wp:Intelligence/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "store3",
+      "say": "It plans ahead too: when it gathers and hides food, it picks hiding places that will give enough food, of enough kinds, for later.",
+      "on": [
+       "wp:Food_storing/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "store4",
+      "say": "Some scrub jays steal acorns from other jays’ hiding places. When these same birds hide acorns of their own, they first make sure that no other jay is looking.",
+      "on": [
+       "wp:Food_storing/p2/s4",
+       "wp:Food_storing/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "store4b",
+      "say": "Other ways to guard a store: moving it when a watcher is near, hiding small stones as decoys in place of food, and hiding it once a scavenging bird has stopped looking.",
+      "on": [
+       "wp:Food_storing/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long, tail included",
+       "stat": {
+        "id": "len",
+        "fig": "27–31",
+        "unit": "cm",
+        "as": "approximately 27–31 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "80",
+        "unit": "g",
+        "as": "about 80 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its wingspan",
+        "stat": {
+         "id": "span",
+         "fig": "39",
+         "unit": "cm",
+         "as": "39 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "As a rule the head, wings and tail are blue; the back is grey-brown, the underparts greyish, the eyebrows white.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its whitish throat has a blue necklace.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "As its name says, it lives where low scrub grows. Best of all it likes oak woods, forests of pinyon and juniper, and the edges of mixed evergreen forest.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It lives in suburban gardens too, and in towns, where it can grow tame and visit bird feeders.",
+      "on": [
+       "wp:Habitat/p1/s2",
+       "wp:lead/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Towns and cities suit it: the scrub jay is one of the birds able to live in built-up land and make use of it.",
+      "on": [
+       "wp:Urbanization_effects/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "Counts in the coastal sage scrub of San Diego County found more jays close to the town’s edge than deep inside large blocks of wild land.",
+      "on": [
+       "wp:Urbanization_effects/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/acorn",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_storing/p2/s5",
+        "from": "acorns"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Foraging/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Foraging/p1/s2",
+        "from": "frogs"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Foraging/p1/s2",
+        "from": "grains"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat5",
+        "wpw": "wp:Foraging/p1/s2",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its prey is small animals, lizards and frogs for example. It eats insects too, and takes the eggs and the young of other birds.",
+      "on": [
+       "wp:Foraging/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Berries, nuts and grains are eaten above all in winter.",
+      "on": [
+       "wp:Foraging/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In backyards it also eats the fruit and vegetables that grow there.",
+      "on": [
+       "wp:Foraging/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Town parks and gardens give the jays more to eat; bird feeders that people put up are part of it.",
+      "on": [
+       "wp:Urbanization_effects/p3/s1",
+       "wp:Urbanization_effects/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–6",
+        "unit": "eggs",
+        "as": "Four to six eggs",
+        "on": [
+         "wp:Nesting/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Height of the nest",
+       "stat": {
+        "id": "nest-height",
+        "fig": "1–10",
+        "unit": "m",
+        "as": "1–10 m",
+        "on": [
+         "wp:Nesting/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Female on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "16",
+         "unit": "days",
+         "as": "about 16 days",
+         "on": [
+          "wp:Nesting/p1/s5"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Young in the nest",
+        "stat": {
+         "id": "fledge",
+         "fig": "18",
+         "unit": "days",
+         "as": "about 18 days",
+         "on": [
+          "wp:Nesting/p1/s6"
+         ],
+         "q": "about"
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are laid between March and July, a little differently from region to region. Two shell colours are common: pale green with uneven olive spots or marks, and pale grey-white to green with red-brown spots.",
+      "on": [
+       "wp:Nesting/p1/s3",
+       "wp:Nesting/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "anage-clutches",
+      "ds": "clutches"
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Mostly the female builds the nest, low in a tree or a bush, with the male standing guard. It is sturdy and rests on twigs laid as a platform; moss and dried grass go into it, and the lining is of hair and fine roots. Its outside is 33 to 58 centimetres across.",
+      "on": [
+       "wp:Nesting/p1/s1",
+       "wp:Nesting/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "anage-maturity",
+      "ds": "maturity"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Outside the breeding season it usually looks for food in pairs, in family groups, or in small groups of birds that are not kin.",
+      "on": [
+       "wp:Foraging/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "People describe its call as rough, as if the bird were cross.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "One report tells of a California Scrub-Jay raised by hand that shared an aviary with scrub jays of Florida. Two of its kinds of call closely matched the Florida birds’, not any known from its own species. The authors saw in this a sign that calls are learned.",
+      "on": [
+       "wp:Vocalization/p1/s2",
+       "wp:Vocalization/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Recent research suggests that western scrub jays (this jay and Woodhouse’s Scrub-Jay, once counted as one) rank with the cleverest of all animals, and so do several other birds of the crow family.",
+      "on": [
+       "wp:Intelligence/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "To keep their stores from thieving jays, they pick spots their rivals cannot see, or hide the food anew once they are alone. This hints that they can reckon with how things look to others.",
+      "on": [
+       "wp:Intelligence/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Seven captive jays were tested with a mirror. They hid more food while another jay looked on than beside the mirror, and the test gave no clear proof that a jay knows itself in the glass.",
+      "on": [
+       "wp:Intelligence/p4/s2",
+       "wp:Intelligence/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "US-CA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "California"
+     }
+    },
+    {
+     "area": "US-WA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Range_expansion/p1/s2",
+      "from": "Washington state"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "California is filled because the article has the jay all through it. Washington is filled whole, though for 2020 its sentence names only the Puget Sound.",
+    "on": [
+     "wp:lead/p1/s2",
+     "wp:Range_expansion/p1/s2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range runs from the south of British Columbia all through California, and reaches western Nevada near Reno.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its range has been growing northward. At the start of the 1970s, counts of breeding birds in Washington state found none at all. By 2020 it was common around the Puget Sound, and it had got as far north as British Columbia.",
+      "on": [
+       "wp:Range_expansion/p1/s1",
+       "wp:Range_expansion/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It stays where it lives all year: this jay does not migrate.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from sentences of Wikipedia’s article alone. California is filled: the article has the jay all through it. Washington is filled for a sentence that has no jays counted there at the start of the 1970s and has them common in the Puget Sound by 2020. No other part of the United States is filled, and no part of Canada. British Columbia stays plain: the article names it only as the northern end of the range. Nevada stays plain, because the article names only its west near Reno. Oregon is named in neither of the sentences the map rests on.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   }
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "West Nile virus is harming its numbers, most of all in the Central Valley of California.",
+      "on": [
+       "wp:Diseases/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Growing towns can take away wild land and bring more dangers, such as traffic, pets and disturbance by people.",
+      "on": [
+       "wp:Urbanization_effects/p1/s2",
+       "wp:Urbanization_effects/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Life in the wild",
+       "stat": {
+        "id": "life-wild",
+        "fig": "9",
+        "unit": "years",
+        "as": "approximately 9 years",
+        "on": [
+         "wp:Life_span/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "oldest",
+      "say": "The oldest western scrub jay on record reached the age of 19 years and another 8 months. People raised it in captivity after it turned up at Castaic, California, in 1991.",
+      "on": [
+       "wp:Life_span/p1/s2",
+       "wp:Life_span/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "California Scrub-Jays call others together to screech over a dead jay’s body. Research at the Davis campus of the University of California reported it.",
+      "on": [
+       "wp:Intelligence/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Such a noisy gathering can go on for as long as half an hour.",
+      "on": [
+       "wp:Intelligence/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Set against the weight of its body, a grown scrub jay’s brain is a match for a chimpanzee’s, or for that of whales and dolphins. Only the human brain dwarfs it.",
+      "on": [
+       "wp:Intelligence/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Scrub jays are said to be drawn to brightly coloured things and to steal them. Recent research casts doubt on that story.",
+      "on": [
+       "wp:Food_storing/p2/s1",
+       "wp:Food_storing/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its genus name, Aphelocoma, is put together from Greek and Latin words for simple and hair. It points to feathers without stripes or bands, which other jays have.",
+      "on": [
+       "wp:Etymology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The second word, californica, is Latin and tells that the bird is from California.",
+      "on": [
+       "wp:Etymology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The Blue Jay is another species altogether, though many people call scrub jays by that name.",
+      "on": [
+       "wp:lead/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Woodhouse’s Scrub-Jay was once counted as one species with this bird; the pair was known as the Western Scrub-Jay.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "The IUCN still counts the two as one.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Beside Woodhouse’s Scrub-Jay it is a darker blue above and its blue breast band is strongly marked; Woodhouse’s is paler with a faint band.",
+   "on": [
+    "wp:Phylogeny/p2/s1"
+   ],
+   "why": "a comparison with a bird the page does not show; of use to a birder more than to a child"
+  },
+  {
+   "say": "Scrub jays are called the only animals beside primates and dolphins shown to plan for the future.",
+   "on": [
+    "wp:Intelligence/p1/s3"
+   ],
+   "why": "a very wide claim, and the article itself says two sentences on that such tasks are still debated; the planning is told in the lead from another sentence"
+  },
+  {
+   "say": "When unsure, scrub jays looked more often for news of where food was hidden, much as apes did.",
+   "on": [
+    "wp:Intelligence/p1/s4"
+   ],
+   "why": "hard to tell plainly in one line; Behaviour is full"
+  },
+  {
+   "say": "In a big study of self-control this jay and the Eurasian Jay did rather poorly beside mammals.",
+   "on": [
+    "wp:Intelligence/p3/s2"
+   ],
+   "why": "the sentence itself warns that so few species cannot speak for the whole group; Behaviour is full"
+  },
+  {
+   "say": "Because edges hold more of them, these jays are suspected of robbing other birds’ nests; a study of one sparrow’s nests found mostly snakes at work.",
+   "on": [
+    "wp:Urbanization_effects/p4/s1",
+    "wp:Urbanization_effects/p4/s2"
+   ],
+   "why": "a suspicion and a study that does not bear it out; the food line already says that it takes eggs and young"
+  },
+  {
+   "say": "Where houses cut the coastal scrub into small pieces many shrubland birds grew fewer, but the jays do not seem to mind the size of a piece.",
+   "on": [
+    "wp:Urbanization_effects/p2/s1",
+    "wp:Urbanization_effects/p2/s2"
+   ],
+   "why": "Habitat has its four tiles; the count from San Diego County says the same thing with a place"
+  },
+  {
+   "say": "Two more jays, Florida’s and the Island one, used to be counted in with it as well, under the plain name Scrub Jay.",
+   "on": [
+    "wp:lead/p1/s5",
+    "wp:Phylogeny/p1/s1"
+   ],
+   "why": "one history of names is enough for a child; the nearer one (the Western Scrub-Jay) is told"
+  },
+  {
+   "say": "For birds of the crow family people speak of calls, not songs.",
+   "on": [
+    "wp:Vocalization/p1/s1"
+   ],
+   "why": "true of the whole family, not of this bird"
+  },
+  {
+   "say": "Birds of the crow family have been seen taking acorns from the stores of Acorn Woodpeckers.",
+   "on": [
+    "wp:Food_storing/p2/s3"
+   ],
+   "why": "the sentence names the family, not this jay"
+  },
+  {
+   "say": "It can rob stores that other jays made by remembering what it watched.",
+   "on": [
+    "wp:Food_storing/p1/s4"
+   ],
+   "why": "the lead already tells of the stealing"
+  },
+  {
+   "say": "It is used to people, and its memory for hidden food helps it in very different surroundings.",
+   "on": [
+    "wp:Urbanization_effects/p3/s3",
+    "wp:Urbanization_effects/p3/s4"
+   ],
+   "why": "said already in Habitat in other words"
+  },
+  {
+   "say": "A sticker put on a jay’s throat was not picked at more often before a mirror; the authors called their results mixed.",
+   "on": [
+    "wp:Intelligence/p4/s4",
+    "wp:Intelligence/p4/s5"
+   ],
+   "why": "the mirror line in Behaviour gives the outcome; the detail of the method is too much for the page"
+  },
+  {
+   "say": "The opening calls it a native of the western part of North America.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the range line tells the stretch itself, from British Columbia to Nevada; the opening’s words for the region are a ruled word that would colour two whole countries, the map keeps to the parts, and three readers doubted the line under the map while the page spoke of those words"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The status: Wikidata gives least concern from the Red List’s edition 2021.3. The article’s opening says that the IUCN keeps this jay and Woodhouse’s as one species, so the status may be that of the wider species. The page says under Its names that the IUCN counts the two as one.",
+  "Many sentences of the article speak of scrub jays or of western scrub jays, the wider group, and not of this species by name (the brain, the stores, the oldest bird). The lines keep the article’s own word for the bird in each case.",
+  "The map: California is filled as a land named outright. Washington is filled as a part: its sentence says the bird was not seen there at the start of the 1970s and is common in the Puget Sound by 2020, and the Puget Sound is no area of the set. British Columbia was first filled as an end of the range that joins Washington on the map (the clause of an end); the second reader of round 701 read that fill false, as a land given only as a limit, so the fill was taken out and the line under the map says that British Columbia stays plain. The case is left here for whoever decides on maps: the opening names the south of British Columbia as the start of a stretch, the body names the land after words that tell how far the bird has got. Nevada is left plain: only a small part near Reno is named. Oregon is named nowhere in the article and is plain. The opening’s western part of the continent would fill two whole countries; the next sentence names parts that the set has, so only those are filled. The readers of rounds 702, 703 and 704 each doubted the line under the map on this last point: the list of ruled words draws the opening’s words for the region as Canada and the United States, each whole, while the guide’s clause on parts fills only the parts. The line was worded three ways (only the parts named; the parts named by the following sentence; a map that shows less than the article) and doubted each time. It was not argued further: the opening’s words were taken out of the range line and out of the line under the map, which now says only what is filled and what stays plain. The map itself was not changed. The case is left here for whoever decides on maps: whether a region named in an opening is drawn whole where the body names parts of it.",
+  "The oldest bird has a name in the article, set in quotation marks; the page does not show it.",
+  "The call: the article describes it in quoted words; the page tells it in words of its own.",
+  "AnAge’s row differs from the article in three figures that the page takes from the article: a weight of 88.7 g against about 80 g, an incubation of 18 days against about 16 (18 days is the article’s time in the nest after hatching), and a clutch of 4 against four to six. AnAge’s longest life, 15.8 years in the wild, is not asked for, since the page tells the age of the oldest bird on record from the article (a bird raised in captivity).",
+  "The article’s range sentence ends with words about the Sierra Nevada and what lies west of it, whose sense is not clear; the range line leaves them out."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s4",
+   "why": "names the IUCN only for how it counts the species; states no status and no year"
+  }
+ ]
+}

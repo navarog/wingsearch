@@ -6,14 +6,14 @@ import { RULES_PAGE } from '../src/app/store/rules-page'
 import { GUESS_LIMIT } from '../src/app/daily/daily-clues'
 import { numberOn } from '../src/app/daily/daily-schedule'
 import { DENSE_SCREEN } from '../src/app/page-plate/plate-frame'
-import { Told, events, heard, leave, visitor } from './analytics-stand-in'
 import { CONTROL_NAMES, Counted, VIEWS, VISITS, counted, kept, leave as leaveCounted } from './count-stand-in'
+import { membersOf } from './count-names'
 import {
   CONTROLS, TODAY, ZONE, answerOf, at, atRest, birdNamed, drawn, expectFigures, guess, guessBox, helpSheet, openDaily, reveal, rows,
   stored, tabTo, taps, wrongGuessThat, wrongGuesses,
 } from './daily'
-import { test, expect, expectPath, openFilters, searchBox, tiles } from './fixtures'
-import { QUESTION } from './count-lines'
+import { test, expect, expectPath, openFilters, searchBox, tiles, firstPage } from './fixtures'
+import { BIRDLE, SAYS } from './count-lines'
 
 // Birdle, the daily puzzle at /birdle: played through the way a visitor plays it, at
 // both sizes, with the page's clock held at a day so the bird is known. The guard of fixtures.ts
@@ -76,20 +76,11 @@ for (const path of ['daily', 'no-such-page']) {
   })
 }
 
-test('a first visit is shown how to play, and the cookie question is on the page', async ({ page }) => {
+test('a first visit is shown how to play', async ({ page }) => {
   await openDaily(page, at(), { keepHelp: true })
   await expect(helpSheet(page).getByRole('heading', { name: 'How to play Birdle', exact: true })).toBeVisible()
   await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
   await expect(helpSheet(page)).toBeHidden()
-
-  // The question about counting visits is asked here as on the list, and is not laid over the board.
-  const question = page.getByRole('region', { name: QUESTION })
-  await expect(question).toBeVisible()
-  const box = await guessBox(page).boundingBox()
-  const asked = await question.boundingBox()
-  expect(asked.y >= box.y + box.height || asked.x >= box.x + box.width, 'the question is beside or below the guess box').toBe(true)
-  await question.getByRole('button', { name: 'Decline' }).click()
-  await expect(question).toHaveCount(0)
 
   // Someone who has played is not shown the sheet again, and can still open it.
   await guess(page, wrongGuesses(1)[0])
@@ -488,9 +479,9 @@ test('"Clear my results" asks first and forgets everything', async ({ page }) =>
   await reveal(page).locator('button.results').click()
   await expectFigures(page, [1, 1, 1, 1])
   await expect(page.locator('app-daily-stats .kept'))
-    .toHaveText('Your results and streak are kept in this browser, whatever you answered about cookies.')
-  // The last of the sheet's sentences about counting: a build that counts games without cookies says that first.
-  await expect(page.locator('app-daily-stats .counted').last()).toContainText('If you accepted cookies, Google Analytics counts')
+    .toHaveText('Your results and streak are kept in this browser.')
+  // The sheet's one sentence about counting, on a build that counts games without cookies, and none on a build that counts nothing.
+  await expect(page.locator('app-daily-stats .counted')).toHaveText(SAYS.games ? [BIRDLE] : [])
   await page.locator('app-daily-stats .clear').click()
   await page.locator('app-daily-stats .clear-no').click()
   await expectFigures(page, [1, 1, 1, 1])
@@ -895,119 +886,79 @@ for (const width of [320, 344, 360, 375, 390]) {
   })
 }
 
-// A first visit: the cookie question is on the page and has not been answered. On the list it lies
-// in the room under the closed search panel from 850px, where the links to the rules question page
-// and to the puzzle go too once the question is answered; on the puzzle's page it is in the side
-// column, or under the board in a window narrower than 1180px. Nothing there may lie over anything
-// else. So with the question unanswered, the two links, the question's two buttons and every control
-// of the puzzle's page are tapped at their middle, as the page stands and scrolled to the screen's
-// lower edge: at the two sizes of the other tests and at a width between them. For the list that is
-// two widths: 850px is the narrowest window in which the question is in that room, so the one in
-// which the links and the question are nearest to each other.
+// A first visit. On the list the links to the rules question page and to the puzzle are doors in
+// the band at the page's head. Nothing there may lie over anything else. So the doors and every
+// control of the puzzle's page are tapped at their middle, as the page stands and scrolled to the
+// screen's lower edge: at the two sizes of the other tests and at a width between them. For the
+// list that is two widths more.
 const ON_THE_LIST: [number, number, boolean][] = [[1280, 800, false], [960, 800, false], [850, 800, false], [390, 844, true]]
 const ON_THE_PUZZLE: [number, number, boolean][] = [[1280, 800, false], [960, 800, false], [390, 844, true]]
-test.describe('on a first visit, with the cookie question unanswered', () => {
-  const question = (page: Page) => page.getByRole('region', { name: QUESTION })
-  const ASKED = ['button.choice', 'button.choice']
-
+test.describe('on a first visit', () => {
   for (const [width, height, phone] of ON_THE_LIST) {
     const size = `${width}x${height}`
-    test(`at ${size} the links on the list and the question's two buttons each take their own taps`, async ({ page, isMobile }) => {
+    test(`at ${size} the doors of the band on the list each take their own taps`, async ({ page, isMobile }) => {
       test.skip(isMobile !== phone, phone ? 'a phone\'s screen' : 'a window on a desk')
       await page.setViewportSize({ width, height })
       await page.clock.install({ time: at() })
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
-      await expect(question(page)).toBeVisible()
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await page.evaluate(() => document.fonts.ready)
-      const BOTH = 'app-consent button, .list-links a'
-      const all = { looked: [...ASKED, ...(RULES_PAGE ? ['a.finder-link'] : []), 'a.daily-link'], missed: [] }
-      /** Where a link and the question lie over each other, if they do anywhere: a tap at the middle of each can miss that. */
-      const shared = () => page.evaluate(() => {
-        const asked = document.querySelector('app-consent mat-card').getBoundingClientRect()
-        const lying = Array.from(document.querySelectorAll('.list-links a'), link => {
-          const box = link.getBoundingClientRect()
-          const wide = Math.min(box.right, asked.right) - Math.max(box.left, asked.left)
-          const high = Math.min(box.bottom, asked.bottom) - Math.max(box.top, asked.top)
-          return wide > 0 && high > 0 ? `${Math.round(wide)}px by ${Math.round(high)}px of a.${link.className} lie on the question` : ''
-        }).filter(Boolean)
-        return lying.length ? lying.join('; ') : 'nothing'
-      })
-
-      // All four are on the first screen, and each is on top where it is.
+      const BOTH = 'app-site-band nav.doors a'
+      const DOORS = ['a.door', ...(RULES_PAGE ? ['a.finder-link'] : []), 'a.daily-link']
+      const all = { looked: DOORS, missed: [] }
+      // Each is on the first screen, and on top where it is.
       expect(await taps(page, BOTH), 'on the first screen').toEqual(all)
-      expect(await shared(), 'what the links and the question share of the screen').toBe('nothing')
       expect(await taps(page, BOTH, true), 'each scrolled to the screen\'s lower edge').toEqual(all)
-      // With the filter panel open the room under it is a third of what it was.
+      // With the filters open: beside the list from 1080px, and in the list's place below.
       await page.evaluate(() => scrollTo(0, 0))
       await openFilters(page)
-      expect(await taps(page, BOTH, true), 'under the open filter panel').toEqual(all)
-      expect(await shared(), 'what the links and the question share under the open filter panel').toBe('nothing')
+      expect(await taps(page, BOTH, true), 'with the filters open').toEqual(all)
 
-      // The link leads to the puzzle, where the question is still to be answered.
+      // The link leads to the puzzle.
       await page.getByRole('link', { name: LINK, exact: true }).click()
       await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
       await expectPath(page, 'birdle')
-      await expect(question(page)).toHaveCount(1)
     })
   }
 
-  // The two links between the search panel and the cards are one row where both fit. From 850px
-  // that row is in the foot of the room the closed panel keeps free, so the cards start where they
-  // start without the links. With the question unanswered they start there too: the question is
-  // one line and two buttons in the corner of that room, which is as tall with it as without, and
-  // the cards stay where they are at the answer (question-leaves.spec.ts reads every frame of
-  // it). On a phone the two links do not fit side by side: they are two rows of 48px, the cards
-  // start that much lower than without them, and move up at the answer by what the question took.
-  // While the site has no rules question page (src/app/store/rules-page.ts) the puzzle's link has
-  // the row alone, which is one row of 48px on a phone.
+  // The links to the parts of the site are doors in the band, one row at every width: "Cards", the
+  // puzzle's, and before it the rules question page's while the site has that page
+  // (src/app/store/rules-page.ts). The links used to be a row of their own between the search panel
+  // and the cards, which cost the cards a row for each link on a phone and, from 850px, no room.
   for (const [width, height, phone] of ON_THE_LIST.filter(([wide]) => wide !== 960)) {
-    const cost = phone ? (RULES_PAGE ? 'two rows' : 'one row') : 'no room'
-    test(`at ${width}x${height} the links between the search panel and the cards cost the cards ${cost}`, async (
+    test(`at ${width}x${height} the doors are one row of the band, and the cards start where a later visit finds them`, async (
       { page, isMobile },
     ) => {
       test.skip(isMobile !== phone, phone ? 'a phone\'s screen' : 'a window on a desk')
       await page.setViewportSize({ width, height })
       await page.clock.install({ time: at() })
-      /** Where the two links and the first card start, and where that card starts with the row of links taken away. */
+      /** Where the doors and the first card start. */
       const places = () => page.evaluate(() => {
         const top = (selector: string) => Math.round(document.querySelector(selector).getBoundingClientRect().top * 10) / 10
-        const row = document.querySelector<HTMLElement>('.list-links')
-        const here = { rules: top('.list-links a'), puzzle: top('app-daily-link a'), card: top('.card-grid .card-tile') }
-        row.style.display = 'none'
-        const without = top('.card-grid .card-tile')
-        row.style.removeProperty('display')
-        return { ...here, without }
+        return {
+          doors: Array.from(document.querySelectorAll('app-site-band nav.doors a'), door => Math.round(door.getBoundingClientRect().top * 10) / 10),
+          puzzle: top('app-daily-link a'), card: top('.card-grid .card-tile'),
+        }
       })
-      const rows = phone ? (RULES_PAGE ? 96 : 48) : 0
 
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
-      await expect(question(page)).toBeVisible()
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await page.evaluate(() => document.fonts.ready)
-      const asked = await places()
-      await question(page).getByRole('button', { name: 'Decline' }).click()
-      await expect(question(page)).toHaveCount(0)
-      const answered = await places()
+      const first = await places()
       await page.reload()
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await page.evaluate(() => document.fonts.ready)
       const later = await places()
 
-      const times = [['with the question unanswered', asked], ['once it is answered', answered], ['on a later visit', later]] as const
+      const times = [['on a first visit', first], ['on a later visit', later]] as const
       for (const [when, at] of times) {
-        // Alone in its row the puzzle's link is the row's first link: there is no second link to stand under or beside.
-        if (!RULES_PAGE) break
-        if (phone) expect(at.puzzle - at.rules, `the puzzle's link under the rules link, ${when}`).toBe(48)
-        else expect(at.puzzle, `the two links in one row, ${when}`).toBe(at.rules)
+        expect(at.doors, `the doors, ${when}`).toHaveLength(RULES_PAGE ? 3 : 2)
+        expect(new Set(at.doors).size, `the doors in one row, ${when}`).toBe(1)
+        expect(at.doors, `the puzzle's door is the last of them, ${when}`).toContain(at.puzzle)
+        expect(at.doors, `the doors stay where they are, ${when}`).toEqual(first.doors)
       }
-      expect(answered.card - answered.without, 'what the links cost the cards once the question is answered').toBe(rows)
-      expect(later, 'a later visit against the page just after the answer').toEqual(answered)
-      // The cards move up at the answer on a phone, where the question was in the flow above the
-      // links. On a desk it stood in the room under the panel, which is as tall without it, and
-      // the cards do not move.
-      if (phone) expect(asked.card, 'the cards move up at the answer').toBeGreaterThan(answered.card)
-      else expect(asked.card, 'the cards stay where they are at the answer').toBe(answered.card)
+      expect(first.card, 'the cards start below the doors').toBeGreaterThan(first.doors[0])
+      expect(later, 'a later visit against the first').toEqual(first)
     })
   }
 
@@ -1031,15 +982,13 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
       // Each state is waited for by something only that state shows: the app draws a moment after
       // an event, and a look straight after a tap can still see the controls of the state before.
       await openDaily(page, at(), { keepHelp: true })
-      await expect(question(page)).toHaveCount(1)
       await expect(helpSheet(page).getByRole('button', { name: 'Start guessing' })).toBeFocused()
       await everyTap('the how-to-play sheet', `app-daily-help dialog :is(${CONTROLS})`, ['button.done'])
       await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
       await expect(helpSheet(page)).toBeHidden()
-      await expect(question(page)).toBeVisible()
-      await everyTap('the empty board', ON_THE_PAGE, [...HEAD, 'input', 'button.go', ...ASKED])
+      await everyTap('the empty board', ON_THE_PAGE, [...HEAD, 'input', 'button.go'])
 
-      // The birds the box lists lie over what is under the box, the question too on a phone.
+      // The birds the box lists lie over what is under the box.
       await guessBox(page).fill('gre')
       await expect(page.locator('#daily-option-3')).toBeVisible()
       const listed = await taps(page, '#daily-options [role="option"]', true)
@@ -1051,14 +1000,14 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
       for (const name of wrongGuesses(3)) await guess(page, name)
       await expect(page.locator('button.hint')).toBeVisible()
       await everyTap('three guesses', ON_THE_PAGE, [...HEAD, 'input', 'button.go', 'button.hint', 'button.give-up',
-        ...ROW, ...ROW, ...ROW, ...ASKED])
+        ...ROW, ...ROW, ...ROW])
 
       await page.locator('button.hint').click()
       await expect(page.locator('.hints li')).toHaveCount(1)
       await page.locator('.give-up').click()
       await expect(page.locator('.give-no')).toBeFocused()
       await everyTap('a hint and the give-up question', ON_THE_PAGE, [...HEAD, 'input', 'button.go', 'button.give-no', 'button.give-yes',
-        ...ROW, ...ROW, ...ROW, ...ASKED])
+        ...ROW, ...ROW, ...ROW])
       await page.locator('.give-no').click()
       await expect(page.locator('.sure')).toHaveCount(0)
 
@@ -1066,16 +1015,17 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
       await expect(reveal(page).locator('.result')).toHaveText('Solved in 4!')
       // The day's bird's card is one button, before the words beside it.
       await everyTap('the solved page', ON_THE_PAGE, [...HEAD, 'div.card', 'button.share', 'button.results',
-        ...ROW, ...ROW, ...ROW, ...ROW, ...ASKED])
+        ...ROW, ...ROW, ...ROW, ...ROW])
 
-      // A bird's card over the puzzle: the one control of its bar, the cross, and then the puzzle as it was.
+      // A bird's card over the puzzle: the controls of its bar, "Back" and the pair, with the link to the list before
+      // them in a window that has the room, and then the puzzle as it was.
       await rows(page).last().locator('button.open').click()
-      await expect(page.locator('.card-page-panel app-card-page-bar .close .cross')).toHaveText('×')
+      await expect(page.locator('.card-page-panel app-card-page-bar button.back')).toHaveText('Back')
       await expect(page.locator('.mat-mdc-dialog-surface')).toHaveCSS('transform', 'none')
-      await everyTap('a card over the puzzle', `.card-page-panel app-card-page-bar :is(${CONTROLS})`, ['button.mdc-icon-button'])
-      await page.locator('.card-page-panel app-card-page-bar .close').click()
+      await everyTap('a card over the puzzle', `.card-page-panel app-card-page-bar :is(${CONTROLS})`,
+        [...(phone ? [] : ['a.home']), 'button.back', 'button.to-card', 'button.to-bird'])
+      await page.locator('.card-page-panel app-card-page-bar .back').click()
       await expect(page.locator('.card-page-panel')).toHaveCount(0)
-      await expect(question(page)).toBeVisible()
 
       await reveal(page).locator('button.results').click()
       await expect(page.locator('app-daily-stats dialog')).toBeVisible()
@@ -1087,10 +1037,6 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
       await page.locator('app-daily-stats .clear-no').click()
       await page.locator('app-daily-stats .done').click()
       await expect(page.locator('app-daily-stats dialog')).toBeHidden()
-
-      // After all that the question is where it was, and is answered by a tap.
-      await question(page).getByRole('button', { name: 'Decline' }).click()
-      await expect(question(page)).toHaveCount(0)
     })
   }
 })
@@ -1098,8 +1044,8 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
 /**
  * The texts of the puzzle's page that the browser drew, in whole or in part, with a font the site
  * did not serve: each with that font, by the browser's own account (the one DevTools shows as
- * "Rendered Fonts"). The cookie question is the shell's and is left out, and so is what only a
- * screen reader gets (a heading and the live region that are on the page and not on the screen).
+ * "Rendered Fonts"). What only a
+ * screen reader gets is left out (a heading and the live region that are on the page and not on the screen).
  */
 async function leftToTheDevice(page: Page): Promise<string[]> {
   await page.evaluate(() => document.fonts.ready)
@@ -1107,7 +1053,7 @@ async function leftToTheDevice(page: Page): Promise<string[]> {
     const walker = document.createTreeWalker(document.querySelector('app-daily-page'), NodeFilter.SHOW_TEXT)
     for (let node = walker.nextNode(); node; node = walker.nextNode()) {
       const element = node.parentElement
-      if (node.textContent.trim() && element.getClientRects().length && !element.closest('.question, .visually-hidden'))
+      if (node.textContent.trim() && element.getClientRects().length && !element.closest('.visually-hidden'))
         element.setAttribute('data-own-text', element.textContent.trim().slice(0, 40))
     }
   })
@@ -1160,288 +1106,6 @@ test('every word and mark of the page is drawn in a font the site serves', async
   expect(await leftToTheDevice(page), 'the solved page').toEqual([])
 })
 
-// What Google Analytics learns of the puzzle: six events, each with the puzzle's number and at most
-// one more whole number, and nothing else. The analytics hosts are answered by the stand-in for
-// the tag (analytics-stand-in.ts), so nothing reaches Google.
-test.describe('what Analytics is told', () => {
-  const PAGE = 'http://127.0.0.1/wingsearch/birdle'
-  const ALLOWED = ['v', 'tid', 'en', 'dl', 'dr', 'dt', 'ul', 'ep.category', 'ep.label', 'ep.heard',
-    'epn.puzzle_number', 'epn.guess_number', 'epn.guesses']
-
-  /** Each hit since `from` as its name and its numbers: `puzzle_guess number=8 guess_number=2`. */
-  const said = (told: Told, from = 0) => told.hits.slice(from).map(hit => [hit.get('en'),
-    ...[...hit].filter(([key]) => key.startsWith('epn.')).map(([key, value]) => `${key.slice(4)}=${value}`)].join(' '))
-
-  /** Every hit is made of the allowed fields, whole numbers and the page's own address and title, and names no bird. */
-  function expectOnlyNumbers(told: Told, birds: string[]) {
-    for (const hit of told.hits) {
-      const name = hit.get('en')
-      expect([...hit.keys()].filter(key => !ALLOWED.includes(key)), `${name}: fields`).toEqual([])
-      for (const [key, value] of hit) {
-        if (key.startsWith('epn.')) expect(value, `${name}: ${key}`).toMatch(/^\d+$/)
-        for (const bird of birds) expect(value.toLowerCase(), `${name}: ${key}`).not.toContain(bird.toLowerCase())
-      }
-      if (!name.startsWith('puzzle_')) continue
-      expect(hit.get('dl'), `${name}: the page`).toBe(PAGE)
-      expect(hit.get('dt'), `${name}: the title`).toBe(DAILY_TITLE)
-      expect([hit.get('ep.category'), hit.get('ep.label')], `${name}: category and label`).toEqual(['', ''])
-    }
-    for (const url of told.attempts) {
-      for (const bird of birds)
-        expect(decodeURIComponent(url).toLowerCase(), 'a request to an analytics host').not.toContain(bird.toLowerCase())
-    }
-  }
-
-  /** The control every test here ends with: the stand-in is on the page and hears what the page does not keep from it. */
-  async function speaks(told: Told) {
-    const from = told.hits.length
-    await told.page.evaluate(() => history.pushState(null, '', '?seen=yes'))
-    await expect.poll(() => told.hits.slice(from).map(hit => hit.get('ep.heard'))).toEqual(['pushState'])
-  }
-
-  const quiet = (page: Page) => page.waitForLoadState('networkidle')
-
-  test('is nothing before a choice and nothing after Decline, through a whole game', async ({ browser, baseURL }) => {
-    const told = await visitor(browser, baseURL, undefined, ZONE)
-    await told.context.grantPermissions(['clipboard-read', 'clipboard-write'])
-    await openDaily(told.page)
-    await guess(told.page, wrongGuesses(1)[0])
-    await told.page.getByRole('region', { name: QUESTION }).getByRole('button', { name: 'Decline' }).click()
-    await guess(told.page, NAME)
-    await reveal(told.page).locator('button.share').click()
-    await shared(told.page)
-    await told.page.reload()
-    await expect(reveal(told.page).locator('.result')).toHaveText('Solved in 2!')
-    await quiet(told.page)
-    expect(told.attempts).toEqual([])
-    await leave(told)
-  })
-
-  test('is each of the six events once, with the puzzle\'s number and a count and nothing else', async ({ browser, baseURL }) => {
-    const told = await visitor(browser, baseURL, 'granted', ZONE)
-    await told.context.grantPermissions(['clipboard-read', 'clipboard-write'])
-    const { page } = told
-    const wrong = wrongGuesses(3)
-
-    await openDaily(page, at(TODAY, '23:50:00'))
-    await expect.poll(() => said(told)).toEqual(['page_view', `puzzle_view puzzle_number=${TODAY}`])
-    // Typing is not told, nor is opening the two sheets.
-    await guessBox(page).fill('gre')
-    await page.locator('.open-help').click()
-    await helpSheet(page).locator('.done').click()
-    await guess(page, wrong[0])
-    await guess(page, wrong[1])
-    await guess(page, wrong[2])
-    // A hint is not told either.
-    await page.locator('button.hint').click()
-    await expect(page.locator('.hints li')).toHaveCount(1)
-    await guess(page, NAME)
-    await reveal(page).locator('button.share').click()
-    await shared(page)
-    // A second share of the same game is not a second event.
-    await reveal(page).locator('button.share').click()
-    await reveal(page).locator('button.results').click()
-    await page.locator('app-daily-stats .done').click()
-    const game = [
-      'page_view',
-      `puzzle_view puzzle_number=${TODAY}`,
-      `puzzle_start puzzle_number=${TODAY}`,
-      `puzzle_guess puzzle_number=${TODAY} guess_number=1`,
-      `puzzle_guess puzzle_number=${TODAY} guess_number=2`,
-      `puzzle_guess puzzle_number=${TODAY} guess_number=3`,
-      `puzzle_guess puzzle_number=${TODAY} guess_number=4`,
-      `puzzle_solved puzzle_number=${TODAY} guesses=4`,
-      `puzzle_share puzzle_number=${TODAY}`,
-    ]
-    await expect.poll(() => said(told)).toEqual(game)
-
-    // The solved page opened again sends its page view and none of the puzzle's events a second time.
-    await page.reload()
-    await expect(reveal(page).locator('.result')).toHaveText('Solved in 4!')
-    await expect.poll(() => said(told)).toEqual([...game, 'page_view'])
-    await reveal(page).locator('button.share').click()
-    await shared(page)
-
-    // The next day, with the page left open: a new puzzle is shown, started, and given up.
-    await page.clock.fastForward('10:00')
-    await expect(page.locator('.number')).toHaveText(`No. ${TODAY + 1}`)
-    await guess(page, wrong[0])
-    await page.locator('.give-up').click()
-    await page.locator('.give-yes').click()
-    await reveal(page).locator('button.share').click()
-    await shared(page)
-    await quiet(page)
-    expect(said(told)).toEqual([...game, 'page_view',
-      `puzzle_view puzzle_number=${TODAY + 1}`,
-      `puzzle_start puzzle_number=${TODAY + 1}`,
-      `puzzle_guess puzzle_number=${TODAY + 1} guess_number=1`,
-      `puzzle_gave_up puzzle_number=${TODAY + 1}`,
-      `puzzle_share puzzle_number=${TODAY + 1}`,
-    ])
-    expectOnlyNumbers(told, [NAME, ANSWER['Scientific name'], answerOf(TODAY + 1)['Common name'], ...wrong, 'gre'])
-    expect(heard(told.hits), 'changes of the address the stand-in heard of').toEqual([])
-    await speaks(told)
-    await leave(told)
-  })
-
-  test('counts the puzzle from the moment of Accept, and only a game it saw start', async ({ browser, baseURL }) => {
-    const told = await visitor(browser, baseURL, undefined, ZONE)
-    const { page } = told
-    await openDaily(page)
-    await guess(page, wrongGuesses(1)[0])
-    await quiet(page)
-    expect(told.attempts).toEqual([])
-
-    await page.getByRole('region', { name: QUESTION }).getByRole('button', { name: 'Accept' }).click()
-    await expect.poll(() => said(told)).toEqual(['page_view', `puzzle_view puzzle_number=${TODAY}`])
-    // This game began before the answer, so its start was not counted, and neither is the rest of it:
-    // a solved game without a start would spoil the rate of games solved.
-    await guess(page, NAME)
-    await expect(reveal(page).locator('.result')).toHaveText('Solved in 2!')
-    await quiet(page)
-    expect(said(told)).toEqual(['page_view', `puzzle_view puzzle_number=${TODAY}`])
-    expectOnlyNumbers(told, [NAME])
-    await speaks(told)
-    await leave(told)
-  })
-
-  test('hears nothing of the list\'s view, of the way to the puzzle, or of the way to the bird\'s card', async ({ browser, baseURL }) => {
-    const told = await visitor(browser, baseURL, 'granted', ZONE)
-    const { page } = told
-    await page.clock.install({ time: at() })
-    await page.goto('./?find=heron')
-    await expect(tiles(page).first()).toBeVisible()
-    await expect.poll(() => said(told)).toEqual(['page_view'])
-
-    // The link on the list is a link: no event of its own. The puzzle counts its own showing.
-    await page.getByRole('link', { name: LINK, exact: true }).click()
-    await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
-    await expect.poll(() => said(told)).toEqual(['page_view', `puzzle_view puzzle_number=${TODAY}`])
-    await guess(page, NAME)
-    const game = ['page_view', `puzzle_view puzzle_number=${TODAY}`, `puzzle_start puzzle_number=${TODAY}`,
-      `puzzle_guess puzzle_number=${TODAY} guess_number=1`, `puzzle_solved puzzle_number=${TODAY} guesses=1`]
-    await expect.poll(() => said(told)).toEqual(game)
-
-    // The bird's card pressed, its page open over the puzzle, and Back: nothing is sent, so the bird is not named.
-    await reveal(page).getByRole('button', { name: `Open the card of ${NAME}` }).click()
-    await expect(page.getByRole('dialog').locator('app-bird-card .title')).toHaveText(NAME)
-    await page.goBack()
-    await expect(page.getByRole('dialog')).toHaveCount(0)
-    await expect(reveal(page).locator('.result')).toHaveText('Solved in 1!')
-    await page.goBack()
-    await expect(searchBox(page)).toHaveValue('heron')
-    await quiet(page)
-    expect(said(told)).toEqual(game)
-    expect(heard(told.hits), 'changes of the address the stand-in heard of').toEqual([])
-    expect(told.hits.map(hit => hit.get('dl'))).toEqual(['http://127.0.0.1/wingsearch/', PAGE, PAGE, PAGE, PAGE])
-    for (const url of told.attempts) expect(decodeURIComponent(url)).not.toMatch(/find=|heron/)
-    for (const referrer of told.referrers) expect(referrer).not.toContain('?')
-    expectOnlyNumbers(told, [NAME, 'heron'])
-    await speaks(told)
-    await leave(told)
-  })
-
-  // A bird's card over the puzzle is one more entry of the history at the puzzle's own address, and
-  // no event. So a tag learns nothing of it in any way it can learn of a page: (a) the address it is
-  // given with each hit, (b) the address bar when it starts, (c) the history's two functions and
-  // Back and Forward, (d) a page shown again from the back/forward cache, (e) the page the visitor
-  // came from.
-  test('hears nothing of a card that is opened over the puzzle, in any way a tag can hear of a page', async ({ browser, baseURL }) => {
-    const told = await visitor(browser, baseURL, 'granted', ZONE)
-    const { page } = told
-    const [first, second] = wrongGuesses(2)
-    const card = page.locator('.card-page-panel')
-    const open = async (name: string) => {
-      await rows(page).getByRole('button', { name: `Open the card of ${name}`, exact: true }).click()
-      await expect(card.locator('h1')).toHaveText(name)
-    }
-    await openDaily(page)
-    await guess(page, first)
-    await guess(page, second)
-    const game = ['page_view', `puzzle_view puzzle_number=${TODAY}`, `puzzle_start puzzle_number=${TODAY}`,
-      `puzzle_guess puzzle_number=${TODAY} guess_number=1`, `puzzle_guess puzzle_number=${TODAY} guess_number=2`]
-    await expect.poll(() => said(told)).toEqual(game)
-
-    // (c) Opened by the row's button, closed by Escape, by the cross of its bar, pressed and from the
-    // keyboard; Back and Forward.
-    await open(first)
-    await page.keyboard.press('Escape')
-    await expect(card).toHaveCount(0)
-    await open(second)
-    await card.getByRole('button', { name: 'Close', exact: true }).click()
-    await expect(card).toHaveCount(0)
-    await open(first)
-    // The dialog takes the keyboard a moment after it opens; the first Tab from there is the cross.
-    await expect(page.locator('mat-dialog-container')).toBeFocused()
-    await page.keyboard.press('Tab')
-    await expect(card.getByRole('button', { name: 'Close', exact: true })).toBeFocused()
-    await page.keyboard.press('Enter')
-    await expect(card).toHaveCount(0)
-    await page.goForward()
-    await expect(card.locator('h1')).toHaveText(first)
-    await page.goBack()
-    await expect(card).toHaveCount(0)
-    await page.goForward()
-    await expect(card.locator('h1')).toHaveText(first)
-    await quiet(page)
-    expect(said(told), 'after the cards').toEqual(game)
-
-    // (d) The browser shows the page again as it was left, with the card open: here the event alone, sent by hand.
-    const from = told.hits.length
-    await page.evaluate(() => window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true })))
-    await expect.poll(() => told.hits.slice(from).map(hit => hit.get('ep.heard'))).toEqual(['bfcache'])
-    // What a tag reads then is the puzzle's address, which holds nothing of the card, as it always did.
-    const again = new URL(told.hits[from].get('dl'))
-    expect([again.pathname, again.search, again.hash]).toEqual(['/wingsearch/birdle', '', ''])
-
-    // (b), (e) Loaded again with the card open: the tag starts anew, with the address bar and the referrer to read.
-    await page.reload()
-    await expect(card.locator('h1')).toHaveText(first)
-    await expect.poll(() => said(told, from + 1)).toEqual(['page_view'])
-    await page.keyboard.press('Escape')
-    await expect(card).toHaveCount(0)
-
-    // The end of the game, the day's bird's card from the reveal, and Back.
-    await guess(page, NAME)
-    await reveal(page).getByRole('button', { name: `Open the card of ${NAME}` }).click()
-    await expect(card.locator('h1')).toHaveText(NAME)
-    await page.goBack()
-    await expect(card).toHaveCount(0)
-    await quiet(page)
-    expect(said(told, from + 1)).toEqual(['page_view',
-      `puzzle_guess puzzle_number=${TODAY} guess_number=3`, `puzzle_solved puzzle_number=${TODAY} guesses=3`])
-
-    // (a) Every hit names the puzzle's own address and title; (c) the stand-in heard of no change of the address.
-    expect(heard(told.hits), 'changes of the address the stand-in heard of').toEqual([`bfcache ${again.href}`])
-    for (const hit of told.hits) {
-      const [address, cameFrom] = [new URL(hit.get('dl')), hit.get('dr')]
-      expect([address.pathname, address.search, address.hash], `${hit.get('en')}: the page`).toEqual(['/wingsearch/birdle', '', ''])
-      expect(cameFrom === '' || new URL(cameFrom).search === '', `${hit.get('en')}: the page before, ${cameFrom}`).toBe(true)
-      expect(hit.get('dt')).toBe(DAILY_TITLE)
-      // Not the mark, and no number that is a bird's id.
-      for (const [key, value] of hit) expect(value, `${hit.get('en')}: ${key}`).not.toMatch(/birdleCard|birdleReveal/)
-    }
-    for (const referrer of told.referrers) expect(referrer).not.toContain('?')
-    expectOnlyNumbers(told, [NAME, ANSWER['Scientific name'], first, second])
-    expect(events(told).filter(name => !/^(page_view|puzzle_(view|start|guess|solved))$/.test(name)), 'events that are not the puzzle\'s').toEqual([])
-    await speaks(told)
-    await leave(told)
-  })
-
-  test('is given the puzzle\'s plain address when a link to it carries a search', async ({ browser, baseURL }) => {
-    const told = await visitor(browser, baseURL, 'granted', ZONE)
-    const { page } = told
-    await openDaily(page, at(), { path: 'birdle?find=heron&utm_source=flyer' })
-    // The puzzle keeps nothing of the list's view in its address; a campaign's tag stays.
-    await expect.poll(() => new URL(page.url()).search).toBe('?utm_source=flyer')
-    await expect.poll(() => said(told)).toEqual(['page_view', `puzzle_view puzzle_number=${TODAY}`])
-    expect(told.hits.map(hit => hit.get('dl'))).toEqual([`${PAGE}?utm_source=flyer`, `${PAGE}?utm_source=flyer`])
-    for (const url of told.attempts) expect(decodeURIComponent(url)).not.toMatch(/find=|heron/)
-    await speaks(told)
-    await leave(told)
-  })
-})
-
 // The count without cookies (src/app/count.service.ts) is told of Birdle, for every visitor: that
 // Birdle was opened, on a line of its own (`/birdle`), and of a game each guess by its number and by
 // whether it solved the puzzle, and how a game ended that no guess solved. All of it goes to the
@@ -1460,18 +1124,20 @@ test.describe('what the count without cookies is told', () => {
   const GAVE_UP = `${VISITS} p=birdle-gave-up e=true b=153`
   /**
    * Every name a game can send, made from the game's limit of guesses, the names of the
-   * controls, which a player presses on the way (a sheet, a hint, Share), and the language the
+   * controls, which a player presses on the way (a sheet, a hint, Share), which sheet it was and
+   * how a result went out, by the words the code has for them, and the language the
    * page is shown in, which every page that is loaded says, Birdle's too: the lists of these tests
    * leave those out (count-stand-in.ts), count-controls.spec.ts holds which control says which,
-   * and count-usage.spec.ts the language. Birdle is no screen of the count's, and no card that is
-   * opened over it is told: no name of a screen or of a card is among them.
+   * count-met.spec.ts which sheet and which way, and count-usage.spec.ts the language. Birdle is no
+   * screen of the count's, and no card that is opened over it is told: no name of a screen or of
+   * a card is among them.
    */
   const EVERY_NAME = ['/', '/birdle', 'birdle-out-of-tries', 'birdle-gave-up',
     ...Array.from({ length: GUESS_LIMIT }, (_, at) => [`birdle-try-${at + 1}-unsuccessful`, `birdle-try-${at + 1}-successful`]).flat(),
-    ...CONTROL_NAMES, 'language-shown-en']
+    ...CONTROL_NAMES, ...membersOf('birdle-sheet'), ...membersOf('birdle-share'), 'language-shown-en']
 
-  const player = (browser: Parameters<typeof counted>[0], baseURL: string, consent?: 'granted' | 'denied', views = '') =>
-    counted(browser, baseURL, { views, consent, more: ZONE })
+  const player = (browser: Parameters<typeof counted>[0], baseURL: string, views = '') =>
+    counted(browser, baseURL, { views, more: ZONE })
 
   /** Nothing more is on its way: a count leaves when it is made, or within the next second and a tenth. */
   const quiet = (told: Counted) => told.page.waitForTimeout(1500)
@@ -1522,11 +1188,9 @@ test.describe('what the count without cookies is told', () => {
     }
   }
 
-  for (const consent of [undefined, 'denied'] as const) {
-    const who = consent ? 'a visitor who declined' : 'a visitor who has not answered'
-
-    test(`${who}, a game that is won at the fourth guess: Birdle's own line, each guess by its number, the last as the one that solved it, nothing else`, async ({ browser, baseURL }) => {
-      const told = await player(browser, baseURL, consent)
+  {
+    test(`a game that is won at the fourth guess: Birdle's own line, each guess by its number, the last as the one that solved it, nothing else`, async ({ browser, baseURL }) => {
+      const told = await player(browser, baseURL)
       await told.context.grantPermissions(['clipboard-read', 'clipboard-write'])
       const { page } = told
       const wrong = wrongGuesses(3)
@@ -1578,14 +1242,13 @@ test.describe('what the count without cookies is told', () => {
       expect(TODAY).toBeGreaterThan(4)
       expect([...new Set(told.counts.flatMap(count => count.fields.p.match(/\d+/g) ?? []))].sort()).toEqual(['1', '2', '3', '4'])
 
-      // What the browser keeps is the game, and the answer about cookies where one was given. The
-      // game's record has no mark of anything sent: those are Google Analytics', after Accept.
+      // What the browser keeps is the game. The
+      // game's record has no mark of anything sent.
       const has = await kept(told)
-      expect(has.cookies).toEqual(consent ? ['consent=denied (navarog.github.io/wingsearch/)'] : [])
+      expect(has.cookies).toEqual([])
       expect([has.localStorage, has.sessionStorage, has.indexedDB, has.caches]).toEqual([['wingsearch.daily'], [], [], []])
       const record = JSON.parse(await stored(page))
       expect(Object.values(record.days).map((day: { e?: number }) => day.e)).toEqual([undefined])
-      expect(told.google).toEqual([])
       await leaveCounted(told)
     })
   }
@@ -1647,40 +1310,10 @@ test.describe('what the count without cookies is told', () => {
     await leaveCounted(told)
   })
 
-  test('after Accept Google Analytics is told its six events as before, and the count is told what it is told without', async ({ browser, baseURL }) => {
-    const told = await player(browser, baseURL, 'granted')
-    await told.context.grantPermissions(['clipboard-read', 'clipboard-write'])
-    const { page } = told
-    const wrong = wrongGuesses(1)
-
-    await openDaily(page)
-    await guess(page, wrong[0])
-    await guess(page, NAME)
-    await reveal(page).locator('button.share').click()
-    await shared(page)
-    await quiet(told)
-
-    expect(told.inOrder()).toEqual([visit, opened, tried(1), solvedAt(2)])
-    expect(told.hits.map(hit => [hit.get('en'), ...[...hit].filter(([key]) => key.startsWith('epn.')).map(([key, value]) => `${key.slice(4)}=${value}`)]
-      .join(' '))).toEqual([
-      'page_view',
-      `puzzle_view puzzle_number=${TODAY}`,
-      `puzzle_start puzzle_number=${TODAY}`,
-      `puzzle_guess puzzle_number=${TODAY} guess_number=1`,
-      `puzzle_guess puzzle_number=${TODAY} guess_number=2`,
-      `puzzle_solved puzzle_number=${TODAY} guesses=2`,
-      `puzzle_share puzzle_number=${TODAY}`,
-    ])
-    // Neither is told of the other: no hit names the counter, and no count holds what a hit holds.
-    for (const hit of told.hits) expect(hit.toString()).not.toMatch(/count\.invalid|goatcounter|birdle-(try|gave|out)/)
-    expectOnlyNames(told, [NAME, ...wrong, 'puzzle_', 'guess'])
-    await leaveCounted(told)
-  })
-
   // Nothing new goes to the address for page views: with one set, it is sent the view of Birdle's
   // page as before, and the game goes where the visit goes.
   test('with a views address too, a game goes to the visits address and the views address is sent the view of the page alone', async ({ browser, baseURL }) => {
-    const told = await player(browser, baseURL, 'denied', VIEWS)
+    const told = await player(browser, baseURL, VIEWS)
     const { page } = told
     await openDaily(page)
     await guess(page, wrongGuesses(1)[0])
@@ -1810,7 +1443,7 @@ test.describe('what the count without cookies is told', () => {
   // address counts such a name once in eight hours. What is held here is what leaves the site:
   // each browser sends its own requests, the same names, each event marked as one.
   test('two browsers with one name each send their own requests, by the same names, each event marked as one', async ({ browser, baseURL }) => {
-    const players = [await player(browser, baseURL), await player(browser, baseURL, 'denied')]
+    const players = [await player(browser, baseURL), await player(browser, baseURL)]
     for (const told of players) {
       await openDaily(told.page)
       await guess(told.page, wrongGuesses(1)[0])

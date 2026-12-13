@@ -800,6 +800,69 @@
     "wp:Distribution_and_habitat/p1/s3",
     "wp:Distribution_and_habitat/p3/s1"
    ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "which",
+   "kind": "say",
+   "round": "carry5-1",
+   "verdict": "true",
+   "line": "The Canary Islands and Egypt are filled whole from the book’s words. The other places that the book names are not drawn.",
+   "key_sha256": "e890cca63602f14c6683533252163a1de9391ac8b05bb04804211912583b3920",
+   "note": "The map fills the Canary Islands and Egypt under Lives, each a whole area of the set, from the book's words. All the other book names (Mediterraneo-Persic Subregion, North-western Africa, Nubia, Arabia, Palestine, Scinde) are listed as 'Named in the book, not drawn', which agrees with T2 and T8.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "carry5-1",
+   "verdict": "doubt",
+   "line": "Filled from a book of 1850–83: the Canary Islands and Egypt. Filled for sentences of Wikipedia’s: five lands of North Africa, and Spain’s main part, though its sentence names only the south. Mauritania, Mali and Chad are not filled: the sentence gives them only as how far south the range reaches. Sudan, Ethiopia and Djibouti are not filled: their birds are cut off from the rest. Iraq, Yemen, Oman, Turkey, Armenia, Iran, Kazakhstan and India are not filled: each is an end of the range and joins no filled land. England and north-western Europe are not filled: birds reached them in one irruption. The book’s North-western Africa, Nubia, Arabia and Mediterraneo-Persic Subregion are not drawn: the map has no area of those names. Palestine and Scinde are not drawn: the book gives them as how far the range reaches.",
+   "key_sha256": "f93b60618d14f4f72b6d3ffdd28c0793a3a5cc3fa47ef59b6b5bf66fe5e09403",
+   "note": "Most of the note matches its grounds: Mauritania, Mali and Chad are 'as far south as', Palestine and Scinde are limits (T2), England is 'one irruption', and Spain's main part is drawn under T7. But it says Sudan, Ethiopia and Djibouti are unfilled because 'their birds are cut off', while the sentence names them as places of 'isolated populations' where it breeds, and no ruling makes isolation a reason to leave a land out. Iran is likewise the base of the range ('ranges from Iran'), not plainly an end, and 'joins no filled land' is a reason no ruling gives.",
+   "rests_on": [
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Bucanetes githagineus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "carry5-2",
+   "verdict": "true",
+   "line": "Filled from a book of 1850–83: the Canary Islands and Egypt. Filled for sentences of Wikipedia’s: five lands of North Africa, and Spain’s main part, though its sentence names only the south. Mauritania, Mali and Chad are not filled: the sentence gives them only as how far south the range reaches. Sudan, Ethiopia and Djibouti, where the same sentence has populations that live apart from the rest, are not filled. Beyond Egypt, the lands that two more sentences name for the Middle East and central Asia are not filled either: Iraq, Yemen, Oman, Turkey, Armenia, Iran, Kazakhstan and India. England and north-western Europe are not filled: birds reached them in one irruption. The book’s North-western Africa, Nubia, Arabia and Mediterraneo-Persic Subregion are not drawn: the map has no area of those names. Palestine and Scinde are not drawn: the book gives them as how far the range reaches.",
+   "key_sha256": "da00b1a2c7c2937c0cb8d81b3ad5b9ec3f52e542de8dcb1a40db35aa81cf8aae",
+   "note": "Each claim matches the map's own description: Lives for the Canary Islands and Egypt from Gould 1850–83; Breeds for Morocco, Algeria, Tunisia, Libya, Western Sahara and Spain (main part, per T7); the book's names listed as not drawn. The reasons also hold: 'as far south […]', 'extending to Palestine and eastwards as far as Scinde' (T2), and the 2005 irruption 'reaching as far […]'. Leaving out Sudan, Ethiopia, Djibouti and the Middle East and Asian lands is stated plainly and is no fault of the line (T1).",
+   "rests_on": [
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
   }
  ]
 }

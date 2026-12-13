@@ -1,0 +1,475 @@
+{
+ "bird": "Cyanopica cooki",
+ "slug": "iberian-magpie",
+ "name": "Iberian Magpie",
+ "sources": {
+  "wikipedia": "Iberian_magpie",
+  "wikidata": "Q12256020"
+ },
+ "why": [
+  "The lead is the colour: every other name the article lists for the bird speaks of its azure wings, and the description is at its plainest there. The body is set against its long tail on one ruler.",
+  "The article is short, so each part holds what one or two sentences carry. The far-off relatives in eastern Asia stand as the one fun fact; the map shows the two lands a sentence names for the bird."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The azure wings",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its wings are azure blue, and so are the feathers of its long tail.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The top of its head is glossy black and its throat is white.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "On the back and on the underparts the colour is a light grey-fawn.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is a member of the crow family.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "31–35",
+        "unit": "cm",
+        "as": "31–35 cm",
+        "on": [
+         "wp:lead/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Its tail",
+       "stat": {
+        "id": "tail",
+        "fig": "16–20",
+        "unit": "cm",
+        "as": "16–20 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "tail",
+        "label": "Its tail",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "In shape it is much like the Eurasian magpie, but slimmer, and its legs and bill are smaller for its size.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is forest of several kinds: broadleaf woods and conifer woods, mainly of pine.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "For its eastern populations, gardens and parks belong to that home too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/acorn",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p1/s3",
+        "from": "acorns"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour_and_ecology/p1/s3",
+        "from": "berries"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mainly it eats acorns, which are the seeds of oaks, and pine nuts.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It adds a great deal of other food: berries and soft fruits, invertebrates and the larvae of these.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "In parks and towns it also takes scraps that people provide.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Behaviour_and_ecology/p2/s1",
+        "from": "mean clutch size is 6.2 eggs"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The 6.2 eggs are a mean: the article gives the mean size of a clutch.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It usually nests in colonies that are loose and open, with one nest to a tree.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Yet of all the tries at nesting only 32% succeed. On average 5.1 young fledge.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Often they look for food together: as one family group, or as several groups in a flock that holds up to 70 birds.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Groups are at their largest once the breeding season is over, and all through the winter months.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "Portugal and Spain are each filled whole, as their main parts, though the sentence gives the bird only the southwest and the centre of the peninsula.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is the Iberian Peninsula: the southwest and the centre of it, in Portugal and Spain.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Now and then it can be seen in south-western France as well.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Even north-western Italy has a recent report of it.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a sentence of Wikipedia’s that names Portugal and Spain. Each is filled whole, as its main part, though the sentence gives the bird only the southwest and the centre of the peninsula. France and Italy are left plain: the bird is only sometimes seen in the one and newly reported from the other.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-PRX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Portugal"
+     }
+    },
+    {
+     "area": "su-ESX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Spain"
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The azure-winged magpie of eastern Asia lives 9,000 km from this bird, and yet the two were once counted as a single species.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A study of their genes has suggested that the two are separate species.",
+      "on": [
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its formal description dates from 1850: Charles Lucien Bonaparte, a French naturalist, wrote it from a specimen that Samuel Edward Cook had collected in Spain.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Bonaparte made up the scientific name Cyanopica cooki. Its second word honours Cook, the collector.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The new name took the place of an older one, Pica cyanea, which was already taken.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Among its other common names are three that set one word before azure-winged magpie: Iberian, Cook’s or Spanish.",
+      "on": [
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Science counts it as one kind, with no subspecies.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In 1923 Harry Forbes Witherby narrowed the place the species is named from to Madrid.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a point of naming for specialists; nothing a child would repeat"
+  },
+  {
+   "say": "The share of nesting tries that succeed (32%) and the young fledged (5.1) as figures with bars.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ],
+   "why": "the short article leaves room for very few of Wikipedia’s own words; the two numbers are told in a line instead"
+  },
+  {
+   "say": "The 9,000 km between this bird and its relatives as a figure.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "told in the fun fact’s line; a figure would spend words of Wikipedia’s that the length and the tail need, and it would show as Wikipedia’s own the words of a sentence whose footnote is a printed handbook that this site links and never copies"
+  },
+  {
+   "say": "The largest flock (up to 70 birds) as a figure.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ],
+   "why": "told in a line of Behaviour; the clutch needs the article’s own words, and the short article leaves no room for both"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Iberian magpie”, the revision of 2 August 2026: nothing in it gives one. Wikidata, item Q12256020, revision 2534007972: no weight."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Iberian magpie”, the revision of 2 August 2026: nothing in it gives one. Wikidata, item Q12256020, revision 2534007972: no wingspan."
+  },
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Iberian magpie”, the revision of 2 August 2026: no sentence speaks of a threat or of a count of the birds. Wikidata, item Q12256020, revision 2534007972: the status alone."
+  }
+ ],
+ "doubts": [
+  "The clutch: the article gives a mean of 6.2 eggs. Under “Eggs in a clutch” the page shows the article’s own words, so that the word mean stands with the number; a bare figure there was doubted by a second reader for dropping it. Wikidata has a litter size of 6 and 15 days on the eggs, each with a source that this site links and never copies: neither is shown.",
+  "The nesting sentence puts the word “same” before the mean clutch size and nothing before it says the same as what. The page gives the number as the mean and no more.",
+  "The 5.1 young fledged: the sentence does not say whether the average is taken over all nesting tries or over those that succeed. The line says only “on average”.",
+  "The habitat sentence speaks of “the eastern populations” and the article does not say which those are. The page repeats the words and explains nothing.",
+  "The map: Portugal and Spain are filled as their main parts, by the clause “part”, for the one sentence that names them; it gives the bird the southwest and the centre of the peninsula only, a part the map’s set cannot draw. The peninsula itself is no area of the set.",
+  "France is not filled: the sentence has the bird there only as one that “can sometimes be spotted”, and in the south-west alone. Whether such words make the bird rare there (filled) or a straggler (plain) is a case for a decision; the page leaves the land plain and says so under the map.",
+  "Italy is not filled: the sentence says only that the bird’s presence “has been reported” in the north-west.",
+  "The game card prints a wingspan of 39 cm and two habitats. A page shows only the card’s nest, so neither is shown; the notes say that the article and the item give no wingspan.",
+  "Two sentences carry a footnote to a printed handbook of the world’s birds, the forerunner of a site that this page links and never copies (Wikidata’s two figures name the same work): the sentence on the 9,000 km to the relatives in Asia and the one on the other common names. The page shows no words of either as Wikipedia’s own, no figure and no block; each is told in a line of this site’s words. The sentences whose words the page does show (the length, the tail, the clutch, two foods, the two lands) carry no such footnote."
+ ],
+ "status_read": []
+}

@@ -1,0 +1,486 @@
+{
+ "bird": "Tragopan temminckii",
+ "slug": "crimson-bellied-tragopan",
+ "name": "Crimson-Bellied Tragopan",
+ "sources": {
+  "wikipedia": "Temminck%27s_tragopan",
+  "wikidata": "Q827262"
+ },
+ "why": [
+  "The lead is the male’s horns and blue wattle: the article’s fullest sentence is on them, and the old book’s best passages are on the wattle and on the display, which stands under Behaviour.",
+  "The article has ten sentences, so the page is thin: the Range carries what there is of the habitat (mountains), Nesting holds only that the birds bred in menageries, and the map is the book’s China with one place from the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Horns and a blue wattle",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male shows off with horns, bare blue skin on his face and a dark blue lappet that he can blow up.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An old book on the birds of Asia describes his wattles: rich blue, with a row of short scarlet bands in the middle of each side; underneath are a few black feathers that stick out past the edge like a fringe.",
+      "on": [
+       "size2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The horns, the book says, hang down, are shaped like tubes, and are green and blue.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How long",
+        "stat": {
+         "id": "len",
+         "fig": "64",
+         "unit": "cm",
+         "as": "approximately 64 cm",
+         "on": [
+          "wp:lead/p1/s1"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A male is stocky. His feathers are red and orange with white spots; his bill is black and his legs are pink.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An old book on the birds of Asia gives the male a forehead, sides of the head and nape of deep black, a neck and breast of rich chestnut-red, and a bill and feet the colour of horn.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The female is brown with white spots, and the skin round her eye is blue.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The old book calls her mottled all over with brown, black and buff, with a few white marks on the back and grey ones on the breast.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "It looks like the satyr tragopan, but its upper body is red all over and it has an orange collar.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p2/s2",
+        "from": "berries"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food is mainly grass, berries and plants.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nst1",
+      "say": "In 1868, an old book on the birds of Asia says, living birds were not only kept in menageries but were breeding there.",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "nst1b",
+      "say": "That let bird students study how the birds act in spring, the book says; they found their ways curious and interesting.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "The display",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In the display, an old book on the birds of Asia says, the huge wattle of blue and red drops down all at once, the horns swell, and the feathers of the crown are lowered and spread sideways over the eyes.",
+      "on": [
+       "habits2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "The writer of the account had watched this too, and tells of the pleasure and delight it gave.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The wattle shoots out and draws back in an instant. The book reports what two keepers at the Zoological Society’s Gardens said of it: one, “like a flash of lightning”; the other, “like brilliant fireworks”.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "with": [
+    "habitat"
+   ],
+   "map": {
+    "fills": [
+     {
+      "area": "CHN",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habits1",
+       "from": "a native of China",
+       "to": "a native of China"
+      }
+     },
+     {
+      "area": "CN-YN",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "procured from the province of Yunnan",
+       "to": "procured from the province of Yunnan"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habits1",
+       "from": "probably the hills",
+       "to": "the great Himalayas"
+      },
+      "why": "a guess of the book’s, and of hills, which are no land of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "bordering on Thibet",
+       "to": "bordering on Thibet"
+      },
+      "why": "named as the neighbour of Yunnan, not as a place of the bird"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "living examples in the celebrated menagerie",
+       "to": "at Macao"
+      },
+      "why": "birds kept in a menagerie there, not birds living wild"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "size1",
+       "from": "the C. melanocephalus in the north-western provinces",
+       "to": "Nepaul, Bootan, and Sikhim"
+      },
+      "why": "lands the book names for two other birds of the genus, not for this one"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book calls the bird a native of China, so the whole land is filled; its guess at the hills that carry on from the Himalayas is not drawn. Yunnan, the province from which some living birds had come, is filled as a place of its own. Macao, where birds were kept in a menagerie, is not drawn; Tibet is named only as Yunnan’s neighbour, so those words fill nothing by themselves.",
+    "on": [
+     "habits1",
+     "range2",
+     "range1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in mountains: in central China, in the far north-east of India, in the far north of Myanmar and on to the north-west of Tonkin, in Vietnam.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An old book on the birds of Asia knew very little of where it lives: only that it was a bird of China, probably of the hills that carry on from the great Himalayas.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The book thought all four known birds of the genus most likely dwell on the southern slopes of those ranges, high up; yet it calls this bird’s own home unknown.",
+      "on": [
+       "size1",
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The living birds that a Mr. Bennett saw had been got from the province of Yunnan, which borders on Tibet, the book says.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from an old book on the birds of Asia: China, which the book names whole, and Yunnan, the province some living birds had come from. The north-east of India is marked for a sentence of Wikipedia’s, which names its far part. Myanmar and Vietnam are left plain: that sentence, on which the first line below rests, names only the far north of Myanmar and the north-west of Tonkin, small parts that the map cannot draw by themselves. It also speaks of central China, not of the whole land.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "IN-region-northeast",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p3/s1",
+      "from": "northeast India"
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is widespread, and common all through the large area where it lives.",
+      "on": [
+       "wp:lead/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "As estimated for 2024, the whole world holds between 67,000 and 340,000 grown birds.",
+      "on": [
+       "wp:lead/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "For many years this bird was one of the strange things shown in rice-paper drawings sent to Europe, and it was supposed to be entirely made up, an old book on the birds of Asia says.",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Then a Mr. Reeves noticed living birds in a menagerie at Macao. He did not rest until he had sent specimens to the national collection.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is also called Temminck’s tragopan. That name and its scientific name remember Coenraad Jacob Temminck, a Dutch naturalist.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p5/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Among pheasants it is of middle size; its genus is Tragopan.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An old book on the birds of Asia has it as Ceriornis temminckii, Temminck’s Horned Pheasant.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Europe owed its first knowledge of the bird to Mr. Reeves, after whom another pheasant is named.",
+   "on": [
+    "name4"
+   ],
+   "why": "the fun fact tells how he sent specimens; the other pheasant’s name would need a line on another bird"
+  },
+  {
+   "say": "The book thought it probably the most eastern bird of its genus.",
+   "on": [
+    "habits1"
+   ],
+   "why": "a guess of the book’s about the whole genus, and the book itself says it knew very little of where the bird lives"
+  },
+  {
+   "say": "On the male’s upper side each feather is mottled with black and white, with a nearly round white spot in a black ring at its tip.",
+   "on": [
+    "size2"
+   ],
+   "why": "feather detail; the page already says he is spotted with white, and the part has its four tiles"
+  },
+  {
+   "say": "Wikidata gives a litter size of 3.9.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a count with a fraction is by its look a mean, and the item does not say so; not shown"
+  },
+  {
+   "say": "Wikidata names the Eaglenest Wildlife Sanctuary as the one place the bird is found in.",
+   "on": [
+    "wd:P183"
+   ],
+   "why": "the article puts the bird in four countries, so the statement cannot be right as it stands; its only reference is a web address of a site of the Cornell Lab’s, which this site links and never copies"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Temminck's tragopan”, the revision of 28 November 2026: no sentence gives one. Wikidata, item Q827262: no wingspan. The Birds of Asia, vol. 7, the account of this bird: no measure of the wings among the passages read."
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "a whole number of eggs in a clutch.",
+   "looked": "Wikipedia, “Temminck's tragopan”, the revision of 28 November 2026: no sentence speaks of eggs. Wikidata, item Q827262: a “litter size” of 3.9, a number with a fraction, which is by its look a mean and is not shown as a count. The Birds of Asia, vol. 7, the account of this bird: it says the birds were breeding in menageries and gives no number of eggs."
+  }
+ ],
+ "doubts": [
+  "The bill and the legs: the article says the male’s bill is black and his legs pink, the old book a bill and feet the colour of horn. The page shows the article’s line and sets the book’s right under it.",
+  "The wattle: the article speaks of a dark blue lappet that can be blown up, the book of wattles of rich blue with scarlet bands and of one great wattle of blue and red. The page takes them for the same thing and gives each source its own line; neither source says so in words.",
+  "The year: the book’s volume came out between 1850 and 1883; the account dates itself 1868 in one passage, and the page gives that year only in the lines that rest on that passage.",
+  "The map, China: the book says the bird is a native of China and guesses at the hills that carry on from the Himalayas; the article speaks of central China, a part for which the map’s set has no area. China is filled whole from the book’s words (the whole land, not the main part that the set also has), and the line under the map says that the article means the centre.",
+  "The map, Yunnan: the book names the province only as where some living birds had been got. It is filled as a place of its own inside China and does not narrow the fill of China.",
+  "The map, India: the article names the far north-east of India. The set has an area for the north-east of India; that area is filled, as a part, and the rest of India is left plain.",
+  "The map, Myanmar and Vietnam: the article names only the far north of Myanmar and, as the end of the range, the north-west of Tonkin in Vietnam. Both are small parts for which the set has no area; the two lands are left plain and the line under the map says so. Whether so small a part should fill its land whole is a case for a decision.",
+  "Macao (birds in a menagerie) and Tibet (named as the neighbour of Yunnan) are areas of the map’s set and are not drawn; neither is named as a place where the bird lives wild.",
+  "Wikidata’s masses (male and female) and its incubation of 27 days name the Handbook of the Birds of the World as their source, a work this site links and never copies: not shown. So the page has no weight, and no note says that none was found.",
+  "Wikidata’s litter size of 3.9 has a fraction and is not shown; Nesting therefore carries the note that no whole number of eggs was found.",
+  "Wikidata’s statement that the bird is found only in the Eaglenest Wildlife Sanctuary does not agree with the article’s range and is not shown.",
+  "The page’s name is the card’s, Crimson-Bellied Tragopan; the article’s title is another English name of the bird, and the page gives it under Its names."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p4/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

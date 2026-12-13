@@ -1,8 +1,8 @@
 # Recorded sightings: what a map rests on, and what it may say
 
-The part "The bird" of a bird's page rests on four kinds of source: old books, Wikipedia, Wikidata and the
-game card (`scripts/bird-side/RULES-SECTIONS.md`, section 2). The map of recorded sightings rests on a
-**fifth: counts of records that GBIF gives out as a download.** These are its rules. Where a rule is held
+The part "The bird" of a bird's page rests on five kinds of source: old books, Wikipedia, Wikidata, the
+game card and a row of an open data set (`scripts/bird-side/RULES-SECTIONS.md`, section 2). The map of
+recorded sightings rests on a **sixth: counts of records that GBIF gives out as a download.** These are its rules. Where a rule is held
 by code the line says by which: **I** the way in refuses the run (`sightings_take_in.py`), **C** the check
 is red (`sightings_check.py`, which `npm run test:data` runs), **T** a test of the tool or of the site.
 
@@ -45,6 +45,11 @@ picture, and every sentence under the map. A record without the SHA-256, the DOI
 of its first file or of a further one, is not taken in, and neither is one that does not say which keys and
 which names its lines came under, or that says another thing of a name's region than the table of names.
 (I, C)
+
+**A record names a download by its DOI and a file of counts by its SHA-256, and by nothing else.** The key
+GBIF gives a download and the names of its two files are in the run's own report, which stays with whoever
+made the run, and in no record, no served file and not in `taken-in.json`. (T) A record that has a field
+beside the ones named here is not taken in. (I, C)
 
 The numbers of `keys.tsv` are not in the record: they are Wikidata's statements, and a download's keys are
 not those numbers.
@@ -106,10 +111,18 @@ the check names a made-up piece planted in the data (C), and a build that holds 
   lines are counted apart under the card it is proposed for, and no map is drawn from them. (T)
 - **So is a card's own name that the repository's review of the species says is another bird's today, or
   a part of the card's bird**, where GBIF's list holds another name of the split: the row quotes the
-  review's words, and the card has no map until a person has said yes. (T)
+  review's words, and no square is drawn from the name's lines until a person has said yes, or until the
+  name is settled by the card's printed name against the checklist (below). Such a card has a map only from
+  another name of its bird that a person confirmed, and then from that name's lines alone. (T)
 - **So is a name of an old book that Wikispecies alone ties to the card's bird.** Every name of an old
   book says where it is printed (the Internet Archive's item, the leaf and the words read there) and every
   step of its tie with its place; a source without the leaf and its words is refused. (T)
+- **A card that prints a species as it was before a split has every species of that split as its bird.**
+  Where such a name was settled by the card's printed name against the checklist, the lines under the
+  card's own name are the card's: whole where they lie on the lands of the card's bird, and for one region
+  alone where the name also holds squares elsewhere. The row keeps the review's words and says how the name
+  was settled, and that a language model chose and no person held the choice. What GBIF files under another
+  name of the split is the card's bird too, and is drawn only once a request has asked for that name. (T)
 - **The lines of a whole species are not the lines of a card that is one race of it.** They are counted
   apart, and such a card has no map. (T)
 - **A name can be the card's in one region alone.** The region is boxes in whole and half degrees, every
@@ -117,5 +130,22 @@ the check names a made-up piece planted in the data (C), and a build that holds 
   and to the coast of the map base. A square of the name outside the region is counted apart and is never
   drawn or added to the card's numbers. An island so close to the coast that it lies in a square of the
   coast's own box is in; no edge lies on the border of a state, and nothing of a region is drawn. (T)
+- **A card's own name can be such a name.** Its row then says why, in a second ground of its source: a
+  card's own name is the card's bird everywhere unless something that was read says otherwise, and a table
+  whose row names a region for a card's own name without that ground is refused. (T)
+- **A card's own name under which a look at the maps found another card's bird is joined for the region of
+  the card's own bird alone**, once the name itself is settled by the card's printed name against the
+  checklist. The row says which look, whose bird the other is and how the name was settled, and that a
+  language model chose and no person held the choice. The other card's map is drawn from the lines of its
+  own name alone. (T)
+- **A card's own name that holds two groups of the checklist, of which the card's bird is one, is joined
+  for the lands of the card's group alone.** The row says which groups, by the checklist's code, category
+  and names, why the card's bird is the one, and who chose. Over land the edge between the two lies in a gap
+  of the name's own squares, and the edge's reason says how wide the gap is. (T)
+- **No box of a region lies across the meridian of 180 degrees.** A region that reaches over it has a box
+  on each side; a record at 180 degrees exactly is counted with the square that begins at 180 west. (T)
+- **Inside a region every line of the name is drawn, whatever bird it was**, and outside it none is: a
+  region parts two birds by where their records lie, and says nothing of a single record. (the guide, "What
+  the rule does not stop")
 - **What is counted apart is said**: the report names the card, the name, the lines and the records of
   every such group, and why. Nothing of a file is dropped unsaid.

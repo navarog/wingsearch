@@ -1,24 +1,26 @@
 import { test as base, expect, Page, Request } from '@playwright/test'
 import { lateContexts } from './late-page'
 import { ownServerAnswered, watchOwnServer } from './own-server'
+import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 
-// Every site ships a Google Analytics tag with the real property id, and a local build would
-// send real hits. Every context blocks these hosts, and every test fails if a request to one
-// of them got through.
+// The site used Google Analytics until December 2026, and asks none of its hosts for anything
+// now. Every context refuses these hosts like any other, and a test in which the page so much as
+// tried one fails, with a message of its own that names the request. This is the one place of the
+// browser tests that names a host of Google's.
 //
-// The count without cookies (src/app/count.service.ts) is not on this list, and is no exception to
-// the guard below either: the site sends it under its published name alone, so a build served
-// here never asks the counter for anything, and a test in which it did would fail as for any
-// other host. The tests of the count show the build under that name and answer the counter with
-// a stand-in (count-stand-in.ts, count.spec.ts).
-export const ANALYTICS = /google-analytics\.com|googletagmanager\.com|analytics\.google\.com/
+// The count without cookies (src/app/count.service.ts) is no exception to the guard below either:
+// the site sends it under its published name alone, so a build served here never asks the counter
+// for anything, and a test in which it did would fail as for any other host. The tests of the
+// count show the build under that name and answer the counter with a stand-in (count-stand-in.ts,
+// count.spec.ts).
+export const GOOGLE = /google-analytics\.com|googletagmanager\.com|analytics\.google\.com|doubleclick\.net/
+/** What a test says of a request to one of those hosts. */
+export const NO_GOOGLE = 'requests to a host of Google Analytics: the site does not use it, and no page may ask it for anything'
 
 /** Every host of the counter's: the tests' stand-ins for it, the real ones, and the host its own script is served from. */
 export const COUNTER = /^https?:\/\/(?:[a-z0-9-]+\.)*(?:count\.invalid|goatcounter\.com|zgo\.at)(?::\d+)?(?:\/|$)/
 
 export interface SiteGuard {
-  /** Requests to the analytics hosts that the browser attempted and the block stopped. */
-  blockedAnalytics: string[]
   /** Every request the browser attempted, to any host, in the order it was made. */
   requests: string[]
   /**
@@ -39,15 +41,15 @@ const fetched = (url: string) => /^(https?|wss?):/.test(url)
 /**
  * `page` here is the stock page plus a guard that fails the test, after it has run, on any of:
  * an uncaught exception; a console error from the site's own code; a request for one of the
- * site's own files that failed or came back 4xx/5xx; a request to an analytics host that
- * was not blocked; a request to any other host at all. Before it looks at what went wrong in the page it
+ * site's own files that failed or came back 4xx/5xx; a request to a host of Google Analytics;
+ * a request to any other host at all. Before it looks at what went wrong in the page it
  * fails on a file that the tests' own server did not answer for when a handler of the test asked it
  * (own-server.ts): that is no fault of the site's, and what went wrong in the page may have come of it.
  *
- * The site serves everything it shows, its fonts included. The requests that may leave it are
- * the analytics tag's after a visitor accepts, and, from the published site alone, the count
- * without cookies. Every request to another host is refused here: nothing a test does reaches
- * Google Fonts, the counter or any other server, and a page that asks one fails its test.
+ * The site serves everything it shows, its fonts included. The one request that may leave it is
+ * the count without cookies, from the published site alone. Every request to another host is
+ * refused here: nothing a test does reaches Google, the counter or any other server, and a page
+ * that asks one fails its test.
  */
 export const test = base.extend<{ guard: SiteGuard }>({
   // A run with E2E_LATE_MS set makes every page late, to find a test that reads the page once straight
@@ -61,10 +63,11 @@ export const test = base.extend<{ guard: SiteGuard }>({
     const origin = new URL(baseURL).origin
     const own = (url: string) => url.startsWith(origin)
     const problems: string[] = []
-    const guard: SiteGuard = { blockedAnalytics: [], requests: [], mayFail: [], maySay: [] }
+    const guard: SiteGuard = { requests: [], mayFail: [], maySay: [] }
     const expected = (url: string) => guard.mayFail.some(pattern => pattern.test(url))
     const leaked: string[] = []
     const otherHosts: string[] = []
+    const toGoogle: string[] = []
 
     // From here to the look at the test's end, a file the tests' own server does not answer for fails this test.
     watchOwnServer(testInfo)
@@ -73,14 +76,13 @@ export const test = base.extend<{ guard: SiteGuard }>({
       const url = request.url()
       if (!fetched(url)) return
       guard.requests.push(url)
-      if (!own(url) && !ANALYTICS.test(url)) otherHosts.push(url)
+      if (!own(url)) (GOOGLE.test(url) ? toGoogle : otherHosts).push(url)
     })
     context.on('requestfailed', (request: Request) => {
       const url = request.url()
-      if (ANALYTICS.test(url)) guard.blockedAnalytics.push(url)
       // ERR_ABORTED is the browser cancelling a load it no longer needs (an image whose card
       // a new search removed), not the server failing it.
-      else if (own(url) && request.failure()?.errorText !== 'net::ERR_ABORTED' && !expected(url))
+      if (own(url) && request.failure()?.errorText !== 'net::ERR_ABORTED' && !expected(url))
         problems.push(`request failed: ${url} (${request.failure()?.errorText})`)
     })
     context.on('requestfinished', (request: Request) => {
@@ -109,7 +111,8 @@ export const test = base.extend<{ guard: SiteGuard }>({
     await use(guard)
 
     expect(leaked, 'requests to another host that were not blocked').toEqual([])
-    expect(otherHosts, 'requests to a host that is neither the site nor Google Analytics (the counter\'s host among them)').toEqual([])
+    expect(toGoogle, NO_GOOGLE).toEqual([])
+    expect(otherHosts, 'requests to a host that is not the site (the counter\'s host among them)').toEqual([])
     ownServerAnswered(testInfo)
     expect(problems, 'errors while the page was open').toEqual([])
   }, { auto: true }],
@@ -140,22 +143,59 @@ export const drawsCard = (page: Page, id: number | string) =>
     .toHaveAttribute('style', new RegExp(`/${id}\\.webp`))
 
 /**
- * The search box in the panel header: the text box of the header's form field, whatever language
- * names it (the language picker's own search field is in that header too, and is in no form field).
+ * The parts of a card's page, as a selector for inside its `.sheet`: the head, the two containers,
+ * and what each container holds, down to the parts of the column beside the card.
  */
-export const searchBox = (page: Page) => page.locator('mat-expansion-panel-header mat-form-field').getByRole('textbox')
+export const PARTS_OF_A_PAGE = ':scope > *, :scope > .box > *, :scope > .box > .cols > *, :scope > .box > .cols > .rest > *'
+
+/**
+ * The Tab key from where a card's page has the keyboard when it opens, its dialog, to "Back" in its
+ * bar: the first stop in a window narrower than 860px, and in a wider one the second, after the
+ * bar's link to the list.
+ */
+export async function tabToBack(page: Page) {
+  const bar = page.locator('.card-page app-card-page-bar')
+  await page.keyboard.press('Tab')
+  if (page.viewportSize().width >= 860) {
+    await expect(bar.getByRole('link', { name: 'Wingsearch: all cards', exact: true })).toBeFocused()
+    await page.keyboard.press('Tab')
+  }
+  await expect(bar.getByRole('button', { name: 'Back', exact: true })).toBeFocused()
+}
+
+/**
+ * The search box of the search row: the text box of the row's own field, by its place, whatever language
+ * names it (the language picker's own search field is in the page too, among the filters).
+ */
+export const searchBox = (page: Page) => page.locator('app-search .perch').getByRole('textbox')
 
 /** Card tiles in the result grid (birds, hummingbirds, bonus cards; not rulings). */
 export const tiles = (page: Page) => page.locator('.card-grid .card-tile')
+
+/**
+ * How many cards the list's first page holds in the page's window, as the page opens: eighteen,
+ * made up to whole rows of the list, which is twenty where four or five cards stand in a row. That
+ * is a window 660 to 989px wide, and a window in which the filters stand open beside the list when
+ * the page opens (from FILTERS_BESIDE on), where the list has four cards across, and five from
+ * 1400px. A list of six across, which a wide window's is once the filters are hidden, holds
+ * eighteen, as a list of one, two or three across does.
+ */
+export const firstPage = (page: Page, filters: 'as the page opens' | 'hidden' = 'as the page opens') => {
+  const { width } = page.viewportSize()
+  return (width >= 660 && width < 990) || (filters !== 'hidden' && width >= FILTERS_BESIDE) ? 20 : 18
+}
 
 /** A bird tile by the name printed on it. */
 export const birdTile = (page: Page, name: string) =>
   tiles(page).filter({ has: page.locator('app-bird-card .title', { hasText: new RegExp(`^\\s*${name}\\s*$`) }) })
 
-/** The "N birds" figure in the stats bar, which is the size of the whole result, not of the page. */
-// textContent, not innerText: on a phone the stats bar sits inside the collapsed filter panel.
-export const birdCount = async (page: Page) =>
-  Number((await page.locator('.stats-entry', { has: page.getByAltText('birds', { exact: true }) }).textContent()).trim())
+/** One of the six tiles of the filters that carry a count of the list: a kind of card or a habitat, by the word under its picture. */
+export const countTile = (page: Page, word: string) =>
+  page.locator('app-search .filters-form button.tile.stats-entry', { has: page.locator('.tile-name', { hasText: new RegExp(`^${word}$`) }) })
+
+/** The "N birds" figure on the tile of the birds, which is the size of the whole result, not of the page. */
+// textContent, not innerText: the tiles stand in the filters, which are not drawn while they are closed.
+export const birdCount = async (page: Page) => Number((await countTile(page, 'birds').locator('.tile-n').textContent()).trim())
 
 /**
  * What a press on each control among `selector` would hit instead of it: tried at the middle of the
@@ -182,31 +222,50 @@ export const pressesMissed = (page: Page, selector: string): Promise<{ tried: nu
     return { tried, missed }
   }, selector)
 
-/** Opens the filter panel. Its header holds the search box, so this goes through the keyboard. */
+/**
+ * The button of the row under the search row that shows and hides the filters. It says "Filters"
+ * while they are hidden and "Hide filters" while they show, and `aria-expanded` either way.
+ */
+export const filtersButton = (page: Page) => page.locator('app-search .found .filters-toggle')
+
+/** The filters: the region that holds the form. In the page while it is closed too, and not drawn then. */
+export const filtersFrame = (page: Page) => page.locator('app-search aside.filters')
+
+/** Whether the filters are open, by what their button says. */
+export const filtersOpen = async (page: Page) => (await filtersButton(page).getAttribute('aria-expanded')) === 'true'
+
+// The page draws what a press changed in its next pass, and brings the page to the row after it
+// where the filters take the list's place: two frames, which that pass comes before.
+const drawn = (page: Page) => page.evaluate(() => new Promise<void>(done => requestAnimationFrame(() => requestAnimationFrame(() => done()))))
+
+/**
+ * Opens the filters where they are closed. In a window from 1080px wide they stand beside the list
+ * and are open when the page opens. In a narrower one they are closed then, and open they stand in
+ * the list's place: the list is not drawn until `closeFilters`.
+ */
 export async function openFilters(page: Page) {
-  const header = page.locator('mat-expansion-panel-header')
-  if ((await header.getAttribute('aria-expanded')) !== 'true') {
-    await header.focus()
-    await header.press('Enter')
-  }
-  await expect(header).toHaveAttribute('aria-expanded', 'true')
-  // aria-expanded flips at once, but the body then grows (a 225ms grid-template-rows transition)
-  // and turns visible (190ms). A click in that window can land on a control that is still
-  // moving and be lost -- the language select did that about once in 120 runs on a phone.
-  await expect.poll(() => page.locator('.mat-expansion-panel-content-wrapper, .mat-expansion-panel-content')
-    .evaluateAll(els => els.reduce((n, el) => n + el.getAnimations().length, 0))).toBe(0)
+  const button = filtersButton(page)
+  if (!(await filtersOpen(page))) await button.press('Enter')
+  await expect(button).toHaveAttribute('aria-expanded', 'true')
+  await expect(filtersFrame(page)).toBeVisible()
+  await drawn(page)
 }
 
-/** Closes the filter panel, the way `openFilters` opens it. */
+/**
+ * Brings the list back into sight: where the open filters stand in the list's place, which is in a
+ * window narrower than 1080px, they are closed. Beside the list they stay as they are.
+ */
+export async function showList(page: Page) {
+  if ((page.viewportSize()?.width ?? 0) < FILTERS_BESIDE && await filtersOpen(page)) await closeFilters(page)
+}
+
+/** Closes the filters, the way `openFilters` opens them. */
 export async function closeFilters(page: Page) {
-  const header = page.locator('mat-expansion-panel-header')
-  if ((await header.getAttribute('aria-expanded')) === 'true') {
-    await header.focus()
-    await header.press('Enter')
-  }
-  await expect(header).toHaveAttribute('aria-expanded', 'false')
-  await expect.poll(() => page.locator('.mat-expansion-panel-content-wrapper, .mat-expansion-panel-content')
-    .evaluateAll(els => els.reduce((n, el) => n + el.getAnimations().length, 0))).toBe(0)
+  const button = filtersButton(page)
+  if (await filtersOpen(page)) await button.press('Enter')
+  await expect(button).toHaveAttribute('aria-expanded', 'false')
+  await expect(filtersFrame(page)).toBeHidden()
+  await drawn(page)
 }
 
 /**
@@ -231,7 +290,7 @@ export const languageRow = (page: Page, name: string) => page.locator('app-langu
  * as it was found.
  */
 export async function pickLanguage(page: Page, name: string) {
-  const closed = (await page.locator('mat-expansion-panel-header').getAttribute('aria-expanded')) !== 'true'
+  const closed = !(await filtersOpen(page))
   if (closed) await openFilters(page)
   await languageButton(page).click()
   await languageRow(page, name).click()

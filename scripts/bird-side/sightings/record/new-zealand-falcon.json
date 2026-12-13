@@ -1,0 +1,326 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "New Zealand Falcon",
+ "box": [
+  982.6,
+  79.1,
+  732.0,
+  529.8
+ ],
+ "by_step": [
+  0,
+  7,
+  11,
+  8,
+  0
+ ],
+ "card": 531,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   163,
+   21,
+   14
+  ],
+  [
+   164,
+   22,
+   191
+  ],
+  [
+   163,
+   23,
+   95
+  ],
+  [
+   165,
+   23,
+   2074
+  ],
+  [
+   167,
+   23,
+   262
+  ],
+  [
+   162,
+   24,
+   90
+  ],
+  [
+   164,
+   24,
+   2215
+  ],
+  [
+   166,
+   24,
+   776
+  ],
+  [
+   161,
+   25,
+   987
+  ],
+  [
+   163,
+   25,
+   7058
+  ],
+  [
+   165,
+   25,
+   2536
+  ],
+  [
+   160,
+   26,
+   763
+  ],
+  [
+   162,
+   26,
+   1382
+  ],
+  [
+   164,
+   26,
+   78
+  ],
+  [
+   157,
+   27,
+   203
+  ],
+  [
+   159,
+   27,
+   1944
+  ],
+  [
+   161,
+   27,
+   1460
+  ],
+  [
+   163,
+   27,
+   44
+  ],
+  [
+   156,
+   28,
+   665
+  ],
+  [
+   158,
+   28,
+   3080
+  ],
+  [
+   160,
+   28,
+   780
+  ],
+  [
+   155,
+   29,
+   40
+  ],
+  [
+   157,
+   29,
+   416
+  ],
+  [
+   159,
+   29,
+   923
+  ],
+  [
+   154,
+   32,
+   10
+  ],
+  [
+   156,
+   32,
+   165
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "sub-australia-and-new-zealand",
+ "hexagon_width": 20,
+ "hexagons": 26,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 0,
+ "keys": [
+  "3DTGH"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Falco novaeseelandiae"
+ ],
+ "records": 28251,
+ "records_beyond": 0,
+ "records_left_out": 0,
+ "scientific": "Falco novaeseelandiae",
+ "slug": "new-zealand-falcon",
+ "where": {
+  "countries": [
+   [
+    "New Zealand",
+    24797
+   ]
+  ],
+  "records": 28251,
+  "sea": 3454,
+  "states": [
+   [
+    "Wellington",
+    5902
+   ],
+   [
+    "Otago",
+    4021
+   ],
+   [
+    "Canterbury",
+    3280
+   ],
+   [
+    "Manawatu-Wanganui",
+    2308
+   ],
+   [
+    "Waikato",
+    2254
+   ],
+   [
+    "West Coast",
+    1511
+   ],
+   [
+    "Marlborough District",
+    1247
+   ],
+   [
+    "Tasman District",
+    1223
+   ],
+   [
+    "Southland",
+    1054
+   ],
+   [
+    "Taranaki",
+    918
+   ],
+   [
+    "Hawke's Bay",
+    746
+   ],
+   [
+    "Bay of Plenty",
+    213
+   ],
+   [
+    "Gisborne District",
+    97
+   ],
+   [
+    "Northland",
+    13
+   ],
+   [
+    "Auckland",
+    10
+   ]
+  ],
+  "states_of": "New Zealand"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 26 hexagons hold 28,251 records. Most records lie in New Zealand (88%). In New Zealand most lie in Wellington, Otago and Canterbury. 12% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. The picture shows: 109° E to 178° W, 8° S to 55° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 190 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. A hexagon is about 190 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in New Zealand (88%). In New Zealand most lie in Wellington, Otago and Canterbury. 12% lie at sea or on small islands the map does not name."
+ }
+}

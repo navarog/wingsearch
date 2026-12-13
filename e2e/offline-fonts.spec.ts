@@ -1,5 +1,5 @@
 import { Page } from '@playwright/test'
-import { test, expect, tiles } from './fixtures'
+import { test, expect, tiles, openFilters, showList, firstPage } from './fixtures'
 import { Face, GlyphsOnPage, data, facesOfTheBuild, glyphsOnPage, lettersWithMarks, toldOfGlyphs } from './mark-place'
 
 // With offline-pictures.spec.ts, the specs that let the service worker register
@@ -7,7 +7,7 @@ import { Face, GlyphsOnPage, data, facesOfTheBuild, glyphsOnPage, lettersWithMar
 // without a connection: the fonts the page needs must then be in the worker's cache, or the
 // page is drawn in system fonts with the icons' names spelt out. Two things put them there.
 //
-// The worker fetches the fonts of the first screen, and the one a card's dialog adds, by itself
+// The worker fetches the fonts of the first screen, and the two a card's page adds, by itself
 // with every version of the site (the `first-screen-fonts` group of ngsw-config.json). That is
 // what a visitor who already has the worker depends on: a new version arrives in the
 // background, the next visit runs it, and if that visit is offline the page has only what the
@@ -27,6 +27,9 @@ const fileName = (url: string) => url.split('/').pop()
 // A card's dialog sets its notes (the appendix entry, the rulings) in Jost italic, which the
 // list of cards does not use.
 const DIALOG_FONT = 'jost-latin-wght-italic.woff2'
+// And it names the bonus cards the bird fits in Pangolin, the face of a bonus card's name, which
+// nothing of the list as it opens is set in: the list's first cards are birds.
+const BONUS_FONT = 'pangolin-latin-400-normal.woff2'
 
 /** Font files in the service worker's caches, by file name. */
 const keptFonts = (page: Page) => page.evaluate(async () => {
@@ -60,6 +63,7 @@ test('the worker fetches the fonts of the first screen and of an opened card by 
   test.setTimeout(90_000)
   const group = await firstScreenFonts(page)
   expect(group).toContain(DIALOG_FONT)
+  expect(group).toContain(BONUS_FONT)
 
   // A document of the site that draws no text in a web font and does not start the app, so that
   // whatever ends up in the worker's cache was fetched by the worker, as it is when a new
@@ -79,13 +83,19 @@ test('the worker fetches the fonts of the first screen and of an opened card by 
     expect([...loaded].sort(), what).toEqual(fonts)
   }
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
-  await settled(group.filter(file => file !== DIALOG_FONT), 'the fonts the first screen of the home page loads')
-  // The one font more is for a card opened from the list, and the first card needs no other.
+  await expect(tiles(page)).toHaveCount(firstPage(page))
+  // The filters are a part of the list's page: open beside the list in a wide window, and closed
+  // in a narrower one, where they are not laid out until they are shown. A browser asks for a face
+  // when a text set in it is laid out. The group is the fonts of the list's page with its filters,
+  // so they are shown here, as a visitor shows them: they are set in the faces the list has.
+  await openFilters(page)
+  await settled(group.filter(file => file !== DIALOG_FONT && file !== BONUS_FONT), 'the fonts the first screen of the home page loads')
+  // The two fonts more are for a card opened from the list, and the first card needs no other.
+  // In a narrow window the shown filters stand in the list's place, so the list is shown again first.
+  await showList(page)
   await tiles(page).first().click()
   await expect(page.locator('.card-detail-panel .card-content > app-bird-card')).toBeVisible()
   await settled(group, 'the fonts the home page and a card opened from it load')
-  expect(guard.blockedAnalytics).toEqual([])
 })
 
 test('after one visit the service worker has kept every font the page loaded', async ({ page, context, guard, baseURL }) => {
@@ -96,12 +106,11 @@ test('after one visit the service worker has kept every font the page loaded', a
 
   // A visitor who reads the site in Polish, on a bonus card's page. Polish letters are in other
   // files than the English ones, which the worker does not fetch by itself, and the page has
-  // them before the worker exists. (The site reads the language once the cookie question has
-  // been answered, so this visitor has declined.)
+  // them before the worker exists.
   await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: 'pl', url: baseURL }])
   await page.goto('card/1000')
   await expect(page.locator('.card-detail-panel .card-content > app-bonus-card')).toBeVisible()
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await page.evaluate(() => document.fonts.ready)
   await page.waitForFunction(() => !!navigator.serviceWorker.controller, null, { timeout: 60_000 })
 
@@ -113,7 +122,6 @@ test('after one visit the service worker has kept every font the page loaded', a
   for (const family of ['jost-', 'open-sans-', 'pangolin-', 'material-icons', 'CardenioModern-', 'Yellowtail-']) {
     expect([...loaded].filter(file => file.startsWith(family)), `a ${family} file`).not.toEqual([])
   }
-  expect(guard.blockedAnalytics).toEqual([])
 })
 
 // ---- A letter whose file the worker does not have ----
@@ -224,5 +232,4 @@ test('without a connection, a letter whose file the worker did not fetch by itse
     expect(drawn.fonts.filter(font => !font.own).map(font => font.family), `${toldOfGlyphs(letter, drawn)}. A font of the device is ${known}`).not.toEqual([])
   }
   expect([...inVain], `font files the page asked for in vain: ${known}`).not.toEqual([])
-  expect(guard.blockedAnalytics).toEqual([])
 })

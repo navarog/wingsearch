@@ -1,5 +1,5 @@
 import { Page } from '@playwright/test'
-import { test, expect, tiles, searchBox, openFilters } from './fixtures'
+import { test, expect, tiles, searchBox, openFilters, showList, firstPage } from './fixtures'
 import { LISTED } from './languages-today'
 
 // Jost, the face of the site's running text, has the Russian alphabet but not the letters
@@ -30,8 +30,7 @@ async function settled(page: Page) {
 }
 
 async function inUkrainian(page: Page, baseURL: string, path: string) {
-  // The site reads the language cookie only once the banner has been answered, so this visitor
-  // has declined: nothing may leave the site for them at all.
+  // Nothing may leave the site for this visitor at all.
   await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: 'uk', url: baseURL }])
   const translation = page.waitForResponse(response => response.url().endsWith('assets/data/i18n/uk.json'))
   await page.goto(path)
@@ -119,7 +118,7 @@ const PLACES = [
       await inUkrainian(page, baseURL, 'card/1000')
       await expect(page.locator('.card-detail-panel .card-content > app-bonus-card')).toBeVisible()
       await expect(page.locator('.card-detail-panel .note')).toContainText('Європи')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
     },
   },
   {
@@ -139,10 +138,12 @@ const PLACES = [
       // The rulings list the birds they apply to by name, in Jost. Australian Ibis is «Ібіс
       // молуцький», and general rulings apply to it.
       await inUkrainian(page, baseURL, './')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await openFilters(page)
       await page.locator('.rulings-toggle').click()
       await searchBox(page).fill('ібіс')
+      // The list again: in a narrow window it is not drawn while the filters stand in its place.
+      await showList(page)
       await expect(page.locator('app-ruling-card').first()).toBeVisible()
       // A ruling names eight birds and keeps the rest behind a "+N" button.
       const more = page.locator('app-ruling-card .more')
@@ -203,7 +204,7 @@ const MASTERS = [100, 400, 900]
 
 test('the six letters are outlines of Jost: І і Ї ї are its I i Ï ï, Є є its Э э turned half a turn', async ({ page, baseURL }) => {
   await inUkrainian(page, baseURL, './')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
 
   const letters = await page.evaluate(async ({ pairs, weights }) => {
     const SIDE = 1400
@@ -301,7 +302,7 @@ for (const language of OTHER_LANGUAGES) {
     await page.goto('card/1000')
     await translation
     await expect(page.locator('.card-detail-panel .card-content > app-bonus-card')).toBeVisible()
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await settled(page)
 
     // It did load Jost, so the text was there to ask for them.

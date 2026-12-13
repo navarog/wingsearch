@@ -1,0 +1,1278 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the western side of the Rocky Mountains, this is the only jay that has a crest.",
+   "key_sha256": "89dcd63efbb27e1dbbe64ae394d45f0026a042260c22424f560ec681e7c1c4e4",
+   "note": "The line restates \"the only crested […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its head is dark: black, blackish-brown or dark blue, which depends on the subspecies. From the shoulders and the lower breast on, the dark gives way to silvery blue.",
+   "key_sha256": "95bfe9cd66ecd65256c4337b3af22a05fd6a3fe3db8bbe7b252a0581f50190dd",
+   "note": "The colours, \"depending on the subspecies\", and \"gives way from […]\" are carried. Leaving out the forehead streaks is no fault.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A close relative, the blue jay, lives in eastern North America. The two are the only species in their genus, Cyanocitta.",
+   "key_sha256": "e46f09ed6532ff89be3275a1f19026865f8ccca0b1a2bcef343cfb3fbcd93082",
+   "note": "\"Closely related to […]\" and \"one of two […]\" carry both sentences.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Phylogeny/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Pacific Northwest people sometimes call it a “blue jay” in everyday talk, but the blue jay is a different bird.",
+   "key_sha256": "6d8edf97f903904bf2e8beb2aaa87a9128e2a71c326f95289bdfd29e5fc70696",
+   "note": "\"Sometimes colloquially called […]\" is kept, with its hedge \"sometimes\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 30–34 cm",
+   "key_sha256": "c254501a825c130673d2328dd26c9797a809bd2a826e42a496aeab0bb1a0e6da",
+   "note": "\"About 30–34 cm … long\" matches in number, unit, span and hedge.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 100–140 g",
+   "key_sha256": "554933a095f5b8be02ea874633dfa26e054233dce09360d4b348bf0bad16bb14",
+   "note": "\"Weighs about 100 […]\" matches in number, unit, span and hedge.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives its size as that of the Eastern Blue Jay, “or rather larger”.",
+   "key_sha256": "d6b004604dd5b50554882651d25576c434be6f65016514f67a78007c146d271b",
+   "note": "\"Size of the Eastern Blue Jay, or rather larger\" is quoted from Coues, Key to North American Birds, 1903, so the book and year are right.",
+   "rests_on": [
+    "size"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Compared with the blue jay, its bill is more slender and its legs are longer. In northern populations its crest stands out much more.",
+   "key_sha256": "d3d0f92544a8b40123d9fc86694cfff5c6be9b87440ecf49a9f009fb9cf96038",
+   "note": "\"More slender bill […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its look varies a great deal from region to region. Birds of the north have blackish-brown heads; farther south the heads become bluer, little by little.",
+   "key_sha256": "789ebf8c4960e29e6bac603ea3e5d9aea13b5a4ec947073735f00c720142a6bd",
+   "note": "\"A great deal […]\" and \"blackish-brown-headed […]\" carry the line.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has head, neck and back sooty blackish, and wings and tail a richer blue, crossed by many black bars.",
+   "key_sha256": "39d692a91fe53fdc8757d3c33e273a3400efdfd7a7013f4f4a066c81c0ebecf6",
+   "note": "Coues 1903 gives \"whole head, neck, and back sooty blackish\" and \"wings and tail richer blue, crossed with numerous black bars\". Leaving out \"not on secondary coverts\" is no fault.",
+   "rests_on": [
+    "look",
+    "bars"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives mainly in forests of conifers. Other kinds of forest can have it too.",
+   "key_sha256": "c20ca9e756c1450a20a229b0a04fec98fdbce4a0c3be4677e45d7fb9d1b2aa79",
+   "note": "The grounds say \"primarily lives in […]\". The line keeps the hedge as \"mainly\" and adds nothing.",
+   "rests_on": [
+    "wp:Habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book places it especially in belts of pine, like those of the Coast and Cascade ranges.",
+   "key_sha256": "fd07de75bd540e6774b0dff80cb784449845401cfa8c32c21901727608b3991d",
+   "note": "The grounds are Coues, Key to North American Birds, 1903: \"especially in pine belts, as of the Coast and Cascade ranges\". The book and year match, and the hedge \"especially\" is kept.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can be found low down and at moderate heights. On rare occasions it goes up as far as the tree line.",
+   "key_sha256": "0f9dfe29ab070e906a09816ea5c0e726cceb7b836165891feb3ac095a586c95d",
+   "note": "The grounds say \"from low to […]\". The line matches this, hedge included.",
+   "rests_on": [
+    "wp:Habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where forests are near, it is common around houses and on farmland.",
+   "key_sha256": "f972c94691ec939dd2b7b9a53189da605fb6cbd23f61f85a41dae19fe2b5917c",
+   "note": "The grounds say \"common in residential […]\". \"Around houses and on farmland\" is plainer wording for the same thing.",
+   "rests_on": [
+    "wp:Habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats both plants and animals. Plants make up about two thirds of its food and animals one third.",
+   "key_sha256": "faa6763b00c4d77a94e68b623e162e9e9a83fb8e222b364787013a4cef6081e0",
+   "note": "The grounds say \"omnivores; their diet […]\". The line keeps \"about\".",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats many kinds of nuts and seeds, berries and other fruit. It also takes invertebrates, small rodents and eggs; also nestlings, for example the marbled murrelet’s.",
+   "key_sha256": "9bc1034614a3f42890be8ee49249481fc44a51e773ce88f8a4d8b142e790ac81",
+   "note": "The grounds say \"a wide range […]\" and \"invertebrates, small rodents […]\". The murrelet is kept as an example only.",
+   "rests_on": [
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding season, acorns and the seeds of conifers are its staple foods. It often hides them in trees or in the ground, to eat later.",
+   "key_sha256": "3cdc7427a7bfd0006c3f6e2252c1bd631e29eefb0c837a9eb1192affcd680df8",
+   "note": "The grounds say \"staples during the […]\". \"Often\" and the season are both kept.",
+   "rests_on": [
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–6 eggs",
+   "key_sha256": "72f3d4d0c49ad34bb8b08e6eb99eea0e5b12c98197fc4e258bc50cf4e4951a5c",
+   "note": "The grounds say \"Between two and […]\", which gives 2–6 eggs.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 16 days",
+   "key_sha256": "812eb9ac5f5491979fac37e6cddb2aa7dfe355495ced5cbf8db439822a89ef8d",
+   "note": "The grounds say \"incubated entirely by […]\". The figure and its hedge \"about\" match.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the young stay in the nest: 16 days",
+   "key_sha256": "0c87da0d1f6b95caa1ce41fbd054d9d6f08c80f153b7e075dcf3f61f3deec43d",
+   "note": "The grounds say \"a nestling period […]\". This matches the time the young stay in the nest, with no hedge in the source.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually the nest sits in a conifer. Sometimes one is built under an awning, on a house or some other structure, or in a hollow of a tree.",
+   "key_sha256": "e4c5b6a34bd9adb2767421b166e48c0c86675e89b21ac89b0a3c56c2448cd25d",
+   "note": "The ground says the nest \"is […].\" The line keeps both hedges and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird builds with natural materials or trash it has scavenged, often mixed with mud to bind them.",
+   "key_sha256": "e97c2a116985f5ee715d2f8fa85a42a740ae305f4df2dca09a39523195a29d66",
+   "note": "The ground has \"a number of […].\" The line keeps the \"often\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "nestsize",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The nest: 25–43 cm",
+   "key_sha256": "be9fd1283e351fbb923e131e0188f6f3046fdfb906cbf7a8f2d72d63705b0a04",
+   "note": "The ground gives the figure inside \"it tends to […])\", so the hedge \"tends to\" is lost in the plain \"The nest: 25–43 cm\". The sentence also does not say which measure of the nest the figure is.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "egglen",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s length: 2.7–3.5 cm",
+   "key_sha256": "16fb7b0ba6be6ef38cc5716e701cc280cc8d7c5348615410e9e023f8304607b8",
+   "note": "The ground says \"a length of […]\" of the eggs. Number, unit and span match.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "eggwid",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s width: 2–2.4 cm",
+   "key_sha256": "3a56dc98eb5c75be98a17a850c39334bf804a20a62daefdf39c8ebd39ddd79a9",
+   "note": "The ground says \"a width of […]\" of the eggs. Number, unit and span match.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are oval and moderately glossy. Their ground colour tends to be some pale shade of greenish-blue, speckled brown or olive.",
+   "key_sha256": "30c848b053cf7d60f10210c2a026c2f6d42a0cdbdd1f5610e282db13211f8bc4",
+   "note": "The grounds have \"oval in shape\", \"moderately glossy surface\" and \"tends to be […]\". The line keeps \"tends to\".",
+   "rests_on": [
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually the female alone sits on the eggs, and the male feeds her during that time.",
+   "key_sha256": "debe5af962f8ff13f8db250515a17753c8957b6dbf08b1a4aba8057bf56248e3",
+   "note": "The grounds say \"usually incubated entirely […]\" and \"The male feeds […].\" The line keeps \"usually\" and only leaves out the 16 days.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is known as a loud bird, by day and by night. At nesting time it is quiet, so as not to draw attention.",
+   "key_sha256": "d8600e727faa76b08aaa5858633b9b8b27b1f0cd9117bcc20293b3675cd773e3",
+   "note": "The ground says \"known to be […].\" The line says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like other jays it has many calls, of varying kinds. The alarm call sounds harsh and nasal: “wah”.",
+   "key_sha256": "b563e7207ab55d24c29d0debe0ab5dc43f7931d8d715b9600ec9d733b102421d",
+   "note": "The grounds have \"numerous and variable vocalizations\" like other jays, and an alarm call that \"is a harsh […]'\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One common call, “skreeka! skreeka!”, sounds like the handle of an old-fashioned pump. Another is a soft, breathy whistle: “hoodle hoodle”.",
+   "key_sha256": "7f3ae615cb82d57ce30bcb23be36f1d85c0f529464472d516ddac47ede0fc9d1",
+   "note": "The ground lists both as common calls: \"skreeka! skreeka!\", which \"sounds like […]\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "voice3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Noted as a mimic, it can copy the voices of many kinds of birds, of other animals, and sounds that come from no animal.",
+   "key_sha256": "97ae46d0d8540b39459cd601359e84741c5a16ac220017a3668b9e775514625a",
+   "note": "The source says \"a noted mimic […]\", which the line matches.",
+   "rests_on": [
+    "wp:Vocalizations/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "California, Oregon, Washington and British Columbia are each filled whole; the book speaks of the Pacific coast region and, of California, only of “portions”. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "397c5911b2cbd8f1fcacde2ca5826e417399f24457ebc38ed4adfece7f356e76",
+   "note": "The map rule fills California, Oregon, Washington and British Columbia under Lives. The book says \"Pacific coast region, from portions of California through Oregon, Washington, and British Columbia\", and the map's grounds list \"Named in the book, not drawn\", which the line's \"About this map\" describes.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in most forested parts of the west of North America, from the south of Alaska to the north of Nicaragua, and east as far as the foothills on the Rocky Mountains’ eastern side. There it replaces the blue jay completely.",
+   "key_sha256": "d962956940926bf235e057033bf2cdd5f20f424d51c0e849deb7594f4be102fe",
+   "note": "The source says \"most of the […]… to northern Nicaragua… completely replacing the […]\". The line keeps \"most\" and adds nothing.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Mexico it lives through the highlands of the interior in the north-west, south to Jalisco, and in patches over the rest of the country.",
+   "key_sha256": "50553b2347a0ed70abd1ce33a7bea1560d65aee534a4fe86cbce09d41ef0f3c2",
+   "note": "The second sentence gives \"interior highlands from […]\", which carries the line.",
+   "rests_on": [
+    "wp:Habitat/p1/s4",
+    "wp:Habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At its range’s northern end it seems to be spreading: from the coast of Southeast Alaska over the Coast Mountains into the south of Yukon Territory.",
+   "key_sha256": "a2b82e27baf2480334d7e89cb2320688e7378bce3f9b0db1f18874193ca60248",
+   "note": "The source says \"it appears to […]\", and the line keeps the hedge as \"seems\".",
+   "rests_on": [
+    "wp:Habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often copies the calls of birds of prey, the red-tailed hawk and the osprey among them. Other birds then take cover and flee the places where they feed.",
+   "key_sha256": "d1fc9b96f0ccc5ae13ef19bf633d1b5544d2ee9f90afd13d3b818854daf26475",
+   "note": "The source says \"It often will […]\". The line keeps \"often\", and \"among them\" covers the hawk it omits.",
+   "rests_on": [
+    "wp:Vocalizations/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "British Columbia, a province of Canada, made it its provincial bird on 17 December 1987, when a vote of the people found it the most popular bird.",
+   "key_sha256": "5563c0270ca59bdd22737b134ccb51e33cda16e1878526aa8131d650db434381",
+   "note": "The source says \"On December 17, 1987… became the provincial […]\", which the line matches.",
+   "rests_on": [
+    "wp:Provincial_bird/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It makes use of food that people provide: it often scavenges at picnics and campsites, where it competes with the Canada jay.",
+   "key_sha256": "00125a7950d6c32f5235b2587a7e1635ec6d506f588de0c702697c240bba45ac",
+   "note": "The source says \"exploit human-provided […]\", and the line keeps \"frequently\" as \"often\".",
+   "rests_on": [
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name honours Georg Wilhelm Steller, a naturalist from Germany. He was the first European who recorded these birds, in 1741.",
+   "key_sha256": "14fa0a8cdd44212909983b41ac2e0913d071c2b5a21fc4bbe4c241ec66aada0f",
+   "note": "The source says \"named after the […]\", which the line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists two more names for it: Mountain Jay and Pine Jay.",
+   "key_sha256": "d45e2155bfcb33fe0e58035ec9a1a94f38aa995ca6f544d5bf7e0493c4029e26",
+   "note": "Coues' Key to North American Birds (1903) lists \"Steller's Jay. Mountain Jay. Pine Jay.\", so the two other names and the year are carried.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, gave the formal description in 1788. He counted it among the crows and named it Corvus stelleri.",
+   "key_sha256": "897acb47638939a86e3f6196610bb8353c89a012cb1ce4112e0cd2b0ac27acb5",
+   "note": "The grounds say it was \"formally described […]\" and that he \"placed it […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Gmelin worked from the “Stellers crow” that John Latham had described in 1781. The specimen Latham examined was collected at Nootka Sound, on Vancouver Island, during the third Pacific voyage of Captain James Cook.",
+   "key_sha256": "f1279daadc8441254c5e16a291fe638646e70b44e887eee91f4d3d5a83625df3",
+   "note": "The grounds say Gmelin based his […]\" described by Latham in 1781, and that the specimen was \"collected in Nootka […]\". Leaving out Banks is no fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Steller's jay”, the revision of 24 October 2026: no sentence gives one, nor does a table, a caption or the box. Wikidata, item Q838749, as it stood on 27 November 2026: no wingspan. Coues, 1903, vol. 1, p. 495: none.",
+   "key_sha256": "f185e9a11afc92045010949e790f50345e6bd8f9d80179a611b06f650b252604",
+   "note": "No sentence, table, caption or box entry of the article gives a wingspan. The Wikidata file has no P2050 statement, and the Coues passages give only \"Size of the Eastern Blue Jay, or rather larger\"."
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first row is Wikipedia’s span. The other two are Wikidata’s “adult weight” and “birth weight”.",
+   "key_sha256": "8ca2ebe6da0ffb36a8ca4435ce33333e62711ba3f2905d3b0add0cd423e63814",
+   "note": "The first row, \"about 100–140 g\", is from Wikipedia's sentence \"weighs about 100 […]\". The 94 g and 8.1 g are Wikidata masses marked \"adult weight\" and \"birth weight\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The sentence on the nest does not say what was measured.",
+   "key_sha256": "ee4370dd5af0da7f85ec523c8c56fd1a7a0e484029f8f03ededfd65729140ed1",
+   "note": "The nest sentence says only \"it tends to […] ...)\". It names no dimension, such as width or height, for the figure.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Pacific coast region”, and the map does not draw it: a region told by its coast; no area of the map’s set has that name.",
+   "key_sha256": "ea6e296643851a4532039e11c0d58b2f6409d122de438e195a798c0e92ab4064",
+   "note": "The book's \"Pacific coast region\" is a region defined by a coast, not a named area of the map's set.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to Cook Inlet, Alaska”, and the map does not draw it: a limit (“to …”): the far end of the stretch the book gives.",
+   "key_sha256": "d843aa5a41ae6066c174e5398046dbd220e12e94ce4f4552130f8139befa7212",
+   "note": "In \"from portions of California through ... to Cook Inlet, Alaska\", the words \"to Cook Inlet, Alaska\" are the far limit of the stretch.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Coast and Cascade ranges”, and the map does not draw it: ranges of mountains.",
+   "key_sha256": "9b48d7530c1ed0254f4fadf96c6e54cdb84cb7d5a75729878d897b06dc897283",
+   "note": "\"as of the Coast and Cascade ranges\" names ranges of mountains, which the map does not fill.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “E. to the Rocky Mts.”, and the map does not draw it: a direction and a limit (“E. to”), and the limit is a range of mountains.",
+   "key_sha256": "f09b52661354597679ff2202d310be82efb49f6f2e152286d8fc1bcdedb4fac6",
+   "note": "\"but E. to the Rocky Mts.\" is a direction with a limit, and that limit is a mountain range.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1903: California, Oregon, Washington and British Columbia. Filled for sentences of Wikipedia’s: Alaska, Mexico, Nicaragua, Honduras, El Salvador and Guatemala, each whole though a part may be meant. Not drawn: the lands from the filled states east to the Rocky Mountains, which the first line below takes in.",
+   "key_sha256": "9fd30af1936f78c162ce9522bbe64c8d663142766f5ed3ee33d59be67c5cebdb",
+   "note": "The book gives \"portions of California through Oregon, Washington, and British Columbia\", which may be filled whole under the rule. Wikipedia names \"southern Alaska\", \"Mexico\", \"south-central Guatemala […]\", and the first line's \"east as far as the foothills on the Rocky Mountains' eastern side\" covers the undrawn lands to the east, matching the map's list.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s4",
+    "wp:Habitat/p2/s2",
+    "wp:Habitat/p2/s2",
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “California” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “portions of California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "38a2a02db7d19d6658d55a9a1d3a278e212f39d3ebc7a57b22d6a5a00d52ba15",
+   "note": "The book says the range runs 'from portions of California through Oregon…', so the bird is found in part of California. Under the rule a part fills the whole area; the book means only portions of the state.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Oregon” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Oregon, Washington, and British Columbia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6dafedef20dda1a5acc3f248e6353d04c0d06177c0a999189c6e7f02e3908b72",
+   "note": "'through Oregon, Washington, and British Columbia' places Oregon inside the range the book describes for the bird.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Washington” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Oregon, Washington, and British Columbia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e6b03060e544e6e47c42d5e130470d25bf144a00fb43f9b84d5a832fe2ba8220",
+   "note": "'through Oregon, Washington, and British Columbia' places Washington inside the bird's range.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “British Columbia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Oregon, Washington, and British Columbia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "755237f0e3974564459efe71d3cafd67d2427f768a3dad8f2d24d7afbb536d43",
+   "note": "'through Oregon, Washington, and British Columbia' places British Columbia inside the range. The range ends at Cook Inlet, Alaska, which is beyond it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Alaska”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "bf7601a575a74cf3830ea5028229775d7a0bb537341a0ff402c94fb5a05d39c2",
+   "note": "'from southern Alaska […]' names Alaska as an end of the range. By the ruling named in the item, such an end fills the area.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4fa2f7420cfe9d9c3f67b42d6268643a21614a185e4f76afe3797be5b0b67eff",
+   "note": "'It is also […]' says the bird lives in Mexico, with no hedge.",
+   "rests_on": [
+    "wp:Habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Guatemala” and “El Salvador” are filled and listed under “Lives”, for these words of Wikipedia’s: “south-central Guatemala, northern El Salvador”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e2c54552c88e82009ba51879a06687a268737a4b39b129a12a77b2477a84dd4f",
+   "note": "'found in south […]' names parts of both lands. By the ruling, a part fills the land whole.",
+   "rests_on": [
+    "wp:Habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Honduras” and “Nicaragua” are filled and listed under “Lives”, for these words of Wikipedia’s: “Honduras and Nicaragua”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "49c78ab6b8dd4f954849854843d87eab1db2139c46c2275830428cf888729c2f",
+   "note": "'It is also […] … Honduras and Nicaragua' names both lands as places of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The crested jay of the West",
+   "key_sha256": "58cc9aa691bb837aef73fd235a321302071e4545c149959467a444221194351c",
+   "note": "'It is the […]' carries 'the crested jay of the West', and the article places the bird in western North America.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s1",
+    "wp:Phylogeny/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "e0d584ade08bcace2694680931dd490a22b9a265a12fbe27a82298b6ee3b1041",
+   "note": "The row stands beside 'weighs about 100 […]', so 'How heavy' names that figure rightly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird, on Wikidata",
+   "key_sha256": "e921300a2bc56fec1906c90e72ba06e16a1d7b7d063531f46c967582574d94c8",
+   "note": "Wikidata marks the 94 gram mass with the role \"adult weight\", which \"A grown bird\" renders.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "At birth, on Wikidata",
+   "key_sha256": "ec1d5c859bb05f49080a83225661a3b6b696ba464a68582ce61a121bddd68830",
+   "note": "Wikidata marks the 8.1 gram mass with the role \"birth weight\", which \"At birth\" renders.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "73e4eadbab4f4552c53924072939dc3feaaaf88abf086ee92ebb6b23f5c54bf3",
+   "note": "The rows below give length, weight, size compared with the blue jay, bill, legs, crest and plumage colours, all matters of size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:1",
+    "size",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "look",
+    "bars"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "8c26de19cd3df612ad0eb6461e8adb115fd187e0ccc60e6d8b26cc5598e04097",
+   "note": "The lines below cover loudness and quiet at nesting (behaviour), and calls and mimicry (voice), as the title says.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s3",
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "nestsize",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "The nest tends to measure: 25–43 cm",
+   "key_sha256": "4c407c897cb0e0c9617e495a1ed17feb93750b9df381e471c7116773b2e37732",
+   "note": "The sentence says the nest 'tends to be […])'. The line keeps the hedge 'tends', the span and the unit, and names no dimension the sentence does not name.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The sentence on the nest does not say what was measured.",
+   "key_sha256": "9008ca91d1f458cc99bade42d3f85425173276d15ec77dfe994204988b5d0a0d",
+   "note": "The nest sentence gives '25 to 43 cm' with no word for which dimension it is (diameter, height or width). The egg figures beside it are named as length and width.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "which",
+   "kind": "say",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "Canada and the main part of the United States are filled whole for a sentence that speaks of the forested west of North America. Alaska, Mexico, Guatemala and El Salvador are each filled whole, though the sentences speak of a part of each.",
+   "key_sha256": "8809266a7bd1d92dfbdf8cc3e7ac152349d0d62a24cc75f7166d1c4cb49df775",
+   "note": "The fills match the legend. Canada and the main part of the US are drawn for “western North America” by entry T2, which is not the owner's ruling, though I judged by it. Alaska, Guatemala and El Salvador are named as parts (“southern Alaska”, “south-central Guatemala […]”). For Mexico, though, the sentence gives “the interior highlands … as well as […]”, which covers the whole land, so calling it “a part” is unclear.",
+   "rests_on": [
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s4",
+    "wp:Habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "701",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Steller's jay”, the revision of 24 October 2026: no sentence gives one, nor does a table, a caption or the box. Wikidata, item Q838749, as it stood on 27 November 2026: no wingspan.",
+   "key_sha256": "1c7f5036d921f42c841f59ea4a57ca2d67b30d6a42d061aa22a35ec1b903d488",
+   "note": "No sentence, table row, caption or box entry of the article gives a wingspan. The Wikidata statements read include no P2050 (wingspan)."
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "Every fill rests on a sentence of Wikipedia’s. Canada and the main part of the United States are filled whole, which is far more land than the bird has: the first line below keeps it to the forested west and ends it at the foothills on the Rocky Mountains’ eastern side. Alaska, Mexico, Guatemala and El Salvador are filled whole though a part is meant.",
+   "key_sha256": "e5c177ca64916bd30c43502127c452109b8d3cc7e0d026ab64a4e96b4dcc4690",
+   "note": "Every fill does rest on a sentence, and the first line keeps the range to “most of the […]”. But the note says a part is meant for Mexico, where the sentence speaks of the highlands “as well as […]”, that is, the whole land.",
+   "rests_on": [
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s4",
+    "wp:Habitat/p2/s2",
+    "wp:Habitat/p2/s2",
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the areas “Canada” and “United States (main part)” are filled and listed under “Lives”, for these words of Wikipedia’s: “western North America”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does. This place rests on an entry of the map’s list of ruled words, “Western N. Am.”, and not on the rule of names. The source’s words name the western part of a continent, and the map’s set has no area of that name. The map’s owner has ruled (7 Dec 2026) that “Eastern N. Am.” is drawn as “Canada and the United States”. These words are the mirror of that row and are drawn as it is, by a reading of that ruling which the owner has not ruled himself: Canada and the United States (main part, without Alaska and Hawaii) are filled, each whole, and no other land. The entry’s standing: not the owner’s ruling: the mirror of the row “Eastern N. Am.”. That words of the same kind follow their row is a reading of the ruling of 7 Dec 2026 by those who wrote the pages, and the owner has not ruled it. Judge the place by the entry.",
+   "key_sha256": "e34d7edbe75de608aca8be192f3c24eec75ce9c7315e14c2bbf520dcddadaca9",
+   "note": "The sentence gives “most of the […] where the bird occurs, so it is a place of the bird. Entry T2 draws those words as Canada and the United States (main part). I judged by the entry, as told, though it is not the owner's ruling.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "cc6a4c3ee46afe89324d2a3fd4a2355b09136c64a9cdf271e723d754b0415bd3",
+   "note": "Under the title stand length (“about 30–34 cm”), weights (100–140 g; Wikidata 94 g adult, 8.1 g birth) and the look (bill, legs, crest, head colour by region). All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "which",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "Canada and the main part of the United States are filled whole for a sentence that speaks of the forested west of North America. Alaska, Guatemala and El Salvador are each filled whole, though the sentences speak of a part of each.",
+   "key_sha256": "41b4d9eb4e6a3754e75778f9093cb73c68a34660748086b5d4c44e4ae884c6ed",
+   "note": "Under T2 (followed although it is not the owner's ruling), \"western North America\" fills Canada and the United States (main part) whole. Alaska, Guatemala and El Salvador are filled whole for \"southern Alaska\", \"south-central Guatemala\" and \"northern El Salvador\", parts of each, which T5, T6 and T12 allow when the line says so.",
+   "rests_on": [
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s4",
+    "wp:Habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "702",
+   "verdict": "true",
+   "line": "Every fill rests on a sentence of Wikipedia’s. Canada and the main part of the United States are filled whole, which is far more land than the bird has: the first line below keeps it to the forested west and ends it at the foothills on the Rocky Mountains’ eastern side. Alaska, Guatemala and El Salvador are filled whole though a part is meant.",
+   "key_sha256": "2f111acfec2f06da47144038eb7424aaae46978830983b510e7a4463eb8c0033",
+   "note": "Each fill matches a quoted sentence. The sentence limits the bird to \"most of the […]\", so filling Canada and the US main part whole (T2, followed although not the owner's ruling) is rightly called far more land than the bird has. The page line above does keep it to that limit, and Alaska, Guatemala and El Salvador are filled whole for named parts (T12).",
+   "rests_on": [
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s4",
+    "wp:Habitat/p2/s2",
+    "wp:Habitat/p2/s2",
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "crest1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A book of 1840–44 says the feathers on the top and back of its head curve back a little and form a crest “an inch and a half in length”, which can be raised.",
+   "key_sha256": "9fd8ea942e3ad8b1a1dd9c8c5f9fe406b7e3c96118dbbaff5d59b95da005a050",
+   "note": "The book's 'top of the head and occiput', 'slightly recurved', 'erectile crest an inch and a half in length' carry the line; occiput is the back of the head.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "look-book",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A book of 1840–44 describes a black bill and black feet, hazel eyes, and blue wings and a blue tail with narrow dark bars. The female, it says, is like the male and almost as finely coloured, but somewhat smaller.",
+   "key_sha256": "e830c01552325c2981cf9ff82679aed01f68654f970c3db845bff14e49bae812",
+   "note": "'Bill and feet black. Iris hazel', 'Wings blue … narrowly barred with black', 'tail blue, with numerous narrow, inconspicuous dusky bars', and 'female is similar to the male, and scarcely inferior in colouring, but somewhat smaller' carry the line.",
+   "rests_on": [
+    "look1",
+    "look2",
+    "female1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "Usually the nest sits in a conifer. Sometimes one is built under an awning, on a house or some other structure, or in a hollow of a tree. The bird builds with natural materials or trash it has scavenged, often mixed with mud to bind them.",
+   "key_sha256": "5c9f5c4463d67e5a0c7861ae17e7ce5ede38ac7013fe916f3f22ac5b32bb8ac5",
+   "note": "The source has only 'beneath the awning […]'. The line's commas ('under an awning, on a house or some other structure') can be read as a separate site 'on a house', which the grounds do not name.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "The eggs are oval and moderately glossy. Their ground colour tends to be some pale shade of greenish-blue, speckled brown or olive. Usually the female alone sits on the eggs, and the male feeds her during that time.",
+   "key_sha256": "b7516a12f6179f8f04ad88c8497ef9c2e043cb1e9ae2a424359428a6b6680aaa",
+   "note": "'oval in shape … moderately glossy surface', 'tends to be […]' and 'The male feeds […]' carry the line, hedges kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "greg1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A book of 1840–44 passes on a report that, like the Blue Jay, it is a sociable bird (the book’s word is “gregarious”).",
+   "key_sha256": "f627db94c5ddba53a7c0c319f0aebeab03015e75047e0aba17cabcace668f586",
+   "note": "'He further states that it is gregarious, like the Blue Jay' is a report the book passes on, as the line says.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Like other jays it has many calls, of varying kinds. The alarm call sounds harsh and nasal.",
+   "key_sha256": "d907b887ecc470e16c28ba8ded93b80b0bef1652a8438a7031fb74e5e3e9a261",
+   "note": "'numerous and variable vocalizations' and 'alarm call is […]\"' carry the line.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "One common call sounds like the handle of an old-fashioned pump. Another is a soft, breathy whistle.",
+   "key_sha256": "21ef5ed5de10be33ae6f4a7082ac15358926f0263ee8d5899d84bbaa1939536a",
+   "note": "Among 'Common calls include', the line names the 'skreeka' call 'like an old […] the 'soft, breathy \"hoodle […]'.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "which",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Canada and the main part of the United States are filled whole for a sentence that speaks of the forested west of North America. Alaska, Guatemala and El Salvador are each filled whole, though the sentences speak of a part of each.",
+   "key_sha256": "0215fcd3c79258f29f1763fe8f74117150d01a45666ef80b3a58ad50dca23a57",
+   "note": "The line rightly says the map fills Canada and the United States (main part) for 'western North America', as the legend and T2/T13 show; I judged by T2 although it says it is not the owner's ruling. It also rightly says Alaska, Guatemala and El Salvador are filled whole for 'southern Alaska', 'south-central Guatemala […]', which T12 allows.",
+   "rests_on": [
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s4",
+    "wp:Habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "A book of 1840–44 places it in the Rocky Mountains, on the Columbia river and on the North-west coast. It calls the bird common, and migratory.",
+   "key_sha256": "b07b74e4cd4ed028f15eb15de343cabe78a618b7428910c543ab433cf7119f68",
+   "note": "'Rocky Mountains, Columbia river, and North-west coast. Common. Migratory.' carry the line.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "nam-book",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "In a book of 1840–44 its scientific name is Garrulus Stelleri.",
+   "key_sha256": "3da3a820392de38e0d92fcae7be32bb5f307e85bec5eddb0d802a87fcaaf2e27",
+   "note": "'STELLER'S JAY. Garrulus Stelleri, Gmel.' carries the line.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "801",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Steller's jay”, the revision of 24 October 2026: no sentence gives one, nor does a table, a caption or the box. Wikidata, item Q838749, as it stood on 27 November 2026: no wingspan. Audubon, The Birds of America, vol. 4, 1840–44, pp. 107–109: the passages in hand give a length to the end of the tail and no wingspan.",
+   "key_sha256": "17543ba69a0422b0cd8b9444610c63462486c893f21129dba0ca03cf831c8900",
+   "note": "No sentence, table, caption or box row of the article gives a wingspan; the only other cm figure is the nest's 25–43 cm. Wikidata has no P2050 statement, and the Audubon passages give only 'Length to end of tail' (pp. 107–109)."
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "The book names “Rocky Mountains, Columbia river, and North-west coast”, and the map does not draw it: a range of mountains, a river and a coast told by a direction: none is a land, and no area of the map’s set has one of these names.",
+   "key_sha256": "7c3259bc2ce0af35c8a22abc629af32528329b08e042106ea6a3519ba15fd461",
+   "note": "The book's words name a mountain range ('Rocky Mountains'), a river ('Columbia river') and a coast given by a direction ('North-west coast'). None of these is a land of the map's set, so leaving them undrawn matches T1 and T7.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "Every fill rests on a sentence of Wikipedia’s. Canada and the main part of the United States are filled whole, which is far more land than the bird has: the first line below keeps it to the forested west and ends it at the foothills on the Rocky Mountains’ eastern side. Alaska, Guatemala and El Salvador are filled whole though a part is meant. The mountains, the river and the coast that the last line below takes from a book of 1840–44 are not drawn: none of them is a land of the map.",
+   "key_sha256": "0462f186d9617282eb24d7215aee2591d570c60f0421e9c3da0ccc7230a02f56",
+   "note": "The fills match the Wikipedia sentences: 'western North America' is drawn as Canada and the United States (main part) by T13, which is not the owner's ruling and which I judged by all the same. 'southern Alaska', 'south-central Guatemala' and 'northern El Salvador' are filled whole as T4, T5 and T11 allow, and T12 holds for the main part. The book's mountains, river and coast are rightly said to be not drawn.",
+   "rests_on": [
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s4",
+    "wp:Habitat/p2/s2",
+    "wp:Habitat/p2/s2",
+    "habitat4",
+    "wp:Habitat/p1/s1",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "The crested jay of the West",
+   "key_sha256": "3fb70496f78259d8df875507c7a077fb36a80258f42c9f4337ba585c75640201",
+   "note": "'It is the […]' carries 'The crested jay of the West'. The rest of the part (the crest per Audubon, the dark head, the blue jay as a relative) fits under the title.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "size1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s1",
+    "wp:Phylogeny/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8cdc6bbf4e37e427ce5ceb60006e88adf98fbfe6e3a6b6da22c4fff18eb74f6b",
+   "note": "What stands under the title is size figures (about 30–34 cm, about 100–140 g, Wikidata's 94 g and 8.1 g) and description of bill, legs, crest, regional colour and Audubon's plumage. 'Size and look' claims no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "look1",
+    "look2",
+    "female1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "242eed4d49dba9f88ff4bb74c7eccaa350b7ccfeac615e942c40318abd305e61",
+   "note": "Under the title stand behaviour (loud day and night, quiet at nesting, 'gregarious' per Audubon) and voice (calls, the alarm call, mimicry). 'Behaviour and voice' claims no more than that.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "habits2",
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s3",
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanocitta stelleri",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "802",
+   "verdict": "true",
+   "line": "Usually the nest sits in a conifer. Sometimes one is built in a hollow of a tree, or under an awning that belongs to a house or to some other structure. The bird builds with natural materials or trash it has scavenged, often mixed with mud to bind them.",
+   "key_sha256": "9550c4e788e3ae89cc4e6d61dd34e1fbec6ec4da90a64c57000eb5a6cf354e2e",
+   "note": "The grounds say \"usually in a conifer\", \"sometimes built in […]\", and \"natural materials or […]\". The line keeps the hedges \"usually\", \"sometimes\" and \"often\" and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  }
+ ]
+}

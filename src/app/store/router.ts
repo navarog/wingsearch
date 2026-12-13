@@ -44,3 +44,11 @@ export const RULINGS_PATH = 'rulings'
  * and no view of the page is counted, whoever asks.
  */
 export const isRulingsUrl = (url: string): boolean => rulesPage() && new RegExp(`^/${RULINGS_PATH}(?:[?#]|$)`).test(url || '')
+
+/**
+ * Whether the router's address `url` is the one the rules question page has or had, whatever the
+ * site has today: with the page it is the page's, and without it the route turns it to the list.
+ * Either way it is an address the site knows, which is all that asks: the count's word for an
+ * address the site has no page for is not said of it (count.service.ts).
+ */
+export const isRulingsAddress = (url: string): boolean => new RegExp(`^/${RULINGS_PATH}(?:[?#]|$)`).test(url || '')

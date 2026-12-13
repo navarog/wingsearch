@@ -1,0 +1,686 @@
+{
+ "bird": "Amazilia tzacatl",
+ "slug": "rufous-tailed-hummingbird",
+ "name": "Rufous-Tailed Hummingbird",
+ "sources": {
+  "wikipedia": "Rufous-tailed_hummingbird",
+  "wikidata": "Q901824"
+ },
+ "why": [
+  "The lead is the tail: its colour gives the bird its English name, and the article is at its fullest on the bird’s colours. The heights it reaches in four lands stand on one ruler under Habitat; the fifth, hedged, is told in a line.",
+  "There is no book and no row of the data set, so every line rests on the article, the item or the card. The voice is not told, because the article’s two sentences on it quote a writer and spell the sounds out."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Named for its tail",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This hummingbird gets its English name from its tail, which is mostly chestnut-brown.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The tips of the tail feathers are bronze green, and so is the outer side of each feather.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "On a grown male of the first-named form, the small feathers that cover the base of the tail, on top and underneath, are chestnut-brown as well.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is a middle-sized hummingbird and belongs to a group called the emeralds.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and colours",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "9–11",
+        "unit": "cm",
+        "as": "9 to 11 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "5",
+        "unit": "g",
+        "as": "approximately 5 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown male of the first-named form is green on his head and upper side, and green again on his sides, his upper breast and his throat.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Lower down, his breast is grey and his belly white.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The bill is two-coloured. Its upper half is black towards the tip and red towards the face; its lower half is red and black-tipped.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A grown female has a paler grey lower breast than the male, and the scaly pattern on her throat is stronger.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It keeps to open country that is not forest: gardens, clearings and the edges of woods.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It also turns up in low, bushy young forest that has grown back.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Coffee and banana farms are places where people often see it.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Status/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Mexico",
+        "stat": {
+         "id": "high-mexico",
+         "fig": "1,200",
+         "unit": "m",
+         "as": "1,200 m",
+         "on": [
+          "wp:Distribution_and_habitat/p3/s4"
+         ]
+        }
+       },
+       {
+        "label": "Costa Rica",
+        "stat": {
+         "id": "high-costa-rica",
+         "fig": "1,850",
+         "unit": "m",
+         "as": "1,850 m",
+         "on": [
+          "wp:Distribution_and_habitat/p3/s4"
+         ]
+        }
+       },
+       {
+        "label": "Colombia",
+        "stat": {
+         "id": "high-colombia",
+         "fig": "1,800",
+         "unit": "m",
+         "as": "1,800 m",
+         "on": [
+          "wp:Distribution_and_habitat/p3/s4"
+         ]
+        }
+       },
+       {
+        "label": "Venezuela",
+        "stat": {
+         "id": "high-venezuela",
+         "fig": "1,700",
+         "unit": "m",
+         "as": "1,700 m",
+         "on": [
+          "wp:Distribution_and_habitat/p3/s4"
+         ]
+        }
+       }
+      ],
+      "note": "The bars show how high up the bird is found in each land, counted from sea level."
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In Ecuador it goes higher still, to 2,500 m, but only in some places or at some seasons, it is thought.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”; the article speaks of small ones."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds on nectar and on small insects, as most hummingbirds do.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It feeds at patches of flowers, and it is common at feeders filled with sugar water.",
+      "on": [
+       "wp:Feeding/p1/s3",
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two white eggs",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "15–19",
+         "unit": "days",
+         "as": "15 to 19 days",
+         "on": [
+          "wp:Breeding/p1/s7"
+         ]
+        }
+       },
+       {
+        "label": "Days until the young fly",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "18–22",
+         "unit": "days",
+         "as": "18 to 22 days",
+         "on": [
+          "wp:Breeding/p1/s7"
+         ]
+        }
+       }
+      ],
+      "note": "The second span begins when the eggs hatch."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a tight little cup. Spiderwebs, leaves and plant fibres go into it, and mosses and lichens cover it.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It usually sits on a thin, level twig, as high as 6 m up.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white. The female does all the work alone: building the nest, sitting on the eggs and caring for the chicks.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Nesting time differs widely from place to place, but it always falls between February and November.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "At its feeding places it is extremely fierce and guards them as its own.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "From flower patches and feeders it drives away other hummingbirds, and big insects too.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "All the same, several of these birds sometimes nest near one another, in a loose colony.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "The bird is polygynous: a male mates with more than one female.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p3/s5",
+      "from": "Ecuador"
+     }
+    },
+    {
+     "area": "VEN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p3/s4",
+      "from": "Venezuela"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p3/s4",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": [
+      "PAN",
+      "CRI",
+      "NIC",
+      "HND",
+      "SLV",
+      "GTM",
+      "BLZ"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "ruled": "Central America",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Central America"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Central America is drawn as seven lands, from Belize to Panama, each filled whole. Colombia, Venezuela and Ecuador are filled whole too, though the article gives the bird only the lower heights there.",
+    "on": [
+     "wp:lead/p1/s2",
+     "wp:Distribution_and_habitat/p3/s4",
+     "wp:Distribution_and_habitat/p3/s5"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range begins in east-central Mexico. It runs on through Colombia and the lands of Central America, and ends in Venezuela and Ecuador.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "One committee of bird scientists, known as the SACC, adds Peru to the range, for the form called jucunda.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from sentences of Wikipedia’s article, for the lands they name. Mexico is left plain: the range only begins in its east-central part, a part the map cannot draw by itself. Peru, which one committee adds for one form, is left plain too. Ecuador is filled as a whole land, so its Galapagos Islands are coloured with it, though the sentence names only Ecuador.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2"
+    ]
+   }
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "By one estimate there are over five million grown birds.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "That number is believed to be going down.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It lives over a very large area.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "People may even be helping it: where forest is cut down, open ground is left, and open ground is what it lives on.",
+      "on": [
+       "wp:Status/p1/s3",
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The first half of its scientific name, Amazilia, comes from a heroine: an Inca woman in a novel by Jean-François Marmontel.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The second half, tzacatl, is the name of a warrior chief in the myths of the Aztecs.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Pablo de La Llave, a naturalist from Mexico, described it for science in 1833.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The name he gave it was Trochilus tzacatl; today its genus is Amazilia.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Five forms of it (subspecies) are recognised.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "One of them, handleyi, was first described as a species of its own, the Escudo hummingbird.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "That form has the same pattern of colours as the first-named one, but it is clearly bigger and darker.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Young birds are tinted cinnamon on the sides and on the lower breast.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "true and plain, but Size and colours has its four tiles"
+  },
+  {
+   "say": "René Lesson, a naturalist from France, and the year 1843 belong to the story of its genus.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the sentence does not make plain what Lesson brought in that year, the genus or the bird; not shown"
+  },
+  {
+   "say": "It was once grouped closely with the chestnut-bellied hummingbird; they are now known not to be close relatives.",
+   "on": [
+    "wp:Taxonomy/p3/s2"
+   ],
+   "why": "a matter of classification, not worth a child’s while"
+  },
+  {
+   "say": "The other forms differ in size, in the bill and in how much green the tail shows.",
+   "on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4",
+    "wp:Description/p3/s5"
+   ],
+   "why": "fine differences between forms that the page does not name"
+  },
+  {
+   "say": "Some authors doubt that one of the five forms should be counted apart.",
+   "on": [
+    "wp:Taxonomy/p3/s3"
+   ],
+   "why": "a doubt about a form the page does not name"
+  },
+  {
+   "say": "The song and the calls: all that the article tells of the voice is a description that it quotes from another work.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ],
+   "why": "words that the article sets in quotation marks as another’s do not go onto the page, in a line of the page’s own either; so the voice is not told, and the two lines on it were taken out of Behaviour"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Rufous-tailed hummingbird”, the revision of 6 September 2026: no sentence gives one. Wikidata, item Q901824, revision 2576138032: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The map: Mexico is left plain. The opening gives the range as starting in the east-central part of Mexico (a part the set has no area for, and an end of the stretch), while the sentence on heights names Mexico outright; where the two clauses meet the narrower is taken, and the line under the map says so.",
+  "The map: Ecuador is filled as the whole land (ECU), not as its main part, because the sentence on heights names the land alone and no far part of it; the far islands are coloured with it.",
+  "The map: Central America is filled for the opening’s words as the seven lands of the list’s entry, without Mexico. The words stand between the two ends of the range in that sentence.",
+  "The map: Peru is not filled. One committee extends one form’s range there; the page tells it in a line of the Range.",
+  "The clutch: the article’s two eggs stand as the figure; Wikidata’s litter size of 2 (with a reference of its own) agrees and is not shown beside it.",
+  "Wikidata’s only mass for this bird is 0.59 gram, marked “birth weight”; it is not shown. The article’s weight of the grown bird stands.",
+  "The voice: the two sentences on song and calls set a writer’s words in quotation marks and spell the sounds in letters. The page takes no word block, no figure and no line from them: the voice is not told.",
+  "The opening sets the group’s name, emeralds, in quotation marks as a name, not as someone’s words; the lead uses the name in a line of its own.",
+  "The colours are those of the grown male of the nominate form, as the article gives them; the page says “the first-named form” for it.",
+  "The sentence on the first name spells the old genus in two ways; the page gives the two-word name as the sentence writes it.",
+  "The height in Ecuador is told in a line and not as a bar: the article hedges it (local or seasonal), and a bar would drop the hedge."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

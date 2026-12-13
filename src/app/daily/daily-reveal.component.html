@@ -26,7 +26,7 @@
 
     <div class="actions">
       <button type="button" class="share" appCount="birdle-share" (click)="share.emit()" [appEnglish]="w.english(words.share)">{{ w(words.share) }}</button>
-      <button type="button" class="results" appCount="birdle-sheet" (click)="results.emit()" [appEnglish]="w.english(words.results)">{{ w(words.results) }}</button>
+      <button type="button" class="results" appCount="birdle-sheet" countOf="your-results" (click)="results.emit()" [appEnglish]="w.english(words.results)">{{ w(words.results) }}</button>
     </div>
     <p class="share-note" role="status" [appEnglish]="shareNoteEnglish()">{{ shareNote() }}</p>
     @if (shareFallback()) {

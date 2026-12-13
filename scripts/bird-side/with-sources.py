@@ -1,12 +1,17 @@
 #!/usr/bin/env python3
 """with-sources.py: the checks of the bird pages that need the pinned sources. Run by hand, where the sources are.
 
-    BIRD_SIDE_SOURCES=<folder> python3 -I scripts/bird-side/with-sources.py [--scrub <git ref>] [--red [name …]]
+    BIRD_SIDE_SOURCES=<folder> [ANAGE_ARCHIVE=<file>] python3 -I scripts/bird-side/with-sources.py [--scrub <git ref>] [--red [name …]]
 
 The pinned sources are the articles of Wikipedia and the items of Wikidata as they were fetched, and the scans of
 the books. They are never in a repository (an article is another's text under its own licence, a scan is large),
 so the workflow cannot run this, and `npm run test:data` skips it without the folder (test/bird-side-sources.test.mjs
 runs it where BIRD_SIDE_SOURCES is set). A hand-over holds the folder as build/sources.
+
+A fifth source is the pinned archive of an open data set (AnAge; build/dataset/README.md). It lies in no folder of
+the build and in no hand-over: ANAGE_ARCHIVE names its place. The generator, the checker and the planted faults
+read it where a page has a line that rests on a row of it, and each is handed the name. Where a page of the
+repository has such a line and ANAGE_ARCHIVE names no file, nothing is checked and this says so.
 
 It copies the repository's build to a folder of its own and there
 
@@ -80,6 +85,18 @@ def main(argv):
         print('with-sources: BIRD_SIDE_SOURCES does not name a folder of pinned sources (it holds sections/wikipedia). Nothing was checked.')
         return 2
     sources = os.path.abspath(sources)
+    # The archive of the open data set, for the three steps that read it (1, 2 and 5). A page with a line of the
+    # data set cannot be made, or held to its row, without it.
+    archive = os.environ.get('ANAGE_ARCHIVE')
+    with_a_line = sorted(rel for rel in pieces.Repo().files(pieces.RECORD + '/facts')
+                         if '\tdataset\t' in pieces.Repo().text(rel))
+    if archive and not os.path.isfile(archive):
+        print('with-sources: ANAGE_ARCHIVE names no file (%s). Nothing was checked.' % archive)
+        return 2
+    if with_a_line and not archive:
+        print('with-sources: %d pages have a line that rests on the open data set (the first: %s), and ANAGE_ARCHIVE is not set: '
+              'the pinned archive lies in no folder of the build. Nothing was checked.' % (len(with_a_line), with_a_line[0]))
+        return 2
     scrub = argv[argv.index('--scrub') + 1] if '--scrub' in argv and argv.index('--scrub') + 1 < len(argv) else None
     red = argv[argv.index('--red') + 1:] if '--red' in argv else None
     ok = True
@@ -91,6 +108,10 @@ def main(argv):
             shutil.copy(os.path.join(HERE, name), os.path.join(top, name))
         env = {k: v for k, v in os.environ.items() if k not in ('BIRD_MAP_TOOLS', 'BIRD_MAP_DIR', 'SECTIONS_LET_CLOSE', 'SECTIONS_ONLY', 'MOCK_OUT_DIR', 'MOCK_OUT')}
         env.update(BIRD_SIDE_SOURCES=sources, SECTIONS_OUT_DIR=top, PYTHONDONTWRITEBYTECODE='1')
+        if archive:
+            env['ANAGE_ARCHIVE'] = os.path.abspath(archive)
+        print('0. the archive of the open data set (ANAGE_ARCHIVE): %s; %d pages of the repository have a line that rests on it' % (
+            'handed to the generator, the checker and the planted faults' if archive else 'not set', len(with_a_line)))
 
         # 1. the generator, and what it makes against the repository
         code, out = run([sys.executable, '-I', '-B', os.path.join(top, 'build', 'page', 'sections.py')], env)

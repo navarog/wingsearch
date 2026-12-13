@@ -26,8 +26,7 @@
   </p>
   @if (address) {
     <p class="origin" [appEnglish]="english(WORDS.original)">{{ words(WORDS.original) }}:
-      <a class="original" [href]="ruling.source" target="_blank" rel="noopener noreferrer" appCount="link-source"
-        (click)="sourceFollowed()">{{ site }}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>
+      <a class="original" [href]="ruling.source" target="_blank" rel="noopener noreferrer" appCount="link-source" countOf="ruling">{{ site }}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>
     </p>
   } @else {
     <!-- The name of a document is English in every language, like the ruling it stands beside. -->

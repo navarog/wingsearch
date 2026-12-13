@@ -7,7 +7,6 @@ import { MatExpansionModule, MatExpansionPanel } from '@angular/material/expansi
 import { MatFormFieldModule } from '@angular/material/form-field'
 import { MatInputModule } from '@angular/material/input'
 import { MatSelectModule } from '@angular/material/select'
-import { NgxSliderModule } from '@angular-slider/ngx-slider'
 import { CountDirective } from './count.directive'
 import { CONTROL_NAMES, COUNT_ADDRESSES, COUNT_WINDOW, CountService, LIVE_HOST } from './count.service'
 
@@ -26,7 +25,7 @@ const WORD = 'zzyzxq'
     @if (!gone) {
       <a id="leaves" href="#" appCount="card-link" (click)="$event.preventDefault(); leave()">{{word}}</a>
     }
-    <details><summary id="fold" appCount="card-words-fold">{{word}}</summary><p>inside</p></details>
+    <details><summary id="fold" appCount="related-rulings-fold">{{word}}</summary><p>inside</p></details>
     <div id="stops" (click)="$event.stopPropagation()">
       <span id="inner" appCount="filter-habitats" (click)="$event.stopPropagation()">3</span>
     </div>
@@ -51,7 +50,6 @@ const WORD = 'zzyzxq'
         }
       </mat-autocomplete>
     </mat-form-field>
-    <ngx-slider id="slider" [(value)]="low" [(highValue)]="high" [options]="{ floor: 0, ceil: 6 }" appCount="filter-eggs"></ngx-slider>
   `,
 })
 class ControlsComponent {
@@ -61,8 +59,6 @@ class ControlsComponent {
   typed = ''
   sets = ['core']
   bonus = new FormControl('')
-  low = 1
-  high = 5
   @ViewChild(MatExpansionPanel) panel: MatExpansionPanel
   @ViewChild(MatAutocompleteTrigger) trigger: MatAutocompleteTrigger
 
@@ -107,7 +103,7 @@ describe('CountDirective', () => {
     TestBed.configureTestingModule({
       imports: [
         NoopAnimationsModule, FormsModule, ReactiveFormsModule, MatAutocompleteModule, MatExpansionModule, MatFormFieldModule,
-        MatInputModule, MatSelectModule, NgxSliderModule, CountDirective,
+        MatInputModule, MatSelectModule, CountDirective,
       ],
       declarations: [ControlsComponent],
       providers: [{ provide: CountService, useValue: { used } }],
@@ -130,8 +126,6 @@ describe('CountDirective', () => {
     component.typed = `${WORD} heron`
     component.sets = ['core', 'asia']
     component.bonus.setValue('Anatomist')
-    component.low = 2
-    component.high = 4
     await settle()
 
     expect(element<HTMLInputElement>('#field').value).toBe(`${WORD} heron`)
@@ -158,7 +152,7 @@ describe('CountDirective', () => {
     expect(handed()).toEqual([['link-source']])
 
     element('#fold').click()
-    expect(handed()).toEqual([['card-words-fold']])
+    expect(handed()).toEqual([['related-rulings-fold']])
   })
 
   it('hands the name over at every click: once for a page load is the service\'s to keep', () => {
@@ -256,23 +250,6 @@ describe('CountDirective', () => {
     await settle()
     expect(fixture.componentInstance.bonus.value).toBe('Cartographer')
     expect(handed()).toEqual([['bonus-filter']])
-  })
-
-  it('counts a slider when the visitor moves a handle to another value, and not for a key that moves nothing', async () => {
-    const handle = element('#slider .ngx-slider-pointer-min')
-    handle.dispatchEvent(new FocusEvent('focus'))
-    // A key that is no arrow, and Tab let go on the handle: the slider's "end of a change", which is no change.
-    handle.dispatchEvent(new KeyboardEvent('keydown', { key: 'Tab', keyCode: 9, bubbles: true } as KeyboardEventInit))
-    handle.dispatchEvent(new KeyboardEvent('keyup', { key: 'Tab', keyCode: 9, bubbles: true } as KeyboardEventInit))
-    await settle()
-    expect(handed()).toEqual([])
-
-    handle.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowRight', keyCode: 39, bubbles: true } as KeyboardEventInit))
-    handle.dispatchEvent(new KeyboardEvent('keyup', { key: 'ArrowRight', keyCode: 39, bubbles: true } as KeyboardEventInit))
-    await settle()
-    expect(fixture.componentInstance.low).toBe(2)
-    // The name, and not the value the handle was moved to.
-    expect(handed()).toEqual([['filter-eggs']])
   })
 
   it('hands over a name of the service\'s list and nothing else, whatever the control holds', async () => {
@@ -502,7 +479,7 @@ describe('CountDirective, with the service and a member', () => {
       <span id="seed" role="button" appCount="filter-food" countOf="seed">seed</span>
       <span id="word" role="button" appCount="filter-food" countOf="${WORD}">no food</span>
       <span id="nest" role="button" appCount="filter-food" countOf="platform">a nest, with the foods</span>
-      <span id="slider" role="button" appCount="filter-eggs" countOf="3">a value</span>
+      <span id="step" role="button" appCount="filter-eggs" countOf="3">a number</span>
       <span id="card" role="button" appCount="card-opened-bird" [countOf]="182">a card's number</span>
     `,
   })
@@ -536,7 +513,7 @@ describe('CountDirective, with the service and a member', () => {
     TestBed.inject(CountService).visit('list')
     const press = (id: string) => (fixture.nativeElement as HTMLElement).querySelector<HTMLElement>(id).click()
 
-    for (const id of ['#word', '#nest', '#fish', '#fish', '#seed', '#fish', '#word', '#slider', '#card', '#card'])
+    for (const id of ['#word', '#nest', '#fish', '#fish', '#seed', '#fish', '#word', '#step', '#card', '#card'])
       press(id)
 
     // A control's name leaves at its press, and which one it was in a task after it.
@@ -544,6 +521,91 @@ describe('CountDirective, with the service and a member', () => {
     while (later.length)
       later.shift()()
     expect(sent).toEqual(['/', 'filter-food', 'filter-eggs', 'card-opened-bird', 'filter-food-fish', 'filter-food-seed'])
+    fixture.destroy()
+  })
+})
+
+// The links of the footer and the links to a source say which link it was by a fixed word that is
+// written beside the name in the template (count-families.ts, `FOOTER_LINKS` and `SOURCE_KINDS`).
+// A link that is added later without such a word, or with a word the code does not have, is still
+// counted: by the fixed name alone, and never by a word of its own.
+describe('CountDirective, with the service and a link that has no word of the code', () => {
+  @Component({
+    standalone: false,
+    template: `
+      <a id="plain" appCount="link-footer" href="https://example.org/${WORD}">a link that was added without a word</a>
+      <a id="worded" appCount="link-footer" countOf="${WORD}" href="https://example.org/">a link with a word the code does not have</a>
+      <a id="titled" appCount="link-footer" countOf="Jost" href="https://example.org/">a word written as the page shows it</a>
+      <a id="author" appCount="link-footer" countOf="author" href="https://example.org/">a link with its word</a>
+      <a id="source" appCount="link-source" href="https://example.org/${WORD}">a source that was added without a word</a>
+      <a id="other" appCount="link-source" countOf="author" href="https://example.org/">a source with the word of another family</a>
+      <a id="scan" appCount="link-source" countOf="scan" href="https://example.org/">a source with its word</a>
+    `,
+  })
+  class LinksComponent {}
+
+  /** The service with a stand-in browser that writes down the names it sends, and the links, kept from being followed. */
+  function links() {
+    const sent: string[] = []
+    const later: (() => void)[] = []
+    const window = {
+      location: { hostname: LIVE_HOST, origin: `https://${LIVE_HOST}` },
+      document: { referrer: '', visibilityState: 'visible', addEventListener: () => {}, removeEventListener: () => {} },
+      navigator: { webdriver: false },
+      performance: { now: () => 1000 + sent.length * 2000 },
+      setTimeout: (run: () => void) => later.push(run),
+      fetch: (url: string) => {
+        sent.push(new URL(url).searchParams.get('p'))
+        return Promise.resolve(new Response(null))
+      },
+    } as unknown as Window
+    Object.defineProperty(window, 'parent', { value: window })
+    TestBed.configureTestingModule({
+      imports: [CountDirective],
+      declarations: [LinksComponent],
+      providers: [
+        { provide: COUNT_WINDOW, useValue: window },
+        { provide: COUNT_ADDRESSES, useValue: { visits: 'https://visits.count.invalid/count', views: '' } },
+      ],
+    })
+    const fixture = TestBed.createComponent(LinksComponent)
+    fixture.detectChanges()
+    const page = fixture.nativeElement as HTMLElement
+    page.addEventListener('click', event => event.preventDefault())
+    TestBed.inject(CountService).visit('list')
+    const press = (id: string) => page.querySelector<HTMLElement>(id).click()
+    const rest = () => {
+      while (later.length)
+        later.shift()()
+    }
+    return { sent, press, rest, fixture }
+  }
+
+  it('sends the fixed name alone for a link without a word, and for a word the code does not have', () => {
+    const { sent, press, rest, fixture } = links()
+
+    for (const id of ['#plain', '#worded', '#titled', '#plain'])
+      press(id)
+    rest()
+    expect(sent).toEqual(['/', 'link-footer'])
+
+    for (const id of ['#source', '#other'])
+      press(id)
+    rest()
+    expect(sent).toEqual(['/', 'link-footer', 'link-source'])
+    // No word of the link, of its address or of what was written beside the name is in what was sent.
+    expect(sent.join(' ')).not.toContain(WORD)
+    fixture.destroy()
+  })
+
+  it('sends which link it was after the fixed name where the link has a word of the code, once, also after links without one', () => {
+    const { sent, press, rest, fixture } = links()
+
+    for (const id of ['#plain', '#author', '#worded', '#author', '#source', '#scan', '#scan'])
+      press(id)
+    rest()
+
+    expect(sent).toEqual(['/', 'link-footer', 'link-source', 'link-footer-author', 'link-source-scan'])
     fixture.destroy()
   })
 })

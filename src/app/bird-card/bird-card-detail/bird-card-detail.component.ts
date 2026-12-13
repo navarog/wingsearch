@@ -5,21 +5,26 @@ import {
 import { MAT_DIALOG_DATA } from '@angular/material/dialog'
 import { Store } from '@ngrx/store'
 import { combineLatest, firstValueFrom, forkJoin, Observable, Subscription } from 'rxjs'
-import { map, take } from 'rxjs/operators'
+import { map, take, tap } from 'rxjs/operators'
+import { mapsOf } from '../../count-part'
+import { CountService } from '../../count.service'
 import { AppState, BirdCard, BonusCard, englishOnly, isHummingbirdCard, notPrinted } from '../../store/app.interfaces'
 import { withEnglish } from '../../store/english-card'
 import { compatibleBonusCards } from '../../store/carousel-bonuses'
+import { artWanted } from '../../art-wanted/art-wanted'
 import { CommunityArtService } from '../../fan-art/community-art.service'
+import { communityRecords } from '../../fan-art/fan-art'
 import { PagePlates, Plate } from '../../page-plate/page-plates.service'
 import { BirdSide, BirdSideService } from '../../bird-side/bird-side.service'
 import { BirdSightings, BirdSightingsService } from '../../bird-sightings/bird-sightings.service'
-import { CardPageData } from '../card-page-dialog'
+import { PagePart } from '../card-page-parts'
+import { CardPageData, headingWatcher, scrollKeysTo } from '../card-page-dialog'
 import { RulingTexts } from '../../ruling-texts.service'
 import { SpeciesLinksService } from '../../species-links/species-links.service'
 import { TranslatePipe, phrase } from '../../translate.pipe'
 import { WayBackService } from '../../way-back.service'
 
-/** Up to this width the page is one column, and the rulings a card shares with others are folded under one line. */
+/** Up to this width the rulings a card shares with others are folded under one line, and the bonus cards are one row that scrolls. */
 export const PHONE = '(max-width: 760px)'
 
 /**
@@ -28,24 +33,21 @@ export const PHONE = '(max-width: 760px)'
  */
 export const WHOLE_WITHIN = 3000
 
-/** The keys that scroll a page, and how far each goes: a share of the window's height, or to an end. */
-const SCROLL_KEYS: Record<string, number> = {
-  ArrowDown: 0.1, ArrowUp: -0.1, PageDown: 0.9, PageUp: -0.9, ' ': 0.9, End: Infinity, Home: -Infinity,
-}
-
 /**
- * The page of a bird or a hummingbird card: the card, and what it says, laid out over the whole window.
- * `DisplayComponent` opens it as a dialog the size of the window, over the list, so the list behind it
- * keeps its place. The page does not close itself: its cross, Escape and a click beside the sheet leave
- * the card for where the visitor came from (WayBackService), as the browser's Back does, and the
- * address they end at closes the page. The daily puzzle opens the same page over itself, without an
- * address of the card's, and hands it its own way out (`CardPageData.leave`).
+ * The page of a bird or a hummingbird card, laid out over the whole window: a bar, a head with the
+ * card's name, and two containers, "Card" with the card and what it says and "Bird" with what the
+ * site has of the bird itself. `DisplayComponent` opens it as a dialog the size of the window, over
+ * the list, so the list behind it keeps its place. The page does not close itself: "Back" in its
+ * bar, Escape and a click beside the page leave the card for where the visitor came from
+ * (WayBackService), as the browser's Back does, and the address they end at closes the page. The
+ * daily puzzle opens the same page over itself, without an address of the card's, and hands it its
+ * own way out (`CardPageData.leave`).
  */
 @Component({
   standalone: false,
   selector: 'app-bird-card-detail',
   templateUrl: './bird-card-detail.component.html',
-  styleUrls: ['./bird-card-detail.component.scss']
+  styleUrls: ['../card-page-frame.scss', './bird-card-detail.component.scss']
 })
 export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDestroy {
   data = inject<CardPageData>(MAT_DIALOG_DATA)
@@ -61,6 +63,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   private wayBack = inject(WayBackService)
   private birdSides = inject(BirdSideService)
   private birdSightings = inject(BirdSightingsService)
+  private count = inject(CountService)
   private communityArt = inject(CommunityArtService)
   private injector = inject(Injector)
   private zone = inject(NgZone)
@@ -91,6 +94,13 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   readonly nameInBar = signal(false)
 
   /**
+   * The container that has reached the bar, whose button of the bar's pair is marked: "Bird" once
+   * that container's top is at the bar's lower edge, "Card" once its own is and the other's is
+   * not. Neither when the page opens, with the head in view.
+   */
+  readonly at = signal<PagePart | null>(null)
+
+  /**
    * What is known of the species links: still on their way, known when the card was drawn, or known
    * only after it. Their place is held while they are on their way, and stays held for a card that was
    * drawn without them, whether or not it turns out to have any: giving the place up then would move
@@ -105,9 +115,9 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
    * a text is set anew when its font comes and fitted anew after that. So all of it is laid out but not
    * shown until those files are here, and then shown as it will stay. See `holdUntilWhole()`.
    *
-   * The bar is not held back. Its cross is set in a font the device has, so it is drawn with the bar
-   * from the first frame, and a page that waits can be left. And while the sheet is held back the page
-   * has its sign in it (`app-card-page-sign`), which says what is coming once the wait is half a
+   * The bar is not held back. "Back" is a word, drawn with the bar from the first frame whatever
+   * file is late, and a page that waits can be left. And while the sheet is held back the page has
+   * its sign in it (`app-card-page-sign`), which says what is coming once the wait is half a
    * second long.
    */
   readonly arriving = signal(true)
@@ -123,9 +133,14 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   private givingUp: ReturnType<typeof setTimeout> | null = null
   // What had the keyboard focus when the sheet was hidden for the next card. See `keepFocus()`.
   private focusKept: HTMLElement | null = null
+  /** The container a button of the pair asked for while the page was held back: it is gone to once the page is shown. */
+  private wished: PagePart | null = null
   private heading: Element | null = null
   private headingWatcher: IntersectionObserver | null = null
   private keys: { from: HTMLElement, listener: (event: KeyboardEvent) => void } | null = null
+  // What the marks of the bar's pair follow: the page as it scrolls, and the window as it changes size.
+  private scrolled: HTMLElement | null = null
+  private readonly onScroll = () => this.mark()
   // Whether the press and the release that a click is made of were on the page's own background.
   private pressedOnBackground = false
   private releasedOnBackground = false
@@ -141,6 +156,8 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     this.linksAnswer?.unsubscribe()
     this.headingWatcher?.disconnect()
     this.keys?.from.removeEventListener('keydown', this.keys.listener)
+    this.scrolled?.removeEventListener('scroll', this.onScroll)
+    window.removeEventListener('resize', this.onScroll)
     this.held++
     clearTimeout(this.givingUp)
   }
@@ -168,8 +185,10 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     this.initBonuses()
     this.plate$ = this.plates.plateOf(this.data.card.id)
     const bird = this.data.card['Scientific name']
+    const id = this.data.card.id
     this.side$ = forkJoin([this.birdSides.sideOf(bird), this.birdSightings.seenOf(bird)])
-      .pipe(map(([side, seen]) => side || seen ? { side, seen } : null))
+      .pipe(tap(([side, seen]) => this.count.holds(id, 'view-bird-maps', mapsOf(side, seen))),
+        map(([side, seen]) => side || seen ? { side, seen } : null))
     this.linksAnswer?.unsubscribe()
     this.links.set('pending')
     // The answer comes while this line runs when the language's file is already here, which is every
@@ -179,6 +198,8 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
       .subscribe(() => this.links.set(asked ? 'late' : 'at once'))
     asked = true
     this.content?.nativeElement.scroll(0, 0)
+    this.at.set(null)
+    this.wished = null
     this.holdUntilWhole(again)
   }
 
@@ -248,9 +269,14 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     clearTimeout(this.givingUp)
     this.givingUp = null
     this.arriving.set(false)
+    const wished = this.wished
+    this.wished = null
     const kept = this.focusKept
     this.focusKept = null
-    if (!kept)
+    // A container that was asked for while nothing of it was shown: what is not shown cannot take the focus.
+    if (wished)
+      afterNextRender(() => this.jump(wished), { injector: this.injector })
+    if (!kept || wished)
       return
     // Once the page is drawn again: what is not shown cannot take the focus. And only if the focus is
     // where it was put, so that it is not taken from wherever the visitor has moved it since.
@@ -265,7 +291,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   // page, where the keys that scroll do nothing and a screen reader has lost its place. So while the
   // next card is held back a focus that was in the sheet is with the dialog itself, as it is when a
   // page opens, and what had it gets it back when the page is shown, if it is still in the page (a link
-  // of the card before may not be). The bar is not held back, so a focus on its cross stays there.
+  // of the card before may not be). The bar is not held back, so a focus on a control of the bar stays there.
   private keepFocus() {
     const page = this.content?.nativeElement
     const dialog = page?.closest<HTMLElement>('mat-dialog-container')
@@ -323,12 +349,95 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   }
 
   /**
+   * Whether the bar has the pair "Card" and "Bird", which lead to the page's two containers: on a
+   * bird's page. A hummingbird card's page has none.
+   */
+  get paired(): boolean {
+    return !this.hummingbird
+  }
+
+  /**
+   * A button of the bar's pair was pressed: that container's head is brought up to the bar's
+   * lower edge, and the container takes the focus, so that a screen reader says its name and the
+   * keyboard goes on from there. Nothing of the page is hidden for it.
+   */
+  jump(to: PagePart) {
+    // While the page is held back its containers are not shown, and what is not shown takes no focus:
+    // the wish is kept until the page is shown.
+    if (this.arriving()) {
+      this.wished = to
+      return
+    }
+    const page = this.content?.nativeElement
+    const box = page?.querySelector<HTMLElement>(to === 'bird' ? '.bird-box' : '.card-box')
+    if (!box)
+      return
+    page.scrollTop += box.getBoundingClientRect().top - this.barFoot(page)
+    box.focus({ preventScroll: true })
+    this.mark()
+  }
+
+  // Where the bar ends, in the window: the page's own top where it has no bar.
+  private barFoot(page: HTMLElement): number {
+    const bar = page.querySelector('.page-bar')
+    return bar ? bar.getBoundingClientRect().bottom : page.getBoundingClientRect().top
+  }
+
+  // Marks the button of the container that has reached the bar. A container has reached it once its
+  // top is at the bar's lower edge, or within two pixels of it: a place a scroll ends at is not
+  // always a whole pixel.
+  private mark() {
+    const page = this.content?.nativeElement
+    if (!page)
+      return
+    const line = this.barFoot(page) + 2
+    const reached = (box: string) => {
+      const top = page.querySelector(box)?.getBoundingClientRect().top
+      return top !== undefined && top <= line
+    }
+    const at: PagePart | null = reached('.bird-box') ? 'bird' : reached('.card-box') ? 'card' : null
+    if (at !== this.at())
+      this.zone.run(() => this.at.set(at))
+  }
+
+  // The marks follow the page as it scrolls. Heard outside Angular's zone: a scroll that changes no
+  // mark draws nothing.
+  private followScroll() {
+    const page = this.content?.nativeElement
+    if (!page || this.scrolled)
+      return
+    this.scrolled = page
+    this.zone.runOutsideAngular(() => {
+      page.addEventListener('scroll', this.onScroll, { passive: true })
+      window.addEventListener('resize', this.onScroll, { passive: true })
+    })
+  }
+
+  /**
    * Whether the page says that there is no page about the bird yet and how to propose one: for a
    * card the site has no part "The bird" for. The list of the birds that have the part is in the
    * bundle, so this is known at once and nothing is asked for.
    */
   get proposable(): boolean {
     return !this.birdSides.has(this.data.card['Scientific name'])
+  }
+
+  /**
+   * Whether the page's card is one that hand-made art is asked for: a bird for which no free
+   * painted plate was found and that has no plate. Such a card has the sign over it
+   * (`app-art-wanted`), which shows itself while the cards are painted with the plates.
+   */
+  asksForArt(card: BirdCard): boolean {
+    return artWanted(card.id)
+  }
+
+  /**
+   * Whether the players' file, as far as it is known now, has a picture of this card's bird. The
+   * page shows such a picture in its "Fan art" part, and the card's sign then asks for none. The
+   * file is the one the page asks for anyway; read as a signal, so the page follows a late answer.
+   */
+  sentByPlayer(card: BirdCard): boolean {
+    return communityRecords(this.communityArt.answer(), card.id).length > 0
   }
 
   // The heading the dialog always gave the general rulings a card shares with others.
@@ -356,8 +465,8 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     )
   }
 
-  // Around the sheet the page shows the site's background, and a click there leaves the card, as a
-  // click beside the card always did. The button has to be pressed there and let go there as well: a
+  // Beside the page the ground shows, and a click there leaves the card, as a click beside the
+  // card always did. The button has to be pressed there and let go there as well: a
   // click on the page is also what a browser reports when a selection of text is dragged out of the
   // sheet and let go beside it, and when one is begun beside the sheet and let go on the text.
   //
@@ -387,7 +496,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   }
 
   /**
-   * The visitor asks to leave the card: by the cross of the bar or by a click beside the sheet, with
+   * The visitor asks to leave the card: by "Back" in the bar or by a click beside the page, with
    * the press. A card that is open because the address names it is left for where the visitor came
    * from, as the browser's Back leaves it (WayBackService), and the address it ends at closes the
    * page. A page that was opened another way, over the daily puzzle, is handed its own way out.
@@ -402,52 +511,26 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   ngAfterViewChecked(): void {
     this.forwardScrollKeys()
     this.watchHeading()
+    this.followScroll()
   }
 
-  // The page opens with the focus on the dialog itself, so that a screen reader says the card's name.
-  // The dialog does not scroll, the page inside it does, and a browser sends the keys that scroll to
-  // what has the focus: without this, Space, Page Down and the arrows did nothing until the focus was
-  // moved into the page.
+  // The page opens with the focus on the dialog itself, so that a screen reader says the card's name,
+  // and the keys that scroll are handed on from there to the page (`scrollKeysTo`).
   private forwardScrollKeys() {
     const from = this.content?.nativeElement.closest<HTMLElement>('mat-dialog-container')
-    if (!from || this.keys)
-      return
-    const listener = (event: KeyboardEvent) => {
-      const page = this.content.nativeElement
-      const share = SCROLL_KEYS[event.key]
-      if (event.target !== from || share === undefined || event.ctrlKey || event.altKey || event.metaKey)
-        return
-      const by = share * (event.key === ' ' && event.shiftKey ? -1 : 1)
-      event.preventDefault()
-      page.scrollTo({ top: Number.isFinite(by) ? page.scrollTop + by * page.clientHeight : by > 0 ? page.scrollHeight : 0 })
-    }
-    from.addEventListener('keydown', listener)
-    this.keys = { from, listener }
+    if (from && !this.keys)
+      this.keys = scrollKeysTo(() => this.content.nativeElement, from)
   }
 
-  // The heading whose leaving the screen puts the card's name into the bar. On a wide screen it is the
-  // page's own heading. On a phone that heading is not drawn, because the card carries the name, so it
-  // is the name printed on the card. The card component is made anew for every card, so what is watched
-  // is looked up again after every pass.
+  // The heading whose leaving the screen puts the card's name into the bar: the page's own, in its
+  // head. It is looked up again after every pass.
   private watchHeading() {
     const page = this.content?.nativeElement
-    const heading = !page ? null
-      : this.phone ? page.querySelector('.card-content .title-border') ?? page.querySelector('.card-content')
-      : page.querySelector('h1')
+    const heading = page?.querySelector('h1') ?? null
     if (heading === this.heading)
       return
     this.heading = heading
     this.headingWatcher?.disconnect()
-    this.headingWatcher = null
-    if (!heading || typeof IntersectionObserver === 'undefined')
-      return
-    // Out of view means under the bar as well, which lies over the top of the page.
-    const bar = page.querySelector<HTMLElement>('.page-bar')?.offsetHeight ?? 0
-    this.headingWatcher = new IntersectionObserver(entries => {
-      const entry = entries.filter(e => e.target === this.heading).pop()
-      if (entry)
-        this.nameInBar.set(!entry.isIntersecting)
-    }, { root: page, rootMargin: `-${bar}px 0px 0px 0px` })
-    this.headingWatcher.observe(heading)
+    this.headingWatcher = heading ? headingWatcher(page, heading, out => this.nameInBar.set(out)) : null
   }
 }

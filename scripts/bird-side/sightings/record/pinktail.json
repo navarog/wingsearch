@@ -1,0 +1,277 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Pinktail",
+ "box": [
+  808.1,
+  -463.0,
+  178.4,
+  132.0
+ ],
+ "by_step": [
+  17,
+  6,
+  2,
+  0,
+  0
+ ],
+ "card": 467,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   178,
+   -46,
+   1
+  ],
+  [
+   180,
+   -46,
+   71
+  ],
+  [
+   182,
+   -46,
+   2
+  ],
+  [
+   179,
+   -45,
+   1
+  ],
+  [
+   181,
+   -45,
+   10
+  ],
+  [
+   183,
+   -45,
+   2
+  ],
+  [
+   176,
+   -44,
+   10
+  ],
+  [
+   178,
+   -44,
+   181
+  ],
+  [
+   180,
+   -44,
+   5
+  ],
+  [
+   173,
+   -43,
+   1
+  ],
+  [
+   177,
+   -43,
+   4
+  ],
+  [
+   174,
+   -42,
+   2
+  ],
+  [
+   176,
+   -42,
+   5
+  ],
+  [
+   179,
+   -41,
+   1
+  ],
+  [
+   170,
+   -40,
+   1
+  ],
+  [
+   172,
+   -40,
+   10
+  ],
+  [
+   174,
+   -40,
+   1
+  ],
+  [
+   180,
+   -40,
+   1
+  ],
+  [
+   182,
+   -40,
+   8
+  ],
+  [
+   184,
+   -40,
+   120
+  ],
+  [
+   171,
+   -39,
+   4
+  ],
+  [
+   173,
+   -39,
+   72
+  ],
+  [
+   179,
+   -39,
+   1
+  ],
+  [
+   183,
+   -39,
+   20
+  ],
+  [
+   185,
+   -39,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "CN-GS",
+ "hexagon_width": 10,
+ "hexagons": 25,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "7DTJZ"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Urocynchramus pylzowi"
+ ],
+ "records": 535,
+ "records_beyond": 0,
+ "records_left_out": 2,
+ "scientific": "Urocynchramus pylzowi",
+ "slug": "pinktail",
+ "where": {
+  "countries": [
+   [
+    "People's Republic of China",
+    535
+   ]
+  ],
+  "records": 535,
+  "sea": 0,
+  "states": [
+   [
+    "Qinghai",
+    383
+   ],
+   [
+    "Sichuan",
+    149
+   ],
+   [
+    "Gansu",
+    3
+   ]
+  ],
+  "states_of": "People's Republic of China"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 25 hexagons hold 535 records. Most records lie in the People's Republic of China (100%). In the People's Republic of China most lie in Qinghai, Sichuan and Gansu. The darker a hexagon, the more records it holds. Not drawn: 2 records in 2 hexagons. The picture shows: 92° E to 110° E, 43° N to 32° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 2 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 88 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 2 records in 2 hexagons. A hexagon is about 88 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the People's Republic of China (100%). In the People's Republic of China most lie in Qinghai, Sichuan and Gansu."
+ }
+}

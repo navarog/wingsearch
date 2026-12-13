@@ -1,0 +1,1017 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among parrots, only the monk parakeet, the cliff parakeet and some of the African lovebirds build nests. And only the first two build large ones out in the open, in trees or on things people have made, instead of using holes in trees.",
+   "key_sha256": "88bf63479719c2e881deb5c8c27c3f5013e56e84441d243b34e98bba0b69412c",
+   "note": "Matches \"the only two […]\" and \"unique among even […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1888–89 tells how such a nest grows. A new one, made of nothing but thorny twigs, has two chambers and one pair of birds. Then nest after nest is added to it.",
+   "key_sha256": "4f5c9136ee9aba8dcc4f586d97a8d6dc3671b149f09e555bc618cf2144d7d213",
+   "note": "Sclater and Hudson, Argentine Ornithology vol. 2, 1888–89, p. 45 says \"New nests consist of only two chambers… inhabited by a single pair\", \"Thorny twigs… form the only material\" and \"Successive nests are added\"; the book and year are right.",
+   "rests_on": [
+    "nest7",
+    "nest8",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the wild a shared nest can get as big as a small car. Each pair has an “apartment” of its own in it, with its own entrance.",
+   "key_sha256": "c8b83c59cb24efdf9143131fbad58cb5b392347887a082e1074be439d765d7b7",
+   "note": "\"In the wild… pairs occupying separate […]\" and \"separate entrances for […]\". The line speaks only of shared nests, so the lost \"often breeds colonially\" adds nothing.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Average length, nominate subspecies: 29 cm",
+   "key_sha256": "12744738b44fa3a2925d40afb9ce11ba7a6ddc853eee98b67bd9f0d3ade68998",
+   "note": "\"The nominate subspecies… is 29 cm […]\": the number, the unit, the average and the subspecies all agree.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wingspan, nominate subspecies: 48 cm",
+   "key_sha256": "c459a0b0f91389ebcfdbc7827e9ab8c81bdf50baaf007cc3076c5b7f586c148a",
+   "note": "\"with a 48 […]\" is said of the nominate subspecies.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight, nominate subspecies: 95–120 g",
+   "key_sha256": "1d1af168260facc7aad8a4b32b293ee0d0594d2a84649c8b9bee3790eb8889a8",
+   "note": "\"weighs 95–120 g\" is said of the nominate subspecies, and the span is the same.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This parrot is small to medium in size and bright green above. Pale grey with darker scallop marks covers the breast and the forehead; the rest of its underside is yellow to very light green.",
+   "key_sha256": "44daffde3aaf7d95228ebdc74a914aec9517e10a18a0045fd58a6df1bc388900",
+   "note": "\"small to medium […] upperparts\" and \"forehead and breast […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article gives it an orange bill and a long tail that tapers. The book of 1888–89 calls the bill whitish.",
+   "key_sha256": "0971ecc8f8ad188be8cd74180d8c33eccfb69cb4e31875043b288568730dd8fc",
+   "note": "Wikipedia says \"The bill is orange\" and \"the tail […]\"; Sclater and Hudson 1888–89, p. 44 says \"bill whitish\".",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females tend to come out smaller, by 5–10%. Even so, only a DNA test or a feather test tells the sexes apart reliably.",
+   "key_sha256": "e78b2034320969e334a7b14a41f5d91bee24adc62a94dfbc5cdaa3bcf7d527c0",
+   "note": "\"Females tend to […]\": the hedge \"tend to\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Few parrots live in the temperate zone. This one does, and it is able to survive cold climates.",
+   "key_sha256": "d659a69c16cf6df496c69cf0f9a941662a2ea4472aa4ae0efb061d3a395d124f",
+   "note": "\"As one of […].\"",
+   "rests_on": [
+    "wp:Invasive_species/p2/s1"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One reason given is its habit of nesting on electrical equipment that is warm. Such nests can also be a serious fire risk.",
+   "key_sha256": "011c415379e8f2122c5a1d83a4b8a7801e499f08a844a930d071a6fc38529821",
+   "note": "\"Partly attributed to […]\" carries both sentences. \"One reason given\" keeps the hedge \"partly\", and \"can\" is kept.",
+   "rests_on": [
+    "wp:Invasive_species/p2/s2"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 tells of a large colony living in “Tala woods” on the Atlantic coast, and has those woods described as full of the birds’ nests.",
+   "key_sha256": "8b1b5811ce2ab19d0121491467ef1b46cb2e103eaa194597e3b7632bbdd63a94",
+   "note": "\"Near Cape San Antonio, on the Atlantic coast, there is still a large colony ... inhabiting the Tala woods\" and \"He describes the woods as being full of their nests\" carry the line. The book is Sclater and Hudson, 1888–89.",
+   "rests_on": [
+    "habitat1",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats mainly plants. Most of its food is grains, seeds, fruits and vegetables; it also eats such things as insects and worms.",
+   "key_sha256": "97b25c66be08cee9311c0993864fcc90df938ffe96b1f91e1ae6784fcd32eedb",
+   "note": "\"Primarily herbivorous ... eating things such […]\" and \"diet mostly consists […]\" carry the line. The hedges \"primarily\" and \"mostly\" are kept as \"mainly\" and \"most\".",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says that in summer and autumn the birds fed chiefly on thistles. First they cut the flower to pieces to get at its green kernel; later they ate the seed that had fallen to the ground.",
+   "key_sha256": "825f7dc802a69efb2a66f6e918b8c6864b6596b959f0b2a7aa52e48d2c290359",
+   "note": "\"In summer and autumn they feed principally on the thistle; first the flower is cut up and pulled to pieces for the sake of the green kernel, and later they eat the fallen seed on the ground\" matches the line. The book is 1888–89.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is among the birds that do the most damage to crops, in its South American home and in the places where people brought it alike.",
+   "key_sha256": "2822ea16ed3698bdbbd9683312e0b1c3dc72a3a800f9aa2838e5a76f721f5910",
+   "note": "\"In both their […]\" matches the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p6/s1"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Brazil, Uruguay and Argentina people see it as a major farm pest. Charles Darwin was one of those who noted this.",
+   "key_sha256": "f88c64802994da3e52bdbbb1b41bb6ba31d0dd0a02e428af3030e78320b26835",
+   "note": "\"In Argentina, Brazil […])\" matches the line, and \"one of those\" keeps \"among others\".",
+   "rests_on": [
+    "wp:Native_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–11 eggs",
+   "key_sha256": "d7e0adb8bfe9ba168d31f298f7819245e016425ed05b1174835ca09dfd78922b",
+   "note": "\"Their 1–11 […]\" gives the same span and unit for the eggs of a clutch.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1888–89 has the nest hang from the end of a branch, firmly woven onto it. The chamber for the eggs has no lining, not even in the breeding season.",
+   "key_sha256": "305128e19774bd8e25785887b9e5cf622b21149500d92570b9f9a6bcb819b94e",
+   "note": "\"Suspended from the extremities of the branches, to which they are firmly woven\" and \"no lining in the breeding-chamber, even in the breeding-season\" carry the line. The book is 1888–89.",
+   "rests_on": [
+    "nest6",
+    "nest8"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs without a break. The male brings her food all that time.",
+   "key_sha256": "3fed17355105285dbf39468c6150309f13aad51903df3f411bf2724850bbe298",
+   "note": "\"Incubated continuously by […]\" matches the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book has the breeding season begin about November 1 and calls the eggs dull white, long and very thin-shelled.",
+   "key_sha256": "166bec0af51d2ffee3ca0868e5618f651e052337811f333e2eec978622bbd6e8",
+   "note": "\"The breeding-season begins about November 1\" keeps the hedge \"about\". \"Dull white, very thin-shelled, elongated\" carries the description of the eggs, in the same 1888–89 book.",
+   "rests_on": [
+    "nest14"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "help1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair occasionally has helpers, often its own grown young, which help feed the chicks. For a parrot that is unusual.",
+   "key_sha256": "490a3cce512422c8df61d3dd15e6efbf81f9a971585a3fdc3682ba522e60ecd1",
+   "note": "The line keeps the hedges \"occasionally have helper […]\" and the words \"Unusually for a parrot\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a sociable bird and often breeds in colonies. Still, pairs or single birds that nest away from a colony are not uncommon.",
+   "key_sha256": "8c85b1f61332ec36adaeabad852c42fec29a871670b6b933dcfc3baef35af878",
+   "note": "This matches \"gregarious species which […]\" and \"not uncommon, however […]\". Leaving out \"especially during the […]\" is an allowed omission.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "scene",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 calls it lively, restless, shrill-voiced and very noisy. When someone walked into a wood full of nests, it says, the chatter stopped at once; then came a whirr of wings and a burst of screams that carried the alarm through the woods.",
+   "key_sha256": "3e9bb44a783bf49f2d51df53b909c457573e8e0b5951245acc40d02db8127007",
+   "note": "The words follow \"lively restless bird, shrill-voiced, and exceedingly vociferous\", \"woods as being full of their nests\" and \"When a person enters the wood their subdued chatter suddenly ceases … whirring of wings and an outburst of screams that spreads the alarm throughout the woods\". The source is the 1888–89 book.",
+   "rests_on": [
+    "nest1",
+    "nest3",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its flight, the book says, is rapid, with quick flutters of wings that never seem to rise to the level of the body.",
+   "key_sha256": "7b52c711de2e40e9f472a1ff0f27a8207440bde30ca0f8c34fa624c311b27577",
+   "note": "This is a close paraphrase of \"Their flight is rapid, with quick flutters of the wings, which seem never to be raised to the level of the body\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "talk1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls monk parakeets highly intelligent. As pets they routinely learn words and phrases by the score.",
+   "key_sha256": "467cf743a054369964b5fdeadd4339dc7c90d9feabfa5cd1b99807470a64eca9",
+   "note": "This matches \"Monk parakeets are […]\" and \"Those kept as […]\".",
+   "rests_on": [
+    "wp:As_pets/p1/s1",
+    "wp:As_pets/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "talk1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1888–89 book found that it cannot learn to speak as distinctly as some larger parrots, and was sure all the same that it shares in the intelligence of the order of birds it belongs to.",
+   "key_sha256": "1670a29be64353421ed09090d2f9c6ba6b973b8a60cb4d79d84cc1d253d13c10",
+   "note": "This matches \"though it cannot learn to speak so distinctly as some of the larger Parrots … convinced that it shares in the intelligence of the highly-favoured order to which it belongs\". The source is the 1888–89 book.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Paraguay, Uruguay and Argentina are each filled whole, as the book’s line of the range names them. “About this map” lists two places the book names that are not drawn: “Buenos Ayres” and Cape San Antonio.",
+   "key_sha256": "390fe31f6fe3ae5f3924fe044f13070ac0726d5acfb7af4a0990e4a0ef49c257",
+   "note": "The legend's \"Lives: 'Paraguay, Uruguay, and Argentina' (the book's words), on the map: Paraguay, Uruguay, Argentina\" and \"Named in the book, not drawn: In Buenos Ayres; near Cape San Antonio\" carry the line. The heading \"About this map\" is not itself shown in the grounds.",
+   "rests_on": [
+    "range3",
+    "nest2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It comes from South America, from the parts with a temperate to subtropical climate.",
+   "key_sha256": "0ddd89cb17f5903e341b1d2e23c63ce2746b0546a5b605671e356134f8d79fac",
+   "note": "This matches \"It originates in […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Brazil it was at first found only in the southwest and the far south. Lately it has spread there; the birds of downtown Rio de Janeiro, far from the old range, most probably began with escaped pets.",
+   "key_sha256": "fb285eab3a3ce9694a40380c124a93fdec11676e56d43d7f06543928c6e8231a",
+   "note": "This matches \"in recent years […]\" and \"most probably a […]\". The hedge \"most probably\" is kept.",
+   "rests_on": [
+    "wp:Brazil/p1/s1",
+    "wp:Brazil/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the 1960s into the 1980s, thousands came to the United States as pets, and many escaped or were set free on purpose. Now populations that keep themselves going live wild in many places, mostly in parts of North America and Europe with a climate like that of its home.",
+   "key_sha256": "7a4c516b329efe3dc4ec27cd0ffe665c1378beca9b8c304f0a9a5055a9a488e5",
+   "note": "This matches \"Thousands … imported to the […]\". The hedge \"mainly\" is kept as \"mostly\".",
+   "rests_on": [
+    "wp:United_States/p1/s1",
+    "wp:United_States/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of Europe’s feral (wild-living) monk parakeets, over 80% are thought to live in Spain. For Florida alone, estimates of their number lie between 150,000 and 500,000.",
+   "key_sha256": "e86a776c30d28ec8d444e65cc3ecccb651e175a9f38b5553375af3c853069b9a",
+   "note": "'It is estimated […]' and 'In Florida alone […]' carry both sentences, hedges included.",
+   "rests_on": [
+    "wp:Europe/p1/s1",
+    "wp:United_States/p1/s3",
+    "wp:United_States/p1/s4"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "madrid",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Madrid, June 2015: 10,800 birds",
+   "key_sha256": "cd8e730c78fc6e66220f2700d41ef32156e6494ddebcb15b17ff340ba34c1baa",
+   "note": "'Madrid had ... 10,800 as of […]' matches the place, number and date.",
+   "rests_on": [
+    "wp:Europe/p1/s4"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "chicago",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicago, an estimate: 1,000 birds",
+   "key_sha256": "ec37795b5bbe69bc6dd13f14da689239569b75fc34dee57a24d99ef3bb16073f",
+   "note": "'The population in […]' matches, and the line keeps the hedge as 'an estimate'.",
+   "rests_on": [
+    "wp:Chicago/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it is native, this parakeet is a very common bird.",
+   "key_sha256": "76fa3a89bb339624d67d0ca90059255d494e2c9912d05d2e514a65394675f4c4",
+   "note": "'In its native […].'",
+   "rests_on": [
+    "wp:Native_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several countries have taken steps to keep feral populations from spreading. In the United States it is common to remove nests, and Spain has banned owning and trading the birds since 2013.",
+   "key_sha256": "315c761728283ba6a971987bd4ba14514311c111e617b2ded760a90fac732e3c",
+   "note": "'implemented measures to […] ... since 2013' carry the line. 'Keep from spreading' is a plain rendering of 'control the spread'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p6/s2",
+    "wp:Europe/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Average life, living wild: 6 years",
+   "key_sha256": "bff27e0e035fa4213b86f7f91a19b119415097d4aeda808a7b70668dc01aa0b8",
+   "note": "'an average lifespan […]' matches.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "life-cap",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In captivity it can reach: 25 […]",
+   "key_sha256": "5d1ae63ef626a929d880ecd92223556eb001ce4b4122bd3a8351e4d5e7aab3c5",
+   "note": "'monk parakeets in […]' matches, keeping 'can'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 tells of one nest with an opossum living in an upper chamber and a teal sitting on eggs in another. Parakeets had all the other chambers.",
+   "key_sha256": "a4318907c81006332533978c3d0c709f7a822e68f252358190f5189f26ce6daa",
+   "note": "The 1888–89 book by Sclater and Hudson has 'an opossum domiciled in an upper chamber, Parrakeets occupying all the others except one, in which a Teal was sitting on eggs'. The line's account of the chambers is consistent with this.",
+   "rests_on": [
+    "nest13"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article names more lodgers of such nests: American kestrels, pigeons, sparrows and yellow-billed teal among the birds, and mammals such as red squirrels may move in too.",
+   "key_sha256": "90dfa79573a3536b0a85edd1cf38db4c36b7d5100eec654769bcfa6f3b5fa93c",
+   "note": "'These tenants include […]' matches, and the line keeps 'may'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s4",
+    "wp:Behaviour_and_ecology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Brooklyn, Queens and the west of Long Island the birds thrive because they prefer to nest in utility poles. They have not spread to Manhattan: there the wires run underground.",
+   "key_sha256": "a6b011ad8db820a66c523698d38199c088fa7e5227dd0596b3895302e43db93a",
+   "note": "'They thrive in […]' matches.",
+   "rests_on": [
+    "wp:United_States/p3/s2"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Monk parakeets have “dialects”: groups differ in the way they call. Each bird is also thought to have a voice print of its own, by which the others know it.",
+   "key_sha256": "4c432938086f07cc08d40748b7cffadd8b0e9ad67dc41f8d3cbef0db6b950249",
+   "note": "The grounds say \"vocal dialects that […]\", and the line keeps the hedge \"are thought to […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p7/s2",
+    "wp:Behaviour_and_ecology/p5/s1"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other names for it are Quaker parrot and monk parrot. The “monk” is in its scientific name as well: the Late Latin word monachus means “monk”.",
+   "key_sha256": "d614220ca42d02480979b711ef90aae0fb711472eb423a912555499117d8b572",
+   "note": "\"also known as […]\" and \"monachus is Late […]'\" carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 heads its account “Green Parrakeet” and says that in everyday speech the bird was called Cotorra or Catita.",
+   "key_sha256": "f86bd385e64a54ecdc4167beb4e4dfdfdb62eb463864e26652dbd9260c7a9dc3",
+   "note": "The book of 1888–89 heads the account \"(GREEN PARRAKEET.)\" and says \"called Cotorra or Catita in the vernacular\".",
+   "rests_on": [
+    "H:s",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cliff parakeet is the only other species of its genus. It used to be counted as one of the monk parakeet’s subspecies; in 2015 the International Ornithological Committee made it a species of its own.",
+   "key_sha256": "a6a9e5659e209b78fc85bd28758b8423900eded0a50b8e3063b86470efdd6257",
+   "note": "\"one of two […]\" and \"the International Ornithological […]\" carry the line.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s two figures are for the nominate subspecies. The book’s 27.9 cm is its 11·0 inches, said in centimetres.",
+   "key_sha256": "621a511786f4d3ef42081fbb55cb54990abaca8e74000f8f5f847703f5f39c96",
+   "note": "Both the 29 cm length and the 48 cm wingspan are given for \"The nominate subspecies\". The book's \"11·0 inches\" is 27.94 cm, so 27.9 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cherries stand for “fruits” and a beetle stands for “insects”. The three words are Wikipedia’s.",
+   "key_sha256": "3e8f8c4765ddc54cbb6d3327dd80f77550f46f8df3fff607c08a555383c1442d",
+   "note": "The cherry and the beetle pictures are marked as stand-ins for \"fruits\" and \"insects\". \"seeds\", \"fruits\" and \"insects\" all appear in the Wikipedia sentences.",
+   "rests_on": [
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “In Buenos Ayres”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "fd2ecca2f02b564e863eac2e2ed139cb5aa7e58d2e00d82022d921325a9ea8c7",
+   "note": "The map's own words list \"In Buenos Ayres\" as \"Named in the book, not drawn\", so that part holds. But the map's set of areas is not among the grounds, so it cannot be checked that no area there is named Buenos Aires; the note's mention of \"Florida\" hints the set may hold subdivisions.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “near Cape San Antonio, on the Atlantic coast”, and the map does not draw it: a cape and a coast, not a land; no area of the map’s set has either name.",
+   "key_sha256": "07fb00f9b9245d9405ef25058679f5e47495a18d15e38bee4165f8364cb4207e",
+   "note": "\"near Cape San Antonio, on the Atlantic coast\" names a cape and a coast, not a land, and the map lists it as not drawn.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Paraguay, Uruguay and Argentina are filled from a book of 1888–89 and Brazil for a sentence of Wikipedia’s; no other land of South America is filled. Brazil is filled whole, though the bird’s first range there was only the southwest and the far south. Spain, the United States with Florida, and the rest of Europe and North America are not filled: the book does not name them, and the lines below tell of feral birds there, not of the native range. The book’s “Buenos Ayres” and Cape San Antonio have no area on the map.",
+   "key_sha256": "e24e11118f2a3e00b4e6a5144c200c19d5d3631bc1d994d8efc73151de027f56",
+   "note": "The map fills \"Paraguay, Uruguay, Argentina, Brazil\", and Brazil rests on \"the bird's original […]\". Spain, Florida and the United States appear only for feral birds, and both book places are \"not drawn\".",
+   "rests_on": [
+    "range3",
+    "wp:Brazil/p1/s2",
+    "nest2",
+    "habitat1",
+    "wp:lead/p1/s3",
+    "wp:Brazil/p1/s1",
+    "wp:Brazil/p1/s2",
+    "wp:United_States/p1/s1",
+    "wp:United_States/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Europe/p1/s1",
+    "wp:United_States/p1/s3",
+    "wp:United_States/p1/s4"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Madrid had the largest population in Europe. Chicago has healthy colonies in several of its parks.",
+   "key_sha256": "c91331f6d566d57a599419608bf137a61b825bd066fcc8f93976934d201956af",
+   "note": "\"Madrid had the […]\" and \"healthy colonies located […]\" carry the line.",
+   "rests_on": [
+    "wp:Europe/p1/s4",
+    "wp:Chicago/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Paraguay, Uruguay, and Argentina”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "971a48d487f185407930249ebd6c8721af5768ee970ea826cf22c0590c6bbdf5",
+   "note": "The book's range words \"Paraguay, Uruguay, and Argentina\" name Paraguay as a land where the bird is found. Only this fragment is shown, but it reads as a statement of range, which fits \"Lives\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Uruguay” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Paraguay, Uruguay, and Argentina”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3afdb33f6bdfa6ce4152f950d77d11f90d9f58fae43861425221f1862cbbc33f",
+   "note": "The same range words \"Paraguay, Uruguay, and Argentina\" name Uruguay as a land of the bird, which fits \"Lives\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Paraguay, Uruguay, and Argentina”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0e98332befc8b68d166b27d722b1ff8f9b20e84d29c9d6b39785a702b4fd13f9",
+   "note": "The same range words \"Paraguay, Uruguay, and Argentina\" name Argentina as a land of the bird. That the book may mean only part of it is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "82c77dc7cd393a4b5125a3d6c01259a1dabb504e2993978d2ca7d6bed16c8f76",
+   "note": "\"the bird's original […]\" says the bird lives in a part of Brazil. Under the page's clause a part fills the land whole.",
+   "rests_on": [
+    "wp:Brazil/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "2435a6cd41633b78002e2ae4e3a16db46ea0287f9c650b1ba9b3e82325163c80",
+   "note": "The sentence speaks only of escape risk in Australia and New Zealand. It states no Red List status and no year.",
+   "rests_on": [
+    "wp:New_Zealand/Australia/p2/s1"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "What some nests came to weigh, in a book of 1888–89",
+   "key_sha256": "69a1cdffbd114417d43541626d93403393f531c2a8f9dff239b795808afee4fb",
+   "note": "\"some of them come to weigh a quarter of a ton\" in the 1888–89 book matches \"What some nests came to weigh\".",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most pairs in one nest, in the same book",
+   "key_sha256": "6779d4b7aac19616847ad9d0476d609e29c10b6f0027951b1931552d08a5fff0",
+   "note": "\"The number of pairs does not exceed a dozen, even with the largest nests\", in the same 1888–89 book, carries \"Most pairs in one nest\".",
+   "rests_on": [
+    "nest11"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The great nest of twigs",
+   "key_sha256": "dcf173ff4c813674ceeeec3a1f42710e04189662f756c564d65d97f081143275",
+   "note": "The grounds speak of \"large, external nests\" and of nests that \"weigh a quarter of a ton\", and the book says \"Thorny twigs... form the only material\". Together these carry \"great nest of twigs\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "size2",
+    "nest11",
+    "nest7",
+    "nest8",
+    "size2",
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length in a book of 1888–89",
+   "key_sha256": "b8cd21a26c6fb4098e79cff6c51b6437a48f1d8893b20459126603a966c4c453",
+   "note": "\"length 11·0 inches\" in the 1888–89 book is a length, and 11.0 inches is 27.9 cm.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "d731d6ff54ad43b253b072a949f3db992519a1c8e113b8d1dc54699cf29f9239",
+   "note": "Everything under the title is figures of length, wingspan and weight, plus a description of colours, bill, tail and size difference between the sexes. \"Size and look\" claims no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "size1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says:",
+   "key_sha256": "5e792b35232866ea4ec6ea0a0210a301a24b6255ec2474d5a22d4679d336a72e",
+   "note": "The quoted words, \"as many as seven or eight eggs\", come from Sclater and Hudson, Argentine Ornithology, vol. 2, 1888–89, so \"A book of 1888–89\" names the right kind of source and year.",
+   "rests_on": [
+    "nest14"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", and the label introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call, as Wikipedia writes it",
+   "key_sha256": "01eb9e1c54a9e55ea38f5da9cf938d8fd56e0c9576c94a6d9fcd560f22c95929",
+   "note": "The block is Wikipedia's own sentence, \"The call is […]\", so \"Its call, as Wikipedia writes it\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "7f7651f6d38be98400496671b19cc7daff759bf3e91df00711afd10a90be1b51",
+   "note": "The part covers colonial breeding and sociability, the call, the book's account of its noise, alarm and flight, and its intelligence and speech. All of this is behaviour and voice, so the title claims nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s2",
+    "wp:Description/p1/s8",
+    "nest1",
+    "nest3",
+    "nest4",
+    "habits1",
+    "wp:As_pets/p1/s1",
+    "wp:As_pets/p1/s2",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "69ed25e9234e66cebaa5374cc7c68b12f0304f2ee29e008b7b98235dd3129036",
+   "note": "Under the title stand the IUCN status \"least concern\", \"very common\" in its native range and measures against feral spread, which are conservation matters. It also gives \"an average lifespan […]\" and \"in captivity can […]\", which are life span. The title fits.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Native_distribution/p1/s1",
+    "wp:Behaviour_and_ecology/p6/s2",
+    "wp:Europe/p1/s3",
+    "wp:Behaviour_and_ecology/p4/s1",
+    "wp:Behaviour_and_ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “In Buenos Ayres”, and the map does not draw it: this name is not the name of any area that the map can fill.",
+   "key_sha256": "08f369493e16386ae07e0173e7ac59b87acdc4f78e7c57c182338278bfb2e15c",
+   "note": "The book does name \"In Buenos Ayres\", but the grounds do not give the set of names the map can fill. So whether \"Buenos Ayres\" (or a modern spelling such as Buenos Aires) is among them cannot be checked from these grounds.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “In Buenos Ayres”, and the map does not draw it: the book gives only the name and does not say what kind of place it is; no area of the map’s set bears that name.",
+   "key_sha256": "c4bb314db74bad4d350f27a65f0619e4721165fd34e53bed732d7ed239f241d4",
+   "note": "The book does not say whether 'Buenos Ayres' is a city or a province, which bears out 'does not say what kind of place it is'. The map's set of area names is not among the grounds, so 'no area of the map's set bears that name' cannot be checked.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book names “In Buenos Ayres”, and the map does not draw it: the book gives only the name and does not say what kind of place it is, and the page takes it for no land of its map.",
+   "key_sha256": "5243251d9861c3abaaac900a050490b2b5b636d08e0a85961434baa1d1d007bc",
+   "note": "The book's words \"In Buenos Ayres it was formerly very much more numerous ... still exists in large colonies\" name the place but never say whether it is the city or the province. The only nearby kind-word, \"a country where laws ... are little regarded\", speaks of the wider country, so the note's reason for not drawing it holds.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "life-cap",
+   "kind": "fig",
+   "round": "606",
+   "verdict": "true",
+   "line": "In captivity, it can live: 25–30 years",
+   "key_sha256": "9d0b1183919135706fd1b9811bf9d687fe509ff4a2508cc0e3455be7d0a93356",
+   "note": "The sentence says \"monk parakeets in […]\". The line keeps the same span, the same unit and the hedge \"can\", and calls it a lifespan in captivity, as the source does.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "call1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Its call is throaty and loud, and it screeches too.",
+   "key_sha256": "e19f50c15c16f7a502a52a4918147c60fd74009b7ff9568a6018a6764622fe4e",
+   "note": "The source says the call is \"loud and throaty\" and that it \"screeches skveet\". The line only drops the written-out calls.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Myiopsitta monachus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "5c25c4b286d37c0e3162e0781bed352288bb5c32dadb3a35792209142ca7a98e",
+   "note": "Everything under the title is behaviour or voice: colonial nesting, the call and screeches, the noisy and restless habits, the flight and the intelligence. The title claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s2",
+    "wp:Description/p1/s8",
+    "nest1",
+    "nest3",
+    "nest4",
+    "habits1",
+    "wp:As_pets/p1/s1",
+    "wp:As_pets/p1/s2",
+    "nest1"
+   ]
+  }
+ ]
+}

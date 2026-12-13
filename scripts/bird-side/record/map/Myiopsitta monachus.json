@@ -1,0 +1,42 @@
+{
+ "bird": "Myiopsitta monachus",
+ "fills": [
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "Paraguay, Uruguay, and Argentina",
+   "fact": "map1"
+  },
+  {
+   "area": "URY",
+   "kind": "lives",
+   "words": "Paraguay, Uruguay, and Argentina",
+   "fact": "map1"
+  },
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "Paraguay, Uruguay, and Argentina",
+   "fact": "map1"
+  },
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Brazil",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "In Buenos Ayres",
+   "why": "the book gives only the name and does not say what kind of place it is, and the page takes it for no land of its map",
+   "fact": "nd1"
+  },
+  {
+   "words": "near Cape San Antonio, on the Atlantic coast",
+   "why": "a cape and a coast, not a land; no area of the map’s set has either name",
+   "fact": "nd2"
+  }
+ ]
+}

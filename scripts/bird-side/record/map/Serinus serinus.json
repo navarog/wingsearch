@@ -1,0 +1,73 @@
+{
+ "bird": "Serinus serinus",
+ "fills": [
+  {
+   "area": "TUR",
+   "kind": "all-year",
+   "words": "in Asia Minor it is resident and extremely abundant",
+   "fact": "map2"
+  },
+  {
+   "area": "su-NLD",
+   "kind": "lives",
+   "words": "In Holland, where the Serin was formerly rare, it is now captured almost every autumn",
+   "fact": "map3"
+  },
+  {
+   "area": "sub-southern-europe",
+   "kind": "breeds",
+   "words": "southern and central Europe",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "breeds",
+   "words": "North Africa",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "throughout the greater part of Europe",
+   "why": "the book gives the bird the greater part of the continent, not the whole, and that part is no area the map can draw; the same account sets the northern limit of its breeding at Darmstadt and the upper valleys of the Rhine and the Moselle",
+   "fact": "nd1"
+  },
+  {
+   "words": "on both sides of the Mediterranean",
+   "why": "the shores of a sea, not a land; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "it has been traced to Sinai and Egypt",
+   "why": "the book says only that the bird has been traced there, which is less than saying it lives there, so these words fill nothing; Sinai is no area of the map’s set, and Egypt is coloured only as a part of Northern Africa, for a sentence of Wikipedia’s",
+   "fact": "nd3"
+  },
+  {
+   "words": "introduced in the United States",
+   "why": "people brought the bird there; it is no land of the bird’s own range",
+   "fact": "nd4"
+  },
+  {
+   "words": "it has wandered to Schleswig; at least a dozen examples have been obtained on Heligoland",
+   "why": "no area of the map’s set has either name; and the book says of Schleswig only that the bird has wandered there",
+   "fact": "nd6"
+  },
+  {
+   "words": "its northern breeding-range extends to Darmstadt and the upper portions of the Rhine and Moselle valleys",
+   "why": "the northern limit of where it breeds, told by a town and two river valleys; no area of the map’s set has these names",
+   "fact": "nd7"
+  },
+  {
+   "words": "it is probably a genuine visitor to our shores",
+   "why": "the shores of Britain, where the book has it only as a probable visitor noticed in spring or in autumn; no land where it lives",
+   "fact": "nd8"
+  },
+  {
+   "words": "it breeds no further off than Luxemburg",
+   "why": "the nearest point to Britain at which the book has it breed: an end of the breeding range, told as a limit, and a limit is not filled",
+   "fact": "nd9"
+  }
+ ]
+}
